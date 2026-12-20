@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo II: M.O.R.Z.E. — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-4`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                          |
 | Poziom            | 2                                                                                                                                                                          |
 | HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -66,6 +67,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                          |
 | Poziom            | 2                                                                                                                                                                          |
 | HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -118,6 +120,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                          |
 | Poziom            | 2                                                                                                                                                                          |
 | HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -182,6 +185,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr          | Wartość                                                                                                                                                          |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                |
 | Poziom            | 2                                                                                                                                                                |
 | HP                | 137 (+3,23 za poziom)                                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                                              |
@@ -252,6 +256,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr          | Wartość                                                                                                                                                          |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                |
 | Poziom            | 2                                                                                                                                                                |
 | HP                | 137 (+3,23 za poziom)                                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                                              |
@@ -317,6 +322,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -380,6 +386,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -443,6 +450,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -506,6 +514,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -576,6 +585,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -639,6 +649,7 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 220 (+9,5 za poziom)  |
 | Sloty akcji | start: 5 · maks. 5    |

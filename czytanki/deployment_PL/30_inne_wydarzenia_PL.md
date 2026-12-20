@@ -1,6 +1,6 @@
 # Limbus Company — Inne wydarzenia i pozostałe części — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `a1c9115`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 65 (+2,24 za poziom)                                                      |
 | Szybkość          | 2–4                                                                       |
@@ -60,6 +61,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 54 (+1,86 za poziom)                                                      |
 | Szybkość          | 1–3                                                                       |
@@ -112,6 +114,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 42 (+1,45 za poziom)                                                      |
 | Szybkość          | 1–3                                                                       |
@@ -164,6 +167,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 50 (+1,72 za poziom)                                                      |
 | Szybkość          | 2–4                                                                       |
@@ -239,12 +243,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -278,12 +300,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -317,12 +357,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Irae?*
+
+**Wpis 1**
+
+O, urósł!
+
+Jego oczy są bardziej zapalne i pałają na mnie ostro... Ma też ogon.
+
+Chyba mogę streścić to sprawozdanie słowami „stał się creepier”.
+
+Wygląda, jakby jego mignięte wysuszone ośmiornicze nóżki zostały nawodnione i lekko pogrubiły się. Wciąż ma ten czerwony sok, który daje mi zgagę.
+
+Wciąż ma ten nabijający atak... ale na pewno zdywersyfikował wzorce.
+
+Oto najbardziej pamiętny. Spróbował przywalić mnie ogonem! Pamiętasz? Nie mógł tego przedtem.
+
+Albo mógł, ale jego patyczakowe nóżki nie były w stanie utrzymać jego ciężaru.
+
+Cóż, to nie do końca moja sprawa.
+
+O, jeszcze coś. Robal nauczył się wzniecać ogień. Uważaj na te oparzenia, co?
+
+Przypuszczam, że nie muszę pozwolić mu na trafienie, by wiedzieć, że mnie zirytuje.
+
+Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 **Części (anatomia):**
 
@@ -368,12 +437,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Morositatis?*
+
+**Wpis 1**
+
+- To jest przypominające wcześniej obserwowaną owadopodobną istotę o półprzezroczystym ciele.
+
+- Wewnątrz jego ciała zidentyfikowano więcej organów wymaganych do utrzymania organizmu biologicznego. Niektóre z nich dojrzały dalej.
+
+- Jednakże nie zidentyfikowano cech fizjologicznych wystarczających, by spełnić kryteria konstytuujące organizm żywy.
+
+- Zidentyfikowano to, co zdaje się być „ręką”. Jest widoczne z zewnątrz i dzierży okrągły obiekt.
+
+- Bliska analiza jego zachowań i wzorców ataku ujawnia, że owy okrągły obiekt jest jakby workiem płynu.
+
+- Płyn wewnątrz ciała istoty zdaje się być połączony z workiem. Gdy worek nadmuchuje się, płyn wewnętrzny jego głównego ciała maleje.
+
+- Zidentyfikowano kilka organów, które mogą konstytuować „nogę” lub „antemę”. Nie odnaleziono szczególnego użycia poza ofensywnym.
+
+- Rozciągnięta obserwacja tej istoty pozostaje nieodradzana.
+
+- Przypomnienia negatywnych zdarzeń z przeszłości pozostają nieprzyjemne.
 
 **Części (anatomia):**
 
@@ -425,6 +519,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Syndykat, Klan Kurokumo                                                  |
 | Poziom            | 3                                                                        |
 | HP                | 151 (+5,21 za poziom)                                                    |
 | Szybkość          | 2–5                                                                      |
@@ -487,6 +582,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Ród Ostrza                           |
 | Poziom       | —                                              |
 | HP           | 217 (+22,41 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -567,6 +663,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Syndykat, Klan Kurokumo                                                  |
 | Poziom            | 3                                                                        |
 | HP                | 151 (+5,21 za poziom)                                                    |
 | Szybkość          | 2–5                                                                      |
@@ -629,6 +726,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -660,6 +758,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -691,6 +790,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -722,6 +822,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -753,6 +854,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -784,6 +886,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -815,6 +918,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -846,6 +950,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -877,6 +982,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -908,6 +1014,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -939,6 +1046,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -970,6 +1078,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1001,6 +1110,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1032,6 +1142,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1063,6 +1174,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1094,6 +1206,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1125,6 +1238,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O                                                                                                                                                               |
 | Poziom            | —                                                                                                                                                                          |
 | HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -1171,6 +1285,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O                                                                                                                                                               |
 | Poziom            | —                                                                                                                                                                          |
 | HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -1221,6 +1336,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | 1                      |
 | HP         | 392 (+13,52 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |
@@ -1300,6 +1416,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 134 (+3,94 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1355,6 +1472,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 134 (+3,94 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1410,6 +1528,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 310 (+10,69 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
@@ -1477,6 +1596,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 1                     |
 | HP         | 31 (+2,15 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -1533,6 +1653,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | Zaułki                |
 | Poziom     | 1                     |
 | HP         | 31 (+2,15 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -1581,6 +1702,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Palce, Środkowy Palec                                                  |
 | Poziom            | —                                                                      |
 | HP                | 117 (+4,03 za poziom)                                                  |
 | Szybkość          | 2–4                                                                    |
@@ -1641,6 +1763,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
 | Poziom       | —                                              |
 | HP           | 144 (+4,98 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 4                             |
@@ -1706,6 +1829,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
 | Poziom       | —                                              |
 | HP           | 154 (+6,37 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 5                             |
@@ -1770,6 +1894,7 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
 | Poziom       | —                                              |
 | HP           | 184 (+8,25 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 5                             |
@@ -1840,6 +1965,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Xue, H Corp.                               |
 | Poziom       | —                                              |
 | HP           | 261 (+13,5 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 5                             |
@@ -1902,6 +2028,7 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Limbus Company, LCB                            |
 | Poziom       | —                                              |
 | HP           | 168 (+16,8 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 7                             |
@@ -1982,14 +2109,15 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 912 (+31,44 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rumak bez Uzdy                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                                |
+| ------------ | -------------------------------------------------------------------------------------- |
+| Cechy        | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Poziom       | —                                                                                      |
+| HP           | 912 (+31,44 za poziom)                                                                 |
+| Sloty akcji  | start: 7 · maks. 7                                                                     |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
+| Typ paniki   | Rumak bez Uzdy                                                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                                                                  |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: Maks. Szybkość +1, zyskaj 2 [Wzrost Poziomu Ataku] i 2 [Wrażliwość]
@@ -2081,6 +2209,7 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 2                                                                         |
 | HP                | 198 (+6,83 za poziom)                                                     |
 | Szybkość          | 3–5                                                                       |
@@ -2153,6 +2282,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr          | Wartość                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Limbus Company, LCB                                                                                                                      |
 | Poziom            | 3                                                                                                                                        |
 | HP                | 92 (+3,17 za poziom)                                                                                                                     |
 | Szybkość          | 3–7                                                                                                                                      |
@@ -2224,6 +2354,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 38 (+6,06 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2278,6 +2409,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 38 (+6,06 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2332,6 +2464,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 38 (+6,06 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2386,6 +2519,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 38 (+6,06 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2450,6 +2584,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                |
 | Poziom            | 30                                                                                                                               |
 | HP                | 10 (+2,4 za poziom)                                                                                                              |
 | Szybkość          | 2–5                                                                                                                              |
@@ -2492,6 +2627,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                |
 | Poziom            | 30                                                                                                                               |
 | HP                | 10 (+1,6 za poziom)                                                                                                              |
 | Szybkość          | 2–5                                                                                                                              |
@@ -2534,6 +2670,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                |
 | Poziom            | 30                                                                                                                               |
 | HP                | 10 (+3,2 za poziom)                                                                                                              |
 | Szybkość          | 2–5                                                                                                                              |
@@ -2576,6 +2713,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                |
 | Poziom            | 30                                                                                                                               |
 | HP                | 10 (+4,3 za poziom)                                                                                                              |
 | Szybkość          | 2–5                                                                                                                              |
@@ -2634,6 +2772,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -2696,6 +2835,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -2758,6 +2898,7 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
 | Poziom       | 60                                             |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 9 · maks. 9                             |
@@ -2903,6 +3044,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -2961,6 +3103,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -3019,6 +3162,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Ród Ostrza                                                                                                                  |
 | Poziom            | —                                                                                                                                     |
 | HP                | 90 (+2,41 za poziom)                                                                                                                  |
 | Szybkość          | 1–4                                                                                                                                   |
@@ -3076,6 +3220,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Ród Ostrza                                                                                                                  |
 | Poziom            | —                                                                                                                                     |
 | HP                | 90 (+2,41 za poziom)                                                                                                                  |
 | Szybkość          | 1–4                                                                                                                                   |
@@ -3137,6 +3282,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 55                    |
 | HP         | 5 (+0 za poziom)      |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -3166,6 +3312,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 | Parametr          | Wartość                                                                                                                                                         |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                                      |
 | Poziom            | 55                                                                                                                                                              |
 | HP                | 36 (+2,8 za poziom)                                                                                                                                             |
 | Szybkość          | 2–3                                                                                                                                                             |
@@ -3199,6 +3346,7 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                           |
 | Poziom            | 55                                                                                                                                                   |
 | HP                | 18 (+1,6 za poziom)                                                                                                                                  |
 | Szybkość          | 1–2                                                                                                                                                  |
@@ -3235,6 +3383,7 @@ gdy jednostka znajduje się na [Piętno Morza Otchłani]...
 
 | Parametr    | Wartość                                     |
 | ----------- | ------------------------------------------- |
+| Cechy       | —                                           |
 | Poziom      | 55                                          |
 | HP          | 5 (+0 za poziom)                            |
 | Szybkość    | 1–1                                         |
@@ -3266,6 +3415,7 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | T Corp.                                                                |
 | Poziom            | 3                                                                      |
 | HP                | 74 (+2,55 za poziom)                                                   |
 | Szybkość          | 2–4                                                                    |
@@ -3319,14 +3469,15 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3386,14 +3537,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3453,14 +3605,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3521,14 +3674,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3591,6 +3745,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -3653,14 +3808,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3720,14 +3876,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3787,14 +3944,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3855,14 +4013,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3925,6 +4084,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 7                             |
@@ -3983,6 +4143,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -4045,14 +4206,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4113,14 +4275,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4181,14 +4344,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4250,14 +4414,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4321,6 +4486,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
 | Poziom       | 60                                             |
 | HP           | 70 (+2,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -4391,6 +4557,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
 | Poziom       | 60                                             |
 | HP           | 70 (+2,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -4461,6 +4628,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Wskaziciel                                                          |
 | Poziom            | 60                                                                         |
 | HP                | 70 (+2,41 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -4519,6 +4687,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Wskaziciel                                                          |
 | Poziom            | 60                                                                         |
 | HP                | 70 (+2,41 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -4575,6 +4744,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                 |
 | Poziom            | 60                                                                                                                                              |
 | HP                | 81 (+2,79 za poziom)                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                             |
@@ -4630,6 +4800,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                 |
 | Poziom            | 60                                                                                                                                              |
 | HP                | 81 (+2,79 za poziom)                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                             |
@@ -4685,6 +4856,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                 |
 | Poziom            | 60                                                                                                                                              |
 | HP                | 64 (+2,21 za poziom)                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                             |
@@ -4741,6 +4913,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr          | Wartość                                                                                                                                                          |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                                  |
 | Poziom            | 60                                                                                                                                                               |
 | HP                | 64 (+2,21 za poziom)                                                                                                                                             |
 | Szybkość          | 2–4                                                                                                                                                              |
@@ -4857,6 +5030,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
 | Poziom       | —                                              |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -4956,6 +5130,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
 | Poziom       | —                                              |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -5067,6 +5242,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 60                    |
 | HP         | 50 (+5 za poziom)     |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -5096,6 +5272,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -5158,6 +5335,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -5220,6 +5398,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -5286,6 +5465,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -5356,6 +5536,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Capo IIII, Kciuk                        |
 | Poziom       | —                                              |
 | HP           | 570 (+44,2 za poziom)                          |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -5440,6 +5621,7 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Soldato III, Kciuk                      |
 | Poziom       | 60                                             |
 | HP           | 78 (+2,69 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -5487,6 +5669,7 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 1500 (+100 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -5616,6 +5799,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 1500 (+100 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -5728,6 +5912,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 184 (+30 za poziom)                            |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -5792,6 +5977,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -5848,6 +6034,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -5903,6 +6090,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 720 (+45,24 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 7                             |
@@ -5961,6 +6149,7 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 720 (+45,24 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -6023,14 +6212,15 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 117 (+4,04 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 117 (+4,04 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6091,14 +6281,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 117 (+4,04 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 117 (+4,04 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6159,14 +6350,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 88 (+3,04 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 88 (+3,04 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6228,14 +6420,15 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 88 (+3,04 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 88 (+3,04 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6303,6 +6496,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 4 · maks. 4    |
@@ -6379,6 +6573,7 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -6443,6 +6638,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -6508,6 +6704,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -6573,6 +6770,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -6642,6 +6840,7 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -6703,6 +6902,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -6764,6 +6964,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -6825,6 +7026,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 60                     |
 | HP          | 494 (+34,03 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
@@ -6897,6 +7099,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 | Parametr          | Wartość                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | —                                                                                                                              |
 | Poziom            | 1                                                                                                                              |
 | HP                | 82 (+2,83 za poziom)                                                                                                           |
 | Szybkość          | 2–6                                                                                                                            |
@@ -6943,6 +7146,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 | Parametr          | Wartość                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | —                                                                                                                              |
 | Poziom            | 1                                                                                                                              |
 | HP                | 82 (+2,83 za poziom)                                                                                                           |
 | Szybkość          | 2–6                                                                                                                            |
@@ -6999,6 +7203,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 | Parametr   | Wartość                 |
 | ---------- | ----------------------- |
+| Cechy      | —                       |
 | Poziom     | —                       |
 | HP         | 1168 (+24,68 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)   |
@@ -7120,6 +7325,7 @@ wszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej tu
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 133 (+5,52 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -7184,6 +7390,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                              |
 | Poziom            | 1                                                                                       |
 | HP                | 56 (+1,93 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -7239,6 +7446,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                              |
 | Poziom            | 1                                                                                       |
 | HP                | 56 (+1,93 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -7298,6 +7506,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                              |
 | Poziom            | 1                                                                                       |
 | HP                | 72 (+2,48 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -7352,6 +7561,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                              |
 | Poziom            | 1                                                                                       |
 | HP                | 69 (+2,499 za poziom)                                                                   |
 | Szybkość          | 2–3                                                                                     |
@@ -7410,6 +7620,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                              |
 | Poziom            | 1                                                                                       |
 | HP                | 80 (+2,76 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -7462,6 +7673,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                       |
 | Poziom            | 63                                                                                      |
 | HP                | 120 (+4,14 za poziom)                                                                   |
 | Szybkość          | 2–5                                                                                     |
@@ -7528,6 +7740,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Le Noir, Sisyphe                                                                        |
 | Poziom            | 63                                                                                      |
 | HP                | 100 (+3,45 za poziom)                                                                   |
 | Szybkość          | 1–3                                                                                     |
@@ -7601,6 +7814,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -7651,6 +7865,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -7703,6 +7918,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                           |
 | Poziom            | 50                                                                                                                                                          |
 | HP                | 65 (+2,24 za poziom)                                                                                                                                        |
 | Szybkość          | 2–4                                                                                                                                                         |
@@ -7748,6 +7964,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                           |
 | Poziom            | 50                                                                                                                                                          |
 | HP                | 66 (+2,28 za poziom)                                                                                                                                        |
 | Szybkość          | 2–4                                                                                                                                                         |
@@ -7804,6 +8021,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 626 (+25,9 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -7876,6 +8094,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | 60                                             |
 | HP           | 80 (+2,73 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -7936,6 +8155,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 | Parametr          | Wartość                                                                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                                                                                               |
 | Poziom            | 3                                                                                                                                                     |
 | HP                | 486 (+16,25 za poziom)                                                                                                                                |
 | Szybkość          | 3–6                                                                                                                                                   |
@@ -8026,6 +8246,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                                                                                            |
 | Poziom            | 3                                                                                                                                                  |
 | HP                | 151 (+5,21 za poziom)                                                                                                                              |
 | Szybkość          | 2–5                                                                                                                                                |
@@ -8088,6 +8309,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                  |
 | Poziom            | 3                                                        |
 | HP                | 50 (+1,72 za poziom)                                     |
 | Szybkość          | 2–4                                                      |
@@ -8134,6 +8356,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                  |
 | Poziom            | 3                                                        |
 | HP                | 42 (+1,45 za poziom)                                     |
 | Szybkość          | 1–3                                                      |
@@ -8180,6 +8403,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                  |
 | Poziom            | 3                                                        |
 | HP                | 54 (+1,86 za poziom)                                     |
 | Szybkość          | 1–3                                                      |
@@ -8226,6 +8450,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                  |
 | ----------------- | -------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                  |
 | Poziom            | 3                                                        |
 | HP                | 65 (+2,24 za poziom)                                     |
 | Szybkość          | 2–4                                                      |
@@ -8281,6 +8506,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                             |
 | Poziom            | —                                                                                                                                                             |
 | HP                | 42 (+1,45 za poziom)                                                                                                                                          |
 | Szybkość          | 1–4                                                                                                                                                           |
@@ -8324,6 +8550,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                             |
 | Poziom            | —                                                                                                                                                             |
 | HP                | 45 (+1,55 za poziom)                                                                                                                                          |
 | Szybkość          | 1–3                                                                                                                                                           |
@@ -8367,6 +8594,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                             |
 | Poziom            | —                                                                                                                                                             |
 | HP                | 48 (+1,66 za poziom)                                                                                                                                          |
 | Szybkość          | 1–2                                                                                                                                                           |
@@ -8410,6 +8638,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                             |
 | Poziom            | —                                                                                                                                                             |
 | HP                | 89 (+3,07 za poziom)                                                                                                                                          |
 | Szybkość          | 2–5                                                                                                                                                           |
@@ -8483,6 +8712,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr          | Wartość                                                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                             |
 | Poziom            | —                                                                                                                                                             |
 | HP                | 79 (+2,72 za poziom)                                                                                                                                          |
 | Szybkość          | 2–5                                                                                                                                                           |
@@ -8556,6 +8786,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -8606,6 +8837,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -8656,6 +8888,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -8706,6 +8939,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 78 (+2,67 za poziom)                           |
 | Sloty akcji  | start: 2 · maks. 2                             |
@@ -8762,6 +8996,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 264 (+10 za poziom)                            |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -8858,6 +9093,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                               |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -8903,6 +9139,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                               |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -8952,6 +9189,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | —                                                                      |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -8995,6 +9233,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | —                                                                      |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -9048,6 +9287,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                        |
 | Poziom            | 1                                                                          |
 | HP                | 75 (+2,59 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -9093,6 +9333,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                        |
 | Poziom            | 1                                                                          |
 | HP                | 75 (+2,59 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -9150,6 +9391,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
 | Poziom       | —                                              |
 | HP           | 209 (+26,67 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -9217,6 +9459,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -9285,6 +9528,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -9352,6 +9596,7 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 732 (+50,51 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -9452,6 +9697,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 100 (+3,45 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -9521,6 +9767,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 1                                                                         |
 | HP                | 80 (+0,19 za poziom)                                                      |
 | Szybkość          | 2–6                                                                       |
@@ -9567,6 +9814,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 1                                                                         |
 | HP                | 100 (+0,21 za poziom)                                                     |
 | Szybkość          | 2–6                                                                       |
@@ -9625,6 +9873,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 292 (+20,14 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |

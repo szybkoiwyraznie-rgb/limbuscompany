@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo VII: Splatanie nici — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-25`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                 |
 | Poziom            | 60                                                                                                                                              |
 | HP                | 81 (+2,79 za poziom)                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                             |
@@ -69,6 +70,7 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 | Parametr          | Wartość                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                                                                                                 |
 | Poziom            | 60                                                                                                                                              |
 | HP                | 64 (+2,21 za poziom)                                                                                                                            |
 | Szybkość          | 2–4                                                                                                                                             |
@@ -147,6 +149,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
 | Poziom       | 60                                             |
 | HP           | 70 (+2,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -225,14 +228,15 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 81 (+2,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -293,14 +297,15 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 60                                             |
-| HP           | 64 (+2,21 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Gasnące Natchnienie                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -364,6 +369,7 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 7                             |

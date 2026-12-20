@@ -1,6 +1,6 @@
 # Limbus Company — 5. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp5`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 20 (+0,64 za poziom)                                      |
 | Szybkość          | 1–4                                                       |
@@ -68,6 +69,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 20 (+0,64 za poziom)                                      |
 | Szybkość          | 2–4                                                       |
@@ -122,6 +124,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 54 (+1,86 za poziom)                                      |
 | Szybkość          | 1–3                                                       |
@@ -202,6 +205,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 40 (+1,33 za poziom)                                      |
 | Szybkość          | 1–4                                                       |
@@ -256,6 +260,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 40 (+1,33 za poziom)                                      |
 | Szybkość          | 2–4                                                       |
@@ -310,6 +315,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                   |
 | ----------------- | --------------------------------------------------------- |
+| Cechy             | —                                                         |
 | Poziom            | 3                                                         |
 | HP                | 90 (+3,1 za poziom)                                       |
 | Szybkość          | 1–3                                                       |

@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Nocne zamiatanie — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `night-cleanup-re`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                               |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -59,6 +60,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                               |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -108,6 +110,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | —                                                                      |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -151,6 +154,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | —                                                                      |
 | Poziom            | 1                                                                      |
 | HP                | 76 (+2,62 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -204,6 +208,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                        |
 | Poziom            | 1                                                                          |
 | HP                | 75 (+2,59 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -249,6 +254,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                        |
 | Poziom            | 1                                                                          |
 | HP                | 75 (+2,59 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -306,6 +312,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
 | Poziom       | —                                              |
 | HP           | 209 (+26,67 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -373,6 +380,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -441,6 +449,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -508,6 +517,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 732 (+50,51 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -608,6 +618,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 100 (+3,45 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -677,6 +688,7 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 1                                                                         |
 | HP                | 80 (+0,19 za poziom)                                                      |
 | Szybkość          | 2–6                                                                       |
@@ -726,6 +738,7 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 1                                                                         |
 | HP                | 100 (+0,21 za poziom)                                                     |
 | Szybkość          | 2–6                                                                       |

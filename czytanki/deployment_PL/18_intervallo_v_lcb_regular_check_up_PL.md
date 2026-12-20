@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Okresowe badania LCB — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-14`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -51,6 +52,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -90,6 +92,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -141,6 +144,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -180,6 +184,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -219,6 +224,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -258,6 +264,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -311,6 +318,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
@@ -366,6 +374,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -405,6 +414,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -454,6 +464,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
@@ -514,6 +525,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -563,6 +575,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -614,12 +627,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Morositatis typu 3*
+
+**Wpis 1**
+
+- Worek płynu wyrosł na wcześniej obserwowanej owadopodobnej istocie o półprzezroczystym ciele.
+
+- Zwiększona objętość płynu wewnętrznego tej istoty pozwala odróżnić ją od wcześniej obserwowanych osobników po tym, że zarysy jej organów nie są już wyraźnie widoczne.
+
+- Z tego samego wyżej wymienionego powodu zaobserwowano, że użycie płynu wewnętrznego jako środka ataku proporcjonalnie nie zmniejsza już znacząco jego zapasów.
+
+- Zaobserwowano nowy organ łączący jego głowę z grzbietem. Przypomina łuski, fale lub przeświecającą zasłonę.
+
+- Zaobserwowano nowy wzorzec zachowania, w którym konsumuje nieznajomą substancję z ludzkich mózgów przez przejście, które można uznać za organ gębowy.
+
+- Przypuszczano, że istota używa części lub krwi owego organu jako składników odżywczych, lecz tak nie było. Bezpośrednio po konsumpcji zaobserwowano jednak wzrost płynu wewnętrznego.
+
+- Płyn wypełniający jego ciało nie da się należycie zdefiniować w ramach składów chemicznych. Na widok i na dotyk płyn ma wyrazistą cechę: silnie stymuluje wspomnienia negatywnych zdarzeń z przeszłości.
+
+- … Stan psychiczny, który można ocenić jako „negatywny”, trwa długo po kontakcie.
+
+- Nadal jest nieprzyjemnie.
 
 **Części (anatomia):**
 
@@ -673,6 +711,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -724,6 +763,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -780,6 +820,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -819,6 +860,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak                     |
 | Poziom       | —                                              |
 | HP           | 383 (+26,43 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 6                             |
@@ -957,6 +999,7 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O                                                                                                                                                               |
 | Poziom            | —                                                                                                                                                                          |
 | HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -1003,6 +1046,7 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 | Parametr          | Wartość                                                                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O                                                                                                                                                               |
 | Poziom            | —                                                                                                                                                                          |
 | HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
 | Szybkość          | 1–4                                                                                                                                                                        |
@@ -1247,12 +1291,51 @@ Badacz odwrócił wzrok i nas minął.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Pigritiae typu 3*
+
+**Wpis 1**
+
+Tak zebrane zostały kamienie, by wznosić górę.
+
+Lecz gdzie zieleń, tak uprawniona na górach? Lodowaty chłód przenika zakątek mego serca.
+
+Kamienie nadal tkwią w uchwytach czerwonej rzeczy.
+
+Niezmienione są jego ruchy, wymachuje i smaga kamieniami bez opamiętania — albo ciska je daleko.
+
+Lecz głowa, która tak kiedyś wahała się, widoczna już nie jest.
+
+Nie, kamień jest teraz zakorzeniony w ziemi, a okrągła kula przeobraziła się w deltoidalny trójkąt;
+
+dokładniejsza ocena brzmiałaby tak — choć głowa pozostaje, kołysanie ustało.
+
+Jakaż stabilna forma, jakeż stalwart wyważenie osiągnęło.
+
+Zaiste, na krawędzi zmiany odnaleziono ewolucję tej istoty.
+
+A jednak nawet ewolucja nie jest wybawieniem z otępienia.
+
+Spokój tej istoty, skutkiem wybrania nieruchomości ze stabilnością, nie jest bynajmniej gorliwością.
+
+Nie wiem, jaki ruch przyjmie na końcu końców.
+
+Gdy ruchy ustałą, zawiesi również swe pojmowanie.
+
+Gdy na koniec wszystko ustanie, nie wolno będzie już rzec, że żyje.
+
+Jakże nieidealnie, jak dziwnie.
+
+Tyle mam do podania.
 
 **Części (anatomia):**
 
@@ -1299,6 +1382,7 @@ Badacz odwrócił wzrok i nas minął.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
@@ -1455,6 +1539,7 @@ Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 543 (+37,44 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -1466,6 +1551,56 @@ Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Zniekształcony Hohenheim*
+
+**Wpis 1**
+
+Cholerna ziemia, czemu to ja mam pisać to sprawozdanie?
+
+Nie chciało mi się pisać samemu, więc miałem poprosić kogoś, by zrobił to za mnie. Gdybym wiedział, że to będzie moja odpowiedzialność, nie w życiu bym przyjął bycia jego asystentem czy co.
+
+… Cóż, co mam do powiedzenia? Wygląda na to, że jest tak samo upierdliwy jak wtedy, gdy był człowiekiem.
+
+Jego strój się nie zmienił zbytnio, ale szyja rozciągnęła mu się jak broccoli, z gałkami ocznymi w głowie.
+
+O, może strój jednak się zmienił. Te cieniopodobne ręczne rzeczy były wlepione po całym nim.
+
+On… stawia całkiem wyzwanie. Strzela wiązkami laserów z głowy…
+
+Absorbuje coś i wysysa naszą energię…
+
+O, i obserwował nas przez całą tę chałę. Chyba te nawyki umierają ciężko, nawet po Distortionie.
+
+I kiedy chwilę nas zaobserwował… jak to powiedzieć? Tak, jego ataki bolą bardziej. Jakby analizował nasze słabości.
+
+… I to w zasadzie wszystkie zmiany. Koleś jest nadal równie denerwująco wymowny.
+
+A wiecie co? Na pewno jest piekielnie zarozumiały, ale nie wiem, czy naprawdę jest takim łachudrą.
+
+Pracując jako jego asystent, czułem coś znajomego między badaczami tutaj.
+
+To jak więź, w sumie… trochę jak… ta sama solidarność rodzinna, którą czułem kiedyś, gdy byłem częścią Syndykatu z Zakamarków.
+
+I… skoro mówimy szczerze, nawet wy nie traktujecie moich sugestii na serio, co?
+
+Ale on tak. Jakakolwiek głupia sugestia, słucha uważnie. No, zbije mnie, ale przynajmniej posłucha i wyjaśni, dlaczego się mylę. Nie odwraca tylko wzroku, udając, że nic nie powiedziałem.
+
+On nie zdechnie od Distortionu czy jakiegokolwiek eksperymentu to jest.
+
+Więc… przywróćmy go.
+
+To nasza specjalność, nie?
+
+→ Cholera, niespodzianka. Myślałem, że będziecie jak olej i woda. Chyba polubiłeś Hohenheima, co?
+
+→ Wszyscy byliśmy dla niego zbyt twardzi, dlatego… Dobra! Heath, jeśli potrzebujesz kogoś, kto cię wysłucha, przyjdź do mnie. Jak to?
+
+→ Rodya, czy to nie ty zawsze „ignorujesz” uwagi Heathcliffa…?
+
+→ N-no, to dlatego, że Dante mi kazał~
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1880,6 +2015,7 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak                     |
 | Poziom       | —                                              |
 | HP           | 383 (+26,43 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 6                             |
@@ -2255,6 +2391,7 @@ Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O,
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 538 (+24,12 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
@@ -2425,6 +2562,7 @@ W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | 10                     |
 | HP         | 597 (+20,59 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |
@@ -2680,6 +2818,7 @@ Nagle przyszło mi do głowy, że tracimy za dużo czasu na przeszukiwanie miejs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 708 (+48,8 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |

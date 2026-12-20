@@ -1,6 +1,6 @@
 # Limbus Company — Canto I: Nieprzynależny — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto I (`1-1`)
 
@@ -15,6 +15,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -41,6 +42,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -67,6 +69,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -97,6 +100,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 48 (+2 za poziom)                              |
 | Szybkość          | 5–5                                            |
@@ -121,6 +125,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 48 (+2 za poziom)                              |
 | Szybkość          | 4–4                                            |
@@ -145,6 +150,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 48 (+2 za poziom)                              |
 | Szybkość          | 1–1                                            |
@@ -183,6 +189,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 35 (+1,21 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -228,6 +235,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 28 (+0,97 za poziom)                                   |
 | Szybkość          | 2–6                                                    |
@@ -267,6 +275,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 23 (+0,79 za poziom)                                   |
 | Szybkość          | 3–5                                                    |
@@ -299,6 +308,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 48 (+2 za poziom)                              |
 | Szybkość          | 3–3                                            |
@@ -329,6 +339,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 3                                                      |
 | HP                | 38 (+1,31 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -365,6 +376,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 35 (+1,21 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -391,6 +403,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 3                                                      |
 | HP                | 25 (+0,86 za poziom)                                   |
 | Szybkość          | 3–5                                                    |
@@ -427,6 +440,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 3                                                      |
 | HP                | 30 (+1,03 za poziom)                                   |
 | Szybkość          | 2–6                                                    |
@@ -463,6 +477,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 4                                                      |
 | HP                | 40 (+1,38 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -499,6 +514,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 4                                                      |
 | HP                | 27 (+0,93 za poziom)                                   |
 | Szybkość          | 3–5                                                    |
@@ -535,6 +551,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 4                                                      |
 | HP                | 32 (+1,1 za poziom)                                    |
 | Szybkość          | 2–6                                                    |
@@ -600,6 +617,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 48 (+1,83 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -633,6 +651,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 48 (+1,83 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -666,12 +685,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-01 · Peccatulum Gulae*
+
+**Wpis 1**
+
+Zdarzyło się, gdy przechodziłem przez dżunglę.  
+To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
+Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
+Na przykład... Tamten kwiat.  
+Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
+To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
+Ale te „rośliny” były jak stado wściekłych bestii.  
+Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
+Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
+A jednak te chude łodygi łakomie szukały brakującej żywności.  
+Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
+Cóż za dziwna istota to była.
 
 **Części (anatomia):**
 
@@ -711,12 +750,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+Przypominał skałę.  
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
+Lewitował w powietrzu i pozostawał nieruchomy.  
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
+Możliwe, że ten kamyczek jest żywy.  
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
+Być może była to po prostu kwestia lenistwa.  
+Leniwe było sądzić, że nie może być tym, co sądziło być.  
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
+I to samo wolno rzec o mnie.
 
 **Części (anatomia):**
 
@@ -756,12 +814,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -799,11 +875,51 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr   | Wartość                  |
 | ---------- | ------------------------ |
+| Cechy      | —                        |
 | Poziom     | —                        |
 | HP         | 391 (+10,7875 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-03-04 · Jabłko Hebanowej Królowej*
+
+**Wpis 1**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą.  
+Zgodnie z \<Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
+Gdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.  
+Ze wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.  
+„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.  
+Dodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.  
+Kończę sprawozdanie.
+
+**Wpis 2**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.  
+Zgodnie z \<Regulaminem Firmy>, artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako WAW. To oparte na procedurach zarządczych odzyskanych z obiektu oddziału.  
+Opiszę jej zachowanie podczas walki.  
+Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.  
+Jej pnącza są używane na różne sposoby, jak wytrwale dźganie jednego Grzesznika czy wznoszenie się z podłogi, by ranić wielu Grzeszników.  
+Dodatkowo jej mocne zewnętrzne skorupiństwo czyniło ją trudną do uszkodzenia.  
+W jednej bitwie, gdzie utracono wielu Grzeszników, zdołaliśmy usunąć jedno z jej ramion. (Jak najtrafniej mogę opisać.) Odkryłem wtedy, że nie mogła już wykonać ataku celującego w każdego Grzesznika.  
+Odnotuję wszelkie dodatkowe odkrycia, jakie zaobserwuję w przyszłych starciach.  
+Kończę sprawozdanie.
+
+**Wpis 3**
+
+Odnotowuję dodatkowe istotne odkrycie.  
+Zdołaliśmy usunąć jego głowę podczas starcia.  
+Choć początkowo nie uznawaliśmy głowy za cel, gdyż jej wysokość była znacznie wyższa niż zasięg Grzeszników, niepowstrzymany napór Heathcliffa dostarczył pomocnej wskazówki.  
+Zdołaliśmy skutecznie zniszczyć głowę. Choć głowa Heathcliffa również została zniszczona, jest to straty pomijalne, jako że jest on zasobem odnawialnym.  
+Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.  
+Usuwanie jego „kończyn” stało się zadaniem znacznie bardziej osiągalnym.  
+Mimo że głowa odrastała po pewnym czasie, usunięcie jego ramion i nóg w międzyczasie uwolniło nas od groźby potężnych ataków na resztę operacji.  
+Kończę sprawozdanie.
+
+*Poszlaka:* Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi. Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarosnięcia?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -966,6 +1082,7 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                  |
 | Poziom            | 6                                                                       |
 | HP                | 68 (+2,34 za poziom)                                                    |
 | Szybkość          | 4–6                                                                     |
@@ -1020,12 +1137,52 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 35 (+0,89 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*M-04-04-05-a · Kalendarz Zagłady-A*
+
+**Wpis 1**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą.  
+\<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
+\<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.  
+Nosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.  
+Korekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.  
+Jej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.  
+Kończę sprawozdanie.  
+Następnym razem sprawozdam ustalenia z bezpośredniego starcia.
+
+**Wpis 2**
+
+Starczałem się z istotą w walce.  
+\<Regulamin Firmy> artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako TETH.  
+Opiszę jej zachowanie podczas walki.  
+Te istoty zdają się używać swojego cienkiego lecz elastycznego ciała do szybkich ataków.  
+Często pędziły na Grzeszników i łapały swój cel mocno. Były trudne do oderwania, i kilka życia zostało utraconych wskutek ich wytrwałości.  
+Jak podano w poprzednim sprawozdaniu, istota zdaje się być blisko spokrewniona z anomalią kamiennej płyty. Gdy istoty zostały zabite i „ofiarowane” anomalii kamiennej płyty, można było zaobserwować zmianę postaci płyty.  
+Dodatkowo maski tych istot stopniowo zmieniały się stosownie.  
+Faust jest ciekawska. Powinnam uczynić to swoim następnym zadaniem: studiować zakres tej transformacji.  
+Kończę sprawozdanie.  
+→ Um, halo, czy nie zapominasz wspomnieć części, gdzie nas obejmują i bełkoczą ogniem? Jeden z nich spalił mi całe włosy.  
+→ Hej Faust! Nie możemy sprzedać tych łbów do sklepu z antykami? Wyglądają dość drogo, co?
+
+**Wpis 3**
+
+Obserwowałem pełny zakres jej zmian.  
+Jej maska miała dwie postacie, jakie mogła przyjmować.  
+Choć nie tak imponujące jak cztery stany anomalii kamiennej płyty, między nimi była niezaprzeczalna więź.  
+Zdaje się móc generować ogień z wnętrza maski. Autopsja po bitwie ujawniła brak materiałów palnych składowanych wewnątrz, co sugeruje, że ogień nie był tworzony środkami fizycznymi.  
+Nie dokonano dalszych odkryć.  
+...Szkoda, Faust miała nadzieję dowiedzieć się więcej.  
+→ Kazałaś mi stać na warcie godzinami, podczas gdy ty sekcowałaś ich ciała — staraj się być zadowolona z tego, co dostałaś.
 
 **Części (anatomia):**
 
@@ -1125,11 +1282,61 @@ Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 | Parametr   | Wartość                 |
 | ---------- | ----------------------- |
+| Cechy      | —                       |
 | Poziom     | 8                       |
 | HP         | 288 (+7,9375 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*M-04-04-05 · Kalendarz Zagłady*
+
+**Wpis 1**
+
+Rozkazano mi opisać fakty o tym w szczegółach.  
+Więc obserwowałem.  
+Umieszczona na drewnianym cokole, który zdawał się być utkany z włókien mięśni, była wielka kamienna płyta.  
+Gdy się do niej przybliżyłem, jej przedziały cegieł zaczęły szczęknąć.  
+Pochwycony ciekawością usiłowałem stanąć bliżej, by przyjrzeć się dokładniej...  
+Niestety, moi koledzy stanowczo mnie zniechęcili, więc odwróciłem się.  
+Jedno mogę rzec z pewnością: to był najpewniej służący do przepowiadania jakiejś daty przyrząd, sądząc z wielu liter wyrytych na cegłach.  
+Tyle mam do podania.  
+→ Tamte litery są z języka starożytnego. Jeśli wizerunek Yi Sanga jest trafny, ta kamienna płyta jest niemal na pewno kalendarzem.
+
+**Wpis 2**
+
+Miałem sposobność starcia z nią w walce.  
+Choć jako obserwator mogło być mi mniej niż miło widzieć obiekt studiów ponoszącego uszczerbek, więcej odkryć można było zdobyć w zachowaniach, jakie przejawiała podczas bitwy.  
+Wywołała sztuk ciałopodobnych lalek noszących kamienne maski wykonane z tego, co uważam za ten sam minerał co płyta.  
+Przez „ofiarowanie” tych lalek płycie zdołałem zaobserwować zmianę jej postaci.  
+Szczęknające cegły stopniowo się rozszerzały, i mogłem widzieć czerwone włókna mięśniowe i dziwne przestrzenne rozszerzenia... lub takie.  
+Nie mogę być pewny, jak drastyczna będzie zmiana, lecz obserwowalnym trendem jest to, że staje się coraz bardziej złowroga.  
+Tyle mam do podania.  
+→ Czemu do diabła wstawiłeś mnie zamiast tamtych zamaskowanych łajdaków? Ty przeklęta zegarowa łepko, ja cię #%^&@[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]  
+→ Dante dokonał właściwego wyboru. Z tego, co widzę, zdaje się, że te ciałopodobne lalki, czy „gliniane lalki”, nie mogą być ofiarowywane, dopóki żyją. Jedyną inną opcją, jaką mamy, jest poświęcenie Grzeszników.  
+→ I czemu to akurat ja muszę @(##$[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]
+
+**Wpis 3**
+
+Miałem sposobność bycia ofiarowanym temu.
+
+Zamierzam tu opisać to niepokojące, mokre i abnormalne doświadczenie.
+
+Kroczyłem niezwahanym krokiem naprzód, jako że wybór był rozsądny. Nie miałem powodu do strachu, bo zostanę przywrócony do życia, choćbym miał zginąć.
+
+Nie poczułem śmierci, tak by rzec. Choć doświadczyłem śmierci wiele razy w walce, nie poddano mnie temu rodzajowi bólu ani błyskawicznej mętności, które normalnie towarzyszą zgonowi tamtego razu. Po prostu czułem, jakbym był transportowany do innego miejsca.
+
+Być może to wszechświat lub jakaś inna dimensja.
+
+Moje ciało i głos nie były postrzegalne przez moje zmysły. Być może moje oczy odeszły i stałem się częścią tamtego miejsca.
+
+Tam być może ujrzałem koniec. Wolno rzec, że to był koniec świata, którego byłem świadkiem.
+
+Nie może być, że ja byłem końcem i końcem świata byłem obecny na końcu ale nie istniałem i choćby mówienie, że to był tam, mogło być wprowadzające w błąd, ale nawet jeszcze byłem świadkiem tego, jak człowiek i niebo i ziemia rozrywały się na tysiące kawałków  
+[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]  
+→ Kazałem Yi Sangowi porozmawiać chwilę z personelom odzyskiwania z After Team. Jego zatrucie psychiczne zdaje się być dość ciężkie. Dante, sądzę, że od teraz powinniśmy powstrzymywać się od sprawiania, by nasi obserwatorzy bezpośrednio doświadczały tych zdarzeń.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1235,12 +1442,52 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 35 (+0,89 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*M-04-04-05-a · Kalendarz Zagłady-A*
+
+**Wpis 1**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą.  
+\<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
+\<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.  
+Nosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.  
+Korekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.  
+Jej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.  
+Kończę sprawozdanie.  
+Następnym razem sprawozdam ustalenia z bezpośredniego starcia.
+
+**Wpis 2**
+
+Starczałem się z istotą w walce.  
+\<Regulamin Firmy> artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako TETH.  
+Opiszę jej zachowanie podczas walki.  
+Te istoty zdają się używać swojego cienkiego lecz elastycznego ciała do szybkich ataków.  
+Często pędziły na Grzeszników i łapały swój cel mocno. Były trudne do oderwania, i kilka życia zostało utraconych wskutek ich wytrwałości.  
+Jak podano w poprzednim sprawozdaniu, istota zdaje się być blisko spokrewniona z anomalią kamiennej płyty. Gdy istoty zostały zabite i „ofiarowane” anomalii kamiennej płyty, można było zaobserwować zmianę postaci płyty.  
+Dodatkowo maski tych istot stopniowo zmieniały się stosownie.  
+Faust jest ciekawska. Powinnam uczynić to swoim następnym zadaniem: studiować zakres tej transformacji.  
+Kończę sprawozdanie.  
+→ Um, halo, czy nie zapominasz wspomnieć części, gdzie nas obejmują i bełkoczą ogniem? Jeden z nich spalił mi całe włosy.  
+→ Hej Faust! Nie możemy sprzedać tych łbów do sklepu z antykami? Wyglądają dość drogo, co?
+
+**Wpis 3**
+
+Obserwowałem pełny zakres jej zmian.  
+Jej maska miała dwie postacie, jakie mogła przyjmować.  
+Choć nie tak imponujące jak cztery stany anomalii kamiennej płyty, między nimi była niezaprzeczalna więź.  
+Zdaje się móc generować ogień z wnętrza maski. Autopsja po bitwie ujawniła brak materiałów palnych składowanych wewnątrz, co sugeruje, że ogień nie był tworzony środkami fizycznymi.  
+Nie dokonano dalszych odkryć.  
+...Szkoda, Faust miała nadzieję dowiedzieć się więcej.  
+→ Kazałaś mi stać na warcie godzinami, podczas gdy ty sekcowałaś ich ciała — staraj się być zadowolona z tego, co dostałaś.
 
 **Części (anatomia):**
 
@@ -1285,6 +1532,7 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | G Corp.                                                                    |
 | Poziom            | 5                                                                          |
 | HP                | 33 (+1,14 za poziom)                                                       |
 | Szybkość          | 3–5                                                                        |
@@ -1327,6 +1575,7 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | G Corp.                                                                    |
 | Poziom            | 5                                                                          |
 | HP                | 50 (+1,72 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -1363,6 +1612,7 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | G Corp.                                                                    |
 | Poziom            | 5                                                                          |
 | HP                | 40 (+1,38 za poziom)                                                       |
 | Szybkość          | 2–6                                                                        |
@@ -1507,6 +1757,7 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | G Corp.                                                                   |
 | Poziom            | 7                                                                         |
 | HP                | 84 (+2,9 za poziom)                                                       |
 | Szybkość          | 4–6                                                                       |
@@ -1571,11 +1822,63 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 9                     |
 | HP         | 248 (+8,54 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-04-06 · Złote Jabłko*
+
+**Wpis 1**
+
+Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...  
+Chyba rozkazy są rozkazami.  
+No, ehh... Zacząć od opisu jego wyglądu?  
+Hm, dobrze. To było jabłko.  
+Ogromne, groteskowe jabłko z kończynami.  
+Osobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?  
+Zszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?  
+No więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.  
+Więc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.  
+...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.  
+Postanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.  
+Pewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.  
+→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?  
+→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.  
+→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.  
+→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.  
+→ Serio, jakie to drobne zażalenie.
+
+**Wpis 2**
+
+Człowiek, to było męczące.  
+Ciągle się leczył albo co, po prostu nie upadał po tym, jak cięliśmy, rzewaliśmy, rozbijaliśmy i wyrządzaliśmy mu wszelkie rodzaje uszczerbku.  
+Walka z nim była dość prosta... Cóż, nie tak, jakbyśmy wszyscy wyszli bez szwanku. Co robi to taranowanie nas ciałem. Nie zbyt trudne do opanowania, gdy się przyzwyczaisz.  
+Chyba rozumiem jego fikuś po kilku walkach z nim. Widzisz, ma złotą aurę unoszącą się wokół niego, co?  
+Ale aura zniknęła po tym, jak jabłko odzyskało się kilka razy.  
+Może to jego próg regeneracji.  
+Powiem o tym panu Kierownikowi. To może być to, co pomoże zakończyć tę mozolną walkę.
+
+**Wpis 3**
+
+…[Co zdaje się być wulgarnymi słowami jest wykreślone.]. Dlatego mnie wyznaczyliście do obserwacji?  
+Wiedzieliście, że ta głupota się wydarzy, i…  
+No tak, nie. Nie mieliście jak…  
+Żaden z nas nie mógł, to był nasz pierwszy raz.  
+Agh… Gdy wysadziłem to złote jabłko, rozszczepiło się.  
+Potem jakieś [Co zdaje się być wulgarnymi słowami jest wykreślone.]-owane gałęzie wyskoczyły z pęknięcia, i... Ta rzecz, ten drań…  
+Zabrał Yuri…  
+I z tym nowym składnikiem odżywczym, roją się gęby gąsiorów ułożyły się wewnątrz…  
+„Metamorfozując” w obrzydliwą twarz.  
+Haha, śmieszne, co? Czułem poczucie pokrewieństwa z tamtym pełzaczem. Chyba dlatego, że obaj byliśmy szkodnikami…  
+Zdając sobie z tego sprawę, po prostu nie mogłem zachować spokoju. Musiałem rozdarć tę odrażającą twarz, by zaznać spokoju.  
+I potem, i potem...  
+→ Gregor miał trudność z utrzymaniem chłodnej głowy w swoim piśmie, więc ulżyłem mu pióra. I tak nie miał wiele do zaoferowania w kwestii informacji.  
+→ Te gąsiory wiły się mocniej niż się spodziewałem, gdy oparzyłem je papierosem. Czy to się liczy jako wywiad?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo I: Hell’s Chicken — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-3`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 48 (+1,66 za poziom)                                                    |
 | Szybkość          | 2–4                                                                     |
@@ -63,6 +64,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 45 (+1,55 za poziom)                                                    |
 | Szybkość          | 2–4                                                                     |
@@ -106,6 +108,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 42 (+1,45 za poziom)                                                    |
 | Szybkość          | 3–4                                                                     |
@@ -149,6 +152,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 70 (+2,41 za poziom)                                                    |
 | Szybkość          | 1–3                                                                     |
@@ -202,12 +206,34 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 35 (+0,84 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-a · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!  
+Są zazwyczaj nagie!  
+Chyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!  
+Popatrzcie na ich urocze zadki!  
+Oh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!  
+Niektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!  
+Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!
+
+→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?  
+→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?  
+→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.  
+→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?  
+→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.  
+ → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?
 
 **Części (anatomia):**
 
@@ -251,12 +277,35 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 37 (+0,89 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-b · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!  
+Są zazwyczaj nagie!  
+Chyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!  
+Popatrzcie na ich urocze zadki!  
+Oh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!  
+Niektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!  
+Sos na tym ma doskonałą słodycz!  
+Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!
+
+→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?  
+→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?  
+→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.  
+→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?  
+→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.  
+ → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?
 
 **Części (anatomia):**
 
@@ -306,12 +355,35 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 38 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-c · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!  
+Są zazwyczaj nagie!  
+Chyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!  
+Popatrzcie na ich urocze zadki!  
+Oh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!  
+Niektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!  
+Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!  
+Głęboki i słony smak sosu sojowego jest jak najbardziej apetyczny!
+
+→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?  
+→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?  
+→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.  
+→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?  
+→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.  
+ → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?
 
 **Części (anatomia):**
 
@@ -362,12 +434,43 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 230 (+7,93 za poziom) |
 | Sloty akcji | start: 1 · maks. 4    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28 · Tata Bongi*
+
+**Wpis 1**
+
+Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.  
+Istota była po raz pierwszy napotkana około godziny 17:20 dzisiaj. Zgodnie ze sprawozdaniem Faust, uważana jest za „Distortion”, odrębne od anomalii, z którymi mieliśmy do czynienia.  
+W ten sposób zamierzałem unikać starcia z nią i obserwować rozwój sytuacji, lecz jej ciągłe wrogie zachowanie zmusiło naszą jednostkę do walki z nią.  
+W starciu zdołałem zobaczyć, że istota działała jako dowódca jakiegoś rodzaju.  
+Rozkazała swoim kurczakom... czyli rzeczom przypominającym te zwierzęta, by pędziły na nas kolejno.  
+Przypuszcza się, że koszyk na jej plecach to miejsce, z którego się pojawiają.  
+W logistyce kluczowy plan do wiktorii polega na przecinaniu wrogich linii zaopatrzenia.  
+Proszę wziąć to pod rozważenie przy wydawaniu rozkazów bojowych w przyszłości.  
+Dziękuję za czytanie.  
+→ To jeden wierny adiutant…  
+→ Dokument zdaje się być wystarczająco wydajny. Faust jest zadowolona.
+
+**Wpis 2**
+
+Starczyliśmy z istotą w rzeczywistej walce około godziny 03:10 dzisiaj. W ten sposób piszę to sprawozdanie, by dać wam znać o moich ustaleniach.  
+Rada, którą oferowałem wcześniej, działała jak przewidziano. Moje szczere podziękowania za przyjęcie mojej sugestii po należytym rozważeniu.  
+Z koszykiem uszkodzonym utraciła zdolność uzupełniania swych kurczakopodobnych sługusów, odcinając dalsze posiłki.  
+Choć może być to oczywiste (Oczywiście nie kieruję to do waszych wrażeń, Kierownika), jej potęga bojowa została znacznie obniżona wraz ze zgubą sługusów.  
+Choć usuwanie wrogiego przywódcy bezpośrednio przy użyciu sił asymetrycznych uważane jest za wydajną strategię w większości sytuacji, sądzę, że jest to jeden z przypadków, gdzie skoncentrowane ataki i stopniowe łamanie obrony wroga okażą się mądre.  
+Niniej zamykam sprawozdanie.  
+Dziękuję za czytanie.  
+→ Myślisz, że Zegarowa Łepko pojmie cokolwiek z twojego wojskowego bałaganu?  
+→ Już udzieliłem ustnego wyjaśnienia Kierownikowi. Także, nie używaj takich degradujących tytułów, by odnosić się do nich.
 
 **Części (anatomia):**
 
@@ -437,12 +540,35 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 64 (+1,76 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-d · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Zaczynam od opisu tamtych uroczych, a jednak zadziwiających rzeczy!  
+Są zazwyczaj nagie!  
+Chyba że to krępujące, by opisywać te rzeczy jako istoty doniosłe... ale niepodważalnie! Myślcie o nich jak o surowych kurczakach dobrze przygotowanych do gotowania, ozdobionych parą okrągłych, pączkowatych oczu!  
+Popatrzcie na ich urocze zadki!  
+Oh, jak śmierdzą słodyczą i solą, gdy pędzą na nas!  
+Niektóre smakują pikantnymi przyprawami, a inne kryją smak sosu sojowego!  
+Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia!  
+Ten jest o wiele bardziej oleisty i miękki niż pozostałe!
+
+→ Zaczekaj minutę, czy dlatego czasem widziałeś mnie mamroczącą…? Ty… gryzłaś je…?  
+→ Ty… naprawdę nie jadłaś surowego kurczaka, prawda?  
+→ Drób może wywołać infekcję przy spożyciu nieugotowanym. Proszę powstrzymać się od dodawania niepotrzebnego obciążenia Kierownika poza ranami bojowymi.  
+→ Ej! Don Quixote! Nie masz nic do powiedzenia w tej sprawie?  
+→ Chyba myśli, że nie rozpoznamy, że ten dziennik jest jej, jeśli tego nie potwierdzi.  
+ → No dalej, ona nie może mieć głowy w piasku tak jak tamta. Kim ty ją myślisz być, strusiem?
 
 **Części (anatomia):**
 
@@ -511,12 +637,46 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 338 (+17,51 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O`-01-11-28 · Ostry Tata Bongi*
+
+**Wpis 1**
+
+Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.  
+Istota była po raz pierwszy napotkana około godziny 22:40 dzisiejszego dnia. Istota, z którą wcześniej mieliśmy do czynienia, zdaje się stać silniejsza z nieznanych powodów.  
+Jedna godna uwagi różnica to zmiana jej postaci, gdy jest rozgniewana. Oprócz wcześniej widzianego wybuchu pary przypominającego gotowania kurzej zupy, tym razem można było zaobserwować zwiększoną ilość dymu.  
+W ten sposób zamierzałem ponownie unikać starcia z nią i obserwować rozwój sytuacji, lecz jej ciągłe wrogie zachowanie zmusiło naszą jednostkę do walki z nią. Mamy nadzieję na zrozumienie.  
+Nic innego szczególnie nie odznaczało się jako różne w starciu. Zachowywała się w ten sam sposób jak przedtem.  
+W starciu zdołałem zobaczyć, że istota działała jako dowódca jakiegoś rodzaju.  
+Rozkazała swoim kurczakom... czyli rzeczom przypominającym te zwierzęta, by pędziły na nas kolejno.  
+Przypuszcza się, że koszyk na jej plecach to miejsce, z którego się pojawiają.  
+W logistyce kluczowy plan do wiktorii polega na przecinaniu wrogich linii zaopatrzenia.  
+Po raz kolejny proszę wziąć to pod rozważenie przy wydawaniu rozkazów bojowych w przyszłości.  
+Dziękuję za czytanie.  
+→ To jeden wierny adiutant…  
+→ Dokument zdaje się być wystarczająco wydajny. Faust jest zadowolona.
+
+**Wpis 2**
+
+To starcie było w dużej mierze takie samo jak przedtem. W ten sposób dołączyłem kopię zapisu z poprzedniego starcia poniżej jako odniesienie.  
+Starczyliśmy z istotą w rzeczywistej walce około godziny 03:10 dzisiaj. W ten sposób piszę to sprawozdanie, by dać wam znać o moich ustaleniach.  
+Rada, którą oferowałem wcześniej, działała jak przewidziano. Moje szczere podziękowania za przyjęcie mojej sugestii po należytym rozważeniu.  
+Z koszykiem uszkodzonym utraciła zdolność uzupełniania swych kurczakopodobnych sługusów, odcinając dalsze posiłki.  
+Choć może być to oczywiste (Oczywiście nie kieruję to do waszych wrażeń, Kierownika), jej potęga bojowa została znacznie obniżona wraz ze zgubą sługusów.  
+Choć usuwanie wrogiego przywódcy bezpośrednio przy użyciu sił asymetrycznych uważane jest za wydajną strategię w większości sytuacji, sądzę, że jest to jeden z przypadków, gdzie skoncentrowane ataki i stopniowe łamanie obrony wroga okażą się mądre.  
+Niniej zamykam sprawozdanie.  
+Dziękuję za czytanie.  
+→ Myślisz, że Zegarowa Łepko pojmie cokolwiek z twojego wojskowego bałaganu?  
+→ Już udzieliłem ustnego wyjaśnienia Kierownikowi. Także, nie używaj takich degradujących tytułów, by odnosić się do nich.
 
 **Części (anatomia):**
 

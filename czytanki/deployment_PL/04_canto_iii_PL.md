@@ -1,6 +1,6 @@
 # Limbus Company — Canto III: Unikający — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto III (`1-3`)
 
@@ -15,6 +15,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -41,6 +42,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -67,6 +69,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 35 (+1,21 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -105,6 +108,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -135,6 +139,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 52 (+1,79 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -184,6 +189,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 52 (+1,79 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -239,6 +245,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 70 (+2,41 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -282,6 +289,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 70 (+2,41 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -335,6 +343,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 4                                                                       |
 | HP                | 44 (+1,52 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -384,6 +393,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 4                                                                       |
 | HP                | 44 (+1,52 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -432,6 +442,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 4                                                                       |
 | HP                | 44 (+1,52 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -480,6 +491,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 5                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -529,6 +541,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 5                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -578,6 +591,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 6                                                                       |
 | HP                | 77 (+2,66 za poziom)                                                    |
 | Szybkość          | 2–3                                                                     |
@@ -627,6 +641,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 6                                                                       |
 | HP                | 77 (+2,66 za poziom)                                                    |
 | Szybkość          | 2–3                                                                     |
@@ -676,6 +691,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                  |
 | Poziom            | 5                                                                         |
 | HP                | 193 (+6,66 za poziom)                                                     |
 | Szybkość          | 3–5                                                                       |
@@ -752,6 +768,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 5                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -807,6 +824,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                |
 | Poziom            | 6                                                                       |
 | HP                | 77 (+2,66 za poziom)                                                    |
 | Szybkość          | 2–3                                                                     |
@@ -862,6 +880,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                  |
 | Poziom            | 7                                                                         |
 | HP                | 193 (+6,66 za poziom)                                                     |
 | Szybkość          | 2–5                                                                       |
@@ -969,12 +988,30 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -1008,12 +1045,28 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-11-01 · Peccatulum Superbiae*
+
+**Wpis 1**
+
+Koło często było symbolem postępu technologicznego.  
+Reprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.  
+Jednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.  
+Być może dlatego duma przybiera postać koła.  
+Stalowe kółko nigdy nie zdaje się przestać się obracać.  
+Nie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.  
+Bo ono może się toczyć…  
+Podczas gdy inne nie mogą.
 
 **Części (anatomia):**
 
@@ -1053,12 +1106,26 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-11-02 · Peccatulum Luxuriae*
+
+**Wpis 1**
+
+Te wyglądają jak ohydne bryły ciała...  
+Ma odrażającą mordę z przodu... Na początku myślałam, że to język, ale to, co było wewnątrz tamtej mordy, była ręka.  
+Ręka, wykonana z dwóch skręconych ramion owiniętych wokół siebie. Widziałam, jak oko w środku wpatrywało się we mnie.  
+Jakby to było za mało, wyglądała na gorliwą, by pożreć mnie i odżywić swoje ciało.  
+Choć nie mogłam jej usłyszeć, mogłam wiedzieć.  
+...To nie był pierwszy raz, gdy widziałam taki wzrok.
 
 **Części (anatomia):**
 
@@ -1388,13 +1455,54 @@ Z żalem musimy opuścić komnatę.
 
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 24, 26).*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 141 (+3,9 za poziom)  |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość                                    |
+| ---------- | ------------------------------------------ |
+| Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom     | 10                                         |
+| HP         | 141 (+3,9 za poziom)                       |
+| Odporności | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-06-20-TE · Skorodowany Mimikra*
+
+**Wpis 1**
+
+Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.  
+Tylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.  
+Najpierw... Te szkodniki wyglądają ohydnie.  
+Dziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.  
+Jest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.  
+Chyba tego używa, by dzigać dookoła, co?  
+O, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.  
+Może on ma więcej do powiedzenia.  
+→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?  
+→ Masz problem, powiedz mi w twarz.  
+→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.  
+→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.
+
+**Wpis 2**
+
+Białowłosa laseczka ciągle mnie zanudza, ale piszę to po swojemu. Te szkodniki nasrały mi nastrój dość dzisiaj w walce.  
+Te przerażające gałki... Dobrze, te rzeczy nie były naprawdę gliną.  
+Mięśnie... To muszą być mięśnie. Rozdzieranie jednego z nich dało mi to samo uczucie co rozrywanie nieszczęsnego łajdaka.  
+Zdawało się, że te wiązki mięśni przyklejone do kończyn to to, co porusza ciało, działając tak, jakby cała rzecz należała do nich. Oczy na twarzy nigdy nie mrugnęły, tylko te na ramionach.  
+Utrudniło to trochę walkę z nimi. Mam odgadywać, gdzie pójdzie następnie na podstawie tego, gdzie patrzy, ale ta oka-rzecz ciągle mnie zrzucała. Cóż, nie przeszkadza mi zbyt wiele przyjąć cios, jeśli mogę w odpowiedzi skuć ich trzy razy.  
+Jeszcze jedna rzecz… Te rzeczy wyglądały, jakby miały uczucia. Ich mięśnie drżały za każdym razem, gdy trafiałem. Przymykały też oczy… Jakby się gniewały.  
+Jakieś ciapowate ciasto owocowe one są.  
+→ Jak smakuje C.F.? Czy jest artystyczne? Zbudowałaś moje zainteresowanie.  
+→ To tylko częste Zakamarki fraza… Znaczy coś absurdalnego.  
+→ Wiem. J.K.
+
+**Wpis 3**
+
+Normalnie, takie rzeczy odrastają zaraz, jak je zepsujemy, ale te mięsiste grudki nie zdają się w tym zbyt dobre.  
+Niezłomnie biłem wielką grudkę mięśni przyklejoną do ramienia, i zdołałem ją należycie rozcruszyć.  
+To jednak nie powstrzymało go od próby trafienia mnie… Nie zagrażało mi tak bardzo, ale to nie znaczyło, że wcale.  
+No właśnie, myślę, że już nie robił tej rzeczy, gdzie zaczyna się naprawdę dymić i łapie jednego z nas, by go oderwać.  
+Tak, tylko to ma sens — nie można dźgać, gdy ten wielki nóż jest zepsuty.
 
 **Części (anatomia):**
 
@@ -1446,13 +1554,54 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 *Wystąpienia w tej części: ×6 w 5 spotkaniach (poz. 24, 25, 26, 29).*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | 10                    |
-| HP         | 167 (+5,19 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość                                    |
+| ---------- | ------------------------------------------ |
+| Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom     | 10                                         |
+| HP         | 167 (+5,19 za poziom)                      |
+| Odporności | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-06-20-TE · Skorodowany Mimikra*
+
+**Wpis 1**
+
+Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.  
+Tylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.  
+Najpierw... Te szkodniki wyglądają ohydnie.  
+Dziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.  
+Jest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.  
+Chyba tego używa, by dzigać dookoła, co?  
+O, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.  
+Może on ma więcej do powiedzenia.  
+→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?  
+→ Masz problem, powiedz mi w twarz.  
+→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.  
+→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.
+
+**Wpis 2**
+
+Białowłosa laseczka ciągle mnie zanudza, ale piszę to po swojemu. Te szkodniki nasrały mi nastrój dość dzisiaj w walce.  
+Te przerażające gałki... Dobrze, te rzeczy nie były naprawdę gliną.  
+Mięśnie... To muszą być mięśnie. Rozdzieranie jednego z nich dało mi to samo uczucie co rozrywanie nieszczęsnego łajdaka.  
+Zdawało się, że te wiązki mięśni przyklejone do kończyn to to, co porusza ciało, działając tak, jakby cała rzecz należała do nich. Oczy na twarzy nigdy nie mrugnęły, tylko te na ramionach.  
+Utrudniło to trochę walkę z nimi. Mam odgadywać, gdzie pójdzie następnie na podstawie tego, gdzie patrzy, ale ta oka-rzecz ciągle mnie zrzucała. Cóż, nie przeszkadza mi zbyt wiele przyjąć cios, jeśli mogę w odpowiedzi skuć ich trzy razy.  
+Jeszcze jedna rzecz… Te rzeczy wyglądały, jakby miały uczucia. Ich mięśnie drżały za każdym razem, gdy trafiałem. Przymykały też oczy… Jakby się gniewały.  
+Jakieś ciapowate ciasto owocowe one są.  
+→ Jak smakuje C.F.? Czy jest artystyczne? Zbudowałaś moje zainteresowanie.  
+→ To tylko częste Zakamarki fraza… Znaczy coś absurdalnego.  
+→ Wiem. J.K.
+
+**Wpis 3**
+
+Normalnie, takie rzeczy odrastają zaraz, jak je zepsujemy, ale te mięsiste grudki nie zdają się w tym zbyt dobre.  
+Niezłomnie biłem wielką grudkę mięśni przyklejoną do ramienia, i zdołałem ją należycie rozcruszyć.  
+To jednak nie powstrzymało go od próby trafienia mnie… Nie zagrażało mi tak bardzo, ale to nie znaczyło, że wcale.  
+No właśnie, myślę, że już nie robił tej rzeczy, gdzie zaczyna się naprawdę dymić i łapie jednego z nas, by go oderwać.  
+Tak, tylko to ma sens — nie można dźgać, gdy ten wielki nóż jest zepsuty.
 
 **Części (anatomia):**
 
@@ -1516,14 +1665,52 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 *Wystąpienia w tej części: ×9 w 6 spotkaniach (poz. 24, 25, 26, 27, 28).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 131 (+3,16 za poziom) |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 131 (+3,16 za poziom)                      |
+| Sloty akcji | start: 3 · maks. 3                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-04-13-TE · Skorodowany Dzika Grzywa*
+
+**Wpis 1**
+
+Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:  
+To wygląda przerażająco.  
+Z daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.  
+Wiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.  
+Jego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.  
+No właśnie; to była bestia.  
+→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!  
+→ Nie, nie znajdziecie takich rzeczy.  
+→ No nieźle… To po co użyłeś takiego opisu?  
+→ Były gorsze rzeczy.
+
+**Wpis 2**
+
+Te rzeczy są zbyt szybkie. Ich szybkość reakcji jest wyraźnie powyżej przeciętnego poziomu ludzkiego.  
+Mają też spryt. Zamiast rzucać się lekkomyślnie...  
+Stosują taktykę uderzania w najsłabszy cel w tylnych szeregach, po czym szybko uciekając.  
+Tak było także w naszym ostatnim starciu z nimi; gdy nakazałeś ciężko rannemu Grzesznikowi cofnąć się i walczyć, te rzeczy rzuciły się na nich, by rozdrapać tętnicę, i uciekły jak wiatr, jakby rozumiały, co znaczyło twoje rozkazanie.  
+Nie jestem pewien, jak zareagowały tak na jakieś tykające dźwięki... O, chyba możliwe, że Distorted słyszą to inaczej.
+
+**Wpis 3**
+
+Nawet jeśli rzucą się na nas tłumem, powinniśmy reagować opanowanie, po jednym naraz.  
+Po drodze może umrzeć Grzesznik czy dwóch, ale... To konieczna ofiara. Przynajmniej możemy się odradzać.  
+Pamiętam, że ostatnio gdy próbowałeś zmierzyć się z nimi wszystkimi naraz i wszyscy pomarli, nie miałeś łatwo. To jakby stawały się silniejsze, im częściej są atakowane.  
+Ah, skoro zaczęłam o mojej śmierci...  
+Przypomina mi to moment, gdy te rzeczy żuły moje jelita.  
+Chyba umarłam, zanim zdążyłam poczuć ból, ale jakoś... Czułam, jakbym spadała do bezdennego dołu ognia.  
+Nie było gorąco ani parząco, po prostu...  
+Bycie z ogniem zdawało się jakoś naturalne.  
+Chyba dobrze, że odradzono mnie, nim zaznałam więcej tego. Podziękowania idą do Kierownika.
 
 **Części (anatomia):**
 
@@ -1751,14 +1938,52 @@ Jesteśmy w gorszym położeniu, ale trzeba walczyć dalej.
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 25, 27, 28).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 203 (+6,3 za poziom)  |
-| Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | Korozja Anomalii, N Corp., Fanatyk N Corp. |
+| Poziom      | 10                                         |
+| HP          | 203 (+6,3 za poziom)                       |
+| Sloty akcji | start: 3 · maks. 4                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-04-13-TE · Skorodowany Dzika Grzywa*
+
+**Wpis 1**
+
+Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:  
+To wygląda przerażająco.  
+Z daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.  
+Wiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.  
+Jego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.  
+No właśnie; to była bestia.  
+→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!  
+→ Nie, nie znajdziecie takich rzeczy.  
+→ No nieźle… To po co użyłeś takiego opisu?  
+→ Były gorsze rzeczy.
+
+**Wpis 2**
+
+Te rzeczy są zbyt szybkie. Ich szybkość reakcji jest wyraźnie powyżej przeciętnego poziomu ludzkiego.  
+Mają też spryt. Zamiast rzucać się lekkomyślnie...  
+Stosują taktykę uderzania w najsłabszy cel w tylnych szeregach, po czym szybko uciekając.  
+Tak było także w naszym ostatnim starciu z nimi; gdy nakazałeś ciężko rannemu Grzesznikowi cofnąć się i walczyć, te rzeczy rzuciły się na nich, by rozdrapać tętnicę, i uciekły jak wiatr, jakby rozumiały, co znaczyło twoje rozkazanie.  
+Nie jestem pewien, jak zareagowały tak na jakieś tykające dźwięki... O, chyba możliwe, że Distorted słyszą to inaczej.
+
+**Wpis 3**
+
+Nawet jeśli rzucą się na nas tłumem, powinniśmy reagować opanowanie, po jednym naraz.  
+Po drodze może umrzeć Grzesznik czy dwóch, ale... To konieczna ofiara. Przynajmniej możemy się odradzać.  
+Pamiętam, że ostatnio gdy próbowałeś zmierzyć się z nimi wszystkimi naraz i wszyscy pomarli, nie miałeś łatwo. To jakby stawały się silniejsze, im częściej są atakowane.  
+Ah, skoro zaczęłam o mojej śmierci...  
+Przypomina mi to moment, gdy te rzeczy żuły moje jelita.  
+Chyba umarłam, zanim zdążyłam poczuć ból, ale jakoś... Czułam, jakbym spadała do bezdennego dołu ognia.  
+Nie było gorąco ani parząco, po prostu...  
+Bycie z ogniem zdawało się jakoś naturalne.  
+Chyba dobrze, że odradzono mnie, nim zaznałam więcej tego. Podziękowania idą do Kierownika.
 
 **Części (anatomia):**
 
@@ -2061,14 +2286,56 @@ Trzeba ruszyć inną, choć tam czekają Inkwizytorzy.
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 24, 29).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 218 (+6,77 za poziom) |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 218 (+6,77 za poziom)                      |
+| Sloty akcji | start: 1 · maks. 2                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-11-10-TE · Skorodowany Zwój*
+
+**Wpis 1**
+
+Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?  
+Nienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.  
+Nie ty jednak, Gregu, kochanie~  
+Tak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.  
+Umm... Najpierw, węży jest mnóstwo.  
+Ma te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?  
+I to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.  
+Czy cały kostium nie jest wypełniony wężami?  
+Ała, chcę wyłupić oczy na ten obraz umysłu!
+
+**Wpis 2**
+
+To nie może być prawdziwe, to musi być jakiś żart!!  
+Możecie uwierzyć? Tamten wąż za ramię złapał mnie!  
+Pah... Po prostu nie mogę ochłonąć.  
+To ramię... Znaczy, ogromny wąż nagle się rozciągnął i owinął mnie wokoło.  
+Gdy ta zimna i śliska rzecz mnie dotknęła...  
+Nawet nie obchodziło mnie, że mam umrzeć, byłem tak obrzydzona, by to nawet pomyśleć!  
+Dusiłam się, duszona przez te rzeczy, i wtedy...  
+Blegh, wszystkie małe węże zwisające z ciała ruszyły na mnie!  
+Wszystkie te ugryzienia i żądła i rozdarcia... Ugh, co za bałagan to było.  
+Nie pamiętam, kiedy umarłam ani kiedy wróciłam...  
+Ale nigdy nie wyrzucę tego obrazu z głowy do końca życia...  
+Dante, kochany, czy możesz mi pozwolić stać z tyłu następnym razem, gdy z nimi walczymy~?  
+→ Choć jestem pewien, że nie muszę ci przypominać, Dante, powinieneś być selektywny wobec zatwierdzania próśb Grzeszników.  
+→ Czy nie doceniasz umiejętności naszego Kierownika? Jeżeli zażyczy sobie, byś przemieścił się w inne miejsce, uczynisz tak — na przedzie czy z tyłu. Rozumiesz?
+
+**Wpis 3**
+
+Te węże... Wcale nie umierają.  
+Przysięgnąłbym, że skończyliśmy z nią, ale wciąż stała, wykładając język.  
+Czy to jakaś ostatnia szarża albo co... No, przecież trzeba być żywym, by wykazać taką wytrzymałość, nie?  
+Jak martwe rzeczy w ogóle mogą trzymać grunt i walczyć do ich „ostatku”?  
+Tak mnie to gniotło, że nie mogę. Może byłyby znośne, gdyby nie były wężami!
 
 **Części (anatomia):**
 
@@ -2390,14 +2657,56 @@ W końcu Grzesznik musi porzucić rozmowę i wrócić.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 26).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 357 (+12,3 za poziom) |
-| Sloty akcji | start: 3 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 357 (+12,3 za poziom)                      |
+| Sloty akcji | start: 3 · maks. 5                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-11-10-TE · Skorodowany Zwój*
+
+**Wpis 1**
+
+Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?  
+Nienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.  
+Nie ty jednak, Gregu, kochanie~  
+Tak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.  
+Umm... Najpierw, węży jest mnóstwo.  
+Ma te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?  
+I to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.  
+Czy cały kostium nie jest wypełniony wężami?  
+Ała, chcę wyłupić oczy na ten obraz umysłu!
+
+**Wpis 2**
+
+To nie może być prawdziwe, to musi być jakiś żart!!  
+Możecie uwierzyć? Tamten wąż za ramię złapał mnie!  
+Pah... Po prostu nie mogę ochłonąć.  
+To ramię... Znaczy, ogromny wąż nagle się rozciągnął i owinął mnie wokoło.  
+Gdy ta zimna i śliska rzecz mnie dotknęła...  
+Nawet nie obchodziło mnie, że mam umrzeć, byłem tak obrzydzona, by to nawet pomyśleć!  
+Dusiłam się, duszona przez te rzeczy, i wtedy...  
+Blegh, wszystkie małe węże zwisające z ciała ruszyły na mnie!  
+Wszystkie te ugryzienia i żądła i rozdarcia... Ugh, co za bałagan to było.  
+Nie pamiętam, kiedy umarłam ani kiedy wróciłam...  
+Ale nigdy nie wyrzucę tego obrazu z głowy do końca życia...  
+Dante, kochany, czy możesz mi pozwolić stać z tyłu następnym razem, gdy z nimi walczymy~?  
+→ Choć jestem pewien, że nie muszę ci przypominać, Dante, powinieneś być selektywny wobec zatwierdzania próśb Grzeszników.  
+→ Czy nie doceniasz umiejętności naszego Kierownika? Jeżeli zażyczy sobie, byś przemieścił się w inne miejsce, uczynisz tak — na przedzie czy z tyłu. Rozumiesz?
+
+**Wpis 3**
+
+Te węże... Wcale nie umierają.  
+Przysięgnąłbym, że skończyliśmy z nią, ale wciąż stała, wykładając język.  
+Czy to jakaś ostatnia szarża albo co... No, przecież trzeba być żywym, by wykazać taką wytrzymałość, nie?  
+Jak martwe rzeczy w ogóle mogą trzymać grunt i walczyć do ich „ostatku”?  
+Tak mnie to gniotło, że nie mogę. Może byłyby znośne, gdyby nie były wężami!
 
 **Części (anatomia):**
 
@@ -2528,14 +2837,58 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 30).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 307 (+12,69 za poziom) |
-| Sloty akcji | start: 3 · maks. 5     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                  |
+| ----------- | ------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp. |
+| Poziom      | 10                       |
+| HP          | 307 (+12,69 za poziom)   |
+| Sloty akcji | start: 3 · maks. 5       |
+| Odporności  | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*00-00-00 · Kromer*
+
+**Wpis 1**
+
+Naprawdę nie mam ochoty pisać dzienników...  
+Ale będę... jeśli muszę.  
+Nie walczyłam wcześniej z Kromer ani nie widziałam, jak walczą wojska N Corp... Ale z tego, co widziałam, pewnie umie posługiwać się mieczem. Zawsze nosiła jeden przy sobie.  
+Jeśli chodzi o jej wygląd... Nie różni się za bardzo od tego, co pamiętam, poza tym, że trochę wyższa...  
+I, ten dezorientujący śmiech...  
+Unnh, czy mogę się tu zatrzymać?  
+→ Nic z tego nie pomaga.
+
+**Wpis 2**
+
+Ten drań, ona zabija naszych Grzeszników!  
+Zamordowała wszystkich w tylnych szeregach...  
+Wydmuchując ten głupi gwizdek... Przybyła także do mnie...  
+Nie mogłem nic zrobić... Słysząc ten dźwięk, moje ciało sztywnieje...  
+Mogłem tylko patrzeć, jak Kromer wycina pozostałych...  
+Tak pragnąłem rozcruszyć jej czaszkę... Ale nie mogłem poruszyć ani mięśnia.  
+Co mam robić... Czy możesz mi powiedzieć, kierowniku?
+
+**Wpis 3**
+
+Ja...  
+Ja, wciąż boję się Kromer.  
+Patrzenie na jej twarz sprawia, że czuję drgnięcie mięśni twarzy, a jej ostrze daje mi ciarki.  
+Jej szalone oczy przypominają mi tragedię w Boże Narodzenie, a jej dziwaczny uśmiech z uniesionym jednym końcem wciąż sprawia, że moje oczy drżą.  
+Ale...  
+Ale teraz jest okej.  
+Teraz mogę stanąć dumnie naprzeciw jej gwizdów.  
+Rzeczy, które ona narobiła, są zbyt plugawe, bym mógł stać z boku, i byłbym zbyt hańbiący, by patrzeć na Grzeszników, których zabiła, gdybym pozwolił tej piezorze odejść.  
+Dużo się zmieniłem od tamtego czasu.  
+Doświadczyłem wielu śmierci i zadałem wiele życia.  
+Ja też, teraz mogę oszaleć tak samo.  
+Dlatego na pewno…  
+Wbiję pal w jej pierś, raz za razem.  
+→ Masz dobre nastawienie. Podoba mi się to.  
+→ Choć gotowość do walki jest godna podziwu, ten dziennik jest do obserwacji, a nie dekretów twojej determinacji.  
+→ Przepraszam… Następnym razem zrobię to właściwie.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

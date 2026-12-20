@@ -1,6 +1,6 @@
 # Limbus Company — 3. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp3`
 
@@ -14,11 +14,100 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 705 (+24,3 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-83 · Wróżkowa Królowa*
+
+**Wpis 1**
+
+Zapisuję informację zyskaną ze starcia z istotą.
+
+Ten zapis odzwierciedli następujące unikalne elementy dla tej szczególnej grupy istot: uznanie jej odrębności, jaką niesie z bycia częścią Nocy Walpurgii, oraz uprzednio ustalone dane z dokumentacji obserwowanej z tego szczególnego okresu czasu.
+
+Te anomalie były mianowane „Wróżkami” wedle dokumentacji dawnego L Corp.
+
+Para skrzydeł wyrastających z ich szmaragdowego ciała zdaje się pełnić praktyczną funkcję, dając im dostęp do lotu.
+
+Można rzec, że ich wygląd przypomina te „wróżek”, grupy istot pojawiających się w rozmaitych bajkach ludowych.
+
+Zagłębianie się dalej w historię jej zapisów doprowadziło do odkrycia, że były niegdyś zawarte w kwaterze głównej dawnego L Corp., i zostały przeniesione do „Biblioteki”, która pojawiła się po nieznanym wydarzeniu.
+
+Ta szczególna okoliczność, w której się znajdowaliśmy, zdaje się być starciem bojowym częścią wysiłku osiągnięcia „Urzeczywistnienia” pewnego sektora Biblioteki...
+
+... i owy wysiłek pociąga za sobą stłumienie mniejszych istot „Wróżek” i większej istoty „Wróżki”.
+
+Zdaje się, że wedle zapisów, większa Wróżka była mianowana „Królową Wróżek”.
+
+To wszystko informacja dostępna dla mnie w tej chwili.
+
+Zamykając sprawozdanie.
+
+→ To... wróżki...? T-tego nie może być. Wróżki powinny być piękne, dobre, i, i...
+
+→ Pomyśl o tym przez sekundę. Wspomnij sobie te „Wróżki”, na które natrafialiśmy w Lochach i na Kolejach.
+
+→ Bleee...
+
+→ No tak... Trochę jak te zielone, rozmiękłe kleksy, które widzieliśmy gdzie indziej, co?
+
+→ I te skrzydła, także...
+
+**Wpis 2**
+
+Zapisuję informację zyskaną ze starcia z anomalią w walce.
+
+To sprawozdanie obejmie osobliwości, które były obserwowane w naszym starciu.
+
+Ciągle pragnęła źródła protein; była obserwowana jako często wydająca prośby o niezniszczoną, świeżą mięsninę.
+
+Oczywiście, gdy nie przynieśliśmy z sobą żadnej z tych... szczególnych mięsnin, byliśmy niezdolni spełnić jej wymagań.
+
+Była całkiem beztroska sugestia amputowania jednego z Grzeszników, by dać jej świeżą mięsninę, lecz propozycja została szybko odrzucona po przyciągnięciu ciężkiej krytyki od Kierownika i kilku innych Grzeszników.
+
+Było zaobserwowane, że duża istota, „Wróżka Królowa”, gdy zauważyła, że mniejsze Wróżki zbliżały się ku śmierci, optowała za kanibalizowaniem ich.
+
+Ciągle pragnęła świeżej mięsniny, nawet po swojej chwilowej sytości.
+
+... Krytyczny problem wstał po rozszerzonej bitwie.
+
+Gdy nie było już mniejszych Wróżek do kanibalizowania, istota królowa stała się szalona, niezdolna znaleźć sposób na nasycenie swojego głodu. Niszczycielska potęga stojąca za jej uderzeniami urastała o wielokrotne wielkości, także.
+
+Szybki odwrót była naszą jedyną opcją, gdyż ustalono, że nie mogliśmy wyzdrowieć z tamtego szczególnego ciosu. Można ustalić, że przeciągnięta bitwa nie będzie na naszą korzyść; musimy znaleźć sposób na szybkie stłumienie istoty.
+
+Zamykając sprawozdanie.
+
+→ Ojej, ta duża ciągle zżerała mniejsze, gdy wyglądało, że zaraz kopnie w kalendarz. Jakieś jasne pomysły, jak powstrzymać tę szaloną furii?
+
+→ ... Zgoda. Ale nie wierzę, że pozwalanie mniejszym istotom żyć jedynie dla możliwości skrócenia bitwy to nie zbyt solidna strategia.
+
+→ Hm hm! Zaiste, dostrzegłem, że po jednym z jej gwałtownych posiłków, „królowa” zdawała się tracić całkiem dużo wigoru!
+
+→ Uh... co, jak wpadła w śpiączkę jedzeniową czy coś?
+
+**Wpis 3**
+
+Zapisuję dodatkowe znaczące odkrycie.
+
+Używając strategii zidentyfikowanej przez Grzeszników w naszym ostatnim starciu, mogliśmy prowadzić tę bitwę z nieco większą skutecznością. Jednakże, zidentyfikowaliśmy także rozmaite dodatkowe wzorce ataku od istoty.
+
+Używając informacji zebranej w poprzednim starciu, Grzesznicy nie atakowali mniejszych Wróżek, powstrzymując większą istotę od kanibalizowania ich.
+
+Jednakże, powtórzone użycie tej strategii nieuchronnie doprowadziło do królowej stającej się szaloną, wyraźnie niezdolnej znosić swój głód.
+
+Inny, poprzednio niezidentyfikowany element w tej bitwie został także zaobserwowany.
+
+Gdy bitwa trwała, zauważyliśmy, że mniejsze istoty Wróżek czasem dołączały do walki. Może to być przypisane istnieniu kolonii, którą mamy jeszcze do odkrycia.
+
+Choć byliśmy niezdolni potwierdzić, czy były trwałym dodatkiem do bitwy, konkluzja pozostaje taka sama: przeciągnięta bitwa będzie na naszą niekorzyść. Konkretna, skalkulowana strategia jest rekomendowana przeciwko tej istocie.
+
+Zamykając sprawozdanie.
 
 **Części (anatomia):**
 
@@ -109,6 +198,7 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 34 (+1,18 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -168,6 +258,7 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 705 (+24,3 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -271,6 +362,7 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 57 (+1,97 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |

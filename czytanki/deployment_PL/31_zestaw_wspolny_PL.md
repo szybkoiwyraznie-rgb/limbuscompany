@@ -1,6 +1,6 @@
 # Limbus Company — Zestaw wspólny (`enemy.json`) — jednostki bez przypisanego etapu
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Pula: zestaw wspólny (`enemy.json`)
 
@@ -10,6 +10,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 34 (+1,17 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -60,6 +61,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                                                                  |
 | Poziom            | 3                                                                                                                                        |
 | HP                | 150 (+5,17 za poziom)                                                                                                                    |
 | Szybkość          | 2–5                                                                                                                                      |
@@ -103,6 +105,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 38 (+1,31 za poziom)                           |
 | Szybkość          | 1–2                                            |
@@ -133,6 +136,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 25 (+0,86 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -169,6 +173,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 30 (+1,03 za poziom)                           |
 | Szybkość          | 2–6                                            |
@@ -205,6 +210,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 40 (+1,38 za poziom)                           |
 | Szybkość          | 1–2                                            |
@@ -241,6 +247,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 27 (+0,93 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -277,6 +284,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 32 (+1,1 za poziom)                            |
 | Szybkość          | 2–6                                            |
@@ -313,6 +321,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 50 (+1,72 za poziom)                           |
 | Szybkość          | 1–2                                            |
@@ -349,6 +358,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 5                                              |
 | HP                | 33 (+1,14 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -385,6 +395,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 40 (+1,38 za poziom)                           |
 | Szybkość          | 2–6                                            |
@@ -421,6 +432,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 68 (+2,34 za poziom)                           |
 | Szybkość          | 4–6                                            |
@@ -469,6 +481,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 84 (+2,9 za poziom)                            |
 | Szybkość          | 4–6                                            |
@@ -523,6 +536,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -561,6 +575,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -599,6 +614,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -631,6 +647,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                |
 | Poziom            | 5                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 2–5                                            |
@@ -675,6 +692,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                |
 | Poziom            | 5                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 2–5                                            |
@@ -719,6 +737,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Ekipa Tieqiu                 |
 | Poziom            | 1                                              |
 | HP                | 55 (+1,9 za poziom)                            |
 | Szybkość          | 1–4                                            |
@@ -763,6 +782,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Ekipa Tieqiu                 |
 | Poziom            | 5                                              |
 | HP                | 55 (+1,9 za poziom)                            |
 | Szybkość          | 1–4                                            |
@@ -807,6 +827,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 78 (+2,69 za poziom)                           |
 | Szybkość          | 1–4                                            |
@@ -851,6 +872,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                |
 | Poziom            | 1                                              |
 | HP                | 184 (+6,35 za poziom)                          |
 | Szybkość          | 3–6                                            |
@@ -913,6 +935,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -955,6 +978,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -997,6 +1021,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -1039,6 +1064,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
@@ -1088,6 +1114,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
@@ -1137,6 +1164,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
@@ -1186,6 +1214,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
@@ -1235,6 +1264,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 6                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
@@ -1284,6 +1314,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
@@ -1333,6 +1364,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 193 (+6,66 za poziom)                          |
 | Szybkość          | 2–5                                            |
@@ -1410,6 +1442,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 80 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1434,6 +1467,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 65 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1458,6 +1492,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 70 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1482,6 +1517,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 66 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1506,6 +1542,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 68 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1530,6 +1567,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 39 (+0,19 za poziom)                                   |
 | Szybkość          | 1–5                                                    |
@@ -1555,6 +1593,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 33 (+0,19 za poziom)                                   |
 | Szybkość          | 1–5                                                    |
@@ -1580,6 +1619,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 39 (+0,19 za poziom)                                   |
 | Szybkość          | 1–5                                                    |
@@ -1605,6 +1645,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 39 (+0,19 za poziom)                                   |
 | Szybkość          | 1–5                                                    |
@@ -1630,6 +1671,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 33 (+0,19 za poziom)                                   |
 | Szybkość          | 1–5                                                    |
@@ -1655,6 +1697,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 59 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1680,6 +1723,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 59 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1705,6 +1749,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 59 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1730,6 +1775,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 63 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1755,6 +1801,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 79 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1786,6 +1833,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 49 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1811,6 +1859,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 43 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |
@@ -1836,6 +1885,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 49 (+0,19 za poziom)                                   |
 | Szybkość          | 1–3                                                    |

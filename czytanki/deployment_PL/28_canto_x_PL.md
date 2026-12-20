@@ -1,6 +1,6 @@
 # Limbus Company — Canto X: Obserwowany — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto X · część 1 (`a1c10p1`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -64,6 +65,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -120,6 +122,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -205,6 +208,7 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 | Parametr          | Wartość                                                                                          |
 | ----------------- | ------------------------------------------------------------------------------------------------ |
+| Cechy             | Sisyphe                                                                                          |
 | Poziom            | 35                                                                                               |
 | HP                | 70 (+2,41 za poziom)                                                                             |
 | Szybkość          | 2–3                                                                                              |
@@ -262,6 +266,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | 60                    |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -320,6 +325,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 626 (+25,9 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -396,6 +402,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -488,6 +495,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 4 · maks. 4    |
@@ -541,6 +549,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Noir, Sisyphe                                                                                                                 |
 | Poziom            | 60                                                                                                                               |
 | HP                | 100 (+3,45 za poziom)                                                                                                            |
 | Szybkość          | 1–3                                                                                                                              |
@@ -596,6 +605,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Sisyphe                |
 | Poziom      | —                      |
 | HP          | 313 (+64,76 za poziom) |
 | Sloty akcji | start: 7 · maks. 7     |
@@ -692,6 +702,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | 50                                             |
 | HP           | 1010 (+69,68 za poziom)                        |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -843,6 +854,7 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | 50                    |
 | HP          | 1 (+0 za poziom)      |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -885,6 +897,7 @@ jednostka zostaje pokonana, gdy [Instynkt Życia] wygaśnie
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                                                             |
 | Poziom            | 60                                                                                                                            |
 | HP                | 120 (+4,14 za poziom)                                                                                                         |
 | Szybkość          | 2–5                                                                                                                           |
@@ -949,6 +962,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -1013,6 +1027,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -1079,6 +1094,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sisyphe                                                                                                            |
 | Poziom            | 60                                                                                                                 |
 | HP                | 43 (+1,48 za poziom)                                                                                               |
 | Szybkość          | 1–3                                                                                                                |
@@ -1128,6 +1144,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sisyphe                                                                                                            |
 | Poziom            | 60                                                                                                                 |
 | HP                | 43 (+1,48 za poziom)                                                                                               |
 | Szybkość          | 1–3                                                                                                                |
@@ -1181,6 +1198,7 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 730 (+25,17 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 8                             |
@@ -1281,6 +1299,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 43 (+1,2 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -1340,6 +1359,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 43 (+1,2 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -1417,6 +1437,7 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 70 (+2,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -1486,6 +1507,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Noir, Sisyphe                                                                                                                 |
 | Poziom            | 60                                                                                                                               |
 | HP                | 100 (+3,45 za poziom)                                                                                                            |
 | Szybkość          | 1–3                                                                                                                              |
@@ -1537,6 +1559,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                                                             |
 | Poziom            | 60                                                                                                                            |
 | HP                | 100 (+3,45 za poziom)                                                                                                         |
 | Szybkość          | 1–3                                                                                                                           |
@@ -1618,6 +1641,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -1686,6 +1710,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 534 (+18,41 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -1746,6 +1771,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1788,6 +1814,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1830,6 +1857,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1872,6 +1900,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1914,6 +1943,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1956,6 +1986,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1998,6 +2029,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 3                             |
@@ -2052,6 +2084,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 50 (+3,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -2111,6 +2144,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                       |
 | Poziom            | 63                                                                                      |
 | HP                | 72 (+2,48 za poziom)                                                                    |
 | Szybkość          | 2–5                                                                                     |
@@ -2171,6 +2205,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Le Noir, Sisyphe                                                                        |
 | Poziom            | 63                                                                                      |
 | HP                | 70 (+2,41 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -2222,6 +2257,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Sisyphe                                                                                 |
 | Poziom            | 63                                                                                      |
 | HP                | 68 (+2,34 za poziom)                                                                    |
 | Szybkość          | 2–3                                                                                     |
@@ -2275,6 +2311,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Sisyphe                                                                                 |
 | Poziom            | 63                                                                                      |
 | HP                | 68 (+2,34 za poziom)                                                                    |
 | Szybkość          | 2–3                                                                                     |
@@ -2334,6 +2371,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 209 (+7,21 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -2402,6 +2440,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -2468,6 +2507,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 710 (+49,65 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -2543,12 +2583,51 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 313 (+34 za poziom)   |
 | Sloty akcji | start: 7 · maks. 7    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Boss 4. piętra
+
+##### Dziennik obserwacji
+
+*L-04-14-53 · ???*
+
+**Wpis 1**
+
+Anomalia znająca narodziny wiosny i przemijanie jesieni.
+
+Jej powierzchnia jest gładka, jakby wykonana z ceramiki. W miejscu, gdzie powinny znajdować się oczy, pustka. Pęknięcia wypełniają rosnące rośliny.
+
+Z Distortion w anomalię... Wydaje mi się, że to właśnie ta osoba opiekowała się kiedyś zgubionymi dziećmi domu towarowego. Cóż mogło sprawić, że się przemieniła?  
+- Hong Lu
+
+Przez to, że nieustannie się przemieszczała, pan Dante i pan Meursault nie mamiali biegu za nią po całym Centrum Zgubionych Dzieci. Czasem zdawała się uciekać, a czasem wabić nas... Hmm, być może po prostu nie chciała z nami walczyć.  
+- Hong Lu
+
+**Wpis 2**
+
+Alriune, istota pełna czaru; lalka, która pragnęła być człowiekiem. Ludzie ją rozpieszczali, a jej źrenice kryły duszę.
+
+Alriune, porzucona w ciemnym lesie; wrony żądne blasku ukradły jej oczy. Umysł, życie i serce więdły powoli.
+
+Ilekroć popadaliśmy w korozję albo psychika dochodziła do granic, odsyłali nas do dom— ... Odsyłali nas do ziemi, tak jak panią Dorotheę.  
+- Hong Lu
+
+Od czasu do czasu rozkwitała płatkami i wieńczyła nas wawrzynem. Pan Meursault mówił, że noszenie wieńca rozjaśniało mu myśli i... sprawiało, że płatki wyglądały żywiej.  
+- Hong Lu
+
+**Wpis 3**
+
+Alriune, bez oczu lecz wszystko widzące; człowiek, który pragnął być lalką. Niosąc nadzieję powrotu do prochu, wróci do grobu wraz ze wszystkim, co pragnie żyć.
+
+A potem... zebraliśmy pozostawione kwiatowe kapcie i założyliśmy je Pwie. To wszystko.  
+- Hong Lu
+
+Niemniej—[Obserwacja Zredagowana]  
+- Hong Lu
 
 **Części (anatomia):**
 
@@ -2640,6 +2719,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 104 (+3 za poziom)    |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2695,6 +2775,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 626 (+21,59 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 7                             |
@@ -2767,6 +2848,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 626 (+21,59 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 7                             |
@@ -2843,6 +2925,7 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 1750 (+50 za poziom)                           |
 | Sloty akcji  | start: 7 · maks. 9                             |
@@ -2934,6 +3017,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | —                     |
 | HP          | 24 (+0,83 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2985,6 +3069,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 1000 (+100 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 8                             |
@@ -3079,6 +3164,7 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 78 (+2,7 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3139,6 +3225,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3209,6 +3296,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 949 (+32,73 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 8                             |
@@ -3314,6 +3402,7 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 480 (+29,81 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -3408,6 +3497,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 4 · maks. 4    |
@@ -3462,6 +3552,7 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Sisyphe                |
 | Poziom      | —                      |
 | HP          | 313 (+64,76 za poziom) |
 | Sloty akcji | start: 7 · maks. 7     |
@@ -3561,6 +3652,7 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 1220 (+84,17 za poziom)                        |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -3706,6 +3798,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 535 (+44 za poziom)                            |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -3770,6 +3863,7 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -3842,6 +3936,7 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -3893,6 +3988,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Sisyphe                                        |
 | Poziom            | 60                                             |
 | HP                | 90 (+3,1 za poziom)                            |
 | Szybkość          | 1–3                                            |
@@ -3950,6 +4046,7 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -4032,6 +4129,7 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -4091,6 +4189,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 313 (+10,79 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -4155,6 +4254,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                                                             |
 | Poziom            | 60                                                                                                                            |
 | HP                | 120 (+4,14 za poziom)                                                                                                         |
 | Szybkość          | 2–5                                                                                                                           |
@@ -4226,6 +4326,7 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 417 (+17,26 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 7                             |
@@ -4295,6 +4396,7 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | 60                    |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -4356,6 +4458,7 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 70 (+2,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -4438,6 +4541,7 @@ Zyskaj 1 [Wrażliwość]
 
 | Parametr          | Wartość                                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Noir, Sisyphe                                                                                                                 |
 | Poziom            | 60                                                                                                                               |
 | HP                | 100 (+3,45 za poziom)                                                                                                            |
 | Szybkość          | 1–3                                                                                                                              |
@@ -4490,6 +4594,7 @@ przy użyciu Umiejętności, przy 15+ Licznika [Zachowanie], zużywa 3 Licznika 
 
 | Parametr          | Wartość                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Le Rouge, Sisyphe                                                                                                             |
 | Poziom            | 60                                                                                                                            |
 | HP                | 100 (+3,45 za poziom)                                                                                                         |
 | Szybkość          | 1–3                                                                                                                           |
@@ -4554,6 +4659,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sisyphe                                                                                                            |
 | Poziom            | 60                                                                                                                 |
 | HP                | 43 (+1,48 za poziom)                                                                                               |
 | Szybkość          | 1–3                                                                                                                |
@@ -4604,6 +4710,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr          | Wartość                                                                                                            |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sisyphe                                                                                                            |
 | Poziom            | 60                                                                                                                 |
 | HP                | 43 (+1,48 za poziom)                                                                                               |
 | Szybkość          | 1–3                                                                                                                |
@@ -4658,6 +4765,7 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 2                             |
@@ -4724,6 +4832,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
 | Poziom       | 60                                             |
 | HP           | 104 (+3,59 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 3                             |
@@ -4786,6 +4895,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | —                                              |
 | HP           | 1 (+1 za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 5                             |
@@ -4876,6 +4986,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 1 (+1 za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -4930,6 +5041,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 1 (+1 za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -4984,6 +5096,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sisyphe                                        |
 | Poziom       | 60                                             |
 | HP           | 1 (+1 za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -5044,6 +5157,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 313 (+10,79 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -5104,6 +5218,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | □□ □□□□, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 366 (+36,6 za poziom)                          |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -5167,6 +5282,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 59 (+0 za poziom)     |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -5197,6 +5313,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Kaki, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 543 (+25 za poziom)                            |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -5257,6 +5374,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sisyphe               |
 | Poziom      | —                     |
 | HP          | 80 (+1,5 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5288,6 +5406,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Le Rouge, Sisyphe     |
 | Poziom      | —                     |
 | HP          | 80 (+10 za poziom)    |
 | Sloty akcji | start: 3 · maks. 3    |
@@ -5337,6 +5456,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Le Noir, Sisyphe      |
 | Poziom      | —                     |
 | HP          | 80 (+10 za poziom)    |
 | Sloty akcji | start: 3 · maks. 3    |
@@ -5390,6 +5510,7 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 1500 (+50 za poziom)                           |
 | Sloty akcji  | start: 4 · maks. 7                             |
@@ -5524,6 +5645,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Le Rouge, Sisyphe     |
 | Poziom      | —                     |
 | HP          | 150 (+0 za poziom)    |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5564,6 +5686,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
 | Poziom       | —                                              |
 | HP           | 92 (+3,17 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -5637,6 +5760,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | □□ □□□□, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 366 (+36,6 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -5731,6 +5855,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr     | Wartość                                               |
 | ------------ | ----------------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                                      |
 | Poziom       | —                                                     |
 | HP           | 366 (+36,6 za poziom)                                 |
 | Sloty akcji  | start: 7 · maks. 7                                    |
@@ -5815,6 +5940,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Sisyphe                |
 | Poziom      | —                      |
 | HP          | 313 (+64,76 za poziom) |
 | Sloty akcji | start: 7 · maks. 7     |
@@ -5844,6 +5970,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Sisyphe                |
 | Poziom      | —                      |
 | HP          | 313 (+64,76 za poziom) |
 | Sloty akcji | start: 7 · maks. 7     |
@@ -5871,6 +5998,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Sisyphe                |
 | Poziom      | —                      |
 | HP          | 313 (+64,76 za poziom) |
 | Sloty akcji | start: 7 · maks. 7     |
@@ -5898,6 +6026,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Kaki, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 543 (+25 za poziom)                            |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -5963,6 +6092,7 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Le Kaki, Sisyphe                               |
 | Poziom       | —                                              |
 | HP           | 543 (+25 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -5972,6 +6102,61 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 **Efekt Niskiego Morale:** Zadawane obrażenia -10%
 **Efekt Paniki:** Moc Bazowa -1, zadawane obrażenia -10%
+
+##### Dziennik obserwacji
+
+*IR-14-42 · Moulin Rouge - Jeanne-Marie Sartre*
+
+**Wpis 1**
+
+- Postrzega projekt domu towarowego jako akt szycia. Jej postać jawi się jak przedłużenie tego rozumienia.  
+- Korzystając ze swoich praw zarządcy Systemu Sisyphe, jawi się zdolna do przedefiniowania — nie, ona przedefiniowuje warunki walki w coś fundamentalnie absurdalnego.  
+- Rozpoznanie i utrzymanie podstawowego tempa walca daje korzystne efekty.  
+- Walc można wywodzić z określonego doświadczenia i pragnienia Jeanne — nie, *jest* zakorzeniony w tym konkretnym doświadczeniu i pragnieniu.  
+- A dokładniej…
+
+… Nasza pierwsza rocznica.  
+Zajęliśmy stolik w Café de Flore, czekając na kolacyjną rezerwację — jak zwykle wpatrując się w ten sam pejzaż, który pozostawał nam obcy. W pewnej chwili moja uwaga osiadła na dłoni Jeanne. Jej palce wystukiwały rytm cichego stukotu maszyny do pisania, słyszalnego pod szumem kawiarni. Zbiegiem okoliczności rytm ten był bliski metrum jej ulubionego walca.  
+W owych kilku chwilach Jeanne wyglądała na zamyśloną, lecz zawroty głowy jej nie doskwierały.
+
+Kiedy przyszedł czas wyjścia, przenieśliśmy się do Pont Royal. Jeanne na chwilę odsunęła się od stolika. Kiedy zniknęła z widoku, poprosiłem barmana o wblendowanie tegoż walca do Wina Doświadczeń. Jeanne wróciła i upiła łyk, co najwyraźniej poprawiało jej wyraz twarzy — na tak długo, jak posmak trwał w ustach.  
+… Wyglądała na szczęśliwą.
+
+Choć tańczyliśmy razem niejednokrotnie, czyniliśmy to, dzieląc Konserwowe Doświadczenia tancerzy walca. Nigdy prawdziwie nie zatańczyliśmy razem.  
+Za pierwszym razem, kiedy to zaplanowaliśmy, nieoczekiwanie przypisano mi dodatkowe zmiany, co wymusiło odroczenie.  
+W wyznaczonym ponownie dniu Jeanne nie zdołała przyjść — harmonogram Likwidacji Domu Towarowego Sisyphe niespodziewanie przyspieszono.  
+Później wydarzenia, wielkie i małe, wciąż krzyżowały nasze próby znalezienia dostatecznie spokojnego dnia, w którym nic nie stanęłoby nam na przeszkodzie, a nasze spotkanie odkładano w kółko…  
+Aż w końcu ostatnie spotkanie doprowadziło nas nie do walca na parkiecie jakiegoś klubu, lecz na parkiet sądu N Corp. — na mój proces.  
+… Wyglądała na zasmuconą.
+
+Właśnie teraz, po raz pierwszy, dopasowałem kroki do jej.  
+Mogłem ujrzeć tęsknotę w jej oczach i głosie —  
+tęsknotę za mną, za kimś, kto mógłby ją zrozumieć i tańczyć w jej rytmie.
+
+Lecz równocześnie pojąłem, że nie wszystkie jej czuwające chwile były tą tęsknotą wypełnione.
+
+Chwile, gdy deptaliśmy sobie nawzajem stopy, gdy nagle szarpnęła i wciągnęła gubiącego równowagę mnie w siebie, gdy ledwo zdołałem powstrzymać jej upad, bo aż tak głęboko we mnie się pochylała,  
+gdy spostrzegłem, że gronka potu toczone po naszych czołach nie miały szansy wyschnąć…
+
+Ani jeden krok naszego tańca nie podążał za żadną ze znanych form poprawnej techniki, lecz w ciągłości tego niezdefiniowanego chaosu reszta świata zniknęła, pozostawiając istnienie tylko Jeanne i mnie.  
+Na moment oboje zapomnieliśmy o rzeczach jak Złota Gałąź czy Grand Magasin.  
+… Wyglądała, jakby to ją ucieszyło.
+
+Przez najkrótszą chwilę spojrzenia się spotkały — jej z moim, moje z jej.  
+Ujrzałem w tym spojrzeniu coś, lecz było to złożone — rozczarowanie przez mgłę, tęsknota, lub może mieszanka czułości i urazy.  
+Zdałem sobie sprawę, że nie zdołam nazwać jednym słowem tego, co czuła.
+
+Lecz przez najdrobniejszą rysę w warstwach na warstwach emocji powlekających jej serce mogłem to wyczuć: jej wyczekiwanie, jej oczekiwanie na moment, który któregoś dnia pozwoli jej zapomnieć, że w ogóle doświadczyła mdłości. I dlatego…  
+… Jeanne cieszyła się tą chwilą.
+
+Te zawroty głowy i mdłości prawdopodobnie nigdy nie opuszczą Jeanne.  
+W dniu, gdy upiła Wino Doświadczeń wblendowane z doświadczeniem tańczenia walca,  
+W deszczowe dni,  
+I nawet w nadchodzące dni, gdy ta sama słabość, ta obcość, ją pochłonie…  
+Jeanne czuła, czuje i będzie czuła ten sam przypływ mdłości.  
+Mimo to, z wyczekiwaniem najkrótszej chwili, którą skrywa przyszłość, pozwolę sobie powiedzieć…
+
+… Mam nadzieję, że walc smakował, ma lionne.
 
 ##### Umiejętność: Uprawnienia: Przebudowa
 
@@ -6038,6 +6223,7 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Le Kaki, Sisyphe      |
 | Poziom      | —                     |
 | HP          | 80 (+10 za poziom)    |
 | Sloty akcji | start: 7 · maks. 7    |
@@ -6081,6 +6267,7 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Le Kaki, Sisyphe      |
 | Poziom      | —                     |
 | HP          | 80 (+10 za poziom)    |
 | Sloty akcji | start: 7 · maks. 7    |

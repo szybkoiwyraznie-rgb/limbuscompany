@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo IV: Morderstwo w Warp Expressie — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-10`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 62 (+2,14 za poziom)                                                                                      |
 | Szybkość          | 1–3                                                                                                       |
@@ -67,6 +68,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 62 (+2,14 za poziom)                                                                                      |
 | Szybkość          | 3–5                                                                                                       |
@@ -126,6 +128,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 90 (+3,1 za poziom)                                                                                       |
 | Szybkość          | 1–3                                                                                                       |
@@ -191,6 +194,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 71 (+2,45 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -243,6 +247,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 83 (+2,86 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -301,6 +306,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 77 (+2,66 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -365,6 +371,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                 |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack                                                          |
 | Poziom            | 3                                                                                                                       |
 | HP                | 85 (+2,93 za poziom)                                                                                                    |
 | Szybkość          | 3–4                                                                                                                     |
@@ -430,12 +437,59 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi           |
 | Poziom      | 3                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Pasażer-Bukłak Krwi*
+
+**Wpis 1**
+
+Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+
+Hah, cóż.. Chyba przyda się później.
+
+Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+
+Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+
+Te stwory mają czerwone oczy, nawiasem mówiąc.
+
+Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+
+Wyglądały też trochę… wygłodniałe?
+
+To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+
+No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+
+To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+
+Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+
+Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+
+Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+
+… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+
+Ich czysta agresja może być dość trudna do opanowania, ale to nie jest nic, czego nie damy radę.
+
+Też, uważajcie na czerwone rzeczy na ich dłoniach. Są dość kolczaste.
+
+→ Whoa! Jak nieoszlifowane kamienie szlachetne? Ej, moglibyśmy zrobić fortunę na ich sprzedaży!
+
+→ T-to nie ma żadnego sensu, Rodya…
+
+→ Kryształy są mało prawdopodobne do posiadania istotnej wartości finansowej. To po prostu skrzepnięta krew.
+
+→ Oj, no co ty. Aleś mi psol zabawę.
 
 **Części (anatomia):**
 
@@ -491,12 +545,59 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Bukłak Krwi W Corp.*
+
+**Wpis 1**
+
+Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+
+Hah, cóż.. Chyba przyda się później.
+
+Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+
+Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+
+Te stwory mają czerwone oczy, nawiasem mówiąc.
+
+Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+
+Wyglądały też trochę… wygłodniałe?
+
+To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+
+No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+
+To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+
+Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+
+Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+
+Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+
+… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+
+Ich broń wydane przez W Corp. mogą być trochę kłopotliwe w obsłudze, ale da się.
+
+Poza tym zdaje się, że zachowały umiejętności bojowe sprzed zmiany w te potwory. Trzymajcie się.
+
+→ Ej, ile kasy dadzą te bronie z W Corp., jak je sprzedamy? Ohh, a może nawet możemy ich sami używać~!
+
+→ Sprzedawanie to chyba zły pomysł, co…? Nie wiem, czy powinniśmy ich też używać…
+
+→ … Moim życzeniem jest, byśmy nie sięgali po rabowanie i handlowanie bronią Skrzydła…
+
+→ Oj, no co ty. Aleś mi psol zabawę.
 
 **Części (anatomia):**
 
@@ -553,14 +654,63 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 3                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                        |
+| ----------- | -------------------------------------------------------------- |
+| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                              |
+| HP          | 63 (+2,17 za poziom)                                           |
+| Sloty akcji | start: 1 · maks. 1                                             |
+| Odporności  | wszystkie ×1 (Zwykła)                                          |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Protezowy Bukłak Krwi*
+
+**Wpis 1**
+
+Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+
+Hah, cóż.. Chyba przyda się później.
+
+Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+
+Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+
+Te stwory mają czerwone oczy, nawiasem mówiąc.
+
+Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+
+Wyglądały też trochę… wygłodniałe?
+
+To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+
+No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+
+To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+
+Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+
+Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+
+Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+
+… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+
+Ich protezy wciąż są w pełni funkcjonalne, więc mogą nam przysporzyć kłopotów. Ale sądzę, że jesteśmy mniej więcej wyrównani.
+
+I jeszcze jedno: nie tak łatwo odróżnić te Bukłaki Krwi od cywili, więc trzymajcie czujność. Szukajcie czerwonych rzeczy wystających z ich pokoju.
+
+→ Ludzie. Co powiemy na wzięcie kilku ich protez dla siebie?
+
+→ Chciałem porozmawiać z tobą o tych komentarzach, Rodya. Powstrzymaj się proszę od zbierania przedmiotów w pociągu, mogą one przeszkadzać w procedurze przywracania.
+
+→ Może też oglądają wszystkie nasze ruchy przez coś? Wyżsi lubią inwigilację, wiesz~
+
+→ Tym razem żartuję, ludzie. Po prostu jukam. Uff.
+
+→ Czekaj, wcześniej nie żartowałaś…?
 
 **Części (anatomia):**
 
@@ -619,19 +769,70 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 3                                              |
-| HP           | 198 (+6,83 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                 |
+| ------------ | ----------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
+| Poziom       | 3                                                                       |
+| HP           | 198 (+6,83 za poziom)                                                   |
+| Sloty akcji  | start: 3 · maks. 3                                                      |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki   | Żądza Krwi                                                              |
+| Odporności   | wszystkie ×1 (Zwykła)                                                   |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Sasha*
+
+**Wpis 1**
+
+Uważałem tego Fixera za trochę dupka. Niegrzeczny, zgrzytający… ale w najśmielszych snach nie wyobrażałem sobie, że jest Krwiopijcą.
+
+Wszystko dlatego, że nie chciała umrzeć… szczerze, rozumiem. Naprawdę.
+
+Widziałem podczas wojny wystarczająco ludzi, którzy poddawali się wrogowi z tej samej przyczyny.
+
+Ale poddanie się rzadko bywało lepsze od kontynuowania walki. Bez kogoś lub czegoś ważnego, kto ich wspiera, kto im ręczy… po prostu ich egzekwowali.
+
+Może… może dlatego nie potrafię potępić jej wyboru tak, jak czyni to Don Quixote. Bo widziałem takich ludzi jak ona na własne oczy.
+
+... Oczywiście, to jest to, a tamto jest tamto.
+
+Jeśli chodzi o jej życie albo moją ucieczkę, wybiorę egoizm. Tysiące lat uwięzienia w tym pociągu, nic nierobienia? Nie, to takie absurdalne, że nawet nie chcę o tym myśleć.
+
+Nawiasem mówiąc, wiesz, co jeszcze jest absurdalne? Nagłe przebudzenie w środku czynnego pociągu WARP— Dobra, przejdę dalej.
+
+Tak więc… choć czerwone kryształy przebijały przez jej protetyczne ciało, dalej funkcjonowała na przyzwoitym poziomie.
+
+Wciąż używa tego samego, znajomego protetycznego stylu walki: nagłe podniesienie mocy albo użycie części protetycznych jako jednorazowych tarcz.
+
+I… zobaczmy… Tak. Nie pozwól jej cię ciąć, bo będziesz krwawić z tej rany przez długi czas.
+
+Poczułem jej broń, pokrytą jakimiś ząbkowanymi, skrystalizowanymi piłami, rozdzierającą moją skórę. Ale sądzę, że nie było w niej wiele więcej.
+
+Największym zagrożeniem, jakie stawiała, była jej zdolność do niemal nieskończonej regeneracji, dzięki dziwnemu środowisku pociągu. Ale poza tym nie różniła się bardzo od tych Koszyków Krwi.
+
+Frau Faust powiedziała mi, że dlatego, że dopiero niedawno została krewniaczką.
+
+→ Oczywisty, haniebny finał czeka tych, którzy stają na pole bitwy z takimi żałosnymi, słabowitymi umysłami. Nie zasługują nawet na iota szacunku i słusznie.
+
+→ Czy naprawdę muszę się z tobą spierać za każdym razem, gdy gadamy o tym temacie? Nie mów mi, że nigdy nie poczułeś nawet odrobiny empatii wobec nich.
+
+→ Jak mam ufać komuś, kto przeskakuje do wroga w momencie, gdy boi się o życie? Nie czuję do nich nic oprócz pogardy.
+
+→ … Dobra. Może na polu bitwy. Ale to wszystko w przeszłości. Skończone.
+
+→ Nie, nie jest. Nie jest skończone, nic z tego. Ty tylko życzysz sobie, żeby było.
+
+→ Dzienniki obserwacji nie są forami debat. Proszę powstrzymać się od prowadzenia takowej.
+
+→ Poza tym ich oznaczenie to „Bukłaki Krwi”, nie „Koszyki Krwi”. Żałuję, że nadal nie zdołasz nazywać często wymienianych obiektów ich często wymienianymi, właściwymi nazwami.
+
+→ To jest, e… tak, okay. Moja wina…
 
 **Części (anatomia):**
 
@@ -704,6 +905,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
 | Poziom       | —                                              |
 | HP           | 417 (+28,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -714,6 +916,54 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Cassetti*
+
+**Wpis 1**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą.
+
+Krwiopijca, który przedstawił się jako „Szósty krewniak” lub „krewniak Szóstej Generacji”, przejawia wysoki stopień niestabilności psychicznej.
+
+Wzorce mowy obiektu są fragmentaryczne i wysoce nielogiczne. Przyczyna tej niestabilności jest obecnie niejasna, choć nie brak kandydatów: objaw zadany przez „Familię”, od której obiekt uciekł, lub naturalny skutek klaustrofobicznego środowiska pociągów Warp.
+
+Jednakże, biorąc pod uwagę zapisy [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], prawdopodobnie jest to ta pierwsza.
+
+Obiekt ma idiosynkrazję leksykalną: powtarzalnie wymawia w zdaniach następujące słowa: „Parada”, „Maska” i „Książę”. Choć szansa, że obiekt mógł nosić tytuł „Księcia”, nie jest zerowa, różne odpowiedzi i zapisy prób rozmowy sugerują, że obiekt był zaangażowany w formę sztuki teatralnej przed wejściem do pociągu Warp.
+
+Dalsze próby komunikacji zakończyły się wrogim starciem.
+
+Podczas wrogiego starcia obiekt użył skrystalizowanej krwi, by przywołać potężną broń w swoich dłoniach. Podobne zapisy obserwacyjne zidentyfikowano w *** jako cechy dziecięcych krewniaków [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+
+W tym samym duchu owa broń została zidentyfikowana jako mająca wybitne poziomy twardości, siły i ostrości. Obrażenia zadawane przez tę broń okazały się znaczącznie poważniejsze niż te powodowane przez standardową broń.
+
+To pokrywa się z danymi z [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], prowadzonymi i zbieranymi na podstawie obserwacji ***.
+
+Obiekt zaabsorbował krew przechowywaną w jego Bukłakach Krwi. Potwierdzono, że jak w przypadku innych Krwiopijców, siła obiektu rośnie wykładniczo z ilością przechowywanej krwi.
+
+Po tym, co subiektywnie zmierzono jako kilka godzin nieprzerwanej walki, można było ustalić następujący fakt: obiekt, w połączeniu naturalnie szybkiej zdolności regeneracji Krwiopijców i aktywnej w pociągu Warp moratorium czasu, jest funkcjonalnie nieśmiertelny.
+
+Ponieważ obiekt nie mógł być zneutralizowany żadnymi standardowymi środkami, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+
+Na szczęście, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+
+Jednakże ze względu na potencjalne ryzyka dla [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+
+W konkluzji, obiekt został skutecznie zneutralizowany.
+
+Kończę sprawozdanie.
+
+→ Fau… jakoś tak cenzurowałaś… większość sprawozdania.
+
+→ To z powodu niewystarczającego poziomu bezpieczeństwa.
+
+→ Hm. A jak podnieść swój poziom bezpieczeństwa? Sądzę, że przynajmniej Kierownik ma do tego prawo.
+
+→ Aby podnieść poziom bezpieczeństwa, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa].
+
+→ Serio? To też ukrywasz? Man…
 
 **Części (anatomia):**
 
@@ -802,12 +1052,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 3                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                        |
+| ----------- | -------------------------------------------------------------- |
+| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                              |
+| HP          | 63 (+2,17 za poziom)                                           |
+| Sloty akcji | start: 1 · maks. 1                                             |
+| Odporności  | wszystkie ×1 (Zwykła)                                          |
 
 *Opis:* Główne Ciało
 
@@ -867,14 +1118,15 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 3                                              |
-| HP           | 198 (+6,83 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                 |
+| ------------ | ----------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
+| Poziom       | 3                                                                       |
+| HP           | 198 (+6,83 za poziom)                                                   |
+| Sloty akcji  | start: 3 · maks. 3                                                      |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki   | Żądza Krwi                                                              |
+| Odporności   | wszystkie ×1 (Zwykła)                                                   |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -952,6 +1204,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1015,6 +1268,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi           |
 | Poziom      | 3                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1075,6 +1329,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
 | Poziom       | —                                              |
 | HP           | 417 (+28,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1169,12 +1424,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 3                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                        |
+| ----------- | -------------------------------------------------------------- |
+| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                              |
+| HP          | 63 (+2,17 za poziom)                                           |
+| Sloty akcji | start: 1 · maks. 1                                             |
+| Odporności  | wszystkie ×1 (Zwykła)                                          |
 
 *Opis:* Główne Ciało
 
@@ -1235,14 +1491,15 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 3                                              |
-| HP           | 198 (+6,83 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                 |
+| ------------ | ----------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
+| Poziom       | 3                                                                       |
+| HP           | 198 (+6,83 za poziom)                                                   |
+| Sloty akcji  | start: 3 · maks. 3                                                      |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki   | Żądza Krwi                                                              |
+| Odporności   | wszystkie ×1 (Zwykła)                                                   |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1320,6 +1577,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1384,6 +1642,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi           |
 | Poziom      | 3                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1445,6 +1704,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1508,6 +1768,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 71 (+2,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1571,6 +1832,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Bukłak Krwi, W Corp.  |
 | Poziom      | 3                     |
 | HP          | 77 (+2,66 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1634,6 +1896,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 62 (+2,14 za poziom)                                                                                      |
 | Szybkość          | 1–3                                                                                                       |
@@ -1687,6 +1950,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 62 (+2,14 za poziom)                                                                                      |
 | Szybkość          | 3–5                                                                                                       |
@@ -1740,6 +2004,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                   |
 | ----------------- | --------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                               |
 | Poziom            | 3                                                                                                         |
 | HP                | 90 (+3,1 za poziom)                                                                                       |
 | Szybkość          | 1–3                                                                                                       |
@@ -1793,6 +2058,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 83 (+2,86 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -1845,6 +2111,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 71 (+2,45 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -1897,6 +2164,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                    |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
 | Poziom            | 3                                                                                                                          |
 | HP                | 77 (+2,66 za poziom)                                                                                                       |
 | Szybkość          | 2–4                                                                                                                        |
@@ -1949,6 +2217,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 | Parametr          | Wartość                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack                                                                               |
 | Poziom            | 3                                                                                                                                            |
 | HP                | 85 (+2,93 za poziom)                                                                                                                         |
 | Szybkość          | 3–4                                                                                                                                          |
@@ -2003,6 +2272,7 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack                                                                                  |
 | Poziom            | 3                                                                                                                                                        |
 | HP                | 198 (+6,83 za poziom)                                                                                                                                    |
 | Szybkość          | 1–5                                                                                                                                                      |
@@ -2074,6 +2344,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 | Parametr          | Wartość                                                                                                                                                  |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack                                                                                  |
 | Poziom            | 3                                                                                                                                                        |
 | HP                | 198 (+6,83 za poziom)                                                                                                                                    |
 | Szybkość          | 1–5                                                                                                                                                      |
@@ -2200,14 +2471,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 55                                             |
-| HP           | 212 (+15,6 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                 |
+| ------------ | ----------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
+| Poziom       | 55                                                                      |
+| HP           | 212 (+15,6 za poziom)                                                   |
+| Sloty akcji  | start: 3 · maks. 3                                                      |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki   | Żądza Krwi                                                              |
+| Odporności   | wszystkie ×1 (Zwykła)                                                   |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2293,6 +2565,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
 | Poziom       | —                                              |
 | HP           | 446 (+30,77 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |

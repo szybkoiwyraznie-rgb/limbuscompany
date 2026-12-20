@@ -425,6 +425,24 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   notatkami KR „나오면 안되는 텍스트 (번역 x)”/„(미사용 패시브)”, których gra nie
   pokazuje); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
+* „Cechy” i Dziennik obserwacji (E-136, polecenie właściciela — braki wskazane
+  jako „super istotne”): pierwszy wiersz tabeli karty to **Cechy** — tagi
+  jednostki widoczne w grze po kliknięciu przeciwnika, z pól `unitKeywordList`
+  i `associationList`: nazwy z tabel `UnitKeyword*` (`UnitKeyword_<KOD>` →
+  np. „Zaułki”, „Palce”, „Sprzęt E.G.O”, „Sojusz Wyzwolenia Techniki”),
+  przynależność `X_CORP` bez wpisu → „X Corp.”; kody bez nazwy w plikach gry
+  (`SMALL`, `REGULAR`, `MERMAID`…) są techniczne — gra ich nie pokazuje, więc
+  są pomijane; jednostka bez żadnego widocznego tagu ma „—”. Części Anomalii
+  (anatomia) nie mają wiersza Cech. Pod opisem Anomalii sekcja **Dziennik
+  obserwacji** (`AbnormalityGuides*`): wiersz `codeName · nazwa` (np.
+  `F-04-03-04 · Jabłko Hebanowej Królowej`) i wpisy `storyList` po kolei
+  („Wpis 1”, „Wpis 2”, … w kolejności poziomów — w grze odblokowywane po
+  kolejnych walkach), na końcu poszlaka `clue`; pole `clue` ma w danych gry
+  zwykle samą etykietę „Poszlaka” (realnych poszlak są 3) — taka etykieta się
+  nie renderuje. Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
+  więc pokazuje się w całości przy jej pierwszym wystąpieniu w części
+  (114 bloków w 21 plikach — tylko tam występują Anomalie); wiersze-części mają w przewodniku tylko `desc`
+  (nazwę części) i nie są dziennikami;
 * punkty wyboru (E-096, E-099): pod opisem Anomalii sekcja „Punkty wyboru
   (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*`, **tylko
   narracja** (decyzja właściciela E-099): zapowiedź `prevDesc`, tekst

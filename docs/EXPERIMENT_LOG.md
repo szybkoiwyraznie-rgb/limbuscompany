@@ -3624,3 +3624,59 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `docs/DECYZJE.md` — **D-20**. Sprostowania w E-125, E-126, E-127 i E-132.
 - **Ograniczenia:** bez zmian w `index/`, magazynie, patchu i Czytankach;
   testu w grze dla v53 nadal nie ma (czeka na właściciela).
+
+## E-136 · 2026-12-17 · „Cechy” przeciwników i Dziennik obserwacji Anomalii w deploymentach — Czytanki v58
+
+- **Rodzaj dowodu:** fakt ze źródła (`index/` — StaticData `enemy`,
+  `abnormality-unit`, Localize `UnitKeyword*`, `AbnormalityGuides*`)
+  + testy syntetyczne (147/147). Wejście: ten sam build gry `27436545`
+  i magazyn co w E-133/E-135 (bez zmian w `index/`, magazynie i patchu).
+- **Polecenie właściciela:** przy opisie każdego przeciwnika w Czytankach
+  `deployment_*` dopisać (a) **Cechy** — tagi widoczne w grze po kliknięciu
+  przeciwnika (np. Prolog → „Zaułki”; „Lobotomy E.G.O::Chlupot” w Canto IV →
+  „Sojusz Wyzwolenia Techniki” i „Sprzęt E.G.O”), (b) **Dziennik
+  obserwacji** Anomalii — „kopalnia wiedzy” o Anomaliach. Oba braki wskazane
+  jako „super istotne”.
+- **Cechy — źródło i reguła:** `unitKeywordList` + `associationList`
+  w wierszach `enemy*` (654 wiersze) i `abnormality-unit*`; kody zamieniane
+  na nazwy z tabel `UnitKeyword*` (`id = "UnitKeyword_" + KOD`, 147 wpisów;
+  PL z magazynu), przynależność `X_CORP` bez wpisu → „X Corp.”. Kody bez
+  nazwy w plikach gry (`SMALL`, `REGULAR`, `MERMAID`, `CLAN`…) są techniczne
+  — gra ich nie pokazuje, więc są pomijane; to samo robi seria plików ID od
+  E-117. Renderowanie: pierwszy wiersz tabeli karty, `| Cechy | … |`, bez
+  tagów „—”. Części Anomalii (anatomia) nie dostają wiersza Cech — nie są
+  osobnymi jednostkami Kompendium.
+- **Dziennik — źródło i reguła:** `AbnormalityGuides*` (26 plików, 196 id;
+  183 z fabułą, 13 to wiersze-części z samym `desc`), pola `codeName`
+  (klasa i numer, np. `F-04-03-04`), `name`, `clue`, `storyList[{level,
+  story}]` (398 wpisów). Sekcja `##### Dziennik obserwacji` pod opisem
+  Anomalii: `codeName · nazwa`, potem „Wpis 1…N” w kolejności poziomów,
+  na końcu poszlaka. `clue` w danych gry to zwykle sama etykieta pola
+  („Clue”/„Poszlaka” — 180 z 183 wierszy); realnych poszlak są **3**,
+  etykieta-pułapka nie renderuje się. Wpisy części (sam `desc`) nie są
+  dziennikami. Teksty z magazynu (PL, fallback EN), bez roboczych notatek
+  (`_clean`: Hangul, „subDesc”, „UNUSED TEXT”); 0 Hangul w 114 blokach.
+- **Wynik w Czytankach** (`build_czytanki.py --jezyki pl`, seria
+  `deployment`; pozostałe 5 serii **bajt w bajt bez zmian**):
+  32 pliki, **114 bloków dziennika w 21 plikach** (tylko tam są Anomalie),
+  **1 063 wiersze Cech** (710 z nazwanymi tagami, 353 „—”). Katalog
+  `deployment_PL`: `4 252 340` → `4 567 873` B (+315 533 B), 5 613 linii
+  dopisanych / 450 zmienionych (wyrównanie tabel po nowym wierszu). Karta
+  Canto VI przybyło 1 (karta z dziennikiem przestała być „tą samą kartą”
+  co karta bez dziennika — odcisk karty obejmuje całą treść).
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v58.zip` — 112 plików MD,
+  `3 145 305` B, SHA-256 `b6226736…03e9` (v57: `3 051 672` B,
+  `6f8f05d9…f077`).
+- **Testy:** nowy `tests/test_build_deployments_cards.py` (5 testów:
+  `unit_tags` — nazwy, kody techniczne, `X_CORP`, bez powtórzeń;
+  `_ab_guides` — scalanie wpisów z kilku plików, sortowanie poziomem,
+  pomijanie wierszy-części, etykieta „Clue”; `_render_guide` — PL i EN,
+  akapity, poszlaka; `stats_table` — wiersz Cech z tagami, „—” i brak
+  wiersza bez argumentu). `run_tests.py` **147/147**,
+  `check_repository.py` OK (11 125 wpisów).
+- **Dokumentacja:** `docs/CZYTANKI.md` (opis obu sekcji w rozdziale
+  deploymentów), `docs/STATUS.md` (Czytanki v58), `README.md` (v58).
+- **Ograniczenia:** dziennik jest wspólny dla wszystkich wcieleń Anomalii
+  (dane gry nie mają osobnych dzienników dla wariantów Mirror/Refraction —
+  pokazuje się ten sam tekst); brak tłumaczenia fragmentu = fallback EN, jak
+  w całej serii; testu w grze nie ma (Czytanki to pliki MD, nie paczka do gry).

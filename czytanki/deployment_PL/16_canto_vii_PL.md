@@ -1,6 +1,6 @@
 # Limbus Company — Canto VII: Przebudzona — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VII · część 1 (`a1c7p1`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Biuro Łowców Kłów                                                |
 | Poziom            | 3                                                                          |
 | HP                | 68 (+2,34 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -66,6 +67,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Biuro Łowców Kłów                                                |
 | Poziom            | 3                                                                          |
 | HP                | 74 (+2,55 za poziom)                                                       |
 | Szybkość          | 2–6                                                                        |
@@ -128,6 +130,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Stowarzyszenie Cinq                  |
 | Poziom       | —                                              |
 | HP           | 52 (+3,59 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 4                             |
@@ -200,6 +203,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                                                                                                                      |
 | Poziom            | 1                                                                                                                                                                               |
 | HP                | 65 (+2,24 za poziom)                                                                                                                                                            |
 | Szybkość          | 1–4                                                                                                                                                                             |
@@ -255,6 +259,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                         |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                                                                                                                      |
 | Poziom            | 1                                                                                                                                                                               |
 | HP                | 65 (+2,24 za poziom)                                                                                                                                                            |
 | Szybkość          | 1–4                                                                                                                                                                             |
@@ -316,6 +321,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                                                                                                            |
 | Poziom            | 1                                                                                                                                                                              |
 | HP                | 68 (+2,34 za poziom)                                                                                                                                                           |
 | Szybkość          | 2–5                                                                                                                                                                            |
@@ -385,6 +391,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                        |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                                                                                                            |
 | Poziom            | 1                                                                                                                                                                              |
 | HP                | 74 (+2,55 za poziom)                                                                                                                                                           |
 | Szybkość          | 4–6                                                                                                                                                                            |
@@ -476,6 +483,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
 | Poziom       | —                                              |
 | HP           | 319 (+30 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -574,6 +582,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | —                                                                        |
 | Poziom            | 2                                                                        |
 | HP                | 43 (+1,48 za poziom)                                                     |
 | Szybkość          | 1–4                                                                      |
@@ -612,6 +621,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | —                                                                        |
 | Poziom            | 2                                                                        |
 | HP                | 246 (+8,48 za poziom)                                                    |
 | Szybkość          | 1–2                                                                      |
@@ -670,6 +680,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                                                                                                                            |
 | Poziom            | 1                                                                                                                                                                                     |
 | HP                | 93 (+3,21 za poziom)                                                                                                                                                                  |
 | Szybkość          | 1–3                                                                                                                                                                                   |
@@ -718,6 +729,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                              |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                                                                                                                  |
 | Poziom            | 1                                                                                                                                                                                    |
 | HP                | 74 (+2,55 za poziom)                                                                                                                                                                 |
 | Szybkość          | 2–6                                                                                                                                                                                  |
@@ -796,6 +808,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 626 (+43,17 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -885,6 +898,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                                                                                                                               |
 | Poziom            | 1                                                                                                                                                                                        |
 | HP                | 72 (+2,48 za poziom)                                                                                                                                                                     |
 | Szybkość          | 1–3                                                                                                                                                                                      |
@@ -939,6 +953,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, La Manchaland                                                                                                                                                               |
 | Poziom            | 1                                                                                                                                                                                        |
 | HP                | 69 (+2,499 za poziom)                                                                                                                                                                    |
 | Szybkość          | 2–3                                                                                                                                                                                      |
@@ -993,6 +1008,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                                                                                                                     |
 | Poziom            | 1                                                                                                                                                                                       |
 | HP                | 72 (+2,598 za poziom)                                                                                                                                                                   |
 | Szybkość          | 2–4                                                                                                                                                                                     |
@@ -1056,6 +1072,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                                                                                                                     |
 | Poziom            | 1                                                                                                                                                                                       |
 | HP                | 69 (+2,531 za poziom)                                                                                                                                                                   |
 | Szybkość          | 2–5                                                                                                                                                                                     |
@@ -1141,6 +1158,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
 | Poziom       | —                                              |
 | HP           | 427 (+27,27 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -1240,6 +1258,7 @@ w turze po Przełamaniu przywołuje 2 Krwiopijców krewniaków
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak, La Manchaland            |
 | Poziom       | 1                                              |
 | HP           | 69 (+2,531 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1311,6 +1330,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 50 (+2,752 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1371,6 +1391,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 72 (+2,48 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1434,6 +1455,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 45 (+2,7125 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1494,6 +1516,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 69 (+2,499 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1557,6 +1580,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak, La Manchaland            |
 | Poziom       | 1                                              |
 | HP           | 72 (+2,598 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1630,6 +1654,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 30                     |
 | HP          | 388 (+18,74 za poziom) |
 | Sloty akcji | start: 3 · maks. 5     |
@@ -1701,6 +1726,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 391 (+18,85 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
@@ -1783,6 +1809,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 23 (+0,97 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1822,6 +1849,7 @@ W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 350 (+20,54 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
@@ -1911,6 +1939,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 1 (+0,03 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1944,6 +1973,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 394 (+17,67 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
@@ -2030,6 +2060,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 87 (+3,61 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2065,6 +2096,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 30                     |
 | HP          | 257 (+19,48 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
@@ -2133,6 +2165,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | Mechaniczny Amalgamat  |
 | Poziom      | 30                     |
 | HP          | 304 (+18,49 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
@@ -2218,6 +2251,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Mechaniczny Amalgamat |
 | Poziom      | 30                    |
 | HP          | 56 (+3,57 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2255,6 +2289,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 40                     |
 | HP          | 321 (+15,44 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
@@ -2344,6 +2379,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                                          |
 | Poziom            | 1                                                                                                                                                    |
 | HP                | 50 (+2,752 za poziom)                                                                                                                                |
 | Szybkość          | 1–2                                                                                                                                                  |
@@ -2396,6 +2432,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                                          |
 | Poziom            | 1                                                                                                                                                    |
 | HP                | 45 (+2,7125 za poziom)                                                                                                                               |
 | Szybkość          | 1–2                                                                                                                                                  |
@@ -2448,6 +2485,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                    |
 | Poziom            | 1                                                                                      |
 | HP                | 63 (+2,17 za poziom)                                                                   |
 | Szybkość          | 2–5                                                                                    |
@@ -2511,6 +2549,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                    |
 | Poziom            | 1                                                                                      |
 | HP                | 69 (+2,38 za poziom)                                                                   |
 | Szybkość          | 4–6                                                                                    |
@@ -2574,6 +2613,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                    |
 | Poziom            | 1                                                                                      |
 | HP                | 72 (+2,598 za poziom)                                                                  |
 | Szybkość          | 2–4                                                                                    |
@@ -2637,6 +2677,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                    |
 | Poziom            | 1                                                                                      |
 | HP                | 69 (+2,531 za poziom)                                                                  |
 | Szybkość          | 2–5                                                                                    |
@@ -2700,6 +2741,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                                    |
 | Poziom            | 1                                                                                      |
 | HP                | 69 (+2,38 za poziom)                                                                   |
 | Szybkość          | 2–6                                                                                    |
@@ -2756,6 +2798,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Krwiopijca, Krewniak, La Manchaland                                       |
 | Poziom            | 1                                                                         |
 | HP                | 74 (+2,55 za poziom)                                                      |
 | Szybkość          | 2–6                                                                       |
@@ -2825,6 +2868,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -2864,6 +2908,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -2903,12 +2948,55 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Luxuriae??*
+
+**Wpis 1**
+
+Ta masa ciała… urósł jeszcze bardziej niż przedtem.
+
+Nadal podnosił górną część ciała, jakby szykował się… coś nadziać.
+
+Ta gigantyczna… paszcza, która była niemal jak głowa… rozszczepiła się jeszcze bardziej, do punktu, gdzie całe jego ciało zdawało się być pionową mordą.
+
+Jego ciało jest równie odrażające jak przedtem. Ta nieprzyjemna, zgniło-owocowa tekstura…
+
+Ach, tak… wciąż ma te ręce wewnątrz mordy, ale…
+
+… złączyły się ze sobą, ich nerwy i tkanka mięśniowa zdają się… wszystko skręcone w jedno wielkie ramię. Już nie ta dziwna spirala.
+
+Ręka na końcu tego ramienia próbowała chwycić wszystko, co wpadło w jej zasięg…
+
+Jej oko, dziko się obracając, szukało czegoś, co mogłoby… ją wypełnić.
+
+Ale ręka była tak nieporęczna, jakby z początku nie była stworzona do chwytania…
+
+W końcu, gdy nie zdołała niczego należycie chwycić, zmieniła się w coś jak… gwóźdź lub pal, i przebiła nas…
+
+Co znaczy, że… ten…
+
+Ah… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następnym razem…
+
+→ Hę? To gdzie reszta sprawozdania?
+
+→ Najwyraźniej przypomniał sobie tamtą koleżankę ze szkoły~
+
+→ Gdybym był tamtym chłopcem, nie nazwałbym tamtej dziewczyny „koleżanką”.
+
+→ Myślę, że mamy wszystko, czego potrzebujemy? Nie martw się powrotem do tego, Sinclair.
+
+→ Zgadza się. To zdaje się być wystarczająca informacja, by stanowić sprawozdanie.
+
+→ … Dzięki.
 
 **Części (anatomia):**
 
@@ -2954,12 +3042,43 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Superbiae??*
+
+**Wpis 1**
+
+Ludzkie dłonie i ramiona nie są wyłącznie częściami ciała, lecz również niezbędnymi narzędziami tworzenia.
+
+Od małych wyrobów, przez proste mechanizmy, po skomplikowane projekty broni z Warsztatu.
+
+Są to narzędzia dane ludziom w chwili narodzin; narzędzia, które wyniosły ludzkość na niekończące się wyżyny.
+
+Dlatego druga Pycha ma swobodne użycie ramion.
+
+A jednak fakt, że pozostaje skuta do koła, musi wynikać z dążenia do wygody, którą umożliwiają dwa wolne, zręczne ramiona.
+
+A jednak Pycha nie użyje, tak jak uczynili ludzie, swoich największych narzędzi wyłącznie do tworzenia.
+
+Będzie smagać i rwać ramionami i dłońmi… i nieuchronnie stać się częścią jakiegoś zniszczenia.
+
+Jej motywacja do takiej przemocy jest prosta.
+
+Bo może.
+
+→ To tragiczna rzecz, gdy wynalazek oddala się od umysłu, który go pierwszy powiał. Większym smutkiem jest… że tak stało się z większością stworzeń ludzkich. Wliczając te z mej miary…
+
+→ Czy musi być tragiczne? Zniszczenie jest pięknią częścią tworzenia.
+
+→ To również niekoniecznie jest sentymentem błędnym.
 
 **Części (anatomia):**
 
@@ -3186,6 +3305,7 @@ Wtedy maszyna dziwacznie się wykrzywiła i pojawiło się olbrzymie Peccatulum.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 237 (+9,82 za poziom) |
 | Sloty akcji | start: 6 · maks. 6    |
@@ -3299,12 +3419,109 @@ Postanowiliśmy zignorować automat i iść dalej.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 417 (+28,76 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
+
+##### Dziennik obserwacji
+
+*T-04-16-02 · Obolały Miś*
+
+**Wpis 1**
+
+Cieszę się, że ten nie wygląda tak ohydnie~
+
+Ale... e, nie wygląda raczej trochę... strasznie?
+
+Miś pluszak musi wyglądać miękko, pluszowo i uroczo, czy nie?
+
+Ma popękane szwy na całej powierzchni, a... mnóstwo gwoździ wbitych w niego z każdej strony.
+
+Ma odwagę prosić nas o przytulanie... bo kto chciałby przytulać tę rzecz?
+
+Jest więcej. Kiedy zagrliśmy, robił się coraz bardziej agresywny...
+
+Hm? Ohh, mam pomysł! A gdybyśmy po prostu zupełnie go zignorowali?
+
+Nie bawmy się w jego gry i po prostu idźmy w ofensywę. Atak, atak, atak.
+
+Wiesz, o czym mówię, co? Ta taktyka, którą Dante czasem sugeruje, gdzie mamy atakować, rzucając ostrożność na wiatr, idąc na dno z szablem.
+
+Mogę się mylić, ale... hej, całkiem prawdopodobne, co?
+
+Dante, spróbujmy mojej taktyki tym razem. Hm?
+
+→ Nie powiedziałbym, że część z „idąc na dno z szablem” jest prawdziwa, ale... to pomysł. Spróbujmy.
+
+→ Mm... jego ataki pazurami bolą bardziej, niż się spodziewałem. Lepiej wypróbować inne podejście.
+
+→ Z tej próby można wnioskować, że zupełna obojętność może wywołać gniew.
+
+→ Psia jucha... To jak powiemy? Zagrajmy z nim wszyscy razem następnym razem.
+
+**Wpis 2**
+
+Okay... granie z nim wszystkimi razem też nie było rozwiązaniem, co...
+
+Robił się coraz surowszy, aż w końcu przytulił nas wszystkich! Jak, jak wielki uścisk niedźwiedzia!
+
+I gwoździe w jego ciele zaczęły nas kłuć w trakcie, i...
+
+Ugh! Ohydne, ohydne doświadczenie. Kłucie to najgorsze uczucie.
+
+Co teraz? Nie możemy go zignorować, nie możemy się z nim bawić, więc...
+
+Hm, może chodzi o coś w... nastroju tego misia?
+
+Wyczuliście to też, prawda? To jak... wiecie, to dziwnie smutne uczucie?
+
+Za każdym razem, gdy się z nim bawiliśmy, to „uczucie” zdawało się trochę zanikać.
+
+A więc tak: nie bawić się z nim za dużo, ale też nie ignorować go zupełnie.
+
+Bawić się z nim w samą właściwą miarę.
+
+→ Serce mi nie spoczywa na widok tej słabej smutku, choć głowa wiedziała doskonale, że to tylko Anomalia.
+
+→ No tak. To po prostu musimy... kopnąć go w tyłek w samą właściwą miarę, co?
+
+→ Właściwa miara rozrywki może być dozwolona, lecz nie toleruję niedbałego podejścia do walki
+
+→ To... co dokładnie znaczy „właściwa miara”...?
+
+**Wpis 3**
+
+Gdy znowu pędził na mnie agresywnie, by mnie przytulić, pomyślałam, że dziś znów mnie zabije, # cokolwiek.
+
+Ale... nie.
+
+Przytulił mnie tak mocno, a ja czułam się tak... wygodnie i ciepło.
+
+Wcale nie bolało. Nawet jego ostre paznokcie zmieniły się w miękkie i gąbczaste.
+
+Może próbował nam to wynagrodzić za zabawę?
+
+Tak czy inaczej, po tym po prostu... siedział, nic nie robiąc, jakby był zadowolony.
+
+Jakby skończył czas zabawy.
+
+Zabiliśmy go, skoro to tylko Anomalia, która akurat stała nam na drodze, ale...
+
+Nie podobało mi się to.
+
+... Zresztą, był trochę słodki, jeśli się zastanowić.
+
+→ ...Pisząc takie rzeczy... Faust może przyjść cię skarcić...
+
+→ Ja nie „skarcam”. Te komentarze są jedynie racjonalnymi ostrzeżeniami przed emocjonalnym traktowaniem Anomalii, które nie bierze pod uwagę definicji i osobliwości każdej anomalii.
+
+→ No weź, odpuść mi, Fau~ Pozwól mi pogłębić się trochę nad słodką Abno po serii ohydnych obiektów~
+
+→ ... Zostanie wprowadzona miara, by do twojego dziennika obserwacyjnego przydzielano mniej... zewnętrznie groteskowe istoty.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3646,12 +3863,101 @@ Gdy wreszcie się z nich wydostaliśmy, wszyscy Grzesznicy byli naszpikowani cie
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 416 (+43,05 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
+
+##### Dziennik obserwacji
+
+* F-01-16-10 · Łowczyni Róż*
+
+**Wpis 1**
+
+Woah~ Wygląda na to, że ta Anomalia jest myśliwym, na którego czubku głowy rozkwita róża~
+
+Przybył niczym wiatr, dosiadając przystojnego rumaka, z którego oczu rozkwitały róże.
+
+Byłam tak zaskoczona, bo kiedy się po raz pierwszy spotkaliśmy, przywitał mnie rzucając lasso!
+
+Ciągnął lasso, które ciągnęło mnie od wszystkich... to było trochę kłopotliwe.
+
+Mogło być dość źle, gdyby nie Ryōshū, która przecięła lasso.
+
+Dobrze, że dało się przeciąć, bo pamiętam niektóre niezniszczalne liny z domu.
+
+Martwiłam się, czy to nie to samo, ale wygląda na to, że liny pana Łowcy nie są zbyt trudne do przecięcia!
+
+→ Więc… Anomalia nie zawahała się skutować każdego, ale… czemu to mnie samego ciągle smagał lassem jak biczem, hm?
+
+→ Wydaje się przedkładać oplotenie i smaganie celów o słabościach psychicznych. To pewnie dlatego jego bicze tak skupiały się na Sinclairze.
+
+→ Ohh~ Cóż, Sinclair ma bardzo delikatną wrażliwość, niczym rzeźba z cukru.
+
+→ Dzięki za ten… komplement…
+
+→ S.S.O.F.T.
+
+**Wpis 2**
+
+Im więcej ludzi ma skutowanych, tym szybszym zdaje się być pan Łowca.
+
+Czyż mając tyle do ciągnięcia, nie powinien zwalniać?
+
+Może tyle ludzi uwięzionych lassami tak rozpierucha konia.
+
+Albo może musi się gdzieś śpieszyć z tak wieloma ludźmi przywiązanymi do siebie?
+
+Hmm, to czemu by tak było, ciekawskie?
+
+Czy podróż do domu nie powinna być sposobnością, by widzieć więcej rzeczy, doświadczać ile się da?
+
+Jazda zbyt szybko z tunelowym widokiem może sprawić, że tyle rzeczy ujdzie uwadze.
+
+→ Cóż. Trudno, w drodze powrotnej serce zawsze się śpieszy.
+
+→ Zgadzam się, po raz pierwszy. Na drodze powrotnej nie ma potrzeby zwlekać. Im szybciej, tym lepiej.
+
+→ Chciałam zapytać— No więc co cię tak rozpierało, by wracać do tamtego dworku, Heathcliff?
+
+→ Huh... Dobre pytanie. No tak, o co chodziło z tamtym pośpiechem? Ten, kto wysłał list, nawet nie był w dworku.
+
+→ Ej, ty— (Coś tu kiedyś było zapisane w dzikim gniewie, lecz zniknęło)
+
+→ Lepiej przestańcie o tym gadać, ludzie.
+
+**Wpis 3**
+
+Pan Łowca to zapewne bardzo Obsesyjny dżentelmen.
+
+Nie mogłam uniknąć jego rzutów lasso, choćbym próbowała ile w łeb strzeli.
+
+Rzucał coraz to więcej lass, a za każdym razem... celował coraz dokładniej.
+
+W końcu zaczął rzucać dwa lassa jednocześnie, bez ani jednej pomyłki!
+
+Ah, ale trudno było mu unikać naszych ataków, bo był tak skupiony na rzucaniu lass.
+
+To jednak każe mi się zastanowić. Czemu po prostu nie uciekł, skoro uwięził nas wszystkich w sidłach?
+
+Może tak naprawdę nie chodziło mu o nasze schwytanie?
+
+W takim razie może jego celem było zmęczenie nas tak szybko, jak to możliwe, by mógł stąd odejść.
+
+I jeśli to była jego intencja... ciekawe, co chciał schwytać tym kolu sidłem?
+
+Chciałabym go zapytać, jeśli znowu się spotkamy.
+
+→ Prawdopodobne, że istota ta ściga jabłko, rozważając spotkanie w Lochach Lustra.
+
+→ Więc musiał desperacko szukać czegoś. Znałam takich ludzi w domu, rozumiem~
+
+→ Oh... czy twoja młodsza siostra nie mówiła, że... twoja rodzina cię szuka?
+
+→ Naprawdę muszą za mną tęsknić. Hehe, cieszę się.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3747,6 +4053,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 10 (+0,3 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3788,6 +4095,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 | Parametr          | Wartość                                                                                                                                                                                      |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Korozja Anomalii, Bukłak Krwi, La Manchaland                                                                                                                                                 |
 | Poziom            | 1                                                                                                                                                                                            |
 | HP                | 65 (+2,24 za poziom)                                                                                                                                                                         |
 | Szybkość          | 1–4                                                                                                                                                                                          |
@@ -3853,6 +4161,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr          | Wartość                                                                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Korozja Anomalii, Krwiopijca, Krewniak, La Manchaland                                                                                                                                       |
 | Poziom            | 1                                                                                                                                                                                           |
 | HP                | 68 (+2,34 za poziom)                                                                                                                                                                        |
 | Szybkość          | 2–5                                                                                                                                                                                         |
@@ -3927,6 +4236,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                                     |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Korozja Anomalii, Krwiopijca, Krewniak, La Manchaland                                                                                                                                       |
 | Poziom            | 1                                                                                                                                                                                           |
 | HP                | 74 (+2,55 za poziom)                                                                                                                                                                        |
 | Szybkość          | 2–6                                                                                                                                                                                         |
@@ -3994,6 +4304,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr          | Wartość                                                                                                                                                                                         |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Korozja Anomalii, Krwiopijca, Krewniak, La Manchaland                                                                                                                                           |
 | Poziom            | 1                                                                                                                                                                                               |
 | HP                | 102 (+3,52 za poziom)                                                                                                                                                                           |
 | Szybkość          | 2–6                                                                                                                                                                                             |
@@ -4077,19 +4388,80 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 83 (+5,72 za poziom)                           |
-| Sloty akcji  | start: 4 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie Krwi                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Korozja Anomalii, Fikserzy, Stowarzyszenie Cinq |
+| Poziom       | —                                               |
+| HP           | 83 (+5,72 za poziom)                            |
+| Sloty akcji  | start: 4 · maks. 6                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Wzburzenie Krwi                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 
 *Opis:* jednostka
+
+##### Dziennik obserwacji
+
+*F-04-16-04-TE · Czterysta Róż*
+
+**Wpis 1**
+
+- Porównując tę istotę z pod-istotami innych Anomalii, nie zaobserwowano istotnych różnic.
+
+- Ich wygląd zewnętrzny, choć częściowo zależy od pierwotnego wyglądu żywiciela, dzieli następujące cechy wspólne: ciała skutowane pnączami i kwiat rozkwitający na ich głowach.
+
+- Po skorodowaniu żywicieli zaobserwowano następujące objawy: poważną utratę racjonalności oraz nieustanną tęsknotę za krwią.
+
+- Jednakże kolejna zaobserwowana cecha tego skorodowanego stanu: świadomość nie zostaje całkowicie utracona i możliwe jest nawiązanie podstawowej komunikacji.
+
+- W przypadku skorodowanych ludzi zaobserwowano przemianę w stan podobny do głodnych Krwiopijców; zaobserwowano również, że zdolność skorodowanych ludzi do utrzymania świadomości była względnie obniżona w porównaniu ze skorodowanymi Krwiopijcami (jednakże z powodu małej próby w przyszłych badaniach mogą pojawić się ustalenia sprzeczne).
+
+- W przypadku Krwiopijców nieskorodowane osobniki również wykazywały cechę tęsknoty za krwią. Wydaje się, że długi okres głodowania obniża ich zdolność racjonalizacji.
+
+- Zatem do ustalenia czynników różnicujących głodnych Krwiopijców i Krwiopijców skorodowanych przez różę wymagana będzie głębsza obserwacja i studia.
+
+- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.
+
+**Wpis 2**
+
+- Inni Grzesznicy wysunęli przypuszczenie, że skorodowane istoty atakowałyby wykorzystując swoje róże lub pnącza.
+
+- Potwierdzono jednak, że stosują ten sam sposób walki co przed skorodowaniem.
+
+- Istota dzierżąca wielki miecz dalej go dzierżyła, a istoty walczące parasolami dalej nimi walczyły.
+
+- Ich zdolności bojowe nie wydają się zmienione w miarę istotnej skali w porównaniu z nimi samymi przed skorodowaniem.
+
+- Odkryto dwa fakty godne uwagi: wszystkie skorodowane istoty były otoczone światłami o niezidentyfikowanym źródle oraz zaobserwowano, że wysysają część krwi traconej przez Grzeszników.
+
+- Wysysana krew służy do rekonstrukcji samych istot, lecz jej część zdaje się być kierowana do oddzielnej istoty.
+
+- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.
+
+→ Prawdopodobne, że istotą otrzymującą kierowaną krew jest sama Anomalia.
+
+**Wpis 3**
+
+- Po zestawieniu i odniesieniu wszystkich dostępnych danych zgromadzonych podczas starć można wnioskować, że istoty te są bardzo podobne do Bukłaków Krwi.
+
+- Istnieje wysokie prawdopodobieństwo, że wysysana krew jest kierowana do źródłowej anomalii, która je skorodowała.
+
+- Grzesznik #11 zadał następujące pytanie: co się dzieje, gdy skorodowany Krwiopijca próbuje stworzyć krewniaka lub Bukłak Krwi?
+
+- Jednakże skorodowani Krwiopijcy nie podejmowali takich działań, więc nie da się wysnuć żadnych dalszych wniosków w tym kierunku.
+
+- Przy pośmiertnym badaniu zmarłych istot na ich ciałach nadal można było zaobserwować małe róże.
+
+- Róże te żywią się pozostałą na zwłokach krwią; po wyczerpaniu tego źródła prawdopodobnie zaczną więdnać.
+
+- Brak dalszych odkryć. Niniejszy dziennik obserwacji zamknięto.
+
+→ Skoro róża również jest kategoryzowana jako Anomalia, rozsądne jest założenie, że istota niekoniecznie podąża za prawem natury.
+
+→ Poprawki do sprawozdania zostaną wprowadzone, jeżeli odkryjemy próbkę obalającą moje twierdzenie.
 
 **Części (anatomia):**
 
@@ -4145,14 +4517,15 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 63 (+4,34 za poziom)                           |
-| Sloty akcji  | start: 2 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie Krwi                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Korozja Anomalii, Fikserzy, Stowarzyszenie Zwei |
+| Poziom       | —                                               |
+| HP           | 63 (+4,34 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 6                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Wzburzenie Krwi                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -4213,6 +4586,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
 | Poziom       | —                                              |
 | HP           | 261 (+18 za poziom)                            |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -4299,6 +4673,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
 | Poziom       | —                                              |
 | HP           | 157 (+8,44 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 2                             |
@@ -4381,6 +4756,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
 | Poziom       | —                                              |
 | HP           | 209 (+14,59 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -4477,6 +4853,7 @@ po zmianie wzorca:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
 | Poziom       | —                                              |
 | HP           | 383 (+26,43 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 6                             |
@@ -4584,12 +4961,13 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 651 (+44,9 za poziom) |
-| Sloty akcji | start: 7 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                      |
+| ----------- | -------------------------------------------- |
+| Cechy       | Krwiopijca, Pierwszy krewniak, La Manchaland |
+| Poziom      | —                                            |
+| HP          | 651 (+44,9 za poziom)                        |
+| Sloty akcji | start: 7 · maks. 7                           |
+| Odporności  | wszystkie ×1 (Zwykła)                        |
 
 *Opis:* Boss
 
@@ -4632,6 +5010,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 23 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -4674,6 +5053,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 65 (+2,24 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -4741,6 +5121,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak, La Manchaland            |
 | Poziom       | 1                                              |
 | HP           | 68 (+2,34 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -4814,6 +5195,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 93 (+3,21 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -4880,6 +5262,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, Krewniak, La Manchaland           |
 | Poziom       | 1                                              |
 | HP           | 74 (+2,55 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -4951,6 +5334,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, La Manchaland                     |
 | Poziom       | 1                                              |
 | HP           | 69 (+2,499 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -5023,6 +5407,7 @@ jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Bukłak Krwi, Krewniak, La Manchaland           |
 | Poziom       | 1                                              |
 | HP           | 75 (+2,9758 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -5103,6 +5488,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Pierwszy krewniak, La Manchaland   |
 | Poziom       | —                                              |
 | HP           | 626 (+37,78 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -5231,6 +5617,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 93 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5272,6 +5659,7 @@ przy pokonaniu przez Grzesznika tworzy Wspomnienia Wyśnionej Przygody
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 93 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5311,6 +5699,7 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 300 (+1 za poziom)    |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5357,10 +5746,37 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
+
+##### Dziennik obserwacji
+
+*- · Peccatulum Irae typu 3*
+
+**Wpis 1**
+
+… Hah, jeszcze większa wersja tych łajdaków, co.
+
+Ten drań… urósł, jakby przeszedł ulepszanie ciała albo coś.
+
+Teraz zamiast dziobać nas dziobem, dźga nas rękami zmienionymi w rogi.
+
+Gdy trafia, to wkurza tak samo jak poprzednio, ale… czerwona woda jest teraz gorąca jak lawa. To kolejny poziom trudności.
+
+Gdy wbija w ziemię, z ziemi wybuchają filary ognia. Teraz rozumiem, czemu chłopaki z Zakamarków mówią, że śmierci od ognia unikać należy za wszelką cenę.
+
+Ci dranie ciągle… stają mi na drodze. Pałą na mnie krwistoczerwonymi oczami, buchają płomieniami z wierzchu głowy…
+
+Czego on w ogóle ma tak szaleć?
+
+To ja jestem sfrustrowany. To… to obrzydliwe uczucie, jakbym miał zaraz pęknąć. Jakbym był uwięziony.
+
+Patrz, nie mam nawet czasu trwonić go na pisanie takich chłamów…
+
+Muszę iść. Tuż przede mną jest— (Dalsza część dziennika trwa, lecz cokolwiek tam było, uległo zwęgleniu i jest nieczytelne.)
 
 **Części (anatomia):**
 

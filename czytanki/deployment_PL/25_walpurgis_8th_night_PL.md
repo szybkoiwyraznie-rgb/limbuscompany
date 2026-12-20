@@ -1,6 +1,6 @@
 # Limbus Company — 8. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp8`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -75,6 +76,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -136,6 +138,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -197,6 +200,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 60                     |
 | HP          | 409 (+28,18 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
@@ -267,6 +271,7 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -328,6 +333,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -389,6 +395,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 42 (+1,43 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -450,6 +457,7 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 438 (+30,2 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |

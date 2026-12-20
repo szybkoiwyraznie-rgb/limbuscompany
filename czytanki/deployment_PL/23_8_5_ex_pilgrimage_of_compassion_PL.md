@@ -1,6 +1,6 @@
 # Limbus Company — 8.5-EX: Pielgrzymka dobrej woli — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-20`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                         |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                                      |
 | Poziom            | 55                                                                                                                                                              |
 | HP                | 16 (+1,12 za poziom)                                                                                                                                            |
 | Szybkość          | 2–3                                                                                                                                                             |
@@ -52,6 +53,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                                         |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                                      |
 | Poziom            | 55                                                                                                                                                              |
 | HP                | 20 (+1,2 za poziom)                                                                                                                                             |
 | Szybkość          | 3–5                                                                                                                                                             |
@@ -89,6 +91,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                           |
 | Poziom            | 55                                                                                                                                                   |
 | HP                | 40 (+5 za poziom)                                                                                                                                    |
 | Szybkość          | 1–1                                                                                                                                                  |
@@ -141,6 +144,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 20 (+1,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -180,6 +184,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 16 (+1,12 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -219,6 +224,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 36 (+2,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -258,6 +264,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 18 (+1,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -301,6 +308,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 67 (+2,29 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -354,6 +362,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 67 (+2,29 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -407,6 +416,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -477,6 +487,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 40 (+5 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -538,6 +549,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
 | Poziom       | 85                                             |
 | HP           | 157 (+4,32 za poziom)                          |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -796,6 +808,7 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1373,6 +1386,7 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 385 (+26,55 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -1588,6 +1602,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 | Parametr          | Wartość                                                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                           |
 | Poziom            | 55                                                                                                                                                   |
 | HP                | 64 (+8 za poziom)                                                                                                                                    |
 | Szybkość          | 1–1                                                                                                                                                  |
@@ -1648,6 +1663,7 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1718,6 +1734,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Sea Terror            |
 | Poziom      | 55                    |
 | HP          | 64 (+8 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1779,6 +1796,7 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
 | Poziom       | 90                                             |
 | HP           | 203 (+9,12 za poziom)                          |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -2037,6 +2055,7 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -2614,6 +2633,7 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 616 (+42,48 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -2627,6 +2647,70 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 - Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*Mayors, Tęskniący Rozbitek*
+
+**Wpis 1**
+
+Skoro wszyscy zapomnieli pozostawić zapis o tej istocie, otwieram to nagranie.
+
+Pomimo jej dziwacznej, splecionej postaci pani Mayors zachowała rozum w swej mowie.
+
+Skoro ten wygląd jest tym, czego od dawna pragnęła osiągnąć, choćby było to lecz długo oczekiwanym kreskiem nieuchronności, nie straciła rozumu, nie.
+
+Być może dlatego wciąż próbuje nas nawrócić.
+
+Używając słów pani Amiya, zdaje się, że pani Mayors uważa tę bitwę za uniknioną.
+
+Seaborni to istoty, które tak chętnie poświęcają się praktykom altruizmu, oddania i samopoświęcenia dla przetrwania i dobrobytu swej społeczności.
+
+Z pewnej perspektywy można nawet rzec, że zachowują piękno najmniej skażone.
+
+Jednakże to rozumienie przybywa do nas jedynie za sprawą wglądu, którym pani Mayors nas oświeciła.
+
+Gdyby ów wgląd nas ominął, nic innego jak strach by mnie chwyciło, gdy fala przypływu potworów ponad pojmowanie uderzyła w nas.
+
+Oczywiście, jest to lecz samotna perspektywa moja.
+
+Dla niektórych mogła być ciekawością; dla innych — reverencją.
+
+Bycie świadkiem nieskończoności samego życia przywołuje na pamięć wspólnika, który raz powiedział, że cechy technologii definiuje jej użytkownik.
+
+Wszyscy, którzy domem czynią Miasto, wiedzą, że życie i ekosystem stały się częściami mglistej „technologii”, po wszystkim.
+
+(Dźwięki pędzących fal)
+
+Mówią, że jest w porządku definiować odkopaną naturę ludzkości jako dobrą.
+
+Mówią, że jest w porządku definiować odkopaną naturę ludzkości jako złą.
+
+Mówią, że jest w porządku definiować naturę nie-ludzkości jako dobrą.
+
+A jednak, czy jest w porządku definiować naturę nie-ludzkości jako dobrą i próbować wszczepić tę dobroć w ludzkość?
+
+… Trudne pytanie.
+
+Nadal nie wiem, gdzie jesteśmy.
+
+Dalekie Peryferie, inna strona Lustra, czy oneiryczny labirynt snu?
+
+Istniejące poszlaki są zbyt rozproszone, zbyt rzadkie.
+
+Pewne jest jednak, że Terra nie jest podobna do Miasta.
+
+Szukać rozumienia tego, co nieznane, to trudy, utwardzona droga brak;
+
+więc rozsądnie jest sądzić, że jeszcze nie pojęliśmy Terra.
+
+To samo wolno rzec o pani Mayors.
+
+Jej poszlaki do rozumienia Miasta są zbyt rzadkie.
+
+Zatem powstrzymajmy się od pośpiechu w szukaniu konkluzji tak skrętanego pytania.
+
+Miasto jest dobrze w naszym rozumieniu; zatem dla naszego powrotu my wystarczymy.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

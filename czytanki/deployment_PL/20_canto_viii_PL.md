@@ -1,6 +1,6 @@
 # Limbus Company — Canto VIII: Skazany na patrzenie — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VIII · część 1 (`a1c8p1`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | —                                                                       |
 | Poziom            | 50                                                                      |
 | HP                | 88 (+3,03 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -65,6 +66,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | —                                                                       |
 | Poziom            | 50                                                                      |
 | HP                | 88 (+3,03 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -132,6 +134,7 @@ w Przełamaniu zyskuje 2 [Wrażliwość] w następnej turze (1 raz na turę)
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                      |
 | Poziom            | 50                                                                                     |
 | HP                | 56 (+1,93 za poziom)                                                                   |
 | Szybkość          | 1–4                                                                                    |
@@ -182,6 +185,7 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                      |
 | Poziom            | 50                                                                                     |
 | HP                | 56 (+1,93 za poziom)                                                                   |
 | Szybkość          | 1–4                                                                                    |
@@ -232,6 +236,7 @@ jeżeli otrzymała trafienia od 3 lub mniej Umiejętności ataku, powyższa licz
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                           |
 | Poziom            | 50                                                                                                                                                          |
 | HP                | 65 (+2,24 za poziom)                                                                                                                                        |
 | Szybkość          | 2–4                                                                                                                                                         |
@@ -277,6 +282,7 @@ jeżeli zabije się sama, nakłada 1 [Wzrost Mocy Ataku] wszystkim sojusznikom
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                           |
 | Poziom            | 50                                                                                                                                                          |
 | HP                | 66 (+2,28 za poziom)                                                                                                                                        |
 | Szybkość          | 2–4                                                                                                                                                         |
@@ -323,6 +329,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 | Parametr          | Wartość                                                                                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | —                                                                                                                                                                        |
 | Poziom            | 50                                                                                                                                                                       |
 | HP                | 73 (+2,52 za poziom)                                                                                                                                                     |
 | Szybkość          | 3–5                                                                                                                                                                      |
@@ -369,6 +376,7 @@ jeżeli jednostka zabije się sama, nakłada (liczba tur x 5) [Trucizna] wszystk
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                           |
 | Poziom            | 50                                                                                                                                                          |
 | HP                | 68 (+2,34 za poziom)                                                                                                                                        |
 | Szybkość          | 2–4                                                                                                                                                         |
@@ -424,6 +432,7 @@ jeżeli jednostka zabije się sama, nakłada 3 [Spadek Poziomu Obrony] wszystkim
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | —                                                                       |
 | Poziom            | 2                                                                       |
 | HP                | 76 (+2,62 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -476,6 +485,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | —                                                                       |
 | Poziom            | 2                                                                       |
 | HP                | 78 (+2,69 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -534,6 +544,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 2                                                                         |
 | HP                | 69 (+2,38 za poziom)                                                      |
 | Szybkość          | 3–5                                                                       |
@@ -599,6 +610,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 69 (+2,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -665,6 +677,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 200 (+14,5 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -748,6 +761,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                   |
 | Poziom            | 2                                                                         |
 | HP                | 154 (+5,31 za poziom)                                                     |
 | Szybkość          | 3–5                                                                       |
@@ -835,6 +849,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -874,6 +889,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -950,6 +966,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
 | Poziom       | —                                              |
 | HP           | 192 (+6,63 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 4                             |
@@ -1011,6 +1028,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
 | Poziom       | —                                              |
 | HP           | 65 (+2,69 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1070,6 +1088,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
 | Poziom       | —                                              |
 | HP           | 91 (+3,14 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -1133,6 +1152,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 | Parametr          | Wartość                                                                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                                                                                                     |
 | Poziom            | 2                                                                                                                                                           |
 | HP                | 72 (+2,48 za poziom)                                                                                                                                        |
 | Szybkość          | 1–3                                                                                                                                                         |
@@ -1189,6 +1209,7 @@ po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od n
 
 | Parametr          | Wartość                                                                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                                                                                             |
 | Poziom            | 2                                                                                                                                                   |
 | HP                | 38 (+1,31 za poziom)                                                                                                                                |
 | Szybkość          | 2–4                                                                                                                                                 |
@@ -1243,6 +1264,7 @@ nie uruchamia się w Przełamaniu
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1282,6 +1304,7 @@ nie uruchamia się w Przełamaniu
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -1331,6 +1354,7 @@ nie uruchamia się w Przełamaniu
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1370,6 +1394,7 @@ nie uruchamia się w Przełamaniu
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1602,6 +1627,7 @@ Między gruzami leży kilka błyszczących monet.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1641,6 +1667,7 @@ Między gruzami leży kilka błyszczących monet.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -1738,6 +1765,7 @@ Zanim zdążył powiedzieć coś jeszcze bardziej irytującego, Grzesznicy jak j
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                        |
 | Poziom            | 55                                                                      |
 | HP                | 65 (+2,69 za poziom)                                                    |
 | Szybkość          | 1–3                                                                     |
@@ -1788,6 +1816,7 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                          |
 | Poziom            | 55                                                                        |
 | HP                | 91 (+3,14 za poziom)                                                      |
 | Szybkość          | 1–4                                                                       |
@@ -2091,6 +2120,7 @@ Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | H Corp.                                                                                                                                                |
 | Poziom            | 2                                                                                                                                                      |
 | HP                | 52 (+1,79 za poziom)                                                                                                                                   |
 | Szybkość          | 3–5                                                                                                                                                    |
@@ -2153,6 +2183,7 @@ po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania d
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Wang, H Corp.      |
 | Poziom       | —                                              |
 | HP           | 184 (+6,34 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 5                             |
@@ -2221,6 +2252,7 @@ jeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
 | Poziom       | —                                              |
 | HP           | 75 (+2,59 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -2288,6 +2320,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
 | Poziom       | —                                              |
 | HP           | 99 (+3,41 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -2428,6 +2461,7 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2477,6 +2511,7 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -2546,6 +2581,7 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
 | Poziom       | —                                              |
 | HP           | 205 (+7,07 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 5                             |
@@ -2782,6 +2818,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Xue, H Corp.       |
 | Poziom       | —                                              |
 | HP           | 261 (+13,5 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 5                             |
@@ -2844,6 +2881,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 65 (+2,24 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2895,6 +2933,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 66 (+2,28 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2946,6 +2985,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 68 (+2,34 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2997,6 +3037,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 73 (+2,52 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -3054,6 +3095,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
@@ -3118,6 +3160,7 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
 | Poziom       | —                                              |
 | HP           | 313 (+12,3 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -3201,12 +3244,51 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Pigritiae typu 3*
+
+**Wpis 1**
+
+Tak zebrane zostały kamienie, by wznosić górę.
+
+Lecz gdzie zieleń, tak uprawniona na górach? Lodowaty chłód przenika zakątek mego serca.
+
+Kamienie nadal tkwią w uchwytach czerwonej rzeczy.
+
+Niezmienione są jego ruchy, wymachuje i smaga kamieniami bez opamiętania — albo ciska je daleko.
+
+Lecz głowa, która tak kiedyś wahała się, widoczna już nie jest.
+
+Nie, kamień jest teraz zakorzeniony w ziemi, a okrągła kula przeobraziła się w deltoidalny trójkąt;
+
+dokładniejsza ocena brzmiałaby tak — choć głowa pozostaje, kołysanie ustało.
+
+Jakaż stabilna forma, jakeż stalwart wyważenie osiągnęło.
+
+Zaiste, na krawędzi zmiany odnaleziono ewolucję tej istoty.
+
+A jednak nawet ewolucja nie jest wybawieniem z otępienia.
+
+Spokój tej istoty, skutkiem wybrania nieruchomości ze stabilnością, nie jest bynajmniej gorliwością.
+
+Nie wiem, jaki ruch przyjmie na końcu końców.
+
+Gdy ruchy ustałą, zawiesi również swe pojmowanie.
+
+Gdy na koniec wszystko ustanie, nie wolno będzie już rzec, że żyje.
+
+Jakże nieidealnie, jak dziwnie.
+
+Tyle mam do podania.
 
 **Części (anatomia):**
 
@@ -3289,6 +3371,7 @@ Tu chyba ważniejszy od monet jest odpoczynek.
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ród Wang, H Corp.                                                                                                                                          |
 | Poziom            | 2                                                                                                                                                          |
 | HP                | 75 (+2,59 za poziom)                                                                                                                                       |
 | Szybkość          | 2–3                                                                                                                                                        |
@@ -3343,6 +3426,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 
 | Parametr          | Wartość                                                                                                                                                    |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ród Wang, H Corp.                                                                                                                                          |
 | Poziom            | 2                                                                                                                                                          |
 | HP                | 99 (+3,41 za poziom)                                                                                                                                       |
 | Szybkość          | 3–5                                                                                                                                                        |
@@ -3471,6 +3555,7 @@ Postanowiliśmy szybko rozprawić się z wrogami i wyjść, zanim Grzesznicy odn
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                        |
 | Poziom            | 55                                                                      |
 | HP                | 65 (+2,69 za poziom)                                                    |
 | Szybkość          | 1–3                                                                     |
@@ -3727,14 +3812,15 @@ Zostawiliśmy monety i ze smutkiem odeszliśmy.
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+3,59 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podstęp                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                             |
+| ------------ | --------------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
+| Poziom       | —                                                   |
+| HP           | 52 (+3,59 za poziom)                                |
+| Sloty akcji  | start: 3 · maks. 3                                  |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45      |
+| Typ paniki   | Podstęp                                             |
+| Odporności   | wszystkie ×1 (Zwykła)                               |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -3788,14 +3874,15 @@ kończy walkę, gdy Hong Lu ginie
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 52 (+3,59 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podstęp                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                             |
+| ------------ | --------------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
+| Poziom       | —                                                   |
+| HP           | 52 (+3,59 za poziom)                                |
+| Sloty akcji  | start: 3 · maks. 3                                  |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45      |
+| Typ paniki   | Podstęp                                             |
+| Odporności   | wszystkie ×1 (Zwykła)                               |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -3851,6 +3938,7 @@ kończy walkę, gdy Hong Lu ginie
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Jia                |
 | Poziom       | —                                              |
 | HP           | 182 (+25,08 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -3939,6 +4027,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
 | Poziom       | —                                              |
 | HP           | 209 (+26,67 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -4025,6 +4114,7 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Jia                |
 | Poziom       | —                                              |
 | HP           | 173 (+35,89 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -4127,6 +4217,7 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
 | Poziom       | —                                              |
 | HP           | 209 (+26,67 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -4214,6 +4305,7 @@ na Początku tury zyskuje do 500 Tarczy
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                                 |
 | Poziom            | 1                                                                                       |
 | HP                | 70 (+2,38 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -4266,6 +4358,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                                 |
 | Poziom            | 2                                                                                       |
 | HP                | 70 (+2,38 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -4318,6 +4411,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | H Corp.                                                                                |
 | Poziom            | 2                                                                                      |
 | HP                | 90 (+3,63 za poziom)                                                                   |
 | Szybkość          | 2–5                                                                                    |
@@ -4379,6 +4473,7 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Ród Wang, H Corp.                                                                       |
 | Poziom            | 2                                                                                       |
 | HP                | 70 (+2,38 za poziom)                                                                    |
 | Szybkość          | 2–3                                                                                     |
@@ -4433,6 +4528,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Ród Wang, H Corp.                                                                      |
 | Poziom            | 2                                                                                      |
 | HP                | 90 (+3,63 za poziom)                                                                   |
 | Szybkość          | 3–5                                                                                    |
@@ -4492,6 +4588,7 @@ wobec celów z [Złowieszczy Talizman] zadaje +(10 - SP jednostki)% obrażeń (m
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                                        |
 | Poziom            | 2                                                                                       |
 | HP                | 70 (+2,38 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -4542,6 +4639,7 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                                        |
 | Poziom            | 2                                                                                       |
 | HP                | 70 (+2,38 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -4592,6 +4690,7 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 
 | Parametr          | Wartość                                                                                |
 | ----------------- | -------------------------------------------------------------------------------------- |
+| Cechy             | Ród Shi, H Corp.                                                                       |
 | Poziom            | 2                                                                                      |
 | HP                | 90 (+3,63 za poziom)                                                                   |
 | Szybkość          | 1–4                                                                                    |
@@ -4672,6 +4771,7 @@ na koniec tury, przy 2+ [Ładunek], zyskuje 1 [Wzrost Mocy Starcia] w następnej
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Soldato III, Kciuk                                                  |
 | Poziom            | 55                                                                         |
 | HP                | 78 (+2,69 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -4719,6 +4819,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Soldato II, Kciuk                                                   |
 | Poziom            | 55                                                                         |
 | HP                | 78 (+2,69 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -4776,6 +4877,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Capo IIII, Kciuk                        |
 | Poziom       | —                                              |
 | HP           | 570 (+44,2 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -4906,6 +5008,7 @@ na Początku walki, jeżeli ta jednostka ma 3+ [Spętanie], powyższy efekt nie 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Soldato III, Kciuk                      |
 | Poziom       | —                                              |
 | HP           | 78 (+2,69 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -4959,6 +5062,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
 | Poziom       | —                                              |
 | HP           | 313 (+21,59 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -5042,6 +5146,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
 | Poziom       | —                                              |
 | HP           | 261 (+18 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -5113,6 +5218,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
 | Poziom       | —                                              |
 | HP           | 94 (+3,24 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -5174,6 +5280,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
 | Poziom       | —                                              |
 | HP           | 94 (+3,24 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -5239,6 +5346,7 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | H Corp.                                        |
 | Poziom       | —                                              |
 | HP           | 400 (+17,94 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -5250,6 +5358,60 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 - Gdy Korpus przegra Starcie z Hong Lu: w następnej turze Korpus zyskuje 1 [Wzrost Obrażeń] i 1 [Wrażliwość] (raz na turę)
 **Efekt Paniki:** Wszystkie Części zyskują 2 [Wzrost Mocy Ataku] i 2 [Spętanie]
 - Gdy Korpus przegra Starcie z Hong Lu: w następnej turze Korpus zyskuje 2 [Wzrost Obrażeń] i 2 [Wrażliwość] (raz na turę)
+
+##### Dziennik obserwacji
+
+*GU-08-03 · Mętny Heishou z Lektyki Trupów*
+
+**Wpis 1**
+
+Babcia była bardzo zdolną osobą.
+
+W przeciwieństwie do mnie, która była jedynie biernym świadkiem, ona… nigdy nie pozwalała, by wahanie powstrzymało ją od planowania, osądzania i przenoszenia woli na świat.
+
+Nawet gdy więźniowie w głębi Hongyuan byli poświęcani w pogoni za nieśmiertelnością,
+
+nawet gdy jej skrzywiona uraza doprowadziła do zagłady rodziny Kong…
+
+... nie zawahała się ani razu. Nie sądzę, by kiedykolwiek poczuła z tego powodu skruchę.
+
+Bo nie miała wątpliwości co do siebie, że wszystko, co czyniła, było dla dobra Hongyuan i Daguanyuan.
+
+Współczucie jest słabością. Emocje są przeszkodą.
+
+Dlatego uznawała moje cierpienie za konieczne, za moje przeznaczenie.
+
+Przypuszczam, że w umyśle babci było to… „to, czego Hongyuan potrzebuje”.
+
+Żelazne rządy wsparte mocnymi Bolusami i dominującą obecnością Watah Heishou.
+
+Dziedziczyć pamięć założyciela, podążać za wolą starszych.
+
+Hongyuan było… potężnym Skrzydłem. Widok tych ziem był monumentalny i budzący podziw.
+
+Lecz ja przyglądałam się pejzażom, które skrywa w sobie, raz za razem.
+
+Zimnej, dusznie suchej ziemi. Zniszczonej ziemi, która otacza cię dźwiękami upadających… rzeczy.
+
+Wiem, że szukanie odrobiny ciepła w Mieście jest daremne. Nie jestem naiwna.
+
+Ale… i tak zamierzam opuścić te ziemie w pogoni za owym ciepłem, daremne, jakby mogło być.
+
+Patrzysz, babci? Hongyuan, ziemia, którą tak pokochałaś i pielęgnowałaś… nie zawali się, mimo twoich zmartwień.
+
+Ale… zmieni się.
+
+Wątpię, by Xichun pozwoliła, by twoje wybory, które przyniosły tej ziemi bezprawie i okrucieństwo, dalej na nią wpływały pod jej rządami.
+
+Prawdopodobnie nie słyszysz i nie widzisz mnie już zbyt dobrze, ale…
+
+Chcę przekazać moje ostatnie pożegnanie i podzielić się moimi ostatnimi, ostatnimi uczuciami względem wszystkich.
+
+Żegnaj, babcio.
+
+Żegnaj, poważane starsze.
+
+Pragnę dla was wszystkich tylko największego, wiecznego pokoju w niekończącym się Awici Naraka.
 
 **Części (anatomia):**
 
@@ -5316,6 +5478,7 @@ przy dochodzeniu do siebie z Paniki zyskuje 2 [Wzrost Mocy Ataku] i 2 [Wzrost Mo
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | H Corp.                                        |
 | Poziom       | —                                              |
 | HP           | 1643 (+56,66 za poziom)                        |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -5460,6 +5623,7 @@ przy dochodzeniu do siebie z Paniki:
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 59 (+2,04 za poziom)  |
 | Sloty akcji | start: 3 · maks. 3    |
@@ -5513,6 +5677,7 @@ przy dochodzeniu do siebie z Paniki:
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | H Corp.               |
 | Poziom      | —                     |
 | HP          | 34 (+1,41 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5558,6 +5723,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | H Corp.               |
 | Poziom      | —                     |
 | HP          | 34 (+1,41 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5609,6 +5775,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | H Corp.               |
 | Poziom      | —                     |
 | HP          | 34 (+1,41 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -5662,6 +5829,7 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, N Corp.                                                                                                                                          |
 | Poziom            | 55                                                                                                                                                             |
 | HP                | 71 (+2,45 za poziom)                                                                                                                                           |
 | Szybkość          | 1–4                                                                                                                                                            |
@@ -5712,6 +5880,7 @@ na etapie początku walki, jeżeli sojusznik z [Oddech] zada wrogowi trafienie k
 
 | Parametr          | Wartość                                                                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, N Corp.                                                                                                                                          |
 | Poziom            | 55                                                                                                                                                             |
 | HP                | 71 (+2,45 za poziom)                                                                                                                                           |
 | Szybkość          | 1–4                                                                                                                                                            |

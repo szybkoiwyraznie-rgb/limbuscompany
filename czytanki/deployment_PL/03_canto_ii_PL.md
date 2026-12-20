@@ -1,6 +1,6 @@
 # Limbus Company — Canto II: Niekochająca — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto II (`1-2`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -40,6 +41,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 1                                                      |
 | HP                | 20 (+0,69 za poziom)                                   |
 | Szybkość          | 1–4                                                    |
@@ -66,6 +68,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                |
 | ----------------- | ------------------------------------------------------ |
+| Cechy             | Zaułki                                                 |
 | Poziom            | 2                                                      |
 | HP                | 35 (+1,21 za poziom)                                   |
 | Szybkość          | 1–2                                                    |
@@ -108,6 +111,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Gang Tingtang                                         |
 | Poziom            | 2                                                                       |
 | HP                | 46 (+1,59 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -146,6 +150,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Gang Tingtang                                         |
 | Poziom            | 2                                                                       |
 | HP                | 46 (+1,59 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -190,6 +195,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Gang Tingtang                                         |
 | Poziom            | 2                                                                       |
 | HP                | 46 (+1,59 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -240,6 +246,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Gang Tingtang                                        |
 | Poziom            | 2                                                                      |
 | HP                | 167 (+5,76 za poziom)                                                  |
 | Szybkość          | 3–5                                                                    |
@@ -305,6 +312,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                  |
 | Poziom            | 4                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -343,6 +351,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                  |
 | Poziom            | 4                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -387,6 +396,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                  |
 | Poziom            | 4                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -419,6 +429,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                  |
 | Poziom            | 4                                                                       |
 | HP                | 78 (+2,69 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -470,6 +481,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                                         |
 | Poziom            | 5                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -521,6 +533,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                                         |
 | Poziom            | 5                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -572,6 +585,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                                         |
 | Poziom            | —                                                                       |
 | HP                | 47 (+1,62 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -622,6 +636,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Ekipa Tieqiu                                             |
 | Poziom            | 5                                                                          |
 | HP                | 55 (+1,9 za poziom)                                                        |
 | Szybkość          | 1–4                                                                        |
@@ -672,6 +687,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Ekipa Tieqiu                                             |
 | Poziom            | 5                                                                          |
 | HP                | 55 (+1,9 za poziom)                                                        |
 | Szybkość          | 1–4                                                                        |
@@ -728,6 +744,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zaułki, Los Mariachis                                        |
 | Poziom            | 6                                                                      |
 | HP                | 184 (+6,35 za poziom)                                                  |
 | Szybkość          | 3–6                                                                    |
@@ -800,12 +817,30 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -845,6 +880,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | —                                                                       |
 | Poziom            | 2                                                                       |
 | HP                | 40 (+1,38 za poziom)                                                    |
 | Szybkość          | 2–6                                                                     |
@@ -908,12 +944,31 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+Przypominał skałę.  
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
+Lewitował w powietrzu i pozostawał nieruchomy.  
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
+Możliwe, że ten kamyczek jest żywy.  
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
+Być może była to po prostu kwestia lenistwa.  
+Leniwe było sądzić, że nie może być tym, co sądziło być.  
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
+I to samo wolno rzec o mnie.
 
 **Części (anatomia):**
 
@@ -953,12 +1008,55 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 39 (+0,9375 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-04-10-06-a · Silniejszy? Serio?*
+
+**Wpis 1**
+
+Garść łajdaków wyszła z tamtego kontenera.  
+Noszą cynowe puszki na głowach, torsy z jakiegoś plastiku...  
+Trudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.  
+Oprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.  
+Nie były to wszystkie maszyny, także.  
+Między częściami widziałem kawałki ciała i wyschłą krew...  
+Co do diabła się dzieje wewnątrz tamtej skrzyni?  
+→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.  
+→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.
+
+**Wpis 2**
+
+Są wytrzymałe. Te rzeczy są o wiele wytrzymalsze, niż wyglądają.  
+Myślałam, że poradzę sobie z nimi jak z dziecięcymi zabawkami, ale mocno się pomyliłam... Myślałam, że widziałam swoją część nadzwyczajnych rzeczy przez całą karierę nieprzyjemnych robót, ale wygląda na to, że wciąż mam dużo do zobaczenia i nauczenia się.  
+W środku musi być człowiek… ale działały jak zepsute maszyny do zabijania. Ich górna część ciała obraca się dookoła, a ramiona ruszały się dziwnie, także.  
+I przede wszystkim… Jakby były niezdolne do odczuwania bólu.  
+Słyszałam, że niektóre Zakamarki oferują zabieg przypalający receptory bólu. Czy to może być podobne?  
+→ Jak powtarzająco twierdzę, anomalie to istoty własnej kategorii. Nie wolno ci ich konstruuwać standardami Miasta, Ishmael.  
+→ A jednak anomalie fizycznie istnieją w tej sferze. Jeśli własności rzeczy nie są określane przez prawa sfery, w której istnieje, czy wolno ją prawdziwie rzec istniejącą?  
+→ Co ty do diabła paprasz?  
+→ Nie wierzę, że jest to dla ciebie konieczne do zrozumienia, Heathcliff.  
+→ Hę? Czy moje imię jest gdzieś tu zapisane? Jak wiesz, że to ja?  
+→ …Śmieszne. [Na papierze pozostaje oparzenie papierosowe.]
+
+**Wpis 3**
+
+Chyba mam teraz pomysł.  
+Gdy podeszłam do zemdlonych cynowych ludzi, słyszałam mechaniczne dźwięki. Brzmiało to, jakby coś było naprawiane wewnątrz.  
+Gdybym miała zgadywać… Zdają się być wyposażone w urządzenia, które automatycznie naprawiają ich ciała.  
+Ale urządzenie nie zdawało się zdolne do przeprowadzenia więcej niż pięciu napraw.  
+Jedynym kłopotem jest to, że stają się silniejsze za każdym razem, gdy są naprawiane…  
+Powinniśmy znaleźć sposób, by się z nimi uporać i powstrzymać ten mechanizm naprawczy przed zadziałaniem. Do tego czasu będziemy musieli znosić ich pięć żyć…  
+O, a nawiasem:  
+Jak myślicie, w jaki sposób „ludzkie” części wewnątrz są naprawiane?  
+→ Nie kwestionuj fizyki anomalii.
 
 **Części (anatomia):**
 
@@ -1014,12 +1112,55 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 39 (+0,9375 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-04-10-06-a · Silniejszy? Serio?*
+
+**Wpis 1**
+
+Garść łajdaków wyszła z tamtego kontenera.  
+Noszą cynowe puszki na głowach, torsy z jakiegoś plastiku...  
+Trudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.  
+Oprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.  
+Nie były to wszystkie maszyny, także.  
+Między częściami widziałem kawałki ciała i wyschłą krew...  
+Co do diabła się dzieje wewnątrz tamtej skrzyni?  
+→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.  
+→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.
+
+**Wpis 2**
+
+Są wytrzymałe. Te rzeczy są o wiele wytrzymalsze, niż wyglądają.  
+Myślałam, że poradzę sobie z nimi jak z dziecięcymi zabawkami, ale mocno się pomyliłam... Myślałam, że widziałam swoją część nadzwyczajnych rzeczy przez całą karierę nieprzyjemnych robót, ale wygląda na to, że wciąż mam dużo do zobaczenia i nauczenia się.  
+W środku musi być człowiek… ale działały jak zepsute maszyny do zabijania. Ich górna część ciała obraca się dookoła, a ramiona ruszały się dziwnie, także.  
+I przede wszystkim… Jakby były niezdolne do odczuwania bólu.  
+Słyszałam, że niektóre Zakamarki oferują zabieg przypalający receptory bólu. Czy to może być podobne?  
+→ Jak powtarzająco twierdzę, anomalie to istoty własnej kategorii. Nie wolno ci ich konstruuwać standardami Miasta, Ishmael.  
+→ A jednak anomalie fizycznie istnieją w tej sferze. Jeśli własności rzeczy nie są określane przez prawa sfery, w której istnieje, czy wolno ją prawdziwie rzec istniejącą?  
+→ Co ty do diabła paprasz?  
+→ Nie wierzę, że jest to dla ciebie konieczne do zrozumienia, Heathcliff.  
+→ Hę? Czy moje imię jest gdzieś tu zapisane? Jak wiesz, że to ja?  
+→ …Śmieszne. [Na papierze pozostaje oparzenie papierosowe.]
+
+**Wpis 3**
+
+Chyba mam teraz pomysł.  
+Gdy podeszłam do zemdlonych cynowych ludzi, słyszałam mechaniczne dźwięki. Brzmiało to, jakby coś było naprawiane wewnątrz.  
+Gdybym miała zgadywać… Zdają się być wyposażone w urządzenia, które automatycznie naprawiają ich ciała.  
+Ale urządzenie nie zdawało się zdolne do przeprowadzenia więcej niż pięciu napraw.  
+Jedynym kłopotem jest to, że stają się silniejsze za każdym razem, gdy są naprawiane…  
+Powinniśmy znaleźć sposób, by się z nimi uporać i powstrzymać ten mechanizm naprawczy przed zadziałaniem. Do tego czasu będziemy musieli znosić ich pięć żyć…  
+O, a nawiasem:  
+Jak myślicie, w jaki sposób „ludzkie” części wewnątrz są naprawiane?  
+→ Nie kwestionuj fizyki anomalii.
 
 **Części (anatomia):**
 
@@ -1139,12 +1280,55 @@ Odszedłem od automatu, niczego nie dotykając.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 104 (+3,575 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-04-10-06-a · Silniejszy? Serio?*
+
+**Wpis 1**
+
+Garść łajdaków wyszła z tamtego kontenera.  
+Noszą cynowe puszki na głowach, torsy z jakiegoś plastiku...  
+Trudno wyjaśnić. To było tak, jakby ktoś arbitralnie poskładał kawałki losowych zabawek.  
+Oprócz niepasujących kolorów, niektóre po prostu nie miały ram, by zakryć mechanizmy.  
+Nie były to wszystkie maszyny, także.  
+Między częściami widziałem kawałki ciała i wyschłą krew...  
+Co do diabła się dzieje wewnątrz tamtej skrzyni?  
+→ Umm... Może to rodzaj automatycznego urządzenia do zabiegów protetycznych? Firma, którą mój ojciec rozważał kupno, była… N-Nieważne. Zapomnijcie, że coś powiedziałem.  
+→ Anomalie nie są rzeczywistymi urządzeniami. Odradzam prób wiązania ich z istniejącymi rzeczami.
+
+**Wpis 2**
+
+Są wytrzymałe. Te rzeczy są o wiele wytrzymalsze, niż wyglądają.  
+Myślałam, że poradzę sobie z nimi jak z dziecięcymi zabawkami, ale mocno się pomyliłam... Myślałam, że widziałam swoją część nadzwyczajnych rzeczy przez całą karierę nieprzyjemnych robót, ale wygląda na to, że wciąż mam dużo do zobaczenia i nauczenia się.  
+W środku musi być człowiek… ale działały jak zepsute maszyny do zabijania. Ich górna część ciała obraca się dookoła, a ramiona ruszały się dziwnie, także.  
+I przede wszystkim… Jakby były niezdolne do odczuwania bólu.  
+Słyszałam, że niektóre Zakamarki oferują zabieg przypalający receptory bólu. Czy to może być podobne?  
+→ Jak powtarzająco twierdzę, anomalie to istoty własnej kategorii. Nie wolno ci ich konstruuwać standardami Miasta, Ishmael.  
+→ A jednak anomalie fizycznie istnieją w tej sferze. Jeśli własności rzeczy nie są określane przez prawa sfery, w której istnieje, czy wolno ją prawdziwie rzec istniejącą?  
+→ Co ty do diabła paprasz?  
+→ Nie wierzę, że jest to dla ciebie konieczne do zrozumienia, Heathcliff.  
+→ Hę? Czy moje imię jest gdzieś tu zapisane? Jak wiesz, że to ja?  
+→ …Śmieszne. [Na papierze pozostaje oparzenie papierosowe.]
+
+**Wpis 3**
+
+Chyba mam teraz pomysł.  
+Gdy podeszłam do zemdlonych cynowych ludzi, słyszałam mechaniczne dźwięki. Brzmiało to, jakby coś było naprawiane wewnątrz.  
+Gdybym miała zgadywać… Zdają się być wyposażone w urządzenia, które automatycznie naprawiają ich ciała.  
+Ale urządzenie nie zdawało się zdolne do przeprowadzenia więcej niż pięciu napraw.  
+Jedynym kłopotem jest to, że stają się silniejsze za każdym razem, gdy są naprawiane…  
+Powinniśmy znaleźć sposób, by się z nimi uporać i powstrzymać ten mechanizm naprawczy przed zadziałaniem. Do tego czasu będziemy musieli znosić ich pięć żyć…  
+O, a nawiasem:  
+Jak myślicie, w jaki sposób „ludzkie” części wewnątrz są naprawiane?  
+→ Nie kwestionuj fizyki anomalii.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1541,12 +1725,39 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 68 (+1,88 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-10-13-a · Różowe Trzewiki-A*
+
+**Wpis 1**
+
+Hmm... Pisanie jest dość mozolną pracą.  
+O, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.  
+Więc mam opisać wygląd tamtej anomalii, prawda?  
+Najpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.  
+Coś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.  
+O, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?  
+Chyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.  
+Dokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!
+
+**Wpis 2**
+
+O rany, wygląda na to, że ci byli niegdyś pracownikami tej firmy.  
+Faust powiedziała, że ich stroje i identyfikatory pracownicze należały do dawnej L Corp.  
+O ja baja, nie mogę pojąć grabienia zwłok samemu.  
+Gdyby to do mnie spadło, rozkazałbym słudze wykonać to zadanie. I odwróciłbym wzrok od tego ohydnego widoku, każąc słudze wyjaśnić to słowami.  
+Oh... Nie zainteresowałbym się zwłokami w pierwszym miejscu, gdybym teraz o tym pomyślał.  
+Czy ci zmarli mogą być poruszani przez te wstążki, może?  
+Wstążki, które łapią nas, gdy z nimi walczymy...  
+Jeśli owiną się wokół nas, gdy umrzemy, czy myślicie, że staniemy się jak oni?
 
 **Części (anatomia):**
 
@@ -1597,12 +1808,39 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 68 (+1,88 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-10-13-a · Różowe Trzewiki-A*
+
+**Wpis 1**
+
+Hmm... Pisanie jest dość mozolną pracą.  
+O, ale przypuszczam, że nie jest złym pomysłem zapisywanie moich doświadczeń. Nienawidziłem, gdy mój dziadek gromił i namawiał mnie do prowadzenia pamiętnika, ale teraz nie jestem tak przeciwny tej myśli.  
+Więc mam opisać wygląd tamtej anomalii, prawda?  
+Najpierw... Jej oczy były rozogniskowane. Też śliniła się z ust.  
+Coś z kolorem oczu i śliny było też nie tak. Były wszystkie różowe, takie same jak wstążka owinięta wokół ciała.  
+O, skoro mowa o wstążkach, czy nie ma uderzającego podobieństwa do jedwabiu?  
+Chyba nasza rodzina trzymała podobny kolor tkaniny. Choć nie był to najluksusowszy... Hm, i tak przypuszczam, że jest wartościowa sama w sobie.  
+Dokładnie, to jest to! Używaliśmy czegoś takiego do dekoracji na urodziny naszego młodszego rodzeństwa!
+
+**Wpis 2**
+
+O rany, wygląda na to, że ci byli niegdyś pracownikami tej firmy.  
+Faust powiedziała, że ich stroje i identyfikatory pracownicze należały do dawnej L Corp.  
+O ja baja, nie mogę pojąć grabienia zwłok samemu.  
+Gdyby to do mnie spadło, rozkazałbym słudze wykonać to zadanie. I odwróciłbym wzrok od tego ohydnego widoku, każąc słudze wyjaśnić to słowami.  
+Oh... Nie zainteresowałbym się zwłokami w pierwszym miejscu, gdybym teraz o tym pomyślał.  
+Czy ci zmarli mogą być poruszani przez te wstążki, może?  
+Wstążki, które łapią nas, gdy z nimi walczymy...  
+Jeśli owiną się wokół nas, gdy umrzemy, czy myślicie, że staniemy się jak oni?
 
 **Części (anatomia):**
 
@@ -1653,12 +1891,30 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -1704,12 +1960,51 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 129 (+5,33 za poziom) |
 | Sloty akcji | start: 1 · maks. 4    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-04-10-06-b · Chcesz oberwać? Boleśnie?*
+
+**Wpis 1**
+
+-Zbudowane z maszynerii, cyny, plastiku, stali i obwodów.  
+-Czerwone lub różowe wstążki są nawinięte wokół ciała.  
+-Para różowych butów jest noszona na częściach uznawanych za stopy.  
+-Stopy zdają się zostać forsownie wciśnięte w różowe buty.  
+-Odmienności zaobserwowano w kolorze i kierunku źrenic u wszystkich istot.  
+-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.  
+→ Cholera, to jest strasznie suche.
+
+**Wpis 2**
+
+-Zaobserwowano, jak różowe wstążki pełzną na nas w przedłużonej walce.  
+-Grzesznicy pokryci dużą ilością wstążek byli poddawani mocno raniącym atakom.  
+-Godne uwagi odkrycie: ofiara ataku powodowała odradzanie się istot noszących różowe wstążki.  
+-Uważa się, że odradzanie następuje po pewnej liczbie ofiar.  
+-Proszę kierownika o analizę częstości i określenie podejścia taktycznego.  
+-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.
+
+**Wpis 3**
+
+-Mało wątpliwości, że ta cynowa istota i ci pokryci wstążkami dzielili ten sam stan.  
+-Współpracownik zaproponował usunięcie wstążek, zanim staną się poważnym niebezpieczeństwem.  
+-Wpadłem w bezpośrednią treść wstążki podczas próby sugerowanego rozwiązania.  
+-Wstążka nie miała tekstury tkaniny ani żadnego innego rodzaju materiału.  
+-Niektóre przypominały zwiędłe liście, podczas gdy inne dawały dotykowe wrażenie mocnej łodygi rośliny.  
+-Jednoznaczny wniosek jest taki, że wstążki są żywe.  
+-Reakcja wstążki na usunięcie zdawała się zależeć od metody obchodzenia się.  
+-Usuwanie z siłą zdawało się sprawiać, że wstążka kruszy się łatwiej.  
+-Brak dalszych odkryć; dziennik obserwacji zamknięto.  
+→ Wpadłem w panikę i oderwałem je chaotycznie, ale nie było to wcale takie trudne.  
+→ Ja byłem ostrożny, martwiąc się, że coś pójdzie źle… Ale wtedy wstążka nagle rozrosła się i owinęła Hong Lu. Przeze mnie on…  
+→ Ja jestem całkiem okej, Sinclair~ To było unikatowe i fajne doświadczenie!
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1841,12 +2136,38 @@ nie uda się z nich wyrwać już nigdy.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 29 (+0,81 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-02-10-18-b · Baba Jaga-B*
+
+**Wpis 1**
+
+Chyba teraz moja kolej.  
+Przeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...  
+Bah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...  
+Cóż, praca to praca, chyba.  
+Hmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.  
+Nic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.  
+Dziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.  
+Co... to ma znaczyć?
+
+**Wpis 2**
+
+Wielki kilof przemienił się w wielki lodowy kos.  
+Jak te rzeczy, które noszą Kosi Rachony z bajek… Był całkiem masywny i ostry.  
+Sposób, w jaki go dzierżą, jednakże się nie zmienił: podnieść i zamachnąć się w dół.  
+Tylko że wydobywają nasze czaszki zamiast żył rudy.  
+I zamiast złota lub srebra, z nas cieknie czerwony płyn…  
+N-Nie, chwilę. Głowa dziecka znów wybuchła!  
+→ Dla podsumowania w jej miejsce, Sinclair został później należycie przywrócony przez kierownika.
 
 **Części (anatomia):**
 
@@ -1917,12 +2238,38 @@ nie uda się z nich wyrwać już nigdy.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 29 (+0,81 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-02-10-18-a · Baba Jaga-A*
+
+**Wpis 1**
+
+Chyba teraz moja kolej.  
+Przeczuwałam, że nadejdzie prędzej czy później~ Widziałam, jak inni chłopaki czasem coś spisują, a Greg raz robił notatki z super ponurą miną, także...  
+Bah, czy aż tak by go bolało, gdyby nasz przewodnik pan Kolor i Faust powiedzieli nam cokolwiek...  
+Cóż, praca to praca, chyba.  
+Hmm... Nie wiem jak to ubrać w słowa. Wygląda jak tamten gość z kilofem na zewnątrz... ale z kolicami lodu tu i tam.  
+Nic zbyt dziwnego dotąd. Widziałam większe sople na kimś, kto spał na zewnątrz w moim rodzinnym mieście.  
+Dziwna jest... Ma nogi, które wyglądają jak należące do kurczaka.  
+Co... to ma znaczyć?
+
+**Wpis 2**
+
+Wielki kilof przemienił się w wielki lodowy kos.  
+Jak te rzeczy, które noszą Kosi Rachony z bajek… Był całkiem masywny i ostry.  
+Sposób, w jaki go dzierżą, jednakże się nie zmienił: podnieść i zamachnąć się w dół.  
+Tylko że wydobywają nasze czaszki zamiast żył rudy.  
+I zamiast złota lub srebra, z nas cieknie czerwony płyn…  
+N-Nie, chwilę. Głowa dziecka znów wybuchła!  
+→ Dla podsumowania w jej miejsce, Sinclair został później należycie przywrócony przez kierownika.
 
 **Części (anatomia):**
 

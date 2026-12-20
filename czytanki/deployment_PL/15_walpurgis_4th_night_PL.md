@@ -1,6 +1,6 @@
 # Limbus Company — 4. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp4`
 
@@ -16,12 +16,53 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,08 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
+
+##### Dziennik obserwacji
+
+*??-??-??-??*
+
+**Wpis 1**
+
+Yyy, więcej robali… znowu…?
+
+Czemu to zawsze muszą być robale, co? Czemu?
+
+Pamiętam, że konkretnie napisałam, że nienawidzę robali i maszkaronów i takich!
+
+Zaczynam czuć, że każecie mi pisać o robalach przy każdej sposobności… Serio, naprawdę muszę szczegółowo badać te ohydne stwory? Boże, po prostu tego nie pojmuję…
+
+Bleh, chyba praca to praca... no dobra…
+
+Chyba to jest e... nierówne, miękkawo wyglądające stworzenie, co powoli czołga się dookoła…
+
+W środku bulgocze jakiś fioletowy płyn, i…
+
+Jest tam ta wielka żyłopodobna rzecz na jego… głowie? Przodzie? Tak czy inaczej, jest tam coś, i... yyy... mam nadzieję, że nie strzela stamtąd, jak, nieczystościami albo czymkolwiek.
+
+O, właśnie! Faust nie mówiła, że musimy je zabić jak najszybciej? Że coś naprawdę złego może się stać, jeśli pozwolimy im żyć?
+
+Szkoda! To chyba wystarczy obserwacji!
+
+Po prostu je rozgniatamy, to musimy zrobić!
+
+→ Ten dziennik jest całkowicie jałowy z jakiejkolwiek istotnej informacji poza twoim narzekaniem, jak ohydny jest robal. To jedno z najbardziej bezużytecznych sprawozdań, jakie miała przykrość czytać.
+
+→ Wolno rzec, że jej decyzja była dość trafna; osobny zapis poinformował nas, że gdy pozwolimy tym istotom żyć zbyt długo, mogą dotknąć pobliskich jednostek izolacyjnych, kończąc własne życia.
+
+→ H-hę, Gregor dość często przegląda ten wpis.
+
+→ ... Jeśli, na wszelki wypadek, martwisz się, że któryś z nas może skrobnąć nieodpowiedni żarcik o robalach, nie ma o co martwić.
+
+→ Musisz mi dać znak niezwłocznie, gdyby do takiej złośliwości doszło! Ja, Don Quixote, udzielę im surowej nauki!
+
+→ Ale nie o to mi chodziło— Cóż, czy ja nigdy nie dostanę słowa w tej sprawie…?
 
 **Części (anatomia):**
 
@@ -65,6 +106,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,39 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -120,6 +162,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,71 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -178,11 +221,52 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
+
+##### Dziennik obserwacji
+
+*??-??-??-??*
+
+**Wpis 1**
+
+Naprawdę pojawił się znienacka.
+
+Wiesz, jak czasem po prostu zaczyna padać znienacka? Albo jak błyskawica nagle uderza, gdy niebo jest błękitne?
+
+Jak dar od natury... albo od jakiegoś boga... stele spadł prosto nam na głowy.
+
+Zostalibśmy zamienieni w breję... znowu... gdyby nie Fizyczna Interwencyjna Tarcza, którą strzeliła do nas pani Hod.
+
+Na szczęście stał się martwo nieruchomy po upadku na ziemię, poza jego mackami.
+
+Jedyną groźną rzeczą w stele, po jego upadku, była jego ogromna wielkość i straszne macki... zdawał się dość łagodny, dopóki nie zbliżaliśmy się zbytnio.
+
+Hm... To jednak każe mi się zastanawiać. Jak ten stele się tu dostał?
+
+Wątpię, by przyszedł piechotą, więc ktoś pewnie zrzucił go nam na głowy...
+
+O, właśnie coś sobie przypomniałam... to przypomina mi historię, którą rodzice opowiadali mi w dzieciństwie. Była to historia o tym, jak desperackie życzenie spełniło się w najgorszy, najbardziej pechowy sposób.
+
+Może ten stele... jest skutkiem tego desperackiego pragnienia...? Jak w tamtej historii, wiesz?
+
+Gdybym tylko mogła przeczytać, co tam jest zapisane, przynajmniej próbowałabym rozgryźć intencję.
+
+Umm... Nie wiem. Te znaki... Nie widziałam niczego podobnego, nawet w mojej szkole.
+
+Czekaj, instrukcja szkoleniowa, którą widzieliśmy na ścianie, nie mówiła, że coś naprawdę złego może się stać, gdy zacznie świecić? M-mamy zacząć go rozbijać na kawałki?!
+
+→ Jego intencja będzie leżała poza peryferiami naszego rozumienia. I z kolei ten stele nie zdoła zrozumieć tych pod nim.
+
+→ Ohh~ Chyba wiem. Choćby próbowali coś powiedzieć stele, pracownicy tej firmy nie próbowali go czytać ani rozumieć; zamiast tego natychmiast rozbijali go na kawałki. Ten, kto zesłał stele, musiał być całkiem zdezorientowany!
+
+→ Mówisz, że to jest jak... list, czy coś? Cóż, chyba nie jestem zbyt zadowolona, że moje listy są ignorowane...
+
+→ Cóż, nie tak, jakbyśmy mieli jakąkolwiek inną opcję niż rozbicie go na kawałki. Po każdym, jak mielibyśmy zacząć rozumieć kogokolwiek, kto zesłał coś takiego w dół tutaj?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -346,6 +430,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,08 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -395,6 +480,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,39 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -450,6 +536,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 89 (+3,71 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -499,6 +586,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |

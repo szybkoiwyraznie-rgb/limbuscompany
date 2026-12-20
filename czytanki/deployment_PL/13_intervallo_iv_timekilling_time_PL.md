@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo IV: Czas zabijania czasu — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-9`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | T Corp.                                                                  |
 | Poziom            | 3                                                                        |
 | HP                | 78 (+2,69 za poziom)                                                     |
 | Szybkość          | 2–4                                                                      |
@@ -59,6 +60,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | T Corp.                                                                |
 | Poziom            | 3                                                                      |
 | HP                | 81 (+2,79 za poziom)                                                   |
 | Szybkość          | 1–5                                                                    |
@@ -114,6 +116,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Jurodiwi                                                     |
 | Poziom            | 3                                                                      |
 | HP                | 66 (+2,28 za poziom)                                                   |
 | Szybkość          | 1–2                                                                    |
@@ -162,6 +165,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Jurodiwi                                                     |
 | Poziom            | 3                                                                      |
 | HP                | 57 (+1,97 za poziom)                                                   |
 | Szybkość          | 2–3                                                                    |
@@ -233,6 +237,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Jurodiwi                             |
 | Poziom       | 3                                              |
 | HP           | 45 (+2,34 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -293,6 +298,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Jurodiwi                             |
 | Poziom       | 3                                              |
 | HP           | 43 (+2,23 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -353,6 +359,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Jurodiwi                             |
 | Poziom       | 3                                              |
 | HP           | 156 (+9,69 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -435,6 +442,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 501 (+17,28 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -446,6 +454,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozpruwacz Czasu*
+
+**Wpis 1**
+
+Widziałam, jak brak pieniędzy przynosi nieszczęście wielu ludziom, ale nauczyłam się też, jaką tragedię może przynieść brak czasu.
+
+Mm~ Nie znaczy to, że pan Time Ripper nic złego nie zrobił, choćby.
+
+Widziałam, jak umożliwiał sobie wszelkie rzeczy czasem wyrwanym innym. Przyspieszanie czasu jak pracownicy T Corp., szybkie leczenie ran przez przyspieszenie procesu regeneracji…
+
+Najciekawszą rzeczą w jego arsenale był jednak Time Razor, którym przeciął mnie na Wieży Zegarowej. Może ciąć prosto przez czas, zostawiając ciało nietknięte. Ciekawe, jak to działa?
+
+Uważnie słuchałam, jak Time Ripperzy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Chyba nauczyłam się tylko, że im głębiej tną, tym więcej czasu mogą zabrać, ale to wszystko.
+
+Na szczęście Razor nie zdawał mnie wcale dotykać, bo byłam przywiązana do czasu Kierownika. Inni Grzesznicy też~
+
+Nie rozumiem do końca, co znaczy „być przywiązanym do czasu Kierownika”, ale... Mm. Cóż, chyba będzie nam wszystkim dobrze, dopóki Dante jest bezpieczny i zdrowy!
+
+O, także… nie trzymał całego tego wyrwanego czasu dla siebie.
+
+Po zamknięciu sprawy zapytałam niektórych ludzi w T Corp., a powiedzieli mi, że obejmował mózgi tych, którzy zgadzali się z jego filozofią. Zawsze dzielił wszystko równo między sobą, czy to czas, który wyrywali, czy czas, który musieli spędzić.
+
+Ohh, to tłumaczy, czemu Ripperzy mogli poruszać się niezależnie od głównego ciała. Wyglądało, jakby zlali się w jedną Distortion… ale w istocie każdy zachował własną inteligencję.
+
+I to tylko moje przypuszczenie, ale może jego doświadczenie w Jurodiwych wpłynęło na to, jak jego Distortion się przejawiała?
+
+To każe mi się zastanowić, czy to nie jest skrzywiona, zdegradowana forma wiary, że rzeczy należy dzielić równo…
+
+Cóż, w sumie chyba się nie udało~ Byłaby o wiele trudniejsza walka, gdyby naprawdę zdołali podzielić czas równo między siebie. Powiedziałabym, że mieliśmy szczęście!
+
+Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro pod koniec walczyli między sobą.
+
+→ Ludzie lubią równy udział, dopóki nie muszą z czegoś zrezygnować. Tak po prostu jest z większością ludzi.
+
+→ Cóż, i tyle z tego groźnego przydomka, co? Ten gość miał pod ręką imponującą moc, ale osoba za tą mocą nikim specjalnym nie była.
+
+→ M.I.D.D.L.I.N.G. (ktoś zapisał następującą notatkę na marginesie: Moralność Ignorowana i Zdesertowana Ze względu na Luksus, Integralność: Naturalnie Zniknęła.)
+
+→ No tak~ nawet Time Ripper nikim specjalnym nie był. W przeciwieństwie do mnie, która… (tekst się urywa, jakby ktoś zawahał się pisać dalej, po czym porzucił pomysł)
 
 **Części (anatomia):**
 
@@ -522,6 +572,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 72 (+2,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -573,6 +624,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 1038 (+21,5 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -584,6 +636,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozpruwacz Czasu*
+
+**Wpis 1**
+
+Widziałam, jak brak pieniędzy przynosi nieszczęście wielu ludziom, ale nauczyłam się też, jaką tragedię może przynieść brak czasu.
+
+Mm~ Nie znaczy to, że pan Time Ripper nic złego nie zrobił, choćby.
+
+Widziałam, jak umożliwiał sobie wszelkie rzeczy czasem wyrwanym innym. Przyspieszanie czasu jak pracownicy T Corp., szybkie leczenie ran przez przyspieszenie procesu regeneracji…
+
+Najciekawszą rzeczą w jego arsenale był jednak Time Razor, którym przeciął mnie na Wieży Zegarowej. Może ciąć prosto przez czas, zostawiając ciało nietknięte. Ciekawe, jak to działa?
+
+Uważnie słuchałam, jak Time Ripperzy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Chyba nauczyłam się tylko, że im głębiej tną, tym więcej czasu mogą zabrać, ale to wszystko.
+
+Na szczęście Razor nie zdawał mnie wcale dotykać, bo byłam przywiązana do czasu Kierownika. Inni Grzesznicy też~
+
+Nie rozumiem do końca, co znaczy „być przywiązanym do czasu Kierownika”, ale... Mm. Cóż, chyba będzie nam wszystkim dobrze, dopóki Dante jest bezpieczny i zdrowy!
+
+O, także… nie trzymał całego tego wyrwanego czasu dla siebie.
+
+Po zamknięciu sprawy zapytałam niektórych ludzi w T Corp., a powiedzieli mi, że obejmował mózgi tych, którzy zgadzali się z jego filozofią. Zawsze dzielił wszystko równo między sobą, czy to czas, który wyrywali, czy czas, który musieli spędzić.
+
+Ohh, to tłumaczy, czemu Ripperzy mogli poruszać się niezależnie od głównego ciała. Wyglądało, jakby zlali się w jedną Distortion… ale w istocie każdy zachował własną inteligencję.
+
+I to tylko moje przypuszczenie, ale może jego doświadczenie w Jurodiwych wpłynęło na to, jak jego Distortion się przejawiała?
+
+To każe mi się zastanowić, czy to nie jest skrzywiona, zdegradowana forma wiary, że rzeczy należy dzielić równo…
+
+Cóż, w sumie chyba się nie udało~ Byłaby o wiele trudniejsza walka, gdyby naprawdę zdołali podzielić czas równo między siebie. Powiedziałabym, że mieliśmy szczęście!
+
+Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro pod koniec walczyli między sobą.
+
+→ Ludzie lubią równy udział, dopóki nie muszą z czegoś zrezygnować. Tak po prostu jest z większością ludzi.
+
+→ Cóż, i tyle z tego groźnego przydomka, co? Ten gość miał pod ręką imponującą moc, ale osoba za tą mocą nikim specjalnym nie była.
+
+→ M.I.D.D.L.I.N.G. (ktoś zapisał następującą notatkę na marginesie: Moralność Ignorowana i Zdesertowana Ze względu na Luksus, Integralność: Naturalnie Zniknęła.)
+
+→ No tak~ nawet Time Ripper nikim specjalnym nie był. W przeciwieństwie do mnie, która… (tekst się urywa, jakby ktoś zawahał się pisać dalej, po czym porzucił pomysł)
 
 **Części (anatomia):**
 
@@ -997,6 +1091,7 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 50 (+2,56 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1054,6 +1149,7 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 50 (+2,56 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1175,6 +1271,7 @@ Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryj
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 45 (+2,65 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1330,6 +1427,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Syndykat, Jurodiwi                                                       |
 | Poziom            | 3                                                                        |
 | HP                | 248 (+8,55 za poziom)                                                    |
 | Szybkość          | 3–4                                                                      |
@@ -1482,6 +1580,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Jurodiwi                             |
 | Poziom       | 3                                              |
 | HP           | 156 (+9,69 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -1564,6 +1663,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 501 (+17,28 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -2386,6 +2486,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Syndykat, Jurodiwi                                                       |
 | Poziom            | 3                                                                        |
 | HP                | 248 (+8,55 za poziom)                                                    |
 | Szybkość          | 3–4                                                                      |
@@ -2501,6 +2602,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 72 (+2,2 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2556,6 +2658,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 1038 (+21,5 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |

@@ -1,6 +1,6 @@
 # Limbus Company — Canto IX: Nierozerwana — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto IX · część 1 (`a1c9p1`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                                       |
 | Poziom            | 50                                                                                                             |
 | HP                | 70 (+2,5 za poziom)                                                                                            |
 | Szybkość          | 1–3                                                                                                            |
@@ -53,6 +54,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Kciuk, Dom Pająków                      |
 | Poziom       | 65                                             |
 | HP           | 384 (+18,52 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 7                             |
@@ -113,12 +115,13 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 70 (+2,5 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                  |
+| ----------- | -------------------------------------------------------- |
+| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Poziom      | —                                                        |
+| HP          | 70 (+2,5 za poziom)                                      |
+| Sloty akcji | start: 1 · maks. 1                                       |
+| Odporności  | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -166,6 +169,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -205,6 +209,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -244,6 +249,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -295,6 +301,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -344,6 +351,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 63 (+4,34 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -395,6 +403,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -434,6 +443,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+2,81 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -473,6 +483,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -522,6 +533,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -573,6 +585,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+3,59 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
@@ -630,6 +643,7 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+3,04 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
@@ -673,11 +687,26 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 10                    |
 | HP         | 430 (+28,2 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-21-03 · Wróżkowa Latarnia*
+
+**Wpis 1**
+
+Pracownik popadł w panikę po przeprowadzeniu pracy Wglądu na Faelantern przez ponad 40 sekund.  
+Obserwacja: gdy tylko poziom Dostrojenia sprzętu E.G.O wyekstrahowanego z Faelantern przekroczył w obiekcie 75%, istota uciekła z jednostki izolacyjnej.  
+Sądzę, że musimy gruntownie przerobić instrukcję Dostrojenia, szefie. Wypadek by nie nastąpił, gdybym zapewnił pracownikom dokładniejsze wytyczne.  
+- Marton
+
+To pierwszy raz, gdy obserwujemy istotę zrywającą izolację za pomocą sprzętu E.G.O wyekstrahowanego z niej samej jako medium ucieczki, Marton. Nie zdołałem należycie zważyć i ocenić zmiennych. Ergo, jeśli ktokolwiek ma ponosić odpowiedzialność za śmierć badacza Corby’ego, to ja.  
+- Hohenheim
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -860,12 +889,30 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 | Parametr    | Wartość                  |
 | ----------- | ------------------------ |
+| Cechy       | —                        |
 | Poziom      | 10                       |
 | HP          | 460,8 (+31,74 za poziom) |
 | Sloty akcji | start: 4 · maks. 4       |
 | Odporności  | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-02-21-07 · Zabłąkany Pasażer*
+
+**Wpis 1**
+
+Istota rozdziera i wchodzi do wymiarowej bramy w regularnych odstępach. Potwierdzono jednak, że wraca, gdy ktoś inny wejdzie do jednostki izolacyjnej.  
+Jej Preferencje Pracy zmieniały się w zależności od barwy bramy wymiarowej, do której weszła bezpośrednio wcześniej.  
+Szczerze, wkrótce nie zapomnę tego oszołomienia z niedowierzania, gdy zobaczyłem, że istota zniknęła nie 5 minut po umieszczeniu jej w jednostce izolacyjnej…  
+Słyszałem, że niektórzy… z naszych kolegów używają tej cechy, by płatać figle nowym.  
+Powinniśmy chyba surowo ich upomnieć.  
+- Marton
+
+Po raz kolejny wynik testu bojowego potwierdza raport LCB.  
+Oczywiście istota zdaje się zyskać kilka nowych cech, które czynią przyjęcie niektórych obrażeń nieuniknionym nawet przy nienagannej postawie. Coś musi mieć wspólnego z badaniami szefa [Zredagowano zgodnie z Klauzulą Poufności Informacji LCE].  
+- Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -987,6 +1034,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 22 (+1,032 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1035,6 +1083,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 22 (+1,032 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1083,6 +1132,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 22 (+1,032 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1131,6 +1181,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 22 (+1,032 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1183,12 +1234,28 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 55                    |
 | HP          | 251 (+46 za poziom)   |
 | Sloty akcji | start: 6 · maks. 7    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-04-03-04 · Jabłko Hebanowej Królowej*
+
+**Wpis 1**
+
+Gdy pracownica Alyssa utrzymywała nieprzerwany strumień agresji na materiale organicznym uznawanym za głowę istoty (dalej: „jabłko”), Ebony Queen’s Apple przeprowadziła potężny kontratak.  
+Zniszczone jabłko po upływie pewnego czasu zregenerowało się.  
+Zdecydowana większość pracowników, którzy zarejestrowali dźwięk wydawany przez zregenerowane jabłko, zgłaszała różnego stopnia cierpienia psychiczne.  
+- Hohenheim, główny badacz
+
+Kiedy zniszczyliśmy jedno z jej ramion, drugie przeszło gwałtowny przerost i zaatakowało nas z użyciem powiększonej masy.  
+Choć wytrzymałość tej istoty nie imponuje, pożałujecie, jeśli rzucicie się do niszczenia jej części bez dokładniejszej obserwacji.  
+- Alyssa
 
 **Części (anatomia):**
 
@@ -1335,6 +1402,7 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 | Parametr          | Wartość                                                                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                                                                               |
 | Poziom            | 50                                                                                                                                                     |
 | HP                | 120 (+2,5 za poziom)                                                                                                                                   |
 | Szybkość          | 1–3                                                                                                                                                    |
@@ -1373,6 +1441,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                                       |
 | Poziom            | 50                                                                                                             |
 | HP                | 70 (+2,5 za poziom)                                                                                            |
 | Szybkość          | 1–3                                                                                                            |
@@ -1424,6 +1493,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Dom Pająków                                    |
 | Poziom       | —                                              |
 | HP           | 300 (+10 za poziom)                            |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -1518,14 +1588,15 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+14,38 za poziom)                         |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żelazna Dziewica                               |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                               |
+| ------------ | --------------------------------------------------------------------- |
+| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                     |
+| HP           | 417 (+14,38 za poziom)                                                |
+| Sloty akcji  | start: 1 · maks. 1                                                    |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki   | Żelazna Dziewica                                                      |
+| Odporności   | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spadek Poziomu Ataku] i 1 [Wzrost Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spadek Poziomu Ataku] i 2 [Wzrost Poziomu Obrony]
@@ -1604,12 +1675,13 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 70 (+2,5 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                  |
+| ----------- | -------------------------------------------------------- |
+| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Poziom      | —                                                        |
+| HP          | 70 (+2,5 za poziom)                                      |
+| Sloty akcji | start: 1 · maks. 1                                       |
+| Odporności  | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -1651,12 +1723,28 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 120 (+2,5 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                  |
+| ----------- | -------------------------------------------------------- |
+| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Poziom      | —                                                        |
+| HP          | 120 (+2,5 za poziom)                                     |
+| Sloty akcji | start: 1 · maks. 1                                       |
+| Odporności  | wszystkie ×1 (Zwykła)                                    |
+
+##### Dziennik obserwacji
+
+*F-04-10-13-a · Różowe Trzewiki*
+
+**Wpis 1**
+
+Gdy pracownik popadł w panikę wewnątrz jednostki izolacyjnej, rana różowego płatu owinęła go, przemieniając go w istotę F-04-10-13-a.  
+Istota F-04-10-13-a zachowuje zdolność wykonywania większości działań, na które jej żywiciel był zdolny przed przemianą. Dlatego przy tłumieniu należy najpierw ustalić pierwotną tożsamość żywiciela.  
+To nieprzewidziana zmienna, zrodzona z illogicznej odmienności istot, które mianujemy „Anomaliami”.  
+Racjonalność takiego wniosku można odczytać z faktu, że badaczka Amanda nie należała do jednostek pozbawionych opanowania — nawet tamtego dnia przestrzegała protokołów instrukcji co do joty.  
+- Hohenheim, główny badacz
+
+Rozstrzygnięto, że cała Praca Kierownicza nad „Różowe Trzewiki” zostanie zawieszona do czasu dodatkowych badań i eksperymentu nad mutacją wywołaną przez tę Anomalię.  
+- Marton
 
 **Części (anatomia):**
 
@@ -1703,6 +1791,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                |
 | Poziom            | 58                                                                                      |
 | HP                | 61 (+2,1 za poziom)                                                                     |
 | Szybkość          | 1–3                                                                                     |
@@ -1738,6 +1827,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                |
 | Poziom            | 58                                                                                      |
 | HP                | 61 (+2,1 za poziom)                                                                     |
 | Szybkość          | 1–3                                                                                     |
@@ -1773,6 +1863,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm                                |
 | Poziom            | 58                                                                                      |
 | HP                | 65 (+2,24 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -1811,6 +1902,7 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Soldato III, Kciuk                                                               |
 | Poziom            | 58                                                                                      |
 | HP                | 61 (+2,1 za poziom)                                                                     |
 | Szybkość          | 2–5                                                                                     |
@@ -1858,6 +1950,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Soldato II, Kciuk                                                                |
 | Poziom            | 58                                                                                      |
 | HP                | 61 (+2,1 za poziom)                                                                     |
 | Szybkość          | 2–5                                                                                     |
@@ -1905,6 +1998,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Środkowy Palec                                                                   |
 | Poziom            | 58                                                                                      |
 | HP                | 65 (+2,24 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -1967,6 +2061,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Palce, Środkowy Palec                                                                   |
 | Poziom            | 2                                                                                       |
 | HP                | 65 (+2,24 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -2037,6 +2132,7 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2086,12 +2182,32 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 215 (+24 za poziom)   |
 | Sloty akcji | start: 5 · maks. 5    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-02-11-04 · Skolopendra Porażająca*
+
+**Wpis 1**
+
+Gdy Wynik Pracy był „Zły”, zaobserwowano istotny wzrost generacji Enkefaliny.  
+Gdy Wynik Pracy był „Dobry”, pracownicy, którzy ukończyli Pracę Kierowniczą, doświadczyli ogólnego wzrostu szybkości reakcji.  
+Jeśli nie ma wyraźnych problemów, Praca Kierownicza powinna być orientowana na opcje dające większą energię, Marton.  
+- Hohenheim, główny badacz
+
+Dotąd nie zaobserwowano problemów wymagających szczególnych środków ostrożności, szefie.  
+- Marton
+
+Co do wyników eksperymentów bojowych *jest* wyraźny szczegół.  
+Im wyższy wewnętrzny poziom ładunku, tym ostrzej rosły ogólne wskaźniki bojowe tej anomalii.  
+W takim wypadku zaleca się unik, blok, lub przynajmniej ocenę sytuacji przed przeprowadzeniem kontrataku.  
+- Alyssa
 
 **Części (anatomia):**
 
@@ -2200,12 +2316,34 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 205 (+19,6 za poziom) |
 | Sloty akcji | start: 6 · maks. 6    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-01-20-07 · Ćma Płomiennego Kwiatu*
+
+**Wpis 1**
+
+W regularnych odstępach korytarz przed jednostką izolacyjną Ćmy Płomiennego Kwiatu był zasypany żarem.  
+Gdy żar osiadł na 5 pracownikach, istota zniszczyła izolację.  
+Zawsze sprawdzajcie obecność żaru przed wejściem w ten odcinek korytarza — jest ekstremalnie gorący i, rzecz jasna, przysporzy niemało bólu, gdy na was spadnie.  
+Pamiętajcie też, że zwykłe środki gaszenia pożaru na niego nie działają.  
+- Marton
+
+Gdy Wynik Pracy był „Dobry”, istniało wysokie prawdopodobieństwo, że cały żar zniknie.  
+- Hohenheim, główny badacz
+
+Pracownicy w pobliżu odzyskali stabilność psychiczną po zniszczeniu skrzydeł zbiegłej Ćmy Płomiennego Kwiatu.  
+Poziomy Dostrojenia E.G.O również odnotowały istotny wzrost.  
+I proszę — powtarzam — proszę, NIE używajcie sprzętu E.G.O związanego z ogniem przy próbach jego tłumienia. Nie wtedy, gdy jest w stanie Partial Deterrence Release wskutek naruszenia izolacji.  
+*Proszę.*  
+- Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2343,6 +2481,7 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Oparzenie] jednostki x 5)
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel, Dom Pająków                 |
 | Poziom       | —                                              |
 | HP           | 474 (+15,79 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -2474,6 +2613,7 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Mały Palec, Dom Pająków                 |
 | Poziom       | —                                              |
 | HP           | 532 (+18 za poziom)                            |
 | Sloty akcji  | start: 7 · maks. 8                             |
@@ -2576,6 +2716,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 538 (+18,57 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
@@ -2654,6 +2795,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 9 (+0,29 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2691,6 +2833,7 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 10                    |
 | HP         | 296 (+10,2 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -2769,6 +2912,7 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 60                     |
 | HP          | 449 (+15,48 za poziom) |
 | Sloty akcji | start: 5 · maks. 5     |
@@ -2870,6 +3014,7 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 | Parametr    | Wartość                  |
 | ----------- | ------------------------ |
+| Cechy       | —                        |
 | Poziom      | 60                       |
 | HP          | 392,8 (+17,02 za poziom) |
 | Sloty akcji | start: 4 · maks. 4       |
@@ -2965,6 +3110,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 9 (+0,29 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3014,6 +3160,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 9 (+0,29 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3063,6 +3210,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 9 (+0,29 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3112,6 +3260,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 9 (+0,29 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3161,6 +3310,7 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 431 (+14,86 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
@@ -3257,6 +3407,7 @@ przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ćma 
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 267 (+16,1 za poziom) |
 | Sloty akcji | start: 6 · maks. 7    |
@@ -3407,6 +3558,7 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 538 (+18,57 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
@@ -3481,12 +3633,13 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 104 (+3,59 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                  |
+| ----------- | -------------------------------------------------------- |
+| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Poziom      | —                                                        |
+| HP          | 104 (+3,59 za poziom)                                    |
+| Sloty akcji | start: 2 · maks. 2                                       |
+| Odporności  | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -3528,12 +3681,13 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 104 (+3,59 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość                                                  |
+| ----------- | -------------------------------------------------------- |
+| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Poziom      | —                                                        |
+| HP          | 104 (+3,59 za poziom)                                    |
+| Sloty akcji | start: 2 · maks. 2                                       |
+| Odporności  | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -3575,14 +3729,15 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+14,38 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żelazna Dziewica                               |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                               |
+| ------------ | --------------------------------------------------------------------- |
+| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                     |
+| HP           | 417 (+14,38 za poziom)                                                |
+| Sloty akcji  | start: 4 · maks. 4                                                    |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki   | Żelazna Dziewica                                                      |
+| Odporności   | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spadek Poziomu Ataku] i 1 [Wzrost Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spadek Poziomu Ataku] i 2 [Wzrost Poziomu Obrony]
@@ -3661,6 +3816,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | —                     |
 | HP          | 31 (+1,07 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3701,14 +3857,15 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+14,38 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przestarzała Sztuka                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                               |
+| ------------ | --------------------------------------------------------------------- |
+| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                     |
+| HP           | 417 (+14,38 za poziom)                                                |
+| Sloty akcji  | start: 6 · maks. 6                                                    |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki   | Przestarzała Sztuka                                                   |
+| Odporności   | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -3791,14 +3948,15 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 730 (+25,17 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przestarzała Sztuka                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                        |
+| ------------ | ------------------------------------------------------------------------------ |
+| Cechy        | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                              |
+| HP           | 730 (+25,17 za poziom)                                                         |
+| Sloty akcji  | start: 6 · maks. 6                                                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki   | Przestarzała Sztuka                                                            |
+| Odporności   | wszystkie ×1 (Zwykła)                                                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -3905,14 +4063,15 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 500 (+60 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Szaleńcza Furia                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Poziom       | —                                               |
+| HP           | 500 (+60 za poziom)                             |
+| Sloty akcji  | start: 5 · maks. 5                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Szaleńcza Furia                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4032,6 +4191,7 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec, Dom Pająków             |
 | Poziom       | —                                              |
 | HP           | 400 (+15,6 za poziom)                          |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -4125,6 +4285,7 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Mały Palec, Dom Pająków                 |
 | Poziom       | —                                              |
 | HP           | 532 (+18 za poziom)                            |
 | Sloty akcji  | start: 7 · maks. 8                             |
@@ -4241,6 +4402,7 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Kciuk, Dom Pająków                      |
 | Poziom       | 65                                             |
 | HP           | 384 (+18,52 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 6                             |
@@ -4295,14 +4457,15 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | 77                                             |
-| HP           | 451 (+35,75 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Hańba Rodu                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                           |
+| ------------ | --------------------------------------------------------------------------------- |
+| Cechy        | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom Pająków, Siedem Rodzin |
+| Poziom       | 77                                                                                |
+| HP           | 451 (+35,75 za poziom)                                                            |
+| Sloty akcji  | start: 4 · maks. 7                                                                |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                    |
+| Typ paniki   | Hańba Rodu                                                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                                                             |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Obrażeń Cięcia], 1 [Wzrost Mocy Starcia] i 1 [Wrażliwość]
 Nie może zyskać Mang przy użyciu umiejętności
@@ -4377,14 +4540,15 @@ Nie może zyskać Mang przy użyciu umiejętności
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 417 (+14,38 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przestarzała Sztuka                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                               |
+| ------------ | --------------------------------------------------------------------- |
+| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                     |
+| HP           | 417 (+14,38 za poziom)                                                |
+| Sloty akcji  | start: 6 · maks. 6                                                    |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki   | Przestarzała Sztuka                                                   |
+| Odporności   | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -4461,14 +4625,15 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 730 (+25,17 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przestarzała Sztuka                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                        |
+| ------------ | ------------------------------------------------------------------------------ |
+| Cechy        | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Poziom       | —                                                                              |
+| HP           | 730 (+25,17 za poziom)                                                         |
+| Sloty akcji  | start: 6 · maks. 6                                                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki   | Przestarzała Sztuka                                                            |
+| Odporności   | wszystkie ×1 (Zwykła)                                                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -4560,14 +4725,15 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 500 (+60 za poziom)                            |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Szaleńcza Furia                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Poziom       | —                                               |
+| HP           | 500 (+60 za poziom)                             |
+| Sloty akcji  | start: 6 · maks. 6                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Szaleńcza Furia                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4700,6 +4866,7 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec, Dom Pająków             |
 | Poziom       | —                                              |
 | HP           | 400 (+15,6 za poziom)                          |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -4794,14 +4961,15 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 538 (+27,81 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | „Z-zabij… zabij mnie…”                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                                  |
+| ------------ | ---------------------------------------------------------------------------------------- |
+| Cechy        | Władca Wszystkich Karaluchów, Broń Ostateczna Skrzydła, Cesarz Szkodników, Ród Królewski |
+| Poziom       | —                                                                                        |
+| HP           | 538 (+27,81 za poziom)                                                                   |
+| Sloty akcji  | start: 6 · maks. 7                                                                       |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                           |
+| Typ paniki   | „Z-zabij… zabij mnie…”                                                                   |
+| Odporności   | wszystkie ×1 (Zwykła)                                                                    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 8 [Spadek Mocy Starcia] i 5 [Spadek Mocy]
 **Efekt Paniki:** Początek Tury: zyskaj 10 [Spadek Mocy Starcia] i 5 [Spadek Mocy]
@@ -4917,6 +5085,7 @@ następnie obowiązują następujące efekty:
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Mały Palec, Dom Pająków                 |
 | Poziom       | —                                              |
 | HP           | 532 (+18 za poziom)                            |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -5059,6 +5228,7 @@ na koniec walki: **jeżeli wszystkie Umiejętności „Przesądzony przeciwnik�
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel, Dom Pająków                 |
 | Poziom       | —                                              |
 | HP           | 474 (+15,79 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -5166,6 +5336,7 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Dom Pająków                                    |
 | Poziom       | —                                              |
 | HP           | 300 (+10 za poziom)                            |
 | Sloty akcji  | start: 5 · maks. 6                             |
@@ -5259,14 +5430,15 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 635 (+44 za poziom)                            |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Imitacja Ojca                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                              |
+| ------------ | ---------------------------------------------------- |
+| Cechy        | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
+| Poziom       | —                                                    |
+| HP           | 635 (+44 za poziom)                                  |
+| Sloty akcji  | start: 6 · maks. 6                                   |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45       |
+| Typ paniki   | Imitacja Ojca                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                                |
 
 **Efekt Niskiego Morale:** - Początek Tury: zyskaj 5 [Oparzenie] i 5 [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +10%
@@ -5414,14 +5586,15 @@ zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 635 (+44 za poziom)                            |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Imitacja Ojca                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                              |
+| ------------ | ---------------------------------------------------- |
+| Cechy        | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
+| Poziom       | —                                                    |
+| HP           | 635 (+44 za poziom)                                  |
+| Sloty akcji  | start: 6 · maks. 6                                   |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45       |
+| Typ paniki   | Imitacja Ojca                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                                |
 
 **Efekt Niskiego Morale:** - Początek Tury: zyskaj 5 [Oparzenie] i 5 [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +10%
@@ -5579,6 +5752,7 @@ uruchamia następujący efekt od tury, w której zmieniła się faza
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Wskaziciel                                                          |
 | Poziom            | 60                                                                         |
 | HP                | 84 (+2,9 za poziom)                                                        |
 | Szybkość          | 3–5                                                                        |
@@ -5637,6 +5811,7 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Palce, Wskaziciel                                                          |
 | Poziom            | 60                                                                         |
 | HP                | 84 (+2,9 za poziom)                                                        |
 | Szybkość          | 3–5                                                                        |

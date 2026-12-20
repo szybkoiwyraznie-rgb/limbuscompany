@@ -1,6 +1,6 @@
 # Limbus Company — Canto IV: Niezmienny — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto IV (`1-4`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 39 (+1,34 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -47,6 +48,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 43 (+1,48 za poziom)                                                    |
 | Szybkość          | 1–3                                                                     |
@@ -92,6 +94,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 2                                                                       |
 | HP                | 39 (+1,35 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -147,6 +150,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | K Corp.               |
 | Poziom      | 30                    |
 | HP          | 62 (+2,14 za poziom)  |
 | Sloty akcji | start: 1 · maks. 3    |
@@ -204,12 +208,40 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 257 (+8,85 za poziom) |
 | Sloty akcji | start: 4 · maks. 4    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*M-01-11-07-tear · Spiżowy Byk - Łzawiący*
+
+**Wpis 1**
+
+-Zbudowana z płyt stalowych z sinego rdzy i znaków pozostawionych przez ciepło.  
+-Jej wygląd przypomina zwierzę powszechnie nazywane bykiem.  
+-Chociaż analiza nie jest precyzyjna, właściwości materiału sugerują stop miedzi i cynku.  
+-Ma inny komponent niż płyty stalowe; zdaje się być w nim humanoidalne istnienie.  
+-Drony K Corp krążą wokół niej. Zdają się od czasu do czasu filmować Grzeszników.  
+-Chociaż przyczyna lub zasada jest niejasna, jest rzucana w stan poruszenia. Ponieważ oczekiwano, że uczyni walkę dla nas mniej korzystną w miarę postępu, zasugerowałem kierownika, by drony zostały zniszczone najpierw.  
+-Istnienie wewnątrz nieustannie miało wyraz twarzy, jaki czyni się w bólu.  
+-Jego ruch zdąża być chaotyczny i nagły, możliwe z powodu bólu spowodowanego przez ciepło.  
+-Jego ciało uznaje się za mające intensywne ciepło. Zawsze, gdy Grzesznik był atakowany przez nią, kauzalgią i oparzenia mogły być zaobserwowane.  
+-Chmury gazu uznane za oddechy lub parę były obserwowane w pobliżu jej głowy.  
+-Czasami unosiła ciało, by przydusić Grzesznika swoją wagą. I innym razem z głowy... humanoidalne istnienie wynurzało się do ataku. Jej zawracające głowę krzyk pozostawił trwałe wrażenie.  
+-Gdy Grzesznik był atakowany przez humanoidalne istnienie, przejawiał poważną depresję. Ucisk psychiczny prawdopodobnie sprawiał, że był unieruchomiony lub stawał się niechętny w walce. Oczekuje się, że ten efekt jest tymczasowy.  
+-Martwiąc się, że może to sprawić Grzeszników niezdolnymi do dalszego udziału w walce, kierownik rozkazał priorytetowo wyłączyć jej głowę. Uznano to za skuteczne podejście. Humanoidalne istnienie nie mogło być już dłużej obserwowane w walce po rozwiązaniu tego.  
+-Brak dalszych odkryć do poczynienia; dziennik obserwacji zamknięto.
+
+→ Aah… Cierpiała przez tak długi czas… Niezdolna nic poradzić z szalejącym pragnieniem, ciało nieskończenie parzące i żarzące…
+
+→ Ej, dzieciak wciąż niespokojny.
+
+→ Faust się tym zajmie.
 
 **Części (anatomia):**
 
@@ -293,6 +325,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Sojusz Wyzwolenia Techniki                                              |
 | Poziom            | 2                                                                       |
 | HP                | 45 (+1,55 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -327,6 +360,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Sojusz Wyzwolenia Techniki                                              |
 | Poziom            | 2                                                                       |
 | HP                | 61 (+2,1 za poziom)                                                     |
 | Szybkość          | 1–2                                                                     |
@@ -373,6 +407,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Sojusz Wyzwolenia Techniki                                             |
 | Poziom            | 2                                                                      |
 | HP                | 62 (+2,14 za poziom)                                                   |
 | Szybkość          | 2–5                                                                    |
@@ -426,6 +461,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Sojusz Wyzwolenia Techniki                                             |
 | Poziom            | 2                                                                      |
 | HP                | 85 (+2,93 za poziom)                                                   |
 | Szybkość          | 1–2                                                                    |
@@ -480,6 +516,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Sojusz Wyzwolenia Techniki                                             |
 | Poziom            | 2                                                                      |
 | HP                | 81 (+2,79 za poziom)                                                   |
 | Szybkość          | 2–4                                                                    |
@@ -587,6 +624,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Warsztat Różany Klucz                                         |
 | Poziom            | 2                                                                       |
 | HP                | 52 (+1,79 za poziom)                                                    |
 | Szybkość          | 4–6                                                                     |
@@ -631,6 +669,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Warsztat Różany Klucz                                         |
 | Poziom            | 2                                                                       |
 | HP                | 56 (+1,93 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -675,6 +714,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Warsztat Różany Klucz                                        |
 | Poziom            | 2                                                                      |
 | HP                | 151 (+5,21 za poziom)                                                  |
 | Szybkość          | 3–5                                                                    |
@@ -756,6 +796,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Warsztat Różany Klucz                                         |
 | Poziom            | 2                                                                       |
 | HP                | 65 (+2,24 za poziom)                                                    |
 | Szybkość          | 1–2                                                                     |
@@ -816,6 +857,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 34 (+1,17 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -866,6 +908,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 46 (+1,59 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -910,6 +953,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                |
 | Poziom            | 2                                                                      |
 | HP                | 86 (+2,97 za poziom)                                                   |
 | Szybkość          | 4–6                                                                    |
@@ -962,6 +1006,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 3                                                                       |
 | HP                | 52 (+1,79 za poziom)                                                    |
 | Szybkość          | 2–6                                                                     |
@@ -1018,6 +1063,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 3                                                                       |
 | HP                | 48 (+1,66 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -1072,6 +1118,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                            |
 | Poziom            | 2                                                                                                   |
 | HP                | 54 (+1,86 za poziom)                                                                                |
 | Szybkość          | 1–3                                                                                                 |
@@ -1117,6 +1164,7 @@ Po zakończeniu 3. tury ucieka z walki
 
 | Parametr          | Wartość                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                                |
 | Poziom            | 2                                                                                                       |
 | HP                | 38 (+1,31 za poziom)                                                                                    |
 | Szybkość          | 3–5                                                                                                     |
@@ -1173,6 +1221,7 @@ Po zakończeniu 3. tury ucieka z walki
 
 | Parametr          | Wartość                                                                                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                                |
 | Poziom            | 2                                                                                                       |
 | HP                | 48 (+1,66 za poziom)                                                                                    |
 | Szybkość          | 3–5                                                                                                     |
@@ -1229,6 +1278,7 @@ Po zakończeniu 3. tury ucieka z walki
 
 | Parametr          | Wartość                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                            |
 | Poziom            | 2                                                                                                   |
 | HP                | 67 (+2,31 za poziom)                                                                                |
 | Szybkość          | 1–3                                                                                                 |
@@ -1290,6 +1340,7 @@ Po zakończeniu 3. tury ucieka z walki
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 3                                                                          |
 | HP                | 46 (+1,59 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -1346,6 +1397,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                |
 | Poziom            | 2                                                                      |
 | HP                | 86 (+2,97 za poziom)                                                   |
 | Szybkość          | 4–6                                                                    |
@@ -1428,6 +1480,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                               |
 | Poziom            | 2                                                                                                      |
 | HP                | 172 (+5,93 za poziom)                                                                                  |
 | Szybkość          | 3–5                                                                                                    |
@@ -1519,6 +1572,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki       |
 | Poziom       | 10                                             |
 | HP           | 205 (+8,44 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 5                             |
@@ -1530,6 +1584,46 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 **Efekt Paniki:** Początek Tury: wpada w Przełamanie
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Lobotomy E.G.O::Ślepy Deszcz - Kamelia*
+
+**Wpis 1**
+
+[Akapit poniżej to „szczegółowy opis” odnaleziony w dokumencie pozostawionym w obiekcie oddziału L Corp. położonym w Nest K.]  
+...Parasol, który mógł niegdyś służyć do zatrzymania deszczu. Teraz jest zbyt stary i zużyty, by należycie pełnić tę rolę.  
+Ten parasol musiał być współczuciem dla porzuconego kogoś. Lecz dla kogoś mógł wydawać się pusty.
+
+Hipokryzja, próżność, nieodpowiedzialność. To emocje, które parasol obecnie kryje.
+
+Sojusz Wyzwolenia Techniki... Mówi się, że to grupa dawnych badaczy z rozmaitych firm.
+
+W Mieście mogą być jeszcze członkowie, których nie spotkaliśmy.
+
+Dongbaek zdaje się być przywódcą podgrupy.
+
+Skoro opuścili świat… świat będzie ich w zamian opuścił.
+
+Zawsze była dobra w przyciąganiu podobnie myślących jednostek i ich dodawaniu otuchy, więc zebranie porzuconych musiało być dla niej błahostką.
+
+Jak przyjęli jej ofertę, wtedy? Może ujrzę odpowiedź na to pytanie.
+
+Jej dłoń byłaby porównywalna z parasolem w ulewie bez schronienia, ciepłym gestem współczucia.
+
+Zaproszenie do komfortu i ciepła.
+
+...Niestety, parasol musi być z dziurą, jak ten, którego obecnie przypatrujemy się.
+
+Dongbaek mogła trzymać parasol nad nimi... Był to jedynie środek do pogłębienia jej własnych interesów.
+
+Sama dobrze to wie.
+
+Patrzcie. Widzcie, jak jest bezradnie złapana w padającym deszczu. Nie może mieć zamiaru unikania go.
+
+Ona po prostu zalewa siebie i wszystkich innych deszczem...
+
+Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
 
 **Części (anatomia):**
 
@@ -1602,6 +1696,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 4 (+0,14 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1641,6 +1736,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Sojusz Wyzwolenia Techniki                     |
 | Poziom       | 6                                              |
 | HP           | 521 (+26,97 za poziom)                         |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -1652,6 +1748,56 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 **Efekt Paniki:** Początek Tury: wpada w Przełamanie
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozkwitłe E.G.O::Kamelia*
+
+**Wpis 1**
+
+Dongbaek była raczej zafascynowana fajerwerkami.
+
+To zajęcie rozrywkowe, w którym proch jest wystrzeliwany w niebo i wysadzany.
+
+Niektórzy z nas nazywali to agresywnym hobby i dręczyli to.
+
+Inni żartowali, że może zaprezentuje bombę w przyszłej konferencji.
+
+Oczywiście, to wszystko był niewinny żart.
+
+Jednakże... Dongbaek musiała tęsknić za zobaczeniem czegoś ponad tym.
+
+Jak wszyscy my,
+
+Pragnęła widzieć gwiazdy tworzące strumień na niebiosach, i kwiaty rozkwitające na ziemi.
+
+To wszystko było tym.
+
+Teraz dawna Liga Dziewięciu Literatów rozpadła się.
+
+Gdy zajrzałem w bieg jej życia, widziałem świat rozpadać się w tragedii spowodowanej technologią.
+
+Musiała być wściekła.
+
+Musiała być skonsumowana tęsknotą, agonią, smutkiem i rozpaczą.
+
+Jak ja.
+
+Wszystkie emocje Dongbaek wypchnęły teraz przez ciało, rozkwitając w masę płatków.
+
+Ahh. Czy zatrzymujesz się w końcu, Dongbaek?
+
+Dopiero po stworzeniu idealnej ruiny, gdzie nie pozostaje żadna technologia...
+
+Eflorescujesz w końcu bujny pejzaż naszego rodzinnego miasta własnym ciałem.
+
+Widzę, teraz widzę.
+
+Powód, dla którego rozkwitłaś, siewając nasiona nostalgii, był to, by skłonić serce ku naszemu nowemu początkowi.
+
+Dongbaek... Fajerwerki, które kochałaś, są teraz odtwarzane na glebie, gdy zdołujesz rozkwitać pąki.
+
+...Zaiste, nie dziwota, że tak je pokochałaś.
 
 **Części (anatomia):**
 
@@ -1743,6 +1889,7 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 10 (+0,3 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1804,6 +1951,7 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 15 (+0,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1841,6 +1989,7 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 2                                                                          |
 | HP                | 34 (+1,17 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -1886,6 +2035,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                    |
 | Poziom            | 2                                                                          |
 | HP                | 46 (+1,59 za poziom)                                                       |
 | Szybkość          | 1–2                                                                        |
@@ -1931,6 +2081,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 3                                                                       |
 | HP                | 48 (+1,66 za poziom)                                                    |
 | Szybkość          | 2–5                                                                     |
@@ -1982,6 +2133,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                 |
 | Poziom            | 3                                                                       |
 | HP                | 52 (+1,79 za poziom)                                                    |
 | Szybkość          | 2–6                                                                     |
@@ -2043,6 +2195,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------- |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                           |
 | Poziom            | 2                                                                                                  |
 | HP                | 50 (+1,72 za poziom)                                                                               |
 | Szybkość          | 1–3                                                                                                |
@@ -2094,6 +2247,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                               |
 | Poziom            | 2                                                                                                      |
 | HP                | 36 (+1,24 za poziom)                                                                                   |
 | Szybkość          | 3–5                                                                                                    |
@@ -2153,6 +2307,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                |
 | Poziom            | 3                                                                      |
 | HP                | 60 (+2,07 za poziom)                                                   |
 | Szybkość          | 2–6                                                                    |
@@ -2197,6 +2352,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                                                |
 | ------------ | ---------------------------------------------------------------------- |
+| Cechy        | K Corp.                                                                |
 | Poziom       | 3                                                                      |
 | HP           | 74 (+2,55 za poziom)                                                   |
 | Szybkość     | 1–5                                                                    |
@@ -2258,12 +2414,32 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-01 · Peccatulum Gulae*
+
+**Wpis 1**
+
+Zdarzyło się, gdy przechodziłem przez dżunglę.  
+To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
+Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
+Na przykład... Tamten kwiat.  
+Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
+To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
+Ale te „rośliny” były jak stado wściekłych bestii.  
+Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
+Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
+A jednak te chude łodygi łakomie szukały brakującej żywności.  
+Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
+Cóż za dziwna istota to była.
 
 **Części (anatomia):**
 
@@ -2464,12 +2640,91 @@ Do tego mina nietęga, jakby z wyczerpania.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 500 (+25,88 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*F-01-11-12 · Wróżkowy Dżentelmen*
+
+**Wpis 1**
+
+Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?
+
+Eh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.
+
+Jeśli pytacie, czemu znam to w takim szczególe~
+
+...Bo zostałam włożona do tamtej ohydnej mordy jego.
+
+Znaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?
+
+Śmierdziało tak źle… Ugh, tak to nienawidzę.
+
+Oh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.
+
+Był tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.
+
+Tak czy inaczej, czuło się naprawdę dziwnie.
+
+→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.
+
+→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)
+
+→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.
+
+**Wpis 2**
+
+Grr... Ten gość naprawdę mnie wkurza.
+
+Nie wiem, czy to chwiejne ciało, ale każdy ruch jego czuje się tak irytująco! Zwłaszcza gdy unika moich ataków.
+
+Tak samo jak radzenie sobie z dręczycielami na ulicach jako dziecko. Wiesz, jak śmieją się do ciebie „Haha, nie umiesz nawet trafić?”. To jest dokładnie jak tamto...
+
+Hngh... Chyba naprawdę się zestresowałam. Czuję się trochę zawrotnie, także...
+
+Zatrzymam się tu na razie. Przepraszam, Dante~
+
+→ Czy ona jest pijana?
+
+→ Niemożliwe. Nie było sytuacji, w której alkohol mógłby być spożyty.
+
+→ ...Właśnie! G-Gdy walczyliśmy z anomalią, czy nie rozbiła jakiegoś wielkiego kubka czy czegoś takiego? Myślę, że jest taka od tamtej pory...
+
+→ Ah. Teraz, gdy o tym mówisz, pamiętam, że gruby zmykał przed jej toporem i sprawiał, że rozbijała się o szklaną czarę.
+
+**Wpis 3**
+
+Przepraszam~ Byłam trochę nieuporządkowana z moim ostatnim dziennikiem.
+
+Spytałam Fau, czy mogę wymazać go i napisać nowy, ale powiedziała, że absolutnie nie mogę. Czyż nie jest złośliwa?
+
+Tak czy inaczej... Pomogło to rozgryźć pewne rzeczy, więc mam nadzieję, że pokażecie jakąś wyrozumiałość.
+
+Oto co mogę powiedzieć na pewno: te kawałki galarety, które lecą dookoła, gdy walczymy, podnoszą nasze morale.
+
+I, uniesienie staje się potężniejsze, gdy bitwa trwa.
+
+Gdy ktoś, czyje morale jest na najwyższym... Znaczy, jak MAX! Najwyższym z najwyższych... rozbije szklankę trunku~
+
+Bingo! Ta osoba robi się super pijana od razu!
+
+Gdy ktoś zrobił się pijany, jego ataki stawały się słabsze i pudłowały dużo łatwiej.
+
+I tu haczyk~ Galaretowaty grubasek zjadł kiedyś jednego z naszych pijanych kumpli, prawda? Wtedy nagle zrobił się dziwny i potykał się!
+
+Wykorzystaliśmy sposobność i zmiataliśmy go z podłogi~~
+
+Widzisz, byłam super pomocna!
+
+→ Gdybyś była tylko trochę szybsza w pojmowaniu, na pewno byś była.
+
+→ W takich chwilach trzeba po prostu powiedzieć tak…
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2593,6 +2848,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 10 (+0,03 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -2693,12 +2949,83 @@ Po chwili przestrzeń się rozmyła, a regał zniknął.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 517 (+21,4 za poziom) |
 | Sloty akcji | start: 3 · maks. 5    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-04-11-20 · Aby Nikt Nie Płakał*
+
+**Wpis 1**
+
+Cóż... To wygląda jak upiornie wyglądający klocek drewna.
+
+Ma krew po całym... i papiery, także.
+
+Nie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.
+
+...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.
+
+Ten klocek drewna, ta rzecz się rusza.
+
+Przysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.
+
+Ataki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.
+
+Czuje się, jakby jeden cios mógł pęknąć kość czy dwie.
+
+...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.
+
+**Wpis 2**
+
+Kor, czemu jest tak piekielnie lepiące... (Substancja zdająca się być żółtym klejem jest rozmazana wokół tej części.)
+
+Założę się, że ten szmatarowicz rozlewał ulotki w Zakamarkach na żywot, gdyby był człowiekiem... nic poza tym przez lata, ręczę ci.
+
+Przykleił kilka talizmanów na moje ciało, zanim zdołałam spostrzec. Cholera...
+
+Nie jestem pewna, czy to te upiorne kawałki papieru mnie wkurzały, ale czuło się trochę, jakby kij działał lepiej. Cokolwiek było, nie czuło się jak zła rzecz.
+
+O, i talizmany na jej ciele przeniosły się na mój kij, także. Nie wiem, jak to działa, ale... Chyba owinęły się wokół niego.
+
+Tak czy inaczej, ta rzecz tym bardziej mnie wkurza, im bardziej ją biję. Niektóre rodzaje stresu trzeba ulżyć bicie rzeczy, ale to nie pomaga.
+
+→ To coś, co mógłby powiedzieć jedynie rzezimieszek. Naprawdę jesteś szorstka.
+
+→...Hę? Jak on powstrzymuje swój gniew, gdy tamten komentarz jest wprost wyżej?
+
+→ Faust celowo powstrzymała go od patrzenia na to. Byłoby to marnowaniem, by wypełnić przestrzeń bezużytecznymi informacjami.
+
+→ Oto nasz mądry kumpel.
+
+→ Tak btw... Chyba czułam się silniejsza z większą ilością talizmanów na mnie, także. Nawet jeśli nie denerwowały mnie ani nie sprawiały, że czułam niczego.
+
+→ W takim razie... Talizmany same w sobie mogą mieć jakiś efekt. Co powiemy na próbowanie przyklejenia ich wielu celowo?
+
+**Wpis 3**
+
+Cholera, czemu każecie mi pisać to osobno?
+
+Mogłam po prostu pisać dalej tam, gdzie pisałam, wiesz... Co to za szczególne traktowanie? Irytuje mnie.
+
+Nieważne, czuję się świetnie, zamieniając ten klocek drewna w stos opału, więc tym razem to odpuść.
+
+Próbowaliśmy dostać mnóstwo talizmanów na nas, jak sugerował któryś z nas... ale zbyt dużo talizmanów w rzeczywistości nas obciążało. Jest dziwnie męczące, jak powiedzieli inni.
+
+Zamiast tego... Ten klocek drewna czasem stawia wartę zamiast atakować, widzisz...?
+
+Mały chłopak wymachnął wtedy halabardą, i talizmany na tej broni zostały wciągnięte do klocka drewna.
+
+Potem zmienił się w purpurę...
+
+Heh, wtedy to pojęłam. Nie mógł nic zrobić, gdy trzymaliśmy papier na nim, więc zamieniliśmy go w zwykły opał.
+
+→ Korekta: anomalia wróciła do swej jajowatej postaci. Żadne eksperymentalne działania, jak rzeczywiste zamienianie się w stos opału lub podpalanie go, nie miały miejsca.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2806,12 +3133,30 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -2875,12 +3220,31 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+Przypominał skałę.  
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
+Lewitował w powietrzu i pozostawał nieruchomy.  
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
+Możliwe, że ten kamyczek jest żywy.  
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
+Być może była to po prostu kwestia lenistwa.  
+Leniwe było sądzić, że nie może być tym, co sądziło być.  
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
+I to samo wolno rzec o mnie.
 
 **Części (anatomia):**
 
@@ -2918,12 +3282,81 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 369 (+15,28 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-02-11-03 · Włóczęga Lis*
+
+**Wpis 1**
+
+Hmm... Jak to ubrać...
+
+Moje pierwsze wrażenie o niej było, żałosne... i nędzne.
+
+Wyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.
+
+Na jej ciele... stare parasole były wpięte. Nie jeden, kilka.
+
+Nie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.
+
+Zastanawiam się, czemu uchwyty parasoli były wpięte w nią.
+
+Zdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.
+
+...Mm, zatrzymam się tu na razie...
+
+**Wpis 2**
+
+Im więcej parasoli otwartych, tym gwałtowniejszy zdaje się być lis.
+
+W szczególności... czasem nic nie robi i czeka, ale atak, który nadejdzie potem, był zwłaszcza potężny.
+
+...Hę.
+
+Lis... czasem płacze.
+
+Patrząc w niebo, wyjąc długo... jakby obnażała jakiś smutek na niebo.
+
+Nie tak, że rozmawiałem z nią, ani nic z niej poznałem cokolwiek o jej przeszłości, ale... za każdym razem, gdy słyszę ten dźwięk, moje serce tak mocno boli.
+
+Robi się jeszcze gorzej, gdy łamię jeden z parasoli na jej ciele... Jak moje własne serce się łamie...
+
+Tak się czuje.
+
+→ Sinclair, to, czego doświadczasz, to prosta utrata rozumu podczas walki. Nie pozwól, by anomalia wpłynęła na ciebie.
+
+→ Ale... lis czuje się inaczej niż anomalie, z którymi walczyliśmy... Jestem pewien, że nie była zawsze wroga…
+
+→ Nie odnoś się do niej jako lis albo pies. To nic więcej niż anomalia. Nie wolno ci jej mylić ze zwierzęciem, które można znaleźć w Mieście.
+
+→ Zbieraj się, myślisz, że ta podróbka wróżki z grubym galaretowym tułowiem była łatwiejsza do opanowania? Wszystko, co musimy robić, to walczyć i spać, gdy nam każą. Skończysz martwy, starając się troszczyć o bzdury!
+
+**Wpis 3**
+
+Ah... W końcu to pojąłem.
+
+Lis gniewał się na tych, którzy rzucają jej jedynie bezsensowną uwagę, po czym odchodzą.
+
+Patrząc na nędzną, porzuconą rzecz na ulicy i dając jej nic oprócz parasola...
+
+Ludzie, którzy dawali jej taką marną troskę i myśleli o sobie jako łaskawych dobroczyńcach, karmiąc własne ego...
+
+O tym lis był smutny i gniewna.
+
+Ja, ja rozumiem, skąd to się bierze…
+
+Musimy zabrać zużyte parasole na tamtym biednym dziecku, i sami ją objąć. My-
+
+→ Tu nie było wyboru. Zdawało się, że to coś, z czego mógł się otrząsnąć dopiero po śmierci. (Na dzienniku widać ślady krwi.)
+
+→ Choć metoda była raczej skrajna... Na pewno nie był to stan, który dałoby się rozwiązać w krótkim czasie inaczej.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3031,6 +3464,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 38 (+1,33 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3176,6 +3610,7 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 | Parametr          | Wartość                                                                                                |
 | ----------------- | ------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                                                               |
 | Poziom            | 2                                                                                                      |
 | HP                | 135 (+4,66 za poziom)                                                                                  |
 | Szybkość          | 3–5                                                                                                    |
@@ -3251,12 +3686,89 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 469 (+21,01 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-02-11-04 · Skolopendra Porażająca*
+
+**Wpis 1**
+
+Tak... Ta stonogopodobna rzecz, co?
+
+Tak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.
+
+Ah, cóż… Chyba takimi są anomalie.
+
+Dobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.
+
+Oczy były czerwone… i mignęły czasem.
+
+Czasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.
+
+→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.
+
+→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.
+
+→ No miały, co?
+
+→ Są nogate węże.
+
+→ O, ja też je widziałem.
+
+→ ...Czy jestem jedynym dziwakiem?
+
+→ Jesteś taki zabawny, kochanie~
+
+**Wpis 2**
+
+Haah... Elektryfikacja nie była tym, o czym powinniśmy się martwić.
+
+Opisałem ją jako noszącą jakiś stalowy pancerz, nieprawdaż? Muszę skorygować; raczej niż pancerz, była bardziej jak... ostrza zaostrzone ze wszystkich stron okrywające jej ciało.
+
+Wyobraź sobie, że dźga, odpycha... nawet owija się wokół nas takim ciałem. Wyrządziła Grzesznikom krzywdę.
+
+Wszyscy krwawiliśmy do sucha, walcząc...
+
+To nie znaczy, że elektryczność nie miała z tym nic. Wyglądało na to, że musiała przerwać wszystko, co robiła, i zwinąć się w spiralę, by nas porazić.
+
+Nie dziwota, że tak było, gdy pierwszy raz się z nią zmierzyliśmy...
+
+Cóż, chyba to znaczy, że ma jedną wyraźną słabość.
+
+Gdy jej głowa została rozbita, nie mogła już zwinąć się w spiralę... To musi znaczyć, koniec elektryfikacji, co?
+
+→ Wybaczam, Gregor. Ufałam ci i pędziłaś naprzód tylko po to, by zostać zpieczoną na węgiel. Co masz do powiedzenia w tej sprawie?
+
+→ Mogę zaświadczyć. Jej przebarwione włosy przypominały zepsute brokuły. Nie jadłbym takiej rzeczy jak pomarańczowe brokuły nawet w bitwie.
+
+→ ...Jeśli masz problem z moimi włosami, powiedz to wprost.
+
+→ W-Whoa, spokojnie... Ochłoń. Patrz, przepraszam za to, co się stało... Kto mógł pomyśleć, że rozbicie głowy sprawi, że elektryczność popłynie przez całe jej ciało?
+
+**Wpis 3**
+
+Czy wiesz...? Najwyraźniej nerwy stonóg pozostają aktywne i szaleją przez dobry czas nawet po zatrzymaniu bicia serca.
+
+Ta jest taka sama.
+
+Zdaje się być jakimś ostatnim zmaganiem... Opuściliśmy czujność, ale wtedy bogaty kumpel zginął.
+
+Faust powiedziała: „Skoro nerwy są aktywowane elektrycznymi bodźcami, to może być problem elektryczny.”
+
+Cóż... Dodała, że „Choć nie ma gwarancji, że taka logika nadal obowiązuje z anomaliami.” Lecz ja się z nią tam nie zgadzam.
+
+Gdy rozbiliśmy jej głowę ostatnim razem, spostrzegłem coś... Przynajmniej ten gość musi podążać za pewnymi prawami, które mają sens. Już widzieliśmy zwarcia i prądy elektryczne z nią działać, prawda?
+
+Jeśli tak... Gdy poczekamy, aż wyczerpie moc... Zejdzie sama.
+
+Sprawdź, czy mam rację, co?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3487,6 +3999,7 @@ Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | T Corp.                                                                |
 | Poziom            | 3                                                                      |
 | HP                | 86 (+2,97 za poziom)                                                   |
 | Szybkość          | 2–6                                                                    |
@@ -3589,12 +4102,51 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 | Parametr    | Wartość                 |
 | ----------- | ----------------------- |
+| Cechy       | K Corp.                 |
 | Poziom      | 6                       |
 | HP          | 1105 (+57,14 za poziom) |
 | Sloty akcji | start: 5 · maks. 5      |
 | Odporności  | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-01 · Dongrang, Który Wszystkiemu Przeczy*
+
+**Wpis 1**
+
+Dongrang był życzliwy zwierzętom.
+
+W domu opiekował się zranionymi i chorującymi stworzeniami. Ta cielęca... ta żółta była jednym z takich zwierząt.
+
+Zawsze, gdy odwiedzałem dom Dongranga, wstawał z miejsca, gdzie pielęgnował cielę. Pamiętam drążenie go żartobliwie, że może spał w oborze zamiast w pokoju.
+
+Powiedział mi, że żółte cielę urodziło się słabe. Z tego powodu, było porzucone przez własną matkę, tak słyszałem.
+
+Gdy jeden przyjaciel zapytał, po co opiekuje się cielęciem... odrzucał pytanie, mówiąc, że cielę jest urocze.
+
+Nie zmienił się po tym, jak przenieśliśmy się na tereny T Corp. Chętnie podnosił głodujące zwierzęta z ulic, by je wychować.
+
+Myślałem, że być może przypominał sobie cielę, które zostawił w rodzinnym mieście, choć nie powiedziałem tego głośno.
+
+Jednakże, gdy technologie w Lidze zaczęły być oceniane za wartość materialną, zmieniał się po trochu.
+
+Podczas gdy szklane okno brata Young-jiego przyciągało uwagę ludzi w wyższych echelonach i publiczności, a ja przedstawiłem moje lustro... Wartość dzieł Dongranga nie była uważana za tak wysoką. Musiało to zniechęcić wspólki.
+
+Gdy T Corp. przyszło do nas po naszą technologię, wynalazek Dongranga został wyrzucony do koncepcyjnej piecyzarni jako środek oszukiwania chciwych gości...
+
+Mogę jedynie myśleć, że ogień sparzył jego serce jeszcze dzikiej w tamtym momencie.
+
+Po rozproszeniu Ligi Dongrang stał się badaczem pracującym na zazdrosnym stanowisku, zajmującym się sprawami życia, jak zawsze pragnął.
+
+Niestety...
+
+Nie widzę już niewinnego spojrzenia ku życiu w jego oczach.
+
+W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod myślami o swojej technologii idącej za drugą...
+
+...Obawiam się, że mógł stracić trop, gdzie iść.
 
 **Części (anatomia):**
 
@@ -3644,6 +4196,7 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 60 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3685,6 +4238,7 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 16 (+0,55 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3723,6 +4277,7 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | K Corp.                                        |
 | Poziom       | 6                                              |
 | HP           | 745 (+38,53 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -3734,6 +4289,38 @@ Zabraliśmy gałąź, która została w jego miejscu.
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozkwitłe E.G.O::Rządca*
+
+**Wpis 1**
+
+Po wyrzuceniu na wiatr, zdaje się, że ma teraz wyraźnie ustanowioną drogę przed sobą.
+
+Nie widzę już Dongranga, który ukrywał chwiejne oczy zwykłym uśmiechem.
+
+Widzę teraz mężczyznę maszerującego naprzód i prosto... ku zawłaszczeniu swej chwały i mocy.
+
+Długo by rozmyślał o tym.
+
+Między życiem owocności umysłu zrodzonej z opieki nad istotami żywymi, a życiem obżarstwa, gdzie może uciec cieniami Ligi i znaleźć uznanie dla własnej roboty.
+
+Dongrang zdaje się wybrać tę drugą. Czyniąc to, musiał stanąć twarzą w twarz z żółtym cielęciem, które dławiło jego serce w umyśle... i zabić je.
+
+Odkąd opuścił rodzinną wieś i cielę, zdawał się być głodny zawsze.
+
+Głód uznania, nieustanne ważenie tego, co zostawił i tego, co ma teraz, i nieważkość jego części.
+
+Dongrang... znalazł sposób, by prowadzić siebie naprzód przez garb jęczmienia, kończąc ten okres głodu i wymiatając to, co parę ziaren ryżu pozostało mu do gryzienia.
+
+I teraz, zdaje się zamierzać zabić mnie jako swój pierwszy ruch.
+
+Usuwanie najbliższego cienia przeszłości przed swoimi oczami.
+
+Dongrang kroczy ku mnie, krok po kroku...
+
+I za każdym razem, gdy jego stopa dotyka ziemi, pejzaże wszystkiego zapadającego na choroby i będącego poświęcanym unoszą się przed moimi oczami.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3933,6 +4520,7 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 60 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -3975,6 +4563,7 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 20 (+0,05 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |

@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo VI: Wiosenne szlify — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-19`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Si                                  |
 | Poziom            | —                                                                          |
 | HP                | 52 (+1,79 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -64,6 +65,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Si                                  |
 | Poziom            | —                                                                          |
 | HP                | 52 (+1,79 za poziom)                                                       |
 | Szybkość          | 2–5                                                                        |
@@ -114,6 +116,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Wataha Heishou, Wataha Heishou - Gałąź Si                                 |
 | Poziom            | —                                                                         |
 | HP                | 76 (+2,63 za poziom)                                                      |
 | Szybkość          | 3–5                                                                       |
@@ -173,14 +176,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Poziom       | —                                              |
-| HP           | 816 (+28,14 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rumak bez Uzdy                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                                                                |
+| ------------ | -------------------------------------------------------------------------------------- |
+| Cechy        | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Poziom       | —                                                                                      |
+| HP           | 816 (+28,14 za poziom)                                                                 |
+| Sloty akcji  | start: 7 · maks. 7                                                                     |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
+| Typ paniki   | Rumak bez Uzdy                                                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                                                                  |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: Maks. Szybkość +1, zyskaj 2 [Wzrost Poziomu Ataku] i 2 [Wrażliwość]
@@ -276,6 +280,7 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 200 (+14,5 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -367,6 +372,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 810 (+31,44 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
@@ -464,6 +470,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
 | Poziom       | —                                              |
 | HP           | 52 (+1,79 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -524,6 +531,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
 | Poziom       | —                                              |
 | HP           | 52 (+1,79 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |
@@ -584,6 +592,7 @@ Szybkość w następnej turze jest ustalona na 10
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
 | Poziom       | —                                              |
 | HP           | 76 (+2,63 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 2                             |

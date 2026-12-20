@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo VII: Pamięć doświadczeń — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-27`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -25,6 +26,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*LU-14-37 · Zjawisko Błysku*
+
+**Wpis 1**
+
+- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+
+- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+
+- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+
+- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+
+- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+
+- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+
+- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+
+- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+
+- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+
+- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
 
 **Części (anatomia):**
 
@@ -80,6 +107,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -91,6 +119,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*LU-14-37 · Zjawisko Błysku*
+
+**Wpis 1**
+
+- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+
+- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+
+- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+
+- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+
+- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+
+- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+
+- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+
+- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+
+- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+
+- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
 
 **Części (anatomia):**
 
@@ -168,6 +222,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -230,6 +285,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -302,6 +358,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
 | Poziom       | 60                                             |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -313,6 +370,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*LU-14-37 · Zjawisko Błysku*
+
+**Wpis 1**
+
+- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+
+- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+
+- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+
+- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+
+- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+
+- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+
+- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+
+- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+
+- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+
+- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
 
 **Części (anatomia):**
 
@@ -434,6 +517,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -501,6 +585,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Fikserzy                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -568,9 +653,36 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | 60                    |
 | HP         | 150 (+5 za poziom)    |
 | Odporności | wszystkie ×1 (Zwykła) |
+
+##### Dziennik obserwacji
+
+*LU-14-37 · Zjawisko Błysku*
+
+**Wpis 1**
+
+- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+
+- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+
+- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+
+- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+
+- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+
+- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+
+- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+
+- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+
+- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+
+- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
 
 **Części (anatomia):**
 
@@ -599,6 +711,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -662,6 +775,7 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | N Corp., Les Clous                             |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
@@ -794,6 +908,7 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 | Parametr          | Wartość                                                                                                                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Ród Ostrza                                                                                                                  |
 | Poziom            | —                                                                                                                                     |
 | HP                | 90 (+2,41 za poziom)                                                                                                                  |
 | Szybkość          | 1–4                                                                                                                                   |
@@ -1366,6 +1481,7 @@ Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
 | Poziom       | 60                                             |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 9 · maks. 9                             |
@@ -1377,6 +1493,32 @@ Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*LU-14-37 · Zjawisko Błysku*
+
+**Wpis 1**
+
+- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+
+- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+
+- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+
+- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+
+- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+
+- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+
+- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+
+- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+
+- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+
+- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
 
 **Części (anatomia):**
 

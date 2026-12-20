@@ -1,6 +1,6 @@
 # Limbus Company — Canto VI: Rozdarty — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VI · część 1 (`a1c6p1`)
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                    |
 | Poziom            | 2                                                                         |
 | HP                | 76 (+2,62 za poziom)                                                      |
 | Szybkość          | 1–2                                                                       |
@@ -56,6 +57,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                    |
 | Poziom            | 2                                                                         |
 | HP                | 51 (+1,76 za poziom)                                                      |
 | Szybkość          | 1–3                                                                       |
@@ -108,6 +110,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 63 (+2,17 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -154,6 +157,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 63 (+2,17 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -204,6 +208,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                |
 | Poziom            | 2                                                                          |
 | HP                | 77 (+2,66 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -252,6 +257,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                |
 | Poziom            | 2                                                                          |
 | HP                | 77 (+2,66 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -306,6 +312,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                     |
 | ----------------- | --------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                 |
 | Poziom            | 2                                                                           |
 | HP                | 267 (+9,21 za poziom)                                                       |
 | Szybkość          | 3–5                                                                         |
@@ -367,6 +374,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                                                                             |
 | Poziom            | 2                                                                                                                                                  |
 | HP                | 74 (+2,55 za poziom)                                                                                                                               |
 | Szybkość          | 2–4                                                                                                                                                |
@@ -415,6 +423,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                                                                                            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                                                                             |
 | Poziom            | 2                                                                                                                                                  |
 | HP                | 74 (+2,55 za poziom)                                                                                                                               |
 | Szybkość          | 2–4                                                                                                                                                |
@@ -479,6 +488,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                   |
 | Poziom            | 2                                                                       |
 | HP                | 62 (+2,14 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -526,6 +536,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                   |
 | Poziom            | 2                                                                       |
 | HP                | 62 (+2,14 za poziom)                                                    |
 | Szybkość          | 3–5                                                                     |
@@ -573,6 +584,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Fikserzy, Ród Edgarów                                                    |
 | Poziom            | 2                                                                        |
 | HP                | 92 (+3,17 za poziom)                                                     |
 | Szybkość          | 3–5                                                                      |
@@ -627,6 +639,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                   |
 | Poziom            | 2                                                                       |
 | HP                | 92 (+3,17 za poziom)                                                    |
 | Szybkość          | 4–5                                                                     |
@@ -674,6 +687,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                   |
 | Poziom            | 2                                                                       |
 | HP                | 92 (+3,17 za poziom)                                                    |
 | Szybkość          | 4–5                                                                     |
@@ -721,6 +735,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Fikserzy, Ród Edgarów                                                    |
 | Poziom            | 2                                                                        |
 | HP                | 138 (+4,76 za poziom)                                                    |
 | Szybkość          | 5–6                                                                      |
@@ -793,12 +808,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 65 (+2,25 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -832,12 +865,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,02 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -871,12 +922,26 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 65 (+2,7 za poziom)   |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-11-02 · Peccatulum Luxuriae*
+
+**Wpis 1**
+
+Te wyglądają jak ohydne bryły ciała...  
+Ma odrażającą mordę z przodu... Na początku myślałam, że to język, ale to, co było wewnątrz tamtej mordy, była ręka.  
+Ręka, wykonana z dwóch skręconych ramion owiniętych wokół siebie. Widziałam, jak oko w środku wpatrywało się we mnie.  
+Jakby to było za mało, wyglądała na gorliwą, by pożreć mnie i odżywić swoje ciało.  
+Choć nie mogłam jej usłyszeć, mogłam wiedzieć.  
+...To nie był pierwszy raz, gdy widziałam taki wzrok.
 
 **Części (anatomia):**
 
@@ -910,6 +975,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -967,12 +1033,32 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,46 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-01 · Peccatulum Gulae*
+
+**Wpis 1**
+
+Zdarzyło się, gdy przechodziłem przez dżunglę.  
+To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
+Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
+Na przykład... Tamten kwiat.  
+Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
+To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
+Ale te „rośliny” były jak stado wściekłych bestii.  
+Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
+Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
+A jednak te chude łodygi łakomie szukały brakującej żywności.  
+Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
+Cóż za dziwna istota to była.
 
 **Części (anatomia):**
 
@@ -1006,12 +1092,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 65 (+2,25 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-11-01 · Peccatulum Superbiae*
+
+**Wpis 1**
+
+Koło często było symbolem postępu technologicznego.  
+Reprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.  
+Jednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.  
+Być może dlatego duma przybiera postać koła.  
+Stalowe kółko nigdy nie zdaje się przestać się obracać.  
+Nie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.  
+Bo ono może się toczyć…  
+Podczas gdy inne nie mogą.
 
 **Części (anatomia):**
 
@@ -1045,10 +1147,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 52 (+1,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Gulae?*
+
+**Wpis 1**
+
+Wygląda na to, że zakwitł trochę bardziej niż przedtem, nieprawdaż? Jest trochę bardziej zielonkawy.
+
+Pamiętam go całkowicie wysuszonym, jakby miał przywiędkać… Nie to, by stał się piękniejszy dla oka.
+
+Teraz ma trzy kwiatowe głowy i łodygi wyciągnięte niczym kończyny. Chyba widziałam też ogon… Patrzenie na niego stało się tylko bardziej niepokojące.
+
+Może pożarł człowieka albo coś. Ma mnóstwo krwi na ostrych i strasznych zębach, które przypominają mi suma…
+
+Właściwie, nieważne. Jest w tych rzeczach coś dziwnego.
+
+Potwór chwyciła nas korzeniami… łodygami… czy czymś tam… jak ramionami.
+
+I natychmiast pożarła nas jak głodna bestia.
+
+Ale… po tym, jak nas pożarła, natychmiast nas wyplula, jakby posmakowała czegoś odrażającego. Przypuszczam, że nie jadła nas dla składników odżywczych. Nie że mogła, skoro nie widziałam żadnych przewodów pokarmowych ani innych organów do tego celu.
+
+Ale wciąż próbowała i próbowała… wcisnąć coś do swoich paszcz.
+
+Nie dlatego, że jest głodna, nie dlatego, że potrzebuje składników…
+
+Świadoma, że jej żołądek, jeśli w ogóle istnieje, nie da się wypełnić.
+
+Może ostatecznie temu potworowi wcale nie trzeba jeść.
+
+Może wszystko sprowadza się do pragnienia pożerania. I to ma wszystko.
+
+Jak ja sama, jeszcze niedawno.
+
+→ Nadal pamiętasz to, co ona mówiła?  
+→ Cóż… Wątpię, bym kiedykolwiek zapomniał, co ten skurwysyn mówił, ale to wszystko. Mogę czasem rozglądać się za sobą na żeglarską drogę… ale nie zamierzam wracać.
 
 **Części (anatomia):**
 
@@ -1096,10 +1236,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae?
 
-*Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1151,12 +1292,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,7 za poziom)   |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+Przypominał skałę.  
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
+Lewitował w powietrzu i pozostawał nieruchomy.  
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
+Możliwe, że ten kamyczek jest żywy.  
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
+Być może była to po prostu kwestia lenistwa.  
+Leniwe było sądzić, że nie może być tym, co sądziło być.  
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
+I to samo wolno rzec o mnie.
 
 **Części (anatomia):**
 
@@ -1190,10 +1350,58 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 83 (+2,86 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Pigritiae?*
+
+**Wpis 1**
+
+Z tego, co przypominało skałę, sączyły się czerwone rzeczy.
+
+Ich natura nie dała się określić; mogą to być żyły, wiązki mięśni lub cokolwiek innego, co niesie krew. Dlatego najidealniejszą nazwą płynu będzie na razie „czerwone rzeczy”.
+
+Z każdym ruchem cztery mniejsze głazy trzymane przez czerwone rzeczy chwiały się chwiejnie.
+
+Wciąż obraca gałką oczną, lecz nic zdaje się być w stanie nią poruszyć; nawet ciałem już w nas nie uderza.
+
+Zamiast tego jedynie wymachuje tym, co trzyma w uchwycie.
+
+Choć często smaga dwoma lub tak z trzymanych, od czasu do czasu wymachuje wszystkimi czterema głazami naraz.
+
+Skoro owe liczby muszą wynikać z jego własnych świadomych decyzji… uważam to za istotę żywą.
+
+Inaczej mówiąc, i ja również nadal jestem żywy.
+
+Jedynie żałuję, że skała już nie lewituje.
+
+To dość cudowne, że tak cienka rzecz może znosić ciężar tak ciężkiego głazu… Lecz skoro przyczepiona jest do ziemi, oczywistą prawdą jest, że nie wolno już mówić o stanie lewitacji.
+
+To, co lewitowało, choć pozbawione skrzydeł, spadło na ziemię.
+
+A skała kołysze się tam i sam, skuta w kołyszącej się czerwonej rzeczy, bez wolności, którą mogłaby mianować własną.
+
+Choć jej postać się zmieniła, jej natura pozostaje taka: jest leniwą istotą żywą.
+
+A jednak wolno też rzec, że taka stanowcza odporność na zmianę sama może być formą gorliwości.
+
+Co się zmienia — jest leniwe, lecz co się nie zmienia — nie jest leniwe.
+
+Jakaż dziwna sofistyka.
+
+Tyle mam do podania.
+
+→ N.Z.W.O.T.O.S.O.Z.  
+→ No dawaj, stary. Nawet niezrozumiała laska nie pojmie, o ty w ogóle mówisz. Pisz kiedyś normalnie, co?  
+→ Sądzę, że zapis ten utkany był w nadzwyczaj jasnej niezaprzeczalności…  
+→ Jas— niezaprzecz— Ehh. No dawaj, Yi Sang. W tym momencie robisz to specjalnie, co nie? Ty?
+
+→ … Nie mam więcej do podania.
 
 **Części (anatomia):**
 
@@ -1243,6 +1451,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Palce, Serdeczny Palec, Szkoła Pointylizmu                               |
 | Poziom            | 2                                                                        |
 | HP                | 60 (+2,07 za poziom)                                                     |
 | Szybkość          | 1–4                                                                      |
@@ -1290,6 +1499,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Palce, Serdeczny Palec, Szkoła Pointylizmu                               |
 | Poziom            | 2                                                                        |
 | HP                | 60 (+2,07 za poziom)                                                     |
 | Szybkość          | 1–4                                                                      |
@@ -1359,6 +1569,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
 | Poziom       | 2                                              |
 | HP           | 238 (+8,22 za poziom)                          |
 | Sloty akcji  | start: 4 · maks. 4                             |
@@ -1426,6 +1637,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
 | Poziom       | 2                                              |
 | HP           | 72 (+2,47 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1485,6 +1697,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
 | Poziom       | 2                                              |
 | HP           | 72 (+2,47 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1556,6 +1769,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Wuthering Heights                                                         |
 | Poziom            | 2                                                                         |
 | HP                | 355 (+12,24 za poziom)                                                    |
 | Szybkość          | 2–5                                                                       |
@@ -1616,6 +1830,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 835 (+28,79 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
@@ -1628,6 +1843,50 @@ Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 **Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
 Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Hindley, Lamentujący Ograbiony*
+
+**Wpis 1**
+
+Nigdy nie zaznałem tu, w dworku, ani mgnienia zadowolenia, lecz… dopóki pan Earnshaw żył… przynajmniej żyłem jak człowiek.
+
+Nawet wtedy Hindley nieustannie szukał sposobności, by mnie katować, lecz… pan Earnshaw zawsze unosił laskę i wlecykł Hindleya do jego pokoju.
+
+No właśnie. Pan Earnshaw mnie faworyzował. Miałem jego uczucie.
+
+To samo uczucie, które trafiłoby do Hindleya, gdybym mnie tu nie było.
+
+Nadal byłem biednym dzieciakiem bez niczego na imieniu, lecz… dla tego chamstwa to uczucie było najważniejsze.
+
+Drogie procedury ulepszania ciała, odziedziczony majątek, wszyscy Butlerzy, którzy mieli mu służyć… żadna z tych rzeczy nie znaczyła więcej niż ojcowska miłość.
+
+Wiedziałem o tym. Już jako chłopiec miałem nosa do takich rzeczy.
+
+Dlatego ilekroć Hindley prowokował mnie moją więzią z Catherine, odpowiadałem mu jego tęsknotą za ojcowską miłością.
+
+… To była jedyna droga, bym mógł zaprzeczyć prawdzie, że przynajmniej w tym dworku stoję niżej od niego.
+
+To musiało być około tamtego czasu, gdy zaczął zrzucać na mnie każdą swoją nieszczęśliwą przygodę.
+
+To, że nigdy nie dostał tamtego skrzypiec. To, że ojciec przestał przyjmować jego poranne ukłony.
+
+Może… nawet gdy przegrał dworek w karty, gdy odkrył, że Catherine nie zostawiła mu w testamencie nic… być może winą obarczył wciąż mnie.
+
+No właśnie. Może tak robił.
+
+Coś było nie tak, gdy zaczął tak śmiało do mnie gadać, nawet nie zdając sobie sprawy, w jaką breję się zmienił.
+
+Teraz… wygląda na to, że ten łobuz sam siebie prowadzi wprost do piekła.
+
+Napina ciało, macha groźnie szponami gdzie popadnie… ale widzę na wylot tę fasadę.
+
+Widzę biednego, porzuconego psa. Porzuconego przez pana Earnshawa, wyrzuconego z Wuthering Heights.
+
+Część mnie uważa go za żałosnego… ale czuję też trochę litości…
+
+Cóż, wszystkie te rozmyślania na nic. Najpierw wyzwólmy go z jego nędzy.
 
 **Części (anatomia):**
 
@@ -1714,6 +1973,7 @@ przybiera nowy wzorzec
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Dead Rabbits                         |
 | Poziom       | 2                                              |
 | HP           | 369 (+12,72 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -1791,6 +2051,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Dead Rabbits                         |
 | Poziom       | 2                                              |
 | HP           | 74 (+2,55 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1851,6 +2112,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Dead Rabbits                         |
 | Poziom       | 2                                              |
 | HP           | 74 (+2,55 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -1915,6 +2177,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 887 (+30,59 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -2079,6 +2342,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | —                                                                        |
 | Poziom            | 3                                                                        |
 | HP                | 65 (+2,24 za poziom)                                                     |
 | Szybkość          | 2–4                                                                      |
@@ -2126,6 +2390,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | —                                                                        |
 | Poziom            | 3                                                                        |
 | HP                | 54 (+1,86 za poziom)                                                     |
 | Szybkość          | 1–3                                                                      |
@@ -2173,6 +2438,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | —                                                                         |
 | Poziom            | 3                                                                         |
 | HP                | 151 (+5,21 za poziom)                                                     |
 | Szybkość          | 2–5                                                                       |
@@ -2221,6 +2487,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Palce, Serdeczny Palec, Szkoła Pointylizmu                                |
 | Poziom            | 2                                                                         |
 | HP                | 60 (+2,07 za poziom)                                                      |
 | Szybkość          | 1–4                                                                       |
@@ -2276,6 +2543,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 63 (+2,17 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -2322,6 +2590,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 63 (+2,17 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -2374,10 +2643,51 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 6                      |
 | HP          | 939 (+32,38 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
 | Odporności  | wszystkie ×1 (Zwykła)  |
+
+##### Dziennik obserwacji
+
+*- · Heathcliff o Rozdartym Sercu*
+
+**Wpis 1**
+
+Pozwólcie, że opiszę Sir Heathcliffa!
+
+(Kiedyś istniały tu zapisy subiektywnych opinii Don Quixote o Heathcliffie, lecz zniknęły. Najpewniej wymazane przez Faust.)
+
+… Pozwólcie, że opiszę Sir Heathcliffa, który przemienił się w wilka…
+
+Być może ma to związek z tym, że obaj są wilczymi, lecz widziałam wiele podobieństw między Sir Heathcliffem a Hindleyem! Choćby ten żałobny wyraz twarzy!
+
+Hmmmmm, jakkolwiek Sir Heathcliff był o wiele bardziej dziki i gniewny! Wyczuwałam w nim o wiele więcej uporu i zawziętości niż w Hindleyu.
+
+Największa odmienność to fakt, że oczy Sir Heathcliffa lśniły fioletowym światłem, oraz że dźwigał worek przyczepiony do ciała łańcuchem!
+
+Zgoda, ten sam worek, którym wymachiwał w walce przedtem! Fiu! Czyni to samo również w swej wilczej formie!
+
+Sądziłam, że wymachuje bez opamiętania, lecz w tym szaleństwie była metoda! Często spostaczałam go celującego strategicznie, jakby polował! Zdawało się, że celuje przede wszystkim w tych, którzy zniszczyli łańcuch.
+
+Wyzwaliśmy go więc z flanki, mając nadzieję, że to zwiastuje słabe ciało… niestety! Całe jego ciało było opancerzone, od głowy po łapę okryte mocnymi metalowymi płytami!
+
+Hm, dość trudno było trafić w jego grzbiet za sprawą licznych kolców na plecach, i… Ah! Zaiste, atakowanie przyjaciela było samo w sobie zadaniem nad wyraz trudnym! Proszę, niech nie będzie nieporozumienia co do mego stanowiska w tej sprawie!
+
+Cóż, mimo to wspólnymi siłami przywróciliśmy Sir Heathcliffa do jego zwykłej postaci! Niech się już nigdy nie przemieni!
+
+Aha! Zaiste, nie martw się, gdybyś miał się przemienić ponownie! Wybijemy ci bzdury z głowy, aż wrócisz do swej pierwotnej formy!
+
+→ Ch-chciałbym, żeby był inny sposób, by przywracać ludzi. Wyglądał, jakby bardzo cierpiał, ilekroć go biliśmy…
+
+→ W takim razie będę bił go mniej boleśnie!
+
+→ Chodzi mi zupełnie o co innego…
+
+→ Brakuje nam wystarczających informacji o Distortionach, by rozpracować inny plan działania. Nawet gdybyśmy znaleźli inny sposób, nie ma gwarancji, że będzie uniwersalnie stosowalny. Wniosek: musimy na razie przedkładać tłumienie siłą. Jeśli jednak uważacie zadawanie bólu za element nieodpowiedni, użycie słabszych uderzeń może być metodą alternatywną.
+
+→ Wiesz co…? Nieważne.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2575,6 +2885,7 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 | Parametr          | Wartość                                                                                                                                                                                       |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Wuthering Heights, Wild Hunt                                                                                                                                                                  |
 | Poziom            | 2                                                                                                                                                                                             |
 | HP                | 203 (+7 za poziom)                                                                                                                                                                            |
 | Szybkość          | 2–5                                                                                                                                                                                           |
@@ -2633,6 +2944,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                                                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights, Wild Hunt                                                                                                                                              |
 | Poziom            | 2                                                                                                                                                                                   |
 | HP                | 185 (+6,38 za poziom)                                                                                                                                                               |
 | Szybkość          | 3–5                                                                                                                                                                                 |
@@ -2706,9 +3018,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Linton z Wild Hunt ×1 (poz. 44)
 - **Fala 2:** Peccatulum Irae?? ×1 (poz. 44)
-- **Fala 3:** Josephine z Wild Hunt (wariant 2) ×1 (poz. 48); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48); Linton z Wild Hunt ×1 (poz. 48); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48); Peccatulum Irae?? (wariant 2) ×1 (poz. 50) (wsparcie); Peccatulum Gulae? ×1 (poz. 45) (wsparcie); Peccatulum Irae? ×1 (poz. 45) (wsparcie); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48) (wsparcie); Josephine z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Linton z Wild Hunt ×1 (poz. 48) (wsparcie)
+- **Fala 3:** Josephine z Wild Hunt (wariant 2) ×1 (poz. 48); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48); Linton z Wild Hunt ×1 (poz. 48); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48); Peccatulum Irae?? (wariant 2) ×1 (poz. 50) (wsparcie); Peccatulum Gulae? ×1 (poz. 45) (wsparcie); Peccatulum Irae? (wariant 2) ×1 (poz. 45) (wsparcie); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48) (wsparcie); Josephine z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Linton z Wild Hunt ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?, Peccatulum Irae?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?.*
 
 #### Linton z Wild Hunt
 
@@ -2716,6 +3028,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 170 (+6 za poziom)                             |
 | Szybkość     | 2–5                                            |
@@ -2785,6 +3098,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 237 (+9,82 za poziom) |
 | Sloty akcji | start: 6 · maks. 6    |
@@ -2834,6 +3148,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 185 (+6,38 za poziom)                          |
 | Szybkość     | 3–5                                            |
@@ -2904,6 +3219,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 203 (+7 za poziom)                             |
 | Szybkość     | 2–5                                            |
@@ -2973,6 +3289,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 209 (+8,65 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 2                             |
@@ -3060,6 +3377,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 5                      |
 | HP          | 203 (+12,77 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
@@ -3103,6 +3421,86 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          8 |         +4 |      1 |    1 |
 
+#### Peccatulum Irae? (wariant 2)
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
+
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 75 (+2,6 za poziom)   |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
+
+*Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Irae?*
+
+**Wpis 1**
+
+O, urósł!
+
+Jego oczy są bardziej zapalne i pałają na mnie ostro... Ma też ogon.
+
+Chyba mogę streścić to sprawozdanie słowami „stał się creepier”.
+
+Wygląda, jakby jego mignięte wysuszone ośmiornicze nóżki zostały nawodnione i lekko pogrubiły się. Wciąż ma ten czerwony sok, który daje mi zgagę.
+
+Wciąż ma ten nabijający atak... ale na pewno zdywersyfikował wzorce.
+
+Oto najbardziej pamiętny. Spróbował przywalić mnie ogonem! Pamiętasz? Nie mógł tego przedtem.
+
+Albo mógł, ale jego patyczakowe nóżki nie były w stanie utrzymać jego ciężaru.
+
+Cóż, to nie do końca moja sprawa.
+
+O, jeszcze coś. Robal nauczył się wzniecać ogień. Uważaj na te oparzenia, co?
+
+Przypuszczam, że nie muszę pozwolić mu na trafienie, by wiedzieć, że mnie zirytuje.
+
+Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                               |
+| HP                | 75 (+2,6 za poziom)                                                                                                                             |
+| Szybkość          | 1–3                                                                                                                                             |
+| Progi przełamania | 50% / 0%                                                                                                                                        |
+| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Część
+
+##### Umiejętność: Wbicie
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +5 |      1 |    1 |
+
+##### Umiejętność: Smagnięcie ogonem
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Tchnięcie oddechu
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          5 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+
 ### Etap 6-42 · Na dach
 
 - **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Dziwaczny zbir Dead Rabbits ×2 (poz. 44)
@@ -3120,6 +3518,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -3220,6 +3619,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Dead Rabbits                         |
 | Poziom       | 2                                              |
 | HP           | 50 (+0,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3268,6 +3668,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 80 (+2,6 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
@@ -3324,6 +3725,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 70 (+2,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3373,6 +3775,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,38 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3423,6 +3826,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 85 (+3,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -3478,6 +3882,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 105 (+2,9 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -3538,6 +3943,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Ród Edgarów                          |
 | Poziom       | 1                                              |
 | HP           | 700 (+28 za poziom)                            |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -3742,6 +4148,7 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -4061,6 +4468,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 1 (+0 za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -4118,6 +4526,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
@@ -4178,6 +4587,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
@@ -4238,6 +4648,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
@@ -4303,6 +4714,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
@@ -4368,6 +4780,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,1 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -4429,6 +4842,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,38 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -4491,6 +4905,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 105 (+3,8 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
@@ -4552,6 +4967,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 205 (+3,6 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
@@ -4616,6 +5032,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -4697,6 +5114,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -4790,6 +5208,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 1 (+0 za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 6                             |
@@ -4855,6 +5274,7 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 | Parametr          | Wartość                                                                                                                                                                                        |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ród Edgarów, Wild Hunt                                                                                                                                                                         |
 | Poziom            | 2                                                                                                                                                                                              |
 | HP                | 203 (+7 za poziom)                                                                                                                                                                             |
 | Szybkość          | 2–5                                                                                                                                                                                            |
@@ -4915,6 +5335,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 83 (+2,62 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -4957,6 +5378,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 55 (+1,9 za poziom)                                                                     |
 | Szybkość          | 1–3                                                                                     |
@@ -4999,6 +5421,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 68 (+2,34 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -5045,6 +5468,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 68 (+2,34 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -5091,6 +5515,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 81 (+2,79 za poziom)                                                                    |
 | Szybkość          | 2–4                                                                                     |
@@ -5139,6 +5564,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Dead Rabbits                                                                  |
 | Poziom            | 2                                                                                       |
 | HP                | 81 (+2,79 za poziom)                                                                    |
 | Szybkość          | 2–4                                                                                     |

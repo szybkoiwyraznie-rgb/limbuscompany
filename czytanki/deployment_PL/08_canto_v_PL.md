@@ -1,6 +1,6 @@
 # Limbus Company — Canto V: Uznana za zło — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto V · część 1 (`a1c5p1`)
 
@@ -15,6 +15,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Piraci Dwóch Haków                                            |
 | Poziom            | 2                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -65,6 +66,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 | Parametr          | Wartość                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
+| Cechy             | Syndykat, Piraci Dwóch Haków                                            |
 | Poziom            | 2                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                    |
 | Szybkość          | 1–4                                                                     |
@@ -128,6 +130,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Piraci Dwóch Haków                                           |
 | Poziom            | 2                                                                      |
 | HP                | 62 (+2,14 za poziom)                                                   |
 | Szybkość          | 2–4                                                                    |
@@ -192,6 +195,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Piraci Dwóch Haków                                           |
 | Poziom            | 2                                                                      |
 | HP                | 97 (+3,34 za poziom)                                                   |
 | Szybkość          | 1–3                                                                    |
@@ -270,6 +274,7 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Syndykat, Piraci Dwóch Haków                                           |
 | Poziom            | 2                                                                      |
 | HP                | 128 (+4,41 za poziom)                                                  |
 | Szybkość          | 3–5                                                                    |
@@ -368,6 +373,7 @@ pozostali sojusznicy przywracają 10 SP
 
 | Parametr          | Wartość                                                                                                                           |
 | ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Istota z Jeziora                                                                                                                  |
 | Poziom            | 2                                                                                                                                 |
 | HP                | 51 (+1,76 za poziom)                                                                                                              |
 | Szybkość          | 1–3                                                                                                                               |
@@ -414,6 +420,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 | Parametr          | Wartość                                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Istota z Jeziora                                                                                                         |
 | Poziom            | 2                                                                                                                        |
 | HP                | 135 (+4,66 za poziom)                                                                                                    |
 | Szybkość          | 4–5                                                                                                                      |
@@ -477,6 +484,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 30                     |
 | HP          | 388 (+16,06 za poziom) |
 | Sloty akcji | start: 3 · maks. 5     |
@@ -548,6 +556,7 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 391 (+16,16 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
@@ -630,6 +639,7 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 23 (+0,8 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -669,6 +679,7 @@ W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 350 (+18,12 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
@@ -758,6 +769,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 1 (+0,03 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -791,6 +803,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 394 (+14,96 za poziom) |
 | Sloty akcji | start: 4 · maks. 4     |
@@ -877,6 +890,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 87 (+3,01 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -912,6 +926,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 30                    |
 | HP          | 257 (+17,7 za poziom) |
 | Sloty akcji | start: 4 · maks. 4    |
@@ -980,6 +995,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Mechaniczny Amalgamat |
 | Poziom      | 30                    |
 | HP          | 304 (+15,7 za poziom) |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1065,6 +1081,7 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | Mechaniczny Amalgamat |
 | Poziom      | 30                    |
 | HP          | 56 (+2,88 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
@@ -1102,6 +1119,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 40                     |
 | HP          | 321 (+14,93 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
@@ -1191,6 +1209,7 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 29 (+1 za poziom)                                                                       |
 | Szybkość          | 2–5                                                                                     |
@@ -1241,6 +1260,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 40 (+1,38 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -1285,6 +1305,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 32 (+1,41 za poziom)                                                                    |
 | Szybkość          | 2–5                                                                                     |
@@ -1335,6 +1356,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 45 (+1,55 za poziom)                                                                    |
 | Szybkość          | 2–6                                                                                     |
@@ -1385,6 +1407,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 2                                                                                       |
 | HP                | 80 (+2,76 za poziom)                                                                    |
 | Szybkość          | 4–6                                                                                     |
@@ -1449,6 +1472,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 2                                                                                       |
 | HP                | 29 (+1 za poziom)                                                                       |
 | Szybkość          | 2–5                                                                                     |
@@ -1494,6 +1518,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 2                                                                                       |
 | HP                | 40 (+1,38 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -1539,6 +1564,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 41 (+1,41 za poziom)                                                                    |
 | Szybkość          | 2–5                                                                                     |
@@ -1590,6 +1616,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                                 |
 | Poziom            | 3                                                                                       |
 | HP                | 45 (+1,55 za poziom)                                                                    |
 | Szybkość          | 2–6                                                                                     |
@@ -1641,6 +1668,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                                                                 |
 | ------------ | --------------------------------------------------------------------------------------- |
+| Cechy        | K Corp.                                                                                 |
 | Poziom       | 3                                                                                       |
 | HP           | 68 (+2,34 za poziom)                                                                    |
 | Szybkość     | 1–5                                                                                     |
@@ -1693,6 +1721,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                             |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Istota z Jeziora                                                                                                    |
 | Poziom            | 2                                                                                                                   |
 | HP                | 55 (+1,9 za poziom)                                                                                                 |
 | Szybkość          | 1–4                                                                                                                 |
@@ -1748,6 +1777,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zbielały, Istota z Jeziora, Piraci Dwóch Haków                            |
 | Poziom            | 2                                                                                   |
 | HP                | 50 (+1,72 za poziom)                                                                |
 | Szybkość          | 1–4                                                                                 |
@@ -1798,6 +1828,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                            |
 | ----------------- | ---------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zbielały, Istota z Jeziora, Piraci Dwóch Haków                           |
 | Poziom            | 2                                                                                  |
 | HP                | 47 (+1,62 za poziom)                                                               |
 | Szybkość          | 1–4                                                                                |
@@ -1848,6 +1879,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                        |
 | ----------------- | -------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                                                     |
 | Poziom            | 2                                                                                                              |
 | HP                | 53 (+1,83 za poziom)                                                                                           |
 | Szybkość          | 1–4                                                                                                            |
@@ -1894,6 +1926,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora, Limbus Company                                               |
 | Poziom            | 2                                                                                        |
 | HP                | 85 (+2,93 za poziom)                                                                     |
 | Szybkość          | 1–4                                                                                      |
@@ -1945,6 +1978,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                  |
 | ----------------- | ---------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora, Limbus Company                                               |
 | Poziom            | 2                                                                                        |
 | HP                | 50 (+1,72 za poziom)                                                                     |
 | Szybkość          | 1–4                                                                                      |
@@ -1996,6 +2030,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                                     |
 | ----------------- | ----------------------------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                                                  |
 | Poziom            | 2                                                                                                           |
 | HP                | 46 (+1,59 za poziom)                                                                                        |
 | Szybkość          | 1–4                                                                                                         |
@@ -2054,6 +2089,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -2121,6 +2157,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -2188,6 +2225,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 732 (+50,51 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
@@ -2289,6 +2327,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                             |
 | ----------------- | --------------------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                                          |
 | Poziom            | 2                                                                                                   |
 | HP                | 39 (+1,34 za poziom)                                                                                |
 | Szybkość          | 1–4                                                                                                 |
@@ -2329,6 +2368,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                               |
 | ----------------- | ----------------------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                                            |
 | Poziom            | 2                                                                                                     |
 | HP                | 64 (+2,21 za poziom)                                                                                  |
 | Szybkość          | 2–5                                                                                                   |
@@ -2377,6 +2417,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Palce, Środkowy Palec                                                  |
 | Poziom            | 2                                                                      |
 | HP                | 69 (+2,38 za poziom)                                                   |
 | Szybkość          | 1–4                                                                    |
@@ -2439,6 +2480,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                |
 | ----------------- | ---------------------------------------------------------------------- |
+| Cechy             | Palce, Środkowy Palec                                                  |
 | Poziom            | 2                                                                      |
 | HP                | 69 (+2,38 za poziom)                                                   |
 | Szybkość          | 1–4                                                                    |
@@ -2501,6 +2543,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora, Limbus Company                                              |
 | Poziom            | 2                                                                                       |
 | HP                | 45 (+1,55 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -2546,6 +2589,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora, Limbus Company                                              |
 | Poziom            | 2                                                                                       |
 | HP                | 39 (+1,34 za poziom)                                                                    |
 | Szybkość          | 2–5                                                                                     |
@@ -2597,6 +2641,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zbielały, Istota z Jeziora, Piraci Dwóch Haków                                |
 | Poziom            | 2                                                                                       |
 | HP                | 43 (+1,48 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -2647,6 +2692,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Zbielały, Istota z Jeziora, Piraci Dwóch Haków                                |
 | Poziom            | 2                                                                                       |
 | HP                | 43 (+1,48 za poziom)                                                                    |
 | Szybkość          | 1–4                                                                                     |
@@ -2697,6 +2743,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                              |
 | Poziom            | 2                                                                                       |
 | HP                | 53 (+1,83 za poziom)                                                                    |
 | Szybkość          | 1–2                                                                                     |
@@ -2737,6 +2784,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                              |
 | Poziom            | 2                                                                                       |
 | HP                | 55 (+1,9 za poziom)                                                                     |
 | Szybkość          | 2–5                                                                                     |
@@ -2777,6 +2825,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                                 |
 | ----------------- | --------------------------------------------------------------------------------------- |
+| Cechy             | Zbielały, Istota z Jeziora                                                              |
 | Poziom            | 2                                                                                       |
 | HP                | 50 (+1,72 za poziom)                                                                    |
 | Szybkość          | 1–3                                                                                     |
@@ -2847,6 +2896,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Pequod                                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 68 (+2,34 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -2905,6 +2955,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 | Parametr          | Wartość                                                                    |
 | ----------------- | -------------------------------------------------------------------------- |
+| Cechy             | Pequod                                                                     |
 | Poziom            | 2                                                                          |
 | HP                | 68 (+2,34 za poziom)                                                       |
 | Szybkość          | 1–4                                                                        |
@@ -2973,6 +3024,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 | Parametr     | Wartość                                                                |
 | ------------ | ---------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                 |
 | Poziom       | 2                                                                      |
 | HP           | 300 (+15 za poziom)                                                    |
 | Sloty akcji  | start: 4 · maks. 4                                                     |
@@ -3060,6 +3112,7 @@ Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na 
 
 | Parametr     | Wartość                                                                    |
 | ------------ | -------------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                     |
 | Poziom       | 2                                                                          |
 | HP           | 26 (+0,75 za poziom)                                                       |
 | Sloty akcji  | start: 1 · maks. 1                                                         |
@@ -3130,6 +3183,7 @@ Wszystkie rzucane przez tę jednostkę Monety wypadają Rewersem.
 
 | Parametr     | Wartość                                                                    |
 | ------------ | -------------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                     |
 | Poziom       | 2                                                                          |
 | HP           | 26 (+0,75 za poziom)                                                       |
 | Sloty akcji  | start: 1 · maks. 1                                                         |
@@ -3496,11 +3550,98 @@ Czyli do samego końca trzeba szykować się do walki.
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 470 (+19,45 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*O-02-21-11 · Wędrowna Perła*
+
+**Wpis 1**
+
+Um… Chodzi o tę zieloną małżę, tak?
+
+Zdecydowanie przypominała mi tamte Trash Craby. Zielony szlam, zapach oceanu… wiecie.
+
+Wyglądała i zachowywała się jak… małż. Tak myślę. Miała te skorupy zamknięte na głucho.
+
+… Choć małże, które znam, nie miały ramion ani nóg jak ta.
+
+I… nie były aż tak wielkie.
+
+Postanowiliśmy poczekać i popatrzeć, zamiast atakować, a… jej skorupy od czasu do czasu się otwierały.
+
+A w środku był jakiś… chluboczący, klęczący zielony płyn, który wychlapywał się na zewnątrz, i… o.
+
+Tak… Były tam jakieś dziwne… larwopodobne rzeczy, i…
+
+(Na stronie jest plama. Coś mokrego skapnęło tutaj i wyschło.)
+
+→ Co? Co to tu jest? Dokąd poszedł delikwent, nie dokończywszy dziennika?
+
+→ Jeśli pod „delikwentem” rozumiesz Sinclaira, widziałem, jak w pośpiechu wychodził na pokład. Z bledsy jego twarzy wniosłem, że podobnie jak ja cierpiał na chorobę morską…
+
+→ Agh, cholerna ziemia! Obrzydliwe!
+
+→ Bliższe przyjrzenie się pozostałości ujawnia, że jest to pot, nie wymioty. Nie martw się; nie wpłynie to negatywnie na czystość zapisów.
+
+→ Fau… Też nie musiałem tego słyszeć…
+
+**Wpis 2**
+
+Jej skorupa… była zbyt wytrzymała.
+
+Możemy bić w nią latami i nie pęknie. Jakby nasze ataki nic nie robiły…
+
+E, no… Próbowałem jednak czegoś.
+
+Skoro moja halabarda jest całkiem długa, pomyślałem, że może wpiętnuję ją między skorupy i spróbuję wykręcić, dociskając w dół…
+
+Uczono mnie tego w szkole, e… jak to było? Jak przeciwwaga na dźwigni…
+
+Cóż… Nie poskutkowało. Udało się jedynie przełamać mi halabardę na pół.
+
+Ale myślę, że z tamtego eksperymentu coś wyniosłem.
+
+Kiedy skorupy tej rzeczy są zamknięte, wokół nich zbiera się kleisty zielony szlam, który pilnuje, by skorupy się nie rozwarły.
+
+Więc choć nie zdołałem jej otworzyć… przynajmniej zdołałem część szlamu oderwać.
+
+Może pozbycie się tego szlamu najpierw pomoże nam ją otworzyć i zaatakować jej miękkie części?
+
+→ Hm, dlaczego nie zanotowałeś części, w której machałeś bezładnie połamanymi kawałkami halabardy, żołnierzu?
+
+→ J-jak to się ma do rzeczy?!
+
+→ To istotna informacja. Mimo twoich bezskutecznych prób przyciągnięcia ich uwagi larwy z wypływów istoty zdecydowały się atakować sojuszników w lepszym stanie niż ty.
+
+→ To było doniosłe odkrycie. Twoje bezsensowne zmagania z nieskuteczną bronią również mogły znaleźć się w tym zapisie.
+
+→ … Meursault… Faust… no weźcie…
+
+**Wpis 3**
+
+W małży była perła.
+
+Nie… Czy wolno ją w ogóle nazywać perłą? To światło, które ukazuje się od czasu do czasu miga wśród klęczącej trucizny…
+
+Ale jedno jest pewne: to światło jest sednem tej anomalii.
+
+Szkoda tylko, że zanim dostaliśmy szansę zaatakować tę perłę, musieliśmy sporo wycierpieć…
+
+Ja… chyba powinienem powiedzieć, że już to rozumiem. A może po prostu się przyzwyczaiłem…
+
+W końcu nigdy nie rozwiązaliśmy niczego bez poświęceń.
+
+→ Cieszę się, że uczysz się czegoś nowego, kiddo… Ale co powiesz na to? Na przykład… na działanie zamiast stanie z boku w nagłej sytuacji?
+
+→ Nie rozkapiajaj go. Ej, my wszyscy pomarli, bo ty świętowałeś „Udało mi się!” gdy małży paszczę rozwarł.
+
+→ … Przepraszam…
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3626,6 +3767,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 11 (+0,36 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -3730,12 +3872,32 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,46 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-01 · Peccatulum Gulae*
+
+**Wpis 1**
+
+Zdarzyło się, gdy przechodziłem przez dżunglę.  
+To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
+Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
+Na przykład... Tamten kwiat.  
+Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
+To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
+Ale te „rośliny” były jak stado wściekłych bestii.  
+Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
+Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
+A jednak te chude łodygi łakomie szukały brakującej żywności.  
+Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
+Cóż za dziwna istota to była.
 
 **Części (anatomia):**
 
@@ -3769,12 +3931,30 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 65 (+2,25 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -3808,12 +3988,30 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,02 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -3857,11 +4055,84 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 380 (+14,4 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-03-21-09 · Prorok ze Skóry*
+
+**Wpis 1**
+
+Wykonuję sprawozdanie poobojowe zgodnie z rozkazem Kierownika.
+
+Pierwsze spotkanie z tą istotą nastąpiło około godziny 16:00 dzisiejszego dnia… lecz zanim zdaliśmy sobie sprawę, że ją napotkaliśmy, upłynęło nieco czasu. Całe oświetlenie wokół było zgaszone, przez co trudno było rozpoznać jej kształt.
+
+A zatem pewne rozpoznanie nastąpiło około 16:10 dzisiejszego dnia.
+
+Istota siedziała obok świec i bez końca coś spisywała w wielkiej księdze. W dłoniach trzymała pióro wyglądające jak płonące pióro w kształcie płomienia.
+
+Świece nie paliły się należycie, więc samo rozpoznanie jej sylwetki zajęło nam, jak sądzę, sporo czasu.
+
+Nie wiem, jak w tej ciemności czyta pismo i nadal je spisuje, lecz… być może radzi sobie dzięki trzem gałkom ocznym przypominającym lampki do czytania i małemu płomykowi, który wytwarza falujące pióro.
+
+Oceniam, że istota może przejawiać ataki z użyciem światła. Najrozsądniej powstrzymać się od atakowania, dopóki nie zaobserwujemy istotnych zmian.
+
+Wyczekuję, by wskazówka ta okazała się pożyteczna przy przyszłych rozkazach.
+
+Dziękuję.
+
+→ … Ile jeszcze mieliśmy „powstrzymywać się od atakowania”, co?
+
+→ Stwierdzono, że atakowanie istoty przed zapaleniem świec wokół niej był wysiłkiem na marne. Nasze długie wyczekiwanie zdaje się być pozbawione sensu.
+
+→ Błędne osądy zdarzają się w bitwach. Poniosłem odpowiedzialność za swój błąd, przyjmując atak świec. (Niektóre litery lśnią, jakby były poplamione woskiem.)
+
+**Wpis 2**
+
+Choć bitwa toczyła się znacznie inaczej, niż początkowo przewidywałem, będę kontynuować to sprawozdanie zgodnie z ustaleniami.
+
+Okło godziny 22:15 dzisiejszego dnia podjęliśmy z tą istotą wymianę ciosów o istotnym znaczeniu.
+
+Jej strategie są wręcz elementarne. Można by rzec, że zapowiada swoje ataki z kilometra — nie jest to, moim zdaniem, najbardziej uzasadniona strategia w nowoczesnym wojnictwie.
+
+Po upływie czasu lub gdy Grzesznicy podrażnią Świece i wszystkie się rozświetlą, dopiero wtedy istota zdaje się dostrzegać, że jest atakowana, i przystępuje do bezpośredniego ataku na przeciwników.
+
+Oznacza to, że przed pełnym ujawnieniem jej sił mamy mnóstwo czasu na strategię i namysł.
+
+Sposobów walki z nią jest wiele, a skoro mamy przewagę liczebną, a dawnej agresywne Świece przestały być wrogie, wystarczy po prostu nie spuszczać czujności.
+
+Jeżeli jednak przewyższy naszego sojusznika w sporze sił z powodu jego niekompetencji, wywoła to u istoty szeroko zakrojony atak, który może trafić nas wszystkich naraz.
+
+Płomień stale migocze, gaśnie i zapala się, więc i na to trzeba mieć oko podczas bitwy.
+
+Kończę sprawozdanie.
+
+Dziękuję.
+
+**Wpis 3**
+
+Ujawniła się dodatkowa wiedza, więc dodam aneks do sprawozdania.
+
+Opracowałem plan minimalizacji naszych strat w walce z tym wrogiem.
+
+Pamiętajcie: istota rozpoznaje naszą obecność tylko wtedy, gdy Świece są rozpalone. Dlatego przyduszenie Świec w momencie, gdy istota przygotowywała na nas atak, okazało się całkiem skuteczne.
+
+Kiedy zapadła ciemność, istota miała wielki kłopot z kierowaniem ataków w naszą stronę… w końcu zniszczyła się własnymi atakami. Głupstwo.
+
+Ach, i jeszcze jeden aneks muszę dodać do tego sprawozdania.
+
+Księga, którą trzyma istota, nie zdaje się być zwykłą księgą. Choć nie następowało to za każdym razem, jedno zerknięcie na księgę wystarczyło, by u Grzeszników wywołać dotkliwe bóle głowy i konsternację.
+
+Proszę wziąć powyższe informacje pod uwagę przy przyszłych rozkazach.
+
+Kończę sprawozdanie.
+
+Dziękuję.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3975,6 +4246,7 @@ a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 11 (+0,39 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -4073,12 +4345,31 @@ Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 65 (+2,7 za poziom)   |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+Przypominał skałę.  
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
+Lewitował w powietrzu i pozostawał nieruchomy.  
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
+Możliwe, że ten kamyczek jest żywy.  
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
+Być może była to po prostu kwestia lenistwa.  
+Leniwe było sądzić, że nie może być tym, co sądziło być.  
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
+I to samo wolno rzec o mnie.
 
 **Części (anatomia):**
 
@@ -4112,12 +4403,28 @@ Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 65 (+2,25 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-11-01 · Peccatulum Superbiae*
+
+**Wpis 1**
+
+Koło często było symbolem postępu technologicznego.  
+Reprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.  
+Jednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.  
+Być może dlatego duma przybiera postać koła.  
+Stalowe kółko nigdy nie zdaje się przestać się obracać.  
+Nie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.  
+Bo ono może się toczyć…  
+Podczas gdy inne nie mogą.
 
 **Części (anatomia):**
 
@@ -4265,11 +4572,84 @@ Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć d
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 438 (+16,61 za poziom) |
 | Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*T-02-21-06 · Mętny Nurt Pożerający Sny*
+
+**Wpis 1**
+
+Pozwólcie, że opiszę tę wielką i majestatyczną istotę!
+
+Miała formę morskiego stwora, a jednak unosiła się tam, gdzie wody nie było!
+
+Hm, nie jestem pewien, czy wolno to mianować jej „grzbietem”. Tak czy inaczej, grzbiet stwora był gęsto usiany długimi, żarzącymi się, fluorescencyjnymi prętami świetlnymi.
+
+Cóż mogły one czynić, nie do rozgadania… ale czyż nie są podobne do pięknych bibelotów? Popatrzcie, to migoczą i przygasają powoli!
+
+Chciałem zbliżyć się, by go pogłaskać, lecz moi towarzysze z całych sił mnie powstrzymali… szkoda!
+
+Aha! Oto sposobność! (Dalsze zapiski są nieczytelne, jakby przemoczyły je w wodzie, zanim atrament zdążył wyschnąć)
+
+→ Powierzyłem jej zadanie spisywania większych Anomalii, by zapobiec podobnym zdarzeniom jak tamto… z kurczakami. A jednak… nieoczekiwane wypadki zdają się zdarzać niezależnie od wielkości Anomalii.
+
+→ … Byłbym wdzięczny, gdybyście przed naszymi pierwszymi spotkaniami z Anomaliami podali, którego Grzesznika wyznaczono do spisywania zapisów.
+
+→ To pierwszy raz, gdy odczuwam topienie się 12 razy. Jednocześnie. … Spróbujmy… nie powtarzać tego. Proszę…
+
+**Wpis 2**
+
+Mieliśmy awanturę!
+
+Skoro awantura się zaczęła, istota natychmiast zalała wszystko wodą, zatapiając nie tylko siebie, lecz i naszą dzielną kompanię!
+
+… Ach, straszny ciężar winy czuję za błąd, który popełniłem w swej niecierpliwości. Wybaczcie, musiałem…
+
+Lecz! To ja! Kto przed każdym innym…
+
+… rozgadł funkcję tamtych fluorescencyjnych prętów!
+
+Pytacie, cóż czyniły te pręty? To nic innego jak narzędzia, które pozwalały nam oddychać! Dzięki niemu mogłem oddychać pod wodą!
+
+Choć przyczyny nie znam, pręty te są dość łamliwe! To zagadka… Jeśli to narzędzie do oddychania, czemu jest tak kruche, nie trzeba się dziwić!
+
+Mam więc myśl! Jeśli ten morski stwór odbiera nam oddech… a gdybym ten pręt podzielił między nas?!
+
+Tak jak przeczuwałem! Rozbicie pręta na kawałki i podzielenie ich między moich towarzyszy pozwoliło nam oddychać!
+
+Otóż to! Teraz możemy z należyta uwagą walczyć z morskim stworem…!
+
+**Wpis 3**
+
+To nic nadzwyczajnego, lecz jeszcze kilka rad ci przekażę!
+
+Kiedy pozwolono nam oddychać, w walce morskiego stwora nie było nic zbyt trudnego! Moment, w którym dostajemy oddech, jest momentem naszej wiktorii, zaiste!
+
+A jednak dalej szykuję te zapiski, licząc zmniejszyć krzywdy, jakie i tak może nam wyrządzić!
+
+Pręty, które można odłamać od morskiego stwora, są dość ostre.
+
+Jak napisałem przedtem, jego głównym sposobem ataku jest taranowanie nas własnym, niemałym korpusem.
+
+Teraz połącz te dwie prawdy!
+
+Ja, Don Quixote, dostąpiłem objawienia!
+
+A gdyby rozbić pręty na ostre, spicaste kawałki i przyciągnąć uwagę morskiego stwora…?
+
+Możemy przechytrzyć jego szarżę, stawiając między nami a nim te pręty! Prawdziwy plan łapiący dwa ptaki jednym kamieniem, nieprawdaż?
+
+Outis nazwała to… jak to… bary? Chyba Outis nazwała to bary-kadą!
+
+Strategia częsta w wojnictwie, zaiste.
+
+Niech to będzie użyteczny przewodnik dla ciebie, drogi Kierowniku Esquire!
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -4402,6 +4782,7 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 | Parametr   | Wartość               |
 | ---------- | --------------------- |
+| Cechy      | —                     |
 | Poziom     | —                     |
 | HP         | 21 (+0,72 za poziom)  |
 | Odporności | wszystkie ×1 (Zwykła) |
@@ -4443,6 +4824,7 @@ staje się Zniszczonymi szczątkami.
 
 | Parametr     | Wartość                                                                   |
 | ------------ | ------------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                    |
 | Poziom       | 2                                                                         |
 | HP           | 250 (+9 za poziom)                                                        |
 | Sloty akcji  | start: 5 · maks. 5                                                        |
@@ -4531,6 +4913,7 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Pequod                                         |
 | Poziom       | 2                                              |
 | HP           | 300 (+15,8 za poziom)                          |
 | Sloty akcji  | start: 5 · maks. 5                             |
@@ -4623,6 +5006,7 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 | Parametr     | Wartość                                                                   |
 | ------------ | ------------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                    |
 | Poziom       | 2                                                                         |
 | HP           | 200 (+6,5 za poziom)                                                      |
 | Sloty akcji  | start: 5 · maks. 5                                                        |
@@ -4718,6 +5102,7 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 | Parametr     | Wartość                                                               |
 | ------------ | --------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                |
 | Poziom       | 2                                                                     |
 | HP           | 280 (+9,5 za poziom)                                                  |
 | Sloty akcji  | start: 6 · maks. 6                                                    |
@@ -4729,6 +5114,40 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 **Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+
+**Wpis 1**
+
+Kiedyś wpatrywałam się w nią z podziwem.
+
+Był czas, gdy… chciałam być taka jak ona.
+
+Może tak naprawdę nie obchodziło mnie polowanie na Wieloryba.
+
+Zamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.
+
+Ahab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.
+
+Nie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.
+
+Miałam szczęście.
+
+Kiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.
+
+Gdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.
+
+… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.
+
+Nie mogłam — nie. Myślałam, że nie mogę nic zrobić.
+
+Jedynie, co zdołałam… przetrwać.
+
+I wszystko, co zostało w moim sercu, to zemsta. Obsesja.
+
+Nawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -4905,6 +5324,7 @@ Koniec tury: jeżeli [Ego Pipa] wynosi 0, przechodzi w Przełamanie w następnej
 
 | Parametr     | Wartość                                                                |
 | ------------ | ---------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                 |
 | Poziom       | 2                                                                      |
 | HP           | 690 (+4,38 za poziom)                                                  |
 | Sloty akcji  | start: 5 · maks. 5                                                     |
@@ -4992,6 +5412,7 @@ Początek Fazy 2: przywraca HP do 50% Maks. HP i przywołuje 4 sojuszników; na 
 
 | Parametr     | Wartość                                                                   |
 | ------------ | ------------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                    |
 | Poziom       | 2                                                                         |
 | HP           | 271 (+9,36 za poziom)                                                     |
 | Sloty akcji  | start: 5 · maks. 5                                                        |
@@ -5081,6 +5502,7 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 
 | Parametr     | Wartość                                                               |
 | ------------ | --------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                |
 | Poziom       | 2                                                                     |
 | HP           | 280 (+9,5 za poziom)                                                  |
 | Sloty akcji  | start: 5 · maks. 5                                                    |
@@ -5092,6 +5514,40 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 **Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+
+**Wpis 1**
+
+Kiedyś wpatrywałam się w nią z podziwem.
+
+Był czas, gdy… chciałam być taka jak ona.
+
+Może tak naprawdę nie obchodziło mnie polowanie na Wieloryba.
+
+Zamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.
+
+Ahab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.
+
+Nie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.
+
+Miałam szczęście.
+
+Kiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.
+
+Gdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.
+
+… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.
+
+Nie mogłam — nie. Myślałam, że nie mogę nic zrobić.
+
+Jedynie, co zdołałam… przetrwać.
+
+I wszystko, co zostało w moim sercu, to zemsta. Obsesja.
+
+Nawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.
 
 **Części (anatomia):**
 
@@ -5156,6 +5612,7 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 
 | Parametr     | Wartość                                                               |
 | ------------ | --------------------------------------------------------------------- |
+| Cechy        | Pequod                                                                |
 | Poziom       | 2                                                                     |
 | HP           | 280 (+9,5 za poziom)                                                  |
 | Sloty akcji  | start: 6 · maks. 6                                                    |
@@ -5167,6 +5624,40 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 **Efekt Paniki:** Zyskaj 2 Wrażliwość. Po przegranym Starciu cel traci 5 SP
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+
+**Wpis 1**
+
+Kiedyś wpatrywałam się w nią z podziwem.
+
+Był czas, gdy… chciałam być taka jak ona.
+
+Może tak naprawdę nie obchodziło mnie polowanie na Wieloryba.
+
+Zamiast tego… zazdrościłam jej. Za jej umiejętność skupienia się na czymś tak bardzo, że inni uważali cię za szaloną. Mieć powód do życia, mieć coś, czemu możesz poświęcić całe swoje istnienie.
+
+Ahab… Tak. To była przynęta, którą zatapiała w ludzkich sercach.
+
+Nie pojmiesz tego, dopóki nie wyciągnie cię na powierzchnię z hakiem w ustach. Bo przez wodę wydawała się tak promieniująca.
+
+Miałam szczęście.
+
+Kiedy użyła Stubb jak sieci, by złapać całą załogę, zdołałam zostać z boku.
+
+Gdybym nie… dziś byłabym jednym z jej Pallidified członków załogi.
+
+… Ale to wszystko, co zrobiłam. Całe moje zasługi to stan z boku.
+
+Nie mogłam — nie. Myślałam, że nie mogę nic zrobić.
+
+Jedynie, co zdołałam… przetrwać.
+
+I wszystko, co zostało w moim sercu, to zemsta. Obsesja.
+
+Nawet teraz… płonę pragnieniem, by wycisnąć z niej ostatnie tchnienie życia.
 
 **Części (anatomia):**
 
@@ -5232,6 +5723,7 @@ zadaje o 1% więcej obrażeń za każde 0.75% utraconego HP
 
 | Parametr    | Wartość                                                                                                                                                                |
 | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy       | —                                                                                                                                                                      |
 | Poziom      | 2                                                                                                                                                                      |
 | HP          | 690 (+4,38 za poziom)                                                                                                                                                  |
 | Sloty akcji | start: 1 · maks. 1                                                                                                                                                     |

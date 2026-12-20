@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo III: Poświęcić ciało, by zmiażdżyć kości — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-7`
 
@@ -14,6 +14,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 65 (+2,24 za poziom)                                                      |
 | Szybkość          | 2–4                                                                       |
@@ -60,6 +61,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 54 (+1,86 za poziom)                                                      |
 | Szybkość          | 1–3                                                                       |
@@ -112,6 +114,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 42 (+1,45 za poziom)                                                      |
 | Szybkość          | 1–3                                                                       |
@@ -164,6 +167,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                   |
 | ----------------- | ------------------------------------------------------------------------- |
+| Cechy             | Syndykat, Klan Kurokumo                                                   |
 | Poziom            | 3                                                                         |
 | HP                | 50 (+1,72 za poziom)                                                      |
 | Szybkość          | 2–4                                                                       |
@@ -239,12 +243,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
+→ Nie wkurwiaj mnie.
 
 **Części (anatomia):**
 
@@ -278,12 +300,30 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Owadopodobna istota o przezroczystym ciele.  
+-Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
+-Jej ciało jest wypełnione wodą.  
+-Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
+-Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
+-Ciało płynu zdaje się być zastałe.  
+-Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
+-Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
+-Tonąc… Przypominając mi przeszłość.  
+-…To nie jest przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -317,12 +357,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 75 (+2,6 za poziom)   |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Irae?*
+
+**Wpis 1**
+
+O, urósł!
+
+Jego oczy są bardziej zapalne i pałają na mnie ostro... Ma też ogon.
+
+Chyba mogę streścić to sprawozdanie słowami „stał się creepier”.
+
+Wygląda, jakby jego mignięte wysuszone ośmiornicze nóżki zostały nawodnione i lekko pogrubiły się. Wciąż ma ten czerwony sok, który daje mi zgagę.
+
+Wciąż ma ten nabijający atak... ale na pewno zdywersyfikował wzorce.
+
+Oto najbardziej pamiętny. Spróbował przywalić mnie ogonem! Pamiętasz? Nie mógł tego przedtem.
+
+Albo mógł, ale jego patyczakowe nóżki nie były w stanie utrzymać jego ciężaru.
+
+Cóż, to nie do końca moja sprawa.
+
+O, jeszcze coś. Robal nauczył się wzniecać ogień. Uważaj na te oparzenia, co?
+
+Przypuszczam, że nie muszę pozwolić mu na trafienie, by wiedzieć, że mnie zirytuje.
+
+Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 **Części (anatomia):**
 
@@ -368,12 +437,37 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 69 (+2,36 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-?? · Peccatulum Morositatis?*
+
+**Wpis 1**
+
+- To jest przypominające wcześniej obserwowaną owadopodobną istotę o półprzezroczystym ciele.
+
+- Wewnątrz jego ciała zidentyfikowano więcej organów wymaganych do utrzymania organizmu biologicznego. Niektóre z nich dojrzały dalej.
+
+- Jednakże nie zidentyfikowano cech fizjologicznych wystarczających, by spełnić kryteria konstytuujące organizm żywy.
+
+- Zidentyfikowano to, co zdaje się być „ręką”. Jest widoczne z zewnątrz i dzierży okrągły obiekt.
+
+- Bliska analiza jego zachowań i wzorców ataku ujawnia, że owy okrągły obiekt jest jakby workiem płynu.
+
+- Płyn wewnątrz ciała istoty zdaje się być połączony z workiem. Gdy worek nadmuchuje się, płyn wewnętrzny jego głównego ciała maleje.
+
+- Zidentyfikowano kilka organów, które mogą konstytuować „nogę” lub „antemę”. Nie odnaleziono szczególnego użycia poza ofensywnym.
+
+- Rozciągnięta obserwacja tej istoty pozostaje nieodradzana.
+
+- Przypomnienia negatywnych zdarzeń z przeszłości pozostają nieprzyjemne.
 
 **Części (anatomia):**
 
@@ -425,6 +519,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr          | Wartość                                                                  |
 | ----------------- | ------------------------------------------------------------------------ |
+| Cechy             | Syndykat, Klan Kurokumo                                                  |
 | Poziom            | 3                                                                        |
 | HP                | 151 (+5,21 za poziom)                                                    |
 | Szybkość          | 2–5                                                                      |
@@ -487,6 +582,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Ród Ostrza                           |
 | Poziom       | —                                              |
 | HP           | 354 (+14,67 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1165,6 +1261,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Ród Ostrza                           |
 | Poziom       | —                                              |
 | HP           | 582 (+24,09 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
@@ -1175,6 +1272,34 @@ Z żalem ruszyliśmy dalej.
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
 
 *Opis:* Główne Ciało
+
+##### Dziennik obserwacji
+
+*??-??-??-01 · Zniekształcony Kim w Kapeluszu*
+
+**Wpis 1**
+
+Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.
+
+Tak jak przewidywałem, wejście w głębiny zdaje się intensyfikować Distortion tego „Kim w Bambusowym Kapeluszu”.
+
+Oto kilka dowodów wspierających to pojęcie: niezidentyfikowalne czarne wici wylewające się z jego ciała, dalej zintensyfikowany niebieski blask z jego oczu, oraz niemożność właściwej komunikacji środkami słownymi.
+
+... Choć ta ostatnia część zawsze była prawdziwa, przypuszczam.
+
+Nawet z szybkiej obserwacji jednakże, jest oczywiste, że ta jednostka trzyma wielki smutek w swoim sercu.
+
+Mianują to „han”… jakby urazą. To pewien rodzaj urazy zrodzony, gdy intensywna żałoba zmienia się w gniew. Pozwolenie jej wzrastać wpłynęłoby na jego zdolności bojowe.
+
+Jeśli pozwolicie mi wyrazić moją opinię... Ktoś mianowany „mentorem”, przypuszczalnie ktoś na stanowisku dowódczym, nie powinien utrzymywać takiego emocjonalnego stanu przez rozciągnięty okres czasu.
+
+Jeśli utracił także rozum, to... przypuszczam, że jest bezwartościowy jako wódz ludzi.
+
+Nie ma znaczenia, jak sławny kiedyś był, jak potężny mówią, że kiedyś był. My możemy więcej niż łatwo opanować takiego słabowitego dowódcę.
+
+Kończę sprawozdanie.
+
+Dziękuję.
 
 **Części (anatomia):**
 
@@ -2008,6 +2133,7 @@ Z żalem ruszyliśmy dalej.
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Ród Ostrza                           |
 | Poziom       | —                                              |
 | HP           | 359 (+45,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
