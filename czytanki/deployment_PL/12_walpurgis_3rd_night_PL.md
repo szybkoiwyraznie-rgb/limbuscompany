@@ -10,15 +10,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Wróżkowa Królowa
 
+ZAYIN · F-04-83
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 705 (+24,3 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 705 (+24,3 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -195,15 +196,16 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 #### Wróżkowa Masa
 
+ZAYIN
+
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 34 (+1,18 za poziom)  |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 34 (+1,18 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -256,15 +258,16 @@ na koniec tury: bez żyjących sojuszników, zyskuje 20 [Wzrost Mocy Ataku] w na
 
 #### Wróżkowa Królowa (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 705 (+24,3 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 705 (+24,3 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -361,15 +364,16 @@ na początku tury: jeżeli jednostka zabiła sojusznika z Prepared Meat, traci 1
 
 #### Wróżkowa Masa (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 57 (+1,97 za poziom)  |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 57 (+1,97 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

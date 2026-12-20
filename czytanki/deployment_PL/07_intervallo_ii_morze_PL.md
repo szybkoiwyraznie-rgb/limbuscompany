@@ -318,16 +318,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Śmieciokrab-kanonier (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 120 (+2,15 za poziom) |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 120 (+2,15 za poziom) |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -383,16 +384,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Ostry śmieciokrab (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 40 (+1 za poziom)     |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 40 (+1 za poziom)     |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -448,16 +450,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Twardy śmieciokrab (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 40 (+1 za poziom)     |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 40 (+1 za poziom)     |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -513,16 +516,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Śmieciokrab z działobagnetem (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 120 (+2,15 za poziom) |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 120 (+2,15 za poziom) |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -585,16 +589,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Kolczasty śmieciokrab (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 40 (+1 za poziom)     |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 40 (+1 za poziom)     |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -650,16 +655,17 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 #### Król śmieciokrabów
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 220 (+9,5 za poziom)  |
-| Sloty akcji      | start: 5 · maks. 5    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 220 (+9,5 za poziom)  |
+| Sloty akcji | start: 5 · maks. 5    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

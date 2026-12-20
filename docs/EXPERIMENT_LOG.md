@@ -3767,3 +3767,38 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   poprawione w nowszym buildzie gry) nie da się zaimportować — zachowany
   dotychczasowy przekład; wymagają uzupełnienia po aktualizacji pakietu
   Tłumacza do bieżącego indeksu.
+
+## E-139 · 2026-12-17 · Klasa zagrożenia poza tabelą, w wierszu pod nazwą Anomalii — Czytanki v61
+
+- **Rodzaj dowodu:** fakt ze źródła (`abnormality-unit*.classType`,
+  `AbnormalityGuides*.codeName`) + testy syntetyczne (150/150). Wejście: ten
+  sam build `27436545`, magazyn po LC_PL11 i patch v54 (bez zmian).
+- **Polecenie właściciela:** „klasę zagrożenia wolę **poza tabelą w linii
+  z nazwą anomalii**. Także **przy EGO**.” — format jak w kartach E.G.O
+  (`ZAYIN · Standard`), czyli klasa i kod w jednym wierszu.
+- **Reguła:** wiersz `| Klasa zagrożenia | … |` znika z tabeli statystyk
+  (E-137 cofnięte co do miejsca, nie co do treści); zamiast niego **wiersz
+  pod nazwą Anomalii**: `WAW · F-04-03-04` — klasa z `classType` (dosłownie,
+  także `ZYAIN`) i kod wpisu Kompendium (`codeName`). Kod bez cyfr
+  (`??-??-??-??`, `-`) jest pomijany jak w tytule dziennika (E-136), więc
+  zostaje sama klasa. Dotyczy **każdej** Anomalii w kartach deploymentów,
+  także jednostek o nazwie `Lobotomy E.G.O::…` (E.G.O w walce), bo to wiersze
+  `abnormality-unit`; przeciwnicy i części Anomalii wiersza nie mają.
+- **Wynik:** seria `deployment` — **569 kart** z nowym wierszem (80 z kodem,
+  489 z samą klasą) w 28 plikach; 569 usuniętych wierszy tabeli i 569
+  dopisanych wierszy pod nazwą (1:1 — żadna karta nie traci klasy).
+  `deployment_PL` `4 613 273` → `4 564 161` B (−49 112 B: krótszy wiersz
+  zamiast wiersza tabeli plus wyrównanie tabel). Pozostałe 5 serii
+  (w tym pliki E.G.O) **bajt w bajt bez zmian**.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v61.zip` — 112 plików MD,
+  `3 140 179` B, SHA-256 `b88663ec…30f3` (v60: `3 141 678` B,
+  `894520d4…f309`); wgrany na Dysk właściciela obok v60.
+- **Testy:** `tests/test_build_deployments_cards.py` —
+  `test_stats_table_without_threat_row` (tabela bez wiersza klasy) i
+  `test_threat_caption` (klasa · kod, sam kod, sam klasa, kody bez cyfr,
+  puste dane) → `run_tests.py` **150/150**; przebudowa deterministyczna.
+- **Dokumentacja:** `docs/CZYTANKI.md` (rozdział deploymentów: wiersz pod
+  nazwą), `docs/STATUS.md` (v61), `README.md` (v61).
+- **Ograniczenia:** wiersz jest tekstem pod nagłówkiem karty (nie częścią
+  nazwy w nagłówku), bo nagłówek jest kotwicą odsyłaczy między częściami;
+  patch do gry bez zmian — to zmiana wyłącznie Czytanek.

@@ -10,16 +10,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Rycerz Rozpaczy
 
+WAW · O-01-73
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 783 (+27 za poziom)   |
-| Sloty akcji      | start: 3 · maks. 4    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 783 (+27 za poziom)   |
+| Sloty akcji | start: 3 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -204,16 +205,17 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 #### Miecz Zapomnianego Rycerza
 
+WAW
+
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 42 (+1,45 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 42 (+1,45 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -274,16 +276,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Rycerz Rozpaczy (wariant 2)
 
+WAW
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 783 (+27 za poziom)   |
-| Sloty akcji      | start: 4 · maks. 4    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 783 (+27 za poziom)   |
+| Sloty akcji | start: 4 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -352,16 +355,17 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 #### Miecz Kruszący Serca
 
+WAW
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -419,16 +423,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Miecz Rozdzierający Serca
 
+WAW
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -486,16 +491,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Miecz Przeszywający Serca
 
+WAW
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 

@@ -293,18 +293,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Zielony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -345,18 +346,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Czerwony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -397,18 +399,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Czarny Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -449,18 +452,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Gnom-Zarządca (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 78 (+2,67 za poziom)                           |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 78 (+2,67 za poziom)                           |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -507,18 +511,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Santata
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 264 (+10 za poziom)                            |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 264 (+10 za poziom)                            |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość

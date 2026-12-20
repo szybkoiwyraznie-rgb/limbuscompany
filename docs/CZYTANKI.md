@@ -442,10 +442,14 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   nie renderuje; klasa nieznana w grze (`??-??-??-??`, bez cyfr) i nazwa-zaślepka
   (`???`) są pomijane w tym wierszu (karta nad dziennikiem niesie nazwę
   jednostki), a klasa częściowo znana (`??-??-??-01`) zostaje jak w danych.
-  Pod Cechami Anomalii stoi wiersz **Klasa zagrożenia** — klasa z Kompendium
-  (`ZAYIN`/`TETH`/`HE`/`WAW`/`ALEPH`, pole `classType`, E-137), dosłownie jak
-  w danych gry (tak samo gra oznacza karty E.G.O); przeciwnicy i części tego
-  wiersza nie mają (classType mają tylko Anomalie). Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
+  **Klasa zagrożenia** stoi **poza tabelą**, w wierszu pod nazwą Anomalii
+  (E-139): `WAW · F-04-03-04` — klasa z Kompendium (`ZAYIN`/`TETH`/`HE`/`WAW`/
+  `ALEPH`, pole `classType`, dosłownie jak w danych, także zapis `ZYAIN`) i kod
+  wpisu (`codeName`), tak jak w kartach E.G.O („`ZAYIN · Standard`”); kod bez
+  cyfr (`??-??-??-??`, `-`) jest pomijany, więc zostaje sama klasa. Dotyczy
+  każdej Anomalii w kartach, także tych o nazwie `Lobotomy E.G.O::…`;
+  przeciwnicy i części Anomalii wiersza nie mają (classType mają tylko
+  Anomalie). Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
   więc pokazuje się w całości przy jej pierwszym wystąpieniu w części
   (114 bloków w 21 plikach — tylko tam występują Anomalie); wiersze-części mają w przewodniku tylko `desc`
   (nazwę części) i nie są dziennikami;

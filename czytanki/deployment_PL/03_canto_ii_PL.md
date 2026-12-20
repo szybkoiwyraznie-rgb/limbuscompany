@@ -813,16 +813,17 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 12, 13).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -941,16 +942,17 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Peccatulum Pigritiae
 
+ZAYIN · S-08-04-03
+
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 13, 14).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1006,16 +1008,17 @@ I ja zapewne również.
 
 #### Silniejszy? Serio?
 
+TETH · T-04-10-06-a
+
 *Wystąpienia w tej części: ×15 w 8 spotkaniach (poz. 13, 15).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 39 (+0,9375 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 39 (+0,9375 za poziom) |
+| Sloty akcji | start: 1 · maks. 1     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1111,16 +1114,17 @@ Jak naprawia się ‘człowiek’ w środku?
 
 #### Jestem mocarny! Naprawdę?
 
+TETH · T-04-10-06-a
+
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 15).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 39 (+0,9375 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 39 (+0,9375 za poziom) |
+| Sloty akcji | start: 1 · maks. 1     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1280,16 +1284,17 @@ Odszedłem od automatu, niczego nie dotykając.
 
 #### Chcesz oberwać? Boleśnie?
 
+TETH · T-04-10-06-a
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 104 (+3,575 za poziom) |
-| Sloty akcji      | start: 1 · maks. 4     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 104 (+3,575 za poziom) |
+| Sloty akcji | start: 1 · maks. 4     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1726,16 +1731,17 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 #### Czarujące Różowe Trzewiki
 
+TETH · F-04-10-13-a
+
 *Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 13, 14, 15).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 68 (+1,88 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 68 (+1,88 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1810,16 +1816,17 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 #### Opętane Różowe Trzewiki
 
+TETH · F-04-10-13-a
+
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 14, 15).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 68 (+1,88 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 68 (+1,88 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1894,16 +1901,17 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 #### Peccatulum Morositatis
 
+ZAYIN · S-08-10-01
+
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 13, 14).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1964,16 +1972,17 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 #### Stuk-puk? Tańcz!
 
+TETH · T-04-10-06-b
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 14).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 129 (+5,33 za poziom) |
-| Sloty akcji      | start: 1 · maks. 4    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 129 (+5,33 za poziom) |
+| Sloty akcji | start: 1 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2141,16 +2150,17 @@ nie uda się z nich wyrwać już nigdy.
 
 #### Zamarzający niewolnik z kopalni
 
+TETH · F-02-10-18-b
+
 *Wystąpienia w tej części: ×17 w 5 spotkaniach (poz. 14, 15).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 29 (+0,81 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2244,16 +2254,17 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 
 #### Wybudzony sąsiad
 
+TETH · F-02-10-18-a
+
 *Wystąpienia w tej części: ×10 w 1 spotkaniu (poz. 15).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 29 (+0,81 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 29 (+0,81 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

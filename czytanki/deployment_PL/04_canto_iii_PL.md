@@ -984,16 +984,17 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 23, 24, 25, 26, 28).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1042,16 +1043,17 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Peccatulum Superbiae
 
+ZAYIN · S-08-11-01
+
 *Wystąpienia w tej części: ×13 w 9 spotkaniach (poz. 23, 24, 25, 26, 28) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1104,16 +1106,17 @@ A reszta toczyć się nie potrafi.
 
 #### Peccatulum Luxuriae
 
+ZAYIN · S-08-11-02
+
 *Wystąpienia w tej części: ×19 w 12 spotkaniach (poz. 23, 24, 25, 26, 28, 29) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1456,15 +1459,16 @@ Z żalem musimy opuścić komnatę.
 
 #### Prący naprzód Inkwizytor
 
+TETH · O-06-20-TE
+
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 24, 26).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp., Korozja Anomalii |
-| Klasa zagrożenia | TETH                                       |
-| Poziom           | 10                                         |
-| HP               | 141 (+3,9 za poziom)                       |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr   | Wartość                                    |
+| ---------- | ------------------------------------------ |
+| Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom     | 10                                         |
+| HP         | 141 (+3,9 za poziom)                       |
+| Odporności | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -1556,15 +1560,16 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 #### Inkwizytor, w Którym Jest Wszystko
 
+TETH · O-06-20-TE
+
 *Wystąpienia w tej części: ×6 w 5 spotkaniach (poz. 24, 25, 26, 29).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp., Korozja Anomalii |
-| Klasa zagrożenia | TETH                                       |
-| Poziom           | 10                                         |
-| HP               | 167 (+5,19 za poziom)                      |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr   | Wartość                                    |
+| ---------- | ------------------------------------------ |
+| Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom     | 10                                         |
+| HP         | 167 (+5,19 za poziom)                      |
+| Odporności | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -1668,16 +1673,17 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 #### Pełzający Inkwizytor
 
+ZAYIN · O-02-04-13-TE
+
 *Wystąpienia w tej części: ×9 w 6 spotkaniach (poz. 24, 25, 26, 27, 28).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp., Korozja Anomalii |
-| Klasa zagrożenia | ZAYIN                                      |
-| Poziom           | 10                                         |
-| HP               | 131 (+3,16 za poziom)                      |
-| Sloty akcji      | start: 3 · maks. 3                         |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 131 (+3,16 za poziom)                      |
+| Sloty akcji | start: 3 · maks. 3                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -1942,16 +1948,17 @@ Jesteśmy w gorszym położeniu, ale trzeba walczyć dalej.
 
 #### Czworonożna Bestia
 
+TETH · O-02-04-13-TE
+
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 25, 27, 28).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | Korozja Anomalii, N Corp., Fanatyk N Corp. |
-| Klasa zagrożenia | TETH                                       |
-| Poziom           | 10                                         |
-| HP               | 203 (+6,3 za poziom)                       |
-| Sloty akcji      | start: 3 · maks. 4                         |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | Korozja Anomalii, N Corp., Fanatyk N Corp. |
+| Poziom      | 10                                         |
+| HP          | 203 (+6,3 za poziom)                       |
+| Sloty akcji | start: 3 · maks. 4                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -2291,16 +2298,17 @@ Trzeba ruszyć inną, choć tam czekają Inkwizytorzy.
 
 #### Wijąca się Bestia
 
+TETH · O-02-11-10-TE
+
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 24, 29).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp., Korozja Anomalii |
-| Klasa zagrożenia | TETH                                       |
-| Poziom           | 10                                         |
-| HP               | 218 (+6,77 za poziom)                      |
-| Sloty akcji      | start: 1 · maks. 2                         |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 218 (+6,77 za poziom)                      |
+| Sloty akcji | start: 1 · maks. 2                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -2663,16 +2671,17 @@ W końcu Grzesznik musi porzucić rozmowę i wrócić.
 
 #### Wijący się Inkwizytor
 
+TETH · O-02-11-10-TE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 26).*
 
-| Parametr         | Wartość                                    |
-| ---------------- | ------------------------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp., Korozja Anomalii |
-| Klasa zagrożenia | TETH                                       |
-| Poziom           | 10                                         |
-| HP               | 357 (+12,3 za poziom)                      |
-| Sloty akcji      | start: 3 · maks. 5                         |
-| Odporności       | wszystkie ×1 (Zwykła)                      |
+| Parametr    | Wartość                                    |
+| ----------- | ------------------------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp., Korozja Anomalii |
+| Poziom      | 10                                         |
+| HP          | 357 (+12,3 za poziom)                      |
+| Sloty akcji | start: 3 · maks. 5                         |
+| Odporności  | wszystkie ×1 (Zwykła)                      |
 
 *Opis:* Główne Ciało
 
@@ -2844,16 +2853,17 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 #### Kromer
 
+TETH · 00-00-00
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 30).*
 
-| Parametr         | Wartość                  |
-| ---------------- | ------------------------ |
-| Cechy            | N Corp., Fanatyk N Corp. |
-| Klasa zagrożenia | TETH                     |
-| Poziom           | 10                       |
-| HP               | 307 (+12,69 za poziom)   |
-| Sloty akcji      | start: 3 · maks. 5       |
-| Odporności       | wszystkie ×1 (Zwykła)    |
+| Parametr    | Wartość                  |
+| ----------- | ------------------------ |
+| Cechy       | N Corp., Fanatyk N Corp. |
+| Poziom      | 10                       |
+| HP          | 307 (+12,69 za poziom)   |
+| Sloty akcji | start: 3 · maks. 5       |
+| Odporności  | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
 

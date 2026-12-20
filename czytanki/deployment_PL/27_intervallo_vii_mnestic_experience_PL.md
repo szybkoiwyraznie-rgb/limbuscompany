@@ -10,6 +10,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Łowca zbiegów - Obezwładnienie
 
+LU-14-37
+
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
@@ -102,6 +104,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
 
 #### Łowca zbiegów - Pojmanie
+
+LU-14-37
 
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 50) · też jako wsparcie.*
 
@@ -354,18 +358,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Zjawisko Błysku - Im Gyeong-eop
 
+ZAYIN · LU-14-37
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | S Corp., Stronnictwo Dworskie - Sal            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 720 (+82 za poziom)                            |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wywołane wspomnienia                           |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Poziom       | 60                                             |
+| HP           | 720 (+82 za poziom)                            |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wywołane wspomnienia                           |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
@@ -650,15 +655,16 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 #### jednostka 1460
 
+ZAYIN · LU-14-37
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 60                    |
-| HP               | 150 (+5 za poziom)    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | 60                    |
+| HP         | 150 (+5 za poziom)    |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 ##### Dziennik obserwacji
 
@@ -1479,18 +1485,19 @@ Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 
 #### Wyobrażony Im Gyeong-eop
 
+ZAYIN · LU-14-37
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | S Corp., Stronnictwo Dworskie - Sal            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 720 (+82 za poziom)                            |
-| Sloty akcji      | start: 9 · maks. 9                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wywołane wspomnienia                           |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Poziom       | 60                                             |
+| HP           | 720 (+82 za poziom)                            |
+| Sloty akcji  | start: 9 · maks. 9                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wywołane wspomnienia                           |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**

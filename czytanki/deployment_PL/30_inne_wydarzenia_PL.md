@@ -239,16 +239,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 40, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -297,16 +298,17 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Peccatulum Morositatis
 
+ZAYIN · S-08-10-01
+
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 40, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -355,16 +357,17 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Peccatulum Irae?
 
+TETH
+
 *Wystąpienia w tej części: ×17 w 9 spotkaniach (poz. 40, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 75 (+2,6 za poziom)   |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 75 (+2,6 za poziom)   |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -426,16 +429,17 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Morositatis?
 
+TETH
+
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 40, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 69 (+2,36 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 69 (+2,36 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -564,17 +568,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Zniekształcający się Kim w Kapeluszu
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Syndykat, Ród Ostrza                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 217 (+22,41 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Zadrza                                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Syndykat, Ród Ostrza                           |
+| Poziom       | —                                              |
+| HP           | 217 (+22,41 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Zadrza                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -709,17 +714,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -742,17 +748,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -775,17 +782,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -808,17 +816,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -841,17 +850,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -874,17 +884,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -907,17 +918,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -940,17 +952,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -973,17 +986,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1006,17 +1020,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1039,17 +1054,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1072,17 +1088,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1105,17 +1122,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1138,17 +1156,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1171,17 +1190,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1204,17 +1224,18 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -1335,15 +1356,16 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 #### Strzelec Złowieszczej Kuli
 
+HE
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | HE                     |
-| Poziom           | 1                      |
-| HP               | 392 (+13,52 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | 1                      |
+| HP         | 392 (+13,52 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1416,16 +1438,17 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Silniejszy? Serio?
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 134 (+3,94 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 134 (+3,94 za poziom) |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1473,16 +1496,17 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Jestem mocarny! Naprawdę?
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 134 (+3,94 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 134 (+3,94 za poziom) |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1530,16 +1554,17 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Chcesz oberwać? Boleśnie?
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 310 (+10,69 za poziom) |
-| Sloty akcji      | start: 1 · maks. 4     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 310 (+10,69 za poziom) |
+| Sloty akcji | start: 1 · maks. 4     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1766,18 +1791,19 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Shi Huazhen
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Shi, H Corp.                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 144 (+4,98 za poziom)                          |
-| Sloty akcji      | start: 2 · maks. 4                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
+| Poziom       | —                                              |
+| HP           | 144 (+4,98 za poziom)                          |
+| Sloty akcji  | start: 2 · maks. 4                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -1833,18 +1859,19 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Shi Sijing
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Shi, H Corp.                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 154 (+6,37 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
+| Poziom       | —                                              |
+| HP           | 154 (+6,37 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -1899,18 +1926,19 @@ przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następ
 
 #### Wang Qingshan
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Wang, H Corp.                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 184 (+8,25 za poziom)                          |
-| Sloty akcji      | start: 3 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Rozgoryczenie                                  |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
+| Poziom       | —                                              |
+| HP           | 184 (+8,25 za poziom)                          |
+| Sloty akcji  | start: 3 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Rozgoryczenie                                  |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +2 przeciw celom z [Złowieszczy Talizman]
 Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -1971,18 +1999,19 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 #### Xue Pan
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Xue, H Corp.                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 261 (+13,5 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Rozkaz Szturmu                                 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Xue, H Corp.                               |
+| Poziom       | —                                              |
+| HP           | 261 (+13,5 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Rozkaz Szturmu                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i nałóż 1 [Wzrost Obrażeń] na wszystkich sojuszników
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i nałóż 2 [Wzrost Obrażeń] na wszystkich sojuszników
@@ -2035,18 +2064,19 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 
 #### Sinclair
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Limbus Company, LCB                            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 168 (+16,8 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Przytłoczenie                                  |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Limbus Company, LCB                            |
+| Poziom       | —                                              |
+| HP           | 168 (+16,8 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Przytłoczenie                                  |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
@@ -2119,18 +2149,19 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Wei
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                                                                |
-| ---------------- | -------------------------------------------------------------------------------------- |
-| Cechy            | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
-| Klasa zagrożenia | ZAYIN                                                                                  |
-| Poziom           | —                                                                                      |
-| HP               | 912 (+31,44 za poziom)                                                                 |
-| Sloty akcji      | start: 7 · maks. 7                                                                     |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
-| Typ paniki       | Rumak bez Uzdy                                                                         |
-| Odporności       | wszystkie ×1 (Zwykła)                                                                  |
+| Parametr     | Wartość                                                                                |
+| ------------ | -------------------------------------------------------------------------------------- |
+| Cechy        | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Poziom       | —                                                                                      |
+| HP           | 912 (+31,44 za poziom)                                                                 |
+| Sloty akcji  | start: 7 · maks. 7                                                                     |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
+| Typ paniki   | Rumak bez Uzdy                                                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                                                                  |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: Maks. Szybkość +1, zyskaj 2 [Wzrost Poziomu Ataku] i 2 [Wrażliwość]
@@ -2363,16 +2394,17 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Zielony Świt - Zwątpienie - β
 
+TETH
+
 *Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 38 (+6,06 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 38 (+6,06 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -2419,16 +2451,17 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Zielony Świt - Zwątpienie - α
 
+TETH
+
 *Wystąpienia w tej części: ×44 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 38 (+6,06 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 38 (+6,06 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -2475,16 +2508,17 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Zielony Świt - Zwątpienie - γ
 
+TETH
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 38 (+6,06 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 38 (+6,06 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -2531,16 +2565,17 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Zielony Świt - Zwątpienie - δ
 
+TETH
+
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 38 (+6,06 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 38 (+6,06 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -2911,18 +2946,19 @@ Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain
 
 #### Wyobrażony Im Gyeong-eop
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | S Corp., Stronnictwo Dworskie - Sal            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 720 (+82 za poziom)                            |
-| Sloty akcji      | start: 9 · maks. 9                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wywołane wspomnienia                           |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Poziom       | 60                                             |
+| HP           | 720 (+82 za poziom)                            |
+| Sloty akcji  | start: 9 · maks. 9                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wywołane wspomnienia                           |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
@@ -3296,15 +3332,16 @@ na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuj
 
 #### Dłoń Świętego
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 55                    |
-| HP               | 5 (+0 za poziom)      |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | 55                    |
+| HP         | 5 (+0 za poziom)      |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3486,18 +3523,19 @@ gdy [Piętno Morza Otchłani] pojawi się na polu walki, jednostka staje się ak
 
 #### Impulsywny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3555,18 +3593,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Instynktowny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3624,18 +3663,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Dziki Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3694,18 +3734,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Spontaniczny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3764,18 +3805,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 480 (+29,81 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 480 (+29,81 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -3830,18 +3872,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Impulsywny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3899,18 +3942,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Instynktowny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -3968,18 +4012,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Dziki Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4038,18 +4083,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Spontaniczny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 3                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 3                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4108,18 +4154,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 480 (+29,81 za poziom)                         |
-| Sloty akcji      | start: 3 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 480 (+29,81 za poziom)                         |
+| Sloty akcji  | start: 3 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -4168,18 +4215,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 480 (+29,81 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 480 (+29,81 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -4234,18 +4282,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Impulsywny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4304,18 +4353,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Instynktowny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4374,18 +4424,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Dziki Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4445,18 +4496,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Spontaniczny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -4516,18 +4568,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Prozelita Wskaziciela podążający za Rozkazem
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Wskaziciel                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 70 (+2,41 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Ryzyko Złamania Nakazu                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
+| Poziom       | 60                                             |
+| HP           | 70 (+2,41 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Ryzyko Złamania Nakazu                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
@@ -4588,18 +4641,19 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 #### Prozelita Wskaziciela posłuszny Rozkazowi
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Wskaziciel                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 70 (+2,41 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Ryzyko Złamania Nakazu                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
+| Poziom       | 60                                             |
+| HP           | 70 (+2,41 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Ryzyko Złamania Nakazu                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
@@ -5062,18 +5116,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Zjawisko Błysku - Im Gyeong-eop
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | S Corp., Stronnictwo Dworskie - Sal            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 720 (+82 za poziom)                            |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wywołane wspomnienia                           |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Poziom       | —                                              |
+| HP           | 720 (+82 za poziom)                            |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wywołane wspomnienia                           |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
@@ -5163,18 +5218,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Wyobrażony Im Gyeong-eop
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | S Corp., Stronnictwo Dworskie - Sal            |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 720 (+82 za poziom)                            |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wywołane wspomnienia                           |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Poziom       | —                                              |
+| HP           | 720 (+82 za poziom)                            |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wywołane wspomnienia                           |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
@@ -5276,15 +5332,16 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### jednostka 5014
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 60                    |
-| HP               | 50 (+5 za poziom)     |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | 60                    |
+| HP         | 50 (+5 za poziom)     |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5571,18 +5628,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Lei Heng
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Capo IIII, Kciuk                        |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 570 (+44,2 za poziom)                          |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Instynkt Bestii                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Capo IIII, Kciuk                        |
+| Poziom       | —                                              |
+| HP           | 570 (+44,2 za poziom)                          |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Instynkt Bestii                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadaje +(różnica % PŻ / 2)% obrażeń celom o wyższym % PŻ niż ta jednostka (maks. 10%)
 Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -5657,17 +5715,18 @@ Początek Tury: zyskaj 1 [Wzmocnienie Monet Plus], 2 [Wzrost Obrażeń] i 2 [Wra
 
 #### Surowy Soldato Kciuka
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Soldato III, Kciuk                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 78 (+2,69 za poziom)                           |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Le Regole                                      |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Soldato III, Kciuk                      |
+| Poziom       | 60                                             |
+| HP           | 78 (+2,69 za poziom)                           |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Le Regole                                      |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli w poprzedniej turze nałożono 2+ [Drżenie]: zyskaj 1 [Wzrost Obrażeń Lenistwa]
 Jeśli w poprzedniej turze nałożono 2+ [Oparzenie]: zyskaj 1 [Wzrost Obrażeń Gniewu]
@@ -5706,17 +5765,18 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 #### Ricardo
 
+ALEPH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 1500 (+100 za poziom)                          |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Odwet                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 1500 (+100 za poziom)                          |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Odwet                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -5837,17 +5897,18 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Ricardo
 
+ALEPH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 1500 (+100 za poziom)                          |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Odwet                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 1500 (+100 za poziom)                          |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Odwet                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -5951,18 +6012,19 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Młodszy Brat Werner
 
+ALEPH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 184 (+30 za poziom)                            |
-| Sloty akcji      | start: 3 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 184 (+30 za poziom)                            |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -6017,18 +6079,19 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Sloty akcji      | start: 3 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -6075,17 +6138,18 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Surowy Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -6132,18 +6196,19 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 720 (+45,24 za poziom)                         |
-| Sloty akcji      | start: 3 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 720 (+45,24 za poziom)                         |
+| Sloty akcji  | start: 3 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -6192,18 +6257,19 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 720 (+45,24 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 720 (+45,24 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]
@@ -6258,18 +6324,19 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje
 
 #### Impulsywny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 117 (+4,04 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 117 (+4,04 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6328,18 +6395,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Instynktowny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 117 (+4,04 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 117 (+4,04 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6398,18 +6466,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Dziki Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 88 (+3,04 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 88 (+3,04 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6469,18 +6538,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Spontaniczny Student fowizmu Serdecznego Palca
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 88 (+3,04 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 88 (+3,04 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -6544,16 +6614,17 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Rycerz Rozpaczy
 
+WAW
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 783 (+27 za poziom)   |
-| Sloty akcji      | start: 4 · maks. 4    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 783 (+27 za poziom)   |
+| Sloty akcji | start: 4 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -6622,16 +6693,17 @@ na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimn
 
 #### Miecz Zapomnianego Rycerza
 
+WAW
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 42 (+1,45 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 42 (+1,45 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -6688,16 +6760,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Miecz Kruszący Serca
 
+WAW
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -6755,16 +6828,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Miecz Rozdzierający Serca
 
+WAW
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -6822,16 +6896,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Miecz Przeszywający Serca
 
+WAW
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | WAW                   |
-| Poziom           | —                     |
-| HP               | 63 (+2,17 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 63 (+2,17 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -6893,16 +6968,17 @@ na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy
 
 #### Bąbąbek [pomarańczowy]
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 60                    |
-| HP               | 42 (+1,43 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 60                    |
+| HP          | 42 (+1,43 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
@@ -6956,16 +7032,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 #### Bąbąbek [pomarańczowy]
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 60                    |
-| HP               | 42 (+1,43 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 60                    |
+| HP          | 42 (+1,43 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
@@ -7019,16 +7096,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 #### Bąbąbek [pomarańczowy]
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 60                    |
-| HP               | 42 (+1,43 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 60                    |
+| HP          | 42 (+1,43 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
@@ -7082,16 +7160,17 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 #### Bąbąbek [wyciskarka - pomarańcza]
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 60                     |
-| HP               | 494 (+34,03 za poziom) |
-| Sloty akcji      | start: 2 · maks. 2     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 60                     |
+| HP          | 494 (+34,03 za poziom) |
+| Sloty akcji | start: 2 · maks. 2     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Próba Zmierzchu
 
@@ -7260,15 +7339,16 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 #### Zaułkowy Pies Stróżujący
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr         | Wartość                 |
-| ---------------- | ----------------------- |
-| Cechy            | —                       |
-| Klasa zagrożenia | HE                      |
-| Poziom           | —                       |
-| HP               | 1168 (+24,68 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)   |
+| Parametr   | Wartość                 |
+| ---------- | ----------------------- |
+| Cechy      | —                       |
+| Poziom     | —                       |
+| HP         | 1168 (+24,68 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
 
@@ -7383,18 +7463,19 @@ wszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej tu
 
 #### Czworonóg
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 65).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Le Noir, Sisyphe                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 133 (+5,52 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Z Powrotem do Skorupy…                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Le Noir, Sisyphe                               |
+| Poziom       | —                                              |
+| HP           | 133 (+5,52 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Z Powrotem do Skorupy…                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -8080,18 +8161,19 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 #### L'Inamovible
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Le Rouge, Sisyphe                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 626 (+25,9 za poziom)                          |
-| Sloty akcji      | start: 7 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Porzucić Skórę!                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
+| Poziom       | —                                              |
+| HP           | 626 (+25,9 za poziom)                          |
+| Sloty akcji  | start: 7 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Porzucić Skórę!                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -8154,18 +8236,19 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 #### Sprzedawczyni Le Rouge Mimosa
 
+ZAYIN
+
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 63) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Le Rouge, Sisyphe                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 80 (+2,73 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Porzucić Skórę!                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Le Rouge, Sisyphe                              |
+| Poziom       | 60                                             |
+| HP           | 80 (+2,73 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Porzucić Skórę!                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -8847,18 +8930,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Zielony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -8899,18 +8983,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Czerwony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -8951,18 +9036,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Czarny Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 52 (+1,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 52 (+1,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9003,18 +9089,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Gnom-Zarządca (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 78 (+2,67 za poziom)                           |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 78 (+2,67 za poziom)                           |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9061,18 +9148,19 @@ po zmianie wzoru zyskuje następujące efekty:
 
 #### Santata
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 264 (+10 za poziom)                            |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 264 (+10 za poziom)                            |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9457,18 +9545,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Zilu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 209 (+26,67 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Podstęp                                        |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
+| Poziom       | —                                              |
+| HP           | 209 (+26,67 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Podstęp                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -9526,18 +9615,19 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Sloty akcji      | start: 3 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9596,17 +9686,18 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9665,17 +9756,18 @@ przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
 
 #### Ricardo
 
+ALEPH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 732 (+50,51 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Odwet                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 732 (+50,51 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Odwet                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -9767,17 +9859,18 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 #### Młodszy Brat Werner
 
+ALEPH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 100 (+3,45 za poziom)                          |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 100 (+3,45 za poziom)                          |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -9944,18 +10037,19 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 #### Kkomi i Vergilius?
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 292 (+20,14 za poziom)                         |
-| Sloty akcji      | start: 3 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki       | Cukierek                                       |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 292 (+20,14 za poziom)                         |
+| Sloty akcji  | start: 3 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -25 · Panika przy SP -45 |
+| Typ paniki   | Cukierek                                       |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z Tożsamościami mającymi [Cukierek?]: Moc Starcia +3; w Starciu z pozostałymi Tożsamościami: Moc Starcia -1
 **Efekt Paniki:** W Starciu z Tożsamościami mającymi [Cukierek?]: Moc Starcia +5; w Starciu z pozostałymi Tożsamościami: Moc Starcia -2

@@ -145,18 +145,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Prozelita Wskaziciela podążający za Rozkazem
 
+ZAYIN
+
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 58) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Wskaziciel                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | 60                                             |
-| HP               | 70 (+2,41 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Ryzyko Złamania Nakazu                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Wskaziciel                              |
+| Poziom       | 60                                             |
+| HP           | 70 (+2,41 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Ryzyko Złamania Nakazu                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
@@ -227,18 +228,19 @@ przy trafieniu celu z [Cel Nakazu - Wskaziciel], zyskuje 1 [Oddech] i nakłada 1
 
 #### Impulsywny Student fowizmu Serdecznego Palca (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 81 (+2,79 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 81 (+2,79 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -297,18 +299,19 @@ za każde nałożone 4 [Rwana Barwa [Rouge]] zyskuje 1 [Wzrost Mocy Ataku] w nas
 
 #### Dziki Student fowizmu Serdecznego Palca (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr         | Wartość                                         |
-| ---------------- | ----------------------------------------------- |
-| Cechy            | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                           |
-| Poziom           | 60                                              |
-| HP               | 64 (+2,21 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                              |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki       | Gasnące Natchnienie                             |
-| Odporności       | wszystkie ×1 (Zwykła)                           |
+| Parametr     | Wartość                                         |
+| ------------ | ----------------------------------------------- |
+| Cechy        | Palce, Student, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | 60                                              |
+| HP           | 64 (+2,21 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                              |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki   | Gasnące Natchnienie                             |
+| Odporności   | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** - Jeśli atakowany cel ma Rozszarpaną Barwę, zadawane obrażenia +10%
 - Zyskaj 1 [Wrażliwość]
@@ -368,18 +371,19 @@ za każde nałożone 4 [Rwana Barwa [Bleu]] zyskuje 1 [Pośpiech] w następnej t
 
 #### Rufo
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 66).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 480 (+29,81 za poziom)                         |
-| Sloty akcji      | start: 3 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Coloriage Impulsif                             |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu |
+| Poziom       | —                                              |
+| HP           | 480 (+29,81 za poziom)                         |
+| Sloty akcji  | start: 3 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Coloriage Impulsif                             |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +2,5% za każdy rodzaj efektu negatywnego na atakowanym celu (maks. 15%)
 - Zyskaj 1 [Wrażliwość]

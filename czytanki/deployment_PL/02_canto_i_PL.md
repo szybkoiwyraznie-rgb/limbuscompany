@@ -613,16 +613,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 5).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 48 (+1,83 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 48 (+1,83 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -648,16 +649,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 5).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 48 (+1,83 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 48 (+1,83 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -683,16 +685,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae (wariant 3)
 
+ZAYIN · S-08-04-01
+
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -749,16 +752,17 @@ To chyba naprawdę upiorne stworzenia.
 
 #### Peccatulum Pigritiae
 
+ZAYIN · S-08-04-03
+
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 4, 6).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -814,16 +818,17 @@ I ja zapewne również.
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -876,15 +881,16 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Jabłko Hebanowej Królowej
 
+WAW · F-04-03-04
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 6).*
 
-| Parametr         | Wartość                  |
-| ---------------- | ------------------------ |
-| Cechy            | —                        |
-| Klasa zagrożenia | WAW                      |
-| Poziom           | —                        |
-| HP               | 391 (+10,7875 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)    |
+| Parametr   | Wartość                  |
+| ---------- | ------------------------ |
+| Cechy      | —                        |
+| Poziom     | —                        |
+| HP         | 391 (+10,7875 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
 
@@ -1139,16 +1145,17 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 #### Gliniana Lalka Zagłady
 
+TETH · M-04-04-05-a
+
 *Wystąpienia w tej części: ×16 w 5 spotkaniach (poz. 5, 6, 7) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 6                     |
-| HP               | 35 (+0,89 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 6                     |
+| HP          | 35 (+0,89 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1285,15 +1292,16 @@ Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 #### Kalendarz Zagłady
 
+HE · M-04-04-05
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 6).*
 
-| Parametr         | Wartość                 |
-| ---------------- | ----------------------- |
-| Cechy            | —                       |
-| Klasa zagrożenia | HE                      |
-| Poziom           | 8                       |
-| HP               | 288 (+7,9375 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)   |
+| Parametr   | Wartość                 |
+| ---------- | ----------------------- |
+| Cechy      | —                       |
+| Poziom     | 8                       |
+| HP         | 288 (+7,9375 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
 
@@ -1439,16 +1447,17 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 #### Płonąca Gliniana Lalka
 
+TETH · M-04-04-05-a
+
 *Wystąpienia w tej części: ×8 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 6                     |
-| HP               | 35 (+0,89 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 6                     |
+| HP          | 35 (+0,89 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1820,15 +1829,16 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 #### Złote Jabłko
 
+HE · O-02-04-06
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 8).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | HE                    |
-| Poziom           | 9                     |
-| HP               | 248 (+8,54 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | 9                     |
+| HP         | 248 (+8,54 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

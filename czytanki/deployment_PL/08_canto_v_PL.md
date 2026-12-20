@@ -480,16 +480,17 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 #### Aby Nikt Nie Płakał
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 30                     |
-| HP               | 388 (+16,06 za poziom) |
-| Sloty akcji      | start: 3 · maks. 5     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 30                     |
+| HP          | 388 (+16,06 za poziom) |
+| Sloty akcji | start: 3 · maks. 5     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -553,16 +554,17 @@ powiązane Syreny nie mogą stracić przez te obrażenia więcej HP niż do 1.
 
 #### Włóczęga Lis
 
+HE
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | HE                     |
-| Poziom           | 10                     |
-| HP               | 391 (+16,16 za poziom) |
-| Sloty akcji      | start: 1 · maks. 4     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 391 (+16,16 za poziom) |
+| Sloty akcji | start: 1 · maks. 4     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -637,16 +639,17 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 #### Stary Parasol
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 30                    |
-| HP               | 23 (+0,8 za poziom)   |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 23 (+0,8 za poziom)   |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -678,16 +681,17 @@ W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1
 
 #### Wróżkowy Dżentelmen
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 350 (+18,12 za poziom) |
-| Sloty akcji      | start: 4 · maks. 4     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 350 (+18,12 za poziom) |
+| Sloty akcji | start: 4 · maks. 4     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -769,16 +773,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Wróżkowe Wino
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 1 (+0,03 za poziom)   |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 1 (+0,03 za poziom)   |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -804,16 +809,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Wróżka-Długonóżka
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 394 (+14,96 za poziom) |
-| Sloty akcji      | start: 4 · maks. 4     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 10                     |
+| HP          | 394 (+14,96 za poziom) |
+| Sloty akcji | start: 4 · maks. 4     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -892,16 +898,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Olbrzymi Liść
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 10                    |
-| HP               | 87 (+3,01 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 87 (+3,01 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -929,16 +936,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Spiżowy Byk - Łzawiący
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 30                    |
-| HP               | 257 (+17,7 za poziom) |
-| Sloty akcji      | start: 4 · maks. 4    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 30                    |
+| HP          | 257 (+17,7 za poziom) |
+| Sloty akcji | start: 4 · maks. 4    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -999,16 +1007,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### kqe-1j-23
 
+HE
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | Mechaniczny Amalgamat |
-| Klasa zagrożenia | HE                    |
-| Poziom           | 30                    |
-| HP               | 304 (+15,7 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | Mechaniczny Amalgamat |
+| Poziom      | 30                    |
+| HP          | 304 (+15,7 za poziom) |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1086,16 +1095,17 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 #### Serce Mieszkańców Miasteczka
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | Mechaniczny Amalgamat |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 30                    |
-| HP               | 56 (+2,88 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | Mechaniczny Amalgamat |
+| Poziom      | 30                    |
+| HP          | 56 (+2,88 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1125,16 +1135,17 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 #### Zapłakana Ropucha
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | ZAYIN                  |
-| Poziom           | 40                     |
-| HP               | 321 (+14,93 za poziom) |
-| Sloty akcji      | start: 1 · maks. 1     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | 40                     |
+| HP          | 321 (+14,93 za poziom) |
+| Sloty akcji | start: 1 · maks. 1     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2096,17 +2107,18 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia w tej części: ×7 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -2165,17 +2177,18 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
+ALEPH
+
 *Wystąpienia w tej części: ×7 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 74 (+2,54 za poziom)                           |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Wzburzenie                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 74 (+2,54 za poziom)                           |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Wzburzenie                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -2234,17 +2247,18 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Ricardo
 
+ALEPH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Środkowy Palec                          |
-| Klasa zagrożenia | ALEPH                                          |
-| Poziom           | —                                              |
-| HP               | 732 (+50,51 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki       | Odwet                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
+| Poziom       | —                                              |
+| HP           | 732 (+50,51 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki   | Odwet                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -3560,15 +3574,16 @@ Czyli do samego końca trzeba szykować się do walki.
 
 #### Wędrowna Perła
 
+WAW · O-02-21-11
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | WAW                    |
-| Poziom           | —                      |
-| HP               | 470 (+19,45 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | —                      |
+| HP         | 470 (+19,45 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -3778,15 +3793,16 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 
 #### Zielony Śluz
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 11 (+0,36 za poziom)  |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 11 (+0,36 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3884,16 +3900,17 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 #### Peccatulum Gulae
 
+ZAYIN · S-08-04-01
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 38).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 65 (+2,46 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 65 (+2,46 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3944,16 +3961,17 @@ To chyba naprawdę upiorne stworzenia.
 
 #### Peccatulum Morositatis
 
+ZAYIN · S-08-10-01
+
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 38, 39).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 65 (+2,25 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 65 (+2,25 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4002,16 +4020,17 @@ To chyba naprawdę upiorne stworzenia.
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 38).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 65 (+2,02 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 65 (+2,02 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4070,15 +4089,16 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 #### Prorok ze Skóry
 
+TETH · T-03-21-09
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | —                     |
-| HP               | 380 (+14,4 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 380 (+14,4 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4262,15 +4282,16 @@ a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 
 #### Świeca
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 39).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 11 (+0,39 za poziom)  |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 11 (+0,39 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4362,16 +4383,17 @@ Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
 
 #### Peccatulum Pigritiae
 
+ZAYIN · S-08-04-03
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 65 (+2,7 za poziom)   |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 65 (+2,7 za poziom)   |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4421,16 +4443,17 @@ I ja zapewne również.
 
 #### Peccatulum Superbiae
 
+ZAYIN · S-08-11-01
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 65 (+2,25 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 65 (+2,25 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4591,15 +4614,16 @@ Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć d
 
 #### Mętny Nurt Pożerający Sny
 
+WAW · T-02-21-06
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | WAW                    |
-| Poziom           | —                      |
-| HP               | 438 (+16,61 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | —                      |
+| HP         | 438 (+16,61 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4806,15 +4830,16 @@ zwiększa Licznik Oddechu o 3. od 2. tury, jeżeli część Fluorescence jest zn
 
 #### Rozbitek
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 21 (+0,72 za poziom)  |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość               |
+| ---------- | --------------------- |
+| Cechy      | —                     |
+| Poziom     | —                     |
+| HP         | 21 (+0,72 za poziom)  |
+| Odporności | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

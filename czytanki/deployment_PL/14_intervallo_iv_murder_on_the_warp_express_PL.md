@@ -899,17 +899,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 #### Cassetti
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Krwiopijca, Krewniak                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 417 (+28,76 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Żądza Krwi                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
+| Poziom       | —                                              |
+| HP           | 417 (+28,76 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Żądza Krwi                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -1326,17 +1327,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 #### Cassetti
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Krwiopijca, Krewniak                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 417 (+28,76 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Żądza Krwi                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
+| Poziom       | —                                              |
+| HP           | 417 (+28,76 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Żądza Krwi                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
@@ -2563,17 +2565,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 #### Cassetti (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Krwiopijca, Krewniak                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 446 (+30,77 za poziom)                         |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Żądza Krwi                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Krewniak                           |
+| Poziom       | —                                              |
+| HP           | 446 (+30,77 za poziom)                         |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Żądza Krwi                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
 **Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].

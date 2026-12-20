@@ -14,7 +14,8 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_deployments import Renderer, _ab_guides, _guide_title, _render_guide, _unit_keywords, unit_tags
+from tools.build_deployments import (Renderer, _ab_guides, _guide_title, _render_guide,
+                                     _unit_keywords, threat_caption, unit_tags)
 from tools.lcb_text import Texts
 from tools.localize import Snapshot
 
@@ -134,15 +135,24 @@ class DeploymentCardTests(unittest.TestCase):
         rows = renderer.stats_table({"level": 5})
         self.assertTrue(all("Cechy" not in row for row in rows))
 
-    def test_stats_table_threat_class(self) -> None:
-        """Klasa zagrożenia Anomalii (ZAYIN…ALEPH) to wiersz pod Cechami; bez
-        klasy (przeciwnicy, części) wiersza nie ma (E-137)."""
+    def test_stats_table_without_threat_row(self) -> None:
+        """Klasa zagrożenia nie jest wierszem tabeli — stoi pod nazwą (E-139)."""
         renderer = Renderer(self.texts, "pl")
-        rows = renderer.stats_table({"level": 5}, None, ["Synthetic Gear"], "WAW")
-        self.assertEqual(rows[2], "| Cechy | Synthetic Gear |")
-        self.assertEqual(rows[3], "| Klasa zagrożenia | WAW |")
         rows = renderer.stats_table({"level": 5}, None, ["Synthetic Gear"])
+        self.assertEqual(rows[2], "| Cechy | Synthetic Gear |")
         self.assertTrue(all("Klasa zagrożenia" not in row for row in rows))
+        self.assertTrue(all("WAW" not in row for row in rows))
+
+    def test_threat_caption(self) -> None:
+        """Wiersz pod nazwą Anomalii: klasa · kod Kompendium, jak w kartach E.G.O."""
+        self.assertEqual(threat_caption({"classType": "WAW"}, {"code": "F-04-03-04"}),
+                         "WAW · F-04-03-04")
+        self.assertEqual(threat_caption({"classType": "ZYAIN"}, None), "ZYAIN")
+        self.assertEqual(threat_caption({"classType": "TETH"}, {"code": "??-??-??-??"}), "TETH")
+        self.assertEqual(threat_caption({"classType": "HE"}, {"code": ""}), "HE")
+        self.assertEqual(threat_caption({}, {"code": "S-08-04-01"}), "S-08-04-01")
+        self.assertEqual(threat_caption({}, {}), "")
+        self.assertEqual(threat_caption({"classType": "  "}, None), "")
 
 
 if __name__ == "__main__":

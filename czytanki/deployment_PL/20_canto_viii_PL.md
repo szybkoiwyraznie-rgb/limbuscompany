@@ -606,18 +606,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Rosły napastnik z tasakiem (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 53).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 69 (+2,61 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Podao                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 69 (+2,61 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Podao                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Otrzymywane obrażenia od Ataków Jednostronnych +10%; obrażenia Kontrataków +30%
 **Efekt Paniki:** Otrzymywane obrażenia od Ataków Jednostronnych +20%; obrażenia Kontrataków +50%
@@ -674,18 +675,19 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Nocny Wędrowiec Pijanej Dłoni
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 200 (+14,5 za poziom)                          |
-| Sloty akcji      | start: 7 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Podao                                          |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 200 (+14,5 za poziom)                          |
+| Sloty akcji  | start: 7 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Podao                                          |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Otrzymywane obrażenia od Ataków Jednostronnych +10%; obrażenia Kontrataków +30%
 **Efekt Paniki:** Otrzymywane obrażenia od Ataków Jednostronnych +20%; obrażenia Kontrataków +50%
@@ -847,16 +849,17 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Peccatulum Gulae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 46, 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -888,16 +891,17 @@ poniżej 70% HP: na koniec tury, jeżeli nie trafiła Hong Lu Umiejętnością, 
 
 #### Peccatulum Superbiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×6 w 4 spotkaniach (poz. 46, 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+2,81 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+2,81 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -966,18 +970,19 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 #### Shi Hua… jakoś tam?
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Shi, H Corp.       |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 192 (+6,63 za poziom)                          |
-| Sloty akcji      | start: 2 · maks. 4                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
+| Poziom       | —                                              |
+| HP           | 192 (+6,63 za poziom)                          |
+| Sloty akcji  | start: 2 · maks. 4                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -1029,18 +1034,19 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 #### Zwinny najemnik Rodu Shi
 
+ZAYIN
+
 *Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 52, 53, 55) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Shi, H Corp.                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 65 (+2,69 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
+| Poziom       | —                                              |
+| HP           | 65 (+2,69 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -1090,18 +1096,19 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 #### Masywny najemnik Rodu Shi
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 52).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Shi, H Corp.                               |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 91 (+3,14 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Shi, H Corp.                               |
+| Poziom       | —                                              |
+| HP           | 91 (+3,14 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -1267,16 +1274,17 @@ nie uruchamia się w Przełamaniu
 
 #### Peccatulum Pigritiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 48, 52).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1308,16 +1316,17 @@ nie uruchamia się w Przełamaniu
 
 #### Peccatulum Pigritiae?
 
+TETH
+
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 48, 52).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 83 (+2,86 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 83 (+2,86 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -1359,16 +1368,17 @@ nie uruchamia się w Przełamaniu
 
 #### Peccatulum Morositatis
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1400,16 +1410,17 @@ nie uruchamia się w Przełamaniu
 
 #### Peccatulum Morositatis?
 
+TETH
+
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 69 (+2,36 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 69 (+2,36 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1634,16 +1645,17 @@ Między gruzami leży kilka błyszczących monet.
 
 #### Peccatulum Irae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1675,16 +1687,17 @@ Między gruzami leży kilka błyszczących monet.
 
 #### Peccatulum Irae?
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 75 (+2,6 za poziom)   |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 75 (+2,6 za poziom)   |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2192,18 +2205,19 @@ po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania d
 
 #### Wang Qingshan
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 53).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Wang, H Corp.      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 184 (+6,34 za poziom)                          |
-| Sloty akcji      | start: 3 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Rozgoryczenie                                  |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Wang, H Corp.      |
+| Poziom       | —                                              |
+| HP           | 184 (+6,34 za poziom)                          |
+| Sloty akcji  | start: 3 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Rozgoryczenie                                  |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +2 przeciw celom z [Złowieszczy Talizman]
 Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -2262,18 +2276,19 @@ jeżeli nie ma już wrogów do zastąpienia albo jest ich za mało (tzn. jeżeli
 
 #### Nikczemny Mnich Śmiertelnego Rytu
 
+ZAYIN
+
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 53, 55) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Wang, H Corp.                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 75 (+2,59 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Złe Zamiary                                    |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
+| Poziom       | —                                              |
+| HP           | 75 (+2,59 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Złe Zamiary                                    |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +2 przeciw celom z [Złowieszczy Talizman]
 Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -2331,18 +2346,19 @@ wobec celów z [Złowieszczy Talizman] zadaje +(0 - SP jednostki)% obrażeń (ma
 
 #### Opętany Mnich Śmiertelnego Rytu
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 53, 55) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Ród Wang, H Corp.                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 99 (+3,41 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Mroczne Zamiary                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Ród Wang, H Corp.                              |
+| Poziom       | —                                              |
+| HP           | 99 (+3,41 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Mroczne Zamiary                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +2 przeciw celom z [Złowieszczy Talizman]
 Początek Tury: zyskaj 3 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -2473,16 +2489,17 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 #### Peccatulum Gulae?
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 52 (+1,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 52 (+1,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -2524,16 +2541,17 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 #### Peccatulum Superbiae?
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48, 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 63 (+4,34 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 63 (+4,34 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -2595,18 +2613,19 @@ pospieszyliśmy z resztą Grzeszników w dół, śladem Grzesznika.
 
 #### Shi Sijing
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Shi, H Corp.       |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 205 (+7,07 za poziom)                          |
-| Sloty akcji      | start: 3 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Prąd Wsteczny Obwodu Ładunku                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
+| Poziom       | —                                              |
+| HP           | 205 (+7,07 za poziom)                          |
+| Sloty akcji  | start: 3 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Prąd Wsteczny Obwodu Ładunku                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +3 Licznika [Ładunek] i 1 [Wrażliwość] (2 razy na turę)
 **Efekt Paniki:** W Starciu z celami mającymi [Rozerwanie]: zyskaj +5 Licznika [Ładunek], 1 [Wzrost Obrażeń] i 2 [Wrażliwość] (2 razy na turę)
@@ -2833,18 +2852,19 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Xue Pan
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 58).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Xue, H Corp.       |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 261 (+13,5 za poziom)                          |
-| Sloty akcji      | start: 3 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Rozkaz Szturmu                                 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Xue, H Corp.       |
+| Poziom       | —                                              |
+| HP           | 261 (+13,5 za poziom)                          |
+| Sloty akcji  | start: 3 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Rozkaz Szturmu                                 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i nałóż 1 [Wzrost Obrażeń] na wszystkich sojuszników
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i nałóż 2 [Wzrost Obrażeń] na wszystkich sojuszników
@@ -2897,16 +2917,17 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Potwór z Dzbana z Talizmanem (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 65 (+2,24 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 65 (+2,24 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -2950,16 +2971,17 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Potwór z Przybitego Dzbana (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 66 (+2,28 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 66 (+2,28 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -3003,16 +3025,17 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Potwór ze Spętanego Dzbana (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 68 (+2,34 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 68 (+2,34 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -3056,16 +3079,17 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 73 (+2,52 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 73 (+2,52 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -3115,16 +3139,17 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Peccatulum Morositatis??
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 157 (+8,12 za poziom) |
-| Sloty akcji      | start: 3 · maks. 3    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 157 (+8,12 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -3181,18 +3206,19 @@ Może przydać się w nadchodzących pojedynkach, więc postanowiliśmy go zabra
 
 #### Shi Yihua
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Shi, H Corp.       |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 313 (+12,3 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Obosieczne Pióro                               |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Shi, H Corp.       |
+| Poziom       | —                                              |
+| HP           | 313 (+12,3 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Obosieczne Pióro                               |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wrażliwości i 1 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozerwania i 1 Krwawienia
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wrażliwości i 2 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozerwania i 1 Krwawienia
@@ -3266,16 +3292,17 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 #### Peccatulum Pigritiae??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 51).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 104 (+7,17 za poziom) |
-| Sloty akcji      | start: 3 · maks. 3    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 104 (+7,17 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -3837,18 +3864,19 @@ Zostawiliśmy monety i ze smutkiem odeszliśmy.
 
 #### Wataha Heishou - Gałąź Mao : Cios Pióra
 
+ZAYIN
+
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr         | Wartość                                             |
-| ---------------- | --------------------------------------------------- |
-| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
-| Klasa zagrożenia | ZAYIN                                               |
-| Poziom           | —                                                   |
-| HP               | 52 (+3,59 za poziom)                                |
-| Sloty akcji      | start: 3 · maks. 3                                  |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45      |
-| Typ paniki       | Podstęp                                             |
-| Odporności       | wszystkie ×1 (Zwykła)                               |
+| Parametr     | Wartość                                             |
+| ------------ | --------------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
+| Poziom       | —                                                   |
+| HP           | 52 (+3,59 za poziom)                                |
+| Sloty akcji  | start: 3 · maks. 3                                  |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45      |
+| Typ paniki   | Podstęp                                             |
+| Odporności   | wszystkie ×1 (Zwykła)                               |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -3900,18 +3928,19 @@ kończy walkę, gdy Hong Lu ginie
 
 #### Wataha Heishou - Gałąź Mao : Cios Mroku
 
+ZAYIN
+
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr         | Wartość                                             |
-| ---------------- | --------------------------------------------------- |
-| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
-| Klasa zagrożenia | ZAYIN                                               |
-| Poziom           | —                                                   |
-| HP               | 52 (+3,59 za poziom)                                |
-| Sloty akcji      | start: 3 · maks. 3                                  |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45      |
-| Typ paniki       | Podstęp                                             |
-| Odporności       | wszystkie ×1 (Zwykła)                               |
+| Parametr     | Wartość                                             |
+| ------------ | --------------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
+| Poziom       | —                                                   |
+| HP           | 52 (+3,59 za poziom)                                |
+| Sloty akcji  | start: 3 · maks. 3                                  |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45      |
+| Typ paniki   | Podstęp                                             |
+| Odporności   | wszystkie ×1 (Zwykła)                               |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -3963,18 +3992,19 @@ kończy walkę, gdy Hong Lu ginie
 
 #### Jia Qiu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Jia                |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 182 (+25,08 za poziom)                         |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Jia Qiu                                        |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Jia                |
+| Poziom       | —                                              |
+| HP           | 182 (+25,08 za poziom)                         |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Jia Qiu                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia +10% celom innym niż Hong Lu
 **Efekt Paniki:** Zadawane obrażenia +20% celom innym niż Hong Lu
@@ -4053,18 +4083,19 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 #### Zilu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 209 (+26,67 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Podstęp                                        |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
+| Poziom       | —                                              |
+| HP           | 209 (+26,67 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Podstęp                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -4141,18 +4172,19 @@ na Początku tury przy 60% HP lub mniej zyskuje 500 Tarczy
 
 #### Jia Qiu (wariant 2)
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Kandydat na głowę rodu, Ród Jia                |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 173 (+35,89 za poziom)                         |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Jia Qiu                                        |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Kandydat na głowę rodu, Ród Jia                |
+| Poziom       | —                                              |
+| HP           | 173 (+35,89 za poziom)                         |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Jia Qiu                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia +10% celom innym niż Hong Lu
 **Efekt Paniki:** Zadawane obrażenia +20% celom innym niż Hong Lu
@@ -4245,18 +4277,19 @@ przy trafieniu, gdy uruchamia się Deathrite celu, przywraca 3 SP za każdy uruc
 
 #### Zilu (wariant 2)
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 209 (+26,67 za poziom)                         |
-| Sloty akcji      | start: 5 · maks. 5                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Podstęp                                        |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
+| Poziom       | —                                              |
+| HP           | 209 (+26,67 za poziom)                         |
+| Sloty akcji  | start: 5 · maks. 5                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Podstęp                                        |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -4906,18 +4939,19 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 #### Lei Heng
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Capo IIII, Kciuk                        |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 570 (+44,2 za poziom)                          |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Instynkt Bestii                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Capo IIII, Kciuk                        |
+| Poziom       | —                                              |
+| HP           | 570 (+44,2 za poziom)                          |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Instynkt Bestii                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadaje +(różnica % PŻ / 2)% obrażeń celom o wyższym % PŻ niż ta jednostka (maks. 10%)
 Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Obrażeń] i 1 [Wrażliwość]
@@ -5038,18 +5072,19 @@ na Początku walki, jeżeli ta jednostka ma 3+ [Spętanie], powyższy efekt nie 
 
 #### Surowy Soldato Kciuka (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Palce, Soldato III, Kciuk                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 78 (+2,69 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Le Regole                                      |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Soldato III, Kciuk                      |
+| Poziom       | —                                              |
+| HP           | 78 (+2,69 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Le Regole                                      |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli w poprzedniej turze nałożono 2+ [Drżenie]: zyskaj 1 [Wzrost Obrażeń Lenistwa]
 Jeśli w poprzedniej turze nałożono 2+ [Oparzenie]: zyskaj 1 [Wzrost Obrażeń Gniewu]
@@ -5093,18 +5128,19 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 #### E.G.O N Corp.::Pogarda, Bojaźń Jia Huan
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Sprzęt E.G.O, N Corp.                          |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 313 (+21,59 za poziom)                         |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Serce Odlane z Miękkiego Złota                 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
+| Poziom       | —                                              |
+| HP           | 313 (+21,59 za poziom)                         |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Serce Odlane z Miękkiego Złota                 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 2 [Wrażliwość]
@@ -5178,18 +5214,19 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 #### E.G.O N Corp.::Złowieszcza Kula Gubo
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 58).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Sprzęt E.G.O, N Corp.                          |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 261 (+18 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Serce ku Nowej Erze                            |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
+| Poziom       | —                                              |
+| HP           | 261 (+18 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Serce ku Nowej Erze                            |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Przy Trafieniu: zużyj 3 własne SP i nałóż 2 [Zatonięcie]
 **Efekt Paniki:** Przy Trafieniu: nałóż 3 [Zatonięcie] i zyskaj 1 [Zatonięcie]
@@ -5251,18 +5288,19 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 #### Szybkie E.G.O N Corp.::Lepkość
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Sprzęt E.G.O, N Corp.                          |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 94 (+3,24 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Czerpak Mięsa                                  |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
+| Poziom       | —                                              |
+| HP           | 94 (+3,24 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Czerpak Mięsa                                  |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 5 [Krwawienie] i 1 [Wzrost Mocy Ataku].
 **Efekt Paniki:** Początek Tury: zyskaj 10 [Krwawienie] i 2 [Wzrost Mocy Ataku].
@@ -5314,18 +5352,19 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 #### Zwinne E.G.O N Corp.::Lepkość
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Sprzęt E.G.O, N Corp.                          |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 94 (+3,24 za poziom)                           |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Czerpak Mięsa                                  |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Sprzęt E.G.O, N Corp.                          |
+| Poziom       | —                                              |
+| HP           | 94 (+3,24 za poziom)                           |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Czerpak Mięsa                                  |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 5 [Krwawienie] i 1 [Wzrost Mocy Ataku].
 **Efekt Paniki:** Początek Tury: zyskaj 10 [Krwawienie] i 2 [Wzrost Mocy Ataku].
@@ -5381,18 +5420,19 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 #### Jia Mu
 
+HE · GU-08-03
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | H Corp.                                        |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 400 (+17,94 za poziom)                         |
-| Sloty akcji      | start: 7 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Odziedziczona Wola Hongyuanu                   |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | H Corp.                                        |
+| Poziom       | —                                              |
+| HP           | 400 (+17,94 za poziom)                         |
+| Sloty akcji  | start: 7 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Odziedziczona Wola Hongyuanu                   |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wszystkie Części zyskują 2 [Wzrost Mocy Ataku] i 1 [Spętanie]
 - Gdy Korpus przegra Starcie z Hong Lu: w następnej turze Korpus zyskuje 1 [Wzrost Obrażeń] i 1 [Wrażliwość] (raz na turę)
@@ -5514,18 +5554,19 @@ przy dochodzeniu do siebie z Paniki zyskuje 2 [Wzrost Mocy Ataku] i 2 [Wzrost Mo
 
 #### Mętny Heishou z Lektyki Trupów
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | H Corp.                                        |
-| Klasa zagrożenia | HE                                             |
-| Poziom           | —                                              |
-| HP               | 1643 (+56,66 za poziom)                        |
-| Sloty akcji      | start: 7 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Odwiecznie Przekazywana Wola Hongyuanu         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | H Corp.                                        |
+| Poziom       | —                                              |
+| HP           | 1643 (+56,66 za poziom)                        |
+| Sloty akcji  | start: 7 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Odwiecznie Przekazywana Wola Hongyuanu         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 2 [Wzrost Mocy Ataku] i 1 [Wrażliwość]
 Jednostki stworzone przez tę jednostkę zyskują 3 [Spadek Poziomu Obrony]
@@ -5660,16 +5701,17 @@ przy dochodzeniu do siebie z Paniki:
 
 #### Baoyu, Drogocenny Jadeit
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 59 (+2,04 za poziom)  |
-| Sloty akcji      | start: 3 · maks. 3    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 59 (+2,04 za poziom)  |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5715,16 +5757,17 @@ przy dochodzeniu do siebie z Paniki:
 
 #### Niebiański Starszy
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | H Corp.               |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 34 (+1,41 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | H Corp.               |
+| Poziom      | —                     |
+| HP          | 34 (+1,41 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5762,16 +5805,17 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 #### Ziemski Starszy
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | H Corp.               |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 34 (+1,41 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | H Corp.               |
+| Poziom      | —                     |
+| HP          | 34 (+1,41 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5815,16 +5859,17 @@ przy 1 HP, efekt [Wzniosła Nieśmiertelność] zmienia się w [Niedoskonała Ni
 
 #### Mózgowy Starszy
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | H Corp.               |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 34 (+1,41 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | H Corp.               |
+| Poziom      | —                     |
+| HP          | 34 (+1,41 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 

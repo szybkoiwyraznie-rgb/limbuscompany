@@ -10,17 +10,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 47, 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -49,16 +50,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -90,16 +92,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae?
 
+TETH
+
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 75 (+2,6 za poziom)   |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 75 (+2,6 za poziom)   |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -143,16 +146,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -184,16 +188,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis
 
+ZAYIN
+
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+0,67 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+0,67 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -225,16 +230,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Superbiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+2,81 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+2,81 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -266,16 +272,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Luxuriae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 10                    |
-| HP               | 33 (+3,04 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 10                    |
+| HP          | 33 (+3,04 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -321,16 +328,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 203 (+7,01 za poziom) |
-| Sloty akcji      | start: 5 · maks. 5    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 203 (+7,01 za poziom) |
+| Sloty akcji | start: 5 · maks. 5    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -378,16 +386,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | 5                     |
-| HP               | 33 (+0,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 33 (+0,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -419,16 +428,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae?
 
+TETH
+
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 83 (+2,86 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 83 (+2,86 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -470,16 +480,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 104 (+7,17 za poziom) |
-| Sloty akcji      | start: 5 · maks. 5    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 104 (+7,17 za poziom) |
+| Sloty akcji | start: 5 · maks. 5    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -532,16 +543,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 52 (+1,79 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 52 (+1,79 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -583,16 +595,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 69 (+2,36 za poziom)  |
-| Sloty akcji      | start: 1 · maks. 1    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 69 (+2,36 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -636,16 +649,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 157 (+8,12 za poziom) |
-| Sloty akcji      | start: 5 · maks. 5    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 157 (+8,12 za poziom) |
+| Sloty akcji | start: 5 · maks. 5    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -721,16 +735,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Luxuriae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 52 (+3,59 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 52 (+3,59 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -774,16 +789,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Superbiae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 5                     |
-| HP               | 63 (+4,34 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 5                     |
+| HP          | 63 (+4,34 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -832,17 +848,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Invidiae?
 
+ZAYIN
+
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | — (+— za poziom)                               |
-| Sloty akcji      | start: 3 · maks. 3                             |
-| Poczytalność     | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | — (+— za poziom)                               |
+| Sloty akcji  | start: 3 · maks. 3                             |
+| Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 
 *Opis:* Korpus
@@ -873,18 +890,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Sancho
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Krwiopijca, Drugi krewniak                     |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 383 (+26,43 za poziom)                         |
-| Sloty akcji      | start: 1 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Przebudzona Euforia Rzezi                      |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak                     |
+| Poziom       | —                                              |
+| HP           | 383 (+26,43 za poziom)                         |
+| Sloty akcji  | start: 1 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Przebudzona Euforia Rzezi                      |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -1305,16 +1323,17 @@ Badacz odwrócił wzrok i nas minął.
 
 #### Peccatulum Pigritiae?? (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 104 (+7,17 za poziom) |
-| Sloty akcji      | start: 3 · maks. 3    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 104 (+7,17 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -1397,16 +1416,17 @@ Tyle mam do zameldowania. Yi Sang.
 
 #### Peccatulum Morositatis?? (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | TETH                  |
-| Poziom           | 50                    |
-| HP               | 157 (+8,12 za poziom) |
-| Sloty akcji      | start: 3 · maks. 3    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | 50                    |
+| HP          | 157 (+8,12 za poziom) |
+| Sloty akcji | start: 3 · maks. 3    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Korpus
 
@@ -1555,18 +1575,19 @@ Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
 #### Zniekształcony Hohenheim
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 543 (+37,44 za poziom)                         |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Udręka                                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 543 (+37,44 za poziom)                         |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Udręka                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
@@ -2032,18 +2053,19 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 #### Sancho (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Krwiopijca, Drugi krewniak                     |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 383 (+26,43 za poziom)                         |
-| Sloty akcji      | start: 1 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Przebudzona Euforia Rzezi                      |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijca, Drugi krewniak                     |
+| Poziom       | —                                              |
+| HP           | 383 (+26,43 za poziom)                         |
+| Sloty akcji  | start: 1 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Przebudzona Euforia Rzezi                      |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -2409,16 +2431,17 @@ Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O,
 
 #### Ćma Płomiennego Kwiatu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | HE                     |
-| Poziom           | —                      |
-| HP               | 538 (+24,12 za poziom) |
-| Sloty akcji      | start: 6 · maks. 6     |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr    | Wartość                |
+| ----------- | ---------------------- |
+| Cechy       | —                      |
+| Poziom      | —                      |
+| HP          | 538 (+24,12 za poziom) |
+| Sloty akcji | start: 6 · maks. 6     |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2581,15 +2604,16 @@ W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
 #### Wróżkowa Latarnia
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | TETH                   |
-| Poziom           | 10                     |
-| HP               | 597 (+20,59 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | 10                     |
+| HP         | 597 (+20,59 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2838,18 +2862,19 @@ Nagle przyszło mi do głowy, że tracimy za dużo czasu na przeszukiwanie miejs
 
 #### Zniekształcony Hohenheim (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | —                                              |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 708 (+48,8 za poziom)                          |
-| Sloty akcji      | start: 7 · maks. 7                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Udręka                                         |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
+| Poziom       | —                                              |
+| HP           | 708 (+48,8 za poziom)                          |
+| Sloty akcji  | start: 7 · maks. 7                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Udręka                                         |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].

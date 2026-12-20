@@ -12,16 +12,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,08 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,08 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -101,16 +102,17 @@ Takie coś po prostu się łapie i zabija!
 
 #### Owoc Zrozumienia (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,39 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,39 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -158,16 +160,17 @@ Takie coś po prostu się łapie i zabija!
 
 #### Owoc Zrozumienia (wariant 3)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,71 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,71 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -218,15 +221,16 @@ Takie coś po prostu się łapie i zabija!
 
 #### Obdarz Nas Miłością
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | ZAYIN                  |
-| Poziom           | —                      |
-| HP               | 442 (+30,49 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | —                      |
+| HP         | 442 (+30,49 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
 
@@ -426,16 +430,17 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,08 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,08 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -477,16 +482,17 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,39 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,39 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -534,16 +540,17 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość               |
-| ---------------- | --------------------- |
-| Cechy            | —                     |
-| Klasa zagrożenia | ZAYIN                 |
-| Poziom           | —                     |
-| HP               | 89 (+3,71 za poziom)  |
-| Sloty akcji      | start: 2 · maks. 2    |
-| Odporności       | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość               |
+| ----------- | --------------------- |
+| Cechy       | —                     |
+| Poziom      | —                     |
+| HP          | 89 (+3,71 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2    |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
@@ -585,15 +592,16 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 #### Obdarz Nas Miłością
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr         | Wartość                |
-| ---------------- | ---------------------- |
-| Cechy            | —                      |
-| Klasa zagrożenia | ZAYIN                  |
-| Poziom           | —                      |
-| HP               | 442 (+30,49 za poziom) |
-| Odporności       | wszystkie ×1 (Zwykła)  |
+| Parametr   | Wartość                |
+| ---------- | ---------------------- |
+| Cechy      | —                      |
+| Poziom     | —                      |
+| HP         | 442 (+30,49 za poziom) |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
 

@@ -12,18 +12,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Philip
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Jutrzenka                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+4,2 za poziom)                            |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Jutrzenka                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
+| Poziom       | —                                              |
+| HP           | 80 (+4,2 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Jutrzenka                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -74,18 +75,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Salvador
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 82).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Jutrzenka                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+6,2 za poziom)                            |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Jutrzenka                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
+| Poziom       | —                                              |
+| HP           | 80 (+6,2 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Jutrzenka                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -154,18 +156,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Yuna
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 75).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Jutrzenka                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+5,5 za poziom)                            |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Jutrzenka                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
+| Poziom       | —                                              |
+| HP           | 80 (+5,5 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Jutrzenka                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -228,18 +231,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Oscar
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 80).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Klin                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+6,2 za poziom)                            |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Klin                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
+| Poziom       | —                                              |
+| HP           | 80 (+6,2 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Klin                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -302,18 +306,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Pameli
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 70).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Klin                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+5,5 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Klin                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
+| Poziom       | —                                              |
+| HP           | 80 (+5,5 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Klin                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -370,18 +375,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Pamela
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 70).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Klin                           |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+5,5 za poziom)                            |
-| Sloty akcji      | start: 1 · maks. 1                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Klin                                     |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
+| Poziom       | —                                              |
+| HP           | 80 (+5,5 za poziom)                            |
+| Sloty akcji  | start: 1 · maks. 1                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Klin                                     |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -438,18 +444,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Philip (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Jutrzenka                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 80 (+4,2 za poziom)                            |
-| Sloty akcji      | start: 2 · maks. 2                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Biuro Jutrzenka                                |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
+| Poziom       | —                                              |
+| HP           | 80 (+4,2 za poziom)                            |
+| Sloty akcji  | start: 2 · maks. 2                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Biuro Jutrzenka                                |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
 Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
@@ -506,18 +513,19 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
-| Parametr         | Wartość                                        |
-| ---------------- | ---------------------------------------------- |
-| Cechy            | Fikserzy, Biuro Jutrzenka                      |
-| Klasa zagrożenia | ZAYIN                                          |
-| Poziom           | —                                              |
-| HP               | 1160 (+31 za poziom)                           |
-| Sloty akcji      | start: 6 · maks. 6                             |
-| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki       | Woskowe Skrzydło                               |
-| Odporności       | wszystkie ×1 (Zwykła)                          |
+| Parametr     | Wartość                                        |
+| ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
+| Poziom       | —                                              |
+| HP           | 1160 (+31 za poziom)                           |
+| Sloty akcji  | start: 6 · maks. 6                             |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki   | Woskowe Skrzydło                               |
+| Odporności   | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
 Zadawane obrażenia wrogom z [Oparzenie] +10%
