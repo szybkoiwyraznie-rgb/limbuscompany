@@ -2958,7 +2958,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Luxuriae??*
+*Peccatulum Luxuriae??*
 
 **Wpis 1**
 
@@ -3052,7 +3052,7 @@ Ah… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następny
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Superbiae??*
+*Peccatulum Superbiae??*
 
 **Wpis 1**
 
@@ -5754,7 +5754,7 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Dziennik obserwacji
 
-*- · Peccatulum Irae typu 3*
+*Peccatulum Irae typu 3*
 
 **Wpis 1**
 

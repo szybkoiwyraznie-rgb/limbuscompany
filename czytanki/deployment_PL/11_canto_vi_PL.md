@@ -1155,7 +1155,7 @@ Podczas gdy inne nie mogą.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Gulae?*
+*Peccatulum Gulae?*
 
 **Wpis 1**
 
@@ -1358,7 +1358,7 @@ I to samo wolno rzec o mnie.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Pigritiae?*
+*Peccatulum Pigritiae?*
 
 **Wpis 1**
 
@@ -1846,7 +1846,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Hindley, Lamentujący Ograbiony*
+*Hindley, Lamentujący Ograbiony*
 
 **Wpis 1**
 
@@ -2651,7 +2651,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ##### Dziennik obserwacji
 
-*- · Heathcliff o Rozdartym Sercu*
+*Heathcliff o Rozdartym Sercu*
 
 **Wpis 1**
 
@@ -3437,7 +3437,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Irae?*
+*Peccatulum Irae?*
 
 **Wpis 1**
 

@@ -3629,7 +3629,7 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 
 - **Rodzaj dowodu:** fakt ze źródła (`index/` — StaticData `enemy`,
   `abnormality-unit`, Localize `UnitKeyword*`, `AbnormalityGuides*`)
-  + testy syntetyczne (147/147). Wejście: ten sam build gry `27436545`
+  + testy syntetyczne (148/148). Wejście: ten sam build gry `27436545`
   i magazyn co w E-133/E-135 (bez zmian w `index/`, magazynie i patchu).
 - **Polecenie właściciela:** przy opisie każdego przeciwnika w Czytankach
   `deployment_*` dopisać (a) **Cechy** — tagi widoczne w grze po kliknięciu
@@ -3653,27 +3653,31 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   Anomalii: `codeName · nazwa`, potem „Wpis 1…N” w kolejności poziomów,
   na końcu poszlaka. `clue` w danych gry to zwykle sama etykieta pola
   („Clue”/„Poszlaka” — 180 z 183 wierszy); realnych poszlak są **3**,
-  etykieta-pułapka nie renderuje się. Wpisy części (sam `desc`) nie są
-  dziennikami. Teksty z magazynu (PL, fallback EN), bez roboczych notatek
+  etykieta-pułapka nie renderuje się. Klasa nieznana w grze (`??-??-??-??`,
+  bez cyfr) i nazwa-zaślepka (`???`, np. id 1501) nie trafiają do wiersza
+  tytułu — karta nad dziennikiem i tak podaje nazwę jednostki; klasa częściowo
+  znana (`??-??-??-01`, np. Dongrang w Canto IV) zostaje jak w danych. Wpisy
+  części (sam `desc`) nie są dziennikami. Teksty z magazynu (PL, fallback EN), bez roboczych notatek
   (`_clean`: Hangul, „subDesc”, „UNUSED TEXT”); 0 Hangul w 114 blokach.
 - **Wynik w Czytankach** (`build_czytanki.py --jezyki pl`, seria
   `deployment`; pozostałe 5 serii **bajt w bajt bez zmian**):
   32 pliki, **114 bloków dziennika w 21 plikach** (tylko tam są Anomalie),
   **1 063 wiersze Cech** (710 z nazwanymi tagami, 353 „—”). Katalog
-  `deployment_PL`: `4 252 340` → `4 567 873` B (+315 533 B), 5 613 linii
+  `deployment_PL`: `4 252 340` → `4 567 556` B (+315 216 B), 5 613 linii
   dopisanych / 450 zmienionych (wyrównanie tabel po nowym wierszu). Karta
   Canto VI przybyło 1 (karta z dziennikiem przestała być „tą samą kartą”
   co karta bez dziennika — odcisk karty obejmuje całą treść).
 - **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v58.zip` — 112 plików MD,
-  `3 145 305` B, SHA-256 `b6226736…03e9` (v57: `3 051 672` B,
-  `6f8f05d9…f077`).
+  `3 145 216` B, SHA-256 `790fe027…5ab8` (v57: `3 051 672` B,
+  `6f8f05d9…f077`); wgrany na Dysk właściciela (folder kanału, obok v57),
+  suma po stronie Dysku zgodna.
 - **Testy:** nowy `tests/test_build_deployments_cards.py` (5 testów:
   `unit_tags` — nazwy, kody techniczne, `X_CORP`, bez powtórzeń;
   `_ab_guides` — scalanie wpisów z kilku plików, sortowanie poziomem,
   pomijanie wierszy-części, etykieta „Clue”; `_render_guide` — PL i EN,
   akapity, poszlaka; `stats_table` — wiersz Cech z tagami, „—” i brak
-  wiersza bez argumentu). `run_tests.py` **147/147**,
-  `check_repository.py` OK (11 125 wpisów).
+  wiersza bez argumentu; wiersz tytułu bez klasy `??-??-??-??` i nazwy `???`).
+  `run_tests.py` **148/148**, `check_repository.py` OK (11 126 wpisów).
 - **Dokumentacja:** `docs/CZYTANKI.md` (opis obu sekcji w rozdziale
   deploymentów), `docs/STATUS.md` (Czytanki v58), `README.md` (v58).
 - **Ograniczenia:** dziennik jest wspólny dla wszystkich wcieleń Anomalii

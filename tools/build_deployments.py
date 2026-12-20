@@ -1040,13 +1040,25 @@ def _ab_guides(texts: Texts) -> dict[int, dict]:
     return out
 
 
+def _guide_title(rec: dict, renderer: "Renderer") -> str:
+    """``codeName · nazwa`` dziennika; klasa nieznana w grze (``??-??-??-??``)
+    i nazwa-zaślepka (``???``) pomijane — karta nad dziennikiem ma nazwę (E-136)."""
+    code = str(rec.get("code") or "")
+    if not any(char.isdigit() for char in code):
+        code = ""
+    name = one_line(renderer.kw(rec.get("name")))
+    if not name.strip("? "):
+        name = ""
+    return " · ".join(part for part in (code, name) if part)
+
+
 def _render_guide(out: list[str], renderer: "Renderer", lang: str, heading: str, rec: dict) -> None:
     """Dziennik obserwacji Anomalii pod jej kartą: kod i nazwa, wpisy po kolei, poszlaka."""
     if not rec or not (rec.get("stories") or rec.get("clue")):
         return
     label = "Dziennik obserwacji" if lang == "pl" else "Observation diary"
     out += [f"{heading} {label}", ""]
-    title = " · ".join(part for part in (rec.get("code"), one_line(renderer.kw(rec.get("name")))) if part)
+    title = _guide_title(rec, renderer)
     if title:
         out += [f"*{title}*", ""]
     entry = "Wpis" if lang == "pl" else "Entry"

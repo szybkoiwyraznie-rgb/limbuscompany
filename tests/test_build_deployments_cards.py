@@ -14,7 +14,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_deployments import Renderer, _ab_guides, _render_guide, _unit_keywords, unit_tags
+from tools.build_deployments import Renderer, _ab_guides, _guide_title, _render_guide, _unit_keywords, unit_tags
 from tools.lcb_text import Texts
 from tools.localize import Snapshot
 
@@ -42,6 +42,10 @@ class DeploymentCardTests(unittest.TestCase):
                 {"id": 8002, "codeName": "T-01-02", "name": "Synthetic Calendar", "clue": "Synthetic hint",
                  "storyList": [{"level": 1, "story": "Synthetic later entry"},
                                {"level": 0, "story": "Synthetic earlier entry"}]},
+                {"id": 8003, "codeName": "??-??-??-??", "name": "Synthetic Unknown",
+                 "storyList": [{"level": 0, "story": "Synthetic hidden class entry"}]},
+                {"id": 8004, "codeName": "L-04-14-53", "name": "???",
+                 "storyList": [{"level": 0, "story": "Synthetic unnamed entry"}]},
                 {"id": 800101, "desc": "Synthetic Core"},  # wiersz części — nie dziennik
             ]),
             # kolejny plik tego samego typu: dalszy wpis do tej samej Anomalii
@@ -75,7 +79,7 @@ class DeploymentCardTests(unittest.TestCase):
         """Dziennik: wpisy z wszystkich plików ``AbnormalityGuides*``, posortowane
         poziomem; wiersze części (sam ``desc``) i etykieta „Clue” nie trafiają (E-136)."""
         guides = _ab_guides(self.texts)
-        self.assertEqual(sorted(guides), [8001, 8002])
+        self.assertEqual(sorted(guides), [8001, 8002, 8003, 8004])
         self.assertEqual(guides[8001]["code"], "F-04-03-04")
         self.assertEqual(sorted(guides[8001]["stories"]), [0, 1])
         self.assertEqual(guides[8001]["stories"][1], "Synthetic second entry")
@@ -107,6 +111,18 @@ class DeploymentCardTests(unittest.TestCase):
         out = []
         _render_guide(out, Renderer(self.texts, "pl"), "pl", "#####", {})
         self.assertEqual(out, [])
+
+    def test_unknown_class_or_name_is_not_a_title(self) -> None:
+        """Klasa „??-??-??-??” i nazwa-zaślepka „???” nie trafiają do wiersza
+        tytułu dziennika (karta nad nim niesie nazwę jednostki) — E-136."""
+        renderer = Renderer(self.texts, "pl")
+        guides = _ab_guides(self.texts)
+        self.assertEqual(_guide_title(guides[8003], renderer), "Synthetic Unknown")
+        self.assertEqual(_guide_title(guides[8004], renderer), "L-04-14-53")
+        self.assertEqual(_guide_title({"code": "??-??-??-??", "name": "???"}, renderer), "")
+        out: list[str] = []
+        _render_guide(out, renderer, "pl", "#####", guides[8003])
+        self.assertNotIn("??", "\n".join(out))
 
     def test_stats_table_traits_row(self) -> None:
         """„Cechy” to pierwszy wiersz tabeli; bez tagów „—”, bez argumentu — brak (E-136)."""

@@ -1587,7 +1587,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Lobotomy E.G.O::Ślepy Deszcz - Kamelia*
+*Lobotomy E.G.O::Ślepy Deszcz - Kamelia*
 
 **Wpis 1**
 
@@ -1751,7 +1751,7 @@ Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozkwitłe E.G.O::Kamelia*
+*Rozkwitłe E.G.O::Kamelia*
 
 **Wpis 1**
 
@@ -4292,7 +4292,7 @@ W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod my�
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozkwitłe E.G.O::Rządca*
+*Rozkwitłe E.G.O::Rządca*
 
 **Wpis 1**
 

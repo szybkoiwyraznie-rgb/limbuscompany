@@ -5117,7 +5117,7 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+*Rozkwitłe E.G.O::Harpun Gazowy*
 
 **Wpis 1**
 
@@ -5517,7 +5517,7 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+*Rozkwitłe E.G.O::Harpun Gazowy*
 
 **Wpis 1**
 
@@ -5627,7 +5627,7 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozkwitłe E.G.O::Harpun Gazowy*
+*Rozkwitłe E.G.O::Harpun Gazowy*
 
 **Wpis 1**
 

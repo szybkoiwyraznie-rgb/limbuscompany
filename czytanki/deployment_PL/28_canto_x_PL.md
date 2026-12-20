@@ -2593,7 +2593,7 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 ##### Dziennik obserwacji
 
-*L-04-14-53 · ???*
+*L-04-14-53*
 
 **Wpis 1**
 

@@ -367,7 +367,7 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Irae?*
+*Peccatulum Irae?*
 
 **Wpis 1**
 
@@ -447,7 +447,7 @@ Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Peccatulum Morositatis?*
+*Peccatulum Morositatis?*
 
 **Wpis 1**
 

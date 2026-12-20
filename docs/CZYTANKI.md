@@ -439,7 +439,9 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   („Wpis 1”, „Wpis 2”, … w kolejności poziomów — w grze odblokowywane po
   kolejnych walkach), na końcu poszlaka `clue`; pole `clue` ma w danych gry
   zwykle samą etykietę „Poszlaka” (realnych poszlak są 3) — taka etykieta się
-  nie renderuje. Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
+  nie renderuje; klasa nieznana w grze (`??-??-??-??`, bez cyfr) i nazwa-zaślepka
+  (`???`) są pomijane w tym wierszu (karta nad dziennikiem niesie nazwę
+  jednostki), a klasa częściowo znana (`??-??-??-01`) zostaje jak w danych. Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
   więc pokazuje się w całości przy jej pierwszym wystąpieniu w części
   (114 bloków w 21 plikach — tylko tam występują Anomalie); wiersze-części mają w przewodniku tylko `desc`
   (nazwę części) i nie są dziennikami;

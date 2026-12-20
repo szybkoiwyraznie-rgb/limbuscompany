@@ -457,7 +457,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozpruwacz Czasu*
+*Rozpruwacz Czasu*
 
 **Wpis 1**
 
@@ -639,7 +639,7 @@ Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro po
 
 ##### Dziennik obserwacji
 
-*??-??-??-?? · Rozpruwacz Czasu*
+*Rozpruwacz Czasu*
 
 **Wpis 1**
 

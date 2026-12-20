@@ -26,8 +26,6 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Dziennik obserwacji
 
-*??-??-??-??*
-
 **Wpis 1**
 
 Yyy, więcej robali… znowu…?
@@ -229,8 +227,6 @@ Po prostu je rozgniatamy, to musimy zrobić!
 *Opis:* Wróg zwykły
 
 ##### Dziennik obserwacji
-
-*??-??-??-??*
 
 **Wpis 1**
 
