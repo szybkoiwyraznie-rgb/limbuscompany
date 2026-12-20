@@ -12,13 +12,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,01 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
@@ -74,13 +75,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,01 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
@@ -136,13 +138,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,01 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
@@ -198,13 +201,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 60                     |
-| HP          | 409 (+28,18 za poziom) |
-| Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 60                     |
+| HP               | 409 (+28,18 za poziom) |
+| Sloty akcji      | start: 2 · maks. 2     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Próba Zmierzchu
 
@@ -269,13 +273,14 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 48, 54, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,43 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
 
@@ -331,13 +336,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 48, 51, 54, 57, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,43 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
 
@@ -393,13 +399,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 51, 57, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 42 (+1,43 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
 
@@ -455,13 +462,14 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 438 (+30,2 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 438 (+30,2 za poziom) |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Próba Zmierzchu
 

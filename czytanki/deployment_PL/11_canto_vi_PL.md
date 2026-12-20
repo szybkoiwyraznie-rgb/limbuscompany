@@ -806,13 +806,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 65 (+2,25 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 65 (+2,25 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -863,13 +864,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 65 (+2,02 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 65 (+2,02 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -920,13 +922,14 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 65 (+2,7 za poziom)   |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 65 (+2,7 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -973,13 +976,14 @@ Choć nie mogłam jej usłyszeć, mogłam wiedzieć.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 39, 40) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 69 (+2,36 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1031,13 +1035,14 @@ Choć nie mogłam jej usłyszeć, mogłam wiedzieć.
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 65 (+2,46 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 65 (+2,46 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1090,13 +1095,14 @@ Cóż za dziwna istota to była.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 65 (+2,25 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 65 (+2,25 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1145,13 +1151,14 @@ Podczas gdy inne nie mogą.
 
 *Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 52 (+1,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 ##### Dziennik obserwacji
 
@@ -1238,13 +1245,14 @@ Jak ja sama, jeszcze niedawno.
 
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 75 (+2,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1290,13 +1298,14 @@ Jak ja sama, jeszcze niedawno.
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 65 (+2,7 za poziom)   |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 65 (+2,7 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1348,13 +1357,14 @@ I to samo wolno rzec o mnie.
 
 *Wystąpienia w tej części: ×15 w 6 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 83 (+2,86 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 ##### Dziennik obserwacji
 
@@ -1567,15 +1577,16 @@ Tyle mam do podania.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
-| Poziom       | 2                                              |
-| HP           | 238 (+8,22 za poziom)                          |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
+| Klasa zagrożenia | ZYAIN                                          |
+| Poziom           | 2                                              |
+| HP               | 238 (+8,22 za poziom)                          |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zniekształcony Obraz                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
 **Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
@@ -1635,15 +1646,16 @@ Tyle mam do podania.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
-| Poziom       | 2                                              |
-| HP           | 72 (+2,47 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
+| Klasa zagrożenia | ZYAIN                                          |
+| Poziom           | 2                                              |
+| HP               | 72 (+2,47 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zniekształcony Obraz                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
 **Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
@@ -1695,15 +1707,16 @@ Tyle mam do podania.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
-| Poziom       | 2                                              |
-| HP           | 72 (+2,47 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Serdeczny Palec, Szkoła Pointylizmu     |
+| Klasa zagrożenia | ZYAIN                                          |
+| Poziom           | 2                                              |
+| HP               | 72 (+2,47 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zniekształcony Obraz                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
 **Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
@@ -1828,15 +1841,16 @@ Tyle mam do podania.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights                              |
-| Poziom       | 6                                              |
-| HP           | 835 (+28,79 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 835 (+28,79 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -1971,15 +1985,16 @@ przybiera nowy wzorzec
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Dead Rabbits                         |
-| Poziom       | 2                                              |
-| HP           | 369 (+12,72 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Dead Rabbits                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 369 (+12,72 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -2049,15 +2064,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×8 w 3 spotkaniach (poz. 44).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Dead Rabbits                         |
-| Poziom       | 2                                              |
-| HP           | 74 (+2,55 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Dead Rabbits                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 74 (+2,55 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rozszczepienie                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
 **Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
@@ -2110,15 +2126,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 44).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Dead Rabbits                         |
-| Poziom       | 2                                              |
-| HP           | 74 (+2,55 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Dead Rabbits                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 74 (+2,55 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rozszczepienie                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
 **Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
@@ -2175,15 +2192,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 6                                              |
-| HP           | 887 (+30,59 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 887 (+30,59 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -2641,13 +2659,14 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 6                      |
-| HP          | 939 (+32,38 za poziom) |
-| Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 6                      |
+| HP               | 939 (+32,38 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 ##### Dziennik obserwacji
 
@@ -3026,16 +3045,17 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 44, 48) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Ród Edgarów, Wild Hunt                         |
-| Poziom       | 2                                              |
-| HP           | 170 (+6 za poziom)                             |
-| Szybkość     | 2–5                                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Ród Edgarów, Wild Hunt                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 170 (+6 za poziom)                             |
+| Szybkość         | 2–5                                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3096,13 +3116,14 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 237 (+9,82 za poziom) |
-| Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 237 (+9,82 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -3146,16 +3167,17 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
-| Poziom       | 2                                              |
-| HP           | 185 (+6,38 za poziom)                          |
-| Szybkość     | 3–5                                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Wuthering Heights, Wild Hunt         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 185 (+6,38 za poziom)                          |
+| Szybkość         | 3–5                                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3217,16 +3239,17 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 2                                              |
-| HP           | 203 (+7 za poziom)                             |
-| Szybkość     | 2–5                                            |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 203 (+7 za poziom)                             |
+| Szybkość         | 2–5                                            |
+| Sloty akcji      | start: 2 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3287,15 +3310,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 6                                              |
-| HP           | 209 (+8,65 za poziom)                          |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 209 (+8,65 za poziom)                          |
+| Sloty akcji      | start: 2 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3375,13 +3399,14 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 5                      |
-| HP          | 203 (+12,77 za poziom) |
-| Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 5                      |
+| HP               | 203 (+12,77 za poziom) |
+| Sloty akcji      | start: 2 · maks. 2     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 **Części (anatomia):**
 
@@ -3425,13 +3450,14 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 75 (+2,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3516,15 +3542,16 @@ Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights                              |
-| Poziom       | 6                                              |
-| HP           | 901 (+34,17 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 901 (+34,17 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -3617,15 +3644,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×9 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Dead Rabbits                         |
-| Poziom       | 2                                              |
-| HP           | 50 (+0,1 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Dead Rabbits                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 50 (+0,1 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rozszczepienie                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
 **Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
@@ -3666,15 +3694,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
-| Poziom       | 2                                              |
-| HP           | 80 (+2,6 za poziom)                            |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Wuthering Heights, Wild Hunt         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 80 (+2,6 za poziom)                            |
+| Sloty akcji      | start: 2 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3723,15 +3752,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Ród Edgarów, Wild Hunt                         |
-| Poziom       | 2                                              |
-| HP           | 70 (+2,1 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Ród Edgarów, Wild Hunt                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 70 (+2,1 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3773,15 +3803,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
-| Poziom       | 2                                              |
-| HP           | 100 (+3,38 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Wuthering Heights, Wild Hunt         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 100 (+3,38 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3824,15 +3855,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 2                                              |
-| HP           | 85 (+3,1 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 85 (+3,1 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3880,15 +3912,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 6                                              |
-| HP           | 105 (+2,9 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 105 (+2,9 za poziom)                           |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -3941,14 +3974,15 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Ród Edgarów                          |
-| Poziom       | 1                                              |
-| HP           | 700 (+28 za poziom)                            |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Ród Edgarów                          |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 1                                              |
+| HP               | 700 (+28 za poziom)                            |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -4146,15 +4180,16 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights                              |
-| Poziom       | 6                                              |
-| HP           | 901 (+34,17 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 901 (+34,17 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -4466,15 +4501,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 6                                              |
-| HP           | 1 (+0 za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 1 (+0 za poziom)                               |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -4524,13 +4560,14 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 200 (+3,45 za poziom) |
-| Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 200 (+3,45 za poziom) |
+| Sloty akcji      | start: 3 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -4585,13 +4622,14 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 200 (+3,45 za poziom) |
-| Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 200 (+3,45 za poziom) |
+| Sloty akcji      | start: 3 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -4646,13 +4684,14 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 200 (+3,45 za poziom) |
-| Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 200 (+3,45 za poziom) |
+| Sloty akcji      | start: 3 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -4712,13 +4751,14 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 200 (+3,45 za poziom) |
-| Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 200 (+3,45 za poziom) |
+| Sloty akcji      | start: 3 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -4778,15 +4818,16 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Ród Edgarów, Wild Hunt                         |
-| Poziom       | 2                                              |
-| HP           | 100 (+3,1 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Ród Edgarów, Wild Hunt                         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 100 (+3,1 za poziom)                           |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -4840,15 +4881,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
-| Poziom       | 2                                              |
-| HP           | 100 (+3,38 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Wuthering Heights, Wild Hunt         |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 100 (+3,38 za poziom)                          |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -4903,15 +4945,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 2                                              |
-| HP           | 105 (+3,8 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 2                                              |
+| HP               | 105 (+3,8 za poziom)                           |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -4965,15 +5008,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights, Wild Hunt                   |
-| Poziom       | 6                                              |
-| HP           | 205 (+3,6 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights, Wild Hunt                   |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 205 (+3,6 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nienawiść                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
 Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
@@ -5030,15 +5074,16 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights                              |
-| Poziom       | 6                                              |
-| HP           | 901 (+34,17 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 901 (+34,17 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -5112,15 +5157,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wuthering Heights                              |
-| Poziom       | 6                                              |
-| HP           | 901 (+34,17 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wuthering Heights                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 901 (+34,17 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
@@ -5206,15 +5252,16 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 6                                              |
-| HP           | 1 (+0 za poziom)                               |
-| Sloty akcji  | start: 3 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 1 (+0 za poziom)                               |
+| Sloty akcji      | start: 3 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zemsta                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
 **Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]

@@ -3684,3 +3684,31 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (dane gry nie mają osobnych dzienników dla wariantów Mirror/Refraction —
   pokazuje się ten sam tekst); brak tłumaczenia fragmentu = fallback EN, jak
   w całej serii; testu w grze nie ma (Czytanki to pliki MD, nie paczka do gry).
+
+## E-137 · 2026-12-17 · Klasa zagrożenia Anomalii w kartach Czytanek — v59
+
+- **Rodzaj dowodu:** fakt ze źródła (`abnormality-unit*`, pole `classType`)
+  + testy syntetyczne (149/149). Polecenie właściciela po lekturze
+  jednorazowych list: „w czytankach też dopisz klasę zagrożenia”.
+- **Reguła:** w tabeli karty Anomalii, pod wierszem „Cechy”, dochodzi wiersz
+  **Klasa zagrożenia** z pola `classType` — dosłownie jak w grze
+  (`ZAYIN`/`TETH`/`HE`/`WAW`/`ALEPH`; w danych zdarza się też zapis `ZYAIN`,
+  zostaje bez „poprawiania”). Wiersz mają tylko jednostki z tabeli
+  `abnormality-unit` — przeciwnicy i części Anomalii nie mają `classType`,
+  więc u nich wiersza nie ma (tak samo jak w jednorazowej liście).
+- **Wynik:** seria `deployment` — 32 pliki, **569 kart z klasą w 28 plikach**
+  (4 pliki nie mają Anomalii); `deployment_PL` `4 567 556` → `4 621 565` B (+54 009 B),
+  zmiany obejmują 28 plików (5 048 linii dopisanych / 4 479 przepisanych —
+  wyrównanie szerokości tabel po nowym wierszu). Pozostałe 5 serii **bajt
+  w bajt bez zmian**.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v59.zip` — 112 plików MD,
+  `3 147 978` B, SHA-256 `760d41a9…b96f` (v58: `3 145 216` B,
+  `790fe027…5ab8`); wgrany na Dysk właściciela obok v58.
+- **Testy:** `tests/test_build_deployments_cards.py` —
+  `test_stats_table_threat_class` (wiersz pod Cechami; bez klasy brak wiersza)
+  → `run_tests.py` **149/149**; przebudowa Czytanek deterministyczna.
+- **Dokumentacja:** `docs/CZYTANKI.md` (wiersz Klasy zagrożenia w rozdziale
+  deploymentów), `docs/STATUS.md` (v59), `README.md` (v59).
+- **Ograniczenia:** klasa jest pokazywana bez odmiany i bez opisu słownego
+  (gra też używa samych kodów — patrz karty E.G.O); karty części Anomalii
+  i przeciwników bez zmian.

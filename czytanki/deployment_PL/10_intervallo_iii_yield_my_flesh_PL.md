@@ -241,13 +241,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -298,13 +299,14 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+0,67 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -355,13 +357,14 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 75 (+2,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -435,13 +438,14 @@ Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 *Wystąpienia w tej części: ×17 w 8 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 69 (+2,36 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -580,14 +584,15 @@ Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
-| Poziom       | —                                              |
-| HP           | 354 (+14,67 za poziom)                         |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Ród Ostrza                           |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 354 (+14,67 za poziom)                         |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -1259,14 +1264,15 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
-| Poziom       | —                                              |
-| HP           | 582 (+24,09 za poziom)                         |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Ród Ostrza                           |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 582 (+24,09 za poziom)                         |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -2131,14 +2137,15 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
-| Poziom       | —                                              |
-| HP           | 359 (+45,76 za poziom)                         |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Ród Ostrza                           |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 359 (+45,76 za poziom)                         |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]

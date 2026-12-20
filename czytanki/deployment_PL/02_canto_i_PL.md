@@ -615,13 +615,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 5).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 48 (+1,83 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 48 (+1,83 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -649,13 +650,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 5).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 48 (+1,83 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 48 (+1,83 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -683,13 +685,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -748,13 +751,14 @@ Cóż za dziwna istota to była.
 
 *Wystąpienia w tej części: ×7 w 3 spotkaniach (poz. 4, 6).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -812,13 +816,14 @@ I to samo wolno rzec o mnie.
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 4, 5, 6).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -873,12 +878,13 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 6).*
 
-| Parametr   | Wartość                  |
-| ---------- | ------------------------ |
-| Cechy      | —                        |
-| Poziom     | —                        |
-| HP         | 391 (+10,7875 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)    |
+| Parametr         | Wartość                  |
+| ---------------- | ------------------------ |
+| Cechy            | —                        |
+| Klasa zagrożenia | WAW                      |
+| Poziom           | —                        |
+| HP               | 391 (+10,7875 za poziom) |
+| Odporności       | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
 
@@ -1135,13 +1141,14 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 *Wystąpienia w tej części: ×16 w 5 spotkaniach (poz. 5, 6, 7) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 35 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 35 (+0,89 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1280,12 +1287,13 @@ Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 6).*
 
-| Parametr   | Wartość                 |
-| ---------- | ----------------------- |
-| Cechy      | —                       |
-| Poziom     | 8                       |
-| HP         | 288 (+7,9375 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)   |
+| Parametr         | Wartość                 |
+| ---------------- | ----------------------- |
+| Cechy            | —                       |
+| Klasa zagrożenia | HE                      |
+| Poziom           | 8                       |
+| HP               | 288 (+7,9375 za poziom) |
+| Odporności       | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
 
@@ -1440,13 +1448,14 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 *Wystąpienia w tej części: ×8 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 6                     |
-| HP          | 35 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 6                     |
+| HP               | 35 (+0,89 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1820,12 +1829,13 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 8).*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Cechy      | —                     |
-| Poziom     | 9                     |
-| HP         | 248 (+8,54 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | HE                    |
+| Poziom           | 9                     |
+| HP               | 248 (+8,54 za poziom) |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

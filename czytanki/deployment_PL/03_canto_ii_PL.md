@@ -815,13 +815,14 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 12, 13).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -942,13 +943,14 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 *Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 13, 14).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1006,13 +1008,14 @@ I to samo wolno rzec o mnie.
 
 *Wystąpienia w tej części: ×15 w 8 spotkaniach (poz. 13, 15).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 39 (+0,9375 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1110,13 +1113,14 @@ Jak myślicie, w jaki sposób „ludzkie” części wewnątrz są naprawiane?
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 15).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 39 (+0,9375 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1278,13 +1282,14 @@ Odszedłem od automatu, niczego nie dotykając.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 104 (+3,575 za poziom) |
-| Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 104 (+3,575 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1723,13 +1728,14 @@ Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
 *Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 13, 14, 15).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 68 (+1,88 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1806,13 +1812,14 @@ Jeśli owiną się wokół nas, gdy umrzemy, czy myślicie, że staniemy się ja
 
 *Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 14, 15).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 68 (+1,88 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1889,13 +1896,14 @@ Jeśli owiną się wokół nas, gdy umrzemy, czy myślicie, że staniemy się ja
 
 *Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 13, 14).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+0,67 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1958,13 +1966,14 @@ Jeśli owiną się wokół nas, gdy umrzemy, czy myślicie, że staniemy się ja
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 14).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 129 (+5,33 za poziom) |
-| Sloty akcji | start: 1 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 129 (+5,33 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2134,13 +2143,14 @@ nie uda się z nich wyrwać już nigdy.
 
 *Wystąpienia w tej części: ×17 w 5 spotkaniach (poz. 14, 15).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 29 (+0,81 za poziom)  |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2236,13 +2246,14 @@ N-Nie, chwilę. Głowa dziecka znów wybuchła!
 
 *Wystąpienia w tej części: ×10 w 1 spotkaniu (poz. 15).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 29 (+0,81 za poziom)  |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

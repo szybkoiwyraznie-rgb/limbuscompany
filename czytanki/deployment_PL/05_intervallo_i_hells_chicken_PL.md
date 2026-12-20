@@ -204,13 +204,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×29 w 16 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 35 (+0,84 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 35 (+0,84 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -275,13 +276,14 @@ Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia
 
 *Wystąpienia w tej części: ×33 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 37 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 37 (+0,89 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -353,13 +355,14 @@ Choć zęby na ich mordach mogą kłuć usta, to uciążliwość warta znoszenia
 
 *Wystąpienia w tej części: ×34 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 38 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 38 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -432,13 +435,14 @@ Głęboki i słony smak sosu sojowego jest jak najbardziej apetyczny!
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 25, 28).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 230 (+7,93 za poziom) |
-| Sloty akcji | start: 1 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 230 (+7,93 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -538,13 +542,14 @@ Dziękuję za czytanie.
 
 *Wystąpienia w tej części: ×18 w 9 spotkaniach (poz. 25) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 64 (+1,76 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 64 (+1,76 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -635,13 +640,14 @@ Ten jest o wiele bardziej oleisty i miękki niż pozostałe!
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 25).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 338 (+17,51 za poziom) |
-| Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | 10                     |
+| HP               | 338 (+17,51 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 

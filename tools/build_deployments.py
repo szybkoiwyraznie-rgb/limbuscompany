@@ -1109,12 +1109,15 @@ class Renderer:
         return "; ".join(parts) or f"wszystkie ×1 ({self.resist_names.get('resist_normal') or 'Normal'})"
 
     def stats_table(self, row: dict, panic_name: str | None = None,
-                    tags: list[str] | None = None) -> list[str]:
+                    tags: list[str] | None = None, threat: str | None = None) -> list[str]:
         hp = row.get("hp", {}) or {}
         out = ["| Parametr | Wartość |", "|---|---|"]
         if tags is not None:
             # „Cechy” jak w grze (E-136): tagi jednostki, pierwszy wiersz tabeli
             out.append(f"| Cechy | {', '.join(tags) or '—'} |")
+        if threat:
+            # klasa zagrożenia Anomalii z Kompendium (E-137): ZAYIN…ALEPH
+            out.append(f"| Klasa zagrożenia | {threat} |")
         out.append(f"| Poziom | {number(row.get('level', '—'))} |")
         out.append(f"| HP | {number(hp.get('defaultStat', '—'))} (+{number(hp.get('incrementByLevel', '—'))} za poziom) |")
         speeds = " / ".join(f"{a}–{b}" for a, b in zip(row.get("minSpeedList", []) or [],
@@ -1422,8 +1425,9 @@ class Context:
             out += ["*Brak danych statystyk w StaticData.*", ""]
             return
         panic_rec = self.panic_map.get(row.get("panicType")) or None
+        threat = str(row.get("classType") or "").strip() if kind == "anomalia" else ""
         out += self.renderer.stats_table(row, (panic_rec or {}).get("panicName"),
-                                         unit_tags(row, self.keywords))
+                                         unit_tags(row, self.keywords), threat or None)
         out.append("")
         out += self.renderer.sp_effects(row, panic_rec)
         desc = self.renderer.kw(_loc_row(self.enemies_loc, self.unit2nameid, uid).get("desc"))

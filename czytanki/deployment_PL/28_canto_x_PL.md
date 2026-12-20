@@ -120,15 +120,16 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 10, 13).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -264,13 +265,14 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 35).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | 60                    |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 60                    |
+| HP               | 73 (+2,52 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -323,15 +325,16 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 626 (+25,9 za poziom)                          |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Porzucić Skórę!                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 626 (+25,9 za poziom)                          |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Porzucić Skórę!                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -400,15 +403,16 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 35, 64).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 480 (+29,81 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Tęsknota Kulinarna                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 480 (+29,81 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Tęsknota Kulinarna                             |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 oraz otrzymywane obrażenia +3% za każdy ładunek [Głoduję, jasne?] na sobie
 **Efekt Paniki:** Poziom Ataku +2 oraz otrzymywane obrażenia +5% za każdy ładunek [Głoduję, jasne?] na sobie
@@ -493,13 +497,14 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 42 (+1,45 za poziom)  |
+| Sloty akcji      | start: 4 · maks. 4    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -603,13 +608,14 @@ Po przegranej w Starciu zyskuje 2 Licznika [Zachowanie]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Sisyphe                |
-| Poziom      | —                      |
-| HP          | 313 (+64,76 za poziom) |
-| Sloty akcji | start: 7 · maks. 7     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Sisyphe                |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | —                      |
+| HP               | 313 (+64,76 za poziom) |
+| Sloty akcji      | start: 7 · maks. 7     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 **Części (anatomia):**
 
@@ -700,15 +706,16 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | 50                                             |
-| HP           | 1010 (+69,68 za poziom)                        |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rozłam Wewnętrzny                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 50                                             |
+| HP               | 1010 (+69,68 za poziom)                        |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rozłam Wewnętrzny                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +3
 W Starciu z celem mającym 5 [Chrzest [Czerwień]]: Moc Starcia +2
@@ -852,13 +859,14 @@ następnie nie traci Stosów [Paroksyzm], dopóki Część Lifecord nie zostanie
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | 50                    |
-| HP          | 1 (+0 za poziom)      |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 50                    |
+| HP               | 1 (+0 za poziom)      |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* pół-zwłoki stworzone z jednostek zabitych przez Czerwonego Boga w stanie szału
 
@@ -960,15 +968,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 23).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -1025,15 +1034,16 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 25).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -1196,15 +1206,16 @@ Początek tury: zyskuje Tarczę równą (Stosy [Le Noir: wełna czesankowa])% Ma
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 730 (+25,17 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 8                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 730 (+25,17 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 8                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Splątane Szycie                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
@@ -1297,15 +1308,16 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35, 59) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 43 (+1,2 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 43 (+1,2 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Splątane Szycie                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
@@ -1357,15 +1369,16 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35, 59) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 43 (+1,2 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 43 (+1,2 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Splątane Szycie                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
@@ -1435,15 +1448,16 @@ jeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w nast
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 35).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 70 (+2,41 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | FOMO                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 70 (+2,41 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | FOMO                                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
 Zyskaj 1 [Wrażliwość]
@@ -1639,15 +1653,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 25).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -1708,15 +1723,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 534 (+18,41 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 534 (+18,41 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1769,15 +1785,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1812,15 +1829,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1855,15 +1873,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1898,15 +1917,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1941,15 +1961,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -1984,15 +2005,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -2027,15 +2049,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 2 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Porzucić Skórę!                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 2 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Porzucić Skórę!                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -2082,15 +2105,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 50 (+3,1 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 50 (+3,1 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Splątane Szycie                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
@@ -2369,15 +2393,16 @@ Zyskaj 1 [Wrażliwość]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 46).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 209 (+7,21 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Do Pierwszej Skorupy…                          |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 209 (+7,21 za poziom)                          |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Do Pierwszej Skorupy…                          |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku -2, Poziom Obrony +2
 **Efekt Paniki:** Poziom Ataku -3, Poziom Obrony +4
@@ -2438,15 +2463,16 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 45, 62).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -2505,15 +2531,16 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 710 (+49,65 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Drżące Dłonie                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 710 (+49,65 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Drżące Dłonie                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Otrzymywane obrażenia +7,5%
 - Przy każdym otrzymanym trafieniu zyskaj +1 Licznika [Drżenie] (raz na umiejętność, maks. 5 na turę)
@@ -2581,13 +2608,14 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 313 (+34 za poziom)   |
-| Sloty akcji | start: 7 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 313 (+34 za poziom)   |
+| Sloty akcji      | start: 7 · maks. 7    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Boss 4. piętra
 
@@ -2717,13 +2745,14 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 104 (+3 za poziom)    |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 104 (+3 za poziom)    |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Boss 4. piętra
 
@@ -2773,15 +2802,16 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 626 (+21,59 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 626 (+21,59 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -2846,15 +2876,16 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 626 (+21,59 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 626 (+21,59 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -2923,15 +2954,16 @@ jeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Któ
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 1750 (+50 za poziom)                           |
-| Sloty akcji  | start: 7 · maks. 9                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Utrata Nadzoru                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1750 (+50 za poziom)                           |
+| Sloty akcji      | start: 7 · maks. 9                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Utrata Nadzoru                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Moc Końcowa umiejętności +1
 - Początek Tury: nałóż 1 [Spadek Mocy Ataku] na wszystkich pozostałych sojuszników
@@ -3015,13 +3047,14 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | —                     |
-| HP          | 24 (+0,83 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 24 (+0,83 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -3067,15 +3100,16 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 1000 (+100 za poziom)                          |
-| Sloty akcji  | start: 7 · maks. 8                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Do Pierwszej Skorupy…                          |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1000 (+100 za poziom)                          |
+| Sloty akcji      | start: 7 · maks. 8                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Do Pierwszej Skorupy…                          |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku -2, Poziom Obrony +2
 **Efekt Paniki:** Poziom Ataku -3, Poziom Obrony +4
@@ -3162,15 +3196,16 @@ przy naruszeniu reguły nakłada 1 [Naruszenie Zasad garbarni]
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 60, 68) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 78 (+2,7 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 78 (+2,7 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -3223,15 +3258,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 68) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -3294,15 +3330,16 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 949 (+32,73 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 8                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Splątane Szycie                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 949 (+32,73 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 8                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Splątane Szycie                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku]
 **Efekt Paniki:** Początek Tury: Zyskaj 1 [Spadek Mocy Ataku] oraz 1 [Spadek Obrażeń]
@@ -3400,15 +3437,16 @@ Na początku etapu: zyskuje [Parzące Promienie Słońca [Król Szycia]]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 480 (+29,81 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Tęsknota Kulinarna                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 480 (+29,81 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Tęsknota Kulinarna                             |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 oraz otrzymywane obrażenia +3% za każdy ładunek [Głoduję, jasne?] na sobie
 **Efekt Paniki:** Poziom Ataku +2 oraz otrzymywane obrażenia +5% za każdy ładunek [Głoduję, jasne?] na sobie
@@ -3495,13 +3533,14 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 *Wystąpienia w tej części: ×15 w 3 spotkaniach (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 42 (+1,45 za poziom)  |
+| Sloty akcji      | start: 4 · maks. 4    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -3550,13 +3589,14 @@ Koniec tury: przy 3+ [Głoduję, jasne?] używa w następnej turze potężnej Um
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Sisyphe                |
-| Poziom      | —                      |
-| HP          | 313 (+64,76 za poziom) |
-| Sloty akcji | start: 7 · maks. 7     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Sisyphe                |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | —                      |
+| HP               | 313 (+64,76 za poziom) |
+| Sloty akcji      | start: 7 · maks. 7     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 **Części (anatomia):**
 
@@ -3650,15 +3690,16 @@ przy HP 50% lub mniej Umiejętność używana w pewnym wzorcu zostaje zastąpion
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 1220 (+84,17 za poziom)                        |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Utrata Dziecka                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1220 (+84,17 za poziom)                        |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Utrata Dziecka                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Niskie Morale
 - Przy Użyciu Umiejętności: **jeśli głównym celem jest Pwie, Moc Starcia +3, Moc Bazowa +2**
@@ -3796,15 +3837,16 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 64).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 535 (+44 za poziom)                            |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zacięcie Maszyny                               |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 535 (+44 za poziom)                            |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zacięcie Maszyny                               |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Umiejętności zadają -5% obrażeń celom o niższej Szybkości od tej jednostki
 **Efekt Paniki:** Umiejętności zadają -10% obrażeń celom o niższej Szybkości od tej jednostki
@@ -3861,15 +3903,16 @@ Koniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4044,15 +4087,16 @@ przy uruchomieniu powyższego efektu zyskuje w następnej turze 1 [Wzrost Mocy] 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4127,15 +4171,16 @@ zadaje +200% obrażeń celom mającym 3 [Nieprzestrzeganie Instrukcji]
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4187,15 +4232,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 313 (+10,79 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Porzucić Skórę!                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 313 (+10,79 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Porzucić Skórę!                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -4324,15 +4370,16 @@ Po przegranej w Starciu zyskuje 2 Licznika [Pulsacja]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 417 (+17,26 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 417 (+17,26 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4394,13 +4441,14 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 57).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | 60                    |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 60                    |
+| HP               | 73 (+2,52 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -4456,15 +4504,16 @@ rozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 57).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 70 (+2,41 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | FOMO                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 70 (+2,41 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | FOMO                                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku +1 za każde 20% brakujących PŻ (maks. 2)
 Zyskaj 1 [Wrażliwość]
@@ -4763,15 +4812,16 @@ Umiejętności zadają +1% obrażeń za każde 1% utraconego HP tej jednostki
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 62).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 2 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4830,15 +4880,16 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                               |
-| Poziom       | 60                                             |
-| HP           | 104 (+3,59 za poziom)                          |
-| Sloty akcji  | start: 2 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Z Powrotem do Skorupy…                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 104 (+3,59 za poziom)                          |
+| Sloty akcji      | start: 2 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Z Powrotem do Skorupy…                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Maks. Szybkość -1, Poziom Obrony +1
 **Efekt Paniki:** Maks. Szybkość -5, Poziom Obrony +3
@@ -4893,15 +4944,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | —                                              |
-| HP           | 1 (+1 za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1 (+1 za poziom)                               |
+| Sloty akcji      | start: 1 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -4984,15 +5036,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 1 (+1 za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 1 (+1 za poziom)                               |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -5039,15 +5092,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 1 (+1 za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 1 (+1 za poziom)                               |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -5094,15 +5148,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sisyphe                                        |
-| Poziom       | 60                                             |
-| HP           | 1 (+1 za poziom)                               |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | (brak danych)                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sisyphe                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 60                                             |
+| HP               | 1 (+1 za poziom)                               |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | (brak danych)                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 
 **Części (anatomia):**
@@ -5155,15 +5210,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 10).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 313 (+10,79 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Porzucić Skórę!                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 313 (+10,79 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Porzucić Skórę!                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -3, Poziom Ataku +1
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +2
@@ -5216,15 +5272,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | □□ □□□□, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 366 (+36,6 za poziom)                          |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Błąd Synchronizacji                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | □□ □□□□, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 366 (+36,6 za poziom)                          |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Błąd Synchronizacji                            |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Otrzymywane obrażenia +12,5%
 - Min. i Maks. Szybkość -1
@@ -5280,12 +5337,13 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1) · też jako wsparcie.*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Cechy      | —                     |
-| Poziom     | —                     |
-| HP         | 59 (+0 za poziom)     |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 59 (+0 za poziom)     |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5311,15 +5369,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Kaki, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 543 (+25 za poziom)                            |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | La Nausée                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Kaki, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 543 (+25 za poziom)                            |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | La Nausée                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia -10%
 **Efekt Paniki:** Moc Bazowa -1, zadawane obrażenia -10%
@@ -5372,13 +5431,14 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sisyphe               |
-| Poziom      | —                     |
-| HP          | 80 (+1,5 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sisyphe               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 80 (+1,5 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5404,13 +5464,14 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Le Rouge, Sisyphe     |
-| Poziom      | —                     |
-| HP          | 80 (+10 za poziom)    |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Le Rouge, Sisyphe     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 80 (+10 za poziom)    |
+| Sloty akcji      | start: 3 · maks. 3    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5454,13 +5515,14 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Le Noir, Sisyphe      |
-| Poziom      | —                     |
-| HP          | 80 (+10 za poziom)    |
-| Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Le Noir, Sisyphe      |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 80 (+10 za poziom)    |
+| Sloty akcji      | start: 3 · maks. 3    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5508,15 +5570,16 @@ Początek tury: zyskuje Tarczę równą (10 + Stosy [Le Noir: wełna czesankowa]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 1500 (+50 za poziom)                           |
-| Sloty akcji  | start: 4 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Le Désir                                       |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1500 (+50 za poziom)                           |
+| Sloty akcji      | start: 4 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Le Désir                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Ataku +3, Poziom Obrony +3
 **Efekt Paniki:** Poziom Ataku +5, Poziom Obrony +5
@@ -5643,13 +5706,14 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Le Rouge, Sisyphe     |
-| Poziom      | —                     |
-| HP          | 150 (+0 za poziom)    |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Le Rouge, Sisyphe     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 150 (+0 za poziom)    |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -5684,15 +5748,16 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Rouge, Sisyphe                              |
-| Poziom       | —                                              |
-| HP           | 92 (+3,17 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Jeszcze Dalej Poza Skórę!                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Rouge, Sisyphe                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 92 (+3,17 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Jeszcze Dalej Poza Skórę!                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Poziom Obrony -2, Poziom Ataku +2
 **Efekt Paniki:** Poziom Obrony -5, Poziom Ataku +3
@@ -5758,15 +5823,16 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | □□ □□□□, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 366 (+36,6 za poziom)                          |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Błąd Synchronizacji                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | □□ □□□□, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 366 (+36,6 za poziom)                          |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Błąd Synchronizacji                            |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Otrzymywane obrażenia +12,5%
 - Min. i Maks. Szybkość -1
@@ -5853,15 +5919,16 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                               |
-| ------------ | ----------------------------------------------------- |
-| Cechy        | Le Noir, Sisyphe                                      |
-| Poziom       | —                                                     |
-| HP           | 366 (+36,6 za poziom)                                 |
-| Sloty akcji  | start: 7 · maks. 7                                    |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45        |
-| Typ paniki   | Czarny Bóg - Olbrzym Le Noir - Kapelan - Les Marteaux |
-| Odporności   | wszystkie ×1 (Zwykła)                                 |
+| Parametr         | Wartość                                               |
+| ---------------- | ----------------------------------------------------- |
+| Cechy            | Le Noir, Sisyphe                                      |
+| Klasa zagrożenia | ZAYIN                                                 |
+| Poziom           | —                                                     |
+| HP               | 366 (+36,6 za poziom)                                 |
+| Sloty akcji      | start: 7 · maks. 7                                    |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45        |
+| Typ paniki       | Czarny Bóg - Olbrzym Le Noir - Kapelan - Les Marteaux |
+| Odporności       | wszystkie ×1 (Zwykła)                                 |
 
 **Efekt Niskiego Morale:** Niemożliwe do zaobserwowania
 **Efekt Paniki:** Niemożliwe do zaobserwowania
@@ -5938,13 +6005,14 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Sisyphe                |
-| Poziom      | —                      |
-| HP          | 313 (+64,76 za poziom) |
-| Sloty akcji | start: 7 · maks. 7     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Sisyphe                |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | —                      |
+| HP               | 313 (+64,76 za poziom) |
+| Sloty akcji      | start: 7 · maks. 7     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* NPC 1. piętra
 
@@ -5968,13 +6036,14 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Sisyphe                |
-| Poziom      | —                      |
-| HP          | 313 (+64,76 za poziom) |
-| Sloty akcji | start: 7 · maks. 7     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Sisyphe                |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | —                      |
+| HP               | 313 (+64,76 za poziom) |
+| Sloty akcji      | start: 7 · maks. 7     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 **Części (anatomia):**
 
@@ -5996,13 +6065,14 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Sisyphe                |
-| Poziom      | —                      |
-| HP          | 313 (+64,76 za poziom) |
-| Sloty akcji | start: 7 · maks. 7     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Sisyphe                |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | —                      |
+| HP               | 313 (+64,76 za poziom) |
+| Sloty akcji      | start: 7 · maks. 7     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 **Części (anatomia):**
 
@@ -6024,15 +6094,16 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Kaki, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 543 (+25 za poziom)                            |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | La Nausée                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Kaki, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 543 (+25 za poziom)                            |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | La Nausée                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia -10%
 **Efekt Paniki:** Moc Bazowa -1, zadawane obrażenia -10%
@@ -6090,15 +6161,16 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Le Kaki, Sisyphe                               |
-| Poziom       | —                                              |
-| HP           | 543 (+25 za poziom)                            |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | La Nausée                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Le Kaki, Sisyphe                               |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 543 (+25 za poziom)                            |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | La Nausée                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia -10%
 **Efekt Paniki:** Moc Bazowa -1, zadawane obrażenia -10%
@@ -6221,13 +6293,14 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Le Kaki, Sisyphe      |
-| Poziom      | —                     |
-| HP          | 80 (+10 za poziom)    |
-| Sloty akcji | start: 7 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Le Kaki, Sisyphe      |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 80 (+10 za poziom)    |
+| Sloty akcji      | start: 7 · maks. 7    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -6265,13 +6338,14 @@ pokonanie jednostki Planu uruchamia następujące efekty:
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Le Kaki, Sisyphe      |
-| Poziom      | —                     |
-| HP          | 80 (+10 za poziom)    |
-| Sloty akcji | start: 7 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Le Kaki, Sisyphe      |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 80 (+10 za poziom)    |
+| Sloty akcji      | start: 7 · maks. 7    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 

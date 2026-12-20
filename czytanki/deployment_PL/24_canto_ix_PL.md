@@ -52,15 +52,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Kciuk, Dom Pająków                      |
-| Poziom       | 65                                             |
-| HP           | 384 (+18,52 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podręcznik                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Kciuk, Dom Pająków                      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 65                                             |
+| HP               | 384 (+18,52 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Podręcznik                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +1 przeciw celom z [Eskalacja Pojedynku]
 Przegrane Starcie: zyskaj 1 [Wrażliwość] w następnej turze (raz na turę)
@@ -115,13 +116,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość                                                  |
-| ----------- | -------------------------------------------------------- |
-| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
-| Poziom      | —                                                        |
-| HP          | 70 (+2,5 za poziom)                                      |
-| Sloty akcji | start: 1 · maks. 1                                       |
-| Odporności  | wszystkie ×1 (Zwykła)                                    |
+| Parametr         | Wartość                                                  |
+| ---------------- | -------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Klasa zagrożenia | ZAYIN                                                    |
+| Poziom           | —                                                        |
+| HP               | 70 (+2,5 za poziom)                                      |
+| Sloty akcji      | start: 1 · maks. 1                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -167,13 +169,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -207,13 +210,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -247,13 +251,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 69 (+2,36 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -299,13 +304,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 52 (+1,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -349,13 +355,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 63 (+4,34 za poziom)  |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -401,13 +408,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -441,13 +449,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+2,81 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -481,13 +490,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 83 (+2,86 za poziom)  |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -531,13 +541,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 75 (+2,6 za poziom)   |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -583,13 +594,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 52 (+3,59 za poziom)  |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -641,13 +653,14 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 55, 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+3,04 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -685,12 +698,13 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 56).*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Cechy      | —                     |
-| Poziom     | 10                    |
-| HP         | 430 (+28,2 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 430 (+28,2 za poziom) |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -887,13 +901,14 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość                  |
-| ----------- | ------------------------ |
-| Cechy       | —                        |
-| Poziom      | 10                       |
-| HP          | 460,8 (+31,74 za poziom) |
-| Sloty akcji | start: 4 · maks. 4       |
-| Odporności  | wszystkie ×1 (Zwykła)    |
+| Parametr         | Wartość                  |
+| ---------------- | ------------------------ |
+| Cechy            | —                        |
+| Klasa zagrożenia | HE                       |
+| Poziom           | 10                       |
+| HP               | 460,8 (+31,74 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4       |
+| Odporności       | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
 
@@ -1032,13 +1047,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 22 (+1,032 za poziom) |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 22 (+1,032 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1081,13 +1097,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 22 (+1,032 za poziom) |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 22 (+1,032 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1130,13 +1147,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 22 (+1,032 za poziom) |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 22 (+1,032 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1179,13 +1197,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 22 (+1,032 za poziom) |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 22 (+1,032 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1232,13 +1251,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 58).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 55                    |
-| HP          | 251 (+46 za poziom)   |
-| Sloty akcji | start: 6 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | WAW                   |
+| Poziom           | 55                    |
+| HP               | 251 (+46 za poziom)   |
+| Sloty akcji      | start: 6 · maks. 7    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1491,15 +1511,16 @@ następnie na każdym Początku tury zyskuje 2 [Wrażliwość] i 1 [Wzrost Mocy 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Dom Pająków                                    |
-| Poziom       | —                                              |
-| HP           | 300 (+10 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rwany Oddech                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Dom Pająków                                    |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 300 (+10 za poziom)                            |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rwany Oddech                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: trać 3 Siły [Oddech]
 **Efekt Paniki:** Początek Tury: trać 5 Siły [Oddech]
@@ -1588,15 +1609,16 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                               |
-| ------------ | --------------------------------------------------------------------- |
-| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                     |
-| HP           | 417 (+14,38 za poziom)                                                |
-| Sloty akcji  | start: 1 · maks. 1                                                    |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki   | Żelazna Dziewica                                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                                                 |
+| Parametr         | Wartość                                                               |
+| ---------------- | --------------------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                 |
+| Poziom           | —                                                                     |
+| HP               | 417 (+14,38 za poziom)                                                |
+| Sloty akcji      | start: 1 · maks. 1                                                    |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki       | Żelazna Dziewica                                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spadek Poziomu Ataku] i 1 [Wzrost Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spadek Poziomu Ataku] i 2 [Wzrost Poziomu Obrony]
@@ -1675,13 +1697,14 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                                                  |
-| ----------- | -------------------------------------------------------- |
-| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
-| Poziom      | —                                                        |
-| HP          | 70 (+2,5 za poziom)                                      |
-| Sloty akcji | start: 1 · maks. 1                                       |
-| Odporności  | wszystkie ×1 (Zwykła)                                    |
+| Parametr         | Wartość                                                  |
+| ---------------- | -------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Klasa zagrożenia | ZAYIN                                                    |
+| Poziom           | —                                                        |
+| HP               | 70 (+2,5 za poziom)                                      |
+| Sloty akcji      | start: 1 · maks. 1                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -1723,13 +1746,14 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                                                  |
-| ----------- | -------------------------------------------------------- |
-| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
-| Poziom      | —                                                        |
-| HP          | 120 (+2,5 za poziom)                                     |
-| Sloty akcji | start: 1 · maks. 1                                       |
-| Odporności  | wszystkie ×1 (Zwykła)                                    |
+| Parametr         | Wartość                                                  |
+| ---------------- | -------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Klasa zagrożenia | ZAYIN                                                    |
+| Poziom           | —                                                        |
+| HP               | 120 (+2,5 za poziom)                                     |
+| Sloty akcji      | start: 1 · maks. 1                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                                    |
 
 ##### Dziennik obserwacji
 
@@ -2130,13 +2154,14 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 56) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+0,67 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2180,13 +2205,14 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 215 (+24 za poziom)   |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | HE                    |
+| Poziom           | 10                    |
+| HP               | 215 (+24 za poziom)   |
+| Sloty akcji      | start: 5 · maks. 5    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2314,13 +2340,14 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 205 (+19,6 za poziom) |
-| Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | HE                    |
+| Poziom           | —                     |
+| HP               | 205 (+19,6 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2479,15 +2506,16 @@ na koniec tury przywraca Korpusowi HP równe (Licznik [Oparzenie] jednostki x 5)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Wskaziciel, Dom Pająków                 |
-| Poziom       | —                                              |
-| HP           | 474 (+15,79 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Wskaziciel, Dom Pająków                 |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 474 (+15,79 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ryzyko Złamania Nakazu                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
@@ -2611,15 +2639,16 @@ przy HP równym 20% lub mniej, [Ekstremalny Nacisk] osiąga maksimum
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Mały Palec, Dom Pająków                 |
-| Poziom       | —                                              |
-| HP           | 532 (+18 za poziom)                            |
-| Sloty akcji  | start: 7 · maks. 8                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Miłość i Urąganie                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Mały Palec, Dom Pająków                 |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 532 (+18 za poziom)                            |
+| Sloty akcji      | start: 7 · maks. 8                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Miłość i Urąganie                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +10%
 **Efekt Paniki:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +20%
@@ -2714,13 +2743,14 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | —                      |
-| HP          | 538 (+18,57 za poziom) |
-| Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | —                      |
+| HP               | 538 (+18,57 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -2793,13 +2823,14 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 9 (+0,29 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | HE                    |
+| Poziom           | 60                    |
+| HP               | 9 (+0,29 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -2831,12 +2862,13 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Cechy      | —                     |
-| Poziom     | 10                    |
-| HP         | 296 (+10,2 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 296 (+10,2 za poziom) |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2910,13 +2942,14 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 60                     |
-| HP          | 449 (+15,48 za poziom) |
-| Sloty akcji | start: 5 · maks. 5     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | 60                     |
+| HP               | 449 (+15,48 za poziom) |
+| Sloty akcji      | start: 5 · maks. 5     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -3012,13 +3045,14 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                  |
-| ----------- | ------------------------ |
-| Cechy       | —                        |
-| Poziom      | 60                       |
-| HP          | 392,8 (+17,02 za poziom) |
-| Sloty akcji | start: 4 · maks. 4       |
-| Odporności  | wszystkie ×1 (Zwykła)    |
+| Parametr         | Wartość                  |
+| ---------------- | ------------------------ |
+| Cechy            | —                        |
+| Klasa zagrożenia | HE                       |
+| Poziom           | 60                       |
+| HP               | 392,8 (+17,02 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4       |
+| Odporności       | wszystkie ×1 (Zwykła)    |
 
 *Opis:* Główne Ciało
 
@@ -3108,13 +3142,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 9 (+0,29 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 9 (+0,29 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3158,13 +3193,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 9 (+0,29 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 9 (+0,29 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3208,13 +3244,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 9 (+0,29 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 9 (+0,29 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3258,13 +3295,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 9 (+0,29 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 60                    |
+| HP               | 9 (+0,29 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3308,13 +3346,14 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | —                      |
-| HP          | 431 (+14,86 za poziom) |
-| Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | —                      |
+| HP               | 431 (+14,86 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -3405,13 +3444,14 @@ przy trafieniu przywraca HP równe (liczba Umiejętności Gniewu, których Ćma 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 60                    |
-| HP          | 267 (+16,1 za poziom) |
-| Sloty akcji | start: 6 · maks. 7    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | WAW                   |
+| Poziom           | 60                    |
+| HP               | 267 (+16,1 za poziom) |
+| Sloty akcji      | start: 6 · maks. 7    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3556,13 +3596,14 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | —                      |
-| HP          | 538 (+18,57 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | —                      |
+| HP               | 538 (+18,57 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -3633,13 +3674,14 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość                                                  |
-| ----------- | -------------------------------------------------------- |
-| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
-| Poziom      | —                                                        |
-| HP          | 104 (+3,59 za poziom)                                    |
-| Sloty akcji | start: 2 · maks. 2                                       |
-| Odporności  | wszystkie ×1 (Zwykła)                                    |
+| Parametr         | Wartość                                                  |
+| ---------------- | -------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Klasa zagrożenia | ZAYIN                                                    |
+| Poziom           | —                                                        |
+| HP               | 104 (+3,59 za poziom)                                    |
+| Sloty akcji      | start: 2 · maks. 2                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -3681,13 +3723,14 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr    | Wartość                                                  |
-| ----------- | -------------------------------------------------------- |
-| Cechy       | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
-| Poziom      | —                                                        |
-| HP          | 104 (+3,59 za poziom)                                    |
-| Sloty akcji | start: 2 · maks. 2                                       |
-| Odporności  | wszystkie ×1 (Zwykła)                                    |
+| Parametr         | Wartość                                                  |
+| ---------------- | -------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm |
+| Klasa zagrożenia | ZAYIN                                                    |
+| Poziom           | —                                                        |
+| HP               | 104 (+3,59 za poziom)                                    |
+| Sloty akcji      | start: 2 · maks. 2                                       |
+| Odporności       | wszystkie ×1 (Zwykła)                                    |
 
 **Części (anatomia):**
 
@@ -3729,15 +3772,16 @@ gdy Część Owocu zostaje zniszczona, traci [Zuchwałość...!]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                                               |
-| ------------ | --------------------------------------------------------------------- |
-| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                     |
-| HP           | 417 (+14,38 za poziom)                                                |
-| Sloty akcji  | start: 4 · maks. 4                                                    |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki   | Żelazna Dziewica                                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                                                 |
+| Parametr         | Wartość                                                               |
+| ---------------- | --------------------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                 |
+| Poziom           | —                                                                     |
+| HP               | 417 (+14,38 za poziom)                                                |
+| Sloty akcji      | start: 4 · maks. 4                                                    |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki       | Żelazna Dziewica                                                      |
+| Odporności       | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spadek Poziomu Ataku] i 1 [Wzrost Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spadek Poziomu Ataku] i 2 [Wzrost Poziomu Obrony]
@@ -3814,13 +3858,14 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 31 (+1,07 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 31 (+1,07 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka tworzona przez Umiejętność Ojca Serdecznego Palca
 
@@ -3857,15 +3902,16 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                               |
-| ------------ | --------------------------------------------------------------------- |
-| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                     |
-| HP           | 417 (+14,38 za poziom)                                                |
-| Sloty akcji  | start: 6 · maks. 6                                                    |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki   | Przestarzała Sztuka                                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                                                 |
+| Parametr         | Wartość                                                               |
+| ---------------- | --------------------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                 |
+| Poziom           | —                                                                     |
+| HP               | 417 (+14,38 za poziom)                                                |
+| Sloty akcji      | start: 6 · maks. 6                                                    |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki       | Przestarzała Sztuka                                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -3948,15 +3994,16 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                                        |
-| ------------ | ------------------------------------------------------------------------------ |
-| Cechy        | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                              |
-| HP           | 730 (+25,17 za poziom)                                                         |
-| Sloty akcji  | start: 6 · maks. 6                                                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
-| Typ paniki   | Przestarzała Sztuka                                                            |
-| Odporności   | wszystkie ×1 (Zwykła)                                                          |
+| Parametr         | Wartość                                                                        |
+| ---------------- | ------------------------------------------------------------------------------ |
+| Cechy            | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                          |
+| Poziom           | —                                                                              |
+| HP               | 730 (+25,17 za poziom)                                                         |
+| Sloty akcji      | start: 6 · maks. 6                                                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki       | Przestarzała Sztuka                                                            |
+| Odporności       | wszystkie ×1 (Zwykła)                                                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -4063,15 +4110,16 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                         |
-| ------------ | ----------------------------------------------- |
-| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
-| Poziom       | —                                               |
-| HP           | 500 (+60 za poziom)                             |
-| Sloty akcji  | start: 5 · maks. 5                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki   | Szaleńcza Furia                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                           |
+| Parametr         | Wartość                                         |
+| ---------------- | ----------------------------------------------- |
+| Cechy            | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                           |
+| Poziom           | —                                               |
+| HP               | 500 (+60 za poziom)                             |
+| Sloty akcji      | start: 5 · maks. 5                              |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki       | Szaleńcza Furia                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4189,15 +4237,16 @@ otrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec, Dom Pająków             |
-| Poziom       | —                                              |
-| HP           | 400 (+15,6 za poziom)                          |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Uniesienie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec, Dom Pająków             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 400 (+15,6 za poziom)                          |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Uniesienie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4283,15 +4332,16 @@ na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - O
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Mały Palec, Dom Pająków                 |
-| Poziom       | —                                              |
-| HP           | 532 (+18 za poziom)                            |
-| Sloty akcji  | start: 7 · maks. 8                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Miłość i Urąganie                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Mały Palec, Dom Pająków                 |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 532 (+18 za poziom)                            |
+| Sloty akcji      | start: 7 · maks. 8                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Miłość i Urąganie                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +10%
 **Efekt Paniki:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +20%
@@ -4400,15 +4450,16 @@ na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obra�
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Kciuk, Dom Pająków                      |
-| Poziom       | 65                                             |
-| HP           | 384 (+18,52 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podręcznik                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Kciuk, Dom Pająków                      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 65                                             |
+| HP               | 384 (+18,52 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Podręcznik                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia +1 przeciw celom z [Eskalacja Pojedynku]
 Przegrane Starcie: zyskaj 1 [Wrażliwość] w następnej turze (raz na turę)
@@ -4457,15 +4508,16 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                                           |
-| ------------ | --------------------------------------------------------------------------------- |
-| Cechy        | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom Pająków, Siedem Rodzin |
-| Poziom       | 77                                                                                |
-| HP           | 451 (+35,75 za poziom)                                                            |
-| Sloty akcji  | start: 4 · maks. 7                                                                |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                    |
-| Typ paniki   | Hańba Rodu                                                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                                                             |
+| Parametr         | Wartość                                                                           |
+| ---------------- | --------------------------------------------------------------------------------- |
+| Cechy            | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom Pająków, Siedem Rodzin |
+| Klasa zagrożenia | ZAYIN                                                                             |
+| Poziom           | 77                                                                                |
+| HP               | 451 (+35,75 za poziom)                                                            |
+| Sloty akcji      | start: 4 · maks. 7                                                                |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                    |
+| Typ paniki       | Hańba Rodu                                                                        |
+| Odporności       | wszystkie ×1 (Zwykła)                                                             |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Obrażeń Cięcia], 1 [Wzrost Mocy Starcia] i 1 [Wrażliwość]
 Nie może zyskać Mang przy użyciu umiejętności
@@ -4540,15 +4592,16 @@ Nie może zyskać Mang przy użyciu umiejętności
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                                               |
-| ------------ | --------------------------------------------------------------------- |
-| Cechy        | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                     |
-| HP           | 417 (+14,38 za poziom)                                                |
-| Sloty akcji  | start: 6 · maks. 6                                                    |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                        |
-| Typ paniki   | Przestarzała Sztuka                                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                                                 |
+| Parametr         | Wartość                                                               |
+| ---------------- | --------------------------------------------------------------------- |
+| Cechy            | Palce, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                 |
+| Poziom           | —                                                                     |
+| HP               | 417 (+14,38 za poziom)                                                |
+| Sloty akcji      | start: 6 · maks. 6                                                    |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                        |
+| Typ paniki       | Przestarzała Sztuka                                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                                                 |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -4625,15 +4678,16 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 83).*
 
-| Parametr     | Wartość                                                                        |
-| ------------ | ------------------------------------------------------------------------------ |
-| Cechy        | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
-| Poziom       | —                                                                              |
-| HP           | 730 (+25,17 za poziom)                                                         |
-| Sloty akcji  | start: 6 · maks. 6                                                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
-| Typ paniki   | Przestarzała Sztuka                                                            |
-| Odporności   | wszystkie ×1 (Zwykła)                                                          |
+| Parametr         | Wartość                                                                        |
+| ---------------- | ------------------------------------------------------------------------------ |
+| Cechy            | Palce, Maestro, Mechaniczny Amalgamat, Serdeczny Palec, Korporyzm, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                                          |
+| Poziom           | —                                                                              |
+| HP               | 730 (+25,17 za poziom)                                                         |
+| Sloty akcji      | start: 6 · maks. 6                                                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki       | Przestarzała Sztuka                                                            |
+| Odporności       | wszystkie ×1 (Zwykła)                                                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku]
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]
@@ -4725,15 +4779,16 @@ na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                         |
-| ------------ | ----------------------------------------------- |
-| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
-| Poziom       | —                                               |
-| HP           | 500 (+60 za poziom)                             |
-| Sloty akcji  | start: 6 · maks. 6                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki   | Szaleńcza Furia                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                           |
+| Parametr         | Wartość                                         |
+| ---------------- | ----------------------------------------------- |
+| Cechy            | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                           |
+| Poziom           | —                                               |
+| HP               | 500 (+60 za poziom)                             |
+| Sloty akcji      | start: 6 · maks. 6                              |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki       | Szaleńcza Furia                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 4 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 3 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4864,15 +4919,16 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec, Dom Pająków             |
-| Poziom       | —                                              |
-| HP           | 400 (+15,6 za poziom)                          |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Uniesienie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec, Dom Pająków             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 400 (+15,6 za poziom)                          |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Uniesienie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 30 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]; zyskaj 1 [Wzrost Obrażeń] za każde 25 obrażeń PŻ otrzymanych w poprzedniej turze (maks. 5)
@@ -4961,15 +5017,16 @@ na koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [Środkowy - Uraza]
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                                                                  |
-| ------------ | ---------------------------------------------------------------------------------------- |
-| Cechy        | Władca Wszystkich Karaluchów, Broń Ostateczna Skrzydła, Cesarz Szkodników, Ród Królewski |
-| Poziom       | —                                                                                        |
-| HP           | 538 (+27,81 za poziom)                                                                   |
-| Sloty akcji  | start: 6 · maks. 7                                                                       |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                           |
-| Typ paniki   | „Z-zabij… zabij mnie…”                                                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                                                                    |
+| Parametr         | Wartość                                                                                  |
+| ---------------- | ---------------------------------------------------------------------------------------- |
+| Cechy            | Władca Wszystkich Karaluchów, Broń Ostateczna Skrzydła, Cesarz Szkodników, Ród Królewski |
+| Klasa zagrożenia | ZAYIN                                                                                    |
+| Poziom           | —                                                                                        |
+| HP               | 538 (+27,81 za poziom)                                                                   |
+| Sloty akcji      | start: 6 · maks. 7                                                                       |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                           |
+| Typ paniki       | „Z-zabij… zabij mnie…”                                                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                                                                    |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 8 [Spadek Mocy Starcia] i 5 [Spadek Mocy]
 **Efekt Paniki:** Początek Tury: zyskaj 10 [Spadek Mocy Starcia] i 5 [Spadek Mocy]
@@ -5083,15 +5140,16 @@ następnie obowiązują następujące efekty:
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Mały Palec, Dom Pająków                 |
-| Poziom       | —                                              |
-| HP           | 532 (+18 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Miłość i Urąganie                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Mały Palec, Dom Pająków                 |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 532 (+18 za poziom)                            |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Miłość i Urąganie                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +10%
 **Efekt Paniki:** Zadawane obrażenia przeciw Ryōshū oraz otrzymywane od niej obrażenia +20%
@@ -5226,15 +5284,16 @@ na koniec walki: **jeżeli wszystkie Umiejętności „Przesądzony przeciwnik�
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Wskaziciel, Dom Pająków                 |
-| Poziom       | —                                              |
-| HP           | 474 (+15,79 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ryzyko Złamania Nakazu                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Wskaziciel, Dom Pająków                 |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 474 (+15,79 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ryzyko Złamania Nakazu                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zadawane obrażenia celowi [Cel Nakazu - Wskaziciel] +20%
 Otrzymywane obrażenia od celów niebędących [Cel Nakazu - Wskaziciel] +10%
@@ -5334,15 +5393,16 @@ Min. i Maks. Szybkość +10 w turze użycia potężnego ataku
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 65).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Dom Pająków                                    |
-| Poziom       | —                                              |
-| HP           | 300 (+10 za poziom)                            |
-| Sloty akcji  | start: 5 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Rwany Oddech                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Dom Pająków                                    |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 300 (+10 za poziom)                            |
+| Sloty akcji      | start: 5 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Rwany Oddech                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: trać 3 Siły [Oddech]
 **Efekt Paniki:** Początek Tury: trać 5 Siły [Oddech]
@@ -5430,15 +5490,16 @@ otrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                              |
-| ------------ | ---------------------------------------------------- |
-| Cechy        | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
-| Poziom       | —                                                    |
-| HP           | 635 (+44 za poziom)                                  |
-| Sloty akcji  | start: 6 · maks. 6                                   |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45       |
-| Typ paniki   | Imitacja Ojca                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                                |
+| Parametr         | Wartość                                              |
+| ---------------- | ---------------------------------------------------- |
+| Cechy            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                |
+| Poziom           | —                                                    |
+| HP               | 635 (+44 za poziom)                                  |
+| Sloty akcji      | start: 6 · maks. 6                                   |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45       |
+| Typ paniki       | Imitacja Ojca                                        |
+| Odporności       | wszystkie ×1 (Zwykła)                                |
 
 **Efekt Niskiego Morale:** - Początek Tury: zyskaj 5 [Oparzenie] i 5 [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +10%
@@ -5586,15 +5647,16 @@ zyskuje 10 [Karma] na następnym Początku tury za każdy zyskany Licznik
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                              |
-| ------------ | ---------------------------------------------------- |
-| Cechy        | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
-| Poziom       | —                                                    |
-| HP           | 635 (+44 za poziom)                                  |
-| Sloty akcji  | start: 6 · maks. 6                                   |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45       |
-| Typ paniki   | Imitacja Ojca                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                                |
+| Parametr         | Wartość                                              |
+| ---------------- | ---------------------------------------------------- |
+| Cechy            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków |
+| Klasa zagrożenia | ZAYIN                                                |
+| Poziom           | —                                                    |
+| HP               | 635 (+44 za poziom)                                  |
+| Sloty akcji      | start: 6 · maks. 6                                   |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45       |
+| Typ paniki       | Imitacja Ojca                                        |
+| Odporności       | wszystkie ×1 (Zwykła)                                |
 
 **Efekt Niskiego Morale:** - Początek Tury: zyskaj 5 [Oparzenie] i 5 [Krwawienie]
 - Otrzymywane obrażenia od Grzeszniczki Ryōshū +10%

@@ -148,13 +148,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 29).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | K Corp.               |
-| Poziom      | 30                    |
-| HP          | 62 (+2,14 za poziom)  |
-| Sloty akcji | start: 1 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | K Corp.               |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 62 (+2,14 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 3    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -206,13 +207,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×5 w 5 spotkaniach (poz. 29, 30, 33).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 257 (+8,85 za poziom) |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 257 (+8,85 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1570,15 +1572,16 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki       |
-| Poziom       | 10                                             |
-| HP           | 205 (+8,44 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki   | Niestabilność                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki       |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 10                                             |
+| HP               | 205 (+8,44 za poziom)                          |
+| Sloty akcji      | start: 3 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki       | Niestabilność                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Wzrost Mocy Ataku oraz 3 Spętanie
 **Efekt Paniki:** Początek Tury: wpada w Przełamanie
@@ -1694,13 +1697,14 @@ Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 34) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 4 (+0,14 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 4 (+0,14 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1734,15 +1738,16 @@ Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Sojusz Wyzwolenia Techniki                     |
-| Poziom       | 6                                              |
-| HP           | 521 (+26,97 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki   | Niestabilność                                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Sojusz Wyzwolenia Techniki                     |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 521 (+26,97 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -25 · Panika przy SP -45 |
+| Typ paniki       | Niestabilność                                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Wzrost Mocy Ataku oraz 3 Spętanie
 **Efekt Paniki:** Początek Tury: wpada w Przełamanie
@@ -1887,13 +1892,14 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 10 (+0,3 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 10 (+0,3 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1949,13 +1955,14 @@ jeżeli Dongbaek wygra pojedynek, w pełni przywraca Poczytalność.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 15 (+0,45 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 15 (+0,45 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2412,13 +2419,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×28 w 8 spotkaniach (poz. 30, 31, 32).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2638,13 +2646,14 @@ Do tego mina nietęga, jakby z wyczerpania.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 500 (+25,88 za poziom) |
-| Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 500 (+25,88 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2846,13 +2855,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 10 (+0,03 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 10 (+0,03 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2947,13 +2957,14 @@ Po chwili przestrzeń się rozmyła, a regał zniknął.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 33).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 517 (+21,4 za poziom) |
-| Sloty akcji | start: 3 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 517 (+21,4 za poziom) |
+| Sloty akcji      | start: 3 · maks. 5    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3131,13 +3142,14 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 *Wystąpienia w tej części: ×10 w 6 spotkaniach (poz. 31, 32, 33).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+0,67 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3218,13 +3230,14 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 *Wystąpienia w tej części: ×9 w 6 spotkaniach (poz. 31, 32, 33).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 5                     |
+| HP               | 33 (+0,79 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3280,13 +3293,14 @@ I to samo wolno rzec o mnie.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 34).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 369 (+15,28 za poziom) |
-| Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | 10                     |
+| HP               | 369 (+15,28 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -3462,13 +3476,14 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 33) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 38 (+1,33 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 38 (+1,33 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3684,13 +3699,14 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 34).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 469 (+21,01 za poziom) |
-| Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | 10                     |
+| HP               | 469 (+21,01 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -4100,13 +4116,14 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
-| Parametr    | Wartość                 |
-| ----------- | ----------------------- |
-| Cechy       | K Corp.                 |
-| Poziom      | 6                       |
-| HP          | 1105 (+57,14 za poziom) |
-| Sloty akcji | start: 5 · maks. 5      |
-| Odporności  | wszystkie ×1 (Zwykła)   |
+| Parametr         | Wartość                 |
+| ---------------- | ----------------------- |
+| Cechy            | K Corp.                 |
+| Klasa zagrożenia | TETH                    |
+| Poziom           | 6                       |
+| HP               | 1105 (+57,14 za poziom) |
+| Sloty akcji      | start: 5 · maks. 5      |
+| Odporności       | wszystkie ×1 (Zwykła)   |
 
 *Opis:* Główne Ciało
 
@@ -4194,13 +4211,14 @@ W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod my�
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 60 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 60 (+1 za poziom)     |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4236,13 +4254,14 @@ W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod my�
 
 *Wystąpienia w tej części: ×6 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 16 (+0,55 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 16 (+0,55 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4275,15 +4294,16 @@ W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod my�
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | K Corp.                                        |
-| Poziom       | 6                                              |
-| HP           | 745 (+38,53 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | K Corp.                                        |
+| Klasa zagrożenia | TETH                                           |
+| Poziom           | 6                                              |
+| HP               | 745 (+38,53 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -25 · Panika przy SP -45 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -4518,13 +4538,14 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 60 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 60 (+1 za poziom)     |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -4561,13 +4582,14 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 20 (+0,05 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 20 (+0,05 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 

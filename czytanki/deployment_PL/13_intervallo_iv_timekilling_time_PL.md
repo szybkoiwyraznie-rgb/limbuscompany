@@ -235,15 +235,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Jurodiwi                             |
-| Poziom       | 3                                              |
-| HP           | 45 (+2,34 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Jurodiwi                             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 45 (+2,34 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Złamana Jedność                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
@@ -296,15 +297,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Jurodiwi                             |
-| Poziom       | 3                                              |
-| HP           | 43 (+2,23 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Jurodiwi                             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 43 (+2,23 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Złamana Jedność                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
@@ -357,15 +359,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Jurodiwi                             |
-| Poziom       | 3                                              |
-| HP           | 156 (+9,69 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Jurodiwi                             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 156 (+9,69 za poziom)                          |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Złamana Jedność                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
@@ -440,15 +443,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 501 (+17,28 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 501 (+17,28 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -570,13 +574,14 @@ Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro po
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 45).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 72 (+2,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 72 (+2,2 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -622,15 +627,16 @@ Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro po
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 1038 (+21,5 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1038 (+21,5 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -1089,15 +1095,16 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | T Corp.                                        |
-| Poziom       | 3                                              |
-| HP           | 50 (+2,56 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | T Corp.                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 50 (+2,56 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1147,15 +1154,16 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 *Wystąpienia w tej części: ×12 w 6 spotkaniach (poz. 45, 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | T Corp.                                        |
-| Poziom       | 3                                              |
-| HP           | 50 (+2,56 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | T Corp.                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 50 (+2,56 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1269,15 +1277,16 @@ Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryj
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45, 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | T Corp.                                        |
-| Poziom       | 3                                              |
-| HP           | 45 (+2,65 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | T Corp.                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 45 (+2,65 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -1578,15 +1587,16 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Jurodiwi                             |
-| Poziom       | 3                                              |
-| HP           | 156 (+9,69 za poziom)                          |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Syndykat, Jurodiwi                             |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 3                                              |
+| HP               | 156 (+9,69 za poziom)                          |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Złamana Jedność                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
 **Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
@@ -1661,15 +1671,16 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 501 (+17,28 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 501 (+17,28 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
@@ -2600,13 +2611,14 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 72 (+2,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 72 (+2,2 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2656,15 +2668,16 @@ Z żalem ruszyliśmy dalej.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 1038 (+21,5 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 1038 (+21,5 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zadrza                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
 **Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]

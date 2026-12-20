@@ -128,15 +128,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Fikserzy, Stowarzyszenie Cinq                  |
-| Poziom       | —                                              |
-| HP           | 52 (+3,59 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Specjalista Pojedynków                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Fikserzy, Stowarzyszenie Cinq                  |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 52 (+3,59 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Specjalista Pojedynków                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]. Przegrane Starcie: zyskaj 1 [Spadek Poziomu Obrony] (maks. 3 na turę). Min. Szybkość -1
 **Efekt Paniki:** Początek Tury: zyskaj 4 [Wzrost Poziomu Ataku]. Przegrane Starcie: zyskaj 2 [Spadek Poziomu Obrony] (maks. 6 na turę). Min. Szybkość -1
@@ -481,15 +482,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
-| Poziom       | —                                              |
-| HP           | 319 (+30 za poziom)                            |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Głód                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Trzeci krewniak, La Manchaland     |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 319 (+30 za poziom)                            |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Głód                                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spętanie] i 2 [Wzrost Mocy Ataku]. Koniec Tury: otrzymaj 5 obrażeń SP
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spętanie] i 4 [Wzrost Mocy Ataku].
@@ -806,15 +808,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 626 (+43,17 za poziom)                         |
-| Sloty akcji  | start: 1 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | ???                                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 626 (+43,17 za poziom)                         |
+| Sloty akcji      | start: 1 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | ???                                            |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Niemożliwe do zaobserwowania
 
@@ -1156,15 +1159,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
-| Poziom       | —                                              |
-| HP           | 427 (+27,27 za poziom)                         |
-| Sloty akcji  | start: 4 · maks. 4                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Jarzmienie Nicości                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Drugi krewniak, La Manchaland      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 427 (+27,27 za poziom)                         |
+| Sloty akcji      | start: 4 · maks. 4                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Jarzmienie Nicości                             |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]. Koniec Tury: trać 5 SP.
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 6 [Spadek Poziomu Obrony]. Koniec Tury: odzyskaj 10 SP.
@@ -1652,13 +1656,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 30                     |
-| HP          | 388 (+18,74 za poziom) |
-| Sloty akcji | start: 3 · maks. 5     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 30                     |
+| HP               | 388 (+18,74 za poziom) |
+| Sloty akcji      | start: 3 · maks. 5     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1724,13 +1729,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 391 (+18,85 za poziom) |
-| Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | 10                     |
+| HP               | 391 (+18,85 za poziom) |
+| Sloty akcji      | start: 1 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1807,13 +1813,14 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 23 (+0,97 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 23 (+0,97 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1847,13 +1854,14 @@ W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 350 (+20,54 za poziom) |
-| Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 350 (+20,54 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1937,13 +1945,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 1 (+0,03 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 30                    |
+| HP               | 1 (+0,03 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1971,13 +1980,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 10                     |
-| HP          | 394 (+17,67 za poziom) |
-| Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 10                     |
+| HP               | 394 (+17,67 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2058,13 +2068,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 87 (+3,61 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 10                    |
+| HP               | 87 (+3,61 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2094,13 +2105,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 30                     |
-| HP          | 257 (+19,48 za poziom) |
-| Sloty akcji | start: 4 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | 30                     |
+| HP               | 257 (+19,48 za poziom) |
+| Sloty akcji      | start: 4 · maks. 4     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2163,13 +2175,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | Mechaniczny Amalgamat  |
-| Poziom      | 30                     |
-| HP          | 304 (+18,49 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | Mechaniczny Amalgamat  |
+| Klasa zagrożenia | HE                     |
+| Poziom           | 30                     |
+| HP               | 304 (+18,49 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2249,13 +2262,14 @@ na początku fali nakłada 5 Uniesienia losowemu Grzesznikowi.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Mechaniczny Amalgamat |
-| Poziom      | 30                    |
-| HP          | 56 (+3,57 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Mechaniczny Amalgamat |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 30                    |
+| HP               | 56 (+3,57 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2287,13 +2301,14 @@ później, do końca walki, traci Umiejętności wykorzystujące ramiona.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | 40                     |
-| HP          | 321 (+15,44 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | ZAYIN                  |
+| Poziom           | 40                     |
+| HP               | 321 (+15,44 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -2866,13 +2881,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+2,81 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2906,13 +2922,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 10                    |
+| HP               | 33 (+3,04 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2946,13 +2963,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 52 (+3,59 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -3040,13 +3058,14 @@ Ah… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następny
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 46).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 63 (+4,34 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -3303,13 +3322,14 @@ Wtedy maszyna dziwacznie się wykrzywiła i pojawiło się olbrzymie Peccatulum.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 48).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 237 (+9,82 za poziom) |
-| Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 237 (+9,82 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 **Części (anatomia):**
 
@@ -3417,13 +3437,14 @@ Postanowiliśmy zignorować automat i iść dalej.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 48).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | —                      |
-| HP          | 417 (+28,76 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | TETH                   |
+| Poziom           | —                      |
+| HP               | 417 (+28,76 za poziom) |
+| Sloty akcji      | start: 1 · maks. 1     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -3861,13 +3882,14 @@ Gdy wreszcie się z nich wydostaliśmy, wszyscy Grzesznicy byli naszpikowani cie
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 49).*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Cechy       | —                      |
-| Poziom      | —                      |
-| HP          | 416 (+43,05 za poziom) |
-| Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Parametr         | Wartość                |
+| ---------------- | ---------------------- |
+| Cechy            | —                      |
+| Klasa zagrożenia | HE                     |
+| Poziom           | —                      |
+| HP               | 416 (+43,05 za poziom) |
+| Sloty akcji      | start: 6 · maks. 6     |
+| Odporności       | wszystkie ×1 (Zwykła)  |
 
 *Opis:* jednostka
 
@@ -4051,13 +4073,14 @@ z każdą upływającą turą zyskuje po 2 [Wzrost Poziomu Ataku] i [Spadek Pozi
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 49) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 30                    |
-| HP          | 10 (+0,3 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | HE                    |
+| Poziom           | 30                    |
+| HP               | 10 (+0,3 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -4388,15 +4411,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                         |
-| ------------ | ----------------------------------------------- |
-| Cechy        | Korozja Anomalii, Fikserzy, Stowarzyszenie Cinq |
-| Poziom       | —                                               |
-| HP           | 83 (+5,72 za poziom)                            |
-| Sloty akcji  | start: 4 · maks. 6                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki   | Wzburzenie Krwi                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                           |
+| Parametr         | Wartość                                         |
+| ---------------- | ----------------------------------------------- |
+| Cechy            | Korozja Anomalii, Fikserzy, Stowarzyszenie Cinq |
+| Klasa zagrożenia | WAW                                             |
+| Poziom           | —                                               |
+| HP               | 83 (+5,72 za poziom)                            |
+| Sloty akcji      | start: 4 · maks. 6                              |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki       | Wzburzenie Krwi                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -4517,15 +4541,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                         |
-| ------------ | ----------------------------------------------- |
-| Cechy        | Korozja Anomalii, Fikserzy, Stowarzyszenie Zwei |
-| Poziom       | —                                               |
-| HP           | 63 (+4,34 za poziom)                            |
-| Sloty akcji  | start: 2 · maks. 6                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45  |
-| Typ paniki   | Wzburzenie Krwi                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                           |
+| Parametr         | Wartość                                         |
+| ---------------- | ----------------------------------------------- |
+| Cechy            | Korozja Anomalii, Fikserzy, Stowarzyszenie Zwei |
+| Klasa zagrożenia | WAW                                             |
+| Poziom           | —                                               |
+| HP               | 63 (+4,34 za poziom)                            |
+| Sloty akcji      | start: 2 · maks. 6                              |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45  |
+| Typ paniki       | Wzburzenie Krwi                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                           |
 
 **Efekt Niskiego Morale:** Przeciw celom bez [Krwawienie]: Moc Starcia -1; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
 **Efekt Paniki:** Przeciw celom z [Krwawienie]: Moc Starcia +2; przeciw celom bez [Krwawienie]: Moc Starcia -2; Przy Trafieniu: ulecz PŻ równe Sile [Krwawienie] na celu
@@ -4584,15 +4609,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
-| Poziom       | —                                              |
-| HP           | 261 (+18 za poziom)                            |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wyrzuty Sumienia                               |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Trzeci krewniak, La Manchaland     |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 261 (+18 za poziom)                            |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Wyrzuty Sumienia                               |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zyskaj 1 [Wrażliwość] i 1 [Słabsze Leczenie Poczytalności] w następnej turze
 **Efekt Paniki:** Koniec Tury: zyskaj 2 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności] w następnej turze.
@@ -4671,15 +4697,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Trzeci krewniak, La Manchaland     |
-| Poziom       | —                                              |
-| HP           | 157 (+8,44 za poziom)                          |
-| Sloty akcji  | start: 2 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Głód                                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Trzeci krewniak, La Manchaland     |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 157 (+8,44 za poziom)                          |
+| Sloty akcji      | start: 2 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Głód                                           |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Spętanie] i 2 [Wzrost Mocy Ataku]. Koniec Tury: otrzymaj 5 obrażeń SP
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Spętanie] i 4 [Wzrost Mocy Ataku].
@@ -4754,15 +4781,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
-| Poziom       | —                                              |
-| HP           | 209 (+14,59 za poziom)                         |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Jarzmienie Nicości                             |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Drugi krewniak, La Manchaland      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 209 (+14,59 za poziom)                         |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Jarzmienie Nicości                             |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 3 [Spadek Poziomu Obrony]. Koniec Tury: trać 5 SP.
 **Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku] i 6 [Spadek Poziomu Obrony]. Koniec Tury: odzyskaj 10 SP.
@@ -4851,15 +4879,16 @@ po zmianie wzorca:
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Drugi krewniak, La Manchaland      |
-| Poziom       | —                                              |
-| HP           | 383 (+26,43 za poziom)                         |
-| Sloty akcji  | start: 1 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Drugi krewniak, La Manchaland      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 383 (+26,43 za poziom)                         |
+| Sloty akcji      | start: 1 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Przebudzona Euforia Rzezi                      |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
 **Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
@@ -4961,13 +4990,14 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr    | Wartość                                      |
-| ----------- | -------------------------------------------- |
-| Cechy       | Krwiopijca, Pierwszy krewniak, La Manchaland |
-| Poziom      | —                                            |
-| HP          | 651 (+44,9 za poziom)                        |
-| Sloty akcji | start: 7 · maks. 7                           |
-| Odporności  | wszystkie ×1 (Zwykła)                        |
+| Parametr         | Wartość                                      |
+| ---------------- | -------------------------------------------- |
+| Cechy            | Krwiopijca, Pierwszy krewniak, La Manchaland |
+| Klasa zagrożenia | ZAYIN                                        |
+| Poziom           | —                                            |
+| HP               | 651 (+44,9 za poziom)                        |
+| Sloty akcji      | start: 7 · maks. 7                           |
+| Odporności       | wszystkie ×1 (Zwykła)                        |
 
 *Opis:* Boss
 
@@ -5008,13 +5038,14 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 
 *Wystąpienia w tej części: ×7 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 23 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 23 (+1 za poziom)     |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -5486,15 +5517,16 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Pierwszy krewniak, La Manchaland   |
-| Poziom       | —                                              |
-| HP           | 626 (+37,78 za poziom)                         |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ciężar odpowiedzialności                       |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Krwiopijca, Pierwszy krewniak, La Manchaland   |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 626 (+37,78 za poziom)                         |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ciężar odpowiedzialności                       |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zyskaj 2 [Wzrost Mocy Ataku] i 1 [Wrażliwość]; Maks. Szybkość +2
 - Skuteczność leczenia PŻ +30%
@@ -5615,13 +5647,14 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 93 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 93 (+1,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -5657,13 +5690,14 @@ przy pokonaniu przez Grzesznika tworzy Wspomnienia Wyśnionej Przygody
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 93 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 93 (+1,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -5697,13 +5731,14 @@ następnie sojusznik przebit przez tę jednostkę otrzymuje stałe obrażenia r�
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 300 (+1 za poziom)    |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | —                     |
+| HP               | 300 (+1 za poziom)    |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* jednostka
 
@@ -5744,13 +5779,14 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 203 (+7,01 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | —                     |
+| Klasa zagrożenia | TETH                  |
+| Poziom           | 5                     |
+| HP               | 203 (+7,01 za poziom) |
+| Sloty akcji      | start: 2 · maks. 2    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 ##### Dziennik obserwacji
 

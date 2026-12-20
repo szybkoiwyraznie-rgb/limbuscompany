@@ -142,13 +142,14 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×162 w 22 spotkaniach (poz. 48) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 20 (+1,2 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -182,13 +183,14 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×116 w 22 spotkaniach (poz. 50) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 16 (+1,12 za poziom)  |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -222,13 +224,14 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×64 w 22 spotkaniach (poz. 52) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 36 (+2,8 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -262,13 +265,14 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 54) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 18 (+1,6 za poziom)   |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -306,15 +310,16 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 67 (+2,29 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Panika                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -360,15 +365,16 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 55                                             |
-| HP           | 67 (+2,29 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 1                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 67 (+2,29 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 1                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Panika                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
@@ -414,14 +420,15 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Seaborn                                        |
-| Poziom       | 55                                             |
-| HP           | 247 (+6,81 za poziom)                          |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Seaborn                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 247 (+6,81 za poziom)                          |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zew Krewniaków                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -485,13 +492,14 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 40 (+5 za poziom)     |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Standardowy Wróg
 
@@ -547,15 +555,16 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
-| Poziom       | 85                                             |
-| HP           | 157 (+4,32 za poziom)                          |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Pełnomocnik wyroczni, Seaborn                  |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 85                                             |
+| HP               | 157 (+4,32 za poziom)                          |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Świadomość Roju                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
@@ -806,14 +815,15 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Seaborn                                        |
-| Poziom       | 55                                             |
-| HP           | 247 (+6,81 za poziom)                          |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Seaborn                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 247 (+6,81 za poziom)                          |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zew Krewniaków                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -1384,15 +1394,16 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 55                                             |
-| HP           | 385 (+26,55 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Serce Współczucia                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 385 (+26,55 za poziom)                         |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Serce Współczucia                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
 - Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]
@@ -1661,14 +1672,15 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Seaborn                                        |
-| Poziom       | 55                                             |
-| HP           | 247 (+8,51 za poziom)                          |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Seaborn                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 247 (+8,51 za poziom)                          |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zew Krewniaków                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -1732,13 +1744,14 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Sea Terror            |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr         | Wartość               |
+| ---------------- | --------------------- |
+| Cechy            | Sea Terror            |
+| Klasa zagrożenia | ZAYIN                 |
+| Poziom           | 55                    |
+| HP               | 64 (+8 za poziom)     |
+| Sloty akcji      | start: 1 · maks. 1    |
+| Odporności       | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1794,15 +1807,16 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
-| Poziom       | 90                                             |
-| HP           | 203 (+9,12 za poziom)                          |
-| Sloty akcji  | start: 6 · maks. 6                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Pełnomocnik wyroczni, Seaborn                  |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 90                                             |
+| HP               | 203 (+9,12 za poziom)                          |
+| Sloty akcji      | start: 6 · maks. 6                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Świadomość Roju                                |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
 **Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
@@ -2053,14 +2067,15 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Seaborn                                        |
-| Poziom       | 55                                             |
-| HP           | 247 (+8,51 za poziom)                          |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Seaborn                                        |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 247 (+8,51 za poziom)                          |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Zew Krewniaków                                 |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
 **Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
@@ -2631,15 +2646,16 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | 55                                             |
-| HP           | 616 (+42,48 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Serce Współczucia                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | 55                                             |
+| HP               | 616 (+42,48 za poziom)                         |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Serce Współczucia                              |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
 - Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]

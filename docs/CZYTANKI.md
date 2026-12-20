@@ -441,7 +441,11 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   zwykle samą etykietę „Poszlaka” (realnych poszlak są 3) — taka etykieta się
   nie renderuje; klasa nieznana w grze (`??-??-??-??`, bez cyfr) i nazwa-zaślepka
   (`???`) są pomijane w tym wierszu (karta nad dziennikiem niesie nazwę
-  jednostki), a klasa częściowo znana (`??-??-??-01`) zostaje jak w danych. Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
+  jednostki), a klasa częściowo znana (`??-??-??-01`) zostaje jak w danych.
+  Pod Cechami Anomalii stoi wiersz **Klasa zagrożenia** — klasa z Kompendium
+  (`ZAYIN`/`TETH`/`HE`/`WAW`/`ALEPH`, pole `classType`, E-137), dosłownie jak
+  w danych gry (tak samo gra oznacza karty E.G.O); przeciwnicy i części tego
+  wiersza nie mają (classType mają tylko Anomalie). Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
   więc pokazuje się w całości przy jej pierwszym wystąpieniu w części
   (114 bloków w 21 plikach — tylko tam występują Anomalie); wiersze-części mają w przewodniku tylko `desc`
   (nazwę części) i nie są dziennikami;

@@ -176,15 +176,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr     | Wartość                                                                                |
-| ------------ | -------------------------------------------------------------------------------------- |
-| Cechy        | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
-| Poziom       | —                                                                                      |
-| HP           | 816 (+28,14 za poziom)                                                                 |
-| Sloty akcji  | start: 7 · maks. 7                                                                     |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
-| Typ paniki   | Rumak bez Uzdy                                                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                                                                  |
+| Parametr         | Wartość                                                                                |
+| ---------------- | -------------------------------------------------------------------------------------- |
+| Cechy            | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Klasa zagrożenia | ZAYIN                                                                                  |
+| Poziom           | —                                                                                      |
+| HP               | 816 (+28,14 za poziom)                                                                 |
+| Sloty akcji      | start: 7 · maks. 7                                                                     |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45                                         |
+| Typ paniki       | Rumak bez Uzdy                                                                         |
+| Odporności       | wszystkie ×1 (Zwykła)                                                                  |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku] i 1 [Wrażliwość]
 **Efekt Paniki:** Początek Tury: Maks. Szybkość +1, zyskaj 2 [Wzrost Poziomu Ataku] i 2 [Wrażliwość]
@@ -278,15 +279,16 @@ przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Ob
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 200 (+14,5 za poziom)                          |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podao                                          |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 200 (+14,5 za poziom)                          |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Podao                                          |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Otrzymywane obrażenia od Ataków Jednostronnych +10%; obrażenia Kontrataków +30%
 **Efekt Paniki:** Otrzymywane obrażenia od Ataków Jednostronnych +20%; obrażenia Kontrataków +50%
@@ -370,15 +372,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 70).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | —                                              |
-| Poziom       | —                                              |
-| HP           | 810 (+31,44 za poziom)                         |
-| Sloty akcji  | start: 7 · maks. 7                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Nocny Wędrowiec Pijanej Dłoni                  |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | —                                              |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 810 (+31,44 za poziom)                         |
+| Sloty akcji      | start: 7 · maks. 7                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Nocny Wędrowiec Pijanej Dłoni                  |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Otrzymywane obrażenia od Jia Xichun +10%; obrażenia Kontrataków +30%
 **Efekt Paniki:** Moc Końcowa +1; otrzymywane obrażenia od Jia Xichun +20%; obrażenia Kontrataków +50%
@@ -468,15 +471,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
-| Poziom       | —                                              |
-| HP           | 52 (+1,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ramię Cienia                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Si      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 52 (+1,79 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ramię Cienia                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -529,15 +533,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
-| Poziom       | —                                              |
-| HP           | 52 (+1,79 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ramię Cienia                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Si      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 52 (+1,79 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ramię Cienia                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%
@@ -590,15 +595,16 @@ Szybkość w następnej turze jest ustalona na 10
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Si      |
-| Poziom       | —                                              |
-| HP           | 76 (+2,63 za poziom)                           |
-| Sloty akcji  | start: 1 · maks. 2                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Ramię Cienia                                   |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Si      |
+| Klasa zagrożenia | ZAYIN                                          |
+| Poziom           | —                                              |
+| HP               | 76 (+2,63 za poziom)                           |
+| Sloty akcji      | start: 1 · maks. 2                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Ramię Cienia                                   |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Moc Starcia -1; otrzymywane obrażenia -10%
 **Efekt Paniki:** Moc Starcia -2; otrzymywane obrażenia -20%

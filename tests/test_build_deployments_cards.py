@@ -134,6 +134,16 @@ class DeploymentCardTests(unittest.TestCase):
         rows = renderer.stats_table({"level": 5})
         self.assertTrue(all("Cechy" not in row for row in rows))
 
+    def test_stats_table_threat_class(self) -> None:
+        """Klasa zagrożenia Anomalii (ZAYIN…ALEPH) to wiersz pod Cechami; bez
+        klasy (przeciwnicy, części) wiersza nie ma (E-137)."""
+        renderer = Renderer(self.texts, "pl")
+        rows = renderer.stats_table({"level": 5}, None, ["Synthetic Gear"], "WAW")
+        self.assertEqual(rows[2], "| Cechy | Synthetic Gear |")
+        self.assertEqual(rows[3], "| Klasa zagrożenia | WAW |")
+        rows = renderer.stats_table({"level": 5}, None, ["Synthetic Gear"])
+        self.assertTrue(all("Klasa zagrożenia" not in row for row in rows))
+
 
 if __name__ == "__main__":
     unittest.main()

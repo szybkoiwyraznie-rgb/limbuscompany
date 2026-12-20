@@ -310,15 +310,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
-| Poziom       | —                                              |
-| HP           | 209 (+26,67 za poziom)                         |
-| Sloty akcji  | start: 5 · maks. 5                             |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Podstęp                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Wataha Heishou, Wataha Heishou - Gałąź Mao     |
+| Klasa zagrożenia | HE                                             |
+| Poziom           | —                                              |
+| HP               | 209 (+26,67 za poziom)                         |
+| Sloty akcji      | start: 5 · maks. 5                             |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Podstęp                                        |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
 **Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
@@ -378,15 +379,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec                          |
-| Poziom       | —                                              |
-| HP           | 74 (+2,54 za poziom)                           |
-| Sloty akcji  | start: 3 · maks. 3                             |
-| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec                          |
+| Klasa zagrożenia | ALEPH                                          |
+| Poziom           | —                                              |
+| HP               | 74 (+2,54 za poziom)                           |
+| Sloty akcji      | start: 3 · maks. 3                             |
+| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -447,14 +449,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec                          |
-| Poziom       | —                                              |
-| HP           | 74 (+2,54 za poziom)                           |
-| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec                          |
+| Klasa zagrożenia | ALEPH                                          |
+| Poziom           | —                                              |
+| HP               | 74 (+2,54 za poziom)                           |
+| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
@@ -515,14 +518,15 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec                          |
-| Poziom       | —                                              |
-| HP           | 732 (+50,51 za poziom)                         |
-| Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki   | Odwet                                          |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec                          |
+| Klasa zagrożenia | ALEPH                                          |
+| Poziom           | —                                              |
+| HP               | 732 (+50,51 za poziom)                         |
+| Poczytalność     | Niskie Morale przy SP -10 · Panika przy SP -35 |
+| Typ paniki       | Odwet                                          |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
 (1 Wzrost Obrażeń za każde 3% Maks. PŻ)
@@ -616,14 +620,15 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
-| Parametr     | Wartość                                        |
-| ------------ | ---------------------------------------------- |
-| Cechy        | Palce, Środkowy Palec                          |
-| Poziom       | —                                              |
-| HP           | 100 (+3,45 za poziom)                          |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Parametr         | Wartość                                        |
+| ---------------- | ---------------------------------------------- |
+| Cechy            | Palce, Środkowy Palec                          |
+| Klasa zagrożenia | ALEPH                                          |
+| Poziom           | —                                              |
+| HP               | 100 (+3,45 za poziom)                          |
+| Poczytalność     | Niskie Morale przy SP -20 · Panika przy SP -45 |
+| Typ paniki       | Wzburzenie                                     |
+| Odporności       | wszystkie ×1 (Zwykła)                          |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
