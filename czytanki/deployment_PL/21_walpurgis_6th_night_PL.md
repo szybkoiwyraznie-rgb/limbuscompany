@@ -29,115 +29,115 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.
 
-Poprzednie doświadczenia z Walpurgis Nights, szczególnie w przypadkach, w których celem była siedziba Lobotomy Corporation, były bitwami z istotami znanymi jako „Ordeals”. Jednakże ten scenariusz, w którym jego uczestnicy mają zostać postawieni w sytuacji naruszenia izolacji, stwarza sposobność napotkania anomalii trzymanej w siedzibie.
+Podczas dotychczasowych Nocy Walpurgii, zwłaszcza tych, w których odwiedzaliśmy dawną siedzibę główną Lobotomy Corporation, za każdym razem stawialiśmy czoła ‘Próbom’, tym razem jednak po raz pierwszy trafiliśmy na scenariusz tłumienia zbiegłej Anomalii, co dało okazję do zetknięcia się z Anomaliami ówczesnej siedziby.
 
-W związku z tym niniejszy zapis będzie, odzwierciedlając jak najwięcej informacji dostępnych ówcześnie o anomalii, badał kontrasty z systemem przyznawania Poziomu Zagrożenia opracowanym przez LCE.
+Dlatego w niniejszym zapisie planuję możliwie najwierniej oddać ówczesne informacje o Anomalii, a zarazem zbadać między innymi różnice w sposobie przyznawania klas zagrożenia stosowanym przez LCE.
 
-Zgodnie z wyekstrahowanymi informacjami ta istota była oznaczona jako „Rycerz Rozpaczy”, humanoidalna, rozumna i czująca istota.
+Zgodnie z pozyskanymi wyciągami Anomalia ta nosi powszechnie nazwę ‘Rycerz Rozpaczy’ i jest Anomalią o ludzkiej postaci, obdarzoną inteligencją i uczuciami.
 
-Godną uwagi cechą tej anomalii jest to, że posiada szczególnie bezpośrednie połączenie z innymi anomaliami, z których każda zostanie krótko wzmiankowana później w tym sprawozdaniu…
+Godne odnotowania jest to, że Anomalia ta była najpewniej bezpośrednio powiązana z innymi Anomaliami, które opiszę dalej…
 
-... i zdaje się, że ta grupa anomalii wszystkie mianowały siebie „Czarodziejkami”.
+Wszystkie te Anomalie nazywały same siebie, jak się zdaje, ‘Magicznymi Dziewczynami’.
 
-W tym momencie trudny jest dostęp do informacji, które odpowiadają na pytania takie jak „do czego odnosi się ta terminologia «Czarodziejki»?” lub „czy naprawdę istniały?”. Jednakże napotkanie wszystkich tych istot i wyekstrahowanie z nich informacji powinno okazać się drogą, z której można dowiedzieć się więcej o słabiej znanej części prawd o Mieście.
+Dostęp do informacji o tym, co dokładnie oznacza Magiczna Dziewczyna i czy rzeczywiście istniały, jest na razie trudny, ale gdyby udało się spotkać je wszystkie i zebrać informacje, zapewne można by ustalić kolejne mało znane fakty o Mieście.
 
-Zgodnie z dostępnymi zapisami siedziba niegdyś zarządzała O-01-04 — Królową Nienawiści — i O-01-64 — Królem Chciwości —, oprócz istoty w pytaniu, O-01-73 — Rycerza Rozpaczy.
+Według zapisów oprócz tej Anomalii, O-01-73 Rycerza Rozpaczy, siedziba zarządzała także O-01-04 Królową Nienawiści i O-01-64 Królem Chciwości.
 
-Wszystkie „Czarodziejki” były kategoryzowane pod Poziomem Zagrożenia WAW, i zdaje się, że LCE oznaczyło Rycerza Rozpaczy istotą WAW-04.
+Wszystkie Magiczne Dziewczyny zaklasyfikowano do klasy zagrożenia WAW, przy czym LCE postanowiło, jak się zdaje, przypisać Rycerzowi Rozpaczy klasę WAW-04.
 
-Odnosząc się do zapisów jej procedur zarządczych, warunki naruszenia izolacji z tą anomalią są dość szczególne, co znaczy, że nie zdarza się to często. Dlatego można rozumieć, jak niektórzy mogli dojść do wniosku, że nie stwarza ona w rzeczywistości żadnego szczególnie wysokiego poziomu niebezpieczeństwa…
+Przyglądając się procedurom zarządzania, poza szczególnymi sytuacjami jest to obiekt, który nie ucieka, dlatego stopień zagrożenia nie wydaje się wysoki, jednak…
 
-... jednakże istotne straty są oczekiwane, gdy rzeczywiście ucieknie.
+Potwierdza się, że gdy już doszło do ucieczki, stłumienie wymagało poniesienia znacznych strat.
 
-Można raczej pewnie powiedzieć, że z dostępnych informacji ta istota powinna być uszeregowana przynajmniej jako WAW-05 lub WAW-06... Zdaje się jednak, że dostępność metody tłumienia, już udostępnionej w formie pisemnej, wpłynęła na oznaczenie LCE.
+Sądząc z samych zapisów, uważam, że stopień zagrożenia odpowiada co najmniej klasie WAW-05 lub 06… LCE dokonało jednak, jak oceniam, takiej klasyfikacji, ponieważ metoda stłumienia tego obiektu jest już znana z dokumentów.
 
-Przewidywalna konkluzja umysłów tych, którzy nie mierzą się z tymi niebezpieczeństwami w polu.
+Przy sposobie myślenia tych, którzy sami nie walczą w terenie, nie da się zapewne dojść do innego wyniku.
 
-Zdaje się, że wszystkie informacje, które można zgromadzić i wyliczyć przed rzeczywistym starciem, zostały odnotowane.
+Zdaje się, że wymieniłam wszystkie informacje, które dało się odnotować przed walką.
 
-Kończę sprawozdanie.
+Na tym kończę raport.
 
-→ Uhh... to sprawozdanie zdaje się być szczególnie osobiste.
+→ Eee… chyba dorzucono tu całą masę prywatnych opinii.
 
-→ Hej, od dłuższego czasu myślę... czy wam też się zdaje, że Fau bardziej się angażuje, gdy chodzi o rzeczy związane z LCE?
+→ Od jakiegoś czasu się zastanawiam, nie wydaje wam się, że Fau strasznie się przejmuje, jak tylko chodzi o LCE?
 
-→ To jest jawnie nieprawdziwe. Wyraźne nieporozumienie.
+→ To niezgodne z faktami. To złudzenie.
 
-→ No dalej~ Nieporozumienie moje oko. Pamiętam, gdy wstrzymaliśmy się na ten regularny przegląd? Widzieliście ją wszystkich kłócącą się tam i z powrotem z tym Hohenheimem, prawda?
+→ Ej~ jakie tam złudzenie, jak pojechaliśmy na te badania okresowe, też była jakaś wojna nerwów z tym całym Hohenheimem, nie?
 
-→ Kolejne nieporozumienie. Hohenheim nie jest kimś doniosłym, przynajmniej nie na tyle, by „kłócić się” z Faust. Zawsze unosi się gdzieś poniżej jej radaru.
+→ To złudzenie. Hohenheim nie jest osobą, z którą Faust toczyłaby wojnę nerwów. Zawsze plasuje się nieznacznie niżej.
 
-→ Hmmmmmmm~ Na pewno? Wy dwie wyglądaliście super bli(wejście trwa nadal, lecz jest przesłonięte tym, co zdaje się być szumem wizualnym.)
+→ Hmm~ jak na to, wyglądacie na strasznie zżytych(Wygląda na to, że dalej coś napisano, ale całość zasłania coś w rodzaju mozaiki.)
 
-→ Czy ona właśnie... odebrała mu przywilej pisania...?
+→ Czyżby nasza jejmość odcięła jej prawo do pisania…?
 
 **Wpis 2**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.
+Odnotowuję informacje uzyskane w walce z obiektem.
 
-To sprawozdanie obejmie osobliwości zaobserwowane podczas naszego starcia.
+Opiszę cechy obiektu w walce.
 
-Istota przede wszystkim wykonuje ataki pociskowe wykorzystując liczne szpady. Same szpady nie zdają się mieć ograniczenia liczbowego; zdają się być nieustannie generowane, o ile istnieje wola ataku.
+Obiekt posługuje się głównie atakami polegającymi na miotaniu licznych rapierów. Liczba samych rapierów nie wydaje się ograniczona; jak się zdaje, wytwarza je nieustannie, dopóki ma wolę ataku.
 
-W szczególności, podczas tłumienia wisi w powietrzu wielka szpada odróżniająca się od rzucanych… ten miecz zdaje się być kluczem do tłumienia anomalii.
+Zwłaszcza w trakcie tłumienia unosi się w powietrzu wielki rapier, odmienny od miotanych ostrzy… i to on wydaje się kluczem do stłumienia Anomalii.
 
-Potwierdzono, że przez kontrowanie owego miecza można naruszyć potężną zdolność obronną anomalii.
+Potwierdzono, że parując właśnie ten miecz, można rozbić potężną obronę Anomalii.
 
-… To wzorzec, którego nie sposób odnaleźć w dawnych zapisach siedziby.
+…Tego wzorca nie da się znaleźć w zapisach dawnej siedziby.
 
-Lobotomy Corporation w tym punkcie zdaje się skupiać bardziej na zapobieganiu ucieczce anomalii z jednostki izolacyjnej niż na tym, jak tłumić jej ucieczkę.
+Lobotomy Corporation z tego okresu zdaje się skupiać nie tyle na tym, jak tłumić ucieczki Anomalii, ile na tym, by w ogóle nie dopuścić do ich ucieczki z izolatek.
 
-Dotychczasowe Walpurgis Nights, w których odpowiadaliśmy jedynie na Ordeals, nie rzucały tego w oczy…
+Podczas dotychczasowych Nocy Walpurgii stawialiśmy czoła wyłącznie Próbom, więc nie rzucało się to w oczy, jednak…
 
-Gdybyśmy w przyszłości mieli napotkać scenariusze odwiedzin dawnej siedziby i tłumienia anomalii, sądzę, że trzeba będzie podchodzić ostrożnie, badając metody tłumienia tak, jak czyniliśmy przy nowych anomaliach.
+Jeśli w przyszłości również trafimy na scenariusz tłumienia Anomalii w dawnej siedzibie, należy, jak oceniam, podchodzić do tego, ostrożnie rozpoznając metodę stłumienia, tak jak dotąd postępowaliśmy przy nowych Anomaliach.
 
-Do LCE, które pominęło te aspekty przy nadawaniu szczegółowych Poziomów Zagrożenia, należy w bliskiej przyszłości zwrócić się o ponowne rozważenie metody oceniania.
+Zdaje się, że w najbliższym czasie trzeba będzie zwrócić się do LCE, które przeoczyło te kwestie i przypisało szczegółową klasę zagrożenia, z prośbą o rewizję sposobu oceny.
 
-Ponadto, w odniesieniu do anomalii, nagle przyłączającej się do sojuszników — O-01-04 Królowej Nienawiści — również planuję odnotować osobne wyniki po obserwacji…
+Zamierzam też po obserwacji osobno odnotować wyniki dotyczące Anomalii, która niespodziewanie dołączyła do nas jako sojuszniczka, O-01-04 Królowej Nienawiści, jednak…
 
-Wątpię, by w tym scenariuszu dało się zdobyć istotne informacje. Przeprowadzę obserwację jak najdokładniej.
+Wątpię, czy w tym scenariuszu da się uzyskać istotne informacje. Przeprowadzę obserwację w możliwie największym zakresie.
 
-Kończę sprawozdanie.
+Na tym kończę raport.
 
-→ Ja też pogrążyłem się w dawnych zapisach… ta anomalia zdaje się mieć zapisy w większości dotyczące aspektów emocjonalnych.
+→ I ja zgłębiałem dawne zapisy… zdaje się, że o tej Anomalii zapisywano przeważnie rzeczy dotyczące uczuć.
 
-→ Wygląda na to, że anomalia dawała pracownikom „błogosławieństwo”… jeśli pracownik, który je otrzymał, umarł lub oszalał, anomalia była stymulowana i uciekała… Skoro tak, to fakt, że teraz tak walczymy, znaczy…
+→ Wygląda na to, że Anomalia dawała pracownikom coś, co nazywano ‘błogosławieństwem’… a gdy pracownik, który je otrzymał, zginął albo oszalał, Anomalia, pobudzona, uciekała… W takim razie to, że teraz z nią walczymy, oznacza, że…
 
-→ Umarli, pewnie.
+→ Nie żyje, i tyle.
 
-→ …Ta, ta Czarodziejka, która nam pomagała… nie, ta anomalia też… w istocie, te anomalie chyba, e… po prostu chciały pomagać pracownikom, nieprawdaż?
+→ …T-to znaczy, tak jak ta Magiczna Dziewczyna… nie, Anomalia, która nam pomogła… może tak naprawdę te Anomalie chciały, no, p… pomagać pracownikom?
 
-→ Dokładnie te same słowa mówi ten, którego uwiodła syrena. Anomalia jest anomalią. Nawet jeśli na powierzchni zdaje się pomagać, w końcu są to potwornie niebezpieczne rzeczy.
+→ Mówisz dokładnie to samo, co ludzie zauroczeni przez syreny. Anomalia to Anomalia. Nawet jeśli z pozoru wydaje się pomocna, koniec końców to potwornie niebezpieczne istoty.
 
-→ Wolno sądzić, że może używać jakiejś mocy, by zawijać nas w emocje. Gdyby zapis został sporządzony przy zmąconym racjonalnym osądzie… być może oni już w pewnej mierze ulegli korozji.
+→ Sądzę, że mogą posługiwać się jakąś mocą, by zwodzić uczuciami. Jeśli zapisy sporządzono przy zmąconym rozsądku… być może ci ludzie byli już w pewnej mierze skorodowani.
 
 **Wpis 3**
 
-Odnotowuję dodatkowe informacje, które można zdobyć o O-01-04, Królowej Nienawiści.
+Uzupełniam zapis o to, czego udało się dowiedzieć o O-01-04 Królowej Nienawiści.
 
-W tym scenariuszu niewielki postęp poczyniono poza bierną obserwacją. Zdaje się, że ten scenariusz nie był zaprojektowany, by umożliwiać rozciągnięty okres wymian z anomalią.
+Poza obserwacją niewiele szczególnego dało się zrobić. W tym scenariuszu ustawiono, jak się zdaje, że nie można prowadzić z tą Anomalią dłuższej rozmowy.
 
-Ze zapisów dawnej siedziby zdaje się, że w połączeniu z naruszeniem izolacji przez O-01-73 — Rycerza Rozpaczy — aktywacja Drugiego Ostrzeżenia jest warunkiem, by przyłączyła się do pracowników w bitwie jako sojuszniczka.
+Sądząc po zapisach dawnej siedziby, warunkiem dołączenia jej do nas jako sojuszniczki jest, jak się zdaje, wystąpienie drugiego alarmu, w tym ucieczki O-01-73 Rycerza Rozpaczy.
 
-Choć może to stanowić „naruszenie izolacji” w bardziej literalnym sensie… skoro ta istota dobrowolnie zwraca się do Jednostki Izolacyjnej, nie uznali tego szczególnego naruszenia za jakiekolwiek niebezpieczeństwo.
+W pewnym sensie także to można uznać za ucieczkę Anomalii… ponieważ jednak po wspólnym stłumieniu sama wraca do izolatki, zdaje się, że nie oceniano tej sytuacji jako szczególnie niebezpiecznej.
 
-Z drugiej strony… anomalia staje się gwałtowna i ucieka, stając się wrogiem, po rozciągniętym okresie nieaktywności. To bardzo unikatowe w tym względzie.
+Przeciwnie… oceniam ją jako nader wyjątkową Anomalię, która ucieka jako wróg, gdy przedłuża się sytuacja, w której nie może z nami walczyć.
 
-Jej postać staje się wężowata, całkowicie odchodząca od obecnego stanu, i atakuje pracowników, gdy naprawdę narusza izolację.
+Według dokumentów po ucieczce przybierała postać podobną do węża, zupełnie inną niż obecna, i atakowała pracowników…
 
-Dość szkoda, że nie ma obecnie sposobu zweryfikowania tej postaci przez nas samych w tym scenariuszu, co uniemożliwia nam zdobywanie dalszego informacji.
+W tym scenariuszu nie dało się w żaden sposób zobaczyć tej postaci, toteż żałuję, że nie udało się zebrać dodatkowych informacji.
 
-Najlepszym kursem działania w tym momencie byłoby więc użycie dostępnych nam pękniętych informacji do przygotowania się na możliwe przyszłe scenariusze.
+Obecnie za najlepsze uważam przygotowanie się na podstawie tych fragmentarycznych informacji do scenariuszy, które mogą nastąpić w przyszłości.
 
-Ponadto bezwzględnie konieczne jest, by wezwać LCE do brania takich zmiennych pod uwagę przy nadawaniu Poziomów Zagrożenia.
+Ponadto uważam, że należy wezwać LCE do określania klas zagrożenia z uwzględnieniem tych treści.
 
-Kończę sprawozdanie.
+Na tym kończę raport.
 
-→ Ej, ehe. Lasko, jestem tu tylko posłańcem, ale ona mówi mi, że to prawie tak, jakbyś miała jakąś urazę do Hoh—(wejście trwa nadal, lecz jest przesłonięte tym, co zdaje się być szumem wizualnym.)
+→ Ee, no ten tego. Piszę to w zastępstwie, bo mnie poproszono, ale ty i Hohenheim to chyba wrogowie(Wygląda na to, że dalej coś napisano, ale całość zasłania coś w rodzaju mozaiki.)
 
-→ Cholera, zbanowała ich obu.
+→ Teraz to już zablokowała dwie osoby…
 
 **Części (anatomia):**
 

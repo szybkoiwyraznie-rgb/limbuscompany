@@ -3285,37 +3285,37 @@ jeżeli cel ma [Pióro z Gałką Oczową], dodatkowo przywraca HP równe (liczba
 
 **Wpis 1**
 
-Tak zebrane zostały kamienie, by wznosić górę.
+Ostatecznie głazy zebrały się i utworzyły górę.
 
-Lecz gdzie zieleń, tak uprawniona na górach? Lodowaty chłód przenika zakątek mego serca.
+Wszakże brak na niej zieleni, jaka winna porastać górę, przeto chłód wsącza się w zakątek serca.
 
-Kamienie nadal tkwią w uchwytach czerwonej rzeczy.
+Czerwień wciąż dzierży głazy.
 
-Niezmienione są jego ruchy, wymachuje i smaga kamieniami bez opamiętania — albo ciska je daleko.
+I to, że wymachuje nimi bez ładu albo ciska je hen daleko, nader przypomina dawne zachowanie.
 
-Lecz głowa, która tak kiedyś wahała się, widoczna już nie jest.
+Jednakże głowy, co chwiała się bezwładnie, już nie ma.
 
-Nie, kamień jest teraz zakorzeniony w ziemi, a okrągła kula przeobraziła się w deltoidalny trójkąt;
+Nie, głaz tkwi mocno w ziemi, a okrągła kula zmieniła się w trójkąt o trzech kątach.
 
-dokładniejsza ocena brzmiałaby tak — choć głowa pozostaje, kołysanie ustało.
+Właściwiej przeto będzie rzec, że głowa jest, lecz bezwładne chwianie ustało.
 
-Jakaż stabilna forma, jakeż stalwart wyważenie osiągnęło.
+Zaiste stateczna to postawa, a zarazem czyż nie solidna równowaga?
 
-Zaiste, na krawędzi zmiany odnaleziono ewolucję tej istoty.
+Tak, można rzec, iż ów, dotarłszy do kresu przemiany, rozwinął się.
 
-A jednak nawet ewolucja nie jest wybawieniem z otępienia.
+Wszakże nawet rozwój nie wyzwoli go z lenistwa.
 
-Spokój tej istoty, skutkiem wybrania nieruchomości ze stabilnością, nie jest bynajmniej gorliwością.
+Bo cisza tego, co bez drgnienia obrało spoczynek, nigdy nie stanie się pracowitością.
 
-Nie wiem, jaki ruch przyjmie na końcu końców.
+Nie wiem, jaki ruch ów uczyni na samym końcu końców.
 
-Gdy ruchy ustałą, zawiesi również swe pojmowanie.
+Jeśli ruch się urwie i ustanie, wnet ustanie i myślenie.
 
-Gdy na koniec wszystko ustanie, nie wolno będzie już rzec, że żyje.
+A gdy wszystko tak zastygnie, nie będzie można już rzec, że żyje.
 
-Jakże nieidealnie, jak dziwnie.
+Zaiste nieidealna to, osobliwa ewolucja.
 
-Tyle mam do podania.
+Tyle mam do zameldowania. Yi Sang.
 
 **Części (anatomia):**
 
@@ -5405,53 +5405,53 @@ jeżeli ta jednostka zostanie zabita, nie dostarczy [Dziki Pocisk Tygrysiego Zna
 
 **Wpis 1**
 
-Babcia była bardzo zdolną osobą.
+Babcia była naprawdę zdolną osobą.
 
-W przeciwieństwie do mnie, która była jedynie biernym świadkiem, ona… nigdy nie pozwalała, by wahanie powstrzymało ją od planowania, osądzania i przenoszenia woli na świat.
+W przeciwieństwie do mnie, który tylko patrzył… nigdy nie wahała się planować, osądzać i wcielać zamiarów w życie.
 
-Nawet gdy więźniowie w głębi Hongyuan byli poświęcani w pogoni za nieśmiertelnością,
+Ani wtedy, gdy więźniów zamkniętych gdzieś w piwnicach Hongyuan składano w ofierze dla nieśmiertelności i wiecznej młodości.
 
-nawet gdy jej skrzywiona uraza doprowadziła do zagłady rodziny Kong…
+Ani wtedy, gdy z wypaczonej urazy okrutnie wytępiła ród Kong.
 
-... nie zawahała się ani razu. Nie sądzę, by kiedykolwiek poczuła z tego powodu skruchę.
+Skoro w żadnej z tych chwil się nie wahała, to pewnie i niczego nie żałowała.
 
-Bo nie miała wątpliwości co do siebie, że wszystko, co czyniła, było dla dobra Hongyuan i Daguanyuan.
+Bo babcia uważała, że wszystko to jest drogą dla dobra Hongyuan i Daguanyuan.
 
-Współczucie jest słabością. Emocje są przeszkodą.
+Litość to słabość, a uczucia to przeszkoda.
 
-Dlatego uznawała moje cierpienie za konieczne, za moje przeznaczenie.
+Pewnie dlatego cały ból, którego zaznałem, nazywała koniecznością i powinnością.
 
-Przypuszczam, że w umyśle babci było to… „to, czego Hongyuan potrzebuje”.
+I właśnie dlatego ta postać… to zapewne to, co babcia uważała za ‘najbardziej potrzebne Hongyuan’.
 
-Żelazne rządy wsparte mocnymi Bolusami i dominującą obecnością Watah Heishou.
+Panowanie, które nadejdzie, wsparte na znakomitych pigułkach i potężnych Heishou.
 
-Dziedziczyć pamięć założyciela, podążać za wolą starszych.
+Życie, w którym dziedziczy się pamięć praprzodka i posłusznie wypełnia wolę starszyzny.
 
-Hongyuan było… potężnym Skrzydłem. Widok tych ziem był monumentalny i budzący podziw.
+Hongyuan… naprawdę było potężnym Skrzydłem. Widziane z zewnątrz Hongyuan było wielkie i zdumiewające.
 
-Lecz ja przyglądałam się pejzażom, które skrywa w sobie, raz za razem.
+Ale ja bez końca przyglądałem się temu, co działo się w środku, więc wiem.
 
-Zimnej, dusznie suchej ziemi. Zniszczonej ziemi, która otacza cię dźwiękami upadających… rzeczy.
+Wiem, jak żałosne jest Hongyuan: tak zimne, tak dusząco wyschnięte… splamione odgłosem czegoś, co spada.
 
-Wiem, że szukanie odrobiny ciepła w Mieście jest daremne. Nie jestem naiwna.
+Oczywiście nie jest mi obce, jak daremne jest szukanie… ciepłego miejsca w tym Mieście.
 
-Ale… i tak zamierzam opuścić te ziemie w pogoni za owym ciepłem, daremne, jakby mogło być.
+A jednak… ja zamierzam wyruszyć właśnie po tę daremną rzecz.
 
-Patrzysz, babci? Hongyuan, ziemia, którą tak pokochałaś i pielęgnowałaś… nie zawali się, mimo twoich zmartwień.
+Czy babcia to widzi? Hongyuan, które babcia tak hołubiła… wbrew obawom się nie rozpadnie.
 
-Ale… zmieni się.
+Po prostu… się zmieni.
 
-Wątpię, by Xichun pozwoliła, by twoje wybory, które przyniosły tej ziemi bezprawie i okrucieństwo, dalej na nią wpływały pod jej rządami.
+Bo Xichun nie zostawi w spokoju absurdalnych i okrutnych wyborów babci.
 
-Prawdopodobnie nie słyszysz i nie widzisz mnie już zbyt dobrze, ale…
+Babcia pewnie już nie bardzo słyszy i widzi, ale…
 
-Chcę przekazać moje ostatnie pożegnanie i podzielić się moimi ostatnimi, ostatnimi uczuciami względem wszystkich.
+Mimo to na sam koniec końców chcę się pożegnać, wkładając w to uczucie.
 
-Żegnaj, babcio.
+Żegnam, babciu.
 
-Żegnaj, poważane starsze.
+Żegnam, czcigodna.
 
-Pragnę dla was wszystkich tylko największego, wiecznego pokoju w niekończącym się Awici Naraka.
+Niech wszyscy zaznają spokoju w piekle nieustającej męki.
 
 **Części (anatomia):**
 

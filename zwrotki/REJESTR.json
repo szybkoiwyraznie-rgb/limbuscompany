@@ -372,6 +372,15 @@
    ],
    "starszy_pakiet": true,
    "opis": "Zwrotka Tłumacza 10 (E-133; LC_PL10.zip z Dysku, SHA-256 6eab2639…cb20; 122 pliki w paczce, w repozytorium 57 nowych lub zmienionych): 15 nowych scen fabuły (Canto VII „The Dream-Ending” b–c, opowiadanie Walpurgisnacht 5, Intervallo V „LCB Regular Check-Up” i „Nocturnal Sweeping”, Canto VIII „The Surrendered Witnessing” a–d, opowiadanie Walpurgisnacht 6, Intervallo VI „Spring Cultivation” a–b, 8.5 Ex „Pilgrimage of Compassion” a–b, Canto IX „The Unsevering” a) i 42 zmienionych (Canto VII a, historie wszystkich 12 Grzeszników, mówcy i miejsca, widoki Tożsamości, jednostki wsparcia, wydarzenia Anomalii, komentatorzy bitwy, Notatki Dantego i teatr, rozdziały/etapy/zdolności Dantego, mówcy RPG i Anomalii); 65 plików identycznych ze zwrotkami LC_PL1…LC_PL9 — pominięte (do repo trafiają tylko pliki nowe lub zmienione)."
+  },
+  {
+   "id": "LC_PL11",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL11"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 11 (E-138; LC_PL11.zip z Dysku, 11 008 030 B, SHA-256 74f1fe94…e033; 125 plików w paczce, w repozytorium 1 zmieniony): przewodnik po Anomaliach (`widoki/04_anomalie_przewodnik.md`) — 591 adresów w 24 tabelach `AbnormalityGuides*` w przekładzie Tłumacza (dzienniki obserwacji, poszlaki, nazwy wpisów Kompendium); 121 plików identycznych z wcześniejszymi zwrotkami — pominięte. `starszy_pakiet`: w paczce 94 pozycje ze starszym tekstem źródłowym (KR/EN poprawione w nowszym buildzie gry) — zachowane dotychczasowe przekłady."
   }
  ]
 }

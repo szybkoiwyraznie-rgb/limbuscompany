@@ -702,18 +702,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Zdarzyło się, gdy przechodziłem przez dżunglę.  
-To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
-Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
-Na przykład... Tamten kwiat.  
-Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
-To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
-Ale te „rośliny” były jak stado wściekłych bestii.  
-Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
-Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
-A jednak te chude łodygi łakomie szukały brakującej żywności.  
-Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
-Cóż za dziwna istota to była.
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.  
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.  
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.  
+Na przykład… takich jak ten kwiat.  
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.  
+I że właśnie tym różnią się od zwierząt.  
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.  
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.  
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.  
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.  
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…  
+To chyba naprawdę upiorne stworzenia.
 
 **Części (anatomia):**
 
@@ -768,17 +768,17 @@ Cóż za dziwna istota to była.
 
 **Wpis 1**
 
-Przypominał skałę.  
-Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
-Lewitował w powietrzu i pozostawał nieruchomy.  
-Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
-Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
-Możliwe, że ten kamyczek jest żywy.  
-Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
-Być może była to po prostu kwestia lenistwa.  
-Leniwe było sądzić, że nie może być tym, co sądziło być.  
-Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
-I to samo wolno rzec o mnie.
+To coś było niczym głaz.  
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.  
+Zawsze unosiło się w powietrzu i trwało w bezruchu.  
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.  
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.  
+Być może kamień żyje.  
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.  
+Zdaje mi się, że po prostu nam się nie chciało.  
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.  
+Ów kamień to zapewne leniwe życie.  
+I ja zapewne również.
 
 **Części (anatomia):**
 
@@ -833,16 +833,16 @@ I to samo wolno rzec o mnie.
 
 **Wpis 1**
 
-Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
-Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
-Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
-Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
-Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
-Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
-N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
-Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
-→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
-→ Nie wkurwiaj mnie.
+Mam gadać o tym długim czymś, tak?  
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
+Ale jest gorszy problem… ten gnój dziwnie atakuje.  
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
+→ A nie wściekałeś się o byle co już wcześniej?  
+→ Nie dogryzaj mi.
 
 **Części (anatomia):**
 
@@ -894,38 +894,38 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.  
-Zgodnie z \<Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
-Gdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.  
-Ze wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.  
-„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.  
-Dodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.  
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.  
+Na mocy art. 11 ust. 2 \<Regulaminu pracy> klasyfikuję obiekt jako Anomalię.  
+Anomalia, którą napotkaliśmy wraz z Grzesznikami, nie przejawiała szczególnej wrogości. Zamiast tego przemówiła do nas wprost, za pośrednictwem umysłu.  
+Znam wiele języków, lecz Anomalia zdawała się posługiwać tym, którego używam najczęściej. Nie dostrzegłam przy tym ust, strun głosowych ani innych narządów mowy.  
+“Przyprowadź Śnieżkę.” Tak brzmiały jej słowa. Według raportu dawnej L Corp., który przeanalizowałam po wycofaniu się z miejsca zdarzenia, Anomalia pozostaje w jakimś związku z F-04-42.  
+Ponadto znalazłam zwłoki, najpewniej osób, które przybyły tu wcześniej na rekonesans. Z identyfikatorów pracowniczych wynikało, że należały do Działu Planowania Operacji, dlatego, by zabezpieczyć szczątki, wycofaliśmy się, zanim doszło do walki z Anomalią.  
+Na tym kończę raport.
 
 **Wpis 2**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.  
-Zgodnie z \<Regulaminem Firmy>, artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako WAW. To oparte na procedurach zarządczych odzyskanych z obiektu oddziału.  
-Opiszę jej zachowanie podczas walki.  
-Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.  
-Jej pnącza są używane na różne sposoby, jak wytrwale dźganie jednego Grzesznika czy wznoszenie się z podłogi, by ranić wielu Grzeszników.  
-Dodatkowo jej mocne zewnętrzne skorupiństwo czyniło ją trudną do uszkodzenia.  
-W jednej bitwie, gdzie utracono wielu Grzeszników, zdołaliśmy usunąć jedno z jej ramion. (Jak najtrafniej mogę opisać.) Odkryłem wtedy, że nie mogła już wykonać ataku celującego w każdego Grzesznika.  
-Odnotuję wszelkie dodatkowe odkrycia, jakie zaobserwuję w przyszłych starciach.  
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane w walce z obiektem.  
+Na mocy art. 11 ust. 3 \<Regulaminu pracy> przypisuję obiektowi klasę zagrożenia WAW. Podstawą są dokumenty dotyczące zarządzania Anomaliami odnalezione w podziemiach filii.  
+Opiszę cechy obiektu w walce.  
+Obiekt atakuje pędami pnączy. Owija się nimi także sam, przybierając kształt przypominający suknię. Być może postrzega siebie jako kogoś szlachetnie urodzonego.  
+Pnącza służą mu na wiele sposobów: potrafi uparcie przebijać nimi jednego Grzesznika albo wypuścić je z całego podłoża, raniąc wielu Grzeszników naraz.  
+Ma ponadto twardą zewnętrzną skorupę, przez co trudno go zniszczyć.  
+W jednym ze starć, w którym straciliśmy wielu Grzeszników, z trudem udało się odciąć mu jedno ramię (jeśli wolno to tak nazwać). Zaobserwowałam wówczas, że nie był już w stanie wykonać ataku obejmującego wszystkich Grzeszników.  
+Jeśli odkryję coś, co warto zgłosić, uzupełnię opis.  
+Na tym kończę raport.
 
 **Wpis 3**
 
-Odnotowuję dodatkowe istotne odkrycie.  
-Zdołaliśmy usunąć jego głowę podczas starcia.  
-Choć początkowo nie uznawaliśmy głowy za cel, gdyż jej wysokość była znacznie wyższa niż zasięg Grzeszników, niepowstrzymany napór Heathcliffa dostarczył pomocnej wskazówki.  
-Zdołaliśmy skutecznie zniszczyć głowę. Choć głowa Heathcliffa również została zniszczona, jest to straty pomijalne, jako że jest on zasobem odnawialnym.  
-Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.  
-Usuwanie jego „kończyn” stało się zadaniem znacznie bardziej osiągalnym.  
-Mimo że głowa odrastała po pewnym czasie, usunięcie jego ramion i nóg w międzyczasie uwolniło nas od groźby potężnych ataków na resztę operacji.  
-Kończę sprawozdanie.
+Uzupełniam raport o istotne ustalenie.  
+Podczas jednej z walk zdołaliśmy ściąć obiektowi głowę.  
+Ze względu na wzrost znacznie przewyższający Grzeszników nie planowaliśmy zaczynać od niej, okazało się jednak, że to, iż nie zdołałam powstrzymać pana Heathcliffa przed rzuceniem się na obiekt na oślep, przyniosło cenne informacje.  
+Głowa obiektu została skutecznie zniszczona. Głowa pana Heathcliffa również, lecz to zasób możliwy do odtworzenia, więc sądzę, że nie ma powodu do niepokoju.  
+Po utracie głowy obiekt nadal się poruszał i atakował. Odkryliśmy jednak, że jego trudna do zniszczenia zewnętrzna skorupa wyraźnie zmiękła.  
+Odcinanie ramion i nóg stało się znacznie łatwiejsze.  
+Po pewnym czasie głowa odrosła, lecz dzięki odciętym już kończynom mogliśmy prowadzić operację, nie obawiając się potężnych ataków.  
+Na tym kończę raport.
 
-*Poszlaka:* Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi. Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarosnięcia?
+*Poszlaka:* Kolczaste pnącza na mapie chyba łączą się z pnączami, z których zbudowane są nogi. Może po zniszczeniu nóg zniknie gąszcz cierni rozpostarty na ziemi?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1158,38 +1158,38 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.  
-\<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
-\<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.  
-Nosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.  
-Korekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.  
-Jej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.  
-Kończę sprawozdanie.  
-Następnym razem sprawozdam ustalenia z bezpośredniego starcia.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.  
+Na mocy art. 11 ust. 2 \<Regulaminu pracy> klasyfikuję obiekt jako Anomalię.  
+Na mocy przepisu dodatkowego 3 do art. 11 ust. 2 \<Regulaminu pracy> klasyfikuję obiekt jako Anomalię podrzędną wobec Anomalii kamiennej tablicy.  
+Obiekt nosił maskę przywodzącą na myśl toporny hełm nurka. Wydawała się wykonana z bardzo twardego kamienia, a jej powierzchnia była starannie wygładzona i obrobiona, bez żadnych nierówności.  
+Poprawka: maska nie została wygładzona ani obrobiona. Wygląda na to, że ‘od początku’ powstała w tym kształcie. Nie było na niej żadnych śladów sztucznej obróbki.  
+Ciało przypominało wiązkę mięśni. Nie pokrywa go skóra ani żadna powłoka, przez co wydaje się bardzo wątłe, lecz gdy osobników jest wiele, poradzenie sobie z nimi może być trudne.  
+Na tym kończę raport.  
+Następnym razem stoczę z obiektem walkę i zdam z niej raport.
 
 **Wpis 2**
 
-Starczałem się z istotą w walce.  
-\<Regulamin Firmy> artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako TETH.  
-Opiszę jej zachowanie podczas walki.  
-Te istoty zdają się używać swojego cienkiego lecz elastycznego ciała do szybkich ataków.  
-Często pędziły na Grzeszników i łapały swój cel mocno. Były trudne do oderwania, i kilka życia zostało utraconych wskutek ich wytrwałości.  
-Jak podano w poprzednim sprawozdaniu, istota zdaje się być blisko spokrewniona z anomalią kamiennej płyty. Gdy istoty zostały zabite i „ofiarowane” anomalii kamiennej płyty, można było zaobserwować zmianę postaci płyty.  
-Dodatkowo maski tych istot stopniowo zmieniały się stosownie.  
-Faust jest ciekawska. Powinnam uczynić to swoim następnym zadaniem: studiować zakres tej transformacji.  
-Kończę sprawozdanie.  
-→ Um, halo, czy nie zapominasz wspomnieć części, gdzie nas obejmują i bełkoczą ogniem? Jeden z nich spalił mi całe włosy.  
-→ Hej Faust! Nie możemy sprzedać tych łbów do sklepu z antykami? Wyglądają dość drogo, co?
+Stoczyłam walkę z obiektem.  
+Na mocy art. 11 ust. 3 \<Regulaminu pracy> przypisuję obiektowi klasę zagrożenia TETH.  
+Opiszę cechy obiektu w walce.  
+Osobniki zdają się wyprowadzać szybkie ataki cienkim, lecz sprężystym ciałem.  
+Niekiedy rzucały się na mnie lub na Grzeszników i przywierały do nas. Trudno je było oderwać, przez co kilkakrotnie straciliśmy Grzeszników.  
+Jak ustalono wcześniej, obiekt wydaje się ściśle powiązany z Anomalią kamiennej tablicy. Gdy po zabiciu osobników złożyliśmy je w ‘ofierze’ Anomalii kamiennej tablicy, kształt tablicy uległ zmianie.  
+Co więcej, ich maski stopniowo się zmieniały, dopasowując się do kształtu tablicy.  
+Faust jest ciekawa. Trzeba sprawdzić, jak daleko może sięgać ta przemiana.  
+Na tym kończę raport.  
+→ Halo, a czemu nie ma tu nic o tym, że te stwory się przyklejają i zieją ogniem? Przez to spaliły mi się wszystkie włosy.  
+→ Faust! A może by tak sprzedać te ich łby w antykwariacie? Chyba sporo by za nie dali?
 
 **Wpis 3**
 
-Obserwowałem pełny zakres jej zmian.  
-Jej maska miała dwie postacie, jakie mogła przyjmować.  
-Choć nie tak imponujące jak cztery stany anomalii kamiennej płyty, między nimi była niezaprzeczalna więź.  
-Zdaje się móc generować ogień z wnętrza maski. Autopsja po bitwie ujawniła brak materiałów palnych składowanych wewnątrz, co sugeruje, że ogień nie był tworzony środkami fizycznymi.  
-Nie dokonano dalszych odkryć.  
-...Szkoda, Faust miała nadzieję dowiedzieć się więcej.  
-→ Kazałaś mi stać na warcie godzinami, podczas gdy ty sekcowałaś ich ciała — staraj się być zadowolona z tego, co dostałaś.
+Zaobserwowałam wszystkie przejawy przemiany obiektu.  
+Jego maska przybierała dwie formy.  
+W porównaniu z czterema formami Anomalii kamiennej tablicy to liczba nieco rozczarowująca, ale nie ulegało wątpliwości, że są ze sobą sprzężone.  
+Wygląda na to, że wewnątrz maski rozpala się płomień. Sekcja przeprowadzona po walce wykazała, że w środku nie ma żadnych szczególnie łatwopalnych substancji. Ogień nie powstaje więc chyba z przyczyn fizycznych.  
+Niczego więcej nie udało się ustalić.  
+…Faust liczyła na nowe odkrycia. Faust żałuje.  
+→ Kazałaś mi godzinami stać na warcie, kiedy kroiłaś trupy, a teraz jeszcze wybrzydzasz.
 
 **Części (anatomia):**
 
@@ -1303,48 +1303,41 @@ Gdy nic nie zrobiliśmy, rozgniewane gliniane lalki rzuciły się na nas.
 
 **Wpis 1**
 
-Rozkazano mi opisać fakty o tym w szczegółach.  
-Więc obserwowałem.  
-Umieszczona na drewnianym cokole, który zdawał się być utkany z włókien mięśni, była wielka kamienna płyta.  
-Gdy się do niej przybliżyłem, jej przedziały cegieł zaczęły szczęknąć.  
-Pochwycony ciekawością usiłowałem stanąć bliżej, by przyjrzeć się dokładniej...  
-Niestety, moi koledzy stanowczo mnie zniechęcili, więc odwróciłem się.  
-Jedno mogę rzec z pewnością: to był najpewniej służący do przepowiadania jakiejś daty przyrząd, sądząc z wielu liter wyrytych na cegłach.  
-Tyle mam do podania.  
-→ Tamte litery są z języka starożytnego. Jeśli wizerunek Yi Sanga jest trafny, ta kamienna płyta jest niemal na pewno kalendarzem.
+Kazano mi rzetelnie spisać wszystko, co wiadomo o tym obiekcie.  
+Przeto obserwowałem.  
+Na drewnianym słupie, który zdawał się spleciony z wiązek mięśni, wisiał wielki kamienny dysk.  
+Gdym podszedł nieco bliżej, ów zaczął drżeć wszystkimi swymi rozdzielonymi cegłami.  
+Zjawisko to rozbudziło mą ciekawość, chciałem więc podejść jeszcze bliżej i przyjrzeć mu się dokładnie, lecz…  
+Towarzysze odwodzili mnie od tego nazbyt usilnie, przeto w końcu zawróciłem.  
+Jedno wszakże pewne: sądząc po licznych znakach wyrytych na owych cegłach, było to narzędzie służące do przepowiadania czasu czegoś.  
+Tyle mam do zameldowania. Yi Sang.  
+→ Te znaki to starożytne pismo. Jeśli Yi Sang przerysował je wiernie, ta kamienna tablica to najpewniej kalendarz.
 
 **Wpis 2**
 
-Miałem sposobność starcia z nią w walce.  
-Choć jako obserwator mogło być mi mniej niż miło widzieć obiekt studiów ponoszącego uszczerbek, więcej odkryć można było zdobyć w zachowaniach, jakie przejawiała podczas bitwy.  
-Wywołała sztuk ciałopodobnych lalek noszących kamienne maski wykonane z tego, co uważam za ten sam minerał co płyta.  
-Przez „ofiarowanie” tych lalek płycie zdołałem zaobserwować zmianę jej postaci.  
-Szczęknające cegły stopniowo się rozszerzały, i mogłem widzieć czerwone włókna mięśniowe i dziwne przestrzenne rozszerzenia... lub takie.  
-Nie mogę być pewny, jak drastyczna będzie zmiana, lecz obserwowalnym trendem jest to, że staje się coraz bardziej złowroga.  
-Tyle mam do podania.  
-→ Czemu do diabła wstawiłeś mnie zamiast tamtych zamaskowanych łajdaków? Ty przeklęta zegarowa łepko, ja cię #%^&@[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]  
-→ Dante dokonał właściwego wyboru. Z tego, co widzę, zdaje się, że te ciałopodobne lalki, czy „gliniane lalki”, nie mogą być ofiarowywane, dopóki żyją. Jedyną inną opcją, jaką mamy, jest poświęcenie Grzeszników.  
-→ I czemu to akurat ja muszę @(##$[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]
+Miałem sposobność stoczyć z nim walkę.  
+Dla mnie, któremu powierzono obserwację, widok obiektu rozpadającego się w boju mógł nie być nazbyt miły, lecz zjawiska, które dzięki walce dało się dostrzec, warte były obserwacji.  
+Obiekt wydobył z siebie kilka lalek z mięsa, noszących maski z materiału podobnego do tego, z którego jest tablica.  
+Przekonałem się, że gdy złożyć je tablicy w ‘ofierze’, jej kształt stopniowo się zmienia.  
+Grzechoczące cegły z wolna się rozsuwały, a w ich wnętrzu ujrzałem czerwieniutkie wiązki mięśni i niepojętą przestrzenną ekstensję… czy coś w tym rodzaju.  
+Nie wiem, dokąd zawiedzie ta przemiana, lecz widać, że zmierza ku coraz bardziej złowieszczemu.  
+Tyle mam do zameldowania. Yi Sang.  
+→ Ej, miałeś składać w ofierze tych gnojów w maskach, a wpakowałeś mnie? Ty Zegarowy Łbie #%^&@[Dalsza część zapisu została starannie zamazana korektorem.]  
+→ Dante wybrał słusznie. Z tego, co oceniam, lalek z mięsa… glinianych lalek nie da się złożyć w ofierze, dopóki żyją. Żeby przejść do następnego etapu, trzeba ofiarować Grzeszników.  
+→ To czemu akurat mnie @(##$[Dalsza część zapisu została starannie zamazana korektorem.]
 
 **Wpis 3**
 
-Miałem sposobność bycia ofiarowanym temu.
-
-Zamierzam tu opisać to niepokojące, mokre i abnormalne doświadczenie.
-
-Kroczyłem niezwahanym krokiem naprzód, jako że wybór był rozsądny. Nie miałem powodu do strachu, bo zostanę przywrócony do życia, choćbym miał zginąć.
-
-Nie poczułem śmierci, tak by rzec. Choć doświadczyłem śmierci wiele razy w walce, nie poddano mnie temu rodzajowi bólu ani błyskawicznej mętności, które normalnie towarzyszą zgonowi tamtego razu. Po prostu czułem, jakbym był transportowany do innego miejsca.
-
-Być może to wszechświat lub jakaś inna dimensja.
-
-Moje ciało i głos nie były postrzegalne przez moje zmysły. Być może moje oczy odeszły i stałem się częścią tamtego miejsca.
-
-Tam być może ujrzałem koniec. Wolno rzec, że to był koniec świata, którego byłem świadkiem.
-
-Nie może być, że ja byłem końcem i końcem świata byłem obecny na końcu ale nie istniałem i choćby mówienie, że to był tam, mogło być wprowadzające w błąd, ale nawet jeszcze byłem świadkiem tego, jak człowiek i niebo i ziemia rozrywały się na tysiące kawałków  
-[Dalsza część jest porządnie zredagowana taśmą korekcyjną.]  
-→ Kazałem Yi Sangowi porozmawiać chwilę z personelom odzyskiwania z After Team. Jego zatrucie psychiczne zdaje się być dość ciężkie. Dante, sądzę, że od teraz powinniśmy powstrzymywać się od sprawiania, by nasi obserwatorzy bezpośrednio doświadczały tych zdarzeń.
+Miałem sposobność zostać mu złożonym w ofierze.  
+Pragnę spisać to konfundujące, wilgotne i abnormalne doświadczenie.  
+Wybór był rozsądny, przeto ruszyłem bez wahania. Nawet gdybym rozstał się z życiem, i tak odżyłbym na nowo; nie było powodu, by się lękać.  
+Nie czułem śmierci. W walce zaznałem już wielu śmierci, lecz tym razem nie doświadczyłem owego bólu ani przelotnego zawrotu głowy. Zdawało mi się po prostu, że przenoszę się w nowe miejsce.  
+Być może był to kosmos, a może inny wymiar.  
+Nie widziałem własnego ciała ani nie słyszałem własnego głosu. Być może nie miałem już oczu, a może stałem się częścią tamtego miejsca.  
+Zdaje mi się, że ujrzałem tam koniec. Można by rzec, że ujrzałem zagładę.  
+Nie a może to ja byłem zagładą lub końcem byłem u kresu lecz nie istniałem i być może mówić że tam byłem to nadużycie a jednak widziałem jak człowiek i niebo i ziemia rozdzierają się na tysiące strzępów  
+[Dalsza część zapisu została starannie zamazana korektorem.]  
+→ Wysłałam Yi Sanga na rozmowę z Działem Rekonwalescencji zespołu After. Skażenie umysłu wygląda na poważne. Dante, odtąd lepiej unikać przynajmniej tego, by osoby prowadzące obserwację doświadczały takich rzeczy na własnej skórze.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1465,38 +1458,38 @@ Kto wie, może przed wypalonymi oczami roztoczy się kosmos.
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.  
-\<Regulamin Firmy> artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.  
-\<Regulamin Firmy> artykuł 11, akapit 2, dodatek 3 stanowi, że mam ją kategoryzować jako podległą istotę anomalii kamiennej płyty.  
-Nosiła maskę przypominającą prymitywny hełm nurka. Zdawała się być wykonana z kamienia o wysokiej twardości, jej zewnętrze dobrze wypolerowane.  
-Korekta: raczej niż wypolerowana, zdaje się mieć „taką urobioną”. Nie byłem w stanie wykryć żadnych znaków sztucznej obróbki.  
-Jej ciało przypominało włókna mięśniowe. Brak skóry lub innej powierzchni ochronnej czyni ją wysoce kruchą, ale duża liczba tych istot ma być trudniejsza do opanowania.  
-Kończę sprawozdanie.  
-Następnym razem sprawozdam ustalenia z bezpośredniego starcia.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.  
+Na mocy art. 11 ust. 2 \<Regulaminu pracy> klasyfikuję obiekt jako Anomalię.  
+Na mocy przepisu dodatkowego 3 do art. 11 ust. 2 \<Regulaminu pracy> klasyfikuję obiekt jako Anomalię podrzędną wobec Anomalii kamiennej tablicy.  
+Obiekt nosił maskę przywodzącą na myśl toporny hełm nurka. Wydawała się wykonana z bardzo twardego kamienia, a jej powierzchnia była starannie wygładzona i obrobiona, bez żadnych nierówności.  
+Poprawka: maska nie została wygładzona ani obrobiona. Wygląda na to, że ‘od początku’ powstała w tym kształcie. Nie było na niej żadnych śladów sztucznej obróbki.  
+Ciało przypominało wiązkę mięśni. Nie pokrywa go skóra ani żadna powłoka, przez co wydaje się bardzo wątłe, lecz gdy osobników jest wiele, poradzenie sobie z nimi może być trudne.  
+Na tym kończę raport.  
+Następnym razem stoczę z obiektem walkę i zdam z niej raport.
 
 **Wpis 2**
 
-Starczałem się z istotą w walce.  
-\<Regulamin Firmy> artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako TETH.  
-Opiszę jej zachowanie podczas walki.  
-Te istoty zdają się używać swojego cienkiego lecz elastycznego ciała do szybkich ataków.  
-Często pędziły na Grzeszników i łapały swój cel mocno. Były trudne do oderwania, i kilka życia zostało utraconych wskutek ich wytrwałości.  
-Jak podano w poprzednim sprawozdaniu, istota zdaje się być blisko spokrewniona z anomalią kamiennej płyty. Gdy istoty zostały zabite i „ofiarowane” anomalii kamiennej płyty, można było zaobserwować zmianę postaci płyty.  
-Dodatkowo maski tych istot stopniowo zmieniały się stosownie.  
-Faust jest ciekawska. Powinnam uczynić to swoim następnym zadaniem: studiować zakres tej transformacji.  
-Kończę sprawozdanie.  
-→ Um, halo, czy nie zapominasz wspomnieć części, gdzie nas obejmują i bełkoczą ogniem? Jeden z nich spalił mi całe włosy.  
-→ Hej Faust! Nie możemy sprzedać tych łbów do sklepu z antykami? Wyglądają dość drogo, co?
+Stoczyłam walkę z obiektem.  
+Na mocy art. 11 ust. 3 \<Regulaminu pracy> przypisuję obiektowi klasę zagrożenia TETH.  
+Opiszę cechy obiektu w walce.  
+Osobniki zdają się wyprowadzać szybkie ataki cienkim, lecz sprężystym ciałem.  
+Niekiedy rzucały się na mnie lub na Grzeszników i przywierały do nas. Trudno je było oderwać, przez co kilkakrotnie straciliśmy Grzeszników.  
+Jak ustalono wcześniej, obiekt wydaje się ściśle powiązany z Anomalią kamiennej tablicy. Gdy po zabiciu osobników złożyliśmy je w ‘ofierze’ Anomalii kamiennej tablicy, kształt tablicy uległ zmianie.  
+Co więcej, ich maski stopniowo się zmieniały, dopasowując się do kształtu tablicy.  
+Faust jest ciekawa. Trzeba sprawdzić, jak daleko może sięgać ta przemiana.  
+Na tym kończę raport.  
+→ Halo, a czemu nie ma tu nic o tym, że te stwory się przyklejają i zieją ogniem? Przez to spaliły mi się wszystkie włosy.  
+→ Faust! A może by tak sprzedać te ich łby w antykwariacie? Chyba sporo by za nie dali?
 
 **Wpis 3**
 
-Obserwowałem pełny zakres jej zmian.  
-Jej maska miała dwie postacie, jakie mogła przyjmować.  
-Choć nie tak imponujące jak cztery stany anomalii kamiennej płyty, między nimi była niezaprzeczalna więź.  
-Zdaje się móc generować ogień z wnętrza maski. Autopsja po bitwie ujawniła brak materiałów palnych składowanych wewnątrz, co sugeruje, że ogień nie był tworzony środkami fizycznymi.  
-Nie dokonano dalszych odkryć.  
-...Szkoda, Faust miała nadzieję dowiedzieć się więcej.  
-→ Kazałaś mi stać na warcie godzinami, podczas gdy ty sekcowałaś ich ciała — staraj się być zadowolona z tego, co dostałaś.
+Zaobserwowałam wszystkie przejawy przemiany obiektu.  
+Jego maska przybierała dwie formy.  
+W porównaniu z czterema formami Anomalii kamiennej tablicy to liczba nieco rozczarowująca, ale nie ulegało wątpliwości, że są ze sobą sprzężone.  
+Wygląda na to, że wewnątrz maski rozpala się płomień. Sekcja przeprowadzona po walce wykazała, że w środku nie ma żadnych szczególnie łatwopalnych substancji. Ogień nie powstaje więc chyba z przyczyn fizycznych.  
+Niczego więcej nie udało się ustalić.  
+…Faust liczyła na nowe odkrycia. Faust żałuje.  
+→ Kazałaś mi godzinami stać na warcie, kiedy kroiłaś trupy, a teraz jeszcze wybrzydzasz.
 
 **Części (anatomia):**
 
@@ -1845,50 +1838,50 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 **Wpis 1**
 
-Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...  
-Chyba rozkazy są rozkazami.  
-No, ehh... Zacząć od opisu jego wyglądu?  
-Hm, dobrze. To było jabłko.  
-Ogromne, groteskowe jabłko z kończynami.  
-Osobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?  
-Zszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?  
-No więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.  
-Więc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.  
-...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.  
-Postanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.  
-Pewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.  
-→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?  
-→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.  
-→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.  
-→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.  
-→ Serio, jakie to drobne zażalenie.
+Takie dzienniki obserwacji pisałem ostatnio chyba jako dzieciak, więc nie wiem, czy dobrze mi pójdzie…  
+Ale skoro każą, to trzeba.  
+Eee… Najpierw opisać wygląd, tak?  
+Hm, no dobra. Po pierwsze, to było jabłko.  
+Bardzo duże… obrzydliwe jabłko z rękami i nogami.  
+To moja prywatna opinia, ale czy nie robi się wam trochę nieswojo, kiedy coś, co ma być jedzeniem, jest za duże albo samo sobie łazi? Czy tylko ja tak mam?  
+Zboczyłem z tematu. W każdym razie to jabłko było złote. Od razu widać, że nikt go nie zerwał w żadnym sadzie. Hm, no tak. Mówiliście, że to się nazywa Anomalia, nie?  
+No więc ta jabłkowa Anomalia łaziła sobie sama, tup, tup.  
+A mnie… zaczęła wtedy powoli nachodzić myśl, że muszę to jabłko rozciąć. Jakby mnie coś do niego ciągnęło. Trudno to wyjaśnić.  
+…No, mało kto nienawidzi jabłek tak jak ja. Trzeba to chyba zrzucić na moją szczególną przeszłość.  
+Na razie mieliśmy za mało informacji, żeby się z nim bić, więc postanowiliśmy się wycofać.  
+Pewnie i tak przyjdzie nam z nim walczyć, więc jak się wtedy czegoś dowiem, dopiszę.  
+→ Trudno się skupić. Czy w wojsku też pisałeś raporty w ten sposób?  
+→ To pan Vergilius kazał pisać swobodnie. I Dante też się na to zgodził.  
+→ …Skoro Kierownikowi to odpowiada, nie mam nic do dodania.  
+→ [Został ślad po popiele z papierosa.] C.S.W.  
+→ Naprawdę, czepia się wszystkiego.
 
 **Wpis 2**
 
-Człowiek, to było męczące.  
-Ciągle się leczył albo co, po prostu nie upadał po tym, jak cięliśmy, rzewaliśmy, rozbijaliśmy i wyrządzaliśmy mu wszelkie rodzaje uszczerbku.  
-Walka z nim była dość prosta... Cóż, nie tak, jakbyśmy wszyscy wyszli bez szwanku. Co robi to taranowanie nas ciałem. Nie zbyt trudne do opanowania, gdy się przyzwyczaisz.  
-Chyba rozumiem jego fikuś po kilku walkach z nim. Widzisz, ma złotą aurę unoszącą się wokół niego, co?  
-Ale aura zniknęła po tym, jak jabłko odzyskało się kilka razy.  
-Może to jego próg regeneracji.  
-Powiem o tym panu Kierownikowi. To może być to, co pomoże zakończyć tę mozolną walkę.
+Ech, ależ to było męczące.  
+Chyba ciągle się regenerowało, bo cięliśmy, szarpaliśmy, rozwalaliśmy i robiliśmy z nim, co się dało, a ono nie padało. Byłem kompletnie zbity z tropu.  
+Sama walka jest prosta… No, nie żeby nikt z Grzeszników nie wytrzymał i nie wyleciał w powietrze, ale ono po prostu wciąż taranuje cielskiem. Jak się człowiek przyzwyczai, to nie jest jakiś przesadnie trudny atak.  
+Po kilku walkach chyba już łapię. Ten drań nie tylko sam jest złoty, ale i wokół niego unosi się złota aura, rozumiecie?  
+Tylko że kiedy parę razy wydawało się, że doszedł do siebie, aura wokół niego znikała.  
+Może to jest moment, po którym ‘nie może się już zregenerować’?  
+Muszę powiedzieć szefowi. Wtedy może skończymy tę cholerną walkę.
 
 **Wpis 3**
 
-…[Co zdaje się być wulgarnymi słowami jest wykreślone.]. Dlatego mnie wyznaczyliście do obserwacji?  
-Wiedzieliście, że ta głupota się wydarzy, i…  
-No tak, nie. Nie mieliście jak…  
-Żaden z nas nie mógł, to był nasz pierwszy raz.  
-Agh… Gdy wysadziłem to złote jabłko, rozszczepiło się.  
-Potem jakieś [Co zdaje się być wulgarnymi słowami jest wykreślone.]-owane gałęzie wyskoczyły z pęknięcia, i... Ta rzecz, ten drań…  
-Zabrał Yuri…  
-I z tym nowym składnikiem odżywczym, roją się gęby gąsiorów ułożyły się wewnątrz…  
-„Metamorfozując” w obrzydliwą twarz.  
-Haha, śmieszne, co? Czułem poczucie pokrewieństwa z tamtym pełzaczem. Chyba dlatego, że obaj byliśmy szkodnikami…  
-Zdając sobie z tego sprawę, po prostu nie mogłem zachować spokoju. Musiałem rozdarć tę odrażającą twarz, by zaznać spokoju.  
-I potem, i potem...  
-→ Gregor miał trudność z utrzymaniem chłodnej głowy w swoim piśmie, więc ulżyłem mu pióra. I tak nie miał wiele do zaoferowania w kwestii informacji.  
-→ Te gąsiory wiły się mocniej niż się spodziewałem, gdy oparzyłem je papierosem. Czy to się liczy jako wywiad?
+…[Wygląda na to, że było tu przekleństwo.]. Po to daliście mi obserwację?  
+Wiedząc, że będzie takie gówno…  
+Nie, no tak. Nie mogliście wiedzieć…  
+Wszyscy przechodzimy to pierwszy raz.  
+Ech… Kiedy rozwaliłem to złote jabłko, jego wnętrze pękło.  
+A potem wyskoczyły z niego jakieś [Wygląda na to, że było tu przekleństwo.] gałęzie, i… to, ten gnój…  
+Zabrał panią Yuri…  
+Nie wiem, czy zrobił sobie z niej pożywkę, ale w środku zaczęły się zbijać w kupę jakieś czerwie…  
+I ‘przemieniły się’ w coś na kształt ohydnej twarzy.  
+Ha, ha, zabawne. Czułem coś w rodzaju pokrewieństwa z tym czerwiem. Może dlatego, że obaj jesteśmy ‘robalami’…  
+No i nie mogłem zachować spokoju. Czułem, że dopóki nie rozszarpię tej ohydnej gęby, nie ulży mi.  
+A potem, a potem…  
+→ Wygląda na to, że Gregorowi trudno pisać z zimną krwią, więc na razie kazałam mu przestać. I tak nie było tu żadnych szczególnie cennych informacji.  
+→ Ten czerw skulił się bardziej, niż myślałam, kiedy przypaliłam go papierosem. To się liczy jako informacja?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

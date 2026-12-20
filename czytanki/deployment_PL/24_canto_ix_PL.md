@@ -714,13 +714,15 @@ Przegrane Starcie: zyskaj 2 [Wrażliwość] w następnej turze (raz na turę)
 
 **Wpis 1**
 
-Pracownik popadł w panikę po przeprowadzeniu pracy Wglądu na Faelantern przez ponad 40 sekund.  
-Obserwacja: gdy tylko poziom Dostrojenia sprzętu E.G.O wyekstrahowanego z Faelantern przekroczył w obiekcie 75%, istota uciekła z jednostki izolacyjnej.  
-Sądzę, że musimy gruntownie przerobić instrukcję Dostrojenia, szefie. Wypadek by nie nastąpił, gdybym zapewnił pracownikom dokładniejsze wytyczne.  
-- Marton
+Pracownik, który przez ponad 40 sekund wykonywał pracę Wglądu przy Wróżkowej Latarni, wpadł w panikę.  
+Gdy dostrojenie sprzętu E.G.O pozyskanego z Wróżkowej Latarni przekroczyło na terenie placówki 75%, Wróżkowa Latarnia uciekła z izolatki.
 
-To pierwszy raz, gdy obserwujemy istotę zrywającą izolację za pomocą sprzętu E.G.O wyekstrahowanego z niej samej jako medium ucieczki, Marton. Nie zdołałem należycie zważyć i ocenić zmiennych. Ergo, jeśli ktokolwiek ma ponosić odpowiedzialność za śmierć badacza Corby’ego, to ja.  
-- Hohenheim
+Chyba trzeba będzie na nowo opracować instrukcję objaśniającą dostrojenie. Gdybym wytłumaczył to choć odrobinę lepiej, do wypadku by nie doszło.  
+-Marton
+
+Tym razem po raz pierwszy zaobserwowaliśmy obiekt, który ucieka z izolatki za pośrednictwem sprzętu E.G.O.  
+Jeśli więc ktoś ponosi odpowiedzialność za śmierć badacza Corby'ego, to zapewne ja, bo nie przeanalizowałem zmiennych dość skrupulatnie.  
+-Hohenheim
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -918,16 +920,17 @@ przy ponownym ukryciu Korpusu usuwa wszystkie posiadane bonusy i debuffy
 
 **Wpis 1**
 
-Istota rozdziera i wchodzi do wymiarowej bramy w regularnych odstępach. Potwierdzono jednak, że wraca, gdy ktoś inny wejdzie do jednostki izolacyjnej.  
-Jej Preferencje Pracy zmieniały się w zależności od barwy bramy wymiarowej, do której weszła bezpośrednio wcześniej.  
-Szczerze, wkrótce nie zapomnę tego oszołomienia z niedowierzania, gdy zobaczyłem, że istota zniknęła nie 5 minut po umieszczeniu jej w jednostce izolacyjnej…  
-Słyszałem, że niektórzy… z naszych kolegów używają tej cechy, by płatać figle nowym.  
-Powinniśmy chyba surowo ich upomnieć.  
-- Marton
+Co pewien czas obiekt otwiera wrota międzywymiarowe i wchodzi do środka. Potwierdzono jednak, że wraca, jeśli ktoś wejdzie do izolatki.  
+Skuteczność pracy zmieniała się w zależności od koloru wrót, przez które przeszedł ostatnio.
 
-Po raz kolejny wynik testu bojowego potwierdza raport LCB.  
-Oczywiście istota zdaje się zyskać kilka nowych cech, które czynią przyjęcie niektórych obrażeń nieuniknionym nawet przy nienagannej postawie. Coś musi mieć wspólnego z badaniami szefa [Zredagowano zgodnie z Klauzulą Poufności Informacji LCE].  
-- Alyssa
+Kiedy pięć minut po umieszczeniu w izolatce zniknął, zostawiając same wrota… zakręciło mi się w głowie.  
+Może dlatego… podobno ostatnio często służy do robienia kawałów nowym badaczom.  
+Chyba trzeba będzie zwrócić im uwagę.  
+-Marton
+
+Wynik testu bojowego i tym razem zgadza się z tym, co przekazał nam Dział LCB.  
+Choć, pewnie przez wpływ [Ocenzurowano zgodnie z klauzulą poufności LCE], nad którym ostatnio pracował szef, chyba przybyło sytuacji, w których nawet przy właściwej reakcji trzeba się liczyć ze stratami.  
+-Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1268,14 +1271,15 @@ następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 o
 
 **Wpis 1**
 
-Gdy pracownica Alyssa utrzymywała nieprzerwany strumień agresji na materiale organicznym uznawanym za głowę istoty (dalej: „jabłko”), Ebony Queen’s Apple przeprowadziła potężny kontratak.  
-Zniszczone jabłko po upływie pewnego czasu zregenerowało się.  
-Zdecydowana większość pracowników, którzy zarejestrowali dźwięk wydawany przez zregenerowane jabłko, zgłaszała różnego stopnia cierpienia psychiczne.  
-- Hohenheim, główny badacz
+Gdy pracownica Alyssa raz po raz atakowała materię organiczną uznaną za głowę (dalej: jabłko), Jabłko Hebanowej Królowej przypuściło potężny kontratak.  
+Zniszczone jabłko po upływie pewnego czasu odrodziło się.
 
-Kiedy zniszczyliśmy jedno z jej ramion, drugie przeszło gwałtowny przerost i zaatakowało nas z użyciem powiększonej masy.  
-Choć wytrzymałość tej istoty nie imponuje, pożałujecie, jeśli rzucicie się do niszczenia jej części bez dokładniejszej obserwacji.  
-- Alyssa
+Większość pracowników, którzy usłyszeli dźwięk wydawany przez odrodzone jabłko, uskarżała się na cierpienie psychiczne.  
+-Główny badacz, Hohenheim
+
+Kiedy zniszczyło się jedno ramię, rozrastało drugie i nim atakowało.  
+Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, ten pożałuje.  
+-Alyssa
 
 **Części (anatomia):**
 
@@ -1761,14 +1765,16 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Wpis 1**
 
-Gdy pracownik popadł w panikę wewnątrz jednostki izolacyjnej, rana różowego płatu owinęła go, przemieniając go w istotę F-04-10-13-a.  
-Istota F-04-10-13-a zachowuje zdolność wykonywania większości działań, na które jej żywiciel był zdolny przed przemianą. Dlatego przy tłumieniu należy najpierw ustalić pierwotną tożsamość żywiciela.  
-To nieprzewidziana zmienna, zrodzona z illogicznej odmienności istot, które mianujemy „Anomaliami”.  
-Racjonalność takiego wniosku można odczytać z faktu, że badaczka Amanda nie należała do jednostek pozbawionych opanowania — nawet tamtego dnia przestrzegała protokołów instrukcji co do joty.  
-- Hohenheim, główny badacz
+Gdy pracownik w izolatce wpadł w panikę, owinęła go różowa tkanina i zaczął się przemieniać w obiekt F-04-10-13-a.  
+Obiekt F-04-10-13-a jest zdolny do większości działań, które mógł wykonywać nosiciel. Przy tłumieniu należy bezwzględnie ustalić, kim był nosiciel.
 
-Rozstrzygnięto, że cała Praca Kierownicza nad „Różowe Trzewiki” zostanie zawieszona do czasu dodatkowych badań i eksperymentu nad mutacją wywołaną przez tę Anomalię.  
-- Marton
+To zmienna zrodzona z irracjonalności istot, które zwiemy Anomaliami.  
+Badaczka Amanda nie należała do ludzi, którym brak samokontroli.  
+Tego dnia również przestrzegała instrukcji co do joty.  
+-Główny badacz, Hohenheim
+
+Postanowiono wstrzymać prace nad obiektem Różowe Trzewiki do czasu zakończenia dodatkowych badań i eksperymentów dotyczących mutacji.  
+-Marton
 
 **Części (anatomia):**
 
@@ -2222,18 +2228,19 @@ jeżeli w poprzedniej turze któryś wróg przeszedł w Przełamanie: w następn
 
 **Wpis 1**
 
-Gdy Wynik Pracy był „Zły”, zaobserwowano istotny wzrost generacji Enkefaliny.  
-Gdy Wynik Pracy był „Dobry”, pracownicy, którzy ukończyli Pracę Kierowniczą, doświadczyli ogólnego wzrostu szybkości reakcji.  
-Jeśli nie ma wyraźnych problemów, Praca Kierownicza powinna być orientowana na opcje dające większą energię, Marton.  
-- Hohenheim, główny badacz
+Gdy wynik pracy był ‘Zły’, produkcja Enkefaliny znacznie wzrastała.  
+Gdy wynik pracy był ‘Dobry’, ogólna szybkość reakcji pracownika, który ukończył pracę, wzrastała.
 
-Dotąd nie zaobserwowano problemów wymagających szczególnych środków ostrożności, szefie.  
-- Marton
+Jeśli nie ma nic szczególnego do odnotowania, prowadź prace tak, by uzyskać więcej energii.  
+-Główny badacz, Hohenheim
 
-Co do wyników eksperymentów bojowych *jest* wyraźny szczegół.  
-Im wyższy wewnętrzny poziom ładunku, tym ostrzej rosły ogólne wskaźniki bojowe tej anomalii.  
-W takim wypadku zaleca się unik, blok, lub przynajmniej ocenę sytuacji przed przeprowadzeniem kontrataku.  
-- Alyssa
+Jak dotąd nie stwierdzono niczego, na co należałoby uważać przy pracy.  
+-Marton
+
+Za to w wynikach eksperymentu bojowego jest coś szczególnego.  
+Im wyższy poziom wewnętrznego naładowania, tym gwałtowniej rosły ogólne parametry bojowe.  
+Wtedy lepiej zrobić unik, zablokować albo przynajmniej najpierw ocenić sytuację, a dopiero potem kontratakować.  
+-Alyssa
 
 **Części (anatomia):**
 
@@ -2357,20 +2364,21 @@ zyskuje 10 [Samoładowanie], gdy ten efekt się uruchomi
 
 **Wpis 1**
 
-W regularnych odstępach korytarz przed jednostką izolacyjną Ćmy Płomiennego Kwiatu był zasypany żarem.  
-Gdy żar osiadł na 5 pracownikach, istota zniszczyła izolację.  
-Zawsze sprawdzajcie obecność żaru przed wejściem w ten odcinek korytarza — jest ekstremalnie gorący i, rzecz jasna, przysporzy niemało bólu, gdy na was spadnie.  
-Pamiętajcie też, że zwykłe środki gaszenia pożaru na niego nie działają.  
-- Marton
+Co pewien czas Ćma Szkarłatnego Płomienia rozsiewała iskry na korytarzu przed izolatką.  
+Gdy iskry przylgnęły do pięciu pracowników, Ćma Szkarłatnego Płomienia uciekła.
 
-Gdy Wynik Pracy był „Dobry”, istniało wysokie prawdopodobieństwo, że cały żar zniknie.  
-- Hohenheim, główny badacz
+Iskry, które przylgną, strasznie parzą i bolą, więc przed wejściem na korytarz zawsze trzeba sprawdzić.  
+Zwykłymi środkami gaśniczymi nie da się ich nawet ugasić.  
+-Marton
 
-Pracownicy w pobliżu odzyskali stabilność psychiczną po zniszczeniu skrzydeł zbiegłej Ćmy Płomiennego Kwiatu.  
-Poziomy Dostrojenia E.G.O również odnotowały istotny wzrost.  
-I proszę — powtarzam — proszę, NIE używajcie sprzętu E.G.O związanego z ogniem przy próbach jego tłumienia. Nie wtedy, gdy jest w stanie Partial Deterrence Release wskutek naruszenia izolacji.  
-*Proszę.*  
-- Alyssa
+Gdy wynik pracy był ‘Dobry’, z dużym prawdopodobieństwem znikały wszystkie iskry.  
+-Główny badacz, Hohenheim
+
+Po rozbiciu skrzydeł zbiegłej Ćmy Szkarłatnego Płomienia zaobserwowano uspokojenie psychiczne u pracowników w pobliżu.  
+Dostrojenie E.G.O również znacząco wzrosło.  
+I jeśli to nie test bojowy, tylko częściowe zdjęcie blokady wskutek ucieczki, proszę pod żadnym pozorem nie używać sprzętu E.G.O związanego z ogniem.  
+Błagam.  
+-Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

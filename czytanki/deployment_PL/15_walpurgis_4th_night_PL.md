@@ -29,39 +29,39 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Yyy, więcej robali… znowu…?
+Ugh, znowu robactwo… znowu…
 
-Czemu to zawsze muszą być robale, co? Czemu?
+Czemu tu za każdym razem są tylko robale?!
 
-Pamiętam, że konkretnie napisałam, że nienawidzę robali i maszkaronów i takich!
+Przecież ostatnio wyraźnie stało tu, że nie znoszę owadów, nie?
 
-Zaczynam czuć, że każecie mi pisać o robalach przy każdej sposobności… Serio, naprawdę muszę szczegółowo badać te ohydne stwory? Boże, po prostu tego nie pojmuję…
+Mam wrażenie, że jak tylko pojawiają się robale, to zawsze trafia na mnie… Że też akurat przy mojej kolejce, a nie komuś innemu, trzeba dokładnie oglądać takie obrzydlistwo… Czemu ciągle każą mi robić rzeczy, których nie da się zrozumieć…
 
-Bleh, chyba praca to praca... no dobra…
+Ugh… no dobra, praca to praca… zapisuję…
 
-Chyba to jest e... nierówne, miękkawo wyglądające stworzenie, co powoli czołga się dookoła…
+Guzowate, miękkie, galaretowate coś pełza strasznie powoli…
 
-W środku bulgocze jakiś fioletowy płyn, i…
+W środku widać jak na dłoni jakąś fioletową ciecz…
 
-Jest tam ta wielka żyłopodobna rzecz na jego… głowie? Przodzie? Tak czy inaczej, jest tam coś, i... yyy... mam nadzieję, że nie strzela stamtąd, jak, nieczystościami albo czymkolwiek.
+Na głowie? z przodu? w każdym razie tam jest przyczepione coś jak wielka żyła, bleee… chyba nie będzie tryskać jakimś świństwem?
 
-O, właśnie! Faust nie mówiła, że musimy je zabić jak najszybciej? Że coś naprawdę złego może się stać, jeśli pozwolimy im żyć?
+A…! Przecież Faust mówiła, że jak się tego szybko nie złapie, będzie źle, nie?
 
-Szkoda! To chyba wystarczy obserwacji!
+No to nie ma wyjścia. Dalej obserwować nie dam rady!
 
-Po prostu je rozgniatamy, to musimy zrobić!
+Takie coś po prostu się łapie i zabija!
 
-→ Ten dziennik jest całkowicie jałowy z jakiejkolwiek istotnej informacji poza twoim narzekaniem, jak ohydny jest robal. To jedno z najbardziej bezużytecznych sprawozdań, jakie miała przykrość czytać.
+→ Poza tym, że robactwo jest obrzydliwe, nie ma tu żadnej wartości informacyjnej. Złożyć coś takiego jako raport, doprawdy niebywałe.
 
-→ Wolno rzec, że jej decyzja była dość trafna; osobny zapis poinformował nas, że gdy pozwolimy tym istotom żyć zbyt długo, mogą dotknąć pobliskich jednostek izolacyjnych, kończąc własne życia.
+→ Ponieważ osobno odnaleziono zapis, że obiekt po pewnym czasie odbiera sobie życie, oddziałując w ten sposób na sąsiednie izolatki, reakcja nie była zła.
 
-→ H-hę, Gregor dość często przegląda ten wpis.
+→ T-tak przy okazji, panie Gregorze, bardzo często pan sprawdza ten wpis.
 
-→ ... Jeśli, na wszelki wypadek, martwisz się, że któryś z nas może skrobnąć nieodpowiedni żarcik o robalach, nie ma o co martwić.
+→ …Jeśli obawia się pan, że ktoś będzie zaczepiał żartami o robactwie, nie trzeba się martwić.
 
-→ Musisz mi dać znak niezwłocznie, gdyby do takiej złośliwości doszło! Ja, Don Quixote, udzielę im surowej nauki!
+→ Gdyby ktoś znów z waćpana drwił, mów śmiało! Ja, Don Quixote, dam mu nauczkę!
 
-→ Ale nie o to mi chodziło— Cóż, czy ja nigdy nie dostanę słowa w tej sprawie…?
+→ Nie, wcale nie o to chodziło. No żesz… niesprawiedliwie człowieka posądzają...
 
 **Części (anatomia):**
 
@@ -234,39 +234,39 @@ Po prostu je rozgniatamy, to musimy zrobić!
 
 **Wpis 1**
 
-Naprawdę pojawił się znienacka.
+To przyszło naprawdę nagle.
 
-Wiesz, jak czasem po prostu zaczyna padać znienacka? Albo jak błyskawica nagle uderza, gdy niebo jest błękitne?
+Czasem z nieba bez zapowiedzi spada deszcz albo uderza piorun, prawda?
 
-Jak dar od natury... albo od jakiegoś boga... stele spadł prosto nam na głowy.
+Jak dar zesłany przez naturę… albo przez boga… ta stela tak właśnie spadła nam na głowy.
 
-Zostalibśmy zamienieni w breję... znowu... gdyby nie Fizyczna Interwencyjna Tarcza, którą strzeliła do nas pani Hod.
+Gdyby nie Osłona przed Ingerencją Fizyczną, którą wystrzeliła w nas pani Hod, znowu zrobiłaby się z nas miazga, uuu…
 
-Na szczęście stał się martwo nieruchomy po upadku na ziemię, poza jego mackami.
+Na szczęście po upadku się nie ruszała. …A. Poza mackami.
 
-Jedyną groźną rzeczą w stele, po jego upadku, była jego ogromna wielkość i straszne macki... zdawał się dość łagodny, dopóki nie zbliżaliśmy się zbytnio.
+Była większa, niż myślałem, i tylko groźnie wymachiwała mackami… wyglądało na to, że jeśli się nie zbliżać, pozostaje w bezruchu.
 
-Hm... To jednak każe mi się zastanawiać. Jak ten stele się tu dostał?
+E… ale jak ta stela się tu dostała…
 
-Wątpię, by przyszedł piechotą, więc ktoś pewnie zrzucił go nam na głowy...
+Chyba nie przyszła tu sama z siebie, więc może jednak ktoś ją zrzucił?
 
-O, właśnie coś sobie przypomniałam... to przypomina mi historię, którą rodzice opowiadali mi w dzieciństwie. Była to historia o tym, jak desperackie życzenie spełniło się w najgorszy, najbardziej pechowy sposób.
+To przyszło mi do głowy tak nagle… Kiedy byłem mały, rodzice opowiadali mi historię o tym, jak żarliwie wypowiedziane życzenie spełnia się w nieszczęsny sposób.
 
-Może ten stele... jest skutkiem tego desperackiego pragnienia...? Jak w tamtej historii, wiesz?
+Może tak jak w tej historii… skutkiem czyjegoś życzenia była właśnie taka stela.
 
-Gdybym tylko mogła przeczytać, co tam jest zapisane, przynajmniej próbowałabym rozgryźć intencję.
+Gdyby dało się chociaż odczytać wyryte znaki, może udałoby się poznać zamiar…
 
-Umm... Nie wiem. Te znaki... Nie widziałam niczego podobnego, nawet w mojej szkole.
+Hmmm. Nie wiem. Takiego pisma w szkole nigdy nie widziałem ani o nim nie słyszałem.
 
-Czekaj, instrukcja szkoleniowa, którą widzieliśmy na ścianie, nie mówiła, że coś naprawdę złego może się stać, gdy zacznie świecić? M-mamy zacząć go rozbijać na kawałki?!
+Według instrukcji szkoleniowej na ścianie, jeśli zacznie świecić, będzie źle, więc chyba pora ją rozbić?!
 
-→ Jego intencja będzie leżała poza peryferiami naszego rozumienia. I z kolei ten stele nie zdoła zrozumieć tych pod nim.
+→Zamiaru pojąć nie zdołamy. Podobnie i ten głaz nie pojmie tych, którzy są pod nim.
 
-→ Ohh~ Chyba wiem. Choćby próbowali coś powiedzieć stele, pracownicy tej firmy nie próbowali go czytać ani rozumieć; zamiast tego natychmiast rozbijali go na kawałki. Ten, kto zesłał stele, musiał być całkiem zdezorientowany!
+→ A~ Chyba rozumiem. Choćby ktoś wyrył znaki, żeby coś przekazać, pracownicy tej firmy podobno nie czytali, tylko rozbijali. Istota, która zesłała stelę, też musiała się dziwić, nie?
 
-→ Mówisz, że to jest jak... list, czy coś? Cóż, chyba nie jestem zbyt zadowolona, że moje listy są ignorowane...
+→ Czyli to może być coś jak list? Jak każdy list zostaje olany, to, tsk, faktycznie nieprzyjemnie...
 
-→ Cóż, nie tak, jakbyśmy mieli jakąkolwiek inną opcję niż rozbicie go na kawałki. Po każdym, jak mielibyśmy zacząć rozumieć kogokolwiek, kto zesłał coś takiego w dół tutaj?
+→ No, jak niby mamy zrozumieć istotę, która zsyła takie rzeczy. Najlepiej po prostu rozwalić wszystko, co się widzi.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

@@ -258,16 +258,16 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
-Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
-Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
-Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
-Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
-Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
-N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
-Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
-→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
-→ Nie wkurwiaj mnie.
+Mam gadać o tym długim czymś, tak?  
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
+Ale jest gorszy problem… ten gnój dziwnie atakuje.  
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
+→ A nie wściekałeś się o byle co już wcześniej?  
+→ Nie dogryzaj mi.
 
 **Części (anatomia):**
 
@@ -316,16 +316,16 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 **Wpis 1**
 
--Owadopodobna istota o przezroczystym ciele.  
--Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
--Jej ciało jest wypełnione wodą.  
--Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
--Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
--Ciało płynu zdaje się być zastałe.  
--Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
--Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
--Tonąc… Przypominając mi przeszłość.  
--…To nie jest przyjemne uczucie.
+-Coś w kształcie owada o przezroczystym ciele.  
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
+-Jego ciało wypełnia woda.  
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
+-Wydaje się po prostu stać w bezruchu.  
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
+-Opada… i wracają dawne wspomnienia.  
+-…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -374,27 +374,17 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 **Wpis 1**
 
-O, urósł!
-
-Jego oczy są bardziej zapalne i pałają na mnie ostro... Ma też ogon.
-
-Chyba mogę streścić to sprawozdanie słowami „stał się creepier”.
-
-Wygląda, jakby jego mignięte wysuszone ośmiornicze nóżki zostały nawodnione i lekko pogrubiły się. Wciąż ma ten czerwony sok, który daje mi zgagę.
-
-Wciąż ma ten nabijający atak... ale na pewno zdywersyfikował wzorce.
-
-Oto najbardziej pamiętny. Spróbował przywalić mnie ogonem! Pamiętasz? Nie mógł tego przedtem.
-
-Albo mógł, ale jego patyczakowe nóżki nie były w stanie utrzymać jego ciężaru.
-
-Cóż, to nie do końca moja sprawa.
-
-O, jeszcze coś. Robal nauczył się wzniecać ogień. Uważaj na te oparzenia, co?
-
-Przypuszczam, że nie muszę pozwolić mu na trafienie, by wiedzieć, że mnie zirytuje.
-
-Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
+Urósł, co?  
+Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.  
+Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?  
+Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.  
+Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.  
+Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?  
+Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.  
+No… co mnie to obchodzi.  
+A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.  
+Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?  
+Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 **Części (anatomia):**
 
@@ -455,23 +445,15 @@ Pogłaskam go kijem, zanim zdąży wykonać swój ruch.
 
 **Wpis 1**
 
-- To jest przypominające wcześniej obserwowaną owadopodobną istotę o półprzezroczystym ciele.
-
-- Wewnątrz jego ciała zidentyfikowano więcej organów wymaganych do utrzymania organizmu biologicznego. Niektóre z nich dojrzały dalej.
-
-- Jednakże nie zidentyfikowano cech fizjologicznych wystarczających, by spełnić kryteria konstytuujące organizm żywy.
-
-- Zidentyfikowano to, co zdaje się być „ręką”. Jest widoczne z zewnątrz i dzierży okrągły obiekt.
-
-- Bliska analiza jego zachowań i wzorców ataku ujawnia, że owy okrągły obiekt jest jakby workiem płynu.
-
-- Płyn wewnątrz ciała istoty zdaje się być połączony z workiem. Gdy worek nadmuchuje się, płyn wewnętrzny jego głównego ciała maleje.
-
-- Zidentyfikowano kilka organów, które mogą konstytuować „nogę” lub „antemę”. Nie odnaleziono szczególnego użycia poza ofensywnym.
-
-- Rozciągnięta obserwacja tej istoty pozostaje nieodradzana.
-
-- Przypomnienia negatywnych zdarzeń z przeszłości pozostają nieprzyjemne.
+- Przypomina obserwowane wcześniej coś w kształcie robaka o przezroczystym ciele.  
+- W odróżnieniu od przeszłości stwierdzono, że wykształciło się i rozrosło więcej narządów niezbędnych do funkcji życiowych.  
+- Nadal jednak nie stwierdza się warunków fizycznych pozwalających zdefiniować je jako organizm żywy.  
+- Z zewnątrz da się dostrzec coś, co można by nazwać ręką. Trzyma w niej coś okrągłego.  
+- Na podstawie obserwacji zachowania i wyglądu podczas ataku ustalono, że to okrągłe coś jest czymś w rodzaju worka z wodą.  
+- Ciecz wewnątrz ciała wydaje się połączona z tym workiem: gdy worek wzbiera cieczą, ilość cieczy w ciele maleje.  
+- Stwierdza się liczne narządy, które można by nazwać odnóżami lub czułkami. Obecnie nie da się ustalić innego ich zastosowania poza atakiem.  
+- Nadal lepiej unikać długiego wpatrywania się w nie.  
+- Przywoływanie negatywnych wydarzeń z przeszłości nadal nie jest przyjemne.
 
 **Części (anatomia):**
 

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8373].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8373].name": {
       "pl": "Peccatulum Luxuriae??",
@@ -12,16 +11,14 @@
       "en_sha256": "81e9200fde9aa963bab611b025ee65b89907ee37072fb541c71575e1cbebdcdd"
     },
     "dataList[id=8373].storyList[level=1].story": {
-      "pl": "Ta masa ciała… urósł jeszcze bardziej niż przedtem.\n\nNadal podnosił górną część ciała, jakby szykował się… coś nadziać.\n\nTa gigantyczna… paszcza, która była niemal jak głowa… rozszczepiła się jeszcze bardziej, do punktu, gdzie całe jego ciało zdawało się być pionową mordą.\n\nJego ciało jest równie odrażające jak przedtem. Ta nieprzyjemna, zgniło-owocowa tekstura…\n\nAch, tak… wciąż ma te ręce wewnątrz mordy, ale…\n\n… złączyły się ze sobą, ich nerwy i tkanka mięśniowa zdają się… wszystko skręcone w jedno wielkie ramię. Już nie ta dziwna spirala.\n\nRęka na końcu tego ramienia próbowała chwycić wszystko, co wpadło w jej zasięg…\n\nJej oko, dziko się obracając, szukało czegoś, co mogłoby… ją wypełnić.\n\nAle ręka była tak nieporęczna, jakby z początku nie była stworzona do chwytania…\n\nW końcu, gdy nie zdołała niczego należycie chwycić, zmieniła się w coś jak… gwóźdź lub pal, i przebiła nas…\n\nCo znaczy, że… ten…\n\nAh… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następnym razem…\n\n→ Hę? To gdzie reszta sprawozdania?\n\n→ Najwyraźniej przypomniał sobie tamtą koleżankę ze szkoły~\n\n→ Gdybym był tamtym chłopcem, nie nazwałbym tamtej dziewczyny „koleżanką”.\n\n→ Myślę, że mamy wszystko, czego potrzebujemy? Nie martw się powrotem do tego, Sinclair.\n\n→ Zgadza się. To zdaje się być wystarczająca informacja, by stanowić sprawozdanie.\n\n→ … Dzięki.",
+      "pl": "Ta bryła mięsa… zrobiła się o wiele bardziej otyła niż kiedyś.\n\nMimo to unosiła górną część ciała… jakby miała zaraz coś zmiażdżyć z góry…\n\nPaszcza, sterczącą niczym głowa, jeszcze się powiększyła… Wyglądało, jakby całe ciało rozdarło się wzdłuż i stało się ustami…\n\nZ zewnątrz wciąż składała się z odrażającego mięsa jak zgniły owoc…\n\nAch… w tej paszczy tak samo jest ręka, tylko…\n\nNerwy i mięśnie poskręcały się w jedną rękę. Inaczej niż kiedyś, gdy dwie ręce były splecione.\n\nDłoń na końcu tej ręki próbowała chwycić… wszystko, co widziała…\n\nBłyszczącymi oczami nieustannie szukając… czegoś, czym mogłaby się wypełnić…\n\nCiągle… tą toporną dłonią, która nawet nie umie porządnie chwytać.\n\nA kiedy wyglądało na to, że nie da rady porządnie chwycić… zmieniała dłoń w szpikulec… i nas przebijała…\n\nZnaczy… no…\n\nAch…  Przepraszam… niedobrze mi się zrobiło, dopiszę później…\n\n→ Hę? Co jest. Czemu poszedł w połowie pisania?\n\n→ Chyba przypomniał sobie koleżankę ze szkoły~\n\n→ Takie coś nazywać koleżanką…\n\n→ Chyba prawie wszystko już napisałeś? Myślę, że możesz skończyć, Sinclair.\n\n→ Tak, myślę, że taki zapis wystarczy.\n\n→ …Dziękuję.",
       "kr_sha256": "8f82239080ebcad7cba32b9072b43485794b7b03fa3cb91d94d974e246c4c9a7",
-      "en_sha256": "fd3d9ea2f8dda7586d43900adb62cd5b97351ba806c218ac2bf50a10b241adc8",
-      "origin": "ai"
+      "en_sha256": "fd3d9ea2f8dda7586d43900adb62cd5b97351ba806c218ac2bf50a10b241adc8"
     },
     "dataList[id=8374].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8374].name": {
       "pl": "Peccatulum Superbiae??",
@@ -29,16 +26,14 @@
       "en_sha256": "6ec3e80564a3c93834ac76c0bec78fb032677a2a23cd73a720cab149ba09f975"
     },
     "dataList[id=8374].storyList[level=1].story": {
-      "pl": "Ludzkie dłonie i ramiona nie są wyłącznie częściami ciała, lecz również niezbędnymi narzędziami tworzenia.\n\nOd małych wyrobów, przez proste mechanizmy, po skomplikowane projekty broni z Warsztatu.\n\nSą to narzędzia dane ludziom w chwili narodzin; narzędzia, które wyniosły ludzkość na niekończące się wyżyny.\n\nDlatego druga Pycha ma swobodne użycie ramion.\n\nA jednak fakt, że pozostaje skuta do koła, musi wynikać z dążenia do wygody, którą umożliwiają dwa wolne, zręczne ramiona.\n\nA jednak Pycha nie użyje, tak jak uczynili ludzie, swoich największych narzędzi wyłącznie do tworzenia.\n\nBędzie smagać i rwać ramionami i dłońmi… i nieuchronnie stać się częścią jakiegoś zniszczenia.\n\nJej motywacja do takiej przemocy jest prosta.\n\nBo może.\n\n→ To tragiczna rzecz, gdy wynalazek oddala się od umysłu, który go pierwszy powiał. Większym smutkiem jest… że tak stało się z większością stworzeń ludzkich. Wliczając te z mej miary…\n\n→ Czy musi być tragiczne? Zniszczenie jest pięknią częścią tworzenia.\n\n→ To również niekoniecznie jest sentymentem błędnym.",
+      "pl": "Ludzkie dłonie i ręce to coś więcej niż zwykłe części ciała: to niezbędne narzędzia tworzenia.\n\nDrobne wyroby rękodzielnicze, proste mechanizmy, a nawet skomplikowana broń z Warsztatów.\n\nDzięki najlepszemu narzędziu, w jakie byli wyposażeni od urodzenia, ludzie rozwijali się bez końca.\n\nDlatego Pycha w drugiej postaci ma dłonie i ręce, którymi może swobodnie poruszać.\n\nTo, że nadal porusza się, tocząc koła, jest zapewne okruchem wygody, do której dążono dzięki dwóm wolnym rękom.\n\nAle Pycha, tak jak ludzie, nie będzie używać najlepszego narzędzia wyłącznie do tworzenia.\n\nWymachując rękami i drapiąc dłońmi… przyczyni się do zniszczenia czegoś.\n\nPowód jest prosty.\n\nPo prostu dlatego, że może.\n\n→ Smutna to rzecz, gdy dzieło oddala się od pierwotnego zamysłu twórcy. A jeszcze smutniejsze… że tak stało się z większością dzieł. Z moją osobą włącznie…\n\n→ A czemu ma być smutno? Zniszczenie to również część pięknego tworzenia.\n\n→ …Wszakże i w tym jest ziarno prawdy.",
       "kr_sha256": "723ab6e44f1dc9883f246adb393feb6f2a00051527b2bd9de58b08f71630a19f",
-      "en_sha256": "62eea5362c2b9bbec47a78213049a2fd4219e31a65944d3bafd588ad36a2c586",
-      "origin": "ai"
+      "en_sha256": "62eea5362c2b9bbec47a78213049a2fd4219e31a65944d3bafd588ad36a2c586"
     },
     "dataList[id=8375].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8375].name": {
       "pl": "Czterysta Róż",
@@ -46,28 +41,24 @@
       "en_sha256": "8be5b465e620dce26a4909f8847bcabdf938a2ee5824e092628da72d4103495c"
     },
     "dataList[id=8375].storyList[level=1].story": {
-      "pl": "- Porównując tę istotę z pod-istotami innych Anomalii, nie zaobserwowano istotnych różnic.\n\n- Ich wygląd zewnętrzny, choć częściowo zależy od pierwotnego wyglądu żywiciela, dzieli następujące cechy wspólne: ciała skutowane pnączami i kwiat rozkwitający na ich głowach.\n\n- Po skorodowaniu żywicieli zaobserwowano następujące objawy: poważną utratę racjonalności oraz nieustanną tęsknotę za krwią.\n\n- Jednakże kolejna zaobserwowana cecha tego skorodowanego stanu: świadomość nie zostaje całkowicie utracona i możliwe jest nawiązanie podstawowej komunikacji.\n\n- W przypadku skorodowanych ludzi zaobserwowano przemianę w stan podobny do głodnych Krwiopijców; zaobserwowano również, że zdolność skorodowanych ludzi do utrzymania świadomości była względnie obniżona w porównaniu ze skorodowanymi Krwiopijcami (jednakże z powodu małej próby w przyszłych badaniach mogą pojawić się ustalenia sprzeczne).\n\n- W przypadku Krwiopijców nieskorodowane osobniki również wykazywały cechę tęsknoty za krwią. Wydaje się, że długi okres głodowania obniża ich zdolność racjonalizacji.\n\n- Zatem do ustalenia czynników różnicujących głodnych Krwiopijców i Krwiopijców skorodowanych przez różę wymagana będzie głębsza obserwacja i studia.\n\n- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
+      "pl": "- Porównując obiekt z podrzędnymi osobnikami wcześniej obserwowanej Anomalii, nie stwierdzono istotnych różnic.\n\n- Wygląd tych osobników różni się w zależności od tego, kto stał się ich nosicielem, lecz łączy je to, że całe ciało oplatają im ciernie, a na głowie kwitnie kwiat.\n\n- Ustalono, że skażone osobniki tracą jasność rozumu i nieustannie łakną krwi.\n\n- Nie tracą jednak rozumu całkowicie; ocenia się, że prosta komunikacja jest możliwa.\n\n- U ludzi zaobserwowano stan zbliżony do wygłodniałego Krwiopijcy; przypuszcza się, że w porównaniu z Krwiopijcami są relatywnie mniej zdolni do zachowania rozumu (z uwagi na brak próby porównawczej może to nie odpowiadać prawdzie).\n\n- W przypadku Krwiopijców również osobniki nieskażone przejawiają łaknienie krwi; przypuszcza się, że długotrwały głód zaburza racjonalny osąd.\n\n- W związku z tym różnica między wygłodniałym Krwiopijcą a Krwiopijcą skażonym przez róże wymaga pogłębionej obserwacji i badań.\n\n- Po dalszych obserwacjach uzupełnię opis.",
       "kr_sha256": "79a9275ddf610e1a6c0f8f7b4dcc40bd114d38c5e0d8c076d2823a3f4f6167ff",
-      "en_sha256": "ccf012eefef6528d31449e65c74bc38c055034c3afe0471f54b9fee9cd5b91ce",
-      "origin": "ai"
+      "en_sha256": "ccf012eefef6528d31449e65c74bc38c055034c3afe0471f54b9fee9cd5b91ce"
     },
     "dataList[id=8375].storyList[level=2].story": {
-      "pl": "- Inni Grzesznicy wysunęli przypuszczenie, że skorodowane istoty atakowałyby wykorzystując swoje róże lub pnącza.\n\n- Potwierdzono jednak, że stosują ten sam sposób walki co przed skorodowaniem.\n\n- Istota dzierżąca wielki miecz dalej go dzierżyła, a istoty walczące parasolami dalej nimi walczyły.\n\n- Ich zdolności bojowe nie wydają się zmienione w miarę istotnej skali w porównaniu z nimi samymi przed skorodowaniem.\n\n- Odkryto dwa fakty godne uwagi: wszystkie skorodowane istoty były otoczone światłami o niezidentyfikowanym źródle oraz zaobserwowano, że wysysają część krwi traconej przez Grzeszników.\n\n- Wysysana krew służy do rekonstrukcji samych istot, lecz jej część zdaje się być kierowana do oddzielnej istoty.\n\n- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.\n\n→ Prawdopodobne, że istotą otrzymującą kierowaną krew jest sama Anomalia.",
+      "pl": "- Pozostali Grzesznicy spodziewali się, że osobnik będzie atakował różami lub pnączami.\n\n- W rzeczywistości jednak potwierdzono, że każdy nosiciel zachowuje sposób walki sprzed skażenia.\n\n- Osobnik walczący wielkim mieczem używał wielkiego miecza, osobnik, którego bronią był parasol, używał parasola.\n\n- Siła bojowa nie wydaje się znacząco różnić od tej sprzed skażenia.\n\n- Co osobliwe, wszystkie skażone osobniki spowija podejrzana świetlista aura; zaobserwowano też zjawisko pochłaniania części krwi traconej przez Grzeszników w walce.\n\n- Przypuszcza się, że pochłonięta krew nie tylko służy osobnikowi do regeneracji, lecz częściowo jest też komuś przekazywana.\n\n- Po dalszych obserwacjach uzupełnię opis.\n\n→ Wygląda na to, że znikająca krew najpewniej trafia do Anomalii.",
       "kr_sha256": "0c3138a6b4e0280863750e19215e114f49c1927f447554e9907ea8e93cac8ebe",
-      "en_sha256": "8fdc9c9ed11bc8d7ef6b6d470c88ff9c4f345df2a99b645385e119e624951056",
-      "origin": "ai"
+      "en_sha256": "8fdc9c9ed11bc8d7ef6b6d470c88ff9c4f345df2a99b645385e119e624951056"
     },
     "dataList[id=8375].storyList[level=3].story": {
-      "pl": "- Po zestawieniu i odniesieniu wszystkich dostępnych danych zgromadzonych podczas starć można wnioskować, że istoty te są bardzo podobne do Bukłaków Krwi.\n\n- Istnieje wysokie prawdopodobieństwo, że wysysana krew jest kierowana do źródłowej anomalii, która je skorodowała.\n\n- Grzesznik #11 zadał następujące pytanie: co się dzieje, gdy skorodowany Krwiopijca próbuje stworzyć krewniaka lub Bukłak Krwi?\n\n- Jednakże skorodowani Krwiopijcy nie podejmowali takich działań, więc nie da się wysnuć żadnych dalszych wniosków w tym kierunku.\n\n- Przy pośmiertnym badaniu zmarłych istot na ich ciałach nadal można było zaobserwować małe róże.\n\n- Róże te żywią się pozostałą na zwłokach krwią; po wyczerpaniu tego źródła prawdopodobnie zaczną więdnać.\n\n- Brak dalszych odkryć. Niniejszy dziennik obserwacji zamknięto.\n\n→ Skoro róża również jest kategoryzowana jako Anomalia, rozsądne jest założenie, że istota niekoniecznie podąża za prawem natury.\n\n→ Poprawki do sprawozdania zostaną wprowadzone, jeżeli odkryjemy próbkę obalającą moje twierdzenie.",
+      "pl": "- Zestawiając zaobserwowane dotąd cechy, przypuszcza się, że osobnik wykazuje największe podobieństwo do Bukłaka Krwi.\n\n- Jest wysoce prawdopodobne, że pochłonięta krew wraca do Anomalii, która jest przyczyną skażenia.\n\n- Grzesznik nr 11 zapytał, co by się stało, gdyby skażony Krwiopijca stworzył krewniaka albo Bukłak Krwi.\n\n- Ponieważ jednak po skażeniu osobniki nie podejmowały prób tworzenia takich podrzędnych osobników, ocenia się, że nie da się wyciągnąć żadnych wniosków.\n\n- Badanie osobników, które ustały w działaniu, pozwoliło zaobserwować, że wciąż kwitną na nich małe róże.\n\n- Róże te zdają się utrzymywać przy życiu dzięki krwi pozostałej w zwłokach; jest wysoce prawdopodobne, że uschną, gdy ta się wyczerpie.\n\n- Nie wydaje się, by dało się ustalić coś więcej, więc na tym kończę dziennik obserwacji.\n\n→ Róże to także rodzaj Anomalii, więc niekoniecznie podlegają prawom natury.\n\n→ Jeśli uda się uzyskać próbkę w tej kwestii, wprowadzę poprawkę.",
       "kr_sha256": "dffd373cfe55f772564f8f960a128eeb30d7b466e969fc145bf8d5c7fed2d343",
-      "en_sha256": "420b642bdd99ca35b68cac9e8209eb67a2bb3df010622d666f1e204648a343e9",
-      "origin": "ai"
+      "en_sha256": "420b642bdd99ca35b68cac9e8209eb67a2bb3df010622d666f1e204648a343e9"
     },
     "dataList[id=8376].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8376].name": {
       "pl": "Łowczyni Róż",
@@ -75,28 +66,24 @@
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644"
     },
     "dataList[id=8376].storyList[level=1].story": {
-      "pl": "Woah~ Wygląda na to, że ta Anomalia jest myśliwym, na którego czubku głowy rozkwita róża~\n\nPrzybył niczym wiatr, dosiadając przystojnego rumaka, z którego oczu rozkwitały róże.\n\nByłam tak zaskoczona, bo kiedy się po raz pierwszy spotkaliśmy, przywitał mnie rzucając lasso!\n\nCiągnął lasso, które ciągnęło mnie od wszystkich... to było trochę kłopotliwe.\n\nMogło być dość źle, gdyby nie Ryōshū, która przecięła lasso.\n\nDobrze, że dało się przeciąć, bo pamiętam niektóre niezniszczalne liny z domu.\n\nMartwiłam się, czy to nie to samo, ale wygląda na to, że liny pana Łowcy nie są zbyt trudne do przecięcia!\n\n→ Więc… Anomalia nie zawahała się skutować każdego, ale… czemu to mnie samego ciągle smagał lassem jak biczem, hm?\n\n→ Wydaje się przedkładać oplotenie i smaganie celów o słabościach psychicznych. To pewnie dlatego jego bicze tak skupiały się na Sinclairze.\n\n→ Ohh~ Cóż, Sinclair ma bardzo delikatną wrażliwość, niczym rzeźba z cukru.\n\n→ Dzięki za ten… komplement…\n\n→ S.S.O.F.T.",
+      "pl": "Och~ Tym razem Anomalia to chyba łowczyni z różą zamiast głowy~\n\nJeździ na wspaniałym koniu, któremu w oczach zakwitły róże, i była niesamowicie szybka.\n\nPrzy pierwszym spotkaniu nagle zarzuciła pętlę, aż się przestraszyłem, wyobraża pan sobie?\n\nPani Łowczyni ciągle przyciągała mnie, związanego pętlą, i coraz bardziej oddalałem się od towarzyszy, co było kłopotliwe.\n\nGdyby Ryōshū nie przecięła pętli, mogło się to źle skończyć.\n\nPrawdę mówiąc, wśród powrozów u nas w domu są i takie, których nie przetnie żaden miecz.\n\nMartwiłem się więc, co zrobić, jeśli się nie da jej przeciąć, ale pętla pani Łowczyni chyba łatwo się przecina, i całe szczęście~\n\n→ …Wiązała chyba wszystkich po kolei… Czemu tylko na mnie ciągle smagała pętlą jak batem?\n\n→ Wygląda na to, że w pierwszej kolejności oplata osoby wrażliwe psychicznie. Pewnie właśnie dlatego pan Sinclair ciągle obrywał pętlą jak batem.\n\n→ Ach~ No tak, Sinclair ma przecież wrażliwość delikatną jak cukrowa rzeźba.\n\n→ Dziękuję… za komplement…\n\n→ W. Z. C.",
       "kr_sha256": "ef83218473c6ae0878a534cf45e58812dca562840c84e8b0c98fce64ebbeb208",
-      "en_sha256": "73898aa27e2ea41875b86e847ffe907cb48345383c436896225f125e1a46d362",
-      "origin": "ai"
+      "en_sha256": "73898aa27e2ea41875b86e847ffe907cb48345383c436896225f125e1a46d362"
     },
     "dataList[id=8376].storyList[level=2].story": {
-      "pl": "Im więcej ludzi ma skutowanych, tym szybszym zdaje się być pan Łowca.\n\nCzyż mając tyle do ciągnięcia, nie powinien zwalniać?\n\nMoże tyle ludzi uwięzionych lassami tak rozpierucha konia.\n\nAlbo może musi się gdzieś śpieszyć z tak wieloma ludźmi przywiązanymi do siebie?\n\nHmm, to czemu by tak było, ciekawskie?\n\nCzy podróż do domu nie powinna być sposobnością, by widzieć więcej rzeczy, doświadczać ile się da?\n\nJazda zbyt szybko z tunelowym widokiem może sprawić, że tyle rzeczy ujdzie uwadze.\n\n→ Cóż. Trudno, w drodze powrotnej serce zawsze się śpieszy.\n\n→ Zgadzam się, po raz pierwszy. Na drodze powrotnej nie ma potrzeby zwlekać. Im szybciej, tym lepiej.\n\n→ Chciałam zapytać— No więc co cię tak rozpierało, by wracać do tamtego dworku, Heathcliff?\n\n→ Huh... Dobre pytanie. No tak, o co chodziło z tamtym pośpiechem? Ten, kto wysłał list, nawet nie był w dworku.\n\n→ Ej, ty— (Coś tu kiedyś było zapisane w dzikim gniewie, lecz zniknęło)\n\n→ Lepiej przestańcie o tym gadać, ludzie.",
+      "pl": "Mam wrażenie, że pani Łowczyni jest tym szybsza, im więcej osób zwiąże pętlą.\n\nA przecież zwykle, kiedy przybywa tego, co trzeba ciągnąć, człowiek zwalnia.\n\nMoże koń się cieszy, kiedy jest więcej związanych?\n\nA może musi gdzieś w pośpiechu odjechać, zabierając ze sobą tych, których złapała w pętlę.\n\nHmm, tylko dlaczego tak się spieszy?\n\nSkoro wyrusza w drogę powrotną, lepiej wracać bez pośpiechu, doświadczywszy wielu rzeczy.\n\nBo kto pędzi na oślep, ten wiele traci.\n\n→ No. W drodze powrotnej zawsze się człowiek spieszy, nie?\n\n→ Pierwszy raz od dawna mówisz z sensem. Im szybciej się wraca, tym lepiej.\n\n→ Skoro już o tym mowa, czemu pan Heathcliff tak bardzo spieszył się z powrotem?\n\n→ Eee… No właśnie. Nie było chyba nic pilnego, prawda? W końcu nadawcy listu i tak w rezydencji nie znaleźliśmy.\n\n→ Ej… (Został ślad po czymś napisanym ostro i zajadle, a potem wymazanym)\n\n→ Lepiej chyba zostawić ten temat.",
       "kr_sha256": "15b15ee1937af6639b9b5bc54f23a2261bd912f25c72670a6f128e4b4ca7f067",
-      "en_sha256": "7c78f6f9a6b213d3104be54fce0e51e3d1e88e71b9fd212eb87caaeb25cf4aa9",
-      "origin": "ai"
+      "en_sha256": "7c78f6f9a6b213d3104be54fce0e51e3d1e88e71b9fd212eb87caaeb25cf4aa9"
     },
     "dataList[id=8376].storyList[level=3].story": {
-      "pl": "Pan Łowca to zapewne bardzo Obsesyjny dżentelmen.\n\nNie mogłam uniknąć jego rzutów lasso, choćbym próbowała ile w łeb strzeli.\n\nRzucał coraz to więcej lass, a za każdym razem... celował coraz dokładniej.\n\nW końcu zaczął rzucać dwa lassa jednocześnie, bez ani jednej pomyłki!\n\nAh, ale trudno było mu unikać naszych ataków, bo był tak skupiony na rzucaniu lass.\n\nTo jednak każe mi się zastanowić. Czemu po prostu nie uciekł, skoro uwięził nas wszystkich w sidłach?\n\nMoże tak naprawdę nie chodziło mu o nasze schwytanie?\n\nW takim razie może jego celem było zmęczenie nas tak szybko, jak to możliwe, by mógł stąd odejść.\n\nI jeśli to była jego intencja... ciekawe, co chciał schwytać tym kolu sidłem?\n\nChciałabym go zapytać, jeśli znowu się spotkamy.\n\n→ Prawdopodobne, że istota ta ściga jabłko, rozważając spotkanie w Lochach Lustra.\n\n→ Więc musiał desperacko szukać czegoś. Znałam takich ludzi w domu, rozumiem~\n\n→ Oh... czy twoja młodsza siostra nie mówiła, że... twoja rodzina cię szuka?\n\n→ Naprawdę muszą za mną tęsknić. Hehe, cieszę się.",
+      "pl": "Wygląda na to, że pani Łowczyni jest strasznie zawzięta.\n\nPróbowaliśmy kilka razy, ale uniknąć pętli się nie dało.\n\nPętla leciała raz za razem, a za każdym razem trafiała celniej.\n\nPod koniec nawet rzucała po dwie pętle naraz i trafiała nas wszystkich, wyobraża pan sobie?\n\nAch, ale może przez to, że tak bardzo skupiała się na rzucaniu pętli, kiepsko unikała naszych ataków.\n\nSkoro już o tym mowa, kiedy złapała nas pętlą, wcale z nami nie uciekała.\n\nMoże to nie nas miała schwytać?\n\nW takim razie pani Łowczyni chciała może szybko nas zmęczyć, a potem stąd uciec.\n\nJeśli tak, to co właściwie chciała złapać tą pętlą najeżoną kolcami?\n\nGdybyśmy kiedyś znów się spotkali, chętnie bym ją zapytał.\n\n→ Biorąc pod uwagę spotkanie w Lochach Lustra, najprawdopodobniej goni jabłko.\n\n→ Czyli było coś, czego rozpaczliwie szukała. U nas w domu też jest wielu takich, więc chyba trochę to rozumiem~\n\n→ Ach… Skoro już o tym mowa, pańska siostra mówiła… że w rodzinie też są tacy, którzy pana szukają, prawda?\n\n→ Pewnie są w rodzinie i tacy, którzy bardzo za mną tęsknią. Hi, hi. Miło mi.",
       "kr_sha256": "7874f0005b8b89ea85f1d97d4b6f02751449023cbe591a38f4eb672d3609b24e",
-      "en_sha256": "a5fae3928b784bf4bc3ed188d3a3b916fa6dd75ef27f677a0afd3801c43dcc07",
-      "origin": "ai"
+      "en_sha256": "a5fae3928b784bf4bc3ed188d3a3b916fa6dd75ef27f677a0afd3801c43dcc07"
     },
     "dataList[id=8377].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8377].name": {
       "pl": "Łowczyni Róż",
@@ -104,10 +91,9 @@
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644"
     },
     "dataList[id=8379].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8379].name": {
       "pl": "Obolały Miś",
@@ -115,22 +101,19 @@
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9"
     },
     "dataList[id=8379].storyList[level=1].story": {
-      "pl": "Cieszę się, że ten nie wygląda tak ohydnie~\n\nAle... e, nie wygląda raczej trochę... strasznie?\n\nMiś pluszak musi wyglądać miękko, pluszowo i uroczo, czy nie?\n\nMa popękane szwy na całej powierzchni, a... mnóstwo gwoździ wbitych w niego z każdej strony.\n\nMa odwagę prosić nas o przytulanie... bo kto chciałby przytulać tę rzecz?\n\nJest więcej. Kiedy zagrliśmy, robił się coraz bardziej agresywny...\n\nHm? Ohh, mam pomysł! A gdybyśmy po prostu zupełnie go zignorowali?\n\nNie bawmy się w jego gry i po prostu idźmy w ofensywę. Atak, atak, atak.\n\nWiesz, o czym mówię, co? Ta taktyka, którą Dante czasem sugeruje, gdzie mamy atakować, rzucając ostrożność na wiatr, idąc na dno z szablem.\n\nMogę się mylić, ale... hej, całkiem prawdopodobne, co?\n\nDante, spróbujmy mojej taktyki tym razem. Hm?\n\n→ Nie powiedziałbym, że część z „idąc na dno z szablem” jest prawdziwa, ale... to pomysł. Spróbujmy.\n\n→ Mm... jego ataki pazurami bolą bardziej, niż się spodziewałem. Lepiej wypróbować inne podejście.\n\n→ Z tej próby można wnioskować, że zupełna obojętność może wywołać gniew.\n\n→ Psia jucha... To jak powiemy? Zagrajmy z nim wszyscy razem następnym razem.",
+      "pl": "Tym razem nie jest obrzydliwy, i to dobrze~\n\nHmm… Tylko nie wygląda trochę strasznie?\n\nMiś powinien być milutki, mięciutki i uroczy.\n\nA ten ma wszystkie szwy popękane i jest wszędzie naszpikowany gwoździami.\n\nI jeszcze ciągle podchodzi, żeby go przytulić… Kto by chciał go tulić?\n\nCo gorsza, jak raz się z nim pobawisz, rzuca się na ciebie coraz brutalniej…\n\nO? Jak tak pomyśleć, to może wystarczy nie zwracać na niego ani trochę uwagi?\n\nOlewamy to, że chce się bawić, i tylko atakujemy!\n\nNo wiesz~ ta walka w stylu ‘razem do piachu’, którą Dante czasem zarządza.\n\nNiby coś mi tu nie pasuje… ale to całkiem sensowny domysł, nie?\n\nDante, tym razem zróbmy, jak mówię. Dobra?\n\n→ To nie do końca ‘razem do piachu’, ale… strategia wygląda sensownie. Spróbujmy.\n\n→ Hm… Drapanie pazurami boli bardziej, niż można się było spodziewać. Lepiej będzie zmienić metodę.\n\n→ Ustalono, że traktowanie go z obojętnością wręcz wywołuje gniew.\n\n→ Ech… To może następnym razem wszyscy się z nim pobawimy?",
       "kr_sha256": "3d4d27da293559e63d4e90b1028b0ccae9a5cd1bfbc0eccfd7ec7780410fe6fa",
-      "en_sha256": "a51efb4f8547431ecfe6d3d247f82475571978e4380d4aea40cb043927171eef",
-      "origin": "ai"
+      "en_sha256": "a51efb4f8547431ecfe6d3d247f82475571978e4380d4aea40cb043927171eef"
     },
     "dataList[id=8379].storyList[level=2].story": {
-      "pl": "Okay... granie z nim wszystkimi razem też nie było rozwiązaniem, co...\n\nRobił się coraz surowszy, aż w końcu przytulił nas wszystkich! Jak, jak wielki uścisk niedźwiedzia!\n\nI gwoździe w jego ciele zaczęły nas kłuć w trakcie, i...\n\nUgh! Ohydne, ohydne doświadczenie. Kłucie to najgorsze uczucie.\n\nCo teraz? Nie możemy go zignorować, nie możemy się z nim bawić, więc...\n\nHm, może chodzi o coś w... nastroju tego misia?\n\nWyczuliście to też, prawda? To jak... wiecie, to dziwnie smutne uczucie?\n\nZa każdym razem, gdy się z nim bawiliśmy, to „uczucie” zdawało się trochę zanikać.\n\nA więc tak: nie bawić się z nim za dużo, ale też nie ignorować go zupełnie.\n\nBawić się z nim w samą właściwą miarę.\n\n→ Serce mi nie spoczywa na widok tej słabej smutku, choć głowa wiedziała doskonale, że to tylko Anomalia.\n\n→ No tak. To po prostu musimy... kopnąć go w tyłek w samą właściwą miarę, co?\n\n→ Właściwa miara rozrywki może być dozwolona, lecz nie toleruję niedbałego podejścia do walki\n\n→ To... co dokładnie znaczy „właściwa miara”...?",
+      "pl": "Zabawa ze wszystkimi naraz to chyba też nie jest rozwiązanie…\n\nCoraz brutalniej domagał się zabawy, aż w końcu przytulił nas wszystkich! I to z całej siły!\n\nGwoździe wbite w misia wrzynały się w całe ciało…\n\nBrr! Okropne przeżycie. Najbardziej nie znoszę, jak coś mnie kłuje~\n\nNie bawić się nie można, bawić się wszyscy też nie można… Co teraz?\n\nPrzychodzi mi do głowy tylko… ta atmosfera wokół misia.\n\nWszyscy to czuliście? No wiecie. Takie strasznie tęskne uczucie.\n\nZa każdym razem, jak się z nim bawiliśmy, ta atmosfera powoli znikała.\n\nNie bawmy się z nim wszyscy. Ale też nie olewajmy go wszyscy!\n\nJak się z nim pobawimy z umiarem, to może wygramy?\n\n→ Choć wiedziałem dobrze, iż to Anomalia, owa tęsknota nie dawała mi spokoju.\n\n→ Czyli mniej więcej… no, w każdym razie trzeba się bić, tak?\n\n→ Zabawa z umiarem to strategia, ale bicia się byle jak nie toleruję!\n\n→ Tylko ile dokładnie oznacza ‘z umiarem’…",
       "kr_sha256": "d8246bda610f5194ab21e2a3584788c6b11e9a9c5cb6e4cb9d0840da11ac7277",
-      "en_sha256": "a2e93ccd2a1bb55f5f5ab6209f8a100a10dc8e510654bd7e4670f63ed55bd244",
-      "origin": "ai"
+      "en_sha256": "a2e93ccd2a1bb55f5f5ab6209f8a100a10dc8e510654bd7e4670f63ed55bd244"
     },
     "dataList[id=8379].storyList[level=3].story": {
-      "pl": "Gdy znowu pędził na mnie agresywnie, by mnie przytulić, pomyślałam, że dziś znów mnie zabije, # cokolwiek.\n\nAle... nie.\n\nPrzytulił mnie tak mocno, a ja czułam się tak... wygodnie i ciepło.\n\nWcale nie bolało. Nawet jego ostre paznokcie zmieniły się w miękkie i gąbczaste.\n\nMoże próbował nam to wynagrodzić za zabawę?\n\nTak czy inaczej, po tym po prostu... siedział, nic nie robiąc, jakby był zadowolony.\n\nJakby skończył czas zabawy.\n\nZabiliśmy go, skoro to tylko Anomalia, która akurat stała nam na drodze, ale...\n\nNie podobało mi się to.\n\n... Zresztą, był trochę słodki, jeśli się zastanowić.\n\n→ ...Pisząc takie rzeczy... Faust może przyjść cię skarcić...\n\n→ Ja nie „skarcam”. Te komentarze są jedynie racjonalnymi ostrzeżeniami przed emocjonalnym traktowaniem Anomalii, które nie bierze pod uwagę definicji i osobliwości każdej anomalii.\n\n→ No weź, odpuść mi, Fau~ Pozwól mi pogłębić się trochę nad słodką Abno po serii ohydnych obiektów~\n\n→ ... Zostanie wprowadzona miara, by do twojego dziennika obserwacyjnego przydzielano mniej... zewnętrznie groteskowe istoty.",
+      "pl": "Kiedy nagle rzucił się, żeby mnie przytulić, pomyślałam, że znowu po mnie.\n\nAle… nie.\n\nPrzytulił mnie z całej siły, a było bardzo przyjemnie i ciepło.\n\nNic nie bolało. No bo ostre gwoździe zrobiły się jak gąbka.\n\nMoże chciał się odwdzięczyć za to, że się z nim bawiliśmy?\n\nA potem już nic nie robił, jakby był zadowolony.\n\nJakby się wybawił do syta.\n\nTo Anomalia, a poza tym musimy szybko iść dalej, więc go wykończyliśmy, ale…\n\nNie jest mi z tym tak całkiem dobrze.\n\n…Jak teraz na to patrzę, chyba był trochę słodki.\n\n→ Jak tak pani napisze, pani Faust przyjdzie zrobić pani burę…\n\n→ Nie robię bury. Jedynie przestrzegam przed ryzykiem, jakie niesie postawa emocjonalna, nieuwzględniająca definicji i cech Anomalii.\n\n→ Tylko ten jeden raz, Fau~ To dlatego, że ciągle mamy do czynienia z samymi obrzydlistwami~\n\n→ …Przy następnym przydziale prac obserwacyjnych postaram się, by mogła pani zająć się osobnikiem budzącym mniejszy wstręt wyglądem.",
       "kr_sha256": "acf6678de8144eef80e97c248e4b2d1178b7cec0b8ec48a23c993684eff19615",
-      "en_sha256": "155a1b31527113e234f2f14cf68376cc4adddb372548e5636c976b91005d6983",
-      "origin": "ai"
+      "en_sha256": "155a1b31527113e234f2f14cf68376cc4adddb372548e5636c976b91005d6983"
     }
   }
 }

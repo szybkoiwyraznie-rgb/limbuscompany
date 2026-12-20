@@ -28,87 +28,87 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Zapisuję informację zyskaną ze starcia z istotą.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.
 
-Ten zapis odzwierciedli następujące unikalne elementy dla tej szczególnej grupy istot: uznanie jej odrębności, jaką niesie z bycia częścią Nocy Walpurgii, oraz uprzednio ustalone dane z dokumentacji obserwowanej z tego szczególnego okresu czasu.
+Z uwagi na szczególny charakter Nocy Walpurgii oraz wyniki przeglądu dokumentacji z tamtego okresu niniejszy zapis w możliwie największym stopniu odzwierciedli ówczesne informacje o Anomalii.
 
-Te anomalie były mianowane „Wróżkami” wedle dokumentacji dawnego L Corp.
+Według informacji zaczerpniętych z dokumentów z czasów dawnej L Corp. można przypuszczać, że są to Anomalie zwane wróżkami.
 
-Para skrzydeł wyrastających z ich szmaragdowego ciała zdaje się pełnić praktyczną funkcję, dając im dostęp do lotu.
+Ustalono, że mają korpus w odcieniach zieleni i dwie pary skrzydeł, a także potrafią latać.
 
-Można rzec, że ich wygląd przypomina te „wróżek”, grupy istot pojawiających się w rozmaitych bajkach ludowych.
+Uznaję, że ich wygląd częściowo pokrywa się z wyglądem wróżek z przekazów ustnych w wielu opowieściach.
 
-Zagłębianie się dalej w historię jej zapisów doprowadziło do odkrycia, że były niegdyś zawarte w kwaterze głównej dawnego L Corp., i zostały przeniesione do „Biblioteki”, która pojawiła się po nieznanym wydarzeniu.
+Śledząc ciąg zapisów, można przypuszczać, że obiekt przetrzymywano w centrali dawnej L Corp., a następnie wskutek pewnego zdarzenia został umieszczony wraz z innymi w powstałej Bibliotece.
 
-Ta szczególna okoliczność, w której się znajdowaliśmy, zdaje się być starciem bojowym częścią wysiłku osiągnięcia „Urzeczywistnienia” pewnego sektora Biblioteki...
+Z ustaleń wynika, że natrafiliśmy na sam środek walki toczonej w ramach procedury całkowitego otwarcia pewnej części tej Biblioteki…
 
-... i owy wysiłek pociąga za sobą stłumienie mniejszych istot „Wróżek” i większej istoty „Wróżki”.
+proces ten, jak sądzę, wymaga obezwładnienia wielu ‘wróżek’ mniejszych rozmiarów oraz jednej ‘wróżki’ olbrzymiej.
 
-Zdaje się, że wedle zapisów, większa Wróżka była mianowana „Królową Wróżek”.
+Z zapisów wynika, że olbrzymią wróżkę nazywano ‘Królową Wróżek’.
 
-To wszystko informacja dostępna dla mnie w tej chwili.
+Wygląda na to, że wymieniłam wszystkie informacje, jakie można było od razu uzyskać.
 
-Zamykając sprawozdanie.
+Na tym kończę raport.
 
-→ To... wróżki...? T-tego nie może być. Wróżki powinny być piękne, dobre, i, i...
+→ Więc tak wyglądają wróżki… Te, o których słyszałem, były przynajmniej piękne, dobre…
 
-→ Pomyśl o tym przez sekundę. Wspomnij sobie te „Wróżki”, na które natrafialiśmy w Lochach i na Kolejach.
+→ Proszę sobie przypomnieć, jak wyglądały istoty z ‘wróżką’ w nazwie, które spotkaliśmy w lochach i na kolei.
 
-→ Bleee...
+→ Uuu…
 
-→ No tak... Trochę jak te zielone, rozmiękłe kleksy, które widzieliśmy gdzie indziej, co?
+→ No właśnie. Jak się zastanowić, wszystkie miały kolor rozgniecionej trawy, nie?
 
-→ I te skrzydła, także...
+→ I skrzydła… też miały.
 
 **Wpis 2**
 
-Zapisuję informację zyskaną ze starcia z anomalią w walce.
+Odnotowuję informacje uzyskane w walce z obiektem.
 
-To sprawozdanie obejmie osobliwości, które były obserwowane w naszym starciu.
+Opiszę cechy obiektu w walce.
 
-Ciągle pragnęła źródła protein; była obserwowana jako często wydająca prośby o niezniszczoną, świeżą mięsninę.
+Obiekt nieustannie domagał się dostaw białka. Często powtarzał, by dać mu niezepsutego, świeżego mięsa.
 
-Oczywiście, gdy nie przynieśliśmy z sobą żadnej z tych... szczególnych mięsnin, byliśmy niezdolni spełnić jej wymagań.
+Rzecz jasna… nie przygotowaliśmy żadnego mięsa, więc nie mogliśmy go dostarczyć.
 
-Była całkiem beztroska sugestia amputowania jednego z Grzeszników, by dać jej świeżą mięsninę, lecz propozycja została szybko odrzucona po przyciągnięciu ciężkiej krytyki od Kierownika i kilku innych Grzeszników.
+Przez chwilę padła półżartem propozycja, by odciąć część ciała któregoś z Grzeszników i ją dostarczyć, lecz z powodu sprzeciwu wielu osób, z Kierownikiem włącznie, nie wcielono jej w życie.
 
-Było zaobserwowane, że duża istota, „Wróżka Królowa”, gdy zauważyła, że mniejsze Wróżki zbliżały się ku śmierci, optowała za kanibalizowaniem ich.
+W trakcie zwykłej walki udało się ustalić, że obiekt pożera małą wróżkę, gdy ta znajdzie się w stanie agonalnym.
 
-Ciągle pragnęła świeżej mięsniny, nawet po swojej chwilowej sytości.
+Po pożarciu zdawał się odzyskiwać pewną ilość sił, nadal jednak domagał się świeżego mięsa.
 
-... Krytyczny problem wstał po rozszerzonej bitwie.
+…Gdy walka nieco się przeciągnęła i obiekt pożarł wszystkie małe wróżki, pojawił się poważny problem.
 
-Gdy nie było już mniejszych Wróżek do kanibalizowania, istota królowa stała się szalona, niezdolna znaleźć sposób na nasycenie swojego głodu. Niszczycielska potęga stojąca za jej uderzeniami urastała o wielokrotne wielkości, także.
+Nie znajdując sposobu na zaspokojenie głodu, obiekt zaczął szaleć; zaobserwowano, że te same ataki miały siłę niszczącą zupełnie innego rzędu.
 
-Szybki odwrót była naszą jedyną opcją, gdyż ustalono, że nie mogliśmy wyzdrowieć z tamtego szczególnego ciosu. Można ustalić, że przeciągnięta bitwa nie będzie na naszą korzyść; musimy znaleźć sposób na szybkie stłumienie istoty.
+Ponieważ nie zdołaliśmy podnieść się po tych stratach i musieliśmy się wycofać, w kolejnych walkach należy chyba rozważyć sposoby skrócenia czasu walki.
 
-Zamykając sprawozdanie.
+Na tym kończę raport.
 
-→ Ojej, ta duża ciągle zżerała mniejsze, gdy wyglądało, że zaraz kopnie w kalendarz. Jakieś jasne pomysły, jak powstrzymać tę szaloną furii?
+→ Nie, przecież ten gnój… jak już ledwo zipał, to siekał i żarł wszystko, co koło niego latało, nie? Da się w ogóle powstrzymać takie szaleństwo?
 
-→ ... Zgoda. Ale nie wierzę, że pozwalanie mniejszym istotom żyć jedynie dla możliwości skrócenia bitwy to nie zbyt solidna strategia.
+→ …Ale przecież nie można ich nie wykańczać, prawda?
 
-→ Hm hm! Zaiste, dostrzegłem, że po jednym z jej gwałtownych posiłków, „królowa” zdawała się tracić całkiem dużo wigoru!
+→ Hm! Moim zdaniem owa wróżka po gwałtownym posiłku wydawała się nader osłabiona!
 
-→ Uh... co, jak wpadła w śpiączkę jedzeniową czy coś?
+→ To… coś jak senność po jedzeniu?
 
 **Wpis 3**
 
-Zapisuję dodatkowe znaczące odkrycie.
+Odnotowuję dodatkowo uzyskane informacje.
 
-Używając strategii zidentyfikowanej przez Grzeszników w naszym ostatnim starciu, mogliśmy prowadzić tę bitwę z nieco większą skutecznością. Jednakże, zidentyfikowaliśmy także rozmaite dodatkowe wzorce ataku od istoty.
+Stosując metodę ustaloną przez Grzeszników, mogliśmy prowadzić walkę nieco skuteczniej, stwierdziliśmy jednak, że istnieją dodatkowe sposoby ataku i wzorce zachowania.
 
-Używając informacji zebranej w poprzednim starciu, Grzesznicy nie atakowali mniejszych Wróżek, powstrzymując większą istotę od kanibalizowania ich.
+Na podstawie wcześniejszych ustaleń wykorzystaliśmy w strategii fakt, że jeśli nie atakuje się małych wróżek, nie dochodzi do pożerania pobratymców…
 
-Jednakże, powtórzone użycie tej strategii nieuchronnie doprowadziło do królowej stającej się szaloną, wyraźnie niezdolnej znosić swój głód.
+lecz gdy stosowaliśmy tę strategię uporczywie, można było zaobserwować jeszcze gwałtowniejszy szał, jakby obiekt nie mógł już dłużej znieść głodu.
 
-Inny, poprzednio niezidentyfikowany element w tej bitwie został także zaobserwowany.
+Ponadto, być może istniało osobne skupisko wróżek…
 
-Gdy bitwa trwała, zauważyliśmy, że mniejsze istoty Wróżek czasem dołączały do walki. Może to być przypisane istnieniu kolonii, którą mamy jeszcze do odkrycia.
+stwierdziliśmy też, że mogą pojawić się kolejne, wcześniej niezauważone osobniki małych wróżek.
 
-Choć byliśmy niezdolni potwierdzić, czy były trwałym dodatkiem do bitwy, konkluzja pozostaje taka sama: przeciągnięta bitwa będzie na naszą niekorzyść. Konkretna, skalkulowana strategia jest rekomendowana przeciwko tej istocie.
+Nie udało się ustalić, czy przybywa ich na stałe, ponieważ jednak w poprzedniej walce ustaliliśmy, że im dłużej trwa walka, tym większe ponosimy straty, sądzę, że należy atakować w sposób bardziej wyrachowany.
 
-Zamykając sprawozdanie.
+Na tym kończę raport.
 
 **Części (anatomia):**
 

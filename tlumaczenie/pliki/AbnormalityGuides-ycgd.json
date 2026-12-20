@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8151].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8151].name": {
       "pl": "Peccatulum Irae?",
@@ -12,16 +11,14 @@
       "en_sha256": "88ae96df0ab24ace7baeb047b5fac9a8343c17dab432a0a730bb8dae4605071a"
     },
     "dataList[id=8151].storyList[level=0].story": {
-      "pl": "O, urósł!\n\nJego oczy są bardziej zapalne i pałają na mnie ostro... Ma też ogon.\n\nChyba mogę streścić to sprawozdanie słowami „stał się creepier”.\n\nWygląda, jakby jego mignięte wysuszone ośmiornicze nóżki zostały nawodnione i lekko pogrubiły się. Wciąż ma ten czerwony sok, który daje mi zgagę.\n\nWciąż ma ten nabijający atak... ale na pewno zdywersyfikował wzorce.\n\nOto najbardziej pamiętny. Spróbował przywalić mnie ogonem! Pamiętasz? Nie mógł tego przedtem.\n\nAlbo mógł, ale jego patyczakowe nóżki nie były w stanie utrzymać jego ciężaru.\n\nCóż, to nie do końca moja sprawa.\n\nO, jeszcze coś. Robal nauczył się wzniecać ogień. Uważaj na te oparzenia, co?\n\nPrzypuszczam, że nie muszę pozwolić mu na trafienie, by wiedzieć, że mnie zirytuje.\n\nPogłaskam go kijem, zanim zdąży wykonać swój ruch.",
+      "pl": "Urósł, co?\nŚlepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.\nNajprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?\nJakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.\nDalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.\nNajbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?\nAlbo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.\nNo… co mnie to obchodzi.\nA, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.\nPewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?\nNajlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.",
       "kr_sha256": "21afc7ce85c963610593437d29a00a9c8cc0ceec8dd8726029217a630a38e00e",
-      "en_sha256": "24f049f4254bfe4508dfba8152fb0cd5afcbbe2f99bddc78751eaade0dfd809e",
-      "origin": "ai"
+      "en_sha256": "24f049f4254bfe4508dfba8152fb0cd5afcbbe2f99bddc78751eaade0dfd809e"
     },
     "dataList[id=8152].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8152].name": {
       "pl": "Peccatulum Morositatis?",
@@ -29,16 +26,14 @@
       "en_sha256": "010e8d50c283a1c097fbf5ef059db3d45773f5b4c1891dc015faca68bdfff02e"
     },
     "dataList[id=8152].storyList[level=0].story": {
-      "pl": "- To jest przypominające wcześniej obserwowaną owadopodobną istotę o półprzezroczystym ciele.\n\n- Wewnątrz jego ciała zidentyfikowano więcej organów wymaganych do utrzymania organizmu biologicznego. Niektóre z nich dojrzały dalej.\n\n- Jednakże nie zidentyfikowano cech fizjologicznych wystarczających, by spełnić kryteria konstytuujące organizm żywy.\n\n- Zidentyfikowano to, co zdaje się być „ręką”. Jest widoczne z zewnątrz i dzierży okrągły obiekt.\n\n- Bliska analiza jego zachowań i wzorców ataku ujawnia, że owy okrągły obiekt jest jakby workiem płynu.\n\n- Płyn wewnątrz ciała istoty zdaje się być połączony z workiem. Gdy worek nadmuchuje się, płyn wewnętrzny jego głównego ciała maleje.\n\n- Zidentyfikowano kilka organów, które mogą konstytuować „nogę” lub „antemę”. Nie odnaleziono szczególnego użycia poza ofensywnym.\n\n- Rozciągnięta obserwacja tej istoty pozostaje nieodradzana.\n\n- Przypomnienia negatywnych zdarzeń z przeszłości pozostają nieprzyjemne.",
+      "pl": "- Przypomina obserwowane wcześniej coś w kształcie robaka o przezroczystym ciele.\n- W odróżnieniu od przeszłości stwierdzono, że wykształciło się i rozrosło więcej narządów niezbędnych do funkcji życiowych.\n- Nadal jednak nie stwierdza się warunków fizycznych pozwalających zdefiniować je jako organizm żywy.\n- Z zewnątrz da się dostrzec coś, co można by nazwać ręką. Trzyma w niej coś okrągłego.\n- Na podstawie obserwacji zachowania i wyglądu podczas ataku ustalono, że to okrągłe coś jest czymś w rodzaju worka z wodą.\n- Ciecz wewnątrz ciała wydaje się połączona z tym workiem: gdy worek wzbiera cieczą, ilość cieczy w ciele maleje.\n- Stwierdza się liczne narządy, które można by nazwać odnóżami lub czułkami. Obecnie nie da się ustalić innego ich zastosowania poza atakiem.\n- Nadal lepiej unikać długiego wpatrywania się w nie.\n- Przywoływanie negatywnych wydarzeń z przeszłości nadal nie jest przyjemne.",
       "kr_sha256": "6913218812046f1b884cb44ff6febc61723fc35de55d30c9256bc17145af9621",
-      "en_sha256": "58cf30243c9463ec3f67f444b0af17373a7d6c458d1f969e550d4c47343aabb0",
-      "origin": "ai"
+      "en_sha256": "58cf30243c9463ec3f67f444b0af17373a7d6c458d1f969e550d4c47343aabb0"
     },
     "dataList[id=8154].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8154].name": {
       "pl": "Zniekształcony Kim w Kapeluszu",
@@ -46,10 +41,9 @@
       "en_sha256": "c9cd75b1d8735dd786c4008038c514248c970c5362e71bba66a3e1793df2c9c9"
     },
     "dataList[id=8154].storyList[level=0].story": {
-      "pl": "Wykonuję sprawozdanie pośmiertne zgodnie z rozkazem Kierownika.\n\nTak jak przewidywałem, wejście w głębiny zdaje się intensyfikować Distortion tego „Kim w Bambusowym Kapeluszu”.\n\nOto kilka dowodów wspierających to pojęcie: niezidentyfikowalne czarne wici wylewające się z jego ciała, dalej zintensyfikowany niebieski blask z jego oczu, oraz niemożność właściwej komunikacji środkami słownymi.\n\n... Choć ta ostatnia część zawsze była prawdziwa, przypuszczam.\n\nNawet z szybkiej obserwacji jednakże, jest oczywiste, że ta jednostka trzyma wielki smutek w swoim sercu.\n\nMianują to „han”… jakby urazą. To pewien rodzaj urazy zrodzony, gdy intensywna żałoba zmienia się w gniew. Pozwolenie jej wzrastać wpłynęłoby na jego zdolności bojowe.\n\nJeśli pozwolicie mi wyrazić moją opinię... Ktoś mianowany „mentorem”, przypuszczalnie ktoś na stanowisku dowódczym, nie powinien utrzymywać takiego emocjonalnego stanu przez rozciągnięty okres czasu.\n\nJeśli utracił także rozum, to... przypuszczam, że jest bezwartościowy jako wódz ludzi.\n\nNie ma znaczenia, jak sławny kiedyś był, jak potężny mówią, że kiedyś był. My możemy więcej niż łatwo opanować takiego słabowitego dowódcę.\n\nKończę sprawozdanie.\n\nDziękuję.",
+      "pl": "Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.\nZgodnie z przypuszczeniami ten cały Kim w Kapeluszu, jak oceniam, uległ jeszcze głębszemu Zniekształceniu w głębi wyobrażeń.\nJako oznaki można wskazać nieznany czarny opar wydobywający się z całego obrysu ciała, jeszcze intensywniejszy błękitny blask oczu oraz znikomą możliwość normalnego porozumienia się.\n…Przy czym to ostatnie i wcześniej nie wychodziło jak należy.\nZ obserwacji z zewnątrz oceniam jednak… że osoba ta nosi w sobie dość silny smutek.\nPodobno nazywa się to ‘han’. Należy sądzić, że przygnębienie przeradza się w gniew i wpływa na siłę bojową.\nOsobiście uważam, że skoro nosi tytuł Przywódcy, to zapewne pełni rolę dowódcy swojej grupy… a nieustanne trwanie w stanie emocjonalnym nie jest właściwym sposobem postępowania.\nJeśli w związku z tym utracił nawet rozum, jest tym bardziej bezwartościowy.\nBez względu na to, jak głośną sławę zdobył dzięki sile, z dowódcą o tak słabych uczuciach zdołamy, jak oceniam, w pełni sobie poradzić.\nNa tym kończę raport.\nDziękuję.",
       "kr_sha256": "9359c8c7adbf58a4c260b5758dade41c35669ad4408cdaf2e4d764b4d6ca7c1c",
-      "en_sha256": "eb209ecd7b99109487086efb0a8145eda1792182128f53c4d5097471f75afff4",
-      "origin": "ai"
+      "en_sha256": "eb209ecd7b99109487086efb0a8145eda1792182128f53c4d5097471f75afff4"
     }
   }
 }

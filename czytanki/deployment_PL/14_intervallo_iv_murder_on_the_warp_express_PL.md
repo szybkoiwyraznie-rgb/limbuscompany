@@ -451,45 +451,45 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 **Wpis 1**
 
-Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+Nawet w takiej sytuacji mam to zapisywać?
 
-Hah, cóż.. Chyba przyda się później.
+Ech, no… kiedyś się przyda.
 
-Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
 
-Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie.
 
-Te stwory mają czerwone oczy, nawiasem mówiąc.
+Oczy też mają czerwonawe.
 
-Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
 
-Wyglądały też trochę… wygłodniałe?
+Można by powiedzieć, że są jakby wygłodniali?
 
-To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
 
-No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
 
-To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
 
-Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
 
-Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
 
-Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
 
-… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
 
-Ich czysta agresja może być dość trudna do opanowania, ale to nie jest nic, czego nie damy radę.
+Rzucają się na oślep, więc są uciążliwi, ale da się z nimi walczyć.
 
-Też, uważajcie na czerwone rzeczy na ich dłoniach. Są dość kolczaste.
+A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajcie.
 
-→ Whoa! Jak nieoszlifowane kamienie szlachetne? Ej, moglibyśmy zrobić fortunę na ich sprzedaży!
+→ Ooo! Podobne do nieoszlifowanych kamieni szlachetnych? To jakby to oderwać i sprzedać, byłaby kasa?
 
-→ T-to nie ma żadnego sensu, Rodya…
+→ N-no chyba nie, pani Rodion…
 
-→ Kryształy są mało prawdopodobne do posiadania istotnej wartości finansowej. To po prostu skrzepnięta krew.
+→ Ich kryształy niewiele różnią się od zakrzepłej krwi, nie przedstawiają więc większej wartości.
 
-→ Oj, no co ty. Aleś mi psol zabawę.
+→ Eee, no weź. A już się ucieszyłam.
 
 **Części (anatomia):**
 
@@ -559,45 +559,43 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Wpis 1**
 
-Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+Nawet w takiej sytuacji mam to zapisywać?
 
-Hah, cóż.. Chyba przyda się później.
+Ech, no… kiedyś się przyda.
 
-Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
 
-Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie. Oczy też mają czerwonawe.
 
-Te stwory mają czerwone oczy, nawiasem mówiąc.
+Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
 
-Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+Można by powiedzieć, że są jakby wygłodniali?
 
-Wyglądały też trochę… wygłodniałe?
+To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
 
-To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
 
-No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
 
-To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
 
-Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
 
-Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
 
-Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
 
-… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+Używają broni W Corp., więc są uciążliwi, ale da się z nimi walczyć.
 
-Ich broń wydane przez W Corp. mogą być trochę kłopotliwe w obsłudze, ale da się.
+Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem nieźle radzą sobie z bronią, więc uważajcie.
 
-Poza tym zdaje się, że zachowały umiejętności bojowe sprzed zmiany w te potwory. Trzymajcie się.
+→ Te bronie W Corp., jakby je wziąć i sprzedać, to można by nieźle zarobić, nie? Albo sami byśmy ich używali~
 
-→ Ej, ile kasy dadzą te bronie z W Corp., jak je sprzedamy? Ohh, a może nawet możemy ich sami używać~!
+→ Chyba nie powinniśmy ich sprzedawać…? Używanie ich też byłoby chyba trochę kłopotliwe…
 
-→ Sprzedawanie to chyba zły pomysł, co…? Nie wiem, czy powinniśmy ich też używać…
+→ …Usilnie proszę, byście przynajmniej nie kradli i nie sprzedawali broni Skrzydła.
 
-→ … Moim życzeniem jest, byśmy nie sięgali po rabowanie i handlowanie bronią Skrzydła…
-
-→ Oj, no co ty. Aleś mi psol zabawę.
+→ Eee, no weź. A już się ucieszyłam.
 
 **Części (anatomia):**
 
@@ -670,47 +668,47 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Wpis 1**
 
-Ej, czy ja na serio muszę pisać sprawozdanie *teraz*?
+Nawet w takiej sytuacji mam to zapisywać?
 
-Hah, cóż.. Chyba przyda się później.
+Ech, no… kiedyś się przyda.
 
-Najpierw: z jego ciała wystają ciemnoczerwone rzeczy jak krwawe kości. Nie sądzę, by to prawdziwe kości, ale…
+Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
 
-Kiedyś znałem jednego gościa z pubu, co pracował w kopalniach. Raz skradał nieoszlifowany kamień szlachetny czy coś i popisywał się nim przed wszystkimi. Te czerwone rzeczy przypominają mi tamten kamień.
+Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie.
 
-Te stwory mają czerwone oczy, nawiasem mówiąc.
+Oczy też mają czerwonawe.
 
-Nie, nie tak, jakby miałe zapalenie spojówek — raczej ich oczy są naturalnie czerwone… O, atakowały nas jak zapalne, wściekłe zwierzęta, rzecz jasna.
+Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
 
-Wyglądały też trochę… wygłodniałe?
+Można by powiedzieć, że są jakby wygłodniali?
 
-To tylko strzał w ciemno, na podstawie pierwszych wrażeń, ale wszystkie mają oczy… wygłodniałego włóczęgi.
+To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
 
-No właśnie, dotąd wszystkie atakowały nas bez żadnej prowokacji z naszej strony, co?
+Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
 
-To nie tak, że były wobec nas szczególnie wrogo nastawione. Raczej zapach krwi płynącej w naszych żyłach doprowadzał je do szału.
+Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
 
-Bestialskie rzeczy, w kształcie człowieka, jak by zapytać.
+Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
 
-Co jeszcze… O, upewnij się, że całkowicie je unieruchomisz, zanim odwrócisz do nich plecy. Te łajdactwa regenerują.
+Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
 
-Cóż. Nasza zamieszkała mądrala, Faust, powiedziała, że ów szczególny sposób „unieruchomienia”, o którym mówię, nie jest możliwy w pociągu, ale…
+No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
 
-… przynajmniej trzymajcie ich części ciała daleko, daleko od siebie, a to prawdopodobnie kupi nam dzień lub dwa..
+Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
 
-Ich protezy wciąż są w pełni funkcjonalne, więc mogą nam przysporzyć kłopotów. Ale sądzę, że jesteśmy mniej więcej wyrównani.
+Protezy wciąż im działają, więc są uciążliwi, ale da się z nimi walczyć.
 
-I jeszcze jedno: nie tak łatwo odróżnić te Bukłaki Krwi od cywili, więc trzymajcie czujność. Szukajcie czerwonych rzeczy wystających z ich pokoju.
+I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi, więc uważajcie.
 
-→ Ludzie. Co powiemy na wzięcie kilku ich protez dla siebie?
+→ Słuchajcie. Może weźmiemy parę protez?
 
-→ Chciałem porozmawiać z tobą o tych komentarzach, Rodya. Powstrzymaj się proszę od zbierania przedmiotów w pociągu, mogą one przeszkadzać w procedurze przywracania.
+→ Należało o tym wspomnieć już przy poprzednich zapisach, ale choćby ze względu na przywrócenie stanu pierwotnego proszę powstrzymać się od zbierania przedmiotów w pociągu.
 
-→ Może też oglądają wszystkie nasze ruchy przez coś? Wyżsi lubią inwigilację, wiesz~
+→ Może ktoś nas tu czymś obserwuje? Ważniacy zwykle lubią mieć wszystko na oku~
 
-→ Tym razem żartuję, ludzie. Po prostu jukam. Uff.
+→ Tym razem to był żart, żart.
 
-→ Czekaj, wcześniej nie żartowałaś…?
+→ Chyba nie chcesz powiedzieć, że wcześniej mówiłaś serio…?
 
 **Części (anatomia):**
 
@@ -790,49 +788,49 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 **Wpis 1**
 
-Uważałem tego Fixera za trochę dupka. Niegrzeczny, zgrzytający… ale w najśmielszych snach nie wyobrażałem sobie, że jest Krwiopijcą.
+Uważałem ją za opryskliwą i bezczelną, ale że okaże się Krwiopijcą, nie przyszło mi do głowy.
 
-Wszystko dlatego, że nie chciała umrzeć… szczerze, rozumiem. Naprawdę.
+Nie chce umierać… No, rozumiem. Jak najbardziej rozumiem.
 
-Widziałem podczas wojny wystarczająco ludzi, którzy poddawali się wrogowi z tej samej przyczyny.
+Na polu bitwy do znudzenia napatrzyłem się na takich, co z tego powodu poddawali się wrogowi.
 
-Ale poddanie się rzadko bywało lepsze od kontynuowania walki. Bez kogoś lub czegoś ważnego, kto ich wspiera, kto im ręczy… po prostu ich egzekwowali.
+Ale nawet jak się poddali, nigdy nie byli dobrze traktowani… a jak nie mieli żadnego zabezpieczenia, często ginęli zaraz po kapitulacji.
 
-Może… może dlatego nie potrafię potępić jej wyboru tak, jak czyni to Don Quixote. Bo widziałem takich ludzi jak ona na własne oczy.
+Może dlatego… nie potrafię jak Don Quixote potępić jej wyboru.
 
-... Oczywiście, to jest to, a tamto jest tamto.
+…Oczywiście co innego to, a co innego tamto.
 
-Jeśli chodzi o jej życie albo moją ucieczkę, wybiorę egoizm. Tysiące lat uwięzienia w tym pociągu, nic nierobienia? Nie, to takie absurdalne, że nawet nie chcę o tym myśleć.
+Najpierw sam muszę przeżyć, nie? Tysiące lat w takim pociągu? Też mi żart.
 
-Nawiasem mówiąc, wiesz, co jeszcze jest absurdalne? Nagłe przebudzenie w środku czynnego pociągu WARP— Dobra, przejdę dalej.
+Już to, że obudziłem się w jadącym pociągu i nic nie wiedziałem, mi się nie podo… ech, to lepiej zostawić.
 
-Tak więc… choć czerwone kryształy przebijały przez jej protetyczne ciało, dalej funkcjonowała na przyzwoitym poziomie.
+W każdym razie, do rzeczy… czerwone kryształy tu i ówdzie przebiły jej protezy, ale część funkcji wciąż działała.
 
-Wciąż używa tego samego, znajomego protetycznego stylu walki: nagłe podniesienie mocy albo użycie części protetycznych jako jednorazowych tarcz.
+Ten jej charakterystyczny styl walki też został: chwilowe podbijanie mocy i podstawianie protez, kiedy robi się niebezpiecznie.
 
-I… zobaczmy… Tak. Nie pozwól jej cię ciąć, bo będziesz krwawić z tej rany przez długi czas.
+Różnica… no tak. Rany od jej cięć źle się goją.
 
-Poczułem jej broń, pokrytą jakimiś ząbkowanymi, skrystalizowanymi piłami, rozdzierającą moją skórę. Ale sądzę, że nie było w niej wiele więcej.
+Jakby coś ostrego, jakiś kryształ, wyrywało mięso… poza tym chyba nie było w tym nic nadzwyczajnego.
 
-Największym zagrożeniem, jakie stawiała, była jej zdolność do niemal nieskończonej regeneracji, dzięki dziwnemu środowisku pociągu. Ale poza tym nie różniła się bardzo od tych Koszyków Krwi.
+To, że bez końca się regeneruje, może przez wnętrze pociągu, było niebezpieczne, ale poza tym niewiele różniła się od tych Worków Krwi.
 
-Frau Faust powiedziała mi, że dlatego, że dopiero niedawno została krewniaczką.
+Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 
-→ Oczywisty, haniebny finał czeka tych, którzy stają na pole bitwy z takimi żałosnymi, słabowitymi umysłami. Nie zasługują nawet na iota szacunku i słusznie.
+→ Los tych, którzy ruszają na pole bitwy z tak słabym sercem, jest przesądzony. To, że nie zaznają dobrego traktowania, to oczywista konsekwencja.
 
-→ Czy naprawdę muszę się z tobą spierać za każdym razem, gdy gadamy o tym temacie? Nie mów mi, że nigdy nie poczułeś nawet odrobiny empatii wobec nich.
+→ Zawsze w takich sprawach nie możemy się z tobą dogadać. Nigdy nie było ci ich żal?
 
-→ Jak mam ufać komuś, kto przeskakuje do wroga w momencie, gdy boi się o życie? Nie czuję do nich nic oprócz pogardy.
+→ Temu, kto przechodzi na stronę wroga, bo boi się śmierci, nie można ufać. Zasługuje jedynie na pogardę.
 
-→ … Dobra. Może na polu bitwy. Ale to wszystko w przeszłości. Skończone.
+→ …Na polu bitwy może i tak. Ale przecież wszystko się skończyło.
 
-→ Nie, nie jest. Nie jest skończone, nic z tego. Ty tylko życzysz sobie, żeby było.
+→ Nie, nic się nie skończyło. To, że się skończyło, to tylko twoje pobożne życzenie.
 
-→ Dzienniki obserwacji nie są forami debat. Proszę powstrzymać się od prowadzenia takowej.
+→ Dziennik obserwacji to nie pole bitwy. Proszę powstrzymać się od sporów.
 
-→ Poza tym ich oznaczenie to „Bukłaki Krwi”, nie „Koszyki Krwi”. Żałuję, że nadal nie zdołasz nazywać często wymienianych obiektów ich często wymienianymi, właściwymi nazwami.
+→ I nie Worki Krwi, tylko Bukłaki Krwi. Wyrażam ubolewanie z powodu uporczywego przekręcania zdefiniowanego terminu.
 
-→ To jest, e… tak, okay. Moja wina…
+→ No… przepraszam…
 
 **Części (anatomia):**
 
@@ -924,47 +922,49 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.
 
-Krwiopijca, który przedstawił się jako „Szósty krewniak” lub „krewniak Szóstej Generacji”, przejawia wysoki stopień niestabilności psychicznej.
+Krwiopijca, o którym mowa, przedstawił się jako Szósty krewniak i przejawia skrajną niestabilność psychiczną.
 
-Wzorce mowy obiektu są fragmentaryczne i wysoce nielogiczne. Przyczyna tej niestabilności jest obecnie niejasna, choć nie brak kandydatów: objaw zadany przez „Familię”, od której obiekt uciekł, lub naturalny skutek klaustrofobicznego środowiska pociągów Warp.
+Wypowiedzi obiektu mają przeważnie fragmentaryczny i nielogiczny charakter; obecnie nie jest jasne, czy to objaw wywołany przez Rodzinę, od której, jak twierdzi, uciekł, czy skutek zamkniętego środowiska wewnątrz pociągu Warp.
 
-Jednakże, biorąc pod uwagę zapisy [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], prawdopodobnie jest to ta pierwsza.
+Zważywszy jednak na historię dostępu do [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], przypuszczam, że bardziej prawdopodobna jest pierwsza możliwość.
 
-Obiekt ma idiosynkrazję leksykalną: powtarzalnie wymawia w zdaniach następujące słowa: „Parada”, „Maska” i „Książę”. Choć szansa, że obiekt mógł nosić tytuł „Księcia”, nie jest zerowa, różne odpowiedzi i zapisy prób rozmowy sugerują, że obiekt był zaangażowany w formę sztuki teatralnej przed wejściem do pociągu Warp.
+Główną cechą językową obiektu jest powtarzanie słów ‘pochód’, ‘maska’ i ‘książę’.
 
-Dalsze próby komunikacji zakończyły się wrogim starciem.
+Mógł faktycznie zajmować pozycję zwaną książęcą, jednak na podstawie różnych reakcji i rozmów można było przypuszczać, że przed przybyciem do pociągu Warp zajmował się czymś zbliżonym do teatru.
 
-Podczas wrogiego starcia obiekt użył skrystalizowanej krwi, by przywołać potężną broń w swoich dłoniach. Podobne zapisy obserwacyjne zidentyfikowano w *** jako cechy dziecięcych krewniaków [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+Następnie, nie zdoławszy przeprowadzić rzeczowej rozmowy, przystąpiliśmy do walki.
 
-W tym samym duchu owa broń została zidentyfikowana jako mająca wybitne poziomy twardości, siły i ostrości. Obrażenia zadawane przez tę broń okazały się znaczącznie poważniejsze niż te powodowane przez standardową broń.
+W trakcie walki obiekt krystalizował krew, przekształcając ją w potężną broń; zachowały się wyniki obserwacji z ***, według których jest to cecha niższych krewniaków [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.].
 
-To pokrywa się z danymi z [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], prowadzonymi i zbieranymi na podstawie obserwacji ***.
+Ustalono, że broń ta faktycznie cechuje się wysoką twardością i wytrzymałością, a przy tym jest ostra, przez co zadaje poważniejsze rany niż zwykła broń.
 
-Obiekt zaabsorbował krew przechowywaną w jego Bukłakach Krwi. Potwierdzono, że jak w przypadku innych Krwiopijców, siła obiektu rośnie wykładniczo z ilością przechowywanej krwi.
+Pokrywa się to z zapisami [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], sporządzonymi na podstawie obserwacji ***.
 
-Po tym, co subiektywnie zmierzono jako kilka godzin nieprzerwanej walki, można było ustalić następujący fakt: obiekt, w połączeniu naturalnie szybkiej zdolności regeneracji Krwiopijców i aktywnej w pociągu Warp moratorium czasu, jest funkcjonalnie nieśmiertelny.
+Przyparty do muru, wchłonął całą krew zgromadzoną w Bukłakach Krwi; potwierdzono, że podobnie jak u innych Krwiopijców jego siła rośnie wykładniczo wraz z ilością posiadanej krwi.
 
-Ponieważ obiekt nie mógł być zneutralizowany żadnymi standardowymi środkami, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+W wyniku walki trwającej, subiektywnie, kilka godzin można było stwierdzić z pewnością, że dzięki znakomitej zdolności regeneracji Krwiopijców i zawieszeniu czasu wewnątrz pociągu Warp obiekt jest niemal nieśmiertelny.
 
-Na szczęście, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+Ponieważ zwykłymi metodami nie da się go unicestwić, [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
 
-Jednakże ze względu na potencjalne ryzyka dla [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.], [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa.].
+Na szczęście [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
 
-W konkluzji, obiekt został skutecznie zneutralizowany.
+Ponieważ jednak może to stanowić problem dla [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
 
-Kończę sprawozdanie.
+W rezultacie udało się pomyślnie unicestwić obiekt.
 
-→ Fau… jakoś tak cenzurowałaś… większość sprawozdania.
+Na tym kończę raport.
 
-→ To z powodu niewystarczającego poziomu bezpieczeństwa.
+→ Fau… nie wypadło ci tam w środku całkiem sporo?
 
-→ Hm. A jak podnieść swój poziom bezpieczeństwa? Sądzę, że przynajmniej Kierownik ma do tego prawo.
+→ To z powodu niskiego poziomu bezpieczeństwa.
 
-→ Aby podnieść poziom bezpieczeństwa, [Dostęp do danych wymaga uwierzytelnienia wyższym poziomem bezpieczeństwa].
+→ Hm, a jak go podnieść? Uważam, że przynajmniej Kierownik powinien mieć wgląd.
 
-→ Serio? To też ukrywasz? Man…
+→ Sposób podniesienia poziomu bezpieczeństwa: [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
+
+→ No nie, po co ukrywać nawet to? Rany…
 
 **Części (anatomia):**
 

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8082].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8082].name": {
       "pl": "Kromer",
@@ -12,28 +11,24 @@
       "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=8082].storyList[level=0].story": {
-      "pl": "Naprawdę nie czuję ochoty na pisanie dzienników...\nLecz zrobię to... jeśli muszę.\nNie walczyłam z Kromer przedtem ani nie widziałam, jak wojska N Corp walczą... Lecz z tego, co mogłam wywnioskować, ona pewnie zna się na szermierce. Zawsze nosiła przy sobie jeden.\nJeśli chodzi o jej wygląd... Nie za bardzo różniący się od tego, co pamiętam, oprócz trochę wyższego wzrostu...\nI, ten dezorientujący śmiech...\nUnnh, czy mogę skończyć tu?\n→ Nic z tego nie pomaga.",
+      "pl": "Nie mam za bardzo ochoty o tym pisać…\nAle jeśli muszę… to napiszę.\nNigdy nie walczyłem z Kromer i nie wiem dobrze, jak walczy N Corp., ale… chyba ćwiczyła szermierkę. Zawsze nosiła przy sobie miecz.\nWygląd… niewiele się zmienił od tamtej pory, tylko trochę urosła…\nI ten śmiech, od którego kręci się w głowie…\nUch, czy mogę na tym skończyć?\n→ Nic przydatnego.",
       "kr_sha256": "4df73f85a1b33ba33c1ae8b874b2fcd9baa137bffbc5b94d3692a5a44e24f7ad",
-      "en_sha256": "a5c2d886691bd8a45ed671a26022d935513f49f86716e0e5fc0a5a8d2f0998a1",
-      "origin": "ai"
+      "en_sha256": "a5c2d886691bd8a45ed671a26022d935513f49f86716e0e5fc0a5a8d2f0998a1"
     },
     "dataList[id=8082].storyList[level=1].story": {
-      "pl": "Ten drań, ona zabija naszych Grzeszników!\nZamordowała wszystkich w tylnych szeregach...\nWydmuchując ten głupi gwizdek... Przybyła także do mnie...\nNie mogłem nic zrobić... Słysząc ten dźwięk, moje ciało sztywnieje...\nMogłem tylko patrzeć, jak Kromer wycina pozostałych...\nTak pragnąłem rozcruszyć jej czaszkę... Ale nie mogłem poruszyć ani mięśnia.\nCo mam robić... Czy możesz mi powiedzieć, kierowniku?",
+      "pl": "Ta suka jednak zabija naszych Grzeszników!\nTo przeklęte coś wymordowało wszystkich, którzy byli z tyłu…\nBez przerwy pogwizdując tym swoim parszywym gwizdem… podeszła i do mnie…\nNie mogłem nic zrobić… Wystarczy, że usłyszę ten dźwięk, a całe ciało mi sztywnieje…\nMusiałem patrzeć, jak inni padają od ostrza Kromer…\nChciałem od razu roztrzaskać jej łeb… ale nie mogłem się nawet ruszyć.\nCo ja mam robić… Kierowniku?",
       "kr_sha256": "0bb3e42edf46f8e69a46665c6a4d0e85aac1b886efbdfbf2caeae03208517c38",
-      "en_sha256": "4221a14c99a5b9ce3ab09df0075dbf22fa109ca480113cb9599dbef40bd8905c",
-      "origin": "ai"
+      "en_sha256": "4221a14c99a5b9ce3ab09df0075dbf22fa109ca480113cb9599dbef40bd8905c"
     },
     "dataList[id=8082].storyList[level=2].story": {
-      "pl": "Ja...\nJa, wciąż boję się Kromer.\nPatrzenie na jej twarz sprawia, że czuję drgnięcie mięśni twarzy, a jej ostrze daje mi ciarki.\nJej szalone oczy przypominają mi tragedię w Boże Narodzenie, a jej dziwaczny uśmiech z uniesionym jednym końcem wciąż sprawia, że moje oczy drżą.\nAle...\nAle teraz jest okej.\nTeraz mogę stanąć dumnie naprzeciw jej gwizdów.\nRzeczy, które ona narobiła, są zbyt plugawe, bym mógł stać z boku, i byłbym zbyt hańbiący, by patrzeć na Grzeszników, których zabiła, gdybym pozwolił tej piezorze odejść.\nDużo się zmieniłem od tamtego czasu.\nDoświadczyłem wielu śmierci i zadałem wiele życia.\nJa też, teraz mogę oszaleć tak samo.\nDlatego na pewno…\nWbiję pal w jej pierś, raz za razem.\n→ Masz dobre nastawienie. Podoba mi się to.\n→ Choć gotowość do walki jest godna podziwu, ten dziennik jest do obserwacji, a nie dekretów twojej determinacji.\n→ Przepraszam… Następnym razem zrobię to właściwie.",
+      "pl": "Ja…\nJa wciąż boję się Kromer.\nKiedy widzę jej twarz, czuję, jak drgają mi mięśnie twarzy, a na widok jej miecza krew ścina mi się w żyłach.\nTen obłąkany wzrok przypomina mi tragedię z Bożego Narodzenia, a kiedy pomyślę o jej dziwnie uniesionym z jednej strony kąciku ust, wciąż czuję, jak drżą mi źrenice.\nAle…\nAle teraz już jest dobrze.\nTeraz, nawet gdy usłyszę ten gwizd, mogę śmiało stawić jej czoło.\nBo to, czego ta suka się dopuściła, jest zbyt ohydne, a wobec naszych Grzeszników, którzy zginęli z jej ręki, czuję wstyd.\nBardzo się zmieniłem od tamtego czasu.\nDoświadczyłem już niezliczonych śmierci i niejedną śmierć sam zadałem.\nTeraz ja też potrafię oszaleć tak samo jak ona.\nDlatego na pewno…\nIle razy będzie trzeba, wbiję tej suce kołek w pierś.\n→ Dobre nastawienie, co? Podoba mi się.\n→ Wysokie morale to dobra rzecz, ale zamiast własnych postanowień lepiej byłoby zapisać wyniki obserwacji.\n→ Przepraszam… Następnym razem tak zrobię.",
       "kr_sha256": "462c4d2350237dd242bdee308e64c1bb11eaea571fe7056de035e3cb6563cf75",
-      "en_sha256": "10a191811ae50a9a7aff6d8de8e54c87b91193f0b5e369c96dd316d3a76d6e63",
-      "origin": "ai"
+      "en_sha256": "10a191811ae50a9a7aff6d8de8e54c87b91193f0b5e369c96dd316d3a76d6e63"
     },
     "dataList[id=8083].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8083].name": {
       "pl": "Kromer, Niedoszła Pierwsza Istota",
@@ -41,16 +36,14 @@
       "en_sha256": "9961c2158b9107654a6b25476c2356f4d0b363d0fe17a146c59bea84c5008bfe"
     },
     "dataList[id=8083].storyList[level=0].story": {
-      "pl": "Gdy o tym myślę, Kromer zawsze miała obsesję na punkcie ciała.\nI ta obsesja skumulowała się w to, co teraz widzimy... Ohydne stworzenie.\nPierwotnie... Zgadzałam się z nią. Pomysł na zastąpienie ciała czymś innym był nieprzyjemny dla mnie.\nLecz teraz widzę. Co naprawdę jest nieprzyjemne... to wierzyć, że twoja myśl jest jedyną poprawną... i pozwalać, by ta myśl połknęła twój umysł w całości.",
+      "pl": "Jak się zastanowić, Kromer od dawna miała obsesję na punkcie ciała.\nTa obsesja narastała… aż zmieniła się w tego ohydnego potwora.\nJa też kiedyś… taki byłem. Uważałem, że zastępowanie ciała czymkolwiek innym jest po prostu wstrętne.\nAle pożyłem trochę i już wiem. Że uważać za słuszne tylko jedno… i przez to nie umieć myśleć o niczym innym… jest jeszcze bardziej wstrętne.",
       "kr_sha256": "e94fd7dcc88cf7da8a34f42806362a8a9e6b69764f56ae2808a10eb97bd16ba9",
-      "en_sha256": "5e1a5ace80f4a0bc1dd70106edf1ebb7cc5088cd77cb2b497fba00093c2352a7",
-      "origin": "ai"
+      "en_sha256": "5e1a5ace80f4a0bc1dd70106edf1ebb7cc5088cd77cb2b497fba00093c2352a7"
     },
     "dataList[id=8084].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8084].name": {
       "pl": "Bezgłowa Ryba",
@@ -58,22 +51,19 @@
       "en_sha256": "a8fa217d2974000b703cfab2e142f009e2d799d6a9abebdbbc2d292307c9f24b"
     },
     "dataList[id=8084].storyList[level=0].story": {
-      "pl": "Ma wygląd ryby.\n-Jej głowa została odcięta.\n-Powierzchnia cięcia jest czysta; zdaje się być dokonana jednostronnym ostrzem, takim jak nóż czy kosa.\n-Przejawia ruch mimo braku głowy. Świadom jestem tego, że to, czy anomalia ma nietkniętą głowę, jest zupełnie nieistotne dla jej zdolności do przejawiania aktywności, lecz odnotuję to tak czy inaczej.\n-Nadmuchany worek widoczny w okolicy klatki piersiowej. Nie zdołałem dokonać jasnej obserwacji.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
+      "pl": "Obiekt wygląda jak ryba.\n-Część, w której powinna znajdować się głowa, jest odcięta.\n-Powierzchnia cięcia jest gładka; przypuszczalnie odcięto ją jednosiecznym ostrzem, takim jak nóż lub sierp.\n-Mimo odciętej głowy obserwuje się ruch. Wiadomo, że z natury obiektu, czyli Anomalii, odcięcie głowy nie ma wpływu na jego aktywność, ale odnotowuję to.\n-W okolicy piersi widoczny jest nabrzmiały worek. Nie udało się go dokładnie zbadać.\n-Po dalszych obserwacjach uzupełnię opis.",
       "kr_sha256": "fc1bd58d0ac56fbc88c10dd1e2f1d4561eb025d590e7f6e4f71757ffc5835fa0",
-      "en_sha256": "fa0701c1d98a5575eeee882507331b02d7312f6c2db7e472519df6bee5cf1da2",
-      "origin": "ai"
+      "en_sha256": "fa0701c1d98a5575eeee882507331b02d7312f6c2db7e472519df6bee5cf1da2"
     },
     "dataList[id=8084].storyList[level=1].story": {
-      "pl": "Sylwetka jest obserwowana wewnątrz nadmuchiwanego worka wokół klatki piersiowej.\n-Zdaje się przypominać kwiat, lub ośrodkowy system nerwowy człowieka.\n-Rozszerza worek, by używać go jako tępe narzędzie, i może ścisnąć go z wielką prędkością, by wyprawić płyn.\n-Ogólnie worek uznaje się za główny komponent jej ataków; szybkie zniszczenie powinno okazać się skuteczne.\n-Nowe odkrycia odnotuję w przyszłym sprawozdaniu.",
+      "pl": "W nabrzmiałym worku w okolicy piersi obserwuje się kształt czegoś.\n-Przypomina on może kwiat, a może ludzki mózg z kręgosłupem.\n-Obiekt nadyma ten worek i nim uderza, a niekiedy błyskawicznie go kurczy, wyrzucając z niego płyn.\n-Worek uznaję za główny element wykorzystywany na różne sposoby do ataku, dlatego jego szybkie zniszczenie powinno być skuteczne.\n-Po dalszych obserwacjach uzupełnię opis.",
       "kr_sha256": "c54fbd97e0a210b114c664bfc8e4ee71bb19c2357eb23a6d7b3052b77e7ad7fe",
-      "en_sha256": "fd6b9b2e0800084f34d81812a69d91804f20c0de55b65cb2c64c560e208e649d",
-      "origin": "ai"
+      "en_sha256": "fd6b9b2e0800084f34d81812a69d91804f20c0de55b65cb2c64c560e208e649d"
     },
     "dataList[id=8085].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8085].name": {
       "pl": "Zaułkowy Pies Stróżujący",
@@ -81,28 +71,24 @@
       "en_sha256": "c80a0ef10c8fb477b5ac1b5cfe46e25ae2119d761a3158d3a93536388b64ce7a"
     },
     "dataList[id=8085].storyList[level=0].story": {
-      "pl": "Opiszę moje wrażenia ze starcia z tym.\nMa wygląd trzech ciemno umaszczonych wilków zszytych razem w delikatnej operacji. Nie, być może było ich więcej, gdyż posiadała więcej niż trzy pyski.\nNa wierzchu psich łbów była postać osoby, zwęglonej ponad rozpoznanie. Choć spalenie tamtego stopnia normalnie zredukowałoby taką postać do popiołów, jej forma była stała jak się da, jej mięśnie nawet przejawiały ruch.\nDodatkowo stos drewnianych słupów telefonicznych jest wbity w ciała wilków, jak kołki w więźnia. Zdają się periodycznie wydobywać elektryczność, lecz nie mogłem pojąć, jakimi środkami zdołają to uczynić.\nTyle mam do podania.",
+      "pl": "Pozwolę sobie zdać sprawę z tego, co zaobserwowałem.\nZ wyglądu przypomina to trzy czarne wilki byle jak ze sobą pozszywane. Nie, pysków ma więcej, przeto może jest ich więcej niż trzy.\nW okolicy ich łbów widniała ludzka postać, zwęglona tak, iż niepodobna było rozpoznać, kim była. Przy takim spaleniu winna była rozsypać się w popiół, nie zachowawszy kształtu, wszakże zachowała twardą formę, a niekiedy obserwowałem nawet ruch mięśni.\nNadto w ich ciała wbito mnóstwo drewnianych słupów elektrycznych, niczym pale, na które nadziewa się więźniów. Wisi na nich też moc przewodów. Chwilami zda się, że płynie w nich prąd, lecz na jakiej zasadzie, tego pojąć nie zdołałem.\nTyle mam do zameldowania. Yi Sang.",
       "kr_sha256": "6411c8cb198f80ba906f7509c0c8eab9e1351f2acd704cae0e48c9685661d8cc",
-      "en_sha256": "fb2dcea2319a7ae32bbb392d66d528c0b908311a31ed3e79e87c8812ab654309",
-      "origin": "ai"
+      "en_sha256": "fb2dcea2319a7ae32bbb392d66d528c0b908311a31ed3e79e87c8812ab654309"
     },
     "dataList[id=8085].storyList[level=1].story": {
-      "pl": "Miałem sposobność starcia z nią w walce.\nPędziła na mnie, galopując w opętany sposób.\nJej wizerunek był dalekim krzykiem od psa rozkazanego do walki lub bestii tęskniącej, by się nakarmić.\nPędzenie na mnie mogło być jej jedynym wyborem.\nWidziałem purpurowy łuk elektryczności pędzący przez jej grzbiet. Co przypomniało mi zwierzęta testowane w podobnych warunkach w laboratorium.\nPrzy pomocy bodźców elektrycznych zwierzęta te były zmuszane do ruchu, jaki zamierzało inne istnienie.\nZastanowiło mnie, czy to samo dzieje się z tym stworzeniem.\nChoć jej pazury bolały mnie dotkliwie, poczułem i odrobinę litości.\nTyle mam do podania.",
+      "pl": "Zdarzyła się sposobność stoczyć z tym walkę, przeto zdaję relację.\nPędziło ku mnie, jakby było czymś opętane.\nDaleko mu było do zwierzęcia, które walczy z czyjegoś podszeptu albo rzuca się na człowieka zwyczajnie z braku pożywienia.\nByć może była to istota, która prócz rzucania się naprzód nie ma żadnego wyboru.\nWidziałem, jak na jego grzbiecie przeskakują fioletowe łuki elektryczne. Jeśli się zastanowić, w laboratorium zda się były zwierzęta poddawane takim samym warunkom.\nBodźcami elektrycznymi można było wymusić na nich ruchy zamierzone przez kogoś innego.\nCiekawi mnie, czy i ono nie zachowuje się tak samo.\nRana zadana jego pazurem sprawiła mi wielki ból, lecz prawdą jest też, że zrodziło się we mnie nieco litości.\nTyle mam do zameldowania. Yi Sang.",
       "kr_sha256": "0e9ecf146d20619b280ec34067491dcdaa3ab6ec90e0b53ca3c3dba7ba449b2e",
-      "en_sha256": "95f47ccd862ef00c4e090aaf9d4f9312887d086dd095e2e4f1ec13ae7f5c8bfa",
-      "origin": "ai"
+      "en_sha256": "95f47ccd862ef00c4e090aaf9d4f9312887d086dd095e2e4f1ec13ae7f5c8bfa"
     },
     "dataList[id=8085].storyList[level=2].story": {
-      "pl": "Miała gromogłosny ryk.\n\nOpisując to szczegółowiej, zbierała sztylety błyskawic, jakby wszystkie burze i gromy świata uderzyły ją naraz, więc nie byłoby przesadą rzec, że jej ryk ma gromowłasność.\n\nNaturalnie, zdołałem zidentyfikować źródło jej elektryczności.\n\nTo stworzenie było jak żywa bateria. Zbierając błyskawice w swoim ciele, używała mocy, by napędzać samą siebie.\n\nNiestety, jej użycie energii błyskawic nie było dla celów własnego podrażenia, jakiegoś pogoni za siłą;\n\nakumulowane siły elektryczne zdawały się dyktować jej ruch, dając mi wrażenie, że to była wola nieba, którą podążała.\n\nPodnosząc takie myśli, pani Faust przypomniała mi, że nie jest właściwie mieć takich wrażeń o anomalii.\n\nStąd zamykam dziennik tu, by nie stał się zbyt sentymentalny.",
+      "pl": "To ma głos niczym grom.\nŚciślej rzecz ujmując, zbiera w sobie gromy i błyskawice całego świata, jakby wszystkie w nie biły, przeto nie byłoby błędem rzec, iż jego wycie i grom chodzą w parze.\nTym samym jasne się stało, skąd bierze się jego elektryczność.\nBył to niby chodzący akumulator. Przyjmował w siebie bijące pioruny i obracał je we własną siłę.\nWszakże nie posługiwał się tą siłą w żadnym celu, choćby po to, by samemu stać się silniejszym.\nZdawało się raczej, że porusza się w kierunku, który wskazuje mu nagromadzony prąd, i ulegałem złudzeniu, jakoby kierowała nim wola niebios.\nGdym snuł te myśli, panna Faust przypomniała mi, iż nie godzi się żywić takich uczuć wobec Anomalii.\nLękam się, że popadam w nadmierną czułostkowość, przeto meldunek na tym kończę. Yi Sang.",
       "kr_sha256": "2934845cdacd3322df57aeda6b4d36223f4c2de9294908656132464144a53958",
-      "en_sha256": "2c98ac762c70574cff4404bf7e778898c7b50b6f1e4a5c6cab0a952d781f916c",
-      "origin": "ai"
+      "en_sha256": "2c98ac762c70574cff4404bf7e778898c7b50b6f1e4a5c6cab0a952d781f916c"
     },
     "dataList[id=8086].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8086].name": {
       "pl": "Skolopendra Porażająca",
@@ -110,28 +96,24 @@
       "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=8086].storyList[level=1].story": {
-      "pl": "Tak... Ta stonogopodobna rzecz, co?\n\nTak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.\n\nAh, cóż… Chyba takimi są anomalie.\n\nDobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.\n\nOczy były czerwone… i mignęły czasem.\n\nCzasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.\n\n→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.\n\n→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.\n\n→ No miały, co?\n\n→ Są nogate węże.\n\n→ O, ja też je widziałem.\n\n→ ... Czy jestem jedynym dziwakiem?\n\n→ Jesteś taki zabawny, kochanie~",
+      "pl": "No… chodzi o tę skolopendrę, tak?\n\nNiby skolopendra, ale jak coś jest tak owinięte czymś w rodzaju stalowego pancerza, to nie wiem, czy w ogóle można to nazwać skolopendrą.\n\nA, zresztą… pewnie właśnie dlatego to Anomalia.\n\nNo… zaczynając od wyglądu: przede wszystkim wygląda, jakby ktoś posklejał sine blachy i zrobił z nich coś wielkiego. Taki jakby robot.\n\nOczy ma czerwone jak krew… i chyba co jakiś czas błyskają.\n\nCo jakiś czas… albo nie, raczej często? Widać było, jak wokół ciała trzeszczy, jakby płynął prąd. Skoro widać to gołym okiem, to musi być spore napięcie… Jak się tego dotknie, to nie skończy się na tym, że trochę zaszczypie.\n\n→ Skolopendra… Jak dla mnie to raczej wąż. Zwinęło się w kłębek i tylko się gapiło.\n\n→ No niby tak… ale u ciebie w okolicy węże miały nogi? Jak można to nazwać wężem?\n\n→ Miały.\n\n→ Mają, owszem.\n\n→ Aha, też takie znam.\n\n→ …Tylko ja jestem z zabitej dechami wsi?\n\n→ Złotko, ale z ciebie śmieszek~",
       "kr_sha256": "0aaec4f990b43e820ae565d5b58eb87527e37aa03f06833d5bd5d20d0f8a5ec1",
-      "en_sha256": "db0da48688353de7e6360d079475971f4b9da9795c3554c96fd571f91e8e2f3a",
-      "origin": "ai"
+      "en_sha256": "db0da48688353de7e6360d079475971f4b9da9795c3554c96fd571f91e8e2f3a"
     },
     "dataList[id=8086].storyList[level=2].story": {
-      "pl": "Haah... Elektryfikacja nie była tym, o czym powinniśmy się martwić.\n\nOpisałem ją jako noszącą jakiś stalowy pancerz, nieprawdaż? Muszę skorygować; raczej niż pancerz, była bardziej jak... ostrza zaostrzone ze wszystkich stron okrywające jej ciało.\n\nWyobraź sobie, że dźga, odpycha... nawet owija się wokół nas takim ciałem. Wyrządziła Grzesznikom krzywdę.\n\nWszyscy krwawiliśmy do sucha, walcząc...\n\nTo nie znaczy, że elektryczność nie miała z tym nic. Wyglądało na to, że musiała przerwać wszystko, co robiła, i zwinąć się w spiralę, by nas porazić.\n\nNie dziwota, że tak było, gdy pierwszy raz się z nią zmierzyliśmy...\n\nCóż, chyba to znaczy, że ma jedną wyraźną słabość.\n\nGdy jej głowa została rozbita, nie mogła już zwinąć się w spiralę... To musi znaczyć, koniec elektryfikacji, co?\n\n→ Wybaczam, Gregor. Ufałam ci i pędziłaś naprzód tylko po to, by zostać zpieczoną na węgiel. Co masz do powiedzenia w tej sprawie?\n\n→ Mogę zaświadczyć. Jej przebarwione włosy przypominały zepsute brokuły. Nie jadłbym takiej rzeczy jak pomarańczowe brokuły nawet w bitwie.\n\n→ ...Jeśli masz problem z moimi włosami, powiedz to wprost.\n\n→ W-Whoa, spokojnie... Ochłoń. Patrz, przepraszam za to, co się stało... Kto mógł pomyśleć, że rozbicie głowy sprawi, że elektryczność popłynie przez całe jej ciało?",
+      "pl": "Ech… to nie porażenia trzeba się było bać.\n\nPisałem, że jest owinięta czymś w rodzaju stalowego pancerza? Muszę to poprawić. To nie tyle pancerz, co… jedno wielkie ostrze na całym ciele, wyszlifowane na każdej krawędzi.\n\nTakim ciałem kłuła, odpychała, …a nawet obejmowała, więc Grzesznicy nie wychodzili z tego cało.\n\nWszyscy walczyli zalani krwią, ciężka sprawa…\n\nCo nie znaczy, że porażenia nie było. Tyle że do takiego ataku musi chyba na chwilę znieruchomieć i zwinąć się w kłębek.\n\nNic dziwnego, że od początku tak siedziała…\n\nAle co tam, chyba odkryłem jej pewny słaby punkt.\n\nJak się jej rozwali łeb, nie może się zwinąć… A wtedy, rzecz jasna, nie będzie żadnego porażenia, nie?\n\n→ Panie Gregorze, przepraszam. Poszedłem za pana radą i zrobiła się ze mnie pieczeń z elektrycznego rożna. Co pan na to?\n\n→ Faktycznie. Włosy zrobiły mu się jak zepsute brokuły. Pomarańczowe brokuły? Takich nie jadało się nawet na froncie.\n\n→ …Jeśli ktoś ma zastrzeżenia do moich włosów, proszę mi to powiedzieć prosto w twarz.\n\n→ A-ale… czemu się kłócicie? Moja wina… Kto by pomyślał, że jak jej łeb pęknie, to prąd przejdzie po całym ciele.",
       "kr_sha256": "ce6819dee58149afc98871e07f694c4df851335cc2adb565aecb627bfe19662c",
-      "en_sha256": "5afedb8099a6319e8431c624cd1d5034c2e7867acf7a0cc2cc22e7a6cc089491",
-      "origin": "ai"
+      "en_sha256": "5afedb8099a6319e8431c624cd1d5034c2e7867acf7a0cc2cc22e7a6cc089491"
     },
     "dataList[id=8086].storyList[level=3].story": {
-      "pl": "Czy wiesz...? Najwyraźniej nerwy stonóg pozostają aktywne i szaleją przez dobry czas nawet po zatrzymaniu bicia serca.\n\nTa jest taka sama.\n\nZdaje się być jakimś ostatnim zmaganiem... Opuściliśmy czujność, ale wtedy bogaty kumpel zginął.\n\nFaust powiedziała: „Skoro nerwy są aktywowane elektrycznymi bodźcami, to może być problem elektryczny.”\n\nCóż... Dodała, że „Choć nie ma gwarancji, że taka logika nadal obowiązuje z anomaliami.” Lecz ja się z nią tam nie zgadzam.\n\nGdy rozbiliśmy jej głowę ostatnim razem, spostrzegłem coś... Przynajmniej ten gość musi podążać za pewnymi prawami, które mają sens. Już widzieliśmy zwarcia i prądy elektryczne z nią działać, prawda?\n\nJeśli tak... Gdy poczekamy, aż wyczerpie moc... Zejdzie sama.\n\nSprawdź, czy mam rację, co?",
+      "pl": "A wiecie…? Podobno skolopendra, nawet jak jej serce stanie, ma nerwy, które jeszcze nie umierają, więc przez jakiś czas się miota.\n\nTa tutaj jest tak samo.\n\nCzy to jakieś ostatnie podrygi… Wystarczyło się rozluźnić i paniczyk z bogatego domu już nie żył.\n\nPani Faust powiedziała tak: ‘Nerwy działają dzięki bodźcom elektrycznym, może to więc problem z instalacją elektryczną.’\n\nNo… dodała jeszcze: ‘Choć nie wiem, czy w przypadku Anomalii takie logiczne wywody mają zastosowanie.’, ale ja myślę inaczej.\n\nPojąłem to, kiedy ostatnio pękł jej łeb… Przynajmniej ta tutaj działa według zrozumiałych praw. Przecież sprawdza się logika w rodzaju zwarć i przepływu prądu, nie?\n\nW takim razie… wystarczy wytrzymać, aż wyczerpie się cała zgromadzona w niej energia… a sama się wykończy.\n\nMam rację, nie?",
       "kr_sha256": "e03736cd342f1f918b83b376c4dd366881cd7e13360d091d971a8c70319c024c",
-      "en_sha256": "a52e975e1b4c46b9629949c0175cc4ab0d4274872c4ae412530e0e6fbe0a43d1",
-      "origin": "ai"
+      "en_sha256": "a52e975e1b4c46b9629949c0175cc4ab0d4274872c4ae412530e0e6fbe0a43d1"
     },
     "dataList[id=8087].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8087].name": {
       "pl": "Włóczęga Lis",
@@ -139,28 +121,24 @@
       "en_sha256": "e2489665ce5d9394091f7c4661aed43aeedab65fa54aa178dc5870a4a83000a9"
     },
     "dataList[id=8087].storyList[level=1].story": {
-      "pl": "Hmm... Jak to ubrać...\n\nMoje pierwsze wrażenie o niej było, żałosne... i nędzne.\n\nWyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.\n\nNa jej ciele... stare parasole były wpięte. Nie jeden, kilka.\n\nNie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.\n\nZastanawiam się, czemu uchwyty parasoli były wpięte w nią.\n\nZdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.\n\n... Mm, zatrzymam się tu na razie...",
+      "pl": "Hm… Jak by to najlepiej ująć…\n\nKiedy pierwszy raz to zobaczyłem, poczułem żal… i współczucie.\n\nWyglądało jak naprawdę wielki wilk… nie, raczej lis. Patrzył na nas i warczał nisko.\n\nW ciele… miał powbijane stare parasole. Nie jeden, tylko całkiem sporo.\n\nChyba nie wbił mu ich nikt, kto go zaatakował… Gdyby tak było, na pewno tkwiłyby w nim ostrym końcem.\n\nCzy mógł być jakiś powód, żeby tkwiły w nim rączkami?\n\nWydawał się bardzo nas wystrzegać. Nieczęsto zdarzało się, żeby Anomalia nie była czujna… ale chyba rzadko która była tylko ‘czujna’, tak jak ta.\n\n…Hm, na razie tyle napiszę…",
       "kr_sha256": "4bf407989ce4208bec3e1fadb4369d506b4af25e1a67e009c8e0b9f4c28a92df",
-      "en_sha256": "1fd0fe327d97ee732e8300ef6c1af8276893a7dc7142cd3e9843d0dcf03b86d0",
-      "origin": "ai"
+      "en_sha256": "1fd0fe327d97ee732e8300ef6c1af8276893a7dc7142cd3e9843d0dcf03b86d0"
     },
     "dataList[id=8087].storyList[level=2].story": {
-      "pl": "Im więcej parasoli otwartych, tym gwałtowniejszy zdaje się być lis.\n\nW szczególności... czasem nic nie robi i czeka, ale atak, który nadejdzie potem, był zwłaszcza potężny.\n\n...Hę.\n\nLis... czasem płacze.\n\nPatrząc w niebo, wyjąc długo... jakby obnażała jakiś smutek na niebo.\n\nNie tak, że rozmawiałem z nią, ani nic z jej przeszłości poznałem, ale... za każdym razem, gdy słyszę ten dźwięk, moje serce tak mocno boli.\n\nRobi się jeszcze gorzej, gdy łamię jeden z parasoli na jej ciele... Jak moje własne serce się łamie...\n\nTak się czuje.\n\n→ Sinclair, to, czego doświadczasz, to prosta utrata rozumu podczas walki. Nie pozwól, by anomalia na ciebie wpłynęła.\n\n→ Ale... lis czuje się inaczej niż anomalie, z którymi walczyliśmy... Jestem pewien, że nie była zawsze wroga…\n\n→ Nie odnoś się do niej jako lis albo pies. To nic więcej niż anomalia. Nie wolno ci jej mylić ze zwierzęciem, które można znaleźć w Mieście.\n\n→ Zbieraj się, myślisz, że ta podróbka wróżki z grubym galaretowym tułowiem była łatwiejsza do opanowania? Wszystko, co musimy robić, to walczyć i spać, gdy nam każą. Skończysz martwy, starając się troszczyć o bzdury!",
+      "pl": "Im więcej rozłożonych parasoli, tym zacieklej ten lis chyba atakuje.\n\nZwłaszcza… czasem nic nie robi, tylko przeczekuje, a atak, który potem na nas spada, wydaje się potężniejszy.\n\n…Eee.\n\nLis… czasem płacze.\n\nPatrzy w niebo i zawodzi przeciągle… jakby wypuszczał ku niebu jakiś smutek.\n\nNie rozmawiałem z lisem i nie znam jego przeszłości, ale… ilekroć słyszę ten dźwięk, strasznie boli mnie serce.\n\nZwłaszcza… kiedy w walce złamię któryś z parasoli w jego ciele, mam wrażenie, że i we mnie coś się łamie…\n\nNaprawdę.\n\n→ Sinclair, to tylko spadek psychiki w trakcie walki. Nie wolno ulegać wpływowi Anomalii.\n\n→ Ale… lis wydaje mi się inny niż Anomalie, z którymi dotąd walczyliśmy… Przecież z natury chyba nie jest wojowniczy…\n\n→ Proszę nie nazywać tego lisem ani psem. To zwykła Anomalia. Nie wolno jej mylić ze zwierzęciem z Miasta.\n\n→ Ej, a ta wcześniejsza galaretowata podróbka wróżki była warta walki? Każą nam walczyć, to walczymy, każą spać, to śpimy. Jak się tak nieporadnie przejmujesz, to cię szybko szlag trafi!",
       "kr_sha256": "99211e9456fc223eb73e488806dcee33debee6e6d2358cab927350fca05208a5",
-      "en_sha256": "92c3ed43f7153594ec6a1156f0775f0627acf49be31d82a0004d1831718434ac",
-      "origin": "ai"
+      "en_sha256": "92c3ed43f7153594ec6a1156f0775f0627acf49be31d82a0004d1831718434ac"
     },
     "dataList[id=8087].storyList[level=3].story": {
-      "pl": "Ah... W końcu to pojąłem.\n\nLis gniewał się na tych, którzy rzucają jej jedynie bezsensowną uwagę, po czym odchodzą.\n\nPatrząc na nędzną, porzuconą rzecz na ulicy i dając jej nic oprócz parasola...\n\nLudzie, którzy dawali jej taką marną troskę i myśleli o sobie jako łaskawych dobroczyńcach, karmiąc własne ego...\n\nO tym lis był smutny i gniewna.\n\nJa, ja rozumiem, skąd to się bierze…\n\nMusimy zabrać zużyte parasole na tamtym biednym dziecku, i sami ją objąć. My-\n\n→ Tu nie było wyboru. Zdawało się, że to coś, z czego mógł się otrząsnąć dopiero po śmierci. (Na dzienniku widać ślady krwi.)\n\n→ Choć metoda była raczej skrajna... Na pewno nie był to stan, który dałoby się rozwiązać w krótkim czasie inaczej.",
+      "pl": "Ach… W końcu zrozumiałem.\n\nLis jest wściekły na tych, którzy rzucają mu tylko odrobinę pustej uwagi i odchodzą.\n\nNa tych, którzy widząc go porzuconego w zaułku w deszczowy dzień, rozkładają nad nim parasol i odchodzą…\n\nNa tych, którzy okazują mu ledwie tyle uwagi, a potem odchodzą, karmiąc swoją próżność przekonaniem, że są tacy troskliwi…\n\nTo dlatego jest smutny i wściekły.\n\nJa też, ja też to rozumiem…\n\nTrzeba zabrać mu te podarte parasole i go przytulić. Musimy-\n\n→ Tym razem nie było wyjścia. Wyglądało na to, że oprzytomnieje dopiero, jak raz umrze i się obudzi. (Na papierze widać ślady spływającej krwi.)\n\n→ Metoda dość brutalna, ale… chyba nie było nadziei, że w krótkim czasie odzyska siły psychiczne.",
       "kr_sha256": "3524575d1cf25436a5475996897dc4f9874931ad0c6ec2a09e52579b459094e6",
-      "en_sha256": "c43fe4bba967fe658c621559abde6f61ee3d682fd4c62d15ccc13b1a752feb25",
-      "origin": "ai"
+      "en_sha256": "c43fe4bba967fe658c621559abde6f61ee3d682fd4c62d15ccc13b1a752feb25"
     },
     "dataList[id=8089].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8089].name": {
       "pl": "Aby Nikt Nie Płakał",
@@ -168,28 +146,24 @@
       "en_sha256": "5b0d4e31944a59cebca590808f82da35e272f3b52ec801ab3aa76c70685b457e"
     },
     "dataList[id=8089].storyList[level=1].story": {
-      "pl": "Cóż... To wygląda jak upiornie wyglądający klocek drewna.\n\nMa krew po całym... i papiery, także.\n\nNie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.\n\n...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.\n\nTen klocek drewna, ta rzecz się rusza.\n\nPrzysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.\n\nAtaki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.\n\nCzuje się, jakby jeden cios mógł pęknąć kość czy dwie.\n\n...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.",
+      "pl": "No… To ponury kawał drewna.\n\nCały upaprany krwią… i cały oblepiony talizmanami.\n\nNie widuje się tego często, ale w Zaułkach od czasu do czasu coś takiego się trafiało. Jak to się nazywało, klątwa…? Śmieszyło mnie, że są tacy, co na serio w to wierzą.\n\n…Ha, jak się patrzy na coś takiego na własne oczy, to chyba nie wszystko było bzdurą.\n\nRusza się, ten kawał drewna.\n\nA przecież w tym całym Lochu Lustra czy jak mu tam nawet nie drgnął, jak rekwizyt z horroru.\n\nTe ataki to nic wielkiego, ale lity kawał drewna… jak leci z taką prędkością, to człowiekowi mimo wszystko robi się nieswojo.\n\nJeden cios i chyba pękną kości.\n\n…No, ale to nie znaczy, że będę stał i grzecznie dawał się okładać.",
       "kr_sha256": "1618e0cf0f3b52ee3529ed97f20411998e0fd8383646b72aea321abb437eab68",
-      "en_sha256": "0dd9baed0d6a7776bd3e5fe3ab58c4ba61ed809a9c07252571b7a9fdefbac0f2",
-      "origin": "ai"
+      "en_sha256": "0dd9baed0d6a7776bd3e5fe3ab58c4ba61ed809a9c07252571b7a9fdefbac0f2"
     },
     "dataList[id=8089].storyList[level=2].story": {
-      "pl": "Kor, czemu jest tak piekielnie lepiące... (Substancja zdająca się być żółtym klejem jest rozmazana wokół tej części.)\n\nZałożę się, że ten szmatarowicz rozlewał ulotki w Zakamarkach na żywot, gdyby był człowiekiem... nic poza tym przez lata, ręczę ci.\n\nPrzykleił kilka talizmanów na moje ciało, zanim zdołałam spostrzec. Cholera...\n\nNie jestem pewna, czy to te upiorne kawałki papieru mnie wkurzały, ale czuło się trochę, jakby kij działał lepiej. Cokolwiek było, nie czuło się jak zła rzecz.\n\nO, i talizmany na jej ciele przeniosły się na mój kij, także. Nie wiem, jak to działa, ale... Chyba owinęły się wokół niego.\n\nTak czy inaczej, ta rzecz tym bardziej mnie wkurza, im bardziej ją biję. Niektóre rodzaje stresu trzeba ulżyć bicie rzeczy, ale to nie pomaga.\n\n→ To coś, co mógłby powiedzieć jedynie rzezimieszek. Naprawdę jesteś szorstka.\n\n→...Hę? Jak on powstrzymuje swój gniew, gdy tamten komentarz jest wprost wyżej?\n\n→ Faust celowo powstrzymała go od patrzenia na to. Byłoby to marnowaniem, by wypełnić przestrzeń bezużytecznymi informacjami.\n\n→ Oto nasz mądry kumpel.\n\n→ Tak btw... Chyba czułam się silniejsza z większą ilością talizmanów na mnie, także. Nawet jeśli nie denerwowały mnie ani nie sprawiały, że czułam niczego.\n\n→ W takim razie... Talizmany same w sobie mogą mieć jakiś efekt. Co powiemy na próbowanie przyklejenia ich wielu celowo?",
+      "pl": "Szlag, czemu to tak nie chce zejść… (Obok przylepiło się coś jak żółty klej.)\n\nTen gnój, jakby był człowiekiem, to pewnie rozlepiałby w Zaułkach ulotki… I to na bank przez całe lata nic innego by nie robił.\n\nZanim się w ogóle ogarnąłem, nalepił mi na ciało kilka talizmanów, wyobrażasz sobie? Cholera…\n\nNie wiem, czy to dlatego, że wkurzało mnie to paskudztwo… ale jakoś dziwnie dobrze mi szło tłuczenie pałką. Wcale nie było to złe uczucie.\n\nA, właśnie, wyglądało na to, że talizmany z jego ciała przechodzą na pałkę. Nie wiem, na jakiej zasadzie… Jakby się owijały, czy coś.\n\nW każdym razie wkurza mnie przy każdym ciosie. A przecież jest coś takiego jak stres, który schodzi, kiedy się coś tłucze.\n\n→ Prawdziwie bandycka wypowiedź. Żenujący poziom.\n\n→…O? Ten tutaj jakim cudem nie wścieka się na takie słowa?\n\n→ Faust celowo nie pozwoliła mu zajrzeć w to miejsce. Nie chciała marnować miejsca w tym dokumencie na zbędne informacje.\n\n→ No proszę, jaka mądra.\n\n→ Ale… ja też chyba czułem przypływ sił za każdym razem, kiedy przyklejał się talizman. Chociaż wcale nie czułem jakiegoś wzburzenia, irytacji czy coś.\n\n→ To… może same talizmany jakoś działają. Może w następnej walce specjalnie przykleimy ich więcej?",
       "kr_sha256": "9633270c34bff3734f897008eb0b9e2ec81ae59131a3d40735556e174afcd139",
-      "en_sha256": "cada4e66960760416c885c37b357f6dea7ec906bf4ce9eb506e9f4a7820c66e7",
-      "origin": "ai"
+      "en_sha256": "cada4e66960760416c885c37b357f6dea7ec906bf4ce9eb506e9f4a7820c66e7"
     },
     "dataList[id=8089].storyList[level=3].story": {
-      "pl": "Cholera, czemu każecie mi pisać to osobno?\n\nMogłam po prostu pisać dalej tam, gdzie pisałam, wiesz... Co to za szczególne traktowanie? Irytuje mnie.\n\nNieważne, czuję się świetnie, zamieniając ten klocek drewna w stos opału, więc tym razem to odpuść.\n\nPróbowaliśmy dostać mnóstwo talizmanów na nas, jak sugerował któryś z nas... ale zbyt dużo talizmanów w rzeczywistości nas obciążało. Jest dziwnie męczące, jak powiedzieli inni.\n\nZamiast tego... Ten klocek drewna czasem stawia wartę zamiast atakować, widzisz...?\n\nMały chłopak wymachnął wtedy halabardą, i talizmany na tej broni zostały wciągnięte do klocka drewna.\n\nPotem zmienił się w purpurę...\n\nHeh, wtedy to pojęłam. Nie mógł nic zrobić, gdy trzymaliśmy papier na nim, więc zamieniliśmy go w zwykły opał.\n\n→ Korekta: anomalia wróciła do swej jajowatej postaci. Żadne eksperymentalne działania, jak rzeczywiste zamienianie się w stos opału lub podpalanie go, nie miały miejsca.",
+      "pl": "Cholera, czemu każą mi to pisać osobno?\n\nNie można po prostu dopisać tam, gdzie pisałem do tej pory… Czemu tylko mnie tak wyróżniają? Wkurzające.\n\nDobra, tym razem miło było zrobić z tego kawału drewna kupkę szczap na opał, więc daruję.\n\nSpróbowaliśmy walczyć, oblepiając się talizmanami, jak tamten mówił… ale jak jest ich za dużo, to wręcz działają odwrotnie. Podobno dziwnie się wtedy słabnie.\n\nZa to… zdarzało się, że ten kawał drewna nie atakował, tylko się zasłaniał…?\n\nAkurat wtedy smarkacz zamachnął się halabardą i talizman, który był na niej przylepiony, wessało w ten kawał drewna.\n\nZrobił się fioletowy…\n\nHe, pomyślałem, że o to chodzi. Jak się mu ciągle wpychało te talizmany, to ani w tę, ani we w tę, aż zrobiła się z niego kupka szczap.\n\n→ Poprawka: Anomalia wróciła do jaja. W rzeczywistości nie zamieniła się w kupkę szczap i nie przeprowadzano na niej eksperymentów w rodzaju podpalania.",
       "kr_sha256": "842e58c14510aa82cafa3aac58b3bbc9a6e28af744fd560bc54566bade4859ee",
-      "en_sha256": "25209d6dc4f176410ef3764891fd031213e7ac9546db81754e068bf3605f080c",
-      "origin": "ai"
+      "en_sha256": "25209d6dc4f176410ef3764891fd031213e7ac9546db81754e068bf3605f080c"
     },
     "dataList[id=8090].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8090].name": {
       "pl": "Wróżkowy Dżentelmen",
@@ -197,28 +171,24 @@
       "en_sha256": "9e73cfce0aad0c0e914038930f9d254c361d6e551c16a7797e29a2293f8535b8"
     },
     "dataList[id=8090].storyList[level=1].story": {
-      "pl": "Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?\n\nEh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.\n\nJeśli pytacie, czemu znam to w takim szczególe~\n\n...Bo zostałam włożona do tamtej ohydnej mordy jego.\n\nZnaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?\n\nŚmierdziało tak źle… Ugh, tak to nienawidzę.\n\nOh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.\n\nBył tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.\n\nTak czy inaczej, czuło się naprawdę dziwnie.\n\n→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.\n\n→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)\n\n→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.",
+      "pl": "Od jakiegoś czasu… mam wrażenie, że zlecacie mi same okropieństwa, ale chcę wierzyć, że tak nie jest…?\n\nEch, w każdym razie… spróbuję zebrać informacje o tej zgniłej galaretce o smaku zielonej herbaty.\n\nCzemu opis jest taki szczegółowy? A bo~\n\n…bo wpadłam do tej obrzydliwej paszczy i z niej wyszłam.\n\nNo bo zaraz jak się spotkałyśmy, nagle frunął, fiu~, i tą paszczą na brzuchu plask! mnie zgniótł, wyobrażacie sobie?\n\nStraszny smród… Bleee, nie cierpię tego.\n\nAle… teraz, jak tak się zastanowię, to w gruncie rzeczy nie był to dziwny zapach.\n\nRaczej… potwornie słodki? Aż mnie nos zabolał.\n\nW każdym razie strasznie dziwne uczucie.\n\n→ Hmm… Aż tak okropny? Mnie się wydawało, że całkiem przyjemny jest zapach tych kawałków galaretki, co tryskają przy każdym ataku.\n\n→ Podniecające. (Wsiąkł popiół z papierosa.)\n\n→ Wzrost siły i ogólne uczucie uniesienia.",
       "kr_sha256": "6654148f24c50c5e881a0e9a6be61c0dd8d672f44bb1a6928d42a5d910dd1f5c",
-      "en_sha256": "3232f819501636d4b47eed481ede10c2fa1fa85aa4527c915ed4e982a842f0d9",
-      "origin": "ai"
+      "en_sha256": "3232f819501636d4b47eed481ede10c2fa1fa85aa4527c915ed4e982a842f0d9"
     },
     "dataList[id=8090].storyList[level=2].story": {
-      "pl": "Grr... Ten gość naprawdę mnie wkurza.\n\nNie wiem, czy to chwiejne ciało, ale każdy ruch jego czuje się tak irytująco! Zwłaszcza gdy unika moich ataków.\n\nTak samo jak radzenie sobie z dręczycielami na ulicach jako dziecko. Wiesz, jak śmieją się do ciebie „Haha, nie umiesz nawet trafić?”. To jest dokładnie jak tamto...\n\nHngh... Chyba naprawdę się zestresowałam. Czuję się trochę zawrotnie, także...\n\nZatrzymam się tu na razie. Przepraszam, Dante~\n\n→ Czy ona jest pijana?\n\n→ Niemożliwe. Nie było sytuacji, w której alkohol mógłby być spożyty.\n\n→ ...Właśnie! G-Gdy walczyliśmy z anomalią, czy nie rozbiła jakiegoś wielkiego kubka czy czegoś takiego? Myślę, że jest taka od tamtej pory...\n\n→ Ah. Teraz, gdy o tym mówisz, pamiętam, że gruby zmykał przed jej toporem i sprawiał, że rozbijała się o szklaną czarę.",
+      "pl": "Ghh… Ten drań trochę mnie wkurza, wiecie.\n\nMoże dlatego, że ma takie chybotliwe cielsko, ale każdy jego ruch mnie irytuje! Najbardziej wkurza mnie, jak robi uniki przed moimi atakami.\n\nZupełnie jak te typki, co zaczepiały mnie w zaułku, kiedy byłam mała. Za każdym unikiem taki szyderczy uśmieszek w stylu ‘Haha, nawet tyle nie umiesz trafić?’. Dokładnie tak to wygląda…\n\nUch… Chyba się wkurzyłam do granic. W głowie mi się trochę kręci…\n\nNa tym skończę. Dante, sorki~\n\n→ Ona chyba jest pijana?\n\n→ Niemożliwe. Nie było sytuacji, w której mogłaby wchłonąć alkohol.\n\n→ …A! A, kiedy przed chwilą walczyliśmy z Anomalią, czy nie rozbiła pani jakiegoś wielkiego kielicha? Chyba od tamtej pory się pani tak zachowuje…\n\n→ A. Może i faktycznie, jak ten typ zrobił unik, to moja siekiera roztrzaskała coś jak szklany kielich.",
       "kr_sha256": "a3aa207400414881a6517c32407234ddc470fef8c81532a4e2c4af95348419c6",
-      "en_sha256": "0414fa8727b263c5c81f28d5d67aee3e770d7e07195f7636321d9ed0c4cec31b",
-      "origin": "ai"
+      "en_sha256": "0414fa8727b263c5c81f28d5d67aee3e770d7e07195f7636321d9ed0c4cec31b"
     },
     "dataList[id=8090].storyList[level=3].story": {
-      "pl": "Przepraszam~ Byłam trochę nieuporządkowana z moim ostatnim dziennikiem.\n\nSpytałam Fau, czy mogę wymazać go i napisać nowy, ale powiedziała, że absolutnie nie mogę. Czyż nie jest złośliwa?\n\nTak czy inaczej... Pomogło to rozgryźć pewne rzeczy, więc mam nadzieję, że pokażecie jakąś wyrozumiałość.\n\nOto co mogę powiedzieć na pewno: te kawałki galarety, które lecą dookoła, gdy walczymy, podnoszą nasze morale.\n\nI, uniesienie staje się potężniejsze, gdy bitwa trwa.\n\nGdy ktoś, czyje morale jest na najwyższym... Znaczy, jak MAX! Najwyższym z najwyższych... rozbije szklankę trunku~\n\nBingo! Ta osoba robi się super pijana od razu!\n\nGdy ktoś zrobił się pijany, jego ataki stawały się słabsze i pudłowały dużo łatwiej.\n\nI tu haczyk~ Galaretowaty grubasek zjadł kiedyś jednego z naszych pijanych kumpli, prawda? Wtedy nagle zrobił się dziwny i potykał się!\n\nWykorzystaliśmy sposobność i zmiataliśmy go z podłogi~~\n\nWidzisz, byłam super pomocna!\n\n→ Gdybyś była tylko trochę szybsza w pojmowaniu, na pewno byś była.\n\n→ W takich chwilach trzeba po prostu powiedzieć tak…",
+      "pl": "Sorki~ Ostatnio napisałam to tak niepoważnie.\n\nPoprosiłam Fau, żeby pozwoliła mi to wymazać i napisać od nowa, a ona, że w żadnym razie, wyobrażacie sobie? Okropne, nie?\n\nW każdym razie… dzięki temu coś odkryłam, więc mam nadzieję, że mi wybaczycie.\n\nNa pewno można powiedzieć jedno: rozpryskujące się w walce kawałki galaretki podsycają w ludziach zapał.\n\nA ten zapał rośnie, im dłużej trwa walka.\n\nA jeśli ktoś z jeszcze większym zapałem… no, takim uniesieniem na MAX! …rozbije kielich~\n\nBingo! Taka osoba po prostu się upija!\n\nA jak się upije, to żaden atak porządnie nie trafia i nie ma siły.\n\nAle wiecie co~ Raz ten galaretowaty typ pożarł kogoś pijanego, nie? I wtedy nagle zrobił się jakiś dziwny i zaczął się zataczać!\n\nWykorzystaliśmy okazję i ciach, ciach, prask! Załatwiliśmy go~\n\nNo i jak, naprawdę pomogłam, nie?\n\n→ Gdyby rzecz rozpoznano odrobinę wcześniej, zaiste by tak było.\n\n→ W takich chwilach po prostu się przytakuje…",
       "kr_sha256": "ffd9266802cc763c0752b88914bd42370084efc06e80154dc52de923549393f7",
-      "en_sha256": "06175719d30ff61297871dcf520efb8b56973a198bcc14fb00c60da90d000582",
-      "origin": "ai"
+      "en_sha256": "06175719d30ff61297871dcf520efb8b56973a198bcc14fb00c60da90d000582"
     },
     "dataList[id=8092].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8092].name": {
       "pl": "Wróżka-Długonóżka",
@@ -226,28 +196,24 @@
       "en_sha256": "a7430a50b0b5cb78f5cc5503028f7e61f6df160ad67db8d5b58152bf2def9804"
     },
     "dataList[id=8092].storyList[level=1].story": {
-      "pl": "To... było jak zielona, półprzezroczysta galareta.\n\nTo nie jest mój pierwszy raz widzenia takich rzeczy... Więc gdy zajrzałem do dzienników obserwacji, te rzeczy były wszystkie mianowane wróżkami. W takim razie obstawiam, że ta rzecz jest wróżką, także. Nawet ma niezwykle małe skrzydła.\n\nCóż, cokolwiek jest mianowane, chyba jest to nic więcej niż anomalia pod koniec dnia.\n\nTak czy inaczej... Jego lewe ramię było jak długa łopatka, jeśli wolno to tak nazwać... Dobrze, było także jak te kleiste taśmy, które czasem widuje się w restauracjach Zakamarków.\n\nI na drugiej ręce... dzierżyła wielki liść. Czterolistna koniczynka, prawda? Trzymała ją jak parasol.\n\nHę... Parasol.\n\nDokładnie. Wyglądało, jakby w tamtej okolicy zawsze padało.\n\nDeszcz był nieprzyjemny... Czuł się błotnisto i duszno. To było jak być ochlapanym morską wodą z łamiącej się fali.\n\nNie czuło się zbyt silne. Cóż, rozgryzę więcej, gdy będziemy walczyć.",
+      "pl": "To… miało półprzezroczysty, zielony kolor, jak galaretka.\n\nNie pierwszy raz widzę coś takiego… Przejrzałam dzienniki obserwacji i chyba wszystkie takie nazywano wróżkami. W takim razie to też pewnie nazwą wróżką. Nawet maleńkie, niepasujące do ciała skrzydełka ma takie same.\n\nZresztą, wróżka nie wróżka, takie coś to po prostu Anomalia, nic mniej, nic więcej.\n\nW każdym razie… jego lewa ręka miała kształt długiej łopatki. Czy to nazwać łopatką… A, przypominała też lepką taśmę na muchy, jaka czasem wisi w knajpach w Zaułkach. \n\nW drugiej ręce… trzymało wielki liść. To się chyba nazywa czterolistna koniczyna? Używało jej jak parasola.\n\nA… parasol.\n\nWłaśnie. W tamtym miejscu chyba zawsze padał deszcz.\n\nObrzydliwy… lepki i duszny deszcz. Czułam się, jakby smagała mnie rozbita o fale morska woda.\n\nNie wydawało mi się jakoś szczególnie silne. No, w walce pewnie wyjdzie coś więcej.",
       "kr_sha256": "278dcb349f03e0a74ebf558ecf96bf27a6db4c134009a22286a5bed14841f065",
-      "en_sha256": "ca871399447be2487a6cf8cf07cfc6467688b0a15e2d929ab4f06b4b3e5c9713",
-      "origin": "ai"
+      "en_sha256": "ca871399447be2487a6cf8cf07cfc6467688b0a15e2d929ab4f06b4b3e5c9713"
     },
     "dataList[id=8092].storyList[level=2].story": {
-      "pl": "Ugh... To na pewno anomalia. Tytuł „wróżki” dał mi trochę fantastycznych uprzedzeń, przyznaję. Byłem szczerze oczekujący, że bitwa będzie bardziej normalna niż to, co się stało.\n\nHaah... Ta kleista, rosiczka-podobna ręka rozciągnęła się i musnęła nas. Nie sądziłem, że rozciągnie się tak długo, więc nie mogłem pomyśleć o zablokowaniu.\n\nCo zrobiła potem było równie trudne do odpowiedzi. Zanim zdołałem podjąć jakiekolwiek decyzje, cofnęła ramię. Na czubku tego ramienia... były kawałki naszego ciała.\n\nWciskała te kawałki ciała do ust (nie jestem pewien, czy to właściwy sposób nazywania, ale nie przychodzi mi nic innego) na swoim tułowiu i gryzła je jak smaczne kawałki steka.\n\nZdaje się, że tak leczy samą siebie. Powinniśmy próbować powstrzymać ją od brania naszego ciała...\n\nAle atak jest szybki, więc chcemy rozplanować nasz kurs działania.",
+      "pl": "Ugh… Anomalia to jednak Anomalia. Pewnie przez tę nazwę… wróżka miałam trochę bajkowe uprzedzenia. Przyznaję. Spodziewałam się z nim nieco zwyczajniejszej walki.\n\nHa… Ta ręka jak lepka łopatka nagle się wydłużyła i w mgnieniu oka nas omiotła. Nawet nie przyszło mi do głowy, że może nas dosięgnąć z takiej odległości, więc nie pomyślałam o obronie.\n\nPotem też prawie nic nie dało się zrobić. Zanim zdążyliśmy się zorientować, cofnęło wydłużoną rękę. A na jej końcu… wisiały kawałki naszego ciała.\n\nWepchnęło je do ust na tułowiu (czy to nazwać ustami, sama nie wiem, ale nic trafniejszego nie przychodzi mi do głowy) i przeżuło. Zupełnie jakby przeżuwało kawałek smacznego steku.\n\nWygląda na to, że to jego sposób na regenerację. Trzeba się będzie postarać, żeby jak najmniej z nas wyrywało…\n\nAtaki są szybkie, więc chyba kluczowe będzie zdecydować, jak się poruszać.",
       "kr_sha256": "125d8963e370cd0d1a629817804d2e2e799c53ad26e6e59f23cc92d2fe555cce",
-      "en_sha256": "7cb42bcb5a71bfbb926a621b426cef47b23de4ea1caa14b3a1c48945e7c94754",
-      "origin": "ai"
+      "en_sha256": "7cb42bcb5a71bfbb926a621b426cef47b23de4ea1caa14b3a1c48945e7c94754"
     },
     "dataList[id=8092].storyList[level=3].story": {
-      "pl": "Od czasu do czasu tworzyła tę wielką koniczynę...drzewo-rzecz?\n\nGdy się nad tym rozmyślam, rzadko byliśmy trafiani deszczem, gdy staliśmy pod nią. I... wróżka zdawała się robić to celowo.\n\nKoniczyna, którą trzymała, czasem była rozdzierana podczas bitwy; gdy to nastąpiło, wyglądała dość niezadowolona, sądząc z jej reakcji. Co więcej... zdawała się zwalniać.\n\n„Relish jest utracony”...? Myślę, że powiedziała coś w tych granicach. Jej palenie w nas było intensywne na pewno.\n\nDeszcz może mieć rzeczywiste efekty na walkę, inne niż tylko czucie się ohydnie w nim.\n\nAha.\n\nJeśli tak, powód, dla którego tworzy drzewo koniczyny... to powstrzymywanie nas przed byciem trafianym przez szkodliwy deszcz, by zyskiwać więcej korzyści przy jedzeniu naszego ciała?\n\nBy... uczynić swoje posiłki smaczniejszymi.\n\nUgh, naprawdę sądzę, że ta rzecz nie zasługuje na bycie mianowaną wróżką.",
+      "pl": "Te wielkie koniczynowe… drzewa? Czy coś takiego, co co jakiś czas wyczarowuje.\n\nJak się zastanowić, to pod nimi prawie nie mokłam. I… chyba robi to celowo.\n\nW trakcie walki zdarzało się, że koniczyna, którą trzymało w jednej ręce jak parasol, się rozdzierała, i wtedy wyglądało na mocno niezadowolone. I chyba… z wolna robiło się coraz bardziej ociężałe.\n\n‘Straciło smak…’? Chyba tak powiedziało. Wpatrywało się w nas strasznym wzrokiem.\n\nMożliwe, że ten deszcz nie tylko psuje humor, ale naprawdę wpływa na samą walkę.\n\nA.\n\nTo znaczy, że te koniczynowe drzewa… wyczarowuje po to, żebyśmy nie mokli w deszczu, który źle na nas działa, i żeby miało więcej korzyści, kiedy będzie z nas wyrywać i zjadać kawałki ciała?\n\nŻeby… smaczniej nas zjeść.\n\nUgh, mimo wszystko uważam, że nazwa ‘wróżka’ to dla takiego czegoś zbytek łaski.",
       "kr_sha256": "ec1cffdc0890db2fcf16eb2801d03717a3836f92cea3cf2350253f3ab4499e43",
-      "en_sha256": "789d30cbc9733abbc153ac020d1d111cc652039d478ade82c29868bf924b86df",
-      "origin": "ai"
+      "en_sha256": "789d30cbc9733abbc153ac020d1d111cc652039d478ade82c29868bf924b86df"
     },
     "dataList[id=8094].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8094].name": {
       "pl": "Złote Jabłko",
@@ -255,28 +221,24 @@
       "en_sha256": "d7270ab860ace8e552323e951cde67f70e16d4b9018f64b8393aa01692c2016f"
     },
     "dataList[id=8094].storyList[level=0].story": {
-      "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
+      "pl": "Takie dzienniki obserwacji pisałem ostatnio chyba jako dzieciak, więc nie wiem, czy dobrze mi pójdzie…\nAle skoro każą, to trzeba.\nEee… Najpierw opisać wygląd, tak?\nHm, no dobra. Po pierwsze, to było jabłko.\nBardzo duże… obrzydliwe jabłko z rękami i nogami.\nTo moja prywatna opinia, ale czy nie robi się wam trochę nieswojo, kiedy coś, co ma być jedzeniem, jest za duże albo samo sobie łazi? Czy tylko ja tak mam?\nZboczyłem z tematu. W każdym razie to jabłko było złote. Od razu widać, że nikt go nie zerwał w żadnym sadzie. Hm, no tak. Mówiliście, że to się nazywa Anomalia, nie?\nNo więc ta jabłkowa Anomalia łaziła sobie sama, tup, tup.\nA mnie… zaczęła wtedy powoli nachodzić myśl, że muszę to jabłko rozciąć. Jakby mnie coś do niego ciągnęło. Trudno to wyjaśnić.\n…No, mało kto nienawidzi jabłek tak jak ja. Trzeba to chyba zrzucić na moją szczególną przeszłość.\nNa razie mieliśmy za mało informacji, żeby się z nim bić, więc postanowiliśmy się wycofać.\nPewnie i tak przyjdzie nam z nim walczyć, więc jak się wtedy czegoś dowiem, dopiszę.\n→ Trudno się skupić. Czy w wojsku też pisałeś raporty w ten sposób?\n→ To pan Vergilius kazał pisać swobodnie. I Dante też się na to zgodził.\n→ …Skoro Kierownikowi to odpowiada, nie mam nic do dodania.\n→ [Został ślad po popiele z papierosa.] C.S.W.\n→ Naprawdę, czepia się wszystkiego.",
       "kr_sha256": "54ffcdc99e77e5ac967a74cebae7527f4bbac5c2d53c9118b69d0bc083842950",
-      "en_sha256": "e2d5033e5fec9d212ecfa0220696215713bd1bf03cb5507178b46b03415f8eb1",
-      "origin": "ai"
+      "en_sha256": "e2d5033e5fec9d212ecfa0220696215713bd1bf03cb5507178b46b03415f8eb1"
     },
     "dataList[id=8094].storyList[level=1].story": {
-      "pl": "Człowiek, to było męczące.\nCiągle się leczył albo co, po prostu nie upadał po tym, jak cięliśmy, rzewaliśmy, rozbijaliśmy i wyrządzaliśmy mu wszelkie rodzaje uszczerbku.\nWalka z nim była dość prosta... Cóż, nie tak, jakbyśmy wszyscy wyszli bez szwanku. Co robi to taranowanie nas ciałem. Nie zbyt trudne do opanowania, gdy się przyzwyczaisz.\nChyba rozumiem jego fikuś po kilku walkach z nim. Widzisz, ma złotą aurę unoszącą się wokół niego, co?\nAle aura zniknęła po tym, jak jabłko odzyskało się kilka razy.\nMoże to jego próg regeneracji.\nPowiem o tym panu Kierownikowi. To może być to, co pomoże zakończyć tę mozolną walkę.",
+      "pl": "Ech, ależ to było męczące.\nChyba ciągle się regenerowało, bo cięliśmy, szarpaliśmy, rozwalaliśmy i robiliśmy z nim, co się dało, a ono nie padało. Byłem kompletnie zbity z tropu.\nSama walka jest prosta… No, nie żeby nikt z Grzeszników nie wytrzymał i nie wyleciał w powietrze, ale ono po prostu wciąż taranuje cielskiem. Jak się człowiek przyzwyczai, to nie jest jakiś przesadnie trudny atak.\nPo kilku walkach chyba już łapię. Ten drań nie tylko sam jest złoty, ale i wokół niego unosi się złota aura, rozumiecie?\nTylko że kiedy parę razy wydawało się, że doszedł do siebie, aura wokół niego znikała.\nMoże to jest moment, po którym ‘nie może się już zregenerować’?\nMuszę powiedzieć szefowi. Wtedy może skończymy tę cholerną walkę.",
       "kr_sha256": "2508619401e305ffdcded338976734dccca679cc3a96ad1d9b41b482f5d80f2e",
-      "en_sha256": "73c86e815fabc761707434251cc3e104a1fad82a053c9bb2d6af75b07a3f6867",
-      "origin": "ai"
+      "en_sha256": "73c86e815fabc761707434251cc3e104a1fad82a053c9bb2d6af75b07a3f6867"
     },
     "dataList[id=8094].storyList[level=2].story": {
-      "pl": "…[Co zdaje się być wulgarnymi słowami jest wykreślone.]. Dlatego mnie wyznaczyliście do obserwacji?\nWiedzieliście, że ta głupota się wydarzy, i…\nNo tak, nie. Nie mieliście jak…\nŻaden z nas nie mógł, to był nasz pierwszy raz.\nAgh… Gdy wysadziłem to złote jabłko, rozszczepiło się.\nPotem jakieś [Co zdaje się być wulgarnymi słowami jest wykreślone.]-owane gałęzie wyskoczyły z pęknięcia, i... Ta rzecz, ten drań…\nZabrał Yuri…\nI z tym nowym składnikiem odżywczym, roją się gęby gąsiorów ułożyły się wewnątrz…\n„Metamorfozując” w obrzydliwą twarz.\nHaha, śmieszne, co? Czułem poczucie pokrewieństwa z tamtym pełzaczem. Chyba dlatego, że obaj byliśmy szkodnikami…\nZdając sobie z tego sprawę, po prostu nie mogłem zachować spokoju. Musiałem rozdarć tę odrażającą twarz, by zaznać spokoju.\nI potem, i potem...\n→ Gregor miał trudność z utrzymaniem chłodnej głowy w swoim piśmie, więc ulżyłem mu pióra. I tak nie miał wiele do zaoferowania w kwestii informacji.\n→ Te gąsiory wiły się mocniej niż się spodziewałem, gdy oparzyłem je papierosem. Czy to się liczy jako wywiad?",
+      "pl": "…[Wygląda na to, że było tu przekleństwo.]. Po to daliście mi obserwację?\nWiedząc, że będzie takie gówno…\nNie, no tak. Nie mogliście wiedzieć…\nWszyscy przechodzimy to pierwszy raz.\nEch… Kiedy rozwaliłem to złote jabłko, jego wnętrze pękło.\nA potem wyskoczyły z niego jakieś [Wygląda na to, że było tu przekleństwo.] gałęzie, i… to, ten gnój…\nZabrał panią Yuri…\nNie wiem, czy zrobił sobie z niej pożywkę, ale w środku zaczęły się zbijać w kupę jakieś czerwie…\nI ‘przemieniły się’ w coś na kształt ohydnej twarzy.\nHa, ha, zabawne. Czułem coś w rodzaju pokrewieństwa z tym czerwiem. Może dlatego, że obaj jesteśmy ‘robalami’…\nNo i nie mogłem zachować spokoju. Czułem, że dopóki nie rozszarpię tej ohydnej gęby, nie ulży mi.\nA potem, a potem…\n→ Wygląda na to, że Gregorowi trudno pisać z zimną krwią, więc na razie kazałam mu przestać. I tak nie było tu żadnych szczególnie cennych informacji.\n→ Ten czerw skulił się bardziej, niż myślałam, kiedy przypaliłam go papierosem. To się liczy jako informacja?",
       "kr_sha256": "5ffc22fde71d6e3a50498fa645ba168270327dd2d76b0d7a7bacd3f73242698f",
-      "en_sha256": "0c38e91d382df0ad9eb35f3a4d30ddaa032e12f928418c64be707d3d7fef88bb",
-      "origin": "ai"
+      "en_sha256": "0c38e91d382df0ad9eb35f3a4d30ddaa032e12f928418c64be707d3d7fef88bb"
     },
     "dataList[id=8095].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8095].name": {
       "pl": "Fałszywe Jabłko",
@@ -284,28 +246,24 @@
       "en_sha256": "dfc65a6ba5ac6d3378013c7e657ba2739c7a5ccaa541c7a5106917f573eb250e"
     },
     "dataList[id=8095].storyList[level=0].story": {
-      "pl": "Ostatni raz pisałem dziennik obserwacji, gdy byłem dzieckiem, więc nie jestem pewien, czy dam radę, ale...\nChyba rozkazy są rozkazami.\nNo, ehh... Zacząć od opisu jego wyglądu?\nHm, dobrze. To było jabłko.\nOgromne, groteskowe jabłko z kończynami.\nOsobiście mówiąc, czy to nie przeraża was, gdy produkt spożywczy robi się cały masywny albo zaczyna chodzić sam? Czy tylko ja tak mam?\nZszedłem z tematu. Tak czy inaczej, tamto jabłko było złote. Zdecydowanie nie coś z przeciętnego sadu. Mmm, dobrze. To to, co się mianuje anomalią, co?\nNo więc tak, ta anomalijna jabłkarska szła sobie dumnie sama.\nWięc ja... Narastała we mnie rosnąca ochota, by posiekać to jabłko. Było to prawie magnetyczne. Trudno wyjaśnić.\n...Cóż, nie znajdziecie wielu ludzi, którzy nienawidzą jabłek tak jak ja. Chyba to kwestia mojej niezwykłej przeszłości.\nPostanowiliśmy cofnąć się na razie, bo mieliśmy zbyt mało wywiadu, by próbować walczyć.\nPewnie weźmiemy się do tego w pewnym momencie, więc zapiszę więcej, gdy ten czas nadejdzie.\n→ Jak nieuporządkowane. Czy twoje sprawozdania były równie żałosne podczas służby wojskowej?\n→ Vergilius rozkazał nam pisać te jakkolwiek chcemy. Dante też się z tym zgadzał.\n→ …Jeśli Kierownik jest z tym w porządku, nie będę protestował.\n→ [Na papierze pozostaje oparzenie papierosowe.] S.P.C.\n→ Serio, jakie to drobne zażalenie.",
+      "pl": "Takie dzienniki obserwacji pisałem ostatnio chyba jako dzieciak, więc nie wiem, czy dobrze mi pójdzie…\nAle skoro każą, to trzeba.\nEee… Najpierw opisać wygląd, tak?\nHm, no dobra. Po pierwsze, to było jabłko.\nBardzo duże… obrzydliwe jabłko z rękami i nogami.\nTo moja prywatna opinia, ale czy nie robi się wam trochę nieswojo, kiedy coś, co ma być jedzeniem, jest za duże albo samo sobie łazi? Czy tylko ja tak mam?\nZboczyłem z tematu. W każdym razie to jabłko było złote. Od razu widać, że nikt go nie zerwał w żadnym sadzie. Hm, no tak. Mówiliście, że to się nazywa Anomalia, nie?\nNo więc ta jabłkowa Anomalia łaziła sobie sama, tup, tup.\nA mnie… zaczęła wtedy powoli nachodzić myśl, że muszę to jabłko rozciąć. Jakby mnie coś do niego ciągnęło. Trudno to wyjaśnić.\n…No, mało kto nienawidzi jabłek tak jak ja. Trzeba to chyba zrzucić na moją szczególną przeszłość.\nNa razie mieliśmy za mało informacji, żeby się z nim bić, więc postanowiliśmy się wycofać.\nPewnie i tak przyjdzie nam z nim walczyć, więc jak się wtedy czegoś dowiem, dopiszę.\n→ Trudno się skupić. Czy w wojsku też pisałeś raporty w ten sposób?\n→ To pan Vergilius kazał pisać swobodnie. I Dante też się na to zgodził.\n→ …Skoro Kierownikowi to odpowiada, nie mam nic do dodania.\n→ [Został ślad po popiele z papierosa.] C.S.W.\n→ Naprawdę, czepia się wszystkiego.",
       "kr_sha256": "54ffcdc99e77e5ac967a74cebae7527f4bbac5c2d53c9118b69d0bc083842950",
-      "en_sha256": "e2d5033e5fec9d212ecfa0220696215713bd1bf03cb5507178b46b03415f8eb1",
-      "origin": "ai"
+      "en_sha256": "e2d5033e5fec9d212ecfa0220696215713bd1bf03cb5507178b46b03415f8eb1"
     },
     "dataList[id=8095].storyList[level=1].story": {
-      "pl": "Człowiek, to było męczące.\nCiągle się leczył albo co, po prostu nie upadał po tym, jak cięliśmy, rzewaliśmy, rozbijaliśmy i wyrządzaliśmy mu wszelkie rodzaje uszczerbku.\nWalka z nim była dość prosta... Cóż, nie tak, jakbyśmy wszyscy wyszli bez szwanku. Co robi to taranowanie nas ciałem. Nie zbyt trudne do opanowania, gdy się przyzwyczaisz.\nChyba rozumiem jego fikuś po kilku walkach z nim. Widzisz, ma złotą aurę unoszącą się wokół niego, co?\nAle aura zniknęła po tym, jak jabłko odzyskało się kilka razy.\nMoże to jego próg regeneracji.\nPowiem o tym panu Kierownikowi. To może być to, co pomoże zakończyć tę mozolną walkę.",
+      "pl": "Ech, ależ to było męczące.\nChyba ciągle się regenerowało, bo cięliśmy, szarpaliśmy, rozwalaliśmy i robiliśmy z nim, co się dało, a ono nie padało. Byłem kompletnie zbity z tropu.\nSama walka jest prosta… No, nie żeby nikt z Grzeszników nie wytrzymał i nie wyleciał w powietrze, ale ono po prostu wciąż taranuje cielskiem. Jak się człowiek przyzwyczai, to nie jest jakiś przesadnie trudny atak.\nPo kilku walkach chyba już łapię. Ten drań nie tylko sam jest złoty, ale i wokół niego unosi się złota aura, rozumiecie?\nTylko że kiedy parę razy wydawało się, że doszedł do siebie, aura wokół niego znikała.\nMoże to jest moment, po którym ‘nie może się już zregenerować’?\nMuszę powiedzieć szefowi. Wtedy może skończymy tę cholerną walkę.",
       "kr_sha256": "2508619401e305ffdcded338976734dccca679cc3a96ad1d9b41b482f5d80f2e",
-      "en_sha256": "73c86e815fabc761707434251cc3e104a1fad82a053c9bb2d6af75b07a3f6867",
-      "origin": "ai"
+      "en_sha256": "73c86e815fabc761707434251cc3e104a1fad82a053c9bb2d6af75b07a3f6867"
     },
     "dataList[id=8095].storyList[level=2].story": {
-      "pl": "…[Co zdaje się być wulgarnymi słowami jest wykreślone.]. Dlatego mnie wyznaczyliście do obserwacji?\nWiedzieliście, że ta głupota się wydarzy, i…\nNo tak, nie. Nie mieliście jak…\nŻaden z nas nie mógł, to był nasz pierwszy raz.\nAgh… Gdy wysadziłem to złote jabłko, rozszczepiło się.\nPotem jakieś [Co zdaje się być wulgarnymi słowami jest wykreślone.]-owane gałęzie wyskoczyły z pęknięcia, i... Ta rzecz, ten drań…\nZabrał Yuri…\nI z tym nowym składnikiem odżywczym, roją się gęby gąsiorów ułożyły się wewnątrz…\n„Metamorfozując” w obrzydliwą twarz.\nHaha, śmieszne, co? Czułem poczucie pokrewieństwa z tamtym pełzaczem. Chyba dlatego, że obaj byliśmy szkodnikami…\nZdając sobie z tego sprawę, po prostu nie mogłem zachować spokoju. Musiałem rozdarć tę odrażającą twarz, by zaznać spokoju.\nI potem, i potem...\n→ Gregor miał trudność z utrzymaniem chłodnej głowy w swoim piśmie, więc ulżyłem mu pióra. I tak nie miał wiele do zaoferowania w kwestii informacji.\n→ Te gąsiory wiły się mocniej niż się spodziewałem, gdy oparzyłem je papierosem. Czy to się liczy jako wywiad?",
+      "pl": "…[Wygląda na to, że było tu przekleństwo.]. Po to daliście mi obserwację?\nWiedząc, że będzie takie gówno…\nNie, no tak. Nie mogliście wiedzieć…\nWszyscy przechodzimy to pierwszy raz.\nEch… Kiedy rozwaliłem to złote jabłko, jego wnętrze pękło.\nA potem wyskoczyły z niego jakieś [Wygląda na to, że było tu przekleństwo.] gałęzie, i… to, ten gnój…\nZabrał panią Yuri…\nNie wiem, czy zrobił sobie z niej pożywkę, ale w środku zaczęły się zbijać w kupę jakieś czerwie…\nI ‘przemieniły się’ w coś na kształt ohydnej twarzy.\nHa, ha, zabawne. Czułem coś w rodzaju pokrewieństwa z tym czerwiem. Może dlatego, że obaj jesteśmy ‘robalami’…\nNo i nie mogłem zachować spokoju. Czułem, że dopóki nie rozszarpię tej ohydnej gęby, nie ulży mi.\nA potem, a potem…\n→ Wygląda na to, że Gregorowi trudno pisać z zimną krwią, więc na razie kazałam mu przestać. I tak nie było tu żadnych szczególnie cennych informacji.\n→ Ten czerw skulił się bardziej, niż myślałam, kiedy przypaliłam go papierosem. To się liczy jako informacja?",
       "kr_sha256": "5ffc22fde71d6e3a50498fa645ba168270327dd2d76b0d7a7bacd3f73242698f",
-      "en_sha256": "0c38e91d382df0ad9eb35f3a4d30ddaa032e12f928418c64be707d3d7fef88bb",
-      "origin": "ai"
+      "en_sha256": "0c38e91d382df0ad9eb35f3a4d30ddaa032e12f928418c64be707d3d7fef88bb"
     },
     "dataList[id=8096].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8096].name": {
       "pl": "Spiżowy Byk - Łzawiący",
@@ -313,10 +271,9 @@
       "en_sha256": "6074430456a3f06815d5d23e7a71bc47e108fc2523d05c13c5733d2744b8cca2"
     },
     "dataList[id=8096].storyList[level=1].story": {
-      "pl": "-Zbudowana z płyt stalowych z sinego rdzy i znaków pozostawionych przez ciepło.\n-Jej wygląd przypomina zwierzę powszechnie nazywane bykiem.\n-Chociaż analiza nie jest precyzyjna, właściwości materiału sugerują stop miedzi i cynku.\n-Ma inny komponent niż płyty stalowe; zdaje się być w nim humanoidalne istnienie.\n-Drony K Corp krążą wokół niej. Zdają się od czasu do czasu filmować Grzeszników.\n-Chociaż przyczyna lub zasada jest niejasna, jest rzucana w stan poruszenia. Ponieważ oczekiwano, że uczyni walkę dla nas mniej korzystną w miarę postępu, zasugerowałem kierownika, by drony zostały zniszczone najpierw.\n-Istnienie wewnątrz nieustannie miało wyraz twarzy, jaki czyni się w bólu.\n-Jego ruch zdąża być chaotyczny i nagły, możliwe z powodu bólu spowodowanego przez ciepło.\n-Jego ciało uznaje się za mające intensywne ciepło. Zawsze, gdy Grzesznik był atakowany przez nią, kauzalgią i oparzenia mogły być zaobserwowane.\n-Chmury gazu uznane za oddechy lub parę były obserwowane w pobliżu jej głowy.\n-Czasami unosiła ciało, by przydusić Grzesznika swoją wagą. I innym razem z głowy... humanoidalne istnienie wynurzało się do ataku. Jej zawracające głowę krzyk pozostawił trwałe wrażenie.\n-Gdy Grzesznik był atakowany przez humanoidalne istnienie, przejawiał poważną depresję. Ucisk psychiczny prawdopodobnie sprawiał, że był unieruchomiony lub stawał się niechętny w walce. Oczekuje się, że ten efekt jest tymczasowy.\n-Martwiąc się, że może to sprawić Grzeszników niezdolnymi do dalszego udziału w walce, kierownik rozkazał priorytetowo wyłączyć jej głowę. Uznano to za skuteczne podejście. Humanoidalne istnienie nie mogło być już dłużej obserwowane w walce po rozwiązaniu tego.\n-Brak dalszych odkryć do poczynienia; dziennik obserwacji zamknięto.\n\n→ Aah… Cierpiała przez tak długi czas… Niezdolna nic poradzić z szalejącym pragnieniem, ciało nieskończenie parzące i żarzące…\n\n→ Ej, dzieciak wciąż niespokojny.\n\n→ Faust się tym zajmie.",
+      "pl": "- Składa się z blach, na których widać sinawą rdzę i nalotowe wzory jak po rozżarzeniu.\n- Wydaje się wzorowany na zwierzęciu powszechnie zwanym bykiem.\n- Nie jest to dokładny wynik pomiaru, ale sądząc po właściwościach, materiał wydaje się stopem miedzi i cynku.\n- Obiekt nie składa się wyłącznie z blach. Zaobserwowano, że wewnątrz znajduje się coś o postaci przypuszczalnie ludzkiej.\n- Wokół obiektu latają drony K Corp. Wydaje się, że raz po raz fotografują Grzeszników.\n- Trudno ustalić przyczynę czy mechanizm, ale przy każdym zdjęciu obiekt się pobudza. Im dłużej to trwa, tym trudniej prowadzić walkę, dlatego zawczasu poprosiłem Kierownika o zniszczenie dronów.\n- To, co jest w środku, przez cały czas miało wyraz twarzy, jaki zwykle przybiera się, czując ból.\n- Jakby cierpiał od żaru, porusza się nierówno i często gwałtownie.\n- Uznaję, że sam korpus jest silnie rozgrzany. Zaobserwowałem, że ilekroć obiekt atakował Grzesznika, ten doznawał piekącego bólu i oparzeń.\n- W okolicy głowy zaobserwowałem nieco gazu, przypuszczalnie oddechu lub pary.\n- Stwierdziłem, że obiekt staje dęba i przygniata Grzesznika albo że to, co siedzi w głowie… przypuszczalnie człowiek, wyskakuje i atakuje. W pamięci utkwił mi przyprawiający o zawrót głowy krzyk.\n- Grzesznik zaatakowany przez to, co przypuszczalnie jest człowiekiem, okazywał niekiedy głębokie przygnębienie. Być może cios psychiczny był silny, bo przez chwilę nie mógł się ruszyć albo stawał się w walce bierny. Przypuszczam, że zjawisko to jest przejściowe.\n- Obawiając się, że Grzesznicy wypadną z walki, Kierownik rozkazał w pierwszej kolejności wyeliminować głowę. Uznaję tę metodę za skuteczną. Potem tego, co przypuszczalnie jest człowiekiem, nie dało się już w walce zaobserwować.\n- Wygląda na to, że nic więcej się nie dowiem, więc na tym kończę dziennik obserwacji.\n\n→ Ach… ono naprawdę bardzo długo cierpiało… Nie mogło nic poradzić na palące pragnienie, a jego ciało bez końca się piekło, skręcało…\n\n→ Ej, nadal nie może się otrząsnąć.\n\n→ Faust się tym zajmie.",
       "kr_sha256": "72e8101d417d045f273ac5c4e646fd6bc819222a33324ba807cdabeaf00fc233",
-      "en_sha256": "588b97ac023ded59a7812fecc2ac558d4dc65d5f5464d0fb751b1dfddf7ed7ef",
-      "origin": "ai"
+      "en_sha256": "588b97ac023ded59a7812fecc2ac558d4dc65d5f5464d0fb751b1dfddf7ed7ef"
     }
   }
 }

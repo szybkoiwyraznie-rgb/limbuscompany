@@ -3712,3 +3712,58 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenia:** klasa jest pokazywana bez odmiany i bez opisu słownego
   (gra też używa samych kodów — patrz karty E.G.O); karty części Anomalii
   i przeciwników bez zmian.
+
+## E-138 · 2026-12-17 · Zwrotka Tłumacza LC_PL11 — dzienniki obserwacji Anomalii — patch v54, Czytanki v60
+
+- **Rodzaj dowodu:** fakt ze źródła (ZIP od Tłumacza + magazyn + raport
+  importera). Wejście: `LC_PL11.zip` z Dysku właściciela (`11 008 030` B,
+  SHA-256 `74f1fe94…e8033`, 125 wpisów / 122 pliki MD, zmodyfikowany
+  2026-12-20T18:19Z), build gry `27436545` bez zmian w `index/`.
+- **Import:** pierwsza próba bez flagi → **94 błędy** (74 pozycje ze
+  zmienionym tekstem KR, 18 ze zmienioną linią EN, 1 zmieniony KR,
+  1 nieistniejący adres `BattleSpeechBubbleDlg.json` w
+  `04_wrogowie_dymki_i_umiejetnosci_o.md`) — pakiet jest starszy od indeksu,
+  więc import z `--allow-older-package` (jak LC_PL1…LC_PL10): **0 błędów,
+  39 ostrzeżeń**, 122 pliki, `items_seen` 112 755, **67 592**
+  przetłumaczonych, 9 552 odziedziczonych powtórzeń, `addresses_updated`
+  **77 509**, **590 adresów AI zastąpionych**. Import najpierw do kopii
+  magazynu, ocena zakresu, potem `rebuild_store.py --write` i `--check`
+  (bajt w bajt).
+- **Zakres w repozytorium:** 121 plików paczki identycznych z wcześniejszymi
+  zwrotkami — pominięte; do `zwrotki/tlumacz/LC_PL11/PL/widoki/` trafia
+  **1 plik**: `04_anomalie_przewodnik.md` (`1 155 363` B, 3 961 linii,
+  783 adresy). W magazynie zmienionych **591 adresów w 24 plikach** —
+  wyłącznie tabele `AbnormalityGuides*` (dzienniki obserwacji Anomalii:
+  `AbnormalityGuides.json` 347 adresów, `_Mirror` 43, `_Refraction2` 40,
+  `-a1c5p3` 18, `-a1c7p3` 17, `_Refraction4` 17, `_Refraction3/5/6` po 12,
+  `-mowe` 10, `_exme` 10, resztę po 2–8); 0 nowych plików, `slowniki.json`
+  bez zmian. MANIFEST: Tłumacz `78 878` → **`79 468`**, AI `73 137` →
+  **`72 547`** (−590), przetłumaczonych adresów bez zmian `152 015`.
+- **Paczka do gry — patch v54:** `dist/LCB_PL_Polski_27436545.zip` —
+  `7 614 372` B, SHA-256 `481148cf…8491`, 2 443 pliki JSON (2 344
+  zmodyfikowane), `176 224 / 195 421` = `90,18%` liści po polsku
+  (Tłumacz `100 608` + 590, AI `75 616` − 590), 0 znaczników
+  diagnostycznych. Liczba przetłumaczonych liści bez zmian — przewodniki
+  były już po polsku (AI), teraz w przekładzie Tłumacza.
+- **Czytanki v60:** `dist/LCB_Czytanki_PL_2026-12-17_v60.zip` — 112 plików
+  MD, `3 141 678` B, SHA-256 `894520d4…f309` (v59: `3 147 978` B,
+  `760d41a9…b96f`). Zmienia się **tylko seria deploymentów** (pozostałe
+  5 serii bajt w bajt): 21 plików, **2057 linii dopisanych / 2143
+  przepisanych**, `deployment_PL` `4 621 565` → `4 613 273` B (−8 292 B) —
+  sekcje `##### Dziennik obserwacji` pod kartami Anomalii mają teksty
+  Tłumacza (krótsze niż dotychczasowe AI).
+- **Jednorazowa lista `LCB_Dzienniki_Anomalii_Prolog-Canto_IV.md`:**
+  przegenerowana z nowego magazynu (`build/gen_listy.py`): 49 Anomalii,
+  **31 dzienników odświeżonych**, 9 wskaźników „Ten sam dziennik co …”
+  i 9 „Brak dziennika w danych gry.” bez zmian; „Cechy”
+  (12 Anomalii z widocznymi tagami) i wiersze Klasy zagrożenia bez zmian
+  (dane gry te same). Plik `68 187` B (poprzedni `69 415` B); 0 Hangul,
+  64 wpisy `Wpis 1…N`. Lista `LCB_Cechy_przeciwnikow_Prolog-Canto_IV.md`
+  nie wymaga zmiany (tagi jednostek bez zmian).
+- **Testy i kontrole:** `run_tests.py` **149/149**,
+  `check_repository.py` OK (11 126 wpisów), `rebuild_store.py --check`
+  „Magazyn zgodny z rejestrem zwrotek (bajt w bajt)”.
+- **Ograniczenia:** 94 pozycji paczki ze starszym tekstem źródłowym (KR/EN
+  poprawione w nowszym buildzie gry) nie da się zaimportować — zachowany
+  dotychczasowy przekład; wymagają uzupełnienia po aktualizacji pakietu
+  Tłumacza do bieżącego indeksu.

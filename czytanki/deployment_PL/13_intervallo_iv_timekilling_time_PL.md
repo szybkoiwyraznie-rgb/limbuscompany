@@ -465,41 +465,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-Widziałam, jak brak pieniędzy przynosi nieszczęście wielu ludziom, ale nauczyłam się też, jaką tragedię może przynieść brak czasu.
+Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
 
-Mm~ Nie znaczy to, że pan Time Ripper nic złego nie zrobił, choćby.
+Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
 
-Widziałam, jak umożliwiał sobie wszelkie rzeczy czasem wyrwanym innym. Przyspieszanie czasu jak pracownicy T Corp., szybkie leczenie ran przez przyspieszenie procesu regeneracji…
+Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
 
-Najciekawszą rzeczą w jego arsenale był jednak Time Razor, którym przeciął mnie na Wieży Zegarowej. Może ciąć prosto przez czas, zostawiając ciało nietknięte. Ciekawe, jak to działa?
+Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
 
-Uważnie słuchałam, jak Time Ripperzy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Chyba nauczyłam się tylko, że im głębiej tną, tym więcej czasu mogą zabrać, ale to wszystko.
+Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
 
-Na szczęście Razor nie zdawał mnie wcale dotykać, bo byłam przywiązana do czasu Kierownika. Inni Grzesznicy też~
+Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
 
-Nie rozumiem do końca, co znaczy „być przywiązanym do czasu Kierownika”, ale... Mm. Cóż, chyba będzie nam wszystkim dobrze, dopóki Dante jest bezpieczny i zdrowy!
+Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
 
-O, także… nie trzymał całego tego wyrwanego czasu dla siebie.
+I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
 
-Po zamknięciu sprawy zapytałam niektórych ludzi w T Corp., a powiedzieli mi, że obejmował mózgi tych, którzy zgadzali się z jego filozofią. Zawsze dzielił wszystko równo między sobą, czy to czas, który wyrywali, czy czas, który musieli spędzić.
+Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
 
-Ohh, to tłumaczy, czemu Ripperzy mogli poruszać się niezależnie od głównego ciała. Wyglądało, jakby zlali się w jedną Distortion… ale w istocie każdy zachował własną inteligencję.
+A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
 
-I to tylko moje przypuszczenie, ale może jego doświadczenie w Jurodiwych wpłynęło na to, jak jego Distortion się przejawiała?
+To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
 
-To każe mi się zastanowić, czy to nie jest skrzywiona, zdegradowana forma wiary, że rzeczy należy dzielić równo…
+Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
 
-Cóż, w sumie chyba się nie udało~ Byłaby o wiele trudniejsza walka, gdyby naprawdę zdołali podzielić czas równo między siebie. Powiedziałabym, że mieliśmy szczęście!
+No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
 
-Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro pod koniec walczyli między sobą.
+Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
 
-→ Ludzie lubią równy udział, dopóki nie muszą z czegoś zrezygnować. Tak po prostu jest z większością ludzi.
+→ Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
 
-→ Cóż, i tyle z tego groźnego przydomka, co? Ten gość miał pod ręką imponującą moc, ale osoba za tą mocą nikim specjalnym nie była.
+→ Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
 
-→ M.I.D.D.L.I.N.G. (ktoś zapisał następującą notatkę na marginesie: Moralność Ignorowana i Zdesertowana Ze względu na Luksus, Integralność: Naturalnie Zniknęła.)
+→ Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
 
-→ No tak~ nawet Time Ripper nikim specjalnym nie był. W przeciwieństwie do mnie, która… (tekst się urywa, jakby ktoś zawahał się pisać dalej, po czym porzucił pomysł)
+→ No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**
 
@@ -649,41 +649,41 @@ Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro po
 
 **Wpis 1**
 
-Widziałam, jak brak pieniędzy przynosi nieszczęście wielu ludziom, ale nauczyłam się też, jaką tragedię może przynieść brak czasu.
+Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
 
-Mm~ Nie znaczy to, że pan Time Ripper nic złego nie zrobił, choćby.
+Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
 
-Widziałam, jak umożliwiał sobie wszelkie rzeczy czasem wyrwanym innym. Przyspieszanie czasu jak pracownicy T Corp., szybkie leczenie ran przez przyspieszenie procesu regeneracji…
+Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
 
-Najciekawszą rzeczą w jego arsenale był jednak Time Razor, którym przeciął mnie na Wieży Zegarowej. Może ciąć prosto przez czas, zostawiając ciało nietknięte. Ciekawe, jak to działa?
+Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
 
-Uważnie słuchałam, jak Time Ripperzy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Chyba nauczyłam się tylko, że im głębiej tną, tym więcej czasu mogą zabrać, ale to wszystko.
+Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
 
-Na szczęście Razor nie zdawał mnie wcale dotykać, bo byłam przywiązana do czasu Kierownika. Inni Grzesznicy też~
+Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
 
-Nie rozumiem do końca, co znaczy „być przywiązanym do czasu Kierownika”, ale... Mm. Cóż, chyba będzie nam wszystkim dobrze, dopóki Dante jest bezpieczny i zdrowy!
+Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
 
-O, także… nie trzymał całego tego wyrwanego czasu dla siebie.
+I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
 
-Po zamknięciu sprawy zapytałam niektórych ludzi w T Corp., a powiedzieli mi, że obejmował mózgi tych, którzy zgadzali się z jego filozofią. Zawsze dzielił wszystko równo między sobą, czy to czas, który wyrywali, czy czas, który musieli spędzić.
+Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
 
-Ohh, to tłumaczy, czemu Ripperzy mogli poruszać się niezależnie od głównego ciała. Wyglądało, jakby zlali się w jedną Distortion… ale w istocie każdy zachował własną inteligencję.
+A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
 
-I to tylko moje przypuszczenie, ale może jego doświadczenie w Jurodiwych wpłynęło na to, jak jego Distortion się przejawiała?
+To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
 
-To każe mi się zastanowić, czy to nie jest skrzywiona, zdegradowana forma wiary, że rzeczy należy dzielić równo…
+Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
 
-Cóż, w sumie chyba się nie udało~ Byłaby o wiele trudniejsza walka, gdyby naprawdę zdołali podzielić czas równo między siebie. Powiedziałabym, że mieliśmy szczęście!
+No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
 
-Choć pewnie wolno też rzec, że skazani byli w końcu się rozpaść, skoro pod koniec walczyli między sobą.
+Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
 
-→ Ludzie lubią równy udział, dopóki nie muszą z czegoś zrezygnować. Tak po prostu jest z większością ludzi.
+→ Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
 
-→ Cóż, i tyle z tego groźnego przydomka, co? Ten gość miał pod ręką imponującą moc, ale osoba za tą mocą nikim specjalnym nie była.
+→ Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
 
-→ M.I.D.D.L.I.N.G. (ktoś zapisał następującą notatkę na marginesie: Moralność Ignorowana i Zdesertowana Ze względu na Luksus, Integralność: Naturalnie Zniknęła.)
+→ Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
 
-→ No tak~ nawet Time Ripper nikim specjalnym nie był. W przeciwieństwie do mnie, która… (tekst się urywa, jakby ktoś zawahał się pisać dalej, po czym porzucił pomysł)
+→ No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**
 

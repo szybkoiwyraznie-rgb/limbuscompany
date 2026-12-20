@@ -1003,16 +1003,16 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Wpis 1**
 
-Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?  
-Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.  
-Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.  
-Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.  
-Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!  
-Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...  
-N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.  
-Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.  
-→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?  
-→ Nie wkurwiaj mnie.
+Mam gadać o tym długim czymś, tak?  
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
+Ale jest gorszy problem… ten gnój dziwnie atakuje.  
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
+→ A nie wściekałeś się o byle co już wcześniej?  
+→ Nie dogryzaj mi.
 
 **Części (anatomia):**
 
@@ -1061,14 +1061,14 @@ Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, ż
 
 **Wpis 1**
 
-Koło często było symbolem postępu technologicznego.  
-Reprezentuje pojęcie ludzkości o swej zdolności do wymyślania i urzeczywistniania rzeczy, których nie ma w naturze.  
-Jednocześnie oznacza początek przemiany ludzkości w dumne stworzenia.  
-Być może dlatego duma przybiera postać koła.  
-Stalowe kółko nigdy nie zdaje się przestać się obracać.  
-Nie obchodzi go, czy rozcina ciało czy miażdży płaty trawy.  
-Bo ono może się toczyć…  
-Podczas gdy inne nie mogą.
+Od dawna kołem symbolizowano technikę.  
+To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.  
+Zarazem właśnie wtedy stał się istotą pyszną.  
+Dlatego pycha przybiera chyba kształt koła.  
+Żelastwo zdaje się nigdy nie przestawać toczyć.  
+Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.  
+Bo przecież samo potrafi się toczyć…  
+A reszta toczyć się nie potrafi.
 
 **Części (anatomia):**
 
@@ -1123,12 +1123,12 @@ Podczas gdy inne nie mogą.
 
 **Wpis 1**
 
-Te wyglądają jak ohydne bryły ciała...  
-Ma odrażającą mordę z przodu... Na początku myślałam, że to język, ale to, co było wewnątrz tamtej mordy, była ręka.  
-Ręka, wykonana z dwóch skręconych ramion owiniętych wokół siebie. Widziałam, jak oko w środku wpatrywało się we mnie.  
-Jakby to było za mało, wyglądała na gorliwą, by pożreć mnie i odżywić swoje ciało.  
-Choć nie mogłam jej usłyszeć, mogłam wiedzieć.  
-...To nie był pierwszy raz, gdy widziałam taki wzrok.
+Wyglądają jak potworne bryły mięsa…  
+Z przodu mają ohydny pysk… Wydawało mi się, że to język, ale w tym pysku była dłoń.  
+Dłoń… z dwóch splecionych w spiralę ramion. A w niej oko, które świdrowało mnie wzrokiem.  
+Jakby tego było mało, zdawały się wprost opętane chęcią, by mnie pożreć i napchać sobie mięsa.  
+Nawet bez słów dało się to zrozumieć.  
+…Bo nie pierwszy raz widzę takie spojrzenie.
 
 **Części (anatomia):**
 
@@ -1474,39 +1474,39 @@ Z żalem musimy opuścić komnatę.
 
 **Wpis 1**
 
-Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.  
-Tylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.  
-Najpierw... Te szkodniki wyglądają ohydnie.  
-Dziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.  
-Jest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.  
-Chyba tego używa, by dzigać dookoła, co?  
-O, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.  
-Może on ma więcej do powiedzenia.  
-→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?  
-→ Masz problem, powiedz mi w twarz.  
-→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.  
-→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.
+Pisanie to męka, ale rozkazu olać nie mogę.  
+Tylko potem nie miejcie do mnie pretensji. Ładnie ani mądrze pisać nie umiem.  
+Najpierw… te gnoje już z wyglądu są obrzydliwe.  
+Na rękach i nogach mają przylepione jakieś dziwne grudy, jakby glinę… a w tym siedzą jeszcze cholerne gały.  
+Jest tam też coś jak ostrze, nie wiem, czy to sterczy kość, czy ta glina tak stwardniała.  
+Pewnie tym dźgają, kłują i tną, co popadnie, nie?  
+A, właśnie. Mamy u siebie robaczego jegomościa, nie? Wygląda podobnie jak jego ręka.  
+Może jak jego zapytacie, to coś więcej wyciągniecie?  
+→ …Sam już nie wiem, od czego zacząć się wściekać. Nie żebym darzył swoją rękę jakimś uczuciem, ale porównywać ją z tą potworną gliną to chyba lekka przesada?  
+→ Masz problem, to przyjdź i powiedz mi to w twarz.  
+→ Heathcliff, proszę nie wszczynać kłótni. I proszę powstrzymać się od wulgaryzmów i przekleństw w dzienniku obserwacji.  
+→ Robię tę nudną robotę na siłę, a nawet pisać nie mogę po swojemu? To niech to robi kto inny.
 
 **Wpis 2**
 
-Białowłosa laseczka ciągle mnie zanudza, ale piszę to po swojemu. Te szkodniki nasrały mi nastrój dość dzisiaj w walce.  
-Te przerażające gałki... Dobrze, te rzeczy nie były naprawdę gliną.  
-Mięśnie... To muszą być mięśnie. Rozdzieranie jednego z nich dało mi to samo uczucie co rozrywanie nieszczęsnego łajdaka.  
-Zdawało się, że te wiązki mięśni przyklejone do kończyn to to, co porusza ciało, działając tak, jakby cała rzecz należała do nich. Oczy na twarzy nigdy nie mrugnęły, tylko te na ramionach.  
-Utrudniło to trochę walkę z nimi. Mam odgadywać, gdzie pójdzie następnie na podstawie tego, gdzie patrzy, ale ta oka-rzecz ciągle mnie zrzucała. Cóż, nie przeszkadza mi zbyt wiele przyjąć cios, jeśli mogę w odpowiedzi skuć ich trzy razy.  
-Jeszcze jedna rzecz… Te rzeczy wyglądały, jakby miały uczucia. Ich mięśnie drżały za każdym razem, gdy trafiałem. Przymykały też oczy… Jakby się gniewały.  
-Jakieś ciapowate ciasto owocowe one są.  
-→ Jak smakuje C.F.? Czy jest artystyczne? Zbudowałaś moje zainteresowanie.  
-→ To tylko częste Zakamarki fraza… Znaczy coś absurdalnego.  
-→ Wiem. J.K.
+Ta białowłosa ciągle coś gada, ale będę pisał, jak mi się podoba. I tak mnie dziś szlag trafił, jak się z tymi gnojami starłem.  
+Te wyłupiaste gały… a, przede wszystkim to nie była glina.  
+Mięśnie… na pewno mięśnie, to coś. Takie samo uczucie jak wtedy, gdy rozrywałem jakieś płotki.  
+Wyglądało na to, że te mięśnie przyczepiają się im do rąk i nóg i rządzą się, jakby to było ich własne ciało. Gały tych typów stoją w miejscu, tylko te oczy na rękach tak latają, mówię wam.  
+Dlatego walka szła trochę ciężko. Ruch trzeba przewidzieć po oczach, a jak ma się je na przedramieniu, to trudno się przyzwyczaić. No, ale co z tego, przyjmie się jeden cios, odda trzy i po sprawie.  
+I jeszcze… te stwory chyba mają uczucia. Przy każdym ciosie mięśnie im drżały. Mrużyły oczy… chyba się wkurzały, nie?  
+W każdym razie niezły z nich groch z kapustą.  
+→ G.z.K. Jaki ma smak? Artystyczny? Rozbudza ciekawość.  
+→ To po prostu powiedzonko, które często krąży po Zaułkach… Znaczy tyle co ‘kompletny bezsens’.  
+→ Wiem. Żart.
 
 **Wpis 3**
 
-Normalnie, takie rzeczy odrastają zaraz, jak je zepsujemy, ale te mięsiste grudki nie zdają się w tym zbyt dobre.  
-Niezłomnie biłem wielką grudkę mięśni przyklejoną do ramienia, i zdołałem ją należycie rozcruszyć.  
-To jednak nie powstrzymało go od próby trafienia mnie… Nie zagrażało mi tak bardzo, ale to nie znaczyło, że wcale.  
-No właśnie, myślę, że już nie robił tej rzeczy, gdzie zaczyna się naprawdę dymić i łapie jednego z nas, by go oderwać.  
-Tak, tylko to ma sens — nie można dźgać, gdy ten wielki nóż jest zepsuty.
+Zwykle takie coś, jak się rozwali, to zaraz samo się odbudowuje, ale te kupy mięśni chyba nie.  
+Jak uparcie tłukłem w same ręce, gdzie mięśnie przylepiły się grubą bryłą, to się rozgniotły.  
+No, to nie tak, że po rozwaleniu przestały nimi atakować… ani że nagle przestały być groźne.  
+A, jedna rzecz: ten atak, kiedy wściekły do granic łapie jednego z nas i rozszarpuje, chyba wtedy zniknął.  
+Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc bez tego nie ma jak tego zrobić.
 
 **Części (anatomia):**
 
@@ -1574,39 +1574,39 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Wpis 1**
 
-Nie jestem fanem pisania, ale nie mogę nieposłuszyć rozkazom.  
-Tylko nie przychodź do mnie z narzekaniem. Nie umiem pisać niczego wymyślnego, przyjemnego do czytania.  
-Najpierw... Te szkodniki wyglądają ohydnie.  
-Dziwne gliniaste rzeczy oklejają ich ramiona i nogi... I mają także pizdziaste oczy.  
-Jest też ostra ostrza-rzecz — nie umiałem stwierdzić, czy to wystająca kość, czy wyschła płyta tamtej gliny.  
-Chyba tego używa, by dzigać dookoła, co?  
-O, właśnie. Mamy na naszej stronie gościa-robala, prawda? Wygląda trochę jak jego ramię.  
-Może on ma więcej do powiedzenia.  
-→ …Nie wiem, od czego zacząć. Nie muszę kochać mojego ramienia, ale czy nie myślisz, że porównywanie go do tamtego glinianego potwora to za dużo?  
-→ Masz problem, powiedz mi w twarz.  
-→ Heathcliff. Proszę powstrzymać się od wywoływania burd. Także, wulgaryzmy nie mają miejsca w dziennikach obserwacji.  
-→ Zmuszasz mnie do pisania całego tego chlamu, a nie mogę nawet pisać jakkolwiek chcę? Znajdź kogoś innego, w takim razie.
+Pisanie to męka, ale rozkazu olać nie mogę.  
+Tylko potem nie miejcie do mnie pretensji. Ładnie ani mądrze pisać nie umiem.  
+Najpierw… te gnoje już z wyglądu są obrzydliwe.  
+Na rękach i nogach mają przylepione jakieś dziwne grudy, jakby glinę… a w tym siedzą jeszcze cholerne gały.  
+Jest tam też coś jak ostrze, nie wiem, czy to sterczy kość, czy ta glina tak stwardniała.  
+Pewnie tym dźgają, kłują i tną, co popadnie, nie?  
+A, właśnie. Mamy u siebie robaczego jegomościa, nie? Wygląda podobnie jak jego ręka.  
+Może jak jego zapytacie, to coś więcej wyciągniecie?  
+→ …Sam już nie wiem, od czego zacząć się wściekać. Nie żebym darzył swoją rękę jakimś uczuciem, ale porównywać ją z tą potworną gliną to chyba lekka przesada?  
+→ Masz problem, to przyjdź i powiedz mi to w twarz.  
+→ Heathcliff, proszę nie wszczynać kłótni. I proszę powstrzymać się od wulgaryzmów i przekleństw w dzienniku obserwacji.  
+→ Robię tę nudną robotę na siłę, a nawet pisać nie mogę po swojemu? To niech to robi kto inny.
 
 **Wpis 2**
 
-Białowłosa laseczka ciągle mnie zanudza, ale piszę to po swojemu. Te szkodniki nasrały mi nastrój dość dzisiaj w walce.  
-Te przerażające gałki... Dobrze, te rzeczy nie były naprawdę gliną.  
-Mięśnie... To muszą być mięśnie. Rozdzieranie jednego z nich dało mi to samo uczucie co rozrywanie nieszczęsnego łajdaka.  
-Zdawało się, że te wiązki mięśni przyklejone do kończyn to to, co porusza ciało, działając tak, jakby cała rzecz należała do nich. Oczy na twarzy nigdy nie mrugnęły, tylko te na ramionach.  
-Utrudniło to trochę walkę z nimi. Mam odgadywać, gdzie pójdzie następnie na podstawie tego, gdzie patrzy, ale ta oka-rzecz ciągle mnie zrzucała. Cóż, nie przeszkadza mi zbyt wiele przyjąć cios, jeśli mogę w odpowiedzi skuć ich trzy razy.  
-Jeszcze jedna rzecz… Te rzeczy wyglądały, jakby miały uczucia. Ich mięśnie drżały za każdym razem, gdy trafiałem. Przymykały też oczy… Jakby się gniewały.  
-Jakieś ciapowate ciasto owocowe one są.  
-→ Jak smakuje C.F.? Czy jest artystyczne? Zbudowałaś moje zainteresowanie.  
-→ To tylko częste Zakamarki fraza… Znaczy coś absurdalnego.  
-→ Wiem. J.K.
+Ta białowłosa ciągle coś gada, ale będę pisał, jak mi się podoba. I tak mnie dziś szlag trafił, jak się z tymi gnojami starłem.  
+Te wyłupiaste gały… a, przede wszystkim to nie była glina.  
+Mięśnie… na pewno mięśnie, to coś. Takie samo uczucie jak wtedy, gdy rozrywałem jakieś płotki.  
+Wyglądało na to, że te mięśnie przyczepiają się im do rąk i nóg i rządzą się, jakby to było ich własne ciało. Gały tych typów stoją w miejscu, tylko te oczy na rękach tak latają, mówię wam.  
+Dlatego walka szła trochę ciężko. Ruch trzeba przewidzieć po oczach, a jak ma się je na przedramieniu, to trudno się przyzwyczaić. No, ale co z tego, przyjmie się jeden cios, odda trzy i po sprawie.  
+I jeszcze… te stwory chyba mają uczucia. Przy każdym ciosie mięśnie im drżały. Mrużyły oczy… chyba się wkurzały, nie?  
+W każdym razie niezły z nich groch z kapustą.  
+→ G.z.K. Jaki ma smak? Artystyczny? Rozbudza ciekawość.  
+→ To po prostu powiedzonko, które często krąży po Zaułkach… Znaczy tyle co ‘kompletny bezsens’.  
+→ Wiem. Żart.
 
 **Wpis 3**
 
-Normalnie, takie rzeczy odrastają zaraz, jak je zepsujemy, ale te mięsiste grudki nie zdają się w tym zbyt dobre.  
-Niezłomnie biłem wielką grudkę mięśni przyklejoną do ramienia, i zdołałem ją należycie rozcruszyć.  
-To jednak nie powstrzymało go od próby trafienia mnie… Nie zagrażało mi tak bardzo, ale to nie znaczyło, że wcale.  
-No właśnie, myślę, że już nie robił tej rzeczy, gdzie zaczyna się naprawdę dymić i łapie jednego z nas, by go oderwać.  
-Tak, tylko to ma sens — nie można dźgać, gdy ten wielki nóż jest zepsuty.
+Zwykle takie coś, jak się rozwali, to zaraz samo się odbudowuje, ale te kupy mięśni chyba nie.  
+Jak uparcie tłukłem w same ręce, gdzie mięśnie przylepiły się grubą bryłą, to się rozgniotły.  
+No, to nie tak, że po rozwaleniu przestały nimi atakować… ani że nagle przestały być groźne.  
+A, jedna rzecz: ten atak, kiedy wściekły do granic łapie jednego z nas i rozszarpuje, chyba wtedy zniknął.  
+Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc bez tego nie ma jak tego zrobić.
 
 **Części (anatomia):**
 
@@ -1687,36 +1687,36 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — de
 
 **Wpis 1**
 
-Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:  
-To wygląda przerażająco.  
-Z daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.  
-Wiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.  
-Jego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.  
-No właśnie; to była bestia.  
-→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!  
-→ Nie, nie znajdziecie takich rzeczy.  
-→ No nieźle… To po co użyłeś takiego opisu?  
-→ Były gorsze rzeczy.
+Są rzeczy znacznie bardziej odrażające i straszniejsze od niego, ale jedno muszę jasno zaznaczyć.  
+To coś wygląda okropnie.  
+Z daleka można je wziąć za zwykłe zwierzę, ale im bliżej, tym bliżej obrzydzenia. Zupełnie jak to, co się włóczy po Peryferiach.  
+Nie wiem, czy to wiązki włókien mięśniowych wylazły na zewnątrz, ale sterczą mu na całym ciele jak zwierzęca sierść, a żebra, wywinięte na drugą stronę, przebiły się przez skórę, tak że całe plecy wyglądają na rozsadzone.  
+Ręce… nie, raczej powinnam powiedzieć: nogi. Te cztery nogi bez wątpienia są ludzkie, ale nie poruszały się jak ludzkie.  
+Tak, właśnie. To było jak zwierzę.  
+→ Azaliż na Peryferiach naprawdę żyją takie stwory?!  
+→ Takich nie ma.  
+→ Ejże… Czemuż więc tak napisałaś?  
+→ Bo były gorsze.
 
 **Wpis 2**
 
-Te rzeczy są zbyt szybkie. Ich szybkość reakcji jest wyraźnie powyżej przeciętnego poziomu ludzkiego.  
-Mają też spryt. Zamiast rzucać się lekkomyślnie...  
-Stosują taktykę uderzania w najsłabszy cel w tylnych szeregach, po czym szybko uciekając.  
-Tak było także w naszym ostatnim starciu z nimi; gdy nakazałeś ciężko rannemu Grzesznikowi cofnąć się i walczyć, te rzeczy rzuciły się na nich, by rozdrapać tętnicę, i uciekły jak wiatr, jakby rozumiały, co znaczyło twoje rozkazanie.  
-Nie jestem pewien, jak zareagowały tak na jakieś tykające dźwięki... O, chyba możliwe, że Distorted słyszą to inaczej.
+Te stwory są za szybkie. To nie jest czas reakcji zwykłego człowieka.  
+Do tego są przebiegłe. Nie atakują na oślep wszystkiego, co zobaczą…  
+Potrafią wziąć na cel tego, kto wydaje się najsłabszy, czyli tylne szeregi, i błyskawicznie uciec.  
+Tak było w ostatniej walce. Kierownik kazał Grzesznikowi, który oberwał zbyt mocno, wycofać się i walczyć z tyłu, a one, jakby zrozumiały te słowa, rozorały mu tętnicę i uciekły jak wiatr.  
+Przecież nawet gdyby coś usłyszały, to i tak tylko tykanie… Ach, może Zniekształceni reagują na nie inaczej.
 
 **Wpis 3**
 
-Nawet jeśli rzucą się na nas tłumem, powinniśmy reagować opanowanie, po jednym naraz.  
-Po drodze może umrzeć Grzesznik czy dwóch, ale... To konieczna ofiara. Przynajmniej możemy się odradzać.  
-Pamiętam, że ostatnio gdy próbowałeś zmierzyć się z nimi wszystkimi naraz i wszyscy pomarli, nie miałeś łatwo. To jakby stawały się silniejsze, im częściej są atakowane.  
-Ah, skoro zaczęłam o mojej śmierci...  
-Przypomina mi to moment, gdy te rzeczy żuły moje jelita.  
-Chyba umarłam, zanim zdążyłam poczuć ból, ale jakoś... Czułam, jakbym spadała do bezdennego dołu ognia.  
-Nie było gorąco ani parząco, po prostu...  
-Bycie z ogniem zdawało się jakoś naturalne.  
-Chyba dobrze, że odradzono mnie, nim zaznałam więcej tego. Podziękowania idą do Kierownika.
+Nawet jeśli rzucą się stadem, chyba trzeba spokojnie zajmować się nimi po jednym.  
+Grzesznicy mogą przy tym zginąć, ale… trudno. Dobre i to, że można wrócić do życia.  
+Ostatnio atakowaliśmy wszystkie po równo i zginęliśmy co do jednego, więc Kierownik miał chyba sporo kłopotu. Zdaje się, że te stwory mają jakąś moc, przez którą im więcej obrywają, tym są silniejsze.  
+A, skoro wspomniałam o umieraniu, coś mi się przypomniało…  
+Ta chwila, kiedy te stwory wyszarpały mi brzuch razem z wnętrznościami i połknęły.  
+Chyba umarłam, zanim zdążyłam poczuć ból, ale miałam wrażenie, jakbym… spadała w bezdenną otchłań ognia.  
+Nie było przy tym gorąco ani boleśnie…  
+Raczej czułam, że bycie z ogniem to coś zupełnie naturalnego. Chyba tak to było.  
+Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej. Korzystając z okazji: dziękuję, Kierowniku.
 
 **Części (anatomia):**
 
@@ -1961,36 +1961,36 @@ Jesteśmy w gorszym położeniu, ale trzeba walczyć dalej.
 
 **Wpis 1**
 
-Na zewnątrz jest o wiele bardziej przerażających i strasznych rzeczy, ale muszę to wyjaśnić:  
-To wygląda przerażająco.  
-Z daleka może wyglądać jak dzikie zwierzę, ale im bliżej, tym ciekawość zmienia się w wstręt, jak uczucie od istot błąkających się po Peryferiach.  
-Wiązki włókien mięśniowych wystawały z jego skóry, pokrywając ciało jak płaszcz futra. I jego żebra zdają się być odwrócone do góry nogami i przebiły plecy.  
-Jego ramiona— czy raczej nogi— zdecydowanie miały wygląd ludzkich kończyn, ale ich ruch nie był.  
-No właśnie; to była bestia.  
-→ Czy mówisz prawdę, gdy powiadasz, że takie istoty zamieszkują Peryferie?!  
-→ Nie, nie znajdziecie takich rzeczy.  
-→ No nieźle… To po co użyłeś takiego opisu?  
-→ Były gorsze rzeczy.
+Są rzeczy znacznie bardziej odrażające i straszniejsze od niego, ale jedno muszę jasno zaznaczyć.  
+To coś wygląda okropnie.  
+Z daleka można je wziąć za zwykłe zwierzę, ale im bliżej, tym bliżej obrzydzenia. Zupełnie jak to, co się włóczy po Peryferiach.  
+Nie wiem, czy to wiązki włókien mięśniowych wylazły na zewnątrz, ale sterczą mu na całym ciele jak zwierzęca sierść, a żebra, wywinięte na drugą stronę, przebiły się przez skórę, tak że całe plecy wyglądają na rozsadzone.  
+Ręce… nie, raczej powinnam powiedzieć: nogi. Te cztery nogi bez wątpienia są ludzkie, ale nie poruszały się jak ludzkie.  
+Tak, właśnie. To było jak zwierzę.  
+→ Azaliż na Peryferiach naprawdę żyją takie stwory?!  
+→ Takich nie ma.  
+→ Ejże… Czemuż więc tak napisałaś?  
+→ Bo były gorsze.
 
 **Wpis 2**
 
-Te rzeczy są zbyt szybkie. Ich szybkość reakcji jest wyraźnie powyżej przeciętnego poziomu ludzkiego.  
-Mają też spryt. Zamiast rzucać się lekkomyślnie...  
-Stosują taktykę uderzania w najsłabszy cel w tylnych szeregach, po czym szybko uciekając.  
-Tak było także w naszym ostatnim starciu z nimi; gdy nakazałeś ciężko rannemu Grzesznikowi cofnąć się i walczyć, te rzeczy rzuciły się na nich, by rozdrapać tętnicę, i uciekły jak wiatr, jakby rozumiały, co znaczyło twoje rozkazanie.  
-Nie jestem pewien, jak zareagowały tak na jakieś tykające dźwięki... O, chyba możliwe, że Distorted słyszą to inaczej.
+Te stwory są za szybkie. To nie jest czas reakcji zwykłego człowieka.  
+Do tego są przebiegłe. Nie atakują na oślep wszystkiego, co zobaczą…  
+Potrafią wziąć na cel tego, kto wydaje się najsłabszy, czyli tylne szeregi, i błyskawicznie uciec.  
+Tak było w ostatniej walce. Kierownik kazał Grzesznikowi, który oberwał zbyt mocno, wycofać się i walczyć z tyłu, a one, jakby zrozumiały te słowa, rozorały mu tętnicę i uciekły jak wiatr.  
+Przecież nawet gdyby coś usłyszały, to i tak tylko tykanie… Ach, może Zniekształceni reagują na nie inaczej.
 
 **Wpis 3**
 
-Nawet jeśli rzucą się na nas tłumem, powinniśmy reagować opanowanie, po jednym naraz.  
-Po drodze może umrzeć Grzesznik czy dwóch, ale... To konieczna ofiara. Przynajmniej możemy się odradzać.  
-Pamiętam, że ostatnio gdy próbowałeś zmierzyć się z nimi wszystkimi naraz i wszyscy pomarli, nie miałeś łatwo. To jakby stawały się silniejsze, im częściej są atakowane.  
-Ah, skoro zaczęłam o mojej śmierci...  
-Przypomina mi to moment, gdy te rzeczy żuły moje jelita.  
-Chyba umarłam, zanim zdążyłam poczuć ból, ale jakoś... Czułam, jakbym spadała do bezdennego dołu ognia.  
-Nie było gorąco ani parząco, po prostu...  
-Bycie z ogniem zdawało się jakoś naturalne.  
-Chyba dobrze, że odradzono mnie, nim zaznałam więcej tego. Podziękowania idą do Kierownika.
+Nawet jeśli rzucą się stadem, chyba trzeba spokojnie zajmować się nimi po jednym.  
+Grzesznicy mogą przy tym zginąć, ale… trudno. Dobre i to, że można wrócić do życia.  
+Ostatnio atakowaliśmy wszystkie po równo i zginęliśmy co do jednego, więc Kierownik miał chyba sporo kłopotu. Zdaje się, że te stwory mają jakąś moc, przez którą im więcej obrywają, tym są silniejsze.  
+A, skoro wspomniałam o umieraniu, coś mi się przypomniało…  
+Ta chwila, kiedy te stwory wyszarpały mi brzuch razem z wnętrznościami i połknęły.  
+Chyba umarłam, zanim zdążyłam poczuć ból, ale miałam wrażenie, jakbym… spadała w bezdenną otchłań ognia.  
+Nie było przy tym gorąco ani boleśnie…  
+Raczej czułam, że bycie z ogniem to coś zupełnie naturalnego. Chyba tak to było.  
+Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej. Korzystając z okazji: dziękuję, Kierowniku.
 
 **Części (anatomia):**
 
@@ -2310,40 +2310,40 @@ Trzeba ruszyć inną, choć tam czekają Inkwizytorzy.
 
 **Wpis 1**
 
-Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?  
-Nienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.  
-Nie ty jednak, Gregu, kochanie~  
-Tak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.  
-Umm... Najpierw, węży jest mnóstwo.  
-Ma te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?  
-I to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.  
-Czy cały kostium nie jest wypełniony wężami?  
-Ała, chcę wyłupić oczy na ten obraz umysłu!
+Fuj, serio… Każą mi obserwować coś takiego?  
+Nie znoszę takich rzeczy~ Gady, owady i te sprawy… Brr, nie cierpię.  
+A, to nie o tobie, Greg~  
+W każdym razie trzeba z tym walczyć, więc w ogóle nie patrzeć się nie da, i coś tam poobserwowałam.  
+Eee… po pierwsze, węży jest więcej niż jeden.  
+Najpierw te ręce, zamienione w wężyska… Fuj, chyba zamiast palców co chwilę wysuwały języki.  
+I to nie wszystko. Spod zbroi też wypełzają małe węże, po kilka naraz.  
+Czy przypadkiem w środku nie ma samych węży?  
+Aaa~ Na samą myśl mi niedobrze!
 
 **Wpis 2**
 
-To nie może być prawdziwe, to musi być jakiś żart!!  
-Możecie uwierzyć? Tamten wąż za ramię złapał mnie!  
-Pah... Po prostu nie mogę ochłonąć.  
-To ramię... Znaczy, ogromny wąż nagle się rozciągnął i owinął mnie wokoło.  
-Gdy ta zimna i śliska rzecz mnie dotknęła...  
-Nawet nie obchodziło mnie, że mam umrzeć, byłem tak obrzydzona, by to nawet pomyśleć!  
-Dusiłam się, duszona przez te rzeczy, i wtedy...  
-Blegh, wszystkie małe węże zwisające z ciała ruszyły na mnie!  
-Wszystkie te ugryzienia i żądła i rozdarcia... Ugh, co za bałagan to było.  
-Nie pamiętam, kiedy umarłam ani kiedy wróciłam...  
-Ale nigdy nie wyrzucę tego obrazu z głowy do końca życia...  
-Dante, kochany, czy możesz mi pozwolić stać z tyłu następnym razem, gdy z nimi walczymy~?  
-→ Choć jestem pewien, że nie muszę ci przypominać, Dante, powinieneś być selektywny wobec zatwierdzania próśb Grzeszników.  
-→ Czy nie doceniasz umiejętności naszego Kierownika? Jeżeli zażyczy sobie, byś przemieścił się w inne miejsce, uczynisz tak — na przedzie czy z tyłu. Rozumiesz?
+Obłęd, normalnie obłęd!!  
+Ta ręka-wężysko mnie złapała, rozumiesz?  
+Haa… Nie mogę się uspokoić.  
+Ta ręka… nie, to wężysko nagle się wyciągnęło i owinęło mnie dookoła.  
+Takie obrzydliwie zimne i lekko lepkie…  
+Normalnie powinnam pomyśleć: ‘No, to już po mnie’, ale to było tak obrzydliwe, że nawet o tym nie pomyślałam!  
+Ściskały mnie tak, że ledwie mogłam oddychać…  
+Bleee, a tu nagle wszystkie małe węże, które wyłaziły mu z ciała, rzuciły się na mnie!  
+Gryzły, kłuły, szarpały… Brr, istna jatka.  
+Nie pamiętam nawet, kiedy umarłam i kiedy się obudziłam, ale…  
+Tego jednego chyba nigdy nie zapomnę…  
+Dante, jak będziemy z nimi walczyć, to postaw mnie gdzieś z tyłu, dobra?~  
+→ Dante, zakładam, że to oczywiście nie wchodzi w grę, ale prośby Grzeszników należy rozpatrywać wybiórczo.  
+→ Lekceważysz umiejętności Kierownika? Jeśli Kierownik tego potrzebuje, to czy postawi cię z przodu, czy z tyłu, masz się ruszać bez szemrania. Zrozumiano?
 
 **Wpis 3**
 
-Te węże... Wcale nie umierają.  
-Przysięgnąłbym, że skończyliśmy z nią, ale wciąż stała, wykładając język.  
-Czy to jakaś ostatnia szarża albo co... No, przecież trzeba być żywym, by wykazać taką wytrzymałość, nie?  
-Jak martwe rzeczy w ogóle mogą trzymać grunt i walczyć do ich „ostatku”?  
-Tak mnie to gniotło, że nie mogę. Może byłyby znośne, gdyby nie były wężami!
+Te stwory… one nawet nie umierają.  
+Byłam pewna, że ukręciłam mu dech, a on dalej stał i wysuwał język.  
+Może to takie ostatnie podrygi… ale podrygi to chyba coś, co robi ktoś, kto jeszcze dycha, nie?  
+Na jakiej zasadzie coś martwego szaleje do samego końca?  
+Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 **Części (anatomia):**
 
@@ -2682,40 +2682,40 @@ W końcu Grzesznik musi porzucić rozmowę i wrócić.
 
 **Wpis 1**
 
-Bleh, ty się żartujesz... Czemu muszę obserwować tę rzecz i pisać dziennik?  
-Nienawidzę takich rzeczy~ Gady, owady i wszystkie takie stwory... Nie mogę ich znieść.  
-Nie ty jednak, Gregu, kochanie~  
-Tak czy inaczej, i tak musimy z tym walczyć, więc zrobiłam swoją część patrzenia.  
-Umm... Najpierw, węży jest mnóstwo.  
-Ma te ogromne węże zamiast ramion, i... Bwegh, wciąż wykładały języki. Czy to te „palce”?  
-I to nie wszystko. Mniejsze węże wykładały głowy z pancerza, także.  
-Czy cały kostium nie jest wypełniony wężami?  
-Ała, chcę wyłupić oczy na ten obraz umysłu!
+Fuj, serio… Każą mi obserwować coś takiego?  
+Nie znoszę takich rzeczy~ Gady, owady i te sprawy… Brr, nie cierpię.  
+A, to nie o tobie, Greg~  
+W każdym razie trzeba z tym walczyć, więc w ogóle nie patrzeć się nie da, i coś tam poobserwowałam.  
+Eee… po pierwsze, węży jest więcej niż jeden.  
+Najpierw te ręce, zamienione w wężyska… Fuj, chyba zamiast palców co chwilę wysuwały języki.  
+I to nie wszystko. Spod zbroi też wypełzają małe węże, po kilka naraz.  
+Czy przypadkiem w środku nie ma samych węży?  
+Aaa~ Na samą myśl mi niedobrze!
 
 **Wpis 2**
 
-To nie może być prawdziwe, to musi być jakiś żart!!  
-Możecie uwierzyć? Tamten wąż za ramię złapał mnie!  
-Pah... Po prostu nie mogę ochłonąć.  
-To ramię... Znaczy, ogromny wąż nagle się rozciągnął i owinął mnie wokoło.  
-Gdy ta zimna i śliska rzecz mnie dotknęła...  
-Nawet nie obchodziło mnie, że mam umrzeć, byłem tak obrzydzona, by to nawet pomyśleć!  
-Dusiłam się, duszona przez te rzeczy, i wtedy...  
-Blegh, wszystkie małe węże zwisające z ciała ruszyły na mnie!  
-Wszystkie te ugryzienia i żądła i rozdarcia... Ugh, co za bałagan to było.  
-Nie pamiętam, kiedy umarłam ani kiedy wróciłam...  
-Ale nigdy nie wyrzucę tego obrazu z głowy do końca życia...  
-Dante, kochany, czy możesz mi pozwolić stać z tyłu następnym razem, gdy z nimi walczymy~?  
-→ Choć jestem pewien, że nie muszę ci przypominać, Dante, powinieneś być selektywny wobec zatwierdzania próśb Grzeszników.  
-→ Czy nie doceniasz umiejętności naszego Kierownika? Jeżeli zażyczy sobie, byś przemieścił się w inne miejsce, uczynisz tak — na przedzie czy z tyłu. Rozumiesz?
+Obłęd, normalnie obłęd!!  
+Ta ręka-wężysko mnie złapała, rozumiesz?  
+Haa… Nie mogę się uspokoić.  
+Ta ręka… nie, to wężysko nagle się wyciągnęło i owinęło mnie dookoła.  
+Takie obrzydliwie zimne i lekko lepkie…  
+Normalnie powinnam pomyśleć: ‘No, to już po mnie’, ale to było tak obrzydliwe, że nawet o tym nie pomyślałam!  
+Ściskały mnie tak, że ledwie mogłam oddychać…  
+Bleee, a tu nagle wszystkie małe węże, które wyłaziły mu z ciała, rzuciły się na mnie!  
+Gryzły, kłuły, szarpały… Brr, istna jatka.  
+Nie pamiętam nawet, kiedy umarłam i kiedy się obudziłam, ale…  
+Tego jednego chyba nigdy nie zapomnę…  
+Dante, jak będziemy z nimi walczyć, to postaw mnie gdzieś z tyłu, dobra?~  
+→ Dante, zakładam, że to oczywiście nie wchodzi w grę, ale prośby Grzeszników należy rozpatrywać wybiórczo.  
+→ Lekceważysz umiejętności Kierownika? Jeśli Kierownik tego potrzebuje, to czy postawi cię z przodu, czy z tyłu, masz się ruszać bez szemrania. Zrozumiano?
 
 **Wpis 3**
 
-Te węże... Wcale nie umierają.  
-Przysięgnąłbym, że skończyliśmy z nią, ale wciąż stała, wykładając język.  
-Czy to jakaś ostatnia szarża albo co... No, przecież trzeba być żywym, by wykazać taką wytrzymałość, nie?  
-Jak martwe rzeczy w ogóle mogą trzymać grunt i walczyć do ich „ostatku”?  
-Tak mnie to gniotło, że nie mogę. Może byłyby znośne, gdyby nie były wężami!
+Te stwory… one nawet nie umierają.  
+Byłam pewna, że ukręciłam mu dech, a on dalej stał i wysuwał język.  
+Może to takie ostatnie podrygi… ale podrygi to chyba coś, co robi ktoś, kto jeszcze dycha, nie?  
+Na jakiej zasadzie coś martwego szaleje do samego końca?  
+Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 **Części (anatomia):**
 
@@ -2863,42 +2863,42 @@ przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych
 
 **Wpis 1**
 
-Naprawdę nie mam ochoty pisać dzienników...  
-Ale będę... jeśli muszę.  
-Nie walczyłam wcześniej z Kromer ani nie widziałam, jak walczą wojska N Corp... Ale z tego, co widziałam, pewnie umie posługiwać się mieczem. Zawsze nosiła jeden przy sobie.  
-Jeśli chodzi o jej wygląd... Nie różni się za bardzo od tego, co pamiętam, poza tym, że trochę wyższa...  
-I, ten dezorientujący śmiech...  
-Unnh, czy mogę się tu zatrzymać?  
-→ Nic z tego nie pomaga.
+Nie mam za bardzo ochoty o tym pisać…  
+Ale jeśli muszę… to napiszę.  
+Nigdy nie walczyłem z Kromer i nie wiem dobrze, jak walczy N Corp., ale… chyba ćwiczyła szermierkę. Zawsze nosiła przy sobie miecz.  
+Wygląd… niewiele się zmienił od tamtej pory, tylko trochę urosła…  
+I ten śmiech, od którego kręci się w głowie…  
+Uch, czy mogę na tym skończyć?  
+→ Nic przydatnego.
 
 **Wpis 2**
 
-Ten drań, ona zabija naszych Grzeszników!  
-Zamordowała wszystkich w tylnych szeregach...  
-Wydmuchując ten głupi gwizdek... Przybyła także do mnie...  
-Nie mogłem nic zrobić... Słysząc ten dźwięk, moje ciało sztywnieje...  
-Mogłem tylko patrzeć, jak Kromer wycina pozostałych...  
-Tak pragnąłem rozcruszyć jej czaszkę... Ale nie mogłem poruszyć ani mięśnia.  
-Co mam robić... Czy możesz mi powiedzieć, kierowniku?
+Ta suka jednak zabija naszych Grzeszników!  
+To przeklęte coś wymordowało wszystkich, którzy byli z tyłu…  
+Bez przerwy pogwizdując tym swoim parszywym gwizdem… podeszła i do mnie…  
+Nie mogłem nic zrobić… Wystarczy, że usłyszę ten dźwięk, a całe ciało mi sztywnieje…  
+Musiałem patrzeć, jak inni padają od ostrza Kromer…  
+Chciałem od razu roztrzaskać jej łeb… ale nie mogłem się nawet ruszyć.  
+Co ja mam robić… Kierowniku?
 
 **Wpis 3**
 
-Ja...  
-Ja, wciąż boję się Kromer.  
-Patrzenie na jej twarz sprawia, że czuję drgnięcie mięśni twarzy, a jej ostrze daje mi ciarki.  
-Jej szalone oczy przypominają mi tragedię w Boże Narodzenie, a jej dziwaczny uśmiech z uniesionym jednym końcem wciąż sprawia, że moje oczy drżą.  
-Ale...  
-Ale teraz jest okej.  
-Teraz mogę stanąć dumnie naprzeciw jej gwizdów.  
-Rzeczy, które ona narobiła, są zbyt plugawe, bym mógł stać z boku, i byłbym zbyt hańbiący, by patrzeć na Grzeszników, których zabiła, gdybym pozwolił tej piezorze odejść.  
-Dużo się zmieniłem od tamtego czasu.  
-Doświadczyłem wielu śmierci i zadałem wiele życia.  
-Ja też, teraz mogę oszaleć tak samo.  
+Ja…  
+Ja wciąż boję się Kromer.  
+Kiedy widzę jej twarz, czuję, jak drgają mi mięśnie twarzy, a na widok jej miecza krew ścina mi się w żyłach.  
+Ten obłąkany wzrok przypomina mi tragedię z Bożego Narodzenia, a kiedy pomyślę o jej dziwnie uniesionym z jednej strony kąciku ust, wciąż czuję, jak drżą mi źrenice.  
+Ale…  
+Ale teraz już jest dobrze.  
+Teraz, nawet gdy usłyszę ten gwizd, mogę śmiało stawić jej czoło.  
+Bo to, czego ta suka się dopuściła, jest zbyt ohydne, a wobec naszych Grzeszników, którzy zginęli z jej ręki, czuję wstyd.  
+Bardzo się zmieniłem od tamtego czasu.  
+Doświadczyłem już niezliczonych śmierci i niejedną śmierć sam zadałem.  
+Teraz ja też potrafię oszaleć tak samo jak ona.  
 Dlatego na pewno…  
-Wbiję pal w jej pierś, raz za razem.  
-→ Masz dobre nastawienie. Podoba mi się to.  
-→ Choć gotowość do walki jest godna podziwu, ten dziennik jest do obserwacji, a nie dekretów twojej determinacji.  
-→ Przepraszam… Następnym razem zrobię to właściwie.
+Ile razy będzie trzeba, wbiję tej suce kołek w pierś.  
+→ Dobre nastawienie, co? Podoba mi się.  
+→ Wysokie morale to dobra rzecz, ale zamiast własnych postanowień lepiej byłoby zapisać wyniki obserwacji.  
+→ Przepraszam… Następnym razem tak zrobię.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

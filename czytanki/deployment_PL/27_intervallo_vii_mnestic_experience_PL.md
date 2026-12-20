@@ -33,25 +33,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+- Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
 
-- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+- Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
 
-- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+- Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
 
-- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+- Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
 
-- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+- U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
 
-- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+- Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
 
-- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+- Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
 
-- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+- Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
 
-- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+- Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
 
-- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
+- Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
 
@@ -126,25 +126,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+- Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
 
-- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+- Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
 
-- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+- Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
 
-- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+- Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
 
-- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+- U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
 
-- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+- Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
 
-- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+- Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
 
-- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+- Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
 
-- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+- Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
 
-- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
+- Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
 
@@ -378,25 +378,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+- Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
 
-- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+- Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
 
-- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+- Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
 
-- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+- Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
 
-- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+- U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
 
-- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+- Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
 
-- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+- Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
 
-- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+- Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
 
-- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+- Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
 
-- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
+- Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
 
@@ -666,25 +666,25 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Wpis 1**
 
-- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+- Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
 
-- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+- Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
 
-- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+- Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
 
-- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+- Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
 
-- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+- U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
 
-- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+- Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
 
-- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+- Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
 
-- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+- Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
 
-- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+- Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
 
-- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
+- Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
 
@@ -1503,25 +1503,25 @@ Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 
 **Wpis 1**
 
-- Ze względu na oczekiwane trudności w nagraniu logu głosowego wynikające z poziomu hałasu w okolicznym obszarze, i o ile względne milczenie sytuacyjnego stanu nagłego na to pozwala, ten log obserwacji zostanie zapisany ręcznie.
+- Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
 
-- Za błyskiem podążają anomalne przekształcenia wybranych istot albo otoczenia.
+- Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
 
-- Za błyskiem zawsze podąża głośny szum. Szum jest kompozycyjną syntezą rozmaitych odgłosów powszechnie kojarzonych ze sprzętem fotograficznym: szelest nawijania filmu, przenikliwy jęk elektryczności ładującej komponent błysku i tym podobne.
+- Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
 
-- Przekształcone istoty powszechnie przejawiają anomalie podobne do scrapbookowej kolaży z różnych materiałów drukowanych, jak gazety czy magazyny. U ludzi te anomalie były najczęściej obserwowane na twarzy.
+- Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
 
-- Po pewnym punkcie większość przekształconych istot zaczęła przejawiać elementy identyfikacyjne związane z Dystryktem 19, a gdy postęp przekształcenia wywołanego Zniekształceniem został zatrzymany, wróciły do członków Personelu Zespołu Pinframe w Służbie des Clous N Corp.
+- U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
 
-- Nie zdaje się, by jej głównym trybem oddziaływania było rodzenie pod-istot albo przyzywanie ich złudzeń, lecz „nakładanie” pewnych wyglądów na istoty już w okolicy obecne.
+- Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
 
-- Zaobserwowano zauważalne podniesienie zdolności bojowych istot nałożonych. Dokładna przyczyna nieznana.
+- Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
 
-- Obecna robocza teoria skonstruowana przez Zespół Śledczych Rozumowań Na Miejscu LCD zakłada wysoki stopień prawdopodobieństwa, że jest to „Zniekształcenie typu miejsca”.
+- Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
 
-- Podążając za tym rozumowaniem, można dowieść, że ten przypadek nie da się rozwiązać prostym pokonaniem przekształconych istot.
+- Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
 
-- Dalszych odkryć poczynić nie zamierza. Ten log obserwacji jest zakończony.
+- Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
 

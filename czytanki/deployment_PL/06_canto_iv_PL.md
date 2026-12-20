@@ -224,24 +224,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
--Zbudowana z płyt stalowych z sinego rdzy i znaków pozostawionych przez ciepło.  
--Jej wygląd przypomina zwierzę powszechnie nazywane bykiem.  
--Chociaż analiza nie jest precyzyjna, właściwości materiału sugerują stop miedzi i cynku.  
--Ma inny komponent niż płyty stalowe; zdaje się być w nim humanoidalne istnienie.  
--Drony K Corp krążą wokół niej. Zdają się od czasu do czasu filmować Grzeszników.  
--Chociaż przyczyna lub zasada jest niejasna, jest rzucana w stan poruszenia. Ponieważ oczekiwano, że uczyni walkę dla nas mniej korzystną w miarę postępu, zasugerowałem kierownika, by drony zostały zniszczone najpierw.  
--Istnienie wewnątrz nieustannie miało wyraz twarzy, jaki czyni się w bólu.  
--Jego ruch zdąża być chaotyczny i nagły, możliwe z powodu bólu spowodowanego przez ciepło.  
--Jego ciało uznaje się za mające intensywne ciepło. Zawsze, gdy Grzesznik był atakowany przez nią, kauzalgią i oparzenia mogły być zaobserwowane.  
--Chmury gazu uznane za oddechy lub parę były obserwowane w pobliżu jej głowy.  
--Czasami unosiła ciało, by przydusić Grzesznika swoją wagą. I innym razem z głowy... humanoidalne istnienie wynurzało się do ataku. Jej zawracające głowę krzyk pozostawił trwałe wrażenie.  
--Gdy Grzesznik był atakowany przez humanoidalne istnienie, przejawiał poważną depresję. Ucisk psychiczny prawdopodobnie sprawiał, że był unieruchomiony lub stawał się niechętny w walce. Oczekuje się, że ten efekt jest tymczasowy.  
--Martwiąc się, że może to sprawić Grzeszników niezdolnymi do dalszego udziału w walce, kierownik rozkazał priorytetowo wyłączyć jej głowę. Uznano to za skuteczne podejście. Humanoidalne istnienie nie mogło być już dłużej obserwowane w walce po rozwiązaniu tego.  
--Brak dalszych odkryć do poczynienia; dziennik obserwacji zamknięto.
+- Składa się z blach, na których widać sinawą rdzę i nalotowe wzory jak po rozżarzeniu.  
+- Wydaje się wzorowany na zwierzęciu powszechnie zwanym bykiem.  
+- Nie jest to dokładny wynik pomiaru, ale sądząc po właściwościach, materiał wydaje się stopem miedzi i cynku.  
+- Obiekt nie składa się wyłącznie z blach. Zaobserwowano, że wewnątrz znajduje się coś o postaci przypuszczalnie ludzkiej.  
+- Wokół obiektu latają drony K Corp. Wydaje się, że raz po raz fotografują Grzeszników.  
+- Trudno ustalić przyczynę czy mechanizm, ale przy każdym zdjęciu obiekt się pobudza. Im dłużej to trwa, tym trudniej prowadzić walkę, dlatego zawczasu poprosiłem Kierownika o zniszczenie dronów.  
+- To, co jest w środku, przez cały czas miało wyraz twarzy, jaki zwykle przybiera się, czując ból.  
+- Jakby cierpiał od żaru, porusza się nierówno i często gwałtownie.  
+- Uznaję, że sam korpus jest silnie rozgrzany. Zaobserwowałem, że ilekroć obiekt atakował Grzesznika, ten doznawał piekącego bólu i oparzeń.  
+- W okolicy głowy zaobserwowałem nieco gazu, przypuszczalnie oddechu lub pary.  
+- Stwierdziłem, że obiekt staje dęba i przygniata Grzesznika albo że to, co siedzi w głowie… przypuszczalnie człowiek, wyskakuje i atakuje. W pamięci utkwił mi przyprawiający o zawrót głowy krzyk.  
+- Grzesznik zaatakowany przez to, co przypuszczalnie jest człowiekiem, okazywał niekiedy głębokie przygnębienie. Być może cios psychiczny był silny, bo przez chwilę nie mógł się ruszyć albo stawał się w walce bierny. Przypuszczam, że zjawisko to jest przejściowe.  
+- Obawiając się, że Grzesznicy wypadną z walki, Kierownik rozkazał w pierwszej kolejności wyeliminować głowę. Uznaję tę metodę za skuteczną. Potem tego, co przypuszczalnie jest człowiekiem, nie dało się już w walce zaobserwować.  
+- Wygląda na to, że nic więcej się nie dowiem, więc na tym kończę dziennik obserwacji.
 
-→ Aah… Cierpiała przez tak długi czas… Niezdolna nic poradzić z szalejącym pragnieniem, ciało nieskończenie parzące i żarzące…
+→ Ach… ono naprawdę bardzo długo cierpiało… Nie mogło nic poradzić na palące pragnienie, a jego ciało bez końca się piekło, skręcało…
 
-→ Ej, dzieciak wciąż niespokojny.
+→ Ej, nadal nie może się otrząsnąć.
 
 → Faust się tym zajmie.
 
@@ -1594,39 +1594,41 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Wpis 1**
 
-[Akapit poniżej to „szczegółowy opis” odnaleziony w dokumencie pozostawionym w obiekcie oddziału L Corp. położonym w Nest K.]  
-...Parasol, który mógł niegdyś służyć do zatrzymania deszczu. Teraz jest zbyt stary i zużyty, by należycie pełnić tę rolę.  
-Ten parasol musiał być współczuciem dla porzuconego kogoś. Lecz dla kogoś mógł wydawać się pusty.
+[Poniżej załączam ‘Szczegółowy opis’, jeden z dokumentów znalezionych w porzuconej filii dawnej L Corp. na terenie K Corp.]
 
-Hipokryzja, próżność, nieodpowiedzialność. To emocje, które parasol obecnie kryje.
+…Parasol, którego niegdyś zapewne używano do osłony przed deszczem. Teraz jest tak podarty i zniszczony, że chyba nie spełnia już należycie swojej roli.
 
-Sojusz Wyzwolenia Techniki... Mówi się, że to grupa dawnych badaczy z rozmaitych firm.
+Ten parasol był zapewne wyrazem serdeczności wobec kogoś porzuconego. Ktoś jednak mógł go odczuć jako serdeczność jedynie na pokaz.
 
-W Mieście mogą być jeszcze członkowie, których nie spotkaliśmy.
+Obłuda, próżność, nieodpowiedzialność. Niepostrzeżenie parasol stał się przedmiotem, w którym zamknęły się takie uczucia.
 
-Dongbaek zdaje się być przywódcą podgrupy.
+Sojusz Wyzwolenia Techniki… Powiadają, że to zbiorowisko badaczy, którzy jeden po drugim odeszli każdy z innej organizacji i zebrali się razem.
 
-Skoro opuścili świat… świat będzie ich w zamian opuścił.
+Ci, z którymi nie przyszło nam się zetknąć, również gdzieś w Mieście tak trwają.
 
-Zawsze była dobra w przyciąganiu podobnie myślących jednostek i ich dodawaniu otuchy, więc zebranie porzuconych musiało być dla niej błahostką.
+Zdaje się, że Dongbaek przewodziła części z nich.
 
-Jak przyjęli jej ofertę, wtedy? Może ujrzę odpowiedź na to pytanie.
+Byli to ludzie, którzy sami porzucili świat… toteż i świat ich porzucił.
 
-Jej dłoń byłaby porównywalna z parasolem w ulewie bez schronienia, ciepłym gestem współczucia.
+Ona zaś od dawna umiała gromadzić ludzi o podobnych dążeniach i dodawać im ducha, przeto porzuconych zapewne z łatwością przygarniała.
 
-Zaproszenie do komfortu i ciepła.
+Jak oni przyjęli Dongbaek… zdaje mi się, że znam odpowiedź.
 
-...Niestety, parasol musi być z dziurą, jak ten, którego obecnie przypatrujemy się.
+Była dla nich niczym parasol podany niby ciepła serdeczność pod ulewą, przed którą nie było się gdzie schronić.
 
-Dongbaek mogła trzymać parasol nad nimi... Był to jedynie środek do pogłębienia jej własnych interesów.
+Jakby miała im dać przytulność i ciepło.
 
-Sama dobrze to wie.
+…Wszakże ów parasol musiał być dziurawy. Taki, jaki teraz oglądamy.
 
-Patrzcie. Widzcie, jak jest bezradnie złapana w padającym deszczu. Nie może mieć zamiaru unikania go.
+Dongbaek osłoniła ich parasolem… lecz był on jeno obłudą, która miała służyć jej własnym korzyściom.
 
-Ona po prostu zalewa siebie i wszystkich innych deszczem...
+Ona sama wie o tym najlepiej.
 
-Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
+Proszę spojrzeć. Jak bezradnie moknie w tym deszczu. Ona już nawet sama nie zamierza się przed nim chronić.
+
+Ona po prostu… mokąc w tym deszczu razem z innymi…
+
+zdaje się, że wybrała, by wszyscy razem rdzewieli, niczym parasol pokryty rdzą.
 
 **Części (anatomia):**
 
@@ -1760,49 +1762,49 @@ Jak zardzewiały parasol, zdaje się wybrać rdzewieć razem ze wszystkim innym.
 
 **Wpis 1**
 
-Dongbaek była raczej zafascynowana fajerwerkami.
+Dongbaek przepadała za czymś, co zwą fajerwerkami.
 
-To zajęcie rozrywkowe, w którym proch jest wystrzeliwany w niebo i wysadzany.
+Za ową zabawą, w której wystrzeliwuje się proch w niebo i rozrywa go tam.
 
-Niektórzy z nas nazywali to agresywnym hobby i dręczyli to.
+Ktoś z nas żartował nawet, że to brutalne hobby.
 
-Inni żartowali, że może zaprezentuje bombę w przyszłej konferencji.
+Albo dworował, czy aby na przyszłym Wieczorze Romantechniki nie zaprezentuje bomby.
 
-Oczywiście, to wszystko był niewinny żart.
+Rzecz jasna, wszystko to były jeno niewinne żarty.
 
-Jednakże... Dongbaek musiała tęsknić za zobaczeniem czegoś ponad tym.
+Wszakże… Dongbaek pragnęła zapewne ujrzeć coś, co leżało nieco dalej.
 
-Jak wszyscy my,
+Jak my wszyscy,
 
-Pragnęła widzieć gwiazdy tworzące strumień na niebiosach, i kwiaty rozkwitające na ziemi.
+chciała widzieć, jak na niebie gwiazdy płyną strumieniem, a na ziemi bujnie kwitną kwiaty.
 
-To wszystko było tym.
+Tylko tyle.
 
-Teraz dawna Liga Dziewięciu Literatów rozpadła się.
+Dawne Koło Dziewięciu rozpadło się w proch.
 
-Gdy zajrzałem w bieg jej życia, widziałem świat rozpadać się w tragedii spowodowanej technologią.
+Ślady jej kroków, w które wejrzałem, także kryły tragedię świata rozbitego w proch przez technikę.
 
-Musiała być wściekła.
+Zapewne wpadła w gniew.
 
-Musiała być skonsumowana tęsknotą, agonią, smutkiem i rozpaczą.
+Tęskniła i cierpiała, smuciła się i rozpaczała.
 
-Jak ja.
+Jak i ja.
 
-Wszystkie emocje Dongbaek wypchnęły teraz przez ciało, rozkwitając w masę płatków.
+Wszystkie uczucia Dongbaek przebiły się wreszcie przez żywe ciało i rozkwitły tymi bujnymi płatkami.
 
-Ahh. Czy zatrzymujesz się w końcu, Dongbaek?
+Ach. Czy dopiero teraz się zatrzymasz, Dongbaek?
 
-Dopiero po stworzeniu idealnej ruiny, gdzie nie pozostaje żadna technologia...
+Dopiero stworzywszy idealne ruiny, w których nie ostała się żadna technika…
 
-Eflorescujesz w końcu bujny pejzaż naszego rodzinnego miasta własnym ciałem.
+rozkwitasz własnym ciałem krajobrazem naszych barwnych rodzinnych stron.
 
-Widzę, teraz widzę.
+Więc to tak, tak właśnie.
 
-Powód, dla którego rozkwitłaś, siewając nasiona nostalgii, był to, by skłonić serce ku naszemu nowemu początkowi.
+Rozkwitłaś, siejąc tęskne nasiona kwiatów, bo pragnęłaś naszego nowego początku.
 
-Dongbaek... Fajerwerki, które kochałaś, są teraz odtwarzane na glebie, gdy zdołujesz rozkwitać pąki.
+Dongbaek… Fajerwerki, za którymi przepadałaś, wreszcie znów rozbłyskują na ziemi pełnym rozkwitem pąków.
 
-...Zaiste, nie dziwota, że tak je pokochałaś.
+…Doprawdy, nie mogłabyś za nimi nie przepadać.
 
 **Części (anatomia):**
 
@@ -2436,18 +2438,18 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Wpis 1**
 
-Zdarzyło się, gdy przechodziłem przez dżunglę.  
-To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.  
-Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.  
-Na przykład... Tamten kwiat.  
-Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.  
-To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.  
-Ale te „rośliny” były jak stado wściekłych bestii.  
-Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.  
-Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.  
-A jednak te chude łodygi łakomie szukały brakującej żywności.  
-Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...  
-Cóż za dziwna istota to była.
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.  
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.  
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.  
+Na przykład… takich jak ten kwiat.  
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.  
+I że właśnie tym różnią się od zwierząt.  
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.  
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.  
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.  
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.  
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…  
+To chyba naprawdę upiorne stworzenia.
 
 **Części (anatomia):**
 
@@ -2663,77 +2665,77 @@ Do tego mina nietęga, jakby z wyczerpania.
 
 **Wpis 1**
 
-Czuje się okropnie dużo jakbyście ciągle kazali mi robić wszystkie ohydne rzeczy... To tylko przeczucie, prawda…?
+Od jakiegoś czasu… mam wrażenie, że zlecacie mi same okropieństwa, ale chcę wierzyć, że tak nie jest…?
 
-Eh, tak czy inaczej... Zapiszę, co wiem o tamtej zgniłej galaretce o smaku herbaty.
+Ech, w każdym razie… spróbuję zebrać informacje o tej zgniłej galaretce o smaku zielonej herbaty.
 
-Jeśli pytacie, czemu znam to w takim szczególe~
+Czemu opis jest taki szczegółowy? A bo~
 
-...Bo zostałam włożona do tamtej ohydnej mordy jego.
+…bo wpadłam do tej obrzydliwej paszczy i z niej wyszłam.
 
-Znaczy, gdy tylko spojrzenia się spotkały, poleciał w górę, jak swush~ znienacka, a potem zgniotł mnie ustami na jego brzuchu! Jak, splorch, wiesz?
+No bo zaraz jak się spotkałyśmy, nagle frunął, fiu~, i tą paszczą na brzuchu plask! mnie zgniótł, wyobrażacie sobie?
 
-Śmierdziało tak źle… Ugh, tak to nienawidzę.
+Straszny smród… Bleee, nie cierpię tego.
 
-Oh... Teraz, gdy o tym myślę, zapach sam w sobie nie był taki dziwny.
+Ale… teraz, jak tak się zastanowię, to w gruncie rzeczy nie był to dziwny zapach.
 
-Był tylko zbyt... beznadziejnie słodki, chyba? Mój nos prawie zdrętwiał.
+Raczej… potwornie słodki? Aż mnie nos zabolał.
 
-Tak czy inaczej, czuło się naprawdę dziwnie.
+W każdym razie strasznie dziwne uczucie.
 
-→ Hmm... Czy był tak plugawy? Jeśli chodzi o mnie, zapach tych... galaretopodobnych kawałków odbijających się przy każdym ataku był całkiem w porządku.
+→ Hmm… Aż tak okropny? Mnie się wydawało, że całkiem przyjemny jest zapach tych kawałków galaretki, co tryskają przy każdym ataku.
 
-→ Stymulowała mnie. (Popiół papierosowy przesiąkł w ten odcinek notatki.)
+→ Podniecające. (Wsiąkł popiół z papierosa.)
 
-→ Miał właściwości wzmacniające i dawał ogólne uniesienie psychiczne.
+→ Wzrost siły i ogólne uczucie uniesienia.
 
 **Wpis 2**
 
-Grr... Ten gość naprawdę mnie wkurza.
+Ghh… Ten drań trochę mnie wkurza, wiecie.
 
-Nie wiem, czy to chwiejne ciało, ale każdy ruch jego czuje się tak irytująco! Zwłaszcza gdy unika moich ataków.
+Może dlatego, że ma takie chybotliwe cielsko, ale każdy jego ruch mnie irytuje! Najbardziej wkurza mnie, jak robi uniki przed moimi atakami.
 
-Tak samo jak radzenie sobie z dręczycielami na ulicach jako dziecko. Wiesz, jak śmieją się do ciebie „Haha, nie umiesz nawet trafić?”. To jest dokładnie jak tamto...
+Zupełnie jak te typki, co zaczepiały mnie w zaułku, kiedy byłam mała. Za każdym unikiem taki szyderczy uśmieszek w stylu ‘Haha, nawet tyle nie umiesz trafić?’. Dokładnie tak to wygląda…
 
-Hngh... Chyba naprawdę się zestresowałam. Czuję się trochę zawrotnie, także...
+Uch… Chyba się wkurzyłam do granic. W głowie mi się trochę kręci…
 
-Zatrzymam się tu na razie. Przepraszam, Dante~
+Na tym skończę. Dante, sorki~
 
-→ Czy ona jest pijana?
+→ Ona chyba jest pijana?
 
-→ Niemożliwe. Nie było sytuacji, w której alkohol mógłby być spożyty.
+→ Niemożliwe. Nie było sytuacji, w której mogłaby wchłonąć alkohol.
 
-→ ...Właśnie! G-Gdy walczyliśmy z anomalią, czy nie rozbiła jakiegoś wielkiego kubka czy czegoś takiego? Myślę, że jest taka od tamtej pory...
+→ …A! A, kiedy przed chwilą walczyliśmy z Anomalią, czy nie rozbiła pani jakiegoś wielkiego kielicha? Chyba od tamtej pory się pani tak zachowuje…
 
-→ Ah. Teraz, gdy o tym mówisz, pamiętam, że gruby zmykał przed jej toporem i sprawiał, że rozbijała się o szklaną czarę.
+→ A. Może i faktycznie, jak ten typ zrobił unik, to moja siekiera roztrzaskała coś jak szklany kielich.
 
 **Wpis 3**
 
-Przepraszam~ Byłam trochę nieuporządkowana z moim ostatnim dziennikiem.
+Sorki~ Ostatnio napisałam to tak niepoważnie.
 
-Spytałam Fau, czy mogę wymazać go i napisać nowy, ale powiedziała, że absolutnie nie mogę. Czyż nie jest złośliwa?
+Poprosiłam Fau, żeby pozwoliła mi to wymazać i napisać od nowa, a ona, że w żadnym razie, wyobrażacie sobie? Okropne, nie?
 
-Tak czy inaczej... Pomogło to rozgryźć pewne rzeczy, więc mam nadzieję, że pokażecie jakąś wyrozumiałość.
+W każdym razie… dzięki temu coś odkryłam, więc mam nadzieję, że mi wybaczycie.
 
-Oto co mogę powiedzieć na pewno: te kawałki galarety, które lecą dookoła, gdy walczymy, podnoszą nasze morale.
+Na pewno można powiedzieć jedno: rozpryskujące się w walce kawałki galaretki podsycają w ludziach zapał.
 
-I, uniesienie staje się potężniejsze, gdy bitwa trwa.
+A ten zapał rośnie, im dłużej trwa walka.
 
-Gdy ktoś, czyje morale jest na najwyższym... Znaczy, jak MAX! Najwyższym z najwyższych... rozbije szklankę trunku~
+A jeśli ktoś z jeszcze większym zapałem… no, takim uniesieniem na MAX! …rozbije kielich~
 
-Bingo! Ta osoba robi się super pijana od razu!
+Bingo! Taka osoba po prostu się upija!
 
-Gdy ktoś zrobił się pijany, jego ataki stawały się słabsze i pudłowały dużo łatwiej.
+A jak się upije, to żaden atak porządnie nie trafia i nie ma siły.
 
-I tu haczyk~ Galaretowaty grubasek zjadł kiedyś jednego z naszych pijanych kumpli, prawda? Wtedy nagle zrobił się dziwny i potykał się!
+Ale wiecie co~ Raz ten galaretowaty typ pożarł kogoś pijanego, nie? I wtedy nagle zrobił się jakiś dziwny i zaczął się zataczać!
 
-Wykorzystaliśmy sposobność i zmiataliśmy go z podłogi~~
+Wykorzystaliśmy okazję i ciach, ciach, prask! Załatwiliśmy go~
 
-Widzisz, byłam super pomocna!
+No i jak, naprawdę pomogłam, nie?
 
-→ Gdybyś była tylko trochę szybsza w pojmowaniu, na pewno byś była.
+→ Gdyby rzecz rozpoznano odrobinę wcześniej, zaiste by tak było.
 
-→ W takich chwilach trzeba po prostu powiedzieć tak…
+→ W takich chwilach po prostu się przytakuje…
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2974,69 +2976,69 @@ Po chwili przestrzeń się rozmyła, a regał zniknął.
 
 **Wpis 1**
 
-Cóż... To wygląda jak upiornie wyglądający klocek drewna.
+No… To ponury kawał drewna.
 
-Ma krew po całym... i papiery, także.
+Cały upaprany krwią… i cały oblepiony talizmanami.
 
-Nie były częste, ale widziałem takie rzeczy w Zakamarkach od czasu do czasu. O czym to było, przekleństwa...? Było śmieszne dla mnie, że niektórzy cwaniaczki naprawdę wierzyli w tę głupotę.
+Nie widuje się tego często, ale w Zaułkach od czasu do czasu coś takiego się trafiało. Jak to się nazywało, klątwa…? Śmieszyło mnie, że są tacy, co na serio w to wierzą.
 
-...Gah, chyba nie była to totalna bzdura, skąd widzę tamtą rzecz własnymi oczami.
+…Ha, jak się patrzy na coś takiego na własne oczy, to chyba nie wszystko było bzdurą.
 
-Ten klocek drewna, ta rzecz się rusza.
+Rusza się, ten kawał drewna.
 
-Przysięgnąłbym, że była sztywna jak drewno, gdy widzieliśmy ją w Lochach Lustra czy co, jak rekwizyty do filmu horroru.
+A przecież w tym całym Lochu Lustra czy jak mu tam nawet nie drgnął, jak rekwizyt z horroru.
 
-Ataki nie są dużo, ale gdy widzisz pełny blok drewna jak tamten... lecący na ciebie z taką prędkością, trochę to straszy.
+Te ataki to nic wielkiego, ale lity kawał drewna… jak leci z taką prędkością, to człowiekowi mimo wszystko robi się nieswojo.
 
-Czuje się, jakby jeden cios mógł pęknąć kość czy dwie.
+Jeden cios i chyba pękną kości.
 
-...Cóż, nie zamierzam usiąść i pozwolić jej na trafienie mnie.
+…No, ale to nie znaczy, że będę stał i grzecznie dawał się okładać.
 
 **Wpis 2**
 
-Kor, czemu jest tak piekielnie lepiące... (Substancja zdająca się być żółtym klejem jest rozmazana wokół tej części.)
+Szlag, czemu to tak nie chce zejść… (Obok przylepiło się coś jak żółty klej.)
 
-Założę się, że ten szmatarowicz rozlewał ulotki w Zakamarkach na żywot, gdyby był człowiekiem... nic poza tym przez lata, ręczę ci.
+Ten gnój, jakby był człowiekiem, to pewnie rozlepiałby w Zaułkach ulotki… I to na bank przez całe lata nic innego by nie robił.
 
-Przykleił kilka talizmanów na moje ciało, zanim zdołałam spostrzec. Cholera...
+Zanim się w ogóle ogarnąłem, nalepił mi na ciało kilka talizmanów, wyobrażasz sobie? Cholera…
 
-Nie jestem pewna, czy to te upiorne kawałki papieru mnie wkurzały, ale czuło się trochę, jakby kij działał lepiej. Cokolwiek było, nie czuło się jak zła rzecz.
+Nie wiem, czy to dlatego, że wkurzało mnie to paskudztwo… ale jakoś dziwnie dobrze mi szło tłuczenie pałką. Wcale nie było to złe uczucie.
 
-O, i talizmany na jej ciele przeniosły się na mój kij, także. Nie wiem, jak to działa, ale... Chyba owinęły się wokół niego.
+A, właśnie, wyglądało na to, że talizmany z jego ciała przechodzą na pałkę. Nie wiem, na jakiej zasadzie… Jakby się owijały, czy coś.
 
-Tak czy inaczej, ta rzecz tym bardziej mnie wkurza, im bardziej ją biję. Niektóre rodzaje stresu trzeba ulżyć bicie rzeczy, ale to nie pomaga.
+W każdym razie wkurza mnie przy każdym ciosie. A przecież jest coś takiego jak stres, który schodzi, kiedy się coś tłucze.
 
-→ To coś, co mógłby powiedzieć jedynie rzezimieszek. Naprawdę jesteś szorstka.
+→ Prawdziwie bandycka wypowiedź. Żenujący poziom.
 
-→...Hę? Jak on powstrzymuje swój gniew, gdy tamten komentarz jest wprost wyżej?
+→…O? Ten tutaj jakim cudem nie wścieka się na takie słowa?
 
-→ Faust celowo powstrzymała go od patrzenia na to. Byłoby to marnowaniem, by wypełnić przestrzeń bezużytecznymi informacjami.
+→ Faust celowo nie pozwoliła mu zajrzeć w to miejsce. Nie chciała marnować miejsca w tym dokumencie na zbędne informacje.
 
-→ Oto nasz mądry kumpel.
+→ No proszę, jaka mądra.
 
-→ Tak btw... Chyba czułam się silniejsza z większą ilością talizmanów na mnie, także. Nawet jeśli nie denerwowały mnie ani nie sprawiały, że czułam niczego.
+→ Ale… ja też chyba czułem przypływ sił za każdym razem, kiedy przyklejał się talizman. Chociaż wcale nie czułem jakiegoś wzburzenia, irytacji czy coś.
 
-→ W takim razie... Talizmany same w sobie mogą mieć jakiś efekt. Co powiemy na próbowanie przyklejenia ich wielu celowo?
+→ To… może same talizmany jakoś działają. Może w następnej walce specjalnie przykleimy ich więcej?
 
 **Wpis 3**
 
-Cholera, czemu każecie mi pisać to osobno?
+Cholera, czemu każą mi to pisać osobno?
 
-Mogłam po prostu pisać dalej tam, gdzie pisałam, wiesz... Co to za szczególne traktowanie? Irytuje mnie.
+Nie można po prostu dopisać tam, gdzie pisałem do tej pory… Czemu tylko mnie tak wyróżniają? Wkurzające.
 
-Nieważne, czuję się świetnie, zamieniając ten klocek drewna w stos opału, więc tym razem to odpuść.
+Dobra, tym razem miło było zrobić z tego kawału drewna kupkę szczap na opał, więc daruję.
 
-Próbowaliśmy dostać mnóstwo talizmanów na nas, jak sugerował któryś z nas... ale zbyt dużo talizmanów w rzeczywistości nas obciążało. Jest dziwnie męczące, jak powiedzieli inni.
+Spróbowaliśmy walczyć, oblepiając się talizmanami, jak tamten mówił… ale jak jest ich za dużo, to wręcz działają odwrotnie. Podobno dziwnie się wtedy słabnie.
 
-Zamiast tego... Ten klocek drewna czasem stawia wartę zamiast atakować, widzisz...?
+Za to… zdarzało się, że ten kawał drewna nie atakował, tylko się zasłaniał…?
 
-Mały chłopak wymachnął wtedy halabardą, i talizmany na tej broni zostały wciągnięte do klocka drewna.
+Akurat wtedy smarkacz zamachnął się halabardą i talizman, który był na niej przylepiony, wessało w ten kawał drewna.
 
-Potem zmienił się w purpurę...
+Zrobił się fioletowy…
 
-Heh, wtedy to pojęłam. Nie mógł nic zrobić, gdy trzymaliśmy papier na nim, więc zamieniliśmy go w zwykły opał.
+He, pomyślałem, że o to chodzi. Jak się mu ciągle wpychało te talizmany, to ani w tę, ani we w tę, aż zrobiła się z niego kupka szczap.
 
-→ Korekta: anomalia wróciła do swej jajowatej postaci. Żadne eksperymentalne działania, jak rzeczywiste zamienianie się w stos opału lub podpalanie go, nie miały miejsca.
+→ Poprawka: Anomalia wróciła do jaja. W rzeczywistości nie zamieniła się w kupkę szczap i nie przeprowadzano na niej eksperymentów w rodzaju podpalania.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3159,16 +3161,16 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 **Wpis 1**
 
--Owadopodobna istota o przezroczystym ciele.  
--Niezdolna do zidentyfikowania kilku fizycznych wymogów utrzymania życia; nie można jej określić jako organizm.  
--Jej ciało jest wypełnione wodą.  
--Wewnątrz obserwowane są obiekty zdające się być organami, lecz nie zdają się funkcjonować jako organy.  
--Woda również nie zdaje się odgrywać żadnej części w czynnościach biologicznych.  
--Ciało płynu zdaje się być zastałe.  
--Ma twarz kogoś pogrążonego głęboko w myślach. Może to jedynie podobieństwo do gatunku zooplanktonu.  
--Rozciągnięta obserwacja sprawia, że mój umysł tonie.  
--Tonąc… Przypominając mi przeszłość.  
--…To nie jest przyjemne uczucie.
+-Coś w kształcie owada o przezroczystym ciele.  
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
+-Jego ciało wypełnia woda.  
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
+-Wydaje się po prostu stać w bezruchu.  
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
+-Opada… i wracają dawne wspomnienia.  
+-…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
 
@@ -3247,17 +3249,17 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 **Wpis 1**
 
-Przypominał skałę.  
-Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.  
-Lewitował w powietrzu i pozostawał nieruchomy.  
-Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.  
-Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.  
-Możliwe, że ten kamyczek jest żywy.  
-Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.  
-Być może była to po prostu kwestia lenistwa.  
-Leniwe było sądzić, że nie może być tym, co sądziło być.  
-Ten kamyczek jest prawdopodobnie leniwą istotą żywą.  
-I to samo wolno rzec o mnie.
+To coś było niczym głaz.  
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.  
+Zawsze unosiło się w powietrzu i trwało w bezruchu.  
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.  
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.  
+Być może kamień żyje.  
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.  
+Zdaje mi się, że po prostu nam się nie chciało.  
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.  
+Ów kamień to zapewne leniwe życie.  
+I ja zapewne również.
 
 **Części (anatomia):**
 
@@ -3310,67 +3312,67 @@ I to samo wolno rzec o mnie.
 
 **Wpis 1**
 
-Hmm... Jak to ubrać...
+Hm… Jak by to najlepiej ująć…
 
-Moje pierwsze wrażenie o niej było, żałosne... i nędzne.
+Kiedy pierwszy raz to zobaczyłem, poczułem żal… i współczucie.
 
-Wyglądała jak wielki wilk... nie, właściwie lis. Patrzyła na nas i warczała.
+Wyglądało jak naprawdę wielki wilk… nie, raczej lis. Patrzył na nas i warczał nisko.
 
-Na jej ciele... stare parasole były wpięte. Nie jeden, kilka.
+W ciele… miał powbijane stare parasole. Nie jeden, tylko całkiem sporo.
 
-Nie wygląda, jakby zostawili je ktoś próbujący ją zaatakować... Gdyby tak było, ostre części byłyby wpięte w jej ciało najpierw.
+Chyba nie wbił mu ich nikt, kto go zaatakował… Gdyby tak było, na pewno tkwiłyby w nim ostrym końcem.
 
-Zastanawiam się, czemu uchwyty parasoli były wpięte w nią.
+Czy mógł być jakiś powód, żeby tkwiły w nim rączkami?
 
-Zdawała się być ekstremalnie czujna wobec nas. Nie tak, jakby było dużo anomalii, które nie przejawiały wrogości, ale... Nie sądzę, by wiele z nich pozostawało „czujnych” jak ta.
+Wydawał się bardzo nas wystrzegać. Nieczęsto zdarzało się, żeby Anomalia nie była czujna… ale chyba rzadko która była tylko ‘czujna’, tak jak ta.
 
-...Mm, zatrzymam się tu na razie...
+…Hm, na razie tyle napiszę…
 
 **Wpis 2**
 
-Im więcej parasoli otwartych, tym gwałtowniejszy zdaje się być lis.
+Im więcej rozłożonych parasoli, tym zacieklej ten lis chyba atakuje.
 
-W szczególności... czasem nic nie robi i czeka, ale atak, który nadejdzie potem, był zwłaszcza potężny.
+Zwłaszcza… czasem nic nie robi, tylko przeczekuje, a atak, który potem na nas spada, wydaje się potężniejszy.
 
-...Hę.
+…Eee.
 
-Lis... czasem płacze.
+Lis… czasem płacze.
 
-Patrząc w niebo, wyjąc długo... jakby obnażała jakiś smutek na niebo.
+Patrzy w niebo i zawodzi przeciągle… jakby wypuszczał ku niebu jakiś smutek.
 
-Nie tak, że rozmawiałem z nią, ani nic z niej poznałem cokolwiek o jej przeszłości, ale... za każdym razem, gdy słyszę ten dźwięk, moje serce tak mocno boli.
+Nie rozmawiałem z lisem i nie znam jego przeszłości, ale… ilekroć słyszę ten dźwięk, strasznie boli mnie serce.
 
-Robi się jeszcze gorzej, gdy łamię jeden z parasoli na jej ciele... Jak moje własne serce się łamie...
+Zwłaszcza… kiedy w walce złamię któryś z parasoli w jego ciele, mam wrażenie, że i we mnie coś się łamie…
 
-Tak się czuje.
+Naprawdę.
 
-→ Sinclair, to, czego doświadczasz, to prosta utrata rozumu podczas walki. Nie pozwól, by anomalia wpłynęła na ciebie.
+→ Sinclair, to tylko spadek psychiki w trakcie walki. Nie wolno ulegać wpływowi Anomalii.
 
-→ Ale... lis czuje się inaczej niż anomalie, z którymi walczyliśmy... Jestem pewien, że nie była zawsze wroga…
+→ Ale… lis wydaje mi się inny niż Anomalie, z którymi dotąd walczyliśmy… Przecież z natury chyba nie jest wojowniczy…
 
-→ Nie odnoś się do niej jako lis albo pies. To nic więcej niż anomalia. Nie wolno ci jej mylić ze zwierzęciem, które można znaleźć w Mieście.
+→ Proszę nie nazywać tego lisem ani psem. To zwykła Anomalia. Nie wolno jej mylić ze zwierzęciem z Miasta.
 
-→ Zbieraj się, myślisz, że ta podróbka wróżki z grubym galaretowym tułowiem była łatwiejsza do opanowania? Wszystko, co musimy robić, to walczyć i spać, gdy nam każą. Skończysz martwy, starając się troszczyć o bzdury!
+→ Ej, a ta wcześniejsza galaretowata podróbka wróżki była warta walki? Każą nam walczyć, to walczymy, każą spać, to śpimy. Jak się tak nieporadnie przejmujesz, to cię szybko szlag trafi!
 
 **Wpis 3**
 
-Ah... W końcu to pojąłem.
+Ach… W końcu zrozumiałem.
 
-Lis gniewał się na tych, którzy rzucają jej jedynie bezsensowną uwagę, po czym odchodzą.
+Lis jest wściekły na tych, którzy rzucają mu tylko odrobinę pustej uwagi i odchodzą.
 
-Patrząc na nędzną, porzuconą rzecz na ulicy i dając jej nic oprócz parasola...
+Na tych, którzy widząc go porzuconego w zaułku w deszczowy dzień, rozkładają nad nim parasol i odchodzą…
 
-Ludzie, którzy dawali jej taką marną troskę i myśleli o sobie jako łaskawych dobroczyńcach, karmiąc własne ego...
+Na tych, którzy okazują mu ledwie tyle uwagi, a potem odchodzą, karmiąc swoją próżność przekonaniem, że są tacy troskliwi…
 
-O tym lis był smutny i gniewna.
+To dlatego jest smutny i wściekły.
 
-Ja, ja rozumiem, skąd to się bierze…
+Ja też, ja też to rozumiem…
 
-Musimy zabrać zużyte parasole na tamtym biednym dziecku, i sami ją objąć. My-
+Trzeba zabrać mu te podarte parasole i go przytulić. Musimy-
 
-→ Tu nie było wyboru. Zdawało się, że to coś, z czego mógł się otrząsnąć dopiero po śmierci. (Na dzienniku widać ślady krwi.)
+→ Tym razem nie było wyjścia. Wyglądało na to, że oprzytomnieje dopiero, jak raz umrze i się obudzi. (Na papierze widać ślady spływającej krwi.)
 
-→ Choć metoda była raczej skrajna... Na pewno nie był to stan, który dałoby się rozwiązać w krótkim czasie inaczej.
+→ Metoda dość brutalna, ale… chyba nie było nadziei, że w krótkim czasie odzyska siły psychiczne.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3716,75 +3718,75 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 **Wpis 1**
 
-Tak... Ta stonogopodobna rzecz, co?
+No… chodzi o tę skolopendrę, tak?
 
-Tak ją mianują, ale nie jestem pewien, czy to właściwa nazwa dla czegoś ubranego w wielki łańcuch stalowego pancerza.
+Niby skolopendra, ale jak coś jest tak owinięte czymś w rodzaju stalowego pancerza, to nie wiem, czy w ogóle można to nazwać skolopendrą.
 
-Ah, cóż… Chyba takimi są anomalie.
+A, zresztą… pewnie właśnie dlatego to Anomalia.
 
-Dobrze… Zaczynając od wyglądu, wygląda jak ogromna seria błękitnych płyt stali połączonych razem. Jakoś jak robot.
+No… zaczynając od wyglądu: przede wszystkim wygląda, jakby ktoś posklejał sine blachy i zrobił z nich coś wielkiego. Taki jakby robot.
 
-Oczy były czerwone… i mignęły czasem.
+Oczy ma czerwone jak krew… i chyba co jakiś czas błyskają.
 
-Czasem… Nie, czy to właściwie całkiem częste? Widziałem iskry odbijające się wokół jego ciała, jakby płynęła elektryczność. Jeśli widoczne gołym okiem, to znaczy, że napięcie jest całkiem wysokie... Nie skończy się jedynie na ukłuciu, gdy cię dotknie, to na pewno.
+Co jakiś czas… albo nie, raczej często? Widać było, jak wokół ciała trzeszczy, jakby płynął prąd. Skoro widać to gołym okiem, to musi być spore napięcie… Jak się tego dotknie, to nie skończy się na tym, że trochę zaszczypie.
 
-→ Stonoga… Mi wyglądała bardziej jak wąż. Zwijała się w spiralę i tylko pałała wzrokiem.
+→ Skolopendra… Jak dla mnie to raczej wąż. Zwinęło się w kłębek i tylko się gapiło.
 
-→ Słusznie, ale… Czy węże miały nogi tam, gdzie żyłeś? Nie wolno mianować tamtej wężem.
+→ No niby tak… ale u ciebie w okolicy węże miały nogi? Jak można to nazwać wężem?
 
-→ No miały, co?
+→ Miały.
 
-→ Są nogate węże.
+→ Mają, owszem.
 
-→ O, ja też je widziałem.
+→ Aha, też takie znam.
 
-→ ...Czy jestem jedynym dziwakiem?
+→ …Tylko ja jestem z zabitej dechami wsi?
 
-→ Jesteś taki zabawny, kochanie~
+→ Złotko, ale z ciebie śmieszek~
 
 **Wpis 2**
 
-Haah... Elektryfikacja nie była tym, o czym powinniśmy się martwić.
+Ech… to nie porażenia trzeba się było bać.
 
-Opisałem ją jako noszącą jakiś stalowy pancerz, nieprawdaż? Muszę skorygować; raczej niż pancerz, była bardziej jak... ostrza zaostrzone ze wszystkich stron okrywające jej ciało.
+Pisałem, że jest owinięta czymś w rodzaju stalowego pancerza? Muszę to poprawić. To nie tyle pancerz, co… jedno wielkie ostrze na całym ciele, wyszlifowane na każdej krawędzi.
 
-Wyobraź sobie, że dźga, odpycha... nawet owija się wokół nas takim ciałem. Wyrządziła Grzesznikom krzywdę.
+Takim ciałem kłuła, odpychała, …a nawet obejmowała, więc Grzesznicy nie wychodzili z tego cało.
 
-Wszyscy krwawiliśmy do sucha, walcząc...
+Wszyscy walczyli zalani krwią, ciężka sprawa…
 
-To nie znaczy, że elektryczność nie miała z tym nic. Wyglądało na to, że musiała przerwać wszystko, co robiła, i zwinąć się w spiralę, by nas porazić.
+Co nie znaczy, że porażenia nie było. Tyle że do takiego ataku musi chyba na chwilę znieruchomieć i zwinąć się w kłębek.
 
-Nie dziwota, że tak było, gdy pierwszy raz się z nią zmierzyliśmy...
+Nic dziwnego, że od początku tak siedziała…
 
-Cóż, chyba to znaczy, że ma jedną wyraźną słabość.
+Ale co tam, chyba odkryłem jej pewny słaby punkt.
 
-Gdy jej głowa została rozbita, nie mogła już zwinąć się w spiralę... To musi znaczyć, koniec elektryfikacji, co?
+Jak się jej rozwali łeb, nie może się zwinąć… A wtedy, rzecz jasna, nie będzie żadnego porażenia, nie?
 
-→ Wybaczam, Gregor. Ufałam ci i pędziłaś naprzód tylko po to, by zostać zpieczoną na węgiel. Co masz do powiedzenia w tej sprawie?
+→ Panie Gregorze, przepraszam. Poszedłem za pana radą i zrobiła się ze mnie pieczeń z elektrycznego rożna. Co pan na to?
 
-→ Mogę zaświadczyć. Jej przebarwione włosy przypominały zepsute brokuły. Nie jadłbym takiej rzeczy jak pomarańczowe brokuły nawet w bitwie.
+→ Faktycznie. Włosy zrobiły mu się jak zepsute brokuły. Pomarańczowe brokuły? Takich nie jadało się nawet na froncie.
 
-→ ...Jeśli masz problem z moimi włosami, powiedz to wprost.
+→ …Jeśli ktoś ma zastrzeżenia do moich włosów, proszę mi to powiedzieć prosto w twarz.
 
-→ W-Whoa, spokojnie... Ochłoń. Patrz, przepraszam za to, co się stało... Kto mógł pomyśleć, że rozbicie głowy sprawi, że elektryczność popłynie przez całe jej ciało?
+→ A-ale… czemu się kłócicie? Moja wina… Kto by pomyślał, że jak jej łeb pęknie, to prąd przejdzie po całym ciele.
 
 **Wpis 3**
 
-Czy wiesz...? Najwyraźniej nerwy stonóg pozostają aktywne i szaleją przez dobry czas nawet po zatrzymaniu bicia serca.
+A wiecie…? Podobno skolopendra, nawet jak jej serce stanie, ma nerwy, które jeszcze nie umierają, więc przez jakiś czas się miota.
 
-Ta jest taka sama.
+Ta tutaj jest tak samo.
 
-Zdaje się być jakimś ostatnim zmaganiem... Opuściliśmy czujność, ale wtedy bogaty kumpel zginął.
+Czy to jakieś ostatnie podrygi… Wystarczyło się rozluźnić i paniczyk z bogatego domu już nie żył.
 
-Faust powiedziała: „Skoro nerwy są aktywowane elektrycznymi bodźcami, to może być problem elektryczny.”
+Pani Faust powiedziała tak: ‘Nerwy działają dzięki bodźcom elektrycznym, może to więc problem z instalacją elektryczną.’
 
-Cóż... Dodała, że „Choć nie ma gwarancji, że taka logika nadal obowiązuje z anomaliami.” Lecz ja się z nią tam nie zgadzam.
+No… dodała jeszcze: ‘Choć nie wiem, czy w przypadku Anomalii takie logiczne wywody mają zastosowanie.’, ale ja myślę inaczej.
 
-Gdy rozbiliśmy jej głowę ostatnim razem, spostrzegłem coś... Przynajmniej ten gość musi podążać za pewnymi prawami, które mają sens. Już widzieliśmy zwarcia i prądy elektryczne z nią działać, prawda?
+Pojąłem to, kiedy ostatnio pękł jej łeb… Przynajmniej ta tutaj działa według zrozumiałych praw. Przecież sprawdza się logika w rodzaju zwarć i przepływu prądu, nie?
 
-Jeśli tak... Gdy poczekamy, aż wyczerpie moc... Zejdzie sama.
+W takim razie… wystarczy wytrzymać, aż wyczerpie się cała zgromadzona w niej energia… a sama się wykończy.
 
-Sprawdź, czy mam rację, co?
+Mam rację, nie?
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -4133,37 +4135,37 @@ Zabraliśmy gałąź, która została w jego miejscu.
 
 **Wpis 1**
 
-Dongrang był życzliwy zwierzętom.
+Dongrang kochał zwierzęta.
 
-W domu opiekował się zranionymi i chorującymi stworzeniami. Ta cielęca... ta żółta była jednym z takich zwierząt.
+W rodzinnych stronach również opiekował się chorymi zwierzętami. Tak właśnie było z owym cielęciem… z Płowym.
 
-Zawsze, gdy odwiedzałem dom Dongranga, wstawał z miejsca, gdzie pielęgnował cielę. Pamiętam drążenie go żartobliwie, że może spał w oborze zamiast w pokoju.
+Kiedy przychodziło się do domu Dongranga, zawsze wstawał od Płowego, którym akurat się zajmował, by nas przywitać. Pamiętam, jak dworowaliśmy, czy aby nie sypia w oborze zamiast w izbie.
 
-Powiedział mi, że żółte cielę urodziło się słabe. Z tego powodu, było porzucone przez własną matkę, tak słyszałem.
+Powiadał, że Płowy przyszedł na świat słabowity. Dlatego też porzuciła go matka.
 
-Gdy jeden przyjaciel zapytał, po co opiekuje się cielęciem... odrzucał pytanie, mówiąc, że cielę jest urocze.
+Ktoś z przyjaciół pytał go nieraz, czemu w takim razie opiekuje się Płowym… lecz on zbywał to krótko: bo jest uroczy.
 
-Nie zmienił się po tym, jak przenieśliśmy się na tereny T Corp. Chętnie podnosił głodujące zwierzęta z ulic, by je wychować.
+W T Corp. także się nie zmienił. Gdy na ulicy umierało z głodu jakieś zwierzę, chętnie je przygarniał i wychowywał.
 
-Myślałem, że być może przypominał sobie cielę, które zostawił w rodzinnym mieście, choć nie powiedziałem tego głośno.
+Może przypominał mu się Płowy pozostawiony w rodzinnych stronach. Nie mówiłem tego umyślnie, lecz tak właśnie myślałem.
 
-Jednakże, gdy technologie w Lidze zaczęły być oceniane za wartość materialną, zmieniał się po trochu.
+Wszakże gdy technikom Koła Dziewięciu zaczęto przypisywać wymierną wartość, zaczął się z wolna zmieniać.
 
-Podczas gdy szklane okno brata Young-jiego przyciągało uwagę ludzi w wyższych echelonach i publiczności, a ja przedstawiłem moje lustro... Wartość dzieł Dongranga nie była uważana za tak wysoką. Musiało to zniechęcić wspólki.
+Szyba brata Young-jiego zyskała uwagę możnych i szerokiego ogółu, ja zaś przedstawiłem lustro… a technice Dongranga chyba nie przyznano równej im wartości. Zapewne przez cały czas go to bolało.
 
-Gdy T Corp. przyszło do nas po naszą technologię, wynalazek Dongranga został wyrzucony do koncepcyjnej piecyzarni jako środek oszukiwania chciwych gości...
+Gdy T Corp. przybyła, łakomiąc się na nasze techniki, technikę Dongranga jako ofiarę zmyłki wrzucono do spalarki pojęć…
 
-Mogę jedynie myśleć, że ogień sparzył jego serce jeszcze dzikiej w tamtym momencie.
+Zdaje mi się, że serce Dongranga spłonęło wtedy jeszcze bardziej.
 
-Po rozproszeniu Ligi Dongrang stał się badaczem pracującym na zazdrosnym stanowisku, zajmującym się sprawami życia, jak zawsze pragnął.
+Gdy Koło Dziewięciu rozpadło się na kawałki, a ja ponownie spotkałem Dongranga, był badaczem w miejscu, którego każdy by mu pozazdrościł, i zajmował się techniką ratowania życia, o której zawsze marzył.
 
-Niestety...
+Wszakże…
 
-Nie widzę już niewinnego spojrzenia ku życiu w jego oczach.
+w jego oczach nie widać już owego czystego spojrzenia na życie, jakie miał za młodu.
 
-W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod myślami o swojej technologii idącej za drugą...
+A teraz, gdy przypomina sobie Płowego z rodzinnych stron, o którym zapomniał przez własną technikę, co została w tyle…
 
-...Obawiam się, że mógł stracić trop, gdzie iść.
+…zdaje mi się, że zagubił drogę, którą miał iść.
 
 **Części (anatomia):**
 
@@ -4316,31 +4318,31 @@ W skutku, odkopując wspomnienia cielęcia, które zostawił, pogrzebane pod my�
 
 **Wpis 1**
 
-Po wyrzuceniu na wiatr, zdaje się, że ma teraz wyraźnie ustanowioną drogę przed sobą.
+Zdaje się, że droga, na której się błąkał, stała się pewna.
 
-Nie widzę już Dongranga, który ukrywał chwiejne oczy zwykłym uśmiechem.
+Nie widać już Dongranga, który jak zwykle uśmiechem skrywał chwiejne spojrzenie.
 
-Widzę teraz mężczyznę maszerującego naprzód i prosto... ku zawłaszczeniu swej chwały i mocy.
+Widzę go, jak prosto… zaczyna kroczyć ku własnej sławie i władzy.
 
-Długo by rozmyślał o tym.
+Zapewne przez długi czas bił się z myślami.
 
-Między życiem owocności umysłu zrodzonej z opieki nad istotami żywymi, a życiem obżarstwa, gdzie może uciec cieniami Ligi i znaleźć uznanie dla własnej roboty.
+Między życiem, które czerpie sens z satysfakcji opiekowania się istotami żywymi, a żarłocznym życiem, które pragnie wyjść z cienia Koła Dziewięciu i zdobyć uznanie dla własnej techniki.
 
-Dongrang zdaje się wybrać tę drugą. Czyniąc to, musiał stanąć twarzą w twarz z żółtym cielęciem, które dławiło jego serce w umyśle... i zabić je.
+Zdaje się, że Dongrang wybrał to drugie. Zabijając… Płowego, który przez cały czas ciążył mu na sercu.
 
-Odkąd opuścił rodzinną wieś i cielę, zdawał się być głodny zawsze.
+W życiu, na które ruszył, porzuciwszy rodzinne strony i Płowego, był, zdaje się, wiecznie wygłodniały.
 
-Głód uznania, nieustanne ważenie tego, co zostawił i tego, co ma teraz, i nieważkość jego części.
+Głód uznania, nieustanne ważenie tego, co porzucił, i obecnego życia, oraz jego własna cząstka, zawsze tak bezgranicznie lekka.
 
-Dongrang... znalazł sposób, by prowadzić siebie naprzód przez garb jęczmienia, kończąc ten okres głodu i wymiatając to, co parę ziaren ryżu pozostało mu do gryzienia.
+Dongrang… zakończył ten przednówek i znalazł sposób, by iść naprzód, zgarniając i przeżuwając choćby tych kilka pozostałych ziaren ryżu.
 
-I teraz, zdaje się zamierzać zabić mnie jako swój pierwszy ruch.
+Teraz zaś, zdaje się, zamierza najpierw zabić mnie.
 
-Usuwanie najbliższego cienia przeszłości przed swoimi oczami.
+Najbliższy cień przeszłości, który ma przed oczami
 
-Dongrang kroczy ku mnie, krok po kroku...
+Dongrang krok za krokiem zmierza ku mnie…
 
-I za każdym razem, gdy jego stopa dotyka ziemi, pejzaże wszystkiego zapadającego na choroby i będącego poświęcanym unoszą się przed moimi oczami.
+a za każdym razem, gdy jego stopa dotyka ziemi, majaczy mi obraz, w którym wszystko choruje i pada ofiarą.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

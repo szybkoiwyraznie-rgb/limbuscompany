@@ -2670,63 +2670,41 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 **Wpis 1**
 
-Skoro wszyscy zapomnieli pozostawić zapis o tej istocie, otwieram to nagranie.
+Zdaje się, że wszyscy zapomnieli o dzienniku obserwacji owej istoty… przeto ja rozpocznę nagranie.
 
-Pomimo jej dziwacznej, splecionej postaci pani Mayors zachowała rozum w swej mowie.
+Mimo dziwacznie powykręcanej postaci panna Mayors mówiła, zachowawszy rozum.  
+Podąża za tym, czym pragnie się stać, więc rzec można, że to rzecz naturalna… wszakże panna Mayors nie postradała rozumu.  
+Dlatego bez końca próbuje nas przekonać.  
+Używając słów panny Amiyi, panna Mayors zdaje się uważać tę walkę za taką, której można uniknąć.
 
-Skoro ten wygląd jest tym, czego od dawna pragnęła osiągnąć, choćby było to lecz długo oczekiwanym kreskiem nieuchronności, nie straciła rozumu, nie.
+Seaborny można uznać za życie, które z natury żyje dla innych i poświęca się trwaniu i rozwojowi wspólnoty.  
+W pewnym sensie… można by rzec, że to piękno doprawdy bez skazy.  
+Atoli takie zrozumienie możliwe jest zapewne tylko dlatego, że panna Mayors wiele nam wyjaśniła.  
+Gdybyśmy jedynie się na nie natknęli… z pewnością lękałbym się nieznanego życia, napływającego niczym fale.  
+Rzecz jasna, to mój punkt widzenia.  
+Ktoś inny mógłby żywić ciekawość, a jeszcze ktoś inny nabożny podziw, czyż nie?  
+Patrząc na to nieprzebrane życie, przypominam sobie nagle słowa przyjaciela, że technika jest tym, czym się ją uczyni.  
+Kto mieszka w Mieście, ten wie, że i życie, i ekosystemy stały się częścią techniki.
 
-Być może dlatego wciąż próbuje nas nawrócić.
+(Szum rozbijających się fal)  
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest dobra.  
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest zła.  
+Mówią, że wolno orzec, iż natura tego, co nie jest człowiekiem, jest dobra.  
+Lecz czy wolno także, uznawszy naturę tego, co nie jest człowiekiem, za dobrą, doszczepić ją człowiekowi?  
+…Zdaje się, że to pytanie, na które trudno odpowiedzieć.
 
-Używając słów pani Amiya, zdaje się, że pani Mayors uważa tę bitwę za uniknioną.
+Gdzie jesteśmy, wciąż nie wiem.  
+Czy na dalekich Peryferiach, czy po drugiej stronie lustra, czy może w labiryncie snu.  
+Zbyt mało jest okruchów wskazówek, by zgadywać.
 
-Seaborni to istoty, które tak chętnie poświęcają się praktykom altruizmu, oddania i samopoświęcenia dla przetrwania i dobrobytu swej społeczności.
+Pewne jest tylko… że to miejsce, Terra, różni się od Miasta.  
+Pojąć odmienność rzecz trudna i żmudna…  
+przeto trzeba uznać, że Terry jeszcze nie pojęliśmy.  
+Z panną Mayors zapewne rzecz ma się tak samo.  
+I jej brakuje zapewne okruchów, by pojąć Miasto.
 
-Z pewnej perspektywy można nawet rzec, że zachowują piękno najmniej skażone.
-
-Jednakże to rozumienie przybywa do nas jedynie za sprawą wglądu, którym pani Mayors nas oświeciła.
-
-Gdyby ów wgląd nas ominął, nic innego jak strach by mnie chwyciło, gdy fala przypływu potworów ponad pojmowanie uderzyła w nas.
-
-Oczywiście, jest to lecz samotna perspektywa moja.
-
-Dla niektórych mogła być ciekawością; dla innych — reverencją.
-
-Bycie świadkiem nieskończoności samego życia przywołuje na pamięć wspólnika, który raz powiedział, że cechy technologii definiuje jej użytkownik.
-
-Wszyscy, którzy domem czynią Miasto, wiedzą, że życie i ekosystem stały się częściami mglistej „technologii”, po wszystkim.
-
-(Dźwięki pędzących fal)
-
-Mówią, że jest w porządku definiować odkopaną naturę ludzkości jako dobrą.
-
-Mówią, że jest w porządku definiować odkopaną naturę ludzkości jako złą.
-
-Mówią, że jest w porządku definiować naturę nie-ludzkości jako dobrą.
-
-A jednak, czy jest w porządku definiować naturę nie-ludzkości jako dobrą i próbować wszczepić tę dobroć w ludzkość?
-
-… Trudne pytanie.
-
-Nadal nie wiem, gdzie jesteśmy.
-
-Dalekie Peryferie, inna strona Lustra, czy oneiryczny labirynt snu?
-
-Istniejące poszlaki są zbyt rozproszone, zbyt rzadkie.
-
-Pewne jest jednak, że Terra nie jest podobna do Miasta.
-
-Szukać rozumienia tego, co nieznane, to trudy, utwardzona droga brak;
-
-więc rozsądnie jest sądzić, że jeszcze nie pojęliśmy Terra.
-
-To samo wolno rzec o pani Mayors.
-
-Jej poszlaki do rozumienia Miasta są zbyt rzadkie.
-
-Zatem powstrzymajmy się od pośpiechu w szukaniu konkluzji tak skrętanego pytania.
-
-Miasto jest dobrze w naszym rozumieniu; zatem dla naszego powrotu my wystarczymy.
+Nie trzeba zatem od razu szukać odpowiedzi na zawiłe pytanie.  
+Do Miasta wystarczy, że powrócimy my, którzy je rozumiemy.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

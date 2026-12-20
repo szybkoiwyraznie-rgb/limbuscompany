@@ -655,23 +655,23 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Wpis 1**
 
-- Worek płynu wyrosł na wcześniej obserwowanej owadopodobnej istocie o półprzezroczystym ciele.
+- To nowa postać obserwowanego wcześniej przezroczystego robaka, u której wykształcił się ogromny worek z wodą.
 
-- Zwiększona objętość płynu wewnętrznego tej istoty pozwala odróżnić ją od wcześniej obserwowanych osobników po tym, że zarysy jej organów nie są już wyraźnie widoczne.
+- Ilość cieczy w jego ciele wzrosła, przez co, inaczej niż u obserwowanego wcześniej osobnika, kontury narządów nie prześwitują.
 
-- Z tego samego wyżej wymienionego powodu zaobserwowano, że użycie płynu wewnętrznego jako środka ataku proporcjonalnie nie zmniejsza już znacząco jego zapasów.
+- Z tego samego powodu zaobserwowano, że nawet po ataku z użyciem wody wydobytej z wnętrza ilość cieczy w ciele nie zmniejsza się znacząco.
 
-- Zaobserwowano nowy organ łączący jego głowę z grzbietem. Przypomina łuski, fale lub przeświecającą zasłonę.
+- Odkryto nowy narząd biegnący od głowy wzdłuż grzbietu. Przywodzi na myśl łuski, fale albo cienki welon.
 
-- Zaobserwowano nowy wzorzec zachowania, w którym konsumuje nieznajomą substancję z ludzkich mózgów przez przejście, które można uznać za organ gębowy.
+- Zaobserwowano nowy wzorzec zachowania: obiekt łączy narząd uznawany za usta z ludzkim mózgiem i coś z niego wchłania.
 
-- Przypuszczano, że istota używa części lub krwi owego organu jako składników odżywczych, lecz tak nie było. Bezpośrednio po konsumpcji zaobserwowano jednak wzrost płynu wewnętrznego.
+- Przypuszczano, że żywi się częścią narządów lub krwią, ale w rzeczywistości tak nie było. Bezpośrednio po wchłonięciu następował jednak wzrost ilości cieczy w ciele.
 
-- Płyn wypełniający jego ciało nie da się należycie zdefiniować w ramach składów chemicznych. Na widok i na dotyk płyn ma wyrazistą cechę: silnie stymuluje wspomnienia negatywnych zdarzeń z przeszłości.
+- Wodę wypełniającą jego ciało trudno określić w kategoriach chemicznych. Już samo jej oglądanie lub fizyczny kontakt z nią silnie pobudza negatywne wspomnienia.
 
-- … Stan psychiczny, który można ocenić jako „negatywny”, trwa długo po kontakcie.
+- …Także po kontakcie stan psychiczny, który można ocenić jako negatywny, utrzymuje się przez długi czas.
 
-- Nadal jest nieprzyjemnie.
+- Nadal nie czuję się zbyt dobrze.
 
 **Części (anatomia):**
 
@@ -1324,37 +1324,37 @@ Badacz odwrócił wzrok i nas minął.
 
 **Wpis 1**
 
-Tak zebrane zostały kamienie, by wznosić górę.
+Ostatecznie głazy zebrały się i utworzyły górę.
 
-Lecz gdzie zieleń, tak uprawniona na górach? Lodowaty chłód przenika zakątek mego serca.
+Wszakże brak na niej zieleni, jaka winna porastać górę, przeto chłód wsącza się w zakątek serca.
 
-Kamienie nadal tkwią w uchwytach czerwonej rzeczy.
+Czerwień wciąż dzierży głazy.
 
-Niezmienione są jego ruchy, wymachuje i smaga kamieniami bez opamiętania — albo ciska je daleko.
+I to, że wymachuje nimi bez ładu albo ciska je hen daleko, nader przypomina dawne zachowanie.
 
-Lecz głowa, która tak kiedyś wahała się, widoczna już nie jest.
+Jednakże głowy, co chwiała się bezwładnie, już nie ma.
 
-Nie, kamień jest teraz zakorzeniony w ziemi, a okrągła kula przeobraziła się w deltoidalny trójkąt;
+Nie, głaz tkwi mocno w ziemi, a okrągła kula zmieniła się w trójkąt o trzech kątach.
 
-dokładniejsza ocena brzmiałaby tak — choć głowa pozostaje, kołysanie ustało.
+Właściwiej przeto będzie rzec, że głowa jest, lecz bezwładne chwianie ustało.
 
-Jakaż stabilna forma, jakeż stalwart wyważenie osiągnęło.
+Zaiste stateczna to postawa, a zarazem czyż nie solidna równowaga?
 
-Zaiste, na krawędzi zmiany odnaleziono ewolucję tej istoty.
+Tak, można rzec, iż ów, dotarłszy do kresu przemiany, rozwinął się.
 
-A jednak nawet ewolucja nie jest wybawieniem z otępienia.
+Wszakże nawet rozwój nie wyzwoli go z lenistwa.
 
-Spokój tej istoty, skutkiem wybrania nieruchomości ze stabilnością, nie jest bynajmniej gorliwością.
+Bo cisza tego, co bez drgnienia obrało spoczynek, nigdy nie stanie się pracowitością.
 
-Nie wiem, jaki ruch przyjmie na końcu końców.
+Nie wiem, jaki ruch ów uczyni na samym końcu końców.
 
-Gdy ruchy ustałą, zawiesi również swe pojmowanie.
+Jeśli ruch się urwie i ustanie, wnet ustanie i myślenie.
 
-Gdy na koniec wszystko ustanie, nie wolno będzie już rzec, że żyje.
+A gdy wszystko tak zastygnie, nie będzie można już rzec, że żyje.
 
-Jakże nieidealnie, jak dziwnie.
+Zaiste nieidealna to, osobliwa ewolucja.
 
-Tyle mam do podania.
+Tyle mam do zameldowania. Yi Sang.
 
 **Części (anatomia):**
 
@@ -1579,49 +1579,49 @@ Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
 **Wpis 1**
 
-Cholerna ziemia, czemu to ja mam pisać to sprawozdanie?
+Cholera, musicie akurat mnie kazać spisywać tego typa?
 
-Nie chciało mi się pisać samemu, więc miałem poprosić kogoś, by zrobił to za mnie. Gdybym wiedział, że to będzie moja odpowiedzialność, nie w życiu bym przyjął bycia jego asystentem czy co.
+Jakoś mi się nie chciało, więc chciałem to zwalić na kogoś innego… Gdybym wiedział, że tak będzie, nie bawiłbym się w żadnego tam pomocnika.
 
-… Cóż, co mam do powiedzenia? Wygląda na to, że jest tak samo upierdliwy jak wtedy, gdy był człowiekiem.
+…No. Dalej ma wredną gębę.
 
-Jego strój się nie zmienił zbytnio, ale szyja rozciągnęła mu się jak broccoli, z gałkami ocznymi w głowie.
+Ciuchy ma chyba mniej więcej takie same, za to szyja wyciągnęła mu się jak jakiś zeschły badyl, a łeb zrobił się pełen gał.
 
-O, może strój jednak się zmienił. Te cieniopodobne ręczne rzeczy były wlepione po całym nim.
+Ciuchy też trochę inne? Całe ciało oblepiały mu takie jakby czarne łapy.
 
-On… stawia całkiem wyzwanie. Strzela wiązkami laserów z głowy…
+Walka… jest dość upierdliwa. A to wali z łba jakimiś laserami.
 
-Absorbuje coś i wysysa naszą energię…
+A to nagle coś wchłania i wysysa z człowieka całą energię.
 
-O, i obserwował nas przez całą tę chałę. Chyba te nawyki umierają ciężko, nawet po Distortionie.
+Do tego chyba nawet po Zniekształceniu nie wyzbył się nawyku, bo przez cały czas był zajęty obserwowaniem nas.
 
-I kiedy chwilę nas zaobserwował… jak to powiedzieć? Tak, jego ataki bolą bardziej. Jakby analizował nasze słabości.
+Jak się jest pod jego spojrzeniem, ciosy jakby bardziej bolą. Czułem się, jakby mnie analizował.
 
-… I to w zasadzie wszystkie zmiany. Koleś jest nadal równie denerwująco wymowny.
+Tyle się zmieniło. Ten gnój dalej wrednie dobrze gada.
 
-A wiecie co? Na pewno jest piekielnie zarozumiały, ale nie wiem, czy naprawdę jest takim łachudrą.
+Ale wiecie co. Wredny jest, ale nie mogę się pozbyć myśli, że może to nie jest aż taki zły gość.
 
-Pracując jako jego asystent, czułem coś znajomego między badaczami tutaj.
+Jak byłem pomocnikiem, poczułem, że atmosfera wśród tutejszych badaczy jest całkiem swojska.
 
-To jak więź, w sumie… trochę jak… ta sama solidarność rodzinna, którą czułem kiedyś, gdy byłem częścią Syndykatu z Zakamarków.
+Nie wiem, jak to powiedzieć… zżyta… Dziwnie przypomina tę rodzinną atmosferę, jaką czuło się w Syndykatach z Zaułków.
 
-I… skoro mówimy szczerze, nawet wy nie traktujecie moich sugestii na serio, co?
+A przede wszystkim… szczerze, wy też puszczacie moje pomysły mimo uszu, nie?
 
-Ale on tak. Jakakolwiek głupia sugestia, słucha uważnie. No, zbije mnie, ale przynajmniej posłucha i wyjaśni, dlaczego się mylę. Nie odwraca tylko wzroku, udając, że nic nie powiedziałem.
+A ten gość nie. Cokolwiek zaproponuję, najwyżej rzuci mi prosto w twarz kontrargument, ale nie zbywa mnie.
 
-On nie zdechnie od Distortionu czy jakiegokolwiek eksperymentu to jest.
+To nie jest gość, który ma zdechnąć, bo zniekształcił się przez jakiś durny eksperyment.
 
-Więc… przywróćmy go.
+Więc… odkręćmy to migiem.
 
-To nasza specjalność, nie?
+To przecież nasza specjalność. Takie rzeczy.
 
-→ Cholera, niespodzianka. Myślałem, że będziecie jak olej i woda. Chyba polubiłeś Hohenheima, co?
+→ No proszę? Wyglądało, że kompletnie się nie dogadacie, a tu Hohenheim chyba całkiem przypadł ci do gustu?
 
-→ Wszyscy byliśmy dla niego zbyt twardzi, dlatego… Dobra! Heath, jeśli potrzebujesz kogoś, kto cię wysłucha, przyjdź do mnie. Jak to?
+→ To dlatego, że za mało cię przytulamy… No! Heath, od teraz chociaż ja będę cię uważnie słuchać. Dobra?
 
-→ Rodya, czy to nie ty zawsze „ignorujesz” uwagi Heathcliffa…?
+→ Czy to nie pani Rodion najczęściej ignorowała zdanie pana Heathcliffa…
 
-→ N-no, to dlatego, że Dante mi kazał~
+→ T-to Dante mi kazał~
 
 ##### Punkty wyboru (wydarzenia wyboru)
 

@@ -2980,41 +2980,41 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Wpis 1**
 
-Ta masa ciała… urósł jeszcze bardziej niż przedtem.
+Ta bryła mięsa… zrobiła się o wiele bardziej otyła niż kiedyś.
 
-Nadal podnosił górną część ciała, jakby szykował się… coś nadziać.
+Mimo to unosiła górną część ciała… jakby miała zaraz coś zmiażdżyć z góry…
 
-Ta gigantyczna… paszcza, która była niemal jak głowa… rozszczepiła się jeszcze bardziej, do punktu, gdzie całe jego ciało zdawało się być pionową mordą.
+Paszcza, sterczącą niczym głowa, jeszcze się powiększyła… Wyglądało, jakby całe ciało rozdarło się wzdłuż i stało się ustami…
 
-Jego ciało jest równie odrażające jak przedtem. Ta nieprzyjemna, zgniło-owocowa tekstura…
+Z zewnątrz wciąż składała się z odrażającego mięsa jak zgniły owoc…
 
-Ach, tak… wciąż ma te ręce wewnątrz mordy, ale…
+Ach… w tej paszczy tak samo jest ręka, tylko…
 
-… złączyły się ze sobą, ich nerwy i tkanka mięśniowa zdają się… wszystko skręcone w jedno wielkie ramię. Już nie ta dziwna spirala.
+Nerwy i mięśnie poskręcały się w jedną rękę. Inaczej niż kiedyś, gdy dwie ręce były splecione.
 
-Ręka na końcu tego ramienia próbowała chwycić wszystko, co wpadło w jej zasięg…
+Dłoń na końcu tej ręki próbowała chwycić… wszystko, co widziała…
 
-Jej oko, dziko się obracając, szukało czegoś, co mogłoby… ją wypełnić.
+Błyszczącymi oczami nieustannie szukając… czegoś, czym mogłaby się wypełnić…
 
-Ale ręka była tak nieporęczna, jakby z początku nie była stworzona do chwytania…
+Ciągle… tą toporną dłonią, która nawet nie umie porządnie chwytać.
 
-W końcu, gdy nie zdołała niczego należycie chwycić, zmieniła się w coś jak… gwóźdź lub pal, i przebiła nas…
+A kiedy wyglądało na to, że nie da rady porządnie chwycić… zmieniała dłoń w szpikulec… i nas przebijała…
 
-Co znaczy, że… ten…
+Znaczy… no…
 
-Ah… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następnym razem…
+Ach…  Przepraszam… niedobrze mi się zrobiło, dopiszę później…
 
-→ Hę? To gdzie reszta sprawozdania?
+→ Hę? Co jest. Czemu poszedł w połowie pisania?
 
-→ Najwyraźniej przypomniał sobie tamtą koleżankę ze szkoły~
+→ Chyba przypomniał sobie koleżankę ze szkoły~
 
-→ Gdybym był tamtym chłopcem, nie nazwałbym tamtej dziewczyny „koleżanką”.
+→ Takie coś nazywać koleżanką…
 
-→ Myślę, że mamy wszystko, czego potrzebujemy? Nie martw się powrotem do tego, Sinclair.
+→ Chyba prawie wszystko już napisałeś? Myślę, że możesz skończyć, Sinclair.
 
-→ Zgadza się. To zdaje się być wystarczająca informacja, by stanowić sprawozdanie.
+→ Tak, myślę, że taki zapis wystarczy.
 
-→ … Dzięki.
+→ …Dziękuję.
 
 **Części (anatomia):**
 
@@ -3075,29 +3075,29 @@ Ah… Przepraszam… Trochę mi słabo. Obiecuję, dokończę ten wpis następny
 
 **Wpis 1**
 
-Ludzkie dłonie i ramiona nie są wyłącznie częściami ciała, lecz również niezbędnymi narzędziami tworzenia.
+Ludzkie dłonie i ręce to coś więcej niż zwykłe części ciała: to niezbędne narzędzia tworzenia.
 
-Od małych wyrobów, przez proste mechanizmy, po skomplikowane projekty broni z Warsztatu.
+Drobne wyroby rękodzielnicze, proste mechanizmy, a nawet skomplikowana broń z Warsztatów.
 
-Są to narzędzia dane ludziom w chwili narodzin; narzędzia, które wyniosły ludzkość na niekończące się wyżyny.
+Dzięki najlepszemu narzędziu, w jakie byli wyposażeni od urodzenia, ludzie rozwijali się bez końca.
 
-Dlatego druga Pycha ma swobodne użycie ramion.
+Dlatego Pycha w drugiej postaci ma dłonie i ręce, którymi może swobodnie poruszać.
 
-A jednak fakt, że pozostaje skuta do koła, musi wynikać z dążenia do wygody, którą umożliwiają dwa wolne, zręczne ramiona.
+To, że nadal porusza się, tocząc koła, jest zapewne okruchem wygody, do której dążono dzięki dwóm wolnym rękom.
 
-A jednak Pycha nie użyje, tak jak uczynili ludzie, swoich największych narzędzi wyłącznie do tworzenia.
+Ale Pycha, tak jak ludzie, nie będzie używać najlepszego narzędzia wyłącznie do tworzenia.
 
-Będzie smagać i rwać ramionami i dłońmi… i nieuchronnie stać się częścią jakiegoś zniszczenia.
+Wymachując rękami i drapiąc dłońmi… przyczyni się do zniszczenia czegoś.
 
-Jej motywacja do takiej przemocy jest prosta.
+Powód jest prosty.
 
-Bo może.
+Po prostu dlatego, że może.
 
-→ To tragiczna rzecz, gdy wynalazek oddala się od umysłu, który go pierwszy powiał. Większym smutkiem jest… że tak stało się z większością stworzeń ludzkich. Wliczając te z mej miary…
+→ Smutna to rzecz, gdy dzieło oddala się od pierwotnego zamysłu twórcy. A jeszcze smutniejsze… że tak stało się z większością dzieł. Z moją osobą włącznie…
 
-→ Czy musi być tragiczne? Zniszczenie jest pięknią częścią tworzenia.
+→ A czemu ma być smutno? Zniszczenie to również część pięknego tworzenia.
 
-→ To również niekoniecznie jest sentymentem błędnym.
+→ …Wszakże i w tym jest ziarno prawdy.
 
 **Części (anatomia):**
 
@@ -3454,95 +3454,95 @@ Postanowiliśmy zignorować automat i iść dalej.
 
 **Wpis 1**
 
-Cieszę się, że ten nie wygląda tak ohydnie~
+Tym razem nie jest obrzydliwy, i to dobrze~
 
-Ale... e, nie wygląda raczej trochę... strasznie?
+Hmm… Tylko nie wygląda trochę strasznie?
 
-Miś pluszak musi wyglądać miękko, pluszowo i uroczo, czy nie?
+Miś powinien być milutki, mięciutki i uroczy.
 
-Ma popękane szwy na całej powierzchni, a... mnóstwo gwoździ wbitych w niego z każdej strony.
+A ten ma wszystkie szwy popękane i jest wszędzie naszpikowany gwoździami.
 
-Ma odwagę prosić nas o przytulanie... bo kto chciałby przytulać tę rzecz?
+I jeszcze ciągle podchodzi, żeby go przytulić… Kto by chciał go tulić?
 
-Jest więcej. Kiedy zagrliśmy, robił się coraz bardziej agresywny...
+Co gorsza, jak raz się z nim pobawisz, rzuca się na ciebie coraz brutalniej…
 
-Hm? Ohh, mam pomysł! A gdybyśmy po prostu zupełnie go zignorowali?
+O? Jak tak pomyśleć, to może wystarczy nie zwracać na niego ani trochę uwagi?
 
-Nie bawmy się w jego gry i po prostu idźmy w ofensywę. Atak, atak, atak.
+Olewamy to, że chce się bawić, i tylko atakujemy!
 
-Wiesz, o czym mówię, co? Ta taktyka, którą Dante czasem sugeruje, gdzie mamy atakować, rzucając ostrożność na wiatr, idąc na dno z szablem.
+No wiesz~ ta walka w stylu ‘razem do piachu’, którą Dante czasem zarządza.
 
-Mogę się mylić, ale... hej, całkiem prawdopodobne, co?
+Niby coś mi tu nie pasuje… ale to całkiem sensowny domysł, nie?
 
-Dante, spróbujmy mojej taktyki tym razem. Hm?
+Dante, tym razem zróbmy, jak mówię. Dobra?
 
-→ Nie powiedziałbym, że część z „idąc na dno z szablem” jest prawdziwa, ale... to pomysł. Spróbujmy.
+→ To nie do końca ‘razem do piachu’, ale… strategia wygląda sensownie. Spróbujmy.
 
-→ Mm... jego ataki pazurami bolą bardziej, niż się spodziewałem. Lepiej wypróbować inne podejście.
+→ Hm… Drapanie pazurami boli bardziej, niż można się było spodziewać. Lepiej będzie zmienić metodę.
 
-→ Z tej próby można wnioskować, że zupełna obojętność może wywołać gniew.
+→ Ustalono, że traktowanie go z obojętnością wręcz wywołuje gniew.
 
-→ Psia jucha... To jak powiemy? Zagrajmy z nim wszyscy razem następnym razem.
+→ Ech… To może następnym razem wszyscy się z nim pobawimy?
 
 **Wpis 2**
 
-Okay... granie z nim wszystkimi razem też nie było rozwiązaniem, co...
+Zabawa ze wszystkimi naraz to chyba też nie jest rozwiązanie…
 
-Robił się coraz surowszy, aż w końcu przytulił nas wszystkich! Jak, jak wielki uścisk niedźwiedzia!
+Coraz brutalniej domagał się zabawy, aż w końcu przytulił nas wszystkich! I to z całej siły!
 
-I gwoździe w jego ciele zaczęły nas kłuć w trakcie, i...
+Gwoździe wbite w misia wrzynały się w całe ciało…
 
-Ugh! Ohydne, ohydne doświadczenie. Kłucie to najgorsze uczucie.
+Brr! Okropne przeżycie. Najbardziej nie znoszę, jak coś mnie kłuje~
 
-Co teraz? Nie możemy go zignorować, nie możemy się z nim bawić, więc...
+Nie bawić się nie można, bawić się wszyscy też nie można… Co teraz?
 
-Hm, może chodzi o coś w... nastroju tego misia?
+Przychodzi mi do głowy tylko… ta atmosfera wokół misia.
 
-Wyczuliście to też, prawda? To jak... wiecie, to dziwnie smutne uczucie?
+Wszyscy to czuliście? No wiecie. Takie strasznie tęskne uczucie.
 
-Za każdym razem, gdy się z nim bawiliśmy, to „uczucie” zdawało się trochę zanikać.
+Za każdym razem, jak się z nim bawiliśmy, ta atmosfera powoli znikała.
 
-A więc tak: nie bawić się z nim za dużo, ale też nie ignorować go zupełnie.
+Nie bawmy się z nim wszyscy. Ale też nie olewajmy go wszyscy!
 
-Bawić się z nim w samą właściwą miarę.
+Jak się z nim pobawimy z umiarem, to może wygramy?
 
-→ Serce mi nie spoczywa na widok tej słabej smutku, choć głowa wiedziała doskonale, że to tylko Anomalia.
+→ Choć wiedziałem dobrze, iż to Anomalia, owa tęsknota nie dawała mi spokoju.
 
-→ No tak. To po prostu musimy... kopnąć go w tyłek w samą właściwą miarę, co?
+→ Czyli mniej więcej… no, w każdym razie trzeba się bić, tak?
 
-→ Właściwa miara rozrywki może być dozwolona, lecz nie toleruję niedbałego podejścia do walki
+→ Zabawa z umiarem to strategia, ale bicia się byle jak nie toleruję!
 
-→ To... co dokładnie znaczy „właściwa miara”...?
+→ Tylko ile dokładnie oznacza ‘z umiarem’…
 
 **Wpis 3**
 
-Gdy znowu pędził na mnie agresywnie, by mnie przytulić, pomyślałam, że dziś znów mnie zabije, # cokolwiek.
+Kiedy nagle rzucił się, żeby mnie przytulić, pomyślałam, że znowu po mnie.
 
-Ale... nie.
+Ale… nie.
 
-Przytulił mnie tak mocno, a ja czułam się tak... wygodnie i ciepło.
+Przytulił mnie z całej siły, a było bardzo przyjemnie i ciepło.
 
-Wcale nie bolało. Nawet jego ostre paznokcie zmieniły się w miękkie i gąbczaste.
+Nic nie bolało. No bo ostre gwoździe zrobiły się jak gąbka.
 
-Może próbował nam to wynagrodzić za zabawę?
+Może chciał się odwdzięczyć za to, że się z nim bawiliśmy?
 
-Tak czy inaczej, po tym po prostu... siedział, nic nie robiąc, jakby był zadowolony.
+A potem już nic nie robił, jakby był zadowolony.
 
-Jakby skończył czas zabawy.
+Jakby się wybawił do syta.
 
-Zabiliśmy go, skoro to tylko Anomalia, która akurat stała nam na drodze, ale...
+To Anomalia, a poza tym musimy szybko iść dalej, więc go wykończyliśmy, ale…
 
-Nie podobało mi się to.
+Nie jest mi z tym tak całkiem dobrze.
 
-... Zresztą, był trochę słodki, jeśli się zastanowić.
+…Jak teraz na to patrzę, chyba był trochę słodki.
 
-→ ...Pisząc takie rzeczy... Faust może przyjść cię skarcić...
+→ Jak tak pani napisze, pani Faust przyjdzie zrobić pani burę…
 
-→ Ja nie „skarcam”. Te komentarze są jedynie racjonalnymi ostrzeżeniami przed emocjonalnym traktowaniem Anomalii, które nie bierze pod uwagę definicji i osobliwości każdej anomalii.
+→ Nie robię bury. Jedynie przestrzegam przed ryzykiem, jakie niesie postawa emocjonalna, nieuwzględniająca definicji i cech Anomalii.
 
-→ No weź, odpuść mi, Fau~ Pozwól mi pogłębić się trochę nad słodką Abno po serii ohydnych obiektów~
+→ Tylko ten jeden raz, Fau~ To dlatego, że ciągle mamy do czynienia z samymi obrzydlistwami~
 
-→ ... Zostanie wprowadzona miara, by do twojego dziennika obserwacyjnego przydzielano mniej... zewnętrznie groteskowe istoty.
+→ …Przy następnym przydziale prac obserwacyjnych postaram się, by mogła pani zająć się osobnikiem budzącym mniejszy wstręt wyglądem.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3899,87 +3899,87 @@ Gdy wreszcie się z nich wydostaliśmy, wszyscy Grzesznicy byli naszpikowani cie
 
 **Wpis 1**
 
-Woah~ Wygląda na to, że ta Anomalia jest myśliwym, na którego czubku głowy rozkwita róża~
+Och~ Tym razem Anomalia to chyba łowczyni z różą zamiast głowy~
 
-Przybył niczym wiatr, dosiadając przystojnego rumaka, z którego oczu rozkwitały róże.
+Jeździ na wspaniałym koniu, któremu w oczach zakwitły róże, i była niesamowicie szybka.
 
-Byłam tak zaskoczona, bo kiedy się po raz pierwszy spotkaliśmy, przywitał mnie rzucając lasso!
+Przy pierwszym spotkaniu nagle zarzuciła pętlę, aż się przestraszyłem, wyobraża pan sobie?
 
-Ciągnął lasso, które ciągnęło mnie od wszystkich... to było trochę kłopotliwe.
+Pani Łowczyni ciągle przyciągała mnie, związanego pętlą, i coraz bardziej oddalałem się od towarzyszy, co było kłopotliwe.
 
-Mogło być dość źle, gdyby nie Ryōshū, która przecięła lasso.
+Gdyby Ryōshū nie przecięła pętli, mogło się to źle skończyć.
 
-Dobrze, że dało się przeciąć, bo pamiętam niektóre niezniszczalne liny z domu.
+Prawdę mówiąc, wśród powrozów u nas w domu są i takie, których nie przetnie żaden miecz.
 
-Martwiłam się, czy to nie to samo, ale wygląda na to, że liny pana Łowcy nie są zbyt trudne do przecięcia!
+Martwiłem się więc, co zrobić, jeśli się nie da jej przeciąć, ale pętla pani Łowczyni chyba łatwo się przecina, i całe szczęście~
 
-→ Więc… Anomalia nie zawahała się skutować każdego, ale… czemu to mnie samego ciągle smagał lassem jak biczem, hm?
+→ …Wiązała chyba wszystkich po kolei… Czemu tylko na mnie ciągle smagała pętlą jak batem?
 
-→ Wydaje się przedkładać oplotenie i smaganie celów o słabościach psychicznych. To pewnie dlatego jego bicze tak skupiały się na Sinclairze.
+→ Wygląda na to, że w pierwszej kolejności oplata osoby wrażliwe psychicznie. Pewnie właśnie dlatego pan Sinclair ciągle obrywał pętlą jak batem.
 
-→ Ohh~ Cóż, Sinclair ma bardzo delikatną wrażliwość, niczym rzeźba z cukru.
+→ Ach~ No tak, Sinclair ma przecież wrażliwość delikatną jak cukrowa rzeźba.
 
-→ Dzięki za ten… komplement…
+→ Dziękuję… za komplement…
 
-→ S.S.O.F.T.
+→ W. Z. C.
 
 **Wpis 2**
 
-Im więcej ludzi ma skutowanych, tym szybszym zdaje się być pan Łowca.
+Mam wrażenie, że pani Łowczyni jest tym szybsza, im więcej osób zwiąże pętlą.
 
-Czyż mając tyle do ciągnięcia, nie powinien zwalniać?
+A przecież zwykle, kiedy przybywa tego, co trzeba ciągnąć, człowiek zwalnia.
 
-Może tyle ludzi uwięzionych lassami tak rozpierucha konia.
+Może koń się cieszy, kiedy jest więcej związanych?
 
-Albo może musi się gdzieś śpieszyć z tak wieloma ludźmi przywiązanymi do siebie?
+A może musi gdzieś w pośpiechu odjechać, zabierając ze sobą tych, których złapała w pętlę.
 
-Hmm, to czemu by tak było, ciekawskie?
+Hmm, tylko dlaczego tak się spieszy?
 
-Czy podróż do domu nie powinna być sposobnością, by widzieć więcej rzeczy, doświadczać ile się da?
+Skoro wyrusza w drogę powrotną, lepiej wracać bez pośpiechu, doświadczywszy wielu rzeczy.
 
-Jazda zbyt szybko z tunelowym widokiem może sprawić, że tyle rzeczy ujdzie uwadze.
+Bo kto pędzi na oślep, ten wiele traci.
 
-→ Cóż. Trudno, w drodze powrotnej serce zawsze się śpieszy.
+→ No. W drodze powrotnej zawsze się człowiek spieszy, nie?
 
-→ Zgadzam się, po raz pierwszy. Na drodze powrotnej nie ma potrzeby zwlekać. Im szybciej, tym lepiej.
+→ Pierwszy raz od dawna mówisz z sensem. Im szybciej się wraca, tym lepiej.
 
-→ Chciałam zapytać— No więc co cię tak rozpierało, by wracać do tamtego dworku, Heathcliff?
+→ Skoro już o tym mowa, czemu pan Heathcliff tak bardzo spieszył się z powrotem?
 
-→ Huh... Dobre pytanie. No tak, o co chodziło z tamtym pośpiechem? Ten, kto wysłał list, nawet nie był w dworku.
+→ Eee… No właśnie. Nie było chyba nic pilnego, prawda? W końcu nadawcy listu i tak w rezydencji nie znaleźliśmy.
 
-→ Ej, ty— (Coś tu kiedyś było zapisane w dzikim gniewie, lecz zniknęło)
+→ Ej… (Został ślad po czymś napisanym ostro i zajadle, a potem wymazanym)
 
-→ Lepiej przestańcie o tym gadać, ludzie.
+→ Lepiej chyba zostawić ten temat.
 
 **Wpis 3**
 
-Pan Łowca to zapewne bardzo Obsesyjny dżentelmen.
+Wygląda na to, że pani Łowczyni jest strasznie zawzięta.
 
-Nie mogłam uniknąć jego rzutów lasso, choćbym próbowała ile w łeb strzeli.
+Próbowaliśmy kilka razy, ale uniknąć pętli się nie dało.
 
-Rzucał coraz to więcej lass, a za każdym razem... celował coraz dokładniej.
+Pętla leciała raz za razem, a za każdym razem trafiała celniej.
 
-W końcu zaczął rzucać dwa lassa jednocześnie, bez ani jednej pomyłki!
+Pod koniec nawet rzucała po dwie pętle naraz i trafiała nas wszystkich, wyobraża pan sobie?
 
-Ah, ale trudno było mu unikać naszych ataków, bo był tak skupiony na rzucaniu lass.
+Ach, ale może przez to, że tak bardzo skupiała się na rzucaniu pętli, kiepsko unikała naszych ataków.
 
-To jednak każe mi się zastanowić. Czemu po prostu nie uciekł, skoro uwięził nas wszystkich w sidłach?
+Skoro już o tym mowa, kiedy złapała nas pętlą, wcale z nami nie uciekała.
 
-Może tak naprawdę nie chodziło mu o nasze schwytanie?
+Może to nie nas miała schwytać?
 
-W takim razie może jego celem było zmęczenie nas tak szybko, jak to możliwe, by mógł stąd odejść.
+W takim razie pani Łowczyni chciała może szybko nas zmęczyć, a potem stąd uciec.
 
-I jeśli to była jego intencja... ciekawe, co chciał schwytać tym kolu sidłem?
+Jeśli tak, to co właściwie chciała złapać tą pętlą najeżoną kolcami?
 
-Chciałabym go zapytać, jeśli znowu się spotkamy.
+Gdybyśmy kiedyś znów się spotkali, chętnie bym ją zapytał.
 
-→ Prawdopodobne, że istota ta ściga jabłko, rozważając spotkanie w Lochach Lustra.
+→ Biorąc pod uwagę spotkanie w Lochach Lustra, najprawdopodobniej goni jabłko.
 
-→ Więc musiał desperacko szukać czegoś. Znałam takich ludzi w domu, rozumiem~
+→ Czyli było coś, czego rozpaczliwie szukała. U nas w domu też jest wielu takich, więc chyba trochę to rozumiem~
 
-→ Oh... czy twoja młodsza siostra nie mówiła, że... twoja rodzina cię szuka?
+→ Ach… Skoro już o tym mowa, pańska siostra mówiła… że w rodzinie też są tacy, którzy pana szukają, prawda?
 
-→ Naprawdę muszą za mną tęsknić. Hehe, cieszę się.
+→ Pewnie są w rodzinie i tacy, którzy bardzo za mną tęsknią. Hi, hi. Miło mi.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -4433,59 +4433,59 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 **Wpis 1**
 
-- Porównując tę istotę z pod-istotami innych Anomalii, nie zaobserwowano istotnych różnic.
+- Porównując obiekt z podrzędnymi osobnikami wcześniej obserwowanej Anomalii, nie stwierdzono istotnych różnic.
 
-- Ich wygląd zewnętrzny, choć częściowo zależy od pierwotnego wyglądu żywiciela, dzieli następujące cechy wspólne: ciała skutowane pnączami i kwiat rozkwitający na ich głowach.
+- Wygląd tych osobników różni się w zależności od tego, kto stał się ich nosicielem, lecz łączy je to, że całe ciało oplatają im ciernie, a na głowie kwitnie kwiat.
 
-- Po skorodowaniu żywicieli zaobserwowano następujące objawy: poważną utratę racjonalności oraz nieustanną tęsknotę za krwią.
+- Ustalono, że skażone osobniki tracą jasność rozumu i nieustannie łakną krwi.
 
-- Jednakże kolejna zaobserwowana cecha tego skorodowanego stanu: świadomość nie zostaje całkowicie utracona i możliwe jest nawiązanie podstawowej komunikacji.
+- Nie tracą jednak rozumu całkowicie; ocenia się, że prosta komunikacja jest możliwa.
 
-- W przypadku skorodowanych ludzi zaobserwowano przemianę w stan podobny do głodnych Krwiopijców; zaobserwowano również, że zdolność skorodowanych ludzi do utrzymania świadomości była względnie obniżona w porównaniu ze skorodowanymi Krwiopijcami (jednakże z powodu małej próby w przyszłych badaniach mogą pojawić się ustalenia sprzeczne).
+- U ludzi zaobserwowano stan zbliżony do wygłodniałego Krwiopijcy; przypuszcza się, że w porównaniu z Krwiopijcami są relatywnie mniej zdolni do zachowania rozumu (z uwagi na brak próby porównawczej może to nie odpowiadać prawdzie).
 
-- W przypadku Krwiopijców nieskorodowane osobniki również wykazywały cechę tęsknoty za krwią. Wydaje się, że długi okres głodowania obniża ich zdolność racjonalizacji.
+- W przypadku Krwiopijców również osobniki nieskażone przejawiają łaknienie krwi; przypuszcza się, że długotrwały głód zaburza racjonalny osąd.
 
-- Zatem do ustalenia czynników różnicujących głodnych Krwiopijców i Krwiopijców skorodowanych przez różę wymagana będzie głębsza obserwacja i studia.
+- W związku z tym różnica między wygłodniałym Krwiopijcą a Krwiopijcą skażonym przez róże wymaga pogłębionej obserwacji i badań.
 
-- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.
+- Po dalszych obserwacjach uzupełnię opis.
 
 **Wpis 2**
 
-- Inni Grzesznicy wysunęli przypuszczenie, że skorodowane istoty atakowałyby wykorzystując swoje róże lub pnącza.
+- Pozostali Grzesznicy spodziewali się, że osobnik będzie atakował różami lub pnączami.
 
-- Potwierdzono jednak, że stosują ten sam sposób walki co przed skorodowaniem.
+- W rzeczywistości jednak potwierdzono, że każdy nosiciel zachowuje sposób walki sprzed skażenia.
 
-- Istota dzierżąca wielki miecz dalej go dzierżyła, a istoty walczące parasolami dalej nimi walczyły.
+- Osobnik walczący wielkim mieczem używał wielkiego miecza, osobnik, którego bronią był parasol, używał parasola.
 
-- Ich zdolności bojowe nie wydają się zmienione w miarę istotnej skali w porównaniu z nimi samymi przed skorodowaniem.
+- Siła bojowa nie wydaje się znacząco różnić od tej sprzed skażenia.
 
-- Odkryto dwa fakty godne uwagi: wszystkie skorodowane istoty były otoczone światłami o niezidentyfikowanym źródle oraz zaobserwowano, że wysysają część krwi traconej przez Grzeszników.
+- Co osobliwe, wszystkie skażone osobniki spowija podejrzana świetlista aura; zaobserwowano też zjawisko pochłaniania części krwi traconej przez Grzeszników w walce.
 
-- Wysysana krew służy do rekonstrukcji samych istot, lecz jej część zdaje się być kierowana do oddzielnej istoty.
+- Przypuszcza się, że pochłonięta krew nie tylko służy osobnikowi do regeneracji, lecz częściowo jest też komuś przekazywana.
 
-- Nowe odkrycia odnotuję w przyszłym sprawozdaniu.
+- Po dalszych obserwacjach uzupełnię opis.
 
-→ Prawdopodobne, że istotą otrzymującą kierowaną krew jest sama Anomalia.
+→ Wygląda na to, że znikająca krew najpewniej trafia do Anomalii.
 
 **Wpis 3**
 
-- Po zestawieniu i odniesieniu wszystkich dostępnych danych zgromadzonych podczas starć można wnioskować, że istoty te są bardzo podobne do Bukłaków Krwi.
+- Zestawiając zaobserwowane dotąd cechy, przypuszcza się, że osobnik wykazuje największe podobieństwo do Bukłaka Krwi.
 
-- Istnieje wysokie prawdopodobieństwo, że wysysana krew jest kierowana do źródłowej anomalii, która je skorodowała.
+- Jest wysoce prawdopodobne, że pochłonięta krew wraca do Anomalii, która jest przyczyną skażenia.
 
-- Grzesznik #11 zadał następujące pytanie: co się dzieje, gdy skorodowany Krwiopijca próbuje stworzyć krewniaka lub Bukłak Krwi?
+- Grzesznik nr 11 zapytał, co by się stało, gdyby skażony Krwiopijca stworzył krewniaka albo Bukłak Krwi.
 
-- Jednakże skorodowani Krwiopijcy nie podejmowali takich działań, więc nie da się wysnuć żadnych dalszych wniosków w tym kierunku.
+- Ponieważ jednak po skażeniu osobniki nie podejmowały prób tworzenia takich podrzędnych osobników, ocenia się, że nie da się wyciągnąć żadnych wniosków.
 
-- Przy pośmiertnym badaniu zmarłych istot na ich ciałach nadal można było zaobserwować małe róże.
+- Badanie osobników, które ustały w działaniu, pozwoliło zaobserwować, że wciąż kwitną na nich małe róże.
 
-- Róże te żywią się pozostałą na zwłokach krwią; po wyczerpaniu tego źródła prawdopodobnie zaczną więdnać.
+- Róże te zdają się utrzymywać przy życiu dzięki krwi pozostałej w zwłokach; jest wysoce prawdopodobne, że uschną, gdy ta się wyczerpie.
 
-- Brak dalszych odkryć. Niniejszy dziennik obserwacji zamknięto.
+- Nie wydaje się, by dało się ustalić coś więcej, więc na tym kończę dziennik obserwacji.
 
-→ Skoro róża również jest kategoryzowana jako Anomalia, rozsądne jest założenie, że istota niekoniecznie podąża za prawem natury.
+→ Róże to także rodzaj Anomalii, więc niekoniecznie podlegają prawom natury.
 
-→ Poprawki do sprawozdania zostaną wprowadzone, jeżeli odkryjemy próbkę obalającą moje twierdzenie.
+→ Jeśli uda się uzyskać próbkę w tej kwestii, wprowadzę poprawkę.
 
 **Części (anatomia):**
 
@@ -5794,25 +5794,25 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Wpis 1**
 
-… Hah, jeszcze większa wersja tych łajdaków, co.
+…Ha, już myślałem, że po wszystkim, a tu wyskakuje jeszcze silniejszy.
 
-Ten drań… urósł, jakby przeszedł ulepszanie ciała albo coś.
+Ten gnój… urósł, jakby przeszedł augmentacje.
 
-Teraz zamiast dziobać nas dziobem, dźga nas rękami zmienionymi w rogi.
+Teraz zamiast wbijać dziób, wpycha łapy, które zmieniły mu się w rogi.
 
-Gdy trafia, to wkurza tak samo jak poprzednio, ale… czerwona woda jest teraz gorąca jak lawa. To kolejny poziom trudności.
+Jak oberwiesz, wkurza tak samo jak wcześniej, ale czerwona ciecz zrobiła się jak lawa, więc jest o wiele trudniej.
 
-Gdy wbija w ziemię, z ziemi wybuchają filary ognia. Teraz rozumiem, czemu chłopaki z Zakamarków mówią, że śmierci od ognia unikać należy za wszelką cenę.
+Coś chyba wstrzykuje też w ziemię, bo buchały płomienie; już rozumiem, czemu w Zaułkach mówili, że jak już masz zdechnąć, to byle nie w ogniu.
 
-Ci dranie ciągle… stają mi na drodze. Pałą na mnie krwistoczerwonymi oczami, buchają płomieniami z wierzchu głowy…
+Ciągle zastawia drogę wielkimi łapskami i ogniem, gapi się przekrwionymi ślepiami, a potem zieje ogniem z łba…
 
-Czego on w ogóle ma tak szaleć?
+Nie wiem, czemu to on się tak gorączkuje.
 
-To ja jestem sfrustrowany. To… to obrzydliwe uczucie, jakbym miał zaraz pęknąć. Jakbym był uwięziony.
+To ja tu jestem tym, kto się niecierpliwi… kto nie wie, co robić… kogo zaraz rozsadzi.
 
-Patrz, nie mam nawet czasu trwonić go na pisanie takich chłamów…
+Nie mam nawet czasu na takie notatki…
 
-Muszę iść. Tuż przede mną jest— (Dalsza część dziennika trwa, lecz cokolwiek tam było, uległo zwęgleniu i jest nieczytelne.)
+Mam coś do zrobienia, natychmiast. Teraz, tuż przede mną…(Dalej chyba coś było napisane, ale spłonęło i nie da się tego odczytać.)
 
 **Części (anatomia):**
 

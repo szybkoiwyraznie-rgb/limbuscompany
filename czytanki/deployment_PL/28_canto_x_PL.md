@@ -2625,36 +2625,36 @@ Początek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [
 
 **Wpis 1**
 
-Anomalia znająca narodziny wiosny i przemijanie jesieni.
+Anomalia, która zna narodziny wiosny i zmierzch jesieni.
 
-Jej powierzchnia jest gładka, jakby wykonana z ceramiki. W miejscu, gdzie powinny znajdować się oczy, pustka. Pęknięcia wypełniają rosnące rośliny.
+Powierzchnia jest gładka, jakby wykonano ją z porcelany. Miejsce, w którym powinny być oczy, jest puste. Pęknięcia wypełniają zamiast tego rosnące rośliny.
 
-Z Distortion w anomalię... Wydaje mi się, że to właśnie ta osoba opiekowała się kiedyś zgubionymi dziećmi domu towarowego. Cóż mogło sprawić, że się przemieniła?  
+Ze Zniekształcenia w Anomalię… Zdaje się, że ta osoba opiekowała się tu niegdyś zagubionymi dziećmi; co sprawiło, że przemieniła się w Anomalię?  
 - Hong Lu
 
-Przez to, że nieustannie się przemieszczała, pan Dante i pan Meursault nie mamiali biegu za nią po całym Centrum Zgubionych Dzieci. Czasem zdawała się uciekać, a czasem wabić nas... Hmm, być może po prostu nie chciała z nami walczyć.  
+Ponieważ bez przerwy się przemieszczała, pan Dante i pan Meursault mieli sporo trudu z pościgiem. Wyglądało to trochę na ucieczkę, a trochę na wabienie… hm, może po prostu chciała uniknąć walki.  
 - Hong Lu
 
 **Wpis 2**
 
-Alriune, istota pełna czaru; lalka, która pragnęła być człowiekiem. Ludzie ją rozpieszczali, a jej źrenice kryły duszę.
+Urocza Alriune, lalka, co człowiekiem być pragnęła, z oczami, w których mieszkała dusza, żyła otoczona ludzką czułością.
 
-Alriune, porzucona w ciemnym lesie; wrony żądne blasku ukradły jej oczy. Umysł, życie i serce więdły powoli.
+Porzucona w ciemnym lesie Alriune, której oczy skradły kruki łase na błyskotki, i gasły jej umysł, życie i serce.
 
-Ilekroć popadaliśmy w korozję albo psychika dochodziła do granic, odsyłali nas do dom— ... Odsyłali nas do ziemi, tak jak panią Dorotheę.  
+Gdy ulegaliśmy Korozji albo psychicznie docieraliśmy do granic, odsyłała nas, jak panią Dorotheę, do domu… do ziemi.  
 - Hong Lu
 
-Od czasu do czasu rozkwitała płatkami i wieńczyła nas wawrzynem. Pan Meursault mówił, że noszenie wieńca rozjaśniało mu myśli i... sprawiało, że płatki wyglądały żywiej.  
+Od czasu do czasu… rozkładała szeroko płatki i za każdym razem wkładała nam na głowy wieniec laurowy. Pan Meursault mówi, że kiedy go nosił, umysł mu się rozjaśniał… a płatki wydawały się odrobinę bardziej zielone.  
 - Hong Lu
 
 **Wpis 3**
 
-Alriune, bez oczu lecz wszystko widzące; człowiek, który pragnął być lalką. Niosąc nadzieję powrotu do prochu, wróci do grobu wraz ze wszystkim, co pragnie żyć.
+Alriune, co oczu nie ma, a widzi wszystko, człowiek, co lalką być pragnął, z nadzieją powrotu do ziemi wróci do grobu wraz ze wszystkim, co pragnie żyć.
 
-A potem... zebraliśmy pozostawione kwiatowe kapcie i założyliśmy je Pwie. To wszystko.  
+Potem… zostało już tylko włożyć Pwie kwieciste trzewiczki, które po niej zostały.  
 - Hong Lu
 
-Niemniej—[Obserwacja Zredagowana]  
+Mimo to… [Obserwacja ocenzurowana]  
 - Hong Lu
 
 **Części (anatomia):**
@@ -6181,54 +6181,47 @@ jeżeli **wszystkie jednostki Starszego Personelu Le Rouge zostały pokonane**, 
 
 **Wpis 1**
 
-- Postrzega projekt domu towarowego jako akt szycia. Jej postać jawi się jak przedłużenie tego rozumienia.  
-- Korzystając ze swoich praw zarządcy Systemu Sisyphe, jawi się zdolna do przedefiniowania — nie, ona przedefiniowuje warunki walki w coś fundamentalnie absurdalnego.  
-- Rozpoznanie i utrzymanie podstawowego tempa walca daje korzystne efekty.  
-- Walc można wywodzić z określonego doświadczenia i pragnienia Jeanne — nie, *jest* zakorzeniony w tym konkretnym doświadczeniu i pragnieniu.  
-- A dokładniej…
+- Ponieważ postrzega projekt domu towarowego jako akt kroju, wydaje się, że przybiera postać uosabiającą krój.  
+- Wydaje się, że za pomocą uprawnień administratora Systemu Sisyphe absurdalnie redefiniuje sytuację bojową… nie, redefiniuje ją.  
+- Rozpoznanie podstawowego metrum walca i podążanie za nim daje korzystne efekty.  
+- Można wnioskować, że walc wywodzi się z konkretnego doświadczenia i pragnienia Jeanne… nie, wywodzi się z nich.  
+- Tym źródłem jest…
 
-… Nasza pierwsza rocznica.  
-Zajęliśmy stolik w Café de Flore, czekając na kolacyjną rezerwację — jak zwykle wpatrując się w ten sam pejzaż, który pozostawał nam obcy. W pewnej chwili moja uwaga osiadła na dłoni Jeanne. Jej palce wystukiwały rytm cichego stukotu maszyny do pisania, słyszalnego pod szumem kawiarni. Zbiegiem okoliczności rytm ten był bliski metrum jej ulubionego walca.  
-W owych kilku chwilach Jeanne wyglądała na zamyśloną, lecz zawroty głowy jej nie doskwierały.
+…pierwsza rocznica.  
+Czekając na godzinę zarezerwowanej kolacji, siedzieliśmy w Café de Flore i patrzyliśmy na widok, jak zawsze obcy. Pośród tego obcego widoku poczułem nagle, że mój wzrok spoczął na dłoni Jeanne. Palce wybijały rytm do cienkiego stukotu maszyny do pisania, który przesączał się przez gwar kawiarni, i przypadkiem przypominał on metrum ulubionego walca Jeanne.  
+W tamtej chwili Jeanne, choć mogła wyglądać na nieobecną, nie wyglądała, jakby kręciło jej się w głowie.  
+Gdy nadeszła godzina rezerwacji, przenieśliśmy się do Bar du Pont Royal i Jeanne na chwilę odeszła od stolika.  
+Poprosiłem barmana, by domieszał tego walca do wina z doświadczeniem. Jeanne wróciła i upiła łyk, a dopóki posmak trwał w ustach, jej twarz wyraźnie się rozpogodziła.  
+…Wyglądała na zadowoloną.  
+Często jadaliśmy konserwy z doświadczeniem walca, ale nigdy nie zatańczyliśmy razem.  
+Dzień, w którym mieliśmy pierwszy raz pójść tańczyć walca, przesunęła niespodziewana dodatkowa zmiana, którą mi przydzielono,  
+a w umówiony ponownie dzień Jeanne nie przyszła, bo z jakiegoś powodu przyspieszono likwidację zapasów Domu Towarowego Sisyphe.  
+W końcu odkładaliśmy to i odkładaliśmy na spokojny dzień, któremu nic nie przeszkodzi, aż nie zdołaliśmy się umówić,  
+i stanęliśmy naprzeciw siebie nie w klubie tanecznym, lecz w sądzie N Corp.  
+…Wyglądała na smutną.  
+Przed chwilą po raz pierwszy zgrałem z nią kroki.  
+Poznałem po spojrzeniu i głosie,  
+że pragnęła kogoś, kto ją zrozumie, mnie, który potrafi złapać z nią wspólny oddech.  
+Zarazem jednak zrozumiałem,  
+że to pragnienie nie wypełnia każdej jej chwili.  
+Gdy w splątanych krokach deptaliśmy sobie po stopach, gdy nie do taktu jednym szarpnięciem przyciągała mnie do siebie, gdy ledwie zdążałem podtrzymać Jeanne, która opierała się o mnie, jakby miała upaść.  
+I gdy krople potu na naszych czołach nie miały ani chwili, by obeschnąć.  
+Żaden moment nie był poprawnym tańcem, ale w ciągu tych niezdefiniowanych ruchów istnieliśmy tylko ja i Jeanne.  
+Złota Gałąź ani dom towarowy w ogóle dla nas nie istniały.  
+…Wyglądała na radosną.  
+Nasze spojrzenia na moment się otarły.  
+To spojrzenie było złożone. Rozczarowanie ukryte we mgle, albo tęsknota, albo miłość pomieszana z nienawiścią.  
+Wiedziałem, że nie potrafię nazwać tego uczucia.  
+Ponieważ jednak w szczelinie między warstwami nagromadzonych uczuć wyraźnie wyczuwałem przynajmniej oczekiwanie na tę chwilę, która kiedyś pozwoli jej zapomnieć o zawrotach głowy.  
+…Jeanne była radosna.  
+Jeanne zawsze będzie kręciło się w głowie.  
+W dniu, gdy do wina z doświadczeniem domieszano walca,  
+w deszczowe dni,  
+i w jakiś przyszły, oszałamiający, obcy dzień.  
+Jeanne wciąż kręciło się w głowie, kręci się i będzie się kręcić.  
+A mimo to czeka na chwilę, która na moment nadejdzie.
 
-Kiedy przyszedł czas wyjścia, przenieśliśmy się do Pont Royal. Jeanne na chwilę odsunęła się od stolika. Kiedy zniknęła z widoku, poprosiłem barmana o wblendowanie tegoż walca do Wina Doświadczeń. Jeanne wróciła i upiła łyk, co najwyraźniej poprawiało jej wyraz twarzy — na tak długo, jak posmak trwał w ustach.  
-… Wyglądała na szczęśliwą.
-
-Choć tańczyliśmy razem niejednokrotnie, czyniliśmy to, dzieląc Konserwowe Doświadczenia tancerzy walca. Nigdy prawdziwie nie zatańczyliśmy razem.  
-Za pierwszym razem, kiedy to zaplanowaliśmy, nieoczekiwanie przypisano mi dodatkowe zmiany, co wymusiło odroczenie.  
-W wyznaczonym ponownie dniu Jeanne nie zdołała przyjść — harmonogram Likwidacji Domu Towarowego Sisyphe niespodziewanie przyspieszono.  
-Później wydarzenia, wielkie i małe, wciąż krzyżowały nasze próby znalezienia dostatecznie spokojnego dnia, w którym nic nie stanęłoby nam na przeszkodzie, a nasze spotkanie odkładano w kółko…  
-Aż w końcu ostatnie spotkanie doprowadziło nas nie do walca na parkiecie jakiegoś klubu, lecz na parkiet sądu N Corp. — na mój proces.  
-… Wyglądała na zasmuconą.
-
-Właśnie teraz, po raz pierwszy, dopasowałem kroki do jej.  
-Mogłem ujrzeć tęsknotę w jej oczach i głosie —  
-tęsknotę za mną, za kimś, kto mógłby ją zrozumieć i tańczyć w jej rytmie.
-
-Lecz równocześnie pojąłem, że nie wszystkie jej czuwające chwile były tą tęsknotą wypełnione.
-
-Chwile, gdy deptaliśmy sobie nawzajem stopy, gdy nagle szarpnęła i wciągnęła gubiącego równowagę mnie w siebie, gdy ledwo zdołałem powstrzymać jej upad, bo aż tak głęboko we mnie się pochylała,  
-gdy spostrzegłem, że gronka potu toczone po naszych czołach nie miały szansy wyschnąć…
-
-Ani jeden krok naszego tańca nie podążał za żadną ze znanych form poprawnej techniki, lecz w ciągłości tego niezdefiniowanego chaosu reszta świata zniknęła, pozostawiając istnienie tylko Jeanne i mnie.  
-Na moment oboje zapomnieliśmy o rzeczach jak Złota Gałąź czy Grand Magasin.  
-… Wyglądała, jakby to ją ucieszyło.
-
-Przez najkrótszą chwilę spojrzenia się spotkały — jej z moim, moje z jej.  
-Ujrzałem w tym spojrzeniu coś, lecz było to złożone — rozczarowanie przez mgłę, tęsknota, lub może mieszanka czułości i urazy.  
-Zdałem sobie sprawę, że nie zdołam nazwać jednym słowem tego, co czuła.
-
-Lecz przez najdrobniejszą rysę w warstwach na warstwach emocji powlekających jej serce mogłem to wyczuć: jej wyczekiwanie, jej oczekiwanie na moment, który któregoś dnia pozwoli jej zapomnieć, że w ogóle doświadczyła mdłości. I dlatego…  
-… Jeanne cieszyła się tą chwilą.
-
-Te zawroty głowy i mdłości prawdopodobnie nigdy nie opuszczą Jeanne.  
-W dniu, gdy upiła Wino Doświadczeń wblendowane z doświadczeniem tańczenia walca,  
-W deszczowe dni,  
-I nawet w nadchodzące dni, gdy ta sama słabość, ta obcość, ją pochłonie…  
-Jeanne czuła, czuje i będzie czuła ten sam przypływ mdłości.  
-Mimo to, z wyczekiwaniem najkrótszej chwili, którą skrywa przyszłość, pozwolę sobie powiedzieć…
-
-… Mam nadzieję, że walc smakował, ma lionne.
+…Oby to był radosny walc, ma lionne.
 
 ##### Umiejętność: Uprawnienia: Przebudowa
 
