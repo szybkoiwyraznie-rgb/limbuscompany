@@ -45,7 +45,7 @@ if __package__ in (None, ""):
 from tools.build_reading import Chapters, PHASE_TEXT, slug
 from tools.lcb_text import Texts, one_line, stage_label
 from tools.localize import Snapshot, list_row_steps
-from tools.package_views import build_views
+from tools.package_views import build_views, uwagi_lines
 from tools.static_data import StaticData
 
 
@@ -348,6 +348,7 @@ def build(index: dict, story: Story) -> tuple[dict[str, str], dict]:
 
 
 def readme(version: int, counts: dict) -> str:
+    uwagi = "".join(f"{line}\n" for line in uwagi_lines())
     has_views = "widoki_elementy" in counts
     views_bullet = ""
     if has_views:
@@ -422,7 +423,8 @@ Najważniejsze zasady w `widoki.zip`:
 ## 4. Co odesłać
 
 Te same pliki `.md` z wypełnionymi polami `PL:` (możesz odsyłać partiami — dowolny podzbiór plików z `sceny.zip` i/lub `widoki.zip`), spakowane w ZIP bez zmiany nazw plików.
-"""
+
+{uwagi}"""
 
 
 def pack_zip_bytes(files: dict[str, str]) -> bytes:

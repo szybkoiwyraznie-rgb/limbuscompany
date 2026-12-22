@@ -3831,14 +3831,24 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   pokaże przy tych elementach `limit: do 12 znaków`. Sprawdzone na zbudowanym
   pakiecie: `widoki.zip` → `08_interfejs_glowny_i_ustawienia_a.md`, elementy
   673 i 674. Nowy wąski slot dopisuje się do tabeli z komentarzem.
+- **Uwaga jedzie z paczką:** nowy rejestr `wiedza/uwagi_tlumacza.json`
+  (format `lcb-uwagi-tlumacza-v1`) trzyma poprawki, które **nie wynikają
+  ze zmian w grze**, a nie mogą zginąć w pakiecie przyrostowym (ten powtarza
+  tylko nowe i zmienione teksty). `package_views.uwagi_lines()` zamienia go na
+  sekcję **„Uwagi do przekładu (poza zmianami w grze)”** w README **każdego**
+  pakietu — pełnego (`build_package.py`) i przyrostowego
+  (`audit_update._format_incremental_readme`) — z adresem, limitem, KR/EN
+  i obecnym PL. Sprawdzone na zbudowanym pakiecie: README w
+  `plik_dla_tlumacza_v1.zip` ma sekcję z obiema pozycjami.
 - **Wydanie:** patch v55 — `dist/LCB_PL_Polski_27436545_v55.zip`,
   `7 614 365` B, SHA-256 `280465dd…9f89` (v54: `7 614 372` B,
   `481148cf…8491`); 2 443 pliki JSON, `176 224 / 195 421` = `90,18%`,
   0 znaczników diagnostycznych. Czytanki **bez zmian** (v61 — teksty
   interfejsu nie wchodzą do Czytanek).
-- **Testy:** nowy `tests/test_package_views_limits.py` (3 testy: jawny limit
+- **Testy:** nowy `tests/test_package_views_limits.py` (5 testów: jawny limit
   dla obu slotów, fallback do heurystyki poza tabelą, wyszukiwanie wśród
-  wielu adresów elementu) → `run_tests.py` **153/153**.
+  wielu adresów elementu, sekcja uwag z rejestru, brak rejestru = brak
+  sekcji) → `run_tests.py` **155/155**.
 - **Dokumentacja:** `docs/PAKIET_TLUMACZA.md` (skąd bierze się `limit:` i jak
   dodać wąski slot), `docs/STATUS.md` (patch v55), `README.md` (v55).
 - **Ograniczenia:** szerokość zmierzona ze zrzutu (12 znaków to oszacowanie

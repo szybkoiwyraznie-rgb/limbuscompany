@@ -62,7 +62,8 @@ from tools.import_zwrotki import (
     split_item_head,
 )
 from tools.localize import Snapshot, field_name, iter_strings, load_json
-from tools.package_views import NON_TRANSLATABLE_FIELDS, build_views, encode_view_text
+from tools.package_views import (NON_TRANSLATABLE_FIELDS, build_views, encode_view_text,
+                                uwagi_lines)
 from tools.static_data import StaticData
 from tools.story_index import IDENTITY_STEM_RE
 
@@ -847,6 +848,7 @@ def _format_incremental_readme(report: dict[str, object], delta_stats: dict[str,
         "- `AUDYT_AKTUALIZACJI.md` — szczegółowe zestawienie liczbowe zmian między wersjami.",
         "- `MANIFEST.json` — metadane wersji i sumy kontrolne do automatycznego importu zwrotki.",
         "",
+        *uwagi_lines(),
     ])
 
 

@@ -1,0 +1,26 @@
+{
+ "format": "lcb-uwagi-tlumacza-v1",
+ "opis": "Poprawki przekładu wykryte poza zmianami w grze — dopisywane do README każdego pakietu dla Tłumacza (pełnego i przyrostowego), żeby nie zginęły, gdy element nie zmienia się w aktualizacji.",
+ "uwagi": [
+  {
+   "plik": "MainUIText.json",
+   "adres": "dataList[id=mainui_event_notice].content",
+   "label": "Interfejs i ustawienia [mainui_event_notice] — tekst",
+   "kr": "이벤트 공지",
+   "en": "Event Notifs",
+   "pl": "Wydarzenia",
+   "limit": 12,
+   "powod": "zakładka powiadomień w menu głównym; wcześniejsze „Ogłoszenia Wydarzeń” (20 znaków) nachodziło na sąsiednią zakładkę (zrzut właściciela, E-140)"
+  },
+  {
+   "plik": "MainUIText.json",
+   "adres": "dataList[id=mainui_system_notice].content",
+   "label": "Interfejs i ustawienia [mainui_system_notice] — tekst",
+   "kr": "시스템 공지",
+   "en": "System Notifs",
+   "pl": "Systemowe",
+   "limit": 12,
+   "powod": "ta sama zakładka co `mainui_event_notice`; „Ogłoszenia Systemowe” (20 znaków) wypełniało całą szerokość (E-140)"
+  }
+ ]
+}

@@ -7,13 +7,15 @@ wymierzony na koreański oryginał, więc takie miejsca dostają jawny limit
 """
 from __future__ import annotations
 
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.package_views import NARROW_SLOTS, compute_limit, narrow_slot_limit
+from tools.package_views import NARROW_SLOTS, compute_limit, narrow_slot_limit, uwagi_lines
 
 
 class NarrowSlotLimitTests(unittest.TestCase):
@@ -35,6 +37,34 @@ class NarrowSlotLimitTests(unittest.TestCase):
         """Element zbiorczy (kilka adresów) trafia na limit, gdy którykolwiek jest wąski."""
         addrs = ["dataList[id=other].content", "dataList[id=mainui_system_notice].content"]
         self.assertEqual(narrow_slot_limit(addrs), NARROW_SLOTS["mainui_system_notice"])
+
+
+class UwagiTests(unittest.TestCase):
+    def test_notes_section_from_registry(self) -> None:
+        """Uwagi spoza zmian w grze trafiają do README pakietu (E-140)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "uwagi.json"
+            path.write_text(json.dumps({"uwagi": [{
+                "plik": "SyntheticUI.json",
+                "adres": "dataList[id=synthetic_tab].content",
+                "kr": "합성 탭",
+                "en": "Synthetic Tab",
+                "pl": "Zakładka",
+                "limit": 12,
+                "powod": "wąska zakładka",
+            }]}, ensure_ascii=False), encoding="utf-8")
+            lines = uwagi_lines(path)
+        text = "\n".join(lines)
+        self.assertTrue(text.startswith("## Uwagi do przekładu (poza zmianami w grze)"))
+        self.assertIn("`SyntheticUI.json :: dataList[id=synthetic_tab].content`", text)
+        self.assertIn("do 12 znaków", text)
+
+    def test_missing_or_empty_registry_gives_no_section(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(uwagi_lines(Path(tmp) / "brak.json"), [])
+            empty = Path(tmp) / "puste.json"
+            empty.write_text(json.dumps({"uwagi": []}), encoding="utf-8")
+            self.assertEqual(uwagi_lines(empty), [])
 
 
 if __name__ == "__main__":

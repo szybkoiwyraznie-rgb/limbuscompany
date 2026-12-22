@@ -17,7 +17,9 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
   w menu głównym skrócone do szerokości zakładek — `Wydarzenia` i `Systemowe`
   (wcześniej 20-znakowe „Ogłoszenia Wydarzeń” nachodziło na sąsiednią
   zakładkę); w pakiecie dla Tłumacza te dwa sloty mają jawny
-  `limit: do 12 znaków` (`NARROW_SLOTS`) — E-140. Poza tym bez zmian wobec
+  `limit: do 12 znaków` (`NARROW_SLOTS`), a w README obu pakietów
+  (pełnego i przyrostowego) sekcja „Uwagi do przekładu (poza zmianami
+  w grze)” z `wiedza/uwagi_tlumacza.json` — E-140. Poza tym bez zmian wobec
   v54 (te same `176 224 / 195 421` liści, Czytanki bez zmian — v61).
 - **Paczka do gry — patch v54:** `LCB_PL_Polski_27436545_v54.zip` (Dysk,
   folder kanału; `7 614 372` B, SHA-256 `481148cf…8491`, build Steam
@@ -383,7 +385,7 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
   `pakiet_przyrostowy_26917622_do_27030324.zip` (E-111) i
   `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120) i
   `pakiet_przyrostowy_27283367_do_27436545.zip` (E-132).
-- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 153/153 testów,
+- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 155/155 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem), wydania `release.yml` (D-17). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 

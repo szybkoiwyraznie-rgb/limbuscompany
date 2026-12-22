@@ -35,7 +35,7 @@ from __future__ import annotations
 
 import collections
 from dataclasses import dataclass, field
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 import re
 import unicodedata
 
@@ -43,6 +43,8 @@ from tools.build_profiles import DEFENSE, RANK, coin_text, merged_levels, number
 from tools.lcb_text import KEYWORD, TAG, Texts, one_line, to_markdown
 from tools.localize import Snapshot, field_name, iter_strings, load_json
 from tools.static_data import StaticData
+
+ROOT = Path(__file__).resolve().parent.parent
 
 
 LINES_PER_FILE = 8000
@@ -202,6 +204,37 @@ def encode_view_text(value: object) -> str:
 def visible_len(raw: str) -> int:
     clean = TMP_TAG.sub("", raw.replace("\\n", "\n"))
     return len(clean)
+
+
+def uwagi_lines(path: Path | None = None) -> list[str]:
+    """Sekcja „Uwagi do przekładu” z ``wiedza/uwagi_tlumacza.json`` (E-140).
+
+    Pozycje, które **nie zmieniają się w grze**, ale mają sprawdzony
+    w interfejsie limit długości (np. zakładki menu głównego). Bez tej sekcji
+    uwaga zginęłaby w pakiecie przyrostowym, który powtarza tylko nowe
+    i zmienione teksty.
+    """
+    source = path or ROOT / "wiedza" / "uwagi_tlumacza.json"
+    if not source.is_file():
+        return []
+    doc = load_json(source.read_bytes())
+    items = (doc or {}).get("uwagi") or []
+    if not items:
+        return []
+    lines = [
+        "## Uwagi do przekładu (poza zmianami w grze)",
+        "",
+        "Te pozycje **nie zmieniły się w grze**, ale ich przekład ma sprawdzony "
+        "w interfejsie limit długości — trzymaj się go, gdy będziesz je tłumaczyć.",
+        "",
+    ]
+    for item in items:
+        lines.append(
+            f"- `{item['plik']} :: {item['adres']}` — **do {item['limit']} znaków** "
+            f"(KR „{item['kr']}”, EN „{item['en']}”, obecnie „{item['pl']}”) — {item['powod']}."
+        )
+    lines.append("")
+    return lines
 
 
 # Wąskie sloty interfejsu (E-140): miejsca, w których napis jest przycięty do
