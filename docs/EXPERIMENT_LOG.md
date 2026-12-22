@@ -3802,3 +3802,45 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenia:** wiersz jest tekstem pod nagłówkiem karty (nie częścią
   nazwy w nagłówku), bo nagłówek jest kotwicą odsyłaczy między częściami;
   patch do gry bez zmian — to zmiana wyłącznie Czytanek.
+
+## E-140 · 2026-12-17 · Etykiety powiadomień w menu głównym nie mieściły się w zakładkach — patch v55
+
+- **Rodzaj dowodu:** zrzut z gry od właściciela (dwie zakładki powiadomień,
+  napisy zachodzą na siebie) + dane `Localize` (`MainUIText.json`:
+  `mainui_event_notice` „이벤트 공지”, `mainui_system_notice` „시스템 공지”) +
+  testy syntetyczne (153/153).
+- **Polecenie właściciela:** „ten element ze screena nie mieści się na ekranie,
+  limit jest błędny. Uwzględnij to w kolejnej paczce przyrostowej dla Tłumacza.”
+- **Przyczyna:** oba napisy były przekładem AI („Ogłoszenia Wydarzeń”,
+  „Ogłoszenia Systemowe” — po 20 znaków) przy koreańskim oryginale 6 znaków
+  i zakładce wymierzonej na Hangul. Limit w pakiecie liczy się z najdłuższego
+  napisu KR/EN ×1,25 (min. 120 znaków dla pola `content`), więc dla tego
+  elementu wychodziło `limit: do 120 znaków` — formalnie dotrzymany, w grze
+  nie do użycia.
+- **Poprawka przekładu (D-13, `origin: ai`):** nowa zwrotka **K26**
+  (`zwrotki/ai/K26_etykiety_powiadomien`, eksport `export_zwrotka_ai.py
+  --tryb ai --pliki 'MainUIText.json'`, zostawione 2 zmienione elementy):
+  `mainui_event_notice` → **„Wydarzenia”**, `mainui_system_notice` →
+  **„Systemowe”** (9–10 znaków, mieszczą się w zakładce, para zachowuje
+  równoległość). Magazyn: 2 adresy, `rebuild_store --check` bajt w bajt;
+  MANIFEST bez zmian (AI → AI).
+- **Poprawka limitu w pakiecie:** `tools/package_views.py` dostaje jawną
+  tabelę `NARROW_SLOTS` (`mainui_event_notice`, `mainui_system_notice` = 12
+  znaków) i `narrow_slot_limit(addrs)`; limit z tej tabeli wygrywa
+  z heurystyką, więc **następna paczka (w tym przyrostowa) dla Tłumacza**
+  pokaże przy tych elementach `limit: do 12 znaków`. Sprawdzone na zbudowanym
+  pakiecie: `widoki.zip` → `08_interfejs_glowny_i_ustawienia_a.md`, elementy
+  673 i 674. Nowy wąski slot dopisuje się do tabeli z komentarzem.
+- **Wydanie:** patch v55 — `dist/LCB_PL_Polski_27436545_v55.zip`,
+  `7 614 365` B, SHA-256 `280465dd…9f89` (v54: `7 614 372` B,
+  `481148cf…8491`); 2 443 pliki JSON, `176 224 / 195 421` = `90,18%`,
+  0 znaczników diagnostycznych. Czytanki **bez zmian** (v61 — teksty
+  interfejsu nie wchodzą do Czytanek).
+- **Testy:** nowy `tests/test_package_views_limits.py` (3 testy: jawny limit
+  dla obu slotów, fallback do heurystyki poza tabelą, wyszukiwanie wśród
+  wielu adresów elementu) → `run_tests.py` **153/153**.
+- **Dokumentacja:** `docs/PAKIET_TLUMACZA.md` (skąd bierze się `limit:` i jak
+  dodać wąski slot), `docs/STATUS.md` (patch v55), `README.md` (v55).
+- **Ograniczenia:** szerokość zmierzona ze zrzutu (12 znaków to oszacowanie
+  z koreańskiego oryginału 6 znaków); innych wąskich slotów nie zgłoszono,
+  więc nie zmieniamy ich limitów.

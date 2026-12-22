@@ -204,6 +204,30 @@ def visible_len(raw: str) -> int:
     return len(clean)
 
 
+# Wąskie sloty interfejsu (E-140): miejsca, w których napis jest przycięty do
+# szerokości zakładki/etykiety wymierzonej na koreański oryginał. Heurystyka
+# ``compute_limit`` (1,25× najdłuższy napis, min. 40) daje tam limit, którego nie
+# da się dotrzymać: „이벤트 공지” (6 znaków KR) ≈ 12 znaków łacińskich.
+# Wartość = liczba znaków, które realnie mieszczą się w slocie (właściciel,
+# E-140: „Ogłoszenia Wydarzeń” nachodziło na sąsiednią zakładkę).
+NARROW_SLOTS: dict[str, int] = {
+    "mainui_event_notice": 12,
+    "mainui_system_notice": 12,
+}
+
+
+def narrow_slot_limit(addrs: list[str] | tuple[str, ...]) -> int | None:
+    """Jawny limit dla wąskiego slotu interfejsu (``NARROW_SLOTS``) albo ``None``.
+
+    Adresy mają postać ``dataList[id=<id>].<pole>``; limit dotyczy pola
+    ``content`` (E-140)."""
+    for addr in addrs or ():
+        match = re.search(r"dataList\[id=([^\]]+)\]\.", str(addr))
+        if match and match.group(1) in NARROW_SLOTS:
+            return NARROW_SLOTS[match.group(1)]
+    return None
+
+
 def compute_limit(fn: str, src_enc: str, ref_enc: str) -> int:
     base = 40 if fn in SHORT_FIELDS else 120
     longest = max(visible_len(src_enc), visible_len(ref_enc))
@@ -650,7 +674,7 @@ def render_section_lines(
             continue
         seen[dedup_key] = seq
         todo += 1
-        lim = compute_limit(item.field, src_enc, ref_enc)
+        lim = narrow_slot_limit(item.addrs) or compute_limit(item.field, src_enc, ref_enc)
         lines.append(f"   limit: do {lim} znaków")
         toks, tok_notes = corpus.tokens_and_hints(item.src_raw, item.ref_raw, item.logical_file)
         if toks:

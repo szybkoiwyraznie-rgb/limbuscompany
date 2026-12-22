@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_event_notice].content": {
-      "pl": "Ogłoszenia Wydarzeń",
+      "pl": "Wydarzenia",
       "kr_sha256": "c60079df1268d0d755decbf32d2ab49616978ec7f2900c24431c649e732ea601",
       "en_sha256": "74b632ed993dca2806435b2e5631beaa9b0cb50acf7e25ac2bd2866c425bc451",
       "origin": "ai"
@@ -2346,7 +2346,7 @@
       "origin": "ai"
     },
     "dataList[id=mainui_system_notice].content": {
-      "pl": "Ogłoszenia Systemowe",
+      "pl": "Systemowe",
       "kr_sha256": "daa15b37b8f7a26141db56054ea28bdc5124ae6df4168fac03dd3abd701818ee",
       "en_sha256": "6ae9621eb31b31a52854011aa4c095d0e7fb99a727ce86c64cc02e7a4a488d15",
       "origin": "ai"

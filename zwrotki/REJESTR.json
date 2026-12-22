@@ -381,6 +381,15 @@
    ],
    "starszy_pakiet": true,
    "opis": "Zwrotka Tłumacza 11 (E-138; LC_PL11.zip z Dysku, 11 008 030 B, SHA-256 74f1fe94…e033; 125 plików w paczce, w repozytorium 1 zmieniony): przewodnik po Anomaliach (`widoki/04_anomalie_przewodnik.md`) — 591 adresów w 24 tabelach `AbnormalityGuides*` w przekładzie Tłumacza (dzienniki obserwacji, poszlaki, nazwy wpisów Kompendium); 121 plików identycznych z wcześniejszymi zwrotkami — pominięte. `starszy_pakiet`: w paczce 94 pozycje ze starszym tekstem źródłowym (KR/EN poprawione w nowszym buildzie gry) — zachowane dotychczasowe przekłady."
+  },
+  {
+   "id": "K26",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K26_etykiety_powiadomien"
+   ],
+   "starszy_pakiet": false,
+   "opis": "Korekta etykiet powiadomień w menu głównym po zgłoszeniu właściciela (E-140): `mainui_event_notice` „Ogłoszenia Wydarzeń” → **„Wydarzenia”** i `mainui_system_notice` „Ogłoszenia Systemowe” → **„Systemowe”** — dotychczasowe napisy (20 znaków) nie mieściły się w zakładkach (KR: „이벤트 공지” / „시스템 공지”, 6 znaków); wpisy AI, procedurą D-13. Przy okazji wąskie sloty dostają jawny limit w pakiecie (tools/package_views.py, NARROW_SLOTS)."
   }
  ]
 }

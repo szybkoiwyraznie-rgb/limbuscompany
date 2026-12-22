@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139).
+Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
 
 ## Gdzie jesteśmy
 
@@ -12,6 +12,13 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139).
   opublikowane; audyt E-134 odtworzył z repozytorium ich paczkę
   (`7 625 632` B) i Czytanki (`3 051 672` B) **bajt w bajt**.
 
+- **Paczka do gry — patch v55:** `LCB_PL_Polski_27436545_v55.zip` (Dysk,
+  folder kanału; `7 614 365` B, SHA-256 `280465dd…9f89`): etykiety powiadomień
+  w menu głównym skrócone do szerokości zakładek — `Wydarzenia` i `Systemowe`
+  (wcześniej 20-znakowe „Ogłoszenia Wydarzeń” nachodziło na sąsiednią
+  zakładkę); w pakiecie dla Tłumacza te dwa sloty mają jawny
+  `limit: do 12 znaków` (`NARROW_SLOTS`) — E-140. Poza tym bez zmian wobec
+  v54 (te same `176 224 / 195 421` liści, Czytanki bez zmian — v61).
 - **Paczka do gry — patch v54:** `LCB_PL_Polski_27436545_v54.zip` (Dysk,
   folder kanału; `7 614 372` B, SHA-256 `481148cf…8491`, build Steam
   **`27436545`**): 2 443 pliki JSON, `176 224 / 195 421` = `90,18%` liści po
@@ -376,14 +383,15 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139).
   `pakiet_przyrostowy_26917622_do_27030324.zip` (E-111) i
   `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120) i
   `pakiet_przyrostowy_27283367_do_27436545.zip` (E-132).
-- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 150/150 testów,
+- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 153/153 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
   magazynu z rejestrem), wydania `release.yml` (D-17). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v54 (build `27436545`, wobec v53:
+   - zainstalować i przetestować w grze patch v55 (build `27436545`, wobec v54:
+     krótsze etykiety powiadomień w menu głównym („Wydarzenia” / „Systemowe”) — E-140; wobec v53:
      dzienniki obserwacji Anomalii w przekładzie Tłumacza — LC_PL11, E-138; wobec v52: zwrotka Tłumacza LC_PL10 — fabuła od Canto VII b do Canto IX a, historie 12 Grzeszników i widoki Tożsamości Tłumacza, pokrycie `176 224 / 195 421` = `90,18%` liści — E-133; wobec v51: nowe teksty aktualizacji — powtórka Wiosennych szlifów, Lustro 8, Tożsamości Heishou Meursault i Nocny Wędrowiec Sinclair, rozmowy Xichun i Sinclaira, Notatki Dantego z Canto IX — E-120; wobec v50: Bloodfiend / Kindred / Bloodbag w tekstach AI jako Krwiopijca / krewniak / Bukłak Krwi — K23, E-119; wobec v49: zwrotka Tłumacza LC_PL9 — fabuła Intervallo II–Canto VII a, 47 historii Tożsamości — E-118; wobec v48: nazwy tagów Tożsamości w formach Tłumacza — K21, E-117; wobec v47: zwrotka Tłumacza LC_PL8 — 8 historii i kart Tożsamości — E-116; wobec v46: imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; wobec v45: korekty Tłumacza LC_PL7.1 w historiach Tożsamości i teksty AI z jego tytułami Tożsamości i terminami — E-113; wobec v44: zwrotka Tłumacza LC_PL7 — 14 historii Tożsamości i ich kwestie — E-112; v44 dla buildu `27030324`, wobec v43: nowe teksty aktualizacji — Konstrukcja Schematów, walka z Dyrektorką Marki Le Rouge, skórka UI — E-111; wobec v42: teksty AI z kanonem Tłumacza z LC_PL6 — Sea Terror, Różowe Trzewiki, Sojusz Wyzwolenia Techniki, „Poświęcić ciało”, Ampułka rozpadu — E-109; wobec v41: zwrotka Tłumacza LC_PL6 — fabuła Canto IV, komentatorzy, dymki wrogów, wydarzenia interaktywne i Anomalii, kwestie E.G.O — E-108; wobec v40: teksty AI zgodne z Tłumaczem — jego nazwy jednostek i Umiejętności z odmianą, Oparzenie / Drżenie / Rozerwanie / Przebicie / Uderzenie, E.G.O Gift, X Corp., Ojciec / Uczeń Kciuka — E-107; wobec v39: zwrotka Tłumacza LC_PL5 — 12 770 tekstów AI zastąpionych jego przekładem: umiejętności, pasywki, nazwy wrogów, karty Tożsamości i E.G.O, mówcy — E-106; wobec v38: polskie nazwy jednostek i Umiejętności zamiast angielskich w pasywkach, umiejętnościach i przewodnikach — E-104; wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
      wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
