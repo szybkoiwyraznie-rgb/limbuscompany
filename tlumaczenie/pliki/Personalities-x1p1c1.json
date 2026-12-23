@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=400025].desc": {
-      "pl": "Tożsamość Yi Sanga: ???",
+      "pl": "Tożsamość nr ???: Yi Sang",
       "kr_sha256": "ecefaf4d43466d937ff7307992ed3aab3400891272006da7c14339db0c2683f0",
-      "en_sha256": "14b9e4912f6949f54db904b75aee6122474503879f34465a7b4def602cf3238a",
-      "origin": "ai"
+      "en_sha256": "14b9e4912f6949f54db904b75aee6122474503879f34465a7b4def602cf3238a"
     },
     "dataList[id=400025].name": {
       "pl": "Yi Sang",
@@ -22,10 +21,9 @@
       "en_sha256": "f2514a7af6884d376c3ecd1fef498f9ebe0da3ceeccc7479115af3545135424d"
     },
     "dataList[id=400026].desc": {
-      "pl": "Tożsamość ??? Faust",
+      "pl": "Tożsamość nr ???: Faust",
       "kr_sha256": "ae8689bd5d8ad040d7f4bf349ab45ffc7bcb9fb00a3b8724c652bf30617c8660",
-      "en_sha256": "95056319a6dec5653fe35181be64b225fd5e1382e0269aeb0dc682bccdeac310",
-      "origin": "ai"
+      "en_sha256": "95056319a6dec5653fe35181be64b225fd5e1382e0269aeb0dc682bccdeac310"
     },
     "dataList[id=400026].name": {
       "pl": "Faust",
@@ -43,10 +41,9 @@
       "en_sha256": "608b52bccf15d800bcecffbb3df313f3a03f044bb8ce733beb3de6398f370384"
     },
     "dataList[id=400027].desc": {
-      "pl": "Tożsamość ??? Don Quixote",
+      "pl": "Tożsamość nr ???: Don Quixote",
       "kr_sha256": "4c4e1e736c320951ff946b2d8166784de8028ae9dcf38369c23e6fbedf076a4e",
-      "en_sha256": "743221cc18b612027c80ac4a76947a9a044b06e522c09bbcec150ac34eae987f",
-      "origin": "ai"
+      "en_sha256": "743221cc18b612027c80ac4a76947a9a044b06e522c09bbcec150ac34eae987f"
     },
     "dataList[id=400027].name": {
       "pl": "Don Quixote",
@@ -64,10 +61,9 @@
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb"
     },
     "dataList[id=400028].desc": {
-      "pl": "Tożsamość ??? Ryōshū",
+      "pl": "Tożsamość nr ???: Ryōshū",
       "kr_sha256": "06df1f517aca7162dff8bafb6fe0836c8c201cd8d45e869c67605446c9bc076c",
-      "en_sha256": "56715bb00b6a5b19c8f9172d8a561365e1f27928e6722797796630eacc1c15dd",
-      "origin": "ai"
+      "en_sha256": "56715bb00b6a5b19c8f9172d8a561365e1f27928e6722797796630eacc1c15dd"
     },
     "dataList[id=400028].name": {
       "pl": "Ryōshū",
@@ -85,10 +81,9 @@
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb"
     },
     "dataList[id=400029].desc": {
-      "pl": "Tożsamość ??? Meursaulta",
+      "pl": "Tożsamość nr ???: Meursault",
       "kr_sha256": "d3ea5150b0c009ab49597c8d13bd4375132de2b5879e7978404e35ec15712b40",
-      "en_sha256": "526f93a04f913acb8b81c556e4cf2a6db6995defc496486d21d966b52ea470b6",
-      "origin": "ai"
+      "en_sha256": "526f93a04f913acb8b81c556e4cf2a6db6995defc496486d21d966b52ea470b6"
     },
     "dataList[id=400029].name": {
       "pl": "Meursault",
@@ -106,10 +101,9 @@
       "en_sha256": "69c0d4d20a97eec459e33080764a7b7db6f1db74d559abadf13cd500f6d7b55c"
     },
     "dataList[id=400030].desc": {
-      "pl": "??? Tożsamość Hong Lu",
+      "pl": "Tożsamość nr ???: Hong Lu",
       "kr_sha256": "7a674d650883f08727909db27f2ce9f8f594e18a1d03b2623adf3a95e5cdf874",
-      "en_sha256": "67ba136a823c1edd359d585f2d80e4d36a00234cf8751a0219020937139ad76c",
-      "origin": "ai"
+      "en_sha256": "67ba136a823c1edd359d585f2d80e4d36a00234cf8751a0219020937139ad76c"
     },
     "dataList[id=400030].name": {
       "pl": "Hong Lu",
@@ -127,10 +121,9 @@
       "en_sha256": "0581df0aafa20368d7fdbec7fed1f8ab595a6ac72faaf38c0e98f0686659f8fb"
     },
     "dataList[id=400031].desc": {
-      "pl": "??? Tożsamość Heathcliffa",
+      "pl": "Tożsamość nr ???: Heathcliff",
       "kr_sha256": "6b7509b525c1eb9c6f6bd1f35af287c446953f860215978bf6756800d34d3455",
-      "en_sha256": "979280f1a0d4270d6b80162eea9c9eae7b49966727daf064f83c81c1e4491d8e",
-      "origin": "ai"
+      "en_sha256": "979280f1a0d4270d6b80162eea9c9eae7b49966727daf064f83c81c1e4491d8e"
     },
     "dataList[id=400031].name": {
       "pl": "Heathcliff",
@@ -148,10 +141,9 @@
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5"
     },
     "dataList[id=400032].desc": {
-      "pl": "??? Tożsamość Ishmael",
+      "pl": "Tożsamość nr ???: Ishmael",
       "kr_sha256": "ac4d65a118e09d8a89a5508423355b1c2542f1c6293104c50c3e2a9e282be966",
-      "en_sha256": "4e87b242be96c3b4ea1a0a97f801256e7682d25ece2fdef6762e7bb9a40a6015",
-      "origin": "ai"
+      "en_sha256": "4e87b242be96c3b4ea1a0a97f801256e7682d25ece2fdef6762e7bb9a40a6015"
     },
     "dataList[id=400032].name": {
       "pl": "Ishmael",
@@ -169,10 +161,9 @@
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5"
     },
     "dataList[id=400033].desc": {
-      "pl": "??? Tożsamość Rodion",
+      "pl": "Tożsamość nr ???: Rodion",
       "kr_sha256": "6d31f78f2fba4177faf703477a14037124b71e91ab6598a951f73817a7dae3d7",
-      "en_sha256": "d1d33ab8470bb93e7fa4d3b6ffc938193ea79b2753ee914dd3756d2caa22922c",
-      "origin": "ai"
+      "en_sha256": "d1d33ab8470bb93e7fa4d3b6ffc938193ea79b2753ee914dd3756d2caa22922c"
     },
     "dataList[id=400033].name": {
       "pl": "Rodion",
@@ -190,10 +181,9 @@
       "en_sha256": "69c0d4d20a97eec459e33080764a7b7db6f1db74d559abadf13cd500f6d7b55c"
     },
     "dataList[id=400034].desc": {
-      "pl": "??? Tożsamość Sinclaira",
+      "pl": "Tożsamość nr ???: Sinclair",
       "kr_sha256": "72972423f19a6c2032026510e0f8064645761cbf78e91fbe31fc819f9371bc89",
-      "en_sha256": "031d57321ea409bbfa241faf795bb229a7f75962e0cb8cf1883b2dcd06d87f57",
-      "origin": "ai"
+      "en_sha256": "031d57321ea409bbfa241faf795bb229a7f75962e0cb8cf1883b2dcd06d87f57"
     },
     "dataList[id=400034].name": {
       "pl": "Sinclair",
@@ -211,10 +201,9 @@
       "en_sha256": "6a20637f9ec4476e811322908569e7b74dc31775298aeb44f6a34c7f664e09d5"
     },
     "dataList[id=400035].desc": {
-      "pl": "??? Tożsamość Outis",
+      "pl": "Tożsamość nr ???: Outis",
       "kr_sha256": "db25e21bbf5a92cb769cf5014cce3a6e990b55f8066e9164fb5eee408b797928",
-      "en_sha256": "1c282954a76a2880a5e6e18d87b346dfaabca0c489db8b32a12fb10f512d1cc4",
-      "origin": "ai"
+      "en_sha256": "1c282954a76a2880a5e6e18d87b346dfaabca0c489db8b32a12fb10f512d1cc4"
     },
     "dataList[id=400035].name": {
       "pl": "Outis",
@@ -232,10 +221,9 @@
       "en_sha256": "8ec813acadeafc17df4245f73545dd37b5cf113e88d0e5d0b695ac8b2a93b129"
     },
     "dataList[id=400036].desc": {
-      "pl": "??? Tożsamość Gregora",
+      "pl": "Tożsamość nr ???: Gregor",
       "kr_sha256": "1b4ac045e79757349f472388c8505aa6561762c6358ec943b52a3e0741cb29c1",
-      "en_sha256": "bfdc717ccdb8056f19439783eca510170e25a88ebe214eb44af3541a528efa33",
-      "origin": "ai"
+      "en_sha256": "bfdc717ccdb8056f19439783eca510170e25a88ebe214eb44af3541a528efa33"
     },
     "dataList[id=400036].name": {
       "pl": "Gregor",

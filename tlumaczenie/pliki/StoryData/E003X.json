@@ -1,0 +1,354 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Muszę zachować spokój.",
+      "kr_sha256": "c439bc28de98dcdf3f1317e048b8fa0175084266cd070d289742ccb649282544",
+      "en_sha256": "d5776314424666ebbb6469bfb85bf6ab2a5f51f9c986f8852423be5c18ab23ce"
+    },
+    "dataList[id=10].content": {
+      "pl": "He, he. Bur. Del.",
+      "kr_sha256": "6a503fffcc2fb74ffc8672d0458c1ac7c3c9ce91ace6cb62383e00cb25806fd6",
+      "en_sha256": "247a5e1bf791c43fd9d74a7a867ba6519ea4dcc42ae44c28fe0fa3d88b3c92ba"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ee… pan dylektol mówił, zeby nie mówić takich bzydkich słów!",
+      "kr_sha256": "c25fb67ee8fdb70bf90551dd67f6654fad423b04d7c25266f758b348072f875f",
+      "en_sha256": "b0c65ea7b5789a415ec62ccb90383cc512ee5115190d454113284e8b4f573539"
+    },
+    "dataList[id=12].content": {
+      "pl": "No właśnie! Panie dylektoze! Ją tez niech pan ukaze!",
+      "kr_sha256": "ed94f1108525d6f366df0607e20563899f3abc8e0ff8b59736a078e7457df2af",
+      "en_sha256": "1e75626ddc21e4003ac463163d53344371311ab209c0ce79a4b4226e0b01260b"
+    },
+    "dataList[id=13].content": {
+      "pl": "<No tak… przecież jestem dyrektorem przedszkola…>",
+      "kr_sha256": "b22f048653cbdcda4558a8ea4369b45cdff68b3ec1d0ab116817b91b359f154e",
+      "en_sha256": "fcbf639f14836d570b445f33e5958c6a5abd5d5fb5fe18db2a7f91bcc8d973b3"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jedno jest pewne.",
+      "kr_sha256": "0ba7970bc5a39fb511c9918f03a3a786cf5a7048a535f983270670497938a7ff",
+      "en_sha256": "e8bb7f3fc7f4b90ef9845eb5970caf5f77e6f8442e3899f21d93a9f5105a580f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Chyba naprawdę jestem w piekle.",
+      "kr_sha256": "0407eeaca1744b2fb7e92fe2dc9c65f0782da78df363928f9705189f111e4d47",
+      "en_sha256": "8d12731c2a5b635e85ece2f38ff357dbfe08f474538634e1485a9fc5584ce477"
+    },
+    "dataList[id=16].content": {
+      "pl": "Po jakimś czasie…",
+      "kr_sha256": "e6990775eddaa4601a8359bd08b280e0629a752a056ae5aaf1eabfc9c65d346a",
+      "en_sha256": "5dc02509609df8383d2cd24176a0d69a79d1f2c823532d683a970022644e27ae"
+    },
+    "dataList[id=17].content": {
+      "pl": "Z tego, co usłyszałem, dzisiejsza kłótnia Grzeszniczków wyglądała mniej więcej tak.",
+      "kr_sha256": "37bff5a6f529a7b7ce5d1b33d539c6365ba17d3cbc9480ca99c998649423ced1",
+      "en_sha256": "dfde75e829550e0cdf290020eb72f6908545e5a97b5dff84ae4bb65c38d4a89e"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Grzeszniczków? Jest w ogóle takie słowo…? Mniejsza z tym.",
+      "kr_sha256": "4e2989a20e063631cecb959943961e4f5125439814008c9cc7a992ead73c4387",
+      "en_sha256": "e5d89c585675381d5959fe68d9f91fe23938946943422df1431955534c32dd23"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pani dietetyczka postanowiła zorganizować z Grzeszniczkami zajęcia z gotowania, ale trzy grupy nie mogły się dogadać, jedni chcieli to danie, drudzy tamto, i wybuchła awantura.",
+      "kr_sha256": "5587b9ee2c94271bdd3427e8aa66221e5cceda930124209a3e3b1aceac547c09",
+      "en_sha256": "ca10ec58f84bbb1a233d97ae8a7628e921ad534461123c25a4c14c2581503169"
+    },
+    "dataList[id=1].content": {
+      "pl": "Cokolwiek się stanie, muszę pozostać niewzruszony.",
+      "kr_sha256": "7151ed7f9d3062206386bb642ae2c6809fc0aa30be8fca3f7892c4ced1b2dfce",
+      "en_sha256": "2ea189bd7d75a72c5cb585582870c85e4b793f01f405afa57e287afdad3f7cfd"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wszyscy są zgodni, że dania z ‘Bongiego’ to najpyszniejsze jedzenie na świecie, ale poszło o sposób przyrządzenia.",
+      "kr_sha256": "d496d8a57b607888f9b3bad8795a141453af9277bffe5bb9464e38a735d5370e",
+      "en_sha256": "6ae268a8a6ccbb4f3f25876a38ab69f2590609662d248f2d02e252c940e548d1"
+    },
+    "dataList[id=21].content": {
+      "pl": "Skończyło się więc na konkursie gotowania między grupami; pani dietetyczka ma spróbować i wybrać zwycięzcę…",
+      "kr_sha256": "a1a7ee986bc9806d850afa21700995df07e84dd3c58f816735ecdaeb72dc82b1",
+      "en_sha256": "b6b027f15839aae7d23d3783de7c5216ee80adbc4572aa8074af41bb2c48979d"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Coś mi się wydaje, że już to kiedyś przeżyłem.",
+      "kr_sha256": "518e944051e71b909e3244b096ad79900c549294858c143f46c3406128589959",
+      "en_sha256": "ef729f3d4690a93c21b4228b96feab4f1b9205a77b446c75a8514eee70a69654"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ech… pan dyrektor też ma ciężko.",
+      "kr_sha256": "a18e8f02abe75b215e2b67b5108a4951e6d4f118e6e88cf43496c492d34ce137",
+      "en_sha256": "24fc49b6b78f9fc971da029d709edb27e332ca473b927fc46baef183abe8d670"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dzieci, rozgardiasz. Charon kręci głową.",
+      "kr_sha256": "0569e62cb0b8c98ab0baedcfd874a6bcb97c0d75cafe0c6c7b14a2719b30488d",
+      "en_sha256": "a579dd73b5aa026d1c37b962f5be13d233a166e57fafbe2a9fffd6d1015cf9d2"
+    },
+    "dataList[id=25].content": {
+      "pl": "<A, pani Yuri, pani Charon.>",
+      "kr_sha256": "f2ac0571a70882a3ffe1f45be89b732633910bdedbd56093f67c7be41b8ad636",
+      "en_sha256": "de6990895e07b1dc2aa0186993c4b13e9c2ae8c7568a91dad1cc805e7794a2fb"
+    },
+    "dataList[id=26].content": {
+      "pl": "Dwanaścioro dzieci, każde z innym charakterem… trudno panu samemu nad nimi zapanować.",
+      "kr_sha256": "4dee17671134c5a424822ec8e628ddb776c22290f6a143c024a83a3d806f800c",
+      "en_sha256": "443536d1b921d8c61f08bfc29091a94a947f7c4c29aaf9c9e1fa003c5a32e328"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Ależ skąd, nie robię tego sam. Panie też prowadzą po dwie grupy…>",
+      "kr_sha256": "d5ae02cad1d762159ed81a998dc660df8a1197f3ca6f6b13cf5bdad14a56f9c3",
+      "en_sha256": "cc085813c994c8f974f1b1478020b5a8ffdcb25cad74f18932319639add6b4d9"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jedna grupa ciągle łazi po świecie. Charon się nie martwi.",
+      "kr_sha256": "fdb84f52ff5b40884e3eab11edcfad83f04bcb910d417d8b9eca0a77ef93e1af",
+      "en_sha256": "92cf63e7741a8d6422f158f5fc726fb5f66dea39b9df94ef34ee1b1612b8f036"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ha, ha… pani Charon stawia raczej na wychowanie bezstresowe.",
+      "kr_sha256": "b71f3f29de7abb41852d760d28d1ed64d75491026fbfb793a044ca2cde076636",
+      "en_sha256": "b36a05cd9a9d19529ade2cd1efd6fb1bb217655e70a42d777d2267efdda5ed37"
+    },
+    "dataList[id=2].content": {
+      "pl": "Bo to miejsce…",
+      "kr_sha256": "d8f6d2b0e2fe1b4483e2e456338e2d2029ea0f3a7bdb97e2a5267d1656d23246",
+      "en_sha256": "9db9fe1ec704e98a8733e32e6b4a2ab265c20fc29d6594726533b695dddd321e"
+    },
+    "dataList[id=30].content": {
+      "pl": "I Słoniki zawsze cicho. Nie jak inne, zwariowane dzieci. Nie.",
+      "kr_sha256": "e8ed722a3fbfce89b04696dea15153151b22be057d728b9fa0b067a6e95bc962",
+      "en_sha256": "a30f1487c30d4227051978c74092004204d1e770527d98609a165b610c22f112"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ha, ha…",
+      "kr_sha256": "a988d280b8729dcd7f19683ed9e9277649ddad89cc65cbc684dbd992a84341b0",
+      "en_sha256": "0a8e3b112447693fcc0379fec02ef68c28e5c7b7511875586c6d0da4a28f34fb"
+    },
+    "dataList[id=32].content": {
+      "pl": "<A-ale ważniejsze! Dzieci dzisiaj narozrabiały.>",
+      "kr_sha256": "6b3eebbc546314f42757d777e9176c591875fc7b9df813c1b7c81e0e27144d13",
+      "en_sha256": "3cf1273df9e9a32af2cf0de9aa9b905f62b9af5f0559cd6cf1e82912c90acf45"
+    },
+    "dataList[id=33].content": {
+      "pl": "Narozrabiały? Hi, hi.",
+      "kr_sha256": "e9d8a0ea42e4d1688e94dead678e1575214ea7df1d0c26c12eda400532e29a5d",
+      "en_sha256": "a68157666894c09be4309a23235b6e61740980180de7eb0cfbd705f6653804e4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Oczywiście myślałam, że wszyscy razem zrobimy jedno danie, ale…",
+      "kr_sha256": "561c09640237a56d35f43cb14efec2b5aa90abdacc0eea6d37bcc28c83e273fd",
+      "en_sha256": "4c8c6fa5834d5932481c7963f982cc7d4021d602efbf54d462353fcf306653be"
+    },
+    "dataList[id=35].content": {
+      "pl": "…spróbowanie różnych potraw też będzie dla dzieci świetną nauką!",
+      "kr_sha256": "5f5b111a80ee1440c8f8c0ce389eb5b2cef67ea3eff02dea764e021afb95937c",
+      "en_sha256": "d6bb0128bd937033fe1a2d4a8541ed04ee83ba5dc0af8d28613077588be58cb2"
+    },
+    "dataList[id=36].content": {
+      "pl": "Pani Yuri… jest jakby trochę inna niż w moich mglistych wspomnieniach.",
+      "kr_sha256": "76acd7a67d98494e63c7a4c9ea46f1c4b3f4ebcc2640f693617345d268b4323d",
+      "en_sha256": "afac1acad19142f82b97b0024da3a1ee03dd078c8a6f1c2a7a5cb8900350a0f6"
+    },
+    "dataList[id=37].content": {
+      "pl": "A może zawsze była taka zapalona?",
+      "kr_sha256": "df7b5d698758687dfad0fcb13928e5119cafc44413a8622781b534523b62d664",
+      "en_sha256": "1d93bbb931e1ae026b55475d3afbfdee1075c77d9385a19fa55c0ef140bcad1d"
+    },
+    "dataList[id=38].content": {
+      "pl": "Dzięki takiej rywalizacji dzieci poczują ducha walki i smak sukcesu…",
+      "kr_sha256": "492bf0552c1820b5b48702bbb1b0608c22d43da3fc59117ccc7dfe1aed582211",
+      "en_sha256": "67f8b1fd6454ccac0c53f445208102d97bacb22dc36c8103a9facc3393701b74"
+    },
+    "dataList[id=39].content": {
+      "pl": "Słoniki!!! Dzięki temu zwycięstwu całą miłość pana dylektola zgalną nase Pingwinki!!!",
+      "kr_sha256": "a20a59a283bf3be6de298ebfb92dc8297b7c80aa5ec9f7d587f4f5caf4900b02",
+      "en_sha256": "d0d807f3161adc588416946b95b7d28a1eff1f5374dfd92d7bef3e995dbf6565"
+    },
+    "dataList[id=3].content": {
+      "pl": "No bo~",
+      "kr_sha256": "5a84ef3b6f1caf6be1bf255e91b76d0d45d312e13ccdba35226125dd42465b71",
+      "en_sha256": "a514247e2a5e70495144a32e0fda272f21e8ceff07c95a2d5306bedf84f8c159"
+    },
+    "dataList[id=40].content": {
+      "pl": "…He. Nic z tego.",
+      "kr_sha256": "ec95242620143d540b28fdade305b72e1d39f107da582f99f836d09347ce7b14",
+      "en_sha256": "b13c63cc2d03e7035a35a491d214db3da658f63161b3e495ee800cf610cf5a5d"
+    },
+    "dataList[id=41].content": {
+      "pl": "Głowiąc się wspólnie, jak wygrać, nauczą się współpracy…",
+      "kr_sha256": "659c5ffeb79c5ccb669ffce2ed7a46c345716fd39b5ca5ee8014251dae13b9ae",
+      "en_sha256": "aa668152a14f636a971c0f039d720bee6886037a609f0fd52416b3599957c6fd"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ej, pomóz mi psenieść lzecy na dzisiejse zajęcia plaktycne~",
+      "kr_sha256": "3f4ad48f0f383d14e1696d7b345d2d80f0ec15c92c8f98bb57749e8b82660984",
+      "en_sha256": "9b0b97a92f1940ae3dfdd29b7b067ac8cc460c751a536035a1a11ce1b85fc56c"
+    },
+    "dataList[id=43].content": {
+      "pl": "Muse ułozyć plan. Popłoś innego Glzesznicka.",
+      "kr_sha256": "1186d07171c7f831813821eab6f27ff9efa29a654a40a04cd3a8750f4ad45281",
+      "en_sha256": "bb6e3c9d904f3ad8cc7f2bd5d31cf24aa1706ab6837aa97127b33cf97e12ec59"
+    },
+    "dataList[id=44].content": {
+      "pl": "Duch walki jakiś dziwny, a współpracy nie widać ani krztyny…",
+      "kr_sha256": "bc787cbdf8325376685dbab44184bdd271bc010abe7f82060bf5ae33311a888b",
+      "en_sha256": "e7970025fbf9dc48f49b4ed32a6c7181b2a4458014f7ad9e318b8e87ef87d797"
+    },
+    "dataList[id=45].content": {
+      "pl": "A przy zdobywaniu składników jeszcze nabiorą kondycji, czyli trzy pieczenie na jednym ogniu!",
+      "kr_sha256": "9ff765003b8b4528869f923da2a8ba80d8a1f867d27346590c2aaa460580d3ad",
+      "en_sha256": "e4d8f3256678de71419e171689ae724f7b5cc3f9c310d5626f17ef690ababd03"
+    },
+    "dataList[id=46].content": {
+      "pl": "Hm? Zdobywanie składników?",
+      "kr_sha256": "4feaec3dc32988c8d0963ea37f534ad4ffceef972b040ca5c87722a08f186e95",
+      "en_sha256": "ceb9236e977e3ec2ada01ff5b73c4cf1cec9e56b834a42c7a6666d7b68a0deba"
+    },
+    "dataList[id=47].content": {
+      "pl": "<Dzieci same zdobywają składniki?>",
+      "kr_sha256": "727d025a693fbb5f11aaf360fd4d56a4637108f15efdec5384a1a7d9eae5289d",
+      "en_sha256": "d17b67a623daa1728daeb967782561a731707f30513ca5424a3c019ab2fa4e6d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tak, oczywiście.",
+      "kr_sha256": "8ad30ce8d6c0587582b602e8903f1579d4b9a7cf871d2b93fe56acbb4eb5df88",
+      "en_sha256": "acb2121d141528bdf1e4891cc1e7cac1b16e31e5f38991ff6cc8b3425052347f"
+    },
+    "dataList[id=49].content": {
+      "pl": "Proszę spojrzeć. Pingwinki chyba już są całkiem gotowe.",
+      "kr_sha256": "c4486ffb74ce655a94b19249ecefa441d2887866a9a849efd50be8abd92221d8",
+      "en_sha256": "fe969aed580f9440e4e7c6d42370d93ff538e393317e0ac596f1ad0c2571b79f"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tamten~ tamtego udezył, mówię psecież! No?",
+      "kr_sha256": "ad0fc1aa080fa580832caf1740f0ec19997a83f076b275d2ee52ef11b8700610",
+      "en_sha256": "40a9845bb02915305a696efc0723e16de7dca3686f54e0d5a5bc27d2ea72e6fb"
+    },
+    "dataList[id=50].content": {
+      "pl": "<Gotowe…>",
+      "kr_sha256": "096e303b59095e4070713e4c529a47c4b84c7db565ac2e20a385169c8c468153",
+      "en_sha256": "ad5153381cece50bc378c6c75b6a6634fc2252af9f712660045031c4eda72fca"
+    },
+    "dataList[id=51].content": {
+      "pl": "Odwróciłem głowę tam, gdzie patrzyła pani dietetyczka: Grzeszniczki, każde z czymś w rączce, maszerowały gdzieś przed siebie.",
+      "kr_sha256": "fc8d5584b9fcf641bae2ff322d6f899d41579cfb0154285a5d23066f72b29e9c",
+      "en_sha256": "b3310347a667607abb866d155e44a3b89aa7397c96fc7e82afc05ad17c14025d"
+    },
+    "dataList[id=52].content": {
+      "pl": "To… zabawki? Zabawkowa siekiera?",
+      "kr_sha256": "a1d8532c3a019789879f69eb1b70df3114a8a35a91871cf9c4e0eeb9469fb69e",
+      "en_sha256": "f1b5407c043fc06fe46403c35fdf4932bba25d4e008b3d6f10c2606bdeae26eb"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ta dzisiejsza technika jest wspaniała, prawda?",
+      "kr_sha256": "fbb1afb0bb4e8e601037c6c4ecb7833d4c9c8e31a151b00cc63d37490819cadd",
+      "en_sha256": "c6eb311a83cf20b0078e4b08d6160a77f8e201f7ed5f07e358fbb0b1b4e906a2"
+    },
+    "dataList[id=54].content": {
+      "pl": "Robią takie, żeby dzieci mogły mieć zajęcia praktyczne i się nie skaleczyć.",
+      "kr_sha256": "afd6a8343360222d62becfc2e1ffc526d0515bcee8166f6d471ce4516b7d31f8",
+      "en_sha256": "c2b1c849c66d79a918437c19ef5bf9a6b8f6496ece725ffe8ccc337ac39be3fa"
+    },
+    "dataList[id=55].content": {
+      "pl": "Aha… to tym będą łapać składniki.",
+      "kr_sha256": "228d7df7c92af55605976fc82a38594dfae2c7ebab983a493b0b3be037e9d975",
+      "en_sha256": "e225c82db9924b318ff256be879acd74d26483f1fd1a104d1401275b4ad7a481"
+    },
+    "dataList[id=56].content": {
+      "pl": "Chyba rzeczywiście tak było.",
+      "kr_sha256": "a8ea5a212f8d7ea878aefffec05fff694df56079f6139138b842a55b1e4de7ce",
+      "en_sha256": "15252a0a33cc815772d0e7fbb1295ca67ac68417b3565f1a5afb3f12a2030506"
+    },
+    "dataList[id=57].content": {
+      "pl": "A to, co zbliża się z daleka z drugiej strony… to składniki?",
+      "kr_sha256": "7f7759b78c587be77047227b356c6de03b96360d035de0d7b146048bc5c86716",
+      "en_sha256": "97092dad7e37aff5bbf0167b0a4d505638deac2a8805d25f5f965eede24ad2ec"
+    },
+    "dataList[id=58].content": {
+      "pl": "Chyba mają na głowach Bongiego…",
+      "kr_sha256": "e14ee87e15cb3890a205e974fd42c5c35be04adaea61229565fde468505a7b61",
+      "en_sha256": "59aa982d3cb8353acfb50000c67ad2a2433a8559d1432e2345f3ef5ab652a935"
+    },
+    "dataList[id=59].content": {
+      "pl": "A! To Bongi-robaki z Dystryktu 4! Mają chrupiący pancerzyk, więc idealnie nadają się do pieczenia i smażenia.",
+      "kr_sha256": "f3dc1ad6bea78d40b4ebd025b91aa03e4e9a9703f1a44e5accae56aeb3c491d9",
+      "en_sha256": "d538a354ecf883cc53f80b3327e94be68590b55fbdd005eceb95ea136c446598"
+    },
+    "dataList[id=5].content": {
+      "pl": "…gdzie zawsze dzieje się coś, co daleko przekracza wszelkie oczekiwania.",
+      "kr_sha256": "c56d762b0868c46ff8fb4897761f6ef2d2cda14e4f6a4c1d31ed12cfc4d8ed0c",
+      "en_sha256": "586f1a8cdf97282311f490c9303c0f82f1911213e64fd7f6cc65f8e3dc06d1e8"
+    },
+    "dataList[id=60].content": {
+      "pl": "Czy ‘Bongi’ i ‘robak’ to w ogóle słowa, które mogą stać obok siebie… Nie, przecież Bongi to…",
+      "kr_sha256": "3c485c4bac9a5f2eb94d28627b99bee1982f03facd2e69512facebe1d613bada",
+      "en_sha256": "f2adb39972c7427c8026e99b7b42fdc14ad40fb26d5db0175f10fc7ccf65b7b3"
+    },
+    "dataList[id=61].content": {
+      "pl": "Panie dylektolze! Melduję!",
+      "kr_sha256": "e41abb99ffa5afb4e7d0fde501e711ad14ccfe8eb8fa093f7c87a215bfc88214",
+      "en_sha256": "856ea5fabbd4d52743e1b415059a6bb029b7cda6c4499fa8d9cad9741ac08de3"
+    },
+    "dataList[id=62].content": {
+      "pl": "Kiedy tak przetrząsałem mgliste wspomnienia, u moich kolan stanęła z poważną miną jakaś Grzeszniczka.",
+      "kr_sha256": "0be0b41a2da964a3fbf1c304ee2846584ab55eca70b27e476512b8f728d0822b",
+      "en_sha256": "ed7ba9cdea6842e490b87b8e07f195b201af64b6a6139f4368ef65e76dcdce48"
+    },
+    "dataList[id=63].content": {
+      "pl": "<O… to ty, Outis.>",
+      "kr_sha256": "33c66f08bf567a7da621c3b984219865ffa9c0ea99d3bbfc81e3041d93cc7a6e",
+      "en_sha256": "81689adf2b390a731a2a91d5b68221a6c73f59debfe733d05cb3812bb9f3236a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Jakby dorosła, której tylko sposób mówienia zrobił się dziecinny…",
+      "kr_sha256": "39892b8da20c57e155e7eb648fdfaca48d8293c6f40f05d83a27386bb481920e",
+      "en_sha256": "20be55390faff15806d1e50183d0c4a42d0e40c7064611d7ec452647165de51e"
+    },
+    "dataList[id=65].content": {
+      "pl": "Tak jest! Ctelech zołnieży Pingwinków gotowych do zajęć plaktycnych!",
+      "kr_sha256": "8692a09797cff7ed2cb8b0c64fff621753e18c25d33bd91fd7178203ea0fa8a7",
+      "en_sha256": "e0e700f0ae1b10f42bc14b777c45ef1269725b9c517af9fb30859126c018db29"
+    },
+    "dataList[id=66].content": {
+      "pl": "Outis trzyma w rączce błyskającą, okropnie hałasującą broń i patrzy na mnie z dołu.",
+      "kr_sha256": "c8307131f69cc9bc54c9d7446ebee704091ae9597fd659f665f6a0d6b48a1638",
+      "en_sha256": "160a0b725cc345162e0e6ccd0ed04bbb823311421290d983b15def9cd430782d"
+    },
+    "dataList[id=67].content": {
+      "pl": "No tak… miałem pilnować, żeby Grzeszniczki bezpiecznie odbyły zajęcia w terenie.",
+      "kr_sha256": "426128b6583b17e6425073c4ec62d7d4665eca490c7068616f96067e01500f6a",
+      "en_sha256": "75b0b6758499b0bcbb1114487a8222f431f2f95a5e6a47274cf642ee4d1bd046"
+    },
+    "dataList[id=68].content": {
+      "pl": "<Dobrze, to idziemy?>",
+      "kr_sha256": "990b957967ba14e4cbdd01d7951c3c4be278a239b7c900cbd04cd605f24d4cde",
+      "en_sha256": "e57b384c9e549a76e75f3e32e4017cb3c299fd9202e95decaa7fcca24ea5e2cb"
+    },
+    "dataList[id=69].content": {
+      "pl": "Tak jest! Plosimy o dowodzenie!",
+      "kr_sha256": "ef84b9c1dc334231ba931739763612463fa7f95d85d2bb5a7d7d61c085782d01",
+      "en_sha256": "ae893012fd08c7324be40d9a48eaf56c4eef85c16f00982958c3234f37e39325"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Dobrze… dzieci. Spokojnie, opowiecie po kolei?>",
+      "kr_sha256": "0aaaa704ab14cfef3b623952a877ac49e306939404af864ee862d04e1b191c1c",
+      "en_sha256": "149f6a15f38a0fcf22b1847341be513a7cd599c8f728223f6cf381fcb455ff20"
+    },
+    "dataList[id=7].content": {
+      "pl": "P-psecież obiecaliśmy tamtym, ze nie powiemy! Jesteś skazypytą?",
+      "kr_sha256": "ff02503b7ce1c7e714cf0cb549cc5fb12d31f8ec4089810e5e653c2de9e183ca",
+      "en_sha256": "a37195d486340d2babc7c1b2dfe501141d50c6ceccf38232ad6460c86b753ccc"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie jestem skazypytą!",
+      "kr_sha256": "63077b1a943a7e494da24a72ab65bb2ea36189adff496d5084373777b1001318",
+      "en_sha256": "98caefd0478278c0c559db625d16d39c181c3f5397d1028645f671e92e87ab4c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie bardzo pamiętam, jak trafiłem do tego zawodu, ale…",
+      "kr_sha256": "5787f9652da36843dc57904f4e710ebb0b6c4f53a995f23329a5e0e75ab583cd",
+      "en_sha256": "56b482f976188c00b1c9ceb5ec7006ac30a91305f40cf0fd41bdf2daf777ac3e"
+    }
+  }
+}

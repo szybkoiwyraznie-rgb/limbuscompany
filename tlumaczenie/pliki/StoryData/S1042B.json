@@ -1,0 +1,609 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Patrzę w górę.",
+      "kr_sha256": "202e0c41ebed63c54efadea0c434c6cc76dfaa6169751028d2dd8d887403795b",
+      "en_sha256": "8cbd02d3ba8ede9399eb4c1c200f055881488c4a52621eeaf99b6ca79376589f"
+    },
+    "dataList[id=100].content": {
+      "pl": "Bałem się mówić i robić to, co myślę, bo nie mogłem wiedzieć, co jest słuszne.",
+      "kr_sha256": "300a78e0d971c58830d0fb594e209fb54ddc997a3583efdde253301c40ba2c8a",
+      "en_sha256": "50f009dae6c8e84afcfc4be7d775f6a1ce034ed1d5877b412bfb96d2ce3661e1"
+    },
+    "dataList[id=101].content": {
+      "pl": "Świat, w którym nic nie jest pewne, nie ma odpowiedzi, a ja po prostu bałem się tego “teraz”, w które zostałem rzucony…",
+      "kr_sha256": "2a98ddf5ebe8b1ac7e8b49a2397f4c3b02390bd755cd99488fc4ebbdea656f24",
+      "en_sha256": "765e5da7b6ef9d272b36be49945d4703e3699ad4fa1dc011b6029e6d3ee39a14"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ale choć się boję, po trochu wyciągam ręce i idę.",
+      "kr_sha256": "618322f8af59f5445fe233aac26774440ea0043488c9bd5cb095e57082723482",
+      "en_sha256": "0d7baf62368a5f6222d603a4670fac9f4c325ccc4ae7adb4c792a7446e342207"
+    },
+    "dataList[id=103].content": {
+      "pl": "Wyciągam rękę ku słońcu.",
+      "kr_sha256": "def4ddf6ded813a010cecca49173f2dedf08689a73eb050548a4eb69be3d870e",
+      "en_sha256": "7f005550e231b0e5aa502e394cb652570086ac703a8a9c6207ea5aa4a2108912"
+    },
+    "dataList[id=104].content": {
+      "pl": "Ma puce… tak jak w sądzie… w końcu znów zostaniesz sam, przybity gwoździem.",
+      "kr_sha256": "ddaa5aac119c8d94c4c9abbcc0d5fbaf3ad1178d9ecc31c520b1dbf0204ba952",
+      "en_sha256": "fb1b18aaa1ed3b2c6eba540da6b9c4490cc9825df0cc647fa3b211db68b5a66d"
+    },
+    "dataList[id=105].content": {
+      "pl": "Nieważne. To też ich wolność.",
+      "kr_sha256": "91c7aefdc17a7c6c511820df2b9f5ec75c45bb23e48a6e632c9a278dd641bf1c",
+      "en_sha256": "b82ca311ba005c9a4d55d8d03fb522fcb2a4b10fca49c6bd7b6521b1d1aa95f8"
+    },
+    "dataList[id=106].content": {
+      "pl": "Ale jeśli uznam, że źle mnie zrozumieli…",
+      "kr_sha256": "09bed4b6feb4b9c7c33a2c8bfc871bbf5a063acee9899f598ae8ad9c814579a8",
+      "en_sha256": "ccf161559ebc6737f9c42bf99f9d3733a460f185e17277fbbc5ac740d3d0b237"
+    },
+    "dataList[id=107].content": {
+      "pl": "powiem to jeszcze raz.",
+      "kr_sha256": "4d6a58a22b260c90dfd5508d7ec81749363c8998998533dd66b4dab7eb8c3222",
+      "en_sha256": "af2deb97669b82493cd7bbc4d2c438395f7367116def38f7189028fdf97e427f"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nawet jeśli znowu cię źle zrozumieją?",
+      "kr_sha256": "9b8f124ef5ef971bc9ae21013f5134e8cd9e49415b22fa889836bc9ce62b5380",
+      "en_sha256": "c4704c40bf4b4004c1fde54e1177e8114aa4b569c14d18097efd6d22aaef44b2"
+    },
+    "dataList[id=109].content": {
+      "pl": "Mimo to powiem jeszcze raz.",
+      "kr_sha256": "6eed113b9221607b8c3d0e1a949ee7839a5b05de7995b2aa00159ce438d604f7",
+      "en_sha256": "140c30b804804cea7c7398c009a46b1c1dead7d0b54731acaa920dd4d026ace8"
+    },
+    "dataList[id=10].content": {
+      "pl": "Matka wypada na zewnątrz, pchnąwszy drzwi pokoju, jakby chciała je rozbić.",
+      "kr_sha256": "206159bbff6bb574b139cd1441c714b94d74f93f671c091099c36a135c97e6be",
+      "en_sha256": "b92b086a11c5b17efb70d840d20a69ddcc57e41a7a092ad07a63ad11f7404f43"
+    },
+    "dataList[id=110].content": {
+      "pl": "Choćbym mylił się wiele razy, choćby wiele razy źle mnie rozumiano.",
+      "kr_sha256": "207cd451714e8879c43189510204b0e42b2e2f96ac9ee0c68fc7952fc651e070",
+      "en_sha256": "de97d2f560b748c0b5902fbf37809522a883248ef5ff6fd1313d2f79287a5c18"
+    },
+    "dataList[id=111].content": {
+      "pl": "Choćby założenie było fałszywe, choćby wszystko było jak złudzenie.",
+      "kr_sha256": "8f12e1768e99ff47fb5700c663b94aa68d5ada9cb66d857e98d7b4c30fbdbd3d",
+      "en_sha256": "189533a951191d2c58d42de35afce34e84d9654923aac636eb251a5f807406a0"
+    },
+    "dataList[id=112].content": {
+      "pl": "Będę osądzał tak, jak czuję, i mówił bez wahania.",
+      "kr_sha256": "7d4dc953cd8ef061c64fed462dc5efcfecf2d867413c3b78c935da2510828b04",
+      "en_sha256": "d86702629028487e1e56f9203640def10143efb1c1a7bb78e4d779e0bceb9f1f"
+    },
+    "dataList[id=113].content": {
+      "pl": "Więc taka jest twoja odpowiedź, ma puce.",
+      "kr_sha256": "fe917722040e0ed8e7e8607c9a0c390cce97aff5b1677890aa5a5e5a5d35d75d",
+      "en_sha256": "49bd29d30587539d41a94f3d3bdc5c56ac0f9fce2795edc9ee0066412e3f379f"
+    },
+    "dataList[id=114].content": {
+      "pl": "Więc taka jest twoja odpowiedź, Meur.",
+      "kr_sha256": "2220e7152ce3c84282f884cbb34fcb9ad8fbc7cf68a58c9cb9a3ab7781565909",
+      "en_sha256": "51a998b2f5b8efce1905b57f3bcd99cb8b2f0e3a0c3970ef18a1320c99511100"
+    },
+    "dataList[id=115].content": {
+      "pl": "Więc teraz…",
+      "kr_sha256": "c57e874cbdd026a98323798f698ad9d95acaa8e353d1e9c084110413899ee2f7",
+      "en_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe"
+    },
+    "dataList[id=116].content": {
+      "pl": "To czułe, ale nieodpowiedzialne światło słoneczne, które interesuje się każdym istnieniem…",
+      "kr_sha256": "d447e4d8e9547d2ff95484de46de24f723d2c03a96af53f43934e848679a0862",
+      "en_sha256": "eed8b3b3d40e43ae6c96fe5ede9fe50e9adb088aa135e5174496c1c0934b728e"
+    },
+    "dataList[id=117].content": {
+      "pl": "to światło, które za mną chodzi…",
+      "kr_sha256": "54ac8522175c914c14b0701840c4e1d5b8be1c5708f5f405400d11a1f35f0ba6",
+      "en_sha256": "0c854536b2877835e9bd6017ec459e7c5676c690c47c14f57c99208707b0ddd9"
+    },
+    "dataList[id=118].content": {
+      "pl": "jest gadatliwe.",
+      "kr_sha256": "0643e287aa9b6efbc5c6c67a9807bf5a2eb7dadf894607c4501f53cf75179102",
+      "en_sha256": "95368a064900b7811ce772eb6b32acac30bcb34662e003c02350362574d7d328"
+    },
+    "dataList[id=119].content": {
+      "pl": "Więc…",
+      "kr_sha256": "ed5ae45678467412d7fda8a99abd09aff4358666a9ad1716b63eec69b937e89d",
+      "en_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe"
+    },
+    "dataList[id=11].content": {
+      "pl": "Z miotającego się w szale ciała Matki… coś wybucha.",
+      "kr_sha256": "0fc616ddfba7f5e22ddc35ac7e50a340f67086359ced44c8fe622d90d93160fc",
+      "en_sha256": "9525003ac4458b88ff9a25b4b7da00d07732cf3ab7622bec210175e2d58eff62"
+    },
+    "dataList[id=120].content": {
+      "pl": "Zamknij się.",
+      "kr_sha256": "8c0f7cbbe581a27878695072f3da118b88c548843300d0e7993e7049529a94b0",
+      "en_sha256": "84c2f25feaf5ac355efbecc221157fb1414e9ff2767e442704f84d5a4138df4f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Meursault…! Ja… ja sama na siebie patrzę, staję się obserwowana…!",
+      "kr_sha256": "349cf74451bef092e2cef3de44674b92f7fff52dfcdf7036e930cad2adf5ffa3",
+      "en_sha256": "989070aa8a6f76a81e55c539ceef1778d410f0b9bf0045a85c8750e558258d63"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach… czy to już mój koniec? Tak, mama się starała… robiła, co mogła…",
+      "kr_sha256": "c1f9997be9841765cc5e207f59fdf0f73951b4167dade9cba451f92742428f72",
+      "en_sha256": "51c319173287eb9ba58fe8ef5f6804598c390bafe5d44809e4d2438376757d0e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tylko przez tę krótką chwilę… mogłam oddychać… a teraz już nie mogę. Nigdy nie mogłam…",
+      "kr_sha256": "9d91f57222b65ad82792002265eb2b3d8108dfa812be28e091be4644374cdd31",
+      "en_sha256": "ae826f7df42f05cc564be6551d105a0255dc56538817dfc1c74c6e9fac70f677"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie mogę uciec ani oddychać, Meursault…!",
+      "kr_sha256": "6ccca5c579d9b78b0d93e0c5ed720ec1430938ec43fde3fbd8580c7e6dec71a7",
+      "en_sha256": "df08eca74668168d1fc9cf22e40af1e95657f0e4fea40830b1c3c17408d57f9b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Matko…",
+      "kr_sha256": "abbea4ae2f8bf129c2f1bafef24e7aaa83ced3b442fd313386cee619d1a06c4b",
+      "en_sha256": "335d5a4984782baf4ed4ea512bc8e79146a9928971155304aecb70281cbcc4b1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie…! Meursault…! Synku!!!",
+      "kr_sha256": "435edbf5ffdc34c08007dc90bae948961af541fb64909ffd7faed76e3e2b42cc",
+      "en_sha256": "740338377b8b319be0bfaded704e8743f2cbd7f6725c7003c72157dd0a73ae65"
+    },
+    "dataList[id=18].content": {
+      "pl": "Zanim cię skrzywdzę, zanim… wyłupię ci oczy…",
+      "kr_sha256": "a4fe4235df14fdcc4fe0d60db0e35d99693168a6cbeacec8a080795f38562f03",
+      "en_sha256": "d3ec83735545b762ce4e2df6e0d93ad1d4c59b9a9bba0da0505179912010b6d7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jeszcze trochę, a naprawdę cię zabiję!!",
+      "kr_sha256": "bcee1693dcbba6f4b2a156f0926f115de063622b55a3e09a79a8b8a2cddb9ba3",
+      "en_sha256": "61fa7603899907244e0c9785ab90eb58e591ad909766659ad5240f3fd13820d0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak samo jak tego dnia, gdy zabijałem Matkę, światło słoneczne zajmuje miejsce na samej górze.",
+      "kr_sha256": "0403826d8976e02e3c1be5729e59246bedb873757f7e6b5841cc5b849c602b0a",
+      "en_sha256": "34e21d5f37844f8968b402b07a134d420aa115d569480ce5328627b1280feed7"
+    },
+    "dataList[id=20].content": {
+      "pl": "Póki ściska mnie poczucie winy i grzechu, że ta macierzyńska miłość, która wzięła się nie wiadomo skąd… nie zdoła ochronić ciebie, mojego syna… zabij mnie, szybko!!",
+      "kr_sha256": "847ea8d53fa8fc3e33c90baac4b7706599d7b5d67a3729eac232eddc49a9033c",
+      "en_sha256": "cd0ddfb898cc7db0713387bc330ebc87eeca7750f0640484999ab8e2aa7ebfae"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak. Tego uczucia wcale nie wybrałam… To dlatego, że urodziłam się człowiekiem, że w ogóle się urodziłam… ciało… mózg sam tak myśli!",
+      "kr_sha256": "68b972dc852cdd145a4c4ebb06f5e2028a11d9d644ab8ab96c91798b30bb32d0",
+      "en_sha256": "acc4d6978aee240ca7fbf386bc402c75b1c5200131363809a566b40a0c10961d"
+    },
+    "dataList[id=22].content": {
+      "pl": "Aaaaach!! Dość, dość… te ślepia przybijają mnie gwoździami! Sama na siebie… patrzę…! Nie chcę… nie rozumiej mnie…",
+      "kr_sha256": "0abac394a75341235be343e77b8075e6a8fd448ea08316823058ce18ded32ccd",
+      "en_sha256": "f53d822dbada3d0162f32ec12b66e69a625ad8c57caa41c8171a9d98c03bedbd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Daj mi… daj mi oddychać… Nie mogę już żyć… Nie mogę żyć, wiedząc, że ktoś na mnie patrzy…",
+      "kr_sha256": "0af66c74ef242c5619f2528409a2eb9bed0170e7645f960c082323372fcca78a",
+      "en_sha256": "44b1862c67e966840af3604c451da349dd34d6fa668d1f20a1b07c48434b5170"
+    },
+    "dataList[id=24].content": {
+      "pl": "Meursault… pozwól, żebym na chwilę przybiła cię gwoździem do roli syna…! Jeśli jesteś człowiekiem i urodziłeś się ze mnie…! Zabij mnie!",
+      "kr_sha256": "b0f2bae21870a4ff01597358fa33867b6908e52977d2ca412d0455c43ee152b0",
+      "en_sha256": "3a53313ef63b627d934d766f9ad3ad7b9e00b75bf60e053aff90cb43599a70d4"
+    },
+    "dataList[id=25].content": {
+      "pl": "Jak przystało na syna… zabij… mamę… Meursault…",
+      "kr_sha256": "200ebed8e88438619a2dc8bc76c3ade68d0d578067b4f2a866587da1b2606b58",
+      "en_sha256": "5aff9983a91ed4c71d4250c4b4387f985e6d27d57e5cd303a8298419371956fa"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie słyszałem płaczu, ale oceniłem, że Matka płacze.",
+      "kr_sha256": "8b1fd70412250c2bbe1a6335b73e38f0e523ffc8f567e016687d788124dfd250",
+      "en_sha256": "9eda1d647246d95e623d7d7d0ecd7659930ca9419515ec801b7078a5acb26189"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Czy na pewno? Krzyczy, zawodzi… ale czy wolno mi z tego powodu orzec, że płacze?",
+      "kr_sha256": "f5ae4b55707718b52eaf9e85499e0a1ea8e0eae945d9ac11de2084bd4b247989",
+      "en_sha256": "395f734a88dfddc9414fb64cbb7fab248247416568b93738d6dfd2e1208caa5e"
+    },
+    "dataList[id=28].content": {
+      "pl": "W promieniach słońca Matka… przez moment wygląda, jakby się śmiała. Jakby stawała się wolna. Skoro tak…",
+      "kr_sha256": "56a0b94eb596e87f5265439ee15155b1cf661867c993037d30b518ecae6007f8",
+      "en_sha256": "988ff1350eafe1a8c9cc3eaa99e1765662fd6e9787f773f1ed0612596699e51e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Myśli nakładają się na siebie. W sercu wzbiera poczucie grzechu wobec mózgu, który sam ocenia.",
+      "kr_sha256": "1b8596848b9d4fbaef947b9289c7bdb8c270591ec674629b587e3e3e5a049b79",
+      "en_sha256": "e005cbec196421b2b2057504e8fda6c46fe604e94f277392aea02630f142eaa1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Słyszę krzyk, jakiego nigdy dotąd nie słyszałem.",
+      "kr_sha256": "fc126dc464736677cd3b5380d1a78f44171bd0f921b54bd6baefc8e5af1df7df",
+      "en_sha256": "743bdccb0bdd7267d11b8c42830b5462543bcbd11220ca9df69a33ad77990017"
+    },
+    "dataList[id=30].content": {
+      "pl": "Matka podchodzi do mnie krok, potem jeszcze jeden.",
+      "kr_sha256": "3d6cbca0159fe580a2e159dceb0e6b3786b5b197607e1b3ac24ffa7f93cf422d",
+      "en_sha256": "d0d563e277ec62b11b1602db273b48a496a8987f6d2a193b8bfe9950b9b58396"
+    },
+    "dataList[id=31].content": {
+      "pl": "Z każdym krokiem traci ludzką postać… nie, nie wolno mi orzekać, co jest człowiekiem. Matka boi się spojrzeń. Nie wolno mi przybijać Matki gwoździem. Nie oceniać… przestać oceniać.",
+      "kr_sha256": "70a3f300474f278e02a66c250c34e6b4ed55038a14e72a16eeb06cae63bd0d44",
+      "en_sha256": "2b057f6ec221b5691895f21ae9294e448bb4040eb68dfb1e446b3cc625c0f942"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nie myśl, Meursault! Zabij! Zabij tę myśl, zabij mnie!!",
+      "kr_sha256": "749bffc95a6e78f6d1d64b8fc7ccd73475a619cb44876fcb7cc267df07cb60a8",
+      "en_sha256": "0a7da2c41ebba316d72810016e9fc3c1507f619ca4107ef2359b040daeabc2e1"
+    },
+    "dataList[id=33].content": {
+      "pl": "Spada łańcuch wiszący u sufitu, ten, na który przez cały czas patrzyliśmy z Matką.",
+      "kr_sha256": "2146aaac86defb1175024d70232ce1c7a3a20f458e54ebdf175587108a5c81bf",
+      "en_sha256": "25db875736643647c568f2b90ee674dc911db5af99923e53fc64f4eb9c49de6c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Choć łańcuch oplata jej ciało, Matka, wciąż w udręce, idzie dalej.",
+      "kr_sha256": "17719eadf3e59102fbd05197b679efe3ce44004eb991d8fcc937bb74c3b71861",
+      "en_sha256": "eb8f4f455485f6b9d3d3f3e8d45168a1e3421694ce1ec33113f8d776551f82de"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ręce Matki sięgają ku mnie. Matka mnie dusi. Ze ściśniętej tchawicy ucieka cienki oddech.",
+      "kr_sha256": "3accbd6bc1145a2c4eabe69463f45efd091c33356c15b568b0d37e6eaf3b11e1",
+      "en_sha256": "6cbb2e5000192bb722629d671012c1bea76e5c87a1995e2e83c87015fda05ed8"
+    },
+    "dataList[id=36].content": {
+      "pl": "Przestań oceniać… i działaj. Tylko to cię… ochroni…",
+      "kr_sha256": "a885021659c77fc1476fbc3503bf4be0f08eab1c71a6838b4a988675d5dc5837",
+      "en_sha256": "e25074cbec7de9f4c19efefc6fdc3124127eb34cc0ba75413b5a7ef24d178311"
+    },
+    "dataList[id=37].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=38].content": {
+      "pl": "Pociągnąłem łańcuch, który oplatał ciało Matki.",
+      "kr_sha256": "4f2ea3613306405c0b54147e6f13df1c57f3a5c7005287df2fe38a77f39a316a",
+      "en_sha256": "081a60d96fedbebd5d4f49c12b7fe95cba90560a90eccdf3dd999425a3a8141c"
+    },
+    "dataList[id=39].content": {
+      "pl": "Istota, która nie ma postaci Matki, lecz którą orzekłem Matką, miota się.",
+      "kr_sha256": "bafa379f4c2ce29f1018d3c7e777830782de48156803aadc27faf8892ceb8259",
+      "en_sha256": "eefa79ed4b0a74e59936c314216b253d7ba0517ff7937accd0ce45b405ea2db5"
+    },
+    "dataList[id=3].content": {
+      "pl": "Przypominał wycie zwierzęcia.",
+      "kr_sha256": "887b84d848ac1b2d90693196cef908dc76825035078c7360739c22e1544fc367",
+      "en_sha256": "833510d82e38d1e4961c087565f0ed3d5e35b6b5bcaaa4644bedd7a58f39edf5"
+    },
+    "dataList[id=40].content": {
+      "pl": "Matka się miota.",
+      "kr_sha256": "0df9dd46cb17a778187cedf85ae3645755a86b0ffef46787772a758ad7ba576a",
+      "en_sha256": "30834e1052eaf3a83e8f2d509dab755727ad23ac3871ff8c5864fb66d03dfc32"
+    },
+    "dataList[id=41].content": {
+      "pl": "Jako syn działam, żeby zabić Matkę, by przestała cierpieć.",
+      "kr_sha256": "377f4ec9e93d2c6be3456805f71b010b93e62a2ae200e3357e847771585138be",
+      "en_sha256": "737ef17e9916076f4da6b25b20d1aacaedebfc6b99b761da7fd6cee7b99597fe"
+    },
+    "dataList[id=42].content": {
+      "pl": "Khh… khhh…",
+      "kr_sha256": "7d3a3bc0403d7b48fc8991d73fd82f415566c7e8c8359a825b97f6fb759977e1",
+      "en_sha256": "da314efa806f5eb4cab89e107449615a002b6fed5dcfae7ed99dd06b88347eb1"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ciągnę łańcuch z całej siły. Słyszę, jak Matka jęczy z bólu.",
+      "kr_sha256": "994fa1911fdfad39ae1da4a5260e7216b7b99a2f713b18a092460578e020f02b",
+      "en_sha256": "e684b61fa197ef76c65dbeeb428b0507fa6240756fd0c35ddf19932cf674e907"
+    },
+    "dataList[id=44].content": {
+      "pl": "Matka, która nie ma postaci Matki, miota się, żeby mnie zabić.",
+      "kr_sha256": "e4cc80ac8421b981bb8efea19c580a726532e232c30c447dd1189385198f6626",
+      "en_sha256": "3aa878f8546180412b5869814730581eb6e3767ec630f56ebf648a64ab3bbb4f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Matka, która miała postać Matki, krzyczała, żebym ją zabił. Czy pragnieniem Matki była jej własna śmierć, czy może…",
+      "kr_sha256": "839ce0ec4d1b3f6b28b6d08de34a785825d71fc92d39a0faf88b79c4460ce10f",
+      "en_sha256": "9130bb0b2bf2c67233cb3916ce2f28a7059214038b592ad75c2d4c94c70b52f5"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie oceniam. Po prostu, tak jak usłyszałem, ciągnę łańcuch, ciągnę i ciągnę znowu.",
+      "kr_sha256": "6ad994015dbf431e83c26d8f828116747aae7f1ea517d1514cb1ea71f125150e",
+      "en_sha256": "4887b9f81ab50a293555af4e4a00cbf6bba7ef24cafc8c9c50840a03c32368dc"
+    },
+    "dataList[id=47].content": {
+      "pl": "Czuję spojrzenie. To spojrzenie, którego bała się Matka. Ciągle na kogoś patrzy, patrzy na mnie.",
+      "kr_sha256": "3f862b1eb1e67aaae057e54acb112523e2e62a28939fb3020f0a911a7d8e8e36",
+      "en_sha256": "38bc58d46b568b4809b5dc0be3bd2567c21816940becbd8b12c9feb2b4c8acef"
+    },
+    "dataList[id=48].content": {
+      "pl": "Boję się. Matka, która nie ma postaci Matki, nie ma nawet postaci orzeczonej jako ludzka, więc nie może iść do pracy. Nie może żyć w społeczeństwie. A zatem istota zwana Matką zniknęła i zdaje się, że narodziło się coś nowego.",
+      "kr_sha256": "c80e51994d15c1b0cfa119bdd459a9b983fa34f65f4e3b4b3b1d7ac6e91b1cae",
+      "en_sha256": "ba5cac8f582349b04267c17b37074cece50399cfff861730bfa34bc899a7a148"
+    },
+    "dataList[id=49].content": {
+      "pl": "W takim razie ta istota może nie być Matką.",
+      "kr_sha256": "03f7ac91a5d61a03acb68caee25ddca4d3402cb43b2829384a399bd991413d3c",
+      "en_sha256": "e31e134e114a74c82f46647c93cab2f01016920334eeb2fa7c983131063160d6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nigdzie nie mogę być sama! Nigdy nie mogłam być sama! Ten głos… na mnie! Ciągle na mnie patrzy!!!",
+      "kr_sha256": "ccfa6f96553138593e1b8909d8705bcaf5a9128421500fcc6d64e3beeb158e7f",
+      "en_sha256": "9e6e213cba335b419c1e596e0c01ed5cf86c95c04cd94dc7c0ebdb26574b6ffa"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ale napływa poczucie grzechu, poczucie winy. Uczucie, o którym mówiła Matka, przybite we mnie gwoździem od narodzin, wzbiera nie do powstrzymania.",
+      "kr_sha256": "1b0bfd9c1c065c3331a7a5b5f3383c3d921a8a558cecf724a3b4c056325f7f0a",
+      "en_sha256": "acc2bb1b25ea9466d2da66f059b9c6a4e7894a1a0e65b1f8c83cf1272ed139f5"
+    },
+    "dataList[id=51].content": {
+      "pl": "W takim razie ta istota…",
+      "kr_sha256": "52b0b6551b765d2ec410f12fad555a8894ac3a237d0b457b41e8525b7d83cb23",
+      "en_sha256": "5ea10ba49775603465e3a8d694acd96f62eaa6ff2e7fae548e9d9557023d7ca8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Przestaję oceniać. Nie myślę. Aż nic nie będzie zwracać na mnie uwagi, aż zapadnie cisza, nie wiedząc nawet, ile to trwa, ciągnę łańcuch.",
+      "kr_sha256": "779e119052b77474524f7ad02cce83a3dee4f1a294876873f5e468e08ce4d818",
+      "en_sha256": "90cc7068b6eff1f5abe170ab2c3b1011100b60397123f1fdc6fecd533db978fb"
+    },
+    "dataList[id=53].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=54].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=55].content": {
+      "pl": "Łańcuch pękł.",
+      "kr_sha256": "b4d17052b203a694bba59437eefd07f46189411100ec24dbdb81142f9452ba5c",
+      "en_sha256": "858e8e3158d4cc516d6302861c2fb91c46620d38fe692904d2b1114015476831"
+    },
+    "dataList[id=56].content": {
+      "pl": "Matka, która nie miała postaci Matki, Matka, to, co było Matką, leży bezwładnie na podłodze i się nie rusza.",
+      "kr_sha256": "5aaa9c700376b78525cb69f4cd0397c9fd31fa6374f7dc45e8b1698d7a0f56ec",
+      "en_sha256": "8e49420544f1d22e672f708a51acbd6d3861a63b5fb92ffd15502d5976f8d040"
+    },
+    "dataList[id=57].content": {
+      "pl": "A potem… zasłony się rozsuwają.",
+      "kr_sha256": "3da27ed3e5f82dca7511a525644deb379f41c2e5598f6652fb3873f8d6f0f4ff",
+      "en_sha256": "6e929a0dbddf7bae68c9f6c264dd401b48c0474415af548d092113ce761b6af3"
+    },
+    "dataList[id=58].content": {
+      "pl": "Pada światło słoneczne, a głos…",
+      "kr_sha256": "2dd0d157fc4077a813bfa08408b9fdd4c2e25856aed1b7b53da0032650a34f55",
+      "en_sha256": "4da9a8f1fcbac55f4c34707a2aa3ac5799965d85cde1d1940b62d0804742d672"
+    },
+    "dataList[id=59].content": {
+      "pl": "Rozżarzone światło zalewające mi powieki. Szept. Żar. Czułość. Zawrót głowy.",
+      "kr_sha256": "308294f5ea9aa5caea0097d68d8680998b846b2449f6ccee92e77e0fc4798725",
+      "en_sha256": "2f9534fb0cb4406c972197296282d0cbf1d1560d9957eea4b2d0a1292a96fe6c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ach… to kłujące światło słoneczne… jest tak potwornie ciepłe…",
+      "kr_sha256": "9cdc71d3cf5e12bb70783793160849ca6cb7362389ebf6ba8e7371cb866f567d",
+      "en_sha256": "d208cb2de3c8cd5cfda6c8a365801f0ea6cf38a5fddb26170dca2249d3a6f582"
+    },
+    "dataList[id=60].content": {
+      "pl": "Istnienie jest nieprzyjemne. Wolność budzi trwogę, sens łatwo się kruszy.",
+      "kr_sha256": "90514c9012a01d6f2234c906b7a24f1c401ee18e01a7e5d7634e73fbd42643e7",
+      "en_sha256": "1eea6f86b8a48f8043be075f2f39febb3c872e65112d1fd33ca14ac846467b0e"
+    },
+    "dataList[id=61].content": {
+      "pl": "Czym w tym życiu dowodzę siebie?",
+      "kr_sha256": "ebf599e09c3e619a5b23a0756740a2793e2d8c760ffade1709d8e5f9697fa4a1",
+      "en_sha256": "9324dd689cc483eadca73b2a26bf50f3caa7b5c10f6299953f86218356edd692"
+    },
+    "dataList[id=62].content": {
+      "pl": "Pamięcią? Doświadczeniem?",
+      "kr_sha256": "a41955014aa0b14207b32ce5d3ca655ca6252c2abaffe06d314e819a488e018e",
+      "en_sha256": "f30892e456e41a247633e631aaa2b7dd0ef3f8403e9d6d5c68919feec753fcfd"
+    },
+    "dataList[id=63].content": {
+      "pl": "Niczym z tych rzeczy. Tym, co pomyślałem i wybrałem.",
+      "kr_sha256": "0b78d28d8ed28af5e31a2968075faecc2762d40989e0e486683ca17fab796be9",
+      "en_sha256": "fa3411a8e4d4365919936ccb0334ad07892484f109c3a7b29c8fb5d9c256794a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Teraz.",
+      "kr_sha256": "f4080592b0060493c7745aa2278ceb0146c91ae1ddfdfbcdf7ac70eed212a367",
+      "en_sha256": "38ad369e9b855c1a3fec787fdfadafa45113b741b0c4891841f02f875dc6d2b4"
+    },
+    "dataList[id=65].content": {
+      "pl": "Czuję chwilę… czuję teraz.",
+      "kr_sha256": "bdf2fdb6dfd7d81825b7d9d7e641e974a335dbee8923df646a7e1f94caf40e1d",
+      "en_sha256": "7a6361d935ff842da661d95ae30af94ad2a671547c47b1ea22f69f8502af61cc"
+    },
+    "dataList[id=66].content": {
+      "pl": "Kiedy oskarżony Meursault zabił matkę?",
+      "kr_sha256": "9f7998f90f8723fffff4bd65bb4bef209fb85799020ffe11c85c74d6e54e2970",
+      "en_sha256": "100f627df39aa5f7d86f64ce9cdafd4d10f9f6dc44b46eff6bc10b67c1be9e97"
+    },
+    "dataList[id=67].content": {
+      "pl": "Nie wiem kiedy, a już stałem przed sądem. Kiedy Matka przestała oddychać? Dłonie miałem rozdarte, krew spływała i zasychała kroplami.",
+      "kr_sha256": "ea1dcff78487c92aee070508fb8ed339448aaefccdd1063a8c15384e18956de2",
+      "en_sha256": "2153bce136089a780c55198e9c00244b8da498c1fd23486aa02fe9c603e719e4"
+    },
+    "dataList[id=68].content": {
+      "pl": "Nie potrafiłem uchwycić czasu, i Matka też nie. Matka wyraźnie i żarliwie pragnęła, żeby jej oddech ustał.",
+      "kr_sha256": "8d3d2a4be13727a844c25e739ccfd915aef2f7d64712f46bb8abe17993784cd1",
+      "en_sha256": "720db2bb48f2e2f557a85a071e1c4bebe571f1f254975b24be86a9a1ef160ba0"
+    },
+    "dataList[id=69].content": {
+      "pl": "Oni jednak wciąż chcą wiedzieć. Kiedy Matka przestała oddychać.",
+      "kr_sha256": "40d517d83058ed3ba7a4074468b2a5606ee5965562ce271e133b0626f734ad78",
+      "en_sha256": "62105f470ca00cd75c3752caf93aee28ea5d04eb370020d182ca51099c433f53"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wierzyłam, że choć przez jedną chwilę… przynajmniej w moim ciemnym pokoju… mogę być sama… że nikt nie zwraca na mnie uwagi…! Nie rzuca na mnie spojrzenia…!",
+      "kr_sha256": "991ff80d5b5bba6cf576e52baac9bf907c10b6cadc85fe70ddfb14903351598c",
+      "en_sha256": "773e1a41d83726f5f72fc1057ce1c3e1b15fb01226c0cd76dd83270c2f706157"
+    },
+    "dataList[id=70].content": {
+      "pl": "Zmarłą orzeczono Matką, ale było to coś, co już nie było Matką.",
+      "kr_sha256": "9a63de64655e3822c419ccd58ab07602df8274fc2fabff57974b5b1306406dd0",
+      "en_sha256": "2e47f77fe5aa979c6bf6be7ee8c9a84fed5a0a7f793e4688ee0f316966d6bc52"
+    },
+    "dataList[id=71].content": {
+      "pl": "Mój łańcuch mógł pęknąć niedługo po śmierci Matki albo dużo później, a może Matka umarła jeszcze wcześniej.",
+      "kr_sha256": "d76a15b26d811ec49b2b9d87f98b5d5cafa54fec9297a836757ac8a44bdb8133",
+      "en_sha256": "e35563e424dbd0833d44c3b3c31f4d046f6cb185c56385cfd387913c878ac100"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zabiłem dziś Matkę. A może wczoraj.",
+      "kr_sha256": "2de3ce334d485d00d3ebf9faac51cd86d8552c87247c4818d80236ed5c8036c5",
+      "en_sha256": "c8c0f886f9cc210bd53bca485a2ac02f589e6b155291180867d353b91dea438e"
+    },
+    "dataList[id=73].content": {
+      "pl": "Moja odpowiedź ich rozgniewała. Mówili, że daję tak mętną i nieścisłą odpowiedź, bo nie pojmuję ciężaru tego, co zrobiłem.",
+      "kr_sha256": "a15922e1c9f45dcd6ec8fb053fcc26c0707215a363b9277dec0202c3b2939aae",
+      "en_sha256": "d3e277aa17c292fcbd7b113d6401315238b0f48dbcabcb88dedf9fca5388bf83"
+    },
+    "dataList[id=74].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=75].content": {
+      "pl": "Nie odpowiedziałem. Bo już przybijali mnie gwoździem, a ja postanowiłem pozostać związany.",
+      "kr_sha256": "9323f5feef7ae41c9f35c84d8d4d108aff6f7879da9830517fd29a1adaaa441e",
+      "en_sha256": "58f46613623894d99f82421f790c7e975450eec64b01c3c605e0a400d943c35a"
+    },
+    "dataList[id=76].content": {
+      "pl": "Dlaczego oskarżony Meursault zabił matkę?",
+      "kr_sha256": "ef5b30e83039e82392c65e2ecdcd04615d7902fb13e646b6bbd62c975bf7d9f9",
+      "en_sha256": "7b9080d13e45459be2d1a822c704a583f8ea0dcf8727c9338b3654827fc77aff"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nie wiem. Wolałbym raczej, żeby ktoś mi to powiedział.",
+      "kr_sha256": "1108df5cd28d043300d9929302ec41e875b3dc85466baa79dcf5894dce5cfed0",
+      "en_sha256": "2be0e49cc4bc854cb60179d09248b0a882af5807da9ea2ff1894d2722865563d"
+    },
+    "dataList[id=78].content": {
+      "pl": "Czy zabiłem Matkę? Myślałem, że zabiłem coś, co przestało być Matką.",
+      "kr_sha256": "183bf836e33688467ef7fd4f41ab7b211e1cc4bcc95f4827ebe4c725eb54e72d",
+      "en_sha256": "a0e50b410dd398601be8315b84eab08ce4fcbea03c53a04dbc8472cc09bbda28"
+    },
+    "dataList[id=79].content": {
+      "pl": "Matka zawsze bała się spojrzeń, a wiedząc, że nigdy się od nich nie uwolni, cierpiała tak, że chciała umrzeć.",
+      "kr_sha256": "c11728caf1fac6c1cb381386cdca9b9de04205ce25d82e69dd744cc5fb2e72be",
+      "en_sha256": "402e870d7d1945e2178a7fa54911b1ce448735eb344f6bd5a722f74178f52338"
+    },
+    "dataList[id=7].content": {
+      "pl": "Khh… Nawet teraz… nawet teraz to czuję…! To słońce, które na mnie patrzy… które za mną chodzi!! Ten głos!! Od dnia, w którym przetrwałam te długie, ciemne dni… i długie, jasne noce… Ach…",
+      "kr_sha256": "b87aca6b513ad21dee84ddb92c69236f4dc5770bad3a7ec4c9e7a6e32330ba4c",
+      "en_sha256": "8353eb6e767440f7778f5c2cd482953dd6e8bbe8d6e77c0d63f4dc72e26b7680"
+    },
+    "dataList[id=80].content": {
+      "pl": "To światło słoneczne odebrało Matce ludzką postać, a ja zacisnąłem jej łańcuch na szyi i wprowadziłem ją w stan zwany śmiercią.",
+      "kr_sha256": "6cb4efb9e509f948333095c3bad55f78f30e151de2b6e287a1522fb71d8249a2",
+      "en_sha256": "28b2bd00cd8e43d5709b994f15beb9eac267ba8688521132275e7785dfa86475"
+    },
+    "dataList[id=81].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=82].content": {
+      "pl": "Odpowiadać!",
+      "kr_sha256": "dece3ea7bca73a2e6b40a391e4ffee9007a0e1a43bf9e3064b1a176d24ada243",
+      "en_sha256": "eab459eb7eb99cd65cf4ce1bda8a843a0d08a510c6e111419a0bc135e669f087"
+    },
+    "dataList[id=83].content": {
+      "pl": "Krzyk, od którego zdają się pękać bębenki, bezlitośnie tłucze mnie w uszy.",
+      "kr_sha256": "be8aae2a11850e7528c63a94e12c74f8f9daed89c23e4373af9d5d2b53b7c724",
+      "en_sha256": "adc6a47fb57ef72b930ea2dd7ece54adeeed0bc6764ff57e5d773a310f034b21"
+    },
+    "dataList[id=84].content": {
+      "pl": "Spojrzenia gałek ocznych, od drugiego rzędu po lewej do piętnastego po prawej, zwrócone na mnie.",
+      "kr_sha256": "3c902b92ca06b32cb771a8f2754d33fc8aefa0c64c7213a1518a3919b649c619",
+      "en_sha256": "644f586af84f5599fd9e34c5b514e90512f6814d04aa96c03db736497b40a353"
+    },
+    "dataList[id=85].content": {
+      "pl": "Z osiemdziesięciu dziewięciu palców wskazujących i osiemdziesięciu sześciu gardeł spada lawina smutku, strachu, odrazy, potępienia.",
+      "kr_sha256": "32cd7b94619bc8943ac7e8ef6043b43ec3d1835ba693ea029f17a94c754be6c9",
+      "en_sha256": "4685d56c9b41120511faf70d380e8547ebb6881288d8030ad49c5c0105b4d1d3"
+    },
+    "dataList[id=86].content": {
+      "pl": "Pytania ulepione z bryłek najróżniejszych uczuć coraz mocniej zaciskają mi gardło.",
+      "kr_sha256": "5d3bc604b78d577afff52f2d331d68b87fd13f39012d28a34cf8897ac2069951",
+      "en_sha256": "25d815dd263b4c1a4d7f2200b704ce11c8ab4a13aa2d7bf7b63175ebe6c2740c"
+    },
+    "dataList[id=87].content": {
+      "pl": "Po prostu…",
+      "kr_sha256": "6b57c72eed667316737471ee2cf2c1a4bfc1eb7347a7cabab154349a49c98e29",
+      "en_sha256": "cb7847cb6356636429ddfba38afe1290c6144a5abd66af89d3c80dc60d8e942c"
+    },
+    "dataList[id=88].content": {
+      "pl": "Słońce… oślepiało…",
+      "kr_sha256": "3dd8ce01b89f1ddfa53f921fc39d7762a3467c3d87e734a8e0bd412272ff4a6d",
+      "en_sha256": "698affa2148ef89a08c91f75e082a6409a2e5eada97c70b28bb5fd9e0dfb3766"
+    },
+    "dataList[id=89].content": {
+      "pl": "Po prostu oślepiało mnie słońce.",
+      "kr_sha256": "b28092667d935f5292e8ac24f949778d2bf736ec949625bc1954cef79150d481",
+      "en_sha256": "fd68b71a4296585432d05f02d7518aa059ef06be5a2e94ae7106455f33a32edd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ono mnie… rozumie… mnie… Aaaaach!!! Przybija mnie gwoździami… tłucze młotem!!!",
+      "kr_sha256": "a71884a0738ea51d13883b6b817635012a97b1ab4dfbdb9fec3a9b8cb234d4e0",
+      "en_sha256": "d371b1dea83569cd82157af608fb0abe623e3bcd466c11bc7ec7c2fbc9486f91"
+    },
+    "dataList[id=90].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=91].content": {
+      "pl": "Na sali było cicho. Światło słoneczne wciąż mi szepcze.",
+      "kr_sha256": "c41b06ced58fc417807490f296b782d75590810aa21db5f70b515f531a363e4c",
+      "en_sha256": "bd42955a57123ca75dabbac5d9e1ee26625698a3efa21b814c8ada10a6171686"
+    },
+    "dataList[id=92].content": {
+      "pl": "Tak jak szeptało Matce.",
+      "kr_sha256": "83b3a0bbbebfced45e8eaf280ef0c69e0949fb209dfb468485e9f882d09660f0",
+      "en_sha256": "144138a78c5e90835e1f4c0e1267908f35e72dfce6d458919c85ce9fd0659526"
+    },
+    "dataList[id=93].content": {
+      "pl": "Wszystko, co mówiło to prażące światło słoneczne… było ciepłe, a zarazem kłuło tak, że można było oślepnąć…",
+      "kr_sha256": "3e7ce883f3dad767ff5be51def759376b87c9753f5a0e1207e165a6c0bc57895",
+      "en_sha256": "6b16c146e66a13c77e3ac79719218e83408d9c21d3bf2a4b5f231fd2f988b137"
+    },
+    "dataList[id=94].content": {
+      "pl": "a ja drżałem z trwogi, która spadła na mnie razem z bólem głowy.",
+      "kr_sha256": "b16b1361bf3f1d85c535452de0ea2e86d22bec69fb849ff838ec4d08332bbb60",
+      "en_sha256": "6d25046dccfcdc2214e92df7cffe96d3131f07d109910e8c1f2b1a740484701a"
+    },
+    "dataList[id=95].content": {
+      "pl": "I zrezygnowałem z wyrażenia tych wszystkich myśli słowami.",
+      "kr_sha256": "cb8defda61cb989fbe5276c7bb7d5c781f1e62ce8e4fe85ff64ed28099a03de1",
+      "en_sha256": "5cc353ed396851b2a2e9491b7fe87b4c817a301f8b0c1e77b1e8f8e52049bfcf"
+    },
+    "dataList[id=96].content": {
+      "pl": "Bo wiem, że ich nie interesuje to, co myślę.",
+      "kr_sha256": "c6d07d8da1138e4357b1336253baea9034bab923bda665ff609e96c29acd9066",
+      "en_sha256": "6e164f22433fc2408d8198bd8e204a0679c9ffe9c703c95aa59b210b11f6e788"
+    },
+    "dataList[id=97].content": {
+      "pl": "Sąd ogłasza wyrok. Oskarżony Meursault zostaje…",
+      "kr_sha256": "4a599918c8c6a386b3babac1a911da900fb22d75613304ab234d9f57ebe1fff8",
+      "en_sha256": "77d3e53b9fdc31b6b84830f0377029ffa9d188472cb123008366adde2f580ff3"
+    },
+    "dataList[id=98].content": {
+      "pl": "Po prostu kręciło mi się w głowie.",
+      "kr_sha256": "f71251243494f9813bde333a6c6afeb718e1e77cd803e01e4000d5dd40333a3f",
+      "en_sha256": "ccf01a518f508ae9005784e7e2fe80661604916d18bd80d538bc5c79e66d8753"
+    },
+    "dataList[id=99].content": {
+      "pl": "Ośmielam się osądzać, chętnie działam, a jeśli się mylę, poprawiam się i idę dalej.",
+      "kr_sha256": "7d0664e265f3d0549ad177f2b8d8b6cd79215caec150816e1500176bd5487e77",
+      "en_sha256": "a105d72cd67c9ebf3cb0f439720e84ef903c7921605c85af90330fd5b2674934"
+    },
+    "dataList[id=9].content": {
+      "pl": "Spojrzenie… spojrzenie się we mnie wwierca…? To było to… to był ten człowiek… Nie patrz na mnie!! Nie chodź za mną!!",
+      "kr_sha256": "648eaded48fdbcbdf52d9e58dcd9e97cb74e93453707b40b541c80b1907e7d82",
+      "en_sha256": "37a9d051241abb9ce8c51d9363cf05912e7e11220e560a424d043ce49fdac2bf"
+    }
+  }
+}

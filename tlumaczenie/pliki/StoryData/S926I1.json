@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=1].content": {
+      "pl": "<To… E.G.O?!>",
+      "kr_sha256": "67b28c17fcbdfbb378e977616a7683bc8fc271f9e1a234928cecd3168246b971",
+      "en_sha256": "68fe758d9b6d27f12bada482ddda2fd9560a7392f4fb0c86f441b9c97a803cef"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jest pan pewien?",
+      "kr_sha256": "3bb8ec9b53f54461a50f1537f2825cfb9ae9a0dd10bfb57fbe6e7e8fe90acbee",
+      "en_sha256": "a659dce724b4cba7fbfe425bd7c2348d556d6431345a31f9f1e34661901ebbff"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Tak. …Wyraźnie to czuję.>",
+      "kr_sha256": "46c4d53f7dd815794982436d5533523c6a3735017f31eb3c0ab6dd2729d0dfdc",
+      "en_sha256": "5fd35a92def97d90ba44664ef01a0f388e5b6eb4c6ff9f3647bfcc0fc4233c52"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zda się, że już wcześniej rozkwitło w niej własne E.G.O…",
+      "kr_sha256": "676c9c99c9f45dcfa3a4f17d20690575d5250336ef439505ef202cfa967deb2d",
+      "en_sha256": "7d3a69f7e85ac5ed0c75cef9a66d0d7080f32f11dd32348b5f7261007096b0fe"
+    },
+    "dataList[id=5].content": {
+      "pl": "P-pan Rien mówi, że nie każdy tak łatwo przejawia E.G.O.",
+      "kr_sha256": "a9cc0096070d598febf82dced554c7d06d3f3a20ee1c37b2a9d8c881b097af65",
+      "en_sha256": "31e8f22f436c9ab46517f4414552d5d3675b299530dd88ae521283270ff5c0b2"
+    },
+    "dataList[id=6].content": {
+      "pl": "I że dlatego mi z-zazdrości. Że mieć niezłomną p-pewność, co jest dobre, a co złe, to wielka rzecz.",
+      "kr_sha256": "735446e8114808c1fe8bc024b067b9eeee2c527abf7635c1a825a1699ea505a1",
+      "en_sha256": "f74af2906be717b3205e443a4688cee26b72426feb0cf1151ecd20a1008be5f1"
+    },
+    "dataList[id=7].content": {
+      "pl": "J-jak to usłyszałam, pomyślałam sobie: o, może nawet jak kiedyś wróci tu s-siostra Yoshihide, na którą czeka cała rodzina…",
+      "kr_sha256": "723d3ef4b54c7e5eaafa10fe07d8973a99435260e0218a4573a8a4fe7d43f4bc",
+      "en_sha256": "82c7e32cf13d98af2bb061210292102a5236e3f6410bd764119b38a033e905f9"
+    },
+    "dataList[id=8].content": {
+      "pl": "m-mnie jednej nie wyrzucą.",
+      "kr_sha256": "4c343b1a9875763ab9d134bf72db3b5ab7e205679e35eb547c29ada470a8e506",
+      "en_sha256": "a1e2438955a9d4e7fd9852241b717b540ab6d83d5ba0537baa9f462248bb688f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Więc może szepnie pan za mną dobre s-słówko panu Rienowi? Że zawsze się starałam, jak mogłam.",
+      "kr_sha256": "3e2e7931fb0d37e9325144fc3857bd737f598211f0a2487ca5c51dcaf09bb77c",
+      "en_sha256": "4018c8a30aa7e95c20eb75621de1133a15d4ace48ed2fb1e8f160577e78b81bb"
+    }
+  }
+}

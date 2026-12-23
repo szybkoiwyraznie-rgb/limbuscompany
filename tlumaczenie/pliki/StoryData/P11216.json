@@ -1,9 +1,909 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Powietrze o gryzącym zapachu.",
+      "kr_sha256": "36cc361165f90933baae4ed021ec2da2d9b698cdcbd1e66541f13435f43a28c5",
+      "en_sha256": "c730dec35e9564ecb283298a9f7292113653380dbbbee0d4ce2b377bbad58246"
+    },
+    "dataList[id=100].content": {
+      "pl": "Ha…",
+      "kr_sha256": "2c02df4ecb4bdf989c9f284989920d982386b9a31a5ac0ccd4d962d95ac22e06",
+      "en_sha256": "75c8cb1bbd0831b2485e386c8eb6ed2328f2962386dbbedb3c8820f43ec70d62"
+    },
+    "dataList[id=101].content": {
+      "pl": "Te łajdaki z G Corp.… Co za potwora oni…",
+      "kr_sha256": "67adc5e92ddccc0ade93ea2ac74ef4641eb1e86e56596b909d8490c8ed33a586",
+      "en_sha256": "337e873f0f137faa993b615175cc87c8de9ffdf0693d67b898936c420f3d0dc5"
+    },
+    "dataList[id=102].content": {
+      "pl": "Dyrektorze!!!",
+      "kr_sha256": "2716cde9f023c2530968498c1a4c88cb1182c1dbece7343b46fb4117b238db4e",
+      "en_sha256": "d4061a79bd600be8732b5bbab62e5dc18710dfc290348b49c4ac320bb02b676e"
+    },
+    "dataList[id=103].content": {
+      "pl": "Władca Much w mgnieniu oka rozsadził smokowi łeb.",
+      "kr_sha256": "2068b7de23a81541de715e0d3090156f3828c6f845278ae313932bb08505c0d1",
+      "en_sha256": "830ad6b7ae0a2d958f9cca9afe0b69a6f3ff8a5705aad75779cd5f61e177eb42"
+    },
+    "dataList[id=104].content": {
+      "pl": "Czując, że tak zaraz wszyscy zginiemy, krzyknąłem z czoła linii.",
+      "kr_sha256": "299c01ce53d94db1b5c48283ce86857ccb0ca91107b099398b81f80248fb2fba",
+      "en_sha256": "b2cbca7e3704dfb8dae9987d0fb92c3eb8031b864626ce79db7bc559bc6d7166"
+    },
+    "dataList[id=105].content": {
+      "pl": "Do mnie!",
+      "kr_sha256": "9e1828f96cfe674b3883152b8ab89cbe59ec48952f25cd43f9dcc951555e4fa8",
+      "en_sha256": "2c33cd3c9c915ac2d1a20274d951927f318f39a030d646e386521080c131d013"
+    },
+    "dataList[id=106].content": {
+      "pl": "Wiecie, kim jestem, co? Słyszeliście, jak się przedstawiałem!",
+      "kr_sha256": "086ac1d2335e31d631695f2002f8eb1a41de008aa372dbfe8cd3b95390f08b6e",
+      "en_sha256": "561403e83617c2852f91b01a8487404101b7ea091ca895a1c96a08e59c030c96"
+    },
+    "dataList[id=107].content": {
+      "pl": "Osłaniajcie mnie! A ja spalę resztę skrzydeł tego robaczego ścierwa!",
+      "kr_sha256": "3fa0180d04e7eae14bf17a5cad619e7c793874738fca9277768e39baa2332dff",
+      "en_sha256": "bdf9f036ac40664804a3533247fe352888593d13d99c2382c8c663af140421ab"
+    },
+    "dataList[id=108].content": {
+      "pl": "…Najlepiej zgrani jesteśmy z dyrektorem. Ta rola może ci nie pasować.",
+      "kr_sha256": "ccb1df0e99b87b34e90fd8814513d3882e4e6186bd9401f9add1f52091e3b05d",
+      "en_sha256": "6f5d5238dcfd6d60446eac031cc92e9205e233c4fe2f9990261e4ba3c95f0c1f"
+    },
+    "dataList[id=109].content": {
+      "pl": "Chyba nie jesteśmy w sytuacji, żeby wybrzydzać. Ani wy, ani ja.",
+      "kr_sha256": "c16df66f111b96d260c6edbcfd4571a73bc7fbf8b6cc3dfc9856129ad390ef82",
+      "en_sha256": "f6df46d0a91dd3c49444a0e7de27773a4e368ad362ef4295b03961eccda9df1e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Takie życie: w spokojnym miejscu, gdzie dmucha klimatyzacja, przyjmować od ucznia starannie zaparzoną ziołową herbatę.",
+      "kr_sha256": "f11cf4fdf6e98a7c72199e4b2f1bd101d461370a1f6397883b15031cf34237c3",
+      "en_sha256": "327d0c2149eb0866c9aba91c7c69084f2352d22a41f2428c9605fe1aaee29a55"
+    },
+    "dataList[id=110].content": {
+      "pl": "Racja.",
+      "kr_sha256": "211b00fe481e60ac100b27e3a24200c6b0fa3c456636b03233fd465b40d1d45b",
+      "en_sha256": "520dccb5d66475dd17b14449c9c1488f207ffc385908c4a2a47aa50e84ada5e9"
+    },
+    "dataList[id=111].content": {
+      "pl": "…W takim razie idziemy za tobą, naprzód.",
+      "kr_sha256": "ffb1089f4c025f31f5de2cf8aa64d63b8133a5f526e10165545ddda6ce26d624",
+      "en_sha256": "1169547149ec346530b6d807fd6d4592290bcadf465023d4600fa51db9f71d15"
+    },
+    "dataList[id=112].content": {
+      "pl": "Cały świat był uwięziony w płomieniach.",
+      "kr_sha256": "f936cc42f4c871316d90fd20386629a15fc469110ae7640fedbfa6a88f46c6f8",
+      "en_sha256": "7e74b9f2a6c9e3f083c8826d316f4c669fcee4a3a361e58df2ee62a257f47f1e"
+    },
+    "dataList[id=113].content": {
+      "pl": "Niebo było czarne jak smoła, ale gęsty dym… ten dym, który pachnie ludźmi, splatał się z płomieniami w nieopisaną czerwień.",
+      "kr_sha256": "182a3b1d63293433855ef4e8207fd084e41fcafada323aa903255be80157debf",
+      "en_sha256": "ce9ff63cc49820382e1885ad1397771cb6d388298d5a05bf4f52935a8517d32d"
+    },
+    "dataList[id=114].content": {
+      "pl": "Na tamtym wzgórzu udawałem głowę smoka.",
+      "kr_sha256": "acd5ba6388249df1f018fc4ee5f921f07310cc2d89ba069b944db2133526eb28",
+      "en_sha256": "92b3bb99f2e2a9179289a1959fc1d55018957acd932fe8d0fdea619b076796a5"
+    },
+    "dataList[id=115].content": {
+      "pl": "Rola mi nie pasowała, ale samo to, że dostosowali się do mojego rytmu i wyczucia, podwoiło to, na co było mnie stać.",
+      "kr_sha256": "aa2e84cd6b19a1d591dde3d2322dcf92ca6bf0b748dd120cffdee257ece5692f",
+      "en_sha256": "f6368c60c2ae04b5191836641038094c225959122386fb3f164aba20055a20b6"
+    },
+    "dataList[id=116].content": {
+      "pl": "W sercu skażonej strefy, płonącej szkarłatem, sam jeden świeciłem barwą zachodu słońca.",
+      "kr_sha256": "5e00f13139a887e60ec8e72d29fdc9023f558cef465cf72d109d68d4ffa827b7",
+      "en_sha256": "8273c6e1cfb3fc897d3211cd9e542929737d3121d94b583447331d65f9e29e95"
+    },
+    "dataList[id=117].content": {
+      "pl": "Nabrałem nawet pewności, że teraz nie ustąpiłbym nawet samemu Cynobrowemu Krzyżowi, ale…",
+      "kr_sha256": "0ea99fb31714c99a421f0b24dfcec8ad38645a983af99d6b9a841f4f55ea22bd",
+      "en_sha256": "f3dd6cffe00dd9bb19949e080bafbc22342fa8e944b9d7dddaff8d4756884493"
+    },
+    "dataList[id=118].content": {
+      "pl": "Gkhh…!",
+      "kr_sha256": "a736cc2a7ed28ca9518d66ed7ec37b74a2bd5bc26fbd0aac8729bd47760f04bf",
+      "en_sha256": "89e0409981b980c426b82d9fbe99694095f773797a104bf4c1f6528e5bcfa4ea"
+    },
+    "dataList[id=119].content": {
+      "pl": "A jednak jeden po drugim przybywało trupów.",
+      "kr_sha256": "00f5f724ce41222e55960acfc4bad048c0df387e65f12aebb68261357386103a",
+      "en_sha256": "bd1189888e7d07037a77a8d0b50e9364760c988179242ebe35b9f74cd195e72c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Właśnie, Sinclair. Czasem warto pozwolić, żeby sam sobie zaparzył, a zająć się czymś bardziej godnym Fiksera, nie sądzi pan?",
+      "kr_sha256": "a8413866186716b14cf95260aa9edea1976c38aec96c95ac27779d26fdb2d3f9",
+      "en_sha256": "3b294982f98620ccb5ec9d9f281e58475f4939c4e019e9e3aeada418b40b2913"
+    },
+    "dataList[id=120].content": {
+      "pl": "Na takim poziomie o wyniku nie decyduje już to, kto przeszedł więcej zabiegów… ani kto ma lepszy sprzęt.",
+      "kr_sha256": "59be8b86282ab89c218db280283fea640021153afc47181d864151d008662932",
+      "en_sha256": "4b6b6cec94cc29fd5b017db522c5f18e038371d01d6c8b5fe90dddfb314e6feb"
+    },
+    "dataList[id=121].content": {
+      "pl": "Liczy się to, jak kto ćwiczył na co dzień, ile włożył wysiłku.",
+      "kr_sha256": "dc2ab4985d21f48958a827f0497cbd19dcf0ea52e4a39f64cf501f9eaa1d1e94",
+      "en_sha256": "ba06ef410fa9eb4ebd11cffafe408d330a409949d80f266ae862696cb00c962c"
+    },
+    "dataList[id=122].content": {
+      "pl": "I jak do siebie pasują przeciwnicy, jakie jest otoczenie, jaka sytuacja.",
+      "kr_sha256": "5a2952285924307084599b9a3f18742191d0811ef2f11d6389efc75600561ad1",
+      "en_sha256": "f162a14bdd1e422aa68138a2147148254d25c39c534a635c0663647fb8feeeb7"
+    },
+    "dataList[id=123].content": {
+      "pl": "Jak na zachód słońca trwało to długo… w taką czarną noc…",
+      "kr_sha256": "9feed6408a424cf14694a39525b6fdfbf1d1e105a13ce401cb3a9dbc418ebb21",
+      "en_sha256": "28e9031b8f65ad49da1262b33dd65f3e4c24f6e671e45967b8ca614383609d0d"
+    },
+    "dataList[id=124].content": {
+      "pl": "Gdy doszło do końca, przed tym potworem stałem już tylko ja.",
+      "kr_sha256": "d8543c2a6acd3ee732e11d3a2ac8d26021103e1dc21c4184897b592139406d1d",
+      "en_sha256": "cb5bd36582bdbe26307c2b6fca923f5f941d025748239cd96e8c9d1b94a31a24"
+    },
+    "dataList[id=125].content": {
+      "pl": "Władca Much, jakby miał nieskończone siły, nie zdradzał ani śladu zmęczenia.",
+      "kr_sha256": "8378de037553287bf1e905eb9dc3777fd4a25684e5b954b53d96b4bde98c43c9",
+      "en_sha256": "af5ac4fa569aac1c73c69080e3390e1b836c2e20cce9f69285e8ef0f94cb52c3"
+    },
+    "dataList[id=126].content": {
+      "pl": "Ale może to młodzieńcza buta, kto wie…",
+      "kr_sha256": "478d11d117116896cd6b8fe887c510648a3a440f6d7afdd4791b0a1ae4a1423d",
+      "en_sha256": "4c4340819a7e461b2ce70c8b77e999a9f8997e1b7bd82d65d84f3e0293d1a289"
+    },
+    "dataList[id=127].content": {
+      "pl": "Nie miałem ochoty potulnie dać się zabić.",
+      "kr_sha256": "c60c2ab95771aeffd31a8597c76d2bc0de5930db7c8388d9cb3d4a1cc98e6dac",
+      "en_sha256": "0b435776966ac8f30efbcbbcd8b1150eae71674a2c8519ae40619cb11894788a"
+    },
+    "dataList[id=128].content": {
+      "pl": "Dlatego chwyciłem w dłoń całą siłę, jaką do tej pory wyćwiczyłem.",
+      "kr_sha256": "d5e83a792615649c765b6ef74cb6084574d701c8b607d74e59348385ab479d05",
+      "en_sha256": "bd58da3a166829dabc8a952f05488f7dfe0de63f0d998e043aa2e94913b26388"
+    },
+    "dataList[id=129].content": {
+      "pl": "…Panie Mucho, wiesz co?",
+      "kr_sha256": "8bb438092a5d2859c0fc1cbcdfc991b303494cb806b8339d9f5d3a33302f871c",
+      "en_sha256": "76adcec0bd7b0d9ca5af87e41f3de66da4ab4af9b26a8db841b4231882ccda91"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie jest to bowiem sprawa warta takiej uwagi, by co dzień zmieniać dodatki pod humor szefa.",
+      "kr_sha256": "26d4396dfa33364c9707f94e9577965fb5c5a029536a22cf0968242940cf7e3b",
+      "en_sha256": "36e3e988eb156dd3e530c5541bfaaa548a51f21d35687255e275df0b659fbead"
+    },
+    "dataList[id=130].content": {
+      "pl": "Chyba zaraz zacznie świtać. Niebo trochę sinieje…",
+      "kr_sha256": "43e45784f2dd25131a6bd6a9e8ba7189672657cbb658f13902a030752052bfb0",
+      "en_sha256": "e04cdd00cf576d6d8218fa8eaaf84a2aa8d0450776fc2b598f346fa131e20ff6"
+    },
+    "dataList[id=131].content": {
+      "pl": "…Teraz jest pora brzasku.",
+      "kr_sha256": "c869807e9e335b9f1e008620741339a55ed111c061ab97d3de0a29e84526fb3f",
+      "en_sha256": "c8ad828570d64020f409a4cc05bd91cee731415ea9636415314253b90bb77b90"
+    },
+    "dataList[id=132].content": {
+      "pl": "Drut żarowy rozgrzany na kształt pięknego wzoru rozcina niebo, przestrzeń.",
+      "kr_sha256": "ed5bb932cea6a394985e05501e99451a105df578c4440ff1c91144b4d14b54e0",
+      "en_sha256": "351ddb615d48ad6d1f47424df9a5fd6d10543aa330cf9f747b0358998250335f"
+    },
+    "dataList[id=133].content": {
+      "pl": "Oczywiście nie sięga potwora.",
+      "kr_sha256": "e741ceea19215b6b0cbf610881818fa792ee48cd8c3396ecc0b78082eadaa63e",
+      "en_sha256": "36cb34780361eac4f24e9eb4d330976af3518f4367f7d13e5d2fa40248783fe1"
+    },
+    "dataList[id=134].content": {
+      "pl": "Władca Much z łatwością robi unik i natychmiast pluje żrącym płynem…",
+      "kr_sha256": "bbf27bab49b3f01338b95851585438b876d87e3dc0b1d59c17ad3b0ee1e95cb3",
+      "en_sha256": "4153b30ae455c6488a59201e2dc12fee06fb81c7c6cb886185c4a779d9785259"
+    },
+    "dataList[id=135].content": {
+      "pl": "Moje ramię, w którym trzymam miecz, topi się, jakby ktoś je przeżerał.",
+      "kr_sha256": "e3b268ff42ee5ab447832eeff12a03c20948c5e2e2f29912721689025b79bace",
+      "en_sha256": "cf8cd608417ab1cfcbaea3644ff92111f9bb784462adbc3dfef7a53b8a30e464"
+    },
+    "dataList[id=136].content": {
+      "pl": "Mówią, że najciemniej jest tuż przed wschodem słońca…",
+      "kr_sha256": "70f94e9200f64b8608b66ee5c9ccccd61d0dd985bf090e4456d0307e286c9041",
+      "en_sha256": "3fdeaf8657f04caa08ed512a0fa7cb8deafaa9d9f7cc9c5e314834a31b2511c1"
+    },
+    "dataList[id=137].content": {
+      "pl": "A teraz jest strasznie jasno. Nie uważasz?",
+      "kr_sha256": "6472656678c36118dbf0d9b65fdda23bb2f33afe7be0fefd2dd7019c90ab07dc",
+      "en_sha256": "1bea30fbad4b26176cde3b261f17746bd0892ba479d00ff83978a384f0f5541b"
+    },
+    "dataList[id=138].content": {
+      "pl": "Ciało od barku po miednicę koroduje, przeżerane.",
+      "kr_sha256": "8552152860b012eb0c376c78128141ea66539d2b484977f2baaf198021cbc6fe",
+      "en_sha256": "00dc14e00f7cbf9d5dd314fa3e973ccc9182711f67eb6126ec556fba7ef5065d"
+    },
+    "dataList[id=139].content": {
+      "pl": "Ale zarazem przestrzeń przecięta moim mieczem, moim największym pragnieniem, topi się.",
+      "kr_sha256": "8b8866f050d7f8f6dec8543179795f2b992e9a4c3f052d38e9339fb477e908f8",
+      "en_sha256": "a5508ee1a75d461ebb4733f5daa3872980e457e770b7adb7b77bfdff394ef347"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale… t-to akurat dobrze mi wychodzi…",
+      "kr_sha256": "e6248c04734f2192eeaf01d762985190e76be91ea86acfa99bcc3bc7443d9907",
+      "en_sha256": "9ccf800b38266a7381981d3810c9a0c3577bcd0ccae089d50e1b9e0e909619f9"
+    },
+    "dataList[id=140].content": {
+      "pl": "Skrzydło, które zahaczyło o koniec cięcia, topi się i zostaje odcięte, zwiastując koniec brzasku.",
+      "kr_sha256": "73d9eccbff9b1db9959ff0b8f09387954f385cd80beaf59dc9aa66a215a38d15",
+      "en_sha256": "44644c6e05d3913b319d382cd139c5997c852acb07766fedd4c8841a7b841d0e"
+    },
+    "dataList[id=141].content": {
+      "pl": "To zaskakujące…",
+      "kr_sha256": "0177936f1069eb9179bfa73af686b76d7ee8e8bcb4cfd4a60836c3e7deaf43d6",
+      "en_sha256": "fa2a5ae3ba84313e48a58a7bc2b759279fc7b86427efa81bfe975557f7839f93"
+    },
+    "dataList[id=142].content": {
+      "pl": "Ale co teraz zamierzasz? Nie wyglądasz, jakbyś miał siłę dalej walczyć.",
+      "kr_sha256": "c15faee8e3e5b0d52e418967f13ceb3227a649b34741686bddde7605a9676609",
+      "en_sha256": "11e776cdc072b74e904f360e320812870c3d28ae276ce19b259562e871342f55"
+    },
+    "dataList[id=143].content": {
+      "pl": "Trochę inaczej, niż się spodziewałem… ale skoro wstało słońce, przyszły.",
+      "kr_sha256": "e524ecec24109eb6a89dd71b8b9cbdee7caee49f575bef06b10f3b51edcd8757",
+      "en_sha256": "9cf4290b9f7df09da3d9164d914eefbeb56ae221cba9909e05dcb94dd9e62924"
+    },
+    "dataList[id=144].content": {
+      "pl": "Posiłki, które zetną ci łeb.",
+      "kr_sha256": "1130f2fbeb506c9c405e23afb9b6f57969071b8110e2621e90aee2866eeaa3ce",
+      "en_sha256": "02092556b7fb3d721b89dd3ee49dbf9828b72ab5398fc4ad23c14dc0a6833df2"
+    },
+    "dataList[id=145].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=146].content": {
+      "pl": "…Słabeusz.",
+      "kr_sha256": "e5d8c47e1f16d4d8cb339c6af36a16bbe4ef1323c2c359bf3c6d95d1e470f2d1",
+      "en_sha256": "73e236ba47f6aa328c2db909ba97711b47d6ae5a334bce4d9776198e1ba03f3c"
+    },
+    "dataList[id=147].content": {
+      "pl": "Nawet po tej zażartej walce przeciwnik stracił jedynie możliwość ucieczki…",
+      "kr_sha256": "0915bcfd111c664dc7e3c0eaf56c11a8a26b207ae8223b561e3d33923789aad4",
+      "en_sha256": "3604c761f71095481612ad821bf8a3f04f24dfc47f876281593dd1443ab71520"
+    },
+    "dataList[id=148].content": {
+      "pl": "a do potężnego wroga, który ani się nie zmęczył, ani nie stracił swoich nieregularnych ruchów, na wsparcie przyszła tylko jedna osoba.",
+      "kr_sha256": "c5eb5451c3f2d78f659d69c2bcaf28c853001b95201de1581656f63ba87b7cb4",
+      "en_sha256": "829b6bd1b4e9a52566da4bc2c0f153aff2bd4bfd7617e45c6cccc268cc5aa075"
+    },
+    "dataList[id=149].content": {
+      "pl": "To prawda, że poczułem niedowierzanie i bezsilność, ale…",
+      "kr_sha256": "1d57e2f2f0c27015f6bfc4754ed2246137c7347da60ff3449b2818db0803b537",
+      "en_sha256": "ae4f54095669906ea5d4b4d042303fc40f45dfcb7d2ef30c97e770f95bff3c11"
+    },
+    "dataList[id=14].content": {
+      "pl": "Takie życie: zbywać rubasznym śmiechem uczniów, którzy zrzędzą i rozprawiają o drobiazgach.",
+      "kr_sha256": "eddd3089be0eb4b332e196bfdad1a05441418404996340a11dc96f571bc36c9c",
+      "en_sha256": "3bff655625b4e216214afc5067d2d5163aaebd865e5b62dabf850bb3b487c35d"
+    },
+    "dataList[id=150].content": {
+      "pl": "Ej.",
+      "kr_sha256": "b22be8aae24cd48c68a21def3493ad80e7c5ab1cb4a888d48b9643cf53f6ab06",
+      "en_sha256": "580684f8909e025d71182afbeb6c99242d62c3c6576e7e9b0b8c2ce4eaa176a1"
+    },
+    "dataList[id=151].content": {
+      "pl": "Nie wiesz, kim jestem?",
+      "kr_sha256": "6e64de5387c9b759d93c1afc0276313b4a9ab41209780c23a4a1133f9acc01ac",
+      "en_sha256": "57450a9847ded33bacbe6c03a803a9b8d56dc14d0877cd91abdbd7ea3fc8c112"
+    },
+    "dataList[id=152].content": {
+      "pl": "Na tym froncie nie było nikogo, kto nie znałby człowieka, który zjawił się w cierpkim dymie cygara.",
+      "kr_sha256": "556fa931966a3b68344db04bd567060877395f27dd61dee28f65ed77cca4b78f",
+      "en_sha256": "109e02ed80a03bed0805ded544f543a22b6023d6e4b5da35c622df04d5d2f95b"
+    },
+    "dataList[id=153].content": {
+      "pl": "Fikser 1. stopnia, o którym mówiono, że może dostąpić miana Barwnego Fiksera; prawa ręka Underbossa, szanowany w Syndykacie.",
+      "kr_sha256": "38afef51a81ee9dc221e7fd1f027dad723a4fe7fb881320049fa572dfea881d1",
+      "en_sha256": "9d6ea20dca8bc65e8e2469f561118176fe5667f9a1d67718ab9e29247306c55d"
+    },
+    "dataList[id=154].content": {
+      "pl": "Potwór innego rodzaju, który z pojedynków, w których marnie ginęli ludzie o tak świetnych życiorysach, wychodził zawsze zwycięsko.",
+      "kr_sha256": "76935d33de5a238eb9d7acf2b288b602dddca84b77222ab6d52bd4457bb17d60",
+      "en_sha256": "20a77321db2ed6dec3dedf2ccc9c9fe13e4080ea4a695b15cdc91d361aead0a7"
+    },
+    "dataList[id=155].content": {
+      "pl": "…Znam. Nawet widziałem.",
+      "kr_sha256": "69763839695e5dada2537fd12b31d8f81d44abe5b2617f29576fce1d4ae3cb4e",
+      "en_sha256": "dc00d7d6712c4937575cf3564b5ecc9ea4fdee80e75e6c26f8b1f59133a34225"
+    },
+    "dataList[id=156].content": {
+      "pl": "Zostawiłem mu wszystko, wróciłem na tyły i przeszedłem leczenie.",
+      "kr_sha256": "e46c803f4072d937764ac9b23fe9e2b6e11d92ec98d5fb8b430dc3625081dc0a",
+      "en_sha256": "cb833db56da519d6bf7d69b0604a072a4fdd6882756fdb702f91dd37d5c26206"
+    },
+    "dataList[id=157].content": {
+      "pl": "Potem wśród wiwatów mogłem obejrzeć nagranie z bitwy z tamtego dnia.",
+      "kr_sha256": "98ee5f46a7719eca40afec17dab6fe88e94876e4a33b9aa1bfc58202486937d3",
+      "en_sha256": "a5cfd59c5a831f106f005268df321ad0b6f8cc0d25ef8e9f8d30393f9e62da53"
+    },
+    "dataList[id=158].content": {
+      "pl": "Na nagraniu spowolnionym kilkadziesiąt razy Władcy Much spadła głowa, zanim w ogóle zrozumiał, że zginął.",
+      "kr_sha256": "ac86efe926a3145cc8cbef394799086f09ae0f49090342536eccc5848201dabc",
+      "en_sha256": "9326831c5eafab2a4671b1437b76c026e5c6c0b93749b5268f1db4fc565bb0df"
+    },
+    "dataList[id=159].content": {
+      "pl": "Słyszałem, że Władca Much, który nie uświadomi sobie swojej śmierci, nie może zostawić po sobie Księcia Czerwi.",
+      "kr_sha256": "a8f467494ce6f8ba0a49d2905a6a8673c0c81d678848f958c9c4e5240c581041",
+      "en_sha256": "472a78d23e9610043358c712fb3f634ec1a8cab5bbadd8d307035b6cb88466f4"
+    },
     "dataList[id=15].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=160].content": {
+      "pl": "Szkoda, że kilka starannie przygotowanych wstępnych zabiegów straciło sens, ale…",
+      "kr_sha256": "6d99748c9f835603177a1a3f5882030f8ac29de46d2560101582af5f405624ac",
+      "en_sha256": "9428e9edbbca3138331cfc495001fb6db63e92d61f4b9a7c68303b5a1667e435"
+    },
+    "dataList[id=161].content": {
+      "pl": "Dzięki wzorowi Stigmy, który został na grzbiecie Władcy Much, i Fikserom Stowarzyszenia Liu, którzy po leczeniu przeżyli… zyskałem sławę jako kolejny bohater tamtej operacji.",
+      "kr_sha256": "906ec10d8c31928429844f6b58683897974ed770116a7967f3343abdd56ddc00",
+      "en_sha256": "f44997915e04b0ba59f0261fa5701afa40b291ffe98dc3442f77597febaf9dca"
+    },
+    "dataList[id=162].content": {
+      "pl": "…gorze.",
+      "kr_sha256": "39f5b18b6b686b60dbb754f3c85b6addfef2cb165f91ec797e3786e80da549bd",
+      "en_sha256": "a017ad6a2f447b74e6ca8b8f6a88c6f3aa2cb579bd99ef87224e4a51ae43838a"
+    },
+    "dataList[id=163].content": {
+      "pl": "Gregorze?",
+      "kr_sha256": "b0c2724c3707c00614929eb4f9dd9663f03c7fcf4e323a158facfd1fc8adf5c3",
+      "en_sha256": "4e93040af4fb5a9caa3f297848429b5266df597e81dac4dbc14b8d9beee085e3"
+    },
+    "dataList[id=164].content": {
+      "pl": "…Ach, przepraszam. Wspominałem dawne czasy i chyba się rozrzewniłem… He, he.",
+      "kr_sha256": "5cb3bed79e00d1ba90ff22afbf6a9c45c75e6a6f93e636a0c1287c5829b1fde7",
+      "en_sha256": "872d19bc44c7f9f221d6e05a7e78271cbaa33cbdd5cf26497babd0e8d8f6b84b"
+    },
+    "dataList[id=165].content": {
+      "pl": "W każdym razie… dzięki dwóm skrzydłom, które wtedy spaliłem, Warsztat Stigma miał najlepszą reklamę, jaką można sobie wymarzyć.",
+      "kr_sha256": "4838a21805234678a2ac8fdb06028a87f251111d0ac407d732f058472ac539ed",
+      "en_sha256": "45036d73ce4cb89234facaca5566a1c31858f915344c0f139c905fc70e9839c9"
+    },
+    "dataList[id=166].content": {
+      "pl": "Dlatego do dziś, choć już wycofałem się z pierwszej linii, sponsoruje naszemu biuru broń. I dlatego mogliśmy zostać biurem podległym Stowarzyszeniu Liu, z którym się wtedy zetknąłem.",
+      "kr_sha256": "1a2b26573ad9a35412bb772095f10b00c42c708de40f9b6cfd27efb40cf0e20f",
+      "en_sha256": "3c6b478a15c0fdafcd18026c949476418e74e967a5f6957588f512d0310cb2e2"
+    },
+    "dataList[id=167].content": {
+      "pl": "Ojej… Mistrz jest jednak niesamowity…!",
+      "kr_sha256": "a55a4ec19bdb4aa6bc9968bf38318028049cb7590fd18425351406a3af07da1d",
+      "en_sha256": "80c7343fb0c899e8104c00d14ef6582e332da9a37c18d236b441dab72c5c81d3"
+    },
+    "dataList[id=168].content": {
+      "pl": "Jaki tam niesamowity… Stopione wtedy ciało nie dało się porządnie odbudować i zrobił się ze mnie taki przeterminowany staruch.",
+      "kr_sha256": "56d5cb09f52ab4a02a4647c8505c61578e926bebcda3d2aeb2d187a358d68b3e",
+      "en_sha256": "1bb1cd35124aa8beabc130b5191b3a7902ec814d63367d5b1b3290aaa13b3a44"
+    },
+    "dataList[id=169].content": {
+      "pl": "Ampułka K Corp. była przyzwoitej czystości, ale ciała przeżartego żrącym płynem trudno w pełni odbudować. Nerwy zapewne nie zregenerowały się prawidłowo.",
+      "kr_sha256": "78ca4bfd7289ba4171ab8df1fee00042d3762a14f4275eb9c2b6c4d1322dff10",
+      "en_sha256": "0b9459fdf5dcfd2fb2c0bdd5d6227add238d643c7c957f4ecf87988aa3d8b991"
+    },
+    "dataList[id=16].content": {
+      "pl": "Pewnie nie.",
+      "kr_sha256": "217c682e2740f077af61d271f7f124c4d0f428ef01d6d2bc4963bfbe0ba8b350",
+      "en_sha256": "520c6153fc66c9c4c48ea803994a264c3c33d1e9dd325c38ddd408df713003ed"
+    },
+    "dataList[id=170].content": {
+      "pl": "Pewnie tak… No, wtedy ampułki były jeszcze cenniejsze niż teraz, ale dostałem jedną za całkiem spore zasługi. Dzięki temu doszedłem chociaż do takiego stanu.",
+      "kr_sha256": "2e51eb5b664b5a07c467b8f801c2956955ddece9d817375b8d975b5a0a90fec6",
+      "en_sha256": "a011348052960f654f4da01b239bbfe00821a89bddd7a4f9c947b6afdd0c659e"
+    },
+    "dataList[id=171].content": {
+      "pl": "Hm… Ale skoro to ktoś tak niesamowity, czemu ostatnio nic o nim nie słychać?",
+      "kr_sha256": "012e84e2a5110a1862f03ea46b17370c9cf0e9f4c18750ce8ed1db77378aad7f",
+      "en_sha256": "16a3006246c15460767d160a0b782a625f74d22aef6be4206d98edaa35cfb898"
+    },
+    "dataList[id=172].content": {
+      "pl": "Kto wie… Nie wyglądał na takiego, co zginie na polu bitwy. Może zajmuje się czymś innym gdzieś na wysokim stołku?",
+      "kr_sha256": "cceefe86e8d1d9bd48d4895f7f450419cac5fbf9c3da65c18a3db5139a10c312",
+      "en_sha256": "1caf3e1eb04ddff9490ed8dfe9dbff0bb150da83988a52e47cb30387a8e1c72d"
+    },
+    "dataList[id=173].content": {
+      "pl": "W każdym razie starych historii chyba już dosyć, co?",
+      "kr_sha256": "adcdccbac4ab7885dd7d10bb0a0b5f03bb3ddaaabf1d115a5ef63c6250ac010d",
+      "en_sha256": "ee1bcadeb15cbcb87fceddf18e3443bec9d87462d0328bca80b6947daf6bb49e"
+    },
+    "dataList[id=174].content": {
+      "pl": "Mówiąc to, wziąłem do ręki kartkę w sprawie następnego zlecenia, która od dłuższego czasu kręciła się po biurku.",
+      "kr_sha256": "9c156077e209bc618cb442a22111c73434c8043fb8d8afc95a9b0812aaeae2d9",
+      "en_sha256": "497d86e6f4da1cb8542b88bd06cd0425b7975bd5ea338bbbc1aa972dce4eb6da"
+    },
+    "dataList[id=175].content": {
+      "pl": "Czy to… ta rzecz, o której ostatnio tyle się mówi?",
+      "kr_sha256": "fcacf8507c9038ec0604e8f44d07e102bf12775dad2b4ca9d981ddbe50a71419",
+      "en_sha256": "6b0f560037e6de8e659736aa760b48cc29a7c280115895d75fe4e09553d32a82"
+    },
+    "dataList[id=176].content": {
+      "pl": "Tak, to będzie nasze następne zlecenie. Podobno nekrolog tego drania z mojego rocznika też ma z nim związek.",
+      "kr_sha256": "e2e4d0304c258d0db866c999660b0585c4349293f40fa95b54aed0537917fcf8",
+      "en_sha256": "7dff53c54d5d4853f6236e0c9a5e8610c846a15597144bcdf8a349d218917820"
+    },
+    "dataList[id=177].content": {
+      "pl": "Ojej… Musi to pana bardzo boleć.",
+      "kr_sha256": "d36f8b0f865f75c0eca75b38ae9334e3d15cddb81733b6d64ba9c04838da20f2",
+      "en_sha256": "5bf6ee36c765378ead6a008e988b3d11f5bb52c25506afd6a966069235938cb9"
+    },
+    "dataList[id=178].content": {
+      "pl": "Jakie tam boleć, zawsze mi działał na nerwy.",
+      "kr_sha256": "cd73b28a244c0c0a12bf650c653777f32a41ceff4268c998292881dfa9f8a24f",
+      "en_sha256": "baf3f489435ca678cc798f3f4b53228ed1a1cd00c2576ee0137920c735fdec2b"
+    },
+    "dataList[id=179].content": {
+      "pl": "Ale, Sinclairze… słyszałeś może o tej rzeczy?",
+      "kr_sha256": "82417e255b47d77c41cd0a7db66552272a3938226227a7ea87e193858dca0db9",
+      "en_sha256": "d0c5e4d60d47cd054ddb20c4f9ab8d964d1be81202bdd1cb81efc3abb9465413"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bo wtedy jedna drobna, rozproszona myśl mogła kosztować życie.",
+      "kr_sha256": "17a51a919c4e0ad9c9b5298b100feb7c36c3e1cdc5cab54a9f36372aae43bbff",
+      "en_sha256": "f71955797f9d4e976cdf4b198d9a896d99d3a64c18608ec7b4501227be3cff88"
+    },
+    "dataList[id=180].content": {
+      "pl": "O zaproszeniu do Biblioteki.",
+      "kr_sha256": "bf4f46007c7ff2b118e1c6ef9028f2defad365f9092b7cdfca49a2c261829327",
+      "en_sha256": "080b10f6515e8d41b73d1a15c66a33ae14c7869cd5f26f7210b122928e05c699"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ach, właśnie… Pani Faust wróciła z tamtego zlecenia, prawda? Tego klasy Legendy Miasta…",
+      "kr_sha256": "4ba03c656066f7f2cb76cbb5b3708e75751268207ccece135274a60eec5eaa27",
+      "en_sha256": "180ecaca2802ec35f933560d7518a0f4757a23e66460173ab8917b2391a9e905"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tak. Zlecenie Tysiąc Igieł zostało pomyślnie zakończone.",
+      "kr_sha256": "acbe11ae18d1769b888ddc7ca4f59d02c403c85bf30fe5d0faa8c74f9e99f437",
+      "en_sha256": "99945e7086837a69f5f5c9a21b28517e8116bc4becf3df8705bec03afca824b4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wrzaski dobiegające ze wszystkich stron i gęsty, kłębiący się dym.",
+      "kr_sha256": "0d8eac9a169fd36b8f8cfa55c9a6a8d4379e58ea9e21c07646710f58b89d508e",
+      "en_sha256": "75c1e26f7c4a942c94e3a56e214d5ca57402a1cb04d053460e9bcf99f7ee7453"
+    },
+    "dataList[id=20].content": {
+      "pl": "Niesamowite… W pojedynkę wykonać zlecenie na Legendę Miasta…",
+      "kr_sha256": "9ffdd3233b9d5da2567da472f7ec57988c3365c85db585d172586a114ade4f48",
+      "en_sha256": "ddf6fe1bc34a2129b558079a34d59627ef9efc70ad2d693091262da0bb16523d"
+    },
+    "dataList[id=21].content": {
+      "pl": "Pod koniec napotkałam silniejszy opór, niż przewidywałam, więc nie było łatwo, ale… ach.",
+      "kr_sha256": "20d6074788a2e16bcfab86ccaa220f4c0e47c1d0c5dc311a205816601ae2de16",
+      "en_sha256": "0729e59747053218e6bc15f0065c5a05e2d28522673ef490db0baa5bc6aba1e8"
+    },
+    "dataList[id=22].content": {
+      "pl": "Gregor, właśnie w tej sprawie chciałam pana o coś zapytać.",
+      "kr_sha256": "f4fbd290842cf09cc3f791e00151668f28763671109e3a61f38d73ddc127a69d",
+      "en_sha256": "6a5fac1a741c3f2ea7c8390c6de8ba1514f7f56ebe1b884e456b521b04a38d8b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Siorb… Co, co? O co chodzi?",
+      "kr_sha256": "4b42666ee7061c93aa154b133a22075eeb223ae92677429d7796e4d2ea4aa2a8",
+      "en_sha256": "65bb30b9da14bb171c6cdf0de44167c9dfb00d55430d5385f181e76b0127742c"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skoro sprawa nosi nazwę Tysiąc Igieł, miałam okazję zebrać na miejscu i obejrzeć czarne igły, o których mówią plotki.",
+      "kr_sha256": "121011c51f8355f375c55a967a2fefaae8507f9c9885be374dc1117187961eb5",
+      "en_sha256": "172d82ac8b42afc36799c6daced035746bbed38b211360e97ea0ebcb082bbabd"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Był na nich wzór, co?",
+      "kr_sha256": "c00b0195f032c07752e6af69be637c569836a08b84fb03f9e8c6d7ea986e8b6d",
+      "en_sha256": "efee72473c8dbdb5f2f1e0216d5273856063358de55780fc008a5f61be06aef4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tak, wzór świecący żółtym blaskiem. Na wszelki wypadek porównałam go ze śladami poszczególnych Warsztatów, ale żaden się nie zgadzał.",
+      "kr_sha256": "fbad35f6acf74bb378b5a6b4ce004223374c5083b794362f9024d2fcc35eac08",
+      "en_sha256": "4d614efcc31af2361fd72ad43be197bebd11a5b6fd821669bef1a1ee5b3f0025"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ostatnio namnożyło się takich, co naśladując Stigmę, zostawiają wzory na śladach walki…",
+      "kr_sha256": "c8c02cd44ea5b46c4ab063b28087122e8bb14799e805868979acd578ec4a4a9d",
+      "en_sha256": "9073f7d2d56fe8d582f0ebaa9e8b8906dc82d8f0d7639ae333709e1611d54894"
+    },
+    "dataList[id=28].content": {
+      "pl": "Bałem się, że może z chciwości zaczęli sponsorować nawet takich typów… Jedno zmartwienie z głowy.",
+      "kr_sha256": "f0c64e1e9b06e624551da058d8c0c222430e9dbe4cc0e8e41e169a915feca506",
+      "en_sha256": "f32bb7f3a78b2821ed83136c872a5d5d432ea7a856e825458f38c8bc798beeb4"
+    },
+    "dataList[id=29].content": {
+      "pl": "Choć jest lepiej niż dawniej, Miasto wciąż pozostaje miejscem, gdzie serdeczność dawno wystygła.",
+      "kr_sha256": "71aba37544b2bac26d5eaa41adcaa0f795b5fc7c34f39ac568faa14b1b8d4814",
+      "en_sha256": "924f5c833907da96e8ecb405ada7fbe017b382e1f908b9974193970b799383e2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Między krwią i złomem, ostrzami i kulami zawsze unosił się ten zapach i ten dym.",
+      "kr_sha256": "6f5fca7e18370626800648e892a53bb2856f2ea8143e19c2812459d49f784451",
+      "en_sha256": "077bd40b30a7e31898d0d6f38be209093224ef3fe2acfdc52fe1f6d584bd4137"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czasem zastanawiam się, czy w ogóle kiedyś tu była, ale skoro z każdym dniem zaskakują mnie coraz dziwaczniejsze sprawy, o jakich wcześniej nawet bym nie pomyślał, to ta serdeczność chyba rzeczywiście dalej stygnie.",
+      "kr_sha256": "a27e9541c559c2503d6f44ccd28db6785a5791488f09d3eb5aac6a130d730615",
+      "en_sha256": "55bd57b5f4d4c80cd3347b220c1d4548c2eef2e3a14ddb50d8586fa66f64b4fb"
+    },
+    "dataList[id=31].content": {
+      "pl": "Z drugiej strony cieszę się, że chyba nie przekroczyliśmy jeszcze granicy, której przekroczyć nie wolno, choć jesteśmy tuż-tuż.",
+      "kr_sha256": "6705379a76a6b1bcc22d46e322f5329e7411000b8b930ca1d7a3900cac1a6b41",
+      "en_sha256": "b95c7e0358ee65e0e180a8b3ad158681827ee0c5f791877bb0c307432b25f945"
+    },
+    "dataList[id=32].content": {
+      "pl": "W jakimś miejscu, o którym nie wiem, może już ją przekroczono, ale cóż…",
+      "kr_sha256": "9d9a981e42b935a673d6ab9674f6c745a28cbbe50b26a753dda8ecba93d6e1a7",
+      "en_sha256": "2fbe11b063fa5d6e14cf009acb7e5084da8937a5815b2e2552e5b39f5ad90282"
+    },
+    "dataList[id=33].content": {
+      "pl": "Na razie chcę się przejmować tylko tym miejscem, w którym jestem z tymi dzieciakami.",
+      "kr_sha256": "d97dbd13c0867ba4d0d00a3c45ab35cd34a44890514938cbd18659f69cfeabf2",
+      "en_sha256": "d1752df1e3570508f936b4b315b101a709eaa5d57772a6bbc4c149fb805130de"
+    },
+    "dataList[id=34].content": {
+      "pl": "Eee, sponsorować…? Warsztaty robią też takie rzeczy?",
+      "kr_sha256": "ec6595ee018f2cff0117b3538f67bef333c39e7dcf61541629b0a565d0a71b50",
+      "en_sha256": "d6a6f85e663b49e6ed205377538561ac7cfa229ef29dc41e8bcaa69fbb797d9e"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Nie wiedział pan? Hm, przecież najsłynniejszym przykładem takiego sponsoringu jest szef Gregor, jak to możliwe…",
+      "kr_sha256": "7f8226e89ac28c89bd5332a3a3fe75ef17d3ee7bcf6565f0ff22ecedc21b17ca",
+      "en_sha256": "c926b7f262206d562a49455a96a3ec17c66487a9f63e9935faf5ca34c448ad3a"
+    },
+    "dataList[id=36].content": {
+      "pl": "Słucham?!",
+      "kr_sha256": "d2ef620dac3138934a8a52e3228cc1cbf50efd6eee9ebab16c42558f338fad8c",
+      "en_sha256": "bea530e99ac084880b82963ffe1b71b4d29c43f3fed5d6242e972938dff29178"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie wypominaj tego Sinclairowi. Nie przepadam przecież za opowiadaniem starych historii…",
+      "kr_sha256": "31f6abf5651fbcc324ed2a25ad5921cc0be87ab8b50a4bb435664cc51d1a5e3a",
+      "en_sha256": "4acc644ae4b8d2ce63e287f77492f0294657e5c24e21a36ef47af0db180eff41"
+    },
+    "dataList[id=38].content": {
+      "pl": "Sądzę, że opowieści, które przy każdej okazji zaczynają się od “Za moich czasów…”, to też rodzaj starych historii.",
+      "kr_sha256": "60940902e1044623ffa4bd334eaa95b5a09157133e3baf16f8d68d192a426f58",
+      "en_sha256": "8590d2ee61bfb54b286fb117a9b937f44cf32ba021d772acb4de6fabe504c30f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ekhm…",
+      "kr_sha256": "88d122f3eba2884b7843b2fb8211a909e3e4f21db9162cfac9ba9cbdb006c7d0",
+      "en_sha256": "84046f1d2be4df1687746f93c3bba89939b34e1599b39765c9da07358c921f4f"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Mówiło się wtedy na ten dym, że pachnie ludźmi.",
+      "kr_sha256": "6de98cce7181f3f6443a2fe24dc0d4ecab91686b8f2d38466041a9a52fbd8827",
+      "en_sha256": "2c6d9c9af0fc2106bd7ca457b3cd9fe46a14841ce1462e6beb66154f22cfa858"
+    },
+    "dataList[id=40].content": {
+      "pl": "To może przy tej okazji opowie nam pan?",
+      "kr_sha256": "e070bb2a5840038f6fd9cca1e9b90e5ea04022bb027c068cb6e25733ecc65d45",
+      "en_sha256": "e18e3725db98590968e2358255f278f4e830edd6202b6e9131abd3f7b969b250"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wiedziałem, że jest pan kimś wielkim, szefie, ale nie wiem, czym dokładnie się pan zajmował…",
+      "kr_sha256": "72a198f56529270fa635ab9d02488d0b7b321f007df77bd21b14759175206c10",
+      "en_sha256": "867f71de09d66b595977bc508cacb68fc4fec92cc2e7ad7fc8b887252c114d5d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    },
+    "dataList[id=43].content": {
+      "pl": "No tak, może i lepiej wspomnieć mimochodem, co działo się w tamtych czasach.",
+      "kr_sha256": "d2efb3ec70b866d6c1b4fbbe3c1c07ff1772bba1b1eaebef46253f902a5019d2",
+      "en_sha256": "1510e210e0cb4f27b70d9de93710a59300e55aa6fa2be3c9a9bab6bcc1abb0b2"
+    },
+    "dataList[id=44].content": {
+      "pl": "W końcu… minęło już sporo czasu.",
+      "kr_sha256": "f44c516d5964ba32e092325bc96408cbf73c43bc0c55d90d6f2068ea9f7175f3",
+      "en_sha256": "45ccba964b42e37c950580ca3386be59e9cbe47ea3a917c0a87b7024af3f91e1"
+    },
+    "dataList[id=45].content": {
+      "pl": "Od początku pracy jako Fikser używałem broni z Warsztatu Stigma. Czy była najlepsza ze wszystkiego, co widziałem, obchodząc przez tych parę dni Warsztaty? No, tego to bym nie powiedział…",
+      "kr_sha256": "b6e8c04c3dea3055a9df15521053d5e1031f9ba8b8eeaf3219e39a1c84527f37",
+      "en_sha256": "e8eeb941a3eb259d52cee7d6d7673bd93331da887810116f560978283e9bcaae"
+    },
+    "dataList[id=46].content": {
+      "pl": "Eee… To czemu właśnie ją pan wybrał?",
+      "kr_sha256": "0e00fec9e63be4e751f0a867065df19f699b294b915b77cfc287f5057c525e00",
+      "en_sha256": "95da717dc8c665f49a456cd0f755d0495a527fc436a5ba92961e44409dcae327"
+    },
+    "dataList[id=47].content": {
+      "pl": "Pomijając stan mojej kieszeni, Warsztat, który wyrobił sobie nazwisko, przebiera w klientach.",
+      "kr_sha256": "f25580e70c9b2b7a393e6561c42736d97b3f85fa48609e8d08a53381644fd457",
+      "en_sha256": "b528ae03349919b0e91573e9892d5a8ad126c2484f807bd1feb9f64a4054d072"
+    },
+    "dataList[id=48].content": {
+      "pl": "Takiemu żółtodziobowi 9. stopnia, który dopiero zaczął fach Fiksera, nie da od ręki dobrego sprzętu.",
+      "kr_sha256": "cba6b8a96708f277de7b11aacfd435040cc1ba001b73ee2a7fee185c3763e2a4",
+      "en_sha256": "d832d3d9cfc76e1175e36f72b5f53f7bbfd3d8f77030d550bd73f7d32484a491"
+    },
+    "dataList[id=49].content": {
+      "pl": "Na szczęście Warsztat Stigma nie był wtedy taki sławny. Znali go raczej tylko wtajemniczeni… więc i ja mogłem sobie pozwolić na broń wysokiej klasy.",
+      "kr_sha256": "9ca84cb0099564524f3ff4cd7fff3102f1f36f36dcf26f78feb3728bc7d15ec0",
+      "en_sha256": "016948235efde7d0acbea877b9cffaaf1c55e23659b378558c4655e23805eebd"
+    },
+    "dataList[id=4].content": {
+      "pl": "No proszę, jest. Jest!",
+      "kr_sha256": "caad9af88499b8e7bfb06e02edc0ae904f5a344f4c52bd7a4b93dd369a423771",
+      "en_sha256": "61e30b13cb0cb662f176e7c546cac1ce0d5cd88357351716a0fee276fe82e4e8"
+    },
+    "dataList[id=50].content": {
+      "pl": "W każdym razie… znajomość zawiązała się przypadkiem, ale żadnej ze stron nie zaszkodziła. Im więcej miałem na koncie, tym bardziej sławna robiła się broń Stigmy…",
+      "kr_sha256": "b5afa1479082fb8f4239649dcf68a9333a3a60c7a7d28f58fd8564e73552a304",
+      "en_sha256": "469ece3bbcb1982308de32696cf418b1b57f96eb5b5836ec1a87f6bf9769b750"
+    },
+    "dataList[id=51].content": {
+      "pl": "A w podzięce Warsztat Stigma za każdym razem ulepszał moją broń na miarę.",
+      "kr_sha256": "d90b51058bd80770a1965b7aca3c4b6bd887e2efb7f6d7a3c2608eef06f4deab",
+      "en_sha256": "635e2e41beaf306ba81d22191da0d2e459c1a19ecb407c62b636c57086568162"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ach! To dlatego broń, której używamy…",
+      "kr_sha256": "f2f461b618b4e5856a015c5a19fc56b3591d762e4eff753e54171eda171c44c4",
+      "en_sha256": "4da22cb25738612449ea4bf5f801f1c60adeaba1794ffb1453406307c8c4a6af"
+    },
+    "dataList[id=53].content": {
+      "pl": "No pewnie~ To dzięki moim staraniom nawet taki kurczaczek jak Sinclair może używać przyzwoitej broni od Stigmy.",
+      "kr_sha256": "d265dd8a6cf76ac3a0c80857df919835ba6c9935f35cb9c91185eb25b832fc0c",
+      "en_sha256": "793368fcd4651f813a5cc1f9c1e70df5218ce5b6911886b77506360c014bd095"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Te przechwałki nigdy się panu nie nudzą, jak widzę. Choć nieprawdą nie są.",
+      "kr_sha256": "81b330590fd1df19d4393eefae7c07242cc18064f6dc1794f26193c2c5e6a289",
+      "en_sha256": "b0f1ce1d3deeb73d4cf087868870712b1273cac5304e7bccf1f5d782ff77a231"
+    },
+    "dataList[id=55].content": {
+      "pl": "No~ W każdym razie bardzo mi to pomogło także w Wojnie Dymnej.",
+      "kr_sha256": "c6f94e4cc8906f13abb9e57eeda4f67f81dca686b97df534d93275a3e28f95fe",
+      "en_sha256": "c49abfbf849d7fbe70a40b55242b4b88cfd7ec4728f7b8eb136987d272e8885f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Wojna Dymna…",
+      "kr_sha256": "e4df204ac161230ed38427a62d104a70ff29b64d8d3dd839a8929c4e3c5d02be",
+      "en_sha256": "b1a9ae6dcb13dc40e2a7b4346be961964575999e57b2cdab1b6c3c175963880d"
+    },
+    "dataList[id=57].content": {
+      "pl": "Na wojnie pewnie każdy tak miał, ale to był czas, kiedy człowiek myślał tylko o tym, żeby przeżyć.",
+      "kr_sha256": "426e16d8a102b2d8489bdc9885b86bacf7eadf5dfb79380b95d65593404cd0bb",
+      "en_sha256": "b07736104fa1602240cf61abba3a22ec2dc47bf39e039af1ab2768c7b249b708"
+    },
+    "dataList[id=58].content": {
+      "pl": "Żeby przeżyć, najlepiej byłoby w ogóle nie zbliżać się do pola bitwy… No, ale ja, Fikser z Gniazda, nie mogłem sobie na to pozwolić.",
+      "kr_sha256": "c76bf89953870afbc71d039180630c9ce7c73a5e700c2eae4fc34e8728052a56",
+      "en_sha256": "b4ef5eac244d846bbfd512bdafab1ce7407e03b716ef37bb3a6220d21f1c2076"
+    },
+    "dataList[id=59].content": {
+      "pl": "Wtedy, zależnie od frontu, nawet Fikserzy podlegający bezpośrednio Stowarzyszeniom często walczyli z połamaną bronią i w podartych ubraniach, bo nie zdążyli ich wymienić…",
+      "kr_sha256": "80efc471cd9aba6803feab5794a8b99753167306ca4b685daf712da93aa9f63e",
+      "en_sha256": "54f6d910cb12cd51e7a7f98b06e341622bea36961a8748145b601330a2bdbd64"
+    },
+    "dataList[id=5].content": {
+      "pl": "Och, gorące, proszę nie brać do ręki… Ja postawię.",
+      "kr_sha256": "7a5bc1145d09660c5312fd4080294fbca068024ea050a23ff6a148105d56f2bf",
+      "en_sha256": "13d71f387e186d5b2e611f31eeee177b7b0620c96be18ebf648fe2f7988dfe24"
+    },
+    "dataList[id=60].content": {
+      "pl": "A mnie dzięki Warsztatowi Stigma za każdym razem naprawiali i ulepszali miecz za darmo.",
+      "kr_sha256": "f5423363c67a5a4ec0454b025bfa5a7eaaf7c7a8646bdc3351896bb04dce3b69",
+      "en_sha256": "f0882987966a778e5b40f8b3a1d4f0e1063076502b8136f082da87d877759cb9"
+    },
+    "dataList[id=61].content": {
+      "pl": "Wtedy też…",
+      "kr_sha256": "262a113983e9b1031a9e6e2583cc3b64ec3bf0a9f3c8c76adfed6a10081f33b7",
+      "en_sha256": "3eb4324e8c9c328e6cdaef1e29e941bed355a36b0c135f14b6cdecc16a99d02b"
+    },
+    "dataList[id=62].content": {
+      "pl": "Oddział naprędce sklecony z Fikserów przygotowanych na ogień i żar.",
+      "kr_sha256": "10141b288c57f0ce7e24bcd83d5d111b94be2a56ea9c393ce4844afebee0bc80",
+      "en_sha256": "7f471ed13dd34f965188c2f32e2c17f833c433ced6cf068cc79048f371c582a1"
+    },
+    "dataList[id=63].content": {
+      "pl": "Choć zebrało się nas tylu, to prawda, że gdy usłyszałem, że wystarczy spalić skrzydła, poczułem się zbyt pewnie.",
+      "kr_sha256": "03b22ec4341e2af56e2c9e70842d2aa4c9686be805d3f2c8f582baeb17ca6fa0",
+      "en_sha256": "9a03af2905df520a46a037c0846969685cefa2276a39fa093a33e44ce375ce51"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ale tamtego dnia, na tamtym wzgórzu…",
+      "kr_sha256": "b1deb86dc72bb3ede0ea105e868a4b9027597ae97140f967ab10ea35ae5487ad",
+      "en_sha256": "15e2702a0e2f564c3f0cf16dc46bb9fefe5ece9d49103f398c71b287d395de44"
+    },
+    "dataList[id=65].content": {
+      "pl": "Nie cofać się, naprzód!",
+      "kr_sha256": "1a8ab497c27caefa07ea4e363dbabf524b1873f125680f739e56fd2170bd0112",
+      "en_sha256": "37ef99ead84336cfa0ba9025a53765990dc13a050e399be1d1e048f029e82ef0"
+    },
+    "dataList[id=66].content": {
+      "pl": "Skażony obszar oczyszczony! Zaraz wspieramy dyrektora…",
+      "kr_sha256": "135227ad9b05217a558dc8398d581852afeea51295adb844b0e408b70ec764fd",
+      "en_sha256": "4ae31a920d1f849cad74a81adc30082f0d80d2590deea1f61dd0d12cd8381772"
+    },
+    "dataList[id=67].content": {
+      "pl": "Oddelegowani z biur, wytrzymajcie jeszcze trochę! Prawa flanka potrzebuje wsparcia ogniowego!",
+      "kr_sha256": "79ad8c64f6e2855127f8265a8ccfd0f3b35a83c137a8afa2a58bdd6907333d67",
+      "en_sha256": "2602d01b5c61f00b959d8ebb84fe5fc94c269c02502ed452569e1d165689d167"
+    },
+    "dataList[id=68].content": {
+      "pl": "Broń ostateczna G Corp.: byle jaki atak jej nie sięgał, a przy każdej luce posyłała niemal śmiertelny cios.",
+      "kr_sha256": "87d5129a87aad0cabb2a33de5b7a8fb809f8a08c5694ea608c05dc09438ccd7f",
+      "en_sha256": "17158c8edce1d00e4fd8f4defb6340564e2e959c11b041ecb7d818fa60033c15"
+    },
+    "dataList[id=69].content": {
+      "pl": "Do walki z nią i spalenia jej skrzydeł oddelegowano Stowarzyszenie Liu.",
+      "kr_sha256": "39f1bcf2eb639ae778e64db9e3f9800199aff107338a36276a87791ff2f933fa",
+      "en_sha256": "51897f24100e716d20de8281c1adaea0baf8e5300b6db9acc97b28246d1abbac"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ojej, mówiłem przecież, że nie musisz tak się przejmować.",
+      "kr_sha256": "dc63e4c790223b6c1125fb2573a1a0e9e6659c62d0bb74f465aee1e9cbab827e",
+      "en_sha256": "701f0b70f4d7e530fd8fca5b80a83f6a54af92c452a2758e0a5cc2371732a135"
+    },
+    "dataList[id=70].content": {
+      "pl": "Każdy z nich z osobna był pewnie słabszy ode mnie…",
+      "kr_sha256": "19a094e3385be2f6c265e026cce846be654d7b0f5daf6c80d7ed6ec1b2092463",
+      "en_sha256": "5ec47b7c10a8d35b42e7fcdde6773dfd23c9af67c10327e1b7597471b37e65b6"
+    },
+    "dataList[id=71].content": {
+      "pl": "Jedna para skrzydeł doszczętnie spalona. Jeszcze tylko raz…",
+      "kr_sha256": "1c168b853d6758c34e8669040c8d16042d6a43e18f7d570e10d06082ac3d5d79",
+      "en_sha256": "e0560fdec72dde88d36b3684c7ddf7bf5991a5feef66aa66b3240d386aa016b1"
+    },
+    "dataList[id=72].content": {
+      "pl": "Bez rozluźniania, pilnujcie się jeszcze dokładniej.",
+      "kr_sha256": "0a0510533e89a6a8fb191e1d5e570eb662249b5cce75b0cb74ebc13071f8e3cc",
+      "en_sha256": "6d679e56ccaa02ae58b1916f4576c8d28a7fae3e6d700667b4dcc9533e8d3e87"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ha. Szala… się przechyliła.",
+      "kr_sha256": "a8cc72ccdb04f3017080a37338206e6cc334989f0ed3920f1d0c89b692ef5a3c",
+      "en_sha256": "526e37af94485a2d7dfc196030f8ac3af8b6fae033bcf41d73b9c3219f26a361"
+    },
+    "dataList[id=74].content": {
+      "pl": "Nie ma nic bardziej bezsensownego niż ocenianie Fikserów Stowarzyszenia Liu pojedynczo.",
+      "kr_sha256": "ff2c51cf99fa82ddc3087b3d427b25d317d02724f8cbca7e56e49c2928ea7137",
+      "en_sha256": "a8ec34a2178915d595f210ee46371247dbdf6183957522329c80acc3e25068b3"
+    },
+    "dataList[id=75].content": {
+      "pl": "Z chwilą, gdy zaczyna się otwarta bitwa, poruszają się spójnie w rytm dyrektora, jakby stali się jednym smokiem…",
+      "kr_sha256": "d2ff212ec6bb6ef26e2dae280b8298aab6aed31b1fe131856f68473130141574",
+      "en_sha256": "4f0841c3c574dd430d8baffe42bd21053e4cd6c8685d69edbfcdd662ed924673"
+    },
+    "dataList[id=76].content": {
+      "pl": "A płomienie Liu jak wichura pochłaniały pole bitwy.",
+      "kr_sha256": "00a9ecd6b5c7a1067a8cda60a66791d26ee0015b3db61b9cf713cc7d1d3d1d8f",
+      "en_sha256": "54471ed84906f79f083d69eef48acc4fbe4b9389de907969689efc64cabd81ad"
+    },
+    "dataList[id=77].content": {
+      "pl": "Może uda się go dobić tak jak teraz, bez żadnych posiłków…",
+      "kr_sha256": "91f08a28cf2a5f32d69f27f31f108a64503e6a4f6a85449f2b21e51e45533211",
+      "en_sha256": "2550ab2fc75d6e6b66e38aaafdb611447e692a8ad80742af3501503547c5633f"
+    },
+    "dataList[id=78].content": {
+      "pl": "Szło tak gładko, że aż przychodziło to do głowy.",
+      "kr_sha256": "cf53486472dca65c169ace2fe1b371dd9dae2fdc52cbec134dbf3bb3cc75f85d",
+      "en_sha256": "1ab225ee18a9c629499d9c78a9979d971ab1cb04048dead3876d8c49c2ce485a"
+    },
+    "dataList[id=79].content": {
+      "pl": "Obniżył lot, ale prędkość się nie zmieniła.",
+      "kr_sha256": "b3a9d59dfe200456446818ac922f7d3c62005b1519da61b54ef7a8544d4f6041",
+      "en_sha256": "e7ecb4fedd817c2b95f6ad385c9ff7e5014d35e663bb5ac2c917fa85d923e573"
+    },
+    "dataList[id=7].content": {
+      "pl": "Minęło wiele czasu i teraz jestem szefem biura i wychowuję uczniów.",
+      "kr_sha256": "b29d83afed2a5884e68012be1e9819cc8e731b943596487fc320670dccd63511",
+      "en_sha256": "938be635b4eab7b5cb9c4bd4bcb24d36165f6626e7cafb635657446f6b77b1b7"
+    },
+    "dataList[id=80].content": {
+      "pl": "Dyrektorze. Te nieregularne ruchy w powietrzu… ten robaczy drań…",
+      "kr_sha256": "b4188f7447b4437141ad0ecd8268d7919ffb0c93e30cd070445687e4d5623543",
+      "en_sha256": "8164321e7c26b88606eac8957adfc70f750323542099069ada57efaeeb62b813"
+    },
+    "dataList[id=81].content": {
+      "pl": "Nawet bez skrzydeł poruszanie się w pionie nie sprawia mu kłopotu.",
+      "kr_sha256": "d6061992ec02122b7c6ecacdd95f0c8b58870e49c0fc8242cdd6e296a58ba33f",
+      "en_sha256": "8c87bb8d4f1614dac213a30936f669ffdfc2d90bdf32f72871788df7f78d70a0"
+    },
+    "dataList[id=82].content": {
+      "pl": "…Więc ta operacja miała tylko nie pozwolić mu uciec z wielką prędkością.",
+      "kr_sha256": "6aa90d8f397e5ca439d2b45b057ae783286457b7f5932bb233699f31658eb3e0",
+      "en_sha256": "b731901658cdee981bb78a60cbd9cdddf05120a7c0c43bb22620fe2245942c35"
+    },
+    "dataList[id=83].content": {
+      "pl": "Ale broń ostateczna Skrzydła",
+      "kr_sha256": "0d8f0a6984be99d9735f349348908276e7d090ac731c150b1785bb5cb06f837a",
+      "en_sha256": "ae3a4dbe9089146cb188373873134793b8047586e4f1391a890a0c5c90e2b9d0"
+    },
+    "dataList[id=84].content": {
+      "pl": "wymykała się wszelkim wyobrażeniom, jakie dało się snuć.",
+      "kr_sha256": "834d243d5637c1d3f593a8307907d10a9fa624cf9707602c43184f9d6d224967",
+      "en_sha256": "b536a273485f9335d160d245c9f881a1879bdeb6d45ebe8f123087eb51c956b8"
+    },
+    "dataList[id=85].content": {
+      "pl": "Płomienie Liu…",
+      "kr_sha256": "437634f55085f9eb6c8727c92bbca216ff76cde734d967e652b74b5367b12df1",
+      "en_sha256": "26aaad613b428b9db0792c93a5be09a19b612d4bd295a824c43e41d3e237f72a"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wolniejsze, niż sądziłem.",
+      "kr_sha256": "c97ea78cba53797f88375d722aeb2a42af494f3b274f2ed20b2835d1576b767d",
+      "en_sha256": "744b1ac557c94a33e05dc7a6aae5a3e0911f82b37b9fdcf441634cef8a53d7b1"
+    },
+    "dataList[id=87].content": {
+      "pl": "Maleńka luka, która powstaje, gdy ogień buchnie i zafaluje.",
+      "kr_sha256": "92dcb38fcb6a4c60585ea0f88e76202d08c4643fd5f2b42a94ad1e2663ed2bc7",
+      "en_sha256": "b9da4426d87ddae0c6ac0d6ee4ba5d535a8dcd673fc883f56cd07fc08d339a53"
+    },
+    "dataList[id=88].content": {
+      "pl": "Dwóch Fikserów Liu, którzy w niej stali, zniknęło.",
+      "kr_sha256": "898b8ce444666fe4664c474a6d91d9d3abac733b87c10b18ef2077a2d352da19",
+      "en_sha256": "30058d3671b57d8c59f7274aaa205b66ce7157aff99893a4608cb0222663d9bd"
+    },
+    "dataList[id=89].content": {
+      "pl": "Większość Fikserów nawet nie zauważyła, co się stało.",
+      "kr_sha256": "0dab0424638d9ab793967f573450212f03d3064da400572b810296036f7d2e3d",
+      "en_sha256": "309d0276fb78e866b36be52431a7aa60566f680ad802af9c6d087eb525c5837e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Co pomyślałbym ja z tamtych lat, patrząc na siebie dzisiejszego?",
+      "kr_sha256": "0ae595605bb1f0ffd6498041b19c2bf1a841e7f9d799d8c229a9851b835102bb",
+      "en_sha256": "8ae195806b19dac74cadbd2e371932cb507df2e890b3749dbb7c7ec0956860ac"
+    },
+    "dataList[id=90].content": {
+      "pl": "Rzuciłem się rozpaczliwie, żeby załatać wyrwę w szyku, ale…",
+      "kr_sha256": "3ca2f2a1a1e66ab57dd9b84f037038df1633d556a4e6a40bbd31cd10aa1ce3ad",
+      "en_sha256": "5c7a50d3c059843f11a12667d18565b3444bed3b378863d1c3b79271e24cc772"
+    },
+    "dataList[id=91].content": {
+      "pl": "…Góra! Tnij w górę!",
+      "kr_sha256": "40452647bb66b10994cda74e106bbe3e942264b30fbb6366d02a80841e45ca89",
+      "en_sha256": "1cb9440d79977077a44d957fd2a0e671484b6515cb286d401fcde8a14658c3d1"
+    },
+    "dataList[id=92].content": {
+      "pl": "Kkh?!",
+      "kr_sha256": "915a9fd1dc3d2fbb4d8dc3cd0c2ab109d162a5b319f8739261379d61e4147791",
+      "en_sha256": "48c288b6f5da2ec0904a8bdafb2d557f8ddec3ca39915fd0149308a855abd921"
+    },
+    "dataList[id=93].content": {
+      "pl": "Ciął w końcu, ale z… opóźnieniem. Ulubiony podwładny?",
+      "kr_sha256": "546f98b3ab393712dce26505d92f0f0822ca3acee742443bfb980332d61453cd",
+      "en_sha256": "946042ce3dbdcd4643450586584491eec1244906d99e594d8e80650f62d85538"
+    },
+    "dataList[id=94].content": {
+      "pl": "Ty… ty draniu!",
+      "kr_sha256": "5c21c2354f38c7a92373e2a79228282ad4709d3079786e4edce5aebc02ef5b48",
+      "en_sha256": "e9bade530edab40946dcfd7686c00bc47b1955474647e1961f4606c03280c331"
+    },
+    "dataList[id=95].content": {
+      "pl": "Dyrektorze! Nie wolno dać się ponieść! Proszę się uspokoić i jeszcze raz… Khhah!",
+      "kr_sha256": "bb4f99e469ae7d1de2275707df573c3d72930288a2a7393b5957ba77afbbe74a",
+      "en_sha256": "65999541894939145779a87c14f327e07164f523c57f25f3fcd0b2156cf6fd46"
+    },
+    "dataList[id=96].content": {
+      "pl": "Raz otwarta wyrwa rośnie, nie do opanowania.",
+      "kr_sha256": "e3ff35ad2919d480c0ea0c92e5f32445cc829f862514bad23a0c90c0dd63ff4b",
+      "en_sha256": "64c70ad6cd8809a0550ac1995512718534cdc91b8ce9c53f21a8c17e841b915f"
+    },
+    "dataList[id=97].content": {
+      "pl": "Gdy płomienie, które poruszały się spójnie, się rozproszą, nie zostaje po nich jeden smok.",
+      "kr_sha256": "5a483c02dc0fd2c7f580321bfcd29f19fbb788752c19b4d8eb6ecadcb6c5fc86",
+      "en_sha256": "8c0c0df0fb37eb3cc08ce86018391f04d329850e789fc0223f42dd808cfb155c"
+    },
+    "dataList[id=98].content": {
+      "pl": "On zaś wykorzystuje falujący ogień, który zasłania widok, a niedorobionych Fikserów bierze na zakładników albo za tarcze.",
+      "kr_sha256": "b5c0814ac468c390efa218202292f9fa9cf5a0867d99e1bd5c13381beb746fd9",
+      "en_sha256": "1108eebd139536bef22b444278a335224e710f8aae699f32bffa2d872447c8b0"
+    },
+    "dataList[id=99].content": {
+      "pl": "Ten sprytny sposób walki w końcu… zanim zdążyliśmy spalić wszystkie skrzydła…",
+      "kr_sha256": "da7e9c66c9fada00050cda3628e76493ba556b3f766229ff7c64819a7be278a5",
+      "en_sha256": "0f02b7674ba494e4507e2bb7214f74877e1ae46ba82b8b6cb2966e09fcf25729"
+    },
+    "dataList[id=9].content": {
+      "pl": "Czy w ogóle umiałbym to sobie wyobrazić?",
+      "kr_sha256": "01a7302d1e2282328bb1379a7fa462072d71ee03658cc3c9513165ded2206999",
+      "en_sha256": "fc09fcda848af57a8f9832878ebff07b5a84c25464dd8b88e80029f2fdb87c93"
     }
   }
 }

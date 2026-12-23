@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=11].content": {
+      "pl": "No to teraz…",
+      "kr_sha256": "183ab1bb6e2ba39630a098206749de16be65485e359cfbc7a819f291083c548e",
+      "en_sha256": "c289a7d88d475df9dbb73028a14fbb54091b675eae46f7fb51ff44f673e72609"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zostało już tylko czekać?",
+      "kr_sha256": "ba01ffad49eb28b5bae3610d178038124fdfcf9c7d1408ce9d13fdc99a3c8f10",
+      "en_sha256": "089f82f8f9eb60a733f1bc66825a57e1a36a4d983e095bedf4bdd522889911ff"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ach, wybacz.",
+      "kr_sha256": "f8101971d8a0c41ccb81f94afcdeec93f338ffcc04e08fe02c5e16abb7f60257",
+      "en_sha256": "50e28cd34685dd827f8c9eb75ae8ab7ad430b6cd2a034f14a10502387c325711"
+    },
+    "dataList[id=2].content": {
+      "pl": "Khhk…",
+      "kr_sha256": "e9836eb39fcb44831d125be3ef731fba2e4b7ea1c057501f91ae880f0e92a499",
+      "en_sha256": "b03e1b44233320d726ed54f3759491d1840f42bc14c918cdcad333662e7eb488"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie jestem jeszcze zbyt obyty z tą bronią.",
+      "kr_sha256": "a17d5ac6be46c97bf7dcc2e9bfbfec10f3ed2e3722dde15200a473193479edc4",
+      "en_sha256": "ea595e4486e4a2dde0c1b22aba8d6f24a4d9298b740847604a6be9c4f0318d9b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Chyba niepotrzebnie zadałem ci dużo bólu.",
+      "kr_sha256": "8195ce0386f56a0b3bd882825bee14f0b8d28310f349f96435bcaccf32537f5f",
+      "en_sha256": "55c11517205bd56315b141bf4cd9271319c4d85519bb2af16f0d169fcf8eee15"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czemu… nie… działa…",
+      "kr_sha256": "b29b153d88b3e3daf20e220299dadd181acff032d60cf2599eda147cf4427827",
+      "en_sha256": "a365ef17a2301949784fa6d46f49e9ada3475f4da6df234caa2a30f7fa145e9f"
+    },
+    "dataList[id=6].content": {
+      "pl": "To nie moja wina. Nie miałem powodu szykować aż takiej pułapki.",
+      "kr_sha256": "fdcb17c0599479cfac1d2644bb35492227a014633a957b615e5c0da0fc772f1f",
+      "en_sha256": "2449bc48a0b07c722842939c2ab8588c5e85cecbd91875f0b33ea8100830266c"
+    },
+    "dataList[id=7].content": {
+      "pl": "Trzeba było lepiej dbać o broń na co dzień. Broń, która zawodzi w ważnej chwili… to tyle, co żadna.",
+      "kr_sha256": "1e428b3f22cababbd67968356be44e4b30d506595f54b093d22ae73679d7a653",
+      "en_sha256": "e33e23c5440f6854734e13481c8ac7fa581a67ef81cfa38e2fcbf620059d1a58"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie ma się nad czym głowić.",
+      "kr_sha256": "cd5112fe4088e786cd7245322b70cf9fd3523a7188a89c489d42a89c1c6bcfdd",
+      "en_sha256": "e362b050bbc42dc4113abf6272074f36c1e9ea45d77d18afc1d3c54b25ab4f84"
+    },
+    "dataList[id=9].content": {
+      "pl": "Lepiej pomyśleć, że po prostu szczęście sprzyjało tylko mnie.",
+      "kr_sha256": "d2646051269660c7b3ead1fe146a271f2afa07c1f338a192c3bcb41f839fc7c3",
+      "en_sha256": "be83d97cdc7fef3b453e613c18c82be2c2ba95eca86c1680005596724048fd94"
+    }
+  }
+}

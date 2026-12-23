@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8280].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8280].name": {
       "pl": "Załamane Peccatulum Invidiae",
@@ -12,10 +11,9 @@
       "en_sha256": "2ff17128e68734940a950b908456b647733eaeb623cc5ef156be1eda0c1dffdd"
     },
     "dataList[id=8292].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8292].name": {
       "pl": "Załamane Peccatulum Invidiae?",
@@ -23,10 +21,9 @@
       "en_sha256": "daebe2359b310829bc2aa01713736e51963d6060b57d149b6b5a89d90b83b739"
     },
     "dataList[id=8605].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8605].name": {
       "pl": "Załamany Portret Pewnego Dnia",
@@ -34,10 +31,9 @@
       "en_sha256": "acef2ed2eba8da547068ace4e6d671d0e2c6d53e30481ae6ff8eaabae089295a"
     },
     "dataList[id=8606].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8606].name": {
       "pl": "Załamany Portret",
@@ -45,10 +41,9 @@
       "en_sha256": "8573cdb22910c48ab917fcdd2ffe59441bc8bfd252c4c6f3aff3d62a8951868f"
     },
     "dataList[id=8607].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8607].name": {
       "pl": "Załamany Portret",
@@ -56,13 +51,12 @@
       "en_sha256": "8573cdb22910c48ab917fcdd2ffe59441bc8bfd252c4c6f3aff3d62a8951868f"
     },
     "dataList[id=8608].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8608].name": {
-      "pl": "Załamany Śniąca Elektryczna Owca",
+      "pl": "Załamana Śniąca Elektryczna Owca",
       "kr_sha256": "0e5df4f7a744495afcac32f119be8e9d280a673ee5c338c895aa7273c5c4e6b0",
       "en_sha256": "24d8a2f814479fe3626c1a605ae15259cbd132e2e55882544f767ebb66289c8b"
     },
@@ -162,10 +156,9 @@
       "en_sha256": "735540f84b0a0c4b2d9bf7c8448770eecfbed6ab5c1f7fa52964b4a8c6338472"
     },
     "dataList[id=8628].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8628].name": {
       "pl": "Załamany Generator",

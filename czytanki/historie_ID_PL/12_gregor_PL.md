@@ -752,372 +752,372 @@ Popatrzmy razem zza szyby.
 
 ## P11214 — Lobotomy E.G.O:: Lamp
 
-'The deceased employee's corpse has been collected and transported to a designated site within the Research Facility.'
-The LCE's death certificates are honest and straightforward. These cold, emotionless documents do not mince words as they record the facts, and nothing but the facts.
-... And their facts don't need to bother themselves with convincing the reader.
-Take, for example, the word "corpse." What other interpretation could it possibly have?
-I read the document again and again, but its meaning stays the same.
-**???:** Excuse me, Gregor. Do you have a minute?
-**Gregor** (*Główny badacz Zespołu Badawczego LCE*): Hm. You're...
-**Gregor:** Who are you again? Don't think I've seen you around here before.
-**???** (*Zespół Zarządzania Kadrami 2 LCA*): Ah, I'm from HR Management Team 2. My name is—
-**Gregor:** Oh, I remember you now, sort of. So if you don't mind, please save the small talk for later and get straight to the point: what do you want?
-**???:** I've been informed that most of your research personnel have been killed, Gregor.
-I slid the death certificate into my desk drawer.
-Right. Yi Sang is dead. He died to lure certain death away from me.
-But his decision couldn't have been more rational.
-While I floundered, letting the emotions get the better of me, he exercised reason and came up with something more logical than that ridiculous plan I'd thrown together. And his decision to overrule me saved many more lives than I would've.
-**???:** I heard about Yi Sang. That he raised his E.G.O Attunement to unsafe levels to save you, Gregor...
-LCE E.G.O::Lantern specializes in luring its targets.
-Yi Sang's decision could not have been more logical. He had the aptitude to maximize that E.G.O Gear's Attunement level, and I had the expertise to repair the facility faster than anyone there could.
-**Gregor:** Yes. It's thanks to him that I had enough time to finish the repairs.
-Every death is weighed for its worth.
-A noble death. An honorable death. Those are valuable, top-shelf deaths. There are cheap ones too, often accompanied by crude expressions like "croaking."
-The scale that weighed his death read "sacrifice."
-One might wonder what meaning this would hold for the deceased, but this price tag is for those who remain. It exists to give them a reason.
-A reason to stop grieving.
-Or a reason to live on.
-**???:** I know you're still mourning your losses and everything... but we can't leave those seats vacant forever, you understand.
-**Gregor:** Huh. Well. I suppose you can't.
-**???:** With that out of the way, I thought I might come to you for some advice and ask if you have anyone to recommend for the positions?
-**Gregor:** I don't. They'd already be here if I did.
-**Gregor:** To be honest, I thought the hiring notices would have already been posted by now.
-**???:** There's a lot of other stuff to take care of first, like finishing the facility repairs. Oh, also—here, this document's for you. A message from the higher-ups.
-**???:** It says you are to take some time off. 3 months, give or take. *Paid* leave.
-**Gregor:** ... Sounds like that's more than enough time to get my thoughts sorted.
-So, 3 months of paid leave it was.
-I accepted the document, collected my rather meager belongings, and packed them neatly into my suitcase.
-But I wasn't sure where to go from there. I didn't like crowded places, and the City was nothing if not teeming with people in every corner. Where was I to go in a world like this, anyway?
-Naturally, memories of those who were once with me, in spite of myself, return to answer that question.
-Someone had once butted into a conversation regarding U Corp.'s Great Lake and said that the shores of S Corp. also had quite the pleasant character to them.
-That someone then continued, saying that T Corp. isn't such a bad place either for those interested in technology.
-When I asked what that drab, urban landscape had to offer me, he replied that observing their innovative inventions oft did spark flashes of inspiration.
-**Gregor** (*Główny badacz LCE*): Now that I'm really thinking about it, perhaps I might need a little more time than 3 months. 3 years—no, more.
-Our lives, independent as they might seem, are always accompanied by the presence of others.
-It's only natural that they'll all eventually come back to me.
-The memories of the dead. Regardless of what triggers them to return.
-So instead of searching for a reason to stop grieving, I decided to search for a *way* to get over them.
-**Szef zespołu** (*Zespół Zarządzania Kadrami 2 LCA*): This isn't you, Gregor. Why don't we—
-**Gregor:** *puff* What, are you goading me into retorting "what *am* I, really?" or something?
-**Gregor:** I've long since excluded such anachronistically adolescent lines of thought from contaminating my verbiage ever since I took my first steps. Try to avoid such a poor choice of words if you'd really like to convince me otherwise.
-**Szef zespołu:** Listen—
-Tragically for him, I saw little to no improvement in his subsequent word choices.
-Instead of letting him ramble on, I placed two documents on the table—first, a request to be included in the mission, and second, a letter of resignation, freshly inked as I had no reason to carry such a thing before.
-**Szef zespołu:** What is wrong with you?! You know there isn't a single other Corporation in the City other than this one that'll hire someone like you—
-**Gregor:** I'm well aware how stubbornly the stigma of being a fallen Wing's remnant clings to me, how it diminishes my employment prospects in the eyes of corporations.
-**Gregor:** But am I not a rather excellent talent despite all that, even for someone like you?
-**Gregor:** I'm quite certain I'm competent enough to make a living for myself even if I were to end up leaving the company.
-**Gregor:** Besides, letting me go isn't the only option on the table, you know? Keep reading.
-And that was my one and final chance to use that card.
-The company now knows that I have no qualms about putting forth such a binary choice.
-**Gregor:** Well, I don't think there's anything else to talk about. Let's adjourn this meeting.
-**Szef zespołu:** W-wait. You can't just leave me to report this to the higher-ups. What am I even supposed to say to—
-**Gregor:** Relay this conversation exactly as it happened. The facts and nothing but the facts, with no room for subjectivity.
-As expected...
-... they did not sign my letter of resignation.
-A big, scary beast lives in this forest.
-**Gregor:** That statement isn't entirely incorrect.
-**Gregor:** But allow me to point out some errors. First is that, while there are plenty of "big, scary beasts" here, this is no forest.
-**Gregor:** Oh, no need to explain the concept of metaphors to me. While I've never been much of a lectiophile, I do know that a more appropriate metaphor for this Research Facility is a cave, not a forest.
-Don't worry. Everyone will be safe as long as I'm here.
-**Gregor:** Hm. I regret that I did not, out of some prophetic insanity, decide to wear this E.G.O Gear 27 hours ago. Because I would have had a perfectly logical retort to that statement had I done so.
-I see a perilous child. Let's protect them.
-**Gregor:** That's no child—that's an adult. Adults must learn to look after themselves; overprotectiveness is—
-**Badacz** (*Zespół badawczy LCE*): Boss!
+‘Zwłoki rzeczonego badacza po odzyskaniu przetransportowano do wyznaczonego obiektu laboratorium.’
+Raporty o zgonach w LCE są uczciwe. W tych dokumentach pozbawionych choćby cienia emocji zapisuje się zawsze tylko fakty.
+A fakty… nie muszą nikogo przekonywać.
+Weźmy słowo ‘zwłoki’, które nie zostawia nawet miejsca na interpretację.
+Ile razy bym go nie czytał, jego znaczenie się nie zmienia.
+**???:** Panie Gregorze. Ma pan chwilę?
+**Gregor** (*Główny badacz Zespołu badawczego LCE*): Ty jesteś… hm.
+**Gregor:** Kim ty jesteś? Nie kojarzę twarzy.
+**???** (*Zespół Kadr 2 LCA*): Ach, jestem z Zespołu Kadr 2 LCA…
+**Gregor:** Mniej więcej sobie przypomniałem, więc pogaduszki zostawmy na później. O co chodzi?
+**???:** Z tego, co wiem, większość badaczy z pańskiego zespołu nie żyje.
+Wsunąłem raport o zgonie do szuflady biurka.
+Tak. Yi Sang nie żyje. Zginął, bo sam zgłosił się na przynętę, żeby mnie ocalić.
+Jego decyzja była racjonalna.
+Lepsza niż moja, kiedy szarpały mną niezdecydowane uczucia, i właśnie dzięki niej przeżyło więcej ludzi.
+**???:** Słyszałem też o panu Yi Sangu. Że żeby pana ocalić, nadmiernie podniósł dostrojenie sprzętu E.G.O…
+Sprzęt E.G.O Latarnia doskonale się sprawdza przy wabieniu.
+Tylko Yi Sang potrafił podnieść jego dostrojenie do maksimum i tylko ja potrafiłem najszybciej naprawić instalacje.
+**Gregor:** Tak. Dzięki niemu skończyłem naprawy na czas.
+Śmierć zawsze ma swoją wycenę.
+Są śmierci drogie, jak śmierć wzniosła czy szlachetna, ale są też śmierci za bezcen, które nazywa się psią śmiercią.
+Jego śmierć opatrzono nazwą ‘śmierć nie na darmo’.
+Na co się to zda komuś, kto już nie żyje, ale tak ustalona wartość daje powód tym, którzy zostali.
+Powód, by się nie smucić.
+Albo powód, by żyć dalej.
+**???:** Wiem, że to dla pana ciężki cios… ale musimy szybko kogoś zatrudnić.
+**Gregor:** Ha. No cóż. Pewnie tak.
+**???:** Przyszedłem, bo pomyślałem, że dobrze byłoby usłyszeć, czy ma pan kogoś do polecenia.
+**Gregor:** Nie mam. Gdybym miał, już dawno bym go tu ściągnął.
+**Gregor:** A nie ogłaszacie od razu naboru?
+**???:** Trzeba jeszcze naprawić instalacje i uporządkować to i owo. Ach. To dokument, który góra kazała panu przekazać.
+**???:** Mówią, żeby wziął pan jakieś trzy miesiące urlopu. Płatnego.
+**Gregor:** …Aż nadto czasu, żeby uporządkować myśli.
+Więc zamierzałem wyjechać.
+Wziąłem dokument i starannie spakowałem do torby swoje nieliczne rzeczy.
+Nie było miejsca, dokąd chciałbym pojechać. Nie lubiłem tłoku, a w Mieście tłok był wszędzie.
+Siłą rzeczy przypominały mi się subiektywne opinie tych, którzy jakimś cudem przy mnie zostali.
+Kiedy rozmawialiśmy o Wielkim Jeziorze U Corp., ktoś powiedział, że wybrzeże S Corp. też ma swój urok.
+A potem chyba dodał, że dla kogoś, kto lubi technikę, T Corp. też nie jest złym wyborem.
+Kiedy zapytałem, co ciekawego może być w tym ponurym miejscu, odpowiedział, że gdy patrzy na tamtejsze wynalazki, czuje przypływ natchnienia.
+**Gregor** (*Główny badacz LCE*): W ten sposób nie uporządkuję myśli nie tylko w trzy miesiące, ale i w trzy lata.
+W ludzkim życiu zawsze są inni.
+Więc w końcu i tak sobie przypomnę.
+Nie wiem, co mi o nich przypomni, ale na pewno przypomnę sobie wspomnienia związane ze zmarłymi.
+Dlatego zamiast powodu, by się nie smucić, postanowiłem szukać sposobu, by się nie smucić.
+**Szef zespołu** (*Zespół Kadr 2 LCA*): To do ciebie niepodobne. Może lepiej…
+**Gregor:** Chcesz, żebym zapytał, co to znaczy ‘podobne do mnie’?
+**Gregor:** Fuu… Z takich przestarzałych tekstów postanowiłem zrezygnować mniej więcej wtedy, gdy stawiałem pierwsze kroki. Jeśli chcesz mnie zatrzymać, dobierz łaskawie lepsze słownictwo.
+**Szef zespołu:** Nie no…
+Niestety jego słownictwo specjalnie się nie wzbogaciło.
+Położyłem na biurku wniosek o włączenie mnie do operacji i wypowiedzenie, które napisałem specjalnie na tę okazję, bo nigdy nie nosiłem żadnego przy sobie.
+**Szef zespołu:** Co ty wyprawiasz, na litość! Kto cię przyjmie, jeśli nie my…
+**Gregor:** Wiem dobrze, że pióro upadłego Skrzydła nie jest nigdzie mile widziane.
+**Gregor:** Ale pomyśl. Nawet w twoich oczach jestem chyba całkiem niezłym nabytkiem?
+**Gregor:** Nawet jak stąd odejdę, nie będę miał problemu z utrzymaniem.
+**Gregor:** I nie wiem, czemu od razu myślisz o zwolnieniu. Jest tam przecież druga opcja.
+Wyłożyłem kartę, która drugi raz nie zadziała.
+Firma wie teraz, że potrafię postawić ją przed dwiema opcjami.
+**Gregor:** Chyba dość jasno wyraziłem swoją wolę. Będę się zbierał.
+**Szef zespołu:** Z-zaraz… Jak tak wyjdziesz, to co ja mam zameldować górze…
+**Gregor:** Czy nie najlepiej przekazać wszystko tak, jak było? Same fakty, bez osobistych opinii.
+Oczywiście.
+Wypowiedzenia nie przyjęto.
+W tym lesie mieszka straszliwy potwór.
+**Gregor:** Nie całkiem bez racji.
+**Gregor:** Ale też nie całkiem prawda. Straszliwych potworów mieszka tu wprawdzie mnóstwo, ale to nie jest las.
+**Gregor:** Ach. Jeśli chcesz się wykręcić przenośnią, daruj sobie. Choć moje życie upłynęło z dala od literatury, wiem przynajmniej, że do tego laboratorium bardziej pasuje przenośnia jaskini niż lasu.
+Nie martw się. Dopóki tu jestem, wszyscy będą bezpieczni.
+**Gregor:** Hm. Szkoda, że 27 godzin temu nie podjąłem szalonej decyzji, żeby przymierzyć ten sprzęt E.G.O. Mógłbym teraz logicznie i bezbłędnie obalić to zdanie.
+Widzę tam zagrożone dziecko. Ochrońmy je.
+**Gregor:** To nie dziecko, tylko dorosły. Dorosły musi sam o siebie zadbać, więc taka nadopiekuńczość…
+**Badacz** (*Zespół badawczy LCE*): Szefie!
 **Gregor:** …
-**Gregor:** Sorry about that.
-**Badacz:** Are you sure this is a good idea?
-**Gregor:** Why, isn't it plain enough?
-Torn and tattered fabric of space shimmers in every corner of the room, courtesy of T-02-21-07.
-Despite that, no corner is left untouched by the gaze.
-I watch T-02-21-07's every move as it zips around me, and its form turns into a blur as it travels between the tears in space at incredibly high velocity.
-I watch with the myriad eyes and the singular, piercing eye that can see everything.
-I swing the invisible hammer and block T-02-21-07's approach from one side and fire a predictive shot to the other, piercing the Abnormality with the crossbow bolt.
-**Gregor:** Glad I thought to reshape the hammer into a crossbow.
-**Gregor:** As I don't have the aptitude to wield two hammers at once...
-**Gregor:** ... the better option is to switch between them and use only one at a time.
-**Badacz:** Concluding test now.
-**Badacz:** ... Boss. Are you sure about partaking in the mission?
-**Gregor:** Never been more certain. Oh, but don't you even think about tagging along.
-**Gregor:** Because there's a beast in that forest.
+**Gregor:** Przepraszam.
+**Badacz:** Na pewno nic panu nie będzie?
+**Gregor:** Nie widać?
+Przestrzeń rozdarta przez T-02-21-07 połyskuje ze wszystkich stron.
+A jednak nie ma miejsca, którego nie sięgałby wzrok.
+Widzę każdy ruch T-02-21-07, który przemyka między rozdarciami tak szybko, że kręci się w głowie.
+Niezliczone oczy i jedno przenikliwe oko.
+Niewidzialny młot zagradza mu drogę, a bełt wystrzelony w przewidzianym kierunku przebija T-02-21-07.
+**Gregor:** Dobrze, że zmieniłem jego formę w kuszę.
+**Gregor:** Raczej nie mam predyspozycji, żeby władać dwoma młotami naraz.
+**Gregor:** Najlepiej używać ich na zmianę.
+**Badacz:** Kończę test.
+**Badacz:** …Ale czy naprawdę pan pójdzie?
+**Gregor:** Pewnie, że pójdę. Ach, i jeśli myślisz, żeby iść za mną, lepiej to sobie wybij z głowy.
+**Gregor:** W tamtym lesie mieszka potwór.
 
 ## P11215 — LCE E.G.O:: AEDD
 
-**Gregor** (*Główny badacz Zespołu Badawczego LCE*): So, you've yet to handle any Abnormality management work.
-**Nowy badacz** (*Zespół badawczy LCE*): No, sir! I haven't been... assigned anything yet. That's what, uh, Researcher...
+**Gregor** (*Główny badacz Zespołu badawczego LCE*): Czyli jeszcze nie zajmowałeś się Anomaliami.
+**Nowy badacz** (*Zespół badawczy LCE*): Nie! Na razie… nic mi nie przydzielono, tak mówił… ten…
 **Yi Sang** (*Zespół badawczy LCE*): Yi Sang.
-**Nowy badacz:** Ah, yes. That's what Researcher Yi Sang told me the other day.
-**Gregor:** Hmm... I see. Here, take this.
-**Nowy badacz:** Uh...
-**Gregor:** Call it a tradition of sorts. In our team, the individual who has made the most... yes, "aggressive" projection of the day's expected yield buys coffee for everyone in the team.
-**Faust** (*Zespół badawczy LCE*): Amending in the spirit of accuracy, it is the individual who has made the most "far-fetched" projection of the day's expected yield.
-**Gregor:** I'd rather not argue over semantics when we're effectively saying the same thing.
-**Faust:** I sense an ulterior motive on your part to obscure the overwhelming margin of error in your calculations.
-**Gregor:** ... Take the cup already. My hand's starting to burn.
-**Nowy badacz:** Oh, sorry!
-In the dim hallway, a coffee vending machine stands out with its conspicuous glow among the few flickering lights.
-The child and the other children—his teammates—are gathered around the coffee machine, each holding a cup as they always do during late-night overtime.
-Tonight, there are four of them, with the newly assigned researcher joining the circle.
-**Yi Sang:** Miss Faust, perhaps you would want to refrain from provoking our team leader so excessively.
-**Yi Sang:** You are well aware that, were it not for the three procedural errors that have occurred earlier this day, the team leader's calculations would have aligned ideally.
-**Nowy badacz:** Oh, wait...
-**Nowy badacz:** It was me, wasn't it...? The work I did during my training today...
-**Gregor:** Are you not going to take the cup?
-The child casually pressed the coffee into the novice researcher's hands, preemptively stifling the newcomer's apology before it even escaped his lips, then lit up another cigarette.
-**Gregor:** Another uncontrollable variable, I suppose. I don't normally factor in mistakes into my calculations regarding projects of this nature. It's my blind spot that these two often exploit to outmaneuver me in our wagers.
-**Nowy badacz:** ... I'm sorry.
-**Gregor:** Not really something that warrants your apology, is it?
-The child took a sip of coffee and studied the newcomer with a calm expression.
-That composed gaze stirred a faint hope in the novice researcher—that the Research Team Chief might offer something encouraging, perhaps a remark or two about how everyone has to start somewhere and that mistakes are simply part of the journey. However...
-**Gregor:** Whether or not you are a natural-born genius is hardly a variable within your control. The fault lies with me for expecting the rest of humanity to perform at my level.
-**Nowy badacz:** Oh. I see...
-The newcomer could only stand there, stunned into silence. There was not a trace of arrogance in the child's tone—the child's words were delivered so matter-of-factly, as though he were stating some of the most obvious, common-sense facts about the world.
-**Yi Sang:** Pray understand. As you have surely perceived, no ill intent resides in his speech.
-**Gregor:** Did it sound as though I were being spiteful?
-**Faust:** Always.
-**Gregor:** Hmm... I suppose I'll try to be more mindful of that. If I can be bothered to, that is.
-The child smacked his lips and took another sip from the paper cup.
-The rest of the team had already heard him say that well over 30 times by now...
-Still, they didn't bother pointing it out. They knew, after all, that he was not someone who would change simply because someone suddenly decided to broach the subject of his attitude—which is why they dismissed the child's fleeting introspection with little more than a quiet scoff and decided to move on.
-They knew that the child could leave a rather unpleasant impression...
-... but they also knew that it only takes a brief time together for people to realize that he is, in fact, a man with a heart of gold.
-And that, if anyone were ever to hear about the past he'd had to live through...
-... the unpleasant first impression would melt into sympathy and a quiet wish for his peace of mind.
-**Nowy badacz:** ... ry.
-**Nowy badacz:** I'm sorry, I'm sorry, I'm so sorry...
-A few days later...
-The familiar warning siren rang out, followed by the sound of hurried footsteps racing through the research team's hallway.
-**Gregor:** No need to be so harsh on yourself. Confusing a managerial work with another has happened 3 or 4 times, I'd say, since the establishment of the LCE Department.
-**Gregor:** As a point of fact, however, the researchers responsible for those mistakes are no longer with us in this department.
-**Nowy badacz:** Ahh...
-While the child and his teammates in E.G.O gears dispatched the Peccatula one by one, the novice researcher could only cower behind them—whether due to inexperience with the newly assigned E.G.O gear, or from sheer panic.
-**Yi Sang:** Miss Faust. The most rational solution would be for me to handle the Peccatulum Irae.
-**Faust:** Then I leave it to you.
-**Faust:** It tends to lunge and charge without warning. You'll want to make sure it doesn't reach your junior.
-**Yi Sang:** There shall be no such concern...!
-**Nowy badacz:** I'm sorr— No, no, this isn't the time to be saying that...
-**Gregor:** Good. Glad to see you recognize that. If you've got time for apologies, then use it to observe and learn from your seniors.
-**Gregor:** Don't trouble yourself with what I am doing. It is, in any event, a caliber not easily attained by ordinary minds such as yours.
-**Nowy badacz:** ... I promise, once this is over, I'll focus on analyzing E.G.O and do better. It's time I learned to carry my own weight...
-**Gregor:** Others will be carrying your body weight if you keep speaking as though you are leaving your last words.
-**Yi Sang:** Chief Gregor... Ngh! Are you not yet finished?
-**Gregor:** Almost done here.
-**Faust:** That statement has now been repeated three times... It's growing increasingly unreliable. Current damage rate stands at 23%. Your gear won't hold for long.
-**Gregor:** You are overstating the danger. The previous durability test result remained within acceptable parameters up to 57%, didn't it? And... around 41%, I believe, the self-repair mechanism will activate.
-**Faust:** That test was conducted under controlled laboratory conditions. Its reliability is questionable.
-**Gregor:** Which is why I am out here engaging myself with the task of obtaining real-combat data.
-**Faust:** *sigh*
-Though Peccatula seldom manage to breach containment by themselves, the interference and influence of other Abnormalities or Distortions make this a rather frequent affair.
-And on such days... the child busies himself, gathering fresh data for his research.
-**Gregor:** The terminus of dregs that could not even become Distortions, much less Efflorescing an E.G.O of their own.
-**Gregor:** Textual description alone proved sufficient to connect the dots during Class 1 Peccatula Observation...
-**Gregor:** But from Class 3 onward... would you not agree that the entities appear rather anomalous? The self should have been entirely lost, leaving behind only the manifestation of sins.
-**Gregor:** One can't help but ask what manner of sinful life could possibly give rise to monsters such as these... and as mere byproducts, too.
-**Yi Sang:** Set aside your philosophical musings and lend us your aid first...!
-**Gregor:** Right, right... 91%.
-**Gregor:** At any rate, I imagine I will soon arrive at the answer through my own inquiry... we can revisit the subject then.
-**Yi Sang:** Hah...! Might you be arranging another experiment that erodes your own life in the process?
-**Gregor:** *'The deceased employee's corpse has been collected and transported to a designated site within the Research Facility.'* If my life is to conclude as nothing more than so tedious a line in a death report, I would much rather leave behind a corpus of data bearing my name.
-**Nowy badacz:** T-Team Leader... Someday, I'll develop the same conviction as you...
-**Yi Sang:** Pay no heed to such words. You have scarcely donned that white coat for long, and already you would make of it a burial shroud... I have no wish to be handed the death report of my junior.
-**Gregor:** You took the words right out of my mouth, Yi Sang. Don't think I haven't noticed you walking that fine line between fearlessness and foolishness, especially with those Attunement Level experiments...
-**Yi Sang:** Ahem...
-**Gregor:** ... If anyone wishes to avoid receiving death reports, it would be me. Ordinary minds should remain within their proper limits. Is that understood?
-**Faust:** Damage rate is at 43%...!
-**Gregor:** Fine, fine!
-The scanner soon chimed with an alert. The child rose to his feet, dusting his knees as he cast his eyes upon swarms of Peccatula still surging through the hallway.
-Sparks of electric current crackled along his shoulders.
-**Gregor:** As always, this sort of discussion is to be kept within the team.
-**Gregor:** I trust you will keep your mouths shut about it in front of others.
-For all the rotten reputation surrounding the child as a team leader, his team members readily accept him as their chief researcher for two reasons:
-The first is that he's no empty talker—he is, undeniably, a real genius.
-And the second is that...
-**Gregor:** I only allow myself to say these things to you... because you're my team.
-... beneath that frosty veneer, he is someone who cares more deeply for his team than anyone realizes.
+**Nowy badacz:** Ach, tak. Tak mi powiedział pan Yi Sang.
+**Gregor:** Hm… jasne. Na razie bierz.
+**Nowy badacz:** Eee, to…
+**Gregor:** Nasza tradycja. Ten, kto najbardziej… no, najodważniej przewidział dzisiejszą wydajność, stawia wszystkim w zespole kawę.
+**Faust** (*Zespół badawczy LCE*): Czy nie należałoby raczej powiedzieć: ten, czyje przewidywanie wydajności najbardziej odbiegło od wyniku?
+**Gregor:** Na jedno wychodzi, nie? Koniec końców chodzi o to samo.
+**Faust:** Wyczuwam ukryty zamiar zatuszowania wysokiego marginesu błędu w pańskich obliczeniach.
+**Gregor:** …Ty, bierz szybko. Od trzymania tego kubka parzą mnie ręce.
+**Nowy badacz:** A, tak jest!
+Korytarz, w którym gdzieniegdzie zgasły światła, a w nim wyjątkowo jasno świecący automat z kawą.
+Gregor i jego zespół, jak zawsze podczas nadgodzin, zebrali się ciasno przed automatem i piją kawę.
+Dziś jest z nimi także nowo przydzielony badacz… czyli czworo?
+**Yi Sang:** Niech panna nie drażni tak szefa, panno Faust.
+**Yi Sang:** Dobrze panna wie, że gdyby nie trzy dzisiejsze pomyłki przy pracy, obliczenia szefa by się zgadzały.
+**Nowy badacz:** Ach, chyba nie…
+**Nowy badacz:** Czy to przez to, co dziś robiłem na szkoleniu…
+**Gregor:** Nie weźmiesz?
+Zanim nowy badacz zdążył zrobić strapioną minę, Gregor jak gdyby nigdy nic wcisnął mu kawę i zapalił kolejnego papierosa.
+**Gregor:** Nic nie dało się zrobić. Zakładałem, że przy takiej pracy nikt się nie pomyli, więc nigdy nie wliczałem tego do obliczeń. Przy każdym zakładzie tych dwoje często mnie na tym łapie.
+**Nowy badacz:** Przepraszam…
+**Gregor:** A to twoja wina?
+Gregor upił łyk kawy i spokojnie spojrzał na nowego.
+Pod tym spojrzeniem nowy badacz przez chwilę z nadzieją oczekiwał, że usłyszy coś w rodzaju ‘nowi uczą się na błędach’, ale…
+**Gregor:** To, że nie urodziłeś się geniuszem, raczej nie zależy od ciebie. To tylko mój błąd, że wziąłem całą ludzkość za takich jak ja.
+**Nowy badacz:** Ach… rozumiem…
+Mówił to bez cienia wyniosłości czy przechwałki, jakby stwierdzał oczywistość, więc nowemu odjęło mowę.
+**Yi Sang:** Zechciej go zrozumieć. Jak zapewne wyczułeś, nie mówi tak w złej wierze.
+**Gregor:** Znowu tak to zabrzmiało?
+**Faust:** Zwykle tak brzmi.
+**Gregor:** Hm… postaram się uważać. O ile w ogóle potrafię.
+Gregor cmoknął i siorbnął kawy z papierowego kubka.
+Pozostali członkowie zespołu wiedzieli, że powiedział coś takiego już ponad trzydzieści razy…
+…ale wiedzieli też, że nie zmieni się od kolejnej uwagi, więc chyba postanowili zbyć to lekkim prychnięciem.
+Na początku można go uznać za kogoś nieprzyjemnego…
+…ale wiedzą, że po pewnym czasie szybko się odkrywa, jaki to naprawdę dobry człowiek.
+…A gdyby ktoś choć raz miał okazję usłyszeć, przez co przeszedł w przeszłości,
+niechęć zmieniłaby się we współczucie i życzliwość.
+**Nowy badacz:** …szam.
+**Nowy badacz:** Przepraszam, przepraszam, przepraszam…
+Kilka dni później.
+Przy znajomym dźwięku alarmu korytarz zespołu badawczego rozbrzmiał gorączkowym tupotem.
+**Gregor:** Nie musisz się aż tak obwiniać. Pomylenie prac zdarzyło się może ze trzy, cztery razy od założenia działu LCE.
+**Gregor:** Gwoli ścisłości, badaczy, którzy się pomylili, nie ma już w dziale.
+**Nowy badacz:** Uch…
+Gregor i jego zespół płynnie rozprawiali się ze sprzętem E.G.O z kolejnymi Peccatula, ale nowy, czy to dlatego, że nie umiał jeszcze posługiwać się świeżo wydanym sprzętem, czy po prostu ze strachu… trząsł się z przerażenia z tyłu.
+**Yi Sang:** Panno Faust. Rozsądniej będzie, jeśli Peccatula Gniewu wezmę na siebie.
+**Faust:** Dobrze, proszę.
+**Faust:** Może nagle zaszarżować… Musi pan uważać, żeby nie dopadło pańskiego młodszego kolegi.
+**Yi Sang:** Bez wątpienia…!
+**Nowy badacz:** Przepra… ach, uch. Nie to powinienem mówić…
+**Gregor:** No właśnie. Zamiast to mówić, patrz uważnie, co robią twoi starsi koledzy, i się ucz.
+**Gregor:** Tym, co ja robię, nie musisz się przejmować. I tak trudno ci będzie do tego dojść.
+**Nowy badacz:** …Jak to się dobrze skończy, bardziej się przyłożę do analizy E.G.O… Muszę jak najszybciej pracować za jednego…
+**Gregor:** Wystarczy, że przestaniesz zapowiadać własną śmierć jak w kiepskim filmie, i już będziesz pracował za jednego.
+**Yi Sang:** Szefie Gregorze… kh, jeszcze nie?
+**Gregor:** Prawie skończyłem.
+**Faust:** Mówi pan to już trzeci raz… więc wiarygodność spada. Obecny poziom uszkodzeń: 23%. Długo pan nie pociągnie.
+**Gregor:** W ostatnim teście wytrzymałości do 57% nie było problemu, prawda? I… gdzieś przy 41% uruchomiła się też funkcja samonaprawy. Nie histeryzuj.
+**Faust:** Ten test też przeprowadzono w warunkach laboratoryjnych, więc wiarygodność spada.
+**Gregor:** Dlatego właśnie… skupiam się na rejestrowaniu danych w warunkach bojowych, nie?
+**Faust:** Haa.
+Peccatula rzadko uciekają same, ale pod wpływem innych Anomalii czy Zniekształceń uciekają często.
+W takie dni… Gregor bez przerwy zbiera nowy materiał.
+**Gregor:** Odpady, którym nie udało się ani rozkwitnąć w E.G.O, ani przemienić w Zniekształcenie.
+**Gregor:** Kiedy obserwowałem tylko typ 1, sam ten opis wystarczał do zrozumienia.
+**Gregor:** Ale od typu 3 to chyba nawet tobie wydaje się dziwne? Zatraciły siebie, a zostało im tylko oblicze grzechu.
+**Gregor:** Nie pojmuję, jak grzeszne życie trzeba było prowadzić, żeby takie potwory wychodziły jako jakieś odpady.
+**Yi Sang:** Jeśli chce pan zaspokajać takie filozoficzne ciekawości, to niech pan przestanie i nam pomoże…!
+**Gregor:** Jasne, jasne… 91%.
+**Gregor:** Cóż, chyba niedługo sam znajdę odpowiedź… wrócimy do tego później.
+**Yi Sang:** Ha…! Znów planuje pan eksperyment, który pana samego wyniszcza.
+**Gregor:** ‘Zwłoki badacza zostały odzyskane i przewiezione do wyznaczonego obiektu instytutu.’ Zamiast zostać takim nudnym zdaniem w raporcie o zgonie, wolę zostawić po sobie dane opatrzone moim nazwiskiem.
+**Nowy badacz:** S-szefie, ja też muszę jak najszybciej nabrać takiego ducha badacza…
+**Yi Sang:** Nie słuchaj takich słów. Ledwie przywdziałeś biały fartuch, a już chcesz zrobić z niego całun… Nie chcę jeszcze dostać raportu o zgonie mojego młodszego kolegi.
+**Gregor:** To ja powinienem to powiedzieć. Myślałeś, że nie wiem, jak balansujesz na krawędzi przy eksperymentach z dostrojeniem, Yi Sang?
+**Yi Sang:** Ekhm…
+**Gregor:** …To ja przede wszystkim nie chcę dostawać raportów o zgonie. Przeciętni niech zachowują się jak przeciętni. Jasne?
+**Faust:** Poziom uszkodzeń 43%…!
+**Gregor:** Dobra, dobra!
+Skaner wkrótce wydał sygnał, a Gregor otrzepał kolana, wstał i spojrzał na Peccatula wciąż kłębiące się na korytarzu.
+Po jego ramionach przebiegał trzeszczący prąd.
+**Gregor:** Jak zawsze, takie rozmowy zostają między nami.
+**Gregor:** Liczę, że przy innych będziecie trzymać język za zębami.
+Choć szef zespołu ma kiepską opinię, członkowie zespołu chętnie za nim idą z dwóch powodów.
+Po pierwsze, bo jest prawdziwym geniuszem, nie tylko w słowach.
+A po drugie…
+**Gregor:** Takie rzeczy mówię tylko członkom mojego zespołu.
+…bo choć jego ton wydaje się chłodny, nikt bardziej od niego nie troszczy się o swój zespół.
 
 ## P11216 — Szef Biura Jutrzenka
 
-With every breath I took, the acrid air around me burned my throat.
-Cries of pain, sorrow, and fear rang out from every direction, and other indescribable horrors overwhelmed my senses as the thick blanket of smoke squeezed the oxygen out of the air.
-The smoke permeated everything—even in fields of battle packed full with the spray of blood and scattering shrapnel, clashing blades and bullets whizzing past comrades and enemies both, the miasma found the cracks to suffuse.
-... We used to call its stench the "scent of humans."
-**Gregor** (*Szef Biura Jutrzenka*): Ooh, here comes my daily fix!
-**Sinclair** (*Fikser Biura Jutrzenka*): Ah, let me set it on your table, Master... It's hot—you don't want to burn yourself.
-**Gregor:** Listen, Kid. There's really no need to baby me like that.
-Years have passed since that smoke left its final mark on my memory, and now I'm leading a small Fixer Office where I nurture and train pupils of my own.
-I wonder what my younger self would think if he saw me as I am now.
-Could he ever have imagined this kind of life?
-The kind of prosaic, peaceful life where I get to sit in a cool, air-conditioned room and sip on a pleasantly warm cup of ssanghwa-cha my pupil brewed?
-**Faust** (*Fikser Biura Jutrzenka*): He has a point, Sinclair. Perhaps it would be best for your career prospects if you redirected the focus of your endeavors onto tasks that more befit the responsibilities of a Fixer, rather than that of a tea-brewer.
-**Faust:** Brewing ssanghwa-cha can't possibly be so important a task that you would spend the time every morning to carefully analyze your superior's mood and choose which toppings would suit his palate.
-**Sinclair:** W-well... Still, I think I'm pretty good at it, so...
-Could he have imagined the kind of sedate life where I get to enjoy a hearty chuckle every now and then, watching the shenanigans unfold as my pupils passive-aggressively throw jabs at one another about what are, ultimately, frivolities?
+Powietrze o gryzącym zapachu.
+Wrzaski dobiegające ze wszystkich stron i gęsty, kłębiący się dym.
+Między krwią i złomem, ostrzami i kulami zawsze unosił się ten zapach i ten dym.
+…Mówiło się wtedy na ten dym, że pachnie ludźmi.
+**Gregor** (*Szef Biura Jutrzenka*): No proszę, jest. Jest!
+**Sinclair** (*Fikser Biura Jutrzenka*): Och, gorące, proszę nie brać do ręki… Ja postawię.
+**Gregor:** Ojej, mówiłem przecież, że nie musisz tak się przejmować.
+Minęło wiele czasu i teraz jestem szefem biura i wychowuję uczniów.
+Co pomyślałbym ja z tamtych lat, patrząc na siebie dzisiejszego?
+Czy w ogóle umiałbym to sobie wyobrazić?
+Takie życie: w spokojnym miejscu, gdzie dmucha klimatyzacja, przyjmować od ucznia starannie zaparzoną ziołową herbatę.
+**Faust** (*Fikser Biura Jutrzenka*): Właśnie, Sinclair. Czasem warto pozwolić, żeby sam sobie zaparzył, a zająć się czymś bardziej godnym Fiksera, nie sądzi pan?
+**Faust:** Nie jest to bowiem sprawa warta takiej uwagi, by co dzień zmieniać dodatki pod humor szefa.
+**Sinclair:** Ale… t-to akurat dobrze mi wychodzi…
+Takie życie: zbywać rubasznym śmiechem uczniów, którzy zrzędzą i rozprawiają o drobiazgach.
 **Gregor:** …
-No, how could he?
-After all, how could he lose himself daydreaming when even a split second of distraction would mean certain death?
-**Sinclair:** Oh yeah, you just got back from that contract, didn't you? The Urban Legend-class request...
-**Faust:** Yes, I have completed the request regarding the "Thousand Needles."
-**Sinclair:** Wow, you're impressive... Solving an Urban Legend-class request all on your own...?
-**Faust:** The target posed an increasingly substantial threat as it mounted a more aggressive resistance toward the end, but— Ah.
-**Faust:** I had a question regarding the contract, Herr Gregor.
-**Gregor:** *sip* ... Ah, for me? What is it?
-**Faust:** As the name "Thousand Needles" would suggest, I was presented with ample opportunities to collect and examine some black needles at the scene.
-**Gregor:** ... Bearing those symbols, I presume?
-**Faust:** Correct. Symbols with a yellow glow, to be precise. Its patterns were analyzed next to symbols used by various Workshops that mark their output, but no exact match was identified.
-**Gregor:** Hmm. Imitating Stigma's product branding's all the rage these days. There's been an uptick in Workshops marking their products... Leaving their symbols in the aftermath of a battle...
-**Gregor:** Got me worried for a sec—maybe they'd become so money-grubbing that they started sponsoring all kinds of maniacs out there... But with this, that's one load off my mind.
-Though it isn't as bad as it used to be, the City is losing what warmth it had by the hour, the proverbial winter starting to set in its denizens lately.
-I like to think I've seen my fair share of the worst the City had to offer, but day after day, the increasingly bizarre and out-there incidents find their way to shake and shock me anew. If there was any warmth at all, its temperature was rapidly dropping to what could be described as nothing else but "frigid."
-Still, the optimist in me says it's not all bad, that we, as a collective, haven't quite reached the line we mustn't cross... and I find solace in that.
-Then again, you never know. Maybe there are folks out there, people already too far gone and have crossed the line and then some, but...
-... as long as they didn't make it my business by invading this cozy little place I've got with my students, I don't think I want to concern myself with those things too much.
-**Sinclair:** Uh, sponsorships...? I didn't know Workshops did that.
-**Faust:** ... You did not? Hm, odd. Herr Gregor is the proverbial poster child of Workshop-sponsored Fixers.
-**Sinclair:** Whaaat?!
-**Gregor:** Can't blame Sinclair for not knowing. It's not like I have a habit of harping on about old times...
-**Faust:** I posit the argument that any sentence that begins with "back in my day" that you are so fond of counts toward the conventional definition of "harping on about old times."
-**Gregor:** Ahem...
-**Sinclair:** In that case, could you tell us a little bit about your past?
-**Sinclair:** I know you're a very prestigious Fixer, Master, but I never had the opportunity to hear about what exactly you've done to earn that reputation.
-**Gregor:** Hmm...
-Yeah. Maybe the stories of those days... are better shared in a lighthearted conversation, just something to be mentioned in passing.
-Enough... time has passed now, anyway.
-**Gregor:** I've been using Stigma Workshop weapons throughout my career, from the day I first started working in this business. Now, if you ask whether they were the best Workshop weapons among all the ones I've browsed, trying to find a weapon that'll keep me company through thick and thin... No, they weren't exactly all that.
-**Sinclair:** Uhm... Then why did you decide to go with a Stigma Workshop weapon, Master?
-**Gregor:** Well, I could say there was the matter of my thin, hungry wallet... But more importantly, big-name Workshops out there don't let anybody walk right in just because they come knocking on their doors. Gotta keep your clientele more "distinguished," if you know what I mean.
-**Gregor:** In other words, more well-known Workshops weren't all that eager to take a commission from some no-name Grade 9 Fixer, even if he had the coin for it—which he didn't.
-**Gregor:** Fortunately for me, Stigma Workshop was a relative unknown back in the day with a more niche audience... which meant that they had no qualms letting a greenhorn like me purchase a decently high-quality weapon.
-**Gregor:** Anyway, while the partnership was coincidental, it ended up being a win-win. I kept racking up successful contracts, and Stigma Workshop reaped the subsequent renown and a new swath of customers...
-**Gregor:** ... And as a token of gratitude, they were generous enough to offer personalized upgrades to my weapon...
-**Sinclair:** Aha! So that's why all of our weapons are...
-**Gregor:** You catch on quick, Kid! It's all thanks to my connections that Stigma Workshop's allowed a young chickling like yourself to wield one of their quality weapons.
-**Faust:** ... It seems that our Office Rep rarely tires of self-aggrandizing behavior... Though one cannot deny the veracity of that claim.
-**Gregor:** Anyhoo~ They really saved my bacon more than a few times in the Smoke War.
-**Sinclair:** The Smoke War...
-**Gregor:** It's the same with any war, I'm sure, but for boots-on-the-ground footsoldiers, survival was the only thing that mattered.
-**Gregor:** The most surefire way to guarantee survival would've been to stay as far away as I could from the war, but... that wasn't an option for Nest-born Fixers like myself.
-**Gregor:** Some battlefields were so dire that even Association Fixers had to struggle through fight after fight with broken, malfunctioning weapons and worn-down outfits.
-**Gregor:** But because I was sponsored by Stigma Workshop, every time my sword needed maintenance, they provided it free of charge and even threw in a series of upgrades.
-**Gregor:** Back then, too...
-I was a part of a detachment—perhaps a rather too grand a name for what really was a hastily assembled group of Fixers with even the remotest preparations against the damage of fire and heat in the War.
-We were a bunch of ragtag soldiers at best, but I won't deny that there was an air of unwarranted confidence among us, given that all we needed to do was burn up a pair of wings.
-But that day, on that hill...
-**Niezawodny dyrektor** (*Stowarzyszenie Liu*): We ain't falling back here! Push the line forward!
-**Opanowany fikser** (*Stowarzyszenie Liu*): Infestation zone cleared! Regroup and rendezvous with the Section Director and—
-**Dodający otuchy fikser** (*Stowarzyszenie Liu*): Calling all recruited Office Fixers, we can do this together! Our right flame wall needs reinforcement!
-A monstrosity of evasive abilities bordering on precognition and offensive capabilities that, with a single hit, could all but guarantee instant death.
-That was one of the decisive weapons of G Corp., and Liu Association was selected specifically to handle it.
-I was probably stronger than each individual Liu Fixer, but...
-**Opanowany fikser:** One set of wings reduced to ashes! Just one more push, and—
-**Niezawodny dyrektor:** Don't let your guard down, Team. Stay alert.
-**Gregor** (*Fikser*): Huh, looks like we might actually have a chance.
-... there's really no point in measuring individual merit when it comes to Liu Fixers.
-The moment an all-out battle began, they came together with combined fluidity not unlike that of a single organism—a dragon, charging through the enemy forces under the Section Director's command...
-and it wasn't long before their flames dominated the entire battlefield.
-For a moment, the situation seemed so favorable that I began to hope we might defeat this foe without needing reinforcements...
-... and with how things looked, this enemy was definitely on its back foot—we would be able to seize victory with just a little more effort.
-**Niezawodny dyrektor:** Enemy altitude's down, but velocity remains constant.
-**Opanowany fikser:** Its erratic movements haven't slowed at all either, Director. Goddamn bug...
-**Niezawodny dyrektor:** Its airborne vertical maneuverability won't be diminished much, even if we somehow manage to burn all its wings.
-**Niezawodny dyrektor:** ... I see. The point of this operation was to prevent high-speed airborne escape.
-But whatever possible scenario we could come up with based on common sense...
-... did not apply to a decisive weapon of a Wing.
-**Władca Much** (*G Corp.*): *This* is the famous flame of Liu?
-**Władca Much:** Slower than I imagined.
-The raging, seemingly impenetrable wall of fire flickered as it danced, inadvertently revealing the most minuscule of openings—and the monster's eyes caught sight of two Liu Fixers.
-And in the blink of an eye, they were gone.
-Before most of the Fixers could even comprehend what had happened,
-I ran desperately to block the beginnings of a growing rupture in the formation...
-**Gregor:** ... Hey! It's right above you! Swing up!
-**Niezawodny dyrektor:** Gah?!
-**Władca Much:** You swung, but with a... curious delay. Was he your favorite?
-**Niezawodny dyrektor:** You... You fuck!
-**Opanowany fikser:** Director, don't let that monster get to you! Calm yourself and re— Aagh!
-Once a crack begins to split open, it only grows into a rift.
-Without moving as one in organic, fluid motion, the flames will scatter into mere cinders—no longer merged as a flame dragon.
-The monster turned the tide, taking cover behind the fire and heat haze that obscured not only its vision, but ours too. Fixers of mediocre ability, scattered across the battlefield, served only as hostages or meat shields for the monstrosity.
-Before we could even complete our initial goal of burning its wings...
-**Niezawodny dyrektor:** Haha...
-**Niezawodny dyrektor:** G Corp. bastards... Just what the hell... have you created...?
-**Spięty kolega** (*Stowarzyszenie Liu*): Director!!!
-... the Lord of Flies descended upon the dragon's head and crushed it to a pulp.
-Our forces were minutes away from complete annihilation. I had to do something—so I ran up to the front of the line and rallied the troops.
-**Gregor:** Regroup here, to me!
-**Gregor:** You know who I am! We even had a quick meet-and-greet, remember?!
-**Gregor:** All of you are now under my command! Focus entirely on providing me support, and I swear I'll burn that fucking vermin's remaining wings to ash!
-**Spięty kolega:** ... You're not our Section Director. We work with him best. I doubt you can fill his boots.
-**Gregor:** Maybe, but you, me—we're not exactly flush with options, are we?
-**Spięty kolega:** No, guess not.
-**Spięty kolega:** ... Fine, we'll march with you. Lead us.
-The world was on fire, and we were trapped in a flaming cage.
-The sky above was nothing but pitch-black darkness. Smoke from fires and smoke that smelled of humans mingled, creating a horrible, crimson eye of a noxious storm I could hardly describe in any fitting words.
-But I was the leader on the hill now. And so, I imitated the dragon's head to the best of my abilities.
-I may not have been the guy to fill the Section Director's boots, and I was only flying by the seat of my pants—but by having a small army of Fixers following my flow and releasing bursts of flame at just the right moments, my firepower grew twice as powerful.
-I alone blazed in the glow of the falling sun amidst the burning field of the infestation zone.
-With the Liu Fixers behind me, I felt like I could measure up pretty well against even the legendary Vermilion Cross himself, but...
-**Gregor:** Hnnnh...!
-But the bodies kept piling and piling.
-Past a certain level, simple numerics like how many augmentations you have or what grade your gear is don't decide the outcome.
-This is where the other, previously neglected factors come into play—their training routine, the kinds of effort they've put into them,
-the matchup between fighters, the battlefield, and the circumstances that might or might not give you an edge.
-**Gregor:** We lasted pretty long for a sunset, didn't we? We kept on fighting even in this pitch-black night...
-Eventually, I was the only one standing against that monstrosity of a foe.
-The Lord of Flies did not appear even remotely winded, as though he were drawing from an infinite pool of energy.
-The situation seemed rather hopeless, but I was young at the time. I still had that youthful streak of rebelliousness burning somewhere within me then...
-... Because I wasn't ready to sit down and let death take me.
-So I gathered whatever strength I had left in me—all the muscle memory, all the training I've done up to that moment—and held it all in my hand.
-**Gregor:** ... Hey, Fly bud. I don't know if you've been keeping track of the time, but...
-**Gregor:** The sun'll be peeking over the horizon soon. Just look at how the faintest blue is starting to encroach into the black night...
-**Gregor** (*Fikser o brzasku*): ... heralding the crack of dawn.
-The heated blade draws a beautiful pattern as it cleaves through space before me under the distant sky.
-But the reach of my blade is too short to strike the monster.
-It evades to the side with ease, and regurgitates a stream of corrosive fluid...
-... And it lands right on my sword arm, melting it, eating through flesh and bone.
-**Gregor:** You know what they say... That it's darkest before the dawn.
-**Gregor:** But it's pretty bright out here now, isn't it?
-I could feel its fluid spreading, eating away at my torso, from shoulder to hip.
-But at the same time, so does the space my purest resolve and sword has rent through, its sundered fabric melting away as though by flame...
-... and the fly's wings that were touching the very tip of my blade's arc fall apart, its sliced segments melting away.
-**Władca Much:** Now *that*, I didn't see coming...
-**Władca Much:** But what will you do now? It seems you are now out of options.
-**Gregor:** I didn't quite imagine it happening like this, but... at least they made it in time for the sunrise.
-**Gregor:** Say hello to my reinforcement... and your death.
-**Władca Much:** ...!
-**???:** ... Weakling.
-Though the battle was fierce, all we managed to do at the end of the day was cut off its means of escape.
-And the "reinforcement" Command decided to send out was but a single combatant. A *single* combatant to face this insurmountable foe who was still armed with unpredictable movements and a seemingly bottomless well of stamina.
-I'd be lying if I said the realization didn't hit me with a wave of disappointment and a profound sense of futility...
-**???:** Hey.
-**???:** Don'tcha know who I am?
-... but nobody who's fought even a single skirmish in this battlefront wouldn't recognize the woman who just marched up to the battlefield with a trail of cigar smoke billowing in the wind.
-She's the same person who survived the brutal gauntlet of duel after duel that mercilessly cut down a number of promising futures—namely, that of the Grade 1 Fixer who was a popular candidate for the title of a Color Fixer, the rising right-hand of a Sottocapo, and others whose prospects were just as golden—
-—and emerged victorious one battle after another. Another monster of another nature.
-**Gregor:** ... 'Course I do. I've seen the way you fight.
-After leaving everything in her hands, I returned to our encampment in the backlines and had my injuries treated.
-And surrounded by the roaring cheer of spectators, I got to watch a recording of her battle against the Lord of Flies, the footage slowed down by several dozen times—the only way the video could've captured the way the two combatants sped and zoomed around each other.
-In that footage, it seemed as though the "reinforcement" managed to behead the Lord of Flies, killing it instantly before it even realized it was dying.
-As it turns out, if you kill the Lord of Flies before it even registers its own death, it won't have the chance to spawn the Maggot Prince.
-It was a shame that so much of the work we did to prepare to counter the Maggot Prince went to waste, but...
-... thanks to the Stigma Workshop's symbol seared on the back of the Lord of Flies, and with the witness reports from Liu Fixers who managed to survive the massacre, they recognized me as a major contributor to the success of that operation.
-**Faust:** ... regor.
-**Faust:** ... Herr Gregor?
-**Gregor:** ... Ah, sorry. Must've gotten lost reminiscing... Haha.
-**Gregor:** Anyways... Apparently, burning the monster's wings ended up being one helluva promotion for Stigma Workshop.
-**Gregor:** You fellas better learn to appreciate me, because I'm the only reason they're still offering weapons sponsorship to our Office even in my semi-retirement. Not to mention how the connections I made then got us the position of the Liu Association's affiliate Office.
-**Sinclair:** Whoa... You really are amazing, Master...!
-**Gregor:** Amazing? C'mon... I'm just a washed-up Fixer with a broken body that never fully healed.
-**Faust:** Damages caused by the Lord of Flies' extremely corrosive fluid would have been difficult to recover from, even with a K Corp. ampule of a fairly high purity. It is likely that his nerves failed to fully regenerate.
-**Gregor:** Yeah, guess so... Still, it's all thanks to that one ampule I got for "outstanding valor" that I'm still alive and kicking after all this time. Remember, those ampules were even rarer back in my day.
-**Sinclair:** Wow... Huh, kinda weird that the lady who slayed the decisive weapon isn't in the news at all nowadays, though.
-**Gregor:** Haven't heard much about her myself in a long while... She sure didn't seem the type to get herself killed unceremoniously, too. Well, she's probably enjoying herself in a comfy seat, lording over peons like us.
-**Gregor:** Anyways... How's that for "harping on about old times"? Had enough yet?
-I throw a lighthearted jab as I pick up a piece of paper that's been on my desk for a while today, related to our next Contract.
-**Faust:** Is that... the object that's had the Fixer industry abuzz lately?
-**Gregor:** You got that right. This is what our next contract'll be about... They said my Zwei alum's death is connected to this contract, too.
-**Sinclair:** Oh no... I'm sorry for your loss, Master. I can't imagine what you're going through.
-**Gregor:** My heart's unscathed, Kid. I was never fond of that fella.
-**Gregor:** The question is... have *you* heard anything about this object, Sinclair?
-**Gregor:** Something they call the Library's Invitation.
+Pewnie nie.
+Bo wtedy jedna drobna, rozproszona myśl mogła kosztować życie.
+**Sinclair:** Ach, właśnie… Pani Faust wróciła z tamtego zlecenia, prawda? Tego klasy Legendy Miasta…
+**Faust:** Tak. Zlecenie Tysiąc Igieł zostało pomyślnie zakończone.
+**Sinclair:** Niesamowite… W pojedynkę wykonać zlecenie na Legendę Miasta…
+**Faust:** Pod koniec napotkałam silniejszy opór, niż przewidywałam, więc nie było łatwo, ale… ach.
+**Faust:** Gregor, właśnie w tej sprawie chciałam pana o coś zapytać.
+**Gregor:** Siorb… Co, co? O co chodzi?
+**Faust:** Skoro sprawa nosi nazwę Tysiąc Igieł, miałam okazję zebrać na miejscu i obejrzeć czarne igły, o których mówią plotki.
+**Gregor:** …Był na nich wzór, co?
+**Faust:** Tak, wzór świecący żółtym blaskiem. Na wszelki wypadek porównałam go ze śladami poszczególnych Warsztatów, ale żaden się nie zgadzał.
+**Gregor:** Ostatnio namnożyło się takich, co naśladując Stigmę, zostawiają wzory na śladach walki…
+**Gregor:** Bałem się, że może z chciwości zaczęli sponsorować nawet takich typów… Jedno zmartwienie z głowy.
+Choć jest lepiej niż dawniej, Miasto wciąż pozostaje miejscem, gdzie serdeczność dawno wystygła.
+Czasem zastanawiam się, czy w ogóle kiedyś tu była, ale skoro z każdym dniem zaskakują mnie coraz dziwaczniejsze sprawy, o jakich wcześniej nawet bym nie pomyślał, to ta serdeczność chyba rzeczywiście dalej stygnie.
+Z drugiej strony cieszę się, że chyba nie przekroczyliśmy jeszcze granicy, której przekroczyć nie wolno, choć jesteśmy tuż-tuż.
+W jakimś miejscu, o którym nie wiem, może już ją przekroczono, ale cóż…
+Na razie chcę się przejmować tylko tym miejscem, w którym jestem z tymi dzieciakami.
+**Sinclair:** Eee, sponsorować…? Warsztaty robią też takie rzeczy?
+**Faust:** …Nie wiedział pan? Hm, przecież najsłynniejszym przykładem takiego sponsoringu jest szef Gregor, jak to możliwe…
+**Sinclair:** Słucham?!
+**Gregor:** Nie wypominaj tego Sinclairowi. Nie przepadam przecież za opowiadaniem starych historii…
+**Faust:** Sądzę, że opowieści, które przy każdej okazji zaczynają się od “Za moich czasów…”, to też rodzaj starych historii.
+**Gregor:** Ekhm…
+**Sinclair:** To może przy tej okazji opowie nam pan?
+**Sinclair:** Wiedziałem, że jest pan kimś wielkim, szefie, ale nie wiem, czym dokładnie się pan zajmował…
+**Gregor:** Hm…
+No tak, może i lepiej wspomnieć mimochodem, co działo się w tamtych czasach.
+W końcu… minęło już sporo czasu.
+**Gregor:** Od początku pracy jako Fikser używałem broni z Warsztatu Stigma. Czy była najlepsza ze wszystkiego, co widziałem, obchodząc przez tych parę dni Warsztaty? No, tego to bym nie powiedział…
+**Sinclair:** Eee… To czemu właśnie ją pan wybrał?
+**Gregor:** Pomijając stan mojej kieszeni, Warsztat, który wyrobił sobie nazwisko, przebiera w klientach.
+**Gregor:** Takiemu żółtodziobowi 9. stopnia, który dopiero zaczął fach Fiksera, nie da od ręki dobrego sprzętu.
+**Gregor:** Na szczęście Warsztat Stigma nie był wtedy taki sławny. Znali go raczej tylko wtajemniczeni… więc i ja mogłem sobie pozwolić na broń wysokiej klasy.
+**Gregor:** W każdym razie… znajomość zawiązała się przypadkiem, ale żadnej ze stron nie zaszkodziła. Im więcej miałem na koncie, tym bardziej sławna robiła się broń Stigmy…
+**Gregor:** A w podzięce Warsztat Stigma za każdym razem ulepszał moją broń na miarę.
+**Sinclair:** Ach! To dlatego broń, której używamy…
+**Gregor:** No pewnie~ To dzięki moim staraniom nawet taki kurczaczek jak Sinclair może używać przyzwoitej broni od Stigmy.
+**Faust:** …Te przechwałki nigdy się panu nie nudzą, jak widzę. Choć nieprawdą nie są.
+**Gregor:** No~ W każdym razie bardzo mi to pomogło także w Wojnie Dymnej.
+**Sinclair:** Wojna Dymna…
+**Gregor:** Na wojnie pewnie każdy tak miał, ale to był czas, kiedy człowiek myślał tylko o tym, żeby przeżyć.
+**Gregor:** Żeby przeżyć, najlepiej byłoby w ogóle nie zbliżać się do pola bitwy… No, ale ja, Fikser z Gniazda, nie mogłem sobie na to pozwolić.
+**Gregor:** Wtedy, zależnie od frontu, nawet Fikserzy podlegający bezpośrednio Stowarzyszeniom często walczyli z połamaną bronią i w podartych ubraniach, bo nie zdążyli ich wymienić…
+**Gregor:** A mnie dzięki Warsztatowi Stigma za każdym razem naprawiali i ulepszali miecz za darmo.
+**Gregor:** Wtedy też…
+Oddział naprędce sklecony z Fikserów przygotowanych na ogień i żar.
+Choć zebrało się nas tylu, to prawda, że gdy usłyszałem, że wystarczy spalić skrzydła, poczułem się zbyt pewnie.
+Ale tamtego dnia, na tamtym wzgórzu…
+**Niezawodny dyrektor** (*Stowarzyszenie Liu*): Nie cofać się, naprzód!
+**Opanowany Fikser** (*Stowarzyszenie Liu*): Skażony obszar oczyszczony! Zaraz wspieramy dyrektora…
+**Fikser dodający otuchy** (*Stowarzyszenie Liu*): Oddelegowani z biur, wytrzymajcie jeszcze trochę! Prawa flanka potrzebuje wsparcia ogniowego!
+Broń ostateczna G Corp.: byle jaki atak jej nie sięgał, a przy każdej luce posyłała niemal śmiertelny cios.
+Do walki z nią i spalenia jej skrzydeł oddelegowano Stowarzyszenie Liu.
+Każdy z nich z osobna był pewnie słabszy ode mnie…
+**Opanowany Fikser:** Jedna para skrzydeł doszczętnie spalona. Jeszcze tylko raz…
+**Niezawodny dyrektor:** Bez rozluźniania, pilnujcie się jeszcze dokładniej.
+**Gregor** (*Fikser*): Ha. Szala… się przechyliła.
+Nie ma nic bardziej bezsensownego niż ocenianie Fikserów Stowarzyszenia Liu pojedynczo.
+Z chwilą, gdy zaczyna się otwarta bitwa, poruszają się spójnie w rytm dyrektora, jakby stali się jednym smokiem…
+A płomienie Liu jak wichura pochłaniały pole bitwy.
+Może uda się go dobić tak jak teraz, bez żadnych posiłków…
+Szło tak gładko, że aż przychodziło to do głowy.
+**Niezawodny dyrektor:** Obniżył lot, ale prędkość się nie zmieniła.
+**Opanowany Fikser:** Dyrektorze. Te nieregularne ruchy w powietrzu… ten robaczy drań…
+**Niezawodny dyrektor:** Nawet bez skrzydeł poruszanie się w pionie nie sprawia mu kłopotu.
+**Niezawodny dyrektor:** …Więc ta operacja miała tylko nie pozwolić mu uciec z wielką prędkością.
+Ale broń ostateczna Skrzydła
+wymykała się wszelkim wyobrażeniom, jakie dało się snuć.
+**Władca Much** (*G Corp.*): Płomienie Liu…
+**Władca Much:** Wolniejsze, niż sądziłem.
+Maleńka luka, która powstaje, gdy ogień buchnie i zafaluje.
+Dwóch Fikserów Liu, którzy w niej stali, zniknęło.
+Większość Fikserów nawet nie zauważyła, co się stało.
+Rzuciłem się rozpaczliwie, żeby załatać wyrwę w szyku, ale…
+**Gregor:** …Góra! Tnij w górę!
+**Niezawodny dyrektor:** Kkh?!
+**Władca Much:** Ciął w końcu, ale z… opóźnieniem. Ulubiony podwładny?
+**Niezawodny dyrektor:** Ty… ty draniu!
+**Opanowany Fikser:** Dyrektorze! Nie wolno dać się ponieść! Proszę się uspokoić i jeszcze raz… Khhah!
+Raz otwarta wyrwa rośnie, nie do opanowania.
+Gdy płomienie, które poruszały się spójnie, się rozproszą, nie zostaje po nich jeden smok.
+On zaś wykorzystuje falujący ogień, który zasłania widok, a niedorobionych Fikserów bierze na zakładników albo za tarcze.
+Ten sprytny sposób walki w końcu… zanim zdążyliśmy spalić wszystkie skrzydła…
+**Niezawodny dyrektor:** Ha…
+**Niezawodny dyrektor:** Te łajdaki z G Corp.… Co za potwora oni…
+**Spięty towarzysz** (*Stowarzyszenie Liu*): Dyrektorze!!!
+Władca Much w mgnieniu oka rozsadził smokowi łeb.
+Czując, że tak zaraz wszyscy zginiemy, krzyknąłem z czoła linii.
+**Gregor:** Do mnie!
+**Gregor:** Wiecie, kim jestem, co? Słyszeliście, jak się przedstawiałem!
+**Gregor:** Osłaniajcie mnie! A ja spalę resztę skrzydeł tego robaczego ścierwa!
+**Spięty towarzysz:** …Najlepiej zgrani jesteśmy z dyrektorem. Ta rola może ci nie pasować.
+**Gregor:** Chyba nie jesteśmy w sytuacji, żeby wybrzydzać. Ani wy, ani ja.
+**Spięty towarzysz:** Racja.
+**Spięty towarzysz:** …W takim razie idziemy za tobą, naprzód.
+Cały świat był uwięziony w płomieniach.
+Niebo było czarne jak smoła, ale gęsty dym… ten dym, który pachnie ludźmi, splatał się z płomieniami w nieopisaną czerwień.
+Na tamtym wzgórzu udawałem głowę smoka.
+Rola mi nie pasowała, ale samo to, że dostosowali się do mojego rytmu i wyczucia, podwoiło to, na co było mnie stać.
+W sercu skażonej strefy, płonącej szkarłatem, sam jeden świeciłem barwą zachodu słońca.
+Nabrałem nawet pewności, że teraz nie ustąpiłbym nawet samemu Cynobrowemu Krzyżowi, ale…
+**Gregor:** Gkhh…!
+A jednak jeden po drugim przybywało trupów.
+Na takim poziomie o wyniku nie decyduje już to, kto przeszedł więcej zabiegów… ani kto ma lepszy sprzęt.
+Liczy się to, jak kto ćwiczył na co dzień, ile włożył wysiłku.
+I jak do siebie pasują przeciwnicy, jakie jest otoczenie, jaka sytuacja.
+**Gregor:** Jak na zachód słońca trwało to długo… w taką czarną noc…
+Gdy doszło do końca, przed tym potworem stałem już tylko ja.
+Władca Much, jakby miał nieskończone siły, nie zdradzał ani śladu zmęczenia.
+Ale może to młodzieńcza buta, kto wie…
+Nie miałem ochoty potulnie dać się zabić.
+Dlatego chwyciłem w dłoń całą siłę, jaką do tej pory wyćwiczyłem.
+**Gregor:** …Panie Mucho, wiesz co?
+**Gregor:** Chyba zaraz zacznie świtać. Niebo trochę sinieje…
+**Gregor** (*Fikser o brzasku*): …Teraz jest pora brzasku.
+Drut żarowy rozgrzany na kształt pięknego wzoru rozcina niebo, przestrzeń.
+Oczywiście nie sięga potwora.
+Władca Much z łatwością robi unik i natychmiast pluje żrącym płynem…
+Moje ramię, w którym trzymam miecz, topi się, jakby ktoś je przeżerał.
+**Gregor:** Mówią, że najciemniej jest tuż przed wschodem słońca…
+**Gregor:** A teraz jest strasznie jasno. Nie uważasz?
+Ciało od barku po miednicę koroduje, przeżerane.
+Ale zarazem przestrzeń przecięta moim mieczem, moim największym pragnieniem, topi się.
+Skrzydło, które zahaczyło o koniec cięcia, topi się i zostaje odcięte, zwiastując koniec brzasku.
+**Władca Much:** To zaskakujące…
+**Władca Much:** Ale co teraz zamierzasz? Nie wyglądasz, jakbyś miał siłę dalej walczyć.
+**Gregor:** Trochę inaczej, niż się spodziewałem… ale skoro wstało słońce, przyszły.
+**Gregor:** Posiłki, które zetną ci łeb.
+**Władca Much:** …!
+**???:** …Słabeusz.
+Nawet po tej zażartej walce przeciwnik stracił jedynie możliwość ucieczki…
+a do potężnego wroga, który ani się nie zmęczył, ani nie stracił swoich nieregularnych ruchów, na wsparcie przyszła tylko jedna osoba.
+To prawda, że poczułem niedowierzanie i bezsilność, ale…
+**???:** Ej.
+**???:** Nie wiesz, kim jestem?
+Na tym froncie nie było nikogo, kto nie znałby człowieka, który zjawił się w cierpkim dymie cygara.
+Fikser 1. stopnia, o którym mówiono, że może dostąpić miana Barwnego Fiksera; prawa ręka Underbossa, szanowany w Syndykacie.
+Potwór innego rodzaju, który z pojedynków, w których marnie ginęli ludzie o tak świetnych życiorysach, wychodził zawsze zwycięsko.
+**Gregor:** …Znam. Nawet widziałem.
+Zostawiłem mu wszystko, wróciłem na tyły i przeszedłem leczenie.
+Potem wśród wiwatów mogłem obejrzeć nagranie z bitwy z tamtego dnia.
+Na nagraniu spowolnionym kilkadziesiąt razy Władcy Much spadła głowa, zanim w ogóle zrozumiał, że zginął.
+Słyszałem, że Władca Much, który nie uświadomi sobie swojej śmierci, nie może zostawić po sobie Księcia Czerwi.
+Szkoda, że kilka starannie przygotowanych wstępnych zabiegów straciło sens, ale…
+Dzięki wzorowi Stigmy, który został na grzbiecie Władcy Much, i Fikserom Stowarzyszenia Liu, którzy po leczeniu przeżyli… zyskałem sławę jako kolejny bohater tamtej operacji.
+**Faust:** …gorze.
+**Faust:** Gregorze?
+**Gregor:** …Ach, przepraszam. Wspominałem dawne czasy i chyba się rozrzewniłem… He, he.
+**Gregor:** W każdym razie… dzięki dwóm skrzydłom, które wtedy spaliłem, Warsztat Stigma miał najlepszą reklamę, jaką można sobie wymarzyć.
+**Gregor:** Dlatego do dziś, choć już wycofałem się z pierwszej linii, sponsoruje naszemu biuru broń. I dlatego mogliśmy zostać biurem podległym Stowarzyszeniu Liu, z którym się wtedy zetknąłem.
+**Sinclair:** Ojej… Mistrz jest jednak niesamowity…!
+**Gregor:** Jaki tam niesamowity… Stopione wtedy ciało nie dało się porządnie odbudować i zrobił się ze mnie taki przeterminowany staruch.
+**Faust:** Ampułka K Corp. była przyzwoitej czystości, ale ciała przeżartego żrącym płynem trudno w pełni odbudować. Nerwy zapewne nie zregenerowały się prawidłowo.
+**Gregor:** Pewnie tak… No, wtedy ampułki były jeszcze cenniejsze niż teraz, ale dostałem jedną za całkiem spore zasługi. Dzięki temu doszedłem chociaż do takiego stanu.
+**Sinclair:** Hm… Ale skoro to ktoś tak niesamowity, czemu ostatnio nic o nim nie słychać?
+**Gregor:** Kto wie… Nie wyglądał na takiego, co zginie na polu bitwy. Może zajmuje się czymś innym gdzieś na wysokim stołku?
+**Gregor:** W każdym razie starych historii chyba już dosyć, co?
+Mówiąc to, wziąłem do ręki kartkę w sprawie następnego zlecenia, która od dłuższego czasu kręciła się po biurku.
+**Faust:** Czy to… ta rzecz, o której ostatnio tyle się mówi?
+**Gregor:** Tak, to będzie nasze następne zlecenie. Podobno nekrolog tego drania z mojego rocznika też ma z nim związek.
+**Sinclair:** Ojej… Musi to pana bardzo boleć.
+**Gregor:** Jakie tam boleć, zawsze mi działał na nerwy.
+**Gregor:** Ale, Sinclairze… słyszałeś może o tej rzeczy?
+**Gregor:** O zaproszeniu do Biblioteki.
 
 ## P11217 — Haute Couture:: Le Rouge B2F Kłębowisko Kłębek
 

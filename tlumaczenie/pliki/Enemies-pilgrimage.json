@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=1288].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1288].name": {
       "pl": "Ostatni Rycerz",
@@ -12,10 +11,9 @@
       "en_sha256": "1ca23c2971d340c9b4227a47b28f02d0cf71db4c7c81f2671efd1867280cb0e4"
     },
     "dataList[id=1289].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1289].name": {
       "pl": "Zwinny wyznawca Głębin",
@@ -23,10 +21,9 @@
       "en_sha256": "d8f0de263d919ba45352db4a6d70a51761055cb51fbc4ab466bde2b553bb6896"
     },
     "dataList[id=1290].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1290].name": {
       "pl": "Wytrwały wyznawca Głębin",
@@ -34,10 +31,9 @@
       "en_sha256": "db2db1329239c60819121ebc55c0ba307d284d073dd377f2bac3a16ca9c296b5"
     },
     "dataList[id=1291].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1291].name": {
       "pl": "Fabius",
@@ -45,10 +41,9 @@
       "en_sha256": "4f37ace382e89e3ea2f84f2cf05eef3a0eb100574dcddfc0f6df828d3b40873c"
     },
     "dataList[id=1292].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1292].name": {
       "pl": "Szaleniec z Wybrzeża",
@@ -56,10 +51,9 @@
       "en_sha256": "d8d693590842ec8d361aca83e7d0337c9da3d561be3eb7d61834f41742e0a0cb"
     },
     "dataList[id=1293].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1293].name": {
       "pl": "Ślizgacz z Dna Morza",
@@ -67,10 +61,9 @@
       "en_sha256": "6d0bc2343c54cebbdbd4dcb77bbcb0f9f1c56531d55ddf445772c48249f8add9"
     },
     "dataList[id=1294].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1294].name": {
       "pl": "Żniwiarz z Zatoki",
@@ -78,10 +71,9 @@
       "en_sha256": "ccf9827be9a0a3dc22894952d2f35fe47729f925c2d75d006509b68f89bad9d6"
     },
     "dataList[id=1295].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1295].name": {
       "pl": "Fundator z Głębin",
@@ -89,10 +81,9 @@
       "en_sha256": "faed911d154cd8f01fcf9a1762ef58a5344f7738ff74aadb2d60d3dc8230abe9"
     },
     "dataList[id=1296].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1296].name": {
       "pl": "Miotacz z Głębin",
@@ -100,10 +91,9 @@
       "en_sha256": "6c0957045b23b577e5764d8f8cdb5c1fe6ac83da15a82f6f36365d34dfa22593"
     },
     "dataList[id=1297].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1297].name": {
       "pl": "Mayors, Tęskniący Rozbitek",
@@ -111,10 +101,9 @@
       "en_sha256": "c0f98c9c6129150e639b03b2b1eb0f40093621155cc481e91fb5601929e8ec09"
     },
     "dataList[id=1298].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1298].name": {
       "pl": "Fabius",
@@ -124,8 +113,7 @@
     "dataList[id=129901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=129901].name": {
       "pl": "Urządzenie",
@@ -133,10 +121,9 @@
       "en_sha256": "6ba0bdeccb426d7b2ccb601c4e07015f50b6b427ec52c93a3b95f2245b67bdd4"
     },
     "dataList[id=1299].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1299].name": {
       "pl": "Dłoń Świętego",
@@ -144,10 +131,9 @@
       "en_sha256": "62f599ca33c2a390450e4653e8202ca7067f59bc9dde7c40ebd33736c1ef1adb"
     },
     "dataList[id=91027].desc": {
-      "pl": "Standardowy Wróg",
+      "pl": "Zwykły wróg",
       "kr_sha256": "25329d1d3d62463c8aae7d7297be9b0a023efb169fdda8a18cdc26a444c88b14",
-      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f",
-      "origin": "ai"
+      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f"
     },
     "dataList[id=91027].name": {
       "pl": "Szaleniec z Wybrzeża",
@@ -155,10 +141,9 @@
       "en_sha256": "d8d693590842ec8d361aca83e7d0337c9da3d561be3eb7d61834f41742e0a0cb"
     },
     "dataList[id=91028].desc": {
-      "pl": "Standardowy Wróg",
+      "pl": "Zwykły wróg",
       "kr_sha256": "25329d1d3d62463c8aae7d7297be9b0a023efb169fdda8a18cdc26a444c88b14",
-      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f",
-      "origin": "ai"
+      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f"
     },
     "dataList[id=91028].name": {
       "pl": "Ślizgacz z Dna Morza",
@@ -166,10 +151,9 @@
       "en_sha256": "6d0bc2343c54cebbdbd4dcb77bbcb0f9f1c56531d55ddf445772c48249f8add9"
     },
     "dataList[id=91029].desc": {
-      "pl": "Standardowy Wróg",
+      "pl": "Zwykły wróg",
       "kr_sha256": "25329d1d3d62463c8aae7d7297be9b0a023efb169fdda8a18cdc26a444c88b14",
-      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f",
-      "origin": "ai"
+      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f"
     },
     "dataList[id=91029].name": {
       "pl": "Żniwiarz z Zatoki",
@@ -177,10 +161,9 @@
       "en_sha256": "ccf9827be9a0a3dc22894952d2f35fe47729f925c2d75d006509b68f89bad9d6"
     },
     "dataList[id=91030].desc": {
-      "pl": "Standardowy Wróg",
+      "pl": "Zwykły wróg",
       "kr_sha256": "25329d1d3d62463c8aae7d7297be9b0a023efb169fdda8a18cdc26a444c88b14",
-      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f",
-      "origin": "ai"
+      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f"
     },
     "dataList[id=91030].name": {
       "pl": "Fundator z Głębin",
@@ -188,10 +171,9 @@
       "en_sha256": "faed911d154cd8f01fcf9a1762ef58a5344f7738ff74aadb2d60d3dc8230abe9"
     },
     "dataList[id=91031].desc": {
-      "pl": "Standardowy Wróg",
+      "pl": "Zwykły wróg",
       "kr_sha256": "25329d1d3d62463c8aae7d7297be9b0a023efb169fdda8a18cdc26a444c88b14",
-      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f",
-      "origin": "ai"
+      "en_sha256": "28140ff2f21f096290efafc64cd464087ace75812579ed922cda2bae9681170f"
     },
     "dataList[id=91031].name": {
       "pl": "Miotacz z Głębin",
@@ -201,8 +183,7 @@
     "dataList[id=91032].desc": {
       "pl": "Do mechaniki",
       "kr_sha256": "6ef1cbc69ab6b3366d4ce1c932508f1ded953db095685bb0a29e55b33d1b3613",
-      "en_sha256": "17c8b29c020cadc85ce81d177f34b417a7c135c9eed15fa01b56a5d41ffb4b34",
-      "origin": "ai"
+      "en_sha256": "17c8b29c020cadc85ce81d177f34b417a7c135c9eed15fa01b56a5d41ffb4b34"
     },
     "dataList[id=91032].name": {
       "pl": "Dłoń Świętego",

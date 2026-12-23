@@ -1,59 +1,119 @@
 {
   "entries": {
+    "dataList[id=952SV-001].desc": {
+      "pl": "Przy użyciu: Nawet Pan Gór padnie rozpłatany pod tym ostrzem",
+      "kr_sha256": "d7d28ba4605edbb46bd3befea14a5c5bb1dba98c0d4650891859d45931bdcfce",
+      "en_sha256": "d7d28ba4605edbb46bd3befea14a5c5bb1dba98c0d4650891859d45931bdcfce"
+    },
     "dataList[id=952SV-001].dlg": {
       "pl": "Jedno cięcie, wszystko rozcięte!",
       "kr_sha256": "c267013de56855dbfd49077ab5c79792d86d7ffe93f54b635dc82eadfa915024",
       "en_sha256": "05cb6ba5e6b430d477b45f500b75f0ad478067549a110ca8f3d0e9056910316a"
+    },
+    "dataList[id=952SV-002].desc": {
+      "pl": "Przy użyciu: Rozetnę ciało każdego górskiego tygrysa",
+      "kr_sha256": "5b1a94ce90180a4f2035cf2030f8588a64be66a810e536f4c8fd448b09a15fa5",
+      "en_sha256": "5b1a94ce90180a4f2035cf2030f8588a64be66a810e536f4c8fd448b09a15fa5"
     },
     "dataList[id=952SV-002].dlg": {
       "pl": "Rozpętam nawałnicę.",
       "kr_sha256": "f5eeaf4b0e4632df3bb1ff2fe77066e8b5b6588cb105ab7653f7bba01038ecab",
       "en_sha256": "1501b1f76c1fc3e086b44ac4a4c79c828adf283ea56c99bc4f3c89ea58962475"
     },
+    "dataList[id=952SV-003].desc": {
+      "pl": "Po utracie całego efektu Brygantyna Dujeong",
+      "kr_sha256": "f57ccac1f040bf485db30aa0a59a75180f46300425a9e6a069d89a0ec93ed6aa",
+      "en_sha256": "f57ccac1f040bf485db30aa0a59a75180f46300425a9e6a069d89a0ec93ed6aa"
+    },
     "dataList[id=952SV-003].dlg": {
       "pl": "Chwila… poprawię postawę.",
       "kr_sha256": "d6a5098d42dad7a9055260a38c2db8a8fe21387ebb8d2f1542d022752134bb58",
       "en_sha256": "21bc22e4995ac103f152c506f4f40a481c780641d959bf803246d60587a40c7f"
+    },
+    "dataList[id=952SV-004].desc": {
+      "pl": "Po zmianie postawy na: Ojczysta Postawa - Polowanie na Niedźwiedzia",
+      "kr_sha256": "8f1f10795c006c41e7cdb867eabfd2f1271f60da386bf6205c711360f405ee26",
+      "en_sha256": "8f1f10795c006c41e7cdb867eabfd2f1271f60da386bf6205c711360f405ee26"
     },
     "dataList[id=952SV-004].dlg": {
       "pl": "Umysł i ciało jednym. Naprę na nich.",
       "kr_sha256": "585da27c60845c1fe1bcde1d70a7c86eac153d722795709adae97883cb4f7679",
       "en_sha256": "bcbc629b75cc9f70f568d472805ae69d999c0f4e7659a9d4431f2f34d593c325"
     },
+    "dataList[id=952SV-005].desc": {
+      "pl": "Po zmianie postawy na: Ojczysta Postawa - Polowanie na Tygrysa",
+      "kr_sha256": "2bef77ef52438e79595e19e7b30f1c13b379db4015185dcccc03c1dda47f990e",
+      "en_sha256": "2bef77ef52438e79595e19e7b30f1c13b379db4015185dcccc03c1dda47f990e"
+    },
     "dataList[id=952SV-005].dlg": {
       "pl": "Ruch w bezruchu. Sposobność trwa mgnienie.",
       "kr_sha256": "a10818bbc212b5f9c8ee4daa12c769368dab8ec780dc0d1fd831b64ef3b59547",
       "en_sha256": "bb1d7f741935fee814d0955d4988eebed2040322b29ad056879925947d99e60e"
+    },
+    "dataList[id=952SV-006].desc": {
+      "pl": "Gdy w walce jest jednostka wsparcia Kim w Kapeluszu",
+      "kr_sha256": "651a111fe7bc745997cace74bb0a3aeeb5c26058dd960922ca1847364be2eb74",
+      "en_sha256": "651a111fe7bc745997cace74bb0a3aeeb5c26058dd960922ca1847364be2eb74"
     },
     "dataList[id=952SV-006].dlg": {
       "pl": "Oficer drugiej rangi Kombinatu Rolnego Mięso-Krew-Kość, komendant prowincji Im Gyeong-eop.\nWykonuję rozkaz… ścięcia zarodka rebelii.",
       "kr_sha256": "afcd3d606706eb6796482057c3f0e591303f9a19a456ef04ce208fa6dc33051b",
       "en_sha256": "5310b1d1a8d45287dc252556d7c133acd546fd06347c5123425809cf2f0a4b7c"
     },
+    "dataList[id=952SV-007].desc": {
+      "pl": "Przy użyciu: Ojczysty łuk [Sal] - Wypuszczenie strzały",
+      "kr_sha256": "066888bdc53dc8578c0fa75baf0ecae8f903014f97da56de365c033279f19cc1",
+      "en_sha256": "066888bdc53dc8578c0fa75baf0ecae8f903014f97da56de365c033279f19cc1"
+    },
     "dataList[id=952SV-007].dlg": {
       "pl": "Nakładam krótką strzałę na cięciwę.",
       "kr_sha256": "c39c41118a8661762caf1ca1a0d3075679686d7a13a049a80415ec8af0e7fb27",
       "en_sha256": "dc889820fa45f61db3bad57ad12e63d55b246f33b0406c20e30cffecd128efcc"
+    },
+    "dataList[id=952SV-101].desc": {
+      "pl": "Na początku tury z Meursaultem, Przywódcą Rodu Ostrza (1 raz na walkę)",
+      "kr_sha256": "c11d435154f4cba78d86a8b92f6ce8861b5eead9c9de43395c07bccb9f6dee32",
+      "en_sha256": "c11d435154f4cba78d86a8b92f6ce8861b5eead9c9de43395c07bccb9f6dee32"
     },
     "dataList[id=952SV-101].dlg": {
       "pl": "Hm… To też ja? Po tym, jak dźwiga ten ciężar… to już po tamtym dniu.",
       "kr_sha256": "cd863d80510a453188de97ace4b63e7502ebd930bf75a0d27866faee5f5746f6",
       "en_sha256": "1ca11a3a116638f129c1d231279e76d115d51452c7ae91de729f90cf7ae275ab"
     },
+    "dataList[id=952SV-102].desc": {
+      "pl": "Po aktywacji pasywki Ojczysta szermierka",
+      "kr_sha256": "4a326e0ed4da7fd00173cb1bd81af57ca2d72de8fbcc5d8c932f616e88ea8f84",
+      "en_sha256": "4a326e0ed4da7fd00173cb1bd81af57ca2d72de8fbcc5d8c932f616e88ea8f84"
+    },
     "dataList[id=952SV-102].dlg": {
       "pl": "Ojczysta szermierka.",
       "kr_sha256": "cf1f459da54b7dccd551b7b5079cb426f6fbc001cf7b6669aba48677664f4acf",
       "en_sha256": "ec57ae04cd8b801ce8e19d9ec622678abba1a1f9055b5c940af7319eea840221"
+    },
+    "dataList[id=952SV-103].desc": {
+      "pl": "Przy ataku po wygranym starciu umiejętnością Poświęcić ciało",
+      "kr_sha256": "643bb344f79fb7a158725775635a6c0a088951929f1b5687e2c8e5637021bbfc",
+      "en_sha256": "643bb344f79fb7a158725775635a6c0a088951929f1b5687e2c8e5637021bbfc"
     },
     "dataList[id=952SV-103].dlg": {
       "pl": "Ciało… rozcinam.",
       "kr_sha256": "482ad56a6e45ee739f8243237d5b6e00b1b834025c41022705ace54c5d9d4583",
       "en_sha256": "4afa4876dfc00992bd231d7595e74cdee65318845d3facabd7f6082483992a5d"
     },
+    "dataList[id=952SV-104].desc": {
+      "pl": "Przy ataku umiejętnością Zmiażdżyć kości",
+      "kr_sha256": "59834ae4fcd2782e5cd5865e28522b6e0c62ad0b6cab6e93c65754c55fabe782",
+      "en_sha256": "59834ae4fcd2782e5cd5865e28522b6e0c62ad0b6cab6e93c65754c55fabe782"
+    },
     "dataList[id=952SV-104].dlg": {
       "pl": "A kość… ociosuję.",
       "kr_sha256": "b139e4e11b3d8b7afa0e3867b47138e01f076ec1af4a282f1c39544c3d338a3e",
       "en_sha256": "b1cd4d0a4f369816758704b539d17f0d4222416617fe0e4f9bd48a0670596ee4"
+    },
+    "dataList[id=952SV-105].desc": {
+      "pl": "Po śmierci sojusznika z Rodu Ostrza",
+      "kr_sha256": "5d6a951b919549962147617d24b3789fea58558671051ae3b9183d92e0e532f8",
+      "en_sha256": "5d6a951b919549962147617d24b3789fea58558671051ae3b9183d92e0e532f8"
     },
     "dataList[id=952SV-105].dlg": {
       "pl": "…Znów powtórka tamtego…",

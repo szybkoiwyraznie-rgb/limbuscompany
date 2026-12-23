@@ -3,8 +3,7 @@
     "dataList[id=850101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850101].name": {
       "pl": "Tułów",
@@ -12,10 +11,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8501].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8501].name": {
       "pl": "Wspominany zbłąkany weteran",
@@ -25,8 +23,7 @@
     "dataList[id=850201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850201].name": {
       "pl": "Tułów",
@@ -34,10 +31,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8502].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8502].name": {
       "pl": "Wspominany zrozpaczony weteran",
@@ -47,8 +43,7 @@
     "dataList[id=850301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850301].name": {
       "pl": "Tułów",
@@ -56,10 +51,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8503].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8503].name": {
       "pl": "Wspominany skorodowany weteran",
@@ -69,8 +63,7 @@
     "dataList[id=850401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850401].name": {
       "pl": "Tułów",
@@ -78,10 +71,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8504].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8504].name": {
       "pl": "Wspominany gnijący dyrektor z dawnego G Corp.",
@@ -91,8 +83,7 @@
     "dataList[id=850501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850501].name": {
       "pl": "Tułów",
@@ -100,10 +91,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8505].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8505].name": {
       "pl": "Wesoły mariachi",
@@ -113,8 +103,7 @@
     "dataList[id=850601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850601].name": {
       "pl": "Tułów",
@@ -122,10 +111,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8506].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8506].name": {
       "pl": "Żwawy mariachi",
@@ -135,8 +123,7 @@
     "dataList[id=850701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850701].name": {
       "pl": "Tułów",
@@ -144,10 +131,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8507].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8507].name": {
       "pl": "Groźny członek Tieqiu",
@@ -157,8 +143,7 @@
     "dataList[id=850801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850801].name": {
       "pl": "Tułów",
@@ -166,10 +151,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8508].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8508].name": {
       "pl": "Rozgrzewający się członek Tieqiu",
@@ -179,8 +163,7 @@
     "dataList[id=850901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=850901].name": {
       "pl": "Tułów",
@@ -188,10 +171,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8509].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8509].name": {
       "pl": "Aida",
@@ -201,8 +183,7 @@
     "dataList[id=851001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851001].name": {
       "pl": "Tułów",
@@ -212,8 +193,7 @@
     "dataList[id=851002].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851002].name": {
       "pl": "Lewe oko",
@@ -223,8 +203,7 @@
     "dataList[id=851003].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851003].name": {
       "pl": "Prawe oko",
@@ -232,10 +211,9 @@
       "en_sha256": "e61f105538b06eca91802f8432ef7058b606ba5ad331b10fdd091e8736f8a9be"
     },
     "dataList[id=8510].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8510].name": {
       "pl": "Zapłakana Ropucha",
@@ -245,8 +223,7 @@
     "dataList[id=851101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851101].name": {
       "pl": "Tułów",
@@ -254,10 +231,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8511].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8511].name": {
       "pl": "Usłużny Inkwizytor N Corp.",
@@ -267,8 +243,7 @@
     "dataList[id=851201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851201].name": {
       "pl": "Tułów",
@@ -276,10 +251,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8512].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8512].name": {
       "pl": "Posłuszny Inkwizytor N Corp.",
@@ -289,8 +263,7 @@
     "dataList[id=851301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851301].name": {
       "pl": "Tułów",
@@ -298,10 +271,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8513].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8513].name": {
       "pl": "Inkwizytor-oprawca N Corp.",
@@ -311,8 +283,7 @@
     "dataList[id=851401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851401].name": {
       "pl": "Tułów",
@@ -320,10 +291,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8514].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8514].name": {
       "pl": "Inkwizytor N Corp. biegły w przesłuchaniach",
@@ -333,8 +303,7 @@
     "dataList[id=851501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851501].name": {
       "pl": "Tułów",
@@ -342,10 +311,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8515].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8515].name": {
       "pl": "Opętany obsesją Inkwizytor N Corp.",
@@ -355,8 +323,7 @@
     "dataList[id=851601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851601].name": {
       "pl": "Tułów",
@@ -364,10 +331,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8516].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8516].name": {
       "pl": "Rozradowany Inkwizytor N Corp.",
@@ -377,8 +343,7 @@
     "dataList[id=851701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851701].name": {
       "pl": "Tułów",
@@ -386,10 +351,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8517].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8517].name": {
       "pl": "Guido Wytrwały",
@@ -399,8 +363,7 @@
     "dataList[id=851801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851801].name": {
       "pl": "Tułów",
@@ -410,8 +373,7 @@
     "dataList[id=851802].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851802].name": {
       "pl": "Słup Telegraficzny",
@@ -421,8 +383,7 @@
     "dataList[id=851803].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851803].name": {
       "pl": "Człowiek",
@@ -432,8 +393,7 @@
     "dataList[id=851804].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851804].name": {
       "pl": "Głowa",
@@ -441,10 +401,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8518].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8518].name": {
       "pl": "Załamany Zaułkowy Pies Stróżujący",
@@ -454,8 +413,7 @@
     "dataList[id=851901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=851901].name": {
       "pl": "Tułów",
@@ -463,10 +421,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8519].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8519].name": {
       "pl": "kqe-1j-23",
@@ -476,8 +433,7 @@
     "dataList[id=852001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852001].name": {
       "pl": "Serce",
@@ -485,10 +441,9 @@
       "en_sha256": "770af9d180375fa9c3d29a50c124a04f538b277e1ed94ec20be8e244820d6534"
     },
     "dataList[id=8520].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8520].name": {
       "pl": "Serce Mieszkańców Miasteczka",
@@ -498,8 +453,7 @@
     "dataList[id=852101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852101].name": {
       "pl": "Tułów",
@@ -507,10 +461,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8521].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8521].name": {
       "pl": "Pracownik 3. klasy K Corp.",
@@ -520,8 +473,7 @@
     "dataList[id=852201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852201].name": {
       "pl": "Tułów",
@@ -529,10 +481,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8522].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8522].name": {
       "pl": "Inkwizytor, w Którym Jest Wszystko",
@@ -542,8 +493,7 @@
     "dataList[id=852301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852301].name": {
       "pl": "Tułów",
@@ -551,10 +501,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8523].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8523].name": {
       "pl": "Wzmocniony pracownik 3. klasy K Corp.",
@@ -564,8 +513,7 @@
     "dataList[id=852401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852401].name": {
       "pl": "Tułów",
@@ -575,8 +523,7 @@
     "dataList[id=852402].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852402].name": {
       "pl": "Lewa noga",
@@ -586,8 +533,7 @@
     "dataList[id=852403].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852403].name": {
       "pl": "Prawa noga",
@@ -597,8 +543,7 @@
     "dataList[id=852404].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852404].name": {
       "pl": "Ogon",
@@ -606,10 +551,9 @@
       "en_sha256": "ae9c3bd11f760426e0edff0fbb001a66b4d447cf32b8442980888349ff33b01b"
     },
     "dataList[id=8524].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8524].name": {
       "pl": "Bezgłowa Ryba",
@@ -619,8 +563,7 @@
     "dataList[id=852501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852501].name": {
       "pl": "Tułów",
@@ -630,8 +573,7 @@
     "dataList[id=852502].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852502].name": {
       "pl": "Lewe ramię",
@@ -641,8 +583,7 @@
     "dataList[id=852503].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852503].name": {
       "pl": "Prawe ramię",
@@ -650,10 +591,9 @@
       "en_sha256": "8cb8d6a5b7c972ad8557416121363052a28150337f83df29b535c11661098520"
     },
     "dataList[id=8525].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8525].name": {
       "pl": "Wijący się Inkwizytor",
@@ -663,8 +603,7 @@
     "dataList[id=852601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852601].name": {
       "pl": "Prawe ramię",
@@ -674,8 +613,7 @@
     "dataList[id=852602].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852602].name": {
       "pl": "Lewe ramię",
@@ -685,8 +623,7 @@
     "dataList[id=852603].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852603].name": {
       "pl": "Paszcza",
@@ -694,10 +631,9 @@
       "en_sha256": "defdc8a7899c22b4526d16dabe39ea04dffbf67eb125ceb2fd1ec2c25618f6f3"
     },
     "dataList[id=8526].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8526].name": {
       "pl": "Kromer, Śniąca o Pełni Człowieczeństwa",
@@ -707,8 +643,7 @@
     "dataList[id=852701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852701].name": {
       "pl": "Posąg Buddy",
@@ -718,8 +653,7 @@
     "dataList[id=852702].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852702].name": {
       "pl": "Kamienny Tron",
@@ -727,10 +661,9 @@
       "en_sha256": "d0f522d802428f734f039262815b23619996fadd1ffe79fee1e06d5b5257e188"
     },
     "dataList[id=8527].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8527].name": {
       "pl": "Moja Postać Się Opróżnia",
@@ -740,8 +673,7 @@
     "dataList[id=852801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852801].name": {
       "pl": "Tułów",
@@ -749,10 +681,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8528].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8528].name": {
       "pl": "Zwabiony Guido",
@@ -762,8 +693,7 @@
     "dataList[id=852901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=852901].name": {
       "pl": "Tułów",
@@ -771,10 +701,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8529].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8529].name": {
       "pl": "Zwabiona Aida",
@@ -784,8 +713,7 @@
     "dataList[id=853001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853001].name": {
       "pl": "Tułów",
@@ -793,10 +721,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8530].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8530].name": {
       "pl": "Zwabiony gnijący dyrektor z dawnego G Corp.",
@@ -806,8 +733,7 @@
     "dataList[id=853101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853101].name": {
       "pl": "Tułów",
@@ -815,10 +741,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8531].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8531].name": {
       "pl": "Spokojny ochroniarz punktu kontrolnego K Corp.",
@@ -828,8 +753,7 @@
     "dataList[id=853201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853201].name": {
       "pl": "Tułów",
@@ -837,10 +761,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8532].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8532].name": {
       "pl": "Niezawodny ochroniarz punktu kontrolnego K Corp.",
@@ -850,8 +773,7 @@
     "dataList[id=853301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853301].name": {
       "pl": "Tułów",
@@ -859,10 +781,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8533].desc": {
-      "pl": "Zwykły Wróg",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8533].name": {
       "pl": "Kromer",
@@ -872,8 +793,7 @@
     "dataList[id=853401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853401].name": {
       "pl": "Tułów",
@@ -881,10 +801,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8534].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8534].name": {
       "pl": "Pracownik 3. klasy K Corp.",
@@ -894,8 +813,7 @@
     "dataList[id=853501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853501].name": {
       "pl": "Tułów",
@@ -903,10 +821,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8535].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8535].name": {
       "pl": "Prący naprzód Inkwizytor",
@@ -916,8 +833,7 @@
     "dataList[id=853601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853601].name": {
       "pl": "Tułów",
@@ -925,10 +841,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8536].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8536].name": {
       "pl": "Czworonożna Bestia",
@@ -938,8 +853,7 @@
     "dataList[id=853701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853701].name": {
       "pl": "Tułów",
@@ -949,8 +863,7 @@
     "dataList[id=853702].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853702].name": {
       "pl": "Lewa noga",
@@ -960,8 +873,7 @@
     "dataList[id=853703].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853703].name": {
       "pl": "Prawa noga",
@@ -971,8 +883,7 @@
     "dataList[id=853704].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853704].name": {
       "pl": "Ogon",
@@ -980,10 +891,9 @@
       "en_sha256": "ae9c3bd11f760426e0edff0fbb001a66b4d447cf32b8442980888349ff33b01b"
     },
     "dataList[id=8537].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8537].name": {
       "pl": "Załamana Bezgłowa Ryba",
@@ -993,8 +903,7 @@
     "dataList[id=853801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853801].name": {
       "pl": "Tułów",
@@ -1004,8 +913,7 @@
     "dataList[id=853802].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853802].name": {
       "pl": "Słup Telegraficzny",
@@ -1015,8 +923,7 @@
     "dataList[id=853803].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853803].name": {
       "pl": "Człowiek",
@@ -1026,8 +933,7 @@
     "dataList[id=853804].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853804].name": {
       "pl": "Głowa",
@@ -1035,10 +941,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8538].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8538].name": {
       "pl": "Zaułkowy Pies Stróżujący",

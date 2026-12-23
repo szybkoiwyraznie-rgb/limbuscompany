@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kiedy Heathcliff zamaszystym krokiem podszedł bliżej, dziewczynka drgnęła i zaczęła się cofać.",
+      "kr_sha256": "26791bf0dbdb6b7016078a1737dac1262cda8ad759022bc2e08215a8b5fef8ce",
+      "en_sha256": "79243eed09da7d451376e2d1b320bf0d23bb408edccc47336d0bd33204db3d23"
+    },
+    "dataList[id=10].content": {
+      "pl": "A, cholera… To przyprowadźcie kogoś innego z kibla…! Co mam zrobić, że tak wyglądam?!",
+      "kr_sha256": "cd19810c51fef4e8e301abd48db33c4d6daff626d9899aced098276d852b3db3",
+      "en_sha256": "741d77af600b4dedfab83a996551dba1aaeb19f4abc106c08595077e7ecd33e1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Moim zdaniem to kwestia nie wyglądu, tylko postawy.",
+      "kr_sha256": "09df30dcf87e715008d1d2c4a8b9f8011c98b7dea7eeb1521f3c420dcea36315",
+      "en_sha256": "4a0b48c18bffd0dde5a81e6ff3f477e5a9fadcef9f5340d6563c7d8f82bce965"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=1].content": {
+      "pl": "A potem… jakby ze strachu skuliło się bez ruchu i zaczęło drżeć.",
+      "kr_sha256": "bef496616d6971e74b638da8764fa6cd0cf79b43dd848561117c3039f43cdb29",
+      "en_sha256": "5ac451e4578284088109e41de1d9f98a47f4a83f581111fde650364a6d036c58"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=3].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Czemu wszyscy tak się na mnie gapicie?",
+      "kr_sha256": "dd101a11f81f4aba9424609e3e46b40425bcf144462b41f2cfedb1aec4e1fb21",
+      "en_sha256": "ee2873f5b7a9842d8b61f3350347502a5e7ab3f085e2a8a8eb3d03eff0b50af0"
+    },
+    "dataList[id=6].content": {
+      "pl": "No… co?! Ech…",
+      "kr_sha256": "070439ca935d629c8b61539712d1827c05ec177fc5f026f7dc3c9e1f1fc68b30",
+      "en_sha256": "af470afb225994ab73b502cc51c4eb1fbfbc27d274a2192e2564c7558a4e7340"
+    },
+    "dataList[id=7].content": {
+      "pl": "Uderzyłem kogoś? Zrobiłem coś? Podszedłem tylko i zagadałem!",
+      "kr_sha256": "53e397fab3758d2583258ef1d6d85540343e8ff40be237d99aa6b966a702ddcc",
+      "en_sha256": "acfa32164bd08c0fd02971f73c1dca9e4bc5b7139d5e8d5a38e90a00e64b32bb"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pan Heathcliff… wciąż nie wie, jakie sprawia wrażenie.",
+      "kr_sha256": "f5ae30d4bf2cbc26aeab6b73a393e324c0aade53fa213213939ec1f42340a399",
+      "en_sha256": "b98e5222cf4c902f88250b44b805140fef6653d53d4c31599820b9daaff8b666"
+    },
+    "dataList[id=9].content": {
+      "pl": "Taki wyraz twarzy… zwykle budzi strach u słabszych.",
+      "kr_sha256": "b78dbc20cd8fd9181ceb5918832785c76b71b60308d92f22158da0501f497382",
+      "en_sha256": "ce0b55295f338f05b48aab9acc758422b75131d181f9774dec10cd94d1c9b14b"
+    }
+  }
+}

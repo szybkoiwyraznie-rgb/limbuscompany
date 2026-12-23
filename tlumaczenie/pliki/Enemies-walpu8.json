@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=136601].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=136601].name": {
       "pl": "Tułów",
@@ -12,10 +11,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1366].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 1",
       "kr_sha256": "4776f80e5af14448880380aee469d03fe83c6d94e1a6e7311b2d66a589f892c3",
-      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c",
-      "origin": "ai"
+      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c"
     },
     "dataList[id=1366].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -23,10 +21,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136701].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=136701].name": {
       "pl": "Tułów",
@@ -34,10 +31,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1367].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 2",
       "kr_sha256": "694c021a59f16e49110e09b04096a5682bad003762fa453dc7abb58b64d082d0",
-      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4",
-      "origin": "ai"
+      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4"
     },
     "dataList[id=1367].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -45,10 +41,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136801].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=136801].name": {
       "pl": "Tułów",
@@ -56,10 +51,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1368].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 3",
       "kr_sha256": "966799387f27542f2a69a46c21db494256d6fdf280a08a92b8608c71384a9ef8",
-      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6",
-      "origin": "ai"
+      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6"
     },
     "dataList[id=1368].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -67,10 +61,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=136901].desc": {
-      "pl": "Korpus Bąbąbek [wyciskarka - pomarańcza]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza] - tułów",
       "kr_sha256": "cd6133035b707cef1b12306de00f5032e95efb3a5ff1222d57e020fef9c4a46b",
-      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3",
-      "origin": "ai"
+      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3"
     },
     "dataList[id=136901].name": {
       "pl": "Tułów",
@@ -80,8 +73,7 @@
     "dataList[id=1369].desc": {
       "pl": "Próba Zmierzchu",
       "kr_sha256": "7c115abacbee3fd241e8112fbed037784560f911aa7eb5f373f0207c1fef976f",
-      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de",
-      "origin": "ai"
+      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de"
     },
     "dataList[id=1369].name": {
       "pl": "Bąbąbek [wyciskarka - pomarańcza]",
@@ -89,10 +81,9 @@
       "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf"
     },
     "dataList[id=137001].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137001].name": {
       "pl": "Tułów",
@@ -100,10 +91,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1370].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 1",
       "kr_sha256": "4776f80e5af14448880380aee469d03fe83c6d94e1a6e7311b2d66a589f892c3",
-      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c",
-      "origin": "ai"
+      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c"
     },
     "dataList[id=1370].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -111,10 +101,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137101].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137101].name": {
       "pl": "Tułów",
@@ -122,10 +111,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1371].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 2",
       "kr_sha256": "694c021a59f16e49110e09b04096a5682bad003762fa453dc7abb58b64d082d0",
-      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4",
-      "origin": "ai"
+      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4"
     },
     "dataList[id=1371].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -133,10 +121,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137201].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137201].name": {
       "pl": "Tułów",
@@ -144,10 +131,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1372].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 3",
       "kr_sha256": "966799387f27542f2a69a46c21db494256d6fdf280a08a92b8608c71384a9ef8",
-      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6",
-      "origin": "ai"
+      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6"
     },
     "dataList[id=1372].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -155,10 +141,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137301].desc": {
-      "pl": "Korpus Bąbąbek [wyciskarka - pomarańcza]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza] - tułów",
       "kr_sha256": "cd6133035b707cef1b12306de00f5032e95efb3a5ff1222d57e020fef9c4a46b",
-      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3",
-      "origin": "ai"
+      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3"
     },
     "dataList[id=137301].name": {
       "pl": "Tułów",
@@ -168,8 +153,7 @@
     "dataList[id=1373].desc": {
       "pl": "Próba Zmierzchu",
       "kr_sha256": "7c115abacbee3fd241e8112fbed037784560f911aa7eb5f373f0207c1fef976f",
-      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de",
-      "origin": "ai"
+      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de"
     },
     "dataList[id=1373].name": {
       "pl": "Bąbąbek [wyciskarka - pomarańcza]",
@@ -177,10 +161,9 @@
       "en_sha256": "01df044c8cbe38101913030a0968ca02bc15e57f578f13cdf6733a48463b9dcf"
     },
     "dataList[id=137401].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137401].name": {
       "pl": "Tułów",
@@ -188,10 +171,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1374].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 1",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 1",
       "kr_sha256": "4776f80e5af14448880380aee469d03fe83c6d94e1a6e7311b2d66a589f892c3",
-      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c",
-      "origin": "ai"
+      "en_sha256": "352c8617e49cc39f849ccc42e3f9039e7832987f716293e51d5f9fcfc736209c"
     },
     "dataList[id=1374].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -199,10 +181,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137501].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137501].name": {
       "pl": "Tułów",
@@ -210,10 +191,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1375].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 2",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 2",
       "kr_sha256": "694c021a59f16e49110e09b04096a5682bad003762fa453dc7abb58b64d082d0",
-      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4",
-      "origin": "ai"
+      "en_sha256": "01558a2a2479aa365ca28efe592f799107e965035f293c8950dab8550daa33b4"
     },
     "dataList[id=1375].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -221,10 +201,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137601].desc": {
-      "pl": "Korpus Bąbąbek [pomarańczowy]",
+      "pl": "Bąbąbek [pomarańczowy] - tułów",
       "kr_sha256": "978e9c655c293aa5304f4a05df619c51f9e876a3c28dfb79f659eedad6782944",
-      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773",
-      "origin": "ai"
+      "en_sha256": "0f3971ab8d449d9c3c476b77309ff4aad487e9c2b1cbf8891d560859bccdf773"
     },
     "dataList[id=137601].name": {
       "pl": "Tułów",
@@ -232,10 +211,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1376].desc": {
-      "pl": "Próba Świtu - Przygotowanie Roju do Ruchu 3",
+      "pl": "Próba Świtu - Przygotowanie do Wędrówki Stada 3",
       "kr_sha256": "966799387f27542f2a69a46c21db494256d6fdf280a08a92b8608c71384a9ef8",
-      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6",
-      "origin": "ai"
+      "en_sha256": "857e488b41679675d52c611fd8771f90d21c784aebe3b61b8f1df983503b97e6"
     },
     "dataList[id=1376].name": {
       "pl": "Bąbąbek [pomarańczowy]",
@@ -243,10 +221,9 @@
       "en_sha256": "6e729b25fa990dddb139120b09f4d30115e09324d8189601e05b30ae064edbf3"
     },
     "dataList[id=137701].desc": {
-      "pl": "Korpus Bąbąbek [wyciskarka - pomarańcza]",
+      "pl": "Bąbąbek [wyciskarka - pomarańcza] - tułów",
       "kr_sha256": "cd6133035b707cef1b12306de00f5032e95efb3a5ff1222d57e020fef9c4a46b",
-      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3",
-      "origin": "ai"
+      "en_sha256": "a042afbd5a7b0ccf012ceba7d117b34aeccf0833dcbdf1d4fd77f74a3a62aab3"
     },
     "dataList[id=137701].name": {
       "pl": "Tułów",
@@ -256,8 +233,7 @@
     "dataList[id=1377].desc": {
       "pl": "Próba Zmierzchu",
       "kr_sha256": "7c115abacbee3fd241e8112fbed037784560f911aa7eb5f373f0207c1fef976f",
-      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de",
-      "origin": "ai"
+      "en_sha256": "6e98347940344c7e4fa456b0fb08b2038011126fb3ad50b2c65021b7c0c388de"
     },
     "dataList[id=1377].name": {
       "pl": "Bąbąbek [wyciskarka - pomarańcza]",

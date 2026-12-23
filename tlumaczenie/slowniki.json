@@ -6,6 +6,11 @@
         "kr_sha256": "cd6e3d89c81e38e7395db5ae07d7457f78b93ada12cd02e9446603cc912946b1",
         "en_sha256": "cd6e3d89c81e38e7395db5ae07d7457f78b93ada12cd02e9446603cc912946b1"
       },
+      "2등급 고정팀 직원": {
+        "pl": "Pracownik mocowania 2. klasy",
+        "kr_sha256": "2d7109b292567132b427f928efb10e43e9c964f9f823f4ffaa242984ae06991f",
+        "en_sha256": "63b09f6ef0b12085f0dd81f8c9b0a0759138287b5203aaff2bdf3ab997de93a4"
+      },
       "???": {
         "pl": "???",
         "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
@@ -20,6 +25,11 @@
         "pl": "UNGEZIEFER KAISER",
         "kr_sha256": "6a316d8729efd6bbd321c5e0a6a499d53ed1ab466110b788a31690ca38752857",
         "en_sha256": "6a316d8729efd6bbd321c5e0a6a499d53ed1ab466110b788a31690ca38752857"
+      },
+      "■■■": {
+        "pl": "■■■",
+        "kr_sha256": "da348360888117351ce9e2f14e3b06ecdbde0f9249ed27dbed9324882883c107",
+        "en_sha256": "8e1c86d103e725f931670a22de3dbe694a2e89ee931b4c304952cff09c3b2b42"
       },
       "가마꾼": {
         "pl": "Tragarz lektyki",
@@ -61,10 +71,25 @@
         "kr_sha256": "66f9588b73fb74a45a2b218da02efcd3d9860149e6b9f876d91db9895b0c6740",
         "en_sha256": "1313906876dda43b500fff9557389602d98f24ed5ed1256cedfe6888471f964c"
       },
+      "간수?": {
+        "pl": "Strażnik Więzienny?",
+        "kr_sha256": "31ffccd9747efc31731ac98dd4b6190140d9c1bb4fe73f690c5a7d12d51cb332",
+        "en_sha256": "66139b67bcaf3213ae4f3cc8d5ec5936d46bcd188dff7aa7a482cec307fcb1ee"
+      },
       "감격에 찬 해결사": {
         "pl": "Uradowany Fikser",
         "kr_sha256": "f4e9384f7097beb00e0c7c63ff5e28d5a11e6af8f85bde678ea2e999eff609bc",
         "en_sha256": "d74a9bd29ddc4da886a181aafc3933b21a617516c0078d034b7cb2b57fa2b3c3"
+      },
+      "검사": {
+        "pl": "Prokurator",
+        "kr_sha256": "cf57fb29da3118185a06d49fca0bda11cdedd4d9e92aabb3fd40a61b219969ee",
+        "en_sha256": "d4ad94df51e4287b1956e6c1567dc4b231740dbb8c9a0686cdff1e089a67b51d"
+      },
+      "검지 수행자": {
+        "pl": "Prozelita Wskaziciela",
+        "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
+        "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
       },
       "겁에 질린 연구원": {
         "pl": "Przerażony badacz",
@@ -110,6 +135,11 @@
         "pl": "Gregor",
         "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
         "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
+      },
+      "김삿갓": {
+        "pl": "Kim w Kapeluszu",
+        "kr_sha256": "c5821d9ab78d47b0c740e118449c2341ecd507076936bf49f2c0ab60b39916e5",
+        "en_sha256": "5dfaa54722c0a4c2483a0368f56be63b2324f3e09406403237defb65cd049527"
       },
       "까미유": {
         "pl": "Camille",
@@ -176,6 +206,11 @@
         "kr_sha256": "190b14ffc8cd4a0e8b6d65d8504f307dbbb2a7faed042fbc70895acb3b510f09",
         "en_sha256": "78474db06a14d99d2e9705de9b559c2e517146a1a6c8e81764c2e3ebddc78f51"
       },
+      "뒤틀린 임경업": {
+        "pl": "Zniekształcona Im Gyeong-eop",
+        "kr_sha256": "41807fd28ed992438797e55afe6b9e819181ad2c87d06edabe1ca7a00b6c996b",
+        "en_sha256": "41c05c0c8211eba578bae83b784444388fbe78b223979d9a414151d0364ffb1c"
+      },
       "뒤틀린 호엔하임": {
         "pl": "Zniekształcony Hohenheim",
         "kr_sha256": "b47253a9206783d77208dab3ea57d7b3c116132960a7aa3e8d92cc3f99d47f21",
@@ -220,6 +255,11 @@
         "pl": "Lucio",
         "kr_sha256": "78949e8f6d7034beffaf9929156b887937eecd582ed3dfe5f95d932be293fe03",
         "en_sha256": "1ed1b2860ac2bd1aa864af2203bdbdad92d59e93f0b2639db031596dc15b3d8d"
+      },
+      "루포": {
+        "pl": "Rufo",
+        "kr_sha256": "f0e835cf66c44c0b0e832bff328ac59c038f6ebd5ccb5bcb48f9efa73f3d014b",
+        "en_sha256": "c13a107c2ee1bfef63186306c433abbf9e1326767c9d4c2f942f219b6af7689c"
       },
       "뤼엔": {
         "pl": "Rien",
@@ -275,6 +315,11 @@
         "pl": "Mayors",
         "kr_sha256": "5f21062500f05b7cc16f9056d340c9335d270916751121101d4597d1a25a790e",
         "en_sha256": "8e11a9d23f45b662618b657b79dde358db422fa27274a42cc5be2b410a1fd17d"
+      },
+      "모리스": {
+        "pl": "Maurice",
+        "kr_sha256": "a56393b0184e642baa9fbc6f3905878443c7f3c6c79c64e8c9719353b4ae56e6",
+        "en_sha256": "679946faad78f61c5202e9d489d4ed0702a6344c6dcb64ec8394c016369d1ac7"
       },
       "모제스": {
         "pl": "Moses",
@@ -336,6 +381,26 @@
         "kr_sha256": "131bea569a32e9b1eb0b04842c930f2e900c6aedfa8c03c0d348c29ba4472242",
         "en_sha256": "6bcde761a6e654af121233a4e14c7cf25ee6b3b5a04f5df8195ac2f66c5f9de1"
       },
+      "붉은 신": {
+        "pl": "Szkarłatny Bóg",
+        "kr_sha256": "c7aba6350f23843e2e10c2f827a72bdfec06b0694c45937b3d804b9080477ae9",
+        "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da"
+      },
+      "뷔페": {
+        "pl": "Buffet",
+        "kr_sha256": "6d0e2a824abd9d8a9048ebbb35f6c52b949deac6f7dca5812455f40a21e40dfc",
+        "en_sha256": "3a399d340872b1fc7d63c89aaa215f779a4ea693087ab0b168d81e497fd247ec"
+      },
+      "빵가게 주인": {
+        "pl": "Właścicielka piekarni",
+        "kr_sha256": "93276e3c9e992e49ff20d88a3a6dab77e41cdae8c4b14a78ff67f54db6a4bbaa",
+        "en_sha256": "2f27852be9a94311aca6770e4341835fd576131f676cb3c353909da325d711b8"
+      },
+      "뿌이": {
+        "pl": "Pwie",
+        "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+        "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
+      },
       "사사정": {
         "pl": "Shi Sijing",
         "kr_sha256": "89bca14ddfbe8cd54e610087de3fd86417ca945ae6fb15d2f1a4f54e0c89ed4c",
@@ -365,6 +430,11 @@
         "pl": "Santata",
         "kr_sha256": "641f924256649d3435c57970f5e68d06a9a278c217f16ce73a248209d82f69a8",
         "en_sha256": "5c4da9674b3e14c635d0888a0658e03db8387b37e9a2e1140a0b7cbaecf4b1f0"
+      },
+      "살바도르": {
+        "pl": "Salvador",
+        "kr_sha256": "6faed56a45776acc5476912a39268cd8e9c7f4dfe9671b36758d658e44bb012e",
+        "en_sha256": "5ad4a23bc13eaf92e9c035b1d3edbb92582a99f2dbe64525009755f989eedfb2"
       },
       "선망하여 표류하는 메이어스": {
         "pl": "Mayors, Tęskniący Rozbitek",
@@ -400,6 +470,11 @@
         "pl": "Sora",
         "kr_sha256": "94baa43b93c180bf66389f93dc8373157732e382e3f827b2bbf1296bed040f49",
         "en_sha256": "7fccb969ebf57bcaaaeb4f8c4d3b85a04a27404a7a5a5a6fdc6c9bd79e417465"
+      },
+      "수셰프": {
+        "pl": "Zastępca szefa kuchni",
+        "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
+        "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
       },
       "슈렌느": {
         "pl": "Shrenne",
@@ -446,6 +521,11 @@
         "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
         "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
       },
+      "아네트": {
+        "pl": "Annette",
+        "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
+        "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01"
+      },
       "아라야": {
         "pl": "Araya",
         "kr_sha256": "664c904336ded4c5e333c877296f0772b42d10d01ae979e1d397fe2603f96c16",
@@ -481,20 +561,45 @@
         "kr_sha256": "37e19f0397429c25d7351fe0e0deff5a0c2cda066c5fbdd3385dc1316c65ba83",
         "en_sha256": "b9888a94fd20df87f72b4edde159c959e7333dfc7174766cf5ea214fbdbc377a"
       },
+      "앨런": {
+        "pl": "Alan",
+        "kr_sha256": "e3364ecff634298b714f99ab400030a5f0e0c90fb6b2f811dab876e313cf1772",
+        "en_sha256": "0059bfc57922c1708b63e31c04589f4b33155c5b24327bcb5b7b25859c84e399"
+      },
       "앵두": {
         "pl": "Aeng-du",
         "kr_sha256": "5968e19b67953597d1404ec28c916786fbc39fa6a183f75c41cbf3daa6166712",
         "en_sha256": "536c210c409aaf1ccde4cb2779fee43e0218d9198d3b163ca142b3f734aa70b9"
+      },
+      "야수파 스튜던트": {
+        "pl": "Student fowizmu",
+        "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
+        "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
+      },
+      "야코프": {
+        "pl": "Jacob",
+        "kr_sha256": "24a01a921e2d615bc0ad6d3a7182121f36cc1456af307d0be21ba35c6076a89e",
+        "en_sha256": "8141d2b17b7344d1c058e0cfaa031768e23bab8eb32613d3345655b37876436c"
       },
       "어르신": {
         "pl": "Starszy",
         "kr_sha256": "b48d927c3256dc3fc01726f06c3b1c33d3c1354ccf487805e759f52912047a2e",
         "en_sha256": "d9fe67c04cb07afe5736636820fe33c32f74999aed26bd351b96b0084c61b02e"
       },
+      "어머니": {
+        "pl": "Matka",
+        "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+        "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
+      },
       "엄지 조직원": {
         "pl": "Członek Kciuka",
         "kr_sha256": "528e2101ffca90e867e5ebce0a87feebddce7759ab1d980d95fca48bdb205473",
         "en_sha256": "0ff23ae6162727fd592e64cebe4118a8ea96a57ecb6bb78b0808355d7f8501e7"
+      },
+      "에밀 브누아": {
+        "pl": "Émile Benoît",
+        "kr_sha256": "0459ee3d4b31f6c95367db1e9dd2dfe5d7eda6394412dd8de0b5152b2ddbba57",
+        "en_sha256": "e58ccbf1cc96f65bfefd6c8dbd982a2d076a434fdf75bad8a49590e6b86e3468"
       },
       "에이해브": {
         "pl": "Ahab",
@@ -505,6 +610,11 @@
         "pl": "Ezra",
         "kr_sha256": "d14a482625c04932ab8e10ddd6465726d7150f3a3481bffd58e0631786cef84e",
         "en_sha256": "70f4fac203ef8065e981bc569deff09c1abf87cfd837e3e88dab5d19317f25a6"
+      },
+      "오스카": {
+        "pl": "Oscar",
+        "kr_sha256": "a5410b046867ea06e580e4653ba25e98dc2c98b76217399be5ea6c67c91ebf3f",
+        "en_sha256": "ca66a852a9e96c40f4cce7972d994914909b646b2564e8d25dd4003656b3dd63"
       },
       "오티스": {
         "pl": "Outis",
@@ -551,6 +661,11 @@
         "kr_sha256": "82d1fdbb831eebe57e56b03b3d419179c17d75de65e826cc6812bcab8c74a421",
         "en_sha256": "2dcb4a7bc26fe049a62e8baccb65f8bcf7b948b3ce86cd5c2eee416c30cbd3e7"
       },
+      "유나": {
+        "pl": "Yuna",
+        "kr_sha256": "b14664ea78a4ac51e20788da4070f75fad0da4033cda1b00a95989989b492f3d",
+        "en_sha256": "447bf6983520813442581f5a4911cc96654a254fa9e6e6f7c6387ac119cc8d40"
+      },
       "유로지비 대장": {
         "pl": "Szef Jurodiwych",
         "kr_sha256": "bd3a1cbbb4823ebd7e1605704fbeb806dc626e9c96de454086e3d5b8339351b3",
@@ -559,8 +674,7 @@
       "유리": {
         "pl": "Yuri",
         "kr_sha256": "4b585bc5692d408917f254dbf33a8234c51116377697bd327ca904bd78243c7c",
-        "en_sha256": "5af45e38fe555dd5985c04274c00012c3e9ff3360b91ae06ff90bc7183b78144",
-        "origin": "ai"
+        "en_sha256": "5af45e38fe555dd5985c04274c00012c3e9ff3360b91ae06ff90bc7183b78144"
       },
       "의아해하는 주민": {
         "pl": "Zdziwiony mieszkaniec",
@@ -587,6 +701,11 @@
         "kr_sha256": "5003566d2ff247df0cf2ce296b1a5c10c9e7c75dea9deb0c02c556a58bb40f73",
         "en_sha256": "13c281a3bc1e1968da6243959de3a79839c9799f34c472de4e7356dacdbc9078"
       },
+      "임경업": {
+        "pl": "Im Gyeong-eop",
+        "kr_sha256": "48027291b705f8a5a315f971c3d938e2bdef4a8f682e38e17ff053cf683ba0a6",
+        "en_sha256": "62fe49902bce5cb9bb228ac0c2527838c4e7685c6b782bc7fb2c659aae016ef2"
+      },
       "임대옥": {
         "pl": "Lin Daiyu",
         "kr_sha256": "ed674aca205a68c4681a95372fa25ec1c244d7aadf1b605e3340b0cf34503c4e",
@@ -612,10 +731,20 @@
         "kr_sha256": "28016dfa584caa66e0c2ea057152feb28a98e641b4eb088cf98cacfc4f3bfffb",
         "en_sha256": "d3070f949ba91fe134c7f0c6e7212df18d6be1b5202c8c35c3b1052bc229f17b"
       },
+      "잔느": {
+        "pl": "Jeanne",
+        "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+        "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
+      },
       "조세핀": {
         "pl": "Josephine",
         "kr_sha256": "80f689410eb66ee0a787dd89dae6888d0a5dd7cd720f52b6a820706b16aef28c",
         "en_sha256": "6048d609a6bf82f0f9c70f9df3b180f3681625a075f8eda8a639e73eda376980"
+      },
+      "지하 2층 플로어 매니저": {
+        "pl": "Menedżer poziomu -2",
+        "kr_sha256": "5dc66910f2075edb5351cc55f6bc13906b08ea7dbc7853b7762c94a41d1e0149",
+        "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c"
       },
       "지혜성": {
         "pl": "Gwiazda Mądrości Ziemi",
@@ -627,6 +756,11 @@
         "kr_sha256": "3594b607ff088cfaca287c226e0cbc4b9074e8477394e8d749f5c97876fec93a",
         "en_sha256": "7a557b6a2c28985dcc417d6fa43c4c4515d15115a8d2b4377ec8bfb4378842da"
       },
+      "추노꾼?": {
+        "pl": "Łowca zbiegów?",
+        "kr_sha256": "94778b594647f975bda659846c6756f4c56a425a593c756c2c42e7b664be50cd",
+        "en_sha256": "fa88265479bc4d96df7b9d41f5808fc29b3df1a0da0eb0bb0e7a8a04e1ddd448"
+      },
       "취수야객": {
         "pl": "Nocny Wędrowiec",
         "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
@@ -636,6 +770,11 @@
         "pl": "Charon",
         "kr_sha256": "8817461b4f1a515d027a98628b9bcc1d080c055e4ba610b651aa38456cedd893",
         "en_sha256": "ea9246ceeac13ba09feb72c503221ab8d05e2714a0a40b445c7b21761c173153"
+      },
+      "카르멘": {
+        "pl": "Carmen",
+        "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+        "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196"
       },
       "칼리스토": {
         "pl": "Callisto",
@@ -665,18 +804,32 @@
       "크로머": {
         "pl": "Kromer",
         "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-        "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-        "origin": "ai"
+        "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
       },
       "키라": {
         "pl": "Kira",
         "kr_sha256": "9c567a4f01f5f43d4775d203a3ede8829f0ec3a18fefcec4fb737707e9f8040d",
         "en_sha256": "3c566d34284a6a3b4893fe54a4b505d211e1c2f1a334d701b757f67af5ca5448"
       },
+      "테드": {
+        "pl": "Ted",
+        "kr_sha256": "95e50d04b7beb0601bbdb454a3c0e122169606b94f2ea2ff0cc4b687231b60d8",
+        "en_sha256": "35c67224142f86b3b30cb2089cb003e5393ff4f714c49a7b0d1f0df11fe85e6d"
+      },
       "티페리트": {
         "pl": "Tiphereth",
         "kr_sha256": "594e8406893aea11cbe5ccd6d5ddfe74233c4b629f4b0d073a68dd8e17402dc0",
         "en_sha256": "42bfe8bc698b104fcaad1cbacb2cfc65f2ab43ac6817bbe497401fc14512e297"
+      },
+      "파멜라": {
+        "pl": "Pamela",
+        "kr_sha256": "ea33255cae443d9fb3f26d695e1a5a13beedaf585087371041067d092dec04ec",
+        "en_sha256": "8c87e5c7e7216b07c10ec0b49dd15eaba0bb91b8421c30123a8dd19d2b463fac"
+      },
+      "파멜리": {
+        "pl": "Pameli",
+        "kr_sha256": "a2b46dbbe935b0947d352d044c643aab3c254db4f7b669c8f4e6ca7fd3117383",
+        "en_sha256": "cfe8c2e40fd8b0c5c2e7f4a580c2f5bd282a1bb448edf8b55069a6816544c5dc"
       },
       "파비우스": {
         "pl": "Fabius",
@@ -693,6 +846,11 @@
         "kr_sha256": "e6e6b1a4769d9a2a8abbce887540ecc2f408b22473dc4fd62fce793f1074a933",
         "en_sha256": "383e2d946278a872c3723cb83a961d8c4809df7110628cca0ba1a808267b3561"
       },
+      "판사": {
+        "pl": "Sędzia",
+        "kr_sha256": "6e1a1f3282958b4ed04ce9b11450ce9a6a8707839774ee14fc146666b0b5c3a0",
+        "en_sha256": "aed6fc7b38a3b6ae1255b1e9e009c617d58841d1a3c726ee9c90b972ed9c3dee"
+      },
       "폴라": {
         "pl": "Paula",
         "kr_sha256": "d8237318f782af433c8192968bda26fdbf70f3557d094c86f4a31541763619a5",
@@ -703,6 +861,11 @@
         "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
         "en_sha256": "3977abc0bb8b16d3312da3424e7a1f9885ceea7d7b64877a5277b7b8d76f082a"
       },
+      "필립": {
+        "pl": "Philip",
+        "kr_sha256": "4564246268b0396257e309740d7407733bbf7377f8ab496d51e4e3010b123855",
+        "en_sha256": "3cdfbb71d5458beb482b18664285a20b50af6b52ca0f00735b9daaf2fae0d2a7"
+      },
       "핍": {
         "pl": "Pip",
         "kr_sha256": "3f55691ea23f123264555a6c6b294eed98777863e9a6fd56923ae0a7701c8ff1",
@@ -712,6 +875,11 @@
         "pl": "Han-ul",
         "kr_sha256": "f299da42d49eff6aca7b490c6dc8a67f867bc725dfe6e7c34d9dc768e7e2cfd5",
         "en_sha256": "a475f3aa914ba33cadfdec9bc675bba6ef98cd1bb5cd06a3c61c8e01084c0738"
+      },
+      "한호배": {
+        "pl": "Han Ho-bae",
+        "kr_sha256": "f4ddf9fe1c70cce9b4d0e31be55f7bbe05355dbd327486287fcb479abb7bfc54",
+        "en_sha256": "90d1739804a096ae9ecd357cad833b7de6d745523b48b64e059dbfc41945cd5a"
       },
       "헤르만": {
         "pl": "Hermann",
@@ -765,6 +933,11 @@
       }
     },
     "place": {
+      "#&*()!#%의 #*%": {
+        "pl": "#*% #&*()!#%",
+        "kr_sha256": "94ee8c7675b5d131cba8fee0e78b5230ff73e9c0a22a6e76f875edadf43c31bc",
+        "en_sha256": "0d829261933dd0a0e9295f5d62454bef91f8dcde52bbe19079fb6f0d1a1c9368"
+      },
       "&*%@#!#$% @#~*": {
         "pl": "&*%@#!#$% @#~*",
         "kr_sha256": "711a35ec36ece3ee57da803bd12893850b2509dc769ec257efded2ca903afe8f",
@@ -785,6 +958,66 @@
         "kr_sha256": "49b17df332d2819c0d6555b8805c2779e8fda8969e319aaf7a79ce34b4289d7a",
         "en_sha256": "7d9f1f06a3f3d5095d8227a6912cdc1c3de25e0f302027abec47c8895b10b390"
       },
+      "14구, ???": {
+        "pl": "Dystrykt 14, ???",
+        "kr_sha256": "341fd42e2226e4d363ae180d778764262b1a7b73d1e4a885bd6937fac4a56f65",
+        "en_sha256": "62a419f350a2807706bfd62ee2a19ed5b47f6dc68a87999469bb31b7abb9e5a3"
+      },
+      "14구, 뒤틀린 버터 거리": {
+        "pl": "Dystrykt 14, Zniekształcona Ulica Maślana",
+        "kr_sha256": "2ccac4a682ee077a1191c6d78d61c58a14fbd54d8fdabfe2174fbc3970aac704",
+        "en_sha256": "7402e3e01520373139c0ba602ad91e1d75915c4128932e0f31a129ff0a6d36a6"
+      },
+      "14구, 버터 거리": {
+        "pl": "Dystrykt 14, Ulica Maślana",
+        "kr_sha256": "4fb52392c5a516d9de56029acebc4cc75446cae5c367689057f9417d1f3f357d",
+        "en_sha256": "fd3fb223e08e51593926416716424ea43e72181603ba50208dbd3a273b855714"
+      },
+      "14구, 불 꺼진 상영실": {
+        "pl": "Dystrykt 14, wygaszona sala projekcyjna",
+        "kr_sha256": "7dfc7f67a9b55862580bf0ba4ce61ce7891c34b1b551b52d4bc0d51e3d4aa155",
+        "en_sha256": "7dd76d93b1a41443225fba136fe68be755d1371fdb88de3f2e216dddacd4d945"
+      },
+      "14구, 빵집 앞": {
+        "pl": "Dystrykt 14, przed piekarnią",
+        "kr_sha256": "3ab3ba9cb26ed0cdbed92c88de168b9b8b47a0770bd48a3411b9e00820e6d21c",
+        "en_sha256": "6cdaf7060bf1f085378d92a2318366d95771601bbb12d2560c1f2e324b5310ac"
+      },
+      "14구, 상영실": {
+        "pl": "Dystrykt 14, sala projekcyjna",
+        "kr_sha256": "92f636b74267f1540f4b8d10a51638cf9a5b7d925335a1bb5ec2e27766c58109",
+        "en_sha256": "c65b170d8817804232a6bcf3c0ae22928d05726b285a89c726083782cb172521"
+      },
+      "14구, 폐건물 안, 뒤틀림 발생 지점": {
+        "pl": "Dystrykt 14, pustostan - ognisko Zniekształcenia",
+        "kr_sha256": "3d3b15bef7432ec579633e9b82afa646d829ec5ebee5dce0c320ab84191ebb55",
+        "en_sha256": "f04684e96cba3575d3fae7aa502ecd8df780e9b052b83584846cebf5992dc957"
+      },
+      "14구, 폐건물 안, 뒤틀림 의뢰 장소": {
+        "pl": "Dystrykt 14, pustostan - miejsce zlecenia",
+        "kr_sha256": "9c1fdbd0ec9edf5c1555424ff69a12a4876e8cf8b39a71f27a7a4afac5c23376",
+        "en_sha256": "d29981e89c0223aedd52b29e0abd2d402d8d441265087da4a05f0e106caaac74"
+      },
+      "14구, 폐허가 된 사진관": {
+        "pl": "Dystrykt 14, zrujnowany zakład fotograficzny",
+        "kr_sha256": "2da3646ab2cfa8765157c025bc2fb3ce036152fbe03e57c53408b32dacccd02b",
+        "en_sha256": "c7c086f06b3d6256fc8e51759d0658d42c6bf08978571c1250ccfc725f7b0547"
+      },
+      "14구, 현상소": {
+        "pl": "Dystrykt 14, ciemnia",
+        "kr_sha256": "7d06f3ffa6ee5652acc45792094ebc10b85e487c33f8a8c8be112adcc63ec3d8",
+        "en_sha256": "054904aafbdb04dc681d0bfc4f2f778b4084ea381084c33e8ac7073c85bff176"
+      },
+      "1F 뷰티관": {
+        "pl": "Dział kosmetyczny, 1. piętro",
+        "kr_sha256": "5b1b1464af333b4c11423f3cdf78c76f337cdd8edc5148ad72cd655d9d4ff755",
+        "en_sha256": "18c6dc6f317b5336626bf99269ae76987b232e6881e547b528cd5d8c518abd75"
+      },
+      "1F 샘터": {
+        "pl": "Źródło, 1. piętro",
+        "kr_sha256": "01ac7661a5418794e902554ae8ded95747a5a9ddb3655554d76c96ac40038a12",
+        "en_sha256": "57d58060711b7efdf992c9ce98db472d2f76c84d24f89ef96119847e80867c10"
+      },
       "1층 실험실 폐허": {
         "pl": "Parter - ruiny laboratorium",
         "kr_sha256": "32d1ede436a073b71a6b505f5c581fe6eb7e8a3e6224d6ddb5bb097d1a58b51e",
@@ -795,6 +1028,11 @@
         "kr_sha256": "05a22e6e2ae6ab7dcb9bd5c85c51a278715c1ab44121ac9dce7bf4fad2811b33",
         "en_sha256": "95c66a5e61b49fd9289a5f59af1e2b7ab5256ea2cc342a5db93f628ca4aa241a"
       },
+      "2F 명품관": {
+        "pl": "Dział luksusowy, 2. piętro",
+        "kr_sha256": "4369bd38a4db889560f0f938a43588e6d999e3b5a3f2332b9785c636bd54781f",
+        "en_sha256": "5bfee1f4d62a59c5100a73274d2a810919ec312503db3880328fb09a42f0d3a3"
+      },
       "2차 심사 집결 장소": {
         "pl": "Miejsce zbiórki przed drugą rundą",
         "kr_sha256": "5bf48ae5d3a37010aaeb09982ab0682efc5e0e47ea34746e0090725a35b85f12",
@@ -804,6 +1042,46 @@
         "pl": "Uliczka w T Corp.: 30 minut wcześniej",
         "kr_sha256": "fd24070ef457a4e966b0cd4d5ba42acf4fef84e83f0c7e168afc391dea90f784",
         "en_sha256": "934a6f8437170ab716b5b4d26bb8c4b745a17c96d050ed9459feb28819eea9f9"
+      },
+      "3F 르루주 부티크": {
+        "pl": "Boutique du Rouge, 3. piętro",
+        "kr_sha256": "30e0340fb678db7cc13bd8297354fa9a4eec1d66264779e7d312e8c154dd391e",
+        "en_sha256": "8254320756133acda489fe28674e6f67eda61bdba8db631e75265a195a86407c"
+      },
+      "3F 복도": {
+        "pl": "Korytarz, 3. piętro",
+        "kr_sha256": "94c2b536834a49ca33d971cb10990b619258d9680edd9ef996bc1764b9b7cac9",
+        "en_sha256": "17ff7abfa0d34a0a781a1e0717ddd5392616795f941ae9894802a5a7022bfb3a"
+      },
+      "3F 수선실": {
+        "pl": "Pracownia przeróbek, 3. piętro",
+        "kr_sha256": "365911b9187feed67cc87a1aeab8172c0fa731b9e269d26d805e8d570123e3d7",
+        "en_sha256": "94506ccf77841a24cff376528a20427212b81adebb09bce60792e81ff491a5e4"
+      },
+      "3층 수선실": {
+        "pl": "Pracownia przeróbek, 3. piętro",
+        "kr_sha256": "1af6bf7010f6faab58d988cb7cfdb4122f33ff3c7550180b3b73ef5dc6769b5b",
+        "en_sha256": "94506ccf77841a24cff376528a20427212b81adebb09bce60792e81ff491a5e4"
+      },
+      "4F 르루주 가방관": {
+        "pl": "Dział torebek Le Rouge, 4. piętro",
+        "kr_sha256": "88266e7d6ef5fffa7d4d2c13a6c5d08796163144176521b71d1ec1e76b0c040c",
+        "en_sha256": "4c3cac7503c82d008e377d235a92a288ccadd82bdf5d990ad8530711fb2d3a56"
+      },
+      "4F 미아보호실": {
+        "pl": "Punkt Zagubionych Dzieci, 4. piętro",
+        "kr_sha256": "7deaf4d671a6d415c1d3fa97f65a2684e7eef69cd24183b1ecd5ca4b72828592",
+        "en_sha256": "6ef01762fd4680f02d0784c5479c62a5b5d09d659daaf30526ff10fd33408e5e"
+      },
+      "4F 복도": {
+        "pl": "Korytarz, 4. piętro",
+        "kr_sha256": "8c04696e9f227d229b5b4d859d4522932e5cc69f79ba9fcd67489fffdcff5c6a",
+        "en_sha256": "799fc537094a219cb6e2e3d2061e3eb80806686b52ed381cc700e01f82cfdf5e"
+      },
+      "4F 신발관": {
+        "pl": "Dział obuwia, 4. piętro",
+        "kr_sha256": "187f289bced535f423dbef48bd90ae2d11931f221b00646eff8ba8f530d53aed",
+        "en_sha256": "7af07954917159f9719c70656a1c3c4429e3e2f16adf7ee6dafcedc29a16cece"
       },
       "4구 뒷골목 어딘가": {
         "pl": "Gdzieś w Zaułkach Dystryktu 4",
@@ -824,6 +1102,26 @@
         "pl": "Dystrykt 4 - przy wejściu do filii L Corp.",
         "kr_sha256": "6207ed9362d17813637bf6b5785e54832e0cd7b44cb3b741bbc6565c7381716c",
         "en_sha256": "891c5d79570cc7d4bfe33f92439b2d6f011f417cf31b8941758fbed9a1770107"
+      },
+      "5F 레스토랑": {
+        "pl": "Restauracja, 5. piętro",
+        "kr_sha256": "8037237bf3c8a38e42bc441cf2664bfb1c7d64447b4c478e3afc1238e43754ca",
+        "en_sha256": "61405ad5317617b7d8b212b61c97e643e4babcb497b9ce57e6dec51decb621ca"
+      },
+      "6F 고객센터": {
+        "pl": "Biuro Obsługi Klienta, 6. piętro",
+        "kr_sha256": "a7aa66395afb47a3aa5662b2179f8acd6a8eaddee5c740b6d897faffa1d6b55e",
+        "en_sha256": "62e3db4b5cd4056a9f115284bd3f3eea3ec0fb23aeb7de39ff3d4cda3d338f48"
+      },
+      "7F 밝은 방": {
+        "pl": "Jasny pokój, 7. piętro",
+        "kr_sha256": "cd48397d9cefb0fd031c15abee5a76aa2f5264a79fa6065f29bfa6c1eebfcda9",
+        "en_sha256": "d51d61363e21ede22bf336390f3c2cdc65bda50fac2e996a79fce388a469d615"
+      },
+      "7F 스노 글로브": {
+        "pl": "Śnieżna kula, 7. piętro",
+        "kr_sha256": "50c2fbb65d1a647a5293164a28e33f6a4e450c38ddc3ef8992f5e5df88a19806",
+        "en_sha256": "292319a29bb503dad679b752035fbf536ca3128517c5c6c58c38b345ce3ff8a8"
       },
       "8구 뒷골목 객잔터": {
         "pl": "Zaułki Dystryktu 8, miejsce po gospodzie",
@@ -849,6 +1147,36 @@
         "pl": "???",
         "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
         "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
+      },
+      "B1F 에스컬레이터 홀": {
+        "pl": "Hol schodów ruchomych, poziom -1",
+        "kr_sha256": "24838869301b29476bfd798a6dc61f26203a9a610c9459e04f16768fb889a5d3",
+        "en_sha256": "96aecf30646d79fc2d0ab98868dcc6577d5e7c0d190d3966b21afe8e665017f7"
+      },
+      "B1F 푸드코트": {
+        "pl": "Strefa gastronomiczna, poziom -1",
+        "kr_sha256": "076330b0cca8a9d14ed84b03615c0beeb0d3825539e3c4c3163612d6b6b2b721",
+        "en_sha256": "3bc98b1f3f3e14c5d0dcbf3f6021e2b4517e236df33da050417f56369e91849d"
+      },
+      "B2F 염색실": {
+        "pl": "Farbiarnia, poziom -2",
+        "kr_sha256": "512ca20d207d2204451da86a7536ccc631bb0b6dcea9a9582358fad40337a253",
+        "en_sha256": "dc98b8dd6bf6237b3841c58c7fc502c2bb3504cf9e467d2773c34bc197ce9575"
+      },
+      "B2F 타래 둥지": {
+        "pl": "Gniazdo Kłębków, poziom -2",
+        "kr_sha256": "e0a7859aaefb1a057e3e43e9a555803158f6d57d890296303ec910de249725e5",
+        "en_sha256": "33eb71c531c21c57c0b4420d778e649c84207a361f71d9ee4f1db1a431089f7f"
+      },
+      "B2F 타래둥지": {
+        "pl": "Gniazdo Kłębków, poziom -2",
+        "kr_sha256": "9a9e3def30e310108578ea5ee04935cd4f5345c822665218b3a9b64f10bbe469",
+        "en_sha256": "33eb71c531c21c57c0b4420d778e649c84207a361f71d9ee4f1db1a431089f7f"
+      },
+      "B3F 가죽실": {
+        "pl": "Garbarnia, poziom -3",
+        "kr_sha256": "c1abbd8b1f8bb2c6707500fcde564c6d1c6003bfd071bd1aabc779f84066ae0e",
+        "en_sha256": "30f8ff2a9603ef76e5d87473f6b20e80c6f5be5764bf812c02c1e06eb010c949"
       },
       "K사 거리 어딘가": {
         "pl": "Gdzieś na ulicach K Corp.",
@@ -930,6 +1258,11 @@
         "kr_sha256": "4a3eb9cf8528c77f211a385613bd4c76020e59c0b9754e9300c37b2a24af10bd",
         "en_sha256": "73a08d1fa4451a34fcfcf8cda842dcafb15f1daed6cf6c2251980152c4ae87c0"
       },
+      "LCE 안치실": {
+        "pl": "Kostnica LCE",
+        "kr_sha256": "57bcb3bb47d0f1f5a68bf1b238224ca54ec42657e7d42cbdb2a184a09a6cf787",
+        "en_sha256": "54ad2a96368e810c69dbe9c786de93ef1043f74442fa01a5f5293a45f09bc15f"
+      },
       "LCE 연구 차량": {
         "pl": "Pojazd badawczy LCE",
         "kr_sha256": "964bfc1843b8cf7372ac67c0ecb0b94e1a5c12960629c2d96c2987277b5ad591",
@@ -990,6 +1323,11 @@
         "kr_sha256": "e982c4e6b893e6c03b5643d5e82bb286648d3537297179cd850c190f36b7fc09",
         "en_sha256": "ef5d5bb5e3443faf6268af99ba50484ba2388777a65e5fd0a4b78a3ae36e9f24"
       },
+      "LCE 치료실": {
+        "pl": "Sala zabiegowa LCE",
+        "kr_sha256": "8d0fe5d9f050fc858fa80db7337ce4df7bb97bb95e12e00eb88e1a5e8046f918",
+        "en_sha256": "04dd035fab298e065fc54571a018d99fc9414e7d1114f5b399d5b1dcb47ac6ed"
+      },
       "Molar Boatworks Entrance (tylko EN)": {
         "pl": "Wejście do Stoczni Trzonowiec",
         "kr_sha256": "5721816192ce912b9fcccb56770811419fd085495b7d53d963df64b154ce76e9",
@@ -1000,15 +1338,65 @@
         "kr_sha256": "0150cd26029b29aa91ddb588c794725b1e7b090864777455374810a7f06101b4",
         "en_sha256": "e732e5e1c63c6107c2c36692a7cc4319f6d9821244bee533d33a41d3c7b9f8bb"
       },
+      "N사 법정": {
+        "pl": "Sąd N Corp.",
+        "kr_sha256": "1d8c530d188dce124aeb6c060994c0412adc76bcbc863cc3514fdc94e85bea64",
+        "en_sha256": "7c9a4ba81a21ffc605155b919066bc4a2f90d193ba2fdf542658907ae0215914"
+      },
+      "N사 법정 방청석": {
+        "pl": "Sąd N Corp., miejsca dla publiczności",
+        "kr_sha256": "4d2eaf2910ba5c76829bfe3a1c66a2c3cceb4fc4398916aebf6c56cc71f629ff",
+        "en_sha256": "d9e4632a03efa42b095512f2ef59672612319843807313814dc522e466cc5619"
+      },
+      "N사 법정 복도": {
+        "pl": "Korytarz sądu N Corp.",
+        "kr_sha256": "525b19289404d7a1cc9599f56d1099015114d3b101e52ec049abd07fd52e2d96",
+        "en_sha256": "1462c1374d36f18e8c9244cf7773b2fa22278009f4b368fd341dcb0f7eb81d4b"
+      },
       "N사 사각형의 방": {
         "pl": "N Corp. - kwadratowy pokój",
         "kr_sha256": "fee760a3c21887c601712ad31ac074a38f3cca883658626aa358912bed791ee6",
         "en_sha256": "0979f08ec56d5ddced96dc1ff2a90967de5bd167c75f4fcb80ff4e5710f70fad"
       },
+      "N사 시지프 탑": {
+        "pl": "Wieża Sisyphe N Corp.",
+        "kr_sha256": "876d721fd79497b4a87b98a740010fe4808657a94e3c7d075e8878889863c244",
+        "en_sha256": "54de07383dc4457b996a4bf76c1cefe2872b44a39ae141a321b9ac9412680683"
+      },
+      "N사 시지프 탑 내부": {
+        "pl": "Wnętrze Wieży Sisyphe N Corp.",
+        "kr_sha256": "6ca0850558fdae0cae1b026a068bcbdff3d249b0d0a8ac8a43a9cc55a43fde7e",
+        "en_sha256": "fcafccb8beb2b292d2a246e22e264b19e16ba8b932e0898b6900087c4f5a54b3"
+      },
+      "N사 시지프 탑 외부": {
+        "pl": "Przed Wieżą Sisyphe N Corp.",
+        "kr_sha256": "721afc4f34d180a526743a7e8705119a4a440c328dc07c51971ab5bab24c6b07",
+        "en_sha256": "2b98124c920439491018e61ea377874c2c89132fc91d009af35e93b33edc7df3"
+      },
+      "N사 어딘가": {
+        "pl": "Gdzieś w N Corp.",
+        "kr_sha256": "94a076f2d9bb566a172fafb62647ee29c1f61860c41d9a69977d4194a580daec",
+        "en_sha256": "fa4d6e40ed1132f0fe1a307e05d3de1471b53281c2c3f9bc632407af6942c98f"
+      },
       "N사 어딘가의 복도": {
         "pl": "Korytarz gdzieś w N Corp.",
         "kr_sha256": "1beadf59902b5f0667e235a9ce12bd9057f0e6fc8a6d7359b357fd123e667f56",
         "en_sha256": "080a5d3020e1199cd679abe417ff19c4cb1df1f683af92dd8ab42fb713dcdd72"
+      },
+      "N사 어딘가의 회의실": {
+        "pl": "Sala konferencyjna gdzieś w N Corp.",
+        "kr_sha256": "566d9f95ee2c2ae4dcbf2c1d76ef876ae2b033fd9cc7feb506a6f75b19376bbf",
+        "en_sha256": "a726b530cdaba5c57a2c4e813fa504ca718363ff500a887c5480a4bd10a312c8"
+      },
+      "N사 자살 자판기 내부": {
+        "pl": "N Corp., wnętrze Automatu Samobójczego",
+        "kr_sha256": "3faed726e8a22c67d1ef6aa0284c29de1c24ed671dc4f1105757b540bf988fdf",
+        "en_sha256": "6812cdde92ba1fca9797ad4cfa0249228bc57bd965d420f91aaef0367a8d2c78"
+      },
+      "N사 자살 자판기 앞": {
+        "pl": "N Corp., przed Automatem Samobójczym",
+        "kr_sha256": "efa9f51a391ab534dc9ca5faa31f225fc83691f1ec2388b11f989df68ace868f",
+        "en_sha256": "caa46991616701d548b4b732ec46e5d1a9ce2490ce4a0c70c1d144029ad81f13"
       },
       "P사 뒷골목, 어느 공터": {
         "pl": "Zaułki P Corp., pewien pusty plac",
@@ -1110,6 +1498,36 @@
         "kr_sha256": "0df8f8776a6e181834765e83f9f66a551cffd8355eb23eafc028f878666bcbd3",
         "en_sha256": "f56831b97c10ea4d84afb4a6169be631d4566a4e3c4a575f87fa584023807310"
       },
+      "거미집 전초 기지": {
+        "pl": "Baza wysunięta w Domu Pająków",
+        "kr_sha256": "62843cbfba2f227ed3e1959e2be209de4df0304dd06f9e3440ad68b7fa4246e7",
+        "en_sha256": "b20ad5efb2d8680f2ad2ae0225ab440f1a7422b1ed2687ae6c5a758cb6119b3c"
+      },
+      "거미집, 검지 아비의 복도": {
+        "pl": "Dom Pająków, Korytarz Ojca Wskaziciela",
+        "kr_sha256": "3b421eac62e1bb8999a6dd6260d84d57799079438b78a818f14e677294066435",
+        "en_sha256": "a8fd5f9d3de8713da8836133f0e92087a810815bbe724003fea976ae82c0afe2"
+      },
+      "거미집, 무너진 엄지 아비의 복도": {
+        "pl": "Dom Pająków, zrujnowany Korytarz Ojca Kciuka",
+        "kr_sha256": "3e67a70b7a9e6c4b32a0887776061a74ef296e5a1ecac848e5ef9b0eed72579c",
+        "en_sha256": "cab7e342d5d66a48fb5d521995b4f3c521eba034d39544a62dcbbb2bd4700f29"
+      },
+      "거미집, 소지 아비의 복도": {
+        "pl": "Dom Pająków, Korytarz Ojca Małego Palca",
+        "kr_sha256": "d36ba1d2b22eba1bf6387ce983a811b9e6b7c610b20ebb3c841a07fd4012b304",
+        "en_sha256": "25a0d6a640e486b6488f264cb52cb60400aa6759ba509a4e62d82cbfb7219c33"
+      },
+      "거미집, 약지 아비의 복도": {
+        "pl": "Dom Pająków, Korytarz Ojca Serdecznego Palca",
+        "kr_sha256": "06443e8636658b6b3d600ec56846a209590801102a34c54663a179df6068009e",
+        "en_sha256": "52ee0f8fe25d8870fd1f087109e2dae4ec882763ca82d5fa39b83a054f5729f0"
+      },
+      "거미집, 중지 아비의 복도": {
+        "pl": "Dom Pająków, Korytarz Ojca Środkowego Palca",
+        "kr_sha256": "951ab38f09d190ac3b37dae7e0d15c4d72942d26fdc82906fd7548ecfee91551",
+        "en_sha256": "79c660a96ee50f243ae75ed3375e2ee0782053689f4014f16921e1c16493924b"
+      },
       "거미집의 옥상": {
         "pl": "Dach Domu Pająków",
         "kr_sha256": "63a3a487bbc2d574f7a1e62cf231aa42d1a3714718ed79485691d62796e958a8",
@@ -1145,15 +1563,65 @@
         "kr_sha256": "d56ffb97cb19714413b9ed966e70d4d040e71ac545c7e19aab6c46403d9ae462",
         "en_sha256": "dc129252e6ad2d859aafc270f5327376aeaa55de81a9df900ddde44af431587e"
       },
+      "과거, 14구, 현상소": {
+        "pl": "Dystrykt 14, ciemnia: przeszłość",
+        "kr_sha256": "cca53b16659891ce225324d7b7292a6d1d14b6bc36c55c6401931859385903b2",
+        "en_sha256": "95ae9c6174435075cfd02f59f4e60a8a772d3ed42d7589114244410182dc5b1a"
+      },
+      "과거, 3F 복도": {
+        "pl": "Korytarz, 3. piętro: przeszłość",
+        "kr_sha256": "dcf218fe30780f91b4aadbee269738a8eaf22557abf77f4ad5ef00846e686e69",
+        "en_sha256": "7718a27c50d126326be27b475a9c6dc245ac29a00c3b7c712e41011f486beef2"
+      },
+      "과거, 7F 밝은 방": {
+        "pl": "Jasny pokój, 7. piętro: przeszłość",
+        "kr_sha256": "b899c6d540ad60c96d6f5d74a19329bde27cc4944c94f60d26bcdf8eeb168000",
+        "en_sha256": "c2008738ed657009a41bc7ff84593fcb7efec0f2c0e32136c1f85540ea9cedf7"
+      },
+      "과거, B1F 에스컬레이터 홀": {
+        "pl": "Hol schodów ruchomych, poziom -1: przeszłość",
+        "kr_sha256": "7e3a749773dd16b3166c6978326140cd148ff0ceec9b2d65b550a8f0b7edb612",
+        "en_sha256": "49a50f90ee3fb3d5ddd0b2cf656bbc2e1225515039131126b1eb64f8bdfcdda9"
+      },
+      "과거, B2F 타래둥지": {
+        "pl": "Gniazdo Kłębków, poziom -2: przeszłość",
+        "kr_sha256": "c389d34e1efad74dd0f6f7cf2c7159a58dc17ee7b1e99749db1273c3c69580a5",
+        "en_sha256": "ada90fd57a27d8ee6362948b5fcd36ff200236e4b9dd9f9cb75e1b3d7a01ac4a"
+      },
       "과거, K사 어딘가의 실험실": {
         "pl": "Laboratorium gdzieś w K Corp.: przeszłość",
         "kr_sha256": "e8c8af3a1dc6adcacc548a0dd5b238831a1f38f5cf9e682acc899a1bf5d7b0f5",
         "en_sha256": "86ed3052cc00647f7f5fb6ed67553410367d5db6de9a9e9f3d6dd461a940b146"
       },
+      "과거, LCE 연구팀 실험동": {
+        "pl": "Pawilon laboratoryjny zespołu badawczego LCE: przeszłość",
+        "kr_sha256": "afc40a1b6b1068b8c54c60168d38a535184863d6b8a36d3fb19dfbf822a90855",
+        "en_sha256": "30297a33683130c3a88c510b708cb6a751993f0bb2d64fd9aa2743309978c530"
+      },
+      "과거, N사 법정": {
+        "pl": "Sąd N Corp.: przeszłość",
+        "kr_sha256": "42f5173e3c4dd32a4304ceb8f6fefc6903bc5d549731ee70b865c1dec23f5308",
+        "en_sha256": "49f77c6f55436b01e3c8b2a62382985ee192da3a1f07bc0ddf8e42b0fb0c2fea"
+      },
       "과거, P사 워프 열차 승강장": {
         "pl": "Peron pociągów Warp P Corp.: przeszłość",
         "kr_sha256": "16709aaf5e853721a8e0d6ab47128d2468597a54c430e0803e49bea910a451b2",
         "en_sha256": "743b2ee7ee454370b2a49fbdd93272632be8c16f145afc3730c4f1473819f929"
+      },
+      "과거, S사 뒷골목": {
+        "pl": "Zaułki S Corp.: przeszłość",
+        "kr_sha256": "092ea04bea219df7ce856c7357621c9a6b095df31f71ec9df40fd3f177308695",
+        "en_sha256": "32491847eef1801d2df1b3660e40104611bcece317e1d9ab9dde68f38ba861a0"
+      },
+      "과거, S사 옥": {
+        "pl": "Więzienie S Corp.: przeszłość",
+        "kr_sha256": "d7adb2a24ad7b19a15798bf1b3815d8e0c95ecc59f6dc14d988b3418737d0ac3",
+        "en_sha256": "afa785688562fd4b374fe4a93f9fe34dfb345d68dd5f59d31e490040f0d71146"
+      },
+      "과거, S사 우의정의 가택": {
+        "pl": "Rezydencja Prawego Kanclerza, S Corp.: przeszłość",
+        "kr_sha256": "b58cd9bba3e9811528bc67063cb5a8117840c9023d9ef970538bd51f0d8cfd35",
+        "en_sha256": "ee61819ebda6e6722ca3f5eb8f9318c1bf68eb376c325dd78806fe573f87ae65"
       },
       "과거, T사 골목 어딘가": {
         "pl": "Gdzieś w uliczkach T Corp.: przeszłość",
@@ -1179,6 +1647,11 @@
         "pl": "Gdzieś w Domu Pająków: przeszłość",
         "kr_sha256": "d2b7a853a3da751b7b726270ebe7c77f02eae69cf69ad7c56a94ed2d8742ee4d",
         "en_sha256": "515ca16bb2ef657086a45d26acc146537e44b7b300b302477231a8e8f5a4c6c8"
+      },
+      "과거, 검지 아비의 복도": {
+        "pl": "Korytarz Ojca Wskaziciela: przeszłość",
+        "kr_sha256": "333805a85ae3656e59104e6d23cb324c7394749da54321778b9aa9a9ccc36d3a",
+        "en_sha256": "a8d0266ce11fa1e8b4e6f4c489a6a0c826564cb1d18000f8e90cd4208fea3968"
       },
       "과거, 검지의 복도": {
         "pl": "Korytarz Wskaziciela: przeszłość",
@@ -1265,6 +1738,11 @@
         "kr_sha256": "f7e6e39804c3093831cac26b2477c870eb52bcb5d7e2a57d58761459df0a302f",
         "en_sha256": "b0786fca37bf87509a841f6b7e2827deee75a91e7162ef449cd15c21048ef2a0"
       },
+      "과거, 뤼엔의 지하실": {
+        "pl": "Piwnica Riena: przeszłość",
+        "kr_sha256": "4fe0de1a943047b216e149d4a2e2c6ffcf84082996b20e9efa4b06679c241af8",
+        "en_sha256": "5f1ec67e8f9ace68b3ad897abd61ede40a1050e8cafa48aed7028cc634d5f746"
+      },
       "과거, 마사스호 통제실": {
         "pl": "Sterownia statku Masas: przeszłość",
         "kr_sha256": "8818b60987ed22273f0420de4d3f111b83d42c65bb857f16945655f73a99becf",
@@ -1280,6 +1758,11 @@
         "kr_sha256": "761c25770edafea628cee9d2ab332e3d2f0c28d228aab185b844ebb2e975b43f",
         "en_sha256": "773f4bcb5ee615a61f1944e8b4dec7f33b54708fffcc4df5d5cf097f20b09f45"
       },
+      "과거, 버터 거리": {
+        "pl": "Ulica Maślana: przeszłość",
+        "kr_sha256": "8bc6cde2c875deca5ececad1246157efdec118d7fba066d90f2a7c5784b399ca",
+        "en_sha256": "0cb186754c08ed2256d679c0e244d80ba23329eaee002279fb6eec18eb293e92"
+      },
       "과거, 소지의 복도": {
         "pl": "Korytarz Małego Palca: przeszłość",
         "kr_sha256": "b56cf7a8554edf4c33c22aae3e971bee85605e783ceac7e88af9443ec7812c65",
@@ -1290,6 +1773,11 @@
         "kr_sha256": "074c526eaeee4d537298aa60f29e2722187d03082d9ef40ec54251e733c75422",
         "en_sha256": "9aa1ecb39ef1b2faaf11e197799765ff44b9bbfbb37ee49a6c67878f95559d32"
       },
+      "과거, 약지 아비의 복도": {
+        "pl": "Korytarz Ojca Serdecznego Palca: przeszłość",
+        "kr_sha256": "3a811fa9c986f2e0541c04c237c04050dc6afbe95fc7afe72921555bb201d534",
+        "en_sha256": "64ac63a38ee9a2e666d87dcfb742fe64597645ce6d151188ec78abc2ef88b781"
+      },
       "과거, 약지의 복도": {
         "pl": "Korytarz Serdecznego Palca: przeszłość",
         "kr_sha256": "7faba01258c9a32a17ee52561c7a7c2577711a98b3ef2a7822ec87c539715364",
@@ -1299,6 +1787,11 @@
         "pl": "Wioska Owczych Pastwisk: przeszłość",
         "kr_sha256": "e66497e53f2eabd6875cc395b16b093b4375720e1211f2c73acfa98bc10bf02b",
         "en_sha256": "f0fa63d1acd726ce1d30505762500b1f3a2c7a5b11675200ecd579bab3f8add8"
+      },
+      "과거, 어느 거실": {
+        "pl": "Pewien salon: przeszłość",
+        "kr_sha256": "020fbbd0958d3e6f80faf3ed15485bfed811a5b1f16b6be75e46b356981d0f46",
+        "en_sha256": "0dd95c8dae944377759b632b6b96fe11962ce8e9fba3c7f5c34ba8f5ee23c001"
       },
       "과거, 어느 날의 대관원": {
         "pl": "Daguanyuan pewnego dnia: przeszłość",
@@ -1320,6 +1813,16 @@
         "kr_sha256": "5032f5950b6e73be90317b9f41566a35ac6b5fa5ed96dae332d2a5f4229b53ed",
         "en_sha256": "fcb1736a0764a2dbff8d4127fc87c371b63364af11a17ce1a208f8d5d4668d0c"
       },
+      "과거, 어딘가의 사무실": {
+        "pl": "Pewne biuro: przeszłość",
+        "kr_sha256": "9d9e333e25c8afa7b7d0d18ffe81ecd26691aa6ec91d479c26c6200ae99c3ea1",
+        "en_sha256": "a2001498dc862c7041081aa0496e27da1f99b17781240486e7dd566536bbed2d"
+      },
+      "과거, 엄지 아비의 복도": {
+        "pl": "Korytarz Ojca Kciuka: przeszłość",
+        "kr_sha256": "b1aeef834564800a55596a85b4d81fd2768baa032ca76b0a9c0cc910394b50c3",
+        "en_sha256": "086d86e0d95f8e27a8b3f281ccbd945b5a98a58c7479549ca570f4ab0e9414be"
+      },
       "과거, 엄지의 복도": {
         "pl": "Korytarz Kciuka: przeszłość",
         "kr_sha256": "cb3a011fc0f6e9312e8fc3a5d2a88de4d0234a07066234a06a1006c7cf39a331",
@@ -1340,6 +1843,11 @@
         "kr_sha256": "a381c15c45d559d201a3da0def14f80c81b977fbe76774aa6ce53165ca77720c",
         "en_sha256": "717c04a28acdebcb5ef303064efbe9ad5f8f162306662bcad8490db949ce1e0a"
       },
+      "과거, 자아심도 - 라만차의 눈": {
+        "pl": "Głębia Jaźni - Oko La Manchy: przeszłość",
+        "kr_sha256": "af4a651f9b547e9e62b7244d75842f6150db2bf1fc6997f8813284ab4628c1b0",
+        "en_sha256": "ea8fb0da2de8aed125f65e6ec99bd5260e4961472cf4f9541d2933af59f23d82"
+      },
       "과거, 잿더미 속 어딘가": {
         "pl": "Gdzieś pod zgliszczami: przeszłość",
         "kr_sha256": "2fd7c195949b85ec7233adff8d62fe46e45fb81da912e5d432319a8ce8ecb890",
@@ -1350,6 +1858,11 @@
         "kr_sha256": "36479a2a165aeb3ef9d7185be21126f38b9400ca74a9451d317f5b8c1fa0ab08",
         "en_sha256": "4ff14e4ff19ce55d8b817d47f0c55d67a032b99eb0a660957193897e405a8a21"
       },
+      "과거, 중지 아비의 복도": {
+        "pl": "Korytarz Ojca Środkowego Palca: przeszłość",
+        "kr_sha256": "fc8d5c056cc30da4b816bd1fd9efd620d23e8cc9a1e63cbd65a7bb159bdd8499",
+        "en_sha256": "da3c1a89dbb42adfd962654b27f26b6c976cb393b7d9aa8dededb4527e3bfd00"
+      },
       "과거, 철함사 내부": {
         "pl": "Świątynia Tiekan - wnętrze: przeszłość",
         "kr_sha256": "5815ad0419cf287fcfc2412e57bfe007f55133e5574c5987de22550b88723091",
@@ -1359,6 +1872,11 @@
         "pl": "Świątynia Tiekan - wejście: przeszłość",
         "kr_sha256": "414f50ab2adb4182b375cdbdf1e9e17616971d8f8088aa2b5be7f522e27eaaa7",
         "en_sha256": "d8930a2385d2501173bfcf620eb5d828a0515351ce6515a1c3687e6f0f2c3290"
+      },
+      "과거, 칼프 마을 광장": {
+        "pl": "Calw - rynek: przeszłość",
+        "kr_sha256": "039314252563fa32eb3bee942804f9b8c1ecff6595486eb2a4ced0d34ec4e162",
+        "en_sha256": "35328416031614674005f41a3c12b3a14e5d9722f48fe7db6425a26774ef410e"
       },
       "과거, 파로 무에르토": {
         "pl": "Faro Muerto: przeszłość",
@@ -1525,6 +2043,11 @@
         "kr_sha256": "8a1721329684b9dec682a3684ee3f81cb701fc69debcd23026b7c6acd1f99f10",
         "en_sha256": "bba1ad5474246baf540df65137fe2e5577d631f9c09d9d86854cca0ac034dc17"
       },
+      "대왕가오리 항구선": {
+        "pl": "Port Manty",
+        "kr_sha256": "c53e0e640ad7c6b87fe5410a5f7b6d273a5d31baa7bb17bc3c24c925caf0257c",
+        "en_sha256": "f8468e2fdd3aa56cc64dcfe2937b103d42273e67015612d5b0b27407ab48797b"
+      },
       "대호수": {
         "pl": "Wielkie Jezioro",
         "kr_sha256": "77c59a42d00d51edd47b740334e2d99fd33d208467195173050d329a13be2a85",
@@ -1539,6 +2062,11 @@
         "pl": "Biblioteka - przestrzeń wewnątrz księgi",
         "kr_sha256": "75d7c410f71fe133f777c2361d12783945bd8e3c109c65c39068e37694b6c706",
         "en_sha256": "f86cc1d25d307631529c667bb04c451efa00039aa0fe82f1f5c9c1c0fac67aac"
+      },
+      "도서관, 역사의 층": {
+        "pl": "Biblioteka, Piętro Historii",
+        "kr_sha256": "ee77a86c332263ca84afd0a0961184d1dfdba98ba190f93df2fd1d10531bf571",
+        "en_sha256": "3bc8769c3ecd5339f85a6195ae91121c7ef13b7eb65815266ee4e7fba1faa20b"
       },
       "도시 어딘가": {
         "pl": "Gdzieś w Mieście",
@@ -1605,6 +2133,16 @@
         "kr_sha256": "ce435d17cd4f8c655ee812ad8b5b5dfd01d1aae9c2100cee85639f9ad86f0dd1",
         "en_sha256": "8df05ea43d401c421ff79d8ec2f300db0e4a2f576d52642b3b4040c2caed2007"
       },
+      "로보토미 본사 복지팀 로비": {
+        "pl": "Siedziba L Corp. - hol Zespołu Socjalnego",
+        "kr_sha256": "9c534b6a74ea420abfd856c5ee453b979836fbbe053c8e8c8aeddebf7e5c73f0",
+        "en_sha256": "330087e7cb0f400c7f0ca6d910e7d2861ecd46c9d81c32eb33bfbb4976cb47e5"
+      },
+      "로보토미 본사 복지팀 복도": {
+        "pl": "Siedziba L Corp. - korytarz Zespołu Socjalnego",
+        "kr_sha256": "b9e3cf35cb513cc58017207a0d1be20212957fba6669fcbf7f77af360a694653",
+        "en_sha256": "cf1c919af621fb43e0515b6109f71d95853cf6d5abff2af32c5f2ddc1211fd8e"
+      },
       "로보토미 본사 어딘가의 복도": {
         "pl": "Siedziba L Corp. - jakiś korytarz",
         "kr_sha256": "7ac9381ba0c6acb581acf3717c9e977c85339cd722cd13616efd223853136d1e",
@@ -1630,6 +2168,11 @@
         "kr_sha256": "ed22c93fe8fe33fcbf53df43baebd953ae12519021028cb24cd6ff42340156e6",
         "en_sha256": "1bae559427e60d042052562cfaeb3b3443df20eb74ac6713295ddafb93fe798d"
       },
+      "로보토미 본사, 어딘가의 복도": {
+        "pl": "Siedziba L Corp., jakiś korytarz",
+        "kr_sha256": "24492bd399db767e1a299327f6dd772f48d9ac164bfb54dd643868084341b5f5",
+        "en_sha256": "6b95fa7968476873c38a39475c5629cfd79b0bb2158c3ba23f3389e93a6178e0"
+      },
       "로보토미 본사?": {
         "pl": "Siedziba L Corp.?",
         "kr_sha256": "46737ce37b8cdce4c0e91492024bf9593fdb12abe88dd295e3eb8066d896c738",
@@ -1649,6 +2192,21 @@
         "pl": "Filia L Corp.?",
         "kr_sha256": "4643b16adb0ef4acc88e6deb6969de8522439f29a9ba3098880029a9c866bd85",
         "en_sha256": "1a961cd905d9bed13e2fc7a9c5383598c40c77d77d494ff47a56a31ba4def6bc"
+      },
+      "뤼엔의 거처": {
+        "pl": "Dom Riena",
+        "kr_sha256": "611d54d27c86a7fb7ade342853ca8022490077688526c0b697802937182afbca",
+        "en_sha256": "0a99dd5c5a822584c0dc1edbebd761df2b59327307f897b3992f4107bf37b2ef"
+      },
+      "뤼엔의 지하실": {
+        "pl": "Piwnica Riena",
+        "kr_sha256": "8efcba8bc3eddbb44fe46fe3e9f388b3ce7dd8ae4ec1d18a581c1bc6af252645",
+        "en_sha256": "219216314f03de720aa05dbf46899142cf0910563c7ed6b2af8d3208c4380c5c"
+      },
+      "림버스 유치원?": {
+        "pl": "Przedszkole Limbus?",
+        "kr_sha256": "3a5da3bf527a7236331f48e10709aa4836584a8d8b9f223f308a200cde2a7533",
+        "en_sha256": "5973f53c2d133d2870e3b3a187d5ef79d917c621f6de7258062751a8e309a1fb"
       },
       "림버스 컴퍼니 포탈 관제실": {
         "pl": "Sterownia portali Limbus Company",
@@ -1705,6 +2263,11 @@
         "kr_sha256": "a3064f2606c0d998f9aef2cb12b6518b9481c365a1ac5b60a98ff284bff19685",
         "en_sha256": "a8d5f19555ad0bd2be4274f16f1301b15dc2ee845ddcdade3130106a8e3077bb"
       },
+      "메피스토펠레스 내부?": {
+        "pl": "Wnętrze Mephistophelesa?",
+        "kr_sha256": "2275c027471b1e1f0ca4965d3e0bbdec8657deaf76d08dceddf3bbbea099b3a8",
+        "en_sha256": "cc0c63ea8531c2cb813ea7410fcca7a49efd09f156c6d11897a3f23cae3a3fa4"
+      },
       "메피스토펠레스 보트": {
         "pl": "Szalupa Mephistophelesa",
         "kr_sha256": "40866bc1b3f121d2c69f293dbb8da7a741b6cc4ce114f6b5bbaadaea69cd6952",
@@ -1744,6 +2307,11 @@
         "pl": "Tylne drzwi autobusu",
         "kr_sha256": "2b603748dca02245a92775b2fae548de470d2892ed26ac2f07bd7c59c126f064",
         "en_sha256": "df9f60a992ebdaca755a916643b98e0b3bf43caeeaa05078697948abdfdfdde8"
+      },
+      "버스의 복도": {
+        "pl": "Korytarz autobusu",
+        "kr_sha256": "fdc5896d8e5995feead1a72ad67c6ccadd82b3db784131265799851fcd378925",
+        "en_sha256": "e7706cc3e520b9790d0cb96150613db8abdc1d21974417069e3085ce3d984c3d"
       },
       "보살 치킨": {
         "pl": "Bodhisattwa Chicken",
@@ -1830,6 +2398,21 @@
         "kr_sha256": "ca7ac135d0145c04dd1f3aea5efea50913f11fb2c67f476f11afb97c59b6a86b",
         "en_sha256": "b4394bf00bcbd6b6e180d68f4be35973be71551cf4b5663abe1945a572aec1dd"
       },
+      "시지프 시네마": {
+        "pl": "Cinéma Sisyphe",
+        "kr_sha256": "a080c1d5f8df045badae858d291230178f4682532aff68e31266ac9d26f0fad9",
+        "en_sha256": "67a7d7df02ab03bcd9a9c8c41b4d63ad5c8d57299d569852e4c4f9d081322973"
+      },
+      "시지프스 백화점 1층": {
+        "pl": "Dom Towarowy Sisyphe, 1. piętro",
+        "kr_sha256": "6a521b934e1919f14e7fc14d17d609ae4e7135260a176f22f2f1c06d488e53c5",
+        "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "시지프탑, 거인의 방": {
+        "pl": "Wieża Sisyphe, pokój Olbrzyma",
+        "kr_sha256": "7cc395407f4315c930023afca49a87321e1be33481e7bd328a3b730e3db2b887",
+        "en_sha256": "19c491ce237b0cf004cd95b017d4b3161b38482dcbab6ce6c86c1f4beb318e11"
+      },
       "심사장 1층 실험실 폐허": {
         "pl": "Arena próby - parter, ruiny laboratorium",
         "kr_sha256": "6f3d01432c20150f249f363be54706c90c7dfb901824437d0c45cf0891a7fa4a",
@@ -1900,6 +2483,11 @@
         "kr_sha256": "4c0df0c3b5a2485991e22c9add323760d1abea4d22d67fb3c2b2fb1c13d96e2a",
         "en_sha256": "a7a140dd719994654f4f162a06572312467d61a988059dde372072481656d3b9"
       },
+      "약지 산하 예술 학원": {
+        "pl": "Akademia sztuki podległa Serdecznemu Palcowi",
+        "kr_sha256": "e55b7140abe44ff42013bc9364a6b3c24601fe7c4f26c115063ee4b29a2c5874",
+        "en_sha256": "8ec4fdd0a14ea87d540ef1d57bed6964239adeaa28637182537e1e3f35b491fc"
+      },
       "약지의 복도": {
         "pl": "Korytarz Serdecznego Palca",
         "kr_sha256": "3683c22ddd1949f5ef87502c9c44a2b1b0ffd86474da2cb4a36f60251a01eaa6",
@@ -1930,6 +2518,11 @@
         "kr_sha256": "b1d73b3f153fedce799b5946eac58c1271a601963e4a2e7408245a5fb787e613",
         "en_sha256": "5878acd12692564c09b83b23acd411846eef490b4191e99ff16fa0bfcb5b84c9"
       },
+      "어느 뒷골목": {
+        "pl": "Gdzieś w Zaułkach",
+        "kr_sha256": "416fcf5f7dd242357171374e52128acf8f7e593662300378037cc0991ae0e55d",
+        "en_sha256": "b801d7c09c62446ec63d8c4b9e9b03b2a7df5fa980d991ea4451c01feafe22ed"
+      },
       "어느 미래의 워더링하이츠": {
         "pl": "Wuthering Heights w pewnej przyszłości",
         "kr_sha256": "b716171d853662984124a36fbe69759b2b909b4c972c4d0005a709dad6d4c06a",
@@ -1955,10 +2548,30 @@
         "kr_sha256": "66c55c3ddc7e0407fe778aa5cd51d29aac25ae63382ee5a92fc5955473737594",
         "en_sha256": "53dc2e11154392663826be71519b6251a4ce0df30be6e1e0b318bf95ea1d0b13"
       },
+      "어딘가의 공원": {
+        "pl": "Gdzieś w parku",
+        "kr_sha256": "885aa25803c850c0fcaa3ccaa08804d0e9153d0742c53f99c722992d6bdd870a",
+        "en_sha256": "56315a5ece7192629b56d5d4cc2d2fe1bce89a8031aa25cbb72f76cbf03a4870"
+      },
       "어딘가의 복도": {
         "pl": "Gdzieś na korytarzu",
         "kr_sha256": "85dc92c0da8a0f97362df769fee86a7023aaf9debac99ae3824442d6617f267a",
         "en_sha256": "5c79c454cd2596308d1c97202e32fa8a9f811ad262f4bdecc55e853f94ee52d4"
+      },
+      "어딘가의 사무실": {
+        "pl": "Gdzieś w biurze",
+        "kr_sha256": "25964b5bcc775cacf7ebc3809acda443e9b4173a1dab06337131cb44b83a613e",
+        "en_sha256": "9f8fe0d342ed17e88c663620577629ec4c107c0deb169d9e41ebcf525483caee"
+      },
+      "어딘가의 야수파 갤러리": {
+        "pl": "Gdzieś w galerii fowizmu",
+        "kr_sha256": "b404955a0515ca4ce6f938136e32b400987f088b0ad7eefa08da44d3c3b61836",
+        "en_sha256": "c816d234ae4b76320df4f34109c8f5e7092813a1fb7f5dd0d154794f4a6777fc"
+      },
+      "어딘가의 지하실": {
+        "pl": "Gdzieś w piwnicy",
+        "kr_sha256": "1bfcdd563f9ba3d01c1934f3cd7bcbd78f350785788613193a3df7306dd428dd",
+        "en_sha256": "b09d7591d270b0fb930f5fbb240a4656dda2fd702a08c72781b9e47ff581cae2"
       },
       "어딘가의 해안가": {
         "pl": "Gdzieś na wybrzeżu",
@@ -2189,6 +2802,11 @@
         "pl": "Przed tajną kryjówką Jurodiwych",
         "kr_sha256": "ebbbda1c1f9b0457f5004e23442d2ea253bb21b70ae5b6ff552cc4cd72dfafc1",
         "en_sha256": "340bcd115ee17d265b96e5b78a293fa5d0a057ba5eaf60cf20239622fda060e2"
+      },
+      "유치원 조리실?": {
+        "pl": "Kuchnia przedszkola?",
+        "kr_sha256": "e27caa615b09874315be500ef693b3a8017daa30c735dad7902fbf2c469eef9b",
+        "en_sha256": "651053480f4acf1d6611b7b0007a1d1ecc1b75bfe8d1fe50a53e7ef38ddb8691"
       },
       "은봉이네 호프집": {
         "pl": "Bar u Eunbong",
@@ -2560,6 +3178,16 @@
         "kr_sha256": "b545b49a239bb51a873b2c63d5b171881b178d0055f479a8a5ac6962bbcb6a73",
         "en_sha256": "04af34a362118159f367dd17ef8cb52550aa7ff1bd408974360a8f357bba1edf"
       },
+      "화장실": {
+        "pl": "Toaleta",
+        "kr_sha256": "477b8e1cccfde276bae7cef2c0d1a75b0592c0fb159e2039fff196fdff08fc0a",
+        "en_sha256": "83868b47a7f277110f64a14eaaae2b927093f41db8e36fa6cebf291c00b7f0ca"
+      },
+      "화장실?": {
+        "pl": "Toaleta?",
+        "kr_sha256": "81061418ec53ae152b737251fa643d8eb8378867a96fab89dfaccd41eabee038",
+        "en_sha256": "fbcfeb6570df81bb14db92ecab71c326a54bde1aa8dc30cf37b17fb92237ee62"
+      },
       "황폐한 공씨 가문 건물": {
         "pl": "Zrujnowana siedziba rodu Kong",
         "kr_sha256": "a8dd0cda8c84fb352706e7b8516a8c219f0f2c3265d8b241260915c5eafc4a6c",
@@ -2620,8 +3248,7 @@
       "@!($&$2w!": {
         "pl": "@!($&$2w!",
         "kr_sha256": "1b659f856f9c69b191582833f57c8e69095c2fa8932e8b205488fce2d62dbb6b",
-        "en_sha256": "1b659f856f9c69b191582833f57c8e69095c2fa8932e8b205488fce2d62dbb6b",
-        "origin": "ai"
+        "en_sha256": "1b659f856f9c69b191582833f57c8e69095c2fa8932e8b205488fce2d62dbb6b"
       },
       "Heathcliff (tylko EN)": {
         "pl": "Heathcliff",
@@ -2652,6 +3279,11 @@
         "pl": "Mon3tr",
         "kr_sha256": "6d72ffb4cb5e105b2b153e86c0ae44753dcb7a0877e73a1216926ef4883a0bfe",
         "en_sha256": "6d72ffb4cb5e105b2b153e86c0ae44753dcb7a0877e73a1216926ef4883a0bfe"
+      },
+      "N사 직원": {
+        "pl": "Pracownik N Corp.",
+        "kr_sha256": "2bc16c94bd611160f9ca70684c007c1e91c9b338519a0969e917b6cf7279c242",
+        "en_sha256": "d401bd05955ab88317f75cceb92880f541ddf0caaff2319046510f0e3c48a807"
       },
       "P사 직원": {
         "pl": "Pracownik P Corp.",
@@ -2730,6 +3362,11 @@
         "kr_sha256": "c2988046355a398446af6e9112c84a5844763d36046846292e68579f480cb9bc",
         "en_sha256": "040383a302efe3b92550dc76be998905a5afb3f73dd7b2d597250f94606787f8"
       },
+      "강사": {
+        "pl": "Wykładowca",
+        "kr_sha256": "04f666cc861cf85d2e8fe10fff2f36aa1e4c0e4c5d0844914feed961aaa98d49",
+        "en_sha256": "fca9b5c386b9fd8fe61ec07498c7c0e0a1564fe28c5329a561e9c9a79e66abec"
+      },
       "거미집의 타겟": {
         "pl": "Cel Domu Pająków",
         "kr_sha256": "9cbe7021f7ef839afeee88fa2eb97e22250db321f46e28abbe082c5a8227f038",
@@ -2791,10 +3428,9 @@
         "en_sha256": "5e96c4198ec751e140a356ed7cc0a7a2786bf3c617810bd61a3561c71c58c85e"
       },
       "격려하는 해결사": {
-        "pl": "Dodający otuchy fikser",
+        "pl": "Fikser dodający otuchy",
         "kr_sha256": "cfa9ec50f060225c73c112f7ceb701c37f1e7a6cbb0357d93713700b99fdaa91",
-        "en_sha256": "08a96f359f261afb7377866f4586f7825cc2a5a4714893a39087aa80d18180f3",
-        "origin": "ai"
+        "en_sha256": "08a96f359f261afb7377866f4586f7825cc2a5a4714893a39087aa80d18180f3"
       },
       "결연한 조직원": {
         "pl": "Zdeterminowany zbir",
@@ -2857,10 +3493,9 @@
         "en_sha256": "9ed06f077fce83cd7ab3909aca1ff15a29b64ac5c06fceb1df54b04f6f17ad34"
       },
       "고용된 해결사": {
-        "pl": "Wynajęty fikser",
+        "pl": "Wynajęty Fikser",
         "kr_sha256": "709601b5c74c0ef7badd596427a024f91c26c34136d3825dda6a8a199bca313a",
-        "en_sha256": "918f9f25e6e70dcf7eb3724fd4782e208ccccc8d63c61e08407779f27ca95475",
-        "origin": "ai"
+        "en_sha256": "918f9f25e6e70dcf7eb3724fd4782e208ccccc8d63c61e08407779f27ca95475"
       },
       "고통스러워 하는 침범자": {
         "pl": "Cierpiący intruz",
@@ -3023,10 +3658,9 @@
         "en_sha256": "f8d2a1ed336c8f81f7ccd691f266d0c8c0d52dc599dc7af0efe547e13daf4ae4"
       },
       "긴장한 동료": {
-        "pl": "Spięty kolega",
+        "pl": "Spięty towarzysz",
         "kr_sha256": "b868689217e35b0bbdc55ecb350f37929dbd9951b74ec42f2f10a528be3dfdf3",
-        "en_sha256": "d315cf1f8fa4b17032c5afb49f9352acefbb92bab28d87adb67616a5db8ce62c",
-        "origin": "ai"
+        "en_sha256": "d315cf1f8fa4b17032c5afb49f9352acefbb92bab28d87adb67616a5db8ce62c"
       },
       "긴장한 조직원": {
         "pl": "Spięty pirat",
@@ -3044,10 +3678,14 @@
         "en_sha256": "02eb332db7ad451ada0a8a2648868d9ba06364df5e9712cfac7f6b421b25de92"
       },
       "까다로운 스튜던트": {
-        "pl": "Wybredny student",
+        "pl": "Wybredny Student",
         "kr_sha256": "d7a7903c931a3b747441ad0c0d2df1fc12ea10fc7264b57b4a7aabe134970a4d",
-        "en_sha256": "07e0b6c61a2f288b76846f07a84aedd67701667d3804553984efd2aa4be73472",
-        "origin": "ai"
+        "en_sha256": "07e0b6c61a2f288b76846f07a84aedd67701667d3804553984efd2aa4be73472"
+      },
+      "까다로운 어린이": {
+        "pl": "Marudne dziecko",
+        "kr_sha256": "ca110fe1a4d14364ca7627d21fa1a88e3951185bf23f95bae5eea6777b675996",
+        "en_sha256": "b574ae3fab58c8a7523ae3a92e54e26d9f69a044423f36eed39974e951b1f1b2"
       },
       "까미유?": {
         "pl": "Camille?",
@@ -3077,8 +3715,7 @@
       "낙천적인 동료": {
         "pl": "Beztroski kolega",
         "kr_sha256": "a9e1482fac8269446f0f6defff9074b3e429aebee45c631333f770485efaaad7",
-        "en_sha256": "ad857759e383768347d1a5ffa87bc935ca595ef1e288c134f5119e5d3e5d4b8e",
-        "origin": "ai"
+        "en_sha256": "ad857759e383768347d1a5ffa87bc935ca595ef1e288c134f5119e5d3e5d4b8e"
       },
       "난폭한 조직원": {
         "pl": "Brutalny zbir",
@@ -3186,10 +3823,9 @@
         "en_sha256": "b8aa0123568a1800d9e9530c1b17425f16782c15651c544062941c415fc0b52a"
       },
       "늙은 여인": {
-        "pl": "Stara kobieta",
+        "pl": "Staruszka",
         "kr_sha256": "8b01385b7981651c1438d42a7c1d1cda1be00eddb1bd7e033e89f3a7f7b55c57",
-        "en_sha256": "f945500928a3d8e8d92431a772b631f04573d0b72031f90816ea6abd6ba6165e",
-        "origin": "ai"
+        "en_sha256": "f945500928a3d8e8d92431a772b631f04573d0b72031f90816ea6abd6ba6165e"
       },
       "늙은 집사": {
         "pl": "Stary kamerdyner",
@@ -3297,6 +3933,11 @@
         "kr_sha256": "1ac55ea49d00c62de6a6c80690500b590386fb3bbb0e25ea395311a8148db9ba",
         "en_sha256": "47a58471092b5982314abeae6a68e712f3971137608d45647cce3141d1a4912a"
       },
+      "독백": {
+        "pl": "Monolog",
+        "kr_sha256": "5427f503f99a38d618f241b2a37620fff77cdc8636fe54cbafaa66d8ae17d938",
+        "en_sha256": "0cc6a5e2d2492b58a27086cfb224c61b421e81c4aa1f4ec5babd0ad91adf7d45"
+      },
       "돈키호테": {
         "pl": "Don Quixote",
         "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
@@ -3325,14 +3966,12 @@
       "동료": {
         "pl": "Kolega",
         "kr_sha256": "60cd6085b9cc16cf20e2ca6ca5fee068697c3e896d2c3ff20a1ca3b52dec43e7",
-        "en_sha256": "ff1948db56e44c20259e1e8aec47f16a6fd0182101a0c55be9d470fcb2a7fc90",
-        "origin": "ai"
+        "en_sha256": "ff1948db56e44c20259e1e8aec47f16a6fd0182101a0c55be9d470fcb2a7fc90"
       },
       "동료 도슨트": {
-        "pl": "Kolega docent",
+        "pl": "Kolega Docent",
         "kr_sha256": "63d458e4994a04b4ae9b08c1e959ef5d825a7c1cc92126d06a980225680e2501",
-        "en_sha256": "a73d936da316c5bfaebc6e43d554c1214bd13b2824ff11447f0bbdf6d848860e",
-        "origin": "ai"
+        "en_sha256": "a73d936da316c5bfaebc6e43d554c1214bd13b2824ff11447f0bbdf6d848860e"
       },
       "동료 버틀러": {
         "pl": "Kolega Butler",
@@ -3387,8 +4026,7 @@
       "뒤부아": {
         "pl": "Dubois",
         "kr_sha256": "41782e509af605f841f84b5a1bcbc4cd99d2f93c3ad4c19be0df70c448e882ba",
-        "en_sha256": "53739d49d32ba7753e718bef10b98dd6bd5a80b4bb8f7ba46465142c10ad785e",
-        "origin": "ai"
+        "en_sha256": "53739d49d32ba7753e718bef10b98dd6bd5a80b4bb8f7ba46465142c10ad785e"
       },
       "뒤부아?": {
         "pl": "Dubois?",
@@ -3404,8 +4042,7 @@
       "듬직한 부장": {
         "pl": "Niezawodny dyrektor",
         "kr_sha256": "21177b582f3d10f18beb9e8e48f818c58b2b25a1abe2abae547376f247ec47bc",
-        "en_sha256": "8e1623738b2bc5cd5844a1c50753fd40f2bf23a0e3b55c200be8809880040a6c",
-        "origin": "ai"
+        "en_sha256": "8e1623738b2bc5cd5844a1c50753fd40f2bf23a0e3b55c200be8809880040a6c"
       },
       "떨고 있는 직원": {
         "pl": "Drżący pracownik",
@@ -3443,10 +4080,14 @@
         "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
       },
       "르루주 스토어 매니저": {
-        "pl": "Kierownik sklepu Le Rouge",
+        "pl": "Menedżer sklepu Le Rouge",
         "kr_sha256": "f9e8bcafd0b88db68403a86f3d1e3b795519549048bcf6a2e53e23c3817dbd18",
-        "en_sha256": "ff04d3166b6b633efaffcc758f0891d0f1bf8fc98124d98bea9e6312e17994bf",
-        "origin": "ai"
+        "en_sha256": "ff04d3166b6b633efaffcc758f0891d0f1bf8fc98124d98bea9e6312e17994bf"
+      },
+      "리나모비블": {
+        "pl": "L'Inamovible",
+        "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
+        "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49"
       },
       "리카르도": {
         "pl": "Ricardo",
@@ -3643,11 +4284,15 @@
         "kr_sha256": "5f5475839870c20ede7e4f48f6cb522ec76cb8e0a465616eb7fc0a556bec6c53",
         "en_sha256": "4a550aa3ba5e0dbc4675d0c44d90c5a1b0db6f6df7604f07c7f14d3f22e4843c"
       },
+      "법정 경위": {
+        "pl": "Woźny sądowy",
+        "kr_sha256": "21865fec1ee40c1330aba4b147fc4ea47132d0c8317cf08eba67b69cac8cddb3",
+        "en_sha256": "da6d11cc0cb23f7a67c883f10b6d50bf9f6d722068e4c0ca6152cc6874500396"
+      },
       "베라": {
         "pl": "Vera",
         "kr_sha256": "ccc5c4960bc659f490f7aedd417b1ecdd39e14bfa81288cfcfb865c7de245f7d",
-        "en_sha256": "e4ace1dfe147e67d82295838786749431bd7c608b13932a87847ddebf6e1ea9d",
-        "origin": "ai"
+        "en_sha256": "e4ace1dfe147e67d82295838786749431bd7c608b13932a87847ddebf6e1ea9d"
       },
       "베르길리우스": {
         "pl": "Vergilius",
@@ -3695,10 +4340,9 @@
         "en_sha256": "61503e137b0f950f524875f60eb348c8a71c634d64ff4e535d7613aa20c6aa40"
       },
       "부상입은 해결사": {
-        "pl": "Ranny fikser",
+        "pl": "Ranny Fikser",
         "kr_sha256": "bbc06169c3ae10c1696fa2213f3997eb93f293612934f717f26c2108aa8569c3",
-        "en_sha256": "8c7ca4637c9c52c26e7fb3f625d180bd8d9e484566517b6bcebfaa34ca3e0d6e",
-        "origin": "ai"
+        "en_sha256": "8c7ca4637c9c52c26e7fb3f625d180bd8d9e484566517b6bcebfaa34ca3e0d6e"
       },
       "부탁이 많은 직원": {
         "pl": "Wiecznie proszący pracownik",
@@ -3750,6 +4394,16 @@
         "kr_sha256": "ec2aad25128d9c31dbfd3c026fd9470a8b42edf5b52543ab87a7375fc43a0cbb",
         "en_sha256": "d31427beca42b9d75c777b67743262b60e830f97b15704e3d46bfe8b1aece08d"
       },
+      "불퉁한 어린이": {
+        "pl": "Naburmuszone dziecko",
+        "kr_sha256": "7d55bd20db3304ffde370373e7eb065db3ed5441da04cc9de82f6f0226d85cf1",
+        "en_sha256": "38146766e4038fdd87066ed41a2e9422a0e6cb2341fb107ddc6c27ea95ba1634"
+      },
+      "브누아": {
+        "pl": "Benoît",
+        "kr_sha256": "891c2ad6c00509324dcd691b6c31ae3c250a258fdeed7e8c3e1de31e2c363025",
+        "en_sha256": "df853a7dee4e86c868f7547d73164d2afce45c2ef48e689890e3d9179e7c87b2"
+      },
       "비실한 조직원": {
         "pl": "Chuderlawy pirat",
         "kr_sha256": "eb5b6baa074f3987710942ebf400a3d8d11f1880eb8bb108ee2753ae8f241f27",
@@ -3774,6 +4428,11 @@
         "pl": "Czerwony Gnom",
         "kr_sha256": "f90faf711ffc8711549721e0aa8c866ecfd72493d49580cea7ae78af59037b4c",
         "en_sha256": "60be59104c1048d8f9916587157ac654625c56f01369cac5b09c00c46d0b99b4"
+      },
+      "뿌이?": {
+        "pl": "Pwie?",
+        "kr_sha256": "bf2aafc8baaf3e4535f3c1ba8bbf14bd0a8bb7d53cb5897970dfe9e05e788a12",
+        "en_sha256": "89700a5b05aaf3fc220a8d9932927bae0d07a395cf63fef09369d346c8bd67a6"
       },
       "사대정": {
         "pl": "Shi Dazhen",
@@ -3800,6 +4459,11 @@
         "pl": "Pojmany posiadacz protezy",
         "kr_sha256": "46924f804b1bedb118f9850f22b0b87c9f49ae12498cf99df47e575801ddd88f",
         "en_sha256": "089102888dac5bb83af40a5ded72efb151bd99f26e1725fed4fc3818023ca68b"
+      },
+      "사루": {
+        "pl": "Saru",
+        "kr_sha256": "c0f9b3e13ac26676d5193dd4a633a00f7c6c51f132725167c7cbe8f9be09146f",
+        "en_sha256": "8551675d531b54c6634580c4e869490c499c49656c14f845bb2bf3dac5e2d014"
       },
       "사병": {
         "pl": "Prywatny żołnierz",
@@ -3869,8 +4533,7 @@
       "새벽녘의 해결사": {
         "pl": "Fikser o brzasku",
         "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
-        "en_sha256": "a1fcb46629b3bf6c4c743bcf374ac289cb851253b546cf3671e55a82f0167d14",
-        "origin": "ai"
+        "en_sha256": "a1fcb46629b3bf6c4c743bcf374ac289cb851253b546cf3671e55a82f0167d14"
       },
       "생닭": {
         "pl": "Surowy kurczak",
@@ -3903,10 +4566,9 @@
         "en_sha256": "f26222d2ea3cfb5062f9f5348783371d85b1b3b6c227ec702edf641ce3af280d"
       },
       "세심한 스튜던트": {
-        "pl": "Drobiazgowy student",
+        "pl": "Skrupulatny Student",
         "kr_sha256": "6ee4cd40168be20f7f25fb3dc6b18b5420f57d9f75428a10fc5a429213deee9f",
-        "en_sha256": "0c127a0192ea1c04ee95579c8f6edbf79800a7c1b0330beadab75309b8321002",
-        "origin": "ai"
+        "en_sha256": "0c127a0192ea1c04ee95579c8f6edbf79800a7c1b0330beadab75309b8321002"
       },
       "소냐": {
         "pl": "Sonya",
@@ -3929,10 +4591,9 @@
         "en_sha256": "3a4bc3d5a4f21af2d3301c54ff07b154e48dcc3d1f459ccae01aab57ba8bf18b"
       },
       "소심한 전령": {
-        "pl": "Bojaźliwy posłaniec",
+        "pl": "Lękliwy posłaniec",
         "kr_sha256": "84a424ec7d7126b6d3b155b142cc425ce7c239f7dda400cb33eb2b87e54bf20b",
-        "en_sha256": "0e2e6547dff2a7007c56d185551a77c2cb287e7917cd2a79501dc16d9a38b9d9",
-        "origin": "ai"
+        "en_sha256": "0e2e6547dff2a7007c56d185551a77c2cb287e7917cd2a79501dc16d9a38b9d9"
       },
       "속닥거리는 관중": {
         "pl": "Szepczący widz",
@@ -4064,6 +4725,11 @@
         "kr_sha256": "ab4f5db71554a92008840fad202e0e6d5790b1d8eb796aed9e5e7021566c0701",
         "en_sha256": "051d64ae1cae2020fd6e8c362a3cd9e0506d98e0cc87fa77123f73fc4fc1bade"
       },
+      "심각해진 해결사": {
+        "pl": "Spoważniały Fikser",
+        "kr_sha256": "57f203b4b86e2aebacb73de6a18239c7a2778dd0bea0e022cee962187edea15d",
+        "en_sha256": "cb0da0509592621fb463edc41ef54ef3d22648811ac95ae194a02abad0f7fea2"
+      },
       "심문에 능한 N사 이단 심문관": {
         "pl": "Inkwizytor biegły w przesłuchaniach",
         "kr_sha256": "08e3a84a0c0e559584b068cd1acf152e910c72df2005fbdf6711414e1ceece6e",
@@ -4113,6 +4779,11 @@
         "pl": "Spiker",
         "kr_sha256": "9de89526fae7b1603dc3ebae72c53640b7d5d120895c1969a8eb85898998f476",
         "en_sha256": "8a96bce313dc60038c4ace533986d0ea6b13dec904661cd1af6fd435c811d3f0"
+      },
+      "아네트": {
+        "pl": "Annette",
+        "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
+        "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01"
       },
       "아라야": {
         "pl": "Araya",
@@ -4182,8 +4853,7 @@
       "앰버": {
         "pl": "Amber",
         "kr_sha256": "6661584c4a90a8cb0996f0120e539e858b7963ad90178ae7a1be6d61e50d5534",
-        "en_sha256": "a5cccbcead7dcd65375ec6ea6ec28e3cd59af94417bbbee3276764c5d60ae5e9",
-        "origin": "ai"
+        "en_sha256": "a5cccbcead7dcd65375ec6ea6ec28e3cd59af94417bbbee3276764c5d60ae5e9"
       },
       "앰플 도우미": {
         "pl": "Ampułkowy pomocnik",
@@ -4193,8 +4863,7 @@
       "앳된 주민": {
         "pl": "Młodziutki mieszkaniec",
         "kr_sha256": "3fbd633147c319f0c9dbf5bdfc56e356815c06d7bf41bcdf7ea11e073cdbc61d",
-        "en_sha256": "3a91065088cae968c9972d86adb72649ba97b26b5931f98de6476227008ff6bb",
-        "origin": "ai"
+        "en_sha256": "3a91065088cae968c9972d86adb72649ba97b26b5931f98de6476227008ff6bb"
       },
       "앵두": {
         "pl": "Aeng-du",
@@ -4261,6 +4930,11 @@
         "kr_sha256": "143c7f9e819bb5bb57abac272919e1610b674843f7b7da478106ffa1632814ca",
         "en_sha256": "8108d0d360ae169369370296d0f7ac4e63be1241a70c8d3fa3f313ad0400e092"
       },
+      "어머니": {
+        "pl": "Matka",
+        "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+        "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
+      },
       "어머님": {
         "pl": "Matka",
         "kr_sha256": "82b7122898a050234986d8ff8f5ef748552e451f6189bff6c046b660d56e68e3",
@@ -4317,10 +4991,9 @@
         "en_sha256": "918fcd73c354a24535c25b8bcdcc9bbaf752f6c93acd51ca80c69d62fce901db"
       },
       "연구원 팀장": {
-        "pl": "Kierownik zespołu badawczego",
+        "pl": "Szef zespołu badaczy",
         "kr_sha256": "375bb1044bad5985c0136599cf68ac9ad82987c8775635b67b01b3f300a9bfab",
-        "en_sha256": "0491730bc4143b7400495585c5103de7371d44c954f0e94fcdf0512d789c87f3",
-        "origin": "ai"
+        "en_sha256": "0491730bc4143b7400495585c5103de7371d44c954f0e94fcdf0512d789c87f3"
       },
       "연구원?": {
         "pl": "Badacz?",
@@ -4372,6 +5045,11 @@
         "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
         "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
       },
+      "오티스&에즈라": {
+        "pl": "Outis i Ezra",
+        "kr_sha256": "373b3c2207e7b8b9d772a288d23fdc792d23533c36bc28ddc8c21e46c07a7d6d",
+        "en_sha256": "abedea960f1ba1eecdc4fa8b81f1c11c50f5a86fd64995f59d37179155851ff5"
+      },
       "올가": {
         "pl": "Olga",
         "kr_sha256": "c00e13d15afded6d1641f1d70e974cc1077a094f1565aca3cc6f48dd5e9ac66d",
@@ -4413,10 +5091,9 @@
         "en_sha256": "bd9a37a5ecb22712c04f18980dd1b21eee889a440afb65cde390db16668128a5"
       },
       "우제트 대원": {
-        "pl": "Członek oddziału Udjat",
+        "pl": "Agent Udjat",
         "kr_sha256": "2e985b1866a1e8adfe997595a62d141143eeb6aa5650b1d798fc678afd0034de",
-        "en_sha256": "00b010a1ab5f7d7799ae6882c8488bdb608f77ce6cb79fec743f7231c7305e62",
-        "origin": "ai"
+        "en_sha256": "00b010a1ab5f7d7799ae6882c8488bdb608f77ce6cb79fec743f7231c7305e62"
       },
       "웅성거리는 해결사": {
         "pl": "Szemrzący Fikser",
@@ -4483,11 +5160,15 @@
         "kr_sha256": "61e70663487f2fd8547b9f8c915e50a015fe0e643f9a62658de05623ef552b07",
         "en_sha256": "db890d3c95c9eabc8a337884567778e1bfff15f8eaf0ebca6d39995bdba26b08"
       },
+      "의아해하는 해결사": {
+        "pl": "Zdziwiony Fikser",
+        "kr_sha256": "d89521a9ccd320257514f83f56805e5794426f837b0f1a1628d37b9509463693",
+        "en_sha256": "f5aaa7e61e6ae5dfe22e3cbdda2c16a7d0fe72983997839ec1972f7b0ce7dc32"
+      },
       "의자에 묶인 자": {
-        "pl": "Przywiązany do krzesła",
+        "pl": "Mężczyzna przywiązany do krzesła",
         "kr_sha256": "9c652c538f2101326f3eabcf000b44a7b4e50d7b0f95e13aefab40817f91b148",
-        "en_sha256": "6eeb24f3f804faf9164d62f719a748ffb79e13d9b0ea24914a6c2e1a9289ef6e",
-        "origin": "ai"
+        "en_sha256": "6eeb24f3f804faf9164d62f719a748ffb79e13d9b0ea24914a6c2e1a9289ef6e"
       },
       "의체 해결사": {
         "pl": "Fikser z protezami",
@@ -4502,6 +5183,11 @@
       "이단 심문관": {
         "pl": "Inkwizytor",
         "kr_sha256": "242cb40022ef943c947bc6c866154a6e964b8695052e23dd0078fc5311688d6c",
+        "en_sha256": "32fb6196ff8af0ed33a3d9a05197ba5e1c21ca86db5c1e145984646df3a6b429"
+      },
+      "이단심문관": {
+        "pl": "Inkwizytor",
+        "kr_sha256": "96294a2c96a80e99123e878ee0cca4e19421fb81a4342de74bb7ff739c54e00d",
         "en_sha256": "32fb6196ff8af0ed33a3d9a05197ba5e1c21ca86db5c1e145984646df3a6b429"
       },
       "이단심문관 1": {
@@ -4553,6 +5239,11 @@
         "pl": "Dziennikarka",
         "kr_sha256": "73b073a30308437658046ac9a35dad92b24979d62693e945087aea52103c7d73",
         "en_sha256": "67b21e748742f68dfd50494d3aabac94b9993b0563334c65fd4bce7bc7b81ac5"
+      },
+      "임경업": {
+        "pl": "Im Gyeong-eop",
+        "kr_sha256": "48027291b705f8a5a315f971c3d938e2bdef4a8f682e38e17ff053cf683ba0a6",
+        "en_sha256": "62fe49902bce5cb9bb228ac0c2527838c4e7685c6b782bc7fb2c659aae016ef2"
       },
       "입이 막힌 피쿼드타운 주민": {
         "pl": "Zakneblowany mieszkaniec Pequod Town",
@@ -4607,8 +5298,7 @@
       "재단사": {
         "pl": "Krawiec",
         "kr_sha256": "fd7f37da323efc708e9059da42a692e0e5d70dc27e9a17956b5688becdf6e92f",
-        "en_sha256": "7b50347c175f458fff6eaa15e1d467fdccdfbf6c1d0e01741d06728dcf3eb8b9",
-        "origin": "ai"
+        "en_sha256": "7b50347c175f458fff6eaa15e1d467fdccdfbf6c1d0e01741d06728dcf3eb8b9"
       },
       "재빠른 직원": {
         "pl": "Żwawy pracownik",
@@ -4628,8 +5318,7 @@
       "적대적인 고객": {
         "pl": "Wrogi klient",
         "kr_sha256": "9208f7a9038d7d9f79553083864eaf1206927acfed13fa26589d652669ae6bce",
-        "en_sha256": "2be22b0de5355150d9e948c0850946a9d8d6775f99392cc2689e5c0b1b0497fa",
-        "origin": "ai"
+        "en_sha256": "2be22b0de5355150d9e948c0850946a9d8d6775f99392cc2689e5c0b1b0497fa"
       },
       "적출직 관리 직원": {
         "pl": "Pracownik nadzoru ekscyzji",
@@ -4654,8 +5343,7 @@
       "점원": {
         "pl": "Sprzedawca",
         "kr_sha256": "ffba8ff3a97d18214ebbd6d4ca4d1430b2cdf9e680f04080f367c61552754841",
-        "en_sha256": "15ee0f7d762d7229afc7ac133367c9efa29b2c646db6d925d8153113aa6c92f2",
-        "origin": "ai"
+        "en_sha256": "15ee0f7d762d7229afc7ac133367c9efa29b2c646db6d925d8153113aa6c92f2"
       },
       "점잔떠는 K사 임원진": {
         "pl": "Napuszony członek zarządu K Corp.",
@@ -4675,8 +5363,7 @@
       "정중한 솔다토": {
         "pl": "Uprzejmy Soldato",
         "kr_sha256": "02918ade60b3d7f1b044e44fe3a3161780f4f31803cc041ab2712783bf35ef36",
-        "en_sha256": "18bf658139e3dfc7a0248ed953c6b1fd6fdfa739c1f04b0a7f34405219be4a2b",
-        "origin": "ai"
+        "en_sha256": "18bf658139e3dfc7a0248ed953c6b1fd6fdfa739c1f04b0a7f34405219be4a2b"
       },
       "정체불명의 드론": {
         "pl": "Niezidentyfikowany dron",
@@ -4846,8 +5533,7 @@
       "초조한 연구원": {
         "pl": "Zdenerwowany badacz",
         "kr_sha256": "d0d3177abc19d45614c5c46f86ffb251c533efe5ac8375740814173891c36e66",
-        "en_sha256": "4f8472a4c46b794f2603cc8fdbd1710ae9cd90c84009dbd798e69ef580965062",
-        "origin": "ai"
+        "en_sha256": "4f8472a4c46b794f2603cc8fdbd1710ae9cd90c84009dbd798e69ef580965062"
       },
       "촉박한 T사 갱단원": {
         "pl": "Spieszący się gangster T Corp.",
@@ -4932,8 +5618,7 @@
       "침착한 연구원": {
         "pl": "Opanowany badacz",
         "kr_sha256": "d5198e2d1b75d271d13ee5e14fdae7750b23f63546db0fb54e5dfcdb2b387739",
-        "en_sha256": "cfeb867e1d5baafe6b530145299a317c7a1c2b00f4e92af8dd3bbbb39b66de16",
-        "origin": "ai"
+        "en_sha256": "cfeb867e1d5baafe6b530145299a317c7a1c2b00f4e92af8dd3bbbb39b66de16"
       },
       "침착한 조직원": {
         "pl": "Opanowany zbir",
@@ -4943,14 +5628,12 @@
       "침착한 주민": {
         "pl": "Opanowany mieszkaniec",
         "kr_sha256": "8155e10571f97d97680e32f30d9fe6637dfe8ed2a8d2979b7188bf0c6d6ace5e",
-        "en_sha256": "4ebfe7e4ccf9ecaf0e624d7424d6ff69a732ab84317bcd821405c7cd4d2148ea",
-        "origin": "ai"
+        "en_sha256": "4ebfe7e4ccf9ecaf0e624d7424d6ff69a732ab84317bcd821405c7cd4d2148ea"
       },
       "침착한 해결사": {
-        "pl": "Opanowany fikser",
+        "pl": "Opanowany Fikser",
         "kr_sha256": "18ef9a2640c3e2ad8319177802ce25288a47a37500b971eced2da0e0e284eb31",
-        "en_sha256": "77ba971437bf9cd31ad2ce99446f58ba27e949f1cbf2242d7ae9b07687fc60f4",
-        "origin": "ai"
+        "en_sha256": "77ba971437bf9cd31ad2ce99446f58ba27e949f1cbf2242d7ae9b07687fc60f4"
       },
       "카세티": {
         "pl": "Cassetti",
@@ -5008,16 +5691,14 @@
         "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
       },
       "큰 누님": {
-        "pl": "Wielka siostra",
+        "pl": "Wielka Siostra",
         "kr_sha256": "4c21ebdefee065b071fd9f5b98a0c346d778d23edb51e1f93c66366abe4a0bb9",
-        "en_sha256": "704c76f553f54671dd0c6f7982f0eba89a4c311e0f6f8ca02be218ad96572474",
-        "origin": "ai"
+        "en_sha256": "704c76f553f54671dd0c6f7982f0eba89a4c311e0f6f8ca02be218ad96572474"
       },
       "큰 형님": {
-        "pl": "Wielki brat",
+        "pl": "Wielki Brat",
         "kr_sha256": "e03d0ad175aa04e237844552e66e74b27e37cac822f9a40680cadf7a6631479d",
-        "en_sha256": "5c21f88d107493c34783665d335692506b23f1e1816a71cc1b414e8e2cff7d72",
-        "origin": "ai"
+        "en_sha256": "5c21f88d107493c34783665d335692506b23f1e1816a71cc1b414e8e2cff7d72"
       },
       "클럽 DJ": {
         "pl": "DJ klubowy",
@@ -5067,14 +5748,12 @@
       "팀장": {
         "pl": "Szef zespołu",
         "kr_sha256": "6d4cfd80fdb24d2b9d5e8d5202e1dccd16a4fe8b70b7aa9bbc673472440ceceb",
-        "en_sha256": "0d420b564b17e6e4e33b7a4934ee397441d7726ec502a7220bf44fa36aa81921",
-        "origin": "ai"
+        "en_sha256": "0d420b564b17e6e4e33b7a4934ee397441d7726ec502a7220bf44fa36aa81921"
       },
       "파리 대왕": {
         "pl": "Władca Much",
         "kr_sha256": "40d903045b28f69f49fa049c6b5f6e1e68e27acb305927a2876d112076eafa26",
-        "en_sha256": "c55fbe7c0eaaebc80ed1897ccd0280684d776a3e5b326159e202414397917c4a",
-        "origin": "ai"
+        "en_sha256": "c55fbe7c0eaaebc80ed1897ccd0280684d776a3e5b326159e202414397917c4a"
       },
       "파우스트": {
         "pl": "Faust",
@@ -5096,11 +5775,20 @@
         "kr_sha256": "e6e6b1a4769d9a2a8abbce887540ecc2f408b22473dc4fd62fce793f1074a933",
         "en_sha256": "383e2d946278a872c3723cb83a961d8c4809df7110628cca0ba1a808267b3561"
       },
+      "팔레트": {
+        "pl": "Palette",
+        "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
+        "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf"
+      },
+      "퍼티": {
+        "pl": "Putty",
+        "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
+        "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76"
+      },
       "포레그": {
         "pl": "Czworonóg",
         "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
-        "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
-        "origin": "ai"
+        "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412"
       },
       "포스터 속 해결사": {
         "pl": "Fikser z plakatu",
@@ -5243,10 +5931,9 @@
         "en_sha256": "49fe663e54f4e3cb31a7dfe7c28f369b58eb230efe1289fd2325cc398aed1870"
       },
       "황금빛 테이프": {
-        "pl": "Złota Taśma",
+        "pl": "Złocista taśma",
         "kr_sha256": "76588868a902bbd67a0e268e135a7ffcd9fd8dc1b2328fe3830f76891defcb90",
-        "en_sha256": "2d56ab168f4c2b29f147aa8febb003038b24cd4aa85b119f1f82955df679d90c",
-        "origin": "ai"
+        "en_sha256": "2d56ab168f4c2b29f147aa8febb003038b24cd4aa85b119f1f82955df679d90c"
       },
       "흥겨운 마리아치 조직원": {
         "pl": "Wesoły mariachi",
@@ -5288,8 +5975,7 @@
       "19구": {
         "pl": "Dystrykt 19",
         "kr_sha256": "6f0ebe792d1cdf26828ef6cba22e944076281ed04f77701e229098388e185e62",
-        "en_sha256": "b4d064cbdf58ac180359a7fd90bc4d3924124e04167a4b6c0e3963edb091d4d3",
-        "origin": "ai"
+        "en_sha256": "b4d064cbdf58ac180359a7fd90bc4d3924124e04167a4b6c0e3963edb091d4d3"
       },
       "1등급 관리직 팀원": {
         "pl": "Agent 1. poziomu",
@@ -5329,8 +6015,7 @@
       "24구": {
         "pl": "Dystrykt 24",
         "kr_sha256": "6b3a226d650ca6dba2f7a30f25edd9d2800c453a0741324220f30c2cfea2ff82",
-        "en_sha256": "ae46f137a69419c8e09f1dd1160e32dd6b7b2d541af391a6a2be5e0f4ab3f4cb",
-        "origin": "ai"
+        "en_sha256": "ae46f137a69419c8e09f1dd1160e32dd6b7b2d541af391a6a2be5e0f4ab3f4cb"
       },
       "25구": {
         "pl": "Dystrykt 25",
@@ -5367,11 +6052,15 @@
         "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
         "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
       },
+      "Driver (tylko EN)": {
+        "pl": "Kierowczyni",
+        "kr_sha256": "1d3b519ae230cefa4eefc7b30c21943fbf1bdd15df7bb3e560baa803d12b62d0",
+        "en_sha256": "9fe4c68ec20dda7c6b1d3f760e5e6af6b9802897cd59f084b99c68b2ac01574c"
+      },
       "G사": {
         "pl": "G Corp.",
         "kr_sha256": "450b69f03c396aa8fac9de7e49da2d6f3d1960a048e9b6824cf5d3aa6b99a74f",
-        "en_sha256": "0bf41f4353e5011eb95053093374a61d8698c35a46e5d0532990777dc26bffa0",
-        "origin": "ai"
+        "en_sha256": "0bf41f4353e5011eb95053093374a61d8698c35a46e5d0532990777dc26bffa0"
       },
       "G사 부장": {
         "pl": "Dyrektor G Corp.",
@@ -5451,19 +6140,22 @@
       "LCA 선봉 3팀": {
         "pl": "Zespół 3 Awangardy LCA",
         "kr_sha256": "73932104886ea0b79c320259c58e9ff54e9d338289c2e4b363bb8ac77a8188ff",
-        "en_sha256": "333cdbc068f50a779a4eaa03fbc143924156598b9a20622ef5a156c1300662d6",
-        "origin": "ai"
+        "en_sha256": "333cdbc068f50a779a4eaa03fbc143924156598b9a20622ef5a156c1300662d6"
       },
       "LCA 인재 관리2팀": {
-        "pl": "Zespół Zarządzania Kadrami 2 LCA",
+        "pl": "Zespół Kadr 2 LCA",
         "kr_sha256": "266cabb5df24e7898d4957a755214dbec20a1f55261817446b3ed79693d19bf5",
-        "en_sha256": "702a748f1bd27fde572cd91e274df6a5f28b712db1357e2cc55929305bf01f7b",
-        "origin": "ai"
+        "en_sha256": "702a748f1bd27fde572cd91e274df6a5f28b712db1357e2cc55929305bf01f7b"
       },
       "LCB": {
         "pl": "LCB",
         "kr_sha256": "146788c023b4878a045c08e1bf6ba5ddf0f0c8ba63edfb42295afb894a515dc1",
         "en_sha256": "93e1accd9e69ccb008e41364dc864440438d3e9aaa927e8125a73e8dfe47e308"
+      },
+      "LCB&LCD": {
+        "pl": "LCB i LCD",
+        "kr_sha256": "92d6dc6b6adc1b249302c18685fd5dcf6d9c57cb911e2a0e082713f7fb268f59",
+        "en_sha256": "55b238d390852c1381e02fc82286ba32f6fca583b889936d127ee63775e8bcd5"
       },
       "LCB&T사": {
         "pl": "LCB & T Corp.",
@@ -5508,8 +6200,7 @@
       "LCD 현장추리팀": {
         "pl": "Zespół Dedukcji Terenowej LCD",
         "kr_sha256": "45631b482835c3c76080916641e573db7fe17293602d9753513b6346ca59b8cd",
-        "en_sha256": "f8e8e93e45402da60a1abc162480f3dfa371438dd9953b90bc61a7136bc1e76c",
-        "origin": "ai"
+        "en_sha256": "f8e8e93e45402da60a1abc162480f3dfa371438dd9953b90bc61a7136bc1e76c"
       },
       "LCD?": {
         "pl": "LCD?",
@@ -5519,8 +6210,7 @@
       "LCE": {
         "pl": "LCE",
         "kr_sha256": "370e728450bf7fae3cd84e75503a2a25fe5cb8348d3a7ab1d5ceb8425daefcdc",
-        "en_sha256": "370e728450bf7fae3cd84e75503a2a25fe5cb8348d3a7ab1d5ceb8425daefcdc",
-        "origin": "ai"
+        "en_sha256": "370e728450bf7fae3cd84e75503a2a25fe5cb8348d3a7ab1d5ceb8425daefcdc"
       },
       "LCE 부서": {
         "pl": "Dział LCE",
@@ -5530,8 +6220,7 @@
       "LCE 수석 연구원": {
         "pl": "Główny badacz LCE",
         "kr_sha256": "40ae9700723c5ff33bce2eadae0c7e5929f14adebf83696d69216c24c5c31a45",
-        "en_sha256": "9319f85f1e9cb037b5d426a788254e6247a7296403e345e52c5d50d6cc7df02c",
-        "origin": "ai"
+        "en_sha256": "9319f85f1e9cb037b5d426a788254e6247a7296403e345e52c5d50d6cc7df02c"
       },
       "LCE 연구팀": {
         "pl": "Zespół badawczy LCE",
@@ -5539,10 +6228,9 @@
         "en_sha256": "eb97ad34a5bf3f4d23cff708979a95c039f20ddb6202be1fdce1cab00efff436"
       },
       "LCE 연구팀 수석": {
-        "pl": "Główny badacz Zespołu Badawczego LCE",
+        "pl": "Główny badacz Zespołu badawczego LCE",
         "kr_sha256": "808999ff5c4772837eafc773025e1ebaccc2949a2731e9a0dc7e4aeea0bd60b9",
-        "en_sha256": "9319f85f1e9cb037b5d426a788254e6247a7296403e345e52c5d50d6cc7df02c",
-        "origin": "ai"
+        "en_sha256": "9319f85f1e9cb037b5d426a788254e6247a7296403e345e52c5d50d6cc7df02c"
       },
       "L사": {
         "pl": "L Corp.",
@@ -5578,6 +6266,11 @@
         "pl": "Wielki Młot N Corp.",
         "kr_sha256": "f1d30807daeaba002a223179b9c8ba6f1a7cbbab3316ad616d727b830b56c512",
         "en_sha256": "c6f487608c4ebe0e20c94471472fc8245548020304531e71b9abb4f181710577"
+      },
+      "N사-신구인회": {
+        "pl": "Nowe Koło Dziewięciu N Corp.",
+        "kr_sha256": "5cb540b5be92b9c75382e1b37f35a28b4901f3f873f1e14424ba59b7b9d41f99",
+        "en_sha256": "dfd5abf7b47fb99ad49b354ea931f6750280cdba87eae30fea4c4b59afa0ca3d"
       },
       "O-01-04": {
         "pl": "O-01-04",
@@ -5708,14 +6401,17 @@
       "거미집의 검": {
         "pl": "Ostrze Domu Pająków",
         "kr_sha256": "f8383c8dd33d568ae8c1c79bdc899407b025e606a6d406ef528cd740c02f9715",
-        "en_sha256": "03dd9e59830a58166271e425bee4603d4af976c36b8691c02821f4b3244a9d22",
-        "origin": "ai"
+        "en_sha256": "03dd9e59830a58166271e425bee4603d4af976c36b8691c02821f4b3244a9d22"
       },
       "거미집의 아비": {
         "pl": "Ojciec Domu Pająków",
         "kr_sha256": "c641ee03fec92fb77cdb916ad004ef5395a72e1ddd9fa3dd1cb426c679d31d23",
-        "en_sha256": "765769c5800dd08d87c755da103975c30a093ffd0f3fd16e26838ed64d1eb826",
-        "origin": "ai"
+        "en_sha256": "765769c5800dd08d87c755da103975c30a093ffd0f3fd16e26838ed64d1eb826"
+      },
+      "거인": {
+        "pl": "Olbrzym",
+        "kr_sha256": "0e01b534b56864a2fd78e9e0882123b3c38b6bf21789f35ca30f89476500ed06",
+        "en_sha256": "db5bea376a0dc01a0dc3d3389ed02651eb2ad23d4789c44560d60985974d296a"
       },
       "검계": {
         "pl": "Ród Ostrza",
@@ -5740,32 +6436,27 @@
       "검지 대행자": {
         "pl": "Pełnomocnik Wskaziciela",
         "kr_sha256": "b3aa67726f51a971dd8ee41a02137ba79ae5a462ddb1df6ae8d043f1c57876e5",
-        "en_sha256": "0d29880e8722c0201adb448c332aac377927f9a044f5800133e6de2395d6c32e",
-        "origin": "ai"
+        "en_sha256": "0d29880e8722c0201adb448c332aac377927f9a044f5800133e6de2395d6c32e"
       },
       "검지 수행자": {
         "pl": "Prozelita Wskaziciela",
         "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
-        "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef",
-        "origin": "ai"
+        "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
       },
       "검지 아비": {
         "pl": "Ojciec Wskaziciela",
         "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
-        "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
-        "origin": "ai"
+        "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7"
       },
       "검지 전령": {
         "pl": "Posłaniec Wskaziciela",
         "kr_sha256": "04cd78034667a566111a1654a396011ff4b0ce0477260e1f025a56080643015e",
-        "en_sha256": "badb6e4d909497d802bcc5bb93809b6c67016205ee28ed945c872294542a4666",
-        "origin": "ai"
+        "en_sha256": "badb6e4d909497d802bcc5bb93809b6c67016205ee28ed945c872294542a4666"
       },
       "검지 제자": {
-        "pl": "Uczennica Wskaziciela",
+        "pl": "Uczeń Wskaziciela",
         "kr_sha256": "06f0a31a6ab360e0c56cdd653a3154b83161495ffb66e183806eb09febd528b3",
-        "en_sha256": "34c7775feb639d064ea69b75db947661996da2dcf6eee9bf3d44dea4e6f0c767",
-        "origin": "ai"
+        "en_sha256": "34c7775feb639d064ea69b75db947661996da2dcf6eee9bf3d44dea4e6f0c767"
       },
       "게젤샤프트": {
         "pl": "Gesellschaft",
@@ -5775,8 +6466,7 @@
       "고객": {
         "pl": "Klient",
         "kr_sha256": "e7be0e0ef539353540fd0ac21619320b6d887a5bdb5f65380ea82d3f734eb934",
-        "en_sha256": "bf3763383aaf43069885db20b386631c6d5d8b8481df2a26769e9de5fe2f9c82",
-        "origin": "ai"
+        "en_sha256": "bf3763383aaf43069885db20b386631c6d5d8b8481df2a26769e9de5fe2f9c82"
       },
       "교육팀 관리직 팀원": {
         "pl": "Agentka Zespołu Szkoleniowego",
@@ -5812,6 +6502,11 @@
         "pl": "Jeden z nich",
         "kr_sha256": "7fb29d1c677b2a2ae1f2efb20092f427a38a4b337be646922fcb9f3dda821dbf",
         "en_sha256": "f8720be8c02317f22879a7d7976be102ae0b931773432d85321d69879793ce11"
+      },
+      "기사": {
+        "pl": "Kierowczyni",
+        "kr_sha256": "1f896d183072b81262d9cb7dd602e79aab229932d46ce0ccbff462e5628c5e94",
+        "en_sha256": "9fe4c68ec20dda7c6b1d3f760e5e6af6b9802897cd59f084b99c68b2ac01574c"
       },
       "기술 해방 연합": {
         "pl": "Sojusz Wyzwolenia Techniki",
@@ -5977,50 +6672,47 @@
       "르누아르 메종": {
         "pl": "Maison du Noir",
         "kr_sha256": "15d27f53d2c04cac213bf91d2109b6f648582022225f36af45ea669702804e9d",
-        "en_sha256": "d24d3609c17bbd66b91ce241d85c27a239ce47b63477a3ee9173f45b852d21e8",
-        "origin": "ai"
+        "en_sha256": "d24d3609c17bbd66b91ce241d85c27a239ce47b63477a3ee9173f45b852d21e8"
       },
       "르누아르 방송실": {
         "pl": "Radiowęzeł Le Noir",
         "kr_sha256": "50c54b29f39065cf331dee14d916feb5d3f4332beb8b40c141246e682abd0745",
-        "en_sha256": "c08ecac52cd333655c5af6b2ce1ffe1879638ee8f565ae53816e6d6fe5044070",
-        "origin": "ai"
+        "en_sha256": "c08ecac52cd333655c5af6b2ce1ffe1879638ee8f565ae53816e6d6fe5044070"
       },
       "르누아르 브랜드 매니저": {
         "pl": "Menedżer marki Le Noir",
         "kr_sha256": "3a6ec7c3d2411800e4a1ae0460430883e92f6780fd493226411d09ef95fdd5ad",
-        "en_sha256": "cde8aaeec26f4de9d5b532ad161b6b5808bb6ac9c8ee113fc06b92d7917ccf73",
-        "origin": "ai"
+        "en_sha256": "cde8aaeec26f4de9d5b532ad161b6b5808bb6ac9c8ee113fc06b92d7917ccf73"
       },
       "르누아르 신발관": {
         "pl": "Dział obuwia Le Noir",
         "kr_sha256": "8a7fa5016dfe7b277ab4d23aa4f82e32720a3741c7045bb9a2b5f002cdfc6203",
-        "en_sha256": "94402e9faba4acd3370920b99becb43b670a866b88c5e97119b0ee5a06bcbc1d",
-        "origin": "ai"
+        "en_sha256": "94402e9faba4acd3370920b99becb43b670a866b88c5e97119b0ee5a06bcbc1d"
       },
       "르루주": {
         "pl": "Le Rouge",
         "kr_sha256": "4d035093a57679e0b3f2ee8ba2c5bc94e1269c6bcc166b6f2c4e16ec48ff9b44",
-        "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce",
-        "origin": "ai"
+        "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce"
+      },
+      "르루주 마네킹": {
+        "pl": "Manekin Le Rouge",
+        "kr_sha256": "3cbfce11b39eaa7a3014418b618bd3182a2badc3ab9baa0b38f178584aba52bf",
+        "en_sha256": "e18eca6bc74fc43a439eaf316ca1620c5d98164fa4d43c00ab92cab93aa492a3"
       },
       "르루주 부티크": {
         "pl": "Boutique du Rouge",
         "kr_sha256": "973fd24c8270cbf250fcf7598cb42241ecbda3165f314bbe98df7b6a6b9705e4",
-        "en_sha256": "057ab7b9c8f7ca8af3e5de8ebcea4493bb120ff98fb3c09cfe92345e6d6a48c7",
-        "origin": "ai"
+        "en_sha256": "057ab7b9c8f7ca8af3e5de8ebcea4493bb120ff98fb3c09cfe92345e6d6a48c7"
       },
       "르카키": {
         "pl": "Le Kaki",
         "kr_sha256": "172f78386785d32bf1bb9bd66daa8456a80ddb520c2469cabe2b9e3fe1d12e92",
-        "en_sha256": "cad0f7d1298bb51c361521b303749a5c1f79f9011ef75c652950fa5b77aa13f9",
-        "origin": "ai"
+        "en_sha256": "cad0f7d1298bb51c361521b303749a5c1f79f9011ef75c652950fa5b77aa13f9"
       },
       "리우 협회": {
         "pl": "Stowarzyszenie Liu",
         "kr_sha256": "99dd06aa0d41cf5d486da1082e2499213aef43adcbe816a3514f382032b217ff",
-        "en_sha256": "6471314f09127016e9be00dddb3ec3d64a54c539847cee8a7b5fa3e68f65f318",
-        "origin": "ai"
+        "en_sha256": "6471314f09127016e9be00dddb3ec3d64a54c539847cee8a7b5fa3e68f65f318"
       },
       "리우 협회 4과": {
         "pl": "Sekcja 4 Stowarzyszenia Liu",
@@ -6115,8 +6807,7 @@
       "방송실": {
         "pl": "Radiowęzeł",
         "kr_sha256": "df1804d9c2b00e7b34d4c7cad3766d9588627a7ba20c335615c15a86765dadcf",
-        "en_sha256": "90f4c87c81c83458260b03485e83962f3322742341b6da15be14ec2d09827e27",
-        "origin": "ai"
+        "en_sha256": "90f4c87c81c83458260b03485e83962f3322742341b6da15be14ec2d09827e27"
       },
       "보살 치킨": {
         "pl": "Bodhisattwa Chicken",
@@ -6136,14 +6827,12 @@
       "복지팀 관리직 팀장": {
         "pl": "Szef Zespołu Socjalnego",
         "kr_sha256": "14012b1be515bef25cdf50e7e2a81b43d9bcbd2f50a0a1c0c332306b2153b8d5",
-        "en_sha256": "586ccdb5cffef5615d0b357d45e9362ddde0da2bc092b460ff8a0605bbb48864",
-        "origin": "ai"
+        "en_sha256": "586ccdb5cffef5615d0b357d45e9362ddde0da2bc092b460ff8a0605bbb48864"
       },
       "복지팀 사무직 팀원": {
-        "pl": "Urzędniczka Zespołu Socjalnego",
+        "pl": "Personel biurowy Zespołu Socjalnego",
         "kr_sha256": "fc4467e9fc4264c39b96d224ecc3996006c011354f03ab71872b2cdbe14ebd7b",
-        "en_sha256": "823ed694eafb5acc05fe95ea5755cb87310fdc1eba91c4f62a636869fcee4d46",
-        "origin": "ai"
+        "en_sha256": "823ed694eafb5acc05fe95ea5755cb87310fdc1eba91c4f62a636869fcee4d46"
       },
       "북부 제뱌찌 협회 3과": {
         "pl": "Północna Sekcja 3 Stowarzyszenia Devyat'",
@@ -6163,14 +6852,12 @@
       "불청객?": {
         "pl": "Nieproszony gość?",
         "kr_sha256": "56193085ac0a06a168104b75ec7f52004fec51896dfa4f0d0ef450a20bf4872c",
-        "en_sha256": "dade2307242be7d7c227d6ac9015cc560a135ab8cadc1f778e3afda1adfbb25e",
-        "origin": "ai"
+        "en_sha256": "dade2307242be7d7c227d6ac9015cc560a135ab8cadc1f778e3afda1adfbb25e"
       },
       "붉은 신": {
         "pl": "Szkarłatny Bóg",
         "kr_sha256": "c7aba6350f23843e2e10c2f827a72bdfec06b0694c45937b3d804b9080477ae9",
-        "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da",
-        "origin": "ai"
+        "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da"
       },
       "사씨 가문": {
         "pl": "Ród Shi",
@@ -6180,8 +6867,7 @@
       "사육제": {
         "pl": "Karnawał",
         "kr_sha256": "b0d011868d1d0193641d7b92595068f48a88df516b6e9adb4ee3dc70cc9c07f9",
-        "en_sha256": "7c41daa0270c2230331b4bc9d1e7840c2263197a9e2672f48cf7d09b528590e6",
-        "origin": "ai"
+        "en_sha256": "7c41daa0270c2230331b4bc9d1e7840c2263197a9e2672f48cf7d09b528590e6"
       },
       "살아남은 로보토미 직원": {
         "pl": "Ocalała pracownica Lobotomy Corporation",
@@ -6201,20 +6887,17 @@
       "새벽 사무소 대표": {
         "pl": "Szef Biura Jutrzenka",
         "kr_sha256": "484e288aea62ce9200436950247d141f892d578c47594b9517e0a56799aa5db2",
-        "en_sha256": "b051e2306a24c0a35863c3b36a22c79998988ea907e9879951d8047f8ff79a55",
-        "origin": "ai"
+        "en_sha256": "b051e2306a24c0a35863c3b36a22c79998988ea907e9879951d8047f8ff79a55"
       },
       "새벽 사무소 해결사": {
         "pl": "Fikser Biura Jutrzenka",
         "kr_sha256": "04437ed56712c4c2b9e18f40965766924fb498450f3cb42ace7a91a25544da50",
-        "en_sha256": "8f2fe40bf7ecb8098126c2d23e013a7af405586f52d3694ad088499370202faa",
-        "origin": "ai"
+        "en_sha256": "8f2fe40bf7ecb8098126c2d23e013a7af405586f52d3694ad088499370202faa"
       },
       "새벽녘의 해결사": {
         "pl": "Fikser o brzasku",
         "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
-        "en_sha256": "7e50f4d19aa899e994e9cbea4c72822271b8227e35e01dbf8dd6b859aedf8efb",
-        "origin": "ai"
+        "en_sha256": "7e50f4d19aa899e994e9cbea4c72822271b8227e35e01dbf8dd6b859aedf8efb"
       },
       "생존자?": {
         "pl": "Ktoś ocalały?",
@@ -6284,20 +6967,17 @@
       "소지 아비": {
         "pl": "Ojciec Małego Palca",
         "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
-        "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
-        "origin": "ai"
+        "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10"
       },
       "소지 제자": {
         "pl": "Uczeń Małego Palca",
         "kr_sha256": "4d6c5b38c34fd9b191f0f0425f7ce76cf88ad610781bce95358143574201a598",
-        "en_sha256": "9aab8fb624848f09af69f8fd5db8ec7ab0fcc0dff994eefe60e9a790b6c30165",
-        "origin": "ai"
+        "en_sha256": "9aab8fb624848f09af69f8fd5db8ec7ab0fcc0dff994eefe60e9a790b6c30165"
       },
       "소지의 어느 별": {
         "pl": "Pewna Gwiazda Małego Palca",
         "kr_sha256": "9c526ebb6fdbba08f2a3a35cea4c7f133231aa1e11ea6ce87bee507c7b702d72",
-        "en_sha256": "f0b5113c3b8d3de752247a70e8ed707a4f99e3f04ec4b3d167bc420d32aee59c",
-        "origin": "ai"
+        "en_sha256": "f0b5113c3b8d3de752247a70e8ed707a4f99e3f04ec4b3d167bc420d32aee59c"
       },
       "송곳니 사냥 사무소": {
         "pl": "Biuro Łowców Kłów",
@@ -6314,16 +6994,25 @@
         "kr_sha256": "cbae505661522f29a3dcac715fdad16bf28b2fc08c55f2d821e71af366d15fe2",
         "en_sha256": "7064ce559a3edb0f063f7d69ad8a1513fff0eb1f7fcf29f5f7a8002435958356"
       },
+      "수선사": {
+        "pl": "Krawcowa",
+        "kr_sha256": "8e3e0da6209264a20f527d4e2a9611b79c1e5b810566452d83a7bd1128581b8e",
+        "en_sha256": "25a72e40965a1ba333ed84c4db282c84051e9a342bbf2a9f894a606c58033c40"
+      },
       "수선실": {
         "pl": "Pracownia przeróbek",
         "kr_sha256": "50a74729f9b29fd2aac7a55180a2c5f69f8fba89b62d5c575b9f0d8b80c67097",
-        "en_sha256": "6759aac85d33e61734f64406b93918fc1ee45b1918cfc3449b882bcebf9a975d",
-        "origin": "ai"
+        "en_sha256": "6759aac85d33e61734f64406b93918fc1ee45b1918cfc3449b882bcebf9a975d"
       },
       "시 협회 5과": {
         "pl": "Sekcja 5 Stowarzyszenia Shi",
         "kr_sha256": "8aab658987a957416740c0f67844141a402b26dd4f5dcfb5fa6d2d4192633628",
         "en_sha256": "3b3ec630ef2ff613a3da2092f8de76560dc8da53a9867a6cd745fd19f9a19089"
+      },
+      "시지프 백화점": {
+        "pl": "Dom Towarowy Sisyphe",
+        "kr_sha256": "ece981d4b3d91d81efb97b76b6727d3d3c2ceae1a0ff9517006de80c20a8c217",
+        "en_sha256": "b48e3eeb97b86b5e651c56157dcb5372350ea30642def253868a0227d5412b45"
       },
       "시춘 세가": {
         "pl": "Klan Xichun",
@@ -6363,14 +7052,12 @@
       "쐐기 사무소 대표": {
         "pl": "Szef Biura Klin",
         "kr_sha256": "19d5c1e29960b58ae156848db5b9a446bf87c4089fb7701e95a58f9ec523c1a1",
-        "en_sha256": "db9fbbcea994eaea2a712df8a28f42db8d2b05c84eee78b92d3c8ffd222f66b2",
-        "origin": "ai"
+        "en_sha256": "db9fbbcea994eaea2a712df8a28f42db8d2b05c84eee78b92d3c8ffd222f66b2"
       },
       "쐐기 사무소 해결사": {
         "pl": "Fikser Biura Klin",
         "kr_sha256": "93e9eaba26ebb4589659749c5a9090ed853d3dcc6e7759463d97b17044ad6fce",
-        "en_sha256": "9f595c5bdff0ebb3cf887138a530fb5dd08e1474d3accb98d4a559eafb5a2897",
-        "origin": "ai"
+        "en_sha256": "9f595c5bdff0ebb3cf887138a530fb5dd08e1474d3accb98d4a559eafb5a2897"
       },
       "아홉 번째 종이": {
         "pl": "Dziewiąta kartka",
@@ -6400,20 +7087,17 @@
       "약지 마에스트로": {
         "pl": "Maestro Serdecznego Palca",
         "kr_sha256": "39c478a810d7e9956f200f47abdd634b5745f42a24e382a0a333bb6b21f58b1a",
-        "en_sha256": "3e644f9ad7d7eee3e222650eaf9c96a2e72b148126d372af8a95884644c694a8",
-        "origin": "ai"
+        "en_sha256": "3e644f9ad7d7eee3e222650eaf9c96a2e72b148126d372af8a95884644c694a8"
       },
       "약지 아비": {
         "pl": "Ojciec Serdecznego Palca",
         "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
-        "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
-        "origin": "ai"
+        "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14"
       },
       "약지 야수파 도슨트": {
         "pl": "Docent fowizmu Serdecznego Palca",
         "kr_sha256": "3e93990eb56cd7595e1b90f4a9a88bb45930ab4a9efa7f178f7f0a7b6a243f41",
-        "en_sha256": "2b392f91f4e544e0d13b70ab1625ad6887c01e17d07a06c50d30cbe1514d75de",
-        "origin": "ai"
+        "en_sha256": "2b392f91f4e544e0d13b70ab1625ad6887c01e17d07a06c50d30cbe1514d75de"
       },
       "약지 야수파 스튜던트": {
         "pl": "Student fowizmu Serdecznego Palca",
@@ -6431,10 +7115,9 @@
         "en_sha256": "164454e4beca6807d06432b5da8c573bb3f5ffcad06ea879f8c729fff7a19db4"
       },
       "약지 제자": {
-        "pl": "Uczennica Serdecznego Palca",
+        "pl": "Uczeń Serdecznego Palca",
         "kr_sha256": "282373904ede131d46a50ecf86e9332448a89b68c75e2d455a408f05c284e39c",
-        "en_sha256": "6f1546c7d35e455972cec69672c3169227cd54ac30b61c992dad3f08a48f2131",
-        "origin": "ai"
+        "en_sha256": "6f1546c7d35e455972cec69672c3169227cd54ac30b61c992dad3f08a48f2131"
       },
       "약지의 예술 재료": {
         "pl": "Tworzywo Serdecznego Palca",
@@ -6459,8 +7142,7 @@
       "어느 날개의 직원": {
         "pl": "Pracownik pewnego Skrzydła",
         "kr_sha256": "2bd5528266eac0457432398718513d2912cd6a0430b0f58ced930b56ab742792",
-        "en_sha256": "b45f68d5637614a91b7f5812abb0269c922464a2f345871f3888f4a0ad461e12",
-        "origin": "ai"
+        "en_sha256": "b45f68d5637614a91b7f5812abb0269c922464a2f345871f3888f4a0ad461e12"
       },
       "어떤 모든 세계": {
         "pl": "Jeden ze wszystkich światów",
@@ -6475,20 +7157,17 @@
       "엄지": {
         "pl": "Kciuk",
         "kr_sha256": "c6074807bf7d2262dd3dcd65009c681c6a662e3e5878fe0cb6c34288e532ff82",
-        "en_sha256": "1cf89f22a3575bc0bab00d2fc360b789269ee9b6aaafd90e4c84847eca221f4c",
-        "origin": "ai"
+        "en_sha256": "1cf89f22a3575bc0bab00d2fc360b789269ee9b6aaafd90e4c84847eca221f4c"
       },
       "엄지 아비": {
         "pl": "Ojciec Kciuka",
         "kr_sha256": "708833628b6d3b18796dedf84294243482568b70f2a8a969fd82a590e0a28e2f",
-        "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12",
-        "origin": "ai"
+        "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12"
       },
       "엄지 제자": {
         "pl": "Uczeń Kciuka",
         "kr_sha256": "82630e6e4103226122a5a66050e8e51a7268587fd088fc2a10995973fc0e2d35",
-        "en_sha256": "27e6b082b0eae7b508799cc15af968666ba55da760177482f13ea0ad7d39f1a6",
-        "origin": "ai"
+        "en_sha256": "27e6b082b0eae7b508799cc15af968666ba55da760177482f13ea0ad7d39f1a6"
       },
       "엄지 카포ⅠⅠⅠⅠ": {
         "pl": "Capo ⅠⅠⅠⅠ Kciuka",
@@ -6498,8 +7177,7 @@
       "엄지 콘실리에리": {
         "pl": "Consigliere Kciuka",
         "kr_sha256": "df7bdece5da76c4c4d3f83cccacc307ed1927ce370edadd12574a33dfb4daf28",
-        "en_sha256": "25b787bd3b6bc5236af35628799b710fbfc081b87761f59b095aa8e33262914a",
-        "origin": "ai"
+        "en_sha256": "25b787bd3b6bc5236af35628799b710fbfc081b87761f59b095aa8e33262914a"
       },
       "에기르": {
         "pl": "Ægir",
@@ -6526,6 +7204,11 @@
         "kr_sha256": "3e76ac6e665653ec77f6c2bb88e0016c27d7635fb5c2d09db4fc6aa412e0b3cf",
         "en_sha256": "e2588c630b235a921edd1a5cacedaa27dbdb483f1a9703b92bc336df96bdb032"
       },
+      "역사의 층 지정사서": {
+        "pl": "Bibliotekarz Piętra Historii",
+        "kr_sha256": "f2063a0c3a7faef52c807cfaec04f424d508f0c052f56b8d642049626ba0c5a7",
+        "en_sha256": "306dda8979e0961658804155c6fb85506c4a0864a0f199a1e9e05e7f6ac17306"
+      },
       "연심": {
         "pl": "Dociekanie",
         "kr_sha256": "8b9a94b4911fd1f890077ea3a7842a73d7d9abdf760900985e128dce7fc94508",
@@ -6545,6 +7228,16 @@
         "pl": "Jedenasta kartka",
         "kr_sha256": "148493e8754cd6c8c0b1de424414c997dfe587fabef1bb65faf5be2ef8e6fced",
         "en_sha256": "4d47472c432ceb47985117f28b13906fc4341d7acb6482f783af55d191488e0f"
+      },
+      "염색실": {
+        "pl": "Farbiarnia",
+        "kr_sha256": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
+        "en_sha256": "b8c592949c1fb76d4cf84b3c947601373e04f552d6c15600535bb83c63e47858"
+      },
+      "영양사": {
+        "pl": "Dietetyczka",
+        "kr_sha256": "5be624429738f12c3bd4a153a7b36a30f250303d9547ff48cf63288bf536a313",
+        "en_sha256": "c86a911fe9ecac6e99bc85671018c5ff9190d5cfc07a38978d4316c737822d88"
       },
       "외곽": {
         "pl": "Peryferia",
@@ -6581,22 +7274,30 @@
         "kr_sha256": "a56a397110fcef978b50a4ef52c42226caa590b637c8d295886164bfee4740b6",
         "en_sha256": "aa413c45c46e65e40485a0f662abc4588d4fd7e632052750195021707ea2bdf2"
       },
+      "우의정 - 피": {
+        "pl": "Prawy Kanclerz - stronnictwo Krwi",
+        "kr_sha256": "00b89f700478067130b2de93c83f8698cad867eeef7a869223761abbddd96bf8",
+        "en_sha256": "be736d7da95620f4a279c3c04008d45844ee3b630820f32d6f107ff202e179a9"
+      },
       "워더링하이츠": {
         "pl": "Wuthering Heights",
         "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
         "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db"
       },
       "웨이페어러 개통 5팀": {
-        "pl": "Zespół Przełamania 5 Wayfarer",
+        "pl": "5. Zespół Przecierania Szlaków Wayfarer",
         "kr_sha256": "09d700fd302e2b67c5b71597744b4571dffb8d9c2475a01541f61067686bdb77",
-        "en_sha256": "7d8d87c65691156bda8f3634f9e9d035ebb5ad5219db43b85f46db7570ace17c",
-        "origin": "ai"
+        "en_sha256": "7d8d87c65691156bda8f3634f9e9d035ebb5ad5219db43b85f46db7570ace17c"
       },
       "웨이페어러 개통 5팀 팀장": {
-        "pl": "Lider Zespołu Przełamania 5 Wayfarer",
+        "pl": "Szef 5. Zespołu Przecierania Szlaków",
         "kr_sha256": "234b645b5ecda7837146b07ac829441504b79d53280218cfd4ffc6c126711705",
-        "en_sha256": "e5c9606fd7103c37a0aaea46b3c6e1afb9a80d1c7a9a562d6382dec86341e27c",
-        "origin": "ai"
+        "en_sha256": "e5c9606fd7103c37a0aaea46b3c6e1afb9a80d1c7a9a562d6382dec86341e27c"
+      },
+      "웨이페어러 컴퍼니": {
+        "pl": "Wayfarer Company",
+        "kr_sha256": "77caa39fe454c8ec892c142e737fd7098df0c0f923c37b6f1f04cdca9440ac8a",
+        "en_sha256": "a2f452a358d4cdb8c660019d96e7f17a58dce6c09b2951cc9d62cd0af36cf3d3"
       },
       "유로지비": {
         "pl": "Jurodiwi",
@@ -6626,8 +7327,7 @@
       "이방인": {
         "pl": "Obcy",
         "kr_sha256": "5b21e170a70d29f88fe3cae5e9736191d32d2db3e09c4a5a8702a774764a1177",
-        "en_sha256": "4fd951916f8e9f1e513baea9d64616192cd45485954fe0c1f36a62c9b2a0db7e",
-        "origin": "ai"
+        "en_sha256": "4fd951916f8e9f1e513baea9d64616192cd45485954fe0c1f36a62c9b2a0db7e"
       },
       "이베리아": {
         "pl": "Iberia",
@@ -6665,10 +7365,9 @@
         "en_sha256": "c2df34c86f6885c968803f8ce76e9ed2ffaa83ac8e6c3c79ac85d47ab26aea9d"
       },
       "정보팀 관리직 직원": {
-        "pl": "Pracownica Zespołu Informacji",
+        "pl": "Agent Zespołu Informacji",
         "kr_sha256": "b0d8abcc2a929657a6a58141e859b8076278aee6766823a23a3930c8e063fbe6",
-        "en_sha256": "3eae70477c5f74a4e7c4802eeca0c3d2380198999f47e0cf66143be7a236653b",
-        "origin": "ai"
+        "en_sha256": "3eae70477c5f74a4e7c4802eeca0c3d2380198999f47e0cf66143be7a236653b"
       },
       "정사무소 대표": {
         "pl": "Szef Biura Jeonga",
@@ -6703,20 +7402,17 @@
       "중지 아비": {
         "pl": "Ojciec Środkowego Palca",
         "kr_sha256": "df195f8bb05cea8cf95cdd682d68d9b9689bc96c44c6dcbc4a4c0270e6321726",
-        "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746",
-        "origin": "ai"
+        "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746"
       },
       "중지 작은 누님": {
         "pl": "Starsza Siostra Środkowego Palca",
         "kr_sha256": "21eb9ca8a4b68f7828d9969175253546b0f7d5370483d0963584c62001ca795c",
-        "en_sha256": "24b1588278507a3c4470a39d04578a6629e2542083a74ffae3c6dfcf02163e37",
-        "origin": "ai"
+        "en_sha256": "24b1588278507a3c4470a39d04578a6629e2542083a74ffae3c6dfcf02163e37"
       },
       "중지 작은 아우": {
         "pl": "Młodszy Brat Środkowego Palca",
         "kr_sha256": "af7bae96e45d5b6f232975ee36c8b2a685d22317584f82ec94a3a107e08c5892",
-        "en_sha256": "45d3a2d0df4c03cca8f0d3cd3b0c830bbc8ea1fbf68295bbfbc57eaddc2d2755",
-        "origin": "ai"
+        "en_sha256": "45d3a2d0df4c03cca8f0d3cd3b0c830bbc8ea1fbf68295bbfbc57eaddc2d2755"
       },
       "중지 작은 형님": {
         "pl": "Starszy Brat Środkowego Palca",
@@ -6724,16 +7420,14 @@
         "en_sha256": "a7242d7274d74e20f68624d634b6493eac3fac720126bb217789d99b712514a6"
       },
       "중지 제자": {
-        "pl": "Uczennica Środkowego Palca",
+        "pl": "Uczeń Środkowego Palca",
         "kr_sha256": "304d9b936c2461115aacb792e3d52dbcd43b021584ee987fee4e448b3827401b",
-        "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e",
-        "origin": "ai"
+        "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e"
       },
       "중지 큰 누님": {
-        "pl": "Wielka siostra Środkowego Palca",
+        "pl": "Wielka Siostra Środkowego Palca",
         "kr_sha256": "6f6135d5cd3968b20ca224e4d475c3c3c4d10ee9938f8c3155f1cbd9446e7360",
-        "en_sha256": "69a6ffe91f546af2cf1fa560579fb8c27189e979ea69f7f8a57aaff0f8608c4c",
-        "origin": "ai"
+        "en_sha256": "69a6ffe91f546af2cf1fa560579fb8c27189e979ea69f7f8a57aaff0f8608c4c"
       },
       "쥐는 자": {
         "pl": "Dzierżąca",
@@ -6773,8 +7467,7 @@
       "추노꾼": {
         "pl": "Łowca zbiegów",
         "kr_sha256": "947bd730ee3d4fa02d323f152e7325ce9b0814e31b38d3d42e15bcd0a5aa2bc8",
-        "en_sha256": "c85bc164becb49d4de9c4bbd46e66c674dd145acc9e7d57d1748e4a7b31ca557",
-        "origin": "ai"
+        "en_sha256": "c85bc164becb49d4de9c4bbd46e66c674dd145acc9e7d57d1748e4a7b31ca557"
       },
       "취수야객": {
         "pl": "Nocny Wędrowiec Pijanej Dłoni",
@@ -6783,10 +7476,9 @@
         "origin": "ai"
       },
       "츠바이 1과": {
-        "pl": "Sekcja 1 Zwei",
+        "pl": "Sekcja 1 Stowarzyszenia Zwei",
         "kr_sha256": "3c26537d04abc80608049ae35310f22a8ebe752c287c0a3b8d719f279bb8859b",
-        "en_sha256": "76bcfb3ce9259b8eaa3581b7fe96278a3fda002b12bda3f0cdce3e0329bcd427",
-        "origin": "ai"
+        "en_sha256": "76bcfb3ce9259b8eaa3581b7fe96278a3fda002b12bda3f0cdce3e0329bcd427"
       },
       "츠바이 협회": {
         "pl": "Stowarzyszenie Zwei",
@@ -6858,6 +7550,11 @@
         "kr_sha256": "ce38933d13200af6d26ced4bfb76ad05b86da90b592a0f833c122eb8379972fc",
         "en_sha256": "121c7405b24d795c2e73c1000dd0f4508962dcb366defb0d1bdb801389d81ae8"
       },
+      "피고": {
+        "pl": "Oskarżony",
+        "kr_sha256": "a497d51f1f16ad98cd0ef8c78ba1f02af1c7ca4e7f6392f40faad3cd9006e583",
+        "en_sha256": "8a1a78919a5b82d3a990f4b28dd0c6f56bea7906f01b2bd1bc778eafb4a25e92"
+      },
       "피주머니": {
         "pl": "Bukłak Krwi",
         "kr_sha256": "47d3096951d3359200b84e1d056019c949853b1943ec56e802b15161b4e976f5",
@@ -6901,8 +7598,7 @@
       "해결사": {
         "pl": "Fikser",
         "kr_sha256": "33bd340026548f3bc130a833485832a6a36d478fdff5d743e6499dcfb8d5b00b",
-        "en_sha256": "3461c4f78c8ac0f15bcdadb4fba60a6ab5da6261bc4e0ad7aa5f443b899c0d98",
-        "origin": "ai"
+        "en_sha256": "3461c4f78c8ac0f15bcdadb4fba60a6ab5da6261bc4e0ad7aa5f443b899c0d98"
       },
       "해결사?": {
         "pl": "Fikser?",
@@ -6910,16 +7606,14 @@
         "en_sha256": "4da70ecd557a8f5c31c22edc79cedbda47e270769870023b659f156899c19000"
       },
       "헤어쿠폰 도둑": {
-        "pl": "Złodziej kuponów fryzjerskich",
+        "pl": "Złodziej kuponu fryzjerskiego",
         "kr_sha256": "4d8b61c544ba0715ba441bab84180d9894700a0f749c8c134ef032e293eefed6",
-        "en_sha256": "5f39301d8c71ba5a12a6a156afd63900573d50e6e1d24404c9aa9250767ed97d",
-        "origin": "ai"
+        "en_sha256": "5f39301d8c71ba5a12a6a156afd63900573d50e6e1d24404c9aa9250767ed97d"
       },
       "헤어쿠폰 도둑?": {
-        "pl": "Złodziej kuponów fryzjerskich?",
+        "pl": "Złodziej kuponu fryzjerskiego?",
         "kr_sha256": "4139fc33972bcf44ac34e3aade1c5ba563ad322211f1c42a8c0016ab93fb8850",
-        "en_sha256": "91a53d3e7dd5b60c1352e3d7457db87b3613290cd1ff82f12a70c5c9aef584bd",
-        "origin": "ai"
+        "en_sha256": "91a53d3e7dd5b60c1352e3d7457db87b3613290cd1ff82f12a70c5c9aef584bd"
       },
       "혈귀": {
         "pl": "Krwiopijca",
@@ -6974,8 +7668,7 @@
       "환상체": {
         "pl": "Anomalia",
         "kr_sha256": "da7ad24ff794f52735d0630e6a88596ec2fe7103006bbf96c6a21e78702f3a1f",
-        "en_sha256": "0b7afbfaf66ca3364046e9f6f6b1279579d3a466024adabd4e02fa94b1e3c2f5",
-        "origin": "ai"
+        "en_sha256": "0b7afbfaf66ca3364046e9f6f6b1279579d3a466024adabd4e02fa94b1e3c2f5"
       },
       "흑수 - 묘": {
         "pl": "Wataha Heishou - Gałąź Mao",
@@ -7035,5 +7728,913 @@
       }
     }
   },
-  "views": {}
+  "views": {
+    "abdlg_teller": {
+      "R사 이스마엘\tR Corp. Ishmael": {
+        "src": "R사 이스마엘",
+        "ref": "R Corp. Ishmael",
+        "pl": "Ishmael z R Corp.",
+        "kr_sha256": "d9aecbacc28419b071641d59dac364bef8fa1e8a948f14cdf237a5f59d459957",
+        "en_sha256": "0435796164c023552cee3111e8409f12fd27b84b71a7814b250a8922a9533db0"
+      },
+      "W 파우스트\tW. Faust": {
+        "src": "W 파우스트",
+        "ref": "W. Faust",
+        "pl": "Faust z W Corp.",
+        "kr_sha256": "e407de5765ba81da3067c64076311d96eac0db95564a40589a15023c9cfb8b06",
+        "en_sha256": "4a15bce03c313afcbfed9ae608d4963a29e3cb384fd3db8c3f2142871c8c6ba1"
+      },
+      "검계 싱클레어\tBlade Lineage Sinclair": {
+        "src": "검계 싱클레어",
+        "ref": "Blade Lineage Sinclair",
+        "pl": "Sinclair z Rodu Ostrza",
+        "kr_sha256": "0987ff9eaccaf05480a9b7f8bbe7687e5a7eb052147b2f1b702437e375f84225",
+        "en_sha256": "678975ba7dde6f009f8eb65e10cae6e12a09922c2a01d42b82630f7f3589273f"
+      },
+      "검계 오티스\tBlade Lineage Outis": {
+        "src": "검계 오티스",
+        "ref": "Blade Lineage Outis",
+        "pl": "Outis z Rodu Ostrza",
+        "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
+        "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2"
+      },
+      "그레고르\tGregor": {
+        "src": "그레고르",
+        "ref": "Gregor",
+        "pl": "Gregor",
+        "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
+        "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
+      },
+      "돈키호테\tDon Quixote": {
+        "src": "돈키호테",
+        "ref": "Don Quixote",
+        "pl": "Don Quixote",
+        "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
+        "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
+      },
+      "로쟈\tRodion": {
+        "src": "로쟈",
+        "ref": "Rodion",
+        "pl": "Rodion",
+        "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+        "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
+      },
+      "료슈\tRyōshū": {
+        "src": "료슈",
+        "ref": "Ryōshū",
+        "pl": "Ryōshū",
+        "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
+        "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
+      },
+      "리우 협회 그레고르\tLiu Gregor": {
+        "src": "리우 협회 그레고르",
+        "ref": "Liu Gregor",
+        "pl": "Gregor ze Stowarzyszenia Liu",
+        "kr_sha256": "ace4086f76945d2163091595361d887a186d926ab58eebc127a13cbb532b94ae",
+        "en_sha256": "62b0c65c62a02fbff3da49a476497ad7a783435d4046c57e3a99b183f05567e1"
+      },
+      "리우 협회 뫼르소\tLiu Meursault": {
+        "src": "리우 협회 뫼르소",
+        "ref": "Liu Meursault",
+        "pl": "Meursault ze Stowarzyszenia Liu",
+        "kr_sha256": "13ed646ba5c66e31fbe705e07f2eeb731743ea5e9a436a4b608632c016cfba4a",
+        "en_sha256": "662459eb4f9e0c2dd144e31c856c07ff4252e4bd62c683070af1561e54075554"
+      },
+      "뫼르소\tMeursault": {
+        "src": "뫼르소",
+        "ref": "Meursault",
+        "pl": "Meursault",
+        "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
+        "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
+      },
+      "세븐 이상\tSeven Yi Sang": {
+        "src": "세븐 이상",
+        "ref": "Seven Yi Sang",
+        "pl": "Yi Sang ze Stowarzyszenia Seven",
+        "kr_sha256": "d174330933c1d3838c98c029c5b6e133e8d083cbdffd6374b7f8b31de12b8646",
+        "en_sha256": "dac57f4c98507175e87d50deb35b47d1840e92237f017dc4de6507fa3af28be3"
+      },
+      "세븐 협회 료슈\tSeven Ryōshū": {
+        "src": "세븐 협회 료슈",
+        "ref": "Seven Ryōshū",
+        "pl": "Ryōshū ze Stowarzyszenia Seven",
+        "kr_sha256": "3d7d688204705c23a86639d4e752e3599a1def32444996c65f9f2fd06b710a07",
+        "en_sha256": "cc19cca8dac290b5b0aa2179b5c88e519d325eca6f199399eba60d488ee238c2"
+      },
+      "시 히스클리프\tShi Heathcliff": {
+        "src": "시 히스클리프",
+        "ref": "Shi Heathcliff",
+        "pl": "Heathcliff ze Stowarzyszenia Shi",
+        "kr_sha256": "395bbd7dbe439e70e306136f74be9a5960df8af94579a42deba7330479f6b282",
+        "en_sha256": "e44fe7f6fd4b362b668bb9a2c314e5aa8f39aaba057af224f98f0309b89df467"
+      },
+      "싱클레어\tSinclair": {
+        "src": "싱클레어",
+        "ref": "Sinclair",
+        "pl": "Sinclair",
+        "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
+        "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
+      },
+      "오티스\tOutis": {
+        "src": "오티스",
+        "ref": "Outis",
+        "pl": "Outis",
+        "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+        "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
+      },
+      "이상\tYi Sang": {
+        "src": "이상",
+        "ref": "Yi Sang",
+        "pl": "Yi Sang",
+        "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+        "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
+      },
+      "이스마엘\tIshmael": {
+        "src": "이스마엘",
+        "ref": "Ishmael",
+        "pl": "Ishmael",
+        "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
+        "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
+      },
+      "파우스트\tFaust": {
+        "src": "파우스트",
+        "ref": "Faust",
+        "pl": "Faust",
+        "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+        "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
+      },
+      "홍루\tHong Lu": {
+        "src": "홍루",
+        "ref": "Hong Lu",
+        "pl": "Hong Lu",
+        "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+        "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
+      },
+      "흑운회 로쟈\tKurokumo Rodion": {
+        "src": "흑운회 로쟈",
+        "ref": "Kurokumo Rodion",
+        "pl": "Rodion z Klanu Kurokumo",
+        "kr_sha256": "2975696f0dc57c44f63037af4dbe2b00f12fee1b9e9a5490154aceb08081b675",
+        "en_sha256": "cc0a438ce170857a9f52c0c3a0856e5515a0b79f6c959fb348ef8b27e1b69cdc"
+      },
+      "흑운회 홍루\tKurokumo Hong Lu": {
+        "src": "흑운회 홍루",
+        "ref": "Kurokumo Hong Lu",
+        "pl": "Hong Lu z Klanu Kurokumo",
+        "kr_sha256": "f8f13f2c532f9d907fef5ea967eca3404d6603aa6e4ac4dd449f4ddc8d08ee31",
+        "en_sha256": "fb0a8adbeb1f8cdfbaf0af392e802d83456492977268a0778d342e8f111ff6e7"
+      },
+      "히스클리프\tHeathcliff": {
+        "src": "히스클리프",
+        "ref": "Heathcliff",
+        "pl": "Heathcliff",
+        "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+        "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
+      }
+    },
+    "rpg_speaker": {
+      "3층 플로어 매니저\t3F Floor Manager": {
+        "src": "3층 플로어 매니저",
+        "ref": "3F Floor Manager",
+        "pl": "Menedżer 3. piętra",
+        "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
+        "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4"
+      },
+      "???\t???": {
+        "src": "???",
+        "ref": "???",
+        "pl": "???",
+        "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
+        "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
+      },
+      "가죽 장갑\tLeather Glove": {
+        "src": "가죽 장갑",
+        "ref": "Leather Glove",
+        "pl": "Skórzana Rękawiczka",
+        "kr_sha256": "dd665b29b1e1924cfbffeb906ee3cbdc7dc34ef6e2c75fc8c941fc3e93b5931d",
+        "en_sha256": "d1281ce9db094dc1e299f98bfbfbed65c5fb0fbc876e17578759b0e3454c4764"
+      },
+      "검은 실\tBlackthread": {
+        "src": "검은 실",
+        "ref": "Blackthread",
+        "pl": "Czarna Nić",
+        "kr_sha256": "c174d552171dbaf4b44c59359a99b8b75ec5781b866b6b29c2ecdd3c4d0a59f1",
+        "en_sha256": "9a14c91ec91cdae228c648757c0c5c1f086ee44832012b0e30b3e3cad6f147d8"
+      },
+      "검은실\tBlackthread": {
+        "src": "검은실",
+        "ref": "Blackthread",
+        "pl": "Czarna Nić",
+        "kr_sha256": "caefb75b9b99cedb4d4a33d3b32ef6ac040769bfde477df5119a3040585cfaeb",
+        "en_sha256": "9a14c91ec91cdae228c648757c0c5c1f086ee44832012b0e30b3e3cad6f147d8"
+      },
+      "고치\tCocoon": {
+        "src": "고치",
+        "ref": "Cocoon",
+        "pl": "Kokon",
+        "kr_sha256": "d3c71198ecbc819bf3253a436a033e08f1d303d6dd44cdf8ca09e5053f81840d",
+        "en_sha256": "d7214f62787d648b76d44ef50f8309baad1c8f7e324595771a0326a73397e8f9"
+      },
+      "구경 중인 고객\tEye-shopping Customer": {
+        "src": "구경 중인 고객",
+        "ref": "Eye-shopping Customer",
+        "pl": "Oglądający klient",
+        "kr_sha256": "48bca5666ad2045383632ea8f74edbf3ed62bc5e11252a03fc43f7416163b9b4",
+        "en_sha256": "70433b0ef2236a0d60aa30a80e757395cde566a8ec307fc5a7366cba9e2bfa97"
+      },
+      "구스타프\tGustave": {
+        "src": "구스타프",
+        "ref": "Gustave",
+        "pl": "Gustave",
+        "kr_sha256": "0b03d2803cc905f20027f0bb820e58469b4788b4b8e13c59f5da5a9089bf0304",
+        "en_sha256": "a19c6a2318f6015f52a271392eeb4217c2c163df02a5b634de56f350b8013f3c"
+      },
+      "궁핍한 고객\tDestitute Customer": {
+        "src": "궁핍한 고객",
+        "ref": "Destitute Customer",
+        "pl": "Zubożały klient",
+        "kr_sha256": "4ccf4c98de3e5ea3f041228bdedeb59801a32ffbf25d83af090cd5584e64b819",
+        "en_sha256": "3691ba716db427bdb3b9f5b7694b0679ee1e4fbef6a8ddcebfad6d99007973fc"
+      },
+      "그레고르\tGregor": {
+        "src": "그레고르",
+        "ref": "Gregor",
+        "pl": "Gregor",
+        "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
+        "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
+      },
+      "긁어내는 자\tScraper": {
+        "src": "긁어내는 자",
+        "ref": "Scraper",
+        "pl": "Skrobacz",
+        "kr_sha256": "78f760efe6052d73b13e051b49f7a8d46e31ab0a2cd1a58c8de26ea38f784c77",
+        "en_sha256": "ebb6552099a973e31ccaf98f81b1b271ac3933fe0b61b817f0b257596fe0581a"
+      },
+      "기어다니는 가죽\tCrawling Leather": {
+        "src": "기어다니는 가죽",
+        "ref": "Crawling Leather",
+        "pl": "Pełzająca Skóra",
+        "kr_sha256": "77c4b44c38cc61bd608e5f52dda1dc969194d84e27975ef7e4611d63aded3daf",
+        "en_sha256": "fdace1115f818875b62480756bc1a5bbbc200fccfbae8fc0c90ce5d41d323c22"
+      },
+      "낚시꾼\tFisherman": {
+        "src": "낚시꾼",
+        "ref": "Fisherman",
+        "pl": "Wędkarz",
+        "kr_sha256": "16f30e6ab20c0e673f89a814d170d6b41f3b4b00f81c5ab7dfe6544b2c8b7158",
+        "en_sha256": "2cddd455af60b007ad6e858edd56134a8954d7376f57ab0161b759a65e9ef0df"
+      },
+      "네이키드\tNaked": {
+        "src": "네이키드",
+        "ref": "Naked",
+        "pl": "Naked",
+        "kr_sha256": "2fc9eb57b6a0d1a1b384d1a13291bba7c882a5d247a6fcd7f3f6284c6f839f22",
+        "en_sha256": "472fd90235af5ed4042f26acb5df9c335dd3d9d1407303388cbd8d2714605d22"
+      },
+      "뉴비1 npc\t뉴비1 npc": {
+        "src": "뉴비1 npc",
+        "ref": "뉴비1 npc",
+        "pl": "Nowicjusz 1 (NPC)",
+        "kr_sha256": "da2514c7c6312a4f453bce3fa0ea06d68fdb54550b468b0c54768885b16b3542",
+        "en_sha256": "da2514c7c6312a4f453bce3fa0ea06d68fdb54550b468b0c54768885b16b3542"
+      },
+      "느긋한 가죽 침대\tMellow Leather Bed": {
+        "src": "느긋한 가죽 침대",
+        "ref": "Mellow Leather Bed",
+        "pl": "Leniwe Skórzane Łóżko",
+        "kr_sha256": "6835d5c8f01871fa16d5591597bdc7170d200aafaa6236057aac0c8363ad9212",
+        "en_sha256": "af53b56615ccedc2db078aacff2b54e4e18a84f553d59e3a87b16aa63c80126a"
+      },
+      "단테\tDante": {
+        "src": "단테",
+        "ref": "Dante",
+        "pl": "Dante",
+        "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
+        "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d"
+      },
+      "단호한 고객\tAdamant Customer": {
+        "src": "단호한 고객",
+        "ref": "Adamant Customer",
+        "pl": "Stanowczy klient",
+        "kr_sha256": "3d8d2944c688afcf1007c2098e4086cc4e7874c9b6f88d88613684901b460f32",
+        "en_sha256": "152226f269be6bfa1505fedab5e29959c4de7bbc3e8b12d08cf0e0bb3506472f"
+      },
+      "대기 중인 손님\tQueueing Customer": {
+        "src": "대기 중인 손님",
+        "ref": "Queueing Customer",
+        "pl": "Czekający klient",
+        "kr_sha256": "1cce1169ee1b766b4487dbfa7dfc06459d92c1dc5b4f5d80a3ef104ca5acab2f",
+        "en_sha256": "2c3b785e311321dc799bf8deb4cdd3037d8ea3dd96634f9a626d76525b70fc2e"
+      },
+      "도로테아\tDorothea": {
+        "src": "도로테아",
+        "ref": "Dorothea",
+        "pl": "Dorothea",
+        "kr_sha256": "8a4431a476934ef31ebbb89e1d85ce48b12dbe2defb09cfbee8fab0ab1226d33",
+        "en_sha256": "2f6567883779b432bfb3d15820fbd0079e4ce183299306c257c6d7659cfc33e1"
+      },
+      "돈키호테\tDon Quixote": {
+        "src": "돈키호테",
+        "ref": "Don Quixote",
+        "pl": "Don Quixote",
+        "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
+        "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
+      },
+      "뒤부아\tDubois": {
+        "src": "뒤부아",
+        "ref": "Dubois",
+        "pl": "Dubois",
+        "kr_sha256": "41782e509af605f841f84b5a1bcbc4cd99d2f93c3ad4c19be0df70c448e882ba",
+        "en_sha256": "53739d49d32ba7753e718bef10b98dd6bd5a80b4bb8f7ba46465142c10ad785e"
+      },
+      "등굽은 조명\tArc Floor Lamp": {
+        "src": "등굽은 조명",
+        "ref": "Arc Floor Lamp",
+        "pl": "Garbata Lampa",
+        "kr_sha256": "192825d276347307ccb82a0bbf0977fc5ce9246d4cee8120d33c86bd171a3506",
+        "en_sha256": "f960f48375b12be30ac233118c66b3ffd3575a8ae23650de2a90967ab2ccfe5d"
+      },
+      "디자이너의 걸작\tThe Designer's Chef D'oeuvre": {
+        "src": "디자이너의 걸작",
+        "ref": "The Designer's Chef D'oeuvre",
+        "pl": "Arcydzieło Projektanta",
+        "kr_sha256": "39224b99932972ad3a2ee12b99c8d735be947c69b17663aae045513aa80fd5e7",
+        "en_sha256": "4c81354d5beb9c54e46b27138b0e19bc36d4eb9405806525c52f71b3bfc77db9"
+      },
+      "로쟈\tRodion": {
+        "src": "로쟈",
+        "ref": "Rodion",
+        "pl": "Rodion",
+        "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
+        "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
+      },
+      "료슈\tRyōshū": {
+        "src": "료슈",
+        "ref": "Ryōshū",
+        "pl": "Ryōshū",
+        "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
+        "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
+      },
+      "르네\tRenée": {
+        "src": "르네",
+        "ref": "Renée",
+        "pl": "Renée",
+        "kr_sha256": "28ef9f3c1a3f612d8e062ee74fa460a5c3587ed4fd2f3a9e3e29e2a642a22751",
+        "en_sha256": "6e39a5fbc296fb6c9e665cd4a7779947f218d98e72dbb3c4bb9d9183df2eb353"
+      },
+      "르네앙\tLe Néant": {
+        "src": "르네앙",
+        "ref": "Le Néant",
+        "pl": "Le Néant",
+        "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+        "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65"
+      },
+      "르누아르\tLe Noir": {
+        "src": "르누아르",
+        "ref": "Le Noir",
+        "pl": "Le Noir",
+        "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
+        "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
+      },
+      "르누아르 가방관 디자이너\tLe Noir Handbags Hall Designer": {
+        "src": "르누아르 가방관 디자이너",
+        "ref": "Le Noir Handbags Hall Designer",
+        "pl": "Projektant z Działu torebek Le Noir",
+        "kr_sha256": "be48e2662e54e753ae3580027139a3c9249ac015200b9e9a346386e4cd44480b",
+        "en_sha256": "81014332cc20225797afcbc084fd441324b8f3cc40557491a2767da5208ce183"
+      },
+      "르누아르 간부\tLe Noir Officer": {
+        "src": "르누아르 간부",
+        "ref": "Le Noir Officer",
+        "pl": "Oficer Le Noir",
+        "kr_sha256": "29800eaad0b2e41ef94fc3d4e1220b785702c08c28ddf3aefbc1c7651328e9f6",
+        "en_sha256": "72b5d9ac3c16c523b49ab36fe509f5d30b5d192bb8d279316d1227d6a7c63b60"
+      },
+      "르누아르 경비\tLe Noir Guard": {
+        "src": "르누아르 경비",
+        "ref": "Le Noir Guard",
+        "pl": "Ochroniarz Le Noir",
+        "kr_sha256": "d43dc85157b54de7d266d6ccdcf025e44ecf9c321e21dbaee52799cf326b1678",
+        "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa"
+      },
+      "르누아르 경비원\tLe Noir Guard": {
+        "src": "르누아르 경비원",
+        "ref": "Le Noir Guard",
+        "pl": "Ochroniarz Le Noir",
+        "kr_sha256": "93c0ba6571685c6684dcc510c38a1e31a97ad3168c0c507d6fb39ddba04d5076",
+        "en_sha256": "d4e693387197ba652908b1962a6700781d3b3ce5144abd1a90ea833383c9b9aa"
+      },
+      "르누아르 망치\tLe Noir Hammer": {
+        "src": "르누아르 망치",
+        "ref": "Le Noir Hammer",
+        "pl": "Młot Le Noir",
+        "kr_sha256": "99d82a866b52cdf371d6a7373ac2e3b23c3f50bed269f12da7c55ca6bc6583bd",
+        "en_sha256": "65b72215e0279041c3d85b0e032029e9d24ac580a312e4a288e347d942394c29"
+      },
+      "르누아르 브랜드 매니저\tLe Noir's Brand Manager": {
+        "src": "르누아르 브랜드 매니저",
+        "ref": "Le Noir's Brand Manager",
+        "pl": "Menedżer marki Le Noir",
+        "kr_sha256": "3a6ec7c3d2411800e4a1ae0460430883e92f6780fd493226411d09ef95fdd5ad",
+        "en_sha256": "7aa54e5865ccd0666ee602cf8010d2e1c526d272681b44e3bd4f81964fd15263"
+      },
+      "르누아르 스태프 매니저\tLe Noir Staff Manager": {
+        "src": "르누아르 스태프 매니저",
+        "ref": "Le Noir Staff Manager",
+        "pl": "Menedżer personelu Le Noir",
+        "kr_sha256": "895382d7f0b7503a96d5e63dc54002e684d3565ba0276b0ca162036c86907f38",
+        "en_sha256": "347c90ae873cfc73b4c2116dbacda8eb017c5c07a8a3abee79f12930fee20c1b"
+      },
+      "르누아르 운반자\tLe Noir Porter": {
+        "src": "르누아르 운반자",
+        "ref": "Le Noir Porter",
+        "pl": "Tragarz Le Noir",
+        "kr_sha256": "c5c1c5081192d799e44885c4373849a9defc13a0a2d663b31f5aad10294903ed",
+        "en_sha256": "311ef49f7172e76845509e0af40360487d02197263712fc7bded517d3e6d0073"
+      },
+      "르루주 가방관 디자이너\tLe Rouge Handbags Hall Designer": {
+        "src": "르루주 가방관 디자이너",
+        "ref": "Le Rouge Handbags Hall Designer",
+        "pl": "Projektant z Działu torebek Le Rouge",
+        "kr_sha256": "bb22d59e5481c289f3082e44f8909cc0cedec0cb7014750bd4d1a18bbffb8e6a",
+        "en_sha256": "4aa37f0505b74ba1929a8e241472501d752cb18930cb7d14c8e87ca055c1de34"
+      },
+      "르루주 운반자\tLe Rouge Porter": {
+        "src": "르루주 운반자",
+        "ref": "Le Rouge Porter",
+        "pl": "Tragarz Le Rouge",
+        "kr_sha256": "a92112722155520a59010abeae5d492ce59dc274e930838236089c8a3a157b4a",
+        "en_sha256": "97984ca0b1f9c0f8d335d820892bbd04931e0d90cabc6e16b105c12bf9a6b17b"
+      },
+      "리나모비블\tL'Inamovible": {
+        "src": "리나모비블",
+        "ref": "L'Inamovible",
+        "pl": "L'Inamovible",
+        "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
+        "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49"
+      },
+      "목마른 르카키\tThirsty Kaki": {
+        "src": "목마른 르카키",
+        "ref": "Thirsty Kaki",
+        "pl": "Spragniony Kaki",
+        "kr_sha256": "7c6f60f38f85007abac6dbc330c6849b4191e558e5aba06df335f79aeb8dfd57",
+        "en_sha256": "68f062c22e1e6bfd574b9a071d5722d820cb47fe1ffd273256b95dc32a6911ee"
+      },
+      "뫼르소\tMeursault": {
+        "src": "뫼르소",
+        "ref": "Meursault",
+        "pl": "Meursault",
+        "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
+        "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
+      },
+      "미모사\tMimosa": {
+        "src": "미모사",
+        "ref": "Mimosa",
+        "pl": "Mimosa",
+        "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
+        "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab"
+      },
+      "바느질의 왕\tKing of Needleworks": {
+        "src": "바느질의 왕",
+        "ref": "King of Needleworks",
+        "pl": "Król Szycia",
+        "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
+        "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211"
+      },
+      "바늘이 노동자\tNeedlekin Laborer": {
+        "src": "바늘이 노동자",
+        "ref": "Needlekin Laborer",
+        "pl": "Igiełek robotnik",
+        "kr_sha256": "69b95c0c415184f2fcc9d4b2855f6bd867cd56b6aa58bc7bf900d6b51461754e",
+        "en_sha256": "943addeb35c692aa631d8ab5068cedc3c3d653ec3b34bdb4cec497ae366a293c"
+      },
+      "바늘이 노동자2\tNeedlekin Laborer 2": {
+        "src": "바늘이 노동자2",
+        "ref": "Needlekin Laborer 2",
+        "pl": "Igiełek robotnik 2",
+        "kr_sha256": "e486ed3fe672aff4ddf92ebf19d9e11d39497298284f72d97d1e0d28e8bbdf35",
+        "en_sha256": "c1b9e3d46557cdd0b8fcf5decd5ead458b99d8b64155c1865deda5743430eace"
+      },
+      "박제된 가죽 커튼\tTaxidermied Leather Curtain": {
+        "src": "박제된 가죽 커튼",
+        "ref": "Taxidermied Leather Curtain",
+        "pl": "Wypchana Skórzana Zasłona",
+        "kr_sha256": "2223c550073afefc10842054e32da75bbbefe3e65a385c587d71ec93b59bd272",
+        "en_sha256": "deb355631ac522d59ccda04184e902190b25cf705ad18ab9100fcc7d947a3d55"
+      },
+      "배고픈 르카키\tHungry Kaki": {
+        "src": "배고픈 르카키",
+        "ref": "Hungry Kaki",
+        "pl": "Głodny Kaki",
+        "kr_sha256": "9198c387fbc2b258b047c2a94d87d9ab0ff9141d495e57d70dcd580e92065e33",
+        "en_sha256": "15bd0f7d5677a709f255905ecf8eec7abd53dee8cc5c490d8d3a8a92e5cac7b1"
+      },
+      "부셰\tBoucher": {
+        "src": "부셰",
+        "ref": "Boucher",
+        "pl": "Boucher",
+        "kr_sha256": "ee2a783250648ab1c03aed1fba12c4b7f7a927c660bc506c11cdfc57bec164aa",
+        "en_sha256": "b8aa0fbbabf4e4ce43ab7336e346c2f17240180f80d142b8caa2d7b95e0fa811"
+      },
+      "붉은 신\tThe Crimson God": {
+        "src": "붉은 신",
+        "ref": "The Crimson God",
+        "pl": "Szkarłatny Bóg",
+        "kr_sha256": "c7aba6350f23843e2e10c2f827a72bdfec06b0694c45937b3d804b9080477ae9",
+        "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da"
+      },
+      "뷔페\tBuffet": {
+        "src": "뷔페",
+        "ref": "Buffet",
+        "pl": "Buffet",
+        "kr_sha256": "6d0e2a824abd9d8a9048ebbb35f6c52b949deac6f7dca5812455f40a21e40dfc",
+        "en_sha256": "3a399d340872b1fc7d63c89aaa215f779a4ea693087ab0b168d81e497fd247ec"
+      },
+      "브랜드 디렉터\tBrand Director": {
+        "src": "브랜드 디렉터",
+        "ref": "Brand Director",
+        "pl": "Dyrektor marki",
+        "kr_sha256": "7b985b807ef640d50304fd2ea895a402bf29ec9ede0ad7ac8f05bdca9616b2e9",
+        "en_sha256": "b4288136ae4f99411e7e77d3c59dba9f54b6bc2484089c42c64041ce89ed6200"
+      },
+      "브랜드 매니저\tBrand Manager": {
+        "src": "브랜드 매니저",
+        "ref": "Brand Manager",
+        "pl": "Menedżer marki",
+        "kr_sha256": "822cab905ed627e4f86b55435f583cbc9d3b9b977661722eb05eae302c5b03b0",
+        "en_sha256": "ce332ba1e081123612c06cab57ffe4ea00c39ebced4ec32af797d9945e518535"
+      },
+      "빨간 바늘이\tRed Needlekin": {
+        "src": "빨간 바늘이",
+        "ref": "Red Needlekin",
+        "pl": "Czerwony Igiełek",
+        "kr_sha256": "d03fabd25c19b9121c46dec47a86197bfebbdb53c6d9f147cd1f48d7618d13ae",
+        "en_sha256": "e6cc96ba629c02e0bb743cbab27ec5eeef5b1fff7dbbd93dfca675b296acd96e"
+      },
+      "빨간 방석 스툴\tRed-cushioned Stool": {
+        "src": "빨간 방석 스툴",
+        "ref": "Red-cushioned Stool",
+        "pl": "Taboret z Czerwoną Poduszką",
+        "kr_sha256": "12468180d1fc1b1cb1cf0083367d353c550b5694200c01842a9b47a53c70b372",
+        "en_sha256": "0886776e6a1e83c07685ee4d1639db18813e88bf18e969b77a5c7e2089856960"
+      },
+      "뼛걸이\tBonehanger": {
+        "src": "뼛걸이",
+        "ref": "Bonehanger",
+        "pl": "Kościowieszak",
+        "kr_sha256": "36858b6276b15f7b4ec46ed5843d4f931571f8cd11f1651b51f24b11632ab42d",
+        "en_sha256": "21da5916c1cd777989f0c47582514aab0cad61edb9b348165cd6bb7eaf102b0e"
+      },
+      "뿌이\tPwie": {
+        "src": "뿌이",
+        "ref": "Pwie",
+        "pl": "Pwie",
+        "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
+        "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
+      },
+      "쁘…\tPwuh...": {
+        "src": "쁘…",
+        "ref": "Pwuh...",
+        "pl": "Pw…",
+        "kr_sha256": "9545b0871278394a3ccd11ece4585da93ad11c8691c8e3bd3e02b1b45e4e14b8",
+        "en_sha256": "085469bde700395cbcab96d06427166db70bf70c65a70b1548b5519eb2532e8e"
+      },
+      "쁘우이\tPwuh-Pwuhie...": {
+        "src": "쁘우이",
+        "ref": "Pwuh-Pwuhie...",
+        "pl": "Pwuie…",
+        "kr_sha256": "09521070d7d5f5f8c52bc73ea77dbf8579a74d11fff46a5aebefbf148d7e0f5b",
+        "en_sha256": "440755bd627f3917ae62cce4785cd8d925b3dba28f005bc361b9a4c6cee872de"
+      },
+      "살갗 소파\tSkinhide Couch": {
+        "src": "살갗 소파",
+        "ref": "Skinhide Couch",
+        "pl": "Sofa ze Skóry",
+        "kr_sha256": "b9ec03ef44191106101e5bea298a1b8d2bc054cfe74b6194edecd7c90bf8b04b",
+        "en_sha256": "9bc4e955d066db1456108cc573ccb8edb4123646354d61133da21aaa11b6c3a0"
+      },
+      "살점 조명\tFlesh Lamp": {
+        "src": "살점 조명",
+        "ref": "Flesh Lamp",
+        "pl": "Lampa z Ciała",
+        "kr_sha256": "5c4493aaec6949a19192b9eb0e40145546a3d6fd7abc4cd63f38ff83bbf1bdcb",
+        "en_sha256": "18a32f43f7624c237d18179138031f902304ab775473c5ae2c446c674806caae"
+      },
+      "소란스러운 바늘이\tFussy Needlekin": {
+        "src": "소란스러운 바늘이",
+        "ref": "Fussy Needlekin",
+        "pl": "Rozrabiający Igiełek",
+        "kr_sha256": "1ea709bd61bc9eef6275b8deb9de3723c678fb1ce7da0fac046fca8f2ef08f9a",
+        "en_sha256": "1e042e9b404b5419d799a59e748e1657b6332c96d878b5a277544772979679b3"
+      },
+      "소파?\tCouch?": {
+        "src": "소파?",
+        "ref": "Couch?",
+        "pl": "Sofa?",
+        "kr_sha256": "5b84f9be98bc0882d284c11c9b88f56e4a50416e3e48d3d6a3e2725c944cbb01",
+        "en_sha256": "89ba3a1000a1fcd42440d23c01f6659fc7c680cdb4a9f638879eb1bc4f8b559e"
+      },
+      "수감자들\tSinners": {
+        "src": "수감자들",
+        "ref": "Sinners",
+        "pl": "Grzesznicy",
+        "kr_sha256": "cbae505661522f29a3dcac715fdad16bf28b2fc08c55f2d821e71af366d15fe2",
+        "en_sha256": "7064ce559a3edb0f063f7d69ad8a1513fff0eb1f7fcf29f5f7a8002435958356"
+      },
+      "수선사 아네트\tAnnette the Alterationist": {
+        "src": "수선사 아네트",
+        "ref": "Annette the Alterationist",
+        "pl": "Krawcowa Annette",
+        "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
+        "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a"
+      },
+      "수셰프\tSous Chef": {
+        "src": "수셰프",
+        "ref": "Sous Chef",
+        "pl": "Zastępca szefa kuchni",
+        "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
+        "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
+      },
+      "시끄러운 바늘이\tLoudmouthed Needlekin": {
+        "src": "시끄러운 바늘이",
+        "ref": "Loudmouthed Needlekin",
+        "pl": "Krzykliwy Igiełek",
+        "kr_sha256": "f027ae4dcccba2413e01f8da5657ca8f1dcbd2b0ad8ef294a727334d7fc93149",
+        "en_sha256": "f1a0db56eebcaecd50927609ec9a58df9b733b9b03f83a0f13872950c84a81d2"
+      },
+      "시술 받는 고객\tTreatment Customer": {
+        "src": "시술 받는 고객",
+        "ref": "Treatment Customer",
+        "pl": "Klient na zabiegu",
+        "kr_sha256": "204f318f79e6016014f17a6578eddfbfda11770468c0bc04cde126107669a9e7",
+        "en_sha256": "5d9177da3745806a21eb22bac49c40b1362183e0dd0231ced2669e0dc9319878"
+      },
+      "신부\tThe Chaplain": {
+        "src": "신부",
+        "ref": "The Chaplain",
+        "pl": "Proboszcz",
+        "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
+        "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb"
+      },
+      "싱클레어\tSinclair": {
+        "src": "싱클레어",
+        "ref": "Sinclair",
+        "pl": "Sinclair",
+        "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
+        "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
+      },
+      "쌍둥이 램프\tLamp Twin": {
+        "src": "쌍둥이 램프",
+        "ref": "Lamp Twin",
+        "pl": "Lampa Bliźniaczka",
+        "kr_sha256": "95df1ea074bd0f9c3861999eeeb8cda6ba96c5e05f71f31b894b97c9ec61352b",
+        "en_sha256": "b9a1a025067811b5b731ef2aae334968e055abca4a45a2223bd93b4ad129bf9f"
+      },
+      "아네트\tAnnette": {
+        "src": "아네트",
+        "ref": "Annette",
+        "pl": "Annette",
+        "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
+        "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01"
+      },
+      "어머니\tMother": {
+        "src": "어머니",
+        "ref": "Mother",
+        "pl": "Matka",
+        "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
+        "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
+      },
+      "오티스\tOutis": {
+        "src": "오티스",
+        "ref": "Outis",
+        "pl": "Outis",
+        "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+        "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
+      },
+      "우마르\tUmar": {
+        "src": "우마르",
+        "ref": "Umar",
+        "pl": "Umar",
+        "kr_sha256": "acbff4c47f4ee66fa5e62ae85eea86174fa129060e6ec09db5e1bde88b53f98d",
+        "en_sha256": "f51976093fe1f9f44fb47f3e90811c13c57a5c770e3fb50413a10be3fc5bfc89"
+      },
+      "원레그\tOne-leg": {
+        "src": "원레그",
+        "ref": "One-leg",
+        "pl": "Jednonóg",
+        "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
+        "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc"
+      },
+      "이상\tYi Sang": {
+        "src": "이상",
+        "ref": "Yi Sang",
+        "pl": "Yi Sang",
+        "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
+        "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
+      },
+      "이스마엘\tIshmael": {
+        "src": "이스마엘",
+        "ref": "Ishmael",
+        "pl": "Ishmael",
+        "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
+        "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
+      },
+      "이오네스코\tIonesco": {
+        "src": "이오네스코",
+        "ref": "Ionesco",
+        "pl": "Ionesco",
+        "kr_sha256": "ca56e3bbc5e40d5c41b782084090190406ba4b54c3234942accbf8ea0d03c247",
+        "en_sha256": "f1ddfa6568aaecb44299de348c2b07ea64ec4c80170447e534326acb480f3a2d"
+      },
+      "일하는 바늘이\tLaboring Needlekin": {
+        "src": "일하는 바늘이",
+        "ref": "Laboring Needlekin",
+        "pl": "Pracujący Igiełek",
+        "kr_sha256": "b686667d4891e980eda41835290c1cbf764b38cface529067434fdd4b1939d9f",
+        "en_sha256": "e33a7a93cefda5ee4b145a91a56e1d82172183b0a233b47d41ebe04d9f8f7145"
+      },
+      "잔느\tJeanne": {
+        "src": "잔느",
+        "ref": "Jeanne",
+        "pl": "Jeanne",
+        "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
+        "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
+      },
+      "절박한 고객\tDesperate Customer": {
+        "src": "절박한 고객",
+        "ref": "Desperate Customer",
+        "pl": "Zdesperowany klient",
+        "kr_sha256": "7213451817908befdebbe2f4d4565f8f31697cd605029ddc6bf04b8a23ae62c9",
+        "en_sha256": "1f35bfa57cb6a9b5b58065b0e64a9d8950405556de914cd6dc54c282552848cc"
+      },
+      "죽어가는 르누아르\tDying Noir": {
+        "src": "죽어가는 르누아르",
+        "ref": "Dying Noir",
+        "pl": "Umierający Noir",
+        "kr_sha256": "9c73c8521fc5b61b7bde77159a7de2292882d964f8759b86673334af9fcedc13",
+        "en_sha256": "326b0f78c17f520073f204ec36813f0500c1e6cb6db26845db33aaf07a911de7"
+      },
+      "줄 선 바늘이\tQueueing Needlekin": {
+        "src": "줄 선 바늘이",
+        "ref": "Queueing Needlekin",
+        "pl": "Igiełek w kolejce",
+        "kr_sha256": "f70b4f0f20fe4f0feeb81d85c1c84de789dbdbc8b2f06024af5323a94e269d0f",
+        "en_sha256": "b9176bd49bf6e407ff0034ea394b75184a22e7f608758a90061a029f49594d42"
+      },
+      "지하 2층 플로어 매니저\tB2F Floor Manager": {
+        "src": "지하 2층 플로어 매니저",
+        "ref": "B2F Floor Manager",
+        "pl": "Menedżer poziomu -2",
+        "kr_sha256": "5dc66910f2075edb5351cc55f6bc13906b08ea7dbc7853b7762c94a41d1e0149",
+        "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c"
+      },
+      "초조한 고객\tImpatient Customer": {
+        "src": "초조한 고객",
+        "ref": "Impatient Customer",
+        "pl": "Zniecierpliwiony klient",
+        "kr_sha256": "4e0eeecde16ba3bcdf2f34f43b00f611710687029d7f0e84a4d636b2eda82d91",
+        "en_sha256": "4499ec5f85f33b07122d0771648cd3296c0746bd5cfd782e9c7dccdbf8975f19"
+      },
+      "카르멘\tCarmen": {
+        "src": "카르멘",
+        "ref": "Carmen",
+        "pl": "Carmen",
+        "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
+        "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196"
+      },
+      "퀼리안\tQuillian": {
+        "src": "퀼리안",
+        "ref": "Quillian",
+        "pl": "Quillian",
+        "kr_sha256": "c59608bf09f6ce2731ab72326445ae9276238a4300aea63e3c5653f19cb9b546",
+        "en_sha256": "c565f747792e21a9b5ce52f5030d7eab5b476e6c98639cf97c26296d968f7b2d"
+      },
+      "크로머\tKromer": {
+        "src": "크로머",
+        "ref": "Kromer",
+        "pl": "Kromer",
+        "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+        "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
+      },
+      "크로머\t크로머": {
+        "src": "크로머",
+        "ref": "크로머",
+        "pl": "Kromer",
+        "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
+        "en_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5"
+      },
+      "키우는 자\tNurturer": {
+        "src": "키우는 자",
+        "ref": "Nurturer",
+        "pl": "Hodowca",
+        "kr_sha256": "11321ad19baaffefdaba97f1ed577ef9a19a011d7086a913b6bc2ea6ef337c52",
+        "en_sha256": "2f2218ef21f690f298892d1eb1f504e15a28531d5a04090ed792e7c33faee609"
+      },
+      "탐욕스런 바늘이\tGreedy Needlekin": {
+        "src": "탐욕스런 바늘이",
+        "ref": "Greedy Needlekin",
+        "pl": "Chciwy Igiełek",
+        "kr_sha256": "7680f0be5ba3a74ba3c4874d0565ec6458162c07ea74b97d7c914fce168b7e4b",
+        "en_sha256": "8553a88a2017ff7962e6caf1ceaaf9aba6b2c2648cf17e201e7d197f9eb4101d"
+      },
+      "태닝실\tTannery": {
+        "src": "태닝실",
+        "ref": "Tannery",
+        "pl": "Garbarnia",
+        "kr_sha256": "0d6795174678a4970b7ef9d3e09fa5efad682b115febfd1b8feffed027bef23a",
+        "en_sha256": "10d24c63de54c74f809d8b5cd7c287e98f2956b404159dcb704cde5858961a38"
+      },
+      "테너\tTanner": {
+        "src": "테너",
+        "ref": "Tanner",
+        "pl": "Tanner",
+        "kr_sha256": "1fed07f0c73a677ec0678480288cc030793f8b746793301ae88eac53d2e6f7f4",
+        "en_sha256": "e926a996dbe6442bffd0c7965f50c9ec2f9b63856a24f3b67dfcccd69058b609"
+      },
+      "통제자\tOverseer": {
+        "src": "통제자",
+        "ref": "Overseer",
+        "pl": "Nadzorca",
+        "kr_sha256": "438a4cc8bfbe13d96f3cc8077e8abedace2a3dbb754724d2537627838ff51063",
+        "en_sha256": "dd9903bb025ee8f74832cd54783abbb52b3a9840d82d8d1a69901be0ce0a1ff6"
+      },
+      "투피스\tTwo-piece": {
+        "src": "투피스",
+        "ref": "Two-piece",
+        "pl": "Two-piece",
+        "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
+        "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf"
+      },
+      "파우스트\tFaust": {
+        "src": "파우스트",
+        "ref": "Faust",
+        "pl": "Faust",
+        "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
+        "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
+      },
+      "팔레트\tPalette": {
+        "src": "팔레트",
+        "ref": "Palette",
+        "pl": "Palette",
+        "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
+        "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf"
+      },
+      "퍼티\tPutty": {
+        "src": "퍼티",
+        "ref": "Putty",
+        "pl": "Putty",
+        "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
+        "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76"
+      },
+      "펠트\tFelt": {
+        "src": "펠트",
+        "ref": "Felt",
+        "pl": "Felt",
+        "kr_sha256": "69b431d3efe68cfd19c8431ebe2c2ca0993c66fb9d7ba31d11ce95969474dd62",
+        "en_sha256": "61a44eaf1609cec4f50a29b7d0396472615b910f5e92270a487181f2c611ea17"
+      },
+      "포레그\tFour-legs": {
+        "src": "포레그",
+        "ref": "Four-legs",
+        "pl": "Czworonóg",
+        "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
+        "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412"
+      },
+      "플라넬\tFlannel": {
+        "src": "플라넬",
+        "ref": "Flannel",
+        "pl": "Flannel",
+        "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
+        "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37"
+      },
+      "행복한 옷장\tHappy Closet": {
+        "src": "행복한 옷장",
+        "ref": "Happy Closet",
+        "pl": "Szczęśliwa Szafa",
+        "kr_sha256": "4f10055db66c910073d2c6b5f5067e6233015c984784d0d52d4f4123c5d7566f",
+        "en_sha256": "cbbcd5432d5a991eaf31aa1887269c3fedc2cf78cebb1c6a370e9508bce5caae"
+      },
+      "홀려버린 르누아르\tEnthralled Noir": {
+        "src": "홀려버린 르누아르",
+        "ref": "Enthralled Noir",
+        "pl": "Oczarowany Noir",
+        "kr_sha256": "3407b9c1231b6665d465fc689d55dafbd7cd749bb7fbd7b1b0a1a67a39c1cdba",
+        "en_sha256": "1929e90de659773499386e60f9d04c6cebb9322881b3882660dc4f38d02c916a"
+      },
+      "홍루\tHong Lu": {
+        "src": "홍루",
+        "ref": "Hong Lu",
+        "pl": "Hong Lu",
+        "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
+        "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
+      },
+      "히스클리프\tHeathcliff": {
+        "src": "히스클리프",
+        "ref": "Heathcliff",
+        "pl": "Heathcliff",
+        "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+        "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
+      }
+    }
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Nieważne.",
+      "kr_sha256": "0965b6822fb0c4590436db283652cc46176756f388784e8e2149f8fb989a64c2",
+      "en_sha256": "89f21925978c475b1b6a82a3b8f226c73c52baa0650b9efc04f3c43e7b09806c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ja też jestem piekłem.",
+      "kr_sha256": "88e5beaefc31188a177fbb527a9ba543089860f86909f04d98eddd1be78df6cb",
+      "en_sha256": "1ee8d0760f308f4bf86575f3bb0523f21e8715d1c7fa8a4180f1206db3db66f2"
+    }
+  }
+}

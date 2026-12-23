@@ -1,21 +1,19 @@
 {
   "entries": {
     "dataList[id=123801].desc": {
-      "pl": "Na koniec tury, w zależności od Licznika [KeptBlood] jednostki:\n- nakłada na jednostkę +2 [Laceration] i +1 Licznika [Laceration] za każdy Licznik\n- przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Binding], 1 [Vulnerable], 1 [AttackDown] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)\n- przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [AttackUp], 1 [DefenseUp] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)",
+      "pl": "Na koniec tury, zależnie od wartości efektu [KeptBlood]:\n- Za każdy 1 pkt wartości zyskuje na następną turę: [Laceration] 2 (licznik +1)\n- Przy 5 lub mniej: co turę za każdy punkt różnicy (6 - wartość) zyskuje na następną turę po [Binding] 1, [Vulnerable] 1, [AttackDown] 1, a Poczytalność -5 (ten efekt nie obniża Poczytalności poniżej -20)\n- Powyżej 5: co turę za każdy punkt różnicy (wartość - 5) zyskuje na następną turę po [AttackUp] 1, [DefenseUp] 1 i odzyskuje 8 pkt Poczytalności (ten efekt nie podnosi Poczytalności powyżej 30)",
       "kr_sha256": "471d4662375f3b32bec4d07811a7a475c377b514b85db825c925c189a0f1ed08",
-      "en_sha256": "a5a02972c02a233e03b83b41cb997b748e6ad4e15b92511ba7c111dd691c021b",
-      "origin": "ai"
+      "en_sha256": "a5a02972c02a233e03b83b41cb997b748e6ad4e15b92511ba7c111dd691c021b"
     },
     "dataList[id=123801].name": {
-      "pl": "Zatrzymana krew",
+      "pl": "Zatrzymana Krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f"
     },
     "dataList[id=123805].desc": {
-      "pl": "przy wejściu, przywraca 30 SP\nNa początku tury: jeżeli jednostka ma [Laceration]:\n- zyskuje 1 [AttackUp] i 1 [DefenseUp] za każde 5 [Laceration] (maks. 5)\n- zyskuje 1 [ParryingResultUp] za każde 10 [Laceration] (maks. 2)\notrzymuje o 50% mniej obrażeń od [Laceration] (zaokrąglone w dół)",
+      "pl": "Przy pojawieniu się odzyskuje 30 pkt Poczytalności\nJeśli na początku tury ma efekt [Laceration]:\n- Za każde 5 pkt efektu [Laceration] zyskuje: [AttackUp] 1, [DefenseUp] 1 (maks. 5)\n- Za każde 10 pkt efektu [Laceration] zyskuje: [ParryingResultUp] 1 (maks. 2)\nOtrzymywane obrażenia od efektu [Laceration] -50% (z zaokrągleniem w dół)",
       "kr_sha256": "7d5c59bd3e63b92b4fc233ff89a464cae76802b753f7bdacfbd7ca4e70d66791",
-      "en_sha256": "5cce9db90ffc39eb0ccb188ac786db30cea1b6c517678dbc5dc97e79297e4490",
-      "origin": "ai"
+      "en_sha256": "5cce9db90ffc39eb0ccb188ac786db30cea1b6c517678dbc5dc97e79297e4490"
     },
     "dataList[id=123805].name": {
       "pl": "Krwiopijstwo - Krzepnięcie",
@@ -23,10 +21,9 @@
       "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd"
     },
     "dataList[id=123806].desc": {
-      "pl": "jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:\n- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia\n- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)\n- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu",
+      "pl": "Jeśli wśród wrogów jest Krwiopijca z La Manchalandu, zyskuje poniższe efekty\n- W starciu z Krwiopijcą z La Manchalandu siła starcia -4\n- Przy ataku na Krwiopijcę z La Manchalandu: Poczytalność -5 (maks. 1 raz na umiejętność, maks. 2 razy na turę)\n- Obrażenia zadawane umiejętnościami Krwiopijcom z La Manchalandu -20%",
       "kr_sha256": "1267f6df221546199b44c50f300d70d502fbe3ce740278def3bf7a885092fb16",
-      "en_sha256": "cad3b569e2888ef2a02210c7a0c71f57791da8f34837b3b1d33258719823e52f",
-      "origin": "ai"
+      "en_sha256": "cad3b569e2888ef2a02210c7a0c71f57791da8f34837b3b1d33258719823e52f"
     },
     "dataList[id=123806].name": {
       "pl": "Koszmar La Manchalandu",
@@ -34,10 +31,9 @@
       "en_sha256": "413b5d7f63c0cb393bd1f01fb2e6c83bb988e0e1e32bcbb56cc20b8c5e7524c0"
     },
     "dataList[id=130502].desc": {
-      "pl": "przy wejściu, przywraca 20 SP\nNa początku tury: przywraca 1 SP za każdy Licznik [Charge] (maks. 15)\nNa początku tury: jeżeli Licznik [Charge] jest niższy niż 5, nakłada 1 [Reduction]\nNa początku tury: przy 5+ Licznikach [Charge], zyskuje 2 [ParryingResultUp]\nNa początku tury: przy 10+ Licznikach [Charge], zyskuje 1 [PlusCoinValueUp]\nNa początku tury: przy 15+ Licznikach [Charge], Podstawowe Umiejętności ataku zadają dodatkowo +([Charge] jednostki x 2)% obrażeń",
+      "pl": "Przy pojawieniu się odzyskuje 20 pkt Poczytalności\nNa początku tury za każdy punkt licznika efektu [Charge] odzyskuje 1 pkt Poczytalności (maks. 15)\nJeśli na początku tury [Charge] na sobie ma licznik poniżej 5, nakłada na siebie: [Reduction] 1\nJeśli na początku tury [Charge] na sobie ma licznik co najmniej 5, zyskuje: [ParryingResultUp] 2\nJeśli na początku tury [Charge] na sobie ma licznik co najmniej 10, zyskuje: [PlusCoinValueUp] 1\nJeśli na początku tury [Charge] na sobie ma licznik co najmniej 15, obrażenia podstawowych umiejętności ataku dodatkowo +(licznik efektu [Charge] na sobie x 2)%",
       "kr_sha256": "6ee1b33264993850960b697806301726ac8e22cabf080efc2ec9cfc63ff6d431",
-      "en_sha256": "fbbca1d0d06179c220492a2769ccd5fbb8a2eb30470989b1607fdc9edd455f1d",
-      "origin": "ai"
+      "en_sha256": "fbbca1d0d06179c220492a2769ccd5fbb8a2eb30470989b1607fdc9edd455f1d"
     },
     "dataList[id=130502].name": {
       "pl": "Proteza model L37",

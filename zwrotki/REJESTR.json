@@ -390,6 +390,15 @@
    ],
    "starszy_pakiet": false,
    "opis": "Korekta etykiet powiadomień w menu głównym po zgłoszeniu właściciela (E-140): `mainui_event_notice` „Ogłoszenia Wydarzeń” → **„Wydarzenia”** i `mainui_system_notice` „Ogłoszenia Systemowe” → **„Systemowe”** — dotychczasowe napisy (20 znaków) nie mieściły się w zakładkach (KR: „이벤트 공지” / „시스템 공지”, 6 znaków); wpisy AI, procedurą D-13. Przy okazji wąskie sloty dostają jawny limit w pakiecie (tools/package_views.py, NARROW_SLOTS)."
+  },
+  {
+   "id": "LC_PL12",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL12"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 12 (E-142; LC_PL12.zip z Dysku, 16 040 814 B, SHA-256 1e4db3c4…f348; pełne tłumaczenie gry razem ze wszystkimi wcześniejszymi paczkami: 169 plików — 96 scen fabuły i 73 widoki; w repozytorium 127 nowych lub zmienionych, 42 plików identycznych z wcześniejszymi zwrotkami — pominięte). Nowe treści: Canto IX „The Unsevering” b–c, opowiadanie 8. Walpurgisnacht, Intervallo VII „Twining Threads” a–b i „Mnestic Experience”, Canto X „The Gaze-Bearing” a–b, opowiadanie 10. Walpurgisnacht, sceny pozostałe, słownik bojowy, dary E.G.O, muzyka i teksty piosenek, tryb RPG Canto X a–l, Loch Lustra / kolej i rajdy, interfejs i ustawienia, przedmioty i sklep, samouczki, wydarzenia sezonowe i przepustka. Zmienione: historie 12 Tożsamości, karty Tożsamości, E.G.O postaci, przewodnik po Anomaliach, jednostki wsparcia, wrogowie (dymki i umiejętności), wydarzenia Anomalii i interaktywne, komentatorzy bitwy, Notatki Dantego, rozdziały/etapy/zdolności Dantego, mówcy RPG i Anomalii. Poprawki techniczne znaczników TMP w 3 plikach (`</link></u></color>`, `</size></style>`) — 4 elementy bez zmiany treści. `starszy_pakiet`: 99 pozycji ze starszym tekstem źródłowym i 35 ze zmienioną referencją EN — zachowane dotychczasowe przekłady."
   }
  ]
 }

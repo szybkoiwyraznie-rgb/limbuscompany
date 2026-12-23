@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tej rany… nie trzeba było leczyć.",
+      "kr_sha256": "676ca617072a27c05a61060ec94286fa95f6536b6bf561d318f7dc76cec714eb",
+      "en_sha256": "5e55ee9c751186d3016787926a9f829745fce5d7c1c40bfce56d4e219fc63400"
+    },
+    "dataList[id=1].content": {
+      "pl": "Kiedy wrócisz do domu, ta rana i tak znów się rozpali…",
+      "kr_sha256": "10b4ac494792ef30fea60fef8b5d4b0d6f495e534047f38ed8a377092221a63d",
+      "en_sha256": "2ac48cc38dc831e4c654e54866b34df2bdaa499ca99788e358ac073925edf254"
+    },
+    "dataList[id=2].content": {
+      "pl": "Lepiej przywyknąć zawczasu, nie sądzisz?",
+      "kr_sha256": "2855b04fa2f04f55e6e08dba57f43f0b055fad513f47e3b86065ba5c30b8d1b0",
+      "en_sha256": "367992537786172894d0a8a103f0ce687aa303f98c10deb64f5ec351a3493466"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mówisz… jakbym miała tu zostać.",
+      "kr_sha256": "95dd5ec87dd90aad6d3fe47126dab9821aa31f2b228471cb1512ad3a96ee17f2",
+      "en_sha256": "df41875dd092df058f0225b0c44fdece560b7f1f1823b2ff47f7ba4ca537e04b"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "Córeczko, wystarczy, że ty zostaniesz. Wtedy Dom Pająków nie zniknie.",
+      "kr_sha256": "d25be46978cc93b1f98250444f2250b78f5785690526dc7d7b34b4b67ffd8aa8",
+      "en_sha256": "dd99f35d756227be69d1b4023410392dd756a50ca78e1d2dd1e943b1f87373fd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Więc… nie odchodź.",
+      "kr_sha256": "a75adf9e52c8a0d6bd261f2ed2f4f8729eafd2d5d619cb8e1ace8046428223cb",
+      "en_sha256": "38efc7db7352d91c58cda83009624e92f60bead4f460f90b6bf76fe07472d482"
+    }
+  }
+}

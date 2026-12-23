@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kiedy oskarżony Meursault zabił matkę?",
+      "kr_sha256": "9f7998f90f8723fffff4bd65bb4bef209fb85799020ffe11c85c74d6e54e2970",
+      "en_sha256": "100f627df39aa5f7d86f64ce9cdafd4d10f9f6dc44b46eff6bc10b67c1be9e97"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zabiłem dziś Matkę. A może wczoraj.",
+      "kr_sha256": "2de3ce334d485d00d3ebf9faac51cd86d8552c87247c4818d80236ed5c8036c5",
+      "en_sha256": "c8c0f886f9cc210bd53bca485a2ac02f589e6b155291180867d353b91dea438e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dlaczego oskarżony Meursault zabił matkę?",
+      "kr_sha256": "ef5b30e83039e82392c65e2ecdcd04615d7902fb13e646b6bbd62c975bf7d9f9",
+      "en_sha256": "7b9080d13e45459be2d1a822c704a583f8ea0dcf8727c9338b3654827fc77aff"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=4].content": {
+      "pl": "Odpowiadać!",
+      "kr_sha256": "dece3ea7bca73a2e6b40a391e4ffee9007a0e1a43bf9e3064b1a176d24ada243",
+      "en_sha256": "6829459aeb29c66befd8883c5c56d4ed6e372418105648c8d8c55b4e198f3457"
+    },
+    "dataList[id=5].content": {
+      "pl": "Słońce… oślepiało…",
+      "kr_sha256": "efd665267d4bad6cdb32404094db67b1df51fdd6b0614a8d278f0c976e0fc9ba",
+      "en_sha256": "698affa2148ef89a08c91f75e082a6409a2e5eada97c70b28bb5fd9e0dfb3766"
+    }
+  }
+}

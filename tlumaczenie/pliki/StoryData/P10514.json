@@ -1,19 +1,399 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "To już czwarta ofiara.",
+      "kr_sha256": "189cf9c630a4e023a7263c4281a4d4e234512a7c467d02a212f5723f0132713d",
+      "en_sha256": "9c24f46b62733d75703f42e404fe5be6f72d7b4e8c427a721290d6123dbf8672"
+    },
+    "dataList[id=10].content": {
+      "pl": "Personel biurowy, Amber. Czy to na pewno ty?",
+      "kr_sha256": "0c73ad9e3041c5f9209f3e3cbc1318a8f890e65712254cecb408808e619db01e",
+      "en_sha256": "a6c7e331a1dd4a6779bc13cdcb64fc9f7857dfafa1e104792dccb4b02424dc5f"
+    },
+    "dataList[id=11].content": {
+      "pl": "T-tak… Uuu…",
+      "kr_sha256": "e672a07246c2304d94da5a0da051bfa752a24509659d3c5a58d2876dbe1e4b22",
+      "en_sha256": "38d9acf8ae7090f8c9078a26edb1a4dba449164fbc923657de73d3d7fe4ec4c9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Świąd zgłoszony po raz 28. od początku wywiadu. Zdolność pamiętania podstawowych informacji: dobra.",
+      "kr_sha256": "02595e7293cdfeb328730a35aecdaf48de98d462b20f72e8c6579a4bdca1c60b",
+      "en_sha256": "5d7f8be5edafbfbe002611c5355a494b053bf967fe4dd61995a07fdc3ab3283c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tym samym od ponad dziesięciu ofiar zebrano informację, że aktywność mózgu w chwili, gdy od wdychania zarodników mijają 23 godziny 6 minut i 21 sekund, pozostaje bez zmian.",
+      "kr_sha256": "a86c429bca79f297d4ae7655f988c8bdced94548f32c973db0913149d82f5498",
+      "en_sha256": "5df328d2b343a69178aab513bbe73cc6a35717c5cc2ff73b65b140d6398baa4d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wniosek: przerost płata potylicznego, widoczny w końcowej fazie po wdychaniu zarodników… w objawach ‘ostatecznego wylęgu’, postępuje gwałtownie w nieokreślonym momencie, co oznacza, że wartość badawcza protokołu wykrywania i usuwania ‘jaj’ we wczesnej fazie wzrosła o 7,1409%.",
+      "kr_sha256": "e68e10d84fe61f413290b458940d39419526cc0cc361fe0366fa1150190f3838",
+      "en_sha256": "d80aaada8abe596b1a45476bafc596b30289b9b2f82e406e45fffd450500084d"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co… pan mówi…?",
+      "kr_sha256": "ce077b172389e62f91766cb95f03e8f1cdeaa097a784392e56e15af42fef046c",
+      "en_sha256": "e70eddd37e6595e6fc54188d8b21e96cbb38f4fdfd4d8a5c8f1c1cf25b19fc44"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nie musisz rozumieć.",
+      "kr_sha256": "08d9468b84f564c1dc6f12c213f11190a3a2b60129d1de22c76daa6e53cf000f",
+      "en_sha256": "63f4a5330fd1b80ee703f5034a0378ca0f40f3bdbcc6f0cf7a1450c66e112fb7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie… ja… ja słabo słyszę…",
+      "kr_sha256": "d43e0196395277e462bd6f6d3f2dd62a587497a3696489003ec9fb940f65ca39",
+      "en_sha256": "e6871c35740a916d97ebefcb4587ee7bd47b42a4524eedcc6fdee1e8d5e10814"
+    },
+    "dataList[id=18].content": {
+      "pl": "Uuu… boli… brzuch mnie boli…!",
+      "kr_sha256": "696dc507920ba6ea73f4f64cdc28bdac00836b5066bb315a57e8fb08b1737f2d",
+      "en_sha256": "1464ca1ff3c6a24f05e5ecc0d0ce187d22cb55195517865f2c7cbc7c0d75edaf"
+    },
+    "dataList[id=19].content": {
+      "pl": "Stwierdzono utratę słuchu. To pierwsze takie zjawisko odnotowane w dotychczasowych danych ofiar.",
+      "kr_sha256": "058f54566166b1293bbc4e2490537048313a59d70318e4886fe42b78e61ba19a",
+      "en_sha256": "c7d889f08db156ce67165dd234487f2bf706ddafba8110647cb9c29f579df691"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uuuch…",
+      "kr_sha256": "e848d359181f3ab89c52102e838b2ca984724650263435a0f7f3873fc3a102b4",
+      "en_sha256": "e8bc6cc0fe9838f8a7ca9b3166ad773956bcd9143ad0062710d5d429576e2744"
+    },
+    "dataList[id=20].content": {
+      "pl": "Chwileczkę. Użyję skanera biologicznego.",
+      "kr_sha256": "f163470c4008f3863f1af04c1f9fe09605809f467f745911698f694424a23938",
+      "en_sha256": "e10f1577646fb3fb44255aaf40c062ea5235a7ea2e1d50e44338fd701c000d78"
+    },
+    "dataList[id=21].content": {
+      "pl": "To… kh… ugh… pomoże?",
+      "kr_sha256": "70d5a181b3c9c928ebeffc1a821b5ce8a86ae6877e4042e571fb320144cff72c",
+      "en_sha256": "0b06bfdf3e6d5c0c55262279a73c8373696600b77c0e1c7229f81381824f656c"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie pomoże. Zabierz obie ręce z brzucha.",
+      "kr_sha256": "93a74b2ffbe537d4dbeba0fee6c087e979d13d1f191526a206660f4aecdef364",
+      "en_sha256": "0a427291ed22b5c7fe2b07c4a6318fcd054b932af549b5cd43df513eb1d5a6a6"
+    },
+    "dataList[id=23].content": {
+      "pl": "Uuuch…",
+      "kr_sha256": "e848d359181f3ab89c52102e838b2ca984724650263435a0f7f3873fc3a102b4",
+      "en_sha256": "c470522947866ec01d09676ad3b163e6ef6527d88ba02f769a8d8625e7fbb071"
+    },
+    "dataList[id=24].content": {
+      "pl": "23 godziny 7 minut 1 sekunda: stwierdzono aktywność larwy. Odnotowuję rozpoczęcie aktywności o około 33% wcześniej niż w standardowym rozkładzie dotychczasowych danych.",
+      "kr_sha256": "3a373e1f3e845fda41124dfacde754e348a127c0e0d638230ec3c6ab67656a15",
+      "en_sha256": "97fb18e00f296f9b060afc84c9b14b4d9f8941d0bb97065b8f1bd6b72aef3fad"
+    },
+    "dataList[id=25].content": {
+      "pl": "Jednocześnie stwierdzono drobne drgania w okolicy płata potylicznego. Ponieważ drgania przesuwają się w stronę uszu, wydają się ściśle powiązane z utratą słuchu.",
+      "kr_sha256": "fc306e6090339f3566dfe15f23b051ea367fe16dae23bd91c21ff72b74294027",
+      "en_sha256": "e6fee1a8de1e403dac8b8fff2c2f5440c0700539a81c714351f56294afdf1b52"
+    },
+    "dataList[id=26].content": {
+      "pl": "Coś… coś tam ciągle chrobocze…",
+      "kr_sha256": "4c39320e8913a60a4cb19253cc136e0107159b43817c19f001f43c5174c2cd7d",
+      "en_sha256": "732bc194c66e211f293bc51275c8328cb5e4d1c57628297c79183fac9b85e9c6"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tempo przeobrażenia z 2. do 3. stadium larwalnego zgodne z dotychczasowymi danymi w granicach błędu.",
+      "kr_sha256": "e233d4e197243ec92ff80d39b6a3aacf55cf567d529ee5e7c1059e8d2692007c",
+      "en_sha256": "8d924d3a5deabf9c0987db48f0deeeced30164386928eed4a4b9915f37ce41f7"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ten… Jacob, z którym często chodziłam… on też tam był… Czy z nim wszystko w porządku?",
+      "kr_sha256": "6cd352b2831b1c21f8b7654d0a215d46d19c1a8b45edf89031ee6dd555676901",
+      "en_sha256": "59f7b49916fa279b4198c28c0069b1a2b2491fc2d7733f415f56e691495ed9de"
+    },
+    "dataList[id=29].content": {
+      "pl": "…W jakim sensie ‘w porządku’?",
+      "kr_sha256": "deb2166f5be70b57a49e903647bdc0c7321557603fcc6ae26e944d88818f0db1",
+      "en_sha256": "fb385f43c02ef153c7b1ad17657fd551a426e48124fa845309cf1ce450b894b4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ostrzegałem, że podczas pracy zagrożenie biologiczne może sięgać poza izolatkę, więc pod żadnym pozorem nie wolno przechodzić w pobliżu.",
+      "kr_sha256": "1ec465138b9288b9f2102982adfc77b8ba63e134cd9397366c4b4d4bf383fb20",
+      "en_sha256": "88a825385288bcaa82925c41def0114f7aa96f1bd9b798879f8bd16b3b32cfc2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Co…? Nie… słyszę… Och, już tak nie boli…",
+      "kr_sha256": "f11734cb3d9eb77f61fda7c2f5db7f26522b567ccad728dd4602034156eca6e2",
+      "en_sha256": "91f9ec6314a16a7ff8a99f5214e6cb1a6658c8b1470182134e5719f14f45efad"
+    },
+    "dataList[id=31].content": {
+      "pl": "Stwierdzono blokadę nerwów bólowych. Wywiad z ofiarą… będzie kontynuowany na piśmie.",
+      "kr_sha256": "37a081fbe91fa19cf9a1f6df29f4ae5ea0a10dc8beb934f7902686c7e0fe5d7c",
+      "en_sha256": "d613115bc927f7e98ee96449ed4488d7e384c82359b13981ab64a05d1631abfa"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ach… no, czy nic go nie boli!",
+      "kr_sha256": "81c4123efac0ab7731baaa8d36110766a1562cb5be8eb33ca45a380825a63ff8",
+      "en_sha256": "86c48771dfa0a655ccab8996f4cd30a56bd552f3e3ad01a882f0ca448c29434b"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Narysowałem ptaszka, przekazując potwierdzenie.",
+      "kr_sha256": "c582c8261c947448866386accd2770fb7a5963bdd8b1d938fe89d3672c03d3e7",
+      "en_sha256": "c440eaa9a25444981ea844b76a0ff3f085abd816796c9448f9e1a49e35ccb472"
+    },
+    "dataList[id=34].content": {
+      "pl": "Całe… szczęście… Tylko coś mnie tak wzdęło…",
+      "kr_sha256": "5817d229fb8d5ae0bdae355a423537926f4961c1759c8b02ef062b4e2792614c",
+      "en_sha256": "b90d8b229981a7ad81b232077ffc8577f82e4cf5ed691c5a71bbcc1b530e8f60"
+    },
+    "dataList[id=35].content": {
+      "pl": "Co, szefie Meursault… czemu broń E.G.O…",
+      "kr_sha256": "ee702f43c4509b2300af17d3bda7c13d4c4118d2def902dd8dc7532aed44b7b3",
+      "en_sha256": "fd5eddd9ae5bedd71d2f1292fd70fef535089e5196175c3db1f23226b1ad2f84"
+    },
+    "dataList[id=36].content": {
+      "pl": "Stwierdzono objawy bezpośrednio poprzedzające ostateczny wylęg. Gotowość do walki.",
+      "kr_sha256": "8d753a840f7ea44a03c2b7393d324198e45105d6b37b51432ec48cc86bb51f62",
+      "en_sha256": "5fe24115874668762fc7ca2665beef6ae74f8b92c57ac2311346a6b110b8dbd5"
+    },
+    "dataList[id=37].content": {
+      "pl": "No tak… przecież niedaleko…",
+      "kr_sha256": "1737707bcb82bc2e0a5d4ddaac44b4ee9fac9b37928214ffbdbfb70d7b603a67",
+      "en_sha256": "819c9c94033cc41b0da863807bb185c3a40cd13ff43d282adaf145621efad48c"
+    },
+    "dataList[id=38].content": {
+      "pl": "jest nasza królowa.",
+      "kr_sha256": "5abe51917281fba2fdc00afd877e10059d203ddbb20bb57b9b2913724046ae5e",
+      "en_sha256": "79cc0a83f018d9e86f91ca3dc54c151ea782d1364439929c8da7eec9727c6338"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wylęga się.",
+      "kr_sha256": "28fd29bb85c9e5f39a010c05fef14855bb42d3b6eb160ea43c21979ea31f43be",
+      "en_sha256": "6d1fd0b4db4a1104b1ee90fc9bf69afc292d7913f3287d4f0e328114fcc1b19d"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Fizyczne odcięcie określonej strefy leży jednak wyłącznie w gestii Kierownika, można więc powiedzieć, że nic nie dało się zrobić.",
+      "kr_sha256": "65e6d7a2f5c55c8bb07d5bf0d0676ae3283d3164316e3908fff614f08ba6495e",
+      "en_sha256": "9e6f7c627a32704119b7641f2e4faed86a367f1f6719a37f6900194fa85928b8"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
     "dataList[id=41].content": {
       "pl": "…!",
       "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
       "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Stwierdzono wylęg T-04-50-2, jednocześnie zakończono eliminację.",
+      "kr_sha256": "bd620a2021f509e4c2f914c61bc4f966e6b07e92de3934be5768e1cd6e8a8663",
+      "en_sha256": "edf18415e711ab41be7a1fef1c51ca961078f3b22aa14180ecff8705b3e5497b"
+    },
+    "dataList[id=43].content": {
+      "pl": "Stwierdzono również pojawienie się Bursztynowej Próby.",
+      "kr_sha256": "3e5ce4ff0928f1917df4d09b73acf3de5441c4e4a94781b308c927b2360da96e",
+      "en_sha256": "24d1ccc0f18316dff29c2fdf241c97b83c7118d9deff3b6c1ef26523fe01b8d8"
+    },
+    "dataList[id=44].content": {
+      "pl": "…! … …!",
+      "kr_sha256": "4eb624268a0e68e1ace1741ef1f4578af61e05756dd0958ea3b11bfa2260b3cd",
+      "en_sha256": "4eb624268a0e68e1ace1741ef1f4578af61e05756dd0958ea3b11bfa2260b3cd"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Wyeliminowano.",
+      "kr_sha256": "7188736bcab7a2d256cc09a1c09852dcc372c81b04ac11f301598a9272fa2695",
+      "en_sha256": "95d7e25bcd15153caec83b2f53003502dd7f064cc3780be2aa24d1695cb0b0dd"
+    },
+    "dataList[id=46].content": {
+      "pl": "Raport z wyników testu wywiadu przeprowadzanego w pobliżu izolatki T-04-50. Bliskość nie wpływa istotnie na czas dojścia do fazy końcowej w porównaniu ze średnią, ale tempo rozpoznawania ‘królowej’ wydaje się stosunkowo wysokie.",
+      "kr_sha256": "1ac184ea8009b51b76287b1e69eb1d876f26ee970a58e0db9f3add550fba1b08",
+      "en_sha256": "27a34af956e95939f828905dcd3da3ebad8f966613068c0f2d95c85fcf1f1049"
+    },
+    "dataList[id=47].content": {
+      "pl": "Uwaga szczególna: skoro tuż przed wylęgiem przemówiło ustami ofiary, istnieją przesłanki, że choć na bardzo krótko przejmuje układ nerwowy mózgu.",
+      "kr_sha256": "4c501f057b156633571486c697cecf6207cb28ae50dd68768003b1cd4a4a2a80",
+      "en_sha256": "c8f725927b1760bbe6582dc942b0d913a61ab5ab68d9b13f186b410fea59f561"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ponadto…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ej, szefie.",
+      "kr_sha256": "c5ab85547530d16750df92b0cb7caccec6e3fa3d97b15a1f640b9f57be798774",
+      "en_sha256": "e23ca4c0d0bb2e59ce14bf2674f76b4ceff37ec4dc68117ee9ca2b693d281bcd"
+    },
+    "dataList[id=4].content": {
+      "pl": "Strasznie… swędzi…",
+      "kr_sha256": "6437f63c1b854467727990e047819016bca38b6586d58b71632228917611b92b",
+      "en_sha256": "79c443b47277d2e742852e3e907f1c8eb73c58e1b932d62f4ba43d788c06329c"
     },
     "dataList[id=50].content": {
       "pl": "Hm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
     },
+    "dataList[id=51].content": {
+      "pl": "B. G.",
+      "kr_sha256": "c19b3194f542aa4c6877b28e70d2d208c41065ef985af44e6e492aadfdee4c79",
+      "en_sha256": "d04531925246c2bdbf6fec199eaba0c5ed6dfcabb86d1265a9478acbea145b03"
+    },
+    "dataList[id=52].content": {
+      "pl": "Znowu uciekła.",
+      "kr_sha256": "cd1169a57398349bf6f4c640eae19da508c7803078ed80111840a212bfcbf5e2",
+      "en_sha256": "0efe4e5d3052bf476936bb4c89289dbc0bf7f6c02909f7f80aef1b28684cb782"
+    },
+    "dataList[id=53].content": {
+      "pl": "To chyba nie moja wina, szefie?",
+      "kr_sha256": "aa4cd5293d1446f7e5d6e3c5383349c6dec34a5884643299517d30ec92a4b453",
+      "en_sha256": "25358b2fd82e43e8a3fe391bb0d0a9a312a6e88a3da0eebfa9ce7e3edb8c1746"
+    },
+    "dataList[id=54].content": {
+      "pl": "Czy się ją dobrze traktuje, czy źle, i tak szaleje na wszystkie strony. Pech i tyle.",
+      "kr_sha256": "5e792aa9fe746755416be81fc110264f9534ed0e4c0c77b9614aa53e744da4bf",
+      "en_sha256": "cb1659266cee9ddb7ed0c16d07b585800dfce9fe983d0cee2f165b8e57ecf031"
+    },
+    "dataList[id=55].content": {
+      "pl": "Przyznaję, że opieka nad nią jest wymagająca. Jednak ciągłe zrzucanie tłumienia na innych jest niewłaściwe.",
+      "kr_sha256": "3c85853768a9ff8c42285341fbd161efe77bc5f6a9f952cd38ac8aa18f5ebbe8",
+      "en_sha256": "a32ea1f26787ddd826d65cb0bdf1e185ca3ab2cc6d686279b022cb81db986e19"
+    },
+    "dataList[id=56].content": {
+      "pl": "Od byłej szefowej zespołu wymaga się, moim zdaniem, większego poczucia odpowiedzialności.",
+      "kr_sha256": "53116b995571f850bc214404821ee978501117146a4955b245b99f2f99593b3a",
+      "en_sha256": "80cbb0f19482f635fa7074ea99689748142984bd1d8173bfcd4173c411584bb4"
+    },
+    "dataList[id=57].content": {
+      "pl": "To przez broń, jaką ten Kierownik wcisnął mi w obie ręce.",
+      "kr_sha256": "f6013ab0cf99e545fdf549eaabfda17924009cb806adf47ca58415ddc6ac54a9",
+      "en_sha256": "846b3bacccf865d32d0a5bc495efc46f2166c1246aa29124b0823ea203546f4c"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ile bym nie strzelała, nie cięła i nie robiła rozróby, ta paskudna gęba ani drgnie.",
+      "kr_sha256": "86b50dc41c39d56a8556a4892ca07a2350ed66a94aad99276a18fb74e9ca5573",
+      "en_sha256": "ec130ca9e48620ab1615a398bdab519f213a97f74cf6c78ff51d1d53582ba033"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Zgłosiłem panu Chesedowi tę niedorzeczność, ale najwyraźniej nie znalazł czasu, by spotkać się z Kierownikiem.",
+      "kr_sha256": "ea01352a00a7fb60a1369fa886e8058ecd628d22b8bd5eaa50abc2ff8f1d0ff7",
+      "en_sha256": "fd9630aecf690b2d13bdca52ce4e703fc904767dba89467de868c07c6f859bf5"
+    },
+    "dataList[id=5].content": {
+      "pl": "Świąd naskórka w okolicy szyi, zgłoszony po raz 27.",
+      "kr_sha256": "c77d1e0b475591849ef73582e779f1f3a98a5d5bba622f7167671547a7a119a4",
+      "en_sha256": "f99400f42b1057c12a5cf2a44595e68b3cd99b809a94bb800dad02b32e6a6263"
+    },
+    "dataList[id=60].content": {
+      "pl": "Kierownik, N. P., wszyscy to lenie i tyle.",
+      "kr_sha256": "4812f654b0117c54e7b0f1f3a7f10fa20a896c410331688560138bba30e80444",
+      "en_sha256": "5d6ae92c8f81f7c8be73757f3292f19ac3afbecc1d56a37472f1c1ff2422366d"
+    },
+    "dataList[id=61].content": {
+      "pl": "Cóż… mnie to akurat odpowiada: im bardziej ci dwaj się lenią, tym więcej mam okazji do podziwiania sztuki.",
+      "kr_sha256": "04f1e422bd0fa559d0705739c4a614f6315074f088a82145d1fb686223db1bcd",
+      "en_sha256": "15a014407473b14294559e4602cace576d361a7193a35cb9c4e501ceec2673c7"
+    },
+    "dataList[id=62].content": {
+      "pl": "…Próba Zmierzchu jeszcze się nie skończyła, więc poszukaj innych korytarzy, które potrzebują wsparcia.",
+      "kr_sha256": "97c79abb7812254f3dd4d25d3fb07261b9330a975aae1f5e7509a50c0a8f13e0",
+      "en_sha256": "1b8d4543212a7197eec73651b5cda65fa715ea64f2f119096e77a20c9f63df56"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wciąż… N. Z. Szefie.",
+      "kr_sha256": "e547a8c7c66930889e0895544e5396a6530a1ef76cb783dbea0f1e08e11d40b6",
+      "en_sha256": "526936dd415295bef635c3b93a5ee6d2a04cac1848a67c34252dfa94bea9c569"
+    },
     "dataList[id=64].content": {
       "pl": "Hm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Wnętrze korytarza Zespołu Socjalnego: stwierdzono brak nieprawidłowości.",
+      "kr_sha256": "9591eca68499d876499e269924659caab7bceb805df6704690b7362f4acd025e",
+      "en_sha256": "fde478aadc7e3a89470fe6cbaf5141bcf9e4d09b2061259c24bfc78165e48681"
+    },
+    "dataList[id=66].content": {
+      "pl": "Pozostałe zwłoki obiektu wywiadu, hm.",
+      "kr_sha256": "cd390dadaf0caba7453c3856d41b6fb65db43bac7f148ff3c7f23cd4df4c26cf",
+      "en_sha256": "49f3df401222c234207c825e99533ea2800619e4ac72427cac4726ae9ae8fcd9"
+    },
+    "dataList[id=67].content": {
+      "pl": "…zostaną spalone razem z ofiarą, Jacobem.",
+      "kr_sha256": "28b1094a526fda5803ab34ae89c43c6ca7cb2a7ab3c4adac6b20b97c237e51ec",
+      "en_sha256": "b8f79b99c8e9d728804c2b195476a7336c2f05af57db9ce6ac069ae6dd8f48d4"
+    },
+    "dataList[id=68].content": {
+      "pl": "Na tym kończę wywiad.",
+      "kr_sha256": "04a2b70c9102a30f0b6b0fd501cf75284064c11496438fc831e4ba292d3adfb2",
+      "en_sha256": "4ed7ef451542ac950c27524a70f31704d0652a98d20abeccd693c1db6c35acf8"
+    },
+    "dataList[id=69].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie wolno drapać…? Szefie…?",
+      "kr_sha256": "74dd61ca30aadcc7b7a65ad178defa24c66fb129d4b04f87fb09367ae9c666a6",
+      "en_sha256": "3dd76c0f3e99511504d3a53eb7cdf56c5b6ae796784a5955db39c54dcfc8051c"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Co oznacza to spojrzenie?",
+      "kr_sha256": "35d366094f5aa4eb40023a7580546dbe9c6dc0287ab432349cf17f9825516812",
+      "en_sha256": "189ca86ce095d5e702c56d957b680ca3bd8d27afd50189bc468867e4333f588c"
+    },
+    "dataList[id=71].content": {
+      "pl": "T-04-50.",
+      "kr_sha256": "d0fd2a673aae21b7c3d98840f8a4c608f6547f2096f38c4f54d6cf13c9450017",
+      "en_sha256": "d0fd2a673aae21b7c3d98840f8a4c608f6547f2096f38c4f54d6cf13c9450017"
+    },
+    "dataList[id=72].content": {
+      "pl": "Gniewasz się, że zabiłem twoją robotnicę bronią, którą z ciebie wydobyto?",
+      "kr_sha256": "13017d1ac477fbd99cebf28d188cd542242dc4e4161278703db94b67b1d223d1",
+      "en_sha256": "f7c5bf45f3c5902c1cda78ca4649bff5c632104aa3e50b59850f4ee882a174d4"
+    },
+    "dataList[id=73].content": {
+      "pl": "A może… widzisz w tym kolejne zbawienie czy miłość?",
+      "kr_sha256": "49ecac0801ab6094a8f049d81c959542d5e0988aceca9b98c9b63dc7adba732e",
+      "en_sha256": "1f5c9fdb0a0e400772753ba96793fd9ab82724476824e6958a838029238b3719"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ciekawi mnie, jak to wygląda w twoich oczach.",
+      "kr_sha256": "88adb82f013feedb50cdeef3d060e0c9032d0d39aaac898c211c31081071ba3d",
+      "en_sha256": "6dae1035d81e29a77e77176a1ae09edfc17f9dfcbdc68fea43804bda9d16665b"
+    },
+    "dataList[id=75].content": {
+      "pl": "Tak samo jak ty nie możesz poznać tego, co widzą moje.",
+      "kr_sha256": "bee6db940d682c7a088c8dd0e6deb0e206a21a478f7232868322ddfb6b0c7304",
+      "en_sha256": "8043435629687155316d4ec30abf9b335e8dceff74fe3a98493fa71d7f956e58"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Nie spodziewałem się po sobie sentymentalnej wypowiedzi. Trzeba będzie ponownie sprawdzić poziom Korozji E.G.O.",
+      "kr_sha256": "88a97c6ad668256411a0a4fe466ffb08beb89ea8d5bdaf9fba88966594aab749",
+      "en_sha256": "72d96b990815f6335885fd9c2125534768dff9906cd6ee7fc4dceb5e6adf7f65"
+    },
+    "dataList[id=77].content": {
+      "pl": "Najpierw dokończę tłumienie.",
+      "kr_sha256": "e23cef1c79dda6c351354984080bee3879180eea5ccc8c71f0b4e1d1ccf90a1a",
+      "en_sha256": "0ed8d3fdd21feccfc3a0231c8cb1177791fed23170f1022e3e4c9557f14c191d"
+    },
+    "dataList[id=78].content": {
+      "pl": "Koniec nagrania.",
+      "kr_sha256": "728280b8976208c25cfb436dfb9ff8ded16ddc413299aaed6d26d922b7e098fc",
+      "en_sha256": "5e8dc5e9d004307fc3ef1185543fc5a7266936caffcc8adf8ceeb360a623b00d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Drapanie skóry w celu złagodzenia swędzenia nie stanowi problemu.",
+      "kr_sha256": "72ff0509933b4d0639b28e08f47d1497e5badba306bcc368f769ce9fafdaeb8f",
+      "en_sha256": "83eed3d555079953e81a541d3bc493404d538f8a1bc42db0371adc0bbf5b3867"
+    },
+    "dataList[id=8].content": {
+      "pl": "Uszkodzeniami skóry od tarcia, krwawieniem i tym podobnymi nie musisz się martwić.",
+      "kr_sha256": "d041e21e3f1c7c239643aa22d8714612deed7fca075ae5badb4e94ee3e10e746",
+      "en_sha256": "f84f699db4ef9101ce48215b0df0cef86341c38ceca2a2ecf8c7bae283b721b6"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach… aaa…",
+      "kr_sha256": "b3f45e2f688078d1fe73950dc61e88fd8388f3f7b2479314b1e6d7be1b518d0e",
+      "en_sha256": "21ac96aa96fde381e434408a4793c76c85ca01e3fbb88f1beb4b60b710b89561"
     }
   }
 }

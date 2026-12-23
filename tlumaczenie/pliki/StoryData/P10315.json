@@ -1,9 +1,239 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Jakże się ma wycofywanie towaru na czwartym piętrze?",
+      "kr_sha256": "a19206f21d6ea46142691493f576c560c84be33df7e7ada173d543027ebac2ec",
+      "en_sha256": "b58b8e2a414c4a261f6f5278a938fda96e3ea871bf94adc0cf09d2f1894f9655"
+    },
+    "dataList[id=10].content": {
+      "pl": "Eee… Widzę, że jest pani bardzo zajęta… Może pójdę już sam, dobrze?",
+      "kr_sha256": "9848ee714117c066ab67411ff7cb7a202c687fa26e81ef5fec514ee1ab78dbe2",
+      "en_sha256": "709768e53b04da2e2d3221aa0efcf4f9beb2a9546aa274c654be6cfca6dbb4c7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ja naprawdę przyszedłem tylko po to, żeby rozpuścić pogłoskę, o której mówiła pani Krawcowa…",
+      "kr_sha256": "fd1667bf1fc49d90c4da444776b3427251e545d88341557a8bff525bdfe8d6c0",
+      "en_sha256": "2888c67a45de4ddd99bc72eae75d312c87db837be80e69f304c5a62173619093"
+    },
+    "dataList[id=12].content": {
+      "pl": "…O tym już mi Głos oznajmił.",
+      "kr_sha256": "6566d1117d32b553f0fbc9aa5ed5dcc00f0bca79d30ed6ee53d5cfbefe5699a8",
+      "en_sha256": "148a7d09536c4ce1e3d7344c4fec744f6464a39d9c7fb06367ba7ac0815a707c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czekałem na zmianę sezonu, żeby zejść aż na pierwsze piętro, a stamtąd do podziemi…",
+      "kr_sha256": "370f1d1f14525e84e97c6bf8b23f0c2602dd3ae58bd5354e2645406bbfffcd05",
+      "en_sha256": "b733450b1f5f9efe5bf5ac19e05908d85f27c3ee94644521a06d2bfabd906158"
+    },
+    "dataList[id=14].content": {
+      "pl": "…i dałem się złapać menedżerce marki Le Noir. Teraz idę u jej boku.",
+      "kr_sha256": "bffb54957c9671b333e987fbf2fbbbe7b4e2a8c36c4f27a983049114791ba11c",
+      "en_sha256": "59b4caa003994e8d3ed65b4df68acc76d3773c9efa2a9e0bbd5992f44fe5fa37"
+    },
+    "dataList[id=15].content": {
+      "pl": "Aleć ty nie podążasz za szlachetnym Czarnym Bogiem. Jesteś jeno dryfującym człowiekiem Le Kaki, czyż nie?",
+      "kr_sha256": "e2ad4235dfca49c90b3b912ca84ce60867b82d22d206ce13847ae6c5ade922ef",
+      "en_sha256": "4fadb62da384df7c23b4e3e4bd9a73c8c17f09d79f42eface02659d176522e90"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nie mogę odgadnąć, czym jest twoja sprawiedliwość, przeto zatrzymam cię przy sobie i będę cię miała na oku, dopóki nie opuścisz tego piętra.",
+      "kr_sha256": "949f7ffc9d797c6054f238582c95b2936b9ed2e2df691da1953d6409cecc6115",
+      "en_sha256": "f5189f7419daff24976a9626d8fb0ffb80add254f425c9974b23fffad30b95ee"
+    },
+    "dataList[id=17].content": {
+      "pl": "Moja… sprawiedliwość?",
+      "kr_sha256": "0e0b59ba8ec98fda3c3e5408cce365541724b08707d0e8c70ecb3639ea85b4ea",
+      "en_sha256": "7cbdea6d18a443412a3731043547c765bcbd14cd758a119c137185952d5c710a"
+    },
+    "dataList[id=18].content": {
+      "pl": "W tym domu towarowym nic nie jest pewne.",
+      "kr_sha256": "cfd4f691c1bbed6f307bea6fbdb7851bb09982a7cbaecf7c354ab76dd62d9d6b",
+      "en_sha256": "7f94b33325b5caed973793b986a08e3a911f33a3c129ea74a4cd23e032e9ce68"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ongiś imiona Le Noir i Le Rouge strzegły wartości, lecz rozbili je bezbożnicy zwani Le Néant.",
+      "kr_sha256": "a257c996121dbcc6e927dc3d7a24a40f539fc951a0ab3b90d254bf365cd9ef39",
+      "en_sha256": "c16f9753dc4455b0c3508c96af3694886b30099492b86992782ccab74c145874"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dział obuwia zakończył już szeroko zakrojone wycofanie i przystąpił do kontroli. Dział torebek natomiast… twierdzi, że potrzebuje jeszcze trochę czasu.",
+      "kr_sha256": "0d12ca1de43b0922b7c0b50f5b013471a92a19dde5f1e2fc4b71787fb49fd4a0",
+      "en_sha256": "44a9937c8318cc1f08b073e566dbc48d705bc4f9fcaa6d208e829e46d8229d8b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Choćbyś nawet nieład Le Kaki uczynił swoim ładem i za nim podążał, szale nie zrównają się z sobą.",
+      "kr_sha256": "ffd4d44000907208a51cb6198160ac59dd5a8b6b99f54d3dc7af063a1d1430be",
+      "en_sha256": "c4b4280d31006f498a3d1e23e8285b6485ed0880b6843c9aa3c798836a0177ec"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak jak… pani Krawcowa, która pomaga Le Noir?",
+      "kr_sha256": "60eafec414930112fcf083644603275e9818f5b7da5b06df6a3f33ab8d52ca38",
+      "en_sha256": "f96343fb2a245ab6cf50d4f9277fc5a98a7345d17a61dfbdf1f46b21a6737cca"
+    },
+    "dataList[id=22].content": {
+      "pl": "Odkąd rozeszła się pogłoska, że narodził się nowy bóg Le Rouge…",
+      "kr_sha256": "50598e4209d1e0ba17a42ea0318b8a3885edae43f84a8a37d9edbc23e933f5c2",
+      "en_sha256": "63ae1797f032b945a90562758e9b3eddb342bdf130f4784343344ed030f534f3"
+    },
+    "dataList[id=23].content": {
+      "pl": "…dom towarowy coraz mniej gonił za modą, a coraz bardziej zatracał się w modzie jednej ze stron, Le Rouge albo Le Noir, i tylko do niej dążył.",
+      "kr_sha256": "8d71b8cafcb2238a920758a628eae6102931fba5d1497745c1e15537a05f4602",
+      "en_sha256": "c7df09178840579579067e9e0fb35e526f1a559d9faa4edaf18efd5ebb459bb1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ale… mnie to nie pociągało.",
+      "kr_sha256": "60ac8777e5aa8fa2cee4fe9c6d75d4c863da2dedecb8a93e5e5a8c714b274cb6",
+      "en_sha256": "7a72c110bb535849e7d4c745e313580f5f206deb3aca6890eaeea325bbdade76"
+    },
+    "dataList[id=25].content": {
+      "pl": "Czerwień i czerń. Samym jednym z tych kolorów nie uszyję ubrań, jakich chcę.",
+      "kr_sha256": "fe9e42a511d1903681cff81a740ba76d3c7d6b69eeb114839ca52342c6217ceb",
+      "en_sha256": "1b36d23af7dd2424fe9198090cfdfb8b9f6df9ade6b848b0bed44b91281d60bc"
+    },
+    "dataList[id=26].content": {
+      "pl": "Uważałem, że trzeba je oba mieszać i oba wykorzystywać, nawet jeśli będą się z sobą gryzły.",
+      "kr_sha256": "a8bc6a39ef781e7d10ee5189ea43f2c920c0fd7c292676fc8d8661f2c097ac1e",
+      "en_sha256": "a6744498fd5de2ed8dd09c5a985cc5d768b384b44eb456a3729b5f8405758848"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ja…",
+      "kr_sha256": "e903ae69a48afe4e9938bc81c56a0222a0c6ca272bee7a391a0dd93f743f3ca7",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ja po prostu chcę dużo zobaczyć, usłyszeć, doświadczyć… i szyć piękne ubrania.",
+      "kr_sha256": "3a8e0542724469333828432967b3e2a33891e8d33ca0d447c13750acfa71a61e",
+      "en_sha256": "cf1cf57a37c00fd0eb9cb0811b0922240d8d55f14a2ba62baae4f1f5f7cd9e24"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak jak ten twój strój, w którym nie czynisz różnicy między Noir a Rouge?",
+      "kr_sha256": "ecae910b79c5854281349f5614845d980779e9e1da815fa7a37ff577bab2d88c",
+      "en_sha256": "b5682032f766eb04a17e1960d7ee762474c35bb5de7edb44dd3b32523e3b6f33"
+    },
+    "dataList[id=2].content": {
+      "pl": "Poślij tedy kilku sprzedawców do Działu torebek. Jeśli zwłoka się przedłuży, ludzie z Le Rouge wyprą nas i z czwartego piętra.",
+      "kr_sha256": "4bb519dcde649d4ede6d56793980d0f8dd79abace3084e381c5be015b928c619",
+      "en_sha256": "f13c8d832b157f09d172c2b0d31f693deb3e3cdca5ba31ee445acff644400943"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "755563e38d9c33c1c896446fd1180ad0c574d7dc00b65b0ff282c57e8d93a0db"
+    },
     "dataList[id=31].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=32].content": {
+      "pl": "Im dłużej będziesz robił zakupy w tym domu towarowym, na wieki, wciąż od nowa, tym lepszym projektantem się staniesz.",
+      "kr_sha256": "1fa8d7dc42e2527131225544f4965f5e173b4a7c0fc373d21e9f95ac5e4012ef",
+      "en_sha256": "903f1f88de17e32507cca63ed7957e2307626fc9fd6608497399e863ba64040b"
+    },
+    "dataList[id=33].content": {
+      "pl": "M-myślę, że kiedyś mogę zostać naprawdę wielkim projektantem.",
+      "kr_sha256": "e788d034f2b137fe51c058f08de4723d6bcb53349e3da9afdeab8d86c8d18e05",
+      "en_sha256": "90302b749302ee156130ef427e006eb7bb62478b3c4361c13edb2bc707c5394f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Takim… że modelki z szóstego piętra będą szukać moich ubrań!",
+      "kr_sha256": "b322fe4aeb1b688b05adb8f70b5beb90806069dc1b0a9ffdf8af568a2e0e20f2",
+      "en_sha256": "8a9e2a6af295c71933fc6786c0d9268a52053c25502982ae0779b2bca9bdf35b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Na zewnątrz też miałem trochę talentu do sztuki.",
+      "kr_sha256": "c97bb318d58f15e7b6d6a35eb37cb451c455996c6ec31b2ce3c69fb5189887c0",
+      "en_sha256": "7eb0ed04cd32a62289b98acd58ab627c0c331ab85c63178d8880c54a0beb39a9"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Na zewnątrz. Jakież to odległe słowo.",
+      "kr_sha256": "178a26da3eee34be28e1a4928d2d75b5fe32405b394d33a1f8cd4638263ab91b",
+      "en_sha256": "63b496563611394d35c83925b7aa95f64203524421549f211e0464414c9ba2b8"
+    },
+    "dataList[id=37].content": {
+      "pl": "Kimże byłeś na zewnątrz?",
+      "kr_sha256": "d29ef1dfc5912111aa4aefa87036cfe4944e18dffca6103ba1b76a91f4a299f7",
+      "en_sha256": "0f5ded389b79723e73e8e65cacc689b5ef2efdfbfddd6f92c9ab8f761bf8fafc"
+    },
+    "dataList[id=38].content": {
+      "pl": "Idąc korytarzem, w którym promienie słońca biły wyjątkowo mocno, pani menedżer zadała mi to pytanie, nawet na mnie nie patrząc.",
+      "kr_sha256": "5b61a74a261c971f6ad71fffda184be7beba10a42e60dc8701936eba5603b7bb",
+      "en_sha256": "62148a5c08afc6b4eff2b71835c3cfb390af81e15fe18a244a4c37f0407b6eef"
+    },
+    "dataList[id=39].content": {
+      "pl": "Zewnątrz… Pamiętam je już tylko jak przez mgłę.",
+      "kr_sha256": "3b4fc692c69643eff0df3f621d17cf7900a4a55a6abe7b3c64201c7148db7a9d",
+      "en_sha256": "6a02a8866b1364de5eafc5fdac3f9c0aee5be18ccec396fa5f2bcfe14c0834f0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Trzecie piętro… Wszak najęto Two-piece, by zatarasował korytarz, a mimo to go przełamano.",
+      "kr_sha256": "79cc04e8a82725ece7da7a421f6f30602f8ca0afa3dec7739ef48691554d3eb5",
+      "en_sha256": "fae912b330a3078dbec0a1f93c83ed2bc84f98423808b992f3f22dba3d338362"
+    },
+    "dataList[id=40].content": {
+      "pl": "…Chyba nikim szczególnym. Kimś marnym.",
+      "kr_sha256": "cf8b98da54b56946093b6f1eb96e8a6e770dae44b934ad9dd551860e611e52c7",
+      "en_sha256": "4308158cad06ed08142a17543bd6b9cd4a87b64504fede9d87307f506c0696a2"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bo na zewnątrz… potrafiłem robić tylko podróbki.",
+      "kr_sha256": "2899fe3c6889d293c36877c7e82979df8dc78dfea669c7b84f5766eea3373d44",
+      "en_sha256": "4a82c7b7ac34e013a9806d0d90b43af5a2c155c8ca19b3c352b03abb5aa757d7"
+    },
+    "dataList[id=42].content": {
+      "pl": "Sama nigdy nie wiodłam marnego żywota, przeto nie umiem cię pocieszyć.",
+      "kr_sha256": "e44e8681d59c84407a7d54fb8df159741b6e8a0c66c25c66d713925ce7b3ebee",
+      "en_sha256": "4f9457e6270e84df93fdcb0452c5aaac08a7df64c8c30db535a38337d24177c6"
+    },
+    "dataList[id=43].content": {
+      "pl": "I póki podążam za słowem Czarnego Boga i poddaję się ładowi domu towarowego… takiego żywota nie zaznam.",
+      "kr_sha256": "8e1a2cc0b7858f200599f1b13aba20d3c26b247cf017778fc46909ff7cd989d9",
+      "en_sha256": "89d52f6e44485170e48a9c55bf35007c9260ef580731ce633d2a8db21cc7dff7"
+    },
+    "dataList[id=44].content": {
+      "pl": "Mimo to życzę ci, byś tutaj marnym nie był.",
+      "kr_sha256": "84606eef6ba91b129bb3b41f667609cae94be8b773c73eb3f50ab280e423e51c",
+      "en_sha256": "7f1e1bcbcdc2794392214b903a07f76a9f092c69037093833c26b632cc43c577"
+    },
+    "dataList[id=45].content": {
+      "pl": "A ten Czarny Bóg… jaki on jest? W sklepach Le Noir nieraz słyszałem jego Głos…",
+      "kr_sha256": "710d48a41bb2f1a2171fe44cb3a8a08faba93a73df7f4c460531e769e2a9edcf",
+      "en_sha256": "bc8ffe11c859da51736263dacf47161be4ce94bdf3f61649e6eeef5d7bbea2ef"
+    },
+    "dataList[id=46].content": {
+      "pl": "Cicho.",
+      "kr_sha256": "8cd78b93fe2d98095d9c8f0a7c27a9f01a4956a6b5d52215a5bfd45277470962",
+      "en_sha256": "abe579a962452374307fce2f12da334058896e1d5e685718447ed82d4f3c0ac3"
+    },
+    "dataList[id=47].content": {
+      "pl": "W drodze do schodów ruchomych pani menedżer zatrzymała się przed Działem Contemporary Le Rouge.",
+      "kr_sha256": "644e227effe781c6de9791b3bd8b62cf63c76d7b62d113ed486114cbba8e98b9",
+      "en_sha256": "1ba234790a480f97e55f5938461636201404c7f4125b2f3d8aae36f273c9d3e9"
+    },
+    "dataList[id=48].content": {
+      "pl": "Zamilknij i patrz.",
+      "kr_sha256": "c033fa2be3941804f1e6c4d3fb04f88036395f16a442a006c281d5c3449e3ef2",
+      "en_sha256": "44a13e09b5a70f65535b2d155d82fb66355c2f59c709150c77ffe216b7652f74"
+    },
+    "dataList[id=49].content": {
+      "pl": "Albowiem oto Czarny Bóg przemawia do mnie…",
+      "kr_sha256": "e6d4b946a5aabd05773a97288a894ae1c328b1aa722c06a4f22d1202d94d42d8",
+      "en_sha256": "a046c7ef23ef3ccd8503edd0ac9a264bc709b6462b4a25d3002b81da5621a4c5"
+    },
+    "dataList[id=4].content": {
+      "pl": "Raz zdarzyło się, że jakiś obcy pomógł ludziom z Le Rouge, ale głównym problemem byli ci z Le Rouge, którzy obeszli nas przez Radiowęzeł.",
+      "kr_sha256": "d22cd77dea7298ed6ee5dff12cf6bab73046d8fad3fbf8f483a1ecd35e0c99bf",
+      "en_sha256": "17916ad1e1368b43358a3fe22469adadba3fbf5a75368998d580e32665aa5ef2"
+    },
+    "dataList[id=50].content": {
+      "pl": "Kiedy pani menedżer zamknęła oczy i schyliła głowę jak do modlitwy…",
+      "kr_sha256": "f0649283e2658ca167076ddfbc262082107c3d5601de4f9576dc085abcad8ee6",
+      "en_sha256": "7048b65be7556e24b98d4fc46791f9ca8fe2dfd89e8d200935259df28effd283"
+    },
+    "dataList[id=51].content": {
+      "pl": "…za korytarzem, pośród portfeli, mignęła znajoma, już kiedyś widziana sylwetka.",
+      "kr_sha256": "aead143e64f89ce3f8761c0bd7e3f03cf6c0f406e0cfb2660ccd981b6e27d82d",
+      "en_sha256": "99a816af11d1e4e1e4f0a9e641a903c0fb08c924625ec6a4dbf32a62d7a2e950"
     },
     "dataList[id=52].content": {
       "pl": "…",
@@ -15,10 +245,210 @@
       "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
       "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
     },
+    "dataList[id=54].content": {
+      "pl": "W poprzednim sezonie tego nie wiedziałem, ale teraz wiem, kim on jest i czym jest.",
+      "kr_sha256": "7b3af6308ea4a43f8477b01fe5bc8a2868178637696a7f5cdf9c14245604d9a5",
+      "en_sha256": "35202c6f3d9fd00d58f8ad892139b8d6ff21d0a52c4029d188f121bc8480f692"
+    },
+    "dataList[id=55].content": {
+      "pl": "Fałszywy bóg Le Rouge. Ich nowy Głos.",
+      "kr_sha256": "5d01f3f22a5c782c7d24a6923a882080e036d8bc489f132792435fb103cd19c0",
+      "en_sha256": "2b758f2a4c05460050f164e677787360554cb5e3b9fe400e7c41cd5f5a76ee18"
+    },
+    "dataList[id=56].content": {
+      "pl": "W Pracowni przeróbek atak ludzi z Le Rouge też zaczął się, gdy on się pojawił.",
+      "kr_sha256": "0115a0bffdaa324e72714befaeef8390277c1cb155d9aa578796b88c21c81bcb",
+      "en_sha256": "76d4ceef26572e18f02e13709652fb48b6f50c4a6e547dd2051aabae197b354f"
+    },
+    "dataList[id=57].content": {
+      "pl": "Pani menedżer, tam z przodu…!",
+      "kr_sha256": "4debca14678b5c4978f19df896135d2c57ca998054965a487b06da413d93834a",
+      "en_sha256": "2d0f9256ffca0dee7a56cfc377f7fd6434ab681a79d1f368264bd3942c5f9ed7"
+    },
+    "dataList[id=58].content": {
+      "pl": "I rzeczywiście: korytarz zaczęli przecinać sprzedawcy Le Rouge w bransoletach przypominających szczypce.",
+      "kr_sha256": "e9aa83f44c8eb167993e6453da8ddd696d5f4d812c9bec9eb1effafb2ed21d3e",
+      "en_sha256": "ae263a5d855a14ec265fc2ef71176c5eb02ab8d494f000e7db4bd13629e653cc"
+    },
+    "dataList[id=59].content": {
+      "pl": "A pani menedżer wciąż, jakby się modliła, wsłuchiwała się w Głos.",
+      "kr_sha256": "61d4ea47ae602f99894b3bd67811f2fdbf8ccf93164befa75f59514bb3385938",
+      "en_sha256": "7575835a54e54abbf9aa771159e61f0c06514fd4810d285e05d38e0a516c01bc"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Przez nowy Głos ludzie z Le Rouge nie słuchają już komunikatów. Przekaż przeto menedżerowi trzeciego piętra, niechaj przejdą na stronę Le Noir i zagrodzą im drogę do sklepów Le Noir.",
+      "kr_sha256": "7fa8f1a9719b32adb5cc8a26c9d5a41e81db5f0c1f57d1aa65c3f1459204619c",
+      "en_sha256": "98351b779db14447df5e1b80b761087f64e27db7761c251c4e363df92cff8eb2"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie miałem wyboru. Przełykając łzy, wyciągnąłem tkaninę zdobytą na trzecim piętrze.",
+      "kr_sha256": "26641409afbf01f6bb289fc12c1de4402829fd5390a5b28b2659d232fef47fd2",
+      "en_sha256": "1685b110ba56bb726354534de2ce824448d3946112730def4a54037d142a66ac"
+    },
     "dataList[id=61].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=62].content": {
+      "pl": "W chwili, gdy tkanina na moment odepchnęła nacierających ludzi z Le Rouge…",
+      "kr_sha256": "bedc24f81250aab00f78560b8fcae1b3e417f28ae20e861cce9a7e00884487d5",
+      "en_sha256": "0f798836f4a68c794e6efc3c7c906d95d6705020b251cf16f2b69fe8e6a42883"
+    },
+    "dataList[id=63].content": {
+      "pl": "…pani menedżer, jakby wysłuchała już Głosu do końca, powoli otworzyła oczy i wzniosła młot.",
+      "kr_sha256": "3e951e090e87b16a5afb4a98814d4ac4200cc0eb68ee1975f8954f295ba1e34d",
+      "en_sha256": "8066a9ab60a36798e340f913b04874d34c0ba644bba25d575b7aca875e785df4"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ogłaszam święty przybytek.",
+      "kr_sha256": "3936800c3823e381ef2ac8bb0109412f82ec1461540cf8f5f3413dcd9ff856d1",
+      "en_sha256": "9e232cd1536fd58de43522dd6ae44ea7696224a42202c479b3438786e8c70b1a"
+    },
+    "dataList[id=65].content": {
+      "pl": "Wybucha światło, inne niż promienie słońca, a mimo to olśniewające.",
+      "kr_sha256": "e6340b30036ea458fd99f301430dce40bd1008c7e47535c8046633b5c6a61f9d",
+      "en_sha256": "e9571b3fed7760f72ea9731a5c685bff1076ef365d0fa18684654b93e16ab2dc"
+    },
+    "dataList[id=66].content": {
+      "pl": "Dziwne wzory zaczynają spływać po moim ubraniu, po tkaninie Le Noir.",
+      "kr_sha256": "c323b9b4d1ca738b98d2d4f04136c28e1a319dc2df8c77ef17beb5147ec01ee7",
+      "en_sha256": "134c44c0b2ec192e24d364a04de742518343e6cae3c5ec7b39b7faf690f4b37c"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Moją wieczność i moje zachowanie Czarny Bóg już mi przyobiecał.",
+      "kr_sha256": "771159b4e424f86d7e14948db0d73da55e005b198933d8356f22494c95bef443",
+      "en_sha256": "6725bfca2f621c22611105b09f4054e8eeb2c30883a8ad79cbc4596fbfdb81de"
+    },
+    "dataList[id=68].content": {
+      "pl": "Nie musiałeś przeto ważyć się stawać przede mną, lecz…",
+      "kr_sha256": "dc8ad5b2e42fb9f0a11fd64859b62aeba0aaa7586ebb78de883fc98cc8082445",
+      "en_sha256": "fabff575ce1ab0bc308529a7afd7c977b049a70ebf3ecab49fd0ded315b81cb3"
+    },
+    "dataList[id=69].content": {
+      "pl": "Cóż… to jest…?",
+      "kr_sha256": "abebd2786c5422b179def0ff6be4176fd3c66197e56f9db43f5bf063e44b9ab4",
+      "en_sha256": "c2212eb9df19634222afc88033543f83c6549d9a3db89806ca4bf34022b7b042"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tak jest.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "334328a126b2f6fb3fe237920c70a4e64c64ca657fde58eee492f624684de3e4"
+    },
+    "dataList[id=70].content": {
+      "pl": "T-to manekin, którego przechowuję.",
+      "kr_sha256": "e2b8e40e4431249cb18ca59e169a514aed1f701b81c4d58ad4ea5c9648fa6a14",
+      "en_sha256": "e564765f545d6030dddef6c1d4bc3d4af2cb337a3ce3a5b484797f605dd831a8"
+    },
+    "dataList[id=71].content": {
+      "pl": "Jest z tkaniny, więc ubrałem go w ubranie… mojego projektu…",
+      "kr_sha256": "b87f591af964ce45a3377659157b33cde73727c7235110a07851752329a62aa1",
+      "en_sha256": "dcb25019c826d2eb8f6936e5493cb449724fc3a8f43a157c3aeda4a770758c9f"
+    },
+    "dataList[id=72].content": {
+      "pl": "…Projekt nie w moim guście, ale wykończenie niezgorsze.",
+      "kr_sha256": "f9b35d322fb3272553ac984d8ce0be054c0b2294161f962451c88e80587e99cf",
+      "en_sha256": "109d8eae587844ec4f3bb10a49c79740ad8b565547c6f47c300ef1aca5765a61"
+    },
+    "dataList[id=73].content": {
+      "pl": "Za każdym gestem pani menedżer pojawiają się gwoździe bijące olśniewającym blaskiem.",
+      "kr_sha256": "518dc1ad26a45fae85457de2a64f3977d52c5cd547f472c1f96065b903bb42ae",
+      "en_sha256": "4310184c707b49ce1e9c0fd519f24c2f65dba3bd6778ef352ddb3b24e9fe5ff3"
+    },
+    "dataList[id=74].content": {
+      "pl": "Gwoździe, ułożone w ład, jakby ktoś je utkał nić po nici, stają naprzeciw ludzi z Le Rouge…",
+      "kr_sha256": "ac04e217205aed94daa2307570f527d3c8b78f69392482fe97841cb9df757e44",
+      "en_sha256": "7ae5e0c6a724951b0a3827e467d9230fc96fb261d2a36fff4910f3bfcd26bf36"
+    },
+    "dataList[id=75].content": {
+      "pl": "…a młot, jak gdyby to było oczywiste, wbija je jeden po drugim.",
+      "kr_sha256": "1bc0189bc5021c773dd348a8a34dab43aaae01cc617e3cf73cb55103108b564c",
+      "en_sha256": "b3deaea957e7b2d07d31e6b12942b68aca5af0f1198960f154640170c98b31f8"
+    },
+    "dataList[id=76].content": {
+      "pl": "Kiedy wszyscy ludzie z Le Rouge zostali zmiażdżeni, fałszywego boga nie było już nigdzie widać.",
+      "kr_sha256": "e682d3f7503509276218b61d1e15cb8e13d4ff8f23e4fdf415048f9a178e977e",
+      "en_sha256": "5206a2cf2f73ed813748f23d0f5ed2e36439da024749a9b9747d41c632a8bc11"
+    },
+    "dataList[id=77].content": {
+      "pl": "…Trzeba pośpieszyć z odbiciem drugiego piętra.",
+      "kr_sha256": "8b315fc458034763a4535c9cd67e2765ffc6a7cc931876a203e517421b06a1ff",
+      "en_sha256": "c4dc972f908278575f21e4146ebb0b1fc68938ae4cc7fc77d9a49badabd76e40"
+    },
+    "dataList[id=78].content": {
+      "pl": "Zamierzałam zejść z tobą, człowieku Le Kaki, na poziom -2, lecz…",
+      "kr_sha256": "ff57ec332bb7c3a3f25f7908e768359d8294a4d73edb1c49924b82dd389259c3",
+      "en_sha256": "588eb91cd9885c5c461a22e55358db34b7bf2fa34f88e3f2223861079b6f0c8b"
+    },
+    "dataList[id=79].content": {
+      "pl": "…zda się, że teraz czas iść w górę.",
+      "kr_sha256": "f7cf6c9d1b3a753bc98781b14c595bf7bf6af4b69898409111b759a1b943b8d9",
+      "en_sha256": "3c6f496bb55fd8610c3483c9bd22dbbfd1339b83bc18b731b6d9f80ba85ab59a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hm. A jak rzeczy stoją na pierwszym piętrze?",
+      "kr_sha256": "6ab6515f551c86c4b20b7dfd54bfa58eec09c98f6fc9c6fab420aeb0d90bf1d5",
+      "en_sha256": "c8d37c3b6bc8f6e41355ce4f4bb8c4c15ab8a1cb7fee2e63c37f8ed27e160aac"
+    },
+    "dataList[id=80].content": {
+      "pl": "Czy tak powiedział Czarny Bóg?",
+      "kr_sha256": "6f88dae10f1dea3e4fed39c3588f393869bb091a93a09363228631fe78127e55",
+      "en_sha256": "5ab9a3011a2bc33fda8f83a69625cb54a51038e8f240e1b9117b2aa6fe3d4ba0"
+    },
+    "dataList[id=81].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "0f420285ee79b4f4ac498169ea620ce8bc61c2bf10ebfd368d1764e55d168021",
+      "en_sha256": "73da71646690d70c32215674d09cb0244be5f17f27d10edef30812ce82cc75e2"
+    },
+    "dataList[id=82].content": {
+      "pl": "Czarny Bóg… o fałszywym bogu…",
+      "kr_sha256": "af2bc3b6c00992666101889ff6b9f868e2cf5d3948a991ad189ab33ef5c7c5f1",
+      "en_sha256": "27ae5ee991bb38b5829de627ebad1a3a092d57354a65b688777c02d7e61eb6e7"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nie, i to jest próba zesłana przez Boga. Nie powinnam brać zwątpienia na usta.",
+      "kr_sha256": "b6a6f9a618d516ea1416ba2d15bfbc8221cecb9c407b50ecba1ee49e493acbfb",
+      "en_sha256": "3ddb04e5c5fabcd16adc93b9c676fee275fd8896adb9456b82653f27d587c12b"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ufam, że dobrze rozpuścisz tę pogłoskę.",
+      "kr_sha256": "05e275382e98c2d27f7239515eb27262f7d7284c4ccf4142b6ec2bc501ac4dad",
+      "en_sha256": "d91c040cff8d0c816fbc3fdceafa7248ba0f902fb512c8aff77b24fc76c3bf96"
+    },
+    "dataList[id=85].content": {
+      "pl": "Odprowadziłem wzrokiem panią menedżer, która wjeżdżała schodami ruchomymi w górę,",
+      "kr_sha256": "47d30d70f48936aec0526ddfbcedc6639bd6e6b66eb37f7dad227d649f4e2c6e",
+      "en_sha256": "2e5608356eb89572d67a637f28b59c4debef5d5af719f70cef9c87651dd0e901"
+    },
+    "dataList[id=86].content": {
+      "pl": "a teraz i ja w dół…",
+      "kr_sha256": "b9cd031d3232944cf107b5272b2174dde03ad21b3db4940ff4c50523bb228951",
+      "en_sha256": "a9cbc5b71c0a6f3e9b1ea2c11322dbd143ee2011677df0a7f54b3decc4a94521"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Czy to tu było?",
+      "kr_sha256": "2b9e2fad841287fec0b1957ae0c697ec0229724d0a404f29cde02bd1373dbaa9",
+      "en_sha256": "a19b6cd373758a2a81c9ce54700320092ca4a30a1ec8ef0a8a5bdb647d3ac460"
+    },
+    "dataList[id=88].content": {
+      "pl": "Postać ludzka… zbiegała się w strukturę drzewa… i powtarzała się…",
+      "kr_sha256": "e4d7396281f96bcb5ee8ca9aac0a4764c685a8e30729789ad3857f142f238caf",
+      "en_sha256": "8bf0ddc3482f985b16abcd5947fc547e5e199c5ed349ddf385e17bc9a8ceb4bc"
+    },
+    "dataList[id=89].content": {
+      "pl": "Poprzednie życie… W poprzednim życiu ja…",
+      "kr_sha256": "8f889f68aa00fe10391fa065942ec55e310abc7e613a9e242dcad4e2944c29e6",
+      "en_sha256": "811d9c17d47df6ca67f79cbdcd10574019517c272ca4b7753bb95f0e777e0a0a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Od planów prowadzenia każdego ze sklepów po plany odbicia Działu luksusowego.",
+      "kr_sha256": "d953ed8fadb7c1375e52fb8a2648553cddbc5d254fc42a54f2ec359ec09652a9",
+      "en_sha256": "9277a9338ce629568e22d07e4a81c07b6edfa466694a5f4deaa978288b2190c2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Obok mnie wciąż padały kolejne pogłoski, zbyt ciężkie jak na moje uszy.",
+      "kr_sha256": "7bafbcb9d495be48ea2132b84a28838698fa6a795c9e3e869d1c7fedb5a83d51",
+      "en_sha256": "e7ea39c8b8ed1319d6a422954aa75cc6eda6de76448f926745634de0923ee972"
     }
   }
 }

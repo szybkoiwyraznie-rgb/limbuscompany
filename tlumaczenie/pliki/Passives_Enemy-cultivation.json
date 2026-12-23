@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9021501].desc": {
-      "pl": "w ciągu tury, jeżeli jednostka zredukowała Licznik [BurstPoison] celu do 0, zyskuje 1 [PenetrateDamageUp] w następnej turze (maks. 2)",
+      "pl": "Jeśli w tej turze ta jednostka, zużywając [BurstPoison], sprowadzi wartość do 0, zyskuje na następną turę: [PenetrateDamageUp] 1 (maks. 2)",
       "kr_sha256": "7c8be0781bacbc53c4d21b437ab54cfed9cb60ec0f77149bf2f4e4a545434584",
-      "en_sha256": "426f0ff4b3d93e8f4a61dcada14947eec53691e031b6785ad33cfd21e831c86a",
-      "origin": "ai"
+      "en_sha256": "426f0ff4b3d93e8f4a61dcada14947eec53691e031b6785ad33cfd21e831c86a"
     },
     "dataList[id=9021501].name": {
       "pl": "Teraz albo nigdy",
@@ -12,10 +11,9 @@
       "en_sha256": "6a7167a93444e3a675be60ed9cf54cbe41fa31c337a7a8121b8c9a0c7549f265"
     },
     "dataList[id=9021502].desc": {
-      "pl": "jeżeli cel ma [BurstPoison], zadaje +2.5% obrażeń za każde [SnakeStance] jednostki (maks. 7.5%)",
+      "pl": "Jeśli cel ma efekt [BurstPoison]: obrażenia +2,5% za każdy punkt efektu [SnakeStance] na sobie (maks. 7,5%)",
       "kr_sha256": "400888192df79080082c608fb8acb738fdba423db550cf48c5d35d04e8ac9015",
-      "en_sha256": "1badf6c23d03499359b1dc44a2fd680574f90edfa1d6d0ac96d2fe3da0800b99",
-      "origin": "ai"
+      "en_sha256": "1badf6c23d03499359b1dc44a2fd680574f90edfa1d6d0ac96d2fe3da0800b99"
     },
     "dataList[id=9021502].name": {
       "pl": "Wężowy jad",
@@ -23,10 +21,9 @@
       "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3"
     },
     "dataList[id=9102301].desc": {
-      "pl": "przy ataku [WideAreaRampage], atakując tego samego celu, zadaje +20% obrażeń i nakłada o 1 więcej Siły albo Licznika [Burst]",
+      "pl": "Przy ataku [WideAreaRampage] w ten sam cel: obrażenia +20%, nakładane [Burst]: moc lub licznik +1",
       "kr_sha256": "3ca08b5e0da85c0c0edc66d8d73c4d43d8ea20069c79589e09439deeb0fa314b",
-      "en_sha256": "9e0e53384780a557a0a5c767d7547b4856d8cf129add904c1832d3daf23cdd65",
-      "origin": "ai"
+      "en_sha256": "9e0e53384780a557a0a5c767d7547b4856d8cf129add904c1832d3daf23cdd65"
     },
     "dataList[id=9102301].name": {
       "pl": "Widzę słaby punkt",
@@ -34,10 +31,9 @@
       "en_sha256": "8fefc18491bdf105c10c93fbfcd2c5ea639d1f3f4ea66aeb1120d02764778696"
     },
     "dataList[id=9102302].desc": {
-      "pl": "w ciągu tury, jeżeli jednostka zredukowała Licznik [BurstPoison] celu do 0, zyskuje 1 [PenetrateDamageUp] w następnej turze (maks. 2)",
+      "pl": "Jeśli w tej turze ta jednostka, zużywając [BurstPoison], sprowadzi wartość do 0, zyskuje na następną turę: [PenetrateDamageUp] 1 (maks. 2)",
       "kr_sha256": "7c8be0781bacbc53c4d21b437ab54cfed9cb60ec0f77149bf2f4e4a545434584",
-      "en_sha256": "426f0ff4b3d93e8f4a61dcada14947eec53691e031b6785ad33cfd21e831c86a",
-      "origin": "ai"
+      "en_sha256": "426f0ff4b3d93e8f4a61dcada14947eec53691e031b6785ad33cfd21e831c86a"
     },
     "dataList[id=9102302].name": {
       "pl": "Widzę okazję",
@@ -45,10 +41,9 @@
       "en_sha256": "e020135c5872ed50cc6e01eefe49433756e1c29ff83f682946e159fdc90cd356"
     },
     "dataList[id=9102303].desc": {
-      "pl": "jeżeli cel ma [BurstPoison], zadaje +5% obrażeń za każde [SnakeStance] jednostki (maks. 15%)",
+      "pl": "Jeśli cel ma efekt [BurstPoison]: obrażenia +5% za każdy punkt efektu [SnakeStance] na sobie (maks. 15%)",
       "kr_sha256": "ee62f04c86943039b08d50e8f7205208561a76c119549553d001e06c3a305fe8",
-      "en_sha256": "81b50fcef47f8523b0c1759846514958c295c7e32ad8c714331afa135c3ad40e",
-      "origin": "ai"
+      "en_sha256": "81b50fcef47f8523b0c1759846514958c295c7e32ad8c714331afa135c3ad40e"
     },
     "dataList[id=9102303].name": {
       "pl": "Śmiertelny wężowy jad",
@@ -56,10 +51,9 @@
       "en_sha256": "4b4356d776145c4149e73c580364ec15d3d3debb16be3a6c91f37fa14e53d088"
     },
     "dataList[id=9102601].desc": {
-      "pl": "gdy dochodzi do siebie z Przełamania, zyskuje 1 [Enhancement]",
+      "pl": "Przy wyjściu ze stanu przełamania zyskuje: [Enhancement] 1",
       "kr_sha256": "17c7ce37cbcf16148e9b27b4fbdf5297ac3a3c84ad4bf2cf8b2cd256a5ca5219",
-      "en_sha256": "1c9d266ff50a379c3f818a0a39d8f4bc1f40a4cd49f59b425a2c65d8c10be737",
-      "origin": "ai"
+      "en_sha256": "1c9d266ff50a379c3f818a0a39d8f4bc1f40a4cd49f59b425a2c65d8c10be737"
     },
     "dataList[id=9102601].name": {
       "pl": "Determinacja",

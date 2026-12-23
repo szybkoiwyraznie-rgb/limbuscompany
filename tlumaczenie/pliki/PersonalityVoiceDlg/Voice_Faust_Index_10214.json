@@ -3,152 +3,242 @@
     "dataList[id=battle_break_10214_1].desc": {
       "pl": "Przełamanie",
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
-      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
-      "origin": "ai"
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10214_1].dlg": {
-      "pl": "Nngh...",
+      "pl": "Mhm…",
       "kr_sha256": "88753503014213187cfc8ded22db9bff637036c76abece7fa77d88cf95e79af1",
-      "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6",
-      "origin": "ai"
+      "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6"
     },
     "dataList[id=battle_clear_10214_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
-      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
-      "origin": "ai"
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10214_1].dlg": {
+      "pl": "Ci, którzy nie wypełnili Nakazu, są po kolei usuwani. Jest tylko drobne opóźnienie w wykonaniu ‘Obetnij 663 włosy, włóż je do koperty i wrzuć do bramki numer 3.’… Nie ma powodu do zmartwień.",
+      "kr_sha256": "349055dae4777590e79719e0a11a4133ba7604d2737a4f30f964c73aca420a71",
+      "en_sha256": "2f345fc837e0ade159910e1f2b0a596df7d9c831bfa90b81cf3b59533597845a"
     },
     "dataList[id=battle_clear_ex_10214_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
-      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
-      "origin": "ai"
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10214_1].dlg": {
+      "pl": "Nakaz został wykonany. Był tak jasny, że nie wymagał ani chwili namysłu, więc i wykonanie było łatwe. Wielu stawiało nam opór, ale jak pan widział, nie miało to znaczenia.",
+      "kr_sha256": "84bc824a49aa8637546d720b8506cd2dc2620ebffad1149f542102d020507e8e",
+      "en_sha256": "0ae234d642df375da017b07b0d88576d7cb3a9041fdc4bc8297a5405fdb7ea88"
     },
     "dataList[id=battle_dead_10214_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10214_1].dlg": {
+      "pl": "Nie było Nakazu… by umrzeć… Więc… czyja to… wola…",
+      "kr_sha256": "c87d7f3bd784a3b1d7f5b7edc226383bb71671500520a1cc9177922f649d7e12",
+      "en_sha256": "5061e7240dbb35b0305c451795992cdfe9821331ce7fc948158d31506f2f3c9c"
     },
     "dataList[id=battle_defeat_10214_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
-      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
-      "origin": "ai"
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10214_1].dlg": {
+      "pl": "…Nie uważam, że to porażka Nakazu. Porażkę poniosłam tylko ja. I moja porażka zapewne też była częścią planu Nakazu. Wkrótce przybędzie Prozelita lub Pełnomocnik, który mnie zastąpi, a ja, która zawiodłam, po prostu zniknę z Miasta.\nI cały ten wynik był zapewne kierunkiem, który wskazał Nakaz.",
+      "kr_sha256": "05da4b5be1043ad5a59a85d7516e5133b42912edf44cd9256748d83a71e4e0c3",
+      "en_sha256": "12b4705655ad98617cbc077f9f7be63602449f31c2b2be74dfdb212cb65a0491"
     },
     "dataList[id=battle_endcommand_10214_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10214_1].dlg": {
+      "pl": "Zgodnie z Nakazem, cięcie.",
+      "kr_sha256": "54d71200314f075ebc92d231f1f1f231a5e9deca608cc61d99ec7b9aafc37bc4",
+      "en_sha256": "19e45b351c06150b92d1efdef780914439990e5d700b36afc490ae1ef1e86ed8"
     },
     "dataList[id=battle_enemy_break_10214_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
-      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
-      "origin": "ai"
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10214_1].dlg": {
+      "pl": "Chwileczkę, muszę jeszcze przeciąć pięć razy.",
+      "kr_sha256": "d204ffbb5ad0f75e4341d97734828d9d4be3c9e8b9d3189cfff5b3e63a8df59c",
+      "en_sha256": "e2cdecf51b12f44dcab2ae917441b377d3c63fbf18f424796ce70aba55fd2970"
     },
     "dataList[id=battle_kill_10214_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
-      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
-      "origin": "ai"
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10214_1].dlg": {
+      "pl": "Wykonano.",
+      "kr_sha256": "ccfef577c4cf85902a434d5b14aa29b4b607cb9d036248c6b69ab049f53c2465",
+      "en_sha256": "6a3c827cd55b2d7738e63a5606e3d152b7d3a7067bcc31ec3f7ce1481171db5c"
     },
     "dataList[id=battle_select_10214_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
-      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
-      "origin": "ai"
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10214_1].dlg": {
+      "pl": "Rozmowa nie narusza Nakazu.",
+      "kr_sha256": "47a7d76a75b81bcf9f1d6db58d6371f44595a8c8724bc13b15f96fe73a7b20a9",
+      "en_sha256": "93f11ffda6fc501462601cbaf4e7469c183c12791ea10c596913f76cae266837"
     },
     "dataList[id=battleentry_10214_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
-      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
-      "origin": "ai"
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10214_1].dlg": {
+      "pl": "Tam, dokąd wskazuje Nakaz.",
+      "kr_sha256": "8ecfbad094c9a0a02efb1021b2a9b30161ad7a66f5263ade1f526dbc49c02c2d",
+      "en_sha256": "87da7ec12019138f6dbcaa612bf2aa24b25b48edf8b170775bd9beee24b008d0"
     },
     "dataList[id=choice_fail_n_10214_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
-      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
-      "origin": "ai"
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10214_1].dlg": {
+      "pl": "Nakaz kazał mi tu ponieść porażkę.",
+      "kr_sha256": "e3d2e1f386b9df4eb4fe5a69d0920df4459452301499e68ab7b852f949446194",
+      "en_sha256": "96d304b722dbbbce4900292d12156f799c5365720a71457a54ac233c57aaf07e"
     },
     "dataList[id=choice_success_p_10214_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
-      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
-      "origin": "ai"
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10214_2].dlg": {
+      "pl": "Wypełniono.",
+      "kr_sha256": "2f57d045ab0a5f3e6cb8a7be3e4733f47eb911fef8efc36cacf7e5d063e3dfa9",
+      "en_sha256": "5e4e1471ec1055a20fbc3e328a86201b8f972702a3af20bf0c969bce66cd73f9"
     },
     "dataList[id=formation_10214_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
-      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
-      "origin": "ai"
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10214_1].dlg": {
+      "pl": "Nakaz przyjęty.",
+      "kr_sha256": "304e0ec24e58c923aaea3abee5f2b2331bd4fa086955c85a48cc5f5c75236b96",
+      "en_sha256": "70e60adc063ad936da467d5603e58161196215e73906da8fdfa440a4b15c6277"
     },
     "dataList[id=gacksung_10214_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
-      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
-      "origin": "ai"
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10214_1].dlg": {
+      "pl": "Nowy Nakaz. ‘Zetnij siedmioro mieszkańców Zaułków, którzy stawią opór, gdy przyłoży się im ostrze do szyi.’ Tyle samo, ile was. Zatem przystępuję.",
+      "kr_sha256": "f510bf467d7cdbd2078a368116deed2c7a54cccdb691dcbccc753ba138389dc8",
+      "en_sha256": "b7f924e4e178e2c4cd2208f5c9b3ef00d462f239706e3999f52a6e14e00499cf"
     },
     "dataList[id=get_10214_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
-      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
-      "origin": "ai"
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10214_1].dlg": {
+      "pl": "Można być ciekawym woli Nakazu. Ale niezależnie od wątpliwości Nakaz musi zostać wykonany. Jest absolutny, więc po prostu się go wykonuje.",
+      "kr_sha256": "0c7c990a67479e1a714de2e62e29a4ef8e533865f80ebd573dd2aebbeb4d25be",
+      "en_sha256": "c5e6426b7d414578c82633245edad255d2fef953bbefb0b652d377dfb6ef156c"
     },
     "dataList[id=lobby_morning_10214_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
-      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
-      "origin": "ai"
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10214_1].dlg": {
+      "pl": "Rano wypijam litr soku. A zanim wyruszę za Pełnomocnikiem, porządnie się rozgrzewam. To Nakaz bez terminu, więc wykonuję go nieustannie.",
+      "kr_sha256": "4729317864301619be62caa7130baefec3ac5a8e6ad17d5d5e1a4c344ad4e24d",
+      "en_sha256": "9cd6406f712582adda3312c5830630a1845fdb0594872d225840eae0fd37dcf0"
     },
     "dataList[id=lobby_night_10214_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
-      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
-      "origin": "ai"
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10214_1].dlg": {
+      "pl": "‘Przetnij trzykrotnie światło nocnych ulic Zaułków. Termin: sześć miesięcy.’ …Wciąż zastanawiam się, jak wykonać ten Nakaz.\nDlatego co noc krążę po zaułkach pełnych neonów i rozmyślam.",
+      "kr_sha256": "3989c0732c9fb0ac388fe3751a25d6e009691e607014cb98a223c9a51fd188eb",
+      "en_sha256": "90d96bffd5d841b4610b0482cabbaea5ff97e1cf7ef6887b31691b5b6e7c87f6"
     },
     "dataList[id=lobby_noon_10214_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
-      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
-      "origin": "ai"
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10214_1].dlg": {
+      "pl": "…Czas minął. Termin upływał w południe. …Niestety, jest pan piątą osobą spośród wczorajszych spotkanych, która uśmiechnęła się na mój widok, więc odetnę panu lewy płatek ucha.\nNie radzę stawiać oporu. W takich przypadkach zwykle przychodził nowy Nakaz, z jeszcze szerszym zakresem cięcia.",
+      "kr_sha256": "08e8077eee5f98d0ef4cda7a4db44a2d770c366dd744ea6c193ef9382c173923",
+      "en_sha256": "f1da0d79b1e736a8de101ebf6fe0a837886ad0521a72e97841ab69f34d3ab50e"
     },
     "dataList[id=neglect_10214_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
-      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
-      "origin": "ai"
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10214_1].dlg": {
+      "pl": "Hm. Rozszczepienie światła w wielościennym lustrze… To chyba nie jest właściwa interpretacja Nakazu.",
+      "kr_sha256": "be893dd4f443014a7d6242f5c0c4056722ec4b6c4ef343b82b7c156c1428a203",
+      "en_sha256": "89fefe6d734f1123b7a16e2ab9907e4f14a9ab10a058696f92085fe37ae36500"
     },
     "dataList[id=smalltalk_10214_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
-      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
-      "origin": "ai"
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10214_1].dlg": {
+      "pl": "Mówi się, że wola Nakazu to wola Miasta, a wola Miasta to wola Nakazu. Czy tak jest naprawdę, trudno orzec, ale nawet jeśli, to tak jak Faust nie musi mnie rozumieć, tak i ja nie muszę rozumieć woli Nakazu. Jego wartość leży po prostu w wykonaniu.",
+      "kr_sha256": "49790bb641d4383722c9e5ceb5e14e66889ced3f8afddd9129e6315822f8bddf",
+      "en_sha256": "d35d37bba1f6c8de0df663b87f9fe753bdfc78bc809d64fbf942b66f285d9133"
     },
     "dataList[id=smalltalk_10214_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
-      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
-      "origin": "ai"
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10214_2].dlg": {
+      "pl": "Czasem myślę, że Nakaz i Faust są sobie naprawdę bliscy. Nakaz, który za sprawą Posłańców pilnie wędruje po całym Mieście, przypomina czasy, gdy szło się za ciekawością.\nPora już skończyć z takimi chwilami. Kto idzie za Nakazem, ten w naturalny sposób pojmie wolę Miasta.",
+      "kr_sha256": "1388c906e1a615e5a41ee4a02e4cd999d7f4e17cd7f7893313ce50c9141b1fc7",
+      "en_sha256": "2f3758a3f50e01c0765f7cf4b8e83d404b85a6c7197b48d448237ed4ce347415"
     },
     "dataList[id=smalltalk_10214_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
-      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
-      "origin": "ai"
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10214_3].dlg": {
+      "pl": "Faust chyba nie rozumieją, że gromadzenie wiedzy i rozumienie są w Mieście ostatecznie bez znaczenia.\nMoże dlatego było kilka prób odebrania mi uprawnień dostępu… ale się nie powiodły. Zapewne i to jest wola Nakazu.",
+      "kr_sha256": "ef4006e7afb2931157692f87a49a4f68c97283ea625b5d944dac4b1fc095956c",
+      "en_sha256": "364227cf01b4a2cb32a1ce40ca724cda2acf28554974c63015324bf83a9e7e90"
     },
     "dataList[id=smalltalk_10214_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
-      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
-      "origin": "ai"
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10214_4].dlg": {
+      "pl": "Zwykle wskazuje się coś palcem wskazującym. Wskaziciel jest Wskazicielem zapewne dlatego, że Nakaz wskazuje nam, dokąd mamy iść.\nNic z tego nie jest przypadkiem. Choćby ludzie zbierali się w gromady, by opierać się Nakazowi, i to należy do woli Nakazu.",
+      "kr_sha256": "0bd2e9dae0750111732096663c503cc1bf8d8a28cfcfb6eff0e3fd0c974cab3e",
+      "en_sha256": "fce9d393d19e9b497f827578195be804b5f772a8ef127f59b199e1f1773923d4"
     },
     "dataList[id=smalltalk_10214_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
-      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
-      "origin": "ai"
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10214_5].dlg": {
+      "pl": "Nie wyczekuję chwili, w której dostanę rolę Pełnomocnika czy Posłańca. O takich rzeczach nie decyduje wola Faust.\nŚcinanie tych tutaj, otrzymywanie Nakazów. Jakąkolwiek rolę we Wskazicielu bym dostała, to ta sama praca.",
+      "kr_sha256": "ef661f18a5bc72b17dc86aa4d69bad2cf263ae58e70df5fae78032ed4c7db875",
+      "en_sha256": "78475e4558cc54c51426c1ad709c3b8b4b00c11368e878aa0a6462b517088243"
     }
   }
 }

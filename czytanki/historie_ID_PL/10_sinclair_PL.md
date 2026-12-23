@@ -714,254 +714,254 @@ Ale niestety w głowach Sinclaira i kogutów nie było miejsca na coś takiego j
 **Gość domu:** Khh…
 Oni po prostu… byli zadowoleni, jeśli mogli ściąć choć jednego więcej.
 
-## P11015 — Dom Pająków: Uczeń z Małego Palca
+## P11015 — Dom Pająków: Uczeń Małego Palca
 
-Tick tock, tick tock, tick tock.
-Master's Corridor, where only on the rarest of occasions is the silence broken by the aged wooden floor that creaks under the weight of our tabi-wrapped soles.
-Somewhere within it, a clock hangs, and I hear it voicing the passage of time with unerring regularity.
-The sound would never cease no matter what may come—even if someone were to die here in this place...
-... as though to remind my humble self that this life of mine is waning with every second that passes.
-Today, however, today... is a day worth rejoicing.
-It is the first time in a long while that my master has deigned to impart unto me the techniques of the swordcraft I have longed to practice and digest.
-I cannot deny that I am overjoyed; and yet, I am also filled with trepidation...
-... for I might blunder and vex my master, and even the slightest indignation would mean that I must desperately block and evade the wrathful edge of the blade that seeks to make me pay.
-That being said...
-For all my shortcomings, it would appear that on this day, my master has again decided to simply take the measure of my sword arm without reprimanding me.
-Is it because I have finally managed to become the flawless imitation of the one I am meant to simulate?
-No, that is simply not possible.
-Perhaps it began around the same time I started to suspect that my master has no care for me whatsoever, but...
-... I am no longer offered any admonition, much less advice.
-Outside of these rare days of instruction, I am taught nothing new, nor are my form and stance corrected.
-The past lessons that had daunted the bumbling new pupil that I once was now only make me long for them, and often do I surprise myself whenever I realize how fondly I remember those days.
-... Today's brief (and it couldn't indeed have been briefer) lesson ends without even a single exchange of words, and this insignificant self of mine supports and escorts my ailing master back to the quarters.
-The tenacious shadow that has fallen upon my master's health is not a guest of but a day or two.
-At times like this, however, a renewed pang of pity strikes my humble self, if only for a moment.
-Though I have been scarred by countless words that sought to lacerate my soul, the sight of my master thus broken... seems to make the long years of the painful past melt away without my noticing.
-As my master withdraws further, I find my humble self spending more and more days alone.
-I sit upon the wooden floor of our Corridor's courtyard, taking in the view in silence.
-This quiet perch is the perfect lookout from which I may observe the other Nursefathers and their wards with unobstructed vision.
-The first thing I hear is the shattering of glass thrown in ire. I turn my gaze, and predictably, I see the Thumb's Nursefather and apprentice. This cacophony of shattering objects and angry shrieks tends to come from their side every time the apprentice fails to humor the Nursefather.
-Truth be told, the Nursefather, more often than not, flies into bouts of rage even when the child has committed no real fault... only to praise later and make a pleased fuss over the apprentice's most trivial of acts. "Mood swings" is the appropriate term for such behaviors, I believe.
-... That one over there is the Middle's child. She's alone today, it seems.
-Her Nursefather often returns with a car trunk full of things; perhaps yet another homecoming of such nature looms on the horizon.
-Whether alone or with her Nursefather, the girl's attitude and conduct hardly change—she usually has her nose buried in illustrated books or watches motion pictures that emit noises that offend the eardrums.
-The only difference is that when in each other's company, they exchange idle chatter as they read and watch those books and videos together...
-Ah, come to think of it, she likes to pester the other children to read what she enjoys, begging them to give it a chance. Yet the contents of her favorite distractions are hardly worthy of consideration,
-and when I voiced this outright, she swore she'd "feed ya till ya get what a masterpiece it is," and has since been relentlessly chasing after me, causing me quite an inconvenience. I must avert my gaze from her today, lest our eyes meet and she interprets it as an interest in her pastime.
-With all that time wasted on trivial pleasures, I wonder when she ever finds the time to improve her form and train her swordplay, but as she does, at times, notice my scrutiny despite how far this courtyard is, she must be doing *something* akin to training, at the very least.
-And there at the gates, crossing the threshold with a sack soaked and dripping with blood... is the Ring's apprentice.
-The child must have been collecting "ingredients,"—corpse parts, to be exact. That apprentice has also been rather busy of late, with the Nursefather's so-called "art critique" approaching soon.
-As the Nursefather rarely steps out of the Ring's Corridor and seldom socializes with the apprentice, I once approached the charge hoping for a conversation, wondering if we shared the same kind of plight...
-... only to be told that the Ring's Nursefather is simply immersed in work, lost in the height of artistic passion that the apprentice seeks to emulate.
-"Though the Maestro has stepped down from the position within The Ring, the fascination with beauty remains. That is an inspiration for my artwork, too," I remember the child telling me with barely concealed exultance.
-My humble self could scarcely relate, yet somehow, I felt I almost grasped the reason that the child would find joy in it... and I'm quite sure I nodded along.
-Lastly, those two people walking closely together... are the Index.
-For all the time I have lived under the roof of the House, I've barely traded words with them. How should I put this... The Index's apprentice—she is someone of inscrutable character. Perhaps she fears anyone and everyone save for her Nursefather, as she always appears anxious about what the others are thinking, her eyes darting from corner to corner. She never misses an opportunity to announce her laudation for her Nursefather, making any attempt at conversation arduous indeed.
-As for her Nursefather... no, better I refrain from speaking of him.
-If he possesses any human mind at all, it is one my humble self finds impossible to fathom, and I hesitate to judge with haste that which I am not acquainted with.
-Even so, he appears to be on close terms with his apprentice, at least from what I can see...
-... No. This, too, is best left unelaborated.
-Such observation will bring me no benefit.
-That night, I was entrusted with a duty for the first time in a long while.
-Some call it "homework," others "assignment," or simply "errand," as they carry out their duties one after another. To me, however, receiving a duty is proof of my Nursefather's attention. As the stream of service has dried to a trickle, then a drought, I welcome every work and am eager to see it done.
-Unlike the other apprentices, my lowly self...
-... has never borne a name within the Pinky, and I yet walk the path that one day might lead me to inherit the title of Dihui Star.
-Alone, I tighten my grip on the hilt of my blade, cleaving the cold air in the likeness of the sword form that is said to have been wielded by the one true apprentice of all Nursefathers and the Fingers to which they belong.
-The hilt clicks and rattles at the beginning and end of each trail of the blade—much like the tick-tock of the clock's second hand that spurs me to hurry.
-And in between, I find my humble self thinking:
-My life will soon come to an end. What is the point of dreaming this fleeting dream?
-I know I will never meet the endpoint, just as the spiral that never manages to punch through and reach the other side.
-......
-Ah, this won't do. These unfocused thoughts will only serve to obstruct my mind on the Way of the Blade.
-Such ponderment only distances me from attainment, for the quest for interest and the pursuit of achievement repel each other.
-So I shall simply continue to rehearse and demonstrate until my blade can more closely, more indistinguishably simulate... the authentic original.
-Who knows, this might be the day. Today, my master might come out and sit here on this wooden floor to watch me train.
-Hmm. Even this is an indolent state of the mind.
-My master is always watching me. I must believe that... I must.
-Stronger. Sharper. That is how I must temper myself, so I may carry out all tasks, acting in my master's stead.
-Let my humble self be guided by the very first sentiment that arises when I look upon my master. That alone will allow my actions to stay true to the Virtue of Humanity.
-Perhaps, with perseverance, someday...
-I may yet become someone who walked the way that befits the Virtue of Humanity...
-Even if I had come to a stop without reaching its end.
+Tik-tak. Tik-tak. Tik-tak.
+Korytarz mojej pani, w którym tylko z rzadka słychać, jak stare drewniane deski skrzypią pod stopą w płóciennej skarpecie.
+Gdzieś w nim musi wisieć zegar, bo jego dźwięk rozbrzmiewa miarowo.
+Ten dźwięk, który nie ustanie, cokolwiek wydarzy się w tych ścianach, nawet gdyby ktoś tu umarł…
+…zdaje się co chwila przypominać mi, nędznemu, że moje życie z każdą sekundą gaśnie.
+Dziś jest radosny dzień.
+Bo po raz pierwszy od bardzo dawna moja pani udzieli mi lekcji szermierki.
+To chwila radosna, a zarazem budząca drżenie.
+Wystarczy, że choć odrobinę zmącę jej spokój, a będę musiał rozpaczliwie odpierać ostrze, w którym kryje się gniew.
+…A jednak.
+I dziś, zdaje się, moja pani nie zgani żadnej mojej przywary, tylko oceni tor mojego ostrza.
+Czyżby dlatego, że wyrosłem na podróbkę bez jednej skazy?
+Nie, to niemożliwe.
+Od kiedy to się zaczęło? Może od czasu, gdy zacząłem myśleć, że nie poświęca mi żadnej uwagi.
+Moja pani nie udziela mi już żadnych pouczeń.
+Poza dniami lekcji niczego nowego mnie nie uczy ani nie poprawia mojej postawy.
+Kiedy dopiero zostałem jej uczniem, dni lekcji napawały mnie samym lękiem; teraz łapię się na tym, że za tamtymi czasami tęsknię, i aż się wzdrygam.
+…Gdy dobiega końca ta krótka, najkrótsza lekcja, podczas której nie pada ani jedno słowo, podtrzymuję moją panią, której ciężko się poruszać, i odprowadzam ją do jej komnat.
+Moja pani niedomaga nie od wczoraj,
+a jednak w takich chwilach przez moment czuję litość.
+Choć przez niezliczone godziny raniła mnie ostrymi słowami, gdy okazuje taką słabość… przeszłość jakby po cichu ulatuje mi z pamięci.
+Skoro moja pani nie dotrzymuje mi towarzystwa, siłą rzeczy coraz więcej dni spędzam w samotności.
+Siadam wtedy na werandzie i w milczeniu spoglądam na dwór.
+Stąd, z werandy, doskonale widać, jak po Domu Pająków krążą inni Ojcowie i uczniowie, więc to wyborne miejsce, by im się przyglądać.
+Uczeń Kciuka znów chyba czymś rozgniewał swojego Ojca. Gdy słyszę wściekły brzęk tłuczonego szkła i odwracam głowę, zwykle dochodzi właśnie stamtąd.
+Prawdę mówiąc, zdaje się, że awantura wybucha, nawet gdy uczeń niczym szczególnym nie zawinił… a potem byle drobiazg jest wychwalany pod niebiosa. Czy nie nazywa się tego przypadkiem kapryśnym usposobieniem?
+…A tam dziecko Środkowego Palca. Dziś, zdaje się, nie ma przy niej nikogo.
+Jej Ojciec często wraca z bagażnikiem wypełnionym po brzegi nie wiadomo czym, więc i tym razem pewnie tak będzie.
+Ta osóbka zachowuje się niemal tak samo, czy jest sama, czy z Ojcem. Najczęściej przegląda książeczki z obrazkami albo ogląda nagrania, z których dobiegają hałaśliwe dźwięki.
+Poza tym, że gdy jest z Ojcem, oglądają je razem i wymieniają się uwagami… Ach.
+Skoro o tym mowa, gdy spotyka inne dzieci, poleca im to, co sama czyta, i błaga, by wreszcie to przeczytały, tylko że treść jest tak błaha…
+Gdy niedawno powiedziałem jej to wprost, oświadczyła: ‘Będę ci to wciskać, aż poznasz się na arcydziele’… i od tamtej pory uparcie za mną chodzi, co jest dość kłopotliwe. Dziś też muszę uważać, by nie spotkać się z nią wzrokiem.
+Zastanawiam się, kiedy przy tej ciągłej zabawie ćwiczy i doskonali swoje umiejętności, ale skoro często zauważa, że patrzę na nią z tak odległej werandy, z pewnością coś jednak robi.
+A ta, która wchodzi przez bramę z tobołkiem ociekającym krwią… to uczennica Serdecznego Palca.
+Pewnie skończyła pracę na zewnątrz i w ramach ‘zbierania materiału’ przyniosła części ciał zabitych. Ona też krząta się ostatnio, bo podobno wkrótce czeka ją ‘critique’ Ojca.
+Ojciec Serdecznego Palca też rzadko pokazuje się na zewnątrz i niewiele przebywa ze swoim dzieckiem, więc pomyślałem, że może jesteśmy w podobnym położeniu, i raz ją zagadnąłem, ale…
+Okazało się, że jej Ojciec również płonie duchem sztuki i skupia się na własnych dziełach.
+Choć złożył już godność Maestra, nie wyzbył się obsesji na punkcie piękna, więc, jak mówiła, daje jej to mnóstwo natchnienia i wskazówek do własnych dzieł; cieszyła się z tego w duchu.
+Było to dla mnie, nędznego, trudne do pojęcia, ale jakoś wydawało mi się, że niemal rozumiem powód tej radości… i chyba pokiwałem głową.
+Na koniec ci, którzy przechadzają się, trzymając się tak blisko siebie… to Wskaziciel.
+Z nimi zamieniłem zaledwie kilka słów. Co do uczennicy… trudno powiedzieć, co ma w głowie; może boi się wszystkich prócz swojego Ojca… Bez przerwy nerwowo zerka po twarzach, a przy każdej okazji tylko chwali się Ojcem, więc rozmowa szła ciężko.
+A jej Ojciec… nie, lepiej zachowam to dla siebie.
+To ludzka natura, której nie jestem w stanie pojąć ani na jotę, przeto jakoś wzbraniam się przed ferowaniem ocen.
+Cóż, nawet jeśli tak, to przynajmniej z pozoru wyglądają na bardzo zżytych…
+…I tego lepiej nie mówić.
+Nie przyniesie mi to żadnej korzyści.
+Tamtej nocy, po raz pierwszy od bardzo dawna, dostałem zlecenie.
+Jedni nazywają to ‘pracą domową’, inni ‘zadaniem’… jeszcze inni ‘sprawunkiem’, i tak jedno po drugim załatwiają polecenia Ojców, a zarazem dowody ich uwagi; mnie jednak przypadały one coraz rzadziej, więc takie zlecenie po prostu mnie cieszy.
+Ja, nędzny, w odróżnieniu od innych uczniów…
+…nigdy nie nosiłem imienia w organizacji zwanej Małym Palcem, a mimo to zmierzam ku tytułowi Gwiazdy Mądrości Ziemi, który nie jest nawet jeszcze wolny.
+A zarazem samotnie rozcinam zimne powietrze, wzorując się na formie miecza ‘tamtej osoby’, która jako jedyna była uczniem Ojców wszystkich Palców.
+Na początku i końcu każdego cięcia rękojeść cicho szczęka, a ten dźwięk zdaje mi się podobny do tykania sekundnika, który mnie ponagla.
+I wtedy myślę.
+Moje życie niedługo się zatrzyma; czy naprawdę wystarczy mi śnić ten ulotny sen?
+Jak spirala… choć wiem, że żadnym sposobem nie dotrę do końca…
+…
+Tak nie wolno. Takie niegodne myśli są tylko przeszkodą na drodze miecza.
+Pragnienie uwagi i osiągnięcie wzajemnie się odpychają; jeśli przybliżę do siebie pierwsze, drugie będzie mi wciąż umykać.
+Mogę tylko odtwarzać ją w pokazie, coraz bliżej, coraz wierniej… by dosięgnąć oryginału.
+Kto wie, może dziś moja pani usiądzie na werandzie i będzie na mnie patrzeć.
+Hm, nawet to jest myśl zbyt swobodna.
+Moja pani zawsze na mnie patrzy. Tak właśnie muszę myśleć… muszę.
+Silniej. Ostrzej. Muszę być zdolny wykonywać jej pracę w jej zastępstwie.
+Muszę iść za pierwszym uczuciem, jakie budzi się we mnie, gdy na nią patrzę, i postępować zgodnie z człowieczeństwem.
+A wtedy… pewnego dnia.
+Albo nawet jeśli nie dosięgnę.
+…będę mógł stać się choć kimś, kto kroczył drogą godną człowieczeństwa.
 
 ## P11016 — Haute Couture:: Szkarłatny Bóg Le Rouge
 
-In a memory as hazy as a dream,
-I went up and down the floors of the Grand Magasin with others at my side, with a virtue whose sheen had not yet faded draped over my shoulder.
-There were people who would now and then turn to look back at me as I followed them. Sometimes, they would even kneel down so our eyes would be level.
-As I walked with them, the hunger receded so deeply into a corner of my mind, as though it had never been there.
-And yet, when I reached the very end, I chose to stay.
-Because there was simply too much laid out before me. Too much that I felt I had to take care of myself.
-As dictated by the hunger I'd carried since birth, as demanded by my own nature, I reached for the jumble of plates.
-*crunch*
-And always, with that sound, the memory breaks off.
-**Sinclair** (*Szkarłatny Bóg*): To be "born again..."
-**Sinclair:** Could this be something the sunlight left behind?
-**Dubois** (*Le Kaki*): Could be. Going by the name at the end, anyway.
-**Dubois:** I can't make heads or tails of it, so... perhaps it's about the world outside?
-**Sinclair:** .......
-**Sinclair:** Didn't you come from the "outside" yourself?
-**Dubois:** Well, yeah, but... I'm not really sure.
-**Dubois:** The "outside"... it feels like something from ages ago now. I can't even remember what it was like.
-**Dubois:** Oh, but I do remember having friends, though.
-**Sinclair:** Friends...?
-**Dubois:** Well, you trust each other, and you're there for each other... They're, um... Oh! "People." That's right. I'm talking about people.
-**Dubois:** But my friends aren't here, and now I've got something more important to focus on anyway.
-**Dubois:** You see, I've got to make something beautiful—clothes I can really be happy with.
-**Sinclair:** You wanted to make beautiful clothes last season... and even now, you still want the same thing.
-**Sinclair:** Why is it... that you want to make them?
-**Dubois:** Um... Well, because it'd be nice! Being able to make clothes that pretty, I mean.
-**Dubois:** Besides, I've never made clothes as pretty as the ones I'm planning to make. Heck, I never would've gotten the chance my whole life if I hadn't come to this department store!
-**Sinclair:** If you choose to follow me, that is, the Voice of the Rouges... You can make pretty clothes whenever you like.
-**Dubois:** Hmm... I guess so. But I don't think they'd be the kind of "pretty" I have in mind.
-**Dubois:** I like it when the red and the black work together a bit more. With a bit of purple mixed in... and a touch of gold to set it off!
-**Dubois:** And when that's finished, I'd like to try my hand at something else. Something I've never done before.
-**Sinclair:** But wouldn't that be difficult? Here, you buy clothes, sell them, make them, wear them... There isn't anything else.
-**Dubois:** .......
-**Dubois:** Even if that's all there is... I still want to try something else.
-**Dubois:** Maybe that won't be all there is anymore if I were to try something different.
-**Don Quixote** (*Menedżer marki Le Noir*): 'Twere best to secure the raw ingredients for our garments ere our foes lay claim to them.
-**Don Quixote:** Let us recall in advance the clothes that shall fall out of fashion next season...
-**Sinclair:** That won't make any difference.
-**Sinclair:** All the ingredients in the Grand Magasin won't help them if they have no actual material to work with.
-Making fashionable new pieces we like and putting them up for sale matters, of course, but winning over new customers that way takes several seasons.
-So, while the Noirs turn their Mannequins to the exit, the Rouges keep them close... as materials to be worked on.
-Le Noir and Le Rouge may set the pace in the Grand Magasin. But when all is said and done, the majority decides what is in fashion.
-Thus, with the advantage of numbers on the Rouges' side, I need only seize the chance to remodel the Maison du Noir on the third floor into Boutique du Rouge.
-**Don Quixote:** Is it not plain what those profane ones scheme, gathering their ranks upon the third floor?
-**Don Quixote:** They must intend to slay the Alterationist, who weaveth for us armors of Golden Fabric.
-**Don Quixote:** Dispatch more sales associates to the third floor. See that more customers are drawn unto our stores.
-**Sinclair:** The growth of Boutique du Rouge on the third floor has been hampered? That's okay.
-**Sinclair:** They should be able to hold out for 2 seasons at least, even with increased customer inflow on Le Noir's side.
-Though one cannot overlook the close ties that exist, not all who twine threads and weave fabric are aligned with Le Noir.
-For they too, under the shower of sunlight, have faced their immanent yearning... and possess a desire for the Golden.
-As long as they see worthiness in the value Le Rouge pursues, cooperation is possible.
-**Sinclair:** The Alterationist is the only one who can weave the fabric, yes...
-**Sinclair:** ... but what will she—or anyone, for that matter—weave fabric from, if there are no threads to be used for it?
-I harvested some Golden Hide from the walls. They were to be goods for the transaction, to be carried downstairs by the Rouges who have heard my Voice.
-If we cut off Le Noir's thread supply line, there should be no need for us to waste our strength severing the Alterationist.
-Besides, this deal will gain Le Rouge a new ally in the B2F Floor Manager.
-Overwhelming victory followed overwhelming victory in Le Rouge's path.
-Le Noir's Brand Manager tried everything at her disposal to slow Le Rouge's advent,
-but none of her efforts deviated from the margins of my predictions.
-And that was why... my anxiety only kept growing as the seasons continued to cycle.
-The Obsidian God should also remember what came before the Liquidation...
-Then why simply stand by as the Noirs are kept on the back foot?
-I never managed to find a satisfying answer to that question...
-**Don Quixote:** .......
-... even as I led Le Rouge to total victory over Le Noir.
-**Don Quixote:** ... Thus spake God...
-**Sinclair:** ... that should I be allowed to run rampant, the Grand Magasin will face inevitable depletion. Isn't that right?
-**Sinclair:** And he must have commanded you to stop me by any means, but neglected to tell you whether success was even a possibility.
-Driven to the absolute brink, Le Noir laid a do-or-die siege on the Luxury Hall to reclaim it as theirs. Another predictable choice.
-They likely chose this particular season to blindside me, but...
-... to me, it was just a replication of something I'd already experienced.
-**Sinclair:** Perhaps this is just another case of "mysterious ways" in which the Obsidian God operates.
-**Sinclair:** I know that Le Noir's Brand Manager has intermittently heard new messages from the Voice, so I don't believe he's disappeared like the Giant of Le Rouge has.
-**Sinclair:** I don't know what your endgame is, Obsidian God...
-The hunger surges back, the void once again rushing into me relentlessly.
-And just as it once had, the wishes and expectations of the Rouges fill me from head to toe with nary a bit of breathing room.
-**Sinclair:** ... but first, I shall devour all that lies before me.
-Eventually, I depleted the department store. The lessons learned from the first ending spared me the fate of becoming hideously bloated, but that was of no consequence.
-The basement floors became nothing but the site of a horrid, endless cycle of death and rebirth...
-... and under the fading golden light, the Néants began to appear from the unseen corners of the Grand Magasin.
-Within that sequence of events, I came to understand that the Grand Magasin was becoming... *incorporated* into something.
-Seemingly random, partial Liquidations came and went, almost as though the powers that be were testing something. And at the end of each cycle, the department store was left emptier.
-And once again, the season changes.
-No, this isn't the wheel of seasons. A greater cycle is beginning to turn, ever so slowly...
-**Sinclair:** ... The wheel of Ages.
+We wspomnieniu jak ze snu.
+Odziany w cnotę, która jeszcze nie wyblakła, chodziłem z kimś w górę i w dół po domu towarowym.
+Byli tacy, którzy często oglądali się na mnie, kiedy szedłem za nimi, a czasem przyklękali, by spojrzeć mi prosto w oczy.
+Gdy szedłem razem z nimi, potrafiłem nawet zupełnie zapomnieć, że jestem głodny.
+A mimo to postanowiłem zostać na samym końcu końca.
+Bo za wiele zastawiono przede mną, za wiele było tego, o co musiałem zadbać.
+Za głodem, który przylgnął do mnie od urodzenia, za własną naturą sięgnąłem po porozrzucane talerze.
+Chrup.
+Wspomnienie zawsze urywało się wraz z tym dźwiękiem.
+**Sinclair** (*Szkarłatny Bóg*): Gdyby narodzić się na nowo…
+**Sinclair:** Czy to zostawiło światło słoneczne?
+**Dubois** (*Le Kaki*): Sądząc po imieniu na końcu, może i tak.
+**Dubois:** Skoro nic z tego nie rozumiem, to może opowieść z… zewnątrz?
+**Sinclair:** …
+**Sinclair:** Przecież pan też przyszedł z zewnątrz.
+**Dubois:** No tak, ale… sam nie wiem.
+**Dubois:** To zewnątrz wydaje mi się bardzo odległą przeszłością. Nawet go nie pamiętam.
+**Dubois:** Ach, ale pamiętam, że miałem przyjaciół.
+**Sinclair:** Przyjaciół…?
+**Dubois:** Takich, którym się ufa i na których można polegać… to znaczy, hm. Ach! No tak, mówię o ludziach.
+**Dubois:** Ale tych przyjaciół tu nie ma… a ja mam teraz ważniejsze sprawy.
+**Dubois:** Muszę uszyć ubranie tak piękne, żebym był z niego zadowolony.
+**Sinclair:** I w poprzednim sezonie, i teraz… chce pan szyć piękne ubrania.
+**Sinclair:** Dlaczego… chce pan je szyć?
+**Dubois:** Eee… No bo to fajnie, uszyć piękne ubranie!
+**Dubois:** A poza tym nigdy jeszcze nie uszyłem pięknego ubrania. Gdybym nie trafił do domu towarowego, przez całe życie nie miałbym okazji tego doświadczyć.
+**Sinclair:** Jeśli pójdzie pan za mną, za Głosem Le Rouge… będzie pan mógł szyć piękne ubrania, kiedy tylko zechce.
+**Dubois:** Hmmm… Niby tak, ale to chyba nie będą te piękne ubrania, które ja chcę szyć.
+**Dubois:** Ja wolę ubrania, w których czerwone łączy się z czarnym. Trochę fioletu… i złoto jako akcent…
+**Dubois:** A jak już skończę, chciałbym spróbować czegoś innego. Czegoś, czego nigdy nie robiłem.
+**Sinclair:** Czy to nie będzie trudne? W domu towarowym ubrania się kupuje, sprzedaje, szyje, nosi… i to wszystko.
+**Dubois:** …
+**Dubois:** Nawet jeśli to wszystko, chcę spróbować czegoś innego.
+**Dubois:** Bo jak się robi coś innego, to chyba przestaje być wszystko.
+**Don Quixote** (*Menedżer marki Le Noir*): Przeto lepiej zawczasu zawładnąć surowcem, z którego szyje się szaty.
+**Don Quixote:** A szaty, które w przyszłym sezonie wypadną z mody, wprzódy wycofać…
+**Sinclair:** To bez znaczenia.
+**Sinclair:** Choćby mieli pod dostatkiem surowca na ubrania, bez tkaniny na nic im się nie zda.
+Szycie i sprzedaż modnych nowości są ważne, ale zdobycie w ten sposób nowych klientów trwa kilka sezonów.
+Dlatego, gdy Le Noir odprawia manekiny do wyjścia, Le Rouge trzyma je przy sobie jako tkaninę.
+Choć to Le Noir i Le Rouge wyznaczają modę, ostatecznie o modzie decyduje większość…
+…więc korzystam z tego, że Le Rouge wysunęło się w modzie na prowadzenie, i przerabiam Maison du Noir na trzecim piętrze na Boutique du Rouge.
+**Don Quixote:** Azaliż nie jest oczywiste, co zamyślają owi nikczemnicy, mnożąc swe siły na trzecim piętrze?
+**Don Quixote:** Zapewne chcą zawczasu odciąć Krawcową, która umie tkać Złotą Tkaninę.
+**Don Quixote:** Rozstawić więcej sprzedawców na trzecim piętrze i ściągać klientów.
+**Sinclair:** Nic się nie stanie, jeśli Boutique na trzecim piętrze na chwilę przystopuje.
+**Sinclair:** Nawet jeśli tamtym przybędzie klientów, spokojnie wytrzyma dwa sezony…
+To, że ktoś przędzie nici i tka materiał, nie znaczy jeszcze, że należy do Le Noir.
+Oni także stanęli w słońcu twarzą w twarz z pierwotnym pragnieniem i pożądają złotego blasku…
+…więc jeśli docenią wartości, do których dąży Le Rouge, nie ma powodu, by nie podać sobie rąk.
+**Sinclair:** Tylko Krawcowa umie zrobić tkaninę…
+**Sinclair:** …ale bez nici, z której się ją robi, nikt nie zrobi żadnej tkaniny.
+Zdarłem Złotą Skórę, która miała posłużyć jako zapłata, i posłałem ją do podziemi przez ludzi z Le Rouge, którzy usłyszeli Głos.
+Nawet jeśli nie odetniemy Krawcowej, Le Noir nie zdobędzie porządnych dostaw tkaniny.
+Bo Menedżer poziomu -2 wkrótce przejdzie na stronę Le Rouge.
+Miażdżące zwycięstwa powtarzały się raz po raz.
+Menedżerka marki Le Noir na swój sposób robiła wszystko, by powstrzymać Le Rouge…
+…ale wszystkie jej plany mieściły się w granicach tego, co przewidziałem.
+Właśnie dlatego… niepokój z każdym kolejnym sezonem rósł.
+Czarny Bóg też powinien pamiętać, co było przed likwidacją zapasów…
+Dlaczego więc tylko się przygląda, jak Le Noir traci grunt?
+Nie znalazłszy na to pytanie porządnej odpowiedzi…
+**Don Quixote:** …
+…ostatecznie doprowadziłem Le Rouge do pełnego zwycięstwa.
+**Don Quixote:** …Tak rzecze Bóg.
+**Sinclair:** Że jeśli mnie zostawisz w spokoju, dom towarowy zostanie wyczerpany do cna,
+**Sinclair:** I że kazał mnie powstrzymać, ale nie powiedział, że zdołasz.
+Przyparte do muru Le Noir wybrało, jak łatwo było przewidzieć, odbicie Działu luksusowego.
+Pewnie myślą, że uderzyli w sezonie, którego się nie spodziewałem, ale…
+…dla mnie było to tylko coś, czego już raz doświadczyłem.
+**Sinclair:** Może w końcu i to jest zrządzenie Czarnego Boga.
+**Sinclair:** On nie zniknął jak Olbrzym Le Rouge. Przecież… ona też czasem słyszała nowy Głos.
+**Sinclair:** Nie wiem, czego właściwie chcesz…
+Głód nie ustaje i znów napiera falą.
+Tak jak wcześniej, pragnienia i oczekiwania Le Rouge wypełniają mnie szczelnie, bez reszty.
+**Sinclair:** Najpierw… pożrę wszystko, co tu jest.
+Uniknąłem szpetnie spasionego końca, ale kiedy dom towarowy wyczerpał się do cna, nic się nie zmieniło.
+W podziemiach, gdzie cykl się powtarza, narodziny i śmierć wciąż następowały po sobie, aż strach…
+…a w domu towarowym, który tracił złoty blask, nie wiadomo kiedy zaczęli się tu i ówdzie pokazywać ludzie z Le Néant.
+W tym biegu rzeczy zrozumiałem… że dom towarowy zostaje gdzieś wcielany.
+Częściowe likwidacje zapasów przychodziły, jakby ktoś coś sprawdzał, i po każdej dom towarowy pustoszał coraz bardziej.
+I sezon się zmienia.
+Nie, nie sezon. Coś większego, jakieś koło, zaczyna się powoli toczyć.
+**Sinclair:** …Epoka.
 
 ## P11017 — Fikser Biura Klin
 
-**Sinclair** (*Fikser Biura Klin*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
-**Don Quixote** (*Fikser Biura Klin*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?
-**Don Quixote:** I beseech thee to consider this counterpoint mine. Recall our slaying of the second foe: despite my spear pulverizing the bones of its limbs quadruple and hips painful, 'twas thou who had delivered the final blow by piercing its throat, was it not?
-**Sinclair:** ... Okay, and?
-**Don Quixote:** Continue the search within thy recollection, and thou may recall that I deigned to defer that glory mine to thee; in short, 'twas a fair and just accrediting of glory to thee, for thine was the thrust that put an end to its lifebreath!
-**Sinclair:** ... And the rest of them—*four*, in fact—I pretty much left them hanging by a thread for you to swoop in and finish them off.
-**Don Quixote:** ... *cough*
-**Sinclair:** But guess what? I was going to report that we took down 2.5 targets each. I didn't even stop to consider the alternative, because why would I? We did the job together, didn't we?
-**Sinclair:** And *now* you wanna insist on picking things apart? You wanna nickel and dime this?
-**Don Quixote:** Prithee, acquaint thyself with the old maxim that the heart groweth the more its master giveth!
-**Sinclair:** Yeah, growing. Wouldn't that be nice. It still feels so weird swinging these weapons with these stubby limbs...
-**Don Quixote:** ... 'T-twas but—
-**Sinclair:** Watch yourself, huh? Don Quixote.
-**Don Quixote:** Hnnnh... V-verily, I understand!
-Two children, each wielding a rather sizable spear, were pitter-pattering across the wet floor.
-From a bird's-eye view, it looked as though someone had spilled a bucketful of red paint over a rusted metal plate. If red paint could curdle into a dark brown color as it oxidized, that is.
-The two were surrounded by bodies they skewered and tore through together, but nothing in that sight held an ounce of interest for the two as they were far too busy bickering and arguing with each other.
-**Sinclair:** *sigh* Didn't I spell it out for you back then? Clearly and coherently, too. You *need* to check the box for the growth shots add-on for me or I'll get the same body I had cloned when I signed up for the insurance... Which was a damn while ago.
-**Don Quixote:** Forsooth, thou hast brought this matter up over 40 times since...
-**Don Quixote:** ... And if we were to count since the incident, today would mark the 35th time thou hast harrowed mine ears with—
-**Sinclair:** Oh yeah? Harrowing your ears, am I?
-**Don Quixote:** N-nay, of course not!
-... Perhaps "bickering" is too generous a word; it seems fairer to say that the passive-aggressive bursts of frustration were quite one-sided.
-**Sinclair:** Man... How long have we been fighting side-by-side now? Do we really need to keep going over stuff like this? That damn leech tagging along is already getting on my last nerve, and I don't need you adding to it.
-**Don Quixote:** Then perchance thou needst not allow this awful talk of insurance to haunt thy mind...?
-**Sinclair:** Oh, come on!
-**Don Quixote:** Ahem...
-**Sinclair:** *sigh* Forget it, it's no use crying over spilled milk, anyway.
-With all the frustration spent, the child let out a defeated sigh and slumped onto a metal stool he dragged from nearby.
-The Office rep was going to rendezvous with them here anyway, so he wasn't in any rush.
-**Sinclair:** I really don't gel with that guy, you know...?
-**Sinclair:** Did you see him go from moping around, all depressed, to self-righteous moralizing at the drop of a hat? ... Did we tell him off, heaping all the blame on his head? No! All we said was we don't want to accept him at our Office because he won't be a good fit.
-**Don Quixote:** Hm... 'Tis true, indeed. We spoke no falsehood, but neither did we wrap it in velvet, did we?
-**Don Quixote:** I daresay the young man is under quite the palpable pressure! 'Tis only natural that even the teensiest prick would burst the proverbial dam.
-**Don Quixote:** Ah, this bringeth to mind how thou— *cough* Never thou mind. I fear I may be putting my cranium at risk by continuing this line of thought.
-**Sinclair:** ... Did you just compare me to a punk like him?
-**Don Quixote:** Hoyday! Perish the thought, perish it.
-**Sinclair:** Whatever. I just don't think people like him are built for this line of work. Being a Fixer, I mean. I'm sure he's been hearing nothing but nice things about him, because that's just the way the City is. Full of people trembling in their boots because they might piss off the wrong, unassuming guy in the streets.
-**Sinclair:** "I'd never let a Fixer like you join my Office. You'd give us a bad name and trip us up." Sure, it's not a nice thing to say, but it's also an invitation to read between the lines, improve himself, and— Ugh, I just don't like him.
-**Don Quixote:** Ah! I see how it is, young Sinclair. I recognize it!
-**Don Quixote:** Though thy tongue speaketh contempt... deeper within the cages of thy ribs beateth a heart most caring for that young man's plight!
-**Sinclair:** ... Do you have an inexplicable need to get punched in the face?
-**Don Quixote:** I take offense to that! I was simply— In other words— Mm, indeed. Merely attempting to... gauge what lieth in the depth of thy person!
-**Sinclair:** I could almost see the gears turning in your head to come up with that lame excuse.
-**Don Quixote:** Hm, hm hm.
-**Don Quixote:** No matter; I beseech thee to think like a Citizen, that is, like a *Fixer*.
-**Don Quixote:** I see little reason for thee to concern thyself with him until thy temper frayeth so.
-**Don Quixote:** He is but a transient stranger, to be out of our sights and minds once this task is behind us. So long as he bringeth us no grief, it would be of no concern nor consequence to us whether he perisheth or thriveth.
-**Don Quixote:** And if he doth bring us grief... Well, the lady shall stab him dead afore either of us even grabeth our spears.
-**Sinclair:** .......
-**Don Quixote:** Ah, now I reminisce upon my past, in which I harbored naught but blind adoration for the Fixers. I had once believed Fixers to be paragons of justice, armed with the virtue of loyalty... Alas, I was quickly dispelled of that notion.
-**Don Quixote:** I had never once imagined I would be—as you put it—nickel-and-diming my share.
-**Don Quixote:** ... All that once seemed noble was but a façade, every act of justice weighed upon the scales of profit margins. In the end, no "professional" Fixer is driven by such emotional fervor.
-**Sinclair:** No shit. I'm not trusting an emotion-driven wreck like him to watch my back in a battle.
-**Don Quixote:** Indeed. I know that quite well myself.
-**Don Quixote:** I know that nothing is more selfish than to act solely in a way one sees as just.
-**Sinclair:** ... He's buying into his own deception, that's what. That's where all of his moralizing comes from, wrapped in pretty words alone. He doesn't even understand how much harm he's causing to everyone around...
-**Don Quixote:** Hmm hmm, thou speaketh true, indeed...!
-**Sinclair:** ... Hold on. What's up with that patronizing tone you've suddenly picked up? Are you some kinda guru now? You know all the answers to life's questions, huh?
-**Don Quixote:** Hnngh... Thou'rt a wily one, scurrying from one subject to the next when on an intellectual back foot...!
-... What is selflessness?
-The leader of these two children often insists that there is no such thing as selflessness in this world, only delusional selfishness that mistakes itself for altruism.
-And I do agree with that.
-Perhaps that child's irate tantrums house what people commonly term "selflessness."
-The child's words may have sounded like annoyance; he says that he would prefer the "punk" not to cause his Office further grief... But words are only layers that mask our intent. Beneath it all, the child hopes that the young man will stop going down this self-destructive path. Beneath it all, he is *concerned* for the young man.
-Even that, however, must amount to no more than another form of selfishness that demands he give voice to the thoughts that arise in his mind.
-**Outis** (*Szef Biura Klin*): Hm. All present, I see.
-**Sinclair:** Ah, you're here.
-The child rises from the stool, dusting off his clothes to greet a distant figure wielding a spear much like their own.
-Closely following is another figure, this one wearing a gray jacket and an expression just as colorless and grim.
-... Like a swirling pit of vengeance and anxiety personified.
-**Don Quixote:** As thou hast commanded, we have completed our final quest, felling a grand total of five foes! Two of which were felled by young Sinclair, and the remaining three vanquished handily by none other than myself.
-**Sinclair:** Again, what the hell's wrong with your math?! It's 2.5 each!
-**Outis:** You two don't ever get tired of this squabbling, do you?
-**Sinclair:** ... Hey, someone shit on your breakfast? Stop frowning already, would you?
-**???:** .......
-**Don Quixote:** He recovereth still. Prithee, give the boy quarter.
-**Don Quixote:** Forsooth, thou needst not latch onto another opportunity to change the subject.
-**Sinclair:** ... I swear, once we're back in the Office...
-The child glared at the other child, his teeth audibly grinding, but it wasn't long before he decided to let all that anger dissipate through a deep, resigned sigh. He looked at the two latecomers as though he were anticipating something.
-**Sinclair:** Well, then our next destination should be...
-**Outis:** Correct. The Library.
-**Outis:** Get your wits about you, everyone. As always, whoever it is...
-**Sinclair:** ... as soon as you get in our way,
-**Don Quixote:** we shall skewer thee clean!
-The Invitation flutters for a moment before shimmering as though it were surrounded by a heat haze—and the children are transported to an unfamiliar environment.
-And to the children who will soon find themselves characters in a tale, I would say...
-Ah yes, of course. *That* child would say...
-"May you find your book in this place."
+**Sinclair** (*Fikser Biura Klin*): Nie, przecież mówię, że te zasady są dziwne, tak? Załatwiliśmy ich we dwoje wspólnym atakiem, to czemu przypisuje to pani tylko sobie?
+**Don Quixote** (*Fikser Biura Klin*): Od wieków i pod każdym niebem! Chwała przypada temu, kto ostatni przeszył serce. Czyż nie jest to prawo ze wszech miar sprawiedliwe?
+**Don Quixote:** Pomyśl jeno: przy drugim łotrze to wszak ja połamałam mu kończyny i skruszyłam nawet kości miednicy, a czyż to nie ty na koniec przebiłeś mu krtań?
+**Sinclair:** …No i?
+**Don Quixote:** Ale jam wówczas nie rzekła, że to moja zasługa! Albowiem uznałam, że zasługa należy do ciebie, któryś przebił mu gardziel!
+**Sinclair:** …A pozostałą czwórkę to ja załatwiłem tak, że ledwie dychali.
+**Don Quixote:** …Hmhm!
+**Sinclair:** A mimo to nawet się nie kłóciłem, tylko jak gdyby nigdy nic chciałem zgłosić po dwa i pół na głowę. Bo zlecenie wykonaliśmy razem. Prawda?
+**Sinclair:** A pani koniecznie, ale to koniecznie chce dzielić zasługi… tak?
+**Don Quixote:** Wszak dzielenie się ogrzewa serce!
+**Sinclair:** Jakby mało było tego, że przez skrócone ręce i nogi machanie bronią to jakaś męczarnia…
+**Don Quixote:** …To, to jest~
+**Sinclair:** Może by się pani postarała? Pani Don Quixote.
+**Don Quixote:** Ugh… R-rozumiem!
+Pośrodku rdzawobrunatnego morza krwi, jakby ktoś wylał farbę na zardzewiałe tu i ówdzie stalowe płyty.
+Dwie drobne postaci z wielkimi włóczniami szły przez nie, chlupocząc przy każdym kroku.
+Wokół walały się zwłoki, które tamci dwoje podziurawili i porąbali, ale oni nie zwracali na nie najmniejszej uwagi, zbyt zajęci przepychanką.
+**Sinclair:** Haa… Przecież wtedy wyraźnie mówiłem, prawda? Że wykupiłem to ubezpieczenie dawno temu, więc jak przedłuży się je bez klauzuli o zastrzykach wzrostowych, wrócę w ciele sklonowanym w dniu, w którym je wykupiłem…
+**Don Quixote:** Słyszałam to już ze czterdzieści razy…
+**Don Quixote:** …a licząc od tamtego zdarzenia, to już trzydziesty piąty… nawet mnie zaczynają boleć uszy…
+**Sinclair:** Ma pani jakieś pretensje?
+**Don Quixote:** Nie to chciałam rzec~
+…Choć może raczej to tylko jedna strona się złości.
+**Sinclair:** Ha… I bez tego ten przybłęda działa mi na nerwy, to niech chociaż pani mi ich nie szarpie… Ile to już razem walczymy?
+**Don Quixote:** Gdybyś nie wspominał o ubezpieczeniu, nic by ci nie szarpało nerwów…?
+**Sinclair:** No błagam!
+**Don Quixote:** Ekhm…
+**Sinclair:** Ech… Nieważne. Co się stało, to się nie odstanie.
+Złoszczący się Fikser westchnął ciężko, jakby już go to zmęczyło, przyciągnął porzucone nieopodal metalowe krzesło i usiadł.
+Szef biura i tak zapowiedział, że dołączy do nich tutaj, więc nie miał się do czego śpieszyć.
+**Sinclair:** Naprawdę do nas nie pasuje, ten typ…
+**Sinclair:** Raz chodzi jak zbity pies, a za chwilę skacze do gardła o byle co… Czy myśmy mu powiedzieli, że zawinił i ma spadać? Powiedzieliśmy tylko, że do nas nie pasuje, więc biuro go nie przyjmie.
+**Don Quixote:** Cóż… nie skłamaliśmy, ale też nie rzekliśmy tego łagodnie, nieprawdaż?
+**Don Quixote:** Zdał mi się przyparty do muru, nic przeto dziwnego, że wybucha przy byle zaczepce!
+**Don Quixote:** Zupełnie jak… ekhm, nieważne. Gdybym rzekła to raz jeszcze, rozpłatałbyś mi głowę.
+**Sinclair:** …Wrzuca mnie pani do jednego worka z tym gościem?
+**Don Quixote:** Ejże, skądże. Skądże znowu.
+**Sinclair:** Moim zdaniem z takim charakterem nie nadaje się na Fiksera. Szczerze mówiąc, wszędzie indziej mówią mu pewnie tylko to, co miło słyszeć. Bo w Mieście jak ktoś jest nieprzyjemny, to sam na tym traci.
+**Sinclair:** Jak mu ktoś mówi: ‘Psujesz nam opinię, więc cię nie przyjmiemy’, to powinien zrozumieć, o co chodzi, i się poprawić… Ach, w każdym razie nie podoba mi się i tyle.
+**Don Quixote:** Aha, czyli mości Sinclair… już wiem!
+**Don Quixote:** Na zewnątrz udajesz, że ci się nie podoba… a w głębi duszy się o niego martwisz, czyż nie?
+**Sinclair:** …Szuka pani zaczepki?
+**Don Quixote:** Ależ skąd! Jam jeno… hm, tak, właśnie. Próbuję zgłębić twą istotę, mości Sinclairze!
+**Sinclair:** Jak nic, przed chwilą pani to wymyśliła.
+**Don Quixote:** Hm, hmhm.
+**Don Quixote:** Ale jeśli pomyśleć po miejsku, to jest… jak przystało na Fiksera.
+**Don Quixote:** Nie ma potrzeby tak się o niego troszczyć, aż do złości.
+**Don Quixote:** Wszak po tym zleceniu i tak się rozstaniemy. Byle nam nie szkodził, wszystko nam jedno, czy gdzieś zginie, czy przeżyje.
+**Don Quixote:** A jeśliby miał nam zaszkodzić… szef pierwszy przeszyje go na wylot.
+**Sinclair:** …
+**Don Quixote:** Gdy wspominam dawne czasy, kiedy jeno wzdychałam do Fikserów… myślałam, że są wśród nich sami sprawiedliwi i wierni honorowi, ale rzeczywistość okazała się inna.
+**Don Quixote:** I nawet we śnie nie przyszło mi do głowy, że sama będę tak myśleć i żyć.
+**Don Quixote:** …Każdy szlachetny czyn dokonywał się wewnątrz już wykonanego rachunku zysków i strat. ‘Zawodowiec’, który kieruje się uczuciami, nie istniał.
+**Sinclair:** No pewnie. Jak można powierzyć swoje plecy komuś, kim miotają emocje?
+**Don Quixote:** Tak, teraz i ja to dobrze wiem…
+**Don Quixote:** Że postępowanie wyłącznie tak, jak się uważa za słuszne, to właśnie najbardziej samolubny czyn.
+**Sinclair:** …On okłamuje sam siebie. Dlatego nawet nie widzi, jak szkodzi innym, tylko gada ładne słówka…
+**Don Quixote:** Mhm, mhm, jakże dobrze to znam!
+**Sinclair:** …Chwila, a czemu od dłuższego czasu mówi pani takim pouczającym tonem? Co, jest pani jakimś świętym mędrcem?
+**Don Quixote:** Grr… Znowu, gdy brak ci argumentów, w mig zmieniasz temat…!
+…Czym jest altruizm?
+Szef tych dwojga mówi, że na świecie nie ma altruizmu, jest tylko egoizm ludzi, którzy uważają się za altruistów.
+Ja też tak uważam.
+Może to, jak ten młody Fikser marszczy brwi i się złości, to właśnie to, co zwykle nazywa się altruizmem.
+Troska o to, by tamten tak nie postępował, opakowana w słowa o tym, żeby im nie szkodził.
+Ale i to jest z pewnością tylko kolejny egoizm, który każe mu wypowiadać własne myśli.
+**Outis** (*Szef Biura Klin*): Hm. Wszyscy na miejscu.
+**Sinclair:** Ach, jest pani?
+Tam, dokąd spojrzał, wstając z krzesła, ktoś miarowym krokiem zbliżał się z włócznią podobną do ich włóczni.
+Za nim szedł jeszcze ktoś: w popielatej kurtce, a z twarzą jeszcze bardziej popielatą.
+…Wyglądał, jakby zebrano w jedno żądzę zemsty i niepokój.
+**Don Quixote:** Zgodnie z rozkazem dokończyliśmy ostatnie zlecenie! Rozprawiliśmy się z pięcioma łotrami! Ach, jam załatwiła trzech, a mości Sinclair dwóch.
+**Sinclair:** Przecież mówię, że po dwa i pół?!
+**Outis:** Naprawdę nigdy wam się nie nudzą te przepychanki?
+**Sinclair:** …Ej, ty dalej masz taką minę, jakbyś zjadł gówno? Nie rozchmurzysz się?
+**???:** …
+**Don Quixote:** Wszak dopiero się z tego otrząsa, miejże wzgląd, mości Sinclairze.
+**Don Quixote:** I nie musisz zmieniać tematu bez potrzeby, nieprawdaż?
+**Sinclair:** …Pogadamy po powrocie.
+Zgrzytnął zębami i łypnął na stojącego obok towarzysza, ale zaraz chyba uznał, że to nie pora, bo znów westchnął i spojrzał na dwoje spóźnionych.
+**Sinclair:** No to teraz…
+**Outis:** Tak. Idziemy do Biblioteki.
+**Outis:** Trzymajcie się w garści. Jak zawsze, ktokolwiek by to był…
+**Sinclair:** …jeśli będzie nam kulą u nogi,
+**Don Quixote:** …przeszyjemy wszystkich na wylot!
+Łopoczące Zaproszenie zafalowało i zaraz potem otoczenie wokół nich się zmieniło.
+A co powiedzieć tym, którzy mają się teraz znaleźć wewnątrz opowieści…
+Hm, tak. Tamta osoba pewnie powiedziałaby tak:
+Oby każdy z was znalazł tu swoją księgę.
 
 ## P11018 — Nocny Wędrowiec Pijanej Dłoni
 
@@ -1045,7 +1045,7 @@ And so I shove the bumbling whippersnapper away, far enough to send her a good w
 | 11012 | P11012 | PL |
 | 11013 | P11013 | PL |
 | 11014 | P11014 | PL |
-| 11015 | P11015 | EN (fallback) |
+| 11015 | P11015 | PL |
 | 11016 | P11016 | PL |
 | 11017 | P11017 | PL |
 | 11018 | P11018 | PL |

@@ -737,433 +737,433 @@ Odtąd nosi ona tytuł: Sen o Czerwonej Rosie.
 
 ## P10614 — Dom Pająków: Ojciec Serdecznego Palca
 
-**Hong Lu** (*Ojciec Serdecznego Palca*): Such vibrant freshness, even after an entire day outside the storage.
-**Hong Lu:** In a mere month, you've absorbed the finer points of this technique like a sponge—down to the microscopic subtleties only relentless obsession can hope to capture.
-A chalky-white gallery showered in even dryer, sterile light.
-Laid upon the sharp-angled machine palm was a beating, bright-red heart. Just as the child observed earlier, there was even a vibrant sheen to it, as though it was only recently removed from "storage"—or a body.
-**Faust** (*Uczennica Serdecznego Palca*): Faust intends to commit your teachings in their entirety to Faust, down to the smallest marginalia.
-**Faust:** Because Faust is a genius.
-**Hong Lu:** You may succeed yet indeed. Many Students have I cultivated under my tutelage, but I have not seen anyone master the arts as quickly as Faust does... not since *that* child.
-**Hong Lu:** I have no more heart-sculpting lessons to give. Starting tomorrow, we will shift our focus to the details.
-**Hong Lu:** Ah. Do you mean to let Fascia partake in your artwork again?
-**Faust:** ... Yes. It would be best if Fascia experienced the work in the most holistic manner—through her digestive organs.
-**Hong Lu:** Bravo... Utter perfection, both the journey and the destination.
-The child closed his eye, his lips drawing a satisfied smile.
-His bliss could be attributed not only to his reunion with this long-lost delight of guiding a protégé, but also to the fact that the protégé was a rare kind of voracious genius who readily devoured his teachings.
-**Hong Lu:** When do you expect Fascia to be completed?
-**Faust:** ... Uncertain as of yet. The intensity of dedication seems to directly correlate with the anxiety about shortcomings.
-**Faust:** Maestro, how much time... did you dedicate to perfecting Tibia?
-**Hong Lu:** Many years, a decade of which was solely dedicated to sculpting and polishing its form.
-The child gazed down upon Tibia, his eye gleaming not with pride, not with love, but... something more.
-**Hong Lu:** When Tibia earned its status as a Magnum Opus, it was for its... plasticity.
-**Hong Lu:** It retains the nigh-infinite possibilities of the human corpus: an automated judgment to instinctively transform, lengthen, and harden itself in response to environmental stimuli.
-**Hong Lu:** My colleagues at The Ring were most captivated by Tibia, but... Alas, Tibia was a once-in-a-lifetime project, as its creation consumed the entirety of my physical corpus.
-**Faust:** If plasticity is the primary concern, perhaps the corpus of another, worthy of aesthetic appreciation, could have been used as medium for your next project?
-**Hong Lu:** The corpora of others are unfamiliar media when compared to one's own. After all, none knows the body more intimately than its owner—potentialities and limitations alike. Mine, I perceive in exact precision. The act of artistic creation using media with which one is so innately unfamiliar only serves to fill the world with pointless mediocrities, don't you think?
-**Faust:** Truly, Maestro.
-**Hong Lu:** So... never dismiss the hours dedicated to art as squandered, Faust.
-**Hong Lu:** Your art has subsumed even parts of your cerebral matter—time will only perfect it.
-**Hong Lu:** Your choice of subject matter—so very experimental and philosophical, I might add—interests me in particular. I am curious to see what inspiration the project might offer once it is completed.
-**Faust:** ... Thank you.
-The child's protégé gave him a light nod of appreciation, but soon lifted her eyes to inquire, her voice curious.
-**Faust:** If I may be so bold, Maestro...
-**Faust:** Could you... tell me the reason why you have not removed your other eye and your hair?
-**Faust:** I seek perspective, to explore different avenues in this existential meditation.
-**Hong Lu:** Aha... Well asked.
-**Hong Lu:** To begin... this isn't my "hair." It is a sort of prosthesis, painstakingly woven with organic fibers.
-**Hong Lu:** Perhaps one day I shall teach you this technique as well. Indeed, its intricacies pale abreast blood vessels or tendons, but... the imitation of hair can be an illuminating learning process to learn how color composition creates detail, and how lines can come together to form a sense of depth.
-**Hong Lu:** As for this eye...
-**Hong Lu:** Yes, I would be remiss to abandon such an indispensable window upon which inspirations are reflected. However...
-**Hong Lu:** ... I must be considerate of the gracious host of audience who, from just behind my eye, appreciate my life and artistic endeavors within.
-**Faust:** Audience...? Do you mean to say that your eye is a... prosthesis... "connected" elsewhere?
-**Hong Lu:** Not quite. Though it is an... "inheritance," it is also a precious jade... that I alone must safeguard.
-**Hong Lu:** Fuhu, there once was a time when I thought it was but a tool to quell their boredom, something to let them see the world outside.
-**Hong Lu:** But once I studied it myself, once I explored its intricacies... I must say, I was positively flabbergasted. My, it even helped me understand that there was something gramps and grannies simply *could not* let go.
-**Hong Lu:** Yes, what a fascinating creation it is.
-**Hong Lu:** And that... is why I did not integrate it into Tibia. So that it may fulfill the worth inhered in its existence.
-**Faust:** Hm... I see.
-**Hong Lu:** Has my answer been helpful enough?
-**Faust:** Oh. Yes. It was but a question born out of contemplation over the concept of "connection."
-The protégé's curiosity was yet to be fully sated, but the child simply nodded in acceptance.
-Acceptance that his protégé had already matured, paving her path that diverged from his own.
-She merely needed a question to confirm the gaze of others, no more.
-**Hong Lu:** Very well, then...
-**Hong Lu:** ... let us call it a day.
-Said the child, noticing a flickering light by his wrist.
-**Faust:** Ah, do we have guests?
-**Hong Lu:** Yes, we do. The Corridor has seen quite a lot of... uninvited guests as of late.
-**Faust:** Uninvited guests...?
-**Hong Lu:** Visitors with intentions other than to appreciate my gallery. Some of them discourteous enough to vandalize my installations or, in more severely troublesome cases, attack me.
-**Faust:** Should you will me so, I could assist with trouble of such nature—
-**Hong Lu:** That won't be necessary. All outcomes are in unpredictable flux until they are experienced firsthand, no?
-**Hong Lu:** If these visitors are the civil kind, it would only be right that I return their kindness by playing the curator to this gallery of mine—with the recent addition, it would indeed be quite the timely visit for them.
-**Hong Lu:** I must admit, I am also motivated by a curiosity to find out whether my newfound intent during my tenure here has been properly communicated.
-The child gave a faint smile, then began descending the spiral staircase alongside the protégé.
-It was, indeed, no false alarm.
-A squad of people, all dressed in bright blue gear, was wandering through the gallery of art installations.
-Though it was quite a spacious hall, they were threading their way between the sculptures with extra caution...
-**???** (*Nieproszony gość?*): Has this location ever been recorded before? By the looks of it, we've just walked into one of The Ring's galleries.
-**???:** No, I think we might've stepped wrong somewhere along the way. ... This might be the first time this location's been observed.
-... and from the tense anxiety tinting their voices as they talked to each other, it was clear that they had stumbled in here by accident.
-**???:** Hey, who knows... Might be one of those places where no one survived to deliver the report—
-**Hong Lu:** Greetings.
-**???:** ...!
-**Hong Lu:** There's been a recent influx of guests in the same uniform as yours.
-**Hong Lu:** Ah, could it be that you are their colleagues? If only you had made a group reservation ahead of your visit... I would have prepared a more structured curation for our visitors. I don't suppose you were terribly interested in that?
-**???:** Great. I suppose he's the one who caused all those no-returnee expeditions...
-**???:** Prepare to engage—!
+**Hong Lu** (*Ojciec Serdecznego Palca*): Cały dzień poza ciałem, a wciąż tak świeże.
+**Hong Lu:** To wymagało precyzji dotyku graniczącej z obsesją, a opanowałaś ją bezbłędnie w miesiąc.
+Wnętrze białej galerii, zalanej suchym światłem lamp.
+W ostrej mechanicznej dłoni drgało jaskrawoczerwone serce. Tak jak powiedział Hong Lu, lśniło nawet, jakby dopiero co wyjęto je z ciała.
+**Faust** (*Uczeń Serdecznego Palca*): Nauki Maestra Faust zamierza przyswoić, nie marnując z nich ani odrobiny.
+**Faust:** Bo Faust jest geniuszem.
+**Hong Lu:** Może rzeczywiście. Uczyłem w przeszłości wielu Studentów, ale nikt nie pojmował tak szybko jak ty, Faust. Nikt od czasów tamtego dziecka.
+**Hong Lu:** Technika rzeźbienia serca… nie mam cię już czego nauczyć. Od jutra przejdziemy do detali.
+**Hong Lu:** Ach. Znowu zamierzasz odstąpić dzieło Fascii?
+**Faust:** …Tak. Chcę, żeby Fascia też poczuła to dzieło wszystkimi narządami.
+**Hong Lu:** Wspaniale… Doskonałe od procesu po zakończenie.
+Hong Lu z wolna przymknął oko i uniósł kąciki ust z zadowoleniem.
+Cieszyło go, że po długiej przerwie znów kształci następców, a tym bardziej że trafiła mu się uczennica o rzadkiej, genialnej chłonności.
+**Hong Lu:** Kiedy, twoim zdaniem, Fascia będzie ukończona?
+**Faust:** …Na razie trudno powiedzieć. Im więcej wkładam w nią pracy, tym bardziej czuję, czego jej brakuje.
+**Faust:** Ile czasu… Maestro poświęcił na stworzenie Tibii?
+**Hong Lu:** Samo ciosanie i szlifowanie zajęło mi dziesięć lat.
+Spojrzenie, którym Hong Lu obrzucił swoją Tibię, mówiło o czymś więcej niż duma czy czułość.
+**Hong Lu:** Tibię nazywano arcydziełem… ze względu na jej zmienność.
+**Hong Lu:** Instynktownie ocenia sytuację, wydłuża się, zmienia twardość… To dzieło, które zachowało niewyczerpane możliwości właściwe ciału.
+**Hong Lu:** Wywołała w Serdecznym Palcu gorące poruszenie, ale… tak. Niestety, włożyłem w nią całe swoje ciało, więc drugiego takiego dzieła nie mogłem już stworzyć.
+**Faust:** Skoro chodzi wyłącznie o zmienność, czy nie można było rozważyć ciała kogoś innego, wartego estetycznego zachwytu?
+**Hong Lu:** Własne ciało każdy zna najlepiej. A także jego możliwości i granice. Choćby rzeźbić w ciałach innych, przybywałoby tylko przeciętnych prac, nie sądzisz?
+**Faust:** Maestro ma rację.
+**Hong Lu:** Dlatego… nie żałuj tak bardzo czasu, Faust.
+**Hong Lu:** Twoja sztuka wchłonęła nawet twój mózg, więc im więcej czasu jej poświęcisz, tym doskonalsza stanie się Fascia.
+**Hong Lu:** Zwłaszcza temat, który wymyśliłaś… jest bardzo śmiały, a przy tym filozoficzny. Jestem ciekaw, co sam pomyślę, gdy zobaczę ukończony obiekt.
+**Faust:** …Dziękuję.
+Uczennica Hong Lu skłoniła lekko głowę w podziękowaniu, ale zaraz odezwała się tonem kogoś, kogo coś zaciekawiło.
+**Faust:** Ale, Maestro.
+**Faust:** Jeśli to nie nietakt… czy mogę poznać powód, dla którego Maestro zachował oko i włosy?
+**Faust:** Pomyślałam, że to może pomóc w rozważaniach o istnieniu.
+**Hong Lu:** Ach… celne pytanie.
+**Hong Lu:** Po pierwsze… te włosy nie są moimi włosami. To coś w rodzaju protezy, starannie wykonanej z włókien biologicznych.
+**Hong Lu:** Ich też powinienem nauczyć cię robić. Nie można ich porównać z naczyniami czy ścięgnami, ale… do nauki detalu barwy i głębi budowanej linią nie ma nic lepszego niż włosy.
+**Hong Lu:** A oko…
+**Hong Lu:** Po części nie mogłem się wyrzec natchnień, które w nim się zbierają, ale…
+**Hong Lu:** są też łaskawi widzowie, którzy przez moje spojrzenie podziwiają moje życie i dzieła.
+**Faust:** Widzowie… Czyli to proteza… połączona… z czymś?
+**Hong Lu:** Niezupełnie. To… dziedzictwo, ale zarazem drogocenny nefryt, który muszę mieć wyłącznie ja.
+**Hong Lu:** Hm, hm. Dawniej myślałem, że wstawili mi je, bo się nudzą i chcą sobie popatrzeć na świat…
+**Hong Lu:** Ale kiedy sam je zbadałem i rozłożyłem na części, wiesz, jak się zdziwiłem? Doprawdy, nawet szanowni starsi mieli coś, czego nie potrafili się wyrzec.
+**Hong Lu:** Stworzyli coś bardzo zabawnego.
+**Hong Lu:** Dlatego… tego oka nie użyłem jako materiału na Tibię. Żeby kiedyś spełniło swoje przeznaczenie.
+**Faust:** Hm… Rozumiem.
+**Hong Lu:** Czy choć trochę pomogłem?
+**Faust:** Ach, tak. Pytałam tylko, bo zastanawiam się nad kwestią połączenia.
+Ciekawość uczennicy nie została zaspokojona do końca, ale Hong Lu przyjął to ze zrozumieniem i skinął głową.
+On też wiedział, że jego uczennica już dojrzała i rozwija się w innym kierunku niż on.
+Nie mogła więc potrzebować niczego ponad pytanie, którym chciała sprawdzić, jak patrzą inni.
+**Hong Lu:** A zatem…
+**Hong Lu:** Na dziś wystarczy.
+Powiedział to, patrząc na światełko migające przy nadgarstku.
+**Faust:** Ach, przyszli goście?
+**Hong Lu:** Tak. Ostatnio korytarz… często odwiedzają nieproszeni goście.
+**Faust:** Nieproszeni goście… to znaczy?
+**Hong Lu:** Nie przychodzą podziwiać zbiorów. Zdarza się, że niszczą eksponaty albo mnie atakują, co bywa dość kłopotliwe.
+**Faust:** Jeśli tak, może mogłabym pomóc…
+**Hong Lu:** Nie. Żadnego wyniku nie da się przewidzieć, dopóki się go nie doświadczy.
+**Hong Lu:** Jeśli nie będą się zachowywać nieuprzejmie… akurat wystawiłem w galerii nowe dzieło, więc lepiej będzie ich oprowadzić jako kurator.
+**Hong Lu:** Ciekawi mnie też, czy dotarł do nich nowy zamysł, który próbowałem zrealizować, odkąd tu zamieszkałem.
+Mówiąc to, uśmiechnął się lekko i razem z uczennicą zaczął schodzić stopień po stopniu wielkimi spiralnymi schodami.
+Tak jak powiedział.
+Do galerii pełnej eksponatów weszli ludzie spowici od stóp do głów w jaskrawoniebieskie stroje.
+Choć wnętrze było przestronne, stąpali bardzo ostrożnie…
+**???** (*Nieproszony gość?*): Czy to miejsce było kiedyś zgłaszane? Wygląda na salę wystawową Serdecznego Palca.
+**???:** Nie, chyba coś przeoczyliśmy po drodze… Może to pierwsza wizyta…
+Sądząc po napiętym tonie, raczej nie trafili do tej galerii z własnej woli.
+**???:** Kto wie… Może narosło trochę raportów, których nikt nie odzyskał…
+**Hong Lu:** Witam państwa.
+**???:** …!
+**Hong Lu:** Ostatnio odwiedza mnie sporo osób w takich samych strojach.
+**Hong Lu:** Gdyby państwo zarezerwowali zwiedzanie grupowe, przygotowałbym bardziej uporządkowane oprowadzanie… Nie byli państwo zainteresowani?
+**???:** Chyba trafiliśmy na tych, co nie wracają…
+**???:** Natychmiast przygotować się do walki…!
 **Hong Lu:** Non.
-**Hong Lu:** My, it seems that today's guests are quite impatient.
-The strangers in blue all raised their weapons and braced for a fight, but the child returned their hostility with a graceful, amicable bow.
-**Hong Lu:** Allow me to introduce myself first—I am Hong Lu, Maestro, and the proud owner of this gallery.
-**Hong Lu:** A *private* gallery, I might add; we rarely receive guests who lack even the frailest connection to this establishment... let alone an invitation or a reservation.
-**Hong Lu:** ... Still, I will always view the expanding accessibility of art to the public as a positive development, regardless of how it occurs.
-**???:** "Art?" What, is that what they call these bone chunks—
-**???:** Let's not provoke him. I think we just walked into a "Corporist" gallery of The Ring.
-**???:** I don't want to find out how he'll react to negative reviews of his work—
-**Hong Lu:** No, no. This is most wonderful.
-**Hong Lu:** That a complete layperson could possess the knowledge of the art movement I spearhead.
-**???:** So... we're good?
-**Hong Lu:** It is true that many without the predilection toward gore find it difficult to appreciate the aesthetic philosophy of Corporist art.
-**Hong Lu:** As much as I desire to invite many to delve headfirst into this artistic discipline, I mourn the reality that there are restricting hurdles that prevent understanding.
-**Hong Lu:** That is why I have sought out a new avenue of contemplation the day I became a Maestro.
-**Hong Lu:** Knowingly or not, every corner, every side, every surface of your lives is touched by movements of art.
-**Hong Lu:** If I could weave and coalesce those slightest brushes into a singular, all-encompassing masterpiece, something that could move the hearts of all fellow men... Yes, then I could be said to have created the true magnum opus of the century.
-And that was the child's honest, genuine belief.
-As others placed the blame upon him for the movement's struggles, for the absence of its anchor, he slowly faded away from the mainstream and became a has-been so far removed from his prime...
-... But even after he arrived at the House of Spiders, he never once stopped creating his art for that singular purpose.
-Art that could be understood and appreciated by every resident of the City, even those without the slightest connection to the discipline. A thread that makes kindred souls out of all humanity.
-And the end of that lone, red thread was looped at the tip of his fingers, the culmination of his endeavor.
-**Hong Lu:** This thread is twined threefold from the tendons of the right heel cord, taken from a... certain "material" that flickered my first light of inspiration.
-**Hong Lu:** The subject matter: Deconstruction... and reinvention.
-**Hong Lu:** Let's follow the thread, shall we? Please, do join me as each artwork of my oeuvre tells its tale, and... slowly familiarize yourselves with it.
-**???:** ... Ah.
-**???:** 854 signals foun— Wait. Is this... They're all... organic tissue?
-**???:** The readings are coming from... they're above us. No, under us. Wait, no. Behind the curtains, inside the pillars—they're everywhere.
-**Hong Lu:** And now, we together witness the moment of convergence.
-Excitement pulsing through his machine body, the child gently tugs on the thread...
-... and the two lost souls, unwitting and unwilling participants to this performance, watch helplessly as a red-and-pale *something* emerges from every surface around them with a discomforting din.
-The child's research, his studies, honed and perfected over many years in the House of Spiders...
-**???:** This is... disgusting.
-**???:** Who in their right mind... would call this... art?
-**Hong Lu:** ... Oh please, don't give up so quickly.
-... may have culminated in yet another failure.
-**Hong Lu:** Now, the show begins.
-But it may be that failures and the like no longer matter to the child.
-For he is but a madman, a Maestro who has long since forgotten his once-desperate desire to be understood, to be acknowledged.
-The lack of acknowledgement from the audience only signified the dullness of their sensibilities, after all.
-He had faith that one day, someone will arrive with due recognition.
-**Hong Lu:** Title: Corpus Theater.
-**Hong Lu:** Do enjoy.
+**Hong Lu:** Ależ państwo niecierpliwi.
+Obcy w niebieskich strojach na jego widok natychmiast dobyli broni i przyczaili się, lecz Hong Lu, jakby nie miał zamiaru atakować, skłonił się głęboko w staroświeckim ukłonie.
+**Hong Lu:** Jestem właścicielem tej galerii, Maestro Hong Lu.
+**Hong Lu:** Rzadko się zdarza, by osoby bez żadnych powiązań przychodziły do tej prywatnej galerii bez zaproszenia czy rezerwacji…
+**Hong Lu:** Tak czy inaczej, poszerzanie dróg, którymi sztuka trafia do odbiorców, chcę przyjąć jako zjawisko pozytywne.
+**???:** Sztuka? Te… kawałki kości…
+**???:** Niech go pan nie drażni. To chyba nurt, który w Serdecznym Palcu nazywają korporyzmem.
+**???:** Kto wie, co zrobią, jeśli ktoś źle oceni ich dzieła…
+**Hong Lu:** Ależ nie, wspaniale.
+**Hong Lu:** Zupełni laicy, a znają nazwę nurtu, któremu przewodzę.
+**???:** To… w porządku?
+**Hong Lu:** Prawdą jest, że bez obycia z gatunkiem gore trudno pojąć estetykę korporyzmu.
+**Hong Lu:** Chciałbym, żeby wielu ludzi zaciekawiła sztuka, lecz… smutna rzeczywistość jest taka, że niektórzy nie potrafią tego zrozumieć.
+**Hong Lu:** Dlatego od chwili, gdy zostałem Maestrem, podjąłem nowe rozważania.
+**Hong Lu:** Dotknięcia rozmaitych nurtów… które muskają państwa w ciągu życia.
+**Hong Lu:** Pomyślałem, że gdybym własnoręcznie stworzył arcydzieło splatające wszystkie te dotknięcia, powstałoby dzieło stulecia, które poruszy każdego.
+Hong Lu naprawdę w to wierzył.
+Nawet jeśli przez ten wybór wytykano go palcami, że nie strzeże rdzenia nurtu, a w końcu, zepchnięty na margines, stawał się zapomnianym przeżytkiem, do którego nikt już nie zaglądał.
+Nawet po przybyciu do Domu Pająków nigdy nie przestał tworzyć, by wytrwać przy tej jednej myśli.
+Dla sztuki, którą zrozumie każdy zwykły mieszkaniec Miasta.
+A wynik… zależał od jednej czerwonej nici, uchwyconej w jego palcach.
+**Hong Lu:** To… sznurek splecony trzykrotnie ze ścięgna prawej pięty pewnego materiału, który dał mi pierwsze natchnienie.
+**Hong Lu:** Temat dzieła: rozbiór i… ponowne stworzenie.
+**Hong Lu:** Teraz prześledzimy razem wiele dzieł połączonych tym sznurkiem… i stopniowo się z nim oswoimy.
+**???:** …Ach.
+**???:** Nagle wykryto aż 854 sygnały… Chwileczkę, to wszystko tkanka biologiczna?
+**???:** Nad sufitem, pod podłogą, za kotarami, w kolumnach… wszędzie.
+**Hong Lu:** A na koniec wspólnie zobaczymy chwilę, w której wszystko się połączy.
+Z drżeniem serca Hong Lu powoli napiął sznurek…
+…a w przestrzeniach dokoła, tych samych, o których mówiło dwoje zabłąkanych widzów, z trzaskiem zaczęło się wyłaniać coś czerwono-białego.
+Badania, które szlifował przez cały czas spędzony w Domu Pająków…
+**???:** Ohyda…
+**???:** To… mamy nazywać sztuką…?
+**Hong Lu:** …Proszę nie poddawać się tak wcześnie.
+…być może zakończyły się porażką.
+**Hong Lu:** Zaczynamy.
+Ale dla Hong Lu takie rzeczy może już nie mają znaczenia.
+Jest już tylko obłąkanym Maestrem z przeszłości, któremu dawno minęły czasy łaknienia czyjegokolwiek uznania.
+Jeśli ktoś nie przyznaje mu racji, to tylko dlatego, że ma przytępione zmysły…
+Bo głęboko wierzył, że kiedyś pojawi się ktoś, kto to dostrzeże.
+**Hong Lu:** Tytuł wystawy: Teatr Ciał.
+**Hong Lu:** Proszę podziwiać.
 
 ## P10615 — Łowca zbiegów S Corp.
 
-**Opanowany mieszkaniec** (*Dystrykt 19*): *pant* *pant* It's just up ahead, young man. Soon, we shall find ourselves past the border of the T Corp. Backstreets...
-**Młodziutki mieszkaniec** (*Dystrykt 19*): What... *pant* What happened to everyone else?
-**Opanowany mieszkaniec:** All snared by the Ch'unokkuns... those vile wretches...
-**Młodziutki mieszkaniec:** S-sir, behind you! Look behind you!
-**Opanowany mieszkaniec:** Gah...!
-**Hong Lu** (*Łowca zbiegów*): Gotcha.
-It is well into the late hours of the night, only a few minutes after the Night of the Backstreets has passed.
-The child, hot on the heels of the two residents who had chosen to use that precarious hour as cover to flee S Corp., threw a heavy lasso at one of them.
-The lasso was made from ropes called *Ohra*, or Scarlet Bonds.
-The fugitive fell to the ground helplessly, and was soon dragged before the child.
-**Młodziutki mieszkaniec:** No!
-**Opanowany mieszkaniec:** Forget about me and flee! *Go!*
-The fugitive shouted in a desperate attempt to at least get the boy out of there, but...
-... the child was a Ch'unokkun, and Ch'unokkuns *never* hunt alone.
-Unlike the Royal Censors, who act under royal decree, Ch'unokkuns are Fixers, each serving their own interests.
-And when the hunt begins, they form packs with those among their ranks who stand to gain from the same pursuit.
-**Hong Lu:** Can I trust you to handle the kid?
-**Kolega** (*Łowca zbiegów*): Of course.
-**Hong Lu:** .......
-**Opanowany mieszkaniec:** ... I thought we had lost you in the maze of alleys. I commend your tenacity, for what it's worth.
-**Hong Lu:** Hehe, I hate to break it to you, but these parts are a common escape route for you fugitives~
-**Hong Lu:** So thanks to you, I can navigate this entire network of alleys with my eyes closed!
-**Opanowany mieszkaniec:** ... And you're proud of that?
-**Hong Lu:** Proud? No, it's got nothing to do with pride—I've just been here enough times that I know it like the back of my hand.
-Those seeking a way out of S Corp. didn't have that many options, which made their routes rather predictable.
-They would often make for the borders between Districts, where their hunters know they are likely to turn up...
-In the cover of dark alleyways, the narrow spaces between collapsed walls, and within abandoned homes where those with nowhere else to hide go find what little refuge they are afforded...
-There was no mistaking it: the fugitives fleeing their homeland already knew that these were the places the Ch'unokkun were keen to look.
-But it wasn't like they had any alternatives.
-There weren't any other places to go, anyway.
-**Opanowany mieszkaniec:** ... I've already given up any hope of seeing S Corp. change for the better.
-**Opanowany mieszkaniec:** I've given up. I no longer care about its current state of affairs—all we want is to put this place behind us and never look back, yet you still pursue us with such doggedness... Why...?
-**Hong Lu:** Because it pays to bring you in. And who knows, maybe I'll land a big fish and climb my way up the ladder.
-**Opanowany mieszkaniec:** .......
-**Hong Lu:** There's something I've been wondering for a while, actually.
-**Hong Lu:** Why does your kind flee? Do you actually expect something to change? There's nothing for you in the other Districts.
-**Hong Lu:** You think your life'll improve once you make it to a different Wing? The Wings are all the same. There's nothing you penniless, powerless people can do to better your lives.
-Thrash and struggle from within, flee to a different Wing without, but nothing will change.
-Why do they flee, knowing the risk to their lives? What could possibly be motivating them?
-The child failed to understand the drive behind their desperation to flee.
-And he never will.
-**Opanowany mieszkaniec:** ... You think we're fleeing in search of warmth and safety? In search of a home, nay, in *search* of anything?
-**Opanowany mieszkaniec:** Wrong. We've grown... too weary to hope, too spent to expect even the faintest turn toward better days.
-**Opanowany mieszkaniec:** We only seek to be free of this hell.
-**Opanowany mieszkaniec:** Free of this awful hell that will reave us of our families, our neighbors, and eventually... our lives.
-**Hong Lu:** Be careful what you wish for, because you might find an even worse hell at the end of your journey.
-**Opanowany mieszkaniec:** That may be so. A life more horrid than this may indeed await us.
-**Opanowany mieszkaniec:** But to us, who wish for nothing save liberty, the uncertainty of tomorrow is a peril we would take with willing hearts.
-Somewhat unhappy with the resident's cryptic reply, the child stopped chatting with the captured Nobi...
-... and the captive, too, fell quiet, eyes turned toward the direction where the Nobi boy had fled.
-**Opanowany mieszkaniec:** .......
-After an indeterminable amount of time spent in silence...
-... the other Ch'unokkun returned, but instead of welcoming his return, the child responded with a click of his tongue...
-... when he noticed that his pair came back empty-handed, evidently having lost the boy.
-**Hong Lu:** ... Where's the boy?
-**Kolega:** Got stopped by some new upstart Syndicate. Said I was to cough up a toll if I wanted to get past them.
-**Hong Lu:** That can't be helped, I guess. We're running a business, after all—no need to incur unnecessary expenses.
-As they were preparing to return the Nobis, the child noticed something that soured his mood. It was the look on the captured Nobi's face. A smile.
-The child frowned, puzzled by the fugitive's strange cheer. Surely he knew that his treatment would only grow harsher once he was dragged back. What could he possibly be smirking about?
-Curious, the child tugged on the Scarlet Bond tied to the fugitive, and asked:
-**Hong Lu:** ... That boy who got away, he's just a stranger to you, isn't he? He's not even your kin.
-**Hong Lu:** You do know they're going to punish you once you're taken back, right? For all that effort, all you managed was to help just one other person escape. So tell me—whatever are you smiling for?
-**Opanowany mieszkaniec:** .......
-The child's query was met with another quiet smile.
-What that smile carried...
-... *this* child would never understand.
+**Opanowany mieszkaniec** (*Dystrykt 19*): Uff, uff… Jeszcze trochę wytrwałości, młodzieńcze. Zaraz… będą Zaułki T Corp.…
+**Młodziutki mieszkaniec** (*Dystrykt 19*): A gdzie… uff… gdzie się podziała reszta?
+**Opanowany mieszkaniec:** Fuu… Łowcy zbiegów, te podłe kreatury, wszystkich wyłapali…
+**Młodziutki mieszkaniec:** P-proszę pana, za panem! Za panem!
+**Opanowany mieszkaniec:** Khhh…!!!
+**Hong Lu** (*Łowca zbiegów*): Mam cię.
+Późna pora, Noc w Zaułkach właśnie się skończyła.
+Hong Lu pędził za mieszkańcami S Corp., którzy skorzystali z tej chwili, żeby uciec, i rzucił mocny sznur.
+Czerwony sznur, zwany powrozem albo pętą.
+Spętany nim mieszkaniec nie zdołał stawić najmniejszego oporu i bezradnie dał się przywlec przed Hong Lu.
+**Młodziutki mieszkaniec:** Proszę pana!
+**Opanowany mieszkaniec:** Uciekaj! Szybko!
+Mieszkaniec krzyknął rozpaczliwie, żeby ratować choć chłopca, którego jeszcze nie złapano, ale…
+…Hong Lu, łowca zbiegów, nie poluje na niewolnych sług w pojedynkę.
+W odróżnieniu od królewskich inspektorów, którzy działają z rozkazu króla, łowcy zbiegów to Fikserzy, z których każdy zbiera się z innymi dla własnego zysku.
+Nic dziwnego, że ci, którzy dobrze się dogadują, łączą się w grupy i razem ścigają niewolnych sług.
+**Hong Lu:** Tamtego mogę panu zostawić?
+**Kolega** (*Łowca zbiegów*): Jasne.
+**Hong Lu:** …
+**Opanowany mieszkaniec:** …Myślałem, że zgubiliśmy was w zaułkach. Doprawdy, uparty z pana człowiek.
+**Hong Lu:** Ha, ha. Tylu ludzi tędy ucieka~
+**Hong Lu:** Dzięki temu znam ten zaułek z zamkniętymi oczami, wie pan?
+**Opanowany mieszkaniec:** …I pan się tym chwali?
+**Hong Lu:** Ależ skąd chwalę. Po prostu jestem tu jak u siebie. Drogę, którą często się chodzi, w końcu zna się na pamięć, prawda?
+Dokąd pójdą ci, którzy chcą wyrwać się z S Corp., było aż nadto oczywiste.
+Tam, gdzie choć odrobinę bliżej do innych dystryktów.
+A zwłaszcza w ciemne zaułki, między zawalone mury i do opuszczonych domów, gdzie rzadko kto zagląda.
+Uciekający mieszkańcy pewnie też wiedzą, że łowcy zbiegów przeczesują takie miejsca na wylot.
+Ale innego wyjścia raczej nie mieli.
+Poza tym nie mieli nawet dokąd uciekać.
+**Opanowany mieszkaniec:** …Nie chcę już nawet, żeby S Corp. się zmieniła.
+**Opanowany mieszkaniec:** Niechże robi, co robiła, my tylko odchodzimy, bo nie możemy na to patrzeć. Czemu ścigacie nas tak zawzięcie…
+**Hong Lu:** Bo za złapanie was płacą. Szanse są marne, ale przy odrobinie szczęścia może i dorobię się awansu.
+**Opanowany mieszkaniec:** …
+**Hong Lu:** Od dawna coś mnie ciekawi.
+**Hong Lu:** Czemu właściwie chcecie uciekać? Nawet jak uciekniecie, nic się nie zmieni.
+**Hong Lu:** Myśli pan, że w innym Skrzydle będzie lepiej? Bez pieniędzy i bez władzy wszędzie w końcu jest tak samo.
+Czy szamotać się w środku, czy uciec na zewnątrz, nic się przecież nie zmieni.
+Jaki jest powód, jaki motyw, żeby uciekać, ryzykując nawet życiem?
+Hong Lu nie rozumiał tej desperacji.
+I już nigdy nie zrozumie.
+**Opanowany mieszkaniec:** …Ciepłe, wygodne miejsce. Bezpieczny kąt. Sądzi pan, że uciekamy, bo tego pragniemy?
+**Opanowany mieszkaniec:** Mylisz się pan. Jesteśmy zbyt zmęczeni, żeby żyć… z nadzieją i oczekiwaniami.
+**Opanowany mieszkaniec:** Chcemy tylko wyrwać się z tego piekła.
+**Opanowany mieszkaniec:** Chcemy uciec z tego strasznego piekła, które zabiera nam rodziny, zabiera sąsiadów, a niedługo zabierze i życie.
+**Hong Lu:** A jeśli na końcu tego pragnienia czeka jeszcze straszniejsze piekło?
+**Opanowany mieszkaniec:** Masz pan rację, po drugiej stronie może czekać jeszcze straszniejsze życie.
+**Opanowany mieszkaniec:** A jednak chcemy się wyrwać. Chcemy, żeby choć jeden człowiek więcej stąd uciekł.
+Hong Lu zamilkł, jakby ta niezrozumiała odpowiedź mu się nie spodobała…
+…a i mieszkaniec nic już nie dodał, tylko w milczeniu patrzył na drogę, którą uciekł drugi niewolny sługa.
+**Opanowany mieszkaniec:** …
+Ile czasu upłynęło w tym milczeniu?
+Hong Lu zobaczył wracającego towarzysza i krótko cmoknął z niezadowoleniem.
+Bo towarzysz, drugi łowca zbiegów… wrócił sam, nikogo nie prowadząc.
+**Hong Lu:** …Czemu z pustymi rękami?
+**Kolega:** Jakaś nieznana organizacja zastąpiła mi drogę i kazała zapłacić myto.
+**Hong Lu:** I dobrze pan zrobił. To w końcu interes, nie ma powodu gonić kogoś, jeśli się na tym traci.
+Popędzając niewolnych sług do odwrotu, Hong Lu spojrzał na uśmiechniętego mieszkańca i zmarszczył brwi.
+Jeśli tak wróci, na pewno potraktują go gorzej niż przed ucieczką. Z czego tu się tak cieszyć?
+Domyśliwszy się powodu, Hong Lu szarpnął za powróz i zadał pytanie.
+**Hong Lu:** …Raptem jeden człowiek. Uciekł ktoś obcy, nawet nie z rodziny.
+**Hong Lu:** Po powrocie potraktują pana jeszcze surowiej niż dotąd, a panu chce się śmiać?
+**Opanowany mieszkaniec:** …
+Mieszkaniec nic nie odpowiedział, tylko się uśmiechał.
+Co oznaczał ten uśmiech…
+…tutejszy Hong Lu pewnie nigdy w życiu nie pojmie.
 
 ## P10616 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Hong Lu** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Ohh, I see, I see~
-**Dziennikarka** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
-**Dziennikarka:** What's more important, though, was finding new material for my next artic—whoa! Watch your head!
-**Hong Lu:** Fuhu, I appreciate your concern, but it really is unnecessary~
-**Hong Lu:** You should be watching out for yourself, actually. I sure hope a stray utensil from all the fighting going on around us doesn't come flying straight at you.
-**Dziennikarka:** *cough* I mentioned this in my last article, but growing up, I used to work out a lot at the Association gym, so...
-**Hong Lu:** ... Phew! That one almost got you.
-**Dziennikarka:** Th-thanks.
-It wasn't rare to see utensils, insults, and—with rare but meaningful frequency—bits and bowls of food flying across the hall in this particularly pugnacious kezhan located in the eastern part of the City.
-Amidst the chaos sat two people with a table between them, both looking quite unbothered by the perpetual chaos that surrounded them.
-On one side of the table was, an audio recorder in tow, a reporter who had once interviewed a child under the Cinq Association Eastern branch's employ.
-On the other was once again a Fixer under the same employer, though it was a different child this time.
-The two continued to chat, sipping cheap tea between each exchange.
-**Hong Lu:** Speaking of, I thought you'd already conducted an interview with a member of the Cinq East? Miss Don Quixote, I believe. Hard to forget, since she'd been shoving that particular issue of the magazine in my face until I read your article in front of her.
-**Dziennikarka:** Oh yeah, I did. Um, the article actually did much better than any of us could have expected, and... well, I'm sure you know what followed, haha.
-**Hong Lu:** Aha... They wanted you to do a follow-up story because of its popularity.
-With a deep sigh and a shake of the head, the interviewer raised her arms in a gesture of exasperation before taking a long sip from her teacup.
-She'd already written a story about this branch in her last article—made it a special feature, even. Everything she thought people might want to know about the Cinq East, she'd crammed into the feature page. But instructions from the higher-ups being what they are, her job today wasn't to write a journalistic masterpiece, but to squeeze this subject dry for anything that could be even remotely interesting to the readers.
-Now she was mulling over one miserable question: where should she even begin? The tricks of digging for trifling gossip like the cheap tabloid "reporters" do... That kind of thing wasn't her style, not to mention that it went against her journalistic integrity.
-**Hong Lu:** Hmm... That must be troublesome.
-**Hong Lu:** Well, I've an idea, then.
-The child didn't appear offended, however. He smiled gently as though he had expected the interviewer's dilemma, and reached into his belongings—and produced a magazine issue.
-**Dziennikarka:** Ah! That's our magazine!
-**Hong Lu:** I just thought it was only polite to get an idea of the person who'll be interviewing me.
-**Dziennikarka:** That's very considerate of you...
-**Hong Lu:** It's... this page here, right? "The Cinq as the Cultural Lodestone: A Journey Through the East and the West."
-**Dziennikarka:** ... You know, I never thought about it, but it's a little more embarrassing than I thought it'd be to have someone read my title out loud.
-**Hong Lu:** Your article really went in-depth about us, but... some of these might not be entirely correct.
-**Dziennikarka:** Really?! Oh, that's not good. We're gonna have to print a retraction—
-**Hong Lu:** Oh, no, it's not like that. Just parts that might seem like a bit of a generalization about my Section and colleagues.
-**Hong Lu:** Maybe elaborating on some of those finer points could enrich the article as a whole *and* satisfy your readers at the same time?
-The interviewer barely managed to hold her arms back from propelling forward and vigorously shaking the child's hand.
-The circumstances of her journalistic career may indeed be dire today, but her pride as a reporter simply would not allow her to rely so shamelessly upon the very interviewee she had come to interview.
-**Dziennikarka:** I know this is kind of out of the blue, but... have you ever considered working in journalism? Some way down the line, if you ever want to retire from Association work, we'd be happy to have you.
-**Dziennikarka:** I've... I've got to admit, you certainly have the talent, haha...
-**Hong Lu:** Fuhu, I don't know. Maybe. Who knows what the future holds?
-**Dziennikarka:** Hey, I'm gonna hold you to that "maybe," when that future comes, okay?
-Laughing off her half-joking, half-serious recruitment effort, she hit the record button on her device.
-**Dziennikarka:** Okay, then. Let's start from the parts you thought weren't entirely correct.
-**Hong Lu:** Sure thing~ Let's see...
-**Hong Lu:** So, about the part where you wrote "Cinq Fixers, the Battle Fiends: Blood Boiling, Body Itching to Duel at the Sight of Violence!"... It kind of leaves a lot of room for misunderstanding, doesn't it~?
-**Dziennikarka:** Oh! That's, uhm. The editor's office asked me to give them something eye-catching as the subheading...
-**Dziennikarka:** If you read a little further, you can see that I also wrote something about how the Cinq Fixers have the, the soul of the East, burning with the flame of justice... Quenched only by its enactment and so and so...!
-**Hong Lu:** Ohh~ Of course, I've read that part, too.
-**Hong Lu:** But I'd like to clarify that the "burning with the flame of justice" part is... uniquely applicable to Miss Don Quixote.
-**Dziennikarka:** Ah.
-**Hong Lu:** Let's see... Oh, here it is. "At the end of each duel, a Cinq Fixer must raise their right arm and strike a victorious pose..."
-**Dziennikarka:** I'm gonna go out on a limb and guess that's another thing uniquely applicable to—
-**Hong Lu:** Mmhmm~
-**Dziennikarka:** Ah.
-**Hong Lu:** Of course, it's basic dueling etiquette to state your name and affiliation at the beginning of each match. That one's universally applicable.
-Scratch, scritch.
-As the minutes crawled by, more and more strikethroughs began filling the poor reporter's notebook.
-Yes, the reporter had suspected that some of Don Quixote's claims might have been a tad exaggerated, given her uncannily overenthusiastic demeanor. But it was also true that the Fixer had showcased a duel nothing short of spectacular, and answered every interview question with unwavering confidence...
-The reporter pressed the tip of her pen into her furrowed brow. Quite the understandable reaction, as she'd just realized that a good chunk of the answers her past interviewee had given were, in fact, mere exaggerations. She pressed down the urge to sigh in frustration—she was a professional, after all, and couldn't be seen getting emotional in the presence of an interviewee.
-**Dziennikarka:** I'm getting a feeling that this won't be a follow-up story so much as an entire special feature for a public apology...
-**Hong Lu:** Oh, but technically, you didn't write any lies in your story~
-**Hong Lu:** You need only add one sentence to the bottom of your article: "Disclaimer: Some details may apply only to Miss Don Quixote." There, problem solved!
-**Dziennikarka:** ... Thank you. I'll make sure to do that.
-**Hong Lu:** Um, and regarding the part about our fees...
-**Hong Lu:** Don Quixote charges twice the usual rate for emergency contracts, doesn't she?
-**Dziennikarka:** Oh, come on... She's got her own rules about fees, too? I mean, passion for justice notwithstanding, she seemed really strict about "matters of coin." I took that as proof of her professionalism, separating business from personal conviction...
-**Hong Lu:** It puts us in a rather difficult position when she...
-**Dziennikarka:** Wait, don't tell me she's been embezzling contract fees with nonexistent surcharges...?
-**Hong Lu:** ... charges the clients so little.
-**Dziennikarka:** Oh.
-**Hong Lu:** Sometimes, she even handles contracts free of charge just because she feels sorry for the client... And as the stand-in accountant, I'm the one who has to deal with that~
-**Hong Lu:** Ever since your story came out, we've been receiving multiple complaints about overcharging, so... I'd really appreciate it if you could, um, clear that up!
-**Dziennikarka:** I'm so sorry about that. I'll amend that part and have the new article published ASAP.
-**Hong Lu:** Fuhu... There's no need to apologize!
-The child raised his teacup without a care in the world, then tipped it back and drained it in one easy gulp.
-Then he said:
-**Hong Lu:** Come to think of it... Wouldn't readers wonder exactly how much Section 3 charges for our contracts?
-And rose from his seat in a graceful motion.
-**Hong Lu:** All right, that's quite enough~
-**???:** Gah...!
-**Dziennikarka:** Huh...? You had a contract here?
-**Hong Lu:** Yup~ Look over there. Do you see that person signaling to me with his palm?
-**Hong Lu:** For clients who find it difficult to state their requests verbally, Cinq Association's East Section also accepts contracts via hand signals.
-**Dziennikarka:** Oh! This'll be an interesting bit of trivia to add to the article. It could prove useful to quite a lot of readers!
-**Hong Lu:** Please don't forget to add that hand-signal commissions incur a surcharge of 1.5 times the usual rate~
-**Dziennikarka:** ... Ah.
-**???:** Y-you little... Ngh! What the hell...?! Coward, you can't just start whaling away without even stating your name and affiliation!
-**Hong Lu:** Oh, do excuse me for that. Hand-signal commissions carry an additional fee, so dueling etiquette can be dispensed with for a single clash~
-**Hong Lu:** Now that the first blow has been traded... Allow me to introduce myself. Hong Lu of Cinq East Section 3, here to act as proxy for the duel.
-**Hong Lu:** I look forward to facing you!
-**Klient** (*???*): M-my thanks to you. I'll pay whatever you ask—teach that insolent cur a lesson...!
-**Hong Lu:** Happy to receive the contract~ Rush fee is 3.7 times the base contract fee.
-**Klient:** Kgh... F-fine! I came prepared. The pamphlet did mention that rush fees are a standard surcharge.
-**Hong Lu:** What else... Right, you called upon me while I was on break, so...
-**Hong Lu:** That's an off-duty commission fee added!
-**Klient:** Th-there's more...?
-**Hong Lu:** Mmhmm! And it just so happens, this is a Category-3 Commercial Establishment, so there's a surcharge for compensation. I mean, it's only natural, isn't it? The Cinq Association will compensate the proprietor for anything broken during the fight, and that fund has to come from the client who commissioned the duel in the first place.
-**Klient:** Ah... Aaaah...!
-**Hong Lu:** It's not as bad as it sounds. First-time clients get a 50% discount!
-**Hong Lu:** Though only up to a maximum of 10,000 Ahn, of course.
-**Klient:** Don't call it 50%, then!!
-**???:** Kehe... Kehehe... Joke's on you for picking a fight in here...
-**???:** Hey, Master Fixer... Emptying that whoreson's pockets is good enough a comeback from me.
-**???:** I won't fight back, so just make it quick, will you?
-**Hong Lu:** Why, thank you! That'll make things so much simpler for the both of us~
-**Hong Lu:** Before we begin, please note that the client may choose to apply a rider to the contract and extend the duration of the duel. That'll, of course, subject you to an additional hour-long beating at max.
-**Klient:** I didn't know there was an option like that...
-**Hong Lu:** Are you interested?
-This kezhan was quickly becoming a site of cutthroat bargaining with surcharges of positively staggering proportions.
-The interviewer, who had caught herself watching the spectacle unfold with her mouth agape, sat herself upright at her table and began to write.
-The rustling of pages, the scribbling of the pen—a fresh note for as many details as possible.
-This time, she'll note every last detail of how a Fixer of the City goes about "Fixing" both his client's contract and the opponent he is to duel.
+**Hong Lu** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Aha, naprawdę~
+**Dziennikarka** (*???*): Tak, tak. Wtedy sytuacja też nie była inna niż teraz.
+**Dziennikarka:** Ważniejsze jest znaleźć temat na artykuł uzupełniający. Ojej! Głowa…
+**Hong Lu:** Hi, hi, martwi się pani o mnie… Nic mi nie grozi~
+**Hong Lu:** Prędzej boję się, że to pani przez przypadek oberwie.
+**Dziennikarka:** Ehem, mówiłam już przy poprzednim wywiadzie, że jako dziecko też w sali gimnastycznej przy Stowarzyszeniu…
+**Hong Lu:** …Uff, naprawdę mało brakowało, a by pani oberwała.
+**Dziennikarka:** D-dziękuję.
+Pewna wschodnia gospoda, do której wpadają krzyki, drewniane sprzęty, a od czasu do czasu i jedzenie.
+W tym miejscu, gdzie nie ma dnia bez rozgardiaszu, dwie osoby siedziały i rozmawiały, jakby nigdy nic.
+Po jednej stronie dziennikarka z dyktafonem, która kiedyś przeprowadziła już wywiad z kimś ze wschodniego Stowarzyszenia Cinq.
+Po drugiej Hong Lu, ktoś inny z tego samego Stowarzyszenia Cinq, pracujący w tym samym miejscu.
+Siedzieli naprzeciw siebie przy drewnianym stole, popijali tanią herbatę i ciągnęli rozmowę.
+**Hong Lu:** Ale czy nie robiła już pani wywiadu z Don Quixote? Ostatnio podsuwała mi pod nos czasopismo, w którym się ukazała, i trzymała je tak długo, aż je otworzyłem i przeczytałem.
+**Dziennikarka:** Ach, zgadza się. Artykuł przyjął się lepiej, niż sądziliśmy… No, chyba się pan domyśla? Ha, ha.
+**Hong Lu:** Aha… Skoro był popularny, kazali pani przynieść ciąg dalszy, jak rozumiem.
+Dziennikarka machnęła ręką, westchnęła i pokręciła głową, po czym upiła łyk herbaty.
+Pewnie i jej nie było lekko. Wszystko, co mogło zaciekawić ludzi, już upchnęła w poprzednim numerze specjalnym, a z góry na siłę każą jej przynieść cokolwiek nowego…
+Wbrew dziennikarskim przekonaniom miałaby teraz zgarniać nawet byle plotki? W głowie kłębiły jej się same zmartwienia.
+**Hong Lu:** Hm… Musi pani mieć wiele zmartwień.
+**Hong Lu:** To może taki sposób?
+Hong Lu jednak, jakby się tego spodziewał, uśmiechnął się łagodnie i skądś wyjął czasopismo.
+**Dziennikarka:** Och! Nasze czasopismo…
+**Hong Lu:** Skoro byliśmy umówieni, uczono mnie, że wypada choć raz zajrzeć, z kim ma się do czynienia.
+**Dziennikarka:** Pięknie z pana strony…
+**Hong Lu:** Tutaj… ta strona, prawda? ‘Poznajemy przez Stowarzyszenie Cinq! Wnikliwie o różnicach kulturowych między Wschodem a Zachodem.’
+**Dziennikarka:** …Kto by pomyślał, że to takie krępujące, kiedy ktoś czyta na głos twój tytuł…
+**Hong Lu:** Bardzo szczegółowo, tylko… jest tu jednak kilka rzeczy, które wyglądają inaczej.
+**Dziennikarka:** Co?! Naprawdę? To szybko sprostowanie…
+**Hong Lu:** Ach, nie, nie~ Nie chodzi o to, że treść jest błędna, tylko że niektóre fragmenty sugerują, że wszyscy w naszej sekcji tacy są.
+**Hong Lu:** Gdyby w ciągu dalszym je rozwinąć, treść byłaby bogatsza, a i odzew pewnie lepszy, nie sądzi pani?
+Dziennikarka ledwo się powstrzymała, by z wdzięczności nie chwycić go za obie dłonie.
+Jakkolwiek by było, aż tak zdać się na rozmówcę nie pozwalała jej dziennikarska duma.
+**Dziennikarka:** Pytam tak na wszelki wypadek… Nie myślał pan, żeby kiedyś rzucić pracę w Stowarzyszeniu i pracować z nami?
+**Dziennikarka:** Taki… łakomy kąsek z pana talentu… Ha, ha.
+**Hong Lu:** Hi, hi, kto wie. Nie mam pojęcia, jak będzie kiedyś.
+**Dziennikarka:** To jak już przyjdzie to ‘kiedyś’, rozważy to pan na poważnie, dobrze?
+Rzuciwszy tak pół żartem, pół serio, dziennikarka wcisnęła na dyktafonie przycisk nagrywania.
+**Dziennikarka:** W takim razie, czy może pan powiedzieć, które fragmenty się różnią?
+**Hong Lu:** Oczywiście~ Po pierwsze…
+**Hong Lu:** ‘Fikserom ze Stowarzyszenia Cinq na widok bójki gotuje się krew i rwą się do pojedynku!’… Chyba bardzo łatwo to opacznie zrozumieć~
+**Dziennikarka:** Ach! T-to redakcja kazała dać trochę bardziej chwytliwy tytuł…
+**Dziennikarka:** Ale jeśli spojrzy pan niżej, napisałam też, że to dusza Wschodu, która płonie poczuciem sprawiedliwości i nie znosi niesprawiedliwości…!
+**Hong Lu:** Ach~ Oczywiście, wiem, hi, hi.
+**Hong Lu:** Tyle że płonięcie poczuciem sprawiedliwości to też cecha samej Don Quixote.
+**Dziennikarka:** Aha.
+**Hong Lu:** A poza tym~ Ach, ten fragment. ‘Na koniec pojedynku zawsze unoszą prawą rękę i przybierają zwycięską pozę!’~
+**Dziennikarka:** To też Don Quixote…
+**Hong Lu:** Tak~
+**Dziennikarka:** Aha.
+**Hong Lu:** Ach, ale oczywiście przedstawienie się z imienia i przynależności na początku pojedynku to kwestia dobrych manier, robią to wszyscy.
+Skreśl, skreśl.
+Z każdą chwilą w notesie dziennikarki przybywało skreśleń.
+Owszem, przyszło jej do głowy, że przy tym dziwnym zapale coś mogło być przesadzone… ale wspaniałe umiejętności bojowe i ten pewny siebie ton kazały jej wierzyć, że to prawda…
+Gdyby nie siedzący naprzeciw rozmówca, najchętniej westchnęłaby przeciągle; tymczasem tylko uciskała długopisem miejsce między brwiami i z trudem się powstrzymywała.
+**Dziennikarka:** Ach… To chyba będzie nie tyle ciąg dalszy, ile numer specjalny z przeprosinami…
+**Hong Lu:** Ale przecież nie napisała pani nieprawdy~
+**Hong Lu:** Wystarczy, że zrobi pani jedno. Dopisze na końcu: ‘Z zastrzeżeniem, że dotyczy wyłącznie Don Quixote’. I wszystko będzie się zgadzać.
+**Dziennikarka:** …Tak zrobię, obiecuję.
+**Hong Lu:** Ach~ I jeszcze sposób rozliczania.
+**Hong Lu:** Don Quixote pod hasłem ‘zlecenia pilnego’ bierze podwójną stawkę, prawda?
+**Dziennikarka:** Ojej… Byłam pewna, że to akurat nie może być błędne. Skoro ktoś, kto tak głośno woła o sprawiedliwość, pilnuje też pieniędzy, uznałam, że to prawdziwa profesjonalistka…
+**Hong Lu:** Kłopot w tym, że kiedy ona tak…
+**Dziennikarka:** Chyba nie… samowolnymi dopłatami nabija sobie kieszeń…
+**Hong Lu:** …bierze mniej~
+**Dziennikarka:** …Aha.
+**Hong Lu:** A czasem jeszcze, z litości dla zleceniodawcy, wykonuje zlecenia za darmo… a ja, zastępca księgowego, mam przez to kłopot~
+**Hong Lu:** Po lekturze czasopisma coraz więcej osób pyta, czemu biorę od nich tak drogo, więc bardzo panią proszę!
+**Dziennikarka:** Przepraszam… Napiszę i opublikuję ten artykuł najszybciej, jak się da.
+**Hong Lu:** Hi, hi, nie ma za co przepraszać.
+Hong Lu, jakby nigdy nic, uniósł filiżankę i lekko wychylił łyk.
+A potem powiedział.
+**Hong Lu:** A właśnie, czytelnicy będą pewnie ciekawi, ile właściwie bierze Sekcja 3?
+Wstając przy tym z miejsca…
+**Hong Lu:** No, dosyć tego.
+**???:** Kheh…
+**Dziennikarka:** Co…? Było jakieś zlecenie?
+**Hong Lu:** Tak~ Proszę spojrzeć tam. Ten pan dał mi znak dłonią, o tak, widziała pani?
+**Hong Lu:** Na wypadek, gdy okoliczności nie pozwalają złożyć zlecenia ustnie, nasze wschodnie Stowarzyszenie Cinq przyjmuje też zlecenia na znak ręką.
+**Dziennikarka:** Och… Jeśli to opiszę, wiele osób może z tego skorzystać.
+**Hong Lu:** Oczywiście obowiązuje dopłata za znak ręką, półtorej stawki~
+**Dziennikarka:** Ach…
+**???:** Ty… ugh… Co to… ma znaczyć! Tchórzu, nie podałeś ani imienia, ani przynależności…
+**Hong Lu:** Skoro za zlecenie na znak ręką jest dopłata, przez jedno starcie wolno pominąć zasady pojedynku~
+**Hong Lu:** Więc zrobię to teraz. Wschodnie Stowarzyszenie Cinq, Sekcja 3. Hong Lu.
+**Hong Lu:** Mam nadzieję, że się dogadamy?
+**Klient** (*???*): D-dziękuję… Zapłacę, ile trzeba, tylko tego gbura…
+**Hong Lu:** Tak~ Oczywiście. Dopłata za tryb ekspresowy wynosi 3,7 stawki podstawowej~
+**Klient:** Kh… D-dobrze! Widziałem już w broszurze, że to standardowa dopłata…
+**Hong Lu:** Do tego byłem akurat na przerwie, więc…?
+**Hong Lu:** Doliczamy też dopłatę za zlecenie w czasie przerwy!
+**Klient:** J-jeszcze więcej?!
+**Hong Lu:** Taaak, i jeszcze dopłata za pojedynek w lokalu usługowym 3. kategorii~ Za zniszczenia w lokalu odpowiadamy przecież my, więc to chyba oczywiste?
+**Klient:** Ach, ach…
+**Hong Lu:** Proszę się nie martwić, i tak przysługuje panu 50% zniżki dla nowego klienta.
+**Hong Lu:** Tyle że maksymalnie do 10 000 ahn.
+**Klient:** To przecież żadne 50%!!!
+**???:** Khe, khe, khe… No i po co… zaczynałeś…?
+**???:** Ej… panie Fikser… mnie już i tak ulżyło, wie pan?
+**???:** Nie będę się stawiał, więc załatw to szybko. Dobra?
+**Hong Lu:** Bardzo panu dziękuję~
+**Hong Lu:** Oczywiście, gdyby zleceniodawca wykupił klauzulę przedłużenia pojedynku, siłą rzeczy musiałbym się panem zajmować nawet do godziny.
+**Klient:** Jest i coś takiego…?
+**Hong Lu:** Jest pan… zainteresowany?
+W gospodzie trwało niesłychane przedstawienie targowania się.
+Dziennikarka, która przy stole na chwilę oniemiała na ten widok, wzięła się w garść i chwyciła notes.
+I postanowiła zapisać wszystko jak najdokładniej.
+Jak Fikser z Miasta… ‘załatwia’ dwie osoby naraz: zleceniodawcę i przeciwnika w pojedynku.
 
 ## P10617 — Haute Couture:: Radiowęzeł Le Noir, 3. piętro
 
-As I gingerly waded through the gloom of the Public Address room, a complicated jungle network of pipe horns gradually came into view.
-The room was nothing short of creepy—eerie sounds could be heard from the depths of the stalks of each pipe and clashed together into an unnerving ambiance, and in the corner of the room, there was a small mound of... *things* that were no longer individually identifiable, with their shadows melding into one another.
-It wasn't long before I noticed a stark ray of sunshine that somehow managed to squeeze past the thickets to shine upon the room.
-Though it was only a single sliver of a ray, the light was so blinding that I had to squint to look more closely.
-**Złota Taśma** (*Radiowęzeł*): Deee...ire... nd... to the meas...re of... des...rrrrrrre...
-The figure caught in the sunlight seemed to be this floor's manager.
-Nestled under his birdcage, he was quietly watching an object that was fluttering...
-... within the bars of his blanket.
-**Hong Lu** (*???*): Regular, precise footsteps... yet there's palpable hunger beneath the rustle of your cloth.
-**Hong Lu:** You must be the one the rumors were whispering about. The one who seeks to create an outfit not bound by affiliation or trends.
-**Dubois** (*Le Kaki*): Uhh... I guess that's me?
-The Public Address Room's heard about me, too? It almost feels as though I've become some kind of supermodel.
-**Hong Lu:** So... why have you come to the Public Address Room, where we don't keep even a single strand of thread? I am curious to hear your reasoning.
-**Dubois:** Ah, I'm... looking for Miss Alterationist.
-I scoured every corner of the third floor in search of the Alterationist, starting with her shop and working my way through the Boutique and the Maison...
-... and hadn't found so much as a hint of where she'd gone.
-And the last remaining spot was here, the Public Address Room.
-I had to get my fabric mended before it frayed further... It was already in a rough state from having to deal with the Rouges on the first floor.
-**Hong Lu:** Miss Alterationist will return in about a season or two, when the balance of 3F is reasonably restored.
-**Dubois:** Phew, that's a relief... I was just here too early, huh? I feared the worst when I saw that she wasn't in her shop.
-**Hong Lu:** It was a close call, but the red ones didn't manage to take over the Alteration Shop as they did with the Maison.
-The Floor Manager took a step toward me, emerging from the blinding sunlight as the outline of his outfit slowly came into view with more clarity.
-The first thing I recognized was the multilayered style of the Noir fabric blanketing him like a cloak, appearing quite sturdy and classy even at a glance. At the same time, though, there was something stubborn and stifling about it that seemed to come with the territory.
-**Dubois:** Wow... That's some fabric! It's as fine as what the Brand Manager wears for armor!
-**Dubois:** ... But I think it could've used a little leather in the lining, with softer materials and a more colorful palette in general... That could've given it a less stiff look.
-It seemed a shame that picking a side meant ironing out so much of what made each style of attire unique and different.
-**Dubois:** Come to think of it, I heard you'd opened the path for the Rouges...
-**Dubois:** So how come you're with Le Noir now?
-**Hong Lu** (*Radiowęzeł Le Noir*): The Rouges, who used to have nothing but the worn-out broadcast to cling to, have stopped lending their ears ever since their new Voice arrived.
-**Hong Lu:** On the other hand, the Noirs, frustrated by the uncertainties of the Obsidian God, now seek his Voice from me.
-**Hong Lu:** What can I say? I'm inclined to deliver the Voice to those who would listen.
-... Yeah, that adds up. If what I'd heard down on B2F was true, then the Obsidian God has begun to speak less and less frequently to the Noirs, and it's been making them increasingly anxious.
+Ciemny radiowęzeł, w którym na wszystkie strony zwisały splątane tuby głośników.
+Z wnętrza czarnych tub sączyły się złowrogie dźwięki, a w kącie pomieszczenia piętrzyła się sterta czegoś, czego kształtów nie dało się rozpoznać.
+W tej przestrzeni padał jeden wyraźny promień światła słonecznego.
+Tak wyraźny… że nie dało się na niego patrzeć bez mrużenia oczu.
+**Złocista taśma** (*Radiowęzeł*): Pożą… daaaaj… …pożą… da… miarę… khhhh…
+W świetle słońca stał chyba menedżer tego piętra.
+Siedział w klatce i w ciszy przyglądał się czemuś, co trzepotało
+w kocu, który trzymał w rękach.
+**Hong Lu** (*???*): Kroki równe i pewne, a szelest ubrania wygłodniały.
+**Hong Lu:** Pan to pewnie ten, o którym krążą pogłoski. Ten, który szyje ubrania niezależne od przynależności i mody.
+**Dubois** (*Le Kaki*): Eee… chyba tak.
+Pogłoski dotarły aż tutaj? Czuję się jak jakiś słynny model.
+**Hong Lu:** Ktoś, kto przędzie ubrania, nie przyszedłby bez powodu do radiowęzła, w którym nie ma ani jednej nitki…
+**Dubois:** Ach… Szukam pani Krawcowej.
+Przeszukałem dokładnie całe trzecie piętro, nie tylko Pracownię przeróbek, ale też wszystko od Boutique po Maison,
+a nigdzie nie znalazłem najmniejszego śladu, gdzie podziała się Krawcowa.
+Zostało już tylko to miejsce: radiowęzeł.
+Muszę oddać tkaninę do naprawy, zanim to, co się zniszczyło na pierwszym piętrze, spruje się jeszcze bardziej…
+**Hong Lu:** Pani Krawcowa wróci za sezon, może dwa. Kiedy równowaga na trzecim piętrze w miarę się przywróci.
+**Dubois:** Uff… Po prostu przyszedłem za wcześnie. Jak zobaczyłem pustą pracownię, myślałem, że stało się coś złego.
+**Hong Lu:** Było blisko, ale tym razem czerwoni państwo nie przejęli Maison, jak to się już raz zdarzyło.
+Menedżer piętra zrobił krok w moją stronę i dopiero wtedy wyraźnie zobaczyłem jego strój, z którego w oślepiającym świetle widać było tylko sylwetkę.
+Czarna tkanina Le Noir była nałożona warstwa na warstwę; już na pierwszy rzut oka wydawała się solidna i luksusowa, a jednocześnie, paradoksalnie, czuć było w niej charakterystyczny upór i duszność.
+**Dubois:** Ojej… Ta tkanina jest tak dobra jak zbroja pani menedżer marki!
+**Dubois:** Gdyby tak podszyć to od spodu skórą i domieszać jakiś miękki materiał i różne kolory, byłoby mniej sztywne…
+Trochę szkoda, że skoro wszyscy wybierają stronę, każdy musi zabić w sobie to, co własne.
+**Dubois:** Właśnie, słyszałem przecież, że otworzył pan drogę ludziom z Le Rouge…
+**Dubois:** Jak to się stało, że stanął pan po stronie Le Noir?
+**Hong Lu** (*Radiowęzeł Le Noir*): Odkąd pojawił się nowy Głos, czerwoni państwo nie uczepiają się już rozwleczonych komunikatów…
+**Hong Lu:** …a że Głos Czarnego Boga nie daje jasnych odpowiedzi, przybywa tych, którzy szukają ich gdzie indziej.
+**Hong Lu:** Dzisiejszy komunikat był ostatnim dla czerwonych państwa.
+…No tak. Na poziomie -2 słyszałem, że Głos Czarnego Boga odzywa się coraz rzadziej i pracownicy Le Noir się niepokoją.
 **Dubois:** …
-**Dubois:** I don't suppose a broadcast no customer listens to has any meaning.
-**Hong Lu:** ... Fuhu. Indeed, it is as meaningful as wearing an extraordinarily beautiful outfit without anyone to admire it.
-**Dubois:** Oh...
-I don't know if it was simply because my eyes had adjusted to the darkness, or because my perspective had changed,
-but I suddenly realized that the mound in the corner of the room was actually...
-**Dubois:** ... A pile of tapes.
-A pile of dead tapes, their voices long lost.
-Hearing him speak, I felt the sense of dread that arrested me earlier lift from the Public Address Room... and a forlorn sensation fell around the Public Address Room, like I was looking at the remnants of someone's fading world.
-**Dubois:** .......
-**Hong Lu:** ... If more people had been willing to listen, those tapes might still have their voices.
-The Floor Manager answered with a smile that looked lonely in a way I couldn't quite place...
-And for a little while, we shared a silence that didn't feel so cold.
-A little later...
-**???:** Floor Manager, what are you wearing...?
-**Hong Lu:** It's been a while.
-Footsteps, led by a voracious hunger, broke through—and a group of Rouges entered the room.
-**Kierownik sklepu Le Rouge** (*Le Rouge*): ... I've come too late, haven't I?
-**Hong Lu:** I'm sorry to say, but yes.
-Hesitation and something like regret hung in the air between them. Was that how it was with old business partners who'd ended up on opposite sides?
-**Kierownik sklepu Le Rouge:** Though it is only right that we sever you here, for you have become our enemy... I cannot bring myself to disregard the seasons of contributions you have made to bring peace to us Rouges. So, I would like to make a proposal.
-**Hong Lu:** Hm, and what proposal might that be?
-**Kierownik sklepu Le Rouge:** A new Voice is born. Naturally, we would like to deal with the tapes of the old Voice.
-**Kierownik sklepu Le Rouge:** Simply hand over the profane tapes of the old Voice, and we need not resort to violence.
-**Hong Lu:** That's a rather tall order for something you're calling an offer.
-**Hong Lu:** Don't you feel anything? It was once... the song you listened to. The song you followed.
-**Kierownik sklepu Le Rouge:** ... Please think of it as our final order.
-**Hong Lu:** .......
-The Floor Manager appeared to be absorbed in deep thought.
-Maybe he too, has a specific voice he wishes to broadcast... just as I wish to design a particular outfit.
-A twinkle passed behind his faded jade eye.
-**Hong Lu:** "Desire."
-**Kierownik sklepu Le Rouge:** ... What is this?
-**Hong Lu:** "Desire. And to the measure of your desire..."
-The Floor Manager muttered the broadcast I'd heard back in the Boutique du Rouge in a low voice, as though he were speaking to himself.
-**Kierownik sklepu Le Rouge:** ... Blasphemy.
-**Hong Lu:** ... A broadcast once started cannot be stopped, no.
-**Hong Lu:** But answer my question, and I will gladly return the old Voices to you.
-**Kierownik sklepu Le Rouge:** ... *sigh*
-The Rouge visitor's tentacles trembled angrily at this ambush of a quiz.
-**Hong Lu:** Do you remember the words of the last Voice to speak in today's broadcast? What came after "Desire. And to the measure of your desire..."?
-I'd heard that line before... It's from the broadcast endlessly playing at the Boutique du Rouge.
-**Kierownik sklepu Le Rouge:** "... consume all."
-**Kierownik sklepu Le Rouge:** So determined to air the molt of shame we took such pains to bury. I had not realized you were hiding such a cruel streak, Floor Manager.
-The cold look that followed was far from pleasing.
-**Kierownik sklepu Le Rouge:** I would like nothing more than to wring those profane horns before devouring them whole, but...
-**Kierownik sklepu Le Rouge:** ... we have other matters to attend to first.
-Just as him and his group of Rouges reached out to grab the tapes from the pipes,
-the blanket slammed down between him and his prize, a heavy, metallic clang ringing as it landed.
-**Hong Lu:** That was the wrong answer. I'm sorry, but... please go back the way you came.
-**Kierownik sklepu Le Rouge:** Floor Manager... are you implying that I'd forgotten this dark part of our history that *I* personally placed in your hands?
-**Hong Lu:** Well, your memory may exist still... but I don't think you've actually *experienced* it.
-**Hong Lu:** How about you? Why don't you give it a go?
-**Hong Lu:** It's an easy question for anyone who'd been paying attention to the broadcast.
-**Dubois:** Y-you want me to answer?
-... and just like that, the ball was in my court.
-**Dubois:** Um, okay... So... "Desire, and to the measure of your desire..." And, uh, next is...
-But the Rouge visitor answered correctly.
-There were other lines in the broadcast too, but this was one of the more frequently repeated ones. I'd be surprised if anyone in Le Rouge got it wrong.
-**Dubois:** "The more shall your self become..."? No, "consume all" should be it...
-Even I could easily remember what followed, and I could count the times I'd heard the whole thing on one hand. It was always "consume all," just like the Rouge visitor said.
-Though, in today's broadcast, the tape wore out before the Voice could finish—
-... Wait a minute.
-**Dubois:** In today's broadcast, what came after that line...
-**Dubois:** ... was nothing.
-**Dubois:** The tape stretched out at the end, and we didn't get to hear what came next.
-Hearing my answer, the Floor Manager beamed, striking the kind of smile I hadn't seen since I'd entered this department store.
-**Hong Lu:** Bingo.
-**Kierownik sklepu Le Rouge:** Enough of this ridiculous riddle...
-At that, like a chorus responding, the black pipe horns of the room began to quiver violently,
-and out poured screams, frustration, laughter... the noises that had been slumbering within the Grand Magasin.
-The shrieking din ripped the Rouges to shreds before the blanket crushed them,
-and if any of them managed to survive that pandemonium, the black hands reaching out from the Floor Manager's draping sleeves made quick work of them.
-**Hong Lu:** ... Phew. Ha ha...
-Silence returned only after the long, screaming echoes dissipated.
-And in that silence, I...
-**Hong Lu:** Hmm... Are there any intact eyeballs to gather after that whole fiasco?
-**Dubois:** Yeah, some... The rest have exploded, though...
-... I rummaged around the crushed flesh and crimson leather, searching for eyeballs to salvage.
-**Dubois:** 10... 20... looks like I've picked up about 60. It's not a lot, but even scrap cloth can make a birdcage if there's enough of it. Every little bit helps, right?
-The Floor Manager watched me for a moment before letting out a brief chuckle.
-**Hong Lu:** Then perhaps... I ought to give you a reward for listening as well.
-**Dubois:** Whoa, thanks. I think this is the first time anyone's given me a gift in the Grand Magasin.
-With the Floor Manager seeing me off, I made it through the hallway around the roaming Mobile-Go-Spins, and opened my hand to check out his gift.
-It was a gold-feathered tape from inside his blanket, napping soundly in my palm.
-I reached out with my other hand and stroked it carefully. Its cozy warmth gently traveled up my fingers.
-**Dubois:** It's so warm... And shiny, too...
-While I was happy to have a new companion, I wasn't sure if I could care for it when I'd just barely learned how to take care of myself...
-Heck, I didn't even know the first thing about raising a tape, either. Whatever gladness it made me feel was preceded by concerns about whether I had what it takes to look after it.
-**Dubois:** .......
-But it didn't take long before I was able to decide on what to do with it.
-**Dubois:** ... Ah.
-**Dubois:** I think I'll...
-**Dubois:** ... use it to make a folding fan.
+**Dubois:** Jeśli żaden klient nie słucha, komunikat traci sens, tak?
+**Hong Lu:** …Hm, hm. Tak samo jak najpiękniejsze ubranie traci sens, jeśli nie ma komu go pokazać.
+**Dubois:** Ach…
+Nie wiem, czy oczy przywykły mi do ciemności, czy zmieniło się spojrzenie…
+…ale zacząłem dostrzegać, jaki kształt przybiera to, co piętrzyło się w kącie pomieszczenia.
+**Dubois:** …Taśmy.
+Martwe taśmy, które straciły głos.
+Ciemny i ponury radiowęzeł wydawał się teraz, inaczej niż na początku, jakimś samotnym, wyblakłym miejscem.
+**Dubois:** …
+**Hong Lu:** …Gdyby więcej osób słuchało, te taśmy pewnie jeszcze miałyby głos.
+Menedżer piętra odpowiedział z uśmiechem, w którym była jakaś nieuchwytna samotność…
+…i przez chwilę trwała łagodna cisza.
+Po chwili…
+**???:** Menedżerze piętra. Ten strój…
+**Hong Lu:** Dawno się nie widzieliśmy.
+Wkrótce ciszę przerwały nadciągające wygłodniałe kroki.
+**Menedżer sklepu Le Rouge** (*Le Rouge*): …Przybyłem do pana zbyt późno.
+**Hong Lu:** …Niestety tak.
+Czy w ich rozmowie było słychać wahanie i żal dlatego, że są teraz dawnymi partnerami w interesach, których drogi się rozeszły?
+**Menedżer sklepu Le Rouge:** Właściwie należałoby pana odciąć… Choć stoimy dziś po różnych stronach, pamiętam pański trud dla spokoju Le Rouge i dlatego chciałbym złożyć propozycję.
+**Hong Lu:** Hm~ Jakąż to propozycję?
+**Menedżer sklepu Le Rouge:** Skoro narodził się nowy Głos, pragniemy odebrać taśmy, w których mieszka dawny Głos.
+**Menedżer sklepu Le Rouge:** Jeśli odda nam pan te bluźniercze taśmy, unikniemy niepotrzebnej walki.
+**Hong Lu:** Jak na coś, co nazywa pan propozycją, to bardzo trudne zamówienie.
+**Hong Lu:** A przecież kiedyś… to był śpiew, którego państwo słuchali i za którym szli.
+**Menedżer sklepu Le Rouge:** Proszę to potraktować jako nasze ostatnie zamówienie.
+**Hong Lu:** …
+Menedżer piętra jakby się głęboko zamyślił.
+Może tak jak ja chcę szyć ubrania, on też ma muzykę, którą chce nadawać?
+W jego wyblakłych, nefrytowych oczach na moment jakby błysnęło światło.
+**Hong Lu:** Pożądaj.
+**Menedżer sklepu Le Rouge:** …Co takiego.
+**Hong Lu:** Pożądaj. Na miarę pożądania…
+Nagle menedżer piętra jakby do siebie wyrecytował komunikat, który rozbrzmiewał echem w Boutique du Rouge.
+**Menedżer sklepu Le Rouge:** …Bluźnierstwo.
+**Hong Lu:** …Komunikatu, który raz już puszczono, nie da się cofnąć.
+**Hong Lu:** Ale jeśli odpowie pan na moje pytanie, z przyjemnością oddam dawne Głosy.
+**Menedżer sklepu Le Rouge:** …Ha.
+Na to niespodziewane pytanie jego macki zadrżały, jakby tłumił gniew.
+**Hong Lu:** Ostatni Głos dzisiejszego komunikatu brzmiał: ‘Pożądaj. Na miarę pożądania…’. Jakie było następne zdanie?
+Głos, który za każdym razem słychać było w Boutique du Rouge…
+**Menedżer sklepu Le Rouge:** …spożywaj bez reszty.
+**Menedżer sklepu Le Rouge:** Rozdrapuje pan wstydliwą wylinkę, którą z takim trudem przykryliśmy. Ukrywał pan swoją bezwzględność.
+Menedżer sklepu Le Rouge, zamiast się ucieszyć, odpowiedział lodowato.
+**Menedżer sklepu Le Rouge:** Najchętniej od razu poskręcałbym i pożarł nawet te bluźniercze tuby,
+**Menedżer sklepu Le Rouge:** ale najpierw mam coś innego do zrobienia.
+W chwili, gdy ludzie z Le Rouge wyciągnęli ręce po taśmy,
+z metalicznym szczękiem zagrodził im drogę ciężki koc.
+**Hong Lu:** Niestety… proszę odejść.
+**Menedżer sklepu Le Rouge:** Menedżerze piętra… Myśli pan, że nie pamiętam hańby, którą sam panu oddałem w ręce?
+**Hong Lu:** Pamięta pan… ale chyba nigdy pan tego nie doświadczył.
+**Hong Lu:** A może pan spróbuje odpowiedzieć?
+**Hong Lu:** To pytanie, na które każdy, kto słuchał uważnie, łatwo odpowie.
+**Dubois:** J-ja?
+Ani się obejrzałem, a kolej przeszła na mnie.
+**Dubois:** Eee… no więc… ‘Pożądaj’, a potem…
+Jego odpowiedź nie była błędna.
+W komunikacie padało wiele innych kwestii, ale to zdanie powtarzało się wyjątkowo często, więc nikt z Le Rouge nie mógł go nie znać.
+**Dubois:** ‘Tym się staniesz’…? Nie, raczej ‘spożywaj bez reszty’…
+Choć słyszałem całość może kilka razy w życiu, nawet ja pamiętam, że następne zdanie zawsze brzmiało ‘spożywaj bez reszty’.
+W dzisiejszym komunikacie taśma się rozwlekła i urwała w połowie, ale…
+…W dzisiejszym komunikacie?
+**Dubois:** Dzisiaj…
+**Dubois:** Dzisiaj nic nie było.
+**Dubois:** Na końcu taśma się rozwlekła i dalszy ciąg w ogóle nie poleciał.
+Na tę odpowiedź menedżer piętra posłał mi uśmiech jasny jak promienie słońca, jakiego nie widziałem, odkąd wszedłem do domu towarowego.
+**Hong Lu:** Prawidłowa odpowiedź.
+**Menedżer sklepu Le Rouge:** Co za niedorzeczne wykręty…
+Jakby w odpowiedzi na te słowa, mnóstwo czarnych tub zaczęło się wić,
+a z nich wypadły wszelkie dźwięki, które spały w domu towarowym: krzyki, gniew, śmiech…
+Ludzi z Le Rouge, poharatanych krzykiem, zaraz zmiażdżył koc,
+a tych, w których tliło się jeszcze życie, zgniotły i rozszarpały czarne dłonie wysuwające się z grubych rękawów.
+**Hong Lu:** …Uff. Ha, ha…
+Krzyki, które niosły się echem, ucichły i znów zapadła cisza.
+A w tej ciszy ja…
+**Hong Lu:** Hm… Czy po tym wszystkim zostały jakieś całe gałki oczne do zebrania?
+**Dubois:** No… większość popękała, ale…
+Zbierałem gałki oczne spomiędzy rozgniecionych strzępów mięsa i czerwonych skór.
+**Dubois:** Dziesięć… dwadzieścia… chyba z sześćdziesiąt uzbierałem. Niedużo, ale jak się pozbiera skrawki materiału, to i na klatkę wystarczy, więc trzeba zbierać.
+Menedżer piętra przez chwilę mi się przyglądał, a potem parsknął śmiechem.
+**Hong Lu:** W takim razie i ja… powinienem pana wynagrodzić za uważne słuchanie.
+**Dubois:** Ojej. Chyba pierwszy raz dostaję w domu towarowym prezent. Dziękuję.
+Odprowadzony przez menedżera piętra przeszedłem korytarzem, po którym krążyły wirujące mobile, i otworzyłem dłoń.
+Złocista taśma, którą trzymał w kocu, spała w najlepsze, posapując cichutko.
+Kiedy ostrożnie ją pogłaskałem, poczułem w dłoni lekkie ciepło.
+**Dubois:** Ale ciepła… i błyszczy się…
+Fajnie mieć towarzystwo, ale na razie sam ledwo daję sobie radę,
+a nie wiem nawet, jak się hoduje taśmy, więc najpierw ogarnął mnie niepokój, czy zdołam się nią zająć.
+**Dubois:** …
+Ale niedługo potem zdecydowałem, co zrobić z tym maleństwem.
+**Dubois:** Ach…
+**Dubois:** To…
+**Dubois:** …nada się na wachlarz.
 
 
 ---

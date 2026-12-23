@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Bogowie Miasta.",
+      "kr_sha256": "96c28e59eae1e9fd70b44cc36c6eedcf19aa59c8b69d4384c6003f8c08ecb2a8",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=10].content": {
+      "pl": "[Lobotomy: Biała Noc, CG]",
+      "kr_sha256": "9cf5520a8ca7a51bc7fc86b451aafde6440dcbaf17bae031528b587b0bf0b37d",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nawet jeśli dla kogoś to nie będzie sprawiedliwe, i tak będę świecić. Dam ciepło.",
+      "kr_sha256": "22dea09d6f7c4b424f1f1ea953c2c7545e073381f1eda18c486313e07d526219",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=12].content": {
+      "pl": "Moją siłą, moim planem.",
+      "kr_sha256": "e3cc3feddfb1e4571816eeed778af210dd03d63a2ab92e421d9f07a8a11d45f2",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=1].content": {
+      "pl": "Założyciele Skrzydeł.",
+      "kr_sha256": "9c328966647fb3b32a22f3507ff7771755cd7065ccd211603f4558b4da2cb6ba",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=2].content": {
+      "pl": "Władcy Gniazd.",
+      "kr_sha256": "bce3f629332abd6e8d2ec202f64709f0bf490dfd0a2a57a7761953af7c64e941",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wszyscy… wykorzystują ludzi, jednego po drugim… żeby dosięgnąć czegoś ogromnego.",
+      "kr_sha256": "429936cf3f406d4266e8f195e151486fd186947bd4b8e1c0f75b4db97b1cac39",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czy to nie okrutne? Nawet narodziny nie były moim wyborem… a teraz nawet życia, które zostało mi do śmierci, nie mogę przeżyć po swojemu.",
+      "kr_sha256": "8c270901704cea6f11c9972e32b37be790e1e3a725d96617b4cfc8ec453ca1d4",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=5].content": {
+      "pl": "Depczą cię okoliczności, których nie chciałeś, a twoje uczucia wznoszą się i opadają na cudze zawołanie, byle dać komuś energię.",
+      "kr_sha256": "d113e8fce4db775c0eba05d7f69877bd4a42efc7671031a5f27d6379669cd666",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=6].content": {
+      "pl": "Uleczę umierającą ludzkość, gasnące dusze.",
+      "kr_sha256": "efce7770bec168a6b58f604ac9878d4e95aaf45d8ba151163cccd004ee00ca14",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie każdemu spodoba się mój sposób. Ktoś może wyznawać inne wartości niż ja i nie godzić się na prawa i świat, które przyniosę.",
+      "kr_sha256": "934a768c8276a00d59a9c8b091f05817a179787340991759adf87519fc296960",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale… ja tego pragnę. To ja tego pragnę.",
+      "kr_sha256": "3e257aba975e0f1dd43c3891298d0e56f090d73d4b7069c69105b3cdfb76efaf",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=9].content": {
+      "pl": "Może się to wydawać niesprawiedliwe. Ale… świat nigdy nie był sprawiedliwy i nigdy nie będzie. Skoro tak… trzeba, żeby rozkwitła i zajaśniała moja sprawiedliwość.",
+      "kr_sha256": "7a91cbbc22b2a6dd2ad9b63ce4d2013be72e83de8badc85e37c69dd66b971064",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

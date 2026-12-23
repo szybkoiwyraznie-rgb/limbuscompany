@@ -1,0 +1,289 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tego nie mogę powiedzieć.",
+      "kr_sha256": "5225433cc5076fbaa204dd8a6435e4a1a78337c75c3879e3c7643c2c5465d84d",
+      "en_sha256": "dda3e3bf7ab7ac25915855c9c7898206b9bf2baf3e9dc1e9dd05d18bef0ec2de"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Niestety, nie wygląda mi to na zbyt optymistyczną przyszłość.",
+      "kr_sha256": "1e6010a693f73d2963afef0c1ff32018a09c35bbc2fa4a396a9c467cd3d24c63",
+      "en_sha256": "2ba7ba53ce8b243fb40b03dfb903577704e89043ee52bf0e96cad52da09af4d9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Z mojej perspektywy przeszłość też nie napawa optymizmem.",
+      "kr_sha256": "7b13a1ae39a637e255c5d50593731fd39c2195b6bf1d3fc34ca122f13c9ffb44",
+      "en_sha256": "70a98f45532183cbd6c3a11550715287fee1cedb8757feec6c6bb4c8cf0f512c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Choć wtedy nawet nie wyobrażałem sobie, że powstanie określenie “Pierwsza Wojna Dymna”.",
+      "kr_sha256": "79caef9992fdd8a5d426b6d26df9d25152f2a6868f0d6bbca74cc622e9adbb62",
+      "en_sha256": "3200b0c9e81e36437436b249229360b5ac594c24e4e00c1239214d331665b545"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co…",
+      "kr_sha256": "343a9b79344c416caf12cb5eed2f2695466d56beecd3b8114db384fddc03df72",
+      "en_sha256": "09fd1f5206ffb14f17a06da39e401cc1a96d56ce5f611c4285400855011c39bc"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co tu… się dzieje? Faust, ty też go widzisz? Czy od utraty krwi mam przywidzenia…",
+      "kr_sha256": "48a6f6fa31efa9d8ca8d667073e3739feb12bee9e775458f2b8fa0ea7f89fefd",
+      "en_sha256": "5356fecefd1f086644494468b363862224ea87bef92f6fa7a0cfa792e05602cb"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "f6d7ce3b9d88cdc6f9dc336ac821aea94886282176aeb5b17de11461d4ca684e",
+      "en_sha256": "ca188f6c6a44ff11760ddec6cdb0dc2e1d5d7529a55108e0eae33b56a82f4a66"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Znak… pana wezwał.",
+      "kr_sha256": "43df09a16de18e098d88d52ee717caad0072965ea9ec6aa9d136e30e944fcca1",
+      "en_sha256": "4241a487f90338b0f483b813ba4ef39c231a4c4d9680b82d1daf6135b46d9a03"
+    },
+    "dataList[id=18].content": {
+      "pl": "Znak był tylko pośrednikiem. Ten, kto wezwał, to w gruncie rzeczy ja.",
+      "kr_sha256": "29345a17448705570b56aa3d09b489d5a88e9b0d01b74cad84869d2f4ffd8663",
+      "en_sha256": "bbc48159be8930322c4b0e20be6ec978b6847095e77d69e323ce99e345650123"
+    },
+    "dataList[id=19].content": {
+      "pl": "Objawiłem się i zostałem wezwany w tej samej chwili.",
+      "kr_sha256": "edb2138c406c8df4fab49ef91f379c3101e6998b0126c1db94a5be1a6dd63bcb",
+      "en_sha256": "31e2be4bc8f3f1a4f1692b4fc1a33ef8e03c5064031a452aea39d985f5c81f60"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ha, ha… Ma pan minę, jakby chciał pan powiedzieć: “Skoro miałeś taką moc, trzeba było mówić od razu”.",
+      "kr_sha256": "b2f1ce5536cac59f27a4d30cbce452619ec3ee00b8de104e1b9538a6aedb1da5",
+      "en_sha256": "44104579206b01e92a6145592d1eb5767a2bc6f6db50d2069b952fa95c365c98"
+    },
+    "dataList[id=20].content": {
+      "pl": "Czy w takim razie…",
+      "kr_sha256": "5bb862b567a695f24bb60f0c9e4e35fe5b44a88fb1355a6af53da917a8df5e07",
+      "en_sha256": "74b8629cbba4618fa0dc176c7aa8f8d35827572658205da76568461c4a4ba282"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ach… nie każdy Znak ma taką zdolność. To mój Znak ma taką moc.",
+      "kr_sha256": "8e0642fe9e86c2aa7169505e330ded26884e0cb205fade0bb001b152d7b01214",
+      "en_sha256": "5b42a1a830db87f927d08afeedab9147edfd2be7a94820fb751a87db5a2d6585"
+    },
+    "dataList[id=22].content": {
+      "pl": "Czyli… ty… jesteś z przyszłości? Nie z lustrzanego świata…? T-to co z właściwym Sinclairem?",
+      "kr_sha256": "1feb03ff0f58c4efcced5621f9165d6f6041e7a9992d57c185385ab4bca1ef35",
+      "en_sha256": "19ca359b9792b49b7e04def0c2a62f6a90d2f8d51430bc3c83a6daed9e5feca1"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie ma żadnego “właściwego”. To działa inaczej niż lustrzane światy… bliżej temu do gałęzi, która się rozwidliła.",
+      "kr_sha256": "4a7f59239f469cd7ac02b1b746ae699ba8c48dec0c39e37eeef1eef2818e8b81",
+      "en_sha256": "ac6ddb1f816a5ad9671a1b097af0d934656aa95c341afe845e44115fb3f721cf"
+    },
+    "dataList[id=24].content": {
+      "pl": "Chwileczkę, czyli…",
+      "kr_sha256": "10dd5a971b7b0b6df348190caa27272f81aa55e5d661fe38ea8925b0980600dc",
+      "en_sha256": "bd346adf871cac64d36307cce5f7f43ef1b29d2cd2fcefdd2944065af5676c1d"
+    },
+    "dataList[id=25].content": {
+      "pl": "To na pewno nadejdzie? Ta… przyszłość, w której żyjesz…",
+      "kr_sha256": "cc412b2477040bfd8f5dcb8e6ed335622123762d4a03d9e80205065dd0b5c3c1",
+      "en_sha256": "d99da19418cdeeebe64c936b7bcf06937fbcefe6d0d6d7c196ffc04738f0e3c1"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie wiem. Ale możliwe.",
+      "kr_sha256": "28d95f76ec4b51835d38ed378280b98d324778479ef6f5a454ff381eec4270d3",
+      "en_sha256": "cdee755a75f77deaf701c0d1068d18ef761d5e41528d9aa08fa3086e757d4077"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie jest aż tak nędznie.",
+      "kr_sha256": "7b2c6ce648c75faccfd035628bcee2fbe675d7b47bc383520f61a9fc3f857615",
+      "en_sha256": "004311a79266c40fe7cf15e444e000bdf99e195d22d0237076d2f22bfdb18342"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jakoś się żyje.",
+      "kr_sha256": "3ab10eaefbaba23db180a7156476cf967b7dc483c1f7e203aee89b05449f1c93",
+      "en_sha256": "942f671c6c13301eedbb862bc1d463c21e86a261ece1a3e61d829390b97fb6ff"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nie da się… jej uniknąć?",
+      "kr_sha256": "de3a237a5995545c8c1fd4e026320cac0af9a26f9777e68f04dd414c64cb795d",
+      "en_sha256": "11948465e420b9bc50b56982114343abff4a80651fa80f51633743c062d19d30"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale pan, panie Hohenheim, dobrze wie, że to nie działa tak wygodnie.",
+      "kr_sha256": "60ec4717f92b60748cb0f5915345f3a0a5aae14aa912f91071eac0d36349a503",
+      "en_sha256": "4973e05bd0f8e5925165f9f82d9ceaf3f8bc38f830c7c6122ad00d2798c8b9fe"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nie wiem, czy codzienność, którą przeżyłem, zanim mnie wezwano… czeka też was, czy was ominie.",
+      "kr_sha256": "6a1b2ed07aec4a10cd00367e223f064c0115e5ee99cf118f9ecf6822acdddaa7",
+      "en_sha256": "9005e97257ae59b3a68b57721e10b9a153e9280b4ffa096465a43974007d25ff"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Należy jednak przypuszczać, że nie będzie to niemożliwe.",
+      "kr_sha256": "c5d945884a28f4f67ad7ba3d4dec08805d051f35dcb02f40a9a1a1ac9ddb0997",
+      "en_sha256": "99ab7d0e11ae1e0d603f9465baab8f2ec161c22fc51a963ea33e8049660cd455"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tak, choć to będzie trudna droga. Bardzo, bardzo trudna.",
+      "kr_sha256": "c5e8934dc29cf42d16457f28f0d8425f85b01f8c396f548d403ae8c78499daed",
+      "en_sha256": "f6f43cf85576af4f3e997747b73099fda8afddd7f42c9e96875a72a77afffc14"
+    },
+    "dataList[id=34].content": {
+      "pl": "Teraz przychodzi mi do głowy jeszcze jedna myśl.",
+      "kr_sha256": "be8f1f6a06400fdc12eb0a571bc543145184186348dec244b5688e3ec0fc7af1",
+      "en_sha256": "5333c395b9c4d1be69aaf94b1d37ceca8563583ec0b5b8cdddab38f9a3381ba2"
+    },
+    "dataList[id=35].content": {
+      "pl": "Może… cała droga, którą przeszedłem, i wszystko, czego doświadczyłem na polach bitew… działo się w jakimś świecie-odnodze tylko po to, żebym został wezwany do tego świata.",
+      "kr_sha256": "56056985501afd9e774f1c61797f1d071463d44ea5b9f10074945e36b4a5972f",
+      "en_sha256": "e43da3db8a4c6159a302b4a376cd95b43918f13cc6c93a87645080d254f9456e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wszystko to już tylko domysły.",
+      "kr_sha256": "52870cadd718c5e8a343795656d22dc46ae215f0a91629ed2d54f8bf42a12548",
+      "en_sha256": "3fe332483e285f5f0b73a48bdb33a913598af7a9c2f695acada2b094072a0d2b"
+    },
+    "dataList[id=37].content": {
+      "pl": "Racja. Ale jeśli może mi to dodać sił, lepiej to przyjąć.",
+      "kr_sha256": "190f32e3b8b07f4859dcc3d748d5b6587901b8119bf83951261c38a2fa6b7884",
+      "en_sha256": "09ce5ec5b954735709c757c1c453a5cca45a416021c0e6bb7022848368f1f6a3"
+    },
+    "dataList[id=38].content": {
+      "pl": "Szkoda, że nie mogę zobaczyć wszystkich. Były twarze, które chciałem zobaczyć jeszcze raz.",
+      "kr_sha256": "740e0e2bb61a6bd34c130bf617fa12007c7137a66eca8aaf0abbd366dd13d34f",
+      "en_sha256": "8f4e03953792cea906d9a75032c72921d5cb285bad6375486e05f60f29b9d57b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Często wracają do mnie tamte dni w autobusie.",
+      "kr_sha256": "16b949588782931a031e582d358d74bb31e83423c85e9af6b52e8fa524775d74",
+      "en_sha256": "ac1792981f0b5235704bfca3583602644986064ce5e8eb97daddc849bd71fc18"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jeśli już się nad tym zastanawiać… to najbardziej zaskoczony jestem chyba ja. Sam nie wiedziałem o tej mocy, która nagle mnie tu ściągnęła, i nie spodziewałem się, że zostanę wezwany.",
+      "kr_sha256": "7146569090f01e6ca47671e618739bb9485032f30c43cf4ebcc5a225594f9a00",
+      "en_sha256": "7ed6ebc99b0adefab34e9341b1a3539143d859b5d3ea6dc9a19a4cb42cae871b"
+    },
+    "dataList[id=40].content": {
+      "pl": "I teraz chyba tylko one… pozwalają mi przetrwać kolejne dni.",
+      "kr_sha256": "d271209a7229f9d0fa2fdfa38963ec8e0713bbb66503cdc9fef008fc07cb3d1e",
+      "en_sha256": "01a6133671f2f64e5b236115d0d538acbc0e58d748fd396828a9ac733930a0ec"
+    },
+    "dataList[id=41].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=42].content": {
+      "pl": "Muszę już iść. Zanim zatęsknię jeszcze bardziej.",
+      "kr_sha256": "a7904641bb2b0150a324eba7e7d55914e03f9851cf4da21d02ab7a95546fe784",
+      "en_sha256": "56e196fd034245a1d2dee0da8200f076406bb172edbed3a5df429d22c42d236e"
+    },
+    "dataList[id=43].content": {
+      "pl": "Myślałem, że po odejściu wrócę tam, skąd przybyłem, ale może po prostu zniknę, jakbym umarł. Czy tak właśnie umarłem, czy nie, nie będziecie wiedzieć ani wy, ani ja.",
+      "kr_sha256": "66ba0f5232f9142f7ae565c8612a4d72dbf6f9c155a260137d897561a0a43634",
+      "en_sha256": "68711bf69b06a08ee5f64102e1adff0ba65d3bb196b89b9613e2452ffa7dc2c2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nawet jeśli moje istnienie… sens mojego istnienia kończy się tutaj.",
+      "kr_sha256": "995ca74f232af4c4bc0c542daebb89986957a30730f02ff9ad9ce3ec4fe77fd8",
+      "en_sha256": "6c5984df07f901b66f71775b190264416dae2a84a9ef8425de97e383118c4ad4"
+    },
+    "dataList[id=45].content": {
+      "pl": "Zamiast twarzy umierających towarzyszy zobaczyłem miłe… dawno niewidziane twarze. To mi wystarczy.",
+      "kr_sha256": "75e8ad9fbbab4cca16e1168ecf712ce1ca1da9eef8e8e642dcc6137a9edc18b2",
+      "en_sha256": "ec9d6854d15b47561d9bcce28a3d97d59e55ff8dc2fa51f9166004d7ed7ed6d1"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ach, pani Faust.",
+      "kr_sha256": "f18740f1170e313dfedd2caa5c0bdbf4b1ae012b4ade464153bf7c94cbcd1e96",
+      "en_sha256": "0e5601d63e366e0e46e0ba372ef7928a29d6eacf28d98759314b2201a1ae1edf"
+    },
+    "dataList[id=47].content": {
+      "pl": "Proszę nie opłakiwać wszystkiego naraz.",
+      "kr_sha256": "00cda217ad4284966885177c1adde37ae007de9b33a233a72aa1e94df7ad1c50",
+      "en_sha256": "d4e9828e9448a6f01a168ef123c541ebcb0b82f590ea41e6c30cc14e21d5132f"
+    },
+    "dataList[id=48].content": {
+      "pl": "To jedyna rada, jaką mogę pani dać.",
+      "kr_sha256": "ae7ef67ca95ab8c9855ac36632329c85d4261d8e537b00827d7a6b15903511ce",
+      "en_sha256": "9cd5f1b83d1266924d604c04494dac9376b20d453a851eccd718912d92addf9a"
+    },
+    "dataList[id=49].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=4].content": {
+      "pl": "To… ehem, przez to duszenie… głos mam doprawdy nieprzyzwoicie zachrypnięty.",
+      "kr_sha256": "62d0ca5607137c941a783d16f313b810073d4558522bde5cb620027f2808481f",
+      "en_sha256": "cffe21e44f5ad83c4910eb6c78205317c0cd53790e00faa4f2078450560a8ade"
+    },
+    "dataList[id=50].content": {
+      "pl": "Mówienie “do zobaczenia” chyba nie ma sensu.",
+      "kr_sha256": "72c14f82de260faef116005992fd3e40b580f07e16f98d1b5eabd9cc4eac2f96",
+      "en_sha256": "4f1515c333919692dd5f53299664e03036f27b951f02d14908dd53a49eca8223"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nawet jeśli mój Znak znów zapłonie, to gwarancji, że przybędę ja, taki jak teraz…",
+      "kr_sha256": "ef7265c0f92714bd443eda364465513aad0bdd6d6c53ad326d215465e9069f3b",
+      "en_sha256": "1d4ea2eae3205221fb564d63a48b4387adb701c27b6d40d7e97fbdee76906b18"
+    },
+    "dataList[id=52].content": {
+      "pl": "…nie ma.",
+      "kr_sha256": "f9d1bcf81a09345c626464d384c3b357f11fe781f128fb9bc58b9e765b9f2812",
+      "en_sha256": "aa9a49294d0bf8280ddc988c537e8d1300c887dfd2faad53acd70eb8784d57e5"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ale cóż… w moich oczach niewiele się zmieniłeś.",
+      "kr_sha256": "505c62ccb6efa9a50607579e4e9dd76027509e2beb8cfeae02315615fdc96b29",
+      "en_sha256": "16188c54e3e3b9964b23dad7a1978d76c65ea438ee17e540af164d4ecef844f7"
+    },
+    "dataList[id=54].content": {
+      "pl": "Ach, choć chyba trochę urosłeś.",
+      "kr_sha256": "621bfb123acbdfddeee44e06e3bf02d270d7493cf17635ab3b49b3a7642e6a6e",
+      "en_sha256": "e4c0d90ed0a75d37992f62e1169fdccf64e2c7ca51e6be27ae7ad007346d8b00"
+    },
+    "dataList[id=55].content": {
+      "pl": "Czyżby.",
+      "kr_sha256": "db2530fabafcbb74c9942d83e0570d0172ba155efdaa493ad34c150a667ac054",
+      "en_sha256": "3d9ce2c456f76d20e16fb2c7a2add959b293250c52603a2cfb3fea2e95b475d9"
+    },
+    "dataList[id=56].content": {
+      "pl": "Dziękuję. Wiele musiałeś przejść.",
+      "kr_sha256": "87557878b52b365394800413e752c27fdc219acceb39aa131e0f8815dfbda279",
+      "en_sha256": "48ad5677ae5a5a94a8c764bb6d3d2c17f5507750e222c0cbb710d72095a5690d"
+    },
+    "dataList[id=5].content": {
+      "pl": "Groziła mi utrata obojga podwładnych, a gdy sam stanąłem na krawędzi śmierci, odruchowo zacząłem się szamotać, byle przeżyć. Śmieszna sprawa.",
+      "kr_sha256": "44330771cb8f23387ec35c5e8179ce3981bf0f2c9573296e7a5e6dd195e6a300",
+      "en_sha256": "51c9aab68b2bcf747741557a9fca73983a3521fabcc0fffad23bed9449d6a629"
+    },
+    "dataList[id=6].content": {
+      "pl": "Proszę się nie martwić, ona tak czy inaczej przetrwa i będzie żyć dalej. Jest twardsza, niż pan myśli. Niż my wszyscy myślimy.",
+      "kr_sha256": "28c3cb3de8ae058a5ed58160b2d5f32b3b6378bae12faac14282d57d0fa0ce34",
+      "en_sha256": "d332fb37d1be6a75a77c6232df30a6b7c8b2322c8d45717c108c2aa2eaf4306f"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Doprawdy? To dobrze.",
+      "kr_sha256": "aae0ac90471060933a7853cde16df2bf86e4c52be9788dfa8d6019c4c546221a",
+      "en_sha256": "9c647fc7af05ad3ec6ad117a92f02c2ddd727719adbb042cc0e9e55701b40df4"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=9].content": {
+      "pl": "Z jak odległej przyszłości przybyłeś?",
+      "kr_sha256": "91e46dc28f711d2d155ae895e22202046a7cdb966fbaf90c9e2f3d439a27bb23",
+      "en_sha256": "a5d996aac0e4d1ef19034f95772191275b277f1a5cf4aef020733e495c8e4f5e"
+    }
+  }
+}

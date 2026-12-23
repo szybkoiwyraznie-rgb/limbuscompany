@@ -3,14 +3,12 @@
     "dataList[id=124301].desc": {
       "pl": "Vergilius",
       "kr_sha256": "c17124f4fb2ab4276f551a7e1bf05b8cc4c900b7ae180a011d42f66344f5aea9",
-      "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c",
-      "origin": "ai"
+      "en_sha256": "e449e72b3014d1b6ab496b37e0d75809028066486a9cf88c7b7a4636a88e568c"
     },
     "dataList[id=124301].name": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=124302].desc": {
       "pl": "Kkomi",

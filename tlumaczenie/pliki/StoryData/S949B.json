@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nareszcie zaczęłaś malować.",
+      "kr_sha256": "20bd590a606f9c513df3bcc159640e734ae4f740de8c1de384804144c2865456",
+      "en_sha256": "acae54ac5816955e13a2f2310b05b1b8253c2fe91d776f556cd5d26176053b8e"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Nakaz mówi, że wtedy i ja będę mogła się ośmielić zostać p-pana córką.",
+      "kr_sha256": "0e06b1abb165f6a80b75e41adf1a0c907355134109dc42bec65f256ee2c1f70e",
+      "en_sha256": "81ba4166c85e2f59284393133d2056077114cb6f018a5f4e9f95e649f8287575"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Oczywiście, Soro.",
+      "kr_sha256": "c4a5ec3478e62f6ca76f2cf5a80e9e70bb8ff8e2da91dcd0fc4c18c82e0ba1f2",
+      "en_sha256": "a11fb0e4278d84039c9df58bc76027369021ceec2008cfada3cc2b7bc77e534b"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dużo się przez ten czas napracowałaś.",
+      "kr_sha256": "9ea57688f71d4760dd4511ba71a1cd5a30361ed108d602e637d9adb004c1f73a",
+      "en_sha256": "4ba1a12910fe0b99d3049ba785ce41e402ec96e251ed736bafc8ce2a29fe85eb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ja… ja…!",
+      "kr_sha256": "e45f5f3618eb1225c0b4d1f1476701a350f0854d27724974a1a6d694fc27b13e",
+      "en_sha256": "90371028276f3328fbb4a97e315c8b35ed15b91bfec1069f5b40b0e12bcee6de"
+    },
+    "dataList[id=14].content": {
+      "pl": "K-każdy dzień spędzony z panem Rienem był cudowny.",
+      "kr_sha256": "dcd57522512baea0f00f32832b80383fc80fcaeea980e5026f0571c62dd652c3",
+      "en_sha256": "c278ae3260db46ef6af0eb999324ae5bcc2c8e08dbf34ec8eaf502a2c68abd21"
+    },
+    "dataList[id=15].content": {
+      "pl": "Mój też.",
+      "kr_sha256": "37f496b685b8bfc6272d09b3bfc55828d5cc71e4b2f335f14d14689885a3295c",
+      "en_sha256": "f92c7c9529db853c0a42c9e4f0dff3d9d4781bb6b1f428a75f340ecb40ee4714"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "…To widowisko, jakiego drugi raz się nie zobaczy, ale ty chyba nie masz powodu zostawać i patrzeć.",
+      "kr_sha256": "67eb3f9ebc688f15fd11614efa2043b89959dc194117e81ab98cf6d6642f9f7e",
+      "en_sha256": "3d4842b5195231521518d3658ddd461edb888d9f007cdcf1c93e4444f57a06df"
+    },
+    "dataList[id=18].content": {
+      "pl": "Twój Ojciec znakomicie spełniła swoje zadanie. Możesz po prostu odejść, nieprawdaż?",
+      "kr_sha256": "e85982c21b077950adf6ea22924f1b4c2ad24af0e418b9af24c996adb30a10da",
+      "en_sha256": "8cc6c2b84250882a9306418919a771468fef0d22cbc5b0de4a91302a71638901"
+    },
+    "dataList[id=19].content": {
+      "pl": "To, iż spełniła zadanie przez ciebie wyznaczone, nijak nie tyczy się twego uniżonego sługi; czemuż więc ponaglasz do odejścia?",
+      "kr_sha256": "0cdfb5f26ca339e8992650186c60b7ea7f89df64f093d230121e105553c18564",
+      "en_sha256": "00464909702407310c0eb08156e5fc7a8dbe222657fc36df8a90f1940d7e0123"
+    },
+    "dataList[id=1].content": {
+      "pl": "Moja córeczka, nie inaczej. Należy ci się pochwała.",
+      "kr_sha256": "613242a551684a81d7b220fba7c2c459a62fb657c003f29937f3666bf9680ac7",
+      "en_sha256": "8d27f3eea4b43db3fadf84f032f54e8e50daf95aeef5307dadf1a5f1c4ff9704"
+    },
+    "dataList[id=20].content": {
+      "pl": "Prawdą jest, iż trwam przy mojej pani, by przejąć tytuł Gwiazdy Mądrości Ziemi…",
+      "kr_sha256": "bff6a74d59fe6dd18008af51167fde34b64458afa1fb643a80a6ed412507baf1",
+      "en_sha256": "445e8bf409d6693609587ecc89d840ae8eb9b05f6d05db2ba62b80e3d3f9d305"
+    },
+    "dataList[id=21].content": {
+      "pl": "…lecz jakże odejść i zostawić moją panią, póki jeszcze żyje?",
+      "kr_sha256": "6d573c64018fd78cf726aaa230f6af3e1dd06dfbdd140160fb54480e223c0b4e",
+      "en_sha256": "1a4d7590293455927548decdca2cea1ace5b81d58213d35b22aabc12ccf14196"
+    },
+    "dataList[id=22].content": {
+      "pl": "Sługa twój nie dorósł jeszcze, by przejąć gwiazdę, przeto zabiorę stąd moją powaloną panią.",
+      "kr_sha256": "2430ea6d15077a0b9974c3f87a367b38c629fefca8229423e1bc7d9999c419c7",
+      "en_sha256": "8ad1801840872b171cc1bb0d0927f0dbd8cf16fb852f839339a93322b5dbd7e3"
+    },
+    "dataList[id=23].content": {
+      "pl": "Robisz najbardziej bezsensowną rzecz na świecie. Skoro ten miecz przebił jej serce… niedługo przestanie oddychać.",
+      "kr_sha256": "6adbd43f265890d0019b6ecb192e406d586fd936807d7991d2c015df900ccacd",
+      "en_sha256": "c407331c038a582e8ec57bc27be74bad2469b62305b38823e8a7e260c10f2a44"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wystarczy spojrzeć na twarz córeczki… Nie czujesz?",
+      "kr_sha256": "c2c315135d01f0d31422688906f598bb820783a3d7b2db5e71b15617cb5ff5c5",
+      "en_sha256": "32f0a583e7294b0af30cb24b8ecc562da443934c67102886a5d8dd7204321ca4"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Że już za późno.",
+      "kr_sha256": "1b2bc4ffeda58ab3166873dfcdbba58b3315a2b114613fca25c22e535737bea6",
+      "en_sha256": "be8773524575cb9aee64e904682f6e32c5382b5264cd2cf9e3d185122995af34"
+    },
+    "dataList[id=27].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Rzadko trafia się sposobność, by skrzyżować miecz z kimś, kto dzierżąc nie-ja, doszedł do świata asurów.",
+      "kr_sha256": "4cd7ea204536e243d70a4209dcf85a61922eebf41df2aa4f4cfc9a5e843a759a",
+      "en_sha256": "872eca9bdb9c942b6f3574b92846c0e9fc7ae09ebf5dfbc3b36b60e368734e86"
+    },
+    "dataList[id=29].content": {
+      "pl": "Gdy ją powalę, odejdę wraz z moją panią.",
+      "kr_sha256": "41d32a63d33defaa4c8202509733e9cfb9ff9df5122bf3b02354ba254db63878",
+      "en_sha256": "5bb5769e103df90309533948ab809c89f6f7eaac8ae26dff6f5549d7ab3fc27c"
+    },
+    "dataList[id=2].content": {
+      "pl": "I oto… właśnie to.",
+      "kr_sha256": "2eca38355f514b00adaed336ee5d4d11bebe41b48870bdfb3ee8e148a194167a",
+      "en_sha256": "f7ddd223e98b333ada5434b6c80406617133591e9dd76bb1eecaa5da8ba331cb"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Jakie są teraz rozkazy?",
+      "kr_sha256": "4ab60d98cf179e8f3f636a1fd9171a0cea583af0120e74c58a4d5e96971e19d1",
+      "en_sha256": "570cddf9661f89671d7c72f5ce5ea96014325b311ae862e6be7de7cc03e7ce79"
+    },
+    "dataList[id=31].content": {
+      "pl": "Jeśli jest tak, jak mówi Kierownik… ona już nie…",
+      "kr_sha256": "33005143ba4691e1ad3bc5211cea931dff7062549bc7b8bbdeac69ff66b30c2c",
+      "en_sha256": "54dffda29b35f000bed3f0598c1f3e049000dd058abc2d7e7a76fa157d3b41fd"
+    },
+    "dataList[id=32].content": {
+      "pl": "<…Nie. Ryōshū po prostu przecięła go na własną rękę.>",
+      "kr_sha256": "5bb3929e93c719c448d8bbbd66a432fc029cbee0eed93e9702ab3a7630c4d7d8",
+      "en_sha256": "32a9b6b4f67ef40e222ac90659dee9494d2ce15f664db0ce77e26a18e1ae4638"
+    },
+    "dataList[id=33].content": {
+      "pl": "<Vergilius często to powtarzał, prawda? Kto podpisał umowę i przyszedł do firmy, ten nie odejdzie, kiedy mu się zachce.>",
+      "kr_sha256": "07a14e122d0acefb293fc9a3123e933c8d7586ce53be1d0344803663c7619aeb",
+      "en_sha256": "8e2539344c03779a736e09b59439086fd1724bbf1ad07d0bcd25dce76f512a66"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Zerwany został jedynie kontrakt z Kierownikiem. Postanowienia umowy z Limbus Company nie straciły mocy.",
+      "kr_sha256": "86515db4ebd4a3ea56809157c26324831f9ce4b4bb1f159b0bd65bf2907136b0",
+      "en_sha256": "7c3a965186acfb87789d726d41848bcd7055b4df68c89376115b602e99d80ba2"
+    },
+    "dataList[id=36].content": {
+      "pl": "<Pomagamy Ryōshū.>",
+      "kr_sha256": "01654cb419d30ea0ac33ec8a2aeb67099fe9dfd914008d57c185fe121c5fbbf9",
+      "en_sha256": "695c94300604ca89ad6970377e0f7728b64df23dc228975a4bcb73fc37cd5a67"
+    },
+    "dataList[id=37].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Nawet jeśli ma odejść,>",
+      "kr_sha256": "f75407b617b455a41e5250e50533b69544aa3750ade6eb4440bc0fe7be0c915b",
+      "en_sha256": "1ba4d10579a57dd203e2049dcaf78c0a369613f8cfc9febd5420f7a9379b036e"
+    },
+    "dataList[id=39].content": {
+      "pl": "Na skraju świadomości majaczą słowa, które zostawił Sinclair z przyszłości.",
+      "kr_sha256": "bba57ae8449476a81b5d96b35105f837066e14389fe4eb50f387f195643acfca",
+      "en_sha256": "b7716b48407a5037aa905e91bcf4339b53f6a8beadf9375a87e69e5f0b77afe0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Oto pierwsze pociągnięcie pędzla na ostatecznym dziele Domu Pająków, na które tak długo czekały wszystkie Palce.",
+      "kr_sha256": "8adbd6167287e24f49be56747e64c5b78f2f62f4163a57dfde1a5bca9d4c1227",
+      "en_sha256": "d4a58f5dc6c16f79b45d8de6797a78f290104f8151fe9a3ba5458ccf83a80f5c"
+    },
+    "dataList[id=40].content": {
+      "pl": "Nie wiem, czy to ta sama przyszłość, która czeka nas, ale…",
+      "kr_sha256": "b0c849f598c16cbe03e79cfa06343cbf467df16ffcf4430fb2f8e01f75cf92e3",
+      "en_sha256": "7d1de2367d906462bc9ebcfde669228ba23b24e6f38ac95da7ae4ff733b8de3f"
+    },
+    "dataList[id=41].content": {
+      "pl": "<to przynajmniej pożegnajmy ją jak należy.>",
+      "kr_sha256": "7df24a19e8153acc90069f84c7717e7371fe8fba4be1c51e55ed3031b921f28c",
+      "en_sha256": "09c1229e88f7d9e0e035c3e2e4d17c454217b7c2941844bde0fadf1531cdfa60"
+    },
+    "dataList[id=4].content": {
+      "pl": "Soro. Widzisz?",
+      "kr_sha256": "d77020841cf13934708e17aa5e79e673b255d2ded7d444c99f24544651329d0d",
+      "en_sha256": "0f62a79422ea37101c84006bbd4f27f8cd78ef3dedd4f14a81e1a2f0a94d1606"
+    },
+    "dataList[id=5].content": {
+      "pl": "Do ukończenia zostało już niewiele.",
+      "kr_sha256": "8df191d66327c1738b7dbc651af1d563a35da9b0d25d5833f662d4b2aaae64c5",
+      "en_sha256": "bf779621441e90f330071b8225546718f5de6f6ecc691944bdbf19f7b0c783eb"
+    },
+    "dataList[id=6].content": {
+      "pl": "Panie Rienie, czy to w-w takim razie mój ostatni sprawdzian?",
+      "kr_sha256": "26879f938c0deaba5d4e3380385f49f3ab5e6eb42709a43b5438a0b62563bd0f",
+      "en_sha256": "b2124041434a2dcf6b5362d93356cf8fac55e380de90bdc0da975f43e9d512c6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak.",
+      "kr_sha256": "ee90d69ce404d47b1db13d966e96c79018e78353cdebf00ec627fc21a6dd4498",
+      "en_sha256": "644e298d89f966a7dfe74254b405f2a711c668fbd45fcfdaf0939bca56f25a11"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Panie Rienie, j-jeśli przejdę szczęśliwie i przez to…",
+      "kr_sha256": "499b3c8ada2771632fe287ba292d91ed4f369b26f370eef5c41f72904132a902",
+      "en_sha256": "20a68089438a53a55bdad97f4907a208fe979f6ef67c4b834aa583a136dbc917"
+    }
+  }
+}

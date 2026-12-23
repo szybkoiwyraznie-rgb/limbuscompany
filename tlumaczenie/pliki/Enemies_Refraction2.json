@@ -3,8 +3,7 @@
     "dataList[id=853901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853901].name": {
       "pl": "Tułów",
@@ -14,8 +13,7 @@
     "dataList[id=853902].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=853902].name": {
       "pl": "Głowa",
@@ -23,10 +21,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8539].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8539].name": {
       "pl": "Załamany Włóczęga Lis",
@@ -36,8 +33,7 @@
     "dataList[id=854001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854001].name": {
       "pl": "Tułów",
@@ -45,10 +41,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8540].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8540].name": {
       "pl": "Załamany Stary Parasol",
@@ -58,8 +53,7 @@
     "dataList[id=854101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854101].name": {
       "pl": "Tułów",
@@ -69,8 +63,7 @@
     "dataList[id=854102].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854102].name": {
       "pl": "Głowa",
@@ -78,10 +71,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8541].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8541].name": {
       "pl": "Załamana Skolopendra Porażająca",
@@ -91,8 +83,7 @@
     "dataList[id=854201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854201].name": {
       "pl": "Tułów",
@@ -102,8 +93,7 @@
     "dataList[id=854202].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854202].name": {
       "pl": "Lewe ramię",
@@ -111,10 +101,9 @@
       "en_sha256": "d78b75f4f1e8812f57cd420f8850e3a4a586f555a420408329d7ab954e4dcd25"
     },
     "dataList[id=8542].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8542].name": {
       "pl": "Załamany Wróżkowy Dżentelmen",
@@ -124,8 +113,7 @@
     "dataList[id=854301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854301].name": {
       "pl": "Tułów",
@@ -133,10 +121,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8543].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8543].name": {
       "pl": "Załamane Wróżkowe Wino",
@@ -146,8 +133,7 @@
     "dataList[id=854401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854401].name": {
       "pl": "Tułów",
@@ -157,8 +143,7 @@
     "dataList[id=854402].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854402].name": {
       "pl": "Prawe ramię",
@@ -166,10 +151,9 @@
       "en_sha256": "8cb8d6a5b7c972ad8557416121363052a28150337f83df29b535c11661098520"
     },
     "dataList[id=8544].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8544].name": {
       "pl": "Załamane Aby Nikt Nie Płakał",
@@ -179,8 +163,7 @@
     "dataList[id=854501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854501].name": {
       "pl": "Tułów",
@@ -190,8 +173,7 @@
     "dataList[id=854502].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854502].name": {
       "pl": "Lewe ramię",
@@ -201,8 +183,7 @@
     "dataList[id=854503].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854503].name": {
       "pl": "Głowa",
@@ -210,10 +191,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8545].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8545].name": {
       "pl": "Załamana Wróżka-Długonóżka",
@@ -223,8 +203,7 @@
     "dataList[id=854601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854601].name": {
       "pl": "Tułów",
@@ -232,10 +211,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8546].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8546].name": {
       "pl": "Załamana Koniczyna",
@@ -245,8 +223,7 @@
     "dataList[id=854701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854701].name": {
       "pl": "Tułów",
@@ -256,8 +233,7 @@
     "dataList[id=854702].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854702].name": {
       "pl": "Lewe ramię",
@@ -265,10 +241,9 @@
       "en_sha256": "d78b75f4f1e8812f57cd420f8850e3a4a586f555a420408329d7ab954e4dcd25"
     },
     "dataList[id=8547].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8547].name": {
       "pl": "Załamany Wróżkowy Dżentelmen",
@@ -278,8 +253,7 @@
     "dataList[id=854801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854801].name": {
       "pl": "Tułów",
@@ -287,10 +261,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8548].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8548].name": {
       "pl": "Załamane Wróżkowe Wino",
@@ -300,8 +273,7 @@
     "dataList[id=854901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854901].name": {
       "pl": "Wróżka",
@@ -311,8 +283,7 @@
     "dataList[id=854902].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=854902].name": {
       "pl": "Tułów",
@@ -320,10 +291,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8549].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8549].name": {
       "pl": "Załamana Wróżkowa Latarnia",
@@ -333,8 +303,7 @@
     "dataList[id=855001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855001].name": {
       "pl": "Lewe ostrze",
@@ -344,8 +313,7 @@
     "dataList[id=855002].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855002].name": {
       "pl": "Prawe ostrze",
@@ -353,10 +321,9 @@
       "en_sha256": "8feb9cb1a62b681c14922e40bb4147c01820c351e915601786532661d55de457"
     },
     "dataList[id=8550].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8550].name": {
       "pl": "Załamany Zabłąkany Pasażer",
@@ -366,8 +333,7 @@
     "dataList[id=855101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855101].name": {
       "pl": "Tułów",
@@ -375,10 +341,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8551].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8551].name": {
       "pl": "Załamany Poborca 3. klasy T Corp.",
@@ -388,8 +353,7 @@
     "dataList[id=855501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855501].name": {
       "pl": "Tułów",
@@ -399,8 +363,7 @@
     "dataList[id=855502].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855502].name": {
       "pl": "Parowy Miotacz",
@@ -408,10 +371,9 @@
       "en_sha256": "b5b81c701c59afac014f88a1d92088faf8e36bcfb64deeb731d0ca1610fd411f"
     },
     "dataList[id=8555].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8555].name": {
       "pl": "Załamana Parowa Maszyna Transportowa",
@@ -421,8 +383,7 @@
     "dataList[id=855601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855601].name": {
       "pl": "Drogowskaz",
@@ -432,8 +393,7 @@
     "dataList[id=855602].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855602].name": {
       "pl": "Ciało",
@@ -441,10 +401,9 @@
       "en_sha256": "6d3640e3df06b59f0d28e2462de04abe62f1af09f6a644280990333f1569568d"
     },
     "dataList[id=8556].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8556].name": {
       "pl": "Załamany Znak Róż",
@@ -454,8 +413,7 @@
     "dataList[id=855701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855701].name": {
       "pl": "Tułów",
@@ -463,10 +421,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8557].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8557].name": {
       "pl": "Załamany Poborca 3. klasy T Corp.",
@@ -476,8 +433,7 @@
     "dataList[id=855801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855801].name": {
       "pl": "Tułów",
@@ -485,10 +441,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8558].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8558].name": {
       "pl": "Załamany Poborca 3. klasy T Corp.",
@@ -498,8 +453,7 @@
     "dataList[id=855901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=855901].name": {
       "pl": "Tułów",
@@ -507,10 +461,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8559].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8559].name": {
       "pl": "Załamany Poborca 3. klasy T Corp.",
@@ -520,8 +473,7 @@
     "dataList[id=856001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856001].name": {
       "pl": "Wymiar",
@@ -529,10 +481,9 @@
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f"
     },
     "dataList[id=8560].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8560].name": {
       "pl": "Załamany Krwawiący Wymiar",
@@ -542,8 +493,7 @@
     "dataList[id=856101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856101].name": {
       "pl": "Wymiar",
@@ -551,10 +501,9 @@
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f"
     },
     "dataList[id=8561].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8561].name": {
       "pl": "Załamany Wymiar Wrzącej Trucizny",
@@ -564,8 +513,7 @@
     "dataList[id=856201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856201].name": {
       "pl": "Wymiar",
@@ -573,10 +521,9 @@
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f"
     },
     "dataList[id=8562].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8562].name": {
       "pl": "Załamany Nieustannie Drżący Wymiar",
@@ -586,8 +533,7 @@
     "dataList[id=856301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856301].name": {
       "pl": "Wymiar",
@@ -595,10 +541,9 @@
       "en_sha256": "0bc70684cf306b3ed9ab68fd40654349b8fdf96b2e6cdce61edc53442d7f738f"
     },
     "dataList[id=8563].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8563].name": {
       "pl": "Załamany Wymiar Tryskający Prądem",
@@ -608,8 +553,7 @@
     "dataList[id=856401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856401].name": {
       "pl": "Kwiat",
@@ -617,10 +561,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8564].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8564].name": {
       "pl": "Załamana Róża Nasiąknięta Gniewem",
@@ -630,8 +573,7 @@
     "dataList[id=856501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856501].name": {
       "pl": "Kwiat",
@@ -639,10 +581,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8565].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8565].name": {
       "pl": "Załamana Róża Nasiąknięta Żądzą",
@@ -652,8 +593,7 @@
     "dataList[id=856601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856601].name": {
       "pl": "Kwiat",
@@ -661,10 +601,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8566].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8566].name": {
       "pl": "Załamana Róża Nasiąknięta Lenistwem",
@@ -674,8 +613,7 @@
     "dataList[id=856701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856701].name": {
       "pl": "Kwiat",
@@ -683,10 +621,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8567].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8567].name": {
       "pl": "Załamana Róża Nasiąknięta Obżarstwem",
@@ -696,8 +633,7 @@
     "dataList[id=856801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856801].name": {
       "pl": "Kwiat",
@@ -705,10 +641,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8568].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8568].name": {
       "pl": "Załamana Róża Nasiąknięta Przygnębieniem",
@@ -718,8 +653,7 @@
     "dataList[id=856901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=856901].name": {
       "pl": "Kwiat",
@@ -727,10 +661,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8569].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8569].name": {
       "pl": "Załamana Róża Nasiąknięta Pychą",
@@ -740,8 +673,7 @@
     "dataList[id=857001].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=857001].name": {
       "pl": "Kwiat",
@@ -749,10 +681,9 @@
       "en_sha256": "77dc2a655f8ea639869e6d7bf1b33900484efc9e186db21167302588f630a05a"
     },
     "dataList[id=8570].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8570].name": {
       "pl": "Załamana Róża Nasiąknięta Zazdrością",

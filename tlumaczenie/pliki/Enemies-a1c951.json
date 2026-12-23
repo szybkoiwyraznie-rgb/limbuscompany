@@ -3,8 +3,7 @@
     "dataList[id=811301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=811301].name": {
       "pl": "Tułów",
@@ -14,8 +13,7 @@
     "dataList[id=811302].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=811302].name": {
       "pl": "Worek z Prezentami",
@@ -23,10 +21,9 @@
       "en_sha256": "c435c491f4203c7ec78b2d993f92e0bad7910ea552822feca07d28b3afb7e619"
     },
     "dataList[id=8113].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=8113].name": {
       "pl": "Santata",
@@ -36,8 +33,7 @@
     "dataList[id=811401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=811401].name": {
       "pl": "Tułów",
@@ -47,8 +43,7 @@
     "dataList[id=811501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=811501].name": {
       "pl": "Tułów",
@@ -58,8 +53,7 @@
     "dataList[id=811601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=811601].name": {
       "pl": "Tułów",
@@ -69,8 +63,7 @@
     "dataList[id=813501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=813501].name": {
       "pl": "Tułów",
@@ -78,10 +71,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=90101].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90101].name": {
       "pl": "Zielony Gnom",
@@ -89,10 +81,9 @@
       "en_sha256": "264b902368685324b2636207ae2abc885b67970887a48349fe25023a9e2395cd"
     },
     "dataList[id=90102].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90102].name": {
       "pl": "Czerwony Gnom",
@@ -100,10 +91,9 @@
       "en_sha256": "60be59104c1048d8f9916587157ac654625c56f01369cac5b09c00c46d0b99b4"
     },
     "dataList[id=90103].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90103].name": {
       "pl": "Czarny Gnom",
@@ -111,10 +101,9 @@
       "en_sha256": "cdb2e7e2ac04b7e2eee465b3ec5f02c25b1b7777f46e185f0aaec23c76bbec3f"
     },
     "dataList[id=90104].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90104].name": {
       "pl": "Gnom-Zarządca",
@@ -122,10 +111,9 @@
       "en_sha256": "4ea1b368fd13c8c0ac9c6ac233ed3218e1916148394ab2ded00c4efea3eab580"
     },
     "dataList[id=90105].desc": {
-      "pl": "wroga jednostka",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90105].name": {
       "pl": "Dodoru",

@@ -38,8 +38,7 @@
     "dataList[id=1층컨템누아르].nickName": {
       "pl": "Le Noir",
       "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
-      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
-      "origin": "ai"
+      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
     },
     "dataList[id=1층컨템루즈].name": {
       "pl": "Pracownik Contemporary",
@@ -64,8 +63,7 @@
     "dataList[id=3층가위].name": {
       "pl": "Annette",
       "kr_sha256": "c1c8a50d5b614f6213007cb60f5b3354babe92dcdf37e88041e93a26f596b8d4",
-      "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01",
-      "origin": "ai"
+      "en_sha256": "71f3f49d0db0721de059756793707d2a4e5dfc492b9c7115cd73b60cfeadcd01"
     },
     "dataList[id=3층가위].nickName": {
       "pl": "Pracownia krawiecka",
@@ -80,8 +78,7 @@
     "dataList[id=3층문셔터].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=3층장기루주].name": {
       "pl": "Wysoki rangą pracownik Le Rouge",
@@ -94,10 +91,9 @@
       "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce"
     },
     "dataList[id=3층플로어매니저].name": {
-      "pl": "Kierownik piętra 3",
+      "pl": "Menedżer 3. piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
-      "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
-      "origin": "ai"
+      "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4"
     },
     "dataList[id=3층플로어매니저].nickName": {
       "pl": "Dom Towarowy Sisyphe",
@@ -112,8 +108,7 @@
     "dataList[id=3층하이도메누아르1].nickName": {
       "pl": "Le Noir",
       "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
-      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
-      "origin": "ai"
+      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
     },
     "dataList[id=3층하이도메누아르2].name": {
       "pl": "Pracownik High Domestic",
@@ -123,8 +118,7 @@
     "dataList[id=3층하이도메누아르2].nickName": {
       "pl": "Le Noir",
       "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
-      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
-      "origin": "ai"
+      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
     },
     "dataList[id=3층하이도메루주].name": {
       "pl": "L'Inamovible",
@@ -134,14 +128,12 @@
     "dataList[id=3층하이도메루주].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=3층하이도메루주번데기].name": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
-      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
-      "origin": "ai"
+      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49"
     },
     "dataList[id=3층하이도메루주번데기].nickName": {
       "pl": "Le Rouge",
@@ -151,8 +143,7 @@
     "dataList[id=3층하이도메루주변신전].name": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
-      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
-      "origin": "ai"
+      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49"
     },
     "dataList[id=3층하이도메루주변신전].nickName": {
       "pl": "Le Rouge",
@@ -197,8 +188,7 @@
     "dataList[id=4층원레그].nickName": {
       "pl": "Le Noir",
       "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
-      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
-      "origin": "ai"
+      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
     },
     "dataList[id=4층행복옷장].name": {
       "pl": "Szczęśliwa Szafa",
@@ -208,8 +198,7 @@
     "dataList[id=4층행복옷장].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=9장소드다침2].name": {
       "pl": "Saude",
@@ -234,20 +223,17 @@
     "dataList[id=???].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=???].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=B2층염색실주인].name": {
       "pl": "Palette",
       "kr_sha256": "8fd7bf321f4cb1420582365f54f6daa1ac232e29d435d31c240bdd76171dda13",
-      "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf",
-      "origin": "ai"
+      "en_sha256": "85794effd6e85e5612a80a6fcbf2e613e534500eb2ca2f312bd16c76f44082bf"
     },
     "dataList[id=B2층염색실주인].nickName": {
       "pl": "Farbiarnia",
@@ -255,10 +241,9 @@
       "en_sha256": "b8c592949c1fb76d4cf84b3c947601373e04f552d6c15600535bb83c63e47858"
     },
     "dataList[id=B2층플로어매니저].name": {
-      "pl": "Kierownik Piętra -2",
+      "pl": "Menedżer poziomu -2",
       "kr_sha256": "5dc66910f2075edb5351cc55f6bc13906b08ea7dbc7853b7762c94a41d1e0149",
-      "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c",
-      "origin": "ai"
+      "en_sha256": "6a9e6d305e2f87c7110241ce21227a7356af2bb3020f4e22136c77bdd2db7a9c"
     },
     "dataList[id=B2층플로어매니저].nickName": {
       "pl": "Dom Towarowy Sisyphe",
@@ -538,14 +523,12 @@
     "dataList[id=가리온].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=가리온].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=가마꾼].name": {
       "pl": "Tragarz lektyki",
@@ -560,8 +543,7 @@
     "dataList[id=가면키호테].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=가면키호테].nickName": {
       "pl": "La Manchaland",
@@ -666,8 +648,7 @@
     "dataList[id=가시춘].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=가원춘].name": {
       "pl": "Jia Yuanchun",
@@ -727,8 +708,7 @@
     "dataList[id=각성싱클레어1].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=각성싱클레어1].nickName": {
       "pl": "Wojna Dymna",
@@ -738,8 +718,7 @@
     "dataList[id=각성싱클레어2].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=각성싱클레어2].nickName": {
       "pl": "Wojna Dymna",
@@ -819,8 +798,7 @@
     "dataList[id=검열된직원].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=검열된직원].nickName": {
       "pl": "Zespół Kontroli filii L Corp.?",
@@ -830,8 +808,7 @@
     "dataList[id=검열된호엔과거동료].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=검열된호엔과거동료].nickName": {
       "pl": "Zespół Kontroli filii L Corp.?",
@@ -926,8 +903,7 @@
     "dataList[id=경도].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=경쾌한마리아치조직원].name": {
       "pl": "Mariachi Vivaz",
@@ -942,8 +918,7 @@
     "dataList[id=곰스클리프].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=곰스클리프].nickName": {
       "pl": "Wielki, Straszny Niedźwiedź",
@@ -1033,8 +1008,7 @@
     "dataList[id=과거가환].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=과거가환].nickName": {
       "pl": "Ród Jia",
@@ -1099,8 +1073,7 @@
     "dataList[id=과거뫼르소].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=과거뫼르소].nickName": {
       "pl": "N Corp.",
@@ -1115,8 +1088,7 @@
     "dataList[id=과거잔느].name": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
-      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
-      "origin": "ai"
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
     },
     "dataList[id=과거잔느].nickName": {
       "pl": "N Corp.",
@@ -1166,8 +1138,7 @@
     "dataList[id=그레고르F].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=그레고르F].nickName": {
       "pl": "Grzesznik nr 13",
@@ -1177,8 +1148,7 @@
     "dataList[id=그레고르].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=그레고르].nickName": {
       "pl": "Grzesznik nr 13",
@@ -1198,14 +1168,12 @@
     "dataList[id=그레고르네부장].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=그레고르다침].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=그레고르다침].nickName": {
       "pl": "Grzesznik nr 13",
@@ -1215,8 +1183,7 @@
     "dataList[id=그레고르만우].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=그레고르만우].nickName": {
       "pl": "Grzeszniczek nr 13",
@@ -1246,8 +1213,7 @@
     "dataList[id=그레고르요리사].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=그레고르요리사].nickName": {
       "pl": "Grzesznik nr 13",
@@ -1262,8 +1228,7 @@
     "dataList[id=기사돈키].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=기사돈키].nickName": {
       "pl": "Dzielny poszukiwacz przygód",
@@ -1283,8 +1248,7 @@
     "dataList[id=기사싱클2].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=기사싱클2].nickName": {
       "pl": "Rycerz Białego Księżyca",
@@ -1294,8 +1258,7 @@
     "dataList[id=기사싱클].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=기사싱클].nickName": {
       "pl": "Rycerz Białego Księżyca",
@@ -1470,8 +1433,7 @@
     "dataList[id=뉴료슈노담다침].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=뉴료슈노담다침].nickName": {
       "pl": "Grzesznik nr 4",
@@ -1481,8 +1443,7 @@
     "dataList[id=뉴료슈담배다침].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=뉴료슈담배다침].nickName": {
       "pl": "Grzesznik nr 4",
@@ -1492,8 +1453,7 @@
     "dataList[id=뉴료슈반담다침].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=뉴료슈반담다침].nickName": {
       "pl": "Grzesznik nr 4",
@@ -1573,8 +1533,7 @@
     "dataList[id=다친가시춘2].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=다친가시춘].name": {
       "pl": "Jia Xichun",
@@ -1584,8 +1543,7 @@
     "dataList[id=다친가시춘].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=다친넬리].name": {
       "pl": "Nelly",
@@ -1675,8 +1633,7 @@
     "dataList[id=다친이스마엘].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=다친이스마엘].nickName": {
       "pl": "Grzesznik nr 8",
@@ -1686,8 +1643,7 @@
     "dataList[id=다친파우스트].name": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
-      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
-      "origin": "ai"
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
     },
     "dataList[id=다친파우스트].nickName": {
       "pl": "Grzesznik nr 2",
@@ -1707,8 +1663,7 @@
     "dataList[id=다친홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=다친홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -1718,8 +1673,7 @@
     "dataList[id=단테1].name": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
-      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
-      "origin": "ai"
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d"
     },
     "dataList[id=단테1].nickName": {
       "pl": "Kierownik",
@@ -1729,8 +1683,7 @@
     "dataList[id=단테2].name": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
-      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
-      "origin": "ai"
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d"
     },
     "dataList[id=단테2].nickName": {
       "pl": "Kierownik",
@@ -1740,8 +1693,7 @@
     "dataList[id=단테3].name": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
-      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
-      "origin": "ai"
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d"
     },
     "dataList[id=단테3].nickName": {
       "pl": "Kierownik",
@@ -1751,8 +1703,7 @@
     "dataList[id=단테].name": {
       "pl": "Dante",
       "kr_sha256": "5ff279460941e1711e924afba614af6c1c1cc1b8e0135e88612fbadd9fa15558",
-      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d",
-      "origin": "ai"
+      "en_sha256": "c06770b58143dcc98a29c4fb1709396909e0107def6d36bf503251543bd0506d"
     },
     "dataList[id=단테].nickName": {
       "pl": "Kierownik",
@@ -1842,8 +1793,7 @@
     "dataList[id=돈키호테].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=돈키호테].nickName": {
       "pl": "Grzesznik nr 3",
@@ -1858,8 +1808,7 @@
     "dataList[id=돈키호테다침].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=돈키호테다침].nickName": {
       "pl": "Grzesznik nr 3",
@@ -1869,8 +1818,7 @@
     "dataList[id=돈키호테만우].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=돈키호테만우].nickName": {
       "pl": "Grzeszniczek nr 3",
@@ -1880,8 +1828,7 @@
     "dataList[id=돈키호테무표정].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=돈키호테무표정].nickName": {
       "pl": "Grzesznik nr 3",
@@ -1911,8 +1858,7 @@
     "dataList[id=돈키호테피묻음].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=돈키호테피묻음].nickName": {
       "pl": "Grzesznik nr 3",
@@ -2032,8 +1978,7 @@
     "dataList[id=뒤틀린N사엑스트라1].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=뒤틀린N사엑스트라1].nickName": {
       "pl": "Mieszkaniec Dystryktu 14",
@@ -2043,8 +1988,7 @@
     "dataList[id=뒤틀린N사엑스트라2].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=뒤틀린N사엑스트라2].nickName": {
       "pl": "Mieszkaniec Dystryktu 14",
@@ -2184,8 +2128,7 @@
     "dataList[id=뒤틀린히스클리프].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=라만차내레이션].name": {
       "pl": "Narracja",
@@ -2240,8 +2183,7 @@
     "dataList[id=로시난테].nickName": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=로쟈&히스].name": {
       "pl": "Rodion i Heathcliff",
@@ -2261,8 +2203,7 @@
     "dataList[id=로쟈].name": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
-      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
-      "origin": "ai"
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
     },
     "dataList[id=로쟈].nickName": {
       "pl": "Grzesznik nr 9",
@@ -2277,8 +2218,7 @@
     "dataList[id=로쟈다침].name": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
-      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
-      "origin": "ai"
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
     },
     "dataList[id=로쟈다침].nickName": {
       "pl": "Grzesznik nr 9",
@@ -2288,8 +2228,7 @@
     "dataList[id=로쟈만우].name": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
-      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
-      "origin": "ai"
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
     },
     "dataList[id=로쟈만우].nickName": {
       "pl": "Grzeszniczek nr 9",
@@ -2309,8 +2248,7 @@
     "dataList[id=료슈2].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈2].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2320,8 +2258,7 @@
     "dataList[id=료슈3].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈3].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2331,8 +2268,7 @@
     "dataList[id=료슈9장].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈9장].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2342,8 +2278,7 @@
     "dataList[id=료슈9장다침].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈9장다침].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2353,8 +2288,7 @@
     "dataList[id=료슈9장이후노담배].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈9장이후노담배].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2364,8 +2298,7 @@
     "dataList[id=료슈9장이후담배].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈9장이후담배].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2375,8 +2308,7 @@
     "dataList[id=료슈9장이후반담배].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈9장이후반담배].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2386,8 +2318,7 @@
     "dataList[id=료슈F].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈F].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2397,8 +2328,7 @@
     "dataList[id=료슈].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2413,8 +2343,7 @@
     "dataList[id=료슈다침].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈다침].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2434,14 +2363,12 @@
     "dataList[id=료슈딸].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=료슈딸].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=료슈딸연구실].name": {
       "pl": "Araya",
@@ -2451,14 +2378,12 @@
     "dataList[id=료슈딸연구실].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=료슈만우].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈만우].nickName": {
       "pl": "Grzeszniczek nr 4",
@@ -2468,8 +2393,7 @@
     "dataList[id=료슈요리사].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=료슈요리사].nickName": {
       "pl": "Grzesznik nr 4",
@@ -2499,26 +2423,22 @@
     "dataList[id=르루주브랜드디렉터].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=르루주브랜드디렉터].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=르루주브랜드디렉터다침].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=르루주브랜드디렉터다침].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=리카르도다침].name": {
       "pl": "Ricardo",
@@ -2648,8 +2568,7 @@
     "dataList[id=말레고르].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=말레고르].nickName": {
       "pl": "Rosynant",
@@ -2669,20 +2588,17 @@
     "dataList[id=맨발돈키호테].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=맨얼굴크로머언니].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=맨얼굴크로머언니].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=머금은목화1].name": {
       "pl": "Nasiąknięta Bawełna",
@@ -2787,8 +2703,7 @@
     "dataList[id=뫼르소].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=뫼르소].nickName": {
       "pl": "Grzesznik nr 5",
@@ -2803,8 +2718,7 @@
     "dataList[id=뫼르소다침].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=뫼르소다침].nickName": {
       "pl": "Grzesznik nr 5",
@@ -2814,8 +2728,7 @@
     "dataList[id=뫼르소만우].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=뫼르소만우].nickName": {
       "pl": "Grzeszniczek nr 5",
@@ -2825,8 +2738,7 @@
     "dataList[id=뫼르소엄마].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=뫼르소엄마].nickName": {
       "pl": "Olbrzym",
@@ -2836,32 +2748,27 @@
     "dataList[id=뫼르소엄마뒤틀림1].name": {
       "pl": "Matka",
       "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
-      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
-      "origin": "ai"
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
     },
     "dataList[id=뫼르소엄마뒤틀림1].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=뫼르소엄마뒤틀림2].name": {
       "pl": "Matka",
       "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
-      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
-      "origin": "ai"
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
     },
     "dataList[id=뫼르소엄마뒤틀림2].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=뫼르소엄마아픔].name": {
       "pl": "Matka",
       "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
-      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
-      "origin": "ai"
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
     },
     "dataList[id=뫼르소엄마아픔].nickName": {
       "pl": "Olbrzym",
@@ -2871,8 +2778,7 @@
     "dataList[id=뫼르소엄마안경].name": {
       "pl": "Matka",
       "kr_sha256": "a8f7e3b1e379f4880b79081a1e2bc38e3ea8d020b4e0c03c466d4f266bd1fda9",
-      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1",
-      "origin": "ai"
+      "en_sha256": "86605cac7f0646867f62ff0f03ca6af9dc3ce860f772a8673cdb6cd34dffc3b1"
     },
     "dataList[id=뫼르소엄마안경].nickName": {
       "pl": "Olbrzym",
@@ -2882,8 +2788,7 @@
     "dataList[id=뫼르소요리사].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=뫼르소요리사].nickName": {
       "pl": "Grzesznik nr 5",
@@ -3108,8 +3013,7 @@
     "dataList[id=붉은신].name": {
       "pl": "Szkarłatny Bóg",
       "kr_sha256": "c7aba6350f23843e2e10c2f827a72bdfec06b0694c45937b3d804b9080477ae9",
-      "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da",
-      "origin": "ai"
+      "en_sha256": "f85113ddb318352b53900abc9329c5b86fbbbfad1f2f866615e622ad5c7ae6da"
     },
     "dataList[id=붉은신].nickName": {
       "pl": "Le Rouge",
@@ -3117,10 +3021,9 @@
       "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce"
     },
     "dataList[id=뷔페어른].name": {
-      "pl": "Bufet",
+      "pl": "Buffet",
       "kr_sha256": "6d0e2a824abd9d8a9048ebbb35f6c52b949deac6f7dca5812455f40a21e40dfc",
-      "en_sha256": "3a399d340872b1fc7d63c89aaa215f779a4ea693087ab0b168d81e497fd247ec",
-      "origin": "ai"
+      "en_sha256": "3a399d340872b1fc7d63c89aaa215f779a4ea693087ab0b168d81e497fd247ec"
     },
     "dataList[id=뷔페어른].nickName": {
       "pl": "Le Rouge",
@@ -3130,8 +3033,7 @@
     "dataList[id=뷔페어린이].name": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
-      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
-      "origin": "ai"
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
     },
     "dataList[id=뷔페어린이].nickName": {
       "pl": "Le Rouge",
@@ -3141,8 +3043,7 @@
     "dataList[id=뷔페어린이신발].name": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
-      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
-      "origin": "ai"
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
     },
     "dataList[id=뷔페어린이신발].nickName": {
       "pl": "Le Rouge",
@@ -3152,8 +3053,7 @@
     "dataList[id=뷔페어린이옷].name": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
-      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e",
-      "origin": "ai"
+      "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
     },
     "dataList[id=뷔페어린이옷].nickName": {
       "pl": "Le Rouge",
@@ -3183,8 +3083,7 @@
     "dataList[id=뿅망히스].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=뿅망히스].nickName": {
       "pl": "Grzesznik nr 7",
@@ -3229,8 +3128,7 @@
     "dataList[id=사이화].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=사이화부활].name": {
       "pl": "Shi Yihua",
@@ -3255,8 +3153,7 @@
     "dataList[id=사화정].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=사화정].nickName": {
       "pl": "Ród Shi",
@@ -3266,8 +3163,7 @@
     "dataList[id=사화정다침].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=사화정다침].nickName": {
       "pl": "Ród Shi",
@@ -3292,8 +3188,7 @@
     "dataList[id=산손].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=산손베르길리우스].name": {
       "pl": "Sansón",
@@ -3303,8 +3198,7 @@
     "dataList[id=산손베르길리우스].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=산초].name": {
       "pl": "Sancho",
@@ -3354,8 +3248,7 @@
     "dataList[id=삼삼].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=삼삼다침].name": {
       "pl": "Shan San",
@@ -3365,8 +3258,7 @@
     "dataList[id=삼삼다침].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=삼조].name": {
       "pl": "Samjo",
@@ -3541,8 +3433,7 @@
     "dataList[id=수셰프].name": {
       "pl": "Zastępca szefa kuchni",
       "kr_sha256": "5af97ef7743351695eaea0bdeb0651783ac3cfa1af8e50283332a0105ee5b4e5",
-      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1",
-      "origin": "ai"
+      "en_sha256": "a98ea5e4966c3f5558e724144bba1639fac0482cf26b5ce73594f7f0d26225b1"
     },
     "dataList[id=수셰프].nickName": {
       "pl": "Strefa gastronomiczna",
@@ -3717,8 +3608,7 @@
     "dataList[id=시테러].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=시테러들].name": {
       "pl": "Sea Terror",
@@ -3728,8 +3618,7 @@
     "dataList[id=시테러들].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=신부].name": {
       "pl": "Proboszcz",
@@ -3742,10 +3631,9 @@
       "en_sha256": "54013dbb101a057198be4847b0f60d0ded2c39b7318ff137d030ad53e9b44214"
     },
     "dataList[id=신부거인].name": {
-      "pl": "Kapelan",
+      "pl": "Proboszcz",
       "kr_sha256": "2ec5f43408d90211d6d371691a1a12f0a13b7380e398f9fb49f36abed28ac1bc",
-      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb",
-      "origin": "ai"
+      "en_sha256": "69b6002ecbfce75194784e89fa02bed7f375e2c647b1987378fe9552811b86eb"
     },
     "dataList[id=신부거인].nickName": {
       "pl": "Olbrzym",
@@ -3805,8 +3693,7 @@
     "dataList[id=실루엣돈키호테].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=심해신도2].name": {
       "pl": "Wyznawcy Głębin",
@@ -3831,8 +3718,7 @@
     "dataList[id=싱클레어].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=싱클레어].nickName": {
       "pl": "Grzesznik nr 11",
@@ -3847,8 +3733,7 @@
     "dataList[id=싱클레어다침].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=싱클레어다침].nickName": {
       "pl": "Grzesznik nr 11",
@@ -3858,8 +3743,7 @@
     "dataList[id=싱클레어만우].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=싱클레어만우].nickName": {
       "pl": "Grzeszniczek nr 11",
@@ -3994,14 +3878,12 @@
     "dataList[id=알란].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=알란].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=알레시오].name": {
       "pl": "Alessio",
@@ -4396,8 +4278,7 @@
     "dataList[id=어린홍루과거홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=어린홍루과거홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -4407,8 +4288,7 @@
     "dataList[id=어린홍루홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=어린홍루홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -4418,8 +4298,7 @@
     "dataList[id=어린히스클리프2].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=어린히스클리프2].nickName": {
       "pl": "Wuthering Heights",
@@ -4429,8 +4308,7 @@
     "dataList[id=어린히스클리프].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=어린히스클리프].nickName": {
       "pl": "Wuthering Heights",
@@ -4645,8 +4523,7 @@
     "dataList[id=옛돈키].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=옛산초2].name": {
       "pl": "Sancho",
@@ -4656,8 +4533,7 @@
     "dataList[id=옛산초2].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=옛산초].name": {
       "pl": "Sancho",
@@ -4667,8 +4543,7 @@
     "dataList[id=옛산초].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=오스카].name": {
       "pl": "Oscar",
@@ -4683,8 +4558,7 @@
     "dataList[id=오티스].name": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
-      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
-      "origin": "ai"
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
     },
     "dataList[id=오티스].nickName": {
       "pl": "Grzesznik nr 12",
@@ -4699,8 +4573,7 @@
     "dataList[id=오티스다침].name": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
-      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
-      "origin": "ai"
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
     },
     "dataList[id=오티스다침].nickName": {
       "pl": "Grzesznik nr 12",
@@ -4710,8 +4583,7 @@
     "dataList[id=오티스만우].name": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
-      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
-      "origin": "ai"
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
     },
     "dataList[id=오티스만우].nickName": {
       "pl": "Grzeszniczek nr 12 - gospodarz klasy",
@@ -4721,8 +4593,7 @@
     "dataList[id=오티스요리사].name": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
-      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
-      "origin": "ai"
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
     },
     "dataList[id=오티스요리사].nickName": {
       "pl": "Grzesznik nr 12",
@@ -4862,8 +4733,7 @@
     "dataList[id=웨이].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=웨이다침2].name": {
       "pl": "Wei",
@@ -4873,8 +4743,7 @@
     "dataList[id=웨이다침2].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=웨이다침].name": {
       "pl": "Wei",
@@ -5024,8 +4893,7 @@
     "dataList[id=이상].name": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
-      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
-      "origin": "ai"
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
     },
     "dataList[id=이상].nickName": {
       "pl": "Grzesznik nr 1",
@@ -5040,8 +4908,7 @@
     "dataList[id=이상다침].name": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
-      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
-      "origin": "ai"
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
     },
     "dataList[id=이상다침].nickName": {
       "pl": "Grzesznik nr 1",
@@ -5051,8 +4918,7 @@
     "dataList[id=이상만우].name": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
-      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
-      "origin": "ai"
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
     },
     "dataList[id=이상만우].nickName": {
       "pl": "Grzeszniczek nr 1 - gospodarz klasy",
@@ -5062,8 +4928,7 @@
     "dataList[id=이스마엘F].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘F].nickName": {
       "pl": "Grzesznik nr 8",
@@ -5073,8 +4938,7 @@
     "dataList[id=이스마엘].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘].nickName": {
       "pl": "Grzesznik nr 8",
@@ -5084,14 +4948,12 @@
     "dataList[id=이스마엘과거2].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘과거].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘과거].nickName": {
       "pl": "Pequod",
@@ -5106,8 +4968,7 @@
     "dataList[id=이스마엘다침].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘다침].nickName": {
       "pl": "Grzesznik nr 8",
@@ -5117,8 +4978,7 @@
     "dataList[id=이스마엘만우].name": {
       "pl": "Ishmael",
       "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
-      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94",
-      "origin": "ai"
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
     },
     "dataList[id=이스마엘만우].nickName": {
       "pl": "Grzeszniczek nr 8",
@@ -5308,8 +5168,7 @@
     "dataList[id=잔느].name": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
-      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
-      "origin": "ai"
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
     },
     "dataList[id=잔느].nickName": {
       "pl": "Olbrzym",
@@ -5319,8 +5178,7 @@
     "dataList[id=잔느변신2].name": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
-      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
-      "origin": "ai"
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
     },
     "dataList[id=잔느변신2].nickName": {
       "pl": "Olbrzym",
@@ -5330,8 +5188,7 @@
     "dataList[id=잔느변신].name": {
       "pl": "Jeanne",
       "kr_sha256": "9aaa2de27408d94361213da55e6cb68c1e45d5bb23180bf5b26b82f9bab4fefe",
-      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55",
-      "origin": "ai"
+      "en_sha256": "57a17ae985757aaf25be146f948dec5cec5e25a802c4a90a5162761d1f27ac55"
     },
     "dataList[id=잔느변신].nickName": {
       "pl": "Olbrzym",
@@ -5391,14 +5248,12 @@
     "dataList[id=조길인].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=조길인].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=조세핀2].name": {
       "pl": "Josephine",
@@ -5453,8 +5308,7 @@
     "dataList[id=주민로쟈].name": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
-      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
-      "origin": "ai"
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
     },
     "dataList[id=주민로쟈].nickName": {
       "pl": "Mieszkaniec owczej farmy",
@@ -5464,8 +5318,7 @@
     "dataList[id=주민오티스].name": {
       "pl": "Outis",
       "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
-      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497",
-      "origin": "ai"
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
     },
     "dataList[id=주민오티스].nickName": {
       "pl": "Przechodzący mieszkaniec",
@@ -5580,8 +5433,7 @@
     "dataList[id=청소부A].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=청소부B].name": {
       "pl": "Zamiatacz B",
@@ -5591,8 +5443,7 @@
     "dataList[id=청소부B].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=청소부C].name": {
       "pl": "Zamiatacz C",
@@ -5602,8 +5453,7 @@
     "dataList[id=청소부C].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=체사라].name": {
       "pl": "Cesara",
@@ -5668,8 +5518,7 @@
     "dataList[id=취수야객].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=침식직원1].name": {
       "pl": "Skorodowany pracownik 1",
@@ -5709,8 +5558,7 @@
     "dataList[id=카르멘].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=카르멘].nickName": {
       "pl": "???",
@@ -5720,14 +5568,12 @@
     "dataList[id=카르멘진짜].name": {
       "pl": "Carmen",
       "kr_sha256": "fd7743ffaa5a22d7f2e004846cd4ed3c6d3f4894b35f3457565b8c8a4493d6b4",
-      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196",
-      "origin": "ai"
+      "en_sha256": "6984772da8d911e2c09d42e72b3c5f32c18f3b660685dcdb6995c231be26e196"
     },
     "dataList[id=카르멘진짜].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=카세티].name": {
       "pl": "Cassetti",
@@ -5807,8 +5653,7 @@
     "dataList[id=퀴즈싱클].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=퀴즈싱클].nickName": {
       "pl": "Grzesznik nr 11",
@@ -5828,8 +5673,7 @@
     "dataList[id=퀴케그가면].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=퀴케그가면].nickName": {
       "pl": "Pequod Town",
@@ -5899,20 +5743,17 @@
     "dataList[id=크로머언니].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=크로머언니].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=크로머언니진짜].name": {
       "pl": "Kromer",
       "kr_sha256": "99046ff549139b9031db0470ea4761d8f2d925c9f6555733a47078f837cc07a5",
-      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f",
-      "origin": "ai"
+      "en_sha256": "50654867b5e41b1d2926958744a4e1cacbe55bbb33200a7b849fc8ed7bee674f"
     },
     "dataList[id=크로머언니진짜].nickName": {
       "pl": "Nagel und Hammer",
@@ -5927,8 +5768,7 @@
     "dataList[id=키호테].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=키호테].nickName": {
       "pl": "La Manchaland",
@@ -5938,8 +5778,7 @@
     "dataList[id=키호테빛].name": {
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
-      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e",
-      "origin": "ai"
+      "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
     },
     "dataList[id=키호테빛].nickName": {
       "pl": "La Manchaland",
@@ -5949,8 +5788,7 @@
     "dataList[id=탐정로쟈].name": {
       "pl": "Rodion",
       "kr_sha256": "16d8c1c1b63831d5fec78cf40edb5f5faccd0b57ef22652ab7e97c63209ad18b",
-      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143",
-      "origin": "ai"
+      "en_sha256": "cdc363d53e27f293f3fe1d54db1fd9edf502feb4145e376ae79827225bc65143"
     },
     "dataList[id=탐정로쟈].nickName": {
       "pl": "Grzesznik nr 9",
@@ -5960,8 +5798,7 @@
     "dataList[id=탐정료슈].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=탐정료슈].nickName": {
       "pl": "Grzesznik nr 4",
@@ -5971,8 +5808,7 @@
     "dataList[id=탐정홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=탐정홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -6037,8 +5873,7 @@
     "dataList[id=파우스트].name": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
-      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
-      "origin": "ai"
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
     },
     "dataList[id=파우스트].nickName": {
       "pl": "Grzesznik nr 2",
@@ -6053,8 +5888,7 @@
     "dataList[id=파우스트다침].name": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
-      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
-      "origin": "ai"
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
     },
     "dataList[id=파우스트다침].nickName": {
       "pl": "Grzesznik nr 2",
@@ -6064,8 +5898,7 @@
     "dataList[id=파우스트만우].name": {
       "pl": "Faust",
       "kr_sha256": "44a1082366bff13a24a7ae7e53a10b0c8a3ba977f808826e9bd9899dd6911979",
-      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8",
-      "origin": "ai"
+      "en_sha256": "b84cf1bf2ccd36dfb13947043dcbf706443e9c25846ed0793d3ed2fc989a17f8"
     },
     "dataList[id=파우스트만우].nickName": {
       "pl": "Grzeszniczek nr 2 - gospodyni klasy",
@@ -6093,10 +5926,9 @@
       "en_sha256": "a51b22ced322bdfaf041153e6dbfe3938c8282737e375e3858809feba2c5a122"
     },
     "dataList[id=퍼티].name": {
-      "pl": "Kit",
+      "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
-      "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
-      "origin": "ai"
+      "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76"
     },
     "dataList[id=퍼티].nickName": {
       "pl": "Farbiarnia",
@@ -6111,8 +5943,7 @@
     "dataList[id=폭주웨이].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=폴라].name": {
       "pl": "Paula",
@@ -6137,14 +5968,12 @@
     "dataList[id=푸른여인].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=푸른여인].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=프롤로그단테2].name": {
       "pl": "Dante (Prolog)",
@@ -6184,14 +6013,12 @@
     "dataList[id=피주머니2].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=피주머니2].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=피주머니].name": {
       "pl": "Bukłak Krwi",
@@ -6256,14 +6083,12 @@
     "dataList[id=하나후다].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=하나후다].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=하인1].name": {
       "pl": "Małomówny sługa",
@@ -6353,8 +6178,7 @@
     "dataList[id=항아리괴물].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=항아리괴물].nickName": {
       "pl": "Dzban",
@@ -6379,8 +6203,7 @@
     "dataList[id=혈귀료슈].name": {
       "pl": "Ryōshū",
       "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
-      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e",
-      "origin": "ai"
+      "en_sha256": "2d2638ed1d0c187bd6efc8438a3b857e72af96a38209daac16da437786211a2e"
     },
     "dataList[id=혈귀료슈].nickName": {
       "pl": "Grzesznik nr 4",
@@ -6390,14 +6213,12 @@
     "dataList[id=혈귀목소리].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=혈귀목소리].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=혈귀사냥꾼].name": {
       "pl": "Łowca Krwiopijców",
@@ -6412,8 +6233,7 @@
     "dataList[id=혈귀홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=혈귀홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -6428,8 +6248,7 @@
     "dataList[id=호엔과거동료].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=호엔과거동료].nickName": {
       "pl": "Zespół Kontroli filii L Corp.",
@@ -6439,8 +6258,7 @@
     "dataList[id=호엔과거동료그림자].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=호엔과거동료그림자].nickName": {
       "pl": "Zespół Kontroli filii L Corp.?",
@@ -6490,14 +6308,12 @@
     "dataList[id=호엔하임실루엣].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=호엔하임실루엣].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=홉킨스].name": {
       "pl": "Hopkins",
@@ -6512,8 +6328,7 @@
     "dataList[id=홍루].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=홍루].nickName": {
       "pl": "Grzesznik nr 6",
@@ -6528,8 +6343,7 @@
     "dataList[id=홍루다침].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=홍루다침].nickName": {
       "pl": "Grzesznik nr 6",
@@ -6539,8 +6353,7 @@
     "dataList[id=홍루만우].name": {
       "pl": "Hong Lu",
       "kr_sha256": "2b369f13319577b09b369b2b7ac7848ec9782c844f41d033b3b0ad4ad1fd2233",
-      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2",
-      "origin": "ai"
+      "en_sha256": "ca223f8d41f5eb9fe1ea7acc081a865b03039d61ed9c0cd64158f880f9eab9a2"
     },
     "dataList[id=홍루만우].nickName": {
       "pl": "Grzeszniczek nr 6",
@@ -6570,8 +6383,7 @@
     "dataList[id=후디히스].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=후디히스].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6591,8 +6403,7 @@
     "dataList[id=흑수계2].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=흑수계2].nickName": {
       "pl": "Daguanyuan",
@@ -6602,8 +6413,7 @@
     "dataList[id=흑수계].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=흑수계].nickName": {
       "pl": "Daguanyuan",
@@ -6613,8 +6423,7 @@
     "dataList[id=흑수들].name": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=흑수들].nickName": {
       "pl": "Daguanyuan",
@@ -6629,8 +6438,7 @@
     "dataList[id=흑수묘].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=흑수사].name": {
       "pl": "Wataha Heishou - Gałąź Si",
@@ -6640,8 +6448,7 @@
     "dataList[id=흑수사].nickName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=흑운회조직원1].name": {
       "pl": "Członek Klanu Kurokumo 1",
@@ -6666,8 +6473,7 @@
     "dataList[id=히스클리프2].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프2].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6677,8 +6483,7 @@
     "dataList[id=히스클리프].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6688,8 +6493,7 @@
     "dataList[id=히스클리프검정].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프검정].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6699,8 +6503,7 @@
     "dataList[id=히스클리프과거].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프그림자].name": {
       "pl": "Anonim",
@@ -6710,8 +6513,7 @@
     "dataList[id=히스클리프꾸밈].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프꾸밈].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6721,8 +6523,7 @@
     "dataList[id=히스클리프다침2].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프다침2].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6732,8 +6533,7 @@
     "dataList[id=히스클리프다침].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프다침].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6743,8 +6543,7 @@
     "dataList[id=히스클리프만우].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프만우].nickName": {
       "pl": "Grzeszniczek nr 7",
@@ -6754,8 +6553,7 @@
     "dataList[id=히스클리프요리사].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프요리사].nickName": {
       "pl": "Grzesznik nr 7",
@@ -6765,8 +6563,7 @@
     "dataList[id=히스클리프헝클어짐].name": {
       "pl": "Heathcliff",
       "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
-      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec",
-      "origin": "ai"
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
     },
     "dataList[id=히스클리프헝클어짐].nickName": {
       "pl": "Grzesznik nr 7",

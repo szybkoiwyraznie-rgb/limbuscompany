@@ -3,32 +3,77 @@
     "dataList[key=N101008].displayName": {
       "pl": "Dubois",
       "kr_sha256": "41782e509af605f841f84b5a1bcbc4cd99d2f93c3ad4c19be0df70c448e882ba",
-      "en_sha256": "53739d49d32ba7753e718bef10b98dd6bd5a80b4bb8f7ba46465142c10ad785e",
-      "origin": "ai"
+      "en_sha256": "53739d49d32ba7753e718bef10b98dd6bd5a80b4bb8f7ba46465142c10ad785e"
+    },
+    "dataList[key=N101018].displayName": {
+      "pl": "Dante SD",
+      "kr_sha256": "2ff902447fce4a157975336635e361ea8e08297f14673ce444d3b84861f8be07",
+      "en_sha256": "2ff902447fce4a157975336635e361ea8e08297f14673ce444d3b84861f8be07"
     },
     "dataList[key=N103001].displayName": {
       "pl": "L'Inamovible",
       "kr_sha256": "586c2622db03b8d40407ab2c21cb4db82fea0e4d6c6a7b43d42cad32efb9e965",
-      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49",
-      "origin": "ai"
+      "en_sha256": "e5e595fcb953a6761a2b4ca6d2f53b69114540352e21cbbffe8b1e37e0c09a49"
     },
     "dataList[key=N103003].displayName": {
-      "pl": "Garnitur Dzielony",
+      "pl": "Two-piece",
       "kr_sha256": "e053c26031ac350424d6221f361c75fd37c56c35f82a704d90886069c541119d",
-      "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf",
-      "origin": "ai"
+      "en_sha256": "74eb5de9f4e04bd48ea563e38bb31c6b30f0e0992808c01b3e95fe8ef53b83cf"
     },
     "dataList[key=N103004].displayName": {
       "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
-      "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
-      "origin": "ai"
+      "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a"
+    },
+    "dataList[key=N103007].displayName": {
+      "pl": "Sinclair SD",
+      "kr_sha256": "e0f5cee414dde64944661d099686646783173b09b70393fe6c9a6f85890266a2",
+      "en_sha256": "e0f5cee414dde64944661d099686646783173b09b70393fe6c9a6f85890266a2"
+    },
+    "dataList[key=N103008].displayName": {
+      "pl": "Outis SD",
+      "kr_sha256": "784313865a05f6bd552004809e818fea1880c922b70a1512d422e04eb8fca21e",
+      "en_sha256": "784313865a05f6bd552004809e818fea1880c922b70a1512d422e04eb8fca21e"
     },
     "dataList[key=N103018].displayName": {
       "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
-      "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
-      "origin": "ai"
+      "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a"
+    },
+    "dataList[key=N103021].displayName": {
+      "pl": "3. piętro, obiekt 1",
+      "kr_sha256": "f1c860185ebe058140cc382938b7b09fb08dd7299b501ba89232647179607333",
+      "en_sha256": "f1c860185ebe058140cc382938b7b09fb08dd7299b501ba89232647179607333"
+    },
+    "dataList[key=N103022].displayName": {
+      "pl": "3. piętro, obiekt 2",
+      "kr_sha256": "0211abcafddb265c4ce859c79d94bb5ae5f2f36955883a12bdd81a71ae8b216a",
+      "en_sha256": "0211abcafddb265c4ce859c79d94bb5ae5f2f36955883a12bdd81a71ae8b216a"
+    },
+    "dataList[key=N103023].displayName": {
+      "pl": "3. piętro, obiekt 3",
+      "kr_sha256": "b88c377c8d099b46cce00401abb5ad550ada6adebab26be9b58d2b45bb1de94f",
+      "en_sha256": "b88c377c8d099b46cce00401abb5ad550ada6adebab26be9b58d2b45bb1de94f"
+    },
+    "dataList[key=N103024].displayName": {
+      "pl": "3. piętro, obiekt 4",
+      "kr_sha256": "6b545ecddf169e20b0af17d47ee6f804237f937a3597a4960756c4382e6f2bd1",
+      "en_sha256": "6b545ecddf169e20b0af17d47ee6f804237f937a3597a4960756c4382e6f2bd1"
+    },
+    "dataList[key=N103025].displayName": {
+      "pl": "3. piętro, obiekt 5",
+      "kr_sha256": "2e176900bdd13f4fd514fb1efa56008c81bc2ee0468d6d3960cdc199dfa60bee",
+      "en_sha256": "2e176900bdd13f4fd514fb1efa56008c81bc2ee0468d6d3960cdc199dfa60bee"
+    },
+    "dataList[key=N103026].displayName": {
+      "pl": "3. piętro, obiekt 6",
+      "kr_sha256": "0ac3478965f17b25c14c46412c0e17b184995daf9c1272f11312093b65402fbc",
+      "en_sha256": "0ac3478965f17b25c14c46412c0e17b184995daf9c1272f11312093b65402fbc"
+    },
+    "dataList[key=N103091].displayName": {
+      "pl": "Błysk Złotej Skóry",
+      "kr_sha256": "4a2d8f6426ae25bd7a49744d2e6d2ae8ef17c5493853ad3ff4ca305859f1881a",
+      "en_sha256": "4a2d8f6426ae25bd7a49744d2e6d2ae8ef17c5493853ad3ff4ca305859f1881a"
     }
   }
 }

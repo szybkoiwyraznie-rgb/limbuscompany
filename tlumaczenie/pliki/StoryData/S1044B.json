@@ -1,0 +1,854 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Wszyscy cali?>",
+      "kr_sha256": "8e5a0389396b3250fa1be51f35c77febcf5b83ff699f4e7ebb198450515131ee",
+      "en_sha256": "5d9c3f81038412cbaf4d54ab6584b0e73f70296dfdc7f642967eb22138a50d5f"
+    },
+    "dataList[id=100].content": {
+      "pl": "Idzie naprzód, w bezkresną, mroczną niewiadomą.",
+      "kr_sha256": "ba8eab156a818adf782f86a3e831551308cde61652d96fb33768c9d433bd8524",
+      "en_sha256": "9478fc4b927046a77591dea3d899d2dc45efded30c25067aaf884c40c1c70733"
+    },
+    "dataList[id=102].content": {
+      "pl": "Dalsza produkcja konserw z doświadczeniem, filaru, na którym opierała się N Corp., stała się bardzo trudna.",
+      "kr_sha256": "15ccdc4de61c31b1caa467d1c320df74c62e4827b23436cf2429be82070f6a65",
+      "en_sha256": "c36792e0397feb35fc3f9adbade50a7ae82ce6a1c8e090d7166a09aae1e5d220"
+    },
+    "dataList[id=103].content": {
+      "pl": "Ale przecież wszyscy potrzebują doświadczeń z konserw z doświadczeniem, nie?",
+      "kr_sha256": "7072d62c8c61bf344a1ccc8b24d22418b1cd43f6a9e65e8a85f459ca60c1e304",
+      "en_sha256": "90d40204382753bb671505eed4a4147327f6733c28a465ba9b7f192f22c1e831"
+    },
+    "dataList[id=104].content": {
+      "pl": "Wszyscy wiedzą, że obywatele N Corp. nie wytrzymają bez konserw z doświadczeniem dłużej niż dwa dni.",
+      "kr_sha256": "910c07c6663fea44d301504695f80ac62b1a5c331f37111dd158cf73d308a080",
+      "en_sha256": "8dc55ca357829f7ee8f52f74eeb2dc36a905f5986946b2d2bf848b41d2b3ce11"
+    },
+    "dataList[id=105].content": {
+      "pl": "…To jak…",
+      "kr_sha256": "2e73684673eb1c65a878a1d1971c17748027ff9e8ebc342b63cafe9ab90f75e8",
+      "en_sha256": "281bd599ac050d060067438d12a95af0bf0cdc3bc837a260f8c6abafff46c57f"
+    },
+    "dataList[id=106].content": {
+      "pl": "E tam, co wam jest? Zapomnieliście? Przecież wiecie. Zupę z doświadczeniem można zdobyć i bez Systemu Sisyphe! Starym sposobem!",
+      "kr_sha256": "d3f692a3cd277d2a6e3f0f5810bd3631717732150a8b486792ad1d9808f6b2f0",
+      "en_sha256": "efce9732bedac6882ee498923da4e1cf3a3c846508b96204d919c89a0ef768e3"
+    },
+    "dataList[id=107].content": {
+      "pl": "Wyciągając ją prosto z mózgu.",
+      "kr_sha256": "1605eb149038e7a2f85b02d139fb5d8d00ba4427e58bd1ddbad31705c07b49ec",
+      "en_sha256": "0dee4a4287df0faf07b39b991e8d76d5d647f823c69880e5409776c3022382ec"
+    },
+    "dataList[id=108].content": {
+      "pl": "Najświeższe i najostrzejsze doświadczenia. Najbardziej ludzkie doświadczenia!",
+      "kr_sha256": "a3cd694b1c33d03580985b31b1857d29839822a4dda079c669e1b520ad0d5ffa",
+      "en_sha256": "2cf175797cc3a4796a87bf8ce75329cf8a55348b3a12236db374da45f1d0a635"
+    },
+    "dataList[id=109].content": {
+      "pl": "Mimo wszystko… ten sposób…",
+      "kr_sha256": "933a4fb9737b38754d3b7a04bfcce6d274b650c5c4d59a14d8c4286209c057e4",
+      "en_sha256": "b4d7d0ce1aa950416bb325eee5e7adc616bcd61481cc020abd52cb5172d15e3e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Hoho. No tak… Chwila, co… 3 miesiące?",
+      "kr_sha256": "7e09172552c981ebeb026e0aa75a4f8443b3d9302d6cb6499914142078ba95ea",
+      "en_sha256": "b3c3507df04af3f582141dc427b0fa89e14b66fc94e2a72ff19477cbf8bfbad4"
+    },
+    "dataList[id=110].content": {
+      "pl": "W czym problem?",
+      "kr_sha256": "07b7a66ae62fd93560e5bef2c950ec68be642d4425298c3229bbaa882ec70890",
+      "en_sha256": "715edd25c91a3a159bd8cdac9e139b732c7b3f598b6a96ceefc2551609337fb4"
+    },
+    "dataList[id=111].content": {
+      "pl": "Boisz się tego czepialskiego klechy?",
+      "kr_sha256": "048dd7de0212e61ce44d656601d9f342d019465edce119361c1d9cab2176d281",
+      "en_sha256": "52ce0277026d699f7077580bc4d89eb0049a8238932c87998453ebf49275f917"
+    },
+    "dataList[id=112].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=113].content": {
+      "pl": "O, a kiedy go tu przywlekli?",
+      "kr_sha256": "347d78a68f924a272dc1c54ab00b8fd1f0ef27fe8140f208788f1b9d089fc9da",
+      "en_sha256": "4765911d86944ebc31dc64d563d0b79571a211496ec4155e405838b319f0085f"
+    },
+    "dataList[id=114].content": {
+      "pl": "No, załatwione? Dzierżąc gwóźdź, wydaliśmy wyrok!",
+      "kr_sha256": "7838289ed8b6960f09d2900e92a0f7bb6b749e1e03f427ca37518b4d9ec3dfe8",
+      "en_sha256": "672f8d9b4d6c20335c29bb3d62174f56e1abe0fa0deb4a7537388f6aee09da14"
+    },
+    "dataList[id=115].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=116].content": {
+      "pl": "Chwila, poświęćmy moment na żałobę. 1… 2… 3.",
+      "kr_sha256": "15d4d2819aedee6afa2e17bbd9be006cd940c2f016c15149f3834385feb2a5ed",
+      "en_sha256": "45ade96d32e2f7add3c1f3ab8252aa3623abcd5bc080ebdb0881d27bf5fe3905"
+    },
+    "dataList[id=117].content": {
+      "pl": "No to co, zaczniemy wyciągać? Z mózgu Olbrzyma, najbardziej ludzkie doświadczenie…",
+      "kr_sha256": "839fd190ee4818560b1c6050fe30ce50a37473125f654691826f496319a99fd0",
+      "en_sha256": "df72b2c6ead8c1dd37c2081db8cd35d123c2f967d34b5cf38b8474bdc721e4e1"
+    },
+    "dataList[id=118].content": {
+      "pl": "Przyniosłeś… to?",
+      "kr_sha256": "7c337dde4625c52cfa0e58742f3e18d94e87f53e0345b5ba92d4bbebbcf7524a",
+      "en_sha256": "9780e6e4e290767ecc8b7c88a9b3254856eb9e85fe2880c14e598f8c7c6ea253"
+    },
+    "dataList[id=119].content": {
+      "pl": "Przyniosłem, i to bez trudu. Wystarczyło podnieść coś, co ślamazarnie pełzało.",
+      "kr_sha256": "8e10aafa7f2e3d337fcfe66b4b52cedc30ef4bc6b60c538cdfe0c6bd9a3222f0",
+      "en_sha256": "228369df4d940ed67ac73e1d4f3427957fe2d77c201408c908abfe80c432afa2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Byliśmy tam aż tak długo?!",
+      "kr_sha256": "2576ad3d9cbc517f9bff03d640b360b345e34d2a116fc9ba3ace83f055bf6134",
+      "en_sha256": "393f4d972be17f0dda8ec757b80e31c9dc98c254b54bc019be1201021530d084"
+    },
+    "dataList[id=120].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=121].content": {
+      "pl": "Dwoje oczu. Do tego połączony z nimi mózg i otaczająca go skorupa. Przyniosłeś właściwą rzecz.",
+      "kr_sha256": "69aea1e95c8f6505ac0981b8bbebb4e10918a51f036c445c871296047381e762",
+      "en_sha256": "c8580d4aea1d070c24c4d7085c998d03d3cb5192ce12e41dc40a6d7d1a7b1070"
+    },
+    "dataList[id=122].content": {
+      "pl": "Ciasto z Wuthering Heights, Nieśmiertelny Robak z Hongyuan i ten człowiek z domu towarowego.",
+      "kr_sha256": "a45548d6f71201b392066f1f0da97581703d8f606a216c611e9109134a05d54e",
+      "en_sha256": "0993080213bb1b95d936d9e6c2e6acfe93f2c461eee69b5bd29a15913f5f57b2"
+    },
+    "dataList[id=123].content": {
+      "pl": "Zebraliśmy wiele wskazówek. Postać Pierwszego Człowieka. W porównaniu z nią nawet upadek N Corp. się opłaci, wiesz.",
+      "kr_sha256": "88fa665c034af5986b733cfeabccf2bca8fcb6df33419e58e28ec02dff1a594a",
+      "en_sha256": "e3ec422937203cec838351dfe759f9a2c31645a29392275d626fbb74bcadb27d"
+    },
+    "dataList[id=124].content": {
+      "pl": "Chwila… ten tutaj…",
+      "kr_sha256": "022ff49eebe62fed145f9597034241914c811290536b5a3bb92f562338167f64",
+      "en_sha256": "32ce34db1ede8694f0f3177ada4e6227811f5fdf1797f22afabc1b5f169c7d1b"
+    },
+    "dataList[id=125].content": {
+      "pl": "Eliminować. Oczyszczać…!",
+      "kr_sha256": "38175f46d46b3412d2572dc382ce5edbdd567fddf8909e6094ebd6c084310440",
+      "en_sha256": "ebd08e48f8ad7a2a0e1e9c6b2bf2d6f64a99ecefd4a81ea95f9e217f7a4b78bc"
+    },
+    "dataList[id=126].content": {
+      "pl": "Jak śmieli… spalić Le Rouge…",
+      "kr_sha256": "08f8ef07e6226c5169e0a741eb876df35950839bb68465acc1865521ed97ef87",
+      "en_sha256": "de55f392dea04f33af26b3e735dd16800979ef493572422838f321d012bc029b"
+    },
+    "dataList[id=127].content": {
+      "pl": "Co to za potwory…",
+      "kr_sha256": "c9cd4345c021a8a6cf8fd3632b7a6c2baa8c945865c3da779b568415f7fa16dc",
+      "en_sha256": "e3bfd7dc8f63bf8950d32635fa38836f94a3d7eb0f2876bacf61380325bff147"
+    },
+    "dataList[id=128].content": {
+      "pl": "…To Zniekształcenia.",
+      "kr_sha256": "751b360cbb8db355407b07e1116a64b2a5dc3d37da747dcb0c58065427be6ecd",
+      "en_sha256": "9a8423a39a4c01eddff774400afcf2519e884b81c85db5e7be947f5ae8b17535"
+    },
+    "dataList[id=129].content": {
+      "pl": "Pada deszcz.",
+      "kr_sha256": "f5a7814078c67558fa0c00060a27814daaca306f3face66be6ec1908c790d51c",
+      "en_sha256": "11f25588657650fb8d39ba7d9fe923a62d0536373bc90966482c7256d366f9d2"
+    },
+    "dataList[id=12].content": {
+      "pl": "Żeby utrzymać przy życiu wasze nic niewarte żywoty, pracownicy musieli się nieźle natrudzić.",
+      "kr_sha256": "111e0ccc18b5e51cf7192c8b59a7fa57b966f6ba0cc4ed862b33a862f0fd0b8f",
+      "en_sha256": "5cf0d697cd0818fe38f6f55b5904c1b3e02bfa05aa2c87476fa6d285e23fa89e"
+    },
+    "dataList[id=130].content": {
+      "pl": "Ha… nie sposób tego ocenić. Kto jest człowiekiem, a kto Zniekształceniem.",
+      "kr_sha256": "4fb989485bf9f3afa1115c7a02757e7124f3b438e533068b8b5a1ae4b5b1cd2c",
+      "en_sha256": "81895317d6b3ce06d9726de69f45e6d26a534c4cceb96b25f1313e17402be4e2"
+    },
+    "dataList[id=131].content": {
+      "pl": "Nelly, opowiedz mi, jak wygląda sytuacja.",
+      "kr_sha256": "1646e5178c65c23795989b214789efccd4071b5e18fbb26288686fc65aeba2bb",
+      "en_sha256": "1cb932543c9c87e7d355c2dad530dc73f4f53e1ddb19e4b565b6e0b0716f6097"
+    },
+    "dataList[id=132].content": {
+      "pl": "Zniekształcenia, których nie zdążono spalić w Wieży Sisyphe, wydostały się i atakują Zaułki, a nawet Gniazdo.",
+      "kr_sha256": "c645fd5cf2bc3b277193668bca7d9404b85a238da524ff5c5d3a9294d7c0fbd0",
+      "en_sha256": "bc0eb941886e032b49cad01e5f4e59a97b01dc5fa2834f4e5fdd329dc4185cfa"
+    },
+    "dataList[id=133].content": {
+      "pl": "Kromer… zwołała wprawdzie ponownie posiedzenie zarządu, ale wygląda na to, że przez jakiś czas trudno będzie to opanować.",
+      "kr_sha256": "6a59c02e32ab9a79eda917fa92dea19e7b0dc5c4e5b561230f663a8a6606f81f",
+      "en_sha256": "63016c23c06f0dce0ba987d7ae19c60958aa35a8c8953737a15174a183fa278d"
+    },
+    "dataList[id=134].content": {
+      "pl": "Nic, czego bym się nie spodziewała.",
+      "kr_sha256": "acb11a3ee669565b9d4ba529624fb315bf4d2d0782ee827725fb6dac499fe3bc",
+      "en_sha256": "d49182d5dd44d980f16358fda053adb754be21421f3b5455bcf24cb8077a3b88"
+    },
+    "dataList[id=135].content": {
+      "pl": "Hmm.",
+      "kr_sha256": "e451aab85b1a83319999674a68c37baee72ab58737dc88c64e6c463723fff9d1",
+      "en_sha256": "6e72d95cb4b4fe164ee677f8ddce4bde2e5af04e9e282ccd4a2a17fa6ec71d81"
+    },
+    "dataList[id=136].content": {
+      "pl": "Zniekształcenia mają postać mechaniczną, ale bywa też organiczna, wzorowana na zwierzętach.",
+      "kr_sha256": "58593f005b1614a1d6145658d0ce4b40ac045a43230fe7ed495e02c1c7686518",
+      "en_sha256": "729a59a888c32006e6a092c78c65d69afe2b162c8975aa2cf7e24d4ace5a2cc2"
+    },
+    "dataList[id=137].content": {
+      "pl": "Trudno będzie je odróżnić od użytkowników protez.",
+      "kr_sha256": "f23b9b41959d2af80a3da1a1fe5e2d1e074e7aa67fa52f5c6c741e539c8051ba",
+      "en_sha256": "512b1f2955814c43236c0e5582140a551abe2e4e096744a4f7d1311392679269"
+    },
+    "dataList[id=138].content": {
+      "pl": "Będą nieustannie podejrzewani o to, że są Zniekształceniami.",
+      "kr_sha256": "3cb5a445bf578f7a526fa139845c69bd3a958d0af1badf15f576cae34976824d",
+      "en_sha256": "eb3a1c78f71ddaf4bebe65e0cba8e566d0b30da698747748dfbb1aa5ee1ff0b2"
+    },
+    "dataList[id=139].content": {
+      "pl": "Ale nie da się też ich likwidować bez rozeznania… W grę wchodzi zbyt wiele interesów, by traktować użytkowników protez jak wrogów tylko dlatego, że podejrzewa się ich o bycie Zniekształceniami.",
+      "kr_sha256": "c4756bf6e4c5231e8284a78f9135042548e3235168e5e7158d8b90914c976044",
+      "en_sha256": "a3c9a349dcd942c72fad5c0949030bb47ef3ab864575df96e4862359e8073c78"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=140].content": {
+      "pl": "Nawet pomijając Fikserów i Syndykaty, z korzeniami branży protez głęboko splecione są interesy wielu Skrzydeł. Trzeba by oszaleć, żeby rozprawiać się z nimi pochopnie, ale…",
+      "kr_sha256": "e558306d8ab8d85722c1b3d27ed870bc424cdfc9afe22a1b0ac7282b05a7e874",
+      "en_sha256": "3aaaadf7c4bdc163bdf286e2ac9e70ae4cc5ed9a7a1616a702d8b18399b1788a"
+    },
+    "dataList[id=141].content": {
+      "pl": "Malleus Maleficarum ukończył już wszelkie przygotowania. Wystarczy rozkaz, a w każdej chwili mogą ruszyć do walki.",
+      "kr_sha256": "b0c09598407d1b15c221aeb7720942c23066656267e75475843980fd843d640e",
+      "en_sha256": "91ffa4640f7a4cd273dce64f42f3fc03f0cbfa39cc8daa3cfaab4819ca42e9bb"
+    },
+    "dataList[id=142].content": {
+      "pl": "Teraz, kiedy zniknęło aż trzech Przybijających, którzy trzymali ich uwiązanych przy Wieży Sisyphe, N Corp. nie ma żadnego sposobu, żeby powstrzymać Dzierżących.",
+      "kr_sha256": "c07bd1fa20b733252ea9be77a116e6b0828e76171ec1ae9068d33f1f5f0f7d6a",
+      "en_sha256": "55c4968b3359d84324a544ed84467b21db1213ed4b18020ad171f634a179eac5"
+    },
+    "dataList[id=143].content": {
+      "pl": "…Wręcz przeciwnie, zapewne właśnie tego chcieli.",
+      "kr_sha256": "2dba32125bcb4aad896fed9efab7c18a7279a498f10c4df2a2fabeaf2fab81eb",
+      "en_sha256": "5163f687d02318affd87a008cb9378ba5e236002516bbc15ccbb78bbe7016a9c"
+    },
+    "dataList[id=144].content": {
+      "pl": "Bezładnej przemocy i strachu za sprawą uwolnionych Zniekształceń.",
+      "kr_sha256": "93ae53e6e327ac42f37cc992b81a758a3f96cb3fc123e18dbb155743771f55e2",
+      "en_sha256": "b7100daaaff9870aaf558f9d36b520a647d4c65230159a5acb314a7a8ead9ec8"
+    },
+    "dataList[id=145].content": {
+      "pl": "Dopiero wtedy zyskają pretekst, by żądać coraz większych dowodów człowieczeństwa, aby odsiewać Zniekształcenia.",
+      "kr_sha256": "78031cccce3bc68afd9e662460b9198e426939b3a895cea2b6eea6980da187ad",
+      "en_sha256": "c2292b13bc1d0255c1949ab6c0e77571ddedc7f69ca958b4a8dccdd477c3a883"
+    },
+    "dataList[id=146].content": {
+      "pl": "Kromer i Jacob będą mieli coraz donośniejszy głos, nie do powstrzymania.",
+      "kr_sha256": "0bf72b9184e2cb89b40cb66a7d219a1a7ed4b9f96257a9f356feffeabe4aac9e",
+      "en_sha256": "de55d28e05dbb4d000219de182d234aa8b61d74f38ddc94142a43b1594bc37c8"
+    },
+    "dataList[id=147].content": {
+      "pl": "Tak, bo deszcz, który spadnie z tego dymu, będzie deszczem, na który Malleus Maleficarum tak niecierpliwie czekał.",
+      "kr_sha256": "7d9f77e55d9d212d4e1f9ee8aab89d89494630c251ccc36e07bbbbddc9244de7",
+      "en_sha256": "1629b0b66970b8cf845dca5b46b8000e8105bbe21e67cd807cea9370f3e29139"
+    },
+    "dataList[id=148].content": {
+      "pl": "Nie wiem, czy samo spalenie wystarczy, żeby pozbyć się Zniekształceń z Domu Towarowego Sisyphe. Było ich chyba całkiem sporo.",
+      "kr_sha256": "a02dd8348c100affc4fe12a445855170c19e6c8eaab7e6d4db779867520fb638",
+      "en_sha256": "c64d48983929ab7b52ad17589411c8ba9b5143471f1db021bf1787731c8da458"
+    },
+    "dataList[id=149].content": {
+      "pl": "No cóż… przynajmniej da się przewidzieć, jaki deszcz spadnie z tego niezmierzonego czarno-czerwonego dymu, nieprawdaż?",
+      "kr_sha256": "3000f9f98298f974b534ca85d9fc17bfda0e3705d851d4f28d43275ee66d6200",
+      "en_sha256": "e28e902b0ee4a22eee256fbc04beaeaeab81dc70df235dec06b899e2a39b8da4"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Wokół panuje zamęt. Co chwila słychać krzyki… a przede wszystkim, co to za dym?",
+      "kr_sha256": "4613fc7da6b1b44513dd95bb0c535b73d750c92c065f081acef7949cca28c4a7",
+      "en_sha256": "9a2d6e6bb8cbd8078e888cef8dcb233659541fc1d2bd924d22c861b72d7e6a7f"
+    },
+    "dataList[id=150].content": {
+      "pl": "Niektórzy już nazywają go deszczem Sisyphe… Ciekawe, jak będzie się nazywał później.",
+      "kr_sha256": "5b706e5ecf47be9088185b5399a1debc878b1cc6a48551d35c91c4bf50665769",
+      "en_sha256": "b3ec3cf6311f208b0f3b4144c5927856ab8071d7fe20bfd468ead041e52c9f9f"
+    },
+    "dataList[id=151].content": {
+      "pl": "Ta chmura to dym zmieszany ze Zniekształceniami, więc kiedy spadnie deszcz i dym osiądzie na ziemi, Zniekształcenia z Domu Towarowego Sisyphe jedno po drugim narodzą się na nowo.",
+      "kr_sha256": "73e2ef2300a7ff51f0589560177315e4019fb5ab7eb99514579e2238db482153",
+      "en_sha256": "85badd0877aefc6cca60181dc01f592844a06542e0f7985e63cc3f0598988b43"
+    },
+    "dataList[id=152].content": {
+      "pl": "Kromer szczerze żałowała Zniekształceń spalonych w Wieży Sisyphe, ale dla Jacoba… nawet to jest częścią planu.",
+      "kr_sha256": "181e6272fe5bbab786af1d5ef4f2ffe9a39ba93880fd1ec4496fd8132e4b4110",
+      "en_sha256": "5d21b687c003c37649a2e06f922e0f7748ddac06634ec1581c18de45a038565f"
+    },
+    "dataList[id=153].content": {
+      "pl": "Wszystko potoczy się tak, jak mówiła pani dyrektor. Zniekształcenia będą się teraz pojawiać w Mieście jako zjawisko… a uczynić pretekstem tak wyraźnie widoczne zagrożenie nie będzie dla niego trudne.",
+      "kr_sha256": "f911170208efcef96dc05664c21e05a3454a077847c500d8789540654880fb0f",
+      "en_sha256": "c3d368e5ad99cc8667ce4913f91e4179a4748288a687ca4dce0a6dc620c0d1fa"
+    },
+    "dataList[id=154].content": {
+      "pl": "Tak, ten dym… rozpęta wojnę.",
+      "kr_sha256": "0ac550c56f64d721179a5f2c10a8c5d986539f9baa208ab4ab0031de6bae2ca8",
+      "en_sha256": "e175bda50fdd66c2a633385717de76afeca8a5a41d3bc3d55a668c1b6fda3988"
+    },
+    "dataList[id=155].content": {
+      "pl": "A my wykorzystajmy zamęt w tym piekle i chwyćmy okazję.",
+      "kr_sha256": "2bf7022c6d7e3808b4f57101baacfd9f2fc78ac7100b78231f22ce707750869d",
+      "en_sha256": "cc63f9c70df72b8b3b705ccc040a48073e7fc153b3a768df4af8f906ac392493"
+    },
+    "dataList[id=156].content": {
+      "pl": "Ach, to chyba była tylko przelotna ulewa. Już przestało.",
+      "kr_sha256": "7b4d949062edfa51e10b3e48e3f602d77e83f234cf116b9d314910d681b07372",
+      "en_sha256": "03c7b82f95c7bf2c9bbc3e84adda129bc213e1fc92b8dc01de5eb51461e9fb0e"
+    },
+    "dataList[id=157].content": {
+      "pl": "…Hm?",
+      "kr_sha256": "615db53adf1d23fe813309790371355fdc29bbf31dd8964953113d8282896cfe",
+      "en_sha256": "eb0691f8a199ab18c3be17dc91f20f4a9026ad5c2a3c04b37edaf1b2d3c8b902"
+    },
+    "dataList[id=158].content": {
+      "pl": "Co, coś zobaczyłaś?",
+      "kr_sha256": "119556ea4fd666d539995c8c06e296521907e0de79e3e119e9173ccd04afa77f",
+      "en_sha256": "36432768ed68a253a09a99c850da1e5915945e769490bf65c7f5aea31838c477"
+    },
+    "dataList[id=159].content": {
+      "pl": "Na chwilę skrzyżowałam z kimś spojrzenie… To chyba była… dziewczynka. Miała oczy podobne do dziecka, którym się opiekowałam, i podobny wzrost…",
+      "kr_sha256": "75ac5e452cdfa0b0f10308e71a538a3e5b0f78f6567d195561ce8b5a466a5a11",
+      "en_sha256": "a914c86ba2e0814a3a5d2f93909e7d860c20c0c6d3f4b65358948b9c06e529f4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Właśnie przyszła wiadomość od dyrektor Hermann. Ten człowiek, kapelan, jednak nacisnął przycisk.",
+      "kr_sha256": "3bb3317dc6f8a13f18d5775b1c4bb4d7e8753743ee5d66a9265d07947d440923",
+      "en_sha256": "55aca091e90fbe853a62d053daa053cade08eb17413ebe8b56fc68f657d6adb9"
+    },
+    "dataList[id=160].content": {
+      "pl": "Kuśtykało w stronę Zaułków, okryte czymś w rodzaju łachmanu… Był przemoczony i postrzępiony, więc nie jestem pewna… ale miał kolor podobny do Złotej Gałęzi.",
+      "kr_sha256": "0bad5458d90a7ed13d38477164d97c461a727946c73d27d0871fa7f755d7151a",
+      "en_sha256": "631cf58f4b22bade6dd33699539c9d94c4cf2d01b4d3bf6a8f097db15522f712"
+    },
+    "dataList[id=161].content": {
+      "pl": "Jeśli to prawda, oby szczęśliwie wróciło do domu.",
+      "kr_sha256": "24b51ce646920bbe584fe5552bc1cd0df9896c44550af5335240d2987c5459dd",
+      "en_sha256": "fef00afe07136ccd70b79a67d7f1647f9c1b2223fce446ffeed5d5e746085e4f"
+    },
+    "dataList[id=162].content": {
+      "pl": "Hmm… Nie wiem, czy w takim chaosie w ogóle przeżyje.",
+      "kr_sha256": "3db865558f31e4acf36ea6e11a267f258480e1f22a571b6783e2d7a928243147",
+      "en_sha256": "ebf2f7c53b0911ae0a115b964f863326f103b8eb48181a6576f3681a26c80778"
+    },
+    "dataList[id=163].content": {
+      "pl": "…Przecież nikt się nim nie zaopiekuje.",
+      "kr_sha256": "40ef3e2d39d4fdd45aca9ad379e17ab523313bb822666b99ff86db55641c365d",
+      "en_sha256": "ea78aa2b03efe776b79a916596068b6f964cfb9921a649237e522c97a534e7fe"
+    },
+    "dataList[id=164].content": {
+      "pl": "<color=#E1B643>Dziękuję, że zaopiekowałaś się tamtymi dziećmi.</color>",
+      "kr_sha256": "a1be57c4fc721a446f89e505b0952bab1db96c4290acd8b85ea596c7210fa59e",
+      "en_sha256": "f2e960c4303c99e42a44dce8e00932eb53027823baa1d79248ec9104b5c55da5"
+    },
+    "dataList[id=165].content": {
+      "pl": "<color=#E1B643>Chyba dzięki Źródłu nawet w domu towarowym nikt się nie załamał.</color>",
+      "kr_sha256": "0af088adb47ee977c91a2e41f95c2343a5f4f1a97392e09f851d406c090493fc",
+      "en_sha256": "2f76dde34c348b26bcb159aebc84c54e48241ce531aa61d4eb34db70d585fca1"
+    },
+    "dataList[id=166].content": {
+      "pl": "<color=#4457b1>Do gwiazdy… trzeba przecież wrócić…</color>",
+      "kr_sha256": "f74c419daa58cdfbf508541d8647a63bac019730cff2b20d3d6706737ec98301",
+      "en_sha256": "43950ad6a2999b57e85224b2048558ccb0acf315eab641e3847ce9b6b00bf224"
+    },
+    "dataList[id=167].content": {
+      "pl": "<color=#E1B643>Naprawdę przepraszam za to, co było wcześniej. Wiem, że same przeprosiny nie wystarczą…</color>",
+      "kr_sha256": "586a9e986f1b22a11025609a5509fdfb8445787a92b3619b13b2f4e3b7a22a99",
+      "en_sha256": "00b7655c1a00c211b545ed883b53e58c79fe502d241569631611209f5b8f281a"
+    },
+    "dataList[id=168].content": {
+      "pl": "<color=#E1B643>Ale jak to możliwe, że możecie przebywać w Mieście?</color>",
+      "kr_sha256": "4817881bbc8e99918fa787e5502e4248ca445a1b1657e463ae861775a7d8fa6a",
+      "en_sha256": "74c78c2070e2472b951b3ee85b697ec4438539d01ad47f9679261eae0027f2fa"
+    },
+    "dataList[id=169].content": {
+      "pl": "<color=#E1B643>Przecież… nie jesteście ludźmi.</color>",
+      "kr_sha256": "1fceb67e304ff4c24ede826a1a0f5a41e904848a1f9d0a9bc2695167f35c749d",
+      "en_sha256": "4c1e28a56c1c6a85b91c1548b6c4f93ab84f67fbb309d14241fefdc6811b3b93"
+    },
+    "dataList[id=16].content": {
+      "pl": "Cóż to ma znaczyć…",
+      "kr_sha256": "ce744fef0550f5ed6abab427ebbc6112700125812e8a25caf4376b7d989e5d46",
+      "en_sha256": "23ea0bad6c2502e9508043bef07cd1d571eb011afd53a46b10f6933b276a6f81"
+    },
+    "dataList[id=170].content": {
+      "pl": "<color=#4457b1>…</color>",
+      "kr_sha256": "e9c9f4096623f51f80d10f3d77b1752cdbbfc45d22eda8999593336b8e92fd87",
+      "en_sha256": "a158151868f6b3f54051785d18193c7e171960d7c061161e59ff495bafd74f32"
+    },
+    "dataList[id=171].content": {
+      "pl": "<color=#4457b1>…A ty?</color>",
+      "kr_sha256": "f87f8e71391b792c64a4dfd9e34244a29e19ece515dc9d9c18cc60ddb1c5f774",
+      "en_sha256": "a3a0b16179a45281b16b719f1f5a67dbe2baab35fd3a5c05ff55253ad9f9975d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jeśli wolisz się ociągać, nie będę cię powstrzymywał… ale wtedy obejrzysz sobie najwyżej trupa swojego towarzysza.",
+      "kr_sha256": "d48434b6c2442b83cc060117c97fb1bedee6fb30cb6acab44eea9b6e395f196c",
+      "en_sha256": "b62205b032f4712ca708d9649c634377cbf4d6264fbdf3f2bd8ac8abe99f273d"
+    },
+    "dataList[id=18].content": {
+      "pl": "A, przecież możecie to cofnąć, więc wam to obojętne?",
+      "kr_sha256": "c0ab2ad1c612085f3914f5e02de20a457ff400d984b1414670bd8bcf97fb8dcc",
+      "en_sha256": "5ef36eaf4eab69f469acdf9aa5cf83a86ebf1249072ed4166c495762011ae19d"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Najpierw ratujmy Meursaulta. Co się działo na zewnątrz, możemy sprawdzić potem.>",
+      "kr_sha256": "650da66c81758f7c4e20503f20dcd07be3e1ffb4df26938bbe30dede6333ff8f",
+      "en_sha256": "92bbdc01fdab48ba7988a6ba266eac065f629982ee954e4edad41ab79a5c71cc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wszystko mnie łamie… i łeb mam jak z waty, ale…",
+      "kr_sha256": "b777e1f10627458fb2d76faa8551ecaf9c936c31521809695720e6d281f572d8",
+      "en_sha256": "e28efc0b65a9b3873e2b1119bdfae1aac0eb998b905f1380b631ec1a5c949569"
+    },
+    "dataList[id=20].content": {
+      "pl": "Chwilę później…",
+      "kr_sha256": "9c5caca6999d000a734583f6e8b327450b41bf8d7a71aeaa872eeed7bbcc665c",
+      "en_sha256": "ae27ee04a99fc656ab53d37a2a0df26c82df65ad11983755c728e560060b6f61"
+    },
+    "dataList[id=21].content": {
+      "pl": "To jest… Dom Towarowy Sisyphe od zewnątrz…",
+      "kr_sha256": "454b661fda960e7f912a2246e7d2e0dcb820d80460622dc9e9b11c56efeca1c1",
+      "en_sha256": "4d7727f51d6799b5c1783deb01f09fab30b36c4469a65d1a44f3a04e28f4fe09"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wszyscy śpią w kapsułach… czy raczej w więzieniach.",
+      "kr_sha256": "9bc703ec923d4701d1069b6a4184f264dc1a51b5845542fff4eed36d40daf633",
+      "en_sha256": "be2a46471bbdcf8e9218cebd6c4752a2336f2a59da241f4d806d4d41dcb4f06c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Spośród pełzającego w górę dymu wyszedł z fabryki Meursault, niosąc kogoś na rękach.",
+      "kr_sha256": "32ee96db0cd72514687ba4357a60e8169976d0211a56a6fe81331fd86d4516c2",
+      "en_sha256": "695ba95ad24f87b2b70cf044be32c0f1afc58a1973cb6684fea2bb1e82171183"
+    },
+    "dataList[id=24].content": {
+      "pl": "<Meursault!>",
+      "kr_sha256": "98cc3a0740ddf065e30cfecd61c2c99d05009c243056d848f21e22e04b31d476",
+      "en_sha256": "bed14f02eec648bf5f1f56c33cd39c4564c65aa5ce4e808d948251593abaca22"
+    },
+    "dataList[id=25].content": {
+      "pl": "Kierowniku. Złota Gałąź zabezpieczona.",
+      "kr_sha256": "27e7aa449cb14cc2b7247431b5897bf5ba702ffb58353672f539f27b5b30ade2",
+      "en_sha256": "3c8c2823dc359af02de5a4ad500e89f68ee28dc8fade143fedb2732fe6f5e299"
+    },
+    "dataList[id=26].content": {
+      "pl": "W jednej dłoni mówiącego to Meursaulta słabo lśniła Złota Gałąź.",
+      "kr_sha256": "30fe6b181211ed5bceba811de879f403670359721563b35660cdfa2b10768c09",
+      "en_sha256": "b1c8cf35b9878cd25d9fe0115f1e3d3e6a93a875de3a82d8fc88ab01063420cd"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ta osoba… to przecież Jeanne?",
+      "kr_sha256": "e85c507edf088f06c755d15104ea2906ee9a0b2941efee4847010ff4856660e7",
+      "en_sha256": "6ebe1b9b109230fa7df8c27f3a0ed5e537a9340e7ae0a1454329f58a30618605"
+    },
+    "dataList[id=29].content": {
+      "pl": "Olbrzym, który w Systemie Sisyphe doznał wielkiego obciążenia psychicznego, takiego jak śmierć awatara, przez długi czas nie może się ruszać, więc ją wyniosłem.",
+      "kr_sha256": "0a626c79081fc6deb7194ecee495c913f5ec9dd4baba971b3665fe6d573897b5",
+      "en_sha256": "8cfb495b3e38d760a5812b59b1e81d4500886854c1c41052355bab11c2399cae"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nikomu nic poważnego się nie stało.",
+      "kr_sha256": "8d205f6d079ad2b91633716f09b40742e989d737360a30507ea9d60973a80ee5",
+      "en_sha256": "57b5739c80d5c4ef1c7390396372b02b0b668f4589c4dfda7fd2fc54f382317c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Można tak po prostu… wynieść kogoś, kto jest Olbrzymem?",
+      "kr_sha256": "c3680248caa46c1eadcb9c410e4bc9d41359acdfc20fc799fc3f5ddf122e5aaf",
+      "en_sha256": "94f9d7511c51aaf1961d7edafd681e6e0a378dff779d742b2de50a72a0be58a8"
+    },
+    "dataList[id=31].content": {
+      "pl": "Hasło do pokoju się nie zmieniło, więc nie było to trudne.",
+      "kr_sha256": "47620d0bc61e9b3bd10cf50cc3780cf361bc7975023c7e3dbab0eb4cdad829d2",
+      "en_sha256": "4236692ada4532aa62dfd1dede5e8a78f3d38ba7f65cb96acddc27904a12dcaa"
+    },
+    "dataList[id=32].content": {
+      "pl": "<A tak w ogóle… co to za ogień? I co to za dym…>",
+      "kr_sha256": "75a3f61d3f5cfac3e6897381f864169170e677d52d5bf6717096909802d168fc",
+      "en_sha256": "99f16e24cf450690c89207860631e04d919a084cf5f0f0b62b67d69a2ca49643"
+    },
+    "dataList[id=33].content": {
+      "pl": "<Chwila, ta obecność…>",
+      "kr_sha256": "893339a86ad1efe891ca8c6f0d66fb1d480202635990f78d541df69554a0116c",
+      "en_sha256": "58c058f35b43f0c17306756751fd15a405000659081f42bf6978545d016744d7"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przez dym leje się światło słoneczne.",
+      "kr_sha256": "5902b7e848d77ac3230985c60fe77ba0d4e5169709761dd8d752138597b83383",
+      "en_sha256": "b60ff49ea7d838f08d883b704588295043b2899ba8572658aae2def31a001da9"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nagle ogarnia mnie ból głowy i ucisk, od których zapiera mi dech.",
+      "kr_sha256": "cdc954bb2a8a7897d213de5f8047ef14ed61ab1d05f7d97fee3638284d6a4dc0",
+      "en_sha256": "89e36c9c2693e911787f842129eaa3b930f987351c527df6895b1d1fccca2463"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ucisk, od którego wszystkie zmysły, jakie mam, zmysłowo, zapachowo, dotykowo, wzrokowo, smakowo, dźwiękowo, wszystkie zdają się krzyczeć.",
+      "kr_sha256": "71d2a63c183c238b7b7b449abbedb08d8fac395045316ce64ead77676c392d9a",
+      "en_sha256": "ae2961bb49bc2a5e30ba40a5322f0e1a86da559c3d9d683b8e4610948dfb4441"
+    },
+    "dataList[id=37].content": {
+      "pl": "Stamtąd… zaczynają wypełzać znajome, a zarazem obce istoty.",
+      "kr_sha256": "1972bb7e26325583e8ad97dc52f80aa34a511caf73b7f17da319975fe0dfd459",
+      "en_sha256": "4b51c6ef7e1e8ff48ba23599e8b6caf3a25744eb918c560db22cadbca41b69e2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Klienci domu towarowego, zamknięci tam z wyrokiem kary Sisyphe…",
+      "kr_sha256": "cb3d36e859b48f3990d8f946d41fafc63dd06ca3f042e32bb591bda72a7628dd",
+      "en_sha256": "b32ac7b4cb0c9301c97a6e94f336bb377224e9c1df8a83c9480302347757a7be"
+    },
+    "dataList[id=39].content": {
+      "pl": "Czuję to. Przytłaczającą, ogromną ilość czegoś.",
+      "kr_sha256": "00064d062a189b087b4ef27d372c61834a7a993afa6e6d3abb49f66d88717b31",
+      "en_sha256": "a8c6944dc75e7d171d2e7d2ce57c37da1340300db683b1e85fc2db2f58535342"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kiedy wyszliśmy na zewnątrz… zobaczyliśmy ludzi z Nowego Koła Dziewięciu, każdego w innym rynsztunku E.G.O.",
+      "kr_sha256": "221827d357772465af106b91b5456b78d107b529b293b75b27a30cd64f2e2680",
+      "en_sha256": "c3d7ffe8b82e7e4fcd2d07f2f0a3c1f119abe65db498ce9813823c8e5235f433"
+    },
+    "dataList[id=40].content": {
+      "pl": "To… może…",
+      "kr_sha256": "d1b4503485122a5555ca98a95d77aad9f68e9e8c90788b4ad95eb332d00044aa",
+      "en_sha256": "5f5a6bb424ac8b86fc3dd45c6d3ae9f1819705c9c90fdc79b06c1c83a407ad37"
+    },
+    "dataList[id=41].content": {
+      "pl": "niezliczone Zniekształcenia 300 milionów ludzi z domu towarowego…",
+      "kr_sha256": "f81277bd3db3d4d7ba04c057b9127af7d62a4eb7ae5509095a46dda312f1351c",
+      "en_sha256": "d2f5d912a800908286c20c996df07046185ff45826910a8a0ea61eb7436cdf10"
+    },
+    "dataList[id=42].content": {
+      "pl": "Manekiny… wylewają się na zewnątrz.",
+      "kr_sha256": "e8b685d91718a21344079c4978669cef8773ba52b69d7275d98cb1c42372615a",
+      "en_sha256": "38c3e4bb5ead17877c5843b0b5897536a6489a65785413d8bee8344da9930547"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Czyżby… wszystkie Zniekształcenia z domu towarowego wydostawały się na zewnątrz?>",
+      "kr_sha256": "19dfa179c58a4744ddc461397ab3ff5c0a47bd1da28fabd2f22f4c7dc0306493",
+      "en_sha256": "84cc4fd22c03709efcf3bff41bbf79ffb7f04cc5bf5141eed790fcaad360cc08"
+    },
+    "dataList[id=44].content": {
+      "pl": "Wszystko, co gdzieś w domu towarowym leżało martwe, stało się ubraniem, było manekinem, wszystko, z czego składał się dom towarowy…",
+      "kr_sha256": "ebe2497e560a139f1db777a43f486a563c721babf9bda41581ee37ea17e35f03",
+      "en_sha256": "94129bb34d429daef5b3abfcdd123600414798077265ba6212c987ed4e78b913"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Gdzie nasza kołyska, czemu jesteśmy tu, na zewnątrz, którego nawet nie pamiętamy…",
+      "kr_sha256": "d8d9467d155e3170e907271169d3ec951721d52d269cbd8a8691c8958371911b",
+      "en_sha256": "4ebf0db540532aeca913b1fc5f0c2ac18d39247d3a467aedaad67b2f8f1d29ea"
+    },
+    "dataList[id=46].content": {
+      "pl": "Widzę też znajome twarze. To znaczy…",
+      "kr_sha256": "cb5fff747cebc35e56d7bfcf8ecfca8ad4f9c89a31024b64ed5dd8ca518f009a",
+      "en_sha256": "4450948369168b276426b522e68be133b7f9c5be61aa159ac04762a5112b604d"
+    },
+    "dataList[id=47].content": {
+      "pl": "Że zaraz zacznie się impreza.",
+      "kr_sha256": "3e79ca27313e0e191922e7a635942b2223e53c9bbcd9733a3fdf791f48a406df",
+      "en_sha256": "7550f0c92767dfe34a0c4acb189867136a9b8840dde4a19d7e19c171d3c06057"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kiedy 300 milionów Zniekształceń rozniesie N Corp.… znów odzyskamy chwałę.",
+      "kr_sha256": "8b7b4313a6bb183df6492301c57ecb172364a4060daf700ebb774bba6a1dd72c",
+      "en_sha256": "b434451cc5e528349ada7115b173b1bf8dba346d2db276fc8efba054881be1f2"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jacob. Nasi jeszcze nie dotarli?",
+      "kr_sha256": "1c6d22b078a0f1885ec1ced9c5e2e57f4d52df5ccc61d021c7c3a79e6ea3cfdb",
+      "en_sha256": "9404469f361d6f891e582ec8313299d8f71f0d054c26159c40224fc7fd169a61"
+    },
+    "dataList[id=4].content": {
+      "pl": "Co jakiś czas widać przechodniów, w pobliżu kręcą się ludzie wyglądający na pracowników N Corp.… ale mijają nas, jakby nas nie widzieli.",
+      "kr_sha256": "d99cc79538378f79077da734ea1c3525c4fdc974c3e99d0e50bbd9a8f2dd7183",
+      "en_sha256": "24a039109425d399b73a9cd0e6ee675d8dcbe12242ce96ae5872e707bcfc9b8c"
+    },
+    "dataList[id=50].content": {
+      "pl": "Zaraz będą. Po obezwładnieniu wszystkich przeprowadzimy… badania, ale powiedziałem im, że tych z obrzydliwymi protezami mogą osądzać na miejscu.",
+      "kr_sha256": "4d6fd81b8c68881dd592eb49dc2d5c4d2b0c86b1fb6702a29d582f419811b5b2",
+      "en_sha256": "763559f3d288e019b23130df57fb38457240fac18b5a2a6eb61d2fa9150bd648"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ważni są ci niejednoznaczni. To dla nich jest prawdziwy sąd.",
+      "kr_sha256": "ba50f67668e619ddc56d34b43a9e30317879c5c727a18603907aa5f6578bfd2d",
+      "en_sha256": "3aa655ed4555722aa13b2334f6bcd6c9bbb2507bac85e973d8ca79b030555ab7"
+    },
+    "dataList[id=52].content": {
+      "pl": "O.",
+      "kr_sha256": "7a2e03732017b761d70d96da2ef57e88af91dc4097da5640e34bf1ed121e0791",
+      "en_sha256": "973b87240ee03ac38932931144ed74810e9a2d7a1dca776209059e57a4c601be"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ten dym… to nie jest zwykły dym z awarii…",
+      "kr_sha256": "17c24f0f78c71b234946275fe4ab1fed320d8594a2f4fda3729e7af941da3218",
+      "en_sha256": "1a3a982640754cde610498c1931d13cbaf1b3a57de728cfe5126990fe7846d77"
+    },
+    "dataList[id=54].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=55].content": {
+      "pl": "Trzeba się ewakuować, Kierowniku.",
+      "kr_sha256": "619a5fd958cf70acde5e3b37c6567b4db69164de170aff9cb92c28e850422274",
+      "en_sha256": "bd17c4b5708554b24ad29ec0e6e1fdaa2c39fc653c9b2a5f2881aba534164bd2"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ktoś nacisnął przycisk utylizacji.",
+      "kr_sha256": "8eb4238ea2bc9b3c3f9e2fc561827ecd93554dc1fc28c6240bbcff5c489eeaf0",
+      "en_sha256": "28ba90f4e9dbc609b6bfd6bf71141777471fd96a03fb099b87be9b4c4e37dab9"
+    },
+    "dataList[id=57].content": {
+      "pl": "…Ktoś, zataczając się, zjawia się przed nami.",
+      "kr_sha256": "234878c305a1f57ec09602b31bff9ec7cf49517347e41839979f165e81684663",
+      "en_sha256": "6687acd53300afa092cf55b8e4498a1563d7859bb19e4ab109069e963aab1b7a"
+    },
+    "dataList[id=58].content": {
+      "pl": "Więźniu, więźniu Meursault!",
+      "kr_sha256": "341fbbea281554d1c8304439c4c01e62f39dfb05e883f9d7b6f9b4a290462ac5",
+      "en_sha256": "b826ccb49dc53677eb355e5c4d0bab8b5e5f6716a4dbc2026141d580eb66a454"
+    },
+    "dataList[id=59].content": {
+      "pl": "<…Kapelan!>",
+      "kr_sha256": "514b261289d23bde63c17b5e0567741a520dc6a50406685fbfc4a0c4fcac9bd7",
+      "en_sha256": "57e5f06475f8645281a53dc3afa0492e3e6fe39c828ab8417d8a2198f79abf59"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czy to działanie nowego E.G.O opracowanego przez N Corp.? A może…",
+      "kr_sha256": "5311e89489bd46ef13a72d47bdbbecb39ffc0e00258791f3ff3f272698df22ed",
+      "en_sha256": "04ea120229f4e7de15e5b46b4f94d1a016b72169bd0aabc1d6bc10d8f6d368cf"
+    },
+    "dataList[id=60].content": {
+      "pl": "To ja. To ja uruchomiłem spalarnię Wieży Sisyphe!",
+      "kr_sha256": "f12e2198e9590df62bca97a27b2e93a00c5525b030d7557be067fb37a23ebd4a",
+      "en_sha256": "6e5258577a9638494838408e75deffe60b1867a5f254d5189134a6437a0d7eee"
+    },
+    "dataList[id=61].content": {
+      "pl": "Przecież sam widziałeś, co było w domu towarowym? To nie są ludzie. Jeśli to się wydostanie, N Corp. tego nie opanuje i upadnie.",
+      "kr_sha256": "0a7298843003007e3108f30f7ba515fa746e1cda2f185cd09bfdd4481480be2d",
+      "en_sha256": "a4537367d436b995cacd7818fb30c412921b42f936d8c366f920b2c5a1caed2e"
+    },
+    "dataList[id=62].content": {
+      "pl": "Trzeba to wszystko spalić, zanim do tego dojdzie. Do cna!",
+      "kr_sha256": "d4236472a483b0fac47b52dd10556df0d9b8df7aa077d3341578d434a38ac0de",
+      "en_sha256": "3fc128fd60a178546f3f78cdb2700eaf7837dda0c96187fdbed4bd6ea131dbdb"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wy też powstrzymajcie to, co się wydostaje!",
+      "kr_sha256": "d179ce34d92fef2669749daa07fa347920c53e264d67e2fcfa186ba0ba1924e3",
+      "en_sha256": "da9c446a17bdf5cfaf29d8f7e4d6197dc6f074f3840c3c8071b02262e0676bdf"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tak, wynajmę… od razu was wynajmę. Słyszałem, że specjalizujecie się w likwidowaniu Zniekształceń… Ugh…!",
+      "kr_sha256": "3859c60cb578166c67069231eac274440f14e749a10aad9b9586916f1927f0d4",
+      "en_sha256": "59bdf3528fd92303bdc4439b477f47a2e4181d4d58dc3d453caf033fe265d895"
+    },
+    "dataList[id=65].content": {
+      "pl": "Jak śmiesz! Jak śmiałeś!!!!",
+      "kr_sha256": "68361d1672154d7bb27641e74268293d7582e9ac00d99d6e96c57f06d7a303ff",
+      "en_sha256": "774fcab235942f4fa5aa5adc98f266ed9f3f8c931ecd6ef083bfab2da6336af6"
+    },
+    "dataList[id=66].content": {
+      "pl": "Kapsuły zaczynają płonąć.",
+      "kr_sha256": "4ccc4b353c7f526f3a42a12710cec5e7b2030b31c3516bb332efa21ae5fc96c7",
+      "en_sha256": "65ae3c9452f5a8ed8beb492dd0d70d31479977ece1932747b9e0a6459b73b695"
+    },
+    "dataList[id=67].content": {
+      "pl": "Wszystko wypełnia się wrzaskiem istot, które krzyczą, śpiewają i wyrzucają z siebie niezrozumiałe słowa.",
+      "kr_sha256": "cec508baf3dbe9a98b1d27a1d9bb1b44a8993acdd46ec2b33049cac99a06b77a",
+      "en_sha256": "031435aa9f18338fad5a87f66caa79b37efb4103b3ca3c8e8ad302d6177d8044"
+    },
+    "dataList[id=68].content": {
+      "pl": "Aaaach!",
+      "kr_sha256": "245e1c6c2d44746abf92a22bea73cbdc9f7e76dd9cacf5c08a4cba9c4dc8bf01",
+      "en_sha256": "d5ddaf3fd020d6ecc920f360d178220d95323dc6292547b3901dae1c8feadfb9"
+    },
+    "dataList[id=69].content": {
+      "pl": "Jak… jak to możliwe!",
+      "kr_sha256": "1cf2add59f330f4b547a2128e51e6a3258e604fca72c6a9909664a8778fb2a38",
+      "en_sha256": "df34afa49c8a1759887975bd442834d1447f5e43eb275ae52e432353b0cfe6e9"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ha, wyszli.",
+      "kr_sha256": "a500244e0ec65872019f14a2c1c562d5d144a3f8c985fadef5a495f74fe4a7cb",
+      "en_sha256": "67df7fefa0d1458617b8d5d35e7ad33cec122eb649b856cb39c5dfc1f9d5976e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Tyle tam było żyć. Tylu ludzi z krwi i kości, którym krew mogła płynąć do woli…! Łzy nie chcą przestać płynąć… Wystarczyło przecież tylko odsiać stamtąd te wszystkie protezy…",
+      "kr_sha256": "53683b876bf3e1f36f9512bb99514959c8eac13933a3b0c2b0403dcdf2bc881d",
+      "en_sha256": "ed14b958b696587b32d73321cb327766aadddb4c19b5f1ecbeb14cb564cb0024"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ty przeklęty klecho-oszuście!!!",
+      "kr_sha256": "0a376880217a2f40a808040d2cfce319d15a4e878f008438fb8dd275728a797c",
+      "en_sha256": "408f322376f09df99e9300e47c19ee1b60d6b387d636a3b147cd0c48bd050959"
+    },
+    "dataList[id=72].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=73].content": {
+      "pl": "Kromer wrzeszczy na całe gardło, a z oczu płyną jej łzy wściekłości.",
+      "kr_sha256": "83fcab0acb95b2607c267da6a07d340aad327c5163c99d849d8c3fcd66f74277",
+      "en_sha256": "f954a6026811187bfac2e35d24c86faf12ff1a5c0118e3c98e54ff7c90af8a2a"
+    },
+    "dataList[id=74].content": {
+      "pl": "Najważniejsze teraz to się stąd wydostać, Kierowniku.",
+      "kr_sha256": "fdaaf2f1e4c2b324bde8c9a4794a65d89f49a3daaf28f78159f978fcbfc3fd0f",
+      "en_sha256": "669abfeb9e092268a6c8a10ac4731b242c5312357e6850b85117c72ac8cc85fc"
+    },
+    "dataList[id=75].content": {
+      "pl": "Wieża Sisyphe, w której zamknięto ludzi, z początku wyglądała jak latarnia morska, a teraz wygląda jak komin.",
+      "kr_sha256": "dbc9764320b169ae4298f9ab581e4ddcc54e71b7f72d5e0684238c11c97f360b",
+      "en_sha256": "3d1b04d211cca8100dc35d48d1b7135efb6adcf9f49021056135b741521b07b5"
+    },
+    "dataList[id=76].content": {
+      "pl": "Zbyt wielu ludzi, zbyt wiele Zniekształceń spłonęło naraz i z komina, który bez końca pnie się w niebo, bucha czarny dym.",
+      "kr_sha256": "92bf75162ce1a75ca0ebb6175999541498a42ebbbf93ecd9e4956f8b9cbab316",
+      "en_sha256": "69e1ffaa4e371cf9fae879ea23bf3e4ccbbf8d6eb2bec649181e794b993c161e"
+    },
+    "dataList[id=77].content": {
+      "pl": "Dym, który wypełnił niebo nad N Corp., buchał bez końca, jakby chciał się rozlać na niebo nad całym Miastem.",
+      "kr_sha256": "3c2781c8e3c73c39244db42ea8c9405025dc16ee31172c163c0486712170901f",
+      "en_sha256": "d31995b43e94fc46e52c8f69944ae04291860a444dd337eefc61ddab1b4de9df"
+    },
+    "dataList[id=78].content": {
+      "pl": "A potem spadł deszcz. Deszcz, który niósł w sobie czarny i czerwony dym.",
+      "kr_sha256": "52fd03b990c7eb8fe176e3e80fa541817de5138e8bc44e974e5766e4ba7fab09",
+      "en_sha256": "9b09f0b7f2611f7b3dd0b01e8943324c9849de08fd86b8f08d3158c671eb4246"
+    },
+    "dataList[id=79].content": {
+      "pl": "…Zapach ludzi.",
+      "kr_sha256": "4b51fd2e61d9d88f6dff171e2455826f610009af31b1398127646e2781837479",
+      "en_sha256": "832e1a4964fdc4b8aef92b6d50728dfeb6efc922288e29b08460f45114e45cb1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wreszcie koniec z tą obrzydliwą robotą ochroniarza.",
+      "kr_sha256": "820c48bd16af8559b0448625adffb720429b8f3d362ae27370a5280945f58655",
+      "en_sha256": "d761a0c50daf15a1c148b4580f7747b13f11b695f448a9e37497bc1508400807"
+    },
+    "dataList[id=80].content": {
+      "pl": "Gregor zadrżał i upuścił papierosa.",
+      "kr_sha256": "3a3f89d0a953e2513d3368aa17dd3848ca97df4119460f35ad90b9187dcd6fa9",
+      "en_sha256": "3b2340ae855146116f4a53d58d94ad8f950fecfb3650c787d6fe2fa23d43e560"
+    },
+    "dataList[id=81].content": {
+      "pl": "Kierowniku.",
+      "kr_sha256": "3ed30dbaac133411f1ea87ce43d9fbfb5eaf79e8079cb358a6354024b687996c",
+      "en_sha256": "134bed4e048be45470dc9cd1392b76989e2ee0905461d0043ef24628826ec0ba"
+    },
+    "dataList[id=82].content": {
+      "pl": "Po dzisiejszym dniu wiele się wydarzy.",
+      "kr_sha256": "edbbfd1146a20ab95337934ebec2e7055b272d8fbc2486e87befc3e26730d67d",
+      "en_sha256": "37aadeb98acade053533f67ca809cf352c9bfdb03114465bf7f115dcfeb27719"
+    },
+    "dataList[id=83].content": {
+      "pl": "Patrząc na złowieszczy dym, który bez końca wznosi się w górę, Grzesznicy dzielą się wrażeniami, każdy po swojemu.",
+      "kr_sha256": "0bf4f446a6f927d39947c4d7321302023a0c6bba1f2663197ce757a9942e1fe8",
+      "en_sha256": "2880c6f49e76f2e447d6c65a68b05aecf3cf26d37dda2988b2902ac4211c844d"
+    },
+    "dataList[id=84].content": {
+      "pl": "Wśród nich także Meursault patrzy na dym z nieodgadnionym wyrazem twarzy.",
+      "kr_sha256": "669ec0b13121911c37cc3e58ca76592e46f3b277a0704f4d8226c8b52b79eeab",
+      "en_sha256": "86bdcf409791af8aa28b42e111202ec90dd6af67ea9eab6dbdfd9a635470fca4"
+    },
+    "dataList[id=85].content": {
+      "pl": "<…Co o tym myślisz, Meursault? O tym, co się teraz dzieje.>",
+      "kr_sha256": "5036ee1eb160a564cdf9da4ee276a23a363b243d5442859d946bde109f9fde0e",
+      "en_sha256": "cfb5ed876945f0a098eba29718129fbeac7c02139148c637376b99ee41cad0f4"
+    },
+    "dataList[id=86].content": {
+      "pl": "…Czuję chyba przerażenie, rozpacz… i smutek.",
+      "kr_sha256": "8363bda444bab9e47e0d9fe75a6f13cf75834c8d6a36d168a500d438aad1779c",
+      "en_sha256": "7bf21f5f12177cb012f3a46848d8bb9b376606685295794b99c82ffadf76303f"
+    },
+    "dataList[id=87].content": {
+      "pl": "Wciąż nie wiem, na co patrzy Meursault ani czy przerażenie, o którym mówi, jest tym samym co nasze, ale…",
+      "kr_sha256": "7b50eb3631132108d305d8315e73a65b85a16dfb0e3d4afcfe4e61435fdf44a4",
+      "en_sha256": "47fd41486904e2982a18aa8cfd4c45f44185021980c0965f23128a6cc541e475"
+    },
+    "dataList[id=88].content": {
+      "pl": "już sama ta szczera odpowiedź pozwala mi poczuć, że coś w Meursaulcie choć trochę się uwolniło.",
+      "kr_sha256": "3912c5ef5525b630e2449fad7b704776e0c6cf2905a98ed7136d19a6f92fcb55",
+      "en_sha256": "46351fa8afc0b886e271d61a92bd0469d9274588bae720bfc4c1fbabcefc2f18"
+    },
+    "dataList[id=89].content": {
+      "pl": "Łańcucha… nie da się zerwać, więc dalej będzie mnie ściskał.",
+      "kr_sha256": "51584ff5f5440a53187b9a8b7740a0b553ed2fe175ab521c413aada4b7404ce8",
+      "en_sha256": "364460c12523be29aac70886997c6b778c9538e007192c07a8e75a20c4fc1e78"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Otoczenie sporo się zmieniło.",
+      "kr_sha256": "f6768b818cf6c5e80543f0d4b71008381c3c55d7f2d1e5895b25f13024f3f4f7",
+      "en_sha256": "3f5046396c377413a377cf004054a86e35bca373b3c2a9effc39ae40bca88250"
+    },
+    "dataList[id=90].content": {
+      "pl": "Dym zmusza słońce do zachodu.",
+      "kr_sha256": "b413226992c674ca2cb0b15b6f5531f46d5b57d5afb2389ef4f35fca7dc07397",
+      "en_sha256": "2136de78dc6fa85cfb2e05754cd96e2d9388db362454be68b799e9a313144c1c"
+    },
+    "dataList[id=91].content": {
+      "pl": "Razem czujemy rozpacz.",
+      "kr_sha256": "c2cdf43688571d9f7f7cd3a003ecec15097ee89e018b9e066f2d98590aaddd61",
+      "en_sha256": "3f1eb62c39888d3ee737b99e8b99e508cbe55e5ab46d4573f172f9a40b08e48a"
+    },
+    "dataList[id=92].content": {
+      "pl": "Razem się boimy i patrzymy na głaz, który znów stoczy się w dół.",
+      "kr_sha256": "6cbc1f2bf11db3607e37352aa7f2867e23a56c646a29626533d5ca87f0e4ebfb",
+      "en_sha256": "e69d630a960ab463a2405e8c40d2c7baf5f7ef2f43033f062901e6f5f98685d9"
+    },
+    "dataList[id=93].content": {
+      "pl": "Ale Meursault, który chce patrzeć, Meursault, który wie, że dzień wkrótce się skończy…",
+      "kr_sha256": "0948340c504b6ade1ca863ae1d99616d113a1e32c29ebc887f1903502f4c5b2c",
+      "en_sha256": "1675872b69256f767bc2881c071e6406bbba5b9ec2460cf67ba217fea49ca2b7"
+    },
+    "dataList[id=94].content": {
+      "pl": "Grzesznik nr 5, który nie miał tu wracać.",
+      "kr_sha256": "d06fbd92b007bd5f830bfbbb375a2762eb4995fed6d3b98f5440b9615bf82780",
+      "en_sha256": "03ff4430fc90ec5aaeca194b831562e5316f346d7cb1c29ef7b115bb0e215b53"
+    },
+    "dataList[id=95].content": {
+      "pl": "Witaj z powrotem.",
+      "kr_sha256": "bb03b58f0b6bfe4247b2248a9e1e5f1ae0e8028ead37d8232860ab3f4ae7c07d",
+      "en_sha256": "dfdbca16342fc2310736c8f0a886e428df148bb8c24e660c25e28fd9f365a584"
+    },
+    "dataList[id=96].content": {
+      "pl": "Znowu, brum. I brum.",
+      "kr_sha256": "cb6b0a1cec55077926533e65d977cdd495d18fee1e40d6cbd975d288545bd42d",
+      "en_sha256": "749f5c237e027a767a6f9623dc66f396a5fe9607fd6cdabcc378e40cd84b9190"
+    },
+    "dataList[id=97].content": {
+      "pl": "Ale teraz…",
+      "kr_sha256": "b95fe16d1e1db4bd300579b2552d05d1ce591691310c0b3bd40859f92d2ad49b",
+      "en_sha256": "9bc2c34568a1b91b454fce83e71c39b7f77f1e63aeba77597c5f52aac130881f"
+    },
+    "dataList[id=98].content": {
+      "pl": "nawet czekając na straszną noc, która nadejdzie dla wszystkich…",
+      "kr_sha256": "6c3a96870cb1d3a7c7324b9829d91f2583193a026277ad260353109d3b948317",
+      "en_sha256": "48453332ce0956c5d457120dedc0cd1c4167e031cda2bb175ef7c6d8d56e83d5"
+    },
+    "dataList[id=99].content": {
+      "pl": "chyba zdołamy razem przetrwać chwilę, w której zachodzi słońce.",
+      "kr_sha256": "68ed90c3b6f7b4aa084539f1787587fa50802e50e25635b9ada0627698f698ba",
+      "en_sha256": "4be2b85830aa086ba2e72e3e0d8ffc2dc76868f567840dc9f08d22d3d4fb5689"
+    },
+    "dataList[id=9].content": {
+      "pl": "Przez 3 miesiące wiele się wydarzyło.",
+      "kr_sha256": "319aeb48098f0fea6759cb845eeb3f45a02ac308bb0d4e2dfaa9d6a1a873258e",
+      "en_sha256": "9b408dcc2c9e932a898cc2c44d537521a37d15adbbd3737c16f75befc2e2f29f"
+    }
+  }
+}

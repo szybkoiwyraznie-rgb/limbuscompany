@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wciąż… nie zamierzasz niczego osądzać. Ani tego światła słonecznego, ani tego domu towarowego.",
+      "kr_sha256": "4ddcf245e684ecd31f42db5d002b8feb05415e533d2529f7007c8ec8a44ab29d",
+      "en_sha256": "f35aa94a59e93595fdaf1aaa1badddf39573adc14300790bfba040ed791a07d6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Błąkający się oddech, korzenie drzew, które wwiercają się w ziemię, wielki głaz, który nie wiadomo kiedy się tu znalazł, wszystko, co kiedyś było kwiatem albo trawą.",
+      "kr_sha256": "d270de00fe63ededcbc38b703e2e545b79c80621ba1006a0e78fd491bc8e20b6",
+      "en_sha256": "96449105113d9f9a2203897cb8c864c2389b89cfba954f0bcb3f1854a88f959f"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ludzie, którzy rozpaczliwie się szarpią, żeby coś wyrazić, żeby znaleźć w czymś jakiś sens, i to Miasto też.",
+      "kr_sha256": "0bf370245f5da710fdae22f957ac13d3626fcf1d35e8b0779182d4596ad64910",
+      "en_sha256": "5ebdcc2726bf449e6f3ab0250a5500d0ff34f9bb7e62adca6e1bc352b5b62a4f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wszystko to… tylko ruch, który dryfuje bez kierunku.",
+      "kr_sha256": "67d08f92ba7779127b057d75d6908685bc1a7a36cd4c406687b60937b605308f",
+      "en_sha256": "19e948fb04e4fad782e2e8b2c0933cbb9c0688ea5cb98c85e21c2da129a65d53"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tamtego dnia zagadnęłam cię dlatego… że byłam pewna, że ty to wszystko czujesz i tego doświadczasz.",
+      "kr_sha256": "5a21544d10ac2d461ed506b6b7b5487740be5a26ad1d3ace3676d130b07fe105",
+      "en_sha256": "c7b39313b272d511183271e1621efba20379579212145ec9a2ea959cb4031500"
+    },
+    "dataList[id=1].content": {
+      "pl": "To jest koniec domu towarowego. Możesz się miotać i miotać, a i tak stąd nie wyjdziesz.",
+      "kr_sha256": "2c9a66bdca49340b6c1cb11db31c6881ba893b746c831baa994d1474f166c427",
+      "en_sha256": "ca9b3f57352d92b058a525494cb619cba2fc43d1ed496fa131015c358cb28571"
+    },
+    "dataList[id=2].content": {
+      "pl": "To czemu ciągle… próbujesz dokonać jakiegoś “innego wyboru”? Ciekawi mnie to. Jaki masz cel.",
+      "kr_sha256": "f380c104a0461bcc65fe6ad9df4a2240c6c9c7813f14ac245adde56522321c35",
+      "en_sha256": "b22a72f205f8764c48d743979bcf5fd2da20758ee1dba3b61d29f069f1ebcb47"
+    },
+    "dataList[id=3].content": {
+      "pl": "Słowa Jeanne słyszeliśmy wszyscy… ale każde z nich było skierowane wyłącznie do Meursaulta.",
+      "kr_sha256": "e4de9c692a4ececd3ab99a3a5706f3ee6c58a7b82e1294888889b56caccb40ae",
+      "en_sha256": "03236d6e158a4890ee6db7614d510ae6278664330e321b1a9672c1b058df3d11"
+    },
+    "dataList[id=4].content": {
+      "pl": "Meursault na chwilę zamknął oczy, jakby się zastanawiał, a potem zerknął tam, gdzie staliśmy ja i Grzesznicy.",
+      "kr_sha256": "9ac303556e4471dacbd265ef7938c7b4b496bd3467a30b13a6a91dcfc4ca1381",
+      "en_sha256": "86252e8093aaedbf523163e0a5badde6d46d496affc7658aab95dbfe40b762df"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Chcę ich stąd wyprowadzić.",
+      "kr_sha256": "33aabbdd87616877f28e92087fee18ee90c8cc225d5e662fd9273db483ed9340",
+      "en_sha256": "c1c283bb9349686af343eca16c01cc28a86770d89fb43df089f3b5ce742477c3"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ha.",
+      "kr_sha256": "8a6db700e71a625033982f4ea2a72eaf7e512000aa1a9696167b54e58652a943",
+      "en_sha256": "d83d0114bb041d79f24c799ac47f846c6ddf7f14248c5fba2572e77c60136080"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zanim wkroczyłam w twoją codzienność, długo cię obserwowałam.",
+      "kr_sha256": "2506b63e06015d8a830844613225b23a97c3a113560a6e510c81522fd17e1184",
+      "en_sha256": "7f2656d76c67a04a9ca6b42d94bba730214fe4e086c87a01b119c571f55683a0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ma puce. Myślisz, że nie wiem, że to nie jest twój osąd?",
+      "kr_sha256": "eb7f64eaf275b5307de74ec0ac10d8d5f203958fe40d261445c6790e4b5efeeb",
+      "en_sha256": "2c0360a6932b5682cc5cf6abf81bd2bf411ae08cd4b5877eb4b7f7a8c25cd768"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    }
+  }
+}

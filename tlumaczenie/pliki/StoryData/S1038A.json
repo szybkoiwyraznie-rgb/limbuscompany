@@ -1,0 +1,204 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ani ja, ani Grzesznicy nie znaleźliśmy niczego, czym moglibyśmy odpowiedzieć Jeanne.",
+      "kr_sha256": "1b72cb82f3ed84a65916a54af5e059807b9f7a7f3b6f0e805ca32b747d45aae7",
+      "en_sha256": "e66f3225fe370c763c28349641ec82ad1ba626794928c1dfe3a1a4153cc94b86"
+    },
+    "dataList[id=10].content": {
+      "pl": "Lewa noga.",
+      "kr_sha256": "36e0306afb66e78aa73d676f1d0fe0b3ac200dfd45052ecd7800292e40768183",
+      "en_sha256": "44b97888776f9efac58c6510efb0c1f0741ae3c45611bb6910d6ef0a0942b9ac"
+    },
+    "dataList[id=11].content": {
+      "pl": "I znów prawa!",
+      "kr_sha256": "bcaf3b44eeb9cd5bd4683d254c4fa78fe572f03006f335ee42fdfcf77c89f543",
+      "en_sha256": "7e0a7bd90bfaf4f88c1ead14d568753928ce9d483cc78fc7ae643c52a912496d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Idę za tobą, gdy ty się ruszasz, ty idziesz za mną, gdy ja się ruszam!",
+      "kr_sha256": "679c26eb1679f1880ddc78e89479b035783f0c181d2f707305c67d42dfa44855",
+      "en_sha256": "2470a0b4d2a23a773314046c19f876cb75b506822656028fef6a6fe6c08a16d0"
+    },
+    "dataList[id=13].content": {
+      "pl": "Patrz na mnie, Meursault.",
+      "kr_sha256": "ac4c4f6de2bd58ad4dde2de8d4af033fa544379956a28093c547748252bf9b1f",
+      "en_sha256": "a4426315ac81f34bf915032b57e57fb0420c8e0316203d6febae2813aaf8ae22"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "50d9c269d17eca6cc4e46cf661e5b54d675ec367bc978692835fa6c239722432"
+    },
+    "dataList[id=16].content": {
+      "pl": "Rozpostarła się przestrzeń, która przypominała scenę…",
+      "kr_sha256": "293dd6d4e4fed31452d72b528a2be03fd69a95fbbda2212eee1d322c4eb7d22e",
+      "en_sha256": "1779502637143a94d9b221ff2387062fe64fbc0deef1f6947b214b42a6373799"
+    },
+    "dataList[id=17].content": {
+      "pl": "a całe światło, które padało na mnie i na Grzeszników, nagle zgasło.",
+      "kr_sha256": "7e908d3a44f7287701e86f74e185ba6a26f90e9b0be37f4bf1d0c72a2c007b15",
+      "en_sha256": "fd288d39cfd98cbb811415a947fe4ecea8ca665a624e388c1ad246bda631d5d9"
+    },
+    "dataList[id=19].content": {
+      "pl": "Światło spływające z góry oświetlało już tylko dwoje ludzi: Jeanne i Meursaulta.",
+      "kr_sha256": "980ce4a9a8198fccab37fffe936d986ba5cd35155b99e6aa6c86a45959036504",
+      "en_sha256": "344edecc0a8bb54a701af98e616c75118f0248803fb774c91565653c24c0e18a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Choć wysłuchaliśmy szczerze opowiedzianego ciągu zdarzeń i ciągu uczuć…",
+      "kr_sha256": "39502774aab99ab6174592795f89c76aa4c94d42651795e72fb0072e6765783e",
+      "en_sha256": "d3e8a889ed02aec151aa81766e8b721eb9599306792a7af25edf73c32b99cdf6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie musisz się przejmować rolą, którą przybili ci gwoździem obcy ze Źródła.",
+      "kr_sha256": "0e302e8e3abc3dc613c9e4708df1f10799f60e8e52b80cf12b70c555297978ac",
+      "en_sha256": "21accdb7ec1058322b761784b33d7a089b2729b4ba6d5bda72984a963c9e98b4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Przecież wiesz, ma puce. Nazywano ich obcymi, ale tak naprawdę wcale nie są obcy.",
+      "kr_sha256": "f41fa083e6be8be9335600f6112370ef507c04c0832e9e3a1c6dca3acb54a682",
+      "en_sha256": "908f6cf5993d54fa2ab660c915e4e2fd487604aaefd1738acf395ea136834dae"
+    },
+    "dataList[id=22].content": {
+      "pl": "<color=#E1B643>Poczucie winy, które wywołuje spadek uczuć… nie, każdy spadek w końcu potrzebuje dobra i zła.</color>",
+      "kr_sha256": "9c3c381fc156bf9ec0d529f50c9db7ed3f8ac37bad693dceabd416a24d708c00",
+      "en_sha256": "12dd52081b6b18ead8867564d2258bb1149771ceb318c3167f3d13048d1e2882"
+    },
+    "dataList[id=23].content": {
+      "pl": "Na tej scenie obcy… są tylko dwoje: ty i ja.",
+      "kr_sha256": "6d703d0a537bcdcf151761848accb3e1941ecf9d7329040831b0c35e9eed0799",
+      "en_sha256": "866da0fec702ab220920b5ceeee39b20c859d1ec28bca114d6d82a9e2c1ce943"
+    },
+    "dataList[id=24].content": {
+      "pl": "<color=#E1B643>Więc jeśli myślę i myślę, aż stworzę własne wartości…</color>",
+      "kr_sha256": "0c4830032f6e42b48f7c000aeeff25d80d8eb6c1df598fe25b929fbb7e21f2c4",
+      "en_sha256": "7dd25075b89252913dbd8ee5abac1608b18711b0a7054d89c5842ce6a7d2d997"
+    },
+    "dataList[id=25].content": {
+      "pl": "<color=#E1B643>jeśli w wartościach, które sama stworzyłam, potrafię oddzielić dobro od zła.</color>",
+      "kr_sha256": "5a96b6d3e609cb185a978fe6b50243afbfa1d5b688a0dd9ffd93a73b16aeccd3",
+      "en_sha256": "efaaaac3f717d9518be3f6b83e4da2bf73f5eb3e2a1a8f53695df57d5e746848"
+    },
+    "dataList[id=26].content": {
+      "pl": "<color=#E1B643>Jeśli w tak oddzielonym dobru i złu potrafię dostrzec i poczuć spadek uczuć.</color>",
+      "kr_sha256": "2d150a5e7c613d61bdbdec1b890dbfcafa67dcde7cbba27a135d7cc2ed1fef88",
+      "en_sha256": "e7b733b21bea8a0fe73b41878b51d1f1be6e73fde875f15a930c3b1086b3e3b1"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ma puce, ty wiesz, co lubię, a czego nie znoszę.",
+      "kr_sha256": "c5d21723b1910da980339422b3ba9c721d42734ce16baf02351c8441eb17a8bb",
+      "en_sha256": "a44b905e700e71cef73f4316ae5f39c3d06a3b8f9d6b18a2b108cca75a866c08"
+    },
+    "dataList[id=28].content": {
+      "pl": "<color=#E1B643>Jeśli wiem, co przyjmuję, a co odrzucam,</color>",
+      "kr_sha256": "33275cb1fdf782b5a2b3ae92bea8a6d333f76f5a2c5693ebcce1a65849b6825c",
+      "en_sha256": "5dc459df50713c8d9599b8d3d1c699304c3beff73468d9f1c3fdb0ccfdffa317"
+    },
+    "dataList[id=29].content": {
+      "pl": "<color=#E1B643>jeśli wiem, co mnie cieszy, a co mnie dręczy.</color>",
+      "kr_sha256": "7d36fb319965dc18bf6a2053cc3b29eb8b5b0079a46c29a64925d14aca9b6e72",
+      "en_sha256": "d9b2198f004ca385203e55f3c3442e711bdbabf1dbcc6a0b9c0783b3f986c8da"
+    },
+    "dataList[id=2].content": {
+      "pl": "obcy świat, o którym mówili, sam w sobie wydawał się obcy.",
+      "kr_sha256": "7d610b338385278276064c2345f6d64873504249e9ab67044cd49bcb9680da19",
+      "en_sha256": "d81b8e8d9b55a6dbc1adcfe648b1b15a04e6636c296f85aa64b0cadf50457ac6"
+    },
+    "dataList[id=30].content": {
+      "pl": "Rozumiesz, co mnie cieszy, a co mnie dręczy.",
+      "kr_sha256": "7b1f1bde89a398a4cf9f27232301dd8eafe542613fb34606c3020f2a7b632a22",
+      "en_sha256": "3b7b32074b65e0b54e7c7d2a69f4e2d9aa37feda94a8bc95475c830096f79ec6"
+    },
+    "dataList[id=31].content": {
+      "pl": "<color=#E1B643>mogę być sobą.</color>",
+      "kr_sha256": "0278ab6e9a5b0448f51ec9b9302e2e8b78ccd3c6f52cd3d1edd83c098729121f",
+      "en_sha256": "4e912c8ef67ab9541f292948ba3a1fc7db98e62f546b131673e374c6fa54917f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Dlatego…",
+      "kr_sha256": "44d3c08717b1efbfbdcf02906381e22019eb1dea6e0aa885b247e21e854a199a",
+      "en_sha256": "c6c035cc508545af70c3a5cfd4a7f94e2570256c1c6aaead4d416e92d7205bfe"
+    },
+    "dataList[id=33].content": {
+      "pl": "chciałabym, żebyś nie wychodził na zewnątrz.",
+      "kr_sha256": "8c0f301ff28a9e1f28c4f672fab83767edf30315d4f24c372343661c569d62fa",
+      "en_sha256": "f2dc673b87c68081d819d59c9c44a9758edcee17b8c200ac5b8099993fc27cc9"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie możemy po prostu oddać się światłu słonecznemu, które mamy wyraźnie przed oczami?",
+      "kr_sha256": "e8f938a299bbcd4e4c133cdcab54782e50053ee79bcb414a3793a45949f12ac1",
+      "en_sha256": "01e3a8173f74bdd70ab015e884604a83392dd19ba84e68e38e25929f7b7a0c6c"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Nie możemy.",
+      "kr_sha256": "01c5ab12a51473930f9a07e736fa88178e32436299cebb23cfa29780d5832d97",
+      "en_sha256": "ad68f5d84b768830f561110803b7e0870b657058fbccf92d1095432413f4cd3a"
+    },
+    "dataList[id=36].content": {
+      "pl": "Grzesznicy i Kierownik… mają cel, dla którego muszą stąd wyjść.",
+      "kr_sha256": "5a40c05361eff6e45a958e47038a575ba0bca960f99838c73947b6e7afc38561",
+      "en_sha256": "78c55514e2d4b2dc7027326c0b84b0a616fe8380383c94a09236c6f16756d3aa"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale ty go nie masz.",
+      "kr_sha256": "6023ee310756bf52ca4c8fb1fa98cd6a20490742b338fdbd38896627a1494545",
+      "en_sha256": "a5044f20758ee020100bbeadfdb991ff9223f09f1f79026b562ba7754836223a"
+    },
+    "dataList[id=38].content": {
+      "pl": "Czego ci brakuje? Mocniejszej muzyki? Wspanialszej sceny?",
+      "kr_sha256": "880a403bd24ae25189be3b4075f6c54334d3715e2bfa42381573775c2fd96863",
+      "en_sha256": "64ad0916c1c7e5ec545b9a731f3b9861bd96e76a151affb05fdd5bce65e00eaf"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Nigdy nie uważałem, że czegoś mi brakuje.",
+      "kr_sha256": "629bd56c58b7cc1e8270d8843067ca6274e98a8ee033c6a2d93b2d6e1f17ec72",
+      "en_sha256": "2d3895424cea1d5a11393b637c8f44dcc2f9aa924bb167f94786269b7be3a658"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ludzie, którzy widzą czerwień i mówią, że to czerwone.",
+      "kr_sha256": "704b5262f97e8f6f20762a504ca37a4e9dd73802908e84e21c3ccfcd1964be73",
+      "en_sha256": "88addd5d36e22d7a940fd31150e5c2653d4eae1cbe7aa07999910d5ddf83bc0b"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ma puce. Ty po prostu jeszcze nie wiesz, co to prawdziwy taniec.",
+      "kr_sha256": "9e3589061fbf74fdad93875c385f81b51478b3555643f023e64ce49e90e9aae7",
+      "en_sha256": "8fcfeee475d077c65a335d664df6b7b8099dadc9057121431f13fe22d7449bdd"
+    },
+    "dataList[id=41].content": {
+      "pl": "Podejdź bliżej. Sama… ci pokażę.",
+      "kr_sha256": "d39fadfa2fb5034a0270cdf870a71888617d06980c2a1b376db3bd4a027cd554",
+      "en_sha256": "c64a981e7e6033f5f35bceb2bdd3c2e968e94dcf7a138d2bf812fb23e49f11e0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale czy kolor, który widzą, jest naprawdę tym samym kolorem, który widzę ja?",
+      "kr_sha256": "04a06b92de90fb0b6702613edba3799f44d1f41ce7dbc66ad142403ff13b2075",
+      "en_sha256": "764c95cf9f775167cf8dafe7682019f1b8de1564868724a22e0f474ed72d2e87"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tego chyba nikt nie wie, ma puce.",
+      "kr_sha256": "861e448de2bd80f3d100285fb7cbe9a36f17033ff164af58d1633ee4b2e25c63",
+      "en_sha256": "96967ede77afacace20d8aa4962e1ac5cc54c1818fe9fc1d0f0de4bfb34939a1"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wszyscy łudzą się, że mówią tymi samymi słowami i widzą to samo… a wcale tak nie jest.",
+      "kr_sha256": "7363154c1861facf2df0af0edec265bfe675447f8d38db0d04c839bd182d6440",
+      "en_sha256": "c1f1806c6de1adaef38a1ab4ae5e99b0959b0e25677067f2651d2bd4fe0176a5"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale… ten dom towarowy jest inny. Czerwień, którą widzę, czerwień, którą stworzyłam, klienci czują dokładnie taką, jaka jest.",
+      "kr_sha256": "7a9501b9c7ddb44b3a9833edaad5c7f5d364f39e385e40c4329895393e1fb595",
+      "en_sha256": "71caa4ef886118b51f16b58deff567b9a6c2810c6f1e2a16d1299bde4e4236fe"
+    },
+    "dataList[id=8].content": {
+      "pl": "Walca, którego układam, klienci zatańczą dokładnie tak samo, bez najmniejszego błędu.",
+      "kr_sha256": "bafd08a4ab702998f225bc36385f1315eacac43210de5cdf0e5f6affcadbf74b",
+      "en_sha256": "a21e8af6783a0db4d1a2eb455cb51ad945571055e68e32361d6af3cdeaf472f0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Prawa noga.",
+      "kr_sha256": "d01a4e16c7ce897cb47448894205e8d73107e271bac4374cc2dd034284f7ceba",
+      "en_sha256": "0b899b01867fba99482883a571b405ec196212d4871f0125e26ddbcd4867d230"
+    }
+  }
+}

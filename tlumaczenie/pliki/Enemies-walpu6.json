@@ -3,8 +3,7 @@
     "dataList[id=122301].desc": {
       "pl": "Część Rycerza Rozpaczy",
       "kr_sha256": "93c612596560f5c03ab18baff7fd05ff9a0cfefeab17c2f8244605ff739a2d72",
-      "en_sha256": "5e8919d9319e675d61da0cd5d181852f1e8ea45b6ccad27578542f453562400a",
-      "origin": "ai"
+      "en_sha256": "5e8919d9319e675d61da0cd5d181852f1e8ea45b6ccad27578542f453562400a"
     },
     "dataList[id=122301].name": {
       "pl": "Tułów",
@@ -12,10 +11,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1223].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=1223].name": {
       "pl": "Rycerz Rozpaczy",
@@ -23,10 +21,9 @@
       "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902"
     },
     "dataList[id=122401].desc": {
-      "pl": "Część Miecza Rycerza Rozpaczy",
+      "pl": "Część miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
-      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
-      "origin": "ai"
+      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61"
     },
     "dataList[id=122401].name": {
       "pl": "Tułów",
@@ -34,10 +31,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1224].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=1224].name": {
       "pl": "Miecz Zapomnianego Rycerza",
@@ -45,10 +41,9 @@
       "en_sha256": "fe210e3c2d661812fcf215837e93476e9e39ce726da13ad0489454a37e9c8557"
     },
     "dataList[id=122501].desc": {
-      "pl": "Część Miecza Rycerza Rozpaczy",
+      "pl": "Część miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
-      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
-      "origin": "ai"
+      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61"
     },
     "dataList[id=122501].name": {
       "pl": "Tułów",
@@ -56,10 +51,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1225].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=1225].name": {
       "pl": "Miecz Kruszący Serca",
@@ -67,10 +61,9 @@
       "en_sha256": "2aab312c10f385afffac6ee835a792011aae8ec6945562bff4a6a64599d19987"
     },
     "dataList[id=122601].desc": {
-      "pl": "Część Miecza Rycerza Rozpaczy",
+      "pl": "Część miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
-      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
-      "origin": "ai"
+      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61"
     },
     "dataList[id=122601].name": {
       "pl": "Tułów",
@@ -78,10 +71,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1226].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=1226].name": {
       "pl": "Miecz Rozdzierający Serca",
@@ -89,10 +81,9 @@
       "en_sha256": "12de6c7e2cdb4d9ff1a0139c3afcb669234badd397104d931de93fca1f56749a"
     },
     "dataList[id=122701].desc": {
-      "pl": "Część Miecza Rycerza Rozpaczy",
+      "pl": "Część miecza Rycerza Rozpaczy",
       "kr_sha256": "58d1d320ae774efc03b8a10b94adeda81d896311d1de4976447f486ffead1d71",
-      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61",
-      "origin": "ai"
+      "en_sha256": "ab3363e215359201c9ca542be16cef7c566201e9a04d0e047827c7b4c8193f61"
     },
     "dataList[id=122701].name": {
       "pl": "Tułów",
@@ -100,10 +91,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1227].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=1227].name": {
       "pl": "Miecz Przeszywający Serca",

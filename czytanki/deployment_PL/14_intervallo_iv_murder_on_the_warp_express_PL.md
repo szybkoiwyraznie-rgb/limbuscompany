@@ -12,22 +12,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×26 w 12 spotkaniach (poz. 40, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 62 (+2,14 za poziom)                                                                                      |
-| Szybkość          | 1–3                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 62 (+2,14 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -55,33 +55,33 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Brutalny pasażer-Bukłak Krwi
 
 *Wystąpienia w tej części: ×30 w 14 spotkaniach (poz. 40, 42, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 62 (+2,14 za poziom)                                                                                      |
-| Szybkość          | 3–5                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 62 (+2,14 za poziom)                                                                                                       |
+| Szybkość          | 3–5                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -109,12 +109,12 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 ### Etap 6 · Obraz piekła
 
@@ -126,22 +126,22 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia w tej części: ×24 w 14 spotkaniach (poz. 42, 44, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 90 (+3,1 za poziom)                                                                                       |
-| Szybkość          | 1–3                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 90 (+3,1 za poziom)                                                                                                        |
+| Szybkość          | 1–3                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -169,12 +169,12 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 ### Etap 7 · Obraz piekła 2
 
@@ -192,18 +192,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Wystąpienia w tej części: ×17 w 10 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 71 (+2,45 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 71 (+2,45 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Pchnięcie
 
@@ -231,32 +231,32 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia w tej części: ×18 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 83 (+2,86 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 83 (+2,86 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Odcięcie
 
@@ -284,15 +284,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 ### Etap 9 · Agent porządkowy
 
@@ -304,18 +304,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 77 (+2,66 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 77 (+2,66 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Zamach włócznią
 
@@ -325,9 +325,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -343,15 +343,15 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 ### Etap 10 · Do następnego wagonu
 
@@ -369,18 +369,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 *Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack                                                          |
-| Poziom            | 3                                                                                                                       |
-| HP                | 85 (+2,93 za poziom)                                                                                                    |
-| Szybkość          | 3–4                                                                                                                     |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                  |
-| Progi przełamania | 60% / 0%                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Istota zespolona z maszyną, Bukłak Krwi, Biuro MultiCrack                                                                      |
+| Poziom            | 3                                                                                                                                        |
+| HP                | 85 (+2,93 za poziom)                                                                                                                     |
+| Szybkość          | 3–4                                                                                                                                      |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                 |
+| Typ paniki        | Rozżalenie                                                                                                                               |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Aktywacja protezy
 
@@ -408,17 +408,17 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 ### Etap 12 · Fikserzy z protezami
 
@@ -435,15 +435,15 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi           |
-| Poziom      | 3                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi          |
+| Poziom      | 3                    |
+| HP          | 52 (+1,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -476,13 +476,13 @@ A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajc
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                         |
-| HP                | 52 (+1,79 za poziom)                                                                                      |
-| Szybkość          | 1–3                                                                                                       |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                        |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -512,27 +512,27 @@ A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajc
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 73 (+2,52 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -564,13 +564,13 @@ Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem 
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 73 (+2,52 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 73 (+2,52 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -582,9 +582,9 @@ Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem 
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -600,30 +600,30 @@ Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem 
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Fikser z protezą-Bukłak Krwi (wariant 2)
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 45, 55) · też jako wsparcie.*
 
-| Parametr    | Wartość                                                        |
-| ----------- | -------------------------------------------------------------- |
-| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
-| Poziom      | 3                                                              |
-| HP          | 63 (+2,17 za poziom)                                           |
-| Sloty akcji | start: 1 · maks. 1                                             |
-| Odporności  | wszystkie ×1 (Zwykła)                                          |
+| Parametr    | Wartość                                                             |
+| ----------- | ------------------------------------------------------------------- |
+| Cechy       | Fikserzy, Istota zespolona z maszyną, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                                   |
+| HP          | 63 (+2,17 za poziom)                                                |
+| Sloty akcji | start: 1 · maks. 1                                                  |
+| Odporności  | wszystkie ×1 (Norma)                                                |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -657,13 +657,13 @@ I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 63 (+2,17 za poziom)                                                                                                    |
-| Szybkość          | 3–4                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                |
-| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 63 (+2,17 za poziom)                                                                                                                     |
+| Szybkość          | 3–4                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -693,37 +693,37 @@ I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Sasha
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                                 |
-| ------------ | ----------------------------------------------------------------------- |
-| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
-| Poziom       | 3                                                                       |
-| HP           | 198 (+6,83 za poziom)                                                   |
-| Sloty akcji  | start: 3 · maks. 3                                                      |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki   | Żądza Krwi                                                              |
-| Odporności   | wszystkie ×1 (Zwykła)                                                   |
+| Parametr     | Wartość                                                                       |
+| ------------ | ----------------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack |
+| Poziom       | 3                                                                             |
+| HP           | 198 (+6,83 za poziom)                                                         |
+| Sloty akcji  | start: 3 · maks. 3                                                            |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki   | Pragnienie Krwi                                                               |
+| Odporności   | wszystkie ×1 (Norma)                                                          |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -758,13 +758,13 @@ Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
-| Szybkość          | 1–5                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                 |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                                   |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -806,18 +806,18 @@ Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Cassetti
 
@@ -827,17 +827,17 @@ ZAYIN
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Krewniak                           |
+| Cechy        | Krwiopijcy, Krewniacy                          |
 | Poziom       | —                                              |
 | HP           | 417 (+28,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Pragnienie Krwi                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -872,15 +872,15 @@ Na tym kończę raport.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 417 (+28,76 za poziom)                                                                                                                                   |
-| Szybkość          | 2–4                                                                                                                                                      |
-| Progi przełamania | 33% / -20%                                                                                                                                               |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 417 (+28,76 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                        |
+| Progi przełamania | 33% / -20%                                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Padnij na twarz
 
@@ -932,20 +932,20 @@ Na tym kończę raport.
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
-- przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
-- przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
-- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiopijstwo - Krzepnięcie** — jeżeli jednostka ma [Krwawienie]:
-- zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
-- zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
-- otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zatrzymana Krew** — Na koniec tury, zależnie od wartości efektu [Zatrzymana Krew]:
+- Przy 5 lub mniej: co turę zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1 za każdy punkt różnicy (6 - wartość)
+- Powyżej 5: co turę zyskuje na następną turę po [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2 za każdy punkt różnicy (wartość - 5)
+- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
+- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
+Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
+- **Krwiopijstwo - Krzepnięcie** — Gdy ma efekt [Krwawienie]:
+- Za każde 5 pkt efektu [Krwawienie] zyskuje Wzrost Poziomu Ataku 1 i Wzrost Poziomu Obrony 1 (maks. 10)
+- Za każde 10 pkt efektu [Krwawienie] zyskuje Wzrost Siły Starcia 1 (maks. 5)
+- Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Część: Część `mowe`
 
@@ -955,27 +955,27 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                                                        |
-| ----------- | -------------------------------------------------------------- |
-| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
-| Poziom      | 3                                                              |
-| HP          | 63 (+2,17 za poziom)                                           |
-| Sloty akcji | start: 1 · maks. 1                                             |
-| Odporności  | wszystkie ×1 (Zwykła)                                          |
+| Parametr    | Wartość                                                             |
+| ----------- | ------------------------------------------------------------------- |
+| Cechy       | Fikserzy, Istota zespolona z maszyną, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                                   |
+| HP          | 63 (+2,17 za poziom)                                                |
+| Sloty akcji | start: 1 · maks. 1                                                  |
+| Odporności  | wszystkie ×1 (Norma)                                                |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 63 (+2,17 za poziom)                                                                                                    |
-| Szybkość          | 3–4                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                |
-| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 63 (+2,17 za poziom)                                                                                                                     |
+| Szybkość          | 3–4                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1005,48 +1005,48 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 #### Sasha
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                                                 |
-| ------------ | ----------------------------------------------------------------------- |
-| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
-| Poziom       | 3                                                                       |
-| HP           | 198 (+6,83 za poziom)                                                   |
-| Sloty akcji  | start: 3 · maks. 3                                                      |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki   | Żądza Krwi                                                              |
-| Odporności   | wszystkie ×1 (Zwykła)                                                   |
+| Parametr     | Wartość                                                                       |
+| ------------ | ----------------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack |
+| Poziom       | 3                                                                             |
+| HP           | 198 (+6,83 za poziom)                                                         |
+| Sloty akcji  | start: 3 · maks. 3                                                            |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki   | Pragnienie Krwi                                                               |
+| Odporności   | wszystkie ×1 (Norma)                                                          |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
-| Szybkość          | 1–5                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                 |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                                   |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1088,44 +1088,44 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 73 (+2,52 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 73 (+2,52 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 73 (+2,52 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1137,9 +1137,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -1155,41 +1155,41 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi           |
-| Poziom      | 3                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi          |
+| Poziom      | 3                    |
+| HP          | 52 (+1,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                         |
-| HP                | 52 (+1,79 za poziom)                                                                                      |
-| Szybkość          | 1–3                                                                                                       |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                        |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1219,12 +1219,12 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Cassetti
 
@@ -1234,31 +1234,31 @@ ZAYIN
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Krewniak                           |
+| Cechy        | Krwiopijcy, Krewniacy                          |
 | Poziom       | —                                              |
 | HP           | 417 (+28,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Pragnienie Krwi                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 417 (+28,76 za poziom)                                                                                                                                   |
-| Szybkość          | 2–4                                                                                                                                                      |
-| Progi przełamania | 33% / -20%                                                                                                                                               |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 417 (+28,76 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                        |
+| Progi przełamania | 33% / -20%                                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Padnij na twarz
 
@@ -1310,46 +1310,46 @@ ZAYIN
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
-- przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość] i 1 [Spadek Poziomu Ataku] za każde (6 - Liczników)
-- przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] za każde (Liczników - 5)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
-- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiopijstwo - Krzepnięcie** — jeżeli jednostka ma [Krwawienie]:
-- zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Krwawienie] (maks. 10)
-- zyskuje 1 Wzrost Mocy Starcia za każde 10 [Krwawienie] (maks. 5)
-- otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zatrzymana Krew** — Na koniec tury, zależnie od wartości efektu [Zatrzymana Krew]:
+- Przy 5 lub mniej: co turę zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1 za każdy punkt różnicy (6 - wartość)
+- Powyżej 5: co turę zyskuje na następną turę po [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2 za każdy punkt różnicy (wartość - 5)
+- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
+- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
+Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
+- **Krwiopijstwo - Krzepnięcie** — Gdy ma efekt [Krwawienie]:
+- Za każde 5 pkt efektu [Krwawienie] zyskuje Wzrost Poziomu Ataku 1 i Wzrost Poziomu Obrony 1 (maks. 10)
+- Za każde 10 pkt efektu [Krwawienie] zyskuje Wzrost Siły Starcia 1 (maks. 5)
+- Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość                                                        |
-| ----------- | -------------------------------------------------------------- |
-| Cechy       | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack |
-| Poziom      | 3                                                              |
-| HP          | 63 (+2,17 za poziom)                                           |
-| Sloty akcji | start: 1 · maks. 1                                             |
-| Odporności  | wszystkie ×1 (Zwykła)                                          |
+| Parametr    | Wartość                                                             |
+| ----------- | ------------------------------------------------------------------- |
+| Cechy       | Fikserzy, Istota zespolona z maszyną, Bukłak Krwi, Biuro MultiCrack |
+| Poziom      | 3                                                                   |
+| HP          | 63 (+2,17 za poziom)                                                |
+| Sloty akcji | start: 1 · maks. 1                                                  |
+| Odporności  | wszystkie ×1 (Norma)                                                |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 63 (+2,17 za poziom)                                                                                                    |
-| Szybkość          | 3–4                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                |
-| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 63 (+2,17 za poziom)                                                                                                                     |
+| Szybkość          | 3–4                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1379,49 +1379,49 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Sasha
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                                                 |
-| ------------ | ----------------------------------------------------------------------- |
-| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
-| Poziom       | 3                                                                       |
-| HP           | 198 (+6,83 za poziom)                                                   |
-| Sloty akcji  | start: 3 · maks. 3                                                      |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki   | Żądza Krwi                                                              |
-| Odporności   | wszystkie ×1 (Zwykła)                                                   |
+| Parametr     | Wartość                                                                       |
+| ------------ | ----------------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack |
+| Poziom       | 3                                                                             |
+| HP           | 198 (+6,83 za poziom)                                                         |
+| Sloty akcji  | start: 3 · maks. 3                                                            |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki   | Pragnienie Krwi                                                               |
+| Odporności   | wszystkie ×1 (Norma)                                                          |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
-| Szybkość          | 1–5                                                                                                                                                      |
-| Progi przełamania | 50% / 0%                                                                                                                                                 |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                                        |
+| Progi przełamania | 50% / 0%                                                                                                                                                                   |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1463,44 +1463,44 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 73 (+2,52 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 73 (+2,52 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 73 (+2,52 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                           |
+| HP                | 73 (+2,52 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1512,9 +1512,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -1530,42 +1530,42 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi           |
-| Poziom      | 3                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi          |
+| Poziom      | 3                    |
+| HP          | 52 (+1,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                         |
-| HP                | 52 (+1,79 za poziom)                                                                                      |
-| Szybkość          | 1–3                                                                                                       |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                          |
+| HP                | 52 (+1,79 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                        |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1595,39 +1595,39 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
-- **Pęknięty bukłak krwi** — początek walki: przystępuje do walki tylko z połową Maks. HP
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
+- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 83 (+2,86 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                               |
-| HP                | 83 (+2,86 za poziom)                                                                                            |
-| Szybkość          | 1–3                                                                                                             |
-| Progi przełamania | 60% / 10% / 0%                                                                                                  |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                     |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                           |
+| HP                | 83 (+2,86 za poziom)                                                                                                        |
+| Szybkość          | 1–3                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1657,41 +1657,41 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 71 (+2,45 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 71 (+2,45 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                               |
-| HP                | 71 (+2,45 za poziom)                                                                                            |
-| Szybkość          | 1–3                                                                                                             |
-| Progi przełamania | 60% / 10% / 0%                                                                                                  |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                     |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                           |
+| HP                | 71 (+2,45 za poziom)                                                                                                        |
+| Szybkość          | 1–3                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1721,41 +1721,41 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | Bukłak Krwi, W Corp.  |
-| Poziom      | 3                     |
-| HP          | 77 (+2,66 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Bukłak Krwi, W Corp. |
+| Poziom      | 3                    |
+| HP          | 77 (+2,66 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                               |
-| HP                | 77 (+2,66 za poziom)                                                                                            |
-| Szybkość          | 1–3                                                                                                             |
-| Progi przełamania | 60% / 10% / 0%                                                                                                  |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                     |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                           |
+| HP                | 77 (+2,66 za poziom)                                                                                                        |
+| Szybkość          | 1–3                                                                                                                         |
+| Progi przełamania | 60% / 10% / 0%                                                                                                              |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,7; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1767,9 +1767,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -1785,36 +1785,36 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Łaknący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 62 (+2,14 za poziom)                                                                                      |
-| Szybkość          | 1–3                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 62 (+2,14 za poziom)                                                                                                       |
+| Szybkość          | 1–3                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -1842,33 +1842,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Brutalny pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 62 (+2,14 za poziom)                                                                                      |
-| Szybkość          | 3–5                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 62 (+2,14 za poziom)                                                                                                       |
+| Szybkość          | 3–5                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -1896,33 +1896,33 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Szarżujący pasażer-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi                                                                                               |
-| Poziom            | 3                                                                                                         |
-| HP                | 90 (+3,1 za poziom)                                                                                       |
-| Szybkość          | 1–3                                                                                                       |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                  |
-| Progi przełamania | 60% / 20% / 0%                                                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                            |
-| Typ paniki        | Wzburzenie                                                                                                |
-| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi                                                                                                                |
+| Poziom            | 3                                                                                                                          |
+| HP                | 90 (+3,1 za poziom)                                                                                                        |
+| Szybkość          | 1–3                                                                                                                        |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                                                                   |
+| Progi przełamania | 60% / 20% / 0%                                                                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                 |
+| Odporności        | Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Stwardniałe ramię
 
@@ -1950,29 +1950,29 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 83 (+2,86 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 83 (+2,86 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Odcięcie
 
@@ -2000,32 +2000,32 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Zażarty agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 71 (+2,45 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 71 (+2,45 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Pchnięcie
 
@@ -2053,32 +2053,32 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Bukłak Krwi, W Corp.                                                                                                       |
-| Poziom            | 3                                                                                                                          |
-| HP                | 77 (+2,66 za poziom)                                                                                                       |
-| Szybkość          | 2–4                                                                                                                        |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                     |
-| Progi przełamania | 60% / 10% / 0%                                                                                                             |
-| Typ paniki        | Wzburzenie                                                                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Bukłak Krwi, W Corp.                                                                                                                        |
+| Poziom            | 3                                                                                                                                           |
+| HP                | 77 (+2,66 za poziom)                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                         |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                      |
+| Progi przełamania | 60% / 10% / 0%                                                                                                                              |
+| Typ paniki        | Rozżalenie                                                                                                                                  |
+| Odporności        | Przebicie ×0,75; Uderzenie ×1,5; Żądza ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Zamach włócznią
 
@@ -2088,9 +2088,9 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 ##### Umiejętność: Rozdrapanie rany
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          5 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          5 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Broń Twardej Krwi
 
@@ -2106,32 +2106,32 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Brutalne wysysanie krwi** — otrzymuje o 20% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
 #### Fikser z protezą-Bukłak Krwi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                      |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Fikserzy, Mechaniczny Amalgamat, Bukłak Krwi, Biuro MultiCrack                                                                               |
-| Poziom            | 3                                                                                                                                            |
-| HP                | 85 (+2,93 za poziom)                                                                                                                         |
-| Szybkość          | 3–4                                                                                                                                          |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                       |
-| Progi przełamania | 60% / 0%                                                                                                                                     |
-| Typ paniki        | Wzburzenie                                                                                                                                   |
-| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Istota zespolona z maszyną, Bukłak Krwi, Biuro MultiCrack                                                                                           |
+| Poziom            | 3                                                                                                                                                             |
+| HP                | 85 (+2,93 za poziom)                                                                                                                                          |
+| Szybkość          | 3–4                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                      |
+| Typ paniki        | Rozżalenie                                                                                                                                                    |
+| Odporności        | Cięcie ×0,75; Uderzenie ×1,2; Żądza ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Aktywacja protezy
 
@@ -2159,38 +2159,38 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Krew do mózgu** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 #### Sasha
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack                                                                                  |
-| Poziom            | 3                                                                                                                                                        |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
-| Szybkość          | 1–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                   |
-| Progi przełamania | 50% / 0%                                                                                                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                           |
-| Typ paniki        | Wzburzenie                                                                                                                                               |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack                                                                                              |
+| Poziom            | 3                                                                                                                                                                          |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Aktywacja protezy
 
@@ -2230,39 +2230,39 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Sasha
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack                                                                                  |
-| Poziom            | 3                                                                                                                                                        |
-| HP                | 198 (+6,83 za poziom)                                                                                                                                    |
-| Szybkość          | 1–5                                                                                                                                                      |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                   |
-| Progi przełamania | 50% / 0%                                                                                                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                           |
-| Typ paniki        | Wzburzenie                                                                                                                                               |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack                                                                                              |
+| Poziom            | 3                                                                                                                                                                          |
+| HP                | 198 (+6,83 za poziom)                                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
+| Typ paniki        | Rozżalenie                                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Aktywacja protezy
 
@@ -2302,18 +2302,18 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 ## Część: Część `mowe-re`
 
@@ -2376,32 +2376,32 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                                 |
-| ------------ | ----------------------------------------------------------------------- |
-| Cechy        | Fikserzy, Mechaniczny Amalgamat, Krwiopijca, Krewniak, Biuro MultiCrack |
-| Poziom       | 55                                                                      |
-| HP           | 212 (+15,6 za poziom)                                                   |
-| Sloty akcji  | start: 3 · maks. 3                                                      |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki   | Żądza Krwi                                                              |
-| Odporności   | wszystkie ×1 (Zwykła)                                                   |
+| Parametr     | Wartość                                                                       |
+| ------------ | ----------------------------------------------------------------------------- |
+| Cechy        | Fikserzy, Istota zespolona z maszyną, Krwiopijcy, Krewniacy, Biuro MultiCrack |
+| Poziom       | 55                                                                            |
+| HP           | 212 (+15,6 za poziom)                                                         |
+| Sloty akcji  | start: 3 · maks. 3                                                            |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki   | Pragnienie Krwi                                                               |
+| Odporności   | wszystkie ×1 (Norma)                                                          |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 212 (+15,6 za poziom)                                                                                                                                    |
-| Szybkość          | 2–6                                                                                                                                                      |
-| Progi przełamania | 40% / 20%                                                                                                                                                |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 212 (+15,6 za poziom)                                                                                                                                                      |
+| Szybkość          | 2–6                                                                                                                                                                        |
+| Progi przełamania | 40% / 20%                                                                                                                                                                  |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2443,26 +2443,26 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych ob
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Krzepnięcie krwi** — zyskuje +1 Licznika [Krwawienie] za każde otrzymane trafienie
-Na koniec tury: zużywa 3 Liczniki [Krwawienie] jednostki, by zyskać 1 [Skrzepnięta Krew]
-- **Pragnienie krwi** — cel: jednostki z [Krwawienie]
-Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
-- **Upływ prądu** — za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Ładunek], atakujący zabiera 1 Licznik [Ładunek] tej jednostki.
-(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
-- **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
-- **Proteza model L37** — przy wejściu, przywraca 20 SP
-Na początku tury: przywraca 1 SP za każdy Licznik [Ładunek] (maks. 15)
-Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
-Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
-Na początku tury: przy 10+ Licznikach [Ładunek], zyskuje 1 [Wzmocnienie Monet Plus]
-Na początku tury: przy 15+ Licznikach [Ładunek], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładunek] jednostki x 2)% obrażeń
-- **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
-- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:
-- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia
-- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
-- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
+- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
+- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
+- **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
+- **Proteza model L37** — Przy pojawieniu się odzyskuje 20 pkt Poczytalności
+Na początku tury za każdy punkt licznika efektu [Ładunek] odzyskuje 1 pkt Poczytalności (maks. 15)
+Jeśli na początku tury [Ładunek] na sobie ma licznik poniżej 5, nakłada na siebie: [Spadek Mocy Ataku] 1
+Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 5, zyskuje: [Wzrost Siły Starcia] 2
+Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 10, zyskuje: [Wzmocnienie Monet Dodatnich] 1
+Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 15, obrażenia podstawowych umiejętności ataku dodatkowo +(licznik efektu [Ładunek] na sobie x 2)%
+- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
+- **Koszmar La Manchalandu** — Jeśli wśród wrogów jest Krwiopijca z La Manchalandu, zyskuje poniższe efekty
+- W starciu z Krwiopijcą z La Manchalandu siła starcia -4
+- Przy ataku na Krwiopijcę z La Manchalandu: Poczytalność -5 (maks. 1 raz na umiejętność, maks. 2 razy na turę)
+- Obrażenia zadawane umiejętnościami Krwiopijcom z La Manchalandu -20%
 
 #### Cassetti (wariant 2)
 
@@ -2472,29 +2472,29 @@ ZAYIN
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Krwiopijca, Krewniak                           |
+| Cechy        | Krwiopijcy, Krewniacy                          |
 | Poziom       | —                                              |
 | HP           | 446 (+30,77 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Żądza Krwi                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Pragnienie Krwi                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj po 1 [Wrażliwość] i [Wzrost Obrażeń]
-**Efekt Paniki:** Początek Tury: zyskaj po 2 [Wrażliwość] i [Wzrost Obrażeń].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność], [Wzrost Obrażeń] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 446 (+30,77 za poziom)                                                                                                                                   |
-| Szybkość          | 2–4                                                                                                                                                      |
-| Progi przełamania | 33% / -20%                                                                                                                                               |
-| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 446 (+30,77 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                        |
+| Progi przełamania | 33% / -20%                                                                                                                                                                 |
+| Odporności        | Uderzenie ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×1,25; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2548,23 +2548,23 @@ ZAYIN
 
 **Pasywki:**
 
-- **Zatrzymana krew** — Na koniec tury, w zależności od Licznika [Zatrzymana krew] jednostki:
-- nakłada na jednostkę +2 [Krwawienie] i +1 Licznika [Krwawienie] za każdy Licznik
-- przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Spętanie], 1 [Wrażliwość], 1 [Spadek Poziomu Ataku] i traci 5 SP za każde (6 - Liczników) (ten efekt nie może obniżyć SP jednostki poniżej -20)
-- przy więcej niż 5 Liczników: w następnej turze zyskuje 1 [Wzrost Poziomu Ataku], 1 [Wzrost Poziomu Obrony] i przywraca 8 SP za każde (Liczników - 5) (ten efekt nie może podnieść SP jednostki powyżej 30)
-- **Nie wolno stracić krwi** — zmienia wzorzec, gdy [Zatrzymana krew] po raz pierwszy spadnie do 0
-ustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”
-- **Szał księcia** — gdy HP jednostki spadnie do 30%, zyskuje [Krwawa Żądza]
-- **Glewia Twardej Krwi** — cel: jednostka z najwyższą sumą Siły [Krwawienie] i Licznika
-przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 2% Maks. HP
-- **Krwiopijstwo - Krzepnięcie** — przy wejściu, przywraca 30 SP
-Na początku tury: jeżeli jednostka ma [Krwawienie]:
-- zyskuje 1 [Wzrost Poziomu Ataku] i 1 [Wzrost Poziomu Obrony] za każde 5 [Krwawienie] (maks. 5)
-- zyskuje 1 [Wzrost Mocy Starcia] za każde 10 [Krwawienie] (maks. 2)
-otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:
-- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia
-- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
-- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Zatrzymana Krew** — Na koniec tury, zależnie od wartości efektu [Zatrzymana Krew]:
+- Za każdy 1 pkt wartości zyskuje na następną turę: [Krwawienie] 2 (licznik +1)
+- Przy 5 lub mniej: co turę za każdy punkt różnicy (6 - wartość) zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1, a Poczytalność -5 (ten efekt nie obniża Poczytalności poniżej -20)
+- Powyżej 5: co turę za każdy punkt różnicy (wartość - 5) zyskuje na następną turę po [Wzrost Poziomu Ataku] 1, [Wzrost Poziomu Obrony] 1 i odzyskuje 8 pkt Poczytalności (ten efekt nie podnosi Poczytalności powyżej 30)
+- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
+- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
+Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
+- **Krwiopijstwo - Krzepnięcie** — Przy pojawieniu się odzyskuje 30 pkt Poczytalności
+Jeśli na początku tury ma efekt [Krwawienie]:
+- Za każde 5 pkt efektu [Krwawienie] zyskuje: [Wzrost Poziomu Ataku] 1, [Wzrost Poziomu Obrony] 1 (maks. 5)
+- Za każde 10 pkt efektu [Krwawienie] zyskuje: [Wzrost Siły Starcia] 1 (maks. 2)
+Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
+- **Koszmar La Manchalandu** — Jeśli wśród wrogów jest Krwiopijca z La Manchalandu, zyskuje poniższe efekty
+- W starciu z Krwiopijcą z La Manchalandu siła starcia -4
+- Przy ataku na Krwiopijcę z La Manchalandu: Poczytalność -5 (maks. 1 raz na umiejętność, maks. 2 razy na turę)
+- Obrażenia zadawane umiejętnościami Krwiopijcom z La Manchalandu -20%
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zastygli w wygodzie i dali się przybić gwoździem.",
+      "kr_sha256": "f2d591eff36c356317cec281aedcadbd0badb32c6579a542fe3bc519a806d603",
+      "en_sha256": "6c7deae71b2c002f40b93e98512433673001a132571443d42ef99de7e39d553d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zupełnie… jak meble. Meble, które bez końca czekają, aż ktoś ich użyje i je przystroi.",
+      "kr_sha256": "bcec35284131abefc2368b3bbd9eb785c30038533836fc0c27f5a4181bc35482",
+      "en_sha256": "8275f46a2d5da486a54720a2bcb783c0ad7636f67b427f15e65d95ca4d9d87f8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdy Jeanne skończyła mówić, ludzie siedzący bezwładnie dookoła zaczęli zmieniać postać.",
+      "kr_sha256": "76003402fe629c455e7b3258b47398b24d311dc9a4ec7b23e505b236e45660d2",
+      "en_sha256": "342b3dd13bb5fbd80ac9226c41625e23157014f1c648bd2ffa3f5f7ebce0109b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tyle że jeszcze nie wyzbyli się ludzkiego kształtu tak całkowicie jak teraz… jedni przypominali lampy, inni łóżka.",
+      "kr_sha256": "5af5623d7bdc4382efc39b2b523cec9e4621e52b2465bbc4f7623576ab68d167",
+      "en_sha256": "aa3328b6a3eef94e6356c0f13e9fb20140b15b46b305226a93f5416b72ecc9fc"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie, ściśle biorąc, to nie ludzie zmieniali postać.",
+      "kr_sha256": "3bc0f0eee2484840043c42fdea59e38d5c9cfce41520f9ce5fcde1237c06a7b3",
+      "en_sha256": "2104b5c5b9ed735d0dea6f1a490b15f81f41549a5d183ac8f67213d7eed14f13"
+    },
+    "dataList[id=5].content": {
+      "pl": "Może w oczach Jeanne od chwili, gdy zastygli w wygodzie… po prostu tak wyglądali.",
+      "kr_sha256": "ff9020068f88557d2a0293e4bd10dcba40894b80c44f77e23d92d59463c8f362",
+      "en_sha256": "11bbe3bf81277b32dce2a2950dccc881e02d03a8cd4c2f0e2a25c22f93218d67"
+    },
+    "dataList[id=6].content": {
+      "pl": "Bo byli dla niej czymś zupełnie obcym.",
+      "kr_sha256": "a5f683c8bd0926778bdb174ea21830b676fe7f3aa86218caf081acffd2ea04b7",
+      "en_sha256": "f96100de1f2111b12df38e4d56438d4e2924942a20e01bc2adf1c8fd17613484"
+    },
+    "dataList[id=7].content": {
+      "pl": "Skoro dziś nie było ani jednego telefonu, ma puce chyba ma dużo pracy.",
+      "kr_sha256": "fae4725bc6b62c9ddf49f62434be4e18aac67e00a1805e64a429e3c96933bed8",
+      "en_sha256": "23fd9ab32adf9fdcd633af2b1852dac4149e55efb1a80ca1d08ecbe4c5165008"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Zerknę jeszcze na 1. piętro. Zdaje się, że sezonowa moda zmieniła się od tamtej pory…",
+      "kr_sha256": "bc1983bbc09f0501205617b5deed3ee29829c0869d5d63b1044b1c300a5d0e47",
+      "en_sha256": "079e971c25eb34eb1263decd7e79012aa63dc427be47c040cfea2c4837e41448"
+    }
+  }
+}

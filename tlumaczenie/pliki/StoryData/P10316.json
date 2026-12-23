@@ -1,14 +1,449 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nie, przecież mówię, że te zasady są dziwne, tak? Załatwiliśmy ich we dwoje wspólnym atakiem, to czemu przypisuje to pani tylko sobie?",
+      "kr_sha256": "626193ceebad5811870e7eaddd3c0c3571be56f707b266f5b52c04b3e820833a",
+      "en_sha256": "713f3bcd0382e28bfc88a367d79a622495f4fbf87351dda3cd6e899a8e4a33a2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jakby mało było tego, że przez skrócone ręce i nogi machanie bronią to jakaś męczarnia…",
+      "kr_sha256": "b23e6148e47bab5d677dc4e05c2e566dfe3959380070bd269229e1f4d40ef9b4",
+      "en_sha256": "4b7a0e2a03ae49394ad0c669280834c21ee646a3cecc62f7f47c1f1aa68dd45b"
+    },
+    "dataList[id=11].content": {
+      "pl": "…To, to jest~",
+      "kr_sha256": "fd4d30d399a9c1b3bb92b15ae91fc88f688b69ad4626a2a7ca17889f994a043f",
+      "en_sha256": "2945ff47cc8b665541b62e00484e367e06b79756aaa55539f6ae495a3e0768dd"
+    },
+    "dataList[id=12].content": {
+      "pl": "Może by się pani postarała? Pani Don Quixote.",
+      "kr_sha256": "8ee027c1812e275fdf5266e86615b154d95972396713a233ad30b2a71ce284c0",
+      "en_sha256": "30650d69543aed8080246043597f1337a1f2be330bb49a23850a443953dc33c6"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ugh… R-rozumiem!",
+      "kr_sha256": "e4ce0c47c9576171f2ba31045ae8901420994e2aaf615fa3101fe8e8b719f281",
+      "en_sha256": "5524f784a41377bd8193a26e067777ecbcae3e3840e59d95ab1bd9415a30cc3f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pośrodku rdzawobrunatnego morza krwi, jakby ktoś wylał farbę na zardzewiałe tu i ówdzie stalowe płyty.",
+      "kr_sha256": "e9bf4c9b3888940e25e847d76bead5f74d65f185dc3255c3db8825cb4211ae5f",
+      "en_sha256": "c61546e58c1c06adb3b1f981db3ae83133db80245a1064219c41a1593ec83b1a"
+    },
+    "dataList[id=15].content": {
+      "pl": "Dwie drobne postaci z wielkimi włóczniami szły przez nie, chlupocząc przy każdym kroku.",
+      "kr_sha256": "f338b3ab624275e187a7466580e8619a91e9051a5df5fb599bf32befe4e0771a",
+      "en_sha256": "56d58bf8bd687e892fd267a519554952f6728fc48758bdeb6ffa8e3aa47c963f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Wokół walały się zwłoki, które tamci dwoje podziurawili i porąbali, ale oni nie zwracali na nie najmniejszej uwagi, zbyt zajęci przepychanką.",
+      "kr_sha256": "cd679d1439456b10f07a8c314066a5d1ee68388fbb69e6cb04d61502b056d7de",
+      "en_sha256": "02adc0d7c708fa287fe68ade33fa925091aef9a7d91587ac8fcc1dc7544cc8ec"
+    },
+    "dataList[id=17].content": {
+      "pl": "Haa… Przecież wtedy wyraźnie mówiłem, prawda? Że wykupiłem to ubezpieczenie dawno temu, więc jak przedłuży się je bez klauzuli o zastrzykach wzrostowych, wrócę w ciele sklonowanym w dniu, w którym je wykupiłem…",
+      "kr_sha256": "5670dfba6e35915fa524fcb1ca0aff13e5de072de435d6d92f385f5b889c973f",
+      "en_sha256": "74bf821b36e1352b73cf1547a64bd548f4910ee26de33f810d847af67b026229"
+    },
+    "dataList[id=18].content": {
+      "pl": "Słyszałam to już ze czterdzieści razy…",
+      "kr_sha256": "ecac7bfd453eba670079b765da66ddb1f9d6f21647eb20bd2410605187acf078",
+      "en_sha256": "2205ec1e8956990f7d790ef3347ff7e5704d6d863207217ec243a83942659023"
+    },
+    "dataList[id=19].content": {
+      "pl": "…a licząc od tamtego zdarzenia, to już trzydziesty piąty… nawet mnie zaczynają boleć uszy…",
+      "kr_sha256": "99991d718d7068ce1f35f7cb56469b04ed5fe6477450508c43b51d9ca36bc675",
+      "en_sha256": "d74639c4c4a0ceaddd2a3b2f7e2a9a515c23161c607dd128743b59aa33d5816f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Od wieków i pod każdym niebem! Chwała przypada temu, kto ostatni przeszył serce. Czyż nie jest to prawo ze wszech miar sprawiedliwe?",
+      "kr_sha256": "71acf50d475b69d9b04f0080615447531749dc096ea9b722c2e063dd7b1f0c52",
+      "en_sha256": "eca4834dc24fcc290f6832ed0a2852241bb4b64248a71f97523398af120bfcbe"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ma pani jakieś pretensje?",
+      "kr_sha256": "c58fae1a7a7953ec4333fbf1d482807812845909a8ef8c5f7eda77207bc75ce5",
+      "en_sha256": "771eac7e5a032df1cfb180af6fabd02ecaeee89524647849dd8800eb0b9521b6"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie to chciałam rzec~",
+      "kr_sha256": "e65b3c7863192cd10be550db960c55ad6e666f88ac200d9ce597c35dd1084e2d",
+      "en_sha256": "f31c7c17a386ccd429117f8498a7c75e947d0cd7a908fe61d7f2e9bb87ce5d98"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Choć może raczej to tylko jedna strona się złości.",
+      "kr_sha256": "94068e5f431b2b5fe3e73670e7cd175c792ec1ddc7e4426a3c3b0f6cf045073f",
+      "en_sha256": "9f4c37f69502add50b1a0e7155577bbe7763500433ee4e0c6910f1d570715f49"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ha… I bez tego ten przybłęda działa mi na nerwy, to niech chociaż pani mi ich nie szarpie… Ile to już razem walczymy?",
+      "kr_sha256": "f653471a3637b68b673b7fa7a6b8458cf485f1b7e8c4ab81fc7a13f30ebd771b",
+      "en_sha256": "a29a4bf6a8ec84b466a909975ee0ecb4e65a0364fcfb0ea9843275b7be47e6fe"
+    },
+    "dataList[id=24].content": {
+      "pl": "Gdybyś nie wspominał o ubezpieczeniu, nic by ci nie szarpało nerwów…?",
+      "kr_sha256": "4f3e6f7404d497334783bd6d6f8d6a09c3a136d3a281d6fc7f3c4798743e62fb",
+      "en_sha256": "e22cca01b9eef84fde9827faecafb4dcfa0afd61932161be2902a770cb4d3001"
+    },
+    "dataList[id=25].content": {
+      "pl": "No błagam!",
+      "kr_sha256": "1e185e8b997e84e0f1793079999cdbd8d9a1cb1a6abb3723dc23dd7acc7642b0",
+      "en_sha256": "aeabce120f5f364c431b0f9defdf208191ef165b01105c98c3c4adbad1dd8fbc"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ekhm…",
+      "kr_sha256": "88d122f3eba2884b7843b2fb8211a909e3e4f21db9162cfac9ba9cbdb006c7d0",
+      "en_sha256": "84046f1d2be4df1687746f93c3bba89939b34e1599b39765c9da07358c921f4f"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ech… Nieważne. Co się stało, to się nie odstanie.",
+      "kr_sha256": "9c9c1c0a5ea4c6bc14fc32546631ffb6f6150b9431474f8501e8476c2bd98a70",
+      "en_sha256": "586c0068841862fcee8d55ed5ad922e0e3ebbaee752b383c6b9c019fc392adab"
+    },
+    "dataList[id=28].content": {
+      "pl": "Złoszczący się Fikser westchnął ciężko, jakby już go to zmęczyło, przyciągnął porzucone nieopodal metalowe krzesło i usiadł.",
+      "kr_sha256": "7b1f73875a3726273228fd714ff31dca0762e2042a8cfdbbbf22aace7cc2cdf0",
+      "en_sha256": "e782562e4258effada338c49280406ce4c78cbe5dd30cd59a9fd712965636af5"
+    },
+    "dataList[id=29].content": {
+      "pl": "Szef biura i tak zapowiedział, że dołączy do nich tutaj, więc nie miał się do czego śpieszyć.",
+      "kr_sha256": "7d12859e8ad09dcaac32065ca8055f5d612df6895f737071b09a44165b7a9dea",
+      "en_sha256": "f9ac7a6637bc359a08eebd000e5df12054b1c3412aa3b46c0d98142398da3ed6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pomyśl jeno: przy drugim łotrze to wszak ja połamałam mu kończyny i skruszyłam nawet kości miednicy, a czyż to nie ty na koniec przebiłeś mu krtań?",
+      "kr_sha256": "a5b4d9528958c5bbf02729cb336f380610f457937e0361707245cf9431bfb076",
+      "en_sha256": "ce9c62bd94b19cfb2386fff47ead4525bca559081e2dd447d9dceb30f95d2567"
+    },
+    "dataList[id=30].content": {
+      "pl": "Naprawdę do nas nie pasuje, ten typ…",
+      "kr_sha256": "57bc85413e523184158ba512c9566af9f323e791a58cdff45685b3df3ef1788e",
+      "en_sha256": "6377190edfeaff3d015bcf8944b30360d036d205bdb2d5ed514b0cf33d8bd2be"
+    },
+    "dataList[id=31].content": {
+      "pl": "Raz chodzi jak zbity pies, a za chwilę skacze do gardła o byle co… Czy myśmy mu powiedzieli, że zawinił i ma spadać? Powiedzieliśmy tylko, że do nas nie pasuje, więc biuro go nie przyjmie.",
+      "kr_sha256": "fdbf822120cb4241958d7d9d1e9904847db9d2017027d8b5ac24722ed599f657",
+      "en_sha256": "5dbcd735f82486d708aefc96b84f6d337845709993833fd91a39a4268a3305c9"
+    },
+    "dataList[id=32].content": {
+      "pl": "Cóż… nie skłamaliśmy, ale też nie rzekliśmy tego łagodnie, nieprawdaż?",
+      "kr_sha256": "ecd40fc1f8797d83d897c176c93a3603593f4c05034a81b35183fab71797a80a",
+      "en_sha256": "59cbb14b85486890dde0480c71436f86a187a859a4a427c4b71fd326bf74ff2b"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zdał mi się przyparty do muru, nic przeto dziwnego, że wybucha przy byle zaczepce!",
+      "kr_sha256": "48e9f47ee5d6b3e7fb3561ceec7148526e37a4d3015dcfd1aab850ff7c4987db",
+      "en_sha256": "d5f8b6048f8e4d968bb2b72a971089dd45a752fd855e39ef21c815920c734599"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zupełnie jak… ekhm, nieważne. Gdybym rzekła to raz jeszcze, rozpłatałbyś mi głowę.",
+      "kr_sha256": "793cad5c38b61e3f35a48d891d66065a5db410855f4cdbdd52556fd8d5b9c257",
+      "en_sha256": "daf6aca38b478467d20063896b8e259a7c4dd821c93d3e30dc625c97dc8f283a"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Wrzuca mnie pani do jednego worka z tym gościem?",
+      "kr_sha256": "22d3f355698b35ba79e48af59a17c3fd51d088aa290fc7e3424fb3713c6aaf0e",
+      "en_sha256": "2b3365139d4d5f1a1b00a376f0d715e12fb721634f96c5d2f7a0644f2075320b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ejże, skądże. Skądże znowu.",
+      "kr_sha256": "9f595a36b40f7ab37367cbb85735eccd2b18759cd541f0d5943e867781ce7ca7",
+      "en_sha256": "4daffad8cd868d1b4eff879737ad9cadc8df162e14e5c387300653b4405795e3"
+    },
+    "dataList[id=37].content": {
+      "pl": "Moim zdaniem z takim charakterem nie nadaje się na Fiksera. Szczerze mówiąc, wszędzie indziej mówią mu pewnie tylko to, co miło słyszeć. Bo w Mieście jak ktoś jest nieprzyjemny, to sam na tym traci.",
+      "kr_sha256": "bf06166cbc037b7d5324870f60ab0e6c55a061fd53e9e5b6495be6e5936cf74d",
+      "en_sha256": "010c4b6acf0cc2218f27ff70eab8088ea3ce3a656dd3cf113f431c7020d1aadb"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jak mu ktoś mówi: ‘Psujesz nam opinię, więc cię nie przyjmiemy’, to powinien zrozumieć, o co chodzi, i się poprawić… Ach, w każdym razie nie podoba mi się i tyle.",
+      "kr_sha256": "83ad9e2c144ea6da658ee6cdcd1666df3bfc3ffacae7a5ecdb727379eaf5f274",
+      "en_sha256": "f6762c271da7589329d15bc8f17350b6b2e8112c68a8e3a7a4db1517197a60c6"
+    },
+    "dataList[id=39].content": {
+      "pl": "Aha, czyli mości Sinclair… już wiem!",
+      "kr_sha256": "8b69c1f7a8cfe09beed71de88886a53a8dec991f4495cd20e1deabf16b49360b",
+      "en_sha256": "6d1399bf56e2154a9c59757c06348235de675b94e4d672cad515dbcc3dd25acc"
+    },
+    "dataList[id=3].content": {
+      "pl": "…No i?",
+      "kr_sha256": "29e21cae56b22d9637b4824c8ba56eefc37aece4c5870b1590d7e398c8762369",
+      "en_sha256": "e947dd2cc587e776839d3c655081eb6b7066a7e00b921bc952b5765ecef40592"
+    },
+    "dataList[id=40].content": {
+      "pl": "Na zewnątrz udajesz, że ci się nie podoba… a w głębi duszy się o niego martwisz, czyż nie?",
+      "kr_sha256": "d0aff0cd32e4115f3631e44076c33f1f7f97f5bac681f974eaf11f443744f25b",
+      "en_sha256": "60a1b01fdf408441119996be7d86f681c8d8ec0d450a91191a0b3daa0b51f4dc"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Szuka pani zaczepki?",
+      "kr_sha256": "65c7f189e4545faf4001a3e8b525eca005948ff32d9129be291a6da1d3050cb2",
+      "en_sha256": "ade232f78b9c0c759a012ea61b11f0c82ff5b0ac6d8016c86faa1d8dc6589356"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ależ skąd! Jam jeno… hm, tak, właśnie. Próbuję zgłębić twą istotę, mości Sinclairze!",
+      "kr_sha256": "cc47772d8d4aa7d64a19d5f3aa24cb3f07bd0441dc29c4fb91a6889cb95bb512",
+      "en_sha256": "af54df3dbc1a992e2919e9e478c5717b556933d7d887c853605bc25fd036f9df"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jak nic, przed chwilą pani to wymyśliła.",
+      "kr_sha256": "6d38586e9c1e0f2a7903f9ae70793f33efde7c4ee7f894ccf48d1b610c942dcc",
+      "en_sha256": "4f778c505896bc89dbc1787aef82af0540b0a8ccc9655838a67bdcf8fd79f63e"
+    },
+    "dataList[id=44].content": {
+      "pl": "Hm, hmhm.",
+      "kr_sha256": "6bcb59119f6555233dc0f110e613fbb5ad9af7ec27f16426172d0168c7187750",
+      "en_sha256": "a880e5cb9954d83471d5d05df7310070eb26f51c1b29d6df86a151693b35cfb6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ale jeśli pomyśleć po miejsku, to jest… jak przystało na Fiksera.",
+      "kr_sha256": "71971ca86c10a0b93c8a0ceed7dadb78337ae498a8ae649f3cc9819f35d128af",
+      "en_sha256": "962fb22964460aa0972db087f4ae483f90f8bdab00a99dcafd42a1f31bfd1c65"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie ma potrzeby tak się o niego troszczyć, aż do złości.",
+      "kr_sha256": "e0e7e5e25feb512901bb526cf38ad074a19f28ea1a87c6360dce2555659bd8d8",
+      "en_sha256": "13d4f016c688f2cefedb1e127b689d1c15fd3a06e8d02303a1895e4a7cb98b27"
+    },
+    "dataList[id=47].content": {
+      "pl": "Wszak po tym zleceniu i tak się rozstaniemy. Byle nam nie szkodził, wszystko nam jedno, czy gdzieś zginie, czy przeżyje.",
+      "kr_sha256": "6a9aa1b5b0fd4fff2fe462cab8f67179927cb28db217c7ecd3c493bfdfdb0c34",
+      "en_sha256": "f115bc0b4838af4ea9dc827d27543a07a479665547a73baee40b5fc9134e01a1"
+    },
+    "dataList[id=48].content": {
+      "pl": "A jeśliby miał nam zaszkodzić… szef pierwszy przeszyje go na wylot.",
+      "kr_sha256": "7a3a204721fe0da46bccd82c26698cd3844ce6afb3575f135d4f27456e047a09",
+      "en_sha256": "50d83409dac5ff4e2f25d9d032fea029349f338ad96aa50de060c4e2a758f91f"
+    },
     "dataList[id=49].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=4].content": {
+      "pl": "Ale jam wówczas nie rzekła, że to moja zasługa! Albowiem uznałam, że zasługa należy do ciebie, któryś przebił mu gardziel!",
+      "kr_sha256": "aaa8c86030b29bc1513210e601599c9af8782497f7d096c451ba2f437cbb419d",
+      "en_sha256": "8ded7b650c3ff394ca494ae47a446d42a2d29f8ef8517884c51a9890d57aff61"
+    },
+    "dataList[id=50].content": {
+      "pl": "Gdy wspominam dawne czasy, kiedy jeno wzdychałam do Fikserów… myślałam, że są wśród nich sami sprawiedliwi i wierni honorowi, ale rzeczywistość okazała się inna.",
+      "kr_sha256": "ebcb010056a778e832c6c4c3f1989a0fc51d9d2066b15ff9ded6efb331b3826b",
+      "en_sha256": "533361271e916a551634dcd8d917a73cb5f65fde6f4e0531bcd0350fafb95143"
+    },
+    "dataList[id=51].content": {
+      "pl": "I nawet we śnie nie przyszło mi do głowy, że sama będę tak myśleć i żyć.",
+      "kr_sha256": "72c08bdb0be6b62d86749136d001845dd3c5a3412125efced097cf44bbb20abd",
+      "en_sha256": "b2f56094cc8e7f67315289afd7b92e9cca2e0ef11552cfe4bf60fee676a08160"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Każdy szlachetny czyn dokonywał się wewnątrz już wykonanego rachunku zysków i strat. ‘Zawodowiec’, który kieruje się uczuciami, nie istniał.",
+      "kr_sha256": "6ef66d1457cedebae5b84ebe6e4e5729f60abc86597a6385133abe8c4ab75104",
+      "en_sha256": "a92d36b60416f45ca4b22222fdd9f2e1880f035f1dcc29f442b5749019039004"
+    },
+    "dataList[id=53].content": {
+      "pl": "No pewnie. Jak można powierzyć swoje plecy komuś, kim miotają emocje?",
+      "kr_sha256": "2ccaabc413a4e80c7d16c2657ed2d8a75b7739c6efe97d406277abec96cb209a",
+      "en_sha256": "2c99b868174c2c477262276b0a501e7add1c35619b4a3356c77559ce567eadd3"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tak, teraz i ja to dobrze wiem…",
+      "kr_sha256": "483f7c6e7f1cef7d3f2dcaaa4f5929c90b33fbcaaa0264e6ca93f41305db8567",
+      "en_sha256": "3385d09cd12e15476d4a163ce2a28f35c84ac6f8d495f2e9d1712054308d25a1"
+    },
+    "dataList[id=55].content": {
+      "pl": "Że postępowanie wyłącznie tak, jak się uważa za słuszne, to właśnie najbardziej samolubny czyn.",
+      "kr_sha256": "f5b4bd3b2a3b3fcae267e567a878fdf34cef5a62d878c7642cd3d7d00dbb9e1f",
+      "en_sha256": "1919d42bb8869813cf116d84492231b4cc5fa8766f6e0e9ac89069959cd524d6"
+    },
+    "dataList[id=56].content": {
+      "pl": "…On okłamuje sam siebie. Dlatego nawet nie widzi, jak szkodzi innym, tylko gada ładne słówka…",
+      "kr_sha256": "b77d230ae181ef28ca05cfd9630e93fc90b739fbee661908569d0813fce7292c",
+      "en_sha256": "87c5103b9235f428e0ddf53c614fd1aa74492f25179901234cf1b5a173c7c9cd"
+    },
+    "dataList[id=57].content": {
+      "pl": "Mhm, mhm, jakże dobrze to znam!",
+      "kr_sha256": "f1c7c14150965e13d4fa344eb3fc6d7f5d57b0122b40fba72bff2f1956328fa3",
+      "en_sha256": "96da63a1d094b2941ac0ea94b7c219ceb35262feac6b9e6a187d06dc7ca51622"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Chwila, a czemu od dłuższego czasu mówi pani takim pouczającym tonem? Co, jest pani jakimś świętym mędrcem?",
+      "kr_sha256": "a9ee8bba20d34677ccffc18d7f328a3c59fb3d987797c5e4ea07107505d5cd83",
+      "en_sha256": "6c93dfc4910739dd8323ba649df1cdf601841ea54d4adbe33f4b40ae2732c00d"
+    },
+    "dataList[id=59].content": {
+      "pl": "Grr… Znowu, gdy brak ci argumentów, w mig zmieniasz temat…!",
+      "kr_sha256": "f8ace79d7a80c3b55e9dc2bd17ded267f654d1a4faf3313cb70dfd04bdf6f753",
+      "en_sha256": "14567a50638ec6aa6f2fcce8a40bd67b46900545a36f02cc0c9c6a5f6a397bff"
+    },
+    "dataList[id=5].content": {
+      "pl": "…A pozostałą czwórkę to ja załatwiłem tak, że ledwie dychali.",
+      "kr_sha256": "072fedc94ed49fbbec791dbbe414e3b26a3410fd340264a28f7c78fd9e1876e2",
+      "en_sha256": "ccf3096018fd9b790114505d6b0f9ee7f7f2fe9677dd2ed946767418b294f355"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Czym jest altruizm?",
+      "kr_sha256": "1a806768629a9efd19b0b6b2402022742508305ec509ff556fc64354df9709dc",
+      "en_sha256": "93dde4e1aa507bd69e7cbe60afab25117fdceb6f702a3cbe8679f57f8df197c9"
+    },
+    "dataList[id=61].content": {
+      "pl": "Szef tych dwojga mówi, że na świecie nie ma altruizmu, jest tylko egoizm ludzi, którzy uważają się za altruistów.",
+      "kr_sha256": "d829d9869326009d706a702e5f6c6488c2a3b8b42d8bf7b4216ece261cc6e9ef",
+      "en_sha256": "4d0851b2aff9dc18cb0c78c6802be07a57a31153646fd014532cdda0be18bf06"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ja też tak uważam.",
+      "kr_sha256": "761843139cbcab1ead5ef55964cd3d114ab08c567752fb44578a55a32ba83cba",
+      "en_sha256": "c4b25b3a2cf91e57f50b4dba55394c44a7fe3587fe006b375d2ab818aa544c9e"
+    },
+    "dataList[id=63].content": {
+      "pl": "Może to, jak ten młody Fikser marszczy brwi i się złości, to właśnie to, co zwykle nazywa się altruizmem.",
+      "kr_sha256": "ba55a08dcf981f858b2d94dcf7e3b71fbd59b40c097caaaac9c2e48b4a5819b0",
+      "en_sha256": "a219748bb513165a717e4633c4beedb40bc7541ba96c62bb2bdc9b1aeb3f454a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Troska o to, by tamten tak nie postępował, opakowana w słowa o tym, żeby im nie szkodził.",
+      "kr_sha256": "b5155d002382a0b0f8075c5775e64e6d88208b448e5b4c52933fba2a675d82d6",
+      "en_sha256": "5c68d12d1cce701a30d23b232be720af9d74487c3cdd7abea628874d0a58f468"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ale i to jest z pewnością tylko kolejny egoizm, który każe mu wypowiadać własne myśli.",
+      "kr_sha256": "82e67106ff0450a0124c2404458705ea4d02d86d3c53a5f73db76d270ecd2a50",
+      "en_sha256": "90699a11553368655c8adb1dcedd26891611be236947f0b94d74ac812ab9e570"
+    },
+    "dataList[id=66].content": {
+      "pl": "Hm. Wszyscy na miejscu.",
+      "kr_sha256": "1716d866a26bf548e544418877d9f4bad321f46f32b0d5c7d3e77024feda541f",
+      "en_sha256": "b65cb2a51a637c4f443642808e68ebda8385372b47fbb17d4ced40f5d2029dcc"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ach, jest pani?",
+      "kr_sha256": "c7f097ca55ab89ccb0665d7084a0fcb826a2cca08404cfb8926dbcaa0dfdf74a",
+      "en_sha256": "c9c9b0dfc6eddf6deb72b612f9c2b39ca90e6580c25978dfb0455b529046eb25"
+    },
+    "dataList[id=68].content": {
+      "pl": "Tam, dokąd spojrzał, wstając z krzesła, ktoś miarowym krokiem zbliżał się z włócznią podobną do ich włóczni.",
+      "kr_sha256": "4c710cbc5a4983fcaef842ddee84d4696ae181e65d121069dc4b8c2113fbb8b3",
+      "en_sha256": "9d4954fe8f29c6237c0867241b28c7ed22255d3a14c8476bbdcb43a60b63f5d8"
+    },
+    "dataList[id=69].content": {
+      "pl": "Za nim szedł jeszcze ktoś: w popielatej kurtce, a z twarzą jeszcze bardziej popielatą.",
+      "kr_sha256": "0bc4db86bbe534729ff3c07498b38746b3252bc703dc87ad24d117c8af99ba7d",
+      "en_sha256": "4bdb144db8a4aa398642ea3d0a3da5821f3d2b46c9bf0113f34025aa2d001b78"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Hmhm!",
+      "kr_sha256": "d6df732ebc1cd963206ce08741d57f51626f489992cd43f970baba61ea3878d4",
+      "en_sha256": "8772bbf1f05fc395e95a2200ff177dadea7416c2f41e162aaf0fc9d8b436b354"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Wyglądał, jakby zebrano w jedno żądzę zemsty i niepokój.",
+      "kr_sha256": "a7f60598fa359973cde1551d34db5333b9de9b05f5bdb479d2ad896b46de0ae9",
+      "en_sha256": "28cbe50ea1e02de8255789fc3469b8bbc3bce3227ec4ced6392052957cfe112a"
+    },
+    "dataList[id=71].content": {
+      "pl": "Zgodnie z rozkazem dokończyliśmy ostatnie zlecenie! Rozprawiliśmy się z pięcioma łotrami! Ach, jam załatwiła trzech, a mości Sinclair dwóch.",
+      "kr_sha256": "38517ed8181ab938c878268e24fbd536b3e3d0bc7299e5695ae6d6cf3efac5e6",
+      "en_sha256": "d755e81bc9b5a5b090c4b02859699d7196023ef7df7777dc30528690a6c80c75"
+    },
+    "dataList[id=72].content": {
+      "pl": "Przecież mówię, że po dwa i pół?!",
+      "kr_sha256": "7c0a7c01c00adbacea0f4cc09c0044a2831dbd7354705ef39c9684f9b0944d53",
+      "en_sha256": "c42180f9d5c67f5308ee9e2ec80b97662d5a5bbc35d60f262a32b0ae2c0645f1"
+    },
+    "dataList[id=73].content": {
+      "pl": "Naprawdę nigdy wam się nie nudzą te przepychanki?",
+      "kr_sha256": "4dbef5f2460910757e4abdd20cfbcfc2bc50c9d56c0a65ac426a8e168e8d1a75",
+      "en_sha256": "b71d7eeb0fd22ed149263c8a3790e4d8a0a08ff60ada255a4fdd74addd2dfa4e"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Ej, ty dalej masz taką minę, jakbyś zjadł gówno? Nie rozchmurzysz się?",
+      "kr_sha256": "741d110d2848724fe073d664c1550078a0ee0162ff5f129a06967f80af56f09c",
+      "en_sha256": "582b665e1efc1c9a5f21ddec70c739bcc6f1375dc4b764eca4fae38193466d29"
+    },
     "dataList[id=75].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=76].content": {
+      "pl": "Wszak dopiero się z tego otrząsa, miejże wzgląd, mości Sinclairze.",
+      "kr_sha256": "156272ef818415931d90e33ed2cd954135d0ef9830fdf43399424eefe44b53c3",
+      "en_sha256": "7c03254c676bc5d2bda0a87a2f4d777c7cc4b1cc573f51047e9ca9e568fb1b0b"
+    },
+    "dataList[id=77].content": {
+      "pl": "I nie musisz zmieniać tematu bez potrzeby, nieprawdaż?",
+      "kr_sha256": "6573b7623afe8075c9e625dd3319e82f3c3eaa8ef9c4e6f4416a4d370616f7aa",
+      "en_sha256": "268d8ed0cee281240683769a5a6c6d4864dcf9c474efa3e13bffecf0f1a469cc"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Pogadamy po powrocie.",
+      "kr_sha256": "46412f6bceb0cfe53fcf4a9191f9622948e4fd8bf0d24f73cce5fdbb451c9632",
+      "en_sha256": "af7067bc29dfd5bc8d7c52a729bd2dee36aa8a81cf6de3345fc68d8a59fc5ea6"
+    },
+    "dataList[id=79].content": {
+      "pl": "Zgrzytnął zębami i łypnął na stojącego obok towarzysza, ale zaraz chyba uznał, że to nie pora, bo znów westchnął i spojrzał na dwoje spóźnionych.",
+      "kr_sha256": "5d78104f7e5aa6b6ac71158c54bfd810526ad1e18512ea56f70b953cd930a1f3",
+      "en_sha256": "e234a666192dd543b438c0dd27803edc87020f15c35b7f31eb1450e2a136a056"
+    },
+    "dataList[id=7].content": {
+      "pl": "A mimo to nawet się nie kłóciłem, tylko jak gdyby nigdy nic chciałem zgłosić po dwa i pół na głowę. Bo zlecenie wykonaliśmy razem. Prawda?",
+      "kr_sha256": "56cdecbee9c4bc16e8f06716677d82d7c6f8e57f008b26ea08c8ecf7f806e08a",
+      "en_sha256": "e3fbcd53c5a9171b69cc4e08e097b4904eb32194237f61d8870899d5f8ae99d2"
+    },
+    "dataList[id=80].content": {
+      "pl": "No to teraz…",
+      "kr_sha256": "166138e981404f57093850b617ac78a869b24cbfccf557a076db1ce0db81443d",
+      "en_sha256": "0aec54ac940d58d5c955123723521cc57b769e46b21cc70e4e06693a823aef27"
+    },
+    "dataList[id=81].content": {
+      "pl": "Tak. Idziemy do Biblioteki.",
+      "kr_sha256": "d7be5a786b8c9d6452c58e13e9f00ffe1f89bea6d8f8b13abab110a197158a5e",
+      "en_sha256": "c7cb331255be9636ae73990d7919a4b2899a4f7388ca37d5345b43443499cee0"
+    },
+    "dataList[id=82].content": {
+      "pl": "Trzymajcie się w garści. Jak zawsze, ktokolwiek by to był…",
+      "kr_sha256": "61147d0217ba027105d71785699f8066419d799d2e9200d0df76159c1480af09",
+      "en_sha256": "818e0be2fad8f738ced1adca63b4607b19a9324029b22938257b48ae230cd2b5"
+    },
+    "dataList[id=83].content": {
+      "pl": "…jeśli będzie nam kulą u nogi,",
+      "kr_sha256": "19c02e74d0412019f82e668586b09092b66e70194f714f645620475093a78807",
+      "en_sha256": "93451ee13aafc9eeff314a3504feb401dc0348b5d2a60f7d95b4d2e198c620f5"
+    },
+    "dataList[id=84].content": {
+      "pl": "…przeszyjemy wszystkich na wylot!",
+      "kr_sha256": "18d0f068f4b85f0f1530780355b4ef1888e499e2db8d6fc6d50fa806b4c62895",
+      "en_sha256": "12e674e9177594ffb2a577ad02b09970bfe47f78679948e8d491e0e3fcde0be2"
+    },
+    "dataList[id=85].content": {
+      "pl": "Łopoczące Zaproszenie zafalowało i zaraz potem otoczenie wokół nich się zmieniło.",
+      "kr_sha256": "2a915797d2773a4e3bbd06111ef1c036a1529e72a3a0f88bda69cf043297d632",
+      "en_sha256": "5efb6d7687090c657ee5c37b7d58d0280a24c23a5f31006233cd13b6f30fdb3f"
+    },
+    "dataList[id=86].content": {
+      "pl": "A co powiedzieć tym, którzy mają się teraz znaleźć wewnątrz opowieści…",
+      "kr_sha256": "cd875e54ca92bdb2f749c124d3459af26c15c5b8b11d149712be03a2d4559c03",
+      "en_sha256": "69545a701e1fa14962a43310674edc0e851df012e62222afacf9ed74dcca6420"
+    },
+    "dataList[id=87].content": {
+      "pl": "Hm, tak. Tamta osoba pewnie powiedziałaby tak:",
+      "kr_sha256": "0a40c9e92da8fdabdf29a000d7e80fee3a3309209fb5ad6fbaea8b25ead46d52",
+      "en_sha256": "1c6d9df06bbaaf4cc3cb042874352a2dc3e016f05bfc2c2490fbfe665f4a309c"
+    },
+    "dataList[id=88].content": {
+      "pl": "Oby każdy z was znalazł tu swoją księgę.",
+      "kr_sha256": "8f8f78461344ea37c43a5a40fc145b3cb93e2cdfc3424b7144570727b2b77297",
+      "en_sha256": "acc6b19c5b07ea257553dd8b621a94f869b0f1c2c116634c159dc289407e535c"
+    },
+    "dataList[id=8].content": {
+      "pl": "A pani koniecznie, ale to koniecznie chce dzielić zasługi… tak?",
+      "kr_sha256": "23bb257315930ee6ebb6baed8c2b115617c838b8759dde8604f207d896a979b4",
+      "en_sha256": "c5ab21a7ec4c516717fb1b78e93532535937c5918291042cd692d480ce65710e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wszak dzielenie się ogrzewa serce!",
+      "kr_sha256": "21c90898a0cf666ed9e6fee9e9c44787de823976b3d0e6f26b0006efc9c663bb",
+      "en_sha256": "8f1d4377e75d7e7ea6064025656f90118b1536285d3750fd11658be66c031852"
     }
   }
 }

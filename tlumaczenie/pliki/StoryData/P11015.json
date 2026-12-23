@@ -1,0 +1,339 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tik-tak. Tik-tak. Tik-tak.",
+      "kr_sha256": "b269bf31a51d94c16845cfbf3e2105891926109e87827f4a53e6fbceb8893c7a",
+      "en_sha256": "76c2e6f8b461ceefb7463bdc5dba6965bc235632f58f767351c7dfc6f2664641"
+    },
+    "dataList[id=10].content": {
+      "pl": "I dziś, zdaje się, moja pani nie zgani żadnej mojej przywary, tylko oceni tor mojego ostrza.",
+      "kr_sha256": "2838f349dc0e0a543ae6a4ebfedf895d70da004ecdc412249348da8f2dfd6e65",
+      "en_sha256": "badc3e20a62bfc0cf7e05295a4efeb50951fd323876390cdc69cae81172ae132"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czyżby dlatego, że wyrosłem na podróbkę bez jednej skazy?",
+      "kr_sha256": "cbd7d740a327f54e7a3c35947f5827c18ffb287deb17f306b80118e071244eb4",
+      "en_sha256": "7338b3ec69cc99f82d24ae27ea49152002aa343982c4b7915270f2a9ad2ddcda"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie, to niemożliwe.",
+      "kr_sha256": "ce1448beaf222e47332b41d9119cd530a0011d2fdb0954863e3e5926bb81519b",
+      "en_sha256": "fc61b17854283fbc52591b48ef400f693a08dc7bd9702e562865a14294fb50f4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Od kiedy to się zaczęło? Może od czasu, gdy zacząłem myśleć, że nie poświęca mi żadnej uwagi.",
+      "kr_sha256": "c301cc2ad4ceb098bff953f566b4f502128b0cd8ff0b9eb2d60545563f8c4c8f",
+      "en_sha256": "eda379b1bab028b4f264100ea211f728b5335624d45773892da3562bdfd4f90a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Moja pani nie udziela mi już żadnych pouczeń.",
+      "kr_sha256": "9b4ff940ff48c22cb86a17f90098d7ec24515745bd23755f42256724e32b2912",
+      "en_sha256": "23fe3a524ac01afeeec2386655458b75eff1f07b2518ed0110c0afdc06e93aa1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Poza dniami lekcji niczego nowego mnie nie uczy ani nie poprawia mojej postawy.",
+      "kr_sha256": "c412b928723181bab9ce6d5eabb452eddc0b47b500503730df7d1b5744445603",
+      "en_sha256": "208c40e7778cb479ee3d607a9b9d2256630234c5f0782e6e5cf4d16597954f7b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Kiedy dopiero zostałem jej uczniem, dni lekcji napawały mnie samym lękiem; teraz łapię się na tym, że za tamtymi czasami tęsknię, i aż się wzdrygam.",
+      "kr_sha256": "ddf5170baac675dfddd38c874c81c8d954113400d3eb4be0e14174ba8d60a325",
+      "en_sha256": "f819fc08669fdd3900b58e83e04c6ce981aca62a240ab311a638f17375cdeec8"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Gdy dobiega końca ta krótka, najkrótsza lekcja, podczas której nie pada ani jedno słowo, podtrzymuję moją panią, której ciężko się poruszać, i odprowadzam ją do jej komnat.",
+      "kr_sha256": "075553c0aef15ecc1d08390c370a63854225e4c6ff66a0f298b35ba388c89b51",
+      "en_sha256": "16bec2bbacb5452cdf549888c5340303575c523ae5be047fab465cfdf2f6eaba"
+    },
+    "dataList[id=18].content": {
+      "pl": "Moja pani niedomaga nie od wczoraj,",
+      "kr_sha256": "564ee041ece02fc8f834758870c40ee372c5bebc4d15caced2241a76057066d7",
+      "en_sha256": "34391a52a6ed1a96ed193b49e499602f1a532fa9cdc0fc1baa925a938b2707b2"
+    },
+    "dataList[id=1].content": {
+      "pl": "Korytarz mojej pani, w którym tylko z rzadka słychać, jak stare drewniane deski skrzypią pod stopą w płóciennej skarpecie.",
+      "kr_sha256": "b22e8364f5ea62b0c23869bb8cd3716ff123e73593be1e45052ade36e3583df2",
+      "en_sha256": "76f88fb3eccc696a87b4ca616d77361264d92d9215020d3740910c80dca5622b"
+    },
+    "dataList[id=20].content": {
+      "pl": "a jednak w takich chwilach przez moment czuję litość.",
+      "kr_sha256": "2f59ec3e4fc91bc09faaa41d5dc4c856886009a38d857d7475d1855dd0c6de2b",
+      "en_sha256": "b919cb20465eb0c41c1df00cd13963b995b98fd0270e38f69e16492d22b694c9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Choć przez niezliczone godziny raniła mnie ostrymi słowami, gdy okazuje taką słabość… przeszłość jakby po cichu ulatuje mi z pamięci.",
+      "kr_sha256": "4a474b2c717c904e7bf129b583183d2c67dacbc5be09da4771252c70d7614789",
+      "en_sha256": "17354886331db37d64bb3852da3a073c87589606329210d7be71de156ca53e20"
+    },
+    "dataList[id=22].content": {
+      "pl": "Skoro moja pani nie dotrzymuje mi towarzystwa, siłą rzeczy coraz więcej dni spędzam w samotności.",
+      "kr_sha256": "7a3e271c8a33084e74661970782c8f318ec3d7b19a0fee18594e2472cc62019b",
+      "en_sha256": "56fa9429bab83f8b996eee33c1a62d2cbde62521220601faa77a63cae0f01319"
+    },
+    "dataList[id=23].content": {
+      "pl": "Siadam wtedy na werandzie i w milczeniu spoglądam na dwór.",
+      "kr_sha256": "14819c8bb668df127ad621dd7bfc0a97647601b1024676314554fea3763c05c3",
+      "en_sha256": "89ebcf87ff326dd350c05217dc56552b2c09ac85f0a8efa33ced032d92906dc1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Stąd, z werandy, doskonale widać, jak po Domu Pająków krążą inni Ojcowie i uczniowie, więc to wyborne miejsce, by im się przyglądać.",
+      "kr_sha256": "3da6b24cab5da12a9314778f5a87bc875c601595f8bfce960e99f39d0cec3b42",
+      "en_sha256": "4e23769db9f0f6d5f69edef4bcccea42e702051bf18020c510b1cf9fc6e87410"
+    },
+    "dataList[id=25].content": {
+      "pl": "Uczeń Kciuka znów chyba czymś rozgniewał swojego Ojca. Gdy słyszę wściekły brzęk tłuczonego szkła i odwracam głowę, zwykle dochodzi właśnie stamtąd.",
+      "kr_sha256": "e6219234a6144db67af716a93b10f65c53ea0472256cbe4a86a1b24ec853f13a",
+      "en_sha256": "8e4b93c9c3f54d170fc2797dd41ace927dc6e93cdc755dd454394a0614240d81"
+    },
+    "dataList[id=26].content": {
+      "pl": "Prawdę mówiąc, zdaje się, że awantura wybucha, nawet gdy uczeń niczym szczególnym nie zawinił… a potem byle drobiazg jest wychwalany pod niebiosa. Czy nie nazywa się tego przypadkiem kapryśnym usposobieniem?",
+      "kr_sha256": "7e567e9cb44fe390446d756b7c1a4276445040a141e0dc0dedb7694d27e7b86f",
+      "en_sha256": "8da7c467c8f13a955e8e6a6897d174e817093eeb74213a81deca89aacf80067f"
+    },
+    "dataList[id=27].content": {
+      "pl": "…A tam dziecko Środkowego Palca. Dziś, zdaje się, nie ma przy niej nikogo.",
+      "kr_sha256": "a999f4a721b6fc05ba485a1e22d188647305df8f28bf70ea509e89371302e0cf",
+      "en_sha256": "73260f3642363ec4bbb1c18c18d330a98eb74ac86a72d70ec8a1ff72f0b22335"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jej Ojciec często wraca z bagażnikiem wypełnionym po brzegi nie wiadomo czym, więc i tym razem pewnie tak będzie.",
+      "kr_sha256": "bc6552bb4b026f8210a1a4f19ddeeb07aae790c1c8dba450901216380685c1a4",
+      "en_sha256": "1064dc4b87bc2d6ade81519327d1156cfb50ebf8e2e56dccc20d9d4e6684159b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ta osóbka zachowuje się niemal tak samo, czy jest sama, czy z Ojcem. Najczęściej przegląda książeczki z obrazkami albo ogląda nagrania, z których dobiegają hałaśliwe dźwięki.",
+      "kr_sha256": "348310429254cd3995a126d06b57e64783de4cd0868f175f5db50c427c992e2b",
+      "en_sha256": "cb040be1c8139274d40734de7fc0181b66ffdd4c1d98e1fd49b5cec5a7b7a10a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gdzieś w nim musi wisieć zegar, bo jego dźwięk rozbrzmiewa miarowo.",
+      "kr_sha256": "d0c12cef104c04d64f02def89ed8dc35d064b1ba95eb991d0a46df9e00d3ea84",
+      "en_sha256": "6dcaf02d0807b1091652c61f74b904f0bc285a9a1a0de4825e1a093930276653"
+    },
+    "dataList[id=30].content": {
+      "pl": "Poza tym, że gdy jest z Ojcem, oglądają je razem i wymieniają się uwagami… Ach.",
+      "kr_sha256": "7616fc929065d4a332f3a9eadfa4f6cb1a49ca9e0bc44e54e1d0e5133a38c621",
+      "en_sha256": "bd7d2f8b92617656c034a34444ea352e082936433f084ff583589938e59965ba"
+    },
+    "dataList[id=31].content": {
+      "pl": "Skoro o tym mowa, gdy spotyka inne dzieci, poleca im to, co sama czyta, i błaga, by wreszcie to przeczytały, tylko że treść jest tak błaha…",
+      "kr_sha256": "a53f7d13af7f53bd0e14be6d0856e9ae1b713d5f1a462c708f8ed0d0818386fc",
+      "en_sha256": "7846241044077e1bb71fb22e84a9c6431fda3626d141fb3af768563c76f9b9d0"
+    },
+    "dataList[id=32].content": {
+      "pl": "Gdy niedawno powiedziałem jej to wprost, oświadczyła: ‘Będę ci to wciskać, aż poznasz się na arcydziele’… i od tamtej pory uparcie za mną chodzi, co jest dość kłopotliwe. Dziś też muszę uważać, by nie spotkać się z nią wzrokiem.",
+      "kr_sha256": "1aadb9a61a3ad4b628e06f5b861be1087314eb63d303387bf0c061975d6f456f",
+      "en_sha256": "684e90a30761cd9deef18ee2e7919858f7753302212ffda6d677cb7d275abfda"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zastanawiam się, kiedy przy tej ciągłej zabawie ćwiczy i doskonali swoje umiejętności, ale skoro często zauważa, że patrzę na nią z tak odległej werandy, z pewnością coś jednak robi.",
+      "kr_sha256": "b5995407cabe6ca679b815334c1f5aad69bc38234b64b3003b3b3642d2cc38fd",
+      "en_sha256": "1e970aff3639a8f19676a1ea9f57c415fbcea6cc8614f28a586b9ab90b85534d"
+    },
+    "dataList[id=35].content": {
+      "pl": "A ta, która wchodzi przez bramę z tobołkiem ociekającym krwią… to uczennica Serdecznego Palca.",
+      "kr_sha256": "3a7a12426b4de773b681dd53c39415a8135da4aa1bcd355be2b88d6daf95a975",
+      "en_sha256": "db862197fa40a425eb6fac01630136010fce78e243b6f86997327a3890c19c06"
+    },
+    "dataList[id=36].content": {
+      "pl": "Pewnie skończyła pracę na zewnątrz i w ramach ‘zbierania materiału’ przyniosła części ciał zabitych. Ona też krząta się ostatnio, bo podobno wkrótce czeka ją ‘critique’ Ojca.",
+      "kr_sha256": "2cfb531c5346573834397f36654b042daa37df88cf8b57c793543ab5a1b800e6",
+      "en_sha256": "d913a23b0c5c29ac3e2818eef50eb5cd7b3dbca04935a9e805bdb37a164fcd9f"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ojciec Serdecznego Palca też rzadko pokazuje się na zewnątrz i niewiele przebywa ze swoim dzieckiem, więc pomyślałem, że może jesteśmy w podobnym położeniu, i raz ją zagadnąłem, ale…",
+      "kr_sha256": "5a50f771785752725769f0d9740475606bf34b62312c7b161eb974f706196891",
+      "en_sha256": "f67fb17545780c84060d38cc409cd5e9ad6f58718c5c457441652d555dad066b"
+    },
+    "dataList[id=38].content": {
+      "pl": "Okazało się, że jej Ojciec również płonie duchem sztuki i skupia się na własnych dziełach.",
+      "kr_sha256": "c3843bb30c739dd8621014ff2e917e20eb1abb93ab9cf915e16c9771c2eeae34",
+      "en_sha256": "390bc1aca829893afa91c232669fd3a2aca997110b0980ffd794736acaf99ca4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ten dźwięk, który nie ustanie, cokolwiek wydarzy się w tych ścianach, nawet gdyby ktoś tu umarł…",
+      "kr_sha256": "92e1cf655f3913a958dd5ec4aec54455e9e63c93b34db6cf776af6afa8dcbd90",
+      "en_sha256": "66197163a202d147a4b791421c2dcc0c42e8e20aba39607312f4ac76d0e54df8"
+    },
+    "dataList[id=40].content": {
+      "pl": "Choć złożył już godność Maestra, nie wyzbył się obsesji na punkcie piękna, więc, jak mówiła, daje jej to mnóstwo natchnienia i wskazówek do własnych dzieł; cieszyła się z tego w duchu.",
+      "kr_sha256": "cb40a359b7bcbc95c39e876f5f85d169f746a864ff9c938a0c60a737669f895e",
+      "en_sha256": "a2b00bbad3daf26ec88b9353ebcef46034131e688b61b666a5d1f27e08d4dc99"
+    },
+    "dataList[id=41].content": {
+      "pl": "Było to dla mnie, nędznego, trudne do pojęcia, ale jakoś wydawało mi się, że niemal rozumiem powód tej radości… i chyba pokiwałem głową.",
+      "kr_sha256": "6c6e84e6f927757fa54432cb4e66946c4abcb7ae8cbf2bb999d0b3d25ebdcf71",
+      "en_sha256": "c2f9b756c562bdad518f3b70bbde46562f617c5b01cc0463b96fffcc8e525184"
+    },
+    "dataList[id=42].content": {
+      "pl": "Na koniec ci, którzy przechadzają się, trzymając się tak blisko siebie… to Wskaziciel.",
+      "kr_sha256": "f327c3d876ab08ce90ad48be0fe947aeccbbcd4bc049c331b7131b8f3019253a",
+      "en_sha256": "fa1672c4cd1a83a2f9965cf86e3d60f69fc00e50cbe1b4880be19a387915024d"
+    },
+    "dataList[id=43].content": {
+      "pl": "Z nimi zamieniłem zaledwie kilka słów. Co do uczennicy… trudno powiedzieć, co ma w głowie; może boi się wszystkich prócz swojego Ojca… Bez przerwy nerwowo zerka po twarzach, a przy każdej okazji tylko chwali się Ojcem, więc rozmowa szła ciężko.",
+      "kr_sha256": "ec9569478c7ec5a7d288b980b41764555f4b6c0629c23d5cb32283f0ab0737d5",
+      "en_sha256": "932cf8ee54b41bb47f065e6fa83fda6945fc8a9c0cc2e209c5b38f83d52a0ab5"
+    },
+    "dataList[id=44].content": {
+      "pl": "A jej Ojciec… nie, lepiej zachowam to dla siebie.",
+      "kr_sha256": "96d9d08a14e5d86285f7ffdca12667383c12c470d5b285cf1ceca9849bc88d0a",
+      "en_sha256": "e8ec584a2196fd6d55a72779eb78b46084fe6abcd0710eb5cc7b524263b46950"
+    },
+    "dataList[id=45].content": {
+      "pl": "To ludzka natura, której nie jestem w stanie pojąć ani na jotę, przeto jakoś wzbraniam się przed ferowaniem ocen.",
+      "kr_sha256": "eb739630fc279de844b30a329970a6f5a2788ded0138aa318ca709028cdf4d89",
+      "en_sha256": "87a3015d699b4926104416a67cdcefe8629c99b221d8c496732f87b72a0effb8"
+    },
+    "dataList[id=46].content": {
+      "pl": "Cóż, nawet jeśli tak, to przynajmniej z pozoru wyglądają na bardzo zżytych…",
+      "kr_sha256": "c2c9177c5992493629e17ae1a07fe156662b6091f387c06f2f8a53695c4426bf",
+      "en_sha256": "464405f14afc34bb092cef00184d565432ff8212b0e3fec8d0a1c1ee0acaddb2"
+    },
+    "dataList[id=47].content": {
+      "pl": "…I tego lepiej nie mówić.",
+      "kr_sha256": "e73984dd605ec3fc51e72dda412f9e749c7ea608cab4c7918e8ba5929c76cb5a",
+      "en_sha256": "52e0af4ac853070241cb28674a3ad669ad66ca7a04a13b7f8e7ebc696b29a515"
+    },
+    "dataList[id=48].content": {
+      "pl": "Nie przyniesie mi to żadnej korzyści.",
+      "kr_sha256": "968364289bef0532218ade4c6b159802c0df91d9c0fa5a8f98652c5ba4b9bdee",
+      "en_sha256": "be01d43630c7e9aeba47853de3c8837cb3bd059157fcdd86bf15ddec7bb90150"
+    },
+    "dataList[id=49].content": {
+      "pl": "Tamtej nocy, po raz pierwszy od bardzo dawna, dostałem zlecenie.",
+      "kr_sha256": "47974edc16f642d06d315c6bd4f1f742d34f9b0a7134e7052eae0ad8df13819f",
+      "en_sha256": "167ef73e737d4ff252fd6fca3a0e4d850396fe5122b0064ab4a22b8699529d00"
+    },
+    "dataList[id=4].content": {
+      "pl": "…zdaje się co chwila przypominać mi, nędznemu, że moje życie z każdą sekundą gaśnie.",
+      "kr_sha256": "ce521581ee4ad5dd007a31d0a693347ced9b2f8b167d434953c739018cd91a54",
+      "en_sha256": "f00fb03a9563c103548f7c0b3fc6dcab5a4ef80824075319ca437df41b3cb4ce"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jedni nazywają to ‘pracą domową’, inni ‘zadaniem’… jeszcze inni ‘sprawunkiem’, i tak jedno po drugim załatwiają polecenia Ojców, a zarazem dowody ich uwagi; mnie jednak przypadały one coraz rzadziej, więc takie zlecenie po prostu mnie cieszy.",
+      "kr_sha256": "cb4b7732659c4ace7f8d4012abf82b4db92b183e1a19073b70b525f3ac9956c8",
+      "en_sha256": "ef4ff83f56af4eff08df200bb8e4221724436c6f455917c790e0ac6f1dc9d3af"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ja, nędzny, w odróżnieniu od innych uczniów…",
+      "kr_sha256": "be6a18bd707851deb6c032c43bda9d9ee81869ad163ca25de6a14288985a8f9a",
+      "en_sha256": "d9d54be5d308a61ee7539fa6d98d2902b8763a5070ae8ddd947ff6438f051b91"
+    },
+    "dataList[id=52].content": {
+      "pl": "…nigdy nie nosiłem imienia w organizacji zwanej Małym Palcem, a mimo to zmierzam ku tytułowi Gwiazdy Mądrości Ziemi, który nie jest nawet jeszcze wolny.",
+      "kr_sha256": "97b0bbda4f8f02639f63434b1b9706dbc7350f3a732172d53ebea0d35abd4c10",
+      "en_sha256": "b8030f699cf7c4da4083c4ed1ca484dc9ea2e6c2f44bc7323a52ec5d07b926bd"
+    },
+    "dataList[id=53].content": {
+      "pl": "A zarazem samotnie rozcinam zimne powietrze, wzorując się na formie miecza ‘tamtej osoby’, która jako jedyna była uczniem Ojców wszystkich Palców.",
+      "kr_sha256": "d2fa99b6256f3fa1c8f51b35739a69799f6080c0d9d52e59dabd771d596f4e18",
+      "en_sha256": "c2e0b9e0d08c5110717962ec6a96bffe788ebc3ed461d5adcfff478ff0709dbf"
+    },
+    "dataList[id=54].content": {
+      "pl": "Na początku i końcu każdego cięcia rękojeść cicho szczęka, a ten dźwięk zdaje mi się podobny do tykania sekundnika, który mnie ponagla.",
+      "kr_sha256": "642ac89e83c4413671e3a81473aece894d854f5b3ce060816f26e45693de1644",
+      "en_sha256": "65d9acd3f488c7eeb96177e59b94f9932125faf9dd4d5e3214120581515b5332"
+    },
+    "dataList[id=55].content": {
+      "pl": "I wtedy myślę.",
+      "kr_sha256": "2b45f98c7298b8f88a07eedb46d5ceaba22d35f4b90a02099ce5bb6dafc85693",
+      "en_sha256": "5338e7f6d2c08d82fb60e48918dfb9871496f1e203026670229095c485c74bc0"
+    },
+    "dataList[id=56].content": {
+      "pl": "Moje życie niedługo się zatrzyma; czy naprawdę wystarczy mi śnić ten ulotny sen?",
+      "kr_sha256": "e8753396635ca0c206148cdec7fc737dd1576953a934f24bb33c77fbc3a52dcd",
+      "en_sha256": "72c57ad9f2549eb2f8e761402f4557240ff2a60878c41683775da0f724ea86e7"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jak spirala… choć wiem, że żadnym sposobem nie dotrę do końca…",
+      "kr_sha256": "ff5425126a5bc8ea5ebb304e96a2e2961fdbabf9307be836a48affa93ee3452a",
+      "en_sha256": "8a336dd679fd8b28b8ba116a4265a5641dfb7e845a114a548b080d27895f47cd"
+    },
+    "dataList[id=58].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=59].content": {
+      "pl": "Tak nie wolno. Takie niegodne myśli są tylko przeszkodą na drodze miecza.",
+      "kr_sha256": "fec4c0d739eff7cd09957db1826a694c08e5287a9c2c896d458f25373300af68",
+      "en_sha256": "838873754e97bdba0034f78ab34a15622b08f732f0a972a2da130ee652ab5357"
+    },
+    "dataList[id=5].content": {
+      "pl": "Dziś jest radosny dzień.",
+      "kr_sha256": "b0e9300aee53081a2565df02f57422145470f1d7ada87e634d4994163b47f101",
+      "en_sha256": "d998194fe03737d3722cc1b84540406e35f4f5aed35735ca2f355591c737ee36"
+    },
+    "dataList[id=60].content": {
+      "pl": "Pragnienie uwagi i osiągnięcie wzajemnie się odpychają; jeśli przybliżę do siebie pierwsze, drugie będzie mi wciąż umykać.",
+      "kr_sha256": "512194fb4fe4df21710d41fb7c7b8146ef2573cc6ea50b34930bfcd57370357c",
+      "en_sha256": "158a34c23ccd038bbce0bfa9b31cfdb0cddfe87111ee8b7a66c2881a5d885be2"
+    },
+    "dataList[id=61].content": {
+      "pl": "Mogę tylko odtwarzać ją w pokazie, coraz bliżej, coraz wierniej… by dosięgnąć oryginału.",
+      "kr_sha256": "470ad8eb83fbaf5653d5d6f7145d5496867670e53554035587052c7c6e05f341",
+      "en_sha256": "bca9b0c822f0de645c7d3175dbde53466e640735005ceca78db80e09a9f93c90"
+    },
+    "dataList[id=62].content": {
+      "pl": "Kto wie, może dziś moja pani usiądzie na werandzie i będzie na mnie patrzeć.",
+      "kr_sha256": "b5267edf2e132f9966463ac0d00c305157e5e6197365c42aea76c920d4ef8e58",
+      "en_sha256": "110836e597e909bd4fd026d6ce11ecf95565c6e5b33c6e87f444af4642d28c0d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Hm, nawet to jest myśl zbyt swobodna.",
+      "kr_sha256": "f342c4101d723a7f3323fb128887565a5e6cbbb51b95baa41718ba6edb8938b2",
+      "en_sha256": "c022389cc6044cd1e2326203f4608b538520c14e55ad86a0d9f056189f86f0ab"
+    },
+    "dataList[id=64].content": {
+      "pl": "Moja pani zawsze na mnie patrzy. Tak właśnie muszę myśleć… muszę.",
+      "kr_sha256": "9231205a22ab536aa76fc116330be294023214e426ca39dd82ae931eacb74cc6",
+      "en_sha256": "1006d5cc0110909a398edb4a704f4d90f963f092d2077c28382a8d5f19b369da"
+    },
+    "dataList[id=65].content": {
+      "pl": "Silniej. Ostrzej. Muszę być zdolny wykonywać jej pracę w jej zastępstwie.",
+      "kr_sha256": "cdaa578f9bc492849edc2f4feb63d6d22bea31f760e068fbdc4d95da28b11f15",
+      "en_sha256": "545a8d46ab80963557f33e90a44224ba2cfb9063e13488dfa58a8b517bfc797f"
+    },
+    "dataList[id=66].content": {
+      "pl": "Muszę iść za pierwszym uczuciem, jakie budzi się we mnie, gdy na nią patrzę, i postępować zgodnie z człowieczeństwem.",
+      "kr_sha256": "72f50d05768e922fde539cd9fba864be899e10d6df8300dfc8706c4bc1b5ebd3",
+      "en_sha256": "ef35fd94cccddbbd9b9bf28e30fbdd5a883d363939244652d6f21530bf154408"
+    },
+    "dataList[id=67].content": {
+      "pl": "A wtedy… pewnego dnia.",
+      "kr_sha256": "9c3d94a303e5856e2e5e938b9a09af47fa5cd0eff74ba6d52e46d5db037491d2",
+      "en_sha256": "67279e05590a987414c4c57a88ab2f7994d7093f35baa8de2bd92835f994427a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Albo nawet jeśli nie dosięgnę.",
+      "kr_sha256": "4f91a94f8c45ce28454bb140c3561c8a02d0c9c0f86b1e86b018dc55e67fe22f",
+      "en_sha256": "fcd82625ca30b883d666e529e32ba20dd8a2c5d59e6e73fd682d3360c57d329f"
+    },
+    "dataList[id=69].content": {
+      "pl": "…będę mógł stać się choć kimś, kto kroczył drogą godną człowieczeństwa.",
+      "kr_sha256": "a3f4a0cbeda1b4f8240338030fa03d52bda27900fa6a6d47f9df913abfa1b1b2",
+      "en_sha256": "f14ebc933029c9008e12552c8a03b9b8095a480bf4065d5e319e7d893226cee1"
+    },
+    "dataList[id=6].content": {
+      "pl": "Bo po raz pierwszy od bardzo dawna moja pani udzieli mi lekcji szermierki.",
+      "kr_sha256": "13bb6e33caac651212403894f2c61ca9c9036c376f128566cab1de54c4282120",
+      "en_sha256": "c02e76de543867d6b855117dbad5dd80d89c834d5d22d17dd51510baa0d1c773"
+    },
+    "dataList[id=7].content": {
+      "pl": "To chwila radosna, a zarazem budząca drżenie.",
+      "kr_sha256": "6fc375d68c42403046d4cd17b6108cb230016edf20001d5880f9f3d692d6c420",
+      "en_sha256": "bcbb50981a0ff39184c5083e81f9da986ec6c2ba976ab62aae4666aa7fd337d4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wystarczy, że choć odrobinę zmącę jej spokój, a będę musiał rozpaczliwie odpierać ostrze, w którym kryje się gniew.",
+      "kr_sha256": "87e2232ffbce13fcd2f0242eca2b8b0c51f1c0c04665cb45bd7f817f1236387a",
+      "en_sha256": "016f9c0b60fb4688188559a1e82eaaac30871bbdc002d0e5525064a70f8b78c8"
+    },
+    "dataList[id=9].content": {
+      "pl": "…A jednak.",
+      "kr_sha256": "223c76a605c3c5111a0dd5221bf2169fae869b52024477040c38ff99e88f2bda",
+      "en_sha256": "8305b9263f769c1514a4a008487ff6f01e893701c77e02ebfd8f3a302df7e3bd"
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Khh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeden podobno nie zdołał zrzucić skorupy i nawet się nie wykluł.",
+      "kr_sha256": "249e7aaa184c086dd3637a718c2c8bfaf3f6efbf915541ebbf9dfb546dc17183",
+      "en_sha256": "7aa9aa634042f5135af7ec436f3d4050303efbb1ad3e5fbaa303823ede27b0fb"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jak patrzę na tę obrzydliwą, kudłatą łapę, to chyba już wiem.",
+      "kr_sha256": "c8e49b91fe923c4d50d93e0a3555c2ce8ca5a1cef58a65fcac9620f2d593d486",
+      "en_sha256": "cdcd42804d13e44f5bfd5d4fa1458407d95e47c6ce94e026acda603819554316"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nikt dokładnie nie wiedział, bo pewnie każdy, kto się na niego natknął, zdechł…",
+      "kr_sha256": "48cc90112eeab9739d584ce9926938bb7bdba698c4517272c462d8df1ecf80d3",
+      "en_sha256": "e1fe4f2863dfd5ca03b29807925e98111de8d7e0c9451a232d77b887a26460c3"
+    },
+    "dataList[id=13].content": {
+      "pl": "No, gdyby trafił na mnie, byłoby inaczej…",
+      "kr_sha256": "e9ca65ede5247814738a417c82eecd9dc0b17f99fdd2651fc4c8ddf60f7eb4c9",
+      "en_sha256": "b82505d2abe7ba7c5181c9930621461f3893eee15e1fb14520a6d58beb04d35e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale wszyscy i tak się domyślali. Co to mógł być za robal.",
+      "kr_sha256": "c291324c61f3f816d8e25ec15664582b1a84d5d9b18805c266b6ae0f5366876f",
+      "en_sha256": "556e6b42aab45d314d1cc51a8e090d51193ac63ac5604899e11780159788b25a"
+    },
+    "dataList[id=15].content": {
+      "pl": "Bo brakowało tego, którego wśród szkodników nie może zabraknąć.",
+      "kr_sha256": "0b3c3cf9f97ef57e2a8f4cabab4af32efc89080a127b0b01a8bd5b1e07d0b2cb",
+      "en_sha256": "870c7360f5c3df57dfe37dc7ceed030b9cdebb6761a8b14b5e963a7728595356"
+    },
+    "dataList[id=16].content": {
+      "pl": "To ty, żałosny karaluchowy gnojku, co nawet z poczwarki nie umiał porządnie wyleźć.",
+      "kr_sha256": "15bfa1816d41421831728c008461a5aa4e035ead321ad16088ffae776fc16e50",
+      "en_sha256": "c96e44e31c7b249063fc70e1e9936c95c845b48970a19d7e2e0d3f4cc80a196a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Khh… ty też…",
+      "kr_sha256": "b526aab3515ebd00f26dddac6a61b70b46db43d752e54daa03d1c03597c4e0a8",
+      "en_sha256": "56224b6348eafe1ef45315bd0e54c559c3ac9e19cf1de5e1b25fcbabb885a06e"
+    },
+    "dataList[id=18].content": {
+      "pl": "…brałaś udział… w Wojnie Dymnej, mówiłaś.",
+      "kr_sha256": "288c8f4102ca6f42ab5aee08c6d8372c6b327d41d1d8d5e169a2eb266088626a",
+      "en_sha256": "248d8bcbdc36d56bf8dc0494c241d3bcc8eb00baddbedda776f9b30e9e8a4ff9"
+    },
+    "dataList[id=19].content": {
+      "pl": "A, owszem, tego się nie zapomina. I w odróżnieniu od ciebie, przegrańcu, ja byłam po stronie zwycięzców.",
+      "kr_sha256": "d60a2ffc68ea6678729e450b41fcc89d2194bb1774e320ea1430349b241fe47d",
+      "en_sha256": "83807b8cd72f00e8ee95007644101091e46afb24a975436b06e86bc75d84f88c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Znam takie gnoje jak ty lepiej niż ktokolwiek.",
+      "kr_sha256": "91514bb4622833aa877b15c28902b90f41284a8d3cc1687133ba03cfdaa5fb39",
+      "en_sha256": "1d38ffd37aeb07532a37dab9cb3a4c9970862398baefff41ec452fb14ff6261c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dym z tamtego dnia… lepka posoka… mgła, która z każdym oddechem wdzierała się do płuc…",
+      "kr_sha256": "60a7a982f1133e03de2ac1465a8eff0854b3beaa3a9eb0beb5d7f403ed2c691e",
+      "en_sha256": "fbe44f7720f7c6cfd04675de1e472dfca6e7f7399b2e59935b1321193bfc7e52"
+    },
+    "dataList[id=21].content": {
+      "pl": "W ręku miałam wtedy dumny karabin z bagnetem, nadany mi przez ród Bognatellich.",
+      "kr_sha256": "df3cef8d719a3bd5e711c926cec472c0100bacf2388305b643c234a3d94af833",
+      "en_sha256": "f07f481e02c60afa6db0d307e88631a572fafea88f01717154e327cfaa7ad3b2"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wszystkie robale wydają taki dźwięk, nie? Ten wibrujący hałas, kiedy obijają się skrzydłami.",
+      "kr_sha256": "2c74092fc3e267e3973fe25c6f0cebf44dfaab205cd26589c2bbf25b70465e76",
+      "en_sha256": "6be9ec06dcd7e57c056ea372ec2823a49354401a3baefd41cb15a9c1eb89ebce"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ładujesz broń zawczasu i celujesz tam, skąd go słychać.",
+      "kr_sha256": "254d03625fb33a01a361bf9a630dc8a916ea2625dda91f32fd7429df97744de8",
+      "en_sha256": "2184a16917533327fc7eb298ec0a3f2e7f5693f9e7593e2e3048582e89d3f6b6"
+    },
+    "dataList[id=24].content": {
+      "pl": "A jak usłyszysz trzepot, wbijasz bagnet w serce i od razu… bach!",
+      "kr_sha256": "65f9aed1e03b5e7cbab09ae7981cda6e4b05a4d03614be41edbf5729f8a03bc5",
+      "en_sha256": "edc8c83edac9ac09d03b73bc5c9890565700cbbcca42ddcb21ff524b81394d13"
+    },
+    "dataList[id=25].content": {
+      "pl": "A, raz… zdarzyło się i tak.",
+      "kr_sha256": "af9bb666ae5d667780897108b608042356aab3e4e05e0ce786967f1097adf6ae",
+      "en_sha256": "3893c54a2b9d6e1a898b5148bac87c52eb9be18f95b863df4675fff783b8e42d"
+    },
+    "dataList[id=26].content": {
+      "pl": "Jeden robaczy gnojek, bo mu się zachciało żyć, uskoczył i dostał nie w serce, tylko gdzie indziej.",
+      "kr_sha256": "d61dc8d6dce253a4bbb126820ed8b6d6742cf3f041f60f928a3d965e2a172b34",
+      "en_sha256": "695fa3a57e7f7faec4948f5a9d8f68b920c965a15429b20c686098fdd7329d07"
+    },
+    "dataList[id=27].content": {
+      "pl": "Leżał na ziemi zwinięty w kłębek i ani drgnął.",
+      "kr_sha256": "c30bc54eb77b1102ed80b363cd57ed2ddadb3c79c56fdb9f46f68c6586e11310",
+      "en_sha256": "dfdcc34a8a1ad186cc6e14d66f4569a65d1db859f8d4d7a8b3d27f5f79bc6459"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wyglądał gorzej niż robactwo przy drodze.",
+      "kr_sha256": "49aea9cb3bb3c6207f6df2dc5223d091c577a7fd2a5251f01935f4b0713dd517",
+      "en_sha256": "d29cd804ef022d74372103435e7b32eccdfdd1e7025d825d52e1a323e0df85c8"
+    },
+    "dataList[id=29].content": {
+      "pl": "I wiesz, co zrobiłam?",
+      "kr_sha256": "85e220dceffc08d58e89fe572a43e9a9d942a39c687b850b6d7cf08bc842153c",
+      "en_sha256": "523c01b2ced9e06f22de366d1aeaf06d94129225589dd36f7289f583407fb8ee"
+    },
+    "dataList[id=2].content": {
+      "pl": "Żałosne plemię, które wyrzekło się rąk i nóg, żeby obwiesić się ohydztwem.",
+      "kr_sha256": "b3f5ce457beadb5198099407a5ecbd05b7f3e57fcf733a7ada738c8872b18369",
+      "en_sha256": "dd74b6f1021bc9f4b6974beea03e4ee25985afd794e0232d805740d26b691146"
+    },
+    "dataList[id=30].content": {
+      "pl": "Zabić za jednym zamachem byłoby nudno, więc kolbą powoli łamałam mu nogi, jedną po drugiej.",
+      "kr_sha256": "2631869cd308340f395ec5c0d0c1884d1ad1c227f18703791e26bfa92c8d1e63",
+      "en_sha256": "99d66f66c39b77bb77282229cfd4381c76a01fb86bdd63c2078ec399ea1b9e53"
+    },
+    "dataList[id=31].content": {
+      "pl": "Przy czterech byłoby trochę szkoda, ale akurat miał sześć, nie?",
+      "kr_sha256": "d8611929b075ecfe5e5058d62830b23832882b19f901c54d8bc6b3d354050b45",
+      "en_sha256": "767e4237593fe69553d9e35884d648a2886b77286159f9fffc6c12394cc1e0c2"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jak mu strzaskałam pierwszą nogę, to jeszcze się stawiał. I wrzeszczał…",
+      "kr_sha256": "19c64cda5de4ad12f9ac73d65a6c4f590119fc1e63e347dbe02b6236122dcfb6",
+      "en_sha256": "6e714c8acc5bfe312bf9ae3f2b69e8a7c17472ef4d2d293426ab2c002b12dcb8"
+    },
+    "dataList[id=34].content": {
+      "pl": "Od drugiej zaczyna przede mną uciekać. Pełznie, wlecze się. W drugą stronę.",
+      "kr_sha256": "8aac4b500ef7c0a75eb19c1d73abe24490c49f5a340f4e05ea05205bcba95a59",
+      "en_sha256": "9f1a8481aa8374a7c9a55fe191accdc2468aef8f17d21a096e53a2abc4b061f9"
+    },
+    "dataList[id=35].content": {
+      "pl": "Przy trzeciej się rozryczał. Ślinił się i niby żebrał.",
+      "kr_sha256": "8d7f4b9415117d18bbde34b72d2f907d6eb64f6d76756b4ad01d0378b48c3e1a",
+      "en_sha256": "641ff940dd6e77a98aaab366cc32c991fe87270044604c554f4a387dee8167a4"
+    },
+    "dataList[id=36].content": {
+      "pl": "A potem… he, he… o, słuchaj, słuchaj. Od piątej po prostu flaczeje, wiesz?",
+      "kr_sha256": "6e14b3429b046836c70c58ba8c6906cb0dc416ad3105888013fa1bed558d7637",
+      "en_sha256": "9bf84642438ae411feb90151497f65a7cb2f18eca87d1d7ea266ac3f51d4a5e2"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nawet nie ucieka. Po prostu… po prostu czeka.",
+      "kr_sha256": "e07283b9363a1b06284f532f2d90387b0971a97df3bb55b0bbfc6e2a964c6bc1",
+      "en_sha256": "76b23fe3aebc430720484f0cd020e5a03fe1760bd7d771e64b37f6460cd1ddab"
+    },
+    "dataList[id=38].content": {
+      "pl": "To mnie bawi najbardziej. Jak porzuca wszelką wolę życia i tylko oddaje mi się w ręce…",
+      "kr_sha256": "fb209845c49972a6bc782bb241c005e7cc377bf043405e389eb2dea0ac7b15de",
+      "en_sha256": "39f831826915ec9f3129d7f17828f83af78e7742d01369c33707629930c810ed"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ale chyba nie nazwiesz mnie za to okrutną.",
+      "kr_sha256": "d6202370cc4b9429d914fb164457baa0b110b99511f44aac21684f6f59a69750",
+      "en_sha256": "f4d6e7cd4ea4222a5b96feb165da642b376bdd8d67bb52e256af99d929df98b8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Chluba G Corp., broń ze szkodników.",
+      "kr_sha256": "4c2a03438d183d6ac4ee67919df2b19a62b6bd64a888851c864cd731d77ee61b",
+      "en_sha256": "0b442c20c48c89d1dffc94ed641eb5da573e46d8bb4fb6b7c13eebb61f4eed85"
+    },
+    "dataList[id=40].content": {
+      "pl": "Bo wy, robaczy pomiot z G Corp., byliście potwornymi gnojami, które rozrywały ludzi o wiele okrutniej i żarły ich na miejscu, prąc naprzód!",
+      "kr_sha256": "12279926da8d91135f030e9f499c5880aea0c06e34997da7897052557cc2fb12",
+      "en_sha256": "a6d1081331e6bdc3617b4b80de504bd1b340900b34c0d7aab8bb47e6edb5b961"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nie…",
+      "kr_sha256": "36ba83b0d1efca338525de403dc0594842249cd69086e269f3309800b0f27a5b",
+      "en_sha256": "e5790ade8af37640c67e673d128ffbec25199ac44056cb3f91eeb904de9e8211"
+    },
+    "dataList[id=42].content": {
+      "pl": "Co? Co tam mówisz? Mamrotania robaczego pomiotu nie słyszę!",
+      "kr_sha256": "687761e9d61a1388f3ad32855aa8be6a4dbbcea7da410727bd115fc3449d8a21",
+      "en_sha256": "b3e1c47e9e0da61c67b4b1a98ff5d8469cbdd4790f54182574940797143d9fd2"
+    },
+    "dataList[id=43].content": {
+      "pl": "Nie pod…",
+      "kr_sha256": "215b14056178039a5b8fff90011c077a6e8ee4871cd49ed3a700d40c7ce6f120",
+      "en_sha256": "4fcb2ca22fe5309f38460bc9f5d8ef0aed717303a09facb41a441a2f6b23152d"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ha, ha, oczy ci już uciekają w tył głowy, czyli niewiele zostało, co?",
+      "kr_sha256": "f9b643372a7ac80ce6d9531387fc56b5e329f9730aeb9d46cb5f504f40854171",
+      "en_sha256": "6b81e9641a8ede6654c98018670adbf940c8e13005c2e7b2376e95bf3ba96498"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nie podchodź do mnie…",
+      "kr_sha256": "387a9f08074ac65926b998d393cffe489259e3f020c3718d30cff053cbb49230",
+      "en_sha256": "0cdabf5c32a8aec1ddcaf8de565528d5f161a74950d09c29ca7b572b88e408cf"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a"
+    },
+    "dataList[id=47].content": {
+      "pl": "My… wśród czarnego szumu skrzydeł… zakładamy gniazda w ciemności.",
+      "kr_sha256": "f30e95ff3873d65ead8245527f75414b0e42b866c04feb41542fada067d26ca6",
+      "en_sha256": "931974f1d890f618b10642a18d0b7d1a773cd944f5c1bbc3d95712ca97104628"
+    },
+    "dataList[id=48].content": {
+      "pl": "Rody królewskie maszerują niezmiennie i wiecznie, nawet wzgardzone.",
+      "kr_sha256": "1fc22b5a3744f69b9514f78b07808ab38d3500b50cd540217bf5e1452005990a",
+      "en_sha256": "244d68ac1414eb59e3d5a7ff69682d2268f145d66d4bd8c8f1f00c65777bbf27"
+    },
+    "dataList[id=49].content": {
+      "pl": "Aż pewnego dnia, w ciepłym zakątku łóżka, w którym śpicie…",
+      "kr_sha256": "43b0a9cce38127c8de424ac4c4f06d4d2905d1866aba0adf12936dd359acc3be",
+      "en_sha256": "bb59046ac528dbb529fb467f8da447b6f4a9a7ecfb3e30754a5e4aba376ef52e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wystawiali trzy szczególne okazy.",
+      "kr_sha256": "498a5f49b508d318b5b7c95bc84bc7557be097a24b0aa057cdd121c8892d04f7",
+      "en_sha256": "39727d1efff10e11938823e24f500a0c507dcea1aa16ee743fcb89514320123d"
+    },
+    "dataList[id=50].content": {
+      "pl": "…zjawimy się nagle i będziemy was powoli wygryzać, gdy będziecie krzyczeć o życie i się szamotać… aż znikniecie.",
+      "kr_sha256": "8045de47365ed8b5df904d8db0ceb8ee35d32892fa93582c86eeadac63bd0681",
+      "en_sha256": "f4e3b26ca2fe743e6260815bbd01ffc9b9dbbd9f443ed701fc6339a10b8765d4"
+    },
+    "dataList[id=51].content": {
+      "pl": "Marsz. Marsz. Żer. Rozpłód. Żer. Wymazanie. Odnowa. Marsz.",
+      "kr_sha256": "075ad0f76ff8b36b0225305ec59b03f9acfceab9388b068eaa7d8b3dc5e34cf1",
+      "en_sha256": "83eb026efbab892b551e36db2dd9f19e96165507f23cdae64814f2de086d7195"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ha… cholera jasna… to prawda. Król robactwa…",
+      "kr_sha256": "c50dd31eebee334c21ac3a8ce6db3affef2b7ec053d1d399ed0b91cd32399b6b",
+      "en_sha256": "d28c1796083a26f059fd8d0742b724698a57e0058a9359f7f8d774ab7446110f"
+    },
+    "dataList[id=53].content": {
+      "pl": "Akurat teraz… nagle… się wyklułeś…?",
+      "kr_sha256": "81a9205ae39b62e6b3dfed9af8363b2af2b536af910c8507ef5504f75bc60654",
+      "en_sha256": "d29a005b06b2e8ff8c9148e0dccd8786c114aec57306f599d81fce22fbb8acf8"
+    },
+    "dataList[id=54].content": {
+      "pl": "Greg! Gdzie ty się…",
+      "kr_sha256": "b03bc500bd0b7d70045ac1996220a02aebb44cd0d2712defb9a6633be4d395db",
+      "en_sha256": "485b22ffc309216f32230ef8e29934f3de146fc70ee717ade66a5599ff2d439c"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ej! Czekaj, tam…",
+      "kr_sha256": "608eda594807f12a6c0c854d707a67b7cd5251d6a02ce69ea8cec8a597b127d5",
+      "en_sha256": "a4f8bc4a3e1a8d4a138edb4d9bb0f65c90f97e3b48ac0e97ab82677e52eb0a79"
+    },
+    "dataList[id=56].content": {
+      "pl": "Czuć, że ktoś tam jest…",
+      "kr_sha256": "766a2eb5eb2459347f963c20577a941e6a3ed1891cc5c465746c1cc2ed8c168c",
+      "en_sha256": "6cff90ae652be27b233e53888f1baeefbb5cd417a9035f8952359ad5f26d4987"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ale coś się nie rusza, dziwne… Ej, zarośnięty, żyjesz?",
+      "kr_sha256": "1b2d7fa07e07937994999bff54dc2556d9e7093affc86505e95e93f130c69cd0",
+      "en_sha256": "979ef5806ab815efc5db462c92b28abd30868d0e703d6dc61f4f6d8cfc24c9d3"
+    },
+    "dataList[id=58].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ktoś…?",
+      "kr_sha256": "ef5efb7ab82e0eaab243cb6b61adb49eb219abe4b9d9d80202432678e1438823",
+      "en_sha256": "f66dceb9b1c732a0fbe0a36de7eb5fc59441c7a7e36c31a331927b03d1681564"
+    },
+    "dataList[id=5].content": {
+      "pl": "Książę Czerwi… Księżniczka Ciem, Władca Much.",
+      "kr_sha256": "e1466e79360a60b1c5b6ded56f3db7272046f1f341ac0c3cf32abcbe03c78355",
+      "en_sha256": "32bc4239765c37ae636ae0cb4827de2f35be8668dede72857c83f4f58d5e388b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie… nie tylko to, Heath…",
+      "kr_sha256": "8ee7bc707ef7d5e88f0430b3f8e61a67d80da0a305ec47040c641b1ea91a56d4",
+      "en_sha256": "96da2af9e8ec13b5c0b8d2e42361c3abdf50b7251403caef2ba789ac067afcc5"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ten dźwięk…",
+      "kr_sha256": "3956186f61cd9635250146a05f9384282014480760aaeb2e5bb3665caa801b7f",
+      "en_sha256": "1044135bd582c4dfee4947a5bda5babc7d742cd3b7119c5b4b4b57892b1c7ec6"
+    },
+    "dataList[id=62].content": {
+      "pl": "Co?",
+      "kr_sha256": "ad515411f8355b6183c96154ec9514f8daa2a114beedbd128930008eb202d731",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    },
+    "dataList[id=63].content": {
+      "pl": "Słychać… ten dźwięk.",
+      "kr_sha256": "8f1ead0fe3b005f5b9402fcd6d992f72b598e60580070ebb9067f533a2de03f1",
+      "en_sha256": "bcfa753381db4064bf734c44906cb02366f31abaf2f37b2bb5ebe74cd86f7844"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ten szelest… mnóstwa czegoś, co pełza po podłodze…",
+      "kr_sha256": "7849f7bcdbe54704b34751950eb698b9a8ded6e963db4ccc5dff11926903975e",
+      "en_sha256": "ef0aaecd3c6c6025bf02760c5fb43fce8a0160a7bcf95b0f173afb2f230e2e47"
+    },
+    "dataList[id=66].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=67].content": {
+      "pl": "To… to naprawdę Greg?",
+      "kr_sha256": "dadf7893480ebc722166edf6e9ff4725c592cb9ade48e4adbbbea966a3f40dec",
+      "en_sha256": "e2bc3fabedcf4d5ad015371248e07f783fc03ced1092f3cdc82a52eea78fd141"
+    },
+    "dataList[id=68].content": {
+      "pl": "Werg, co my teraz… mamy zrobić?",
+      "kr_sha256": "debbfec1b9370818c3a4923fb7b081dda6ac99dd2003788dc55a83decbe75ea6",
+      "en_sha256": "3d7a7fd6bc2a5ffb6ecdb8ad09e94de6103c5fe238a3bad94fcee12aa672e713"
+    },
+    "dataList[id=69].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=70].content": {
+      "pl": "Przewodniku, powiedz mi jedno.",
+      "kr_sha256": "c2aeec5054ef39a0760fc9856c02d9c932426f182c90fbfe232d3c1719b9ca0d",
+      "en_sha256": "76752cd8416de689c535087b4ebb36c0096b5b1972eb88ce2172d788b68c0b0e"
+    },
+    "dataList[id=71].content": {
+      "pl": "Jak każesz go tłuc na śmierć i życie, aż oprzytomnieje… to damy radę.",
+      "kr_sha256": "1bc93918e4eaa8a9efbbf997950f8569dbadae0f48c92e0cfd15ebaeae1d634c",
+      "en_sha256": "21090b53abd1f1fa17f963b5086b616803c98a3cc5dc5e6bd73abb08ba412c78"
+    },
+    "dataList[id=72].content": {
+      "pl": "Z tą, co nie umiała upilnować swoich butów, tak było… z tym zadufanym badaczem… nawet kiedy ja… tak samo…",
+      "kr_sha256": "1eae4474da56fc13238abc4c243d049cd649b7550ff738c4f5021dea11e9d5e1",
+      "en_sha256": "b51e3db546cc62671cbe56783214bbf5965efbf452fd572aab621d90aefcbf5d"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ale… z tego… da się w ogóle wrócić…?",
+      "kr_sha256": "b74fff204ca325ff3d9ae2642a1c47d9b9adb28cea149f0a738b744b98e934d8",
+      "en_sha256": "c8ece275a418a5864e5e3380a187a5ce872a073c0f7af9af8813656a4a1d7bed"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Nie wiem.",
+      "kr_sha256": "7caeea8b209e5a3884352d82870b00d190d16eee7983fade473651314b318d08",
+      "en_sha256": "03ef4529a574f9aac6562890da136c06aee7534e234124e00b67972f52bd17c2"
+    },
+    "dataList[id=75].content": {
+      "pl": "To nie jest nowo objawiona moc, jak Zniekształcenie czy E.G.O.",
+      "kr_sha256": "7cd09720aeed76b0a1cbe4f756f21e2860e286afc2eb8d7e67696a92563336d7",
+      "en_sha256": "dd7768e73cd078e5ed5ada420c06c97415bdf22466cbfc94edef8c6b43a6038b"
+    },
+    "dataList[id=76].content": {
+      "pl": "To…?",
+      "kr_sha256": "9ab7b0c14308a269410612f5575c850f2dcc76aef0d1915cad8f944d446d9484",
+      "en_sha256": "c5840fb9f3171bc7d74d8387b7d413ab35cefed79669f060751d73ef6df12a64"
+    },
+    "dataList[id=77].content": {
+      "pl": "To co?",
+      "kr_sha256": "90127516d98046946cbf8077aee75097234aa12fafa7b7a1700f5bf8fbfcfb54",
+      "en_sha256": "b2d790ae88c991c9ba1531698ad4cab5c094986bbc65045bc9be0d1842a190ff"
+    },
+    "dataList[id=78].content": {
+      "pl": "Coś, czym miał się stać, ale się nie stał. Coś, co Grzesznik nr 13 nosił w sobie.",
+      "kr_sha256": "c5612cb28575410a3a012c1bedb32a947192ddf1261b4a63f793050cfef48b37",
+      "en_sha256": "8cfb6b24dde0b05ce6874f25bf4401f4415a4a784a030b345725b7b35401d7b3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Dlatego to, co nie powinno śnić, śniło…",
+      "kr_sha256": "d67ad8f280dcd40eb1d8af30c820eb95bf566da02237752870a3153116a600ac",
+      "en_sha256": "eb2c772643fc2741c18f94209b1bb05ed41d55de2ef43d40636009eb95ac43b6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Na froncie Wojny Dymnej te gnidy pokazały wszystkie możliwe obrzydlistwa, więc nerwy trochę mi się zahartowały.",
+      "kr_sha256": "3f6b62d91397067f51351ec455acae0f0b583cd730c1e5f56c6d7c8b6ee213db",
+      "en_sha256": "0cadbb2d8f4e767bc26108e7494f756220c62f24301b0d0c0037eae6bfef9a51"
+    },
+    "dataList[id=80].content": {
+      "pl": "…a teraz zacznie bić skrzydłami ku zagładzie.",
+      "kr_sha256": "c583f28a6cf4c1bcf9e4e3451a98e9d0d54f5b3c9b5cfd3e91b89e5d66bcf322",
+      "en_sha256": "8ac2684d39bcf166fabf0c33e38af79a6c425443dc42941b52c909f59937ade5"
+    },
+    "dataList[id=81].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=82].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=83].content": {
+      "pl": "Przed chwilą spojrzałam Gregowi w oczy.",
+      "kr_sha256": "809fabd75e13f80498eb92e3c19389329e5caade91db06d3ff2ed27396564ad1",
+      "en_sha256": "6290b8eac00ef777633865e5ae8a2eac1d261a7de0c3d5e0274faf195f5f4d32"
+    },
+    "dataList[id=84].content": {
+      "pl": "To tylko… wylinka. Jak poczwarka, która wciąż się przeobraża…",
+      "kr_sha256": "42703be3d42cf4644e8cd36a8d40956496f168de1a130068298a01a9fb0ac512",
+      "en_sha256": "24e24d7f2a49cf806d03cd74a75865d7dab3c417fac0a7e9648cbee3922c59f5"
+    },
+    "dataList[id=85].content": {
+      "pl": "Wystarczy ją z niego zedrzeć. Wtedy wróci.",
+      "kr_sha256": "95f5f418147ba02836aad83cc2dbf1257388d58217e2b6d2dbe433e9526ed158",
+      "en_sha256": "66a57a4854c37557cda676dcdb8e1dca6f68a8f9ade4fdf9d517f8e7eec7126a"
+    },
+    "dataList[id=86].content": {
+      "pl": "…Prawda?",
+      "kr_sha256": "c6960cf400e084a1933bee534ef1aee33508a62a21ebc0f3977d29c85c2ca14a",
+      "en_sha256": "196e0616290925510bb3bebb1e02dca52617b32c1f6a5377b5e2b2e52ea5a9c5"
+    },
+    "dataList[id=87].content": {
+      "pl": "Mam taką nadzieję.",
+      "kr_sha256": "a98f3e80cc9ffa501e17ccfab0f47c2007f4588af73e1babe7e33a38515c99fa",
+      "en_sha256": "5bc10e8175dc942238f3f0250d2ae8dd4c36bf64143b1654eb4260d54cccae68"
+    },
+    "dataList[id=88].content": {
+      "pl": "Jaką znowu nadzieję…",
+      "kr_sha256": "4d85c190b6b204b722558049c559aaaf9cf84356fd351c62e32d910936edba65",
+      "en_sha256": "670db5b7349b39338be43750bbe967707bc1efc42e5110014f1f1624d0fad51d"
+    },
+    "dataList[id=89].content": {
+      "pl": "Będziemy próbować, aż się uda… i tyle.",
+      "kr_sha256": "080cf14092985765d8fd300016ca64e77a9f2a136c57317cb94efd3850a2c58b",
+      "en_sha256": "3ea823c543dd6f7ef86fbd5ed535552902d6aa9c363649a6e12c6d57b4070225"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale krążyła wtedy plotka, jak jakaś miejska legenda.",
+      "kr_sha256": "8c0404c911d434db903172a699c453013bc9fe25e3a2f19adb5fd4d3bd5b7c07",
+      "en_sha256": "80c95cfb18844616f2f988b3e2526643fc61ed1a9b4c8db7f1205b2622932cb7"
+    },
+    "dataList[id=9].content": {
+      "pl": "Że szczególnych okazów broni ostatecznej G Corp. nie było trzy, tylko cztery.",
+      "kr_sha256": "29f080790321907eb56610cba583d89d6c1e5fc5c242dad9511392a8756599c1",
+      "en_sha256": "f1ca6ddf8c727fdbbd9c301b8a64c64c48a709a04fd131981ca0dff8646b06c1"
+    }
+  }
+}

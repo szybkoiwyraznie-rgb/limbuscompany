@@ -12,18 +12,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | —                                                                                                                                                                          |
-| Poziom            | 2                                                                                                                                                                          |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
-| Progi przełamania | 35% / 0%                                                                                                                                                                   |
-| Typ paniki        | Przytłoczenie                                                                                                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                        |
+| Poziom            | 2                                                                                                                                                                                        |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                                   |
+| Progi przełamania | 35% / 0%                                                                                                                                                                                 |
+| Typ paniki        | Przytłoczenie                                                                                                                                                                            |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kłak (×3)
 
@@ -33,9 +34,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -45,9 +46,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -57,26 +58,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Kolczasty śmieciokrab
 
 *Wystąpienia w tej części: ×13 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | —                                                                                                                                                                          |
-| Poziom            | 2                                                                                                                                                                          |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
-| Progi przełamania | 35% / 0%                                                                                                                                                                   |
-| Typ paniki        | Przytłoczenie                                                                                                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                        |
+| Poziom            | 2                                                                                                                                                                                        |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                                   |
+| Progi przełamania | 35% / 0%                                                                                                                                                                                 |
+| Typ paniki        | Przytłoczenie                                                                                                                                                                            |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kłak (×3)
 
@@ -86,9 +88,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -98,9 +100,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -110,26 +112,27 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Twardy śmieciokrab
 
 *Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | —                                                                                                                                                                          |
-| Poziom            | 2                                                                                                                                                                          |
-| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
-| Progi przełamania | 35% / 0%                                                                                                                                                                   |
-| Typ paniki        | Przytłoczenie                                                                                                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                        |
+| Poziom            | 2                                                                                                                                                                                        |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                                   |
+| Progi przełamania | 35% / 0%                                                                                                                                                                                 |
+| Typ paniki        | Przytłoczenie                                                                                                                                                                            |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kłak (×3)
 
@@ -139,9 +142,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -151,9 +154,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -163,9 +166,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 ### Etap 3 · Śmieciokraby?
 
@@ -183,18 +186,18 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | —                                                                                                                                                                |
-| Poziom            | 2                                                                                                                                                                |
-| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
-| Szybkość          | 2–4                                                                                                                                                              |
-| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
-| Progi przełamania | 35% / 0%                                                                                                                                                         |
-| Typ paniki        | Przytłoczenie                                                                                                                                                    |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                         |
+| Poziom            | 2                                                                                                                                                                                         |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                                       |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                                                    |
+| Progi przełamania | 35% / 0%                                                                                                                                                                                  |
+| Typ paniki        | Przytłoczenie                                                                                                                                                                             |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Walnięcie (×3)
 
@@ -210,15 +213,15 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    3 |
 
 ##### Umiejętność: KŁOO!
 
@@ -228,9 +231,9 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 ### Etap 7 · Siatkówka… plażowa?
 
@@ -254,18 +257,18 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | —                                                                                                                                                                |
-| Poziom            | 2                                                                                                                                                                |
-| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
-| Szybkość          | 2–4                                                                                                                                                              |
-| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
-| Progi przełamania | 35% / 0%                                                                                                                                                         |
-| Typ paniki        | Przytłoczenie                                                                                                                                                    |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                         |
+| Poziom            | 2                                                                                                                                                                                         |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                                       |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                                                    |
+| Progi przełamania | 35% / 0%                                                                                                                                                                                  |
+| Typ paniki        | Przytłoczenie                                                                                                                                                                             |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Walnięcie (×3)
 
@@ -281,21 +284,21 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |        +10 |      1 |    5 |
 
 ##### Umiejętność: KŁOO!
 
@@ -305,10 +308,10 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
+- **Pocisk ze starej skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
 
 ### Etap 11 · Ostatni kawałek
 
@@ -328,21 +331,21 @@ ZAYIN
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 120 (+2,15 za poziom)                                                                                                                                            |
-| Szybkość          | 2–4                                                                                                                                                              |
-| Progi przełamania | 40% / 15% / 0%                                                                                                                                                   |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                                                       |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                                            |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -360,15 +363,15 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    3 |
 
 ##### Umiejętność: KŁOO!
 
@@ -378,9 +381,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Ostry śmieciokrab (wariant 2)
 
@@ -388,27 +391,28 @@ ZAYIN
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 40 (+1 za poziom)    |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 40 (+1 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 40 (+1 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                                           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -420,9 +424,9 @@ ZAYIN
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -432,9 +436,9 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -444,9 +448,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Twardy śmieciokrab (wariant 2)
 
@@ -454,27 +458,28 @@ ZAYIN
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 40 (+1 za poziom)    |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 40 (+1 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 40 (+1 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                                           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -486,9 +491,9 @@ ZAYIN
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -498,9 +503,9 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -510,9 +515,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Śmieciokrab z działobagnetem (wariant 2)
 
@@ -526,21 +531,21 @@ ZAYIN
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 120 (+2,15 za poziom)                                                                                                                                             |
-| Szybkość          | 2–4                                                                                                                                                               |
-| Progi przełamania | 40% / 15% / 0%                                                                                                                                                    |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                                                        |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -558,21 +563,21 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +3 |      2 |    2 |
 
 ##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |        +10 |      1 |    5 |
 
 ##### Umiejętność: KŁOO!
 
@@ -582,10 +587,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
+- **Pocisk ze starej skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
 
 #### Kolczasty śmieciokrab (wariant 2)
 
@@ -593,27 +598,28 @@ ZAYIN
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 40 (+1 za poziom)    |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 40 (+1 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
-| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 40 (+1 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–4                                                                                                                                                                                      |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                                           |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -625,9 +631,9 @@ ZAYIN
 
 ##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kłaaak!
 
@@ -637,9 +643,9 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
 ##### Umiejętność: Krabi unik
 
@@ -649,9 +655,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
+Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 #### Król śmieciokrabów
 
@@ -659,39 +665,39 @@ ZAYIN
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 220 (+9,5 za poziom)  |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 220 (+9,5 za poziom) |
+| Sloty akcji | start: 5 · maks. 5   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Głowa
 
-| Parametr          | Wartość                                                                                                                                                  |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                        |
-| HP                | 178 (+5,12 za poziom)                                                                                                                                    |
-| Szybkość          | 2–4                                                                                                                                                      |
-| Progi przełamania | 20% / 0%                                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 178 (+5,12 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                                     |
+| Progi przełamania | 20% / 0%                                                                                                                                                                |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,5 (Odporność); Lenistwo ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Muszla
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 51 (+1,46 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 60% / 30% / 0%                                                                                                                                     |
-| Odporności        | Cięcie ×0,5; Uderzenie ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                  |
+| HP                | 51 (+1,46 za poziom)                                                                                                                                               |
+| Szybkość          | 2–4                                                                                                                                                                |
+| Progi przełamania | 60% / 30% / 0%                                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Uderzenie ×2; Żądza ×0,5 (Odporność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -709,21 +715,21 @@ ZAYIN
 
 ##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +4 |      2 |    5 |
 
 ##### Umiejętność: Atak skorupą!!!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |        +10 |      1 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |        +10 |      1 |    5 |
 
 ##### Umiejętność: Krabowa zadyma
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |        +11 |      1 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |        +11 |      1 |    5 |
 
 ##### Umiejętność: Pancerz z piany
 
@@ -739,11 +745,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Awaryjne uzupełnienie składników** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
-na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **Krab krabowi wilkiem** — przy mniej niż 70% HP, Umiejętności „Bezładne walenie”, „Mocno! Walnąć” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Awaryjne uzupełnienie składników** — Po zabiciu sojusznika własnym atakiem odzyskuje 5% maks. HP
+Jeśli na koniec tury odzyskał tak 15% maks. HP, w następnej turze odtwarza muszlę.
+- **Krab krabowi wilkiem** — Przy HP poniżej 70% ‘Bezładne walenie’, ‘Mocno! Walnąć’ i ‘Piana z pyska’ celują w sojusznika o najniższym HP (poza sobą)
+Po ataku na sojusznika odzyskuje HP równe obrażeniom.
+Po zabiciu sojusznika odzyskuje HP równe 2x obrażeń.
 
 ### Etap 12 · Polowanie na króla śmieciokrabów
 

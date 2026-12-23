@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Wrócił, prawda?",
+      "kr_sha256": "35f19f9a84c555731b382669a3d63554162036b42e3a00a89253329e183ad046",
+      "en_sha256": "2b8a186010c879583ac808496f5c703c76ee563f8b50c3f66239f28ce81ab98c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Na szczęście… udało się tylko dlatego, że przemiana nie była zupełna.",
+      "kr_sha256": "2a509b30426ed0fad9ee39cbbc57766db29598bf8b096e1eaff74bace74bcb0c",
+      "en_sha256": "3363c2a0024e3da8fc452fc207029bd8b47dc2f58211e45a8897f12c1fdaa573"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Teraz jeszcze ten facet daje nam w kość. Uff… No, skoro wrócił, to nasza robota skończona, nie?",
+      "kr_sha256": "649778823634b1ebb7607ca98dc66d62b199e92e3041667bb7199fb891671b41",
+      "en_sha256": "f1d755a2ecdce84a5a6ef73d9c907518cfb8b3ad897c0be36dc6664c9828dce5"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ja już naprawdę nie dam rady walczyć… To było za ciężkie, i dla ciała, i dla głowy! A ty, Werg, w porządku? Głos masz bardziej zmęczony niż zwykle.",
+      "kr_sha256": "a510f0baca764a8a514348bf33d1b332868e33ec222cd84e8ef8d611a7354c35",
+      "en_sha256": "f302118002a96cf196129b22b01b4839b196159d3efea20aa8aabe607f42d441"
+    },
+    "dataList[id=4].content": {
+      "pl": "Haa… W przeciwieństwie do was, którzy umierają i wracają z pełnią sił… i mnie dopada już zmęczenie.",
+      "kr_sha256": "eaaaaa03d8c36ae159c8c39712eb3c4ccdcfdcd405644fed9962d401e5b3d9b3",
+      "en_sha256": "067be6fe1722c6388b37b87140a0723bfcf925d06d6904977a091ae7943559b9"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kierownik Dante też… musi mieć niezły ból głowy. Tyle ma na głowie, a tu jeszcze taka niespodziewana zmienna.",
+      "kr_sha256": "db0d9aafbbfa67010100d31566211faa596e3b157e4e8b46f94b7d1c9c446b14",
+      "en_sha256": "54f5ab33d47c36a72f2c2eff76876dbaa253b21c81a092d308af5689294b8e4e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jeśli wszystko pójdzie zgodnie z planem… Kierownik zaraz was wezwie. Niewiele to da, ale przygotujcie się choć duchowo.",
+      "kr_sha256": "60df577e8db6c51afad1e858c9bb30f72cc2dfd9c2e73ed76acd3c93fa7d75c6",
+      "en_sha256": "62ebd0ab26c705c36b6b516a691d8763f05a9612a8433f2bde961dc5d468f83b"
+    },
+    "dataList[id=7].content": {
+      "pl": "W sumie… Zegarowy Łeb… i reszta działów też pewnie zaraz kończą.",
+      "kr_sha256": "eafe09aefbebe3251402daaaa04beded417ecc32fb96e34c6f8799b230962502",
+      "en_sha256": "269fe5a3a6874593ad10c530d65abdef8597ef0b78f2597c3f1fb63238965833"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wszystkim chyba dobrze idzie, nie? U nas też szło całkiem gładko, dopóki z Gregiem się to nie stało.",
+      "kr_sha256": "237d0d9f4f5eec4a84b913dc9898dedc0d719c40aff01bc4504f6dbb8986f5d8",
+      "en_sha256": "c7510d94a68bd26aa9b981c5029b23bc46d00e209e7314767f466d8ec22e4725"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    }
+  }
+}

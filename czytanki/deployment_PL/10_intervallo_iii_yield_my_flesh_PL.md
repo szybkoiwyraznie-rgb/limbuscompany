@@ -12,22 +12,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | Syndykat, Klan Kurokumo                                                   |
-| Poziom            | 3                                                                         |
-| HP                | 65 (+2,24 za poziom)                                                      |
-| Szybkość          | 2–4                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 60% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Klan Kurokumo                                                        |
+| Poziom            | 3                                                                               |
+| HP                | 65 (+2,24 za poziom)                                                            |
+| Szybkość          | 2–4                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 60% / 0%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Rozcięcie
 
@@ -59,22 +59,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×54 w 22 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | Syndykat, Klan Kurokumo                                                   |
-| Poziom            | 3                                                                         |
-| HP                | 54 (+1,86 za poziom)                                                      |
-| Szybkość          | 1–3                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 70% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Klan Kurokumo                                                        |
+| Poziom            | 3                                                                               |
+| HP                | 54 (+1,86 za poziom)                                                            |
+| Szybkość          | 1–3                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 70% / 0%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Zamach
 
@@ -112,22 +112,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×30 w 18 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | Syndykat, Klan Kurokumo                                                   |
-| Poziom            | 3                                                                         |
-| HP                | 42 (+1,45 za poziom)                                                      |
-| Szybkość          | 1–3                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 50% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Klan Kurokumo                                                        |
+| Poziom            | 3                                                                               |
+| HP                | 42 (+1,45 za poziom)                                                            |
+| Szybkość          | 1–3                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 50% / 0%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Cięcie w dół
 
@@ -155,7 +155,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 4 · Nieproszony gość
+### Etap 4 · Nieproszony Gość
 
 - **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
@@ -165,22 +165,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×28 w 16 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | Syndykat, Klan Kurokumo                                                   |
-| Poziom            | 3                                                                         |
-| HP                | 50 (+1,72 za poziom)                                                      |
-| Szybkość          | 2–4                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 50% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Klan Kurokumo                                                        |
+| Poziom            | 3                                                                               |
+| HP                | 50 (+1,72 za poziom)                                                            |
+| Szybkość          | 2–4                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 50% / 0%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Wwiercające się cięcie
 
@@ -243,15 +243,15 @@ ZAYIN · S-08-04-02
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 33 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -274,13 +274,13 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                          |
-| Progi przełamania | 60%                                                                                                                                                          |
-| Odporności        | Uderzenie ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 60%                                                                                                                                                                            |
+| Odporności        | Uderzenie ×2; Gniew ×0,75 (Wytrzymałość); Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -302,15 +302,15 @@ ZAYIN · S-08-10-01
 
 *Wystąpienia w tej części: ×12 w 10 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+0,67 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -333,13 +333,13 @@ ZAYIN · S-08-10-01
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                          |
-| Szybkość          | 4–6                                                                                                                                                           |
-| Progi przełamania | 60%                                                                                                                                                           |
-| Odporności        | Przebicie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                                               |
+| Szybkość          | 4–6                                                                                                                                                                                |
+| Progi przełamania | 60%                                                                                                                                                                                |
+| Odporności        | Przebicie ×2; Gniew ×0,75 (Wytrzymałość); Obżarstwo ×2 (Podatność); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -361,15 +361,15 @@ TETH
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 75 (+2,6 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -393,13 +393,13 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                               |
-| HP                | 75 (+2,6 za poziom)                                                                                                                             |
-| Szybkość          | 1–3                                                                                                                                             |
-| Progi przełamania | 50% / 0%                                                                                                                                        |
-| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 75 (+2,6 za poziom)                                                                                                                                     |
+| Szybkość          | 1–3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                |
+| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Odporność); Żądza ×1,75; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -433,15 +433,15 @@ TETH
 
 *Wystąpienia w tej części: ×17 w 8 spotkaniach (poz. 40).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 69 (+2,36 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -463,13 +463,13 @@ TETH
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 69 (+2,36 za poziom)                                                                                                                             |
-| Szybkość          | 2–4                                                                                                                                              |
-| Progi przełamania | 50% / 0%                                                                                                                                         |
-| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 69 (+2,36 za poziom)                                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                                    |
+| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Odporność); Obżarstwo ×1,75; Przygnębienie ×0,5 (Odporność); Zazdrość ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -507,22 +507,22 @@ TETH
 
 *Wystąpienia w tej części: ×5 w 5 spotkaniach (poz. 40, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Cechy             | Syndykat, Klan Kurokumo                                                  |
-| Poziom            | 3                                                                        |
-| HP                | 151 (+5,21 za poziom)                                                    |
-| Szybkość          | 2–5                                                                      |
-| Sloty akcji       | start: 2/3/3 · maks. 4                                                   |
-| Progi przełamania | 30% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Wzburzenie                                                               |
-| Odporności        | Cięcie ×1,2; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Syndykaty, Klan Kurokumo                                                       |
+| Poziom            | 3                                                                              |
+| HP                | 151 (+5,21 za poziom)                                                          |
+| Szybkość          | 2–5                                                                            |
+| Sloty akcji       | start: 2/3/3 · maks. 4                                                         |
+| Progi przełamania | 30% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozżalenie                                                                     |
+| Odporności        | Cięcie ×1,2; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Czarna chmura
 
@@ -574,29 +574,29 @@ ZAYIN
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
+| Cechy        | Syndykaty, Ród Ostrza                          |
 | Poziom       | —                                              |
 | HP           | 354 (+14,67 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                            |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                  |
-| HP                | 354 (+14,67 za poziom)                                                                                                                                                             |
-| Szybkość          | 2–5                                                                                                                                                                                |
-| Progi przełamania | 60% / 20% / 0%                                                                                                                                                                     |
-| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                               |
+| HP                | 354 (+14,67 za poziom)                                                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                                                             |
+| Progi przełamania | 60% / 20% / 0%                                                                                                                                                                                  |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,5 (Odporność); Pycha ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -644,16 +644,16 @@ ZAYIN
 
 **Pasywki:**
 
-- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastająca uraza] na początku tury. Usuwa [Narastająca uraza] na koniec tury
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 12 · Wyobrażenia upiora ostrza
 
-**Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości” — walki i wydarzenia**
+**Intervallo III - loch “Poświęcić ciało” — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Wyobrażenia Kima w Kapeluszu*
 
 Przy wejściu do lochu wyobrażeń stoi automat.
 
@@ -673,25 +673,25 @@ Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×3 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo.*
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo.*
 
-**Spotkanie 3 · Walka** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 3 · Walka** (sektor 3; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
-**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 “Czy to karczma…”
 
@@ -785,25 +785,25 @@ Pozostali dwaj, w świetnym humorze, prowadzą Grzesznika do stołu.
 
 Obaj nalewali mu ze swojego dzbana i dodawali Grzesznikowi otuchy.
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Wydarzenie · Czerwony Chwost: wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czerwony Chwost: wybór** (sektor 5; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 Gdy szliśmy wzdłuż kamiennego muru, usłyszałem rozmowę dwóch przechodniów z mieczami u pasa.
 
@@ -873,7 +873,7 @@ Uśmiechnęli się niezręcznie, odwrócili się i gdzieś odeszli.
 
 Grzesznik, który został sam, lekko zwiesił głowę, jakby go to zabolało.
 
-**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 Przed oczami unoszą się litery z niebieskiego światła.
 
@@ -939,7 +939,7 @@ Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
 …Czyżby coś mu się nie spodobało?
 
-**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 “Od teraz ten teren należy do Klanu Kurokumo.”
 
@@ -1089,25 +1089,25 @@ Z tymi słowami mieszkańcy pospiesznie się oddalili.
 
 Zepsuło nam to tylko humor…
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?.*
 
-**Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-**Spotkanie 9 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 9 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 7; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 7; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 “Coś tu nie tak… Ta mgła…”
 
@@ -1199,25 +1199,25 @@ to znaczy nie dobył, tylko upuścił go na ziemię.
 
 Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
-**Spotkanie 10 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 10 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-**Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Spotkanie 12 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 12 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, fuzja Normal** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, fuzja Normal** (sektor 9) — *Wyobrażenia Kima w Kapeluszu*
 
 Znajomo wyglądające miejsce odpoczynku.
 
@@ -1243,7 +1243,7 @@ Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
 Z żalem ruszyliśmy dalej.
 
-**Spotkanie 13 · Walka z bossem** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 13 · Walka z bossem** (sektor 10) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zniekształcony Kim w Kapeluszu ×1 (poz. 40)
 
@@ -1255,17 +1255,17 @@ ZAYIN · ??-??-??-01
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
+| Cechy        | Syndykaty, Ród Ostrza                          |
 | Poziom       | —                                              |
 | HP           | 582 (+24,09 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1289,13 +1289,14 @@ Dziękuję.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                         |
-| HP                | 582 (+24,09 za poziom)                                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                                       |
-| Progi przełamania | 60% / 0%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 582 (+24,09 za poziom)                                                                                                                                                                  |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                           |
 
 *Opis:* Część
 
@@ -1355,17 +1356,17 @@ Dziękuję.
 
 **Pasywki:**
 
-- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastająca uraza] na początku tury. Usuwa [Narastająca uraza] na koniec tury
-- **Taniec ostrzy** — przy 20% HP zmienia wzorzec.
-przy 20% HP lub mniej zyskuje 20 [Narastająca uraza] co turę, począwszy od następnej tury. [Narastająca uraza] nie wygasa
-- **Narastająca uraza** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Taniec ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
+Przy HP 20% lub mniej od następnej tury co turę zyskuje: [Narastająca Uraza] 20. Efekt [Narastająca Uraza] nie znika
+- **Narastająca uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
-**Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości” (Trudny) — walki i wydarzenia**
+**Intervallo III - loch “Poświęcić ciało” (trudny) — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowiony loch, punkt startowy** (sektor 1) — *Wyobrażenia Kima w Kapeluszu*
 
 Przy wejściu do lochu wyobrażeń stoi automat.
 
@@ -1385,13 +1386,13 @@ Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
 Podnieśliśmy E.G.O Gift, który z łoskotem wypadł z automatu.
 
-**Spotkanie 1 · Walka** (sektor 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 1 · Walka** (sektor 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×2 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo.*
 
-**Wydarzenie · Wysłużona Rękojeść: wybór** (sektor 3; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Wysłużona Rękojeść: wybór** (sektor 3; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 “To jakaś knajpa?”
 
@@ -1477,7 +1478,7 @@ Ta, która wyglądała na przywódczynię, nalała Grzesznikowi kieliszek.
 
 Trunek musiał być niezły, bo Grzesznik ze zdumioną miną opróżnił kieliszek.
 
-**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Zardzewiała Rękojeść: wybór** (sektor 3; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 “Czy to karczma…”
 
@@ -1571,25 +1572,25 @@ Pozostali dwaj, w świetnym humorze, prowadzą Grzesznika do stołu.
 
 Obaj nalewali mu ze swojego dzbana i dodawali Grzesznikowi otuchy.
 
-**Spotkanie 2 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 2 · Walka** (sektor 4; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×2 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Spotkanie 3 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 3 · Walka** (sektor 4; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×2 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×1 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×2 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 Gdy idziemy wzdłuż kamiennego muru, słychać rozmowę dwóch przechodniów.
 
@@ -1653,7 +1654,7 @@ Ci dwaj rzucili się na Grzesznika z pięściami.
 
 Zaskoczeni, chwyciliśmy Grzesznika i szybko uciekliśmy.
 
-**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Bambusowy Kapelusz i Szata: wybór** (sektor 5; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 Przed oczami unoszą się litery z niebieskiego światła.
 
@@ -1719,7 +1720,7 @@ Słowo unosiło się przez chwilę, po czym buchnęło płomieniem i zniknęło.
 
 …Czyżby coś mu się nie spodobało?
 
-**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czarna Księga: wybór** (sektor 5; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 “Od teraz ten teren należy do Klanu Kurokumo.”
 
@@ -1869,31 +1870,31 @@ Z tymi słowami mieszkańcy pospiesznie się oddalili.
 
 Zepsuło nam to tylko humor…
 
-**Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 5 · Walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?.*
 
-**Spotkanie 6 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 6 · Walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-**Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 1 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 1 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-**Wydarzenie · Czerwony Chwost: wybór** (sektor 7; ścieżka 2 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Czerwony Chwost: wybór** (sektor 7; ścieżka 2 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 Gdy szliśmy wzdłuż kamiennego muru, usłyszałem rozmowę dwóch przechodniów z mieczami u pasa.
 
@@ -1963,13 +1964,13 @@ Uśmiechnęli się niezręcznie, odwrócili się i gdzieś odeszli.
 
 Grzesznik, który został sam, lekko zwiesił głowę, jakby go to zabolało.
 
-**Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 3 z 3) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 3 z 3) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Morositatis? ×3 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Morositatis, Peccatulum Morositatis?.*
 
-**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 8; ścieżka 1 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · Pokruszone Ostrze, Złamane Ostrze: wybór** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 “Coś tu nie tak… Ta mgła…”
 
@@ -2061,19 +2062,19 @@ to znaczy nie dobył, tylko upuścił go na ziemię.
 
 Gdy Grzesznik tamował krwawienie, to coś gdzieś przepadło.
 
-**Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Spotkanie 11 · Trudna walka** (sektor 9) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 11 · Trudna walka** (sektor 9) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 50); Spięty członek Klanu Kurokumo ×1 (poz. 50); Wprawna członkini Klanu Kurokumo ×1 (poz. 50); Znużona członkini Klanu Kurokumo ×1 (poz. 50); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo, Wicedowódca Klanu Kurokumo Jun.*
 
-**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowienie, fuzja Hard** (sektor 10) — *Głębia Kima w Słomkowym Kapeluszu*
+**Wydarzenie · “Poświęcić ciało, by zmiażdżyć kości”: odnowienie, fuzja Hard** (sektor 10) — *Wyobrażenia Kima w Kapeluszu*
 
 Znajomo wyglądające miejsce odpoczynku.
 
@@ -2107,7 +2108,7 @@ Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
 Z żalem ruszyliśmy dalej.
 
-**Spotkanie 12 · Walka z bossem** (sektor 11) — *Głębia Kima w Słomkowym Kapeluszu*
+**Spotkanie 12 · Walka z bossem** (sektor 11) — *Wyobrażenia Kima w Kapeluszu*
 
 - **Fala 1:** Zniekształcony Kim w Kapeluszu (wariant 2) ×1 (poz. 40)
 
@@ -2119,29 +2120,30 @@ ZAYIN
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | Syndykat, Ród Ostrza                           |
+| Cechy        | Syndykaty, Ród Ostrza                          |
 | Poziom       | —                                              |
 | HP           | 359 (+45,76 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                   |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                         |
-| HP                | 359 (+45,76 za poziom)                                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                                       |
-| Progi przełamania | 60% / 0%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                 |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                       |
+| HP                | 359 (+45,76 za poziom)                                                                                                                                                                  |
+| Szybkość          | 2–5                                                                                                                                                                                     |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,5; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                           |
 
 *Opis:* Część
 
@@ -2201,8 +2203,8 @@ ZAYIN
 
 **Pasywki:**
 
-- **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastająca uraza] na początku tury. Usuwa [Narastająca uraza] na koniec tury
-- **Taniec ostrzy** — przy 20% HP zmienia wzorzec.
-przy 20% HP lub mniej zyskuje 20 [Narastająca uraza] co turę, począwszy od następnej tury. [Narastająca uraza] nie wygasa
-- **Narastająca uraza** — przy otrzymaniu obrażeń z [Zatonięcie], zyskuje w następnej turze 1 Spadek Poziomu Obrony. (5 razy na turę)
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Taniec ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
+Przy HP 20% lub mniej od następnej tury co turę zyskuje: [Narastająca Uraza] 20. Efekt [Narastająca Uraza] nie znika
+- **Narastająca uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności

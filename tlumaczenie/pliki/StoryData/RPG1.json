@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ooo… czy wy przed chwilą…",
+      "kr_sha256": "dc57a5b349194e9a0657b865a8f4ac7b9886224faa9c1fb540c9a0714a872127",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=1].content": {
+      "pl": "wyszliście stamtąd?",
+      "kr_sha256": "16fb9753b6be7d0129faeabb4af8060a64cf3c33ea37658f1cc66f885bfa7180",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

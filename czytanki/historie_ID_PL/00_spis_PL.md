@@ -5,7 +5,7 @@ Format dialogów jak w Czytance fabuły (Cantos).
 
 | # | Grzesznik | Historie | Kwestie | EN bez przekładu | Plik |
 |---:|---|---:|---:|---:|---|
-| 1 | Yi Sang | 16 | 873 | 1 | [01_yi_sang_PL.md](01_yi_sang_PL.md) |
+| 1 | Yi Sang | 16 | 873 | 0 | [01_yi_sang_PL.md](01_yi_sang_PL.md) |
 | 2 | Faust | 15 | 821 | 0 | [02_faust_PL.md](02_faust_PL.md) |
 | 3 | Don Quixote | 15 | 1111 | 0 | [03_don_quixote_PL.md](03_don_quixote_PL.md) |
 | 4 | Ryōshū | 15 | 987 | 0 | [04_ryoshu_PL.md](04_ryoshu_PL.md) |
@@ -14,6 +14,6 @@ Format dialogów jak w Czytance fabuły (Cantos).
 | 7 | Heathcliff | 17 | 1107 | 0 | [07_heathcliff_PL.md](07_heathcliff_PL.md) |
 | 8 | Ishmael | 15 | 854 | 0 | [08_ishmael_PL.md](08_ishmael_PL.md) |
 | 9 | Rodion | 16 | 1332 | 0 | [09_rodion_PL.md](09_rodion_PL.md) |
-| 10 | Sinclair | 17 | 972 | 1 | [10_sinclair_PL.md](10_sinclair_PL.md) |
-| 11 | Outis | 15 | 983 | 1 | [11_outis_PL.md](11_outis_PL.md) |
+| 10 | Sinclair | 17 | 972 | 0 | [10_sinclair_PL.md](10_sinclair_PL.md) |
+| 11 | Outis | 15 | 983 | 0 | [11_outis_PL.md](11_outis_PL.md) |
 | 12 | Gregor | 16 | 1150 | 1 | [12_gregor_PL.md](12_gregor_PL.md) |

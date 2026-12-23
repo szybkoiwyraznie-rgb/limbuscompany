@@ -10,51 +10,50 @@ Słowa piosenek z tabel `BgmLyrics` (folder `BgmLyrics/`): piosenka Prologu (`Bg
 
 *(plik `BgmLyrics/BgmLyrics_Pv.json`, 22 wierszy)*
 
-... Cmh.  
-Już odjeżdżamy, wrrum-wrrum.  
+….Tsk.  
+Ruszamy, brum-brum.  
 Kierunek — piekło.  
-Szedłem drogą  
-Drogą prowadzącą w przeszłość  
-Z wyciągniętej gałęzi ukradłem coś  
-Przyjaciela żałujących
+Szedłem wzdłuż ścieżki  
+Ścieżki prowadzącej w przeszłość  
+Z wyciągniętej gałęzi coś ukradłem  
+Towarzysza żałujących
 — zakazany owoc  
-Odgryzam skórkę
-Żując jego czuły miąższ  
-Połknąłem kryjącą w środku letnią ropę  
-I stałeś się tym „mną”, którym tak gardziłeś.  
-Połknęliśmy czas
-Cofajmy  
-Zawodźcie
-Jeśli chciałeś, żebym żył  
-Jeśli chciałeś, żebym wybaczył  
+Odgryzam skórkę tego owocu
+Żując jego miękki miąższ  
+Przełknąłem letnią ropę z jego wnętrza  
+Tak oto stałeś się „mną”, którym tak bardzo gardziłeś  
+Pożarliśmy czas
+Cofnijmy go  
+Lamentuj
+Jeśli chciałeś, bym żył  
+Jeśli chciałeś, bym przebaczał  
 Jeśli chciałeś, byśmy udawali
-ludzi cywilizowanego społeczeństwa  
-W każdej pętli, w której umieramy
-(w każdej pętli, w której umieramy)  
-Sprawiedliwość w moim wnętrzu,
-honor, który mnie broni,
-usprawiedliwia mój grzech  
-Zawodźcie
-Czemu śmierć przerywa mą torturę?  
-Czemu nikt nie może poczuć mojego bólu?  
-Czemu korona chwały
-spada na najokrutniejszych?  
+cywilizowanych ludzi  
+Za każdym razem, gdy giniemy w pętli czasu
+(Za każdym razem, gdy giniemy w pętli czasu)  
+Moja wewnętrzna sprawiedliwość,
+duma, co mnie chroni, usprawiedliwia mój grzech  
+Lamentuj
+Czemu śmierć przerywa mą mękę?  
+Czemu nikt nie potrafi poczuć mego bólu?  
+Czemu obdarzasz chwałą
+najbardziej okrutnych?  
 W tym piekle
-(w piekle)  
+(W piekle)  
 Które sami zbudowaliśmy  
-W tym piekle wskrzeszając się nawzajem
+Wskrzeszając się nawzajem w tym piekle
 
 ## Piosenka: 10948
 
 *(plik `BgmLyrics/BgmLyrics_10948.json`, 7 wierszy)*
 
-Araya na nikogo nie czeka.  
-Gdy czegoś nie da się już wspomnieć, jego czas można uznać za stracony.  
-Kiedy wrócisz? Czy wrócisz jutro? Czy w ogóle kiedyś powrócisz?  
-Ufałem ci. Dniem i nocą czekałem, kurczowo trzymając się obietnicy.  
-Choćbym zadał im tysiąc ciosów, uraza tamtego dnia wciąż wraca echem...  
-... Jeszcze nie. Nie chcę... jeszcze wracać.  
-Jest tu tak ciemno i... cicho...
+Araya wcale nie czeka.  
+Jeśli coś nie zostanie zapamiętane, nawet czas tego przepadnie.  
+Wrócisz dziś czy jutro? Nie, czy ty w ogóle wrócisz?  
+Wierząc w obietnicę, że na pewno wrócisz, czekałam, tracąc rachubę dni i nocy.  
+Tnąc i tnąc bez końca, żal tamtego dnia nie znika i tylko powraca.  
+…Nie. Teraz… nie chcę wracać.  
+Tutaj jest tak ciemno… i cicho…
 
 ## Piosenka: Ahab
 
@@ -63,29 +62,29 @@ Jest tu tak ciemno i... cicho...
 *Wierszy bez przekładu: 1/32.*
 
 Bon Voyage  
-Twoja syrena podnosi żagle  
-W końcu  
-Pełną prędkości ku twemu sercu  
-Pełną prędkości ku twemu sercu  
-Mam tego dosyć  
-Odzyskuję siebie  
-Na rufie  
-Zostawiając ból w tyle  
-Zostawiając ból w tyle  
-Kiedy pękła  
-Mój kompas pochłonęło morze  
-Mój kompas pochłonęło morze  
-Przekląłem tę więź między tobą a mną  
-Chciałem krwi  
-Chciałem czerni i bieli  
-Ostry podział  
-Z góry naznaczonego zła  
-Z góry naznaczonego zła  
+Twoja syrena wypływa w rejs  
+Nareszcie  
+Całą naprzód, prosto w twe serce  
+Całą naprzód, prosto w twe serce  
+Możesz już przestać  
+Odzyskam teraz siebie  
+Rufa.  
+Zostawiając ból za sobą  
+Zostawiając ból za sobą  
+Kiedy to pękło  
+Ocean pochłonął mój kompas  
+Ocean pochłonął mój kompas  
+Przeklinałam więź między tobą a mną  
+Chciałam ujrzeć krew  
+Chciałam tylko czerni i bieli  
+Gdzie wszystko jest przesądzone  
+Z góry naznaczywszy twe zło  
+Z góry naznaczywszy twe zło  
 Trzymaj się mocno  
-Mym kompasem jest ciekawość  
-Mym kompasem jest ciekawość  
-Przebijam linę, która udusiła cię i mnie  
-Bądźmy wolni  
+Czyniąc z mej ciekawości kompas  
+Czyniąc z mej ciekawości kompas  
+Przecinam linę, co dusiła nam gardła  
+Zaznam wolności  
 Przypływ,  
 Odpływ.  
 Przypływ,  
@@ -99,357 +98,349 @@ Odpływ.
 
 *(plik `BgmLyrics/BgmLyrics_Credit.json`, 25 wierszy)*
 
-Stare dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko pył popiołu  
-Biegłem bez wytchnienia  
-Te minione czasy, które cisnęły mi gardło  
-Czy i tęsknić będę za nimi?  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby naprawdę dało się uśmiechać  
-Z tym, co mi teraz czasu zostało  
-Muszę ruszać krokiem naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Muszę wyglądać niczym świeca  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
 Wszystko dobrze
 
 ## Piosenka: Credit10
 
 *(plik `BgmLyrics/BgmLyrics_Credit10.json`, 25 wierszy)*
 
-Dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko popielny pył  
-Biegłem bez wytchnienia  
-Te czasy, które cisnęły mi gardło  
-Czy i za nimi będę tęsknić?  
-Bardzo, bardzo odległe od teraz  
-Kiedy wspominam tamte chwile,  
-Mam nadzieję, że potrafię się uśmiechać  
-Z tym, ile mi czasu zostało  
-Teraz muszę iść naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Jak świeca, która sama siebie spala  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od teraz  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
 Wszystko dobrze
 
 ## Piosenka: Credit4
 
 *(plik `BgmLyrics/BgmLyrics_Credit4.json`, 36 wierszy)*
 
-*Kwiatu nie widać, kwiat pachnie.*  
-*Zapach香氣 rozkwita w pełni滿開; rokopię tam grób dla siebie*  
-Dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko popielny pył  
-*Zapach香氣 rozkwita w pełni滿開; rokopię tam grób dla siebie*  
-*Grobu nie widać; siadam w niewidzialnym grobie*  
-*Kładę się*  
-Biegłem bez wytchnienia  
-Te czasy, które cisnęły mi gardło  
-Czy i za nimi będę tęsknić?  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby naprawdę dało się uśmiechać  
-*Zapach rozkwita w pełni*  
-*W zapomnieniu rokopię kolejny grób墓穴 w tym miejscu*  
-*Grobu nie widać*  
-*Zapominając kwiat, wstępuję do niewidzialnego grobu*  
-Z tym, ile mi czasu zostało  
-Teraz muszę iść naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Jak świeca, która sama siebie spala  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
-*Kładę się na pewno; kwiat znów pachnie*  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
-*Niewidziany kwiat, niewidzialny kwiat*  
+*Kwiatu nie widać, kwiat roztacza woń.*  
+*Woń w pełni rozkwita, kopię tam grób.*  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+*Woń w pełni rozkwita, kopię tam grób.*  
+*Grobu też nie widać, w niewidzialnym grobie zasiadam.*  
+*Kładę się.*  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+*Woń w pełni rozkwita.*  
+*Zapominam i znów kopię tam grób.*  
+*Grobu nie widać.*  
+*Do niewidzialnego grobu wchodzę, zapomniawszy o kwiecie.*  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+*Naprawdę się kładę, kwiat znów pachnie.*  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
+*Niewidoczny kwiat, nawet niewidzialny kwiat.*  
 Wszystko dobrze
 
 ## Piosenka: Credit7
 
 *(plik `BgmLyrics/BgmLyrics_Credit7.json`, 30 wierszy)*
 
-Dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko popielny pył  
-Biegłem bez wytchnienia  
-Te czasy, które cisnęły mi gardło  
-Czy i za nimi będę tęsknić?  
-Bardzo, bardzo odległe od teraz  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby naprawdę dało się uśmiechać  
-Z tym, ile mi czasu zostało  
-Teraz muszę iść naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Jak świeca, która sama siebie spala  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od teraz  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
 Wszystko dobrze  
-Nawet w najciemniejszą noc gwiazda lśniła jaśniejąco!  
-Spójrzcie, daleko stąd! Wyruszajmy śmiało—ku tamtej dalekiej gwieździe!  
-Jeśli sen się nie skończył, to...!  
-W takim razie…  
-Czy wyruszymy do kolejnego Canto tej epopei?!
+Nawet pośród nocy czarnej jak smoła gwiazda bez wątpienia lśniła!  
+Czyż jej nie widzisz? Nuże, ruszajmy teraz! Ku tamtej gwieździe!  
+Skoro sen… jeszcze się nie skończył!  
+Zatem…  
+Ruszajmy ku kolejnemu rozdziałowi!
 
 ## Piosenka: Credit9
 
 *(plik `BgmLyrics/BgmLyrics_Credit9.json`, 28 wierszy)*
 
-*Wierszy bez przekładu: 3/28.*
-
-Dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko popielny pył  
-Biegłem bez wytchnienia  
-Te czasy, które cisnęły mi gardło  
-Czy i za nimi będę tęsknić?  
-Bardzo, bardzo odległe od teraz  
-Kiedy wspominam tamte chwile,  
-Oby mi się udało się uśmiechać  
-Lalala, lalalala, lalalalala, la la  
-Lalala, lalalala, lalalalala, la la  
-Z tym, ile mi czasu zostało  
-Teraz muszę iść naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Jak świeca, która sama siebie spala  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od teraz  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+Lalala, lalalala, lalalalala, lala  
+Lalala, lalalala, lalalalala, lala  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
 Wszystko dobrze  
-I.A., since I can L.O.
+W.D., Ż.S.D.
 
 ## Piosenka: Cromer1
 
 *(plik `BgmLyrics/BgmLyrics_Cromer1.json`, 12 wierszy)*
 
-*Wierszy bez przekładu: 3/12.*
-
-Ooh  
-To znów ta pora roku  
-Noc tak wesoła, tak przez nas kochana  
-Tyle, tyle żalów każde mi płakać  
-Mało kto, mało kto widzi i obchodzi  
-Ooh  
-Mój zbawco  
-Ooh  
-Czemu zwykły ogień ma taką moc?  
-Gdybyśmy mogli być wiecznie naiwni i czyści  
-Gdybyśmy mogli prowadzić przyszłość bez bólu  
-Gdyby świat mógł być wyrozumiały
+Ooo  
+Powróciła ta jedyna chwila w roku  
+Tak radosna i cenna noc  
+Choć od tylu wyrzutów łzy napływają do oczu  
+Niewielu to zauważa, niewielu się przejmuje  
+Ooo  
+Nasz zbawicielu  
+Ooo  
+Skąd w tak zwykłym płomieniu kryje się aż tak wielka moc?  
+Jakże dobrze byłoby pozostać na zawsze niewinnym i czystym  
+Jakże dobrze byłoby poprowadzić ku przyszłości bez bólu  
+Gdyby tylko istniał świat, który obdarzyłby przebaczeniem
 
 ## Piosenka: Cromer2
 
 *(plik `BgmLyrics/BgmLyrics_Cromer2.json`, 71 wierszy)*
 
-*Wierszy bez przekładu: 4/71.*
-
-Może to było wtedy  
-Wybrałam trwać w upadku  
-Światła  
+Być może właśnie wtedy  
+Postanowiłem pozostać upadłym  
+Blask  
 Gwiazda  
 Głos  
-Skręcona myśl  
+Zniekształcona myśl  
 Dotyk  
 Pocałunek  
-Zniekształcony sen  
-Fale  
+Spaczony sen  
+Zmarszczki na wodzie  
 Studnia  
 Kamień  
-Mnożąca się żądza  
+Rosnące pragnienie  
 Owoc  
 Grzech  
-Święta matka  
-Jestem zakażona, jestem zakażona  
-Najechałeś i stworzyłeś mnie na nowo  
-Przekroczywszy moje ciało  
-Znalazłszy słoneczne miejsce  
-Zwinięta w kulkę  
-Prząc jedwab  
-Od mojej głowy do stóp  
-W ciepłym kokonie, śniłam, by być taką jak ty  
-Choć wiem, że cofnąć się nie da  
-Co mi jeszcze pozostało do stracenia?  
-Rozpad  
+Święta Matka  
+Jestem zarażony, zarażony tobą  
+Pochłonięty przez ciebie, rodzę się na nowo  
+Wstań, depcząc po mym trupie  
+Szukając miejsca w pełnym słońcu  
+Zwijając się w kłębek  
+Przędąc nić  
+Od głowy po stopy  
+W ciepłym kokonie śniłem, że stanę się istotą taką jak ty  
+Choć wiem, że nie ma już odwrotu  
+Cóż jeszcze mam do stracenia?  
+Rozłam  
 Niebo  
 Ziemia  
-Wpadłam w szczelinę  
+Spadając w szczelinę  
 Narodziny  
 Jajo  
-Świeżo rozerwana błona  
+Świeżo pęknięta błona  
 Komórka  
-Zgnilizna  
-Twarz powracająca do popiołu  
+Gnicie  
+Twarz obrócona w popiół  
 Sztuka  
 Rana  
 Świadome płótno  
-Rozbijając rozbijając rozbijając skorupę  
-Wybij się, oh, rozbij ją teraz  
-Pokaż jak, pokaż jak  
-Posłuchaj, moje połamane dziecko  
-Opłakujmy  
-Opłakujmy  
-Życie, śmierć, dobre, złe  
-Nieskończoną klątwę, którą rzucamy  
-Kontroluj, kontroluj, kontroluj, wypuść  
-Kontroluj, zdradź, kontroluj, puść  
-Ukryj, Odsłoń, Nierzeczywiste, Ponadrealne  
-Przyzwij, Przywołaj, Rozkoduj, Przeładuj  
-Opłakujmy  
-Opłakujmy  
-Przeszłość, której dano żyć tylko w niedokończonej świętej ziemi  
-Niebiańska  
+Rozbij, rozbij, rozbij skorupę  
+Przebudzenie, tak, rozbij ją teraz  
+Powiedz mi, pokaż mi  
+Posłuchaj uważnie, moje złamane dziecko  
+Lamentujmy,  
+Lamentujmy  
+Życie i śmierć, dobro i zło  
+Niekończąca się klątwa, którą rzuciliśmy  
+Kontrola, kontrola, kontrola, wyzwolenie  
+Kontrola, zdrada, kontrola, rezygnacja  
+Ukrycie, odkrycie, nierealne, nadrealne  
+Wezwanie, przywołanie, odczytanie, powtórna lektura  
+Lamentujmy,  
+Lamentujmy  
+Przeszłości, co mogła żyć tylko w niedokończonej ziemi świętej  
+Niebiańscy my  
 Ayiah  
-Jesteśmy astralne  
+Gwiezdni my  
 Ayiou  
-Odrodziłam się  
+Odradzam się  
 Le rheaiah  
-Totalne wyzwolenie  
+Całkowita wolność  
 Katre o lamenta  
 Moja delikatna skóra  
-Pieśń vagitusu  
-Zasadnicza  
-Wzięłam oddech  
-Ostateczna  
-I krzyknęłam  
-Wieczna  
-Z moich nowych płuc  
+Pieśń płaczu noworodka  
+Esencjonalny  
+Odetchnąłem  
+Ostateczny  
+I krzyknąłem  
+Wieczność  
+Z całych sił z mych nowych płuc  
 Nieuniknione wyzwolenie duszy
 
 ## Piosenka: DistHeath
 
 *(plik `BgmLyrics/BgmLyrics_DistHeath.json`, 9 wierszy)*
 
-Ja... istota niższa od dzikiej bestii... czy mam dalej udawać człowieka?  
-Zabiliśmy Catherine... nie zasługujemy na życie.  
-Wciąż... słyszę głos w mej głowie...  
-Mego wulgarnego, niskiego pochodzenia nie da się zmienić.  
-Nie umiałem się zmienić. Jestem tylko postrzępionym workiem pełnym śmieci.  
-Nie muszę mówić jak ludzie. Ja tylko wyją.  
-Cathy, wróciłem... Proszę...  
-Ty i ja... wtłoczeni w worek... musimy roztrzaskać się na tysiąc kawałków.  
-Porwę to wszystko za sobą... aż po kres piekła.
+Ja… istota gorsza od bestii… czy muszę udawać człowieka?  
+My, przez których umarła Catherine… nie jesteśmy już warci życia.  
+W głowie wciąż słyszę czyjś głos…  
+Ta podła, nędzna natura się nie zmieni.  
+Tak, nie zmieniłem się. Wciąż jestem tylko postrzępionym worem pełnym śmieci.  
+Nie muszę więc mówić ludzkim językiem. Będę tylko wyć.  
+Wróciłem, Cathy… proszę…  
+Musimy rozpaść się na kawałki. Wy i ja, zamknięci w tym worze.  
+Zaciągnę to wszystko… aż na sam skraj piekła.
 
 ## Piosenka: DonQuixote
 
 *(plik `BgmLyrics/BgmLyrics_DonQuixote.json`, 67 wierszy)*
 
-*Wierszy bez przekładu: 3/67.*
-
-Kołysamy się na koniu  
+Kołyszemy się na grzbietach koni  
 Wzgórza są zielone  
-A ptaszki śpiewają  
-A róże są różowe  
-Doświadczenie, którego nigdy nie miałam  
-Jestem tak szczęśliwa  
-Szczęśliwa, że mogę być częścią twej historii  
-Za tobą kroczyć będę  
-Za tobą kroczyć będę  
-Świat, który mi pokazujesz, poszerza mój horyzont  
-Na zawsze mój bohater  
-Na zawsze mój bohater  
-Jestem twoją największą fanką  
-Jestem twoją największą fanką  
-Karuzela  
-W kółko biegnę  
-Cudownie zostawić rzeczywistość w tyle  
-Spadam z końskiego grzbietu  
-Z moimi kalekimi nogami  
-I wtedy zaczyna padać  
-Pokazując mi, że to wszystko fałszywe  
-Krople deszczu zmywają fasadę  
-Wzgórza są malowane  
-Ptaszki są robotyczne  
-Róże są z gliny  
-Podniecenie, które czuję  
-Podniecenie, które czuję  
-Zwróć je na półkę  
-Bo teraz rozumiem  
-Bohaterowie nie mogą być prawdziwi  
-Bohaterowie nie mogą być prawdziwi  
-Nie byłam tym, kim jestem  
-Nie wiem, kim jestem  
+Ptaszki ćwierkają swoją pieśń  
+A róże całe w różu  
+Pierwszy raz przeżywam taką przygodę  
+Jestem taka szczęśliwa  
+Szczęśliwa, bo mogę być częścią twej opowieści  
+Podążając za tobą  
+Podążając za tobą  
+Świat, który mi ukazałeś, poszerza moje horyzonty  
+Mój wieczny bohaterze  
+Mój wieczny bohaterze  
+Jestem twoją najgorętszą fanką  
+Jestem twoją najgorętszą fanką  
+Na karuzeli  
+Biegnę w kółko bez końca  
+Czyż nie jest cudownie pędzić, zostawiając rzeczywistość za sobą?  
+Spadam z grzbietu konia  
+Nogi są już połamane  
+Zaczyna lać deszcz  
+Odsłaniając, że to wszystko było ułudą  
+Krople deszczu zmyły pozory  
+Zieleń wzgórz była tylko farbą  
+Ptaki były maszynami  
+A róże sztucznymi kwiatami z gliny  
+To podekscytowanie, które czułam  
+To podekscytowanie, które czułam  
+Wszystko z powrotem odłożyłam na półkę  
+Bo teraz już rozumiem  
+Że ktoś taki jak bohater nie może istnieć  
+Że ktoś taki jak bohater nie może istnieć  
+Nie byłam sobą  
+I nie wiem nawet, kim jestem  
 ¿Kim jestem?  
 ¿Kim jestem?  
 ¿Kim jestem?  
-No to jedziemy, następne okrążenie  
-Nagrody do odbioru  
-Proszę, sen dla ciebie  
-Proszę, sen dla mnie  
-Złote bilety w mojej torbie niewymienione  
-Czyż nie kochasz dreszczyku pogoni?  
-Pozwól mi po prostu być twoją fanką  
+Zróbmy jeszcze jedno kółko, jeszcze raz  
+Przecież czeka skarb do odnalezienia  
+Jedno marzenie dla ciebie  
+I jedno marzenie dla mnie  
+Porzuciwszy złote bilety w torbie  
+Czyż nie dobrze jest tak po prostu kręcić się dalej?  
+Pozwól mi być twoją fanką  
 Chcę być twoją fanką  
-Wciąż jestem twoją największą fanką  
-Czemu niektórym dano rolę łotra  
-W chwili, gdy wypuszczono ich w ten system?  
+Przecież wciąż jestem twoją najgorętszą fanką  
+Dlaczego niektórzy od chwili narodzin w tym systemie  
+Skazani są na rolę złoczyńcy?  
 Wstań  
-Galopuj dalej  
-Niczego nie zdziałam, tak żałując siebie  
-Hero  
+Pędź naprzód  
+Pogrążając się w użalaniu nad sobą, nic nie osiągniesz  
+Bohater  
 Na plastikowym koniu  
-Walcząc, jakby było prawdziwe  
-Kartonowym mieczem  
-Wiem  
-Ze skutkiem lub bez, jestem tym, kim jestem  
-Jestem swoją największą fanką  
-Jestem swoją największą fanką  
-Jestem swoim wrogiem i swoim przyjacielem  
-Hero  
-Dowiodę, że moja wersja sprawiedliwości  
-Jest sprawiedliwsza niż twoja  
-Uno  
-Pozostając na tej scenie, jestem jedyną  
-Jestem swoją największą fanką  
-Jestem swoją największą fanką  
-Jestem swoim wrogiem i swoim przyjacielem
+Walczy, jakby to było naprawdę  
+Z tekturowym mieczem w dłoni  
+Wiem o tym  
+Czy wygram, czy przegram, jestem tylko sobą  
+Jestem swoją najgorętszą fanką  
+Jestem swoją najgorętszą fanką  
+Jestem swoim wrogiem i przyjacielem  
+Bohater  
+Udowodnię, że moja sprawiedliwość  
+Była sprawiedliwsza od twojej  
+Jeden  
+Na tej scenie zostałam tylko ja jedna  
+Jestem swoją najgorętszą fanką  
+Jestem swoją najgorętszą fanką  
+Jestem swoim wrogiem i przyjacielem
 
 ## Piosenka: DongLang
 
@@ -457,88 +448,86 @@ Jestem swoim wrogiem i swoim przyjacielem
 
 *Wierszy bez przekładu: 1/36.*
 
-Lataj, połamane skrzydła  
-Wiem, że wciąż jesteś ze mną  
-Potrzebuję ledwie potrącenia, by ruszyć  
-Lataj, połamane skrzydła  
-Do miejsca, gdzie wolność  
-Bliżej naszych  
-Zalane łzami oczy  
-Kiedyś łagodna dusza  
-Patrzyłem, jak gniłeś  
-Zwierciadło mówi  
-Że nadal pamiętam nadzieję  
+Lećcie, złamane skrzydła  
+Wiem, że wciąż jesteście przy mnie  
+Wystarczy lekkie popchnięcie, bym ruszył  
+Lećcie, złamane skrzydła  
+Ku miejscu, które da nam wolność  
+Zbliżmy się do naszego „ideału”  
+O załzawionych oczach  
+Niegdyś łagodna duszo  
+Patrzyłem, jak gnijesz  
+Lustro powiada  
+Że wciąż pamiętam nadzieję  
 Mmm  
 Robisz to, co kochasz  
-Czy to nie dość? Czy to nie dość?  
-Geniusz, doskonała robota  
-Czy to nie dość? Czy to nie dość?  
-Znów i znów  
-Ty zamknąłeś mnie, zamknąłem mnie sam  
-Przybieliśmy mnie do ziemi  
+Czy to nie wystarczy? Czy to nie wystarczy?  
+Geniusz, który wszystko wykonuje idealnie  
+Czy to nie wystarczy? Czy to nie wystarczy?  
+Raz za razem  
+Ty mnie zamykasz, ja sam się zamykam  
+Przybiliśmy mnie do ziemi  
 Ziemia dała mi ciepło  
-Umrzyj, proszę, małe sny  
-Zabij we mnie kamelie  
-Czy łatwiej nie byłoby się poddać?  
-Czemu te dłonie gonią sny poza moim zasięgiem?  
-Czy moje pragnienie normalności  
-Lataj, doskonałe skrzydła  
-(Żegnaj, żegnaj, żegnaj  
-Gdzie się kryłeś?  
+Umrzyjcie, małe marzenia  
+Zabijcie kamelie kwitnące we mnie  
+Czy nie byłoby łatwiej się poddać?  
+Dlaczego te dłonie gonią za marzeniami poza zasięgiem?  
+Czy moje pragnienie normalności jest „dziwne”?  
+Lećcie, doskonałe skrzydła  
 (Żegnaj, żegnaj, żegnaj)  
-Zaprowadź mnie do umysłu, który nas ruszył  
-Lataj, doskonałe skrzydła  
+Gdzie się dotąd chowałyście?  
 (Żegnaj, żegnaj, żegnaj)  
-Pokaż im, kim mogę być  
+Zabierzcie mnie do umysłu, od którego wszystko się zaczęło  
+Lećcie, doskonałe skrzydła  
 (Żegnaj, żegnaj, żegnaj)  
-Po raz ostatni, jeśli zechcesz  
-TO WSZYSTKO
+Pokażmy, kim mogę się stać  
+(Żegnaj, żegnaj, żegnaj)  
+Na koniec ośmielę się rzec jeszcze raz  
+„To już wszystko.”
 
 ## Piosenka: MaouHeath
 
 *(plik `BgmLyrics/BgmLyrics_MaouHeath.json`, 97 wierszy)*
 
-*Wierszy bez przekładu: 5/97.*
-
 Jak bardzo pragnąłem innej  
-Lepszą, szczęśliwszą, jaśniejszą przyszłość  
-Oto jestem, stoję przy bramie  
-Drogi stare czasy  
+Szczęśliwszej i jaśniejszej przyszłości  
+Stoję przed tą bramą  
+O, dawne chwile  
 Podjąłem decyzję  
-Jak wiele musiałaś wycierpieć przez mój gniew  
-Wulgarny niezręczny spokój  
-Jak bardzo musiałaś nie dostrzec swojego cudu  
-Naprzód, szczere maniery  
-Oto my, na ziemi przeznaczenia  
-Położę temu koniec  
-Czy popatrzysz, jak umieram?  
-Oh  
-W kółko i w kółko się kręcimy  
-Kurczowo trzymając się bólu  
-Pędzeni swoimi ego  
-Uczucia niewypowiedziane  
-Kręcąc własnymi wersjami przeszłości  
-Tymi, których nigdy nie mógłbyś poznać  
-Bo wiem  
-To ja muszę być powodem, czemu  
-Porzuciłaś swoje uśmiechy  
-A nadzieję w twoich oczach skradziono  
-To ja muszę być powodem, czemu  
-Musisz mówić mi te wszystkie kłamstwa  
-Życząc ci lepszego życia beze mnie u twego boku  
-Przesłanie już zostało wypowiedziane przez plamy fioletu  
-Jak bardzo musieliśmy się rozejść  
+Ból, który zniosłaś przez me wybuchy gniewu  
+Grubańska, niezręczna natura  
+Cud, który w sobie masz, a którego dotąd nie dostrzegałeś  
+Prostolinijna i szczera postawa  
+Na tym wzgórzu przeznaczenia, gdzie stoimy  
+To ja położę temu kres  
+Czy będziesz patrzeć na mój koniec?  
+Och  
+Krążymy w kółko bez końca  
+Tuląc do siebie ból  
+Poddani własnej dumie  
+Skrywając swe uczucia  
+Nasze wspomnienia splatają się na opak  
+Tak, że nigdy się nie dowiesz  
+Bo ja wiem  
+Że to musi być moja wina  
+Że straciłaś swój uśmiech  
+Że z twych oczu znikła nadzieja  
+Że to musi być moja wina  
+To, że musiałaś kłamać  
+Mówiąc, że beze mnie będziesz szczęśliwsza  
+To opowieść już przekazana przez kobierce fioletowych kwiatów  
+Jak bardzo się ze sobą rozminęliśmy?  
 Witaj  
-Dobrej nocy  
+Dobranoc  
 Żegnaj  
 Witaj  
-Dobrej nocy  
-Jestem tu  
+Dobranoc  
+Jestem już  
 Żegnaj  
-Waiting  
-Oto my, to nasza ostatnia szansa  
-Twoją ręką  
-Zrób, co trzeba zrobić  
+Czekając  
+Ach, nadeszła już ostatnia chwila  
+Twymi dłońmi  
+Zrób to, co musi być zrobione  
 Usuń  
 Usuń  
 Usuń  
@@ -547,146 +536,146 @@ Usuń
 Usuń  
 Usuń  
 Usuń  
-Oh  
-W kółko i w kółko się kręcimy  
-Kurczowo trzymając się bólu  
-Pędzeni swoimi ego  
-Uczucia niewypowiedziane  
-Kręcąc własnymi wersjami przeszłości  
-Tymi, których nigdy nie mógłbyś poznać  
-Skąd miałbym wiedzieć?  
-To ja mogę być powodem, czemu  
-Mogłaś być łagodna  
-A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane  
-Miłość musi być powodem, czemu  
-Wciąż wierzę w to kłamstwo  
-Że życie twe będzie lepsze beze mnie u twego boku  
-Przesłanie już zostało wypowiedziane przez plamy fioletu  
-Na ziemi przeznaczenia  
-Oh  
-W kółko i w kółko się kręcimy  
-Kurczowo trzymając się bólu  
-Pędzeni swoimi ego  
-Uczucia niewypowiedziane  
-Kręcąc własnymi wersjami przeszłości  
-Tymi, których nigdy nie mógłbyś poznać  
-Bo wiem  
-To ja muszę być powodem, czemu  
-Porzuciłaś swoje uśmiechy  
-A nadzieję w twoich oczach skradziono  
-To ja muszę być powodem, czemu  
-Musisz mówić mi te wszystkie kłamstwa  
-Życząc ci lepszego życia beze mnie u twego boku  
-Przesłanie już zostało wypowiedziane przez plamy fioletu  
-Jak bardzo musieliśmy się rozejść  
-To nasza ostatnia szansa  
-Twoją ręką  
-Zrób, co trzeba zrobić  
-Oh  
-W kółko i w kółko się kręcimy  
-Kurczowo trzymając się bólu  
-Pędzeni swoimi ego  
-Uczucia niewypowiedziane  
-Kręcąc własnymi wersjami przeszłości  
-Tymi, których nigdy nie mógłbyś poznać  
-Skąd miałbym wiedzieć?  
-To ja mogę być powodem, czemu  
-Mogłaś być łagodna  
-A serca, które tak kurczowo trzymaliśmy, nie pozostaną połamane  
-Miłość musi być powodem, czemu  
-Wciąż wierzę w to kłamstwo  
-Że życie twe będzie lepsze beze mnie u twego boku  
-Przesłanie już zostało wypowiedziane przez plamy fioletu
+Och  
+Krążymy w kółko bez końca  
+Tuląc do siebie ból  
+Poddani własnej dumie  
+Skrywając swe uczucia  
+Nasze wspomnienia splatają się na opak  
+Tak, że nigdy się nie dowiesz  
+Jak mógłbym to wiedzieć?  
+Być może to była moja wina  
+To, że potrafiłaś być dobra  
+I że nasze serca nie pozostaną na zawsze rozdzielone  
+To musiała być wina miłości  
+To, że wciąż wierzę w to kłamstwo  
+Kłamstwo, że beze mnie będziesz szczęśliwsza  
+To opowieść już przekazana przez kobierce fioletowych kwiatów  
+Na tym wzgórzu przeznaczenia  
+Och  
+Krążymy w kółko bez końca  
+Tuląc do siebie ból  
+Poddani własnej dumie  
+Skrywając swe uczucia  
+Nasze wspomnienia splatają się na opak  
+Tak, że nigdy się nie dowiesz  
+Bo ja wiem  
+Że to musi być moja wina  
+Że straciłaś swój uśmiech  
+Że z twych oczu znikła nadzieja  
+Że to musi być moja wina  
+To, że musiałaś kłamać  
+Mówiąc, że beze mnie będziesz szczęśliwsza  
+To opowieść już przekazana przez kobierce fioletowych kwiatów  
+Jak bardzo się ze sobą rozminęliśmy?  
+Nadeszła ostatnia chwila  
+Twymi dłońmi  
+Zrób to, co musi być zrobione  
+Och  
+Krążymy w kółko bez końca  
+Tuląc do siebie ból  
+Poddani własnej dumie  
+Skrywając swe uczucia  
+Nasze wspomnienia splatają się na opak  
+Tak, że nigdy się nie dowiesz  
+Jak mógłbym to wiedzieć?  
+Być może to była moja wina  
+To, że potrafiłaś być dobra  
+I że nasze serca nie pozostaną na zawsze rozdzielone  
+To musiała być wina miłości  
+To, że wciąż wierzę w to kłamstwo,  
+Kłamstwo, że beze mnie będziesz szczęśliwsza  
+To opowieść już przekazana przez kobierce fioletowych kwiatów
 
 ## Piosenka: Rendezvous
 
 *(plik `BgmLyrics/BgmLyrics_Rendezvous.json`, 47 wierszy)*
 
-Skoro zamierzasz powiedzieć  
-Że życie miało być zmarnowane, zmarnowane na dobre  
-To czemu tak desperacko  
-W tej gorącej, gorącej debacie?  
-Skoro masz utrzymywać się na wodzie  
-Twierdząc, że dryf to jedyna, jedyna droga  
-To czemu tak desperacko walczysz o kontrolę?  
-Łańcuchy kryte szykownymi ubraniami  
-Znów i znów wzdychałem  
-Znów i znów milczałem  
-Znów i znów zamykałem oczy  
-Mdło rażące światło  
-Znów i znów się wspinałem  
-Znów i znów spadałem  
-Znów i znów ignorowałem  
-Głosy w środku  
-Schody się ześlizgują i gasną  
-Z windy uśmiechasz się i kiwasz  
-Skoro zamierzasz powiedzieć  
-Że byliśmy owocem niezamierzonego, niezamierzonego losu  
+Jeśli według ciebie  
+Życie ma tylko marnie, marnie przeminąć  
+To czemu tak rozpaczliwie  
+Prowadzisz tę zażartą, zażartą kłótnię?  
+Aby nie zatonąć i utrzymać się na powierzchni  
+Skoro miałeś rzec, że można żyć tylko płynąc, płynąc z prądem  
+To czemu tak rozpaczliwie próbujesz wszystko utrzymać w garści?  
+Skrywając łańcuchy pod wystawnym strojem  
+Raz po raz, raz po raz wzdychałem  
+Raz po raz, raz po raz milczałem  
+Raz po raz, raz po raz zamykałem oczy  
+Uciekając przed wstrętnym światłem  
+Raz po raz, raz po raz się wspinałem  
+Raz po raz, raz po raz spadałem w dół  
+Raz po raz, raz po raz odwracałem wzrok  
+Od głosu rozbrzmiewającego we mnie  
+Schody rozpadają się i znikają pod stopami  
+Z windy uśmiechasz się i machasz do mnie  
+Jeśli według ciebie  
+Jeśli jesteśmy tylko dziełem przypadkowego, przypadkowego losu  
 To czemu ja zawsze  
-Dostrzegam sylwetkę, tę sylwetkę, którą prezentujesz?  
-Skoro masz trwać na powierzchni  
-Twierdząc, że dryf to jedyna, jedyna droga  
+Przyglądam się twej sylwetce, właśnie tej sylwetce?  
+Aby nie zatonąć i utrzymać się na powierzchni  
+Skoro chcesz rzec, że można żyć tylko płynąc, płynąc z prądem  
 To czemu my zawsze  
-Kończymy z powrotem w tym miejscu?  
-Spontaniczna schadzka  
-Wdycham perfumy na twej szyi  
-Zostawiając ślady paznokci na mym plecach  
+W końcu i tak wracamy w to samo miejsce?  
+Spontaniczne rendez-vous  
+Wdycham zapach wsiąknięty w twój kark  
+Gdy zostawiasz ślady paznokci na mych plecach  
 Jeszcze raz  
-Znów i znów wzdychałem  
-Znów i znów milczałem  
-Znów i znów zamykałem oczy  
-Mdło rażące światło  
-Znów i znów się wspinałem  
-Znów i znów spadałem  
-Znów i znów się uczyłem  
-Że zakrwawione kostki przynosiły mi ukojenie  
-Nawet z całym tym urazem i gniewem  
-Wciąż o niebo lepiej niż nie czuć niczego  
-Znów i znów bywałem raniony  
-Znów i znów podirytowany  
-Znów i znów wyciągając rękę  
-Ku omamiającemu światłu  
-Znów i znów myślałem  
-Znów i znów odkrywałem  
-Znów i znów czułem się bardziej sobą
+Raz po raz, raz po raz wzdychałem  
+Raz po raz, raz po raz milczałem  
+Raz po raz, raz po raz zamykałem oczy  
+Uciekając przed wstrętnym światłem  
+Raz po raz, raz po raz się wspinałem  
+Raz po raz, raz po raz spadałem w dół  
+Raz po raz, raz po raz uświadamiałem sobie  
+Że moje zakrwawione pięści przynoszą mi ukojenie  
+Choć pełno we mnie żalu i gniewu  
+To wciąż lepsze niż nie czuć zupełnie nic  
+Raz po raz, raz po raz doznawałem ran  
+Raz po raz, raz po raz z irytacją  
+Raz po raz, raz po raz wyciągam dłoń  
+Ku temu urzekającemu światłu  
+Raz po raz, raz po raz rozmyślałem  
+Raz po raz, raz po raz pojmowałem  
+Że znów, i znów staję się sobą
 
 ## Piosenka: Saikai
 
 *(plik `BgmLyrics/BgmLyrics_Saikai.json`, 33 wierszy)*
 
-Gdy byłam młoda i zagubiona  
-Pojawiłaś się, a moje drzwi się otworzyły  
-Jak nici, płatki się rozwijają  
-Czerwony kawara-nadeshiko  
-Pokazałaś, że wciąż potrafię troszczyć się o kogoś innego  
-Że wciąż noszę w sobie tę samą niewinność  
-Bo teraz wiem, że  
-Ból nie definiuje przeszłości  
-Jesteśmy zbudowani, by pokonywać nieskończone przeciwności  
-Wiesz, to wcale nie jest takie złe  
-Kiedy jesteś przy mnie  
-Chowaj w sercu, dopóki trwamy  
-Bo S nie jest od sayonara  
-Niech wspomnienia odtworzą się od nowa  
-Wiedziałam, że muszę stanąć na wysokości zadania  
-Zasługujesz na świat i więcej  
-Prawda jest taka, że ty raczej  
-Spędzałabyś nasz ograniczony czas razem  
-Samo osłanianie to nie wszystko  
-Zaopatrywanie nie napełni pustego kielicha pragnącego miłości  
-Niejednokrotnie wątpiłam w siebie–  
-Co ja wiem o miłości?  
-Jak mam odtworzyć to, czego nigdy nie miałam?  
-Jedno wiem: muszę pozwolić ci rozkwitać  
-Jeśli brakuje ci pokarmu  
-Podleję cię każdą kroplą krwi, jaką mam  
-Ale teraz wiem, że  
-Poświęcenie to łatwa droga  
-Moja nieobecność nigdy nie zmieni faktu  
-Chciałam dla ciebie samego najlepszego, wierz mi  
-Naszych czerwonych nici nigdy nie da się przeciąć  
-A S nie jest od sayonara  
-Czy w końcu mi wybaczysz?
+Gdy byłam młoda i błąkałam się bez celu  
+Zjawiając się nagle, otworzyłaś moje mocno zamknięte drzwi  
+Z płatkami rozwijającymi się jak kłębek nici  
+Niczym czerwony goździk pyszny  
+Pokazałaś mi, że ja też potrafię o kogoś się troszczyć  
+Że we mnie wciąż pozostała czystość  
+Dopiero teraz rozumiem  
+Że ból nie może definiować przeszłości  
+Bo stworzono nas, by pokonywać niekończące się próby  
+Wiesz co? Ponieważ byłaś przy mnie  
+Nie było to aż tak ciężkie  
+Będę strzec każdej chwili, którą spędzamy razem  
+Bo „S” nie oznacza „sayonara”  
+Przewińmy nasze wspomnienia  
+Sądziłam, że muszę iść naprzód  
+Bo chciałam dać ci cały świat i jeszcze więcej  
+Lecz tym, czego naprawdę pragnęłaś,  
+Było po prostu spędzić razem ten krótki czas, co nam został  
+Sama ochrona nie wystarczyła  
+Samo dawanie nie zdołało napełnić pustej czary spragnionej miłości  
+Pytałam siebie wciąż i wciąż  
+Czy ja w ogóle wiem cokolwiek o miłości?  
+Jak mogę dać coś, czego sama nigdy nie miałam?  
+Pewne jest tylko jedno: muszę sprawić, byś wciąż rozkwitała  
+Jeśli zabraknie ci pokarmu  
+Sprawię, że nawet ostatnia kropla mej krwi stanie się wodą  
+Lecz teraz już wiem  
+Że poświęcenie siebie było najłatwiejszą drogą  
+Nawet gdyby mnie nie było, prawda by się nie zmieniła  
+Uwierz mi, chciałam dać ci tylko jak najlepsze życie  
+Czerwona nić, która nas łączy, nigdy się nie zerwie  
+Więc „S” nie oznacza „sayonara”  
+Czy wreszcie… wybaczysz mi?
 
 ## Piosenka: TianTian
 
@@ -694,88 +683,88 @@ Czy w końcu mi wybaczysz?
 
 *Wierszy bez przekładu: 16/85.*
 
-Dziś  
-Jutro,  
-Podniecona każdy dzień  
+Dzisiaj  
+I jutro,  
+Nie mogę się doczekać każdego dnia  
 Nie potrzebuję wieczności  
 Pochmurny dzień  
 Słoneczny dzień  
-Bez względu na to, który dzień  
-Dobre wibracje są nieograniczone  
+Nieważne, jaki to dzień  
+Bo radość będzie nieskończona  
 Lala lalu lula  
 Tututu…  
-„Hej babciu, co słychać?”  
+"Babciu, jak się miewasz?"  
 Lala lalu lula  
 Tututu…  
-„Miej się, pa pa”  
-Kiedyś myślałam, że to się nie opłaca  
-Że trzeba to tylko przetrzymać  
-Patrz, jak stawiam kroki  
+"Wszystkiego dobrego, pa"  
+Myślałem kiedyś, że to nic nie warte  
+Wierzyłem, że trzeba to tylko znosić  
+Spójrzcie na mój pierwszy krok  
 (Lalulula lalulula hun)  
-Moja podróż może być krótka i słodka  
-(Lululu krótka i słodka)  
-Łagodność prowadzi mnie  
+Choć moja podróż będzie krótka i radosna  
+(Lululu krótka i radosna)  
+Życzliwość poprowadzi mnie moją drogą  
 (Lalulula lalulula hun)  
-(Bez omijania, bez omijania)  
-Nie zapominajmy  
+(Bez objazdów, bez objazdów)  
+Nie zapominajmy o tym  
 (Lalulula lalulula hun)  
-Zaproszono nas na przyjęcie trwające całe życie  
-(Lululu przyjęcie na całe życie)  
-Nie wypada zasiadać zbyt długo  
+Skoro zostaliśmy zaproszeni na ucztę zwaną życiem  
+(Lululu  uczta zwana życiem)  
+Zostawać zbyt długo byłoby niegrzecznie  
 (Lalulula lalulula hun)  
-(Złe maniery, złe maniery)  
-Kiedy przyszliśmy na świat  
-Nasze natury były dobre  
-Choć nasze natury były podobne  
-Nasze nawyki uczyniły nas różnymi  
-Wszystko dobrze  
+(Niegrzecznie, niegrzecznie)  
+Kiedy człowiek się rodzi  
+Z natury jest dobry  
+Choć istota ludzi jest podobna  
+Nauka sprawia, że stajemy się różni  
+Wszystko w porządku  
 Mou man tai  
-Nastała pora  
-Takie już życie  
+Nadszedł czas  
+Takie już jest życie  
 TIAN TIAN  
-„Hej babciu! Kilka dni temu wydarzyło się coś naprawdę ciekawego! Opowiem ci wszystko”  
+"Babciu, ostatnio przydarzyło mi się coś naprawdę niezwykłego, posłuchaj"  
 TIAN TIAN  
-„Pa, babciu! Ale pewnie już nigdy się nie zobaczymy. Ha ha, no nie?”  
-Dziś  
-Jutro  
-Podniecona każdy dzień  
+"Do zobaczenia, babciu! Choć pewnie już nigdy się nie zobaczymy. Haha, prawda?"  
+Dzisiaj  
+I jutro  
+Nie mogę się doczekać każdego dnia  
 Nie potrzebuję wieczności  
 Pochmurny dzień  
 Słoneczny dzień  
-Bez względu na to, który dzień  
-Dobre wibracje są nieograniczone  
-Nie będę udawać, że mnie to nie obchodzi  
-(nieograniczone)  
-Przyjmij ciężar, jaki niesie każdy moment  
-(nieograniczone)  
-Świeże powietrze krystaliczne, woda tak czysta  
-(nieograniczone)  
-Gąsienice śnią; motyle się boją  
+Nieważne, jaki to dzień  
+Bo radość będzie nieskończona  
+Przestanę udawać, że mnie to nie obchodzi  
+(nieskończona)  
+Chcę poczuć ciężar każdej chwili  
+(nieskończona)  
+Rześkie powietrze, przejrzysta woda  
+(nieskończona)  
+Gąsienice śnią, a motyle się boją  
 (wieczność)  
-I co z tego, że możemy ścigać się z kołami śmierci?  
-Jeśli wciąż biegniemy, nie zdążymy podziwiać krajobrazów  
-Mam nadzieję, że przez mój celownik  
-znajdziesz inną odpowiedź  
-Studnia w moim sercu przelewa się miłością  
-Patrz, jak stawiam kroki  
+Cóż z tego, że ścigamy się z nadchodzącą śmiercią  
+Jeśli będziemy wciąż tylko biec, nie zdołamy podziwiać widoków  
+Poprzez moje spojrzenie  
+Oby udało ci się znaleźć inną odpowiedź  
+Bo studnia w mym sercu przepełniona jest miłością  
+Spójrzcie na mój pierwszy krok  
 (Lalulula lalulula hun)  
-Moja podróż może być krótka i słodka  
-(Lululu krótka i słodka)  
-Łagodność prowadzi mnie  
+Choć moja podróż będzie krótka i radosna  
+(Lululu krótka i radosna)  
+Życzliwość poprowadzi mnie moją drogą  
 (Lalulula lalulula hun)  
-(Bez omijania, bez omijania)  
-Kiedyś będę martwa  
+(Bez objazdów, bez objazdów)  
+Pewnego dnia i ja umrę  
 (Lalulula lalulula hun)  
-Nie zazdrość mi wiecznego spoczynku  
-(Lululu wiecznego spoczynku)  
+Nie zazdrośćcie mi, gdy będę spać spokojnie  
+(Lululu śpiąc spokojnie)  
 Z uśmiechem na twarzy  
 (Lalulula lalulula hun)  
-(Spokojnie, spokojnie)  
-Kiedy przyszliśmy na świat  
-Nasze natury były dobre  
-Choć nasze natury były podobne  
-Nasze nawyki uczyniły nas różnymi  
-Wszystko dobrze  
+(Spokój i ukojenie)  
+Kiedy człowiek się rodzi  
+Z natury jest dobry  
+Choć istota ludzi jest podobna  
+Nauka sprawia, że stajemy się różni  
+Wszystko w porządku  
 Mou man tai  
-Nastała pora  
-Takie już życie
+Nadszedł czas  
+Takie już jest życie

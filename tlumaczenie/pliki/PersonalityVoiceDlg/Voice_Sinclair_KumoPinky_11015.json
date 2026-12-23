@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_11015_1].dlg": {
+      "pl": "Hhh…!",
+      "kr_sha256": "c1f6c28cf0188629a8004a667d58b3a1ebefa7840cd5741cfcbe454237fbe1dc",
+      "en_sha256": "421058b1de7799bb065dbf7915728331642556b5ae4adb222ec125c51acc57ea"
+    },
     "dataList[id=battle_clear_11015_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11015_1].dlg": {
+      "pl": "Zabrakło… odrobiny. Nic nie szkodzi. Nawet jeśli w tym życiu nie zdobędę imienia Gwiazdy, samo podążanie śladami mojej pani pozwoli mi wykuć samego siebie.",
+      "kr_sha256": "1c285b71f12a95a5ef713ebd59209799d63a5eb1306f025f77f9e859d90c3e42",
+      "en_sha256": "d3991151d33c49c96ee077e30ddcbd82d265d6bc8b000a17e9435de39c60ff33"
     },
     "dataList[id=battle_clear_ex_11015_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_11015_1].dlg": {
+      "pl": "Jak się podobał pokaz? Ja, nędzny, sądzę, że coś na nim zyskałem. Jeśli wrócę z ich głowami i stanę przed moją panią… może tym razem wymówi imię Gwiazdy Mądrości Ziemi… kto wie.",
+      "kr_sha256": "c5c4eda222289e5fafad246bb0f247afb84d93930e15871c5fbd822953cd0ec7",
+      "en_sha256": "e972c27a70a79ab82255d15506a158a0d5da1eb6fd7ca530af0a3ab20c4d38da"
+    },
     "dataList[id=battle_dead_11015_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_11015_1].dlg": {
+      "pl": "Ulotne życie… śmierć zapisana z góry… a jednak smutno mi jedynie… że nie przejmę imienia Gwiazdy.",
+      "kr_sha256": "07bb48a1895772df62bbd6d6e110d3662445e64183f67901d7211846238910cd",
+      "en_sha256": "b2c253752874939ba39dd43f31fe3642be5cc76a83e205153e36046221047b43"
     },
     "dataList[id=battle_defeat_11015_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_11015_1].dlg": {
+      "pl": "Moja przydatność… najwyraźniej skończyła się tutaj. Wciąż miękki i tępy miecz… ni służba mojej wątłej pani, ni szczyt sztuki miecza… wszystko zostało w pół drogi…",
+      "kr_sha256": "a9f732d4da6dc55655941e169c33874663abea2ae628786dc65956dd5d165986",
+      "en_sha256": "eb4543890b825d5ef01b0e036ba8d68832ca8135d888ff2f18051fa201148693"
+    },
     "dataList[id=battle_endcommand_11015_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11015_1].dlg": {
+      "pl": "Oto pokaz.",
+      "kr_sha256": "7ebad0cc5580ccadc691af33bbd444386b636dcb00356d9c5e893e79eef38beb",
+      "en_sha256": "c59423fd161358a59f2ba8d198f6c0552e0ea2fed2edc917e317a18c20b7b81a"
     },
     "dataList[id=battle_enemy_break_11015_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_11015_1].dlg": {
+      "pl": "Proszę się tak łatwo nie poddawać.",
+      "kr_sha256": "89b2ad0327d97fb21bf29622f5797751cb03298e8b6c7d929495ce86fe887c98",
+      "en_sha256": "a411db0ca32589148de0a1946f7d13c859a5dc2ac3dd4496266b0d39446efd82"
+    },
     "dataList[id=battle_kill_11015_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11015_1].dlg": {
+      "pl": "O krok bliżej czystej drogi miecza.",
+      "kr_sha256": "943f0d921ca82e9ece98fdfb742de216e019b84a9f356893b8a47c789b5f6317",
+      "en_sha256": "c04ac749df1acfb4c72ca94b569bc7db51f7ffad88bdff6a2fa672c87f44d63a"
     },
     "dataList[id=battle_select_11015_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_11015_1].dlg": {
+      "pl": "Jednym cięciem wielu…!",
+      "kr_sha256": "69eb38ab0e3471661fb87692c22321ae57b045270915ed5d8ec3041d06f27aa6",
+      "en_sha256": "727f4c32581e122abd2b2ded2c6f0dd5ebf498bab87667792946132802c44459"
+    },
     "dataList[id=battleentry_11015_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11015_1].dlg": {
+      "pl": "…Nareszcie.",
+      "kr_sha256": "a256d7b2d6a6c26cd3f9e2565a0577791fbd129d9e7d8ecc3d171041553eee16",
+      "en_sha256": "48d75f4fdabfe7b26fbb076c387677aa9a15e8bc2fae0a6dd3a5fd3edfc04170"
     },
     "dataList[id=choice_fail_n_11015_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_11015_1].dlg": {
+      "pl": "Skoro wciąż nie zasłużyłem na miano Małego Palca… musi być ku temu powód…",
+      "kr_sha256": "6ee4e8d0ba1b1b5f11272f9efb2f56f5d7a43966eaf3af9e16b6a0fb855c145e",
+      "en_sha256": "afd49ef81f88098dd1949283480a6a15ef1f48a6b56753f706443beda9eb8d45"
+    },
     "dataList[id=choice_success_p_11015_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11015_2].dlg": {
+      "pl": "Moja pani wciąż powierza mi tylko takie błahostki…",
+      "kr_sha256": "60d4e4bfe966c4b9b85b194abc07822b10ac562bc49df676a7855b56292a6a05",
+      "en_sha256": "78283df154d37b6775467ba5dfdc0e0c681f231775a23f63e38a7e5c8b48d707"
     },
     "dataList[id=formation_11015_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_11015_1].dlg": {
+      "pl": "Jeśli to wezwanie, stawię się z radością.",
+      "kr_sha256": "50959257808a6955cdb533284848cd71578d068d445a7be310f89dba32d2af16",
+      "en_sha256": "b993e0e3c0a8ea66a6592bf0357fe363b780e27a3b3dccb8d1a58d0efd3ec1cf"
+    },
     "dataList[id=gacksung_11015_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11015_1].dlg": {
+      "pl": "To pierwsze od dawna zlecenie od mojej pani. By nie przynieść wstydu Lazurowemu Ostrzu w Blasku Księżyca, którego mnie nauczyła, będę cenił tę szansę…!",
+      "kr_sha256": "d2cfa9f9449ff11df3eba35f5055c246780ba3e813c9d173f61346565470a32e",
+      "en_sha256": "627040c810369e5d8cb58e6c37ae0ed4bfb1ce57b5e8c16ce23fd2dd0810c8c2"
     },
     "dataList[id=get_11015_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_11015_1].dlg": {
+      "pl": "Ja, nędzny, wciąż nie jestem godzien przejąć imienia Gwiazdy. Na ów dzień mogę tylko służyć mojej pani i nieustannie hartować samego siebie.",
+      "kr_sha256": "ec9945e5e2d8dbc56a6e0e1fb29182f30f57035806ee59b9a11045c07a97866c",
+      "en_sha256": "596406f8e225ad8f46dff8b9f2c1fa8c22ac654f4370ffd6b139f5991430b159"
+    },
     "dataList[id=lobby_morning_11015_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11015_1].dlg": {
+      "pl": "Muszę złożyć mojej pani poranne uszanowanie. Nie jestem tam mile widziany, ale gdy widzę, jak co dzień jęczy i nawet sen nie przynosi jej ukojenia… tak, trzeba postępować zgodnie z cnotą człowieczeństwa.",
+      "kr_sha256": "c3c361679bb20d9205bb5a646253a2d20f5c7870ac8d722746f6855bb3a799dc",
+      "en_sha256": "fc0f55569bcd8a1b85496175cb86c79b9c2478a8d64c5e44a77ad2556a8000c2"
     },
     "dataList[id=lobby_night_11015_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_11015_1].dlg": {
+      "pl": "Moja pani niczego ode mnie, marnego, nie oczekuje… Żeby nie przetrwonić wszystkich dni w gnuśności, muszę tej nocy zadbać, by miecz nie zardzewiał, i ćwiczyć, by nie zardzewiało ciało.",
+      "kr_sha256": "55c0b25372420bb6302a1157cec07b32723ccd924b6da7db68726fbe73c7eaf6",
+      "en_sha256": "e8e9a90165093b33121a128bfc1a02e2bc3dc5e957d2d73b5dc5d49bb2ac674b"
+    },
     "dataList[id=lobby_noon_11015_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11015_1].dlg": {
+      "pl": "Znów minęła ponad połowa dnia. Gdy tak bezczynnie trwonię czas, przychodzi mi na myśl mój nadchodzący kres i ogarnia mnie niepokój, ale…\n…kiedy patrzę na zamieszanie, jakie wywołują tamci, myślę, że może jednak tak jest lepiej.",
+      "kr_sha256": "5d751924c8a6332289ebcba2c83936095189fec36f4c5b0822728ab2de139c71",
+      "en_sha256": "0c9dde5630e0a1f7de149801988a13318996a491ba4d4c00201e7c274e312d6f"
     },
     "dataList[id=neglect_11015_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_11015_1].dlg": {
+      "pl": "Ojców tamtych dzieci… nie bardzo rozumiem, ale… czasem łapię się na tym, że… zazdroszczę. Czy z miłości, czy z niechęci… to jednak jakaś uwaga.",
+      "kr_sha256": "2f0055f47a7e627cd970e488e8ebabea930237d019d4e48f0d76b35b224351d0",
+      "en_sha256": "2660ac505614b43e9c379405ac5d492f24d293c11e5efed982180f62efcf3a8b"
+    },
     "dataList[id=smalltalk_11015_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11015_1].dlg": {
+      "pl": "Dziecko Kciuka… znów chyba ucierpiało od swojego Ojca. Surowe karcenie za błędy jest ważne, ale gdy przekracza miarę… czy to jeszcze cnota obyczajności?\nOch, choć wyrzucono go na dwór, znów idzie dolewać Ojcu trunku…",
+      "kr_sha256": "512886bd23bf1f923a5997969fc4e4b4ece2289386dac6f8a91d9d473d23b7bc",
+      "en_sha256": "043750d3d3476f5705b1fffb248b32bf807d1b5359c4b3663c3e32b845c79729"
     },
     "dataList[id=smalltalk_11015_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_11015_2].dlg": {
+      "pl": "Chwileczkę… cicho. W dni, gdy nie mam zleceń na zewnątrz, jest tu ktoś, na kogo muszę uważać, więc trzeba się nie zdradzać… <color=#ff9500>O? Dziś nigdzie nie poszedłeś, siedzisz w Domu Pająków. To co, obejrzałeś tego “Szermierza w ulewie”, o którym ci mówiłam?</color>\n<color=#ff9500>Ej, nie uciekaj…!</color>",
+      "kr_sha256": "69cf370342275fa769ec82d6f1e3abc854fe472c510c6c5604bbc085fe134e8d",
+      "en_sha256": "9b212f7d316e0b4f2e47a7dded3e1e17639500a36f0e28d13f604bef1303133b"
+    },
     "dataList[id=smalltalk_11015_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11015_3].dlg": {
+      "pl": "Ludzkie serce to doprawdy otchłań nie do zgłębienia. Czy ta dłoń, która teraz gładzi własne dziecko, porusza się z prawdziwego uczucia, czy tylko wykonuje to, co każe Nakaz…",
+      "kr_sha256": "730ccc1d184056c16af4af9ec4a9ca94c61eac6523bccfdfcc4557e6de60e115",
+      "en_sha256": "1977c60ef7817685310bcc0c5b41fcd44408f1fe2423699258a1f90b78e4d948"
     },
     "dataList[id=smalltalk_11015_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_11015_4].dlg": {
+      "pl": "Choć mój miecz podobno upodabnia się bez końca… ten, kto był jego oryginałem, ponoć władał nim w sposób nieporównywalny.\nJaka to była osoba… Mnie, nędznemu, pozostaje tylko wyobraźnia, więc po prostu ćwiczę miecz, by upodobnić się jeszcze bardziej.",
+      "kr_sha256": "550a5aee14ee664eec074a6c7dbcabb9b6db18dc01cd07a19c99e044adafe6da",
+      "en_sha256": "d636699bb5a953e13a21fd888784cd6eacb777a3495883b7a01ceebd3e160907"
+    },
     "dataList[id=smalltalk_11015_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11015_5].dlg": {
+      "pl": "Ojcowie Domu Pająków otrzymują z góry każdy swoje zadania, a ich uczniowie w nich pomagają albo dostają inne.\nTymczasem… ponoć osoba przede mną wykonała wszystkie zadania Ojców sama.\nPrzyjąć w jednym ciele nauki i zadania, w których zawiera się bitewna estetyka każdego z Ojców… to zda się okrutny stopień wtajemniczenia, trudny do wyobrażenia.",
+      "kr_sha256": "304a11a802369e78d90727183ed76bb6073b875181e70176a142c194ce077785",
+      "en_sha256": "fdefef14bd202afe6dde9e35af7de74b2d4a3ccbc4fa8764eab425646170d91c"
     }
   }
 }

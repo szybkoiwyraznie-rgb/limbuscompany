@@ -1,9 +1,19 @@
 {
   "entries": {
+    "dataList[id=400041].desc": {
+      "pl": "Nazwa jednostki wsparcia",
+      "kr_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71",
+      "en_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71"
+    },
     "dataList[id=400041].name": {
       "pl": "Pwie",
       "kr_sha256": "d06092e6359b46bf074cfe9b9933bef77fdcf1e1788017715f57c3ceac62599d",
       "en_sha256": "f5751f43077d816cbcc3811b13c8d0e3e65495f574cedaea6cb56dcd80dd1e5e"
+    },
+    "dataList[id=400042].desc": {
+      "pl": "Nazwa jednostki wsparcia",
+      "kr_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71",
+      "en_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71"
     },
     "dataList[id=400042].name": {
       "pl": "Pwie",

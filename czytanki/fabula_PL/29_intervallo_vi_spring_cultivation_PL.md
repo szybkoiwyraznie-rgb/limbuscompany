@@ -1715,7 +1715,7 @@ Kark mnie pobolewa… czyli mój też zdążył przy okazji nacisnąć. Czy to w
 **Nocny Wędrowiec Pijanej Dłoni:** He, he. Dziś nawet zwykłemu ruchowi trzeba koniecznie nadać szumną nazwę. A przecież prawdziwa tajna technika nie zostawia po sobie imienia.
 **Sinclair:** Fuu…
 **Sinclair:** A-ale to jednak technika ostateczna, nie wypadałoby jej jakoś nazwać, żeby brzmiała poważnie?
-**Nocny Wędrowiec Pijanej Dłoni:** Hm… No to… uch, dobre winko… niech będzie Pijany Sen na Falach.
+**Nocny Wędrowiec Pijanej Dłoni:** Hm… No to… uch, dobre winko… niech będzie Pijacki sen, rozkołysane fale.
 **Jia Xichun:** Co to za nazwa…
 Lekcja zakończyła się nazwą techniki, która wyglądała na wymyśloną naprędce.
 Zilu, która obserwowała lekcję z daleka, podchodzi do Nocnego Wędrowca.

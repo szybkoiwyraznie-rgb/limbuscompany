@@ -1,16 +1,14 @@
 {
   "entries": {
     "dataList[id=128801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=128801].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Starcia +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[WhenUse] Moc Końcowa +1 za każdy [ColdAirDOQ] celu (maks. 2)",
+      "pl": "[WhenUse] Siła starcia +1 za każdych 2 wrogów z efektem [ColdAirDOQ] (maks. 2)\n[WhenUse] Moc końcowa +1 za każdy punkt efektu [ColdAirDOQ] celu (maks. 2)",
       "kr_sha256": "9c5290fe76413246d0541092d1ce533c779398e52740ebe0b514127a6fe0a96d",
-      "en_sha256": "97f9f659d33c0e7aada3c1360ecb5e43a2d1e80e1970575eb49379cb54a919fe",
-      "origin": "ai"
+      "en_sha256": "97f9f659d33c0e7aada3c1360ecb5e43a2d1e80e1970575eb49379cb54a919fe"
     },
     "dataList[id=128801].levelList[level=1].name": {
       "pl": "Lanca przebijająca fale",
@@ -18,28 +16,24 @@
       "en_sha256": "6ec01912e6410e8b9865ef47a65eaeaf8a8af19de553c6cc4256e887dfba1204"
     },
     "dataList[id=128802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]\n- jeżeli cel ma [ColdAirDOQ], nakłada 1 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)\n- Jeśli cel ma efekt [ColdAirDOQ], nakłada: [Sinking] 1",
       "kr_sha256": "60c7cb7c680d9d21857f6a2eb351b36abdee099ce1735f7304d3e4079f28de71",
-      "en_sha256": "4b0c9271a8aeee3b27599999dc5d7294319b4c86acc406f887c9de4461da997d",
-      "origin": "ai"
+      "en_sha256": "4b0c9271a8aeee3b27599999dc5d7294319b4c86acc406f887c9de4461da997d"
     },
     "dataList[id=128802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128802].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "a1496a84e45301bf76a8cb7559a1085dac9125627cc0d7651cf9ad01f2d4f4ea",
-      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad",
-      "origin": "ai"
+      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad"
     },
     "dataList[id=128802].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[WhenUse] jeżeli główny cel ma [ColdAirDOQ], Waga Ataku +1\n[WhenUse] Moc Końcowa +1 za każdy [ColdAirDOQ] głównego celu (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "[WhenUse] Moc bazowa +1 za każdych 2 wrogów z efektem [ColdAirDOQ] (maks. 2)\n[WhenUse] Jeśli główny cel ma efekt [ColdAirDOQ]: waga ataku + 1\n[WhenUse] Moc końcowa +1 za każdy punkt efektu [ColdAirDOQ] głównego celu (maks. 2)\n[DefeatDuel] Obrażenia -50%; obrażenia tej umiejętności nie przełamują celu",
       "kr_sha256": "6c8bdfbd64debe8bdb8e697576c3a898ba62f46f35bc1a025471a43cd335bd33",
-      "en_sha256": "528b6e3c49977fb24e7f173a068ac6c6effd730451eb41b81ecda1b2e3d7efc6",
-      "origin": "ai"
+      "en_sha256": "528b6e3c49977fb24e7f173a068ac6c6effd730451eb41b81ecda1b2e3d7efc6"
     },
     "dataList[id=128802].levelList[level=1].name": {
       "pl": "Lanca krusząca fale",
@@ -47,34 +41,29 @@
       "en_sha256": "d40aeb944bf3aabdc9e1e36b2f709c32a0e0cebb6bf499730290e1b8fb6ea505"
     },
     "dataList[id=128803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "fef267b349aa015a8389307254515371b7559a730fbf4846f648dcd888800129",
-      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353",
-      "origin": "ai"
+      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353"
     },
     "dataList[id=128803].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] zyskuje 3 [AttackUp] (1 raz na turę)",
+      "pl": "[OnSucceedAttackHead] Zyskuje: [AttackUp] 3 (1 raz na turę)",
       "kr_sha256": "d9134d220c13ead2191d0a58eb0a27dd890c4178e89e3c31433cad69330c0c9f",
-      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e",
-      "origin": "ai"
+      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e"
     },
     "dataList[id=128803].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128803].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EnemyKill] jeżeli cel ma [FreezingDOQ], przywraca 20 SP",
+      "pl": "[EnemyKill] Jeśli cel miał efekt [FreezingDOQ], odzyskuje 20 pkt Poczytalności",
       "kr_sha256": "628527431e9742e35f7eaeb20d7db271998e1588504c1801cc7798caeb98b723",
-      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b",
-      "origin": "ai"
+      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b"
     },
     "dataList[id=128803].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] atakując cele z [FreezingDOQ], zyskuje Wagę Ataku +2\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 2)\n[DefeatDuel] zadaje o 50% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "Najpierw bierze na cel jednostkę z efektem [FreezingDOQ]\nMożna podjąć z tą umiejętnością starcie bez względu na szybkość\n[WhenUse] Przy ataku na cel z efektem [FreezingDOQ]: waga ataku + 2\n[WhenUse] Moc monety +1 za każdych 2 wrogów z efektem [ColdAirDOQ] (maks. 2)\n[DefeatDuel] Obrażenia -50%; obrażenia tej umiejętności nie przełamują celu",
       "kr_sha256": "50e8c706dc245b0c2727b660f3dd0cb53e3a299ed52b93a41e77d5dbdfaa0dd4",
-      "en_sha256": "319d0ceb9572e2c835382f80522fb4a732de7de6a5b92b8a63e61a49a8a5746b",
-      "origin": "ai"
+      "en_sha256": "319d0ceb9572e2c835382f80522fb4a732de7de6a5b92b8a63e61a49a8a5746b"
     },
     "dataList[id=128803].levelList[level=1].name": {
       "pl": "Polowanie na fale",
@@ -82,40 +71,34 @@
       "en_sha256": "2f6a2fca3703cc3f5ac4f84f5f8e699aba2cbaa40f6f774e4fdcf2031cd12315"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 5",
       "kr_sha256": "744114abe6b484f407bdc67c6e58b582a88cffbaaa4c595c4d781adc0b1930bc",
-      "en_sha256": "c33ffece8088828c07f64fbe0972e4730cfdf210fc4d2ad8c189cd06fe2ec71f",
-      "origin": "ai"
+      "en_sha256": "c33ffece8088828c07f64fbe0972e4730cfdf210fc4d2ad8c189cd06fe2ec71f"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +1 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +1)",
       "kr_sha256": "1450055a1c250e23cdfa9a08e2293798d15db60f6246c67d3d6608fbddd49224",
-      "en_sha256": "46ac38586625040c731091aa28fbba27454e07158784bacd7866f65ea03ecf25",
-      "origin": "ai"
+      "en_sha256": "46ac38586625040c731091aa28fbba27454e07158784bacd7866f65ea03ecf25"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] zyskuje 3 [AttackUp] (1 raz na turę)",
+      "pl": "[OnSucceedAttackHead] Zyskuje: [AttackUp] 3 (1 raz na turę)",
       "kr_sha256": "d9134d220c13ead2191d0a58eb0a27dd890c4178e89e3c31433cad69330c0c9f",
-      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e",
-      "origin": "ai"
+      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe 10(1 + Licznik [ColdAirDOQ] celu)",
+      "pl": "[OnSucceedAttack] Dodatkowe obrażenia od Przygnębienia: (1 + wartość [ColdAirDOQ] celu) x 10",
       "kr_sha256": "d84edb951b10414bbee8db99810b4dfe8b32e4c6be761e39eb4acab3c3d2636b",
-      "en_sha256": "3f4eb1c2d48b46403e9c4393b903ee8532c1d1f590a02c1741a0e3631b04e7e5",
-      "origin": "ai"
+      "en_sha256": "3f4eb1c2d48b46403e9c4393b903ee8532c1d1f590a02c1741a0e3631b04e7e5"
     },
     "dataList[id=128804].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[EnemyKill] jeżeli cel ma [FreezingDOQ], przywraca 20 SP",
+      "pl": "[EnemyKill] Jeśli cel miał efekt [FreezingDOQ], odzyskuje 20 pkt Poczytalności",
       "kr_sha256": "628527431e9742e35f7eaeb20d7db271998e1588504c1801cc7798caeb98b723",
-      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b",
-      "origin": "ai"
+      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b"
     },
     "dataList[id=128804].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[WhenUse] zadaje +5% obrażeń za każdego wroga z [ColdAirDOQ] (maks. 30%)",
+      "pl": "[CantDuel]\n[WhenUse] Obrażenia +5% za każdego wroga z efektem [ColdAirDOQ] (maks. 30%)",
       "kr_sha256": "0e47193002297636bdfc9198320cd68839725be419711fde5a48e283bfe82013",
-      "en_sha256": "ebb63d79d4abc36f9ee5696c88d4292149449816a150fa2ac9b02ce99b800884",
-      "origin": "ai"
+      "en_sha256": "ebb63d79d4abc36f9ee5696c88d4292149449816a150fa2ac9b02ce99b800884"
     },
     "dataList[id=128804].levelList[level=1].name": {
       "pl": "Zabić morze, zabić morze!!",
@@ -125,56 +108,47 @@
     "dataList[id=128805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 5 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 5",
       "kr_sha256": "35c901d6f2af036517be96748c8e392571a50d35367673e75344a3d2c048d4c1",
-      "en_sha256": "5db32a7892d0ca634ecab85cf1074acd125ad46b8e2c28a56511dd4730e36d14",
-      "origin": "ai"
+      "en_sha256": "5db32a7892d0ca634ecab85cf1074acd125ad46b8e2c28a56511dd4730e36d14"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +1 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +1)",
       "kr_sha256": "6f92e7a575bdf083df13b07e7f4b73df72ab3b860f3dc4ecf4b162d135e11847",
-      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123",
-      "origin": "ai"
+      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttackHead] zyskuje 3 [AttackUp] (1 raz na turę)",
+      "pl": "[OnSucceedAttackHead] Zyskuje: [AttackUp] 3 (1 raz na turę)",
       "kr_sha256": "d9134d220c13ead2191d0a58eb0a27dd890c4178e89e3c31433cad69330c0c9f",
-      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e",
-      "origin": "ai"
+      "en_sha256": "a8b78151e53b9d266950d9cd49f7b6af64d9cb10be286624d7d8b69e4f28156e"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] zadaje dodatkowe obrażenia Przygnębienia równe 10(1 + Licznik [ColdAirDOQ] celu)",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Dodatkowe obrażenia od Przygnębienia: (1 + wartość [ColdAirDOQ] celu) x 10",
       "kr_sha256": "ab06385a33a707d147d26e6e0a9a7f3f7c61dfbbb5cfb62dd9ca8122fe21ce51",
-      "en_sha256": "f2238e788f0af7530385ed8af365d9e814684c6e092acd7502cb90d04dded5bb",
-      "origin": "ai"
+      "en_sha256": "f2238e788f0af7530385ed8af365d9e814684c6e092acd7502cb90d04dded5bb"
     },
     "dataList[id=128805].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[EnemyKill] jeżeli cel ma [FreezingDOQ], przywraca 20 SP",
+      "pl": "[EnemyKill] Jeśli cel miał efekt [FreezingDOQ], odzyskuje 20 pkt Poczytalności",
       "kr_sha256": "628527431e9742e35f7eaeb20d7db271998e1588504c1801cc7798caeb98b723",
-      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b",
-      "origin": "ai"
+      "en_sha256": "eb9e4c7eb8906113dd6214cb497d417f1b0ee554877c3932d410027d7ea3384b"
     },
     "dataList[id=128805].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [FreezingDOQ]\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n[WhenUse] zadaje +5% obrażeń za każdego wroga z [ColdAirDOQ] (maks. 30%)\n[WhenUse] Moc Monety +1 za każdych 2 wrogów z [ColdAirDOQ] (maks. 3)\n[DefeatDuel] zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "Najpierw bierze na cel jednostkę z efektem [FreezingDOQ]\nMożna podjąć z tą umiejętnością starcie bez względu na szybkość\n[WhenUse] Obrażenia +5% za każdego wroga z efektem [ColdAirDOQ] (maks. 30%)\n[WhenUse] Moc monety +1 za każdych 2 wrogów z efektem [ColdAirDOQ] (maks. 3)\n[DefeatDuel] Obrażenia -80%; obrażenia tej umiejętności nie przełamują celu",
       "kr_sha256": "7e9ff2ce1e533cc9b63ff901ec14e2b3d2dcdc69fc23125448dfd77c4c9cfe04",
-      "en_sha256": "5fd7ecda8c776e1e83b8c6436416fa38800b30521944aa5df9568cc51f7cd56e",
-      "origin": "ai"
+      "en_sha256": "5fd7ecda8c776e1e83b8c6436416fa38800b30521944aa5df9568cc51f7cd56e"
     },
     "dataList[id=128805].levelList[level=1].name": {
       "pl": "Zabić morze, zabić morze!!",
@@ -184,14 +158,12 @@
     "dataList[id=128806].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128806].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] zyskuje 2 [Agility] w następnej turze (1 raz na turę)\n[WinDuel] przywraca 15 SP\n[DefeatDuel] traci 10 SP",
+      "pl": "[CanDuelGuard]\n[WhenUse] Następna tura: [Agility] 2 (1 raz na turę)\n[WinDuel] Poczytalność +15\n[DefeatDuel] Poczytalność -10",
       "kr_sha256": "8fdfa8491d8ce9d0a5694097da2d5be95d5e6888f37ec6b9f31bd8493237e7ce",
-      "en_sha256": "f18f3bf0346311487b0d7cdf3ddf48fc59568a469b7317ce2f64f8f6919c3280",
-      "origin": "ai"
+      "en_sha256": "f18f3bf0346311487b0d7cdf3ddf48fc59568a469b7317ce2f64f8f6919c3280"
     },
     "dataList[id=128806].levelList[level=1].name": {
       "pl": "Nieugięty rycerz",
@@ -201,26 +173,22 @@
     "dataList[id=128901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=128901].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 5 [NervousImpairment]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [NervousImpairment] 5",
       "kr_sha256": "06e257c81e65a234d97b0f1bd3ca2f23a06f8a4bdd3f038eec9632e409f291ff",
-      "en_sha256": "dcaff16831eccd7c3e8f1313df9da9556a6231435daabbeb8b784624020baeec",
-      "origin": "ai"
+      "en_sha256": "dcaff16831eccd7c3e8f1313df9da9556a6231435daabbeb8b784624020baeec"
     },
     "dataList[id=128901].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 1 [SeaTerrorCell]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [SeaTerrorCell] 1",
       "kr_sha256": "1e0ad21c178096b74f90813cf652612bd49640c7f43792a84f06e41f3687373e",
-      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731",
-      "origin": "ai"
+      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731"
     },
     "dataList[id=128901].levelList[level=1].desc": {
-      "pl": "[OnDirectAttack] Moc Monety +2 dla tej Umiejętności",
+      "pl": "[OnDirectAttack] Moc monety tej umiejętności +2",
       "kr_sha256": "fe71186c496439b43c21e189005e2d74f796669419c4cf30aae7d638e69ef59d",
-      "en_sha256": "80e579b3b7eb556b805d0542751b3b6c6c6e5d8b56a05994a26bd8c117042d51",
-      "origin": "ai"
+      "en_sha256": "80e579b3b7eb556b805d0542751b3b6c6c6e5d8b56a05994a26bd8c117042d51"
     },
     "dataList[id=128901].levelList[level=1].name": {
       "pl": "Wstrzyknięcie komórek",
@@ -228,22 +196,19 @@
       "en_sha256": "60d40d4b4e2b86cc90db2b823c0eac707017c5294443f0de0b2692f994eaf365"
     },
     "dataList[id=128902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +1 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +1)",
       "kr_sha256": "1450055a1c250e23cdfa9a08e2293798d15db60f6246c67d3d6608fbddd49224",
-      "en_sha256": "46ac38586625040c731091aa28fbba27454e07158784bacd7866f65ea03ecf25",
-      "origin": "ai"
+      "en_sha256": "46ac38586625040c731091aa28fbba27454e07158784bacd7866f65ea03ecf25"
     },
     "dataList[id=128902].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Binding] w następnej turze",
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Binding] 1",
       "kr_sha256": "94b893d15f9c8cdeb10feb7f8e2c4d5c7db1c1801e5eb8e7cd7f5fb978d652d5",
-      "en_sha256": "26a93fee4ca07f8d44204f71c70c643d0db3a1d05f676ff72bd74cb285b603ab",
-      "origin": "ai"
+      "en_sha256": "26a93fee4ca07f8d44204f71c70c643d0db3a1d05f676ff72bd74cb285b603ab"
     },
     "dataList[id=128902].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)",
       "kr_sha256": "b1f5ebd49347541dfd06bf4e6289597bcaed35e727ec3ce69f2fd9fe02ab8a0a",
-      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283",
-      "origin": "ai"
+      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=128902].levelList[level=1].name": {
       "pl": "Cięcie rozrywające",
@@ -251,28 +216,24 @@
       "en_sha256": "db940353476cb01da9c6476bf68e0e313688051840264b3023c23aed95144a16"
     },
     "dataList[id=128903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=128903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "fef267b349aa015a8389307254515371b7559a730fbf4846f648dcd888800129",
-      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353",
-      "origin": "ai"
+      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353"
     },
     "dataList[id=128903].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Paralysis]",
+      "pl": "[OnSucceedAttack] Nakłada: [Paralysis] 2",
       "kr_sha256": "0afb9904f6f5f1c1ca9a8be8401da1bfb362f1efd7d67310b8d5519d105afcf5",
-      "en_sha256": "5a855c69c558417dbcda041aede7496bf927b7165a90e62dedaa863e94d29c5d",
-      "origin": "ai"
+      "en_sha256": "5a855c69c558417dbcda041aede7496bf927b7165a90e62dedaa863e94d29c5d"
     },
     "dataList[id=128903].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każdy 1 [Binding] celu (maks. 2)",
+      "pl": "[WhenUse] Moc monety +1 za każdy punkt efektu [Binding] celu (maks. 2)",
       "kr_sha256": "8d9b2737ce9043ea05a68921b7d75b33c528d9709fd9796408d9a6fd28cdba44",
-      "en_sha256": "e572bdfbd1b35a16c4d8f9831bf765109840f4287b418e914bf9daac2836ea77",
-      "origin": "ai"
+      "en_sha256": "e572bdfbd1b35a16c4d8f9831bf765109840f4287b418e914bf9daac2836ea77"
     },
     "dataList[id=128903].levelList[level=1].name": {
       "pl": "Cięcie z zamachu",
@@ -280,22 +241,19 @@
       "en_sha256": "18638f1295cfc6bfd74f2689d60c9d35b68f13662b78d94efac4e53ba657bf8d"
     },
     "dataList[id=128904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "fef267b349aa015a8389307254515371b7559a730fbf4846f648dcd888800129",
-      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353",
-      "origin": "ai"
+      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353"
     },
     "dataList[id=128904].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe [NervousImpairment] celu",
+      "pl": "[OnSucceedAttack] Obrażenia od Przygnębienia równe wartości [NervousImpairment] celu",
       "kr_sha256": "8bba7c33fde8991c5c5fcb90a4010f0588d88f9c9eedc79fc7f20a9dae6e5268",
-      "en_sha256": "b8cd59da3cc43259fda5d4efa75db67401fc8d0676c865f9ddf6fa9bcc2e0e86",
-      "origin": "ai"
+      "en_sha256": "b8cd59da3cc43259fda5d4efa75db67401fc8d0676c865f9ddf6fa9bcc2e0e86"
     },
     "dataList[id=128904].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)",
       "kr_sha256": "b1f5ebd49347541dfd06bf4e6289597bcaed35e727ec3ce69f2fd9fe02ab8a0a",
-      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283",
-      "origin": "ai"
+      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=128904].levelList[level=1].name": {
       "pl": "Szybkie dźgnięcia",
@@ -303,28 +261,24 @@
       "en_sha256": "789f7b8ec83f6f89f71fac20ff1cdfdebe184af86aa238c8a7543cef1bc14fd4"
     },
     "dataList[id=129101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "fef267b349aa015a8389307254515371b7559a730fbf4846f648dcd888800129",
-      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353",
-      "origin": "ai"
+      "en_sha256": "26ed566dfd796e1d4d0b8632236f0ad5b94a46bc300c601bf3d665cc4a2e0353"
     },
     "dataList[id=129101].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=129101].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Binding] w następnej turze",
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Binding] 1",
       "kr_sha256": "94b893d15f9c8cdeb10feb7f8e2c4d5c7db1c1801e5eb8e7cd7f5fb978d652d5",
-      "en_sha256": "26a93fee4ca07f8d44204f71c70c643d0db3a1d05f676ff72bd74cb285b603ab",
-      "origin": "ai"
+      "en_sha256": "26a93fee4ca07f8d44204f71c70c643d0db3a1d05f676ff72bd74cb285b603ab"
     },
     "dataList[id=129101].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Agility] w następnej turze na sojuszniczego Wyznawcę Głębin z najniższą Szybkością",
+      "pl": "Moc monety +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)\n[StartBattle] Nakłada na następną turę na najwolniejszego sojuszniczego wyznawcę Głębin: [Agility] 2",
       "kr_sha256": "d7eca11dadc57eabef9eb2802a0dbc6ac7b4b7f594ccd368e1b9f8bb798ebdcd",
-      "en_sha256": "761185c627d488b02262fe66981f60f2b24b9c8293f2ee4e8f701b7e019aa08f",
-      "origin": "ai"
+      "en_sha256": "761185c627d488b02262fe66981f60f2b24b9c8293f2ee4e8f701b7e019aa08f"
     },
     "dataList[id=129101].levelList[level=1].name": {
       "pl": "Zjednoczona wola",
@@ -332,22 +286,19 @@
       "en_sha256": "1ada1a0146f4ee152feaf8250df91a76766cb62d900d73941087d0a9351e06d6"
     },
     "dataList[id=129102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=129102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129102].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] nakłada 2 [Enhancement] w następnej turze na sojuszniczego Wyznawcę Głębin z najwyższą Szybkością",
+      "pl": "Moc monety +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)\n[StartBattle] Nakłada na najszybszego sojuszniczego wyznawcę Głębin: [Enhancement] 2",
       "kr_sha256": "2ebd348c936909db74a4841293e58892024ff8341970095adab7c31cf6e234af",
-      "en_sha256": "1b41b41c285f6e42522fa5ecda7ffb25cd5c03ee89bb5617b9f9f5e0d7bc728a",
-      "origin": "ai"
+      "en_sha256": "1b41b41c285f6e42522fa5ecda7ffb25cd5c03ee89bb5617b9f9f5e0d7bc728a"
     },
     "dataList[id=129102].levelList[level=1].name": {
       "pl": "Szerząca się błogość",
@@ -357,44 +308,37 @@
     "dataList[id=129103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129103].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
-      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
-      "origin": "ai"
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=129103].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Binding] w następnej turze",
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Binding] 2",
       "kr_sha256": "5bab282978b0f24c572f47da6922571ead968bd4aeb002a1478405ca73106317",
-      "en_sha256": "5021a20127b1520d0d537fcc8e7f80925cc54fbd4b1498ebad57ddc5d6bd72ff",
-      "origin": "ai"
+      "en_sha256": "5021a20127b1520d0d537fcc8e7f80925cc54fbd4b1498ebad57ddc5d6bd72ff"
     },
     "dataList[id=129103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129103].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 3",
       "kr_sha256": "15699930a12087c1dcc9a95cca4bd94d95e2deeb123afdc110a15f3341718d31",
-      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43",
-      "origin": "ai"
+      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43"
     },
     "dataList[id=129103].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "6450909bed7711c03d451874f34f509a12e3f996b05d17e38f361d814fa20837",
-      "en_sha256": "9e450b5732e680e0c4c0425ee70eaf7baf2ba97176ce01d66981e57245a13215",
-      "origin": "ai"
+      "en_sha256": "9e450b5732e680e0c4c0425ee70eaf7baf2ba97176ce01d66981e57245a13215"
     },
     "dataList[id=129103].levelList[level=1].desc": {
-      "pl": "Moc Monety +1 za każde 6 [Sinking] celu (maks. 2)\n[WhenUse] jeżeli cel ma [Binding], Moc Końcowa +2\n[WinDuel] nakłada 6 [Sinking]",
+      "pl": "Moc monety +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)\n[WhenUse] Jeśli cel ma efekt [Binding]: moc końcowa +2\n[WinDuel] Nakłada: [Sinking] 6",
       "kr_sha256": "2eb5e756a5766a328421805035b5089c55f05cc04f45379531dd352fc4a02cf0",
-      "en_sha256": "fa7374538759993b18a84634894ab0638c8525354b206b4d117e5884cd730454",
-      "origin": "ai"
+      "en_sha256": "fa7374538759993b18a84634894ab0638c8525354b206b4d117e5884cd730454"
     },
     "dataList[id=129103].levelList[level=1].name": {
       "pl": "Obrzęd wyzwolenia",
@@ -402,10 +346,9 @@
       "en_sha256": "0a55b37b9c90e0d9c58b94b49e54cb562341c6a6b12ee4cf535b1abc8b73c2e8"
     },
     "dataList[id=129104].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 2)\n[StartBattle] zyskuje 50 Tarczy\n[EndBattle] jeżeli jednostka ma pozostałą Tarczę, zyskuje 2 [Enhancement] w następnej turze",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)\n[StartBattle] Zyskuje 50 pkt Tarczy\n[EndBattle] Jeśli ma jeszcze Tarczę, zyskuje na następną turę: [Enhancement] 2",
       "kr_sha256": "4b9c0a6a770807b5f6322e68c5cbb38a562bc5d56c6992a303225824a0b72f31",
-      "en_sha256": "33edc483ed48b9a1298a7a65c0c45b6e60220e3f93599f516eecb3638cd36d82",
-      "origin": "ai"
+      "en_sha256": "33edc483ed48b9a1298a7a65c0c45b6e60220e3f93599f516eecb3638cd36d82"
     },
     "dataList[id=129104].levelList[level=1].name": {
       "pl": "Przystosowanie do środowiska",
@@ -415,62 +358,52 @@
     "dataList[id=129105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 1 [SeaTerrorCell]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [SeaTerrorCell] 1",
       "kr_sha256": "1e0ad21c178096b74f90813cf652612bd49640c7f43792a84f06e41f3687373e",
-      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731",
-      "origin": "ai"
+      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 1 [SeaTerrorCell]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [SeaTerrorCell] 1",
       "kr_sha256": "1e0ad21c178096b74f90813cf652612bd49640c7f43792a84f06e41f3687373e",
-      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731",
-      "origin": "ai"
+      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129105].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 1 [SeaTerrorCell]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [SeaTerrorCell] 1",
       "kr_sha256": "1e0ad21c178096b74f90813cf652612bd49640c7f43792a84f06e41f3687373e",
-      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731",
-      "origin": "ai"
+      "en_sha256": "a8130b356f8fc517f6d93ffe9d01c9851828d55ede0aeb3765e5570e76151731"
     },
     "dataList[id=129105].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli [NetherseaBrandUnit] jest aktywowane tutaj, Moc Końcowa +3\n- zyskuje dodatkowo Moc Końcowa +1 za każdy 1 Etap [NetherseaBrandUnit]\n\n[WhenUse] Moc Monety +1 za każde 6 [Sinking] głównego celu (maks. 2)\nprzy 2. Etapie lub wyższym [NetherseaBrandUnit], ta Umiejętność nakłada o 1 więcej [NervousImpairment]",
+      "pl": "[WhenUse] Jeśli na mapie aktywny jest efekt [NetherseaBrandUnit]: moc końcowa +3\n- Za każde stadium efektu [NetherseaBrandUnit] dodatkowo moc końcowa +1\n\n[WhenUse] Moc monety +1 za każde 6 punktów efektu [Sinking] głównego celu (maks. 2)\nJeśli [NetherseaBrandUnit] jest co najmniej w 2. stadium, nakładane przez tę umiejętność [NervousImpairment] +1",
       "kr_sha256": "36a240fca88e7e6a5234aabd1d47297f8ff89a48c0b468bba2393fb26ce906c4",
-      "en_sha256": "87577b0aa195acf414047b080cbd134a6a25b99773305e03d852c70731732ab0",
-      "origin": "ai"
+      "en_sha256": "87577b0aa195acf414047b080cbd134a6a25b99773305e03d852c70731732ab0"
     },
     "dataList[id=129105].levelList[level=1].name": {
       "pl": "Dla współbraci na lądzie",
@@ -478,10 +411,9 @@
       "en_sha256": "36d373e17874097369a038f1fc8b71219e9dfba38a7b08660d6477b61b674b29"
     },
     "dataList[id=129701].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nta Umiejętność nie zadaje celom obrażeń\n[EndSkill] zyskuje 100 [AbyssalVitality]",
+      "pl": "[CantDuel]\nTa umiejętność nie zadaje celowi obrażeń\n[EndSkill] Zyskuje: [AbyssalVitality] 100",
       "kr_sha256": "635d0bbb4fe1973ff6b959b130386bb5a9e041fd82cc58d3d7744c13831d3e37",
-      "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808",
-      "origin": "ai"
+      "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808"
     },
     "dataList[id=129701].levelList[level=1].name": {
       "pl": "Boczna ścieżka niecierpliwego ego",
@@ -489,22 +421,19 @@
       "en_sha256": "9e9f083a6c91e26fde4c39f2fabe39d67fa4188367e835ddcc4602062ec74fa9"
     },
     "dataList[id=129702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, nakłada 1 [DefenseUp] w tej i następnej turze za każde 4 [AbyssalVitality] zużyte na przywołanie celu (maks. 5)",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik: za każde 4 pkt efektu [AbyssalVitality] zużyte na jego przywołanie nakłada w tej i następnej turze: [DefenseUp] 1 (maks. 5)",
       "kr_sha256": "8b5302ad4cc9d638c6e3208461498dc6f5edc9a91ecf951e8321af5b14a0a62e",
-      "en_sha256": "1899cb21548e356d8b512d930b932da6a5e8dfd1bc421e4fc77bd74b733ac17d",
-      "origin": "ai"
+      "en_sha256": "1899cb21548e356d8b512d930b932da6a5e8dfd1bc421e4fc77bd74b733ac17d"
     },
     "dataList[id=129702].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 3 [Sinking] i 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 3, [NervousImpairment] 2",
       "kr_sha256": "60fa0cac3aa6fcd1111abfc37a578852ea71f3c3df5a0db0ae9f689d3a408557",
-      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99",
-      "origin": "ai"
+      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99"
     },
     "dataList[id=129702].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\npriorytet: sojusznicy; wśród nich cel: sojusznik z najmniejszym aktualnym HP\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nMoc Starcia +1 za każde 3 [Sinking] celu (maks. 4)\n[StartBattle] jeżeli Umiejętność celuje w sojusznika, przywraca HP równe 20% Maks. HP celu",
+      "pl": "[CantIdentify]\nNajpierw bierze na cel sojuszników, a jako główny cel sojusznika z najniższym obecnym HP\nWobec sojusznika obrażenia wynoszą 0\nSiła starcia +1 za każde 3 punkty efektu [Sinking] celu (maks. 4)\n[StartBattle] Jeśli cel to sojusznik, odzyskuje on HP równe 20% maks. HP",
       "kr_sha256": "acb3df20284688db86cafd29a98ed019a692fbae58c8e428840340f1d4071b7b",
-      "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632",
-      "origin": "ai"
+      "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632"
     },
     "dataList[id=129702].levelList[level=1].name": {
       "pl": "Echa wytchnienia",
@@ -512,22 +441,19 @@
       "en_sha256": "7b6b0ca17aaefdbf9eed015c8377c862a490807b9ab8828a096d7c870c0e45e3"
     },
     "dataList[id=129703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, nakłada 1 [AttackUp] w tej i następnej turze za każde 4 [AbyssalVitality] zużyte na przywołanie celu (maks. 5)",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik: za każde 4 pkt efektu [AbyssalVitality] zużyte na jego przywołanie nakłada w tej i następnej turze: [AttackUp] 1 (maks. 5)",
       "kr_sha256": "610c901236842b26580fda21e6710e122cee1f4df4315a76efbf8ce63528f873",
-      "en_sha256": "063e0c9125405d63c24a4ffae49e852b4d0d993c5abe534d1c9b56fb432c1646",
-      "origin": "ai"
+      "en_sha256": "063e0c9125405d63c24a4ffae49e852b4d0d993c5abe534d1c9b56fb432c1646"
     },
     "dataList[id=129703].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 3 [Sinking] i 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 3, [NervousImpairment] 2",
       "kr_sha256": "60fa0cac3aa6fcd1111abfc37a578852ea71f3c3df5a0db0ae9f689d3a408557",
-      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99",
-      "origin": "ai"
+      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99"
     },
     "dataList[id=129703].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\npriorytet: sojusznik z największym aktualnym HP\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nMoc Starcia +1 za każde 3 [Sinking] celu (maks. 4)",
+      "pl": "[CantIdentify]\nNajpierw bierze na cel sojusznika z najwyższym obecnym HP\nWobec sojusznika obrażenia wynoszą 0\nSiła starcia +1 za każde 3 punkty efektu [Sinking] celu (maks. 4)",
       "kr_sha256": "bc9b66545866e1d33d44f9302d48118ac3e35c09613dd45b251d6288df5e1beb",
-      "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d",
-      "origin": "ai"
+      "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d"
     },
     "dataList[id=129703].levelList[level=1].name": {
       "pl": "Echa wznoszenia",
@@ -537,14 +463,12 @@
     "dataList[id=129704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129704].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[EndBattle] zużywa [AbyssalVitality] za każdego ocalałego sojusznika, lecz nakłada (liczba tur, które przetrwał cel) [AttackDmgUp] w następnej turze wszystkim sojusznikom (maks. 3)\n- [DefeatDuel] nie nakłada [AttackDmgUp] w następnej turze",
+      "pl": "[CanDuelGuard]\n[EndBattle] Zużywa [AbyssalVitality] o wartości równej liczbie żywych sojuszników i daje wszystkim sojusznikom na następną turę [AttackDmgUp] równy liczbie przeżytych tur celu (maks. 3)\n- [DefeatDuel] Nie nakłada w następnej turze efektu [AttackDmgUp]",
       "kr_sha256": "97ae22095ab9414c58b6e6d8fc9244e557172ec1a56ec1ed75f38bdd78f58414",
-      "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4",
-      "origin": "ai"
+      "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4"
     },
     "dataList[id=129704].levelList[level=1].name": {
       "pl": "Ekosystem w obiegu",
@@ -554,62 +478,52 @@
     "dataList[id=129705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [NervousImpairment] 2",
       "kr_sha256": "a95cdc733e72b24355567830cc3ce68c8f5488ff3ad7a26bcab20f9935651619",
-      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a",
-      "origin": "ai"
+      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [NervousImpairment] 2",
       "kr_sha256": "a95cdc733e72b24355567830cc3ce68c8f5488ff3ad7a26bcab20f9935651619",
-      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a",
-      "origin": "ai"
+      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=129705].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 4 [Sinking], +4 Licznika [Sinking] i 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 4, [Sinking] (licznik +4), [NervousImpairment] 4",
       "kr_sha256": "d05c733b257777c14ba2814bd80c6a42943c93dc0cd811aa8948069bc52dbbdf",
-      "en_sha256": "5b6b2c6aa674fea694ff5785c91e5cb3eb29723ab54f613e2c7bc8b300898920",
-      "origin": "ai"
+      "en_sha256": "5b6b2c6aa674fea694ff5785c91e5cb3eb29723ab54f613e2c7bc8b300898920"
     },
     "dataList[id=129705].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "[CantIdentify]\nMoc bazowa +1 za każde 3 punkty efektu [NervousImpairment] głównego celu (maks. 9)\nWobec sojusznika obrażenia wynoszą 0\nMożna podjąć z tą umiejętnością starcie bez względu na szybkość\n[DefeatDuel]\n- Zyskuje: [ResultReduction] 3, [Paralysis] 3\n- Obrażenia -80%; obrażenia tej umiejętności nie przełamują celu\n- Nakładane przez tę umiejętność [NervousImpairment] zmniejsza się o połowę; nie nakłada efektu [Sinking] ani jego licznika\n- Zyskiwana przez tę umiejętność [AbyssalVitality] zmniejsza się o połowę\n[EndSkill] Zyskuje: [AbyssalVitality] 100\n[EndBattle] Na początku następnej tury tworzy po stronie sojuszników: [NetherseaBrandUnit]",
       "kr_sha256": "b8774eafc00265131b985e2063648a4babe9f07c0159806170b23cd5174f6bf0",
-      "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf",
-      "origin": "ai"
+      "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf"
     },
     "dataList[id=129705].levelList[level=1].name": {
       "pl": "Z głęboko błękitną życzliwością.",
@@ -617,40 +531,34 @@
       "en_sha256": "00d6532a818215c4b0fee0066f8ec6ff365384d47f1619b73c10d4b51826edeb"
     },
     "dataList[id=129706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
-      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
-      "origin": "ai"
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=129706].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129706].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129706].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 4 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 4",
       "kr_sha256": "c6b8273b4358b3abb2adfaa1b152db993b3e0196ce82426ea3d09ecdd599fb73",
-      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704",
-      "origin": "ai"
+      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704"
     },
     "dataList[id=129706].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=129706].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 50+ [AbyssalVitality], zużywa 5 [AbyssalVitality], by nakładać o 2 więcej [NervousImpairment] efektami tej Umiejętności\n[WhenUse] za każde 5 [NervousImpairment] celu, zużywa 1 [AbyssalVitality], by zyskać Moc Starcia +1 (maks. 5)",
+      "pl": "[WhenUse] Jeśli [AbyssalVitality] wynosi co najmniej 50: zużywa 5, a nakładane przez tę umiejętność Uszkodzenie nerwów +2\n[WhenUse] Za każde 5 punktów efektu [NervousImpairment] celu zużywa [AbyssalVitality] o wartości 1: siła starcia +1 (maks. 5)",
       "kr_sha256": "7fc5f9e7a7d242b583faae3ddfe6ae3e6867e861ad6f816e323e6db33e72c8df",
-      "en_sha256": "e7a426567bd2f6312d8ca23fbc8ac7c87e27acd691f67faec438d3ee19adc6cf",
-      "origin": "ai"
+      "en_sha256": "e7a426567bd2f6312d8ca23fbc8ac7c87e27acd691f67faec438d3ee19adc6cf"
     },
     "dataList[id=129706].levelList[level=1].name": {
       "pl": "Łuk przypływu",
@@ -658,40 +566,34 @@
       "en_sha256": "be128c52c5fc42c1c9cf3e26e7648130b3d839e1790bb748b78968c6a2719ab0"
     },
     "dataList[id=129707].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
-      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
-      "origin": "ai"
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=129707].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129707].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129707].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +3 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +3)",
       "kr_sha256": "c05e5364f1094d254f4330f719eafbc3be627729cbf76c2d10571243e831b3f7",
-      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e",
-      "origin": "ai"
+      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e"
     },
     "dataList[id=129707].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=129707].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 50+ [AbyssalVitality], zużywa 4 [AbyssalVitality], by zyskać Moc Monety +1\n[WhenUse] za każde 10 [NervousImpairment] celu, zużywa 3 [AbyssalVitality], by zyskać Moc Monety +1 (maks. 2)",
+      "pl": "[WhenUse] Jeśli [AbyssalVitality] wynosi co najmniej 50: zużywa 4, moc monety +1\n[WhenUse] Za każde 10 punktów efektu [NervousImpairment] celu zużywa [AbyssalVitality] o wartości 3: moc monety +1 (maks. 2)",
       "kr_sha256": "287077aa5a8768353fb2a9b8af3c16c2bbe8a3eff30737f76136ebe8406b5a0e",
-      "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef",
-      "origin": "ai"
+      "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef"
     },
     "dataList[id=129707].levelList[level=1].name": {
       "pl": "Gwałtowne prądy",
@@ -701,26 +603,22 @@
     "dataList[id=129708].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129708].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking] i +2 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3, [Sinking] (licznik +2)",
       "kr_sha256": "d351437be299009306f345d8e710417dd19681cd0528b267bfc36ada56bf55af",
-      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7",
-      "origin": "ai"
+      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7"
     },
     "dataList[id=129708].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 6",
       "kr_sha256": "d789047604b7d0ef0d512272648469d9eeb24e1cf634605d3c5f3b8006b12227",
-      "en_sha256": "f8f0481c915bde00ece15e97ac8ffa1557520643fc6896936311c3d95064f77c",
-      "origin": "ai"
+      "en_sha256": "f8f0481c915bde00ece15e97ac8ffa1557520643fc6896936311c3d95064f77c"
     },
     "dataList[id=129708].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\n[EndBattle] zużywa do 10 [AbyssalVitality] i zyskuje połowę zużytych Liczników jako [AttackUp] w następnej turze (maks. 5, zaokrąglone w górę)\n- [DefeatDuel] nie zyskuje [AttackUp] w następnej turze",
+      "pl": "[WhenUse] Moc monety +1 za każde 3 punkty efektu [NervousImpairment] głównego celu (maks. 9)\n[EndBattle] Zużywa maks. 10 [AbyssalVitality] i zyskuje na następną turę [AttackUp] równy połowie zużytej wartości (maks. 5, zaokr. w górę)\n- [DefeatDuel] Nie zyskuje w następnej turze efektu [AttackUp]",
       "kr_sha256": "56c3cf2272b4032df421d7ec57e936d66bdc74f21b8a18dd215e6339295f45bc",
-      "en_sha256": "740f78bac3046bf3e003891d79f2c12454d32bde2bfef61f3d9d2acc7ac439b6",
-      "origin": "ai"
+      "en_sha256": "740f78bac3046bf3e003891d79f2c12454d32bde2bfef61f3d9d2acc7ac439b6"
     },
     "dataList[id=129708].levelList[level=1].name": {
       "pl": "Kołyszące się fale",
@@ -730,62 +628,52 @@
     "dataList[id=129709].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 4 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 4",
       "kr_sha256": "c6b8273b4358b3abb2adfaa1b152db993b3e0196ce82426ea3d09ecdd599fb73",
-      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704",
-      "origin": "ai"
+      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +4 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +4)",
       "kr_sha256": "0b7775e62049bb9c6fb8903efa34fbecc8325337b32552fcec609f9af2cdf146",
-      "en_sha256": "f3627af679d774f8c506dfb25a9273c12cb7dfdc1ad698716c1fb3ee21c95838",
-      "origin": "ai"
+      "en_sha256": "f3627af679d774f8c506dfb25a9273c12cb7dfdc1ad698716c1fb3ee21c95838"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 4 [Sinking] i +4 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 4, [Sinking] (licznik +4)",
       "kr_sha256": "54d90d322a9f98f823109050ed7ca2b576ca643b70d733c6c6c1a32e976c8f8b",
-      "en_sha256": "6008db2f041b7169039ee8284d2084c8151c38afa3e4b8ca6d2de63d85cfb2d5",
-      "origin": "ai"
+      "en_sha256": "6008db2f041b7169039ee8284d2084c8151c38afa3e4b8ca6d2de63d85cfb2d5"
     },
     "dataList[id=129709].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 6 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 6",
       "kr_sha256": "d789047604b7d0ef0d512272648469d9eeb24e1cf634605d3c5f3b8006b12227",
-      "en_sha256": "f8f0481c915bde00ece15e97ac8ffa1557520643fc6896936311c3d95064f77c",
-      "origin": "ai"
+      "en_sha256": "f8f0481c915bde00ece15e97ac8ffa1557520643fc6896936311c3d95064f77c"
     },
     "dataList[id=129709].levelList[level=1].desc": {
-      "pl": "priorytet: cele z największą liczbą [NervousImpairment]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] i Tarcza z tej Umiejętności są zmniejszone o połowę\n[EndSkill]\n- zyskuje 100 [AbyssalVitality]\n- zyskuje Tarczę równą 20% Maks. HP jednostki\n- kończy tę turę\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "Najpierw bierze na cel jednostkę z najwyższym efektem [NervousImpairment]\nMoc bazowa +1 za każde 3 punkty efektu [NervousImpairment] głównego celu (maks. 9)\nMożna podjąć z tą umiejętnością starcie bez względu na szybkość\n[DefeatDuel] \n- Zyskuje: [ResultReduction] 3, [Paralysis] 3\n- Obrażenia -80%; obrażenia tej umiejętności nie przełamują celu\n- Nakładane przez tę umiejętność [NervousImpairment] zmniejsza się o połowę; nie nakłada efektu [Sinking] ani jego licznika\n- Zyskiwana przez tę umiejętność [AbyssalVitality] i Tarcza zmniejszają się o połowę\n[EndSkill]\n- Zyskuje: [AbyssalVitality] 100\n- Zyskuje Tarczę równą 20% maks. HP\n- Kończy tę turę\n[EndBattle] Na początku następnej tury tworzy na całym polu walki: [NetherseaBrandUnit]",
       "kr_sha256": "76e97d7b084989699e21d76f2028d09e6397081910fec28e56bab96ca532b9e3",
-      "en_sha256": "9ea7a69f2ddccc7e4442070a4e486847fff33cc5defa960ae6c6d2bc476ba1e5",
-      "origin": "ai"
+      "en_sha256": "9ea7a69f2ddccc7e4442070a4e486847fff33cc5defa960ae6c6d2bc476ba1e5"
     },
     "dataList[id=129709].levelList[level=1].name": {
       "pl": "Zanim dobroć, w którą wierzą, straci wartość.",
@@ -793,10 +681,9 @@
       "en_sha256": "ffd70e171909fbf2f8df0271dffc6c0013c7f2b4778fcb0d34d51c9a81eb7315"
     },
     "dataList[id=130301].levelList[level=1].desc": {
-      "pl": "[CantDuel]\nta Umiejętność nie zadaje celom obrażeń\n[EndSkill] zyskuje 100 [AbyssalVitality]",
+      "pl": "[CantDuel]\nTa umiejętność nie zadaje celowi obrażeń\n[EndSkill] Zyskuje: [AbyssalVitality] 100",
       "kr_sha256": "635d0bbb4fe1973ff6b959b130386bb5a9e041fd82cc58d3d7744c13831d3e37",
-      "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808",
-      "origin": "ai"
+      "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808"
     },
     "dataList[id=130301].levelList[level=1].name": {
       "pl": "Boczna ścieżka niecierpliwego ego",
@@ -804,22 +691,19 @@
       "en_sha256": "9e9f083a6c91e26fde4c39f2fabe39d67fa4188367e835ddcc4602062ec74fa9"
     },
     "dataList[id=130302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, nakłada 1 [DefenseUp] w tej i następnej turze za każde 4 [AbyssalVitality] zużyte na przywołanie celu (maks. 5)",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik: za każde 4 pkt efektu [AbyssalVitality] zużyte na jego przywołanie nakłada w tej i następnej turze: [DefenseUp] 1 (maks. 5)",
       "kr_sha256": "8b5302ad4cc9d638c6e3208461498dc6f5edc9a91ecf951e8321af5b14a0a62e",
-      "en_sha256": "1899cb21548e356d8b512d930b932da6a5e8dfd1bc421e4fc77bd74b733ac17d",
-      "origin": "ai"
+      "en_sha256": "1899cb21548e356d8b512d930b932da6a5e8dfd1bc421e4fc77bd74b733ac17d"
     },
     "dataList[id=130302].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 3 [Sinking] i 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 3, [NervousImpairment] 2",
       "kr_sha256": "60fa0cac3aa6fcd1111abfc37a578852ea71f3c3df5a0db0ae9f689d3a408557",
-      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99",
-      "origin": "ai"
+      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99"
     },
     "dataList[id=130302].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\npriorytet: sojusznicy; wśród nich cel: sojusznik z najmniejszym aktualnym HP\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nMoc Starcia +1 za każde 3 [Sinking] celu (maks. 4)\n[StartBattle] jeżeli Umiejętność celuje w sojusznika, przywraca HP równe 20% Maks. HP celu",
+      "pl": "[CantIdentify]\nNajpierw bierze na cel sojuszników, a jako główny cel sojusznika z najniższym obecnym HP\nWobec sojusznika obrażenia wynoszą 0\nSiła starcia +1 za każde 3 punkty efektu [Sinking] celu (maks. 4)\n[StartBattle] Jeśli cel to sojusznik, odzyskuje on HP równe 20% maks. HP",
       "kr_sha256": "acb3df20284688db86cafd29a98ed019a692fbae58c8e428840340f1d4071b7b",
-      "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632",
-      "origin": "ai"
+      "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632"
     },
     "dataList[id=130302].levelList[level=1].name": {
       "pl": "Echa wytchnienia",
@@ -827,22 +711,19 @@
       "en_sha256": "7b6b0ca17aaefdbf9eed015c8377c862a490807b9ab8828a096d7c870c0e45e3"
     },
     "dataList[id=130303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, nakłada 1 [AttackUp] w tej i następnej turze za każde 4 [AbyssalVitality] zużyte na przywołanie celu (maks. 5)",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik: za każde 4 pkt efektu [AbyssalVitality] zużyte na jego przywołanie nakłada w tej i następnej turze: [AttackUp] 1 (maks. 5)",
       "kr_sha256": "610c901236842b26580fda21e6710e122cee1f4df4315a76efbf8ce63528f873",
-      "en_sha256": "063e0c9125405d63c24a4ffae49e852b4d0d993c5abe534d1c9b56fb432c1646",
-      "origin": "ai"
+      "en_sha256": "063e0c9125405d63c24a4ffae49e852b4d0d993c5abe534d1c9b56fb432c1646"
     },
     "dataList[id=130303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 3 [Sinking] i 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 3, [NervousImpairment] 2",
       "kr_sha256": "60fa0cac3aa6fcd1111abfc37a578852ea71f3c3df5a0db0ae9f689d3a408557",
-      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99",
-      "origin": "ai"
+      "en_sha256": "a5cfb977c84acf22d7230fa21b9771429fa1d3b5a1791962dc7105c362706e99"
     },
     "dataList[id=130303].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\npriorytet: sojusznik z największym aktualnym HP\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nMoc Starcia +1 za każde 3 [Sinking] celu (maks. 4)",
+      "pl": "[CantIdentify]\nNajpierw bierze na cel sojusznika z najwyższym obecnym HP\nWobec sojusznika obrażenia wynoszą 0\nSiła starcia +1 za każde 3 punkty efektu [Sinking] celu (maks. 4)",
       "kr_sha256": "bc9b66545866e1d33d44f9302d48118ac3e35c09613dd45b251d6288df5e1beb",
-      "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d",
-      "origin": "ai"
+      "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d"
     },
     "dataList[id=130303].levelList[level=1].name": {
       "pl": "Echa wznoszenia",
@@ -852,14 +733,12 @@
     "dataList[id=130304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130304].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[EndBattle] zużywa [AbyssalVitality] za każdego ocalałego sojusznika, lecz nakłada (liczba tur, które przetrwał cel) [AttackDmgUp] w następnej turze wszystkim sojusznikom (maks. 3)\n- [DefeatDuel] nie nakłada [AttackDmgUp] w następnej turze",
+      "pl": "[CanDuelGuard]\n[EndBattle] Zużywa [AbyssalVitality] o wartości równej liczbie żywych sojuszników i daje wszystkim sojusznikom na następną turę [AttackDmgUp] równy liczbie przeżytych tur celu (maks. 3)\n- [DefeatDuel] Nie nakłada w następnej turze efektu [AttackDmgUp]",
       "kr_sha256": "97ae22095ab9414c58b6e6d8fc9244e557172ec1a56ec1ed75f38bdd78f58414",
-      "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4",
-      "origin": "ai"
+      "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4"
     },
     "dataList[id=130304].levelList[level=1].name": {
       "pl": "Ekosystem w obiegu",
@@ -869,62 +748,52 @@
     "dataList[id=130305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [NervousImpairment] 2",
       "kr_sha256": "a95cdc733e72b24355567830cc3ce68c8f5488ff3ad7a26bcab20f9935651619",
-      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a",
-      "origin": "ai"
+      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [NervousImpairment] 2",
       "kr_sha256": "a95cdc733e72b24355567830cc3ce68c8f5488ff3ad7a26bcab20f9935651619",
-      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a",
-      "origin": "ai"
+      "en_sha256": "ac0fe9e03359e937d4896add4516a7fb2431b26e754f0ca5f537ea293a45b66a"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w sojusznika, przywraca 10% Maks. HP celu",
+      "pl": "[OnSucceedAttack] Jeśli cel to sojusznik, odzyskuje on 10% maks. HP",
       "kr_sha256": "495ecf6b530f3705c18f2fd1761b7aaaa43a1055a497cfaa3c272767107708d4",
-      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e",
-      "origin": "ai"
+      "en_sha256": "b6cfb31556903eab89266cfe96afe2240b192f5a77fbea7e9fce24a95806ff1e"
     },
     "dataList[id=130305].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli Umiejętność celuje w wroga, nakłada 4 [Sinking], +4 Licznika [Sinking] i 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Jeśli cel to wróg, nakłada: [Sinking] 4, [Sinking] (licznik +4), [NervousImpairment] 4",
       "kr_sha256": "d05c733b257777c14ba2814bd80c6a42943c93dc0cd811aa8948069bc52dbbdf",
-      "en_sha256": "5b6b2c6aa674fea694ff5785c91e5cb3eb29723ab54f613e2c7bc8b300898920",
-      "origin": "ai"
+      "en_sha256": "5b6b2c6aa674fea694ff5785c91e5cb3eb29723ab54f613e2c7bc8b300898920"
     },
     "dataList[id=130305].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nMoc Bazowa +1 za każde 3 [NervousImpairment] głównego celu (maks. 9)\njeżeli Umiejętność celuje w sojusznika, zadaje 0 obrażeń\nmoże stoczyć Starcie z tą Umiejętnością niezależnie od Szybkości\n\n[DefeatDuel]\n- zyskuje 3 [ResultReduction] i 3 [Paralysis]\n- zadaje o 80% mniej obrażeń, a obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nakłada o połowę mniejszą wartość [NervousImpairment] tą Umiejętnością i nie nakłada [Sinking] ani Licznika [Sinking]\n- zyskiwane [AbyssalVitality] z tej Umiejętności jest zmniejszone o połowę\n[EndSkill] zyskuje 100 [AbyssalVitality]\n[EndBattle] na początku następnej tury, tworzy [NetherseaBrandUnit] na terenie sojuszników",
+      "pl": "[CantIdentify]\nMoc bazowa +1 za każde 3 punkty efektu [NervousImpairment] głównego celu (maks. 9)\nWobec sojusznika obrażenia wynoszą 0\nMożna podjąć z tą umiejętnością starcie bez względu na szybkość\n[DefeatDuel]\n- Zyskuje: [ResultReduction] 3, [Paralysis] 3\n- Obrażenia -80%; obrażenia tej umiejętności nie przełamują celu\n- Nakładane przez tę umiejętność [NervousImpairment] zmniejsza się o połowę; nie nakłada efektu [Sinking] ani jego licznika\n- Zyskiwana przez tę umiejętność [AbyssalVitality] zmniejsza się o połowę\n[EndSkill] Zyskuje: [AbyssalVitality] 100\n[EndBattle] Na początku następnej tury tworzy po stronie sojuszników: [NetherseaBrandUnit]",
       "kr_sha256": "b8774eafc00265131b985e2063648a4babe9f07c0159806170b23cd5174f6bf0",
-      "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf",
-      "origin": "ai"
+      "en_sha256": "59fcc2f04a9e2fa7174361cfe89b9ae074aabe34821a09bcbdb15e0c9c7157bf"
     },
     "dataList[id=130305].levelList[level=1].name": {
       "pl": "Z głęboko błękitną życzliwością.",
@@ -932,34 +801,29 @@
       "en_sha256": "00d6532a818215c4b0fee0066f8ec6ff365384d47f1619b73c10d4b51826edeb"
     },
     "dataList[id=130306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
-      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
-      "origin": "ai"
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=130306].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=130306].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 4",
       "kr_sha256": "b262675f94936684085f780d3f83b4e3d1199f0f404fb290e8b5c1d777cd2236",
-      "en_sha256": "f5095780d80269c47e7d902b7457b63ee6962b90c6a38c0f0a89e5408f394f86",
-      "origin": "ai"
+      "en_sha256": "f5095780d80269c47e7d902b7457b63ee6962b90c6a38c0f0a89e5408f394f86"
     },
     "dataList[id=130306].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=130306].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 50+ [AbyssalVitality], zużywa 5 [AbyssalVitality], by nakładać o 2 więcej [NervousImpairment] efektami tej Umiejętności\n[WhenUse] za każde 10 [NervousImpairment] celu, zużywa 1 [AbyssalVitality], by zyskać Moc Starcia +1 (maks. 2)",
+      "pl": "[WhenUse] Jeśli [AbyssalVitality] wynosi co najmniej 50: zużywa 5, a nakładane przez tę umiejętność Uszkodzenie nerwów +2\n[WhenUse] Za każde 10 punktów efektu [NervousImpairment] celu zużywa [AbyssalVitality] o wartości 1: siła starcia +1 (maks. 2)",
       "kr_sha256": "1aebf4babac608506a3e027195ca6ee3adbe2b431d8949fd95a632de85d12b38",
-      "en_sha256": "b01ad4215a3c4072f880a016c7e599611267aaa5a18888ac775ef019ce8b661a",
-      "origin": "ai"
+      "en_sha256": "b01ad4215a3c4072f880a016c7e599611267aaa5a18888ac775ef019ce8b661a"
     },
     "dataList[id=130306].levelList[level=1].name": {
       "pl": "Łuk przypływu",
@@ -967,40 +831,34 @@
       "en_sha256": "be128c52c5fc42c1c9cf3e26e7648130b3d839e1790bb748b78968c6a2719ab0"
     },
     "dataList[id=130307].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
-      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
-      "origin": "ai"
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=130307].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=130307].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130307].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +3 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +3)",
       "kr_sha256": "c05e5364f1094d254f4330f719eafbc3be627729cbf76c2d10571243e831b3f7",
-      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e",
-      "origin": "ai"
+      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e"
     },
     "dataList[id=130307].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=130307].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 50+ [AbyssalVitality], zużywa 4 [AbyssalVitality], by zyskać Moc Monety +1\n[WhenUse] za każde 10 [NervousImpairment] celu, zużywa 3 [AbyssalVitality], by zyskać Moc Monety +1 (maks. 2)",
+      "pl": "[WhenUse] Jeśli [AbyssalVitality] wynosi co najmniej 50: zużywa 4, moc monety +1\n[WhenUse] Za każde 10 punktów efektu [NervousImpairment] celu zużywa [AbyssalVitality] o wartości 3: moc monety +1 (maks. 2)",
       "kr_sha256": "287077aa5a8768353fb2a9b8af3c16c2bbe8a3eff30737f76136ebe8406b5a0e",
-      "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef",
-      "origin": "ai"
+      "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef"
     },
     "dataList[id=130307].levelList[level=1].name": {
       "pl": "Gwałtowne prądy",
@@ -1010,26 +868,22 @@
     "dataList[id=130308].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=130308].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking] i +2 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3, [Sinking] (licznik +2)",
       "kr_sha256": "d351437be299009306f345d8e710417dd19681cd0528b267bfc36ada56bf55af",
-      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7",
-      "origin": "ai"
+      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7"
     },
     "dataList[id=130308].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=130308].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 5 [NervousImpairment] głównego celu (maks. 5)\n[EndBattle] zużywa do 10 [AbyssalVitality] i zyskuje połowę zużytych Liczników jako [AttackUp] w następnej turze (maks. 5, zaokrąglone w górę)\n- [DefeatDuel] nie zyskuje [AttackUp] w następnej turze",
+      "pl": "[WhenUse] Moc monety +1 za każde 5 punktów efektu [NervousImpairment] głównego celu (maks. 5)\n[EndBattle] Zużywa maks. 10 [AbyssalVitality] i zyskuje na następną turę [AttackUp] równy połowie zużytej wartości (maks. 5, zaokr. w górę)\n- [DefeatDuel] Nie zyskuje w następnej turze efektu [AttackUp]",
       "kr_sha256": "960497a7d50c93cac531a84b04703b1dc65a242e2558935dbc699a38f0af5e6c",
-      "en_sha256": "8bf61ac6a38ed3fa69b7f8f8b72193f775261934ae46bbd3b7dbbbf2d8c2982a",
-      "origin": "ai"
+      "en_sha256": "8bf61ac6a38ed3fa69b7f8f8b72193f775261934ae46bbd3b7dbbbf2d8c2982a"
     },
     "dataList[id=130308].levelList[level=1].name": {
       "pl": "Kołyszące się fale",

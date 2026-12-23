@@ -14,15 +14,15 @@ WAW · O-01-73
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 783 (+27 za poziom)   |
-| Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 783 (+27 za poziom)  |
+| Sloty akcji | start: 3 · maks. 4   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Dziennik obserwacji
 
@@ -94,13 +94,13 @@ Na tym kończę raport.
 
 ##### Tułów
 
-| Parametr          | Wartość                                     |
-| ----------------- | ------------------------------------------- |
-| Poziom            | —                                           |
-| HP                | 783 (+27 za poziom)                         |
-| Szybkość          | 2–4                                         |
-| Progi przełamania | 90% / 10%                                   |
-| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                           |
+| ----------------- | ------------------------------------------------- |
+| Poziom            | —                                                 |
+| HP                | 783 (+27 za poziom)                               |
+| Szybkość          | 2–4                                               |
+| Progi przełamania | 90% / 10%                                         |
+| Odporności        | Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część Rycerza Rozpaczy
 
@@ -142,16 +142,16 @@ Na tym kończę raport.
 
 **Pasywki:**
 
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglone w dół)
-jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **Rzeka bezradnych łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Dzielony smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Miecz Zapomnianego Rycerza
-- **Wysłużony rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Wysłużony rycerz]
-- **Marna duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **Ostatnia sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Wysłużony rycerz]: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Rycerz Rozpaczy** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50% (z zaokrągleniem w dół)
+Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu (nie zużywa licznika)
+- **Rzeka bezradnych łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
+- **Dzielony smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
+W następnej turze przyzywa Miecz Zapomnianego Rycerza
+- **Wysłużony rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
+Gdy [Zdruzgotana Duma] na sobie wynosi 3, nie przyrastają już efekt [Ochrona] ani Tarcza, a w następnej turze popada w przełamanie i zyskuje: [Wysłużony Rycerz]
+- **Marna duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
+Po pierwszym przełamaniu: jeśli na koniec tury wszyscy Grzesznicy mają efekt [Zimne, Czarne Łzy], w następnej turze zyskuje: [Błogosławieństwo Rozpaczy]
+- **Ostatnia sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz], HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
 
 #### Miecz Zapomnianego Rycerza
 
@@ -159,28 +159,28 @@ WAW
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 42 (+1,45 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                        |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                              |
-| HP         | 42 (+1,45 za poziom)                                                                                                                                           |
-| Szybkość   | 1–3                                                                                                                                                            |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                             |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                   |
+| HP         | 42 (+1,45 za poziom)                                                                                                                                                                |
+| Szybkość   | 1–3                                                                                                                                                                                 |
+| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Część Miecza Rycerza Rozpaczy
+*Opis:* Część miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła wiara
 
@@ -188,7 +188,7 @@ WAW
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wytarta duma
+##### Umiejętność: Wytarta Duma
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -214,11 +214,11 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
-- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy
+- **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
+- **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
+Jeśli na koniec tury bez efektu [Bezsilne Łzy] HP wynosi 1, odzyskuje pełne HP
 
 ### Etap 5-67
 
@@ -230,27 +230,27 @@ WAW
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 783 (+27 za poziom)   |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 783 (+27 za poziom)  |
+| Sloty akcji | start: 4 · maks. 4   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                     |
-| ----------------- | ------------------------------------------- |
-| Poziom            | —                                           |
-| HP                | 783 (+27 za poziom)                         |
-| Szybkość          | 2–4                                         |
-| Progi przełamania | 90% / 10%                                   |
-| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                           |
+| ----------------- | ------------------------------------------------- |
+| Poziom            | —                                                 |
+| HP                | 783 (+27 za poziom)                               |
+| Szybkość          | 2–4                                               |
+| Progi przełamania | 90% / 10%                                         |
+| Odporności        | Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część Rycerza Rozpaczy
 
@@ -292,16 +292,16 @@ WAW
 
 **Pasywki:**
 
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglone w dół)
-jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **Rzeka bezradnych łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Dzielony smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca
-- **Wysłużony rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Wysłużony rycerz]
-- **Marna duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **Ostatnia sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Wysłużony rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Rycerz Rozpaczy** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50% (z zaokrągleniem w dół)
+Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu (nie zużywa licznika)
+- **Rzeka bezradnych łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
+- **Dzielony smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
+W następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca
+- **Wysłużony rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
+Gdy [Zdruzgotana Duma] na sobie wynosi 3, nie przyrastają już efekt [Ochrona] ani Tarcza, a w następnej turze popada w przełamanie i zyskuje: [Wysłużony Rycerz]
+- **Marna duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
+Po pierwszym przełamaniu: jeśli na koniec tury wszyscy Grzesznicy mają efekt [Zimne, Czarne Łzy], w następnej turze zyskuje: [Błogosławieństwo Rozpaczy]
+- **Ostatnia sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz] i poniżej 600 HP, HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
 
 #### Miecz Kruszący Serca
 
@@ -309,29 +309,29 @@ WAW
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 63 (+2,17 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                                        |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                              |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
-| Szybkość   | 1–3                                                                                                                                                                                            |
-| Odporności | Cięcie ×0,1; Przebicie ×0,1; Uderzenie ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|            |   (Zabójcza)                                                                                                                                                                                   |
+| Parametr   | Wartość                                                                                                                                                                                                 |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                       |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                                    |
+| Szybkość   | 1–3                                                                                                                                                                                                     |
+| Odporności | Cięcie ×0,1; Przebicie ×0,1; Uderzenie ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|            |   Rozpacz ×2 (Podatność)                                                                                                                                                                                |
 
-*Opis:* Część Miecza Rycerza Rozpaczy
+*Opis:* Część miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła wiara
 
@@ -339,7 +339,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wytarta duma
+##### Umiejętność: Wytarta Duma
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -365,11 +365,11 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
+- **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
+Jeśli na koniec tury bez efektu [Bezsilne Łzy] HP wynosi 1, odzyskuje pełne HP
 
 #### Miecz Rozdzierający Serca
 
@@ -377,29 +377,29 @@ WAW
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 63 (+2,17 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                                        |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                              |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
-| Szybkość   | 1–3                                                                                                                                                                                            |
-| Odporności | Cięcie ×2; Przebicie ×0,1; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|            |   (Zabójcza)                                                                                                                                                                                   |
+| Parametr   | Wartość                                                                                                                                                                                                 |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                       |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                                    |
+| Szybkość   | 1–3                                                                                                                                                                                                     |
+| Odporności | Cięcie ×2; Przebicie ×0,1; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|            |   Rozpacz ×2 (Podatność)                                                                                                                                                                                |
 
-*Opis:* Część Miecza Rycerza Rozpaczy
+*Opis:* Część miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła wiara
 
@@ -407,7 +407,7 @@ WAW
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wytarta duma
+##### Umiejętność: Wytarta Duma
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -433,11 +433,11 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
+- **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
+Jeśli na koniec tury bez efektu [Bezsilne Łzy] HP wynosi 1, odzyskuje pełne HP
 
 #### Miecz Przeszywający Serca
 
@@ -445,29 +445,29 @@ WAW
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 63 (+2,17 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                                        |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                              |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
-| Szybkość   | 1–3                                                                                                                                                                                            |
-| Odporności | Cięcie ×0,1; Przebicie ×2; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|            |   (Zabójcza)                                                                                                                                                                                   |
+| Parametr   | Wartość                                                                                                                                                                                                 |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                       |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                                    |
+| Szybkość   | 1–3                                                                                                                                                                                                     |
+| Odporności | Cięcie ×0,1; Przebicie ×2; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|            |   Rozpacz ×2 (Podatność)                                                                                                                                                                                |
 
-*Opis:* Część Miecza Rycerza Rozpaczy
+*Opis:* Część miecza Rycerza Rozpaczy
 
 ##### Umiejętność: Wyblakła wiara
 
@@ -475,7 +475,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wytarta duma
+##### Umiejętność: Wytarta Duma
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -501,11 +501,11 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
-- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
+- **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
+Jeśli na koniec tury bez efektu [Bezsilne Łzy] HP wynosi 1, odzyskuje pełne HP
 
 ### Etap 5-68
 

@@ -1,0 +1,629 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Jeśli to ostatnie piętro… to gdzie jest Złota Gałąź…?",
+      "kr_sha256": "4b2270ff261edfd1eb6d30049ebc245c44ef1aede5ad0594e83b321f4528e6c7",
+      "en_sha256": "3a606bfa8693027e376351459c2290f8ea711c426e75f1560defcd8794663a5a"
+    },
+    "dataList[id=100].content": {
+      "pl": "<color=#E1B643>Nie jestem bogiem, a już tym bardziej nie jestem mądra.</color>",
+      "kr_sha256": "0073b205150858a3c237022e30893cd0e85cdaeb92c79db09e7fe4453eba7a02",
+      "en_sha256": "56a8d6dc3e39290d79a582c06f99040e052d70cd80d7ba0f089f178646b7b501"
+    },
+    "dataList[id=101].content": {
+      "pl": "<color=#E1B643>Jestem po prostu… człowiekiem, który jest szczery wobec swoich uczuć i ma wyraźny cel.</color>",
+      "kr_sha256": "ca13be42a058a0afd7e6fb133f7c3aabc36de1046b5056e24ab1a5d39d6e14c0",
+      "en_sha256": "2a197dad3dab4221817875bb58fa390874e48a2e6870318002ada264ca9ed7cd"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ty jesteś człowiekiem?",
+      "kr_sha256": "4d8bea06d72898d387d13894838fe9217259a3122531e26b50ef73e255b456bf",
+      "en_sha256": "598eb9cce988a9a583ffd1522ce3614249905333237270be288b38c607e91d8e"
+    },
+    "dataList[id=103].content": {
+      "pl": "<color=#E1B643>Choć tak wyglądam, jestem człowiekiem.</color>",
+      "kr_sha256": "28415e6a0e06e0e2fe4c900ff4f3b8c1200f54a1775c3e9be214574caf001ec3",
+      "en_sha256": "173b48d3789144ea9a1b601b2ef882f64902a0ce661ac09c3b555328e7b6b6bd"
+    },
+    "dataList[id=104].content": {
+      "pl": "<color=#E1B643>Dlatego jestem niedoskonała i drżę z niepokoju.</color>",
+      "kr_sha256": "1b0359626ef70a42a2804f284743a90730815e16ddb97af9e24c21ec4a4beb34",
+      "en_sha256": "dbcbc4adf43071394cb8a38454917d90d5d228cac638fc15d56d51d5c42073ed"
+    },
+    "dataList[id=105].content": {
+      "pl": "<color=#E1B643>Że może są tacy, do których nie dociera mój głos…</color>",
+      "kr_sha256": "9f165a81b0b8c738ca73251bfb3d24263da0b81ca648059c6be38d35e41b6330",
+      "en_sha256": "ee163bf5bd145cf54f3115095a1047f26869bb49176fb5b3f6d3ca6d5b6a7434"
+    },
+    "dataList[id=106].content": {
+      "pl": "<color=#E1B643>Ten Dom Towarowy Sisyphe zaprojektowano sefirotycznie tak dobrze, że w żaden sposób nie mogłam do niego dotrzeć.</color>",
+      "kr_sha256": "d38bf5f7a4ad0fbc0852c8a250a8b095ee2136172efdd06f7c06fb7782cb42b4",
+      "en_sha256": "6e131265f6c867600d2153f18dbea9f6ae5fef6a93e9fb33f74b4b22e2ee5267"
+    },
+    "dataList[id=107].content": {
+      "pl": "…A jednak dotarłaś. Wcisnęłaś się w pęknięcia rozpadającego się domu towarowego.",
+      "kr_sha256": "22502ad58faa2ca5479bc30d4a92f5a145c54a5c5779fc25f144f15f654d4e44",
+      "en_sha256": "db7084dbfe868c51871e0f47d2881cc62feef53243cced384638972f63c757b3"
+    },
+    "dataList[id=108].content": {
+      "pl": "<color=#E1B643>Jeanne. Wciąż będziesz się bać.\nTego, że musisz wrócić do świata, w którym ciągle cię przybijają gwoździem i nie możesz być sobą.</color>",
+      "kr_sha256": "9be5ce32a9499841f5b5a5b948bed429d08fefb2ac76004e0f45cc9287d1b090",
+      "en_sha256": "e2299dd3a9ca11297e5a3f12d7955bf8ae21b971db1c8b47e624d5fc8e83a79f"
+    },
+    "dataList[id=109].content": {
+      "pl": "…Ale muszę wrócić. Bo ten świat nie istnieje naprawdę.",
+      "kr_sha256": "57192c048afc94f10670f6d8f8fbc72a2b2055b8b7676b54fcfaa4980fb6cbe7",
+      "en_sha256": "c98c21371adfb874e6cb5bebbfeb6254b397c212c04edda83ae445fe03b7a70a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Że zakończenie się nie zmieni.",
+      "kr_sha256": "d0a19e74a02f55274058ce30624ea902ccb01f1630f50ebc01a165473183a449",
+      "en_sha256": "64d1c36741298be82baf9b7b79a56014caca31714a99a135c1de277b8068dc8a"
+    },
+    "dataList[id=110].content": {
+      "pl": "<color=#E1B643>Ważne jest, żeby być sobą. W gruncie rzeczy najważniejsza jesteś ty sama.</color>",
+      "kr_sha256": "dd3425f6b67d76870353f7303a9b93c062bf53ef805b5cf76e62138f8d5f62c1",
+      "en_sha256": "28fc11c02cc914149dccc8a77419b58ecc9e431797acfdcf65075e687c2bf184"
+    },
+    "dataList[id=111].content": {
+      "pl": "<color=#E1B643>Poczucie winy, poczucie misji, poczucie odpowiedzialności… To, co kiedyś przygniatało mnie, a teraz przygniata ciebie.</color>",
+      "kr_sha256": "ed40673cff6302a6e6ff1bccd78611fdd001ae7e11f492199baf4a052f565a4b",
+      "en_sha256": "7ca6e21cff8de91749bb87591aacb54d9760a8e30cfd5ddc258c36b292970f1e"
+    },
+    "dataList[id=112].content": {
+      "pl": "<color=#E1B643>To nie są twoje uczucia, Jeanne. To ujednolicone wartości, które stworzyło to Miasto, kiedy samowolnie cię poświęcało i przygniatało.</color>",
+      "kr_sha256": "130f63adf8f4664976f50093e88b626786b880676a6d8033a8ac9ea5bd82a872",
+      "en_sha256": "f95f202a6ffbdb5f9a9baa60b7966d13d25b318d51dacbb258b80314c9c204ad"
+    },
+    "dataList[id=113].content": {
+      "pl": "Jaźń ulepiona jako narzędzie… najmniejsze morfemy potrzebne do porozumienia… o tym też myślałam, ale…",
+      "kr_sha256": "200449f28885172fac6afbe738abed88e1dad16ba28eabe9d52a7cb6568f166c",
+      "en_sha256": "d96070a9e7d3026e57611653dbca84a08b46d1f90988d889a3dffc9147195de9"
+    },
+    "dataList[id=114].content": {
+      "pl": "Głos ma rację. Chcę po prostu być sobą. Nie chcę się wciskać w ich świat.",
+      "kr_sha256": "3607f732528eed9674d9e42546a9047a6fe339380af3a611dd0e66cd0e71834a",
+      "en_sha256": "49a3793119e6270ac3974dd672674ece6f1b7375899b88f88f5d77e6883dca62"
+    },
+    "dataList[id=115].content": {
+      "pl": "Więc jeśli ciągle chcesz dokonywać bezsensownych wyborów, liczyć na różnicę, której nie ma, i ciągle wykręcać scenariusz…",
+      "kr_sha256": "75a9910834ad1039aa03e12996bf0592a3821ca5696c7ce77a8cd4af9104efda",
+      "en_sha256": "5030c3e47bc802ac2e3eb9f2e7ef3b21c97f6a88b29129db9547e45f893c4642"
+    },
+    "dataList[id=116].content": {
+      "pl": "to muszę ci to pokazać, choćby w starciu.",
+      "kr_sha256": "8e0a4860acbd6b8a903ebab1931048ef5a05aea473b5a4f2a2b07dbb9c0c4035",
+      "en_sha256": "1dd971c9d0ff44bf7a363c286fc07c4ed30b318ea69989b150fb48af6496be70"
+    },
+    "dataList[id=117].content": {
+      "pl": "Że możemy się już nie bać.",
+      "kr_sha256": "ff3b70a770428eaae6c3dfa93b850b743b5be04a7dfe588cbdaee47ad1da3bae",
+      "en_sha256": "7c8c9e7b68a44f8cf25b762dbca9d6719782c41e3c2d17a506f12f6df8fe8094"
+    },
+    "dataList[id=118].content": {
+      "pl": "Że możemy tak zostać.",
+      "kr_sha256": "9946d83fd1525f84d8b94c05f5f92d168d4f672adb523967fae5e13e138f2097",
+      "en_sha256": "a28c52dd2a0be89e42bf1fea5426e76e47883496e107d40424665fee92f6fac1"
+    },
+    "dataList[id=119].content": {
+      "pl": "To słońce, które na mnie patrzy, które za mną chodzi! Ten głos!",
+      "kr_sha256": "6d167a7ef4597658045182c374bbe672e5447ee965fda7204749f7268a0c2ea5",
+      "en_sha256": "a73cf3212349fe656cf86ff00daf9a94a14fa811cef347e9161e86863c75b927"
+    },
+    "dataList[id=11].content": {
+      "pl": "<To… czym jest to miejsce?>",
+      "kr_sha256": "35ca64768ca73a2c79eff2158f2096d6c0569b5fdd33e443316a2a480837aede",
+      "en_sha256": "b83137e825985f9c2577fb8c75ab9fdba186e9a339b7d59f6089c788fd87df3d"
+    },
+    "dataList[id=120].content": {
+      "pl": "Słyszę go od dnia, w którym przetrwałam te długie, ciemne dni i długie, jasne noce… Nawet teraz, nawet w tej chwili czuję go bez przerwy!",
+      "kr_sha256": "10a895d2bd0a285a5112cc1eb35f0d27362b8965189c4a2c980abb78a03fdf86",
+      "en_sha256": "69eb2c9b83929e5ca73ac03cc3fa20a04a79836ec50c7355bab5b287cfeb067b"
+    },
+    "dataList[id=121].content": {
+      "pl": "Dlaczego… oskarżony Meursault… zabił matkę… Odpowiadać!",
+      "kr_sha256": "cc30f19bfd6179234ddee78ef2bf605adfeb0d55d1c50465a21a5887becc84b4",
+      "en_sha256": "239a3552136d1cbef6b224b984c968fe7f9da5e50d68ad02d20bcaef35c59738"
+    },
+    "dataList[id=122].content": {
+      "pl": "<color=#E1B643>Bez oglądania się na innych, bez myślenia o tym, co sobie pomyślą… mógłbyś po prostu żyć po swojemu, jako ty sam.</color>",
+      "kr_sha256": "6dcd8327da310e149277006e375eec76e811045d58449c6413ff3c107a8f4bb7",
+      "en_sha256": "f8b235e9f29a7945f4d62f33d7b2e2a38517230e5760fa65c8c718ca17a3a840"
+    },
+    "dataList[id=123].content": {
+      "pl": "<color=#E1B643>Pomogę ci. Choćby nikt tego nie rozumiał, choćby to był tylko twój kolor… żebyś mógł nim pomalować cały świat…</color>",
+      "kr_sha256": "d98633f39203351e73ad35d195b7547e9115472fb71fd4f2fcabebb7c5bb1d39",
+      "en_sha256": "c5ccdbcbffff8a35e17b6af0e730bcb2c26a0fea24de09da48a522498c964df6"
+    },
+    "dataList[id=124].content": {
+      "pl": "…Gorąco.",
+      "kr_sha256": "c81665fbbbf48dfaaf89fbdd4ad6e67c3e0a96a911353e001de070f9cf320716",
+      "en_sha256": "259e07fd02d9678b96f55b421f2ffee36a2a33f4e1b6a0bcb224af895913e830"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Każde piętro domu towarowego… miało jakąś rolę.>",
+      "kr_sha256": "89bfdadb7bd80972869c9cf1ac57b775636f09e42c2c8b0b93d7d291c64a356b",
+      "en_sha256": "18c18f7ff4595a5373eac6d2eb5bb8fdec221d9e2392664f64368e6744ffbee7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kierownik… zastanawia się nad tym miejscem, ponieważ każde piętro domu towarowego… miało jakąś rolę.",
+      "kr_sha256": "c0449d60a1bf4c839071f6d5b82e6aa1dec3cc475b7f78c585498ed9c09a9dc0",
+      "en_sha256": "561a0da65f39eb24caa86ceb0e125ee48c9adbeb89be158f2ac54e5cdef95fef"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hi, hi.",
+      "kr_sha256": "80361274c21d0c87e69054e80ba1195e069c6354e93e483d79a370826763932f",
+      "en_sha256": "ae83f964df7ac231ce174325f80f7bc915a5ee00f2ca72e2ed88dca96ff41b09"
+    },
+    "dataList[id=15].content": {
+      "pl": "Po mniej więcej 3 dniach od trafienia do Domu Towarowego Sisyphe… większość klientów zaczyna się przyzwyczajać do otoczenia.",
+      "kr_sha256": "c4dd01b2d78430d2606ce48565fead8129de0bb3650d3feed898a0658f23859e",
+      "en_sha256": "ff2b92647cc4a46252d1e5209692a41265d5fcb79d282e353a19b1fc32414569"
+    },
+    "dataList[id=16].content": {
+      "pl": "Po tygodniu robią zakupy, ubierają się, zaczynają zbierać gałki oczne…",
+      "kr_sha256": "3924ac0a2bcce642f153422d093e6ee1ecbbb313da93502ae9ffc89eda7a0253",
+      "en_sha256": "e088fd66e8b7ccf9aab550b52f5fa8d364e4f07244f41c3de6ddfe32832e1812"
+    },
+    "dataList[id=17].content": {
+      "pl": "Po jakichś dwóch tygodniach jedni wstępują do Le Rouge albo Le Noir, inni bezmyślnie podążają za modą.",
+      "kr_sha256": "c746c3a8eade76cb8f57656651fa1082a27ba3e3378f3329e97903a0dd111be2",
+      "en_sha256": "7e1ba942b4231f5f80e236ee14cbc0b0df272d2f5afdc9865ff5441ad95ea583"
+    },
+    "dataList[id=18].content": {
+      "pl": "I tak… stopniowo przestają być obcymi.",
+      "kr_sha256": "8dd1ec9c42890b5336643765eb60b2a50d646200a1f5ea992561a2a037beb079",
+      "en_sha256": "5d4e5a0dce74cf13a4c8dc5d2af2874ca488acf46887086f1643579fe7ff1bfc"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pamiętam, jak tu weszliście pierwszy raz. Oszołomieni… wszystko budziło w was pytania i wydawało się obce.",
+      "kr_sha256": "42b23d3f13311ead90afa92018967c02cb79ff5f7cdfe91f5aa5bbd452d4d808",
+      "en_sha256": "329379d18d121387965338bb7a30ebc9622b15687405c74030e085e10a7ef7e0"
+    },
+    "dataList[id=1].content": {
+      "pl": "No właśnie. Ten pokój… jest po prostu pusty.",
+      "kr_sha256": "1eeee4edbb2e2d304d8d90f2cd0138135edea6e984d2a51a196656850f0d13d6",
+      "en_sha256": "8018f372c611c10d01d9478296160200b41195ef3efc963fd3820214476d572a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Czemu oni zbierają gałki oczne? Czemu nie możemy niczego dotknąć? Co to jest Le Rouge, a co Le Noir? Czemu mają taką obsesję na punkcie ubrań… czemu tak lgną do złotego blasku…",
+      "kr_sha256": "da1657c5c62ac2885d657b69dee9ba4630eb351c1465e9d8e8937fdc7b69cfae",
+      "en_sha256": "acb5a168c13a6f4b859fabafe83deacbbac064e865d73ecc53b490b9331e8532"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dziwne. Czemu to miejsce takie jest?",
+      "kr_sha256": "c1acaec3615a272e9521946ed2787a20d7ced42ae54e6d2ae8c17a49a671c04a",
+      "en_sha256": "baa62fe576e75c7cb7d1201053d5025b95b9d3fe3e6aa7f0f028eff4c5955dbb"
+    },
+    "dataList[id=22].content": {
+      "pl": "Skoro zaczęliście w tym pokoju szukać po omacku śladów domu towarowego… ma puce, twoi nowi koledzy z pracy… chyba stali się wspaniałymi klientami.",
+      "kr_sha256": "8663f8ab4cf978dfac95372d88480384623c13d53bd2c0e950d0b8b93e91d37a",
+      "en_sha256": "6edc9fdd9462cb7f9b910ecfde8063c469bbf13ae705c290285a8f13e611524c"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Chcemy wiedzieć, co to za miejsce.",
+      "kr_sha256": "631bd960a86b1151cadac6ebde0416cdc84e76c65e450baa9a21e8d3081606f6",
+      "en_sha256": "b0ac7cc4526f3deb24ea57a61e4a53b720ff3407892d6ab3c5a3715bf6814641"
+    },
+    "dataList[id=24].content": {
+      "pl": "Tak wielka przestrzeń nie istnieje bez powodu.",
+      "kr_sha256": "49abdb972e70a36e9361f31e82dd14e2f4348f27ace401496356777a73c9d65c",
+      "en_sha256": "1c47f434e8c6116f6d74b8a612fcf373a1a8666c9e656838530d32156364a4ce"
+    },
+    "dataList[id=25].content": {
+      "pl": "Och, co za męka. To przekonanie, że nic nie istnieje bez powodu, które bierzecie za oczywistość…",
+      "kr_sha256": "0b0a1ae8975fe95fcad4646eda8c0aae528722812d618dd878aa66d8a637a51e",
+      "en_sha256": "8a0570893fc27f2d5ff8fe857af77d5a01d4039ba8da1c9c659fe7b184fdf5eb"
+    },
+    "dataList[id=26].content": {
+      "pl": "Właśnie to oczekiwanie, że istnienie musi mieć jakiś powód, jest przekleństwem.",
+      "kr_sha256": "705237e564d7a539847cc5ead99a758a4b041330ba4cc02d81153308357e4e8f",
+      "en_sha256": "0dadb575e8090f27a9d48065f8d7d26599fabccefa9bdf7263688221f0995931"
+    },
+    "dataList[id=27].content": {
+      "pl": "To, co zobaczyliście… to, krótko mówiąc, mój pokój. Dach domu towarowego, miejsce, które było niczym.",
+      "kr_sha256": "9ff49b636a86232472f079023d733bb206ae4b2bf48777a1ca21f4d4a171c753",
+      "en_sha256": "f5b474b4b09b4472a3b28318f7c21a11000798ceac77b18bd0784096e53b77c4"
+    },
+    "dataList[id=28].content": {
+      "pl": "W Domu Towarowym Sisyphe mnóstwo rzeczy jest przybitych gwoździem… ale to jedno miejsce zostawiłam wolne.",
+      "kr_sha256": "8e3bf9b135cdbb46afcb6a1b802f263c1be7efb206fef4921856d10c5bdb69b9",
+      "en_sha256": "7445125428276d41fa5c737409d23040fbd0d74add518bed4ed3b8558dd28a6c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Mój pierwotny początek, którego nie objęło żadne spojrzenie. Obszar nicości, niebędący niczym, co można sobie wyobrazić.",
+      "kr_sha256": "dcac9d2cd3f86397bdb2889364a7cb8a02ab6332782b9d288aeb1e0d7feb20f3",
+      "en_sha256": "23e32f4a83911f5c879358250bd69848526d4d973960e8efe4d4a6423ebc3f07"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dante.",
+      "kr_sha256": "ec32b42873da9ddf29081348147112119bae1cf32b8ca2a8a12f0bb497b17ac9",
+      "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Oczywiście to też niedługo będzie dawną historią. Przybity gwoździem spojrzeniami, które tu przyprowadziłeś, ten pokój zostanie teraz czymś zdefiniowany. Kiedy do pokoju wpada światło… zawsze kładzie się cień, prawda?",
+      "kr_sha256": "6593063fa40e66ecdf18068b7f66fb29e4ef18cb038b4db3ec02a3eb37f03a01",
+      "en_sha256": "9e3b0466b2a95e4a63853028d6d5f7aae6007fb2569fa4470a5f29399598250f"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Chyba nie tylko ja nic z tego nie skumałem, co?",
+      "kr_sha256": "99b3e0df5290fb9090ac396d27f6f8cbf26c1013c70214321deb5ca65faa9c44",
+      "en_sha256": "7ad3716beb878e3ddc3358e2f205ba59443883d255f880b195734affeb0ac9c1"
+    },
+    "dataList[id=32].content": {
+      "pl": "Poza tym, że jest tu pusto… i jasno, to nic a nic…",
+      "kr_sha256": "b867134c209892b4d9fde5ded0b66399b4b3c51980c63862503c6d171aa7d22a",
+      "en_sha256": "b5d5d25f1477a847bef5fba242046658a93f4b0ccb04cce87aa05361bb7322b0"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie szkodzi, nie mówiłam tego, żebyście zrozumieli.",
+      "kr_sha256": "72e386168d76e9ebe3475cb16ca3d2c223b43158c981c338598b10af0c6e22ee",
+      "en_sha256": "8cbe6322b6dfcf48ddc04ae655c51f121285dbfb24a40f07728d004d48dca6f4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ale… ty zrozumiałeś, prawda, ma puce?",
+      "kr_sha256": "8e537d187a61ca127a5d0b94b29fe4db7504870654570effc6a5dda813b01483",
+      "en_sha256": "a169cb4828062e6c4d6d459bcf71fa962dee4230bce2801478bdc989fb5dfa89"
+    },
+    "dataList[id=35].content": {
+      "pl": "Bo my… od dawna żyjemy w tym lęku.",
+      "kr_sha256": "9f397239f8b2305eaf37b4c5ee6497047b52b6121221bd12916132679cd3ae5d",
+      "en_sha256": "acd0b892a8a26c26e95ecae5a20c7021d7e56450a31b2c6a6535490657032e8b"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "d8853476b12d1c9ee7b377c7805bceb6f907658422322bea861adee2529e8e1f",
+      "en_sha256": "f3eeae812f16588110697e1a86e969ab48909dcd2a795d9243804166b91aa173"
+    },
+    "dataList[id=37].content": {
+      "pl": "Lęk… Co ma pani na myśli?",
+      "kr_sha256": "fe44738e795f1f7fc2af218ec99936612d0fa5125012e2920008508da9ca78ce",
+      "en_sha256": "024b6cf68155a6a0766bc35eeed6ebd36321b23e61de53de2e6cce067d99ae85"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Więc od tego trzeba zacząć. Ależ to daleko.",
+      "kr_sha256": "cd45f6c9f409dd86d9f7218de6596c88c00caa7ee537a48867778531ab0f4381",
+      "en_sha256": "1b7b944fb6acef6b262b27a8e7a5e9e15430243418d3a5abacfac7096e778d10"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ale… niech będzie. Wam, gościom, którzy długo zostaną w tym domu towarowym, i wam, którzy chcecie przybić gwoździem kogoś, kto mnie rozumie.",
+      "kr_sha256": "e8a6f118d8d9803d11d46dc66a28a2a62947b93abe02dda9b79001141eea7da8",
+      "en_sha256": "23a1bcbe0e0a1d5dbbeea54918a441ff6b1c6872ba9d72228c49662acf29a0f1"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Czuję obecność Złotej Gałęzi… gdzieś bardzo blisko.>",
+      "kr_sha256": "65c1446fbd38fadca1a329a8d774977798a9173be8e2fdc82f785ee5ab3e52b0",
+      "en_sha256": "c5cc947f7a3ec32bf47632d8ff7e0ea1272be00681a625bd7ea1004a4b1a1afd"
+    },
+    "dataList[id=40].content": {
+      "pl": "Opowiem wam o moim świecie. I o świecie ma puce.",
+      "kr_sha256": "70be13fda8130081f6d9e17a2a85b4a47bc687f59c0d963cf113af3677be9f26",
+      "en_sha256": "923e6f2dbd7836b26fe6a06d510cd4ca3e6d94c4894dd1f7338e28968cfa07c5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Jeanne obraca się w miejscu i patrzy w pustkę, a śnieżnobiały pokój zaczyna się zabarwiać w nową przestrzeń.",
+      "kr_sha256": "51c9265476306980d282afaca8b51c866915e2acc08787ecd6041a2581a850e4",
+      "en_sha256": "e1f81c2942ef06c76b9212c9b628144ab030630222ead92f0fb1d60f05ae821d"
+    },
+    "dataList[id=42].content": {
+      "pl": "Od ósmego roku życia byłam zmęczona.",
+      "kr_sha256": "3476ba5f3985ba85898a1d9416cd643c58612eea837728893103ff791e37094a",
+      "en_sha256": "7514acb305070a8b7c82d79341233a8b59b4f659f2ff59ee0fc9080682239aa7"
+    },
+    "dataList[id=43].content": {
+      "pl": "Często myślałam, że świat za mocno mnie oplata.",
+      "kr_sha256": "4bcbf718b91de3441985f05863f908da36f9cf8e9b96adb52842353e89208005",
+      "en_sha256": "20f6b89086f47c2b83cf71bcf1d2eb3710843f3ab71058de53706fc55bc7db88"
+    },
+    "dataList[id=44].content": {
+      "pl": "Aż pewnego dnia moje spojrzenie spotkało się ze śnieżną kulą wystawioną za szybą.",
+      "kr_sha256": "d2bc009237d0b6e96e2ebd8503b2c3fca234f31fe1bd53506f7de4c1053f31ab",
+      "en_sha256": "5f1f3a830a28f2c8ae0913a38dc97d624d7cd3c1d25a33186dc63e40e9dc83eb"
+    },
+    "dataList[id=45].content": {
+      "pl": "W przezroczystej szklanej kuli na małe miasteczko padał śnieg…",
+      "kr_sha256": "4f22dbe6d6ca14ee3432d652b6f2e51b2a4bc03384af85dabbb05027cd78787a",
+      "en_sha256": "4725f23d21143bfc236bc39e5fded74daf6152ed9577451ec4d47f72a4c22ac8"
+    },
+    "dataList[id=46].content": {
+      "pl": "a mały człowiek z małego domku… patrzył na małego bałwana.",
+      "kr_sha256": "abba8dcf8defab18474ad72b72cc66529f2e93e9f11aaa5ee73c472c6b39c311",
+      "en_sha256": "e1f9108278accf5921eadc13eb7ed439f54de4eb55b140c808abd125a638b079"
+    },
+    "dataList[id=47].content": {
+      "pl": "Patrzyłam i patrzyłam, aż nagle przyszło mi do głowy coś takiego.",
+      "kr_sha256": "761fbbd3795e893e089c0a385efef0d095e71ec701c73780d4e70d5e7e05da2c",
+      "en_sha256": "57296c631349863f03dba9f6223de64db898e43bb440c26185176e168fe2cbfd"
+    },
+    "dataList[id=48].content": {
+      "pl": "Czy ten mały człowiek… wie, co znaczy bałwan przed nim, co znaczą płatki śniegu?",
+      "kr_sha256": "d2b1f7478168fd0326636692912b1fce038be85ca4739163169d6f82e125270d",
+      "en_sha256": "bec8be92b2a262af3d4101f43c6465be49b6ea0117bfa3396a64a61e5a80a7d4"
+    },
+    "dataList[id=49].content": {
+      "pl": "Czy wie, że zza przezroczystego szkła… jest obserwowany przez olbrzyma?",
+      "kr_sha256": "d4c0669a4218e472ed0588d70be987bbaad78a5421427b85898fa09be808a743",
+      "en_sha256": "4cb28967d6784e14575474019a1319a5552f55999bde35d40e5fe73bddf1893b"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Ale… w którą stronę…>",
+      "kr_sha256": "4130b56e5175a4700c5761ef09144883c3c7f4a7082ab05e0d382787ce7f5a2e",
+      "en_sha256": "2ee98c276a4044505a75aa8eb1c6ff01121376e3d1a5d12ce36054770a1debc2"
+    },
+    "dataList[id=50].content": {
+      "pl": "A potem odwróciłam wzrok i rozejrzałam się wokół…",
+      "kr_sha256": "58ec0d85924fe8e93fc105746166f7bfab0a7531f342fa916aef9d60cc766f30",
+      "en_sha256": "f454e6a3d903c31222f3ba1a074cf53ac3a11da0d8800647e59f6b08bed83d82"
+    },
+    "dataList[id=51].content": {
+      "pl": "i wiesz co? Nieznośny zawrót głowy osiadł na całym moim ciele jak gęsty śnieg.",
+      "kr_sha256": "ae522d6933f3a032bd4aee079bb5adf201b5f473c1ff19be96e89a4c6848d651",
+      "en_sha256": "b35f2583a40f6f1a2c1a0020fb7ea36e21109e30d056901f418eaad4db91b2ec"
+    },
+    "dataList[id=52].content": {
+      "pl": "Pewnie wtedy się zaczęło. Moja niebieska sukienka, migająca latarnia, teczka, która mnie potrąciła…",
+      "kr_sha256": "cd088d0d551e7fdce1256e7ba0d10836ab69a4d2623a276dd62ab3cf5a89a42f",
+      "en_sha256": "acd9d459f3035fe92624989af6628eb363e424f0f38455d38718f50e99c20255"
+    },
+    "dataList[id=53].content": {
+      "pl": "przechodnie i wszystko, co wyrosło w tym okropnym świecie… zaczęło przyprawiać mnie o mdłości.",
+      "kr_sha256": "23b7b5925afe48e193f02c9e3bb6363229bae495ba3f8b2c4efd6d368ece6b56",
+      "en_sha256": "b3c9f894f7c0246488360b8207efe44e1fd254d60d6714f5a88f96eca2a90f9b"
+    },
+    "dataList[id=54].content": {
+      "pl": "Do piętnastego roku życia chodziłam po niezliczonych szpitalach.",
+      "kr_sha256": "ebfe056468ebe8abf4a15dc0026ff8c7cb9219a60be1c28f1db8687ba216c988",
+      "en_sha256": "87ce9911a11f734cb50a401511f7dc86c415abd204e44699cead7b81b1e6f11b"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jakie doświadczenie źle zjadłam, z którym narządem jest coś nie tak, jakie leki i doświadczenia muszę jeść, żeby wyzdrowieć…",
+      "kr_sha256": "7f4c4b883cb5a4536f4a39d242371b2e3a7eb3077c4302fe462758afbea62437",
+      "en_sha256": "d0bb7f6a18d5f13f0945957da23666f07ba5ebd7c5cbd1ecb6d444f5b9d26523"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ale… nic to nie dało. Przychodziły noce poplamione lękiem, przerażeniem i bezsennością… a długie dni wygnania po prostu trwały.",
+      "kr_sha256": "b8996054605ac3a41f90ac0005cfbd3ae6e86dd812147e7ada4646f0c9cd14e4",
+      "en_sha256": "f257b1dfb7596a57874652174fedef90110fa5e1a59e16cf4fa52e69bb729312"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nie o to chodziło. Tego wrażenia… od początku nikt inny nie mógł zdiagnozować.",
+      "kr_sha256": "4a13d664c6fe46f51ac5f3d228134045a87090a0d0c8514302cc1722247b14b0",
+      "en_sha256": "a17d74b5871b1637d60f3900492de0e87ac8666f5791122bb7b160b5ade620ff"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wtedy nagle, i na zawsze, popadłam w rozpacz. Wiesz dlaczego?",
+      "kr_sha256": "7badb78a9bbbc970edc6a3eed3b3aca2e8db7e58064dcebc1d216f692fdae947",
+      "en_sha256": "87e441b8527c22c5bf25ff8a5489e62380e66a6f7f062edd1ff749889b09caec"
+    },
+    "dataList[id=59].content": {
+      "pl": "Pewnie dlatego, że… na świecie nic się nie zmieniło.",
+      "kr_sha256": "aae0a52b1ebe71543f27efc8b0d96ba732f1c07477671f14376fabe7132bbda0",
+      "en_sha256": "bb34a3b9857c15d51a13c5845a8c0eaa241ea603107f96194d0ed21b42493745"
+    },
+    "dataList[id=5].content": {
+      "pl": "Złota Gałąź jest… bardzo blisko, a zarazem daleko.",
+      "kr_sha256": "3887b301c32134aff5656d4297d5e811a3bcc9901027622e374bfc0bdb4b02ac",
+      "en_sha256": "f12f39bb4dfc8eb015473a9b1dbfa660fa7751f79510364ecaf30398aa19fc6d"
+    },
+    "dataList[id=60].content": {
+      "pl": "Właśnie. Świat został tam, gdzie był, a zmieniłam się tylko ja.",
+      "kr_sha256": "43ff8cd3b5638b3dd374cb5ec36d19d0a6f17749bb83df1b3d189a0f992f61ad",
+      "en_sha256": "f13f2d45c6be8113ec40ec5f37f8fc2701f8eec2632b401a00029ca29654c58d"
+    },
+    "dataList[id=61].content": {
+      "pl": "Także potem ściana zawsze była ścianą, a krzesło zawsze krzesłem. Ludzie dalej rozmawiali, Miasto kręciło się regularnie…",
+      "kr_sha256": "56c670e3a63346f986f9ab846e4f71fad9a8a9f0819dbc8bba849b464424c128",
+      "en_sha256": "e69764000d70d2072bdb5836c89c80d6fad994df92170b1e7f4b88f15a69389f"
+    },
+    "dataList[id=62].content": {
+      "pl": "Tylko ja czułam, że to wszystko jest obce, aż do utraty tchu.",
+      "kr_sha256": "bb8f25e2ee6e487150be82da461c7b94212cfd44fe1f9ecb48ba197603cdf497",
+      "en_sha256": "3bf82ef3ab172e38ccfb278efba2d687de9f8cab0dfd7f22fed599e0cb918a84"
+    },
+    "dataList[id=63].content": {
+      "pl": "Więc… postanowiłam zachować to dla siebie. Zawrót głowy, lęk, istnienie, to wszystko.",
+      "kr_sha256": "adca672803f82b59230c6e9cd679bfd72bbf5731e3b66e45302c8a4ee1cc81b4",
+      "en_sha256": "98a06b3674d78a26d4decb6da92b060f656ca69958f068c1b3eb02da167534fe"
+    },
+    "dataList[id=64].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dlatego, Jeanne, mogłaś zostać Olbrzymem.",
+      "kr_sha256": "6a4670f06145f7bd8358a39804d91570870913715cbf3dabf3ba4e1874ffcbe9",
+      "en_sha256": "521609ca09bf6793baa922ec6c44499039e32a0144234724cbfaddcb3d6f4c46"
+    },
+    "dataList[id=66].content": {
+      "pl": "Tak, zostałam Olbrzymem. Wiesz co? Pokój, w którym pracuję… przypomina ten.",
+      "kr_sha256": "9d8ecdb7e90d6085b649babce8a2e54e09abc419aeb8aedfef2822319ae3f1fc",
+      "en_sha256": "a07360080887882b95a4d8715335859f616afd1c6b826ec42add4ff4bfc79173"
+    },
+    "dataList[id=67].content": {
+      "pl": "Pokój Olbrzyma, który tworzy ten ogromny dom towarowy i na niego patrzy… jest tak samo pusty. Żeby nic nas nie przybiło gwoździem.",
+      "kr_sha256": "bb01ccd778fc5b048478b3ebfbde628980ba307dbc89ed62f112c94bb1d9cc56",
+      "en_sha256": "4607fa655281e4446f046f9b90e930783a291290e7beb7caae5154cdace7ad6b"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Wiem. Mówiłaś mi, i Matka też mi mówiła.",
+      "kr_sha256": "8de16ac4ff6e08e26d4754e37587149211ae8d51bb8764cf457b01002e499d09",
+      "en_sha256": "e4a4289a14f1921bfdbd8045b2bcdf17378c51be35d411c7b989d2a64ce3fbfe"
+    },
+    "dataList[id=69].content": {
+      "pl": "W tak pustej komnacie… jakimże sposobem pracować można?",
+      "kr_sha256": "402e759629d62289655f3af714176fa1e4911a891a6138fd7468d4ab062eafb9",
+      "en_sha256": "b5848f969848a443d469a42eb1a6aca4c7d608e034e593e61edc54a45f8bd932"
+    },
+    "dataList[id=6].content": {
+      "pl": "Na… zewnątrz Domu Towarowego Sisyphe. Nie w tej przestrzeni umysłu, tylko w materialnym budynku… w którym śnią skazani na karę Sisyphe.",
+      "kr_sha256": "d9c3b2596def56ed1aa7cee23a16de826d19d336af5078a6e123517b775b4124",
+      "en_sha256": "8fbea5548ea444d7fe9e3a55633291ea00f618789c3bc76008be50c015ed68b5"
+    },
+    "dataList[id=70].content": {
+      "pl": "Olbrzymi… codziennie przychodzą do pokoju do pracy i czytają instrukcję. Żeby klienci domu towarowego wytwarzali dobre doświadczenia, Głosem podsycają rozmaite konflikty i zachowania.",
+      "kr_sha256": "04977e52eafbffdd21cda236c37f2f0ed4141654a374d9344b31d6b0ea0b865b",
+      "en_sha256": "80e51fb30e8fb0bae19d90744f79db0b28ce6ab67e4b88d515d8dbea462d9b3b"
+    },
+    "dataList[id=71].content": {
+      "pl": "A potem… w Wieży Sisyphe te doświadczenia pokrywa się grubo pustą, mglistą powłoką… i jako konserwy z doświadczeniem trafiają do N Corp., do Miasta.",
+      "kr_sha256": "158a175bbaba53fdb688711e42f2bb5efc25cd928a3332aa56bf1921c64381ad",
+      "en_sha256": "4390297d4e198567242c76c2fab947a97c2a2858b95ac89e6043208ea4d48af9"
+    },
+    "dataList[id=72].content": {
+      "pl": "W supermarketach, w kinach, w parkach, w domach, w domach towarowych… ludzie jedzą doświadczenia wytworzone tutaj.",
+      "kr_sha256": "5fc4664ea526ebffd35bca0a2c4efd26372605fbf18e2b7a33774578eee73f1e",
+      "en_sha256": "34a9535f5f033418d60aa4a4dfd99b280cfddba03b0a055ab2588475b0c077cc"
+    },
+    "dataList[id=73].content": {
+      "pl": "Definiujemy ich życie, ich radości, gniewy, smutki i rozkosze… przyklejając tylko przekonującą powłokę.",
+      "kr_sha256": "444eafe0d95745f56e52f362d08f986a3cb6456b93d4bd361016776b6df68a36",
+      "en_sha256": "d89ce9ce9c8e10640a1b8800fc62f2d7f4c0ad5dd9e84c3f877efa7d9955a48d"
+    },
+    "dataList[id=74].content": {
+      "pl": "<Znowu zmieniło się miejsce.>",
+      "kr_sha256": "44623bbe55fc9347a3ea978b476db10463e69285b0715cb5a94efa96cf05c4e2",
+      "en_sha256": "a2123e76025b1402f3c7499f96b171e5099fbc8a6cd8acbb110a5e3dbb185c2c"
+    },
+    "dataList[id=75].content": {
+      "pl": "…To jest… Wieża Sisyphe, w której pracowałem.",
+      "kr_sha256": "bc5eb23237accfc1d00774a5c60fd1a56b6af7051a9d997df4f5872a6bd0a2b9",
+      "en_sha256": "9f17cbf8f04553706775776b7e90ec457e62b72e67925363299dc1bea6aa2eb2"
+    },
+    "dataList[id=76].content": {
+      "pl": "Tak, tu z zapałem przybijałeś gwoździem niezliczone doświadczenia.",
+      "kr_sha256": "bd78196de7e2613d6f34a1a9e9dc153f5971f63704ff9459cb94faae1bdf016a",
+      "en_sha256": "c91263d12e4c8d55ce21a883221505d537909a83c43e0854439e24b782922b4b"
+    },
+    "dataList[id=77].content": {
+      "pl": "Dobrze znałam plotki. Syn Olbrzyma, najlepszy z elity Wieży Sisyphe, przyszły dyrektor zakładu, najmłodszy Przybijający… ale żadne z tych słów mnie nie zainteresowało.",
+      "kr_sha256": "9b7844b21d2c7c6fb7711236d2aeafb140b64bf11ac9624c4c43f5937384a158",
+      "en_sha256": "4900bf86325226e23adcfe84cca2b548bf70b6d71c7be910ac7c4e31cedf2e1f"
+    },
+    "dataList[id=78].content": {
+      "pl": "Twój wzrok przyciągnęły… nie takie cudze oceny… tylko poczucie pokrewieństwa, które poczułaś, gdy spotkały się nasze oczy.",
+      "kr_sha256": "5b4f8061ce1799be24c70edee30b279e21ea47c267f410f72e96a57ddd8603e7",
+      "en_sha256": "0f7374a12c88238a501749f54b58ebb66294c6468c27c16e11997f7de85e5ce3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Obcość, którą czuję ja, i obcość, którą czujesz ty… są z gruntu różne… a mimo to potrafiliśmy się zrozumieć.",
+      "kr_sha256": "5397cc565f4fad251200accc1a81f22e005c807c8853a0b52194cf192a9e8d2f",
+      "en_sha256": "c1ff45b1fb290e9378bb9b3f775dc2baf2e195403993338937381773d61ad8a4"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czyli od początku nie było żadnego sposobu, żeby wynieść stąd Złotą Gałąź? Jakoś znajomy ten schemat…",
+      "kr_sha256": "7bfc0307caaa23c7c2acf764a7c395ebd90a36cf1a32da1c30e506ea53b07c95",
+      "en_sha256": "543259f54f91e9bd51a7e5f3102b7f370972417cf8283a7acee9cc01c1d1d0ed"
+    },
+    "dataList[id=80].content": {
+      "pl": "Dobrze pamiętam twoją minę: starannie układałeś konserwy w stosy… i marszczyłeś brwi, jakbyś tego nie rozumiał.",
+      "kr_sha256": "3340e90e49d1b154039f4f118323478cfad109399b4b7b002953a7a9b2dedece",
+      "en_sha256": "adb3873f962801a98f4a53fb4db28c5613f925d44ea0d55b96c41f902a9aeafd"
+    },
+    "dataList[id=81].content": {
+      "pl": "…Nawet jeśli ułożyć rzeczy w porządku, nie składają się w jedno znaczenie.",
+      "kr_sha256": "a9a2396f7e2da017362de68acb7e889fc911feedf5f46be92fc96e6a4a59d162",
+      "en_sha256": "822ddcee3b52e903beac4f102d821b0994d87404250a5aee6e6b9f8a1b4b05f2"
+    },
+    "dataList[id=82].content": {
+      "pl": "Wręcz przeciwnie… w tej obojętności wobec siebie nawzajem obcość każdej z nich wychodziła jeszcze mocniej.",
+      "kr_sha256": "353508050be3f46f0951cf60180a59b785eae9725919f5698850507108c9ced5",
+      "en_sha256": "133d825ba6adb804424d2c7d0c01eb1920efdce800c9551385a7a5c9e6494f63"
+    },
+    "dataList[id=83].content": {
+      "pl": "To, że coś było regularne, nie przynosiło mi spokoju.",
+      "kr_sha256": "f2d2b5f5f3c674a48458ecaa9e6044abe7eff46f4378cf100177c5688fe277ba",
+      "en_sha256": "405dc8d729a395c37b975e4f6eb8df080023a4c7ad735bf6e13b4ce06e2270f5"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Pewnie dlatego, że nie znałeś powodu, dla którego istnieją zasady. Zasady, prawdy… ciągle próbują nas gdzieś posłać… a ich powody są zawsze pełne bzdur.",
+      "kr_sha256": "99bcc43dfbd560f2c666cb88a6e36ed61d27710b2e694789a1e711d48f036b0e",
+      "en_sha256": "b0870993c4e3de85342ad750a6003e5c1fed8f8848b896b014abae2ec0d174d9"
+    },
+    "dataList[id=85].content": {
+      "pl": "Spośród takich jak my tylko kapelan potrafi oprzeć na czymś takim życie. Szukanie spokoju przed zasadami, prawdami, czymś absolutnym… to jego własny sposób, żeby się miotać.",
+      "kr_sha256": "f6c44af5c47a6d004bddc0a5e7e01cca3518205ff7e68ac01afd858ac48efc92",
+      "en_sha256": "2199654dcbe66f85f156c63992c8895a6b4b93c1e944f380848c8566d201d2d8"
+    },
+    "dataList[id=86].content": {
+      "pl": "Ma puce, za nic nie rozumiem, po co znowu chcesz dokonać bezsensownego wyboru.",
+      "kr_sha256": "5f02b8d561d844bc3288517b305bc7d942f2c17ad6694ffec8d3bd06b067eb14",
+      "en_sha256": "863b3b20eebb87fbe4f0dc91e8c33e004c8ad85e5fbd31c70b7ecaf771e96486"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Skoro i tak dajesz się tak miotać, mógłbyś równie dobrze oddać się światłu słonecznemu.",
+      "kr_sha256": "81a9edaceeb59c9a142c7335dd3a85e57ada68d4baac9cf6f0fbb0e45c682ae5",
+      "en_sha256": "72801882bcaac4e79a8a0bee8b9b2aeb7052a72dbe89e45428c3c144f6013e18"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Jeanne, ty też go słyszałaś.",
+      "kr_sha256": "43453af012dfc517e7b8f8af81023abe344ffdab1a9f45a19723de511f601b2c",
+      "en_sha256": "8cd52a623151d2eab423080406ba1b48f6d1f26d434117882fec2e7092266013"
+    },
+    "dataList[id=89].content": {
+      "pl": "Tak, wciąż słyszę ten ciepły… cudowny głos. Nawet w tej chwili.",
+      "kr_sha256": "07cbebc2a0a78d3c81857a2fef11d6db08c53ab1fce354cb943121eea7edf9d1",
+      "en_sha256": "8d0e1570f0f3f2a6062634cfa92d579fab4cfbad75961b9c5fe50c8823c6d41e"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=90].content": {
+      "pl": "…Dlatego chcę usłyszeć. Co tobie szepcze światło słoneczne.",
+      "kr_sha256": "655b93f844424f5bdb4e1b9192d9996bba9bea981b596ac472fffe8b58fa0b4a",
+      "en_sha256": "28dfdb45bf5e34220e9c960c844929c495c9237784258e31ae5bed0da22e5fee"
+    },
+    "dataList[id=91].content": {
+      "pl": "Światło słoneczne… mówi mi, że mogę tak zostać.",
+      "kr_sha256": "03895ecd8b6048d18c0f01ec30e1be28041c2a765c64def2a39127eb773bb5c3",
+      "en_sha256": "60448590d8507549933adf07ddd04c26b689561937644a21025a8f14757e1522"
+    },
+    "dataList[id=92].content": {
+      "pl": "Że może mi pomóc żyć cicho… w czułej obojętności… nie dając się pochwycić spojrzeniom, nawet jeśli owinę się mnóstwem łańcuchów.",
+      "kr_sha256": "bf7e0e12c653b74eb699342d9bee8b73956a85eeb600324d3ee72a29078e7f9e",
+      "en_sha256": "09a183d93cb70008ca2212e322b9976d2ccec2a232bcae474d84898ae8214580"
+    },
+    "dataList[id=93].content": {
+      "pl": "Ale ty ciągle odrzucasz światło słoneczne. Czy to… przez twoją matkę?",
+      "kr_sha256": "1faebed8ea69940fc35ae53442079ea563df47dc652537cf653d7866c8b9fb51",
+      "en_sha256": "5cf050adb13c22c81e3a7e6e37fd0fe575281027727d296716e7395f7e222e12"
+    },
+    "dataList[id=94].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=95].content": {
+      "pl": "Wciąż jesteś małomówny?",
+      "kr_sha256": "5632a58be5c60f4a57647f8042d80de44d7be28dc59287753c4e1abd960684f0",
+      "en_sha256": "2b1618b77e14c8bdaf701240f83fb32c4f91dfcd6290f0d035532a85005a4c4d"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ale ty też wiesz. Promienie słońca…",
+      "kr_sha256": "d96debcc08c7711e722cb91903fcac0d8293fd39e1117850f579ea8b7768b145",
+      "en_sha256": "bb09499a5bf1d34f739280af4199a8ae441262701db1387b658644d28548477e"
+    },
+    "dataList[id=97].content": {
+      "pl": "nas rozumieją.",
+      "kr_sha256": "f4137ba946f4b71482d18fca34737e8574a3c0158675fc94fb6a32784562744d",
+      "en_sha256": "d084969713ce05325d720041f9afb4297bcc4878080931761c75a54a65ac2558"
+    },
+    "dataList[id=98].content": {
+      "pl": "Że w tym domu towarowym… ktoś może dać nam, Olbrzymom, usłyszeć swój głos.",
+      "kr_sha256": "dd91b6cf8f71deabc65c0a56d254f78222aceba2ed267db6624da2b901e08d48",
+      "en_sha256": "cefe2e5d51dbb76188be2c3be381ad2fb2dae9d97496dfe57c0dcef465e34cb8"
+    },
+    "dataList[id=99].content": {
+      "pl": "Głos Głosów. Czy jesteś… mądrym bogiem, który wie wszystko?",
+      "kr_sha256": "e288cc255fc79e1bc86f216a6e8d099633599f07b6f497292bc6812c9eb76e75",
+      "en_sha256": "acf9c3c5e9de5d8e96401f058233c796a293a1a8e5acc7e4c7ad757256c4b1ef"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Mówiłam ci, ma puce.",
+      "kr_sha256": "7f30577ee80bed5a23fa0385b5d964a3112fa56564927293ff6fe9a182f747e0",
+      "en_sha256": "e452c29ffa7bbd60d5fdea82451a429c9c1de8c8e4ecc7012786d9952564b46b"
+    }
+  }
+}

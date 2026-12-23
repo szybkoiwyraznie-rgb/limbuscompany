@@ -13,22 +13,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 16).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Cechy             | Zaułki                                                 |
-| Poziom            | 1                                                      |
-| HP                | 20 (+0,69 za poziom)                                   |
-| Szybkość          | 1–4                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                               |
-| Progi przełamania | 60%                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 20 (+0,69 za poziom)                                         |
+| Szybkość          | 1–4                                                          |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                     |
+| Progi przełamania | 60%                                                          |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -40,22 +40,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Cechy             | Zaułki                                                 |
-| Poziom            | 1                                                      |
-| HP                | 20 (+0,69 za poziom)                                   |
-| Szybkość          | 1–4                                                    |
-| Sloty akcji       | start: 1/2/2/2 · maks. 2                               |
-| Progi przełamania | 60%                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 20 (+0,69 za poziom)                                         |
+| Szybkość          | 1–4                                                          |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                                     |
+| Progi przełamania | 60%                                                          |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
@@ -67,22 +67,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 16).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Cechy             | Zaułki                                                 |
-| Poziom            | 2                                                      |
-| HP                | 35 (+1,21 za poziom)                                   |
-| Szybkość          | 1–2                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
-| Progi przełamania | 40%                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
-| Typ paniki        | Skurczenie                                             |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 2                                                            |
+| HP                | 35 (+1,21 za poziom)                                         |
+| Szybkość          | 1–2                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                       |
+| Progi przełamania | 40%                                                          |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45               |
+| Typ paniki        | Struchlenie                                                  |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Okładanie (×3)
 
@@ -106,22 +106,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 16).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Cechy             | Zaułki                                                 |
-| Poziom            | 1                                                      |
-| HP                | 20 (+0,69 za poziom)                                   |
-| Szybkość          | 1–4                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
-| Progi przełamania | 60%                                                    |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 20 (+0,69 za poziom)                                         |
+| Szybkość          | 1–4                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                       |
+| Progi przełamania | 60%                                                          |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -137,22 +137,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Cechy             | K Corp.                                                                    |
-| Poziom            | 3                                                                          |
-| HP                | 52 (+1,79 za poziom)                                                       |
-| Szybkość          | 2–5                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 30%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Przytłoczenie                                                              |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                          |
+| Poziom            | 3                                                                                |
+| HP                | 52 (+1,79 za poziom)                                                             |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 30%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Przytłoczenie                                                                    |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Szturm (×3)
 
@@ -180,29 +180,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 #### Milczący ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×10 w 3 spotkaniach (poz. 18, 19, 20) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Cechy             | K Corp.                                                                    |
-| Poziom            | 3                                                                          |
-| HP                | 52 (+1,79 za poziom)                                                       |
-| Szybkość          | 2–5                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 30%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Przytłoczenie                                                              |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                          |
+| Poziom            | 3                                                                                |
+| HP                | 52 (+1,79 za poziom)                                                             |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 30%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Przytłoczenie                                                                    |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Pacyfikacja (×3)
 
@@ -230,8 +230,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 ### Etap 3-5 · Tabu 2
 
@@ -243,22 +243,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Cechy             | K Corp.                                                                    |
-| Poziom            | 3                                                                          |
-| HP                | 70 (+2,41 za poziom)                                                       |
-| Szybkość          | 1–2                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 30%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Przytłoczenie                                                              |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                          |
+| Poziom            | 3                                                                                |
+| HP                | 70 (+2,41 za poziom)                                                             |
+| Szybkość          | 1–2                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 30%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Przytłoczenie                                                                    |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Aktywacja pocisków HP (×3)
 
@@ -268,41 +268,41 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ##### Umiejętność: Osłona
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Osłona
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 #### Niezawodny ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 18, 19) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Cechy             | K Corp.                                                                    |
-| Poziom            | 3                                                                          |
-| HP                | 70 (+2,41 za poziom)                                                       |
-| Szybkość          | 1–2                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 30%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Przytłoczenie                                                              |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                          |
+| Poziom            | 3                                                                                |
+| HP                | 70 (+2,41 za poziom)                                                             |
+| Szybkość          | 1–2                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 30%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Przytłoczenie                                                                    |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Aktywacja pocisków HP (×2)
 
@@ -324,8 +324,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 ### Etap 3-6 · Pociski HP
 
@@ -341,22 +341,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×36 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 4                                                                       |
-| HP                | 44 (+1,52 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 4                                                                             |
+| HP                | 44 (+1,52 za poziom)                                                          |
+| Szybkość          | 3–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wbicie (×3)
 
@@ -378,7 +378,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 ### Etap 3-11 · Inkwizytorzy 2
 
@@ -391,22 +391,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×28 w 16 spotkaniach (poz. 20, 21, 22, 23, 24, 25, 26, 27) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 4                                                                       |
-| HP                | 44 (+1,52 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 40% / 20%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 4                                                                             |
+| HP                | 44 (+1,52 za poziom)                                                          |
+| Szybkość          | 3–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 40% / 20%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Stukanie (×3)
 
@@ -428,7 +428,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 ### Etap 3-12 · Inkwizytorzy 3
 
@@ -440,22 +440,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×47 w 21 spotkaniach (poz. 21, 23, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 4                                                                       |
-| HP                | 44 (+1,52 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 50% / 25%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 4                                                                             |
+| HP                | 44 (+1,52 za poziom)                                                          |
+| Szybkość          | 3–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 50% / 25%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przybijanie gwoździem (×2)
 
@@ -477,7 +477,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 ### Etap 3-13 · Święta noc
 
@@ -489,22 +489,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×15 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 5                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                    |
-| Szybkość          | 1–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. —                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 5                                                                             |
+| HP                | 53 (+1,83 za poziom)                                                          |
+| Szybkość          | 1–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. —                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
@@ -532,29 +532,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Inkwizytor N Corp. biegły w przesłuchaniach
 
 *Wystąpienia w tej części: ×15 w 12 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 5                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                    |
-| Szybkość          | 1–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 5                                                                             |
+| HP                | 53 (+1,83 za poziom)                                                          |
+| Szybkość          | 1–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zawzięte młotkowanie (×2)
 
@@ -582,29 +582,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Opętany obsesją Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×20 w 13 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 6                                                                       |
-| HP                | 77 (+2,66 za poziom)                                                    |
-| Szybkość          | 2–3                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 6                                                                             |
+| HP                | 77 (+2,66 za poziom)                                                          |
+| Szybkość          | 2–3                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
@@ -632,29 +632,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Rozradowany Inkwizytor N Corp.
 
 *Wystąpienia w tej części: ×21 w 14 spotkaniach (poz. 22, 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 6                                                                       |
-| HP                | 77 (+2,66 za poziom)                                                    |
-| Szybkość          | 2–3                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 6                                                                             |
+| HP                | 77 (+2,66 za poziom)                                                          |
+| Szybkość          | 2–3                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Młot władzy (×2)
 
@@ -682,29 +682,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Guido Wytrwały
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 22) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                  |
-| Poziom            | 5                                                                         |
-| HP                | 193 (+6,66 za poziom)                                                     |
-| Szybkość          | 3–5                                                                       |
-| Sloty akcji       | start: 2/3/3 · maks. 5                                                    |
-| Progi przełamania | 60% / 30%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                        |
+| Poziom            | 5                                                                               |
+| HP                | 193 (+6,66 za poziom)                                                           |
+| Szybkość          | 3–5                                                                             |
+| Sloty akcji       | start: 2/3/3 · maks. 5                                                          |
+| Progi przełamania | 60% / 30%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wbicie kołka (×3)
 
@@ -738,11 +738,11 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
-gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Młot Dzierżącego** — Póki żyje, sojusznicy na początku tury odzyskują 10 pkt Poczytalności
+Po jej śmierci Poczytalność sojuszników -45
+- **Będziesz kuć** — Gdy ma Fanatyzm: obrażenia +50%
 
 ### Etap 3-14 · Święta noc 2
 
@@ -766,22 +766,22 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia w tej części: ×37 w 19 spotkaniach (poz. 24, 25, 26, 27, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 5                                                                       |
-| HP                | 53 (+1,83 za poziom)                                                    |
-| Szybkość          | 1–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 5                                                                             |
+| HP                | 53 (+1,83 za poziom)                                                          |
+| Szybkość          | 1–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
@@ -809,8 +809,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 ### Etap 3-17 · Pożoga
 
@@ -822,22 +822,22 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 25, 27) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                |
-| Poziom            | 6                                                                       |
-| HP                | 77 (+2,66 za poziom)                                                    |
-| Szybkość          | 2–3                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30%                                                               |
-| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                          |
-| Typ paniki        | Skurczenie                                                              |
-| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                      |
+| Poziom            | 6                                                                             |
+| HP                | 77 (+2,66 za poziom)                                                          |
+| Szybkość          | 2–3                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45                                |
+| Typ paniki        | Struchlenie                                                                   |
+| Odporności        | Cięcie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
@@ -865,8 +865,8 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 ### Etap 3-18 · Pożoga 2
 
@@ -878,22 +878,22 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 27) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Cechy             | N Corp., Fanatyk N Corp.                                                  |
-| Poziom            | 7                                                                         |
-| HP                | 193 (+6,66 za poziom)                                                     |
-| Szybkość          | 2–5                                                                       |
-| Sloty akcji       | start: 2/3/3 · maks. 5                                                    |
-| Progi przełamania | 60% / 30%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                                                        |
+| Poziom            | 7                                                                               |
+| HP                | 193 (+6,66 za poziom)                                                           |
+| Szybkość          | 2–5                                                                             |
+| Sloty akcji       | start: 2/3/3 · maks. 5                                                          |
+| Progi przełamania | 60% / 30%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wbicie kołka (×3)
 
@@ -945,12 +945,12 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
-gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Zawziętość** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Młot Dzierżącego** — Póki żyje, sojusznicy na początku tury odzyskują 10 pkt Poczytalności
+Po jej śmierci Poczytalność sojuszników -45
+- **Będziesz kuć** — Gdy ma Fanatyzm: obrażenia +50%
+- **Zawziętość** — Gdy HP spadnie poniżej 50%, na początku następnej tury usuwa z siebie negatywne efekty i co turę zyskuje: Fanatyzm 4, Wzrost Mocy Ataku 1, Wzrost Mocy Obrony 1.
 
 ### Etap 3-19 · Zły sen
 
@@ -988,15 +988,15 @@ ZAYIN · S-08-04-02
 
 *Wystąpienia w tej części: ×13 w 8 spotkaniach (poz. 23, 24, 25, 26, 28).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 33 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1019,13 +1019,13 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                          |
-| Progi przełamania | 60%                                                                                                                                                          |
-| Odporności        | Uderzenie ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 60%                                                                                                                                                                            |
+| Odporności        | Uderzenie ×2; Gniew ×0,75 (Wytrzymałość); Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1047,15 +1047,15 @@ ZAYIN · S-08-11-01
 
 *Wystąpienia w tej części: ×13 w 9 spotkaniach (poz. 23, 24, 25, 26, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+0,67 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1076,13 +1076,13 @@ A reszta toczyć się nie potrafi.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                 |
-| Szybkość          | 3–5                                                                                                                                                  |
-| Progi przełamania | 40%                                                                                                                                                  |
-| Odporności        | Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                                   |
+| Szybkość          | 3–5                                                                                                                                                                    |
+| Progi przełamania | 40%                                                                                                                                                                    |
+| Odporności        | Uderzenie ×2; Gniew ×2 (Podatność); Żądza ×0,75 (Wytrzymałość); Lenistwo ×2 (Podatność); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1110,15 +1110,15 @@ ZAYIN · S-08-11-02
 
 *Wystąpienia w tej części: ×19 w 12 spotkaniach (poz. 23, 24, 25, 26, 28, 29) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Cechy       | —                     |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+0,67 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1137,13 +1137,13 @@ Nawet bez słów dało się to zrozumieć.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+0,67 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                                    |
+| Szybkość          | 1–3                                                                                                                                                                     |
+| Progi przełamania | 50%                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Żądza ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1468,9 +1468,9 @@ TETH · O-06-20-TE
 | Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
 | Poziom     | 10                                         |
 | HP         | 141 (+3,9 za poziom)                       |
-| Odporności | wszystkie ×1 (Zwykła)                      |
+| Odporności | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1516,13 +1516,13 @@ Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc b
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 99 (+2,73 za poziom)                                                                                                                                                |
-| Szybkość          | 1–4                                                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 99 (+2,73 za poziom)                                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                                        |
+| Progi przełamania | 50%                                                                                                                                                                                        |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,75; Gniew ×1,5 (Słaby punkt); Żądza ×0,75 (Wytrzymałość); Pycha ×0,75 (Wytrzymałość); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1552,11 +1552,10 @@ Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc b
 
 **Pasywki:**
 
-- **Pulsujące ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Okaleczone ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Odrastająca skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Oczy pełne szału** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
+- **Pulsujące ramiona** — Na początku tury zyskuje Wzrost Mocy Ataku i Ochronę równe Instynktowi.
+- **Okaleczone ramiona** — Po otrzymaniu co najmniej 1 pkt obrażeń z ataku traci Instynkt 1.
+- **Odrastająca skorupa** — Po turze bez obrażeń od ataków na koniec tury odzyskuje 5% HP i zyskuje Instynkt 1.
+- **Oczy pełne szału** — Przy Instynkcie co najmniej 4 układ umiejętności jest agresywny, poniżej 4 obronny.
 
 #### Inkwizytor, w Którym Jest Wszystko
 
@@ -1569,9 +1568,9 @@ TETH · O-06-20-TE
 | Cechy      | N Corp., Fanatyk N Corp., Korozja Anomalii |
 | Poziom     | 10                                         |
 | HP         | 167 (+5,19 za poziom)                      |
-| Odporności | wszystkie ×1 (Zwykła)                      |
+| Odporności | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1617,13 +1616,13 @@ Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc b
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 117 (+3,63 za poziom)                                                                                                                                               |
-| Szybkość          | 1–4                                                                                                                                                                 |
-| Progi przełamania | 50%                                                                                                                                                                 |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,75; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Pycha ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 117 (+3,63 za poziom)                                                                                                                                                                      |
+| Szybkość          | 1–4                                                                                                                                                                                        |
+| Progi przełamania | 50%                                                                                                                                                                                        |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,75; Gniew ×1,5 (Słaby punkt); Żądza ×0,75 (Wytrzymałość); Pycha ×0,75 (Wytrzymałość); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1653,11 +1652,10 @@ Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc b
 
 **Pasywki:**
 
-- **Pulsujące ramiona** — na początku tury zyskuje Wzrost Mocy Ataku i Ochrony w liczbie równej Licznikowi Instynktów.
-- **Okaleczone ramiona** — traci 1 Instynkt za każdym razem, gdy jednostka otrzyma obrażenia od ataków.
-- **Odrastająca skorupa** — na koniec tury, jeżeli jednostka nie otrzymała obrażeń od ataków w tej turze, przywraca 5% HP i zyskuje 1 Instynkt.
-- **Oczy pełne szału** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 3 lub mniej — defensywnych.
+- **Pulsujące ramiona** — Na początku tury zyskuje Wzrost Mocy Ataku i Ochronę równe Instynktowi.
+- **Okaleczone ramiona** — Po otrzymaniu co najmniej 1 pkt obrażeń z ataku traci Instynkt 1.
+- **Odrastająca skorupa** — Po turze bez obrażeń od ataków na koniec tury odzyskuje 5% HP i zyskuje Instynkt 1.
+- **Oczy pełne szału** — Przy Instynkcie co najmniej 4 układ umiejętności jest agresywny, poniżej 4 obronny.
 
 **Spotkanie 8 · Walka z Anomalią** (piętro 1, sektor 4) — *Strefa więzienna*
 
@@ -1683,9 +1681,9 @@ ZAYIN · O-02-04-13-TE
 | Poziom      | 10                                         |
 | HP          | 131 (+3,16 za poziom)                      |
 | Sloty akcji | start: 3 · maks. 3                         |
-| Odporności  | wszystkie ×1 (Zwykła)                      |
+| Odporności  | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1728,13 +1726,14 @@ Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 131 (+3,16 za poziom)                                                                                                                                                      |
-| Szybkość          | 2–5                                                                                                                                                                        |
-| Progi przełamania | 25%                                                                                                                                                                        |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 131 (+3,16 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                      |
+| Progi przełamania | 25%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -1758,9 +1757,8 @@ Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej.
 
 **Pasywki:**
 
-- **Wzbierająca agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
+- **Wzbierająca agresja** — Po przyjęciu ciosu zyskuje Instynkt 1. Jeśli na koniec tury Instynkt wynosi co najmniej 4, wpada w Furię.
+- **Szał** — W stanie Furii zyskuje Wzrost Mocy Ataku i Podatność 3, zmienia układ umiejętności i po ciosie nie zyskuje Instynktu.
 
 **Spotkanie 10 · Trudna walka** (piętro 1, sektor 5) — *Ośrodek szkolenia elity*
 
@@ -1958,9 +1956,9 @@ TETH · O-02-04-13-TE
 | Poziom      | 10                                         |
 | HP          | 203 (+6,3 za poziom)                       |
 | Sloty akcji | start: 3 · maks. 4                         |
-| Odporności  | wszystkie ×1 (Zwykła)                      |
+| Odporności  | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -2003,13 +2001,14 @@ Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 203 (+6,3 za poziom)                                                                                                                                                       |
-| Szybkość          | 2–5                                                                                                                                                                        |
-| Progi przełamania | 25%                                                                                                                                                                        |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 203 (+6,3 za poziom)                                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                                      |
+| Progi przełamania | 25%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -2045,10 +2044,9 @@ Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej.
 
 **Pasywki:**
 
-- **Wzbierająca agresja** — gdy jednostka zostanie trafiona atakiem, zyskuje 1 Instynkt.
-jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
-- **Szał** — w stanie Szału jednostka zyskuje 3 Wzrost Mocy Ataku i 3 Wrażliwości, zmienia wzór zachowania i nie zyskuje Instynktów przy trafieniach.
-- **Falujący gniew** — przy mniej niż 50% HP wchodzi w stan Szału co turę.
+- **Wzbierająca agresja** — Po przyjęciu ciosu zyskuje Instynkt 1. Jeśli na koniec tury Instynkt wynosi co najmniej 4, wpada w Furię.
+- **Szał** — W stanie Furii zyskuje Wzrost Mocy Ataku i Podatność 3, zmienia układ umiejętności i po ciosie nie zyskuje Instynktu.
+- **Falujący gniew** — Przy HP poniżej 50% co turę wpada w Furię.
 
 **Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 0) — *Korytarz podziemnego kościoła*
 
@@ -2308,9 +2306,9 @@ TETH · O-02-11-10-TE
 | Poziom      | 10                                         |
 | HP          | 218 (+6,77 za poziom)                      |
 | Sloty akcji | start: 1 · maks. 2                         |
-| Odporności  | wszystkie ×1 (Zwykła)                      |
+| Odporności  | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -2357,13 +2355,14 @@ Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                                       |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                             |
-| HP                | 54 (+1,69 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–2                                                                                                                                                                           |
-| Progi przełamania | 40%                                                                                                                                                                           |
-| Odporności        | Przebicie ×2; Uderzenie ×0,75; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 54 (+1,69 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                                                         |
+| Progi przełamania | 40%                                                                                                                                                                                         |
+| Odporności        | Przebicie ×2; Uderzenie ×0,75; Gniew ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                               |
 
 *Opis:* Część
 
@@ -2393,9 +2392,9 @@ Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 ##### Umiejętność: Plucie jadem
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          7 |         −2 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          7 |         −2 |      2 |    1 |
 
 **Wydarzenie · Naczynie fanatycznej wiary** (piętro 2, sektor 5) — *Most kontemplacji*
 
@@ -2681,9 +2680,9 @@ TETH · O-02-11-10-TE
 | Poziom      | 10                                         |
 | HP          | 357 (+12,3 za poziom)                      |
 | Sloty akcji | start: 3 · maks. 5                         |
-| Odporności  | wszystkie ×1 (Zwykła)                      |
+| Odporności  | wszystkie ×1 (Norma)                       |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -2730,25 +2729,27 @@ Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 125 (+4,31 za poziom)                                                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                                                            |
-| Progi przełamania | 40%                                                                                                                                                                            |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 125 (+4,31 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                                                                          |
+| Progi przełamania | 40%                                                                                                                                                                                          |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                |
 
 *Opis:* Część
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 125 (+4,31 za poziom)                                                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                                                            |
-| Progi przełamania | 40%                                                                                                                                                                            |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,5; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 125 (+4,31 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                                                                          |
+| Progi przełamania | 40%                                                                                                                                                                                          |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                |
 
 *Opis:* Część
 
@@ -2784,20 +2785,19 @@ Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
 
 ##### Umiejętność: Wijąc się z bólu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          7 |         −1 |      3 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          7 |         −1 |      3 |    1 |
 
 ##### Umiejętność: Rzucając się z bólu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |         11 |         −5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |         11 |         −5 |      2 |    1 |
 
 **Pasywki:**
 
-- **Wijący się instynkt** — zachowanie zależy od Licznika Instynktów.
-przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych.
+- **Wijący się instynkt** — Przy wartości Instynktu co najmniej 4 układ umiejętności jest agresywny, przy 0 obronny.
 
 **Spotkanie 25 · Walka** (piętro 3, sektor 1) — *Plac obrzędów*
 
@@ -2863,9 +2863,9 @@ TETH · 00-00-00
 | Poziom      | 10                       |
 | HP          | 307 (+12,69 za poziom)   |
 | Sloty akcji | start: 3 · maks. 5       |
-| Odporności  | wszystkie ×1 (Zwykła)    |
+| Odporności  | wszystkie ×1 (Norma)     |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -2950,13 +2950,13 @@ Trudno. Trzeba będzie walczyć jak dotąd.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                            |
-| ----------------- | ---------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                  |
-| HP                | 307 (+12,69 za poziom)                                                             |
-| Szybkość          | 1–3                                                                                |
-| Progi przełamania | 40%                                                                                |
-| Odporności        | Uderzenie ×0,5; Żądza ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                         |
+| HP                | 307 (+12,69 za poziom)                                                                    |
+| Szybkość          | 1–3                                                                                       |
+| Progi przełamania | 40%                                                                                       |
+| Odporności        | Uderzenie ×0,5; Żądza ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3004,11 +3004,10 @@ Trudno. Trzeba będzie walczyć jak dotąd.
 
 **Pasywki:**
 
-- **Groza gwizdania** — jeżeli zebrano mniej niż 3 Znaku, Sinclair zyskuje co turę 1 Spętania i 1 Paraliżu.
-- **Odwaga silniejsza od strachu** — jeżeli zebrano 3 lub więcej Znaku, Sinclair zyskuje co turę 1 Wzrost Mocy Ataku i 2 Ochrony.
-- **Trzeba przyjąć ból!** — na początku tury, jeżeli niezniszczona Część ma Krwawienie lub Oparzenie, przywraca HP równe 15% Maks. HP i zyskuje 3 Wzrost Mocy Ataku.
-wielkość przywracania i efektów maleje w zależności od liczby Znaku, aż do 0.
-- **Rozkosz egzekucji** — po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze.
+- **Groza Gwizdania** — Jeśli Pewien Znak jest poniżej 3, Sinclair co turę zyskuje Spętanie 1 i Paraliż 1.
+- **Odwaga Silniejsza od Strachu** — Jeśli Pewien Znak wynosi co najmniej 3, Sinclair co turę zyskuje Wzrost Mocy Ataku 1 i Ochronę 2.
+- **Trzeba przyjąć ból!** — Na początku tury, jeśli niezniszczona część ma Krwawienie lub Oparzenie, odzyskuje 15% maks. HP i zyskuje Wzrost Mocy Ataku 3. Leczenie i wzrost mocy maleją proporcjonalnie do liczby Pewnych Znaków, nawet do 0.
+- **Rozkosz egzekucji** — Po pokonaniu wroga na początku następnej tury zyskuje Przyspieszenie 2 i Wzrost Obrażeń 5.
 
 ## Spotkania z Anomalią — Canto III
 

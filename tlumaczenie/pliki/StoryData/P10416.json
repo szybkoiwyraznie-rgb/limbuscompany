@@ -1,9 +1,359 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "<color=#7d7d7d>Choć możesz się nasycić, nie nasycaj się; choć możesz używać, powściągnij się.</color>",
+      "kr_sha256": "e4b2278c89bd8fcb5504c2b14bddb5214bb44dd309e0327b119bb9d9bf4fb3cf",
+      "en_sha256": "48236751193d98b3ea70c7eb6b29a0d38f73700452fffb34536cef18b809ce70"
+    },
+    "dataList[id=10].content": {
+      "pl": "C. D. P.",
+      "kr_sha256": "193aba2ff8fbf8aeb7c495e4bfbaa5530fca7c88effb5fb43c8ae9f7fb963477",
+      "en_sha256": "8bbd6db3511e63200cc0cb50d3d809474326c42d03c3ad2666311485a57bff77"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Słucham?",
+      "kr_sha256": "ea526e1a24a4a95f6709c73b3b4048e03b65f2cc9384603eef727b42d6147d57",
+      "en_sha256": "6c86fe614221ebc0dc2b60913e8f4619005a591679ba18d7525a8f670f8150c0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Cud, że Dotarła do ciebie Pogłoska. Tyle znaczy.",
+      "kr_sha256": "6da402c0861d7c874d1c7bc6e61b21ad3fde9355188c3ceca670173cf8a74d3b",
+      "en_sha256": "71f40a266a4a530ea5c77710cf276bd163a233f4a8c35e66acd59d31e0595296"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czyżby w tym domu towarowym im wyżej, tym dalej od zdrowego rozsądku?",
+      "kr_sha256": "f719276b969539b2eeabf48dbfef82ca278fd6d25dbc05e3be92f2952cf5b2c8",
+      "en_sha256": "2b4491a1529d46ddf4253d29d4ee5a10f1b279a2edaf2b017e9e2d62cf21a4f0"
+    },
+    "dataList[id=14].content": {
+      "pl": "To skrócenie zdania “cud, że dotarła do ciebie pogłoska” do “C.D.P.”, ni stąd, ni zowąd, zbija mnie zupełnie z tropu.",
+      "kr_sha256": "39a1839f975d87e3c441ea9363ef3530ae59bc611e87ac92cdd2e061d7315bfe",
+      "en_sha256": "17cd2e093d30552e0b7a8e7b8599aafded608a6e3fd1042f0998098a78d48db1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Muszę znaleźć pewne miejsce, więc cały czas chodzę po domu towarowym…",
+      "kr_sha256": "387e7d453b56665b09778b23de2049f20edfbd8a4e5da44e2e274a78d4cfcf6e",
+      "en_sha256": "6014aab77911d241f64f0538eb378668a39c333a087ba46b5224e7114c20acc8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Przez ten czas buty mi się zdarły i bolą mnie stopy…",
+      "kr_sha256": "18a716c6d5c53e49f515294d57e561afec84b6df82656658daca13331bd08c12",
+      "en_sha256": "47cfacd713bc617a9388510fc82dbdfa3e05a8ab61934aeb1d1a164f7becdf2c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ma pani może jakieś mocniejsze buty…?",
+      "kr_sha256": "2a93fdf7da7d09bc127eef15db1627501cff0f43050d9fc20a3aa57c19fa7c44",
+      "en_sha256": "00a6f44a647c46516ebc15a1311ffbbe80de5461178b26e2f9ad64e4155f3313"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tak to jest, jak się ciągle depcze ziemię dwiema nogami.",
+      "kr_sha256": "8ada9523977b32222c0d0e881f00763ee4df1b62af5552ccdbba90c20c2ca7d9",
+      "en_sha256": "3309046cfcc63bbcf02fe1a93c7fd83c7758f8ff35def95fc5f2b8aef630ab1f"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ale Dwunóg… zasługuje jeszcze na obsługę.",
+      "kr_sha256": "8ff070d910891af674fde10497a3830fc46fa3a3c27dc2a37da9be91f1b553b1",
+      "en_sha256": "fdae07bde494f93c02ef9877af8f418b9111720c3848e88317d98e5a05d778bc"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=20].content": {
+      "pl": "Te półbuty… bardzo mi się podobają. Ile kosztują?",
+      "kr_sha256": "fff0623eb8701bee936acac6370f8e1d0ea1c3c9a29463e5e61d8f4c61c67e8e",
+      "en_sha256": "7353ab78a56cff726759a600ce3f11a6773480949cafda67c387ac933a8a7d0d"
+    },
+    "dataList[id=21].content": {
+      "pl": "Proszę… Masz lepsze oko, niż by się zdawało.",
+      "kr_sha256": "3b16784d00837b3f415710a8ac7dd4985018b60fb8212043ab28f21895329e13",
+      "en_sha256": "2725cd45c783feb7acebfb64f67fdcf9fcd31e4cff3e769b1622b498d0f11c6c"
+    },
+    "dataList[id=22].content": {
+      "pl": "320 gałek ocznych. Utkane z tkaniny, która długo leżała w promieniach słońca, aż wyschła na wiór.",
+      "kr_sha256": "d96cb6f5e66a94f80090a26157b1a957154b27522d4ddf9253a42d902373de5c",
+      "en_sha256": "7fd1e95924e7d785a667595910fad4c0cc759abf50889f12fcf373460c34f694"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czworonóg. Przynieść z magazynu wkładki do tych butów.",
+      "kr_sha256": "16594a0abb4638bfba4dc0753e7181e9a74aca421552d8ff669cee081d51dbd1",
+      "en_sha256": "12653daa75ee27e672f2c280c06b838507982283c91b655c20fb25f191ebc182"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czworonóg…?",
+      "kr_sha256": "f50a0944fd699f7bcd2fd569d3c9b502c56c720d051b04b357559db2fcc5c3cc",
+      "en_sha256": "920251a408057e28aae363461a6557a5e61d24131186992715dae3da8d1f48f1"
+    },
+    "dataList[id=25].content": {
+      "pl": "Stolik pod stopą właścicielki Działu obuwia… a przynajmniej coś, co wziąłem za stolik, ruszyło na czterech kończynach.",
+      "kr_sha256": "6e20973f7e348fb30d7d259edcb655f054062048a685c96aaec13ef3dd4b16a3",
+      "en_sha256": "ea18a5645252f7cf290574827261f2babbc9ce129286c7bc32d617fde0fdc782"
+    },
+    "dataList[id=26].content": {
+      "pl": "W domu towarowym nie brakowało ludzi, którzy wyglądali, jakby przesadzili z zabiegami biologicznymi albo obkleili się protezami, gdzie się dało…",
+      "kr_sha256": "1c7769e394e541fdcf517ea7ced730335d7f47c7b4a982fd4c56f4054c0694d5",
+      "en_sha256": "4d8f5f2645bf7476c759ab7643c719557cbd1a65824e136e69d39a07579640c7"
+    },
+    "dataList[id=27].content": {
+      "pl": "…ale człowieka chodzącego na czterech nogach widziałem pierwszy raz.",
+      "kr_sha256": "8c058478dc65e61cdbdc42ff7d25c8cfdfa14cdad1a2e0f1647bef736299b3ac",
+      "en_sha256": "0ed5fc70df7c1c4d8e29181d82f93f83d1f66b39b3a2a8ad9bb5e7efee9b7d1f"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tsk. Plebs, co łazi na czterech nogach, i jeszcze ślamazarny jak nie wiem.",
+      "kr_sha256": "d4774dfa44c8025a7684e201b2d8fcaa09b21ffa546be43ac72329a3a885916c",
+      "en_sha256": "04f86e50a7cef16b2bf4e7e1f04fc620e211762cafd9a83823591de8a5096738"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jak ktoś chodzi na czterech nogach… to jest plebsem?",
+      "kr_sha256": "df2696b63fa9616a922f507c3c29c8b3606a956b9e2cbfd7c4190056078a84c2",
+      "en_sha256": "16806f6b793ef4ad040f19bf906afea297dc986cf102848ff03035c135039e62"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ledwo zrzuciłeś pieluchy. Nowy klient, co?",
+      "kr_sha256": "0711eb85c91e0cdfb6731974679f562c28e17b2bb309cb080b84d881ea7468e7",
+      "en_sha256": "0abce0336652882b6b7707c0c2c9cdcfe6b9ec530392253fb970310797a5d5c3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Buty to odzienie, które istnieje po to, by stąpać po ziemi. Ale kto depcze ją jak popadnie, ten traci godność.",
+      "kr_sha256": "032bce6d89582db26b718881b72aaa336109fdb4a76f4dee6fc9096eb13cbba7",
+      "en_sha256": "b2444526a53bbdcd3ab5bc385cf3fea96670f2f630c900d9cae9b2b8a2840cee"
+    },
+    "dataList[id=31].content": {
+      "pl": "A wraz z nim, rzecz jasna, tracą na wartości buty, które nosi.",
+      "kr_sha256": "2ea50820bf3574b80052a16236ab6997a9172bcb511a397351a28a3af9de4a5c",
+      "en_sha256": "7a577de488bd0065ac4ba353af507b71afbbf652e3e0e870065a3a13d4cb7268"
+    },
+    "dataList[id=32].content": {
+      "pl": "Aha… Ale co to ma do…",
+      "kr_sha256": "5b6697b498d04210eb82c4b5d0ca40a9935df594bd02e97d68fded944b234b17",
+      "en_sha256": "438f68bd3c8510abedca882a03bf388eeed78186d9b07953bce76ca2b3dc3a85"
+    },
+    "dataList[id=33].content": {
+      "pl": "<color=#7d7d7d>Nie sprzeciwiaj się regułom. Sisyphe pamięta każde cierpienie, które zniosłeś.</color>",
+      "kr_sha256": "ba7438285d72af75e7caed3bf953817bf063c41a5477471119c119ab9cdc8569",
+      "en_sha256": "1d49e57210d7c59ba67080c99509b990e20a8648d953b7833db592bf367b8560"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Nie podawaj w wątpliwość tego, co oczywiste i co stoi prosto dzięki regułom, obcy.",
+      "kr_sha256": "667e484d70154d00d0b30112218226db0f60c9ca83798e94285fea1fd3c6c14e",
+      "en_sha256": "b7cfda138d22de0840eae800e44c1ab5ba7b3db8fa1a0b86dda8afcbb777539d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Eee… pani Jednonóg.",
+      "kr_sha256": "db5ac82dead06e31b68e66bccd060c1a4681b7ae11fe045cba0ac1e5f0f39577",
+      "en_sha256": "d8b3f7da7852fddba8a3f273f6e1945dffa4a411a6d034b41ac6238f12a3cb81"
+    },
+    "dataList[id=36].content": {
+      "pl": "Co jest?",
+      "kr_sha256": "b1f8fab917bfdba76fd8295e8a2ac1131ae947a5243495d18bf5ff4454f6ee67",
+      "en_sha256": "bbff7b98d6da70612cb94badd2dde68a4dbe1107104b55f330a2225c8ebf55b2"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Skończyły się skórzane wkładki do tych półbutów.",
+      "kr_sha256": "90deff81263ae4d47acc01a5710c440a3fae473b2181794a558d3493f3d754cc",
+      "en_sha256": "734b3537d6935dd261b1eedca1db9a873c4317e05ed841795c4e37b1f048f81e"
+    },
+    "dataList[id=38].content": {
+      "pl": "I dopiero teraz, kiedy przyszedł klient, to zauważyłeś…",
+      "kr_sha256": "427897b16292d929cb711b7a48a674956ca5ffed05e466f63ea0d07348309d80",
+      "en_sha256": "b1f1a05a111e9f8b39c41b72c7be943f50e586f8a8bb48992e240f64647d868e"
+    },
+    "dataList[id=39].content": {
+      "pl": "Khh…",
+      "kr_sha256": "e9836eb39fcb44831d125be3ef731fba2e4b7ea1c057501f91ae880f0e92a499",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pani… do mnie mówi?",
+      "kr_sha256": "31d26838cedfaf40fdf862ac4817160ff64295a1c8c43b5aa1da992998eb3e80",
+      "en_sha256": "22d1b43ce72dde510e5863305be49bd676f905966d329cbc95fb56c3d3230b02"
+    },
+    "dataList[id=40].content": {
+      "pl": "Właścicielka Działu obuwia kopnięciem posłała Czworonoga daleko, po czym wstała, cmokając z niesmakiem.",
+      "kr_sha256": "758d2532f62adf7d098cd562fd507ad1dfd0925565d28b5e8d7a3c1feed43d07",
+      "en_sha256": "b71ed878c9a9f707c93e51aa8543ef619544f293ebe580223afe29e8dad4e7d5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Za mną, obcy.",
+      "kr_sha256": "625334b8e97cc71fd25697552e6739e169cadb0fc77f7a0ba3b4371b44733451",
+      "en_sha256": "3c465ee8028e1cfe5da855cebdd311116eed9c791ba8518ce1d7561f1ebd2ca6"
+    },
+    "dataList[id=42].content": {
+      "pl": "A-a dokąd pani idzie?",
+      "kr_sha256": "d55e577771635ae8c618de88422b0d964f5fbf22071ecdede6c20e10388e9906",
+      "en_sha256": "be9d604ce2585643e630d85e0808de2194c1b3f72a89876e286a691e26f1a2aa"
+    },
+    "dataList[id=43].content": {
+      "pl": "Do Le Rouge… do sklepu tych czerwonych.",
+      "kr_sha256": "4b2378c851dce7dc2276f5befad1c4dc010f33f65ae4aad857a505e471dec2ce",
+      "en_sha256": "6b7781aef168000bfcc85cacc1e5b4b68e9ff4058230b4ff03bdc79515ee8d0a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Na wkładki… nie ma nic lepszego niż skóra tych typów.",
+      "kr_sha256": "bf5828fa688951195ed867ed58c88e2f6162a037ad45e190e2df5a91670fd083",
+      "en_sha256": "ee4330380bc90276cfba621e4c4419e8612641b1803eae22d2f5ea9265116786"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ohydztwa, które zdzierają szlachetną Złotą Żywicę, jak im się podoba, i przylepiają ją sobie do ciał.",
+      "kr_sha256": "62637ec1104aee3da519bbe431a0b8fc0b699bebf422cb4e6d68434f658bf5e8",
+      "en_sha256": "5e1967c85b983736cfff8ccf8741c234dd8946bee1a5bea1f80fba5c1c08d374"
+    },
+    "dataList[id=46].content": {
+      "pl": "Daję wam wyjątkową szansę. Zostaniecie wkładkami Jednonoga.",
+      "kr_sha256": "e1468ad2fcf05cec13d9e38d5d7911b7cdda3b7539c20b171836f2c52bb16b51",
+      "en_sha256": "3970c0fa0bbcd6df19e76ac9ced992749087cc06a4d1c085d40fc5cd3bd3ea91"
+    },
+    "dataList[id=47].content": {
+      "pl": "P-przepraszam… ale wkładki miały być do moich butów…",
+      "kr_sha256": "7f659202abb18e03c77ac4d14d5421e29e89bcc3c10cd8444776719ca1f536ed",
+      "en_sha256": "fd1c04cc6787b549839f65cc6905b53696f9e5934e94c3d6d48df3f09808fab2"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Rozważę, jeśli zostanie materiału.",
+      "kr_sha256": "645f7dd7f623d4a615a667e3369b00b28e6d2454ba8978b0fd97807439ec583c",
+      "en_sha256": "f8c104be1cd0d4615bcebf971c4b7646a3fce05f6e20d46652eaeceed93834a9"
+    },
+    "dataList[id=49].content": {
+      "pl": "Że co…?!",
+      "kr_sha256": "c0626f9551f315b918f9e41f37b7300f456718fc6acfeb0c07135fbe41e8c8c1",
+      "en_sha256": "135feeb811379e2449f314a94c26ff04a4574ee2359fd5f47ce2be5d88074b57"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak… do ciebie, co śmiesz zestawiać koszulę Le Noir z obrzydliwym płaszczem Le Rouge.",
+      "kr_sha256": "60d97c5b20eb577650e01bc011f5d7fc6fb831fdd03596005ebc26a23e10f66f",
+      "en_sha256": "a3365c0f5f7151896971919e22bd870fe17433d89b92a0161f5b2f6e5075bcca"
+    },
+    "dataList[id=50].content": {
+      "pl": "Właścicielka Działu obuwia w mgnieniu oka doskoczyła do ludzi z Le Rouge i wymierzyła cios nogą.",
+      "kr_sha256": "747a31bfddc819d72a86ef76340b941725022ed38e9fc957bce0ec7ff9afa0d8",
+      "en_sha256": "81479eece0b3884a71727347ee8afe6b7a864f916191bb08766632f7fbb093ed"
+    },
+    "dataList[id=51].content": {
+      "pl": "Raz po raz wybuchały fale uderzeniowe, a sklep Le Rouge w okamgnieniu zmienił się w pobojowisko.",
+      "kr_sha256": "39040c3cdb842a4c5c1d42c294491771df7674b3de0740fa4d16555db052a193",
+      "en_sha256": "67d4fbb4d8600ff88c4c9dcae7e3922f659fb08f34a296de941c7eb240807440"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ojej… To przed chwilą to była jakaś technologia z Osobliwości N Corp.?",
+      "kr_sha256": "9fb1bb3add081bab3ba1d6b494e10f1d2c543421408aa40f769064a572bbf536",
+      "en_sha256": "469c00087a90aeffe40080548f0d1ed164441c091bdea04aa1f6f5f927686cc5"
+    },
+    "dataList[id=53].content": {
+      "pl": "Osobliwości…? Co to ma znaczyć?",
+      "kr_sha256": "a22e9b19b62b76c14220633eaf69680c40f1e861cf600035145dff369f5d73fd",
+      "en_sha256": "a2a731cf10d5af32f6e9be8484e44957326ec0dc80bf08231a7b5e5bda1ebe26"
+    },
+    "dataList[id=54].content": {
+      "pl": "Eee… Przecież pani jest… z personelu Domu Towarowego Sisyphe, prawda?",
+      "kr_sha256": "c774388c2e9de319c427fd8bb316a7e3d1b10230cb4f2f50a728d0823b9e9dea",
+      "en_sha256": "bf323c8f19399ad9c993f501dd5d0638de52701915e426217b3ab9b145c65376"
+    },
+    "dataList[id=55].content": {
+      "pl": "To pomyślałem, że na pewno używa pani sprzętu z Osobliwością N Corp. albo z jakąś opatentowaną technologią…",
+      "kr_sha256": "5bf87999c964037e0c39c21f0e56ed76bcf1079de6c0d165b8ce86ada6fbce09",
+      "en_sha256": "fc698ad22720742d3a8bc48ba9c644ba99a090f23a95f730a788bf1fb3736550"
+    },
+    "dataList[id=56].content": {
+      "pl": "C. Z. D. B.",
+      "kr_sha256": "4049b8f864e545bc396dc0c5f54271597b4a1e25f084630a99427a87aee66068",
+      "en_sha256": "05d21d996c67cc8c0f23e2d5f63ed4c30111f77b8483b35c781893f5138c0127"
+    },
     "dataList[id=57].content": {
       "pl": "…?",
       "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
       "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Co Za Dziwne Brednie. Tyle znaczy. N. K.",
+      "kr_sha256": "27ed6c55bd15ec86665d0d6962ab5cb874dec68d41312eab859f268d4cb1bd6d",
+      "en_sha256": "d1c4e630190e8b41b48ec8481f8fba2f9169142cf8050929f5f468621e383d2f"
+    },
+    "dataList[id=59].content": {
+      "pl": "Zamiast tego zejdź mi z drogi i nie plącz się pod nogami.",
+      "kr_sha256": "9f3bacbdf0f12812954822d348adea97990070fb6390458708d54c216f513180",
+      "en_sha256": "297fe4ed30db05f259d8f805ef777443535500d3e5f553fa45d47c76f0052527"
+    },
+    "dataList[id=5].content": {
+      "pl": "Przyszedłeś po buty?",
+      "kr_sha256": "2ae49cdf05be3bfd31e36e124a941c358fbb0ddef81f4f57d6c1b87ced00d8c4",
+      "en_sha256": "039990abce50d5ca71f3eab4bbdb0840f6721c728bfef6d45975f915a696a916"
+    },
+    "dataList[id=60].content": {
+      "pl": "Skóra tych czerwonych typów jest dość twarda.",
+      "kr_sha256": "e8ae0a925f22c3d84a88166ef719d577a31345fe85c746e07cf9483bf68cd30f",
+      "en_sha256": "ece9f7ba33ef0b57a58240c0d3fea046290b16ad2c7a3c2414d4e2e9ea62fffa"
+    },
+    "dataList[id=61].content": {
+      "pl": "Na pierwszy rzut oka sklepu Le Rouge pilnowała tylko jedna osoba…",
+      "kr_sha256": "09dedefcfc4d5387cf4fce7c98d9a688384fef82f9b2b31e86371b6514b71313",
+      "en_sha256": "cc2400e58333d04bbf50be1d09ed26d2e95d8e21c060d8a7ad6ca11316f3a6cf"
+    },
+    "dataList[id=62].content": {
+      "pl": "…ale to był wyłącznie pozór.",
+      "kr_sha256": "1e3ddb6c70be49d03d8b46accd999de290433d704e9d37ad602b55dc2c8a0ee2",
+      "en_sha256": "eaa5300c1d75f00fcc67bfefbd596828f4b392ca47bba542443b38c801bb439e"
+    },
+    "dataList[id=63].content": {
+      "pl": "Pani Krawcowa mówiła mi, że klienci o wysokim statusie, odpowiednich predyspozycjach albo podobnych poglądach i gustach… istnieją razem w przestrzeni zwanej Światem Cieni.",
+      "kr_sha256": "4f5d2811a7432c69fb29adb0932e58ed7de6d3528d7f399b0d3c659d78e42d7a",
+      "en_sha256": "2e010189847dfa216abc734b3b1f7106423660b2508f6e18ad5e81ba2e1ded8c"
+    },
+    "dataList[id=64].content": {
+      "pl": "A to znaczy…",
+      "kr_sha256": "55243c621d7bdaccf24c5ad99540633759ee47a64084bf46dbcc54977ff8af99",
+      "en_sha256": "19aba86c0e13cbb0fb68e3f623f452e15d240ac13361a006941d12de91650b8b"
+    },
+    "dataList[id=65].content": {
+      "pl": "…że wkładek… nie zabraknie.",
+      "kr_sha256": "532d2fa17f5c34a03ff88b2d9a559db24ee7e31709c487e14192b98c81642458",
+      "en_sha256": "945615390c9d8aea8d92a04e8bd5344688988146ac549667f7d2941ae2cd99e5"
+    },
+    "dataList[id=66].content": {
+      "pl": "Na to wygląda. Ale… pojawił się pewien problem, obcy.",
+      "kr_sha256": "1a354abf33fca83a026635fe403120e96c937f5b730f891161194433d6ef5f1b",
+      "en_sha256": "4e52a1b64b4246b5c02b87e1181bed0d9dbaa345f376fdab801bb8fa3a4b16a1"
+    },
+    "dataList[id=67].content": {
+      "pl": "Nakleili tego więcej, niż myślałam. Zawartość Złotej Żywicy… jest dwa razy wyższa, niż zakładałam.",
+      "kr_sha256": "50379958f0a78a87b1cee2eb789bae76ae1e59258deadafcd7ec0a1d92f68ca0",
+      "en_sha256": "2b6f516a5eda68915ac47ff70abf30f9624e11f8860cd6a6ac43d44c785a4657"
+    },
+    "dataList[id=68].content": {
+      "pl": "Chyba nie… chce pani powiedzieć…",
+      "kr_sha256": "2bf04e506be76eb6d47b7a4a1bb792a33ab73d6968be34a30c13b86e33f1874f",
+      "en_sha256": "bdef78e0d7454a7a734042fcc4062f55d89c921e0d2116c9707bbb0471940a65"
+    },
+    "dataList[id=69].content": {
+      "pl": "500… nie, dawaj 600.",
+      "kr_sha256": "0912f8346e01b1fbd3f7329165c3b7067194f29c9088d1aea7925c974b85c961",
+      "en_sha256": "7f2b15eac8a5b5567b37d426b64bea2899d8f292d4f6a1816a15335a609a8f44"
+    },
+    "dataList[id=6].content": {
+      "pl": "T-tak. Słyszałem, że tu można kupić dobre buty…",
+      "kr_sha256": "e3049afc4e7fca1614ed75bcbc942286629905697003087192e799b810b7326e",
+      "en_sha256": "4ab870b8a5fceb3e7216143eee115c0f9aeae85a50168affc47a3fefd14d7b1a"
+    },
+    "dataList[id=70].content": {
+      "pl": "…Muszę zejść piętro niżej i nazbierać gałek ocznych.",
+      "kr_sha256": "b51f530b6ff65e639018d343159a7370d7630c07164e8a014309bc2402ab0a83",
+      "en_sha256": "7882471cdce71b80073d471e0fe6a9bf82ae7dd03e96b29dc3c9f451037fd1db"
+    },
+    "dataList[id=7].content": {
+      "pl": "Od kiedy wszedłem do Domu Towarowego Sisyphe, minęły już dwa sezony.",
+      "kr_sha256": "8ba85c72149a38c23e81f770516a4246fc309de151f49424263219ed7e965929",
+      "en_sha256": "c988512c9735284d9154b85830466b0791acea7d985dc4a16cc7cf41bbbdb123"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie przystałem ani do Le Rouge, ani do Le Noir… i wciąż szukam sposobu, żeby skontaktować się ze światem na zewnątrz.",
+      "kr_sha256": "2f9bd8d185cf2b4e41578b3073adc5caae3bf33127d72511141aecd05d55f79c",
+      "en_sha256": "28f4782921965df86314878f157b08c5a42c349d97b37e8cb2bca315093ebd71"
+    },
+    "dataList[id=9].content": {
+      "pl": "Rzecz jasna… nikt nic o tym nie wiedział. W tym domu towarowym wszystko krąży wyłącznie od ust do ust, w rozmowach i pogłoskach.",
+      "kr_sha256": "1756c83a6c09498706de0aa4ae687fba512219cb9e31630511fb5702376c8c1f",
+      "en_sha256": "af1187d7b5e43f94c8e4eb3b150ebacf31d9c90285bb44c671380b804b6a5f3a"
     }
   }
 }

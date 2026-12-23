@@ -1,9 +1,444 @@
 {
   "entries": {
+    "dataList[#24].content": {
+      "pl": "Albo powód, by żyć dalej.",
+      "kr_sha256": "9656b39f8ebecf27a40e058576c3e92c591e8c6ea7620cec10c91e28b793a98d",
+      "en_sha256": "a15951a891ed66779d107e16525af2ab84464899b42b040c914f179e6ad9b420"
+    },
+    "dataList[id=0].content": {
+      "pl": "‘Zwłoki rzeczonego badacza po odzyskaniu przetransportowano do wyznaczonego obiektu laboratorium.’",
+      "kr_sha256": "17279c494fb901ebf79ae48f6a52fcd6a4983fe523791c3b3e633ed24520c597",
+      "en_sha256": "95bae7c7b5556f1183563c1d8524a451be684ff863d0a400be26b820c17f7c29"
+    },
+    "dataList[id=10].content": {
+      "pl": "Z tego, co wiem, większość badaczy z pańskiego zespołu nie żyje.",
+      "kr_sha256": "ac0a9e5574555ebf08d55b547135afe5f24fc70d28406b33fed722f5d5355f9b",
+      "en_sha256": "c54d084b91edc3d1417d53a4b74405261cb2c20399d1fecb01d56831947c7219"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wsunąłem raport o zgonie do szuflady biurka.",
+      "kr_sha256": "ca6b5d322203ba40e775b6cf681eb8751aa9f16cc1f7ab74def954caede69fb5",
+      "en_sha256": "cf21229160743aa18eecce8b875db20f65949c72fc3bab718018d493eabb370e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tak. Yi Sang nie żyje. Zginął, bo sam zgłosił się na przynętę, żeby mnie ocalić.",
+      "kr_sha256": "17bd1a1d131d68e8c0a63a2d4021708b7a26b50dd6308ebc711fc1193588aa97",
+      "en_sha256": "505f7b51016bb89d58855314f2fbefc4ed9f49ffdfdda7aacd4f2357430187e3"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jego decyzja była racjonalna.",
+      "kr_sha256": "1a8384b8d4acac4d46c08bbb2ac96a65868f1be623d45a3264aa80d14e2286cf",
+      "en_sha256": "488356eab9823c1d9e7de17ce3f70e6104e45e7103abb9f30b4c01a6310a076a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Lepsza niż moja, kiedy szarpały mną niezdecydowane uczucia, i właśnie dzięki niej przeżyło więcej ludzi.",
+      "kr_sha256": "8406d3e1407e549a7d2fd3eb4234e3bb08b4b676fe9776a14389ba9a350e3608",
+      "en_sha256": "bd470a0b5308c9e8ad4c54e5ab2e571b5c60090e3853df799b4d2dfaff4917c4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Słyszałem też o panu Yi Sangu. Że żeby pana ocalić, nadmiernie podniósł dostrojenie sprzętu E.G.O…",
+      "kr_sha256": "f18e1dca493fa17cce38db2cb46b68287a8f8c514540942f1a0964cd66bc2aad",
+      "en_sha256": "d917b519007b4b86b7046278ee69f574cf820b1305163166837b4415fb4acf04"
+    },
+    "dataList[id=16].content": {
+      "pl": "Sprzęt E.G.O Latarnia doskonale się sprawdza przy wabieniu.",
+      "kr_sha256": "8844aa0e886d174a40bdfb6dd5b9e253e09cd990c0dc00a11ad80ae36f5256f9",
+      "en_sha256": "d95bcc06972527ded098d1c2f71c15bd50d32dd94148c6cf4a417d04292c8ff1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tylko Yi Sang potrafił podnieść jego dostrojenie do maksimum i tylko ja potrafiłem najszybciej naprawić instalacje.",
+      "kr_sha256": "5304b183e86879a1e9e589bb96843f4c20a3d55964c044772cc1633dcaa90f1e",
+      "en_sha256": "e8f777bb41e81be2fa3150811a5c8d91884a940a58f0ce86cfc8f411d743e52d"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tak. Dzięki niemu skończyłem naprawy na czas.",
+      "kr_sha256": "2d79b446077f48f28b66b49ed6fccb40274a3eb9ab7150207bfaff484b8eb43a",
+      "en_sha256": "9385b0b35eb08ebd2c340508056964579ef3642c32bafac2a3b27c9674b6afe6"
+    },
+    "dataList[id=19].content": {
+      "pl": "Śmierć zawsze ma swoją wycenę.",
+      "kr_sha256": "89da27460449f8347db651c591df787719b0b2a05f740bbddc38990d8c2c7589",
+      "en_sha256": "ee6adb9a373d2b4aadf6287e660c484419f0db09c327bb3b0822dfcad84280db"
+    },
+    "dataList[id=1].content": {
+      "pl": "Raporty o zgonach w LCE są uczciwe. W tych dokumentach pozbawionych choćby cienia emocji zapisuje się zawsze tylko fakty.",
+      "kr_sha256": "b16a44876e78d4c1f06fbc8cbbf4a536e512b3d87696b04649a3738568ef911c",
+      "en_sha256": "7c04804c296f5f4a41672850f9c2cd9a622babceca312d41f819e1e54424c172"
+    },
+    "dataList[id=20].content": {
+      "pl": "Są śmierci drogie, jak śmierć wzniosła czy szlachetna, ale są też śmierci za bezcen, które nazywa się psią śmiercią.",
+      "kr_sha256": "28a11b56e388ea1cea6234b3b14289420920e6dd53bd7bb060801d40257cc388",
+      "en_sha256": "5958016208f7ca18608cfd4e3d727f9282f2b5bc1805afeb0f1e776a3200619c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jego śmierć opatrzono nazwą ‘śmierć nie na darmo’.",
+      "kr_sha256": "4518d59d51c4f49eebf0bd6da85c0e169772317cae7448fa81c642bec49f3eeb",
+      "en_sha256": "29dd8d5af51eca6856e0069e572177022802b7632e36b3e04a5b47af51ff9555"
+    },
+    "dataList[id=22].content": {
+      "pl": "Na co się to zda komuś, kto już nie żyje, ale tak ustalona wartość daje powód tym, którzy zostali.",
+      "kr_sha256": "3319611368c63ff12c7d49ff5afe06b175d2698dad0899ab66820c921c956bc2",
+      "en_sha256": "d9d3676880f8643c9b58b2674fc73e7e69fdc83c21ec55d93479fc16f12075ca"
+    },
+    "dataList[id=23].content": {
+      "pl": "Powód, by się nie smucić.",
+      "kr_sha256": "349653641626893aef06a2ab367b83ee733a6525464e01a77b2d8e0f32fad4e5",
+      "en_sha256": "f21fc36f500ac986a129f6074b66011fbc1db5a6d87bfedba89ac65c01d854fb"
+    },
+    "dataList[id=24].content": {
+      "pl": "Wiem, że to dla pana ciężki cios… ale musimy szybko kogoś zatrudnić.",
+      "kr_sha256": "7c8c33afa2866027d74b45aa54f88393ad778653dcd9e276c90d39016a712de5",
+      "en_sha256": "7ed9db7e7e44b7bb2fab66881ea522ded3f8e5a7c99eb9adc58687f93b792790"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ha. No cóż. Pewnie tak.",
+      "kr_sha256": "002fb70877b8e1067532c732ca116d306dc89dc8575b142e963d2531c2fc9c43",
+      "en_sha256": "7dbba89b5ea8c57ee325c8bd74a8810a71624ea4ab9fa979f1bb9d2607510ff3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przyszedłem, bo pomyślałem, że dobrze byłoby usłyszeć, czy ma pan kogoś do polecenia.",
+      "kr_sha256": "e4029f94e47fb0bc135b3e8a8ec5184e6a5268ef466dd3a9a7f6adb023114a3a",
+      "en_sha256": "3db51d1a8398885f4fc7ccb044a6fd484a946d8c1c239c4558bf4cd2c257925d"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie mam. Gdybym miał, już dawno bym go tu ściągnął.",
+      "kr_sha256": "03557bb69b85fa10028dd5d5eb92768c6a13845ffa40b2a5f36e81aac578153e",
+      "en_sha256": "092224140442b3b791368fa828dd47577b7a6b072c70adfeaea921e08ef958c8"
+    },
+    "dataList[id=28].content": {
+      "pl": "A nie ogłaszacie od razu naboru?",
+      "kr_sha256": "e0dde04bdf0b387b546eeffaba1c0604a3f788444bdaaa32cc3d5868cb1aa6ec",
+      "en_sha256": "bf91a25f654767272abe13bb30dced2a4ec335aa39320fe450307c01954880da"
+    },
+    "dataList[id=29].content": {
+      "pl": "Trzeba jeszcze naprawić instalacje i uporządkować to i owo. Ach. To dokument, który góra kazała panu przekazać.",
+      "kr_sha256": "7c24bb6d7ab8466fed081c971d12f58b7e15bb9a85d7f2a7f772d3fdeb96cbfa",
+      "en_sha256": "000a9128f0d217d6452fadaa1bd2c7aefb98c6789c6e75d4f097b3a624c1284f"
+    },
+    "dataList[id=2].content": {
+      "pl": "A fakty… nie muszą nikogo przekonywać.",
+      "kr_sha256": "65c4ea80ba53481d3e747df3a6448a1a085b23dac4eb72f7c5980e432fe57e1c",
+      "en_sha256": "43ae310a9ba82c77b6305b6202389beff0bc0a414bc22bdd35b9d74ceb59346a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Mówią, żeby wziął pan jakieś trzy miesiące urlopu. Płatnego.",
+      "kr_sha256": "2c924e509f1719d41804c4934c645a7d6966e0fe44ef024225e09485141ce260",
+      "en_sha256": "2297bc0e41138e9a9256e57425d45daa1b3fb5c9d3e16d69a361da146dbf16ec"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Aż nadto czasu, żeby uporządkować myśli.",
+      "kr_sha256": "721a0596b1e2e0b99083830bd0302276f0a12597b269994da114c560d307d574",
+      "en_sha256": "cd1bd940bebba1aab3926200663ab122418b315add223b08e18b787b9e89de39"
+    },
+    "dataList[id=32].content": {
+      "pl": "Więc zamierzałem wyjechać.",
+      "kr_sha256": "deaf014ae4f05cd79d0737dbc93d00616ec788056dceccefc80800db92b5f3ef",
+      "en_sha256": "7cd977c9b2c4be633ae86b4f0ac2b55677970a3335f304f54b96221b6fb26729"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wziąłem dokument i starannie spakowałem do torby swoje nieliczne rzeczy.",
+      "kr_sha256": "1e2b0b1a9976d26b8e496a2ef39e45d34766227ff500a8e3b1ec7520ade1094e",
+      "en_sha256": "019141cb553df6cf16b28a1371fd82b88dced374397e0d2cff4ccc2704f9b11b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie było miejsca, dokąd chciałbym pojechać. Nie lubiłem tłoku, a w Mieście tłok był wszędzie.",
+      "kr_sha256": "19d07b907aad3aa867e0b06c015e599099c0f3d2c81111ff941707041bc4298c",
+      "en_sha256": "e1fc32012171de82176aefabfb26aea0ae37cea4c41a3b947c06ecb4bd7641e6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Siłą rzeczy przypominały mi się subiektywne opinie tych, którzy jakimś cudem przy mnie zostali.",
+      "kr_sha256": "dbcd9b986a8b4b938deb7fdba0fd778c0ec20dbf736333e0b553cc100b60f23a",
+      "en_sha256": "b969f99c3b91c5edda319a4193946ed753e4d04cbbefc7bbf69ae1cc07302585"
+    },
+    "dataList[id=36].content": {
+      "pl": "Kiedy rozmawialiśmy o Wielkim Jeziorze U Corp., ktoś powiedział, że wybrzeże S Corp. też ma swój urok.",
+      "kr_sha256": "7160d9eb1268a932f17d506b5ea9f031fd000a59534100116c016d33db443926",
+      "en_sha256": "9091cc70cd27e32e0d723a398b84c01acd23af0a16f3fc01a2cf28beae831603"
+    },
+    "dataList[id=37].content": {
+      "pl": "A potem chyba dodał, że dla kogoś, kto lubi technikę, T Corp. też nie jest złym wyborem.",
+      "kr_sha256": "d69383ffabedd8018b3fbe9aae403b8453278ee76db3e31f0a289ecb73c6c932",
+      "en_sha256": "6012c1894673d71a15d892eede322ac6a59d17309ea27debff2d117e3eec3a6a"
+    },
+    "dataList[id=38].content": {
+      "pl": "Kiedy zapytałem, co ciekawego może być w tym ponurym miejscu, odpowiedział, że gdy patrzy na tamtejsze wynalazki, czuje przypływ natchnienia.",
+      "kr_sha256": "a17425c0189b675fd9fdf2c5ae2ca438873cc9ffe9ab5b7f8ced61a02614a857",
+      "en_sha256": "75d894bc6fd67c82ad4ea32c95b7a681b56d0ad20ba84224c63843eb6eb47ffc"
+    },
+    "dataList[id=39].content": {
+      "pl": "W ten sposób nie uporządkuję myśli nie tylko w trzy miesiące, ale i w trzy lata.",
+      "kr_sha256": "67322555d41b338142bbb286720c5380b84cdc8dd2bea74d253922baeaafaa4c",
+      "en_sha256": "e9abdc23763346ae2779650babce7cef618b20113616d31307b356335fdf2400"
+    },
+    "dataList[id=3].content": {
+      "pl": "Weźmy słowo ‘zwłoki’, które nie zostawia nawet miejsca na interpretację.",
+      "kr_sha256": "1174547f91fd71d8c11ae343c7a62ce1307f9c72ca05f1e65a6a687421180cfe",
+      "en_sha256": "68c07a4620be603f624b3c178c9e740152a9b5f70d61dadff81e8bf5ce86ce7e"
+    },
+    "dataList[id=40].content": {
+      "pl": "W ludzkim życiu zawsze są inni.",
+      "kr_sha256": "a9a053241dc5838185e25e96b5a1ac1722ef208c06c16a07dc27f088ac5c7790",
+      "en_sha256": "e131b71cf2baa4305fa8b8e9fe5c301e26f711827d631c3425d419072d6e68b7"
+    },
+    "dataList[id=41].content": {
+      "pl": "Więc w końcu i tak sobie przypomnę.",
+      "kr_sha256": "b5555dbdd3b1810821c6bb6c24b4dc1791926a1b5df839d1b92a3eae21fb53c4",
+      "en_sha256": "5a82b2828fd9ac95d404b7ecdc9388f19d74a36a03db92f0c6c3f56c444d2592"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie wiem, co mi o nich przypomni, ale na pewno przypomnę sobie wspomnienia związane ze zmarłymi.",
+      "kr_sha256": "f84481edfd47f0c4e94a9ddf7dcbb266f23b4688424ea2267608b5d86ae6fd9b",
+      "en_sha256": "1ba542eda094824a012a8cf90533d97f810319fbd657dc52fb2d9910fe1c34d7"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dlatego zamiast powodu, by się nie smucić, postanowiłem szukać sposobu, by się nie smucić.",
+      "kr_sha256": "aeb4db17bdf8945be2032c750767db86ce91b049f0e08bb6b04e363b129262af",
+      "en_sha256": "9d1bf6d8071c542678abe18eed3c6d42dd1604ae433553fa517fc77229d603ff"
+    },
+    "dataList[id=44].content": {
+      "pl": "To do ciebie niepodobne. Może lepiej…",
+      "kr_sha256": "1a5acfeb0971ac209fba62765b2d0d67bcd48e2ab555e746f15a2da34d8c63d3",
+      "en_sha256": "c2f52e87aa70f9c5aaf6ff2095a24e5b587486c72e87f3af693b9bc4c8ef0138"
+    },
+    "dataList[id=45].content": {
+      "pl": "Chcesz, żebym zapytał, co to znaczy ‘podobne do mnie’?",
+      "kr_sha256": "49ce8b2afc617904b1b8592b4e01cd584a7894e9eeaf85aa880ab3b77bf8a4be",
+      "en_sha256": "045d98ec42ab1a145992b4b37e879a1d46de7c13d9bc90dca9a30ea945c4830d"
+    },
+    "dataList[id=46].content": {
+      "pl": "Fuu… Z takich przestarzałych tekstów postanowiłem zrezygnować mniej więcej wtedy, gdy stawiałem pierwsze kroki. Jeśli chcesz mnie zatrzymać, dobierz łaskawie lepsze słownictwo.",
+      "kr_sha256": "ab964ed430b74dcbee8f7c275eedef0cb8cdb1258e763669454225366a3b5f65",
+      "en_sha256": "abefa78630e85d3683299e39f3758aac43b064ec4c403a3fb41612ff23756481"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie no…",
+      "kr_sha256": "3359be8d2af1d34093be6bd24188a7e07af0475ec52a813bb7f58fdd451f1571",
+      "en_sha256": "b51f70fe562a0ae1f4066231047df904eae1503b7ef27a4c2855af82a76dcaea"
+    },
+    "dataList[id=48].content": {
+      "pl": "Niestety jego słownictwo specjalnie się nie wzbogaciło.",
+      "kr_sha256": "2f0c50edac6730ede1c2443e7d259fd2c6b3f095736b236094221f1c6cc9f2f7",
+      "en_sha256": "0dce56f2649389a2804efcddce121388c768fc60201df01d4c670dceb7a66243"
+    },
+    "dataList[id=49].content": {
+      "pl": "Położyłem na biurku wniosek o włączenie mnie do operacji i wypowiedzenie, które napisałem specjalnie na tę okazję, bo nigdy nie nosiłem żadnego przy sobie.",
+      "kr_sha256": "1e0a5e0541e97b019a3880b687926c505826b54d18e91fdf04adb5e71becc985",
+      "en_sha256": "df5e44b199a9a77114f76f2418cb24aa23731411d8731639f88949365ca619ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ile razy bym go nie czytał, jego znaczenie się nie zmienia.",
+      "kr_sha256": "7e4609e319db5004f1dd9ac3cfcdade5a8b39b00af2eac753b614adcf7588e6c",
+      "en_sha256": "d6e102ff7ea5bf41ddaa10dcc715ba51f714272505de8118b6f8aeb58cb88c3b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Co ty wyprawiasz, na litość! Kto cię przyjmie, jeśli nie my…",
+      "kr_sha256": "49aed29d8b54686eb6521d46fe41174501c9eaeb5a2743914d09d76ef9b68313",
+      "en_sha256": "81c8be2cdc013806370ca13fea3eadb79d26e4516c0173651f17efd79217caf7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Wiem dobrze, że pióro upadłego Skrzydła nie jest nigdzie mile widziane.",
+      "kr_sha256": "c12d8d3d56d6e8ca5e0bbf04b316ec5315bc561ce28e4e38cf2b8b4f84493d1f",
+      "en_sha256": "fe1e0b4cb07460756a11e5a9dbbff5dc21298c94833f99db6db4599a9fb1bbc8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ale pomyśl. Nawet w twoich oczach jestem chyba całkiem niezłym nabytkiem?",
+      "kr_sha256": "bdcd580a0287721944508f1cd3e946493714bba038a69ae4c80dca7f27a8e1fc",
+      "en_sha256": "96f710c932773e0e47a972ce9f4239cf12ab8f531fd43f832985d2f8becd59d9"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nawet jak stąd odejdę, nie będę miał problemu z utrzymaniem.",
+      "kr_sha256": "856a9abf2ebf7e47dad9f10dbadc2ad514ff543f748dac08ec9c16ac80522af9",
+      "en_sha256": "0a58c2dfecec97db3f6e1f1a603a51ea99892940cc293867ea4eb87cb82186a1"
+    },
+    "dataList[id=54].content": {
+      "pl": "I nie wiem, czemu od razu myślisz o zwolnieniu. Jest tam przecież druga opcja.",
+      "kr_sha256": "06ca2cee8a848ff12c8ecb33fbca7dde1272f5dd490c5a984f6ca731fc56418f",
+      "en_sha256": "92bc347ef09b3588a2edbb95d00e909998d4c278fc9e1c10fe8e34a52c29d756"
+    },
+    "dataList[id=55].content": {
+      "pl": "Wyłożyłem kartę, która drugi raz nie zadziała.",
+      "kr_sha256": "5f437aa58475758cf23177ebb47a4b1c6a388ab2ffb41d79dc6b2a8c6c7146cd",
+      "en_sha256": "90b87ab3c83c000d21f518bca8e39959947b97b4a3d210ddf92326b19f15e9d9"
+    },
+    "dataList[id=56].content": {
+      "pl": "Firma wie teraz, że potrafię postawić ją przed dwiema opcjami.",
+      "kr_sha256": "0917f870bc5ac1628c4e2d87e6a89101a711d77b1902ad4065d6a18a69764bee",
+      "en_sha256": "4815137b8ab2cf1c0a19417d69897b73a2d139c14044834ce5e518e0ad4fbd6b"
+    },
+    "dataList[id=57].content": {
+      "pl": "Chyba dość jasno wyraziłem swoją wolę. Będę się zbierał.",
+      "kr_sha256": "caceb6886c05a4f5b1fc88f016c131be4203a40e0b5ef554cccf8ce9128808b4",
+      "en_sha256": "d84d269a15383af35006c3b2047f710478ca1f979f0c383f210bc084b957b16c"
+    },
+    "dataList[id=58].content": {
+      "pl": "Z-zaraz… Jak tak wyjdziesz, to co ja mam zameldować górze…",
+      "kr_sha256": "866f1a7c8de90f25ade9783e187458ab8dac9b3d0e4e2985542abc2cd141910a",
+      "en_sha256": "eece2d016e01e1f46d471d76af61b9779c75c777157f479844f958b5cc462478"
+    },
+    "dataList[id=59].content": {
+      "pl": "Czy nie najlepiej przekazać wszystko tak, jak było? Same fakty, bez osobistych opinii.",
+      "kr_sha256": "960ced6bce7d71e015d9982b1e636fd8484bd00302e7b6381cb795b3cc9e78a0",
+      "en_sha256": "8c21da42342ef7f43d77ffab83d0ea1503decddd611d95d6274c89c92a07b53b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Panie Gregorze. Ma pan chwilę?",
+      "kr_sha256": "384e2d8e033ec14ddff92f51670a0a19488fc08e4f03d3555c9e1046c65ec78e",
+      "en_sha256": "b1a05aa60fd5c56804d0230dac6f79319c1b36833b799ac0dd9213b5304f1c6b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Oczywiście.",
+      "kr_sha256": "669453e422aae8a392ccdb159d4d2ed08def6f744a8f2b13e26fe8d3c9caf2ed",
+      "en_sha256": "7995e2bc733dbab50dab535ed2647afc4a7d565d4ab0eac9cbbb5ead99304827"
+    },
+    "dataList[id=61].content": {
+      "pl": "Wypowiedzenia nie przyjęto.",
+      "kr_sha256": "ceff5f6ff8e1055624446dbdbea580c541c1962ac90b3f185ccc550784abf073",
+      "en_sha256": "aa6700bab6591583fffafcb00ec3d75723b7b2815f05d8958e00d0dd2d9948dc"
+    },
+    "dataList[id=62].content": {
+      "pl": "<color=#FAFAF8>W tym lesie mieszka straszliwy potwór.</color>",
+      "kr_sha256": "bd8b944daf2a5b1656b4c5bfe683c56ccdba3829c86a95c278ed38d0fa75867d",
+      "en_sha256": "ee5964bfbaec10c25011c71616d4dc129337e4e7aa1354ca2edddee578d3428a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Nie całkiem bez racji.",
+      "kr_sha256": "9399a3f63cf3a930b0b195ad5de83353df3c9f0b1081f01074574edc7e9c76ce",
+      "en_sha256": "2d0c1c464e8af88275e08dddabd81c16f6ded082924cef359881f3468cc07504"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ale też nie całkiem prawda. Straszliwych potworów mieszka tu wprawdzie mnóstwo, ale to nie jest las.",
+      "kr_sha256": "49244fa7ceb0af59425bd9d2af1d01668257d15fafe9c3c1396da709222a61ab",
+      "en_sha256": "e7a3459e0c982799983cbf229b81ba31581a8e100a0f61156c8d3d7ad0d76450"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ach. Jeśli chcesz się wykręcić przenośnią, daruj sobie. Choć moje życie upłynęło z dala od literatury, wiem przynajmniej, że do tego laboratorium bardziej pasuje przenośnia jaskini niż lasu.",
+      "kr_sha256": "9874a9d7228fe4fdd8aeef81697148da1eae13efd592cc312221a6f496021c7a",
+      "en_sha256": "87801659cf7aa75e5ae38eddd187c5200b034e30efd9ef83b623d5f506ee9342"
+    },
+    "dataList[id=66].content": {
+      "pl": "<color=#FAFAF8>Nie martw się. Dopóki tu jestem, wszyscy będą bezpieczni.</color>",
+      "kr_sha256": "0c0372cbd9361781fb53befde7c32f51b8d8164be290a21feea471f310a1b013",
+      "en_sha256": "bbfd3f534d99ef59e57a48d533bd72feb147f27e9264ab2d36533f3526db5ec6"
+    },
+    "dataList[id=67].content": {
+      "pl": "Hm. Szkoda, że 27 godzin temu nie podjąłem szalonej decyzji, żeby przymierzyć ten sprzęt E.G.O. Mógłbym teraz logicznie i bezbłędnie obalić to zdanie.",
+      "kr_sha256": "2d7d1a817a407ad860df585e3fe0fb8793314be9d1432d080ac09a170b95794b",
+      "en_sha256": "ec682360c9d86f1a6b9b2a12c38a4d21704ed416529bb3a81ba022aefa810bb7"
+    },
+    "dataList[id=68].content": {
+      "pl": "<color=#FAFAF8>Widzę tam zagrożone dziecko. Ochrońmy je.</color>",
+      "kr_sha256": "5f0422fc3291e47b660758f296fbba3bf7f0f2791c946ac6221e3f7ad16311a0",
+      "en_sha256": "1a64f6b47a00768a8a0772502abe803720aa10176dcf6d8692a1548c7b690aca"
+    },
+    "dataList[id=69].content": {
+      "pl": "To nie dziecko, tylko dorosły. Dorosły musi sam o siebie zadbać, więc taka nadopiekuńczość…",
+      "kr_sha256": "a3569a1a426140d8b11b5945f4fe897860b8cbf59a5e26ce67cea242b747a234",
+      "en_sha256": "2b4f3a3daeed5c6b0b7131b1f57fcaffb5f92b5006c9fa46847ac6a6b82ad6b4"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ty jesteś… hm.",
+      "kr_sha256": "409cbf17a1b514c57b17b01b3947a617c2e9cd85d8c59554339cefabb5d3c911",
+      "en_sha256": "180159a8a347e6e1169067c3c364aef790e18eb5fcd413ae40b9ee333c0c681e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Szefie!",
+      "kr_sha256": "6f87e30e9c9ddc8d2832902a2cb576418224790dd3aef8533333b69e250fcb66",
+      "en_sha256": "f57df8eb85a14775fdc759d348340b79752904b570793338e2d48e85e7ecd950"
+    },
     "dataList[id=71].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=72].content": {
+      "pl": "Przepraszam.",
+      "kr_sha256": "7b44e5f41fbb26b1de763042ec0923e352cb57a3ffec3b0470652c2698b74002",
+      "en_sha256": "7664cc8aa1ed1cf7cc7f4604d3080f45c62e7873c65433b2ce47b17317f1bd4c"
+    },
+    "dataList[id=73].content": {
+      "pl": "Na pewno nic panu nie będzie?",
+      "kr_sha256": "41c68267690d4944c1592bb95ec4253ccae09c1569fa4cd7522e3a5156e0153a",
+      "en_sha256": "776b5354f56f14c4807193ad0b407f1e0f97a2a4d3edd29da85903551521c78e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Nie widać?",
+      "kr_sha256": "86ec08cdbdd20ff1ca00c053e91713bb5727e87250ddbfdca0306aad9c728085",
+      "en_sha256": "6879e4ec1dda615c760e70e25f6c9bf1204e1d5a6f376a7c413604005aed6c02"
+    },
+    "dataList[id=75].content": {
+      "pl": "Przestrzeń rozdarta przez T-02-21-07 połyskuje ze wszystkich stron.",
+      "kr_sha256": "5d35c11a272e45c98c35e7128f4639d906caf5b9226b3e26d931f1d10e34b494",
+      "en_sha256": "5d987e6e048b9678c72c55d85310319843091024ca2789164da31aa3cc4eeda9"
+    },
+    "dataList[id=76].content": {
+      "pl": "A jednak nie ma miejsca, którego nie sięgałby wzrok.",
+      "kr_sha256": "4616ed898127b807146df46ef944a7dae7989341c576ff8b2926585d7bc1fab9",
+      "en_sha256": "b572b1cd4676a5b2338961d13ccb3c49f5bda7ad7435f7f35d32518edd3ba62e"
+    },
+    "dataList[id=77].content": {
+      "pl": "Widzę każdy ruch T-02-21-07, który przemyka między rozdarciami tak szybko, że kręci się w głowie.",
+      "kr_sha256": "e80c0a18fefc0fa49ebbe32e16806aab68fb0bece20d648a0793849df803638b",
+      "en_sha256": "d1ecd13597a05a4146d11d7a16e1ee71adce404dab6f9526e3a64424948a22d4"
+    },
+    "dataList[id=78].content": {
+      "pl": "Niezliczone oczy i jedno przenikliwe oko.",
+      "kr_sha256": "369b1dcb33d8a5ed4fa47062387a5b8d5c75bc8a1d63d7edcec91a50953d7c88",
+      "en_sha256": "0e42d2eee50d46c4a2eb860767e85a26d48a0f241d6394d008731fd0e4300b1c"
+    },
+    "dataList[id=79].content": {
+      "pl": "Niewidzialny młot zagradza mu drogę, a bełt wystrzelony w przewidzianym kierunku przebija T-02-21-07.",
+      "kr_sha256": "b372ac3fa24a1cdb88379ae20f31003bc4199287c426bf071d7bfe1b0a782c08",
+      "en_sha256": "28b160a5a1b73c4f6a6b25364c8b28f7600a70267b6a50f0a39b76a0a64ad974"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kim ty jesteś? Nie kojarzę twarzy.",
+      "kr_sha256": "9fc541b58866d6d0e82ba34a50163bb2be81540fe0ab05b54a96306371382e0a",
+      "en_sha256": "f8af9751d09de4cc77022c591d720e5b84a04e9ccea795095acde75dc12ee06b"
+    },
+    "dataList[id=80].content": {
+      "pl": "Dobrze, że zmieniłem jego formę w kuszę.",
+      "kr_sha256": "9197bebf7d6059c8213f3c76046b8cb0320f45ab19a4ee6dc8c66f5e5724f0a0",
+      "en_sha256": "a39ba12c079bddf93ce74cade271f5a3fd3a2832d1ee0260f29570e176f07d55"
+    },
+    "dataList[id=81].content": {
+      "pl": "Raczej nie mam predyspozycji, żeby władać dwoma młotami naraz.",
+      "kr_sha256": "8715ff2a6fcfee435b2aff746463415c9b4c139b2e2b08ea2dde998c3043528c",
+      "en_sha256": "f83150028a381e7948e59af0d735043b0c694206c8d348f6c376de8d8724e2b6"
+    },
+    "dataList[id=82].content": {
+      "pl": "Najlepiej używać ich na zmianę.",
+      "kr_sha256": "41a45da0f737084686e1c6773f831b5222bf162ac26ec6543dd0f8eef259979b",
+      "en_sha256": "939c2569e38138122cdd1970134e593bb8a815eab81730d92f1515e9f84dbea5"
+    },
+    "dataList[id=83].content": {
+      "pl": "Kończę test.",
+      "kr_sha256": "a315d1cc7f5d959fd958c8177c006f8c90b5ec84074f665f8cfc4b1b4c69950f",
+      "en_sha256": "438b297c2019ade3759dc0c86d5af9f6a06bfd9fffe64c9c75dd9a9f6a2ddd52"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Ale czy naprawdę pan pójdzie?",
+      "kr_sha256": "e8831730fb46fa6a2aadc9565070f459a9cd8095ea3403081ac0b35b38ac0288",
+      "en_sha256": "b61255c9a3571856e7818285e88de2377fa605ce50e1acd3ebbb7814bda8ee8d"
+    },
+    "dataList[id=85].content": {
+      "pl": "Pewnie, że pójdę. Ach, i jeśli myślisz, żeby iść za mną, lepiej to sobie wybij z głowy.",
+      "kr_sha256": "1f3e9c5ccc53354709b2a14c902f148d86ef5b5ce7dc3be7a5714553453844e0",
+      "en_sha256": "7866553478f3f202f559fae9cc19ad1919a3b3767135e669de8bc99678262605"
+    },
+    "dataList[id=86].content": {
+      "pl": "W tamtym lesie mieszka potwór.",
+      "kr_sha256": "83dd54d5b65a8fd9b9fd8f333085602cbe96ad0dc717ec2cda53b1f69abc1cdc",
+      "en_sha256": "78d291fd2438ebdbec232ee061bdf19cc646ebe67288aac3e693a9649f8c30f2"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach, jestem z Zespołu Kadr 2 LCA…",
+      "kr_sha256": "bf46966dc4a7e3df0ad61eab4b66bd6116494199156fc97da25a772e4da8c3aa",
+      "en_sha256": "f116ac34c3c9e1bef86bec1e0da620f001a73c9ec53009e14e5b6dba9af10cf8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Mniej więcej sobie przypomniałem, więc pogaduszki zostawmy na później. O co chodzi?",
+      "kr_sha256": "887ec3e836e109ae727951ca47947e304bbe1fbc693e27fdbbe1b9302164be6a",
+      "en_sha256": "e3c043737d07d1e0e2686ab07b258563e64d9b3119240141006973ef7006702b"
     }
   }
 }

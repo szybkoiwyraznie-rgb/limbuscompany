@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Tak po prostu.",
+      "kr_sha256": "49e87eac402b8ad0fd24c380814044ab4158fd622d51494ce61ea36a4ead1b47",
+      "en_sha256": "3260f1e7d5d9c990eb34bc04308a553e50a5e16d0e68d467c30fc302696218f3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie chcę już walczyć.",
+      "kr_sha256": "968ac6bb5d094f9bcf47a2a6b9ef86caec60db50a0e0ed0ea8068e189e019412",
+      "en_sha256": "96698c4e25b01f7541a700d7f4d9972ed0d9f8b62e469357f0d20a44c5aaf773"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=13].content": {
+      "pl": "Droga w górę w pojedynkę… była zimna i twarda.",
+      "kr_sha256": "f83502f7ca53170fe5401a6808e88738fdb2c62e0f030834be90694e8e8a79d4",
+      "en_sha256": "da54ddb0295a52ef5a4ef52228ce5555bc1720664489238fb14e9aac45ba43fd"
+    },
+    "dataList[id=14].content": {
+      "pl": "Musiało być ciężko.",
+      "kr_sha256": "19dda6641eda8cd40cc9cce6d117cc7384dc59c2bffb38db458a8c4473435db3",
+      "en_sha256": "85579ef3a1c866e54225be35fcd301dcda28a6a4f651894186b7404b9856bfeb"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Nie bolały cię stopy?",
+      "kr_sha256": "18550de9cbeb697b8c2276966473db867a95a4dbdf87ee7c573f53f84df73155",
+      "en_sha256": "b4dcde8bc28b5a80e4d64b3665adcc5699e05e5cc82dc8f6f395ae6811b509d1"
+    },
+    "dataList[id=16].content": {
+      "pl": "Bolą. Wciąż bolą.",
+      "kr_sha256": "56da486d5d7e32a86d7e77a021a1a18d9721f51df6bfbb11eb34928ddfb2edb0",
+      "en_sha256": "a0134399abfa6665dbbcb60ec69abcde33005acffc3801ce4668390564e91369"
+    },
+    "dataList[id=17].content": {
+      "pl": "To czy… włożycie mi znowu te kwieciste trzewiczki?",
+      "kr_sha256": "d96ca24dd4973b15266c78f79a348757e8e229161b34115e4602d99510659363",
+      "en_sha256": "3537c433b494632c4268197f5af5a5379b1573eec6e2ace31ea8acc779cecafb"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Włożymy.",
+      "kr_sha256": "0b0bf9dd7f547ec4a897fd858958df4a612cd8beb2e6ed4225343ec714701844",
+      "en_sha256": "d87f828f9220cd34241d014edcf4d248371e2c3e0372e61f1045f6847222bd39"
+    },
+    "dataList[id=19].content": {
+      "pl": "A potem ja też.",
+      "kr_sha256": "8ae957128268f26e4a744b06e739510089c80bf896b70e9633cc241b9bfe9e72",
+      "en_sha256": "e590dd195b352ef692b5b9295aac822198b2db4c8ba11e87194ad2fda653d078"
+    },
+    "dataList[id=1].content": {
+      "pl": "Meursault, Dante… czym jestem?",
+      "kr_sha256": "0a7d8cda2db2e3ed20de42fe19e9856dd73e3cd42a16cf552945248d2a26184f",
+      "en_sha256": "2e1dc11aa0efdcb3f21d8e787fbc11a9ad7ad12b9e0872c0b89cacd03ea86720"
+    },
+    "dataList[id=20].content": {
+      "pl": "Czy ja też… znowu pójdę z wami?",
+      "kr_sha256": "9264a28636608ca3c2c5dccebc9280110e53f2b16a51ea9e7ef0e729bf87e18b",
+      "en_sha256": "38529b0d89299186e1179e16ec4390fee2d8a8525358f7909ace0a9d33499693"
+    },
+    "dataList[id=21].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tak. Pójdziesz.",
+      "kr_sha256": "3237997f34190f450496f276c7fd83b8f1c5c10e335bb8179881cdef37a64165",
+      "en_sha256": "86b8e334dfe39d077470fdb65fa69c516be875185296d93a478a452152b5e0f6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jaka jest moja natura… skoro przyszło mi narodzić się w ten sposób?",
+      "kr_sha256": "84f1f21583d8c3a06f0ef43e4225bb7f14c54616e2ce467ad4add09617c99714",
+      "en_sha256": "7beca4c4ae2bbfcf908a209d9a89a4102cc249f08217dc038cc9a59917c1e629"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jestem pamięcią czy doświadczeniem?",
+      "kr_sha256": "0ebfe1401389806e0de7b70ebb19d2db435531e39875789ae02be440b89ce103",
+      "en_sha256": "cc3e96178399cfdcdc01e44a428b10afcb4d908f815b93e28d5ddf9ed4634d41"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Wiem, skoro tak żarłocznie wszystko pożeram, to pewnie doświadczeniem…",
+      "kr_sha256": "9ab82c2b7a34008cf5ffd503234026e5e721c8f1f770f5ce8963003c5a76cae7",
+      "en_sha256": "16deee50675ff921076ae207788a10dbf49f048061485a39da9636f4e49f31d5"
+    },
+    "dataList[id=5].content": {
+      "pl": "Buffet, dlaczego…",
+      "kr_sha256": "65ca3c722e034a9abaf95ef0edf15b6a79bf8a1d9ea8d92e729d7bfba93b9a2b",
+      "en_sha256": "b37fd81a9506c8326c07600bfcad1283ea5a97225c4a183a18259b0b7d537983"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Pwie.",
+      "kr_sha256": "6c6db0e887fc5a83c4d3819f718582a367d6f066b83668ea2ed8afd3fe595226",
+      "en_sha256": "ac5b79d019afb9e86c666287ccf1ff0eb90e1f2614ce99aa490e3f4eff59dcd2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Mów do mnie… tym imieniem.",
+      "kr_sha256": "dd6468fc88f957322e0d5654488b15f9779124143273c8193338d023bb9a60d4",
+      "en_sha256": "42ad7aef08c0c0887c600f99dd063baf9683a6fc6a624d5e89c52385da125c19"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Pwie.",
+      "kr_sha256": "6c6db0e887fc5a83c4d3819f718582a367d6f066b83668ea2ed8afd3fe595226",
+      "en_sha256": "b049759f4e81ef2362bd637a15092effaedc4499af3f9d3d551eb749dafe2de7"
+    },
+    "dataList[id=9].content": {
+      "pl": "Czemu nie walczysz dalej?",
+      "kr_sha256": "1d6b00cdb6039e73e7ae1974abb248d2d8faa4eca8db78d9504a4189604ed4d1",
+      "en_sha256": "f0f43df7652d3e703d6fa45a31186dc0896a167cd73702dee5b4556aab5d4bf2"
+    }
+  }
+}

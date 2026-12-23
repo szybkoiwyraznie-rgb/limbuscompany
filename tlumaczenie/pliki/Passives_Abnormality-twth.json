@@ -1,27 +1,24 @@
 {
   "entries": {
     "dataList[id=142201].desc": {
-      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojuszniczego Studenta fowizmu Serdecznego Palca\n- jeżeli jednostka użyła „Krytyki\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania Poczytalności działa podwójnie)\n- jeżeli nie ma sojuszniczych Studentów fowizmu Serdecznego Palca, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, ta jednostka <color=#ff6000><mark=#ff000040><b><u>przyjmuje atak zamiast celu (2 razy na turę, z wyłączeniem jednostek wsparcia)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Krytyki\", jeżeli w tej walce pokonano sojuszniczego Studenta fowizmu Serdecznego Palca, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
+      "pl": "Na początku tury za każdego sojuszniczego Studenta fowizmu Serdecznego Palca <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Protection] 2</u></b></mark></color>\n- Po użyciu w tej walce ‘Krytyki’ efekt od następnych tur się wzmacnia: zamiast tego zyskuje: [Protection] 2 i odzyskuje 5 pkt Poczytalności\n(przy Poczytalności poniżej -15 odzyskiwanie Poczytalności jest podwojone)\n- Bez sojuszniczych Studentów fowizmu Serdecznego Palca: zamiast tego zyskuje: [Vulnerable] 2, a Poczytalność spada do 0\n\nTuż przed przyjęciem ciosu od umiejętności z wagą ataku 1, gdy jest inny sojuszniczy Student,\nprzyjmuje on atak <color=#ff6000><mark=#ff000040><b><u>zamiast tej jednostki (2 razy na turę, bez jednostek wsparcia)</u></b></mark></color>\n\nNa koniec tury, w której użyto ‘Krytyki’, jeśli w tej walce zginął sojuszniczy Student fowizmu Serdecznego Palca, na zwolnione miejsce <color=#ff6000><mark=#ff000040><b><u>przywołuje ponownie tego samego Studenta</u></b></mark></color>\n- Przywołany w ten sposób Student na początku każdej tury zyskuje: [Vulnerable], [AttackDown] o wartości równej liczbie sojuszników poległych w tej walce (maks. po 10)",
       "kr_sha256": "e56446ce8542aa569093fd90db97816b7d8742038158d3654afc0287dd54e4f4",
-      "en_sha256": "e6ff4e2e1f70b0b6ad36eb64ede8389a999946ac8a79899b96da363e56328eb9",
-      "origin": "ai"
+      "en_sha256": "e6ff4e2e1f70b0b6ad36eb64ede8389a999946ac8a79899b96da363e56328eb9"
     },
     "dataList[id=142201].name": {
-      "pl": "Przewodnik po fowizmie Serdecznego Palca",
+      "pl": "Docent fowizmu Serdecznego Palca",
       "kr_sha256": "3e93990eb56cd7595e1b90f4a9a88bb45930ab4a9efa7f178f7f0a7b6a243f41",
       "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3"
     },
     "dataList[id=142201].summary": {
-      "pl": "bezpośrednio przed otrzymaniem trafienia wymusza, by atak przyjął sojusznik Student",
+      "pl": "Tuż przed ciosem inny sojuszniczy Student przyjmuje atak za tę jednostkę",
       "kr_sha256": "d289956fd3236c48ac3fba2243740208d8b5b96b5718e0379e94ad28acb94114",
-      "en_sha256": "7facfeb199adc89bb4620ef0c7cb65c0c7d7ede47fde1b1a8a12bee25ec9015c",
-      "origin": "ai"
+      "en_sha256": "7facfeb199adc89bb4620ef0c7cb65c0c7d7ede47fde1b1a8a12bee25ec9015c"
     },
     "dataList[id=142202].desc": {
-      "pl": "na początku tury nakłada sojuszniczym Studentom fowizmu Serdecznego Palca losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "Na początku tury nakłada na sojuszniczych Studentów fowizmu Serdecznego Palca\nlosowo rozdzielone [AttackUp], [DefenseUp] o łącznej wartości równej\nliczbie tur, które dany Student przeżył (wliczając bieżącą) (maks. 5)\n\nJeśli któryś sojuszniczy Student jest przełamany, <color=#ff6000><mark=#ff000040><b><u>na koniec tury wyprowadza go z przełamania</u></b></mark></color>\n- Student wyprowadzony w ten sposób z przełamania ma w następnej turze Podatność we wszystkich odpornościach na typy ataku i typy grzechów\n\nJeśli któryś Student wpadł w panikę, na koniec tury przywraca mu Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
-      "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
-      "origin": "ai"
+      "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788"
     },
     "dataList[id=142202].name": {
       "pl": "Opieka mentorska",
@@ -29,16 +26,14 @@
       "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd"
     },
     "dataList[id=142203].desc": {
-      "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
+      "pl": "Na koniec walki na Grzeszników, którzy mają jednocześnie\n[BearClawWound], [EagleClawWound], [BoldBrushstrokes], <color=#ff6000><mark=#ff000040><b><u>nakłada na następną turę: [IntenseColors] 1</u></b></mark></color>\n- Jeśli [BearClawWound], [EagleClawWound] celu\nwynoszą po co najmniej 3/6/9, zamiast tego nakłada 2/3/4",
       "kr_sha256": "27bf8cf66a6ce6383a174510b8561400d3a8b6577463345bcee9872acc325ec3",
-      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8",
-      "origin": "ai"
+      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8"
     },
     "dataList[id=142203].flavor": {
-      "pl": "Każde zwierzę ma w swojej postaci ukryty cel. A my, les Fauves, obudzimy i wyeksponujemy dzikość tych spośród nich, których nazywamy bestiami.",
+      "pl": "‘Każde zwierzę ma wygląd stworzony do własnego celu. Zwłaszcza te, które nazywamy bestiami. Fowizm to właśnie budzenie i uzewnętrznianie tej drzemiącej w nich dzikości.’",
       "kr_sha256": "793c16966acbc6e57b49afe4623ea4be2fbf6e6824e4697c42e68a01ec834eaa",
-      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74",
-      "origin": "ai"
+      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74"
     },
     "dataList[id=142203].name": {
       "pl": "Fowizm - Dzikie barwy",
@@ -48,14 +43,12 @@
     "dataList[id=142203].summary": {
       "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
-      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
-      "origin": "ai"
+      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b"
     },
     "dataList[id=142204].desc": {
-      "pl": "otrzymuje efekty [PanicChangeLock]\nna koniec tury, jeżeli jednostka jest w Panice, ustawia Poczytalność na 20\n\n<color=#ff6000><mark=#ff000040><b><u>przy 70% HP lub mniej zmienia wzorzec</u></b></mark></color>\n- usuwa wszystkie efekty poza efektami unikatowymi dla tej jednostki\n- na początku pierwszej tury nowego wzorca: zyskuje [FaubismWolfMask] i przywraca Poczytalność do 45",
+      "pl": "Działa efekt [PanicChangeLock],\na na koniec tury w stanie paniki Poczytalność zmienia się na 20\n\n<color=#ff6000><mark=#ff000040><b><u>Gdy HP wynosi 70% lub mniej, następuje zmiana fazy</u></b></mark></color>\n- Znikają wszystkie efekty poza własnymi efektami specjalnymi\n- Na początku tej tury zyskuje: [FaubismWolfMask] i odzyskuje Poczytalność do 45",
       "kr_sha256": "8857b7cb68f352fcf507792a318831ef4c4288d9a044ac650d34dc6d2f11ff2a",
-      "en_sha256": "2b160523539ed60bba6b155c5d51512bbb1dc9ba92ab30c05366b0451a250dc8",
-      "origin": "ai"
+      "en_sha256": "2b160523539ed60bba6b155c5d51512bbb1dc9ba92ab30c05366b0451a250dc8"
     },
     "dataList[id=142204].name": {
       "pl": "Maska bestii z odciskiem życia",
@@ -63,10 +56,9 @@
       "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633"
     },
     "dataList[id=142301].desc": {
-      "pl": "w turze użycia potężnego ataku Min. i Maks. Szybkość +15\n\notrzymuje -30% obrażeń od ataków bez kontr\nzadaje +30% obrażeń atakami bez kontr\n- jeżeli slot wskazany przez atak bez kontr tej jednostki ma 2+ [Aggro], zwiększenie obrażeń z tego efektu maleje o 5% za każdy Stos [Aggro] (min. 0%)\n\npo przegranej Starcia zyskuje 1 [AttackDmgUp] (maks. 5 na turę)\n- na koniec tury lub po zakończeniu ataku Umiejętności, która trafiła Grzesznika, [AttackDmgUp] zdobyty tym efektem wygasa",
+      "pl": "W turach, w których używany jest potężny atak, min. i maks. szybkość +15\n\nObrażenia otrzymywane z ataków jednostronnych -30%\nObrażenia zadawane atakiem jednostronnym +30%\n- Jeśli [Aggro] danego slotu wynosi co najmniej 2, za każdy punkt wzrost obrażeń z tego efektu maleje o 5% (min. 0%)\n\nPo przegranym starciu zyskuje: [AttackDmgUp] 1 (maks. 5 na turę)\n- [AttackDmgUp] z tego efektu znika na koniec tury albo po ataku umiejętnością, która trafia Grzesznika",
       "kr_sha256": "18a9c605e43c6c08e6afb1d17b85b66de017575f975c29f2dd9d4709ba877b4c",
-      "en_sha256": "0976737fbc8a0a077c7fb4176474cda1b18977b59d739c09e7bb053b54df2d28",
-      "origin": "ai"
+      "en_sha256": "0976737fbc8a0a077c7fb4176474cda1b18977b59d739c09e7bb053b54df2d28"
     },
     "dataList[id=142301].name": {
       "pl": "Rufo, przewodnik po fowizmie Serdecznego Palca",
@@ -74,16 +66,14 @@
       "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582"
     },
     "dataList[id=142301].summary": {
-      "pl": "mniejsze obrażenia od ataków bez kontr, większe zadawane takimi atakami\npo przegranej Starcia zyskuje Wzrost Obrażeń",
+      "pl": "Mniejsze obrażenia z ataków jednostronnych, większe zadawane atakiem jednostronnym\nPo przegranym starciu zyskuje Wzrost Obrażeń",
       "kr_sha256": "8657724bf3d2c484731fcf0cb56d2010ee1e05ce93afaf055e2888c0b30995bd",
-      "en_sha256": "85305b3d41d9f88606fabd902d196029c1b5cf948a278a21c4cb4f83daa78ca5",
-      "origin": "ai"
+      "en_sha256": "85305b3d41d9f88606fabd902d196029c1b5cf948a278a21c4cb4f83daa78ca5"
     },
     "dataList[id=142302].desc": {
-      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 8 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 2 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
+      "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Protection] 8</u></b></mark></color>\n- Ten zysk maleje o 2 za każdy <color=#ff6000><mark=#ff000040><b><u>negatywny efekt na sobie</u></b></mark></color>\n- ‘Wyzwolę dziko czerwień pulsującą pod twoją skórą.’ <color=#ff6000><mark=#ff000040><b><u>Po przegranym starciu</u></b></mark></color> w następnej turze zamiast tego <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 2</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>Po każdym ciosie monetą umiejętności poziom obrony +1</u></b></mark></color> (maks. 20 na turę)\n- Ten poziom obrony znika na koniec tury\n- ‘Wyzwolę dziko czerwień pulsującą pod twoją skórą.’ <color=#ff6000><mark=#ff000040><b><u>Po przegranym starciu</u></b></mark></color> w następnej turze po każdym ciosie monetą umiejętności <color=#ff6000><mark=#ff000040><b><u>poziom obrony -1</u></b></mark></color> (maks. 20, znika na koniec tej tury)",
       "kr_sha256": "e565ea71da31a221ffb5cec738a5e4c0d160ddf89eea9516270f389b15b85628",
-      "en_sha256": "35632d1e63c76585ba82ad435010033e5271bc2a1306dc77806db7cb0fd5c9ca",
-      "origin": "ai"
+      "en_sha256": "35632d1e63c76585ba82ad435010033e5271bc2a1306dc77806db7cb0fd5c9ca"
     },
     "dataList[id=142302].name": {
       "pl": "Fowizm - Masque de Loup : Przebudzenie dzikości",
@@ -91,22 +81,19 @@
       "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98"
     },
     "dataList[id=142302].summary": {
-      "pl": "przy otrzymaniu trafienia zyskuje Poziom Obrony\njeżeli jednostka przegrała Starcie określoną Umiejętnością, zamiast tego traci Poziom Obrony",
+      "pl": "Po przyjęciu ciosu poziom obrony rośnie\nPo przegranym starciu z określoną umiejętnością w poprzedniej turze poziom obrony zamiast tego maleje",
       "kr_sha256": "bd8bbdd9782bea2ffe130d100de3b2ac2ff2bc66fbc4798cd602a0e347868637",
-      "en_sha256": "0ff9800f2e71d12461a6b540b8e09dfbb4fc8ce844ed30f08ac9853df726d114",
-      "origin": "ai"
+      "en_sha256": "0ff9800f2e71d12461a6b540b8e09dfbb4fc8ce844ed30f08ac9853df726d114"
     },
     "dataList[id=142303].desc": {
-      "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
+      "pl": "Na koniec walki na Grzeszników, którzy mają jednocześnie\n[BearClawWound], [EagleClawWound], [BoldBrushstrokes], <color=#ff6000><mark=#ff000040><b><u>nakłada na następną turę: [IntenseColors] 1</u></b></mark></color>\n- Jeśli [BearClawWound], [EagleClawWound] celu\nwynoszą po co najmniej 3/6/9, zamiast tego nakłada 2/3/4",
       "kr_sha256": "27bf8cf66a6ce6383a174510b8561400d3a8b6577463345bcee9872acc325ec3",
-      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8",
-      "origin": "ai"
+      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8"
     },
     "dataList[id=142303].flavor": {
-      "pl": "Każde zwierzę ma w swojej postaci ukryty cel. A my, les Fauves, obudzimy i wyeksponujemy dzikość tych spośród nich, których nazywamy bestiami.",
+      "pl": "‘Każde zwierzę ma wygląd stworzony do własnego celu. Zwłaszcza te, które nazywamy bestiami. Fowizm to właśnie budzenie i uzewnętrznianie tej drzemiącej w nich dzikości.’",
       "kr_sha256": "793c16966acbc6e57b49afe4623ea4be2fbf6e6824e4697c42e68a01ec834eaa",
-      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74",
-      "origin": "ai"
+      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74"
     },
     "dataList[id=142303].name": {
       "pl": "Fowizm - Dzikie barwy",
@@ -116,14 +103,12 @@
     "dataList[id=142303].summary": {
       "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
-      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
-      "origin": "ai"
+      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b"
     },
     "dataList[id=142304].desc": {
-      "pl": "otrzymuje efekty [PanicChangeLock]\nna koniec tury, jeżeli jednostka jest w Panice, ustawia Poczytalność na 30\n\n<color=#ff6000><mark=#ff000040><b><u>przy 35% HP lub mniej</u></b></mark></color>, <color=#ff6000><mark=#ff000040><b><u>[FaubismWolfMask] zmienia się w [FaubismWolfMaskBlooded], a Poczytalność wraca do 45</u></b></mark></color>",
+      "pl": "[PanicChangeLock]\nNa koniec tury w panice: Poczytalność 30\n\n<color=#ff6000><mark=#ff000040><b><u>Przy HP do 35%</u></b></mark></color>: <color=#ff6000><mark=#ff000040><b><u>[FaubismWolfMask] →\n[FaubismWolfMaskBlooded], Poczytalność 45</u></b></mark></color>",
       "kr_sha256": "c4bc139f9e1b374b9ef9d924e1c6db660ccceb049de14ef50746a84d5429b4a7",
-      "en_sha256": "11daa32881b140945b7b07a948d9dbf40de24a5986be4966b9ede24f2ce46c9f",
-      "origin": "ai"
+      "en_sha256": "11daa32881b140945b7b07a948d9dbf40de24a5986be4966b9ede24f2ce46c9f"
     },
     "dataList[id=142304].name": {
       "pl": "Fowizm - Graniczna dawka farby",
@@ -131,10 +116,9 @@
       "en_sha256": "cd65052d15aa8b66dd53218c39bd18a8da4b8d589bb43c53be7e6b16cc7ed410"
     },
     "dataList[id=142401].desc": {
-      "pl": "przy śmierci daje +2 Zasobów E.G.O najrzadziej posiadanego Atrybutu",
+      "pl": "Po śmierci +2 zasoby E.G.O najrzadszego typu",
       "kr_sha256": "7417309e5ca379e5e7bb8769dd73063cd94e5c8042a72d434ac7ea4d9c8c8af9",
-      "en_sha256": "ae96e8c24c21ad0826f74ad6886fb16973c7c8709d333a5ede44e3afb59d490a",
-      "origin": "ai"
+      "en_sha256": "ae96e8c24c21ad0826f74ad6886fb16973c7c8709d333a5ede44e3afb59d490a"
     },
     "dataList[id=142401].name": {
       "pl": "Ślad sztuki",
@@ -142,10 +126,9 @@
       "en_sha256": "d460efcd0ea92da9c4e08f26be8ab62eaebc80eec1f1bb784131d5b516d7bba7"
     },
     "dataList[id=142401].summary": {
-      "pl": "daje Zasoby E.G.O przy śmierci",
+      "pl": "Po śmierci: zdobywa zasoby E.G.O",
       "kr_sha256": "a039d959829173f1ebd15f4bc91bd44189152cf74d29ec9fadff5e652edbf448",
-      "en_sha256": "ab3421bb4555cc8585fccc4ab84cb30b1e8b78fc5f4a891791215ac0d4d2ef25",
-      "origin": "ai"
+      "en_sha256": "ab3421bb4555cc8585fccc4ab84cb30b1e8b78fc5f4a891791215ac0d4d2ef25"
     },
     "dataList[id=500601].desc": {
       "pl": "Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik do maks. 10",
@@ -159,27 +142,24 @@
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=500602].desc": {
-      "pl": "na początku tury zyskuje <color=#ff6000><mark=#ff000040><b><u>2 [Protection]</u></b></mark></color> za każdego sojuszniczego Studenta fowizmu Serdecznego Palca\n- jeżeli jednostka użyła „Krytyki\" w tej walce, od następnej tury efekt jest wzmocniony: zamiast tego zyskuje 2 [Protection] i przywraca 5 Poczytalności\n(poniżej -15 Poczytalności efekt przywracania działa podwójnie)\n- jeżeli nie ma sojuszniczych Studentów fowizmu Serdecznego Palca, zamiast tego zyskuje 2 [Vulnerable] i traci Poczytalność do 0\n\nbezpośrednio przed otrzymaniem trafienia Umiejętnością o Wadze Ataku 1, jeżeli jest inny sojusznik Student, nakłada na tę jednostkę 2 [Protection], po czym <color=#ff6000><mark=#ff000040><b><u>ta jednostka przyjmuje atak zamiast celu (2 razy na turę)</u></b></mark></color>\n\nna koniec tury, w której jednostka użyła „Krytyki\", jeżeli w tej walce pokonano sojuszniczego Studenta fowizmu Serdecznego Palca, jego miejsce zostaje <color=#ff6000><mark=#ff000040><b><u>ponownie zapełnione tą samą jednostką Student</u></b></mark></color>\n- na początku każdej tury Student, który zapełnił miejsce tym efektem, zyskuje (liczba pokonanych w tej walce sojuszników) [Vulnerable] i [AttackDown] (każdy maks. 10)",
+      "pl": "Na początku tury za każdego sojuszniczego Studenta fowizmu Serdecznego Palca <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Protection] 2</u></b></mark></color>\n- Po użyciu w tej walce ‘Krytyki’ efekt od następnych tur się wzmacnia: zamiast tego zyskuje: [Protection] 2 i odzyskuje 5 pkt Poczytalności\n(przy Poczytalności poniżej -15 odzyskiwanie Poczytalności jest podwojone)\n- Bez sojuszniczych Studentów fowizmu Serdecznego Palca: zamiast tego zyskuje: [Vulnerable] 2, a Poczytalność spada do 0\n\nTuż przed przyjęciem ciosu od umiejętności z wagą ataku 1, gdy jest inny sojuszniczy Student,\n<color=#ff6000><mark=#ff000040><b><u>nakłada na niego: [Protection] 2 i każe mu przyjąć atak zamiast siebie (2 razy na turę)</u></b></mark></color>\n\nNa koniec tury, w której użyto ‘Krytyki’, jeśli w tej walce zginął sojuszniczy Student fowizmu Serdecznego Palca, na zwolnione miejsce <color=#ff6000><mark=#ff000040><b><u>przywołuje ponownie tego samego Studenta</u></b></mark></color>\n- Przywołany w ten sposób Student na początku każdej tury zyskuje: [Vulnerable], [AttackDown] o wartości równej liczbie sojuszników poległych w tej walce (maks. po 10)",
       "kr_sha256": "8c045d2c741c21721300d409a37495cd91b10387abbb81e96d8491b6f9dc516a",
-      "en_sha256": "7e99a98df2ac227acc164c364219a200d3967740240042b4a2462ffb3854f9f4",
-      "origin": "ai"
+      "en_sha256": "7e99a98df2ac227acc164c364219a200d3967740240042b4a2462ffb3854f9f4"
     },
     "dataList[id=500602].name": {
-      "pl": "Przewodnik po fowizmie Serdecznego Palca",
+      "pl": "Docent fowizmu Serdecznego Palca",
       "kr_sha256": "3e93990eb56cd7595e1b90f4a9a88bb45930ab4a9efa7f178f7f0a7b6a243f41",
       "en_sha256": "dcbc1dbf7fdd4ba8af43884329f5690e430e3a7631592ea0e618aaf94cafd0a3"
     },
     "dataList[id=500602].summary": {
-      "pl": "bezpośrednio przed otrzymaniem trafienia wymusza, by atak przyjął sojusznik Student",
+      "pl": "Tuż przed ciosem inny sojuszniczy Student przyjmuje atak za tę jednostkę",
       "kr_sha256": "d289956fd3236c48ac3fba2243740208d8b5b96b5718e0379e94ad28acb94114",
-      "en_sha256": "7facfeb199adc89bb4620ef0c7cb65c0c7d7ede47fde1b1a8a12bee25ec9015c",
-      "origin": "ai"
+      "en_sha256": "7facfeb199adc89bb4620ef0c7cb65c0c7d7ede47fde1b1a8a12bee25ec9015c"
     },
     "dataList[id=500603].desc": {
-      "pl": "na początku tury nakłada sojuszniczym Studentom fowizmu Serdecznego Palca losowo [AttackUp] i [DefenseUp] w liczbie równej liczbie tur (włącznie z bieżącą), które każdy z nich przeżył (maks. 5)\n\nna koniec tury, jeżeli sojusznik Student jest Przełamany, <color=#ff6000><mark=#ff000040><b><u>przywraca go z Przełamania</u></b></mark></color>\n- wszystkie odporności na Typy Ataku i Atrybuty Studentów, którzy doszli do siebie z Przełamania tym efektem, zmieniają się w następnej turze na „Zabójcza\"\n\nna koniec tury, jeżeli Student jest w Panice, przywraca jego Poczytalność do 45",
+      "pl": "Na początku tury nakłada na sojuszniczych Studentów fowizmu Serdecznego Palca\nlosowo rozdzielone [AttackUp], [DefenseUp] o łącznej wartości równej\nliczbie tur, które dany Student przeżył (wliczając bieżącą) (maks. 5)\n\nJeśli któryś sojuszniczy Student jest przełamany, <color=#ff6000><mark=#ff000040><b><u>na koniec tury wyprowadza go z przełamania</u></b></mark></color>\n- Student wyprowadzony w ten sposób z przełamania ma w następnej turze Podatność we wszystkich odpornościach na typy ataku i typy grzechów\n\nJeśli któryś Student wpadł w panikę, na koniec tury przywraca mu Poczytalność do 45",
       "kr_sha256": "270ffc60a353ec96cc5b596628f5ae93d845841c0495b408eb84848723cdd520",
-      "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788",
-      "origin": "ai"
+      "en_sha256": "bfb83db3c6b621f67a61968a60250c109878904c2ca1739b6b661fd677839788"
     },
     "dataList[id=500603].name": {
       "pl": "Opieka mentorska",
@@ -187,16 +167,14 @@
       "en_sha256": "737250f70bb33b35b515147673bd1e3ff398a9e5a6deaa48b90b4ae53813a3cd"
     },
     "dataList[id=500604].desc": {
-      "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
+      "pl": "Na koniec walki na Grzeszników, którzy mają jednocześnie\n[BearClawWound], [EagleClawWound], [BoldBrushstrokes], <color=#ff6000><mark=#ff000040><b><u>nakłada na następną turę: [IntenseColors] 1</u></b></mark></color>\n- Jeśli [BearClawWound], [EagleClawWound] celu\nwynoszą po co najmniej 3/6/9, zamiast tego nakłada 2/3/4",
       "kr_sha256": "27bf8cf66a6ce6383a174510b8561400d3a8b6577463345bcee9872acc325ec3",
-      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8",
-      "origin": "ai"
+      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8"
     },
     "dataList[id=500604].flavor": {
-      "pl": "Każde zwierzę ma w swojej postaci ukryty cel. A my, les Fauves, obudzimy i wyeksponujemy dzikość tych spośród nich, których nazywamy bestiami.",
+      "pl": "‘Każde zwierzę ma wygląd stworzony do własnego celu. Zwłaszcza te, które nazywamy bestiami. Fowizm to właśnie budzenie i uzewnętrznianie tej drzemiącej w nich dzikości.’",
       "kr_sha256": "793c16966acbc6e57b49afe4623ea4be2fbf6e6824e4697c42e68a01ec834eaa",
-      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74",
-      "origin": "ai"
+      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74"
     },
     "dataList[id=500604].name": {
       "pl": "Fowizm - Dzikie barwy",
@@ -206,14 +184,12 @@
     "dataList[id=500604].summary": {
       "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
-      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
-      "origin": "ai"
+      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b"
     },
     "dataList[id=500605].desc": {
-      "pl": "otrzymuje efekty [PanicChangeLock]\nna koniec tury, jeżeli jednostka jest w Panice, ustawia Poczytalność na 45\n\n<color=#ff6000><mark=#ff000040><b><u>przy 70% HP lub mniej zmienia wzorzec</u></b></mark></color>\n- usuwa wszystkie efekty poza efektami unikatowymi dla tej jednostki\n- nakłada <color=#ff6000><mark=#ff000040><b><u>8 [Laceration], zwiększa Licznik [Laceration] o 8, 8 [Sinking], a Licznik [Sinking] o 8</u></b></mark></color> wszystkim Grzesznikom na polu\n- na początku pierwszej tury nowego wzorca: zyskuje [FaubismWolfMask] i przywraca Poczytalność do 45",
+      "pl": "Działa efekt [PanicChangeLock],\na na koniec tury w stanie paniki Poczytalność zmienia się na 45\n\n<color=#ff6000><mark=#ff000040><b><u>Gdy HP wynosi 70% lub mniej, następuje zmiana fazy</u></b></mark></color>\n- Znikają wszystkie efekty poza własnymi efektami specjalnymi\n- Nakłada na wszystkich Grzeszników na polu walki: <color=#ff6000><mark=#ff000040><b><u>[Laceration] 8, [Laceration] (licznik +8), [Sinking] 8, [Sinking] (licznik +8)</u></b></mark></color>\n- Na początku tej tury zyskuje: [FaubismWolfMask] i odzyskuje Poczytalność do 45",
       "kr_sha256": "a7a9ecbaead64dce351e38f2decbb42adbccf222427b1c146c11dfe06d85d698",
-      "en_sha256": "937227c059e8162a30bf0f597c5524e532203defe6d323e0cdfcf6bcd1950a50",
-      "origin": "ai"
+      "en_sha256": "937227c059e8162a30bf0f597c5524e532203defe6d323e0cdfcf6bcd1950a50"
     },
     "dataList[id=500605].name": {
       "pl": "Maska bestii z odciskiem życia",
@@ -232,10 +208,9 @@
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=500702].desc": {
-      "pl": "w turze użycia potężnego ataku Min. i Maks. Szybkość +15\n\notrzymuje -50% obrażeń od ataków bez kontr\nzadaje +50% obrażeń atakami bez kontr\n- jeżeli slot wskazany przez atak bez kontr tej jednostki ma 2+ [Aggro], zwiększenie obrażeń z tego efektu maleje o 5% za każdy Stos [Aggro] (min. 0%)\n\npo przegranej Starcia zyskuje 1 [AttackDmgUp] (maks. 5 na turę)\n- na koniec tury lub po zakończeniu ataku Umiejętności, która trafiła Grzesznika, [AttackDmgUp] zdobyty tym efektem wygasa",
+      "pl": "W turach, w których używany jest potężny atak, min. i maks. szybkość +15\n\nObrażenia otrzymywane z ataków jednostronnych -50%\nObrażenia zadawane atakiem jednostronnym +50%\n- Jeśli [Aggro] danego slotu wynosi co najmniej 2, za każdy punkt wzrost obrażeń z tego efektu maleje o 5% (min. 0%)\n\nPo przegranym starciu zyskuje: [AttackDmgUp] 1 (maks. 5 na turę)\n- [AttackDmgUp] z tego efektu znika na koniec tury albo po ataku umiejętnością, która trafia Grzesznika",
       "kr_sha256": "364ce3b37d0fce3d02a65e9f24e33328a050222978fa9208e8125e0e954ab375",
-      "en_sha256": "f16f746b09c1cb52ebc47e48e9a6fed37f9a6e8df6cfcb2a367640f7bef12924",
-      "origin": "ai"
+      "en_sha256": "f16f746b09c1cb52ebc47e48e9a6fed37f9a6e8df6cfcb2a367640f7bef12924"
     },
     "dataList[id=500702].name": {
       "pl": "Rufo, przewodnik po fowizmie Serdecznego Palca",
@@ -243,16 +218,14 @@
       "en_sha256": "406bda369cf2c5d07385168b1c482ba84c4a98221b5daf4a9e3f31fa75cc4582"
     },
     "dataList[id=500702].summary": {
-      "pl": "mniejsze obrażenia od ataków bez kontr, większe zadawane takimi atakami\npo przegranej Starcia zyskuje Wzrost Obrażeń",
+      "pl": "Mniejsze obrażenia z ataków jednostronnych, większe zadawane atakiem jednostronnym\nPo przegranym starciu zyskuje Wzrost Obrażeń",
       "kr_sha256": "8657724bf3d2c484731fcf0cb56d2010ee1e05ce93afaf055e2888c0b30995bd",
-      "en_sha256": "85305b3d41d9f88606fabd902d196029c1b5cf948a278a21c4cb4f83daa78ca5",
-      "origin": "ai"
+      "en_sha256": "85305b3d41d9f88606fabd902d196029c1b5cf948a278a21c4cb4f83daa78ca5"
     },
     "dataList[id=500703].desc": {
-      "pl": "na początku tury, <color=#ff6000><mark=#ff000040><b><u>zyskuje 10 [Protection]</u></b></mark></color>\n- liczba zyskiwana na początku tury maleje o 1 za każdy posiadany negatywny efekt\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę efekt ten zmienia się w zyskiwanie 2 [Vulnerable]</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>za każde trafienie tą jednostki monetą Umiejętności zyskuje 1 Poziomu Obrony</u></b></mark></color> (maks. 20 na turę)\n- na koniec tury Poziom Obrony zdobyty tym efektem wygasa\n- po przegranej Starcia Umiejętnością „Wyzwolę dziko czerwień pulsującą pod twoją skórą.\", <color=#ff6000><mark=#ff000040><b><u>przez następną turę za każde trafienie monetą Umiejętności traci zamiast tego 1 Poziomu Obrony</u></b></mark></color> (maks. 20; wygasa na koniec tury)",
+      "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Protection] 10</u></b></mark></color>\n- Ten zysk maleje o 1 za każdy <color=#ff6000><mark=#ff000040><b><u>negatywny efekt na sobie</u></b></mark></color>\n- ‘Wyzwolę dziko czerwień pulsującą pod twoją skórą.’ <color=#ff6000><mark=#ff000040><b><u>Po przegranym starciu</u></b></mark></color> w następnej turze zamiast tego <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 2</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>Po każdym ciosie monetą umiejętności poziom obrony +1</u></b></mark></color> (maks. 20 na turę)\n- Ten poziom obrony znika na koniec tury\n- ‘Wyzwolę dziko czerwień pulsującą pod twoją skórą.’ <color=#ff6000><mark=#ff000040><b><u>Po przegranym starciu</u></b></mark></color> w następnej turze po każdym ciosie monetą umiejętności <color=#ff6000><mark=#ff000040><b><u>poziom obrony -1</u></b></mark></color> (maks. 20, znika na koniec tej tury)",
       "kr_sha256": "80abd401ce4b3ea3cd1722a74ce73d5c0a8a8d0c99ab4ae04b39a080efabb7f4",
-      "en_sha256": "0b12aebff885bbe010d69e0d371861f223a6791e9c66b9287fea600b03a73b5b",
-      "origin": "ai"
+      "en_sha256": "0b12aebff885bbe010d69e0d371861f223a6791e9c66b9287fea600b03a73b5b"
     },
     "dataList[id=500703].name": {
       "pl": "Fowizm - Masque de Loup : Przebudzenie dzikości",
@@ -260,22 +233,19 @@
       "en_sha256": "6e5099c89bbe726bb87fac16a2947f4ae1b6a52ee94000a7e687dba88b6e2f98"
     },
     "dataList[id=500703].summary": {
-      "pl": "przy otrzymaniu trafienia zyskuje Poziom Obrony\njeżeli jednostka przegrała Starcie określoną Umiejętnością, zamiast tego traci Poziom Obrony",
+      "pl": "Po przyjęciu ciosu poziom obrony rośnie\nPo przegranym starciu z określoną umiejętnością w poprzedniej turze poziom obrony zamiast tego maleje",
       "kr_sha256": "bd8bbdd9782bea2ffe130d100de3b2ac2ff2bc66fbc4798cd602a0e347868637",
-      "en_sha256": "0ff9800f2e71d12461a6b540b8e09dfbb4fc8ce844ed30f08ac9853df726d114",
-      "origin": "ai"
+      "en_sha256": "0ff9800f2e71d12461a6b540b8e09dfbb4fc8ce844ed30f08ac9853df726d114"
     },
     "dataList[id=500704].desc": {
-      "pl": "na koniec walki <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [IntenseColors] w następnej turze</u></b></mark></color> Grzesznikom, którzy jednocześnie mają [BearClawWound], [EagleClawWound] i [BoldBrushstrokes]\n- jeżeli cel ma odpowiednio 3+/6+/9+ [BearClawWound] i [EagleClawWound], zamiast tego nakłada 2/3/4 [IntenseColors] (ilość zależy od efektu z najmniejszą liczbą Stosów)",
+      "pl": "Na koniec walki na Grzeszników, którzy mają jednocześnie\n[BearClawWound], [EagleClawWound], [BoldBrushstrokes], <color=#ff6000><mark=#ff000040><b><u>nakłada na następną turę: [IntenseColors] 1</u></b></mark></color>\n- Jeśli [BearClawWound], [EagleClawWound] celu\nwynoszą po co najmniej 3/6/9, zamiast tego nakłada 2/3/4",
       "kr_sha256": "27bf8cf66a6ce6383a174510b8561400d3a8b6577463345bcee9872acc325ec3",
-      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8",
-      "origin": "ai"
+      "en_sha256": "5af5f55520b66255523a624152d8d8a2c0b90552466d80a6c397e6bbdb37bdb8"
     },
     "dataList[id=500704].flavor": {
-      "pl": "Każde zwierzę ma w swojej postaci ukryty cel. A my, les Fauves, obudzimy i wyeksponujemy dzikość tych spośród nich, których nazywamy bestiami.",
+      "pl": "‘Każde zwierzę ma wygląd stworzony do własnego celu. Zwłaszcza te, które nazywamy bestiami. Fowizm to właśnie budzenie i uzewnętrznianie tej drzemiącej w nich dzikości.’",
       "kr_sha256": "793c16966acbc6e57b49afe4623ea4be2fbf6e6824e4697c42e68a01ec834eaa",
-      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74",
-      "origin": "ai"
+      "en_sha256": "37de42dde4631c53cfeb997e97fe85d5b282c1ecda79fc60f7bc062dab869a74"
     },
     "dataList[id=500704].name": {
       "pl": "Fowizm - Dzikie barwy",
@@ -285,14 +255,12 @@
     "dataList[id=500704].summary": {
       "pl": "Nakłada Palette Vibrante",
       "kr_sha256": "f654cb80c69bd1d479fa77e58e58f9fdf4b5652b5b0e4f40720a0f3c66e36e07",
-      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b",
-      "origin": "ai"
+      "en_sha256": "4cb3c702e14d311ac53d12a05fb72a83978500dc4a93371679b000c67390178b"
     },
     "dataList[id=500705].desc": {
-      "pl": "otrzymuje efekty [PanicChangeLock]\nna koniec tury, jeżeli jednostka jest w Panice, ustawia Poczytalność na 45\n\n<color=#ff6000><mark=#ff000040><b><u>przy 35% HP lub mniej</u></b></mark></color>, <color=#ff6000><mark=#ff000040><b><u>[FaubismWolfMask] zmienia się w [FaubismWolfMaskBlooded], a Poczytalność wraca do 45</u></b></mark></color>",
+      "pl": "[PanicChangeLock]\nNa koniec tury w panice: Poczytalność 45\n\n<color=#ff6000><mark=#ff000040><b><u>Przy HP do 35%</u></b></mark></color>: <color=#ff6000><mark=#ff000040><b><u>[FaubismWolfMask] →\n[FaubismWolfMaskBlooded], Poczytalność 45</u></b></mark></color>",
       "kr_sha256": "40a836f16e11ca4bff15405205df31deea5e67691619458ba612e9a61b0f1809",
-      "en_sha256": "df16789984565529cc9af9ca40cdc02f09374b4b2e851b8b51ceaad383653e42",
-      "origin": "ai"
+      "en_sha256": "df16789984565529cc9af9ca40cdc02f09374b4b2e851b8b51ceaad383653e42"
     },
     "dataList[id=500705].name": {
       "pl": "Fowizm - Graniczna dawka farby",

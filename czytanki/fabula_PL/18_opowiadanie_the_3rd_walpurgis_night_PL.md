@@ -1,4 +1,4 @@
-# Limbus Company — Opowiadanie: 3. Noc Walpurgii
+# Limbus Company — Opowiadanie: Trzecia Noc Walpurgii
 
 > **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9102401].desc": {
-      "pl": "przy zdobywaniu [VibrationDistribution], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik\njeżeli ta jednostka zyskuje [VibrationDistribution], gdy nie ma żyjących sojuszników, zyskuje 1 [Vulnerable] w następnej turze",
+      "pl": "Przy zyskaniu efektu [VibrationDistribution] zawsze liczy 1 sojusznika, nawet gdy żaden nie żyje\nJeśli efekt [VibrationDistribution] pojawia się, gdy żaden sojusznik nie żyje, zyskuje na następną turę: [Vulnerable] 1",
       "kr_sha256": "8b062cf75d0f888f7b974640486861228af1e292d46c9cd5243ef4f496830343",
-      "en_sha256": "5d20146d6ca239ec8b655ed0b71f5003b67eb972f985d965839f46a61e690b11",
-      "origin": "ai"
+      "en_sha256": "5d20146d6ca239ec8b655ed0b71f5003b67eb972f985d965839f46a61e690b11"
     },
     "dataList[id=9102401].name": {
       "pl": "Dla wszystkich",

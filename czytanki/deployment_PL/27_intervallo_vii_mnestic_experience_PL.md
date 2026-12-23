@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-27`
 
-### Etap 4 · Nieporozumienie
+### Etap 4 · Nieporozumienia
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×2 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
@@ -22,12 +22,12 @@ LU-14-37
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~3, [Spadek Poziomu Obrony] 1~3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~5, [Spadek Poziomu Obrony] 1~5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -50,13 +50,13 @@ LU-14-37
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -92,7 +92,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### Łowca zbiegów - Pojmanie
 
@@ -108,12 +108,12 @@ LU-14-37
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~3, [Spadek Poziomu Obrony] 1~3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~5, [Spadek Poziomu Obrony] 1~5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -136,13 +136,13 @@ LU-14-37
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -160,9 +160,9 @@ LU-14-37
 
 ##### Umiejętność: Obława łowcy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Piętnowanie
 
@@ -178,9 +178,9 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
-### Etap 5 · Klisza
+### Etap 5 · Film
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×2 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Pojmanie ×1 (poz. 50) (wsparcie); Łowca zbiegów - Obezwładnienie ×1 (poz. 50) (wsparcie)
 
@@ -208,32 +208,32 @@ LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | N Corp., Les Clous                             |
+| Cechy        | N Corp., Gwoździe                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Obsesja Informacji                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
+**Efekt Niskiego Morale:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +10%
+- Na początku tury zyskuje: [Podatność] 1
+**Efekt Paniki:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +20%
+- Na początku tury zyskuje: [Podatność] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -263,7 +263,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 #### Milczący pracownik 2. klasy N Corp.
 
@@ -271,32 +271,32 @@ LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | N Corp., Les Clous                             |
+| Cechy        | N Corp., Gwoździe                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Obsesja Informacji                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
+**Efekt Niskiego Morale:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +10%
+- Na początku tury zyskuje: [Podatność] 1
+**Efekt Paniki:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +20%
+- Na początku tury zyskuje: [Podatność] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -326,7 +326,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 ### Etap 9 · Pościg
 
@@ -346,18 +346,18 @@ ZAYIN · LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Cechy        | S Corp., Stronnictwo Ciała                     |
 | Poziom       | 60                                             |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane wspomnienia                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wywołane Wspomnienia                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1, obrażenia +10%, obrażenia krytyczne +15%
+**Efekt Paniki:** Zyskuje: [Podatność] 2, obrażenia +10%, obrażenia krytyczne +30%, **efekty nakładane monetami ‘Ojczysty łuk [Sal] - Wypuszczenie strzały’ są podwojone**
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -380,13 +380,13 @@ ZAYIN · LU-14-37
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 720 (+82 za poziom)                                                                                                     |
-| Szybkość          | 2–3                                                                                                                     |
-| Progi przełamania | 20%                                                                                                                     |
-| Odporności        | Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                          |
+| HP                | 720 (+82 za poziom)                                                                                                                        |
+| Szybkość          | 2–3                                                                                                                                        |
+| Progi przełamania | 20%                                                                                                                                        |
+| Odporności        | Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -446,49 +446,51 @@ ZAYIN · LU-14-37
 
 ##### Umiejętność: Obrona
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |         10 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: blok |         10 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: kontra |          4 |         +4 |      2 |    1 |
 
 **Pasywki:**
 
-- **Wywołane wspomnienia** — przy pojawieniu się w walce zyskuje 3 [Przełączanie Wspomnień]
+- **Wywołane Wspomnienia** — Przy pojawieniu się na etapie zyskuje: [Przełączenie Wspomnień] 3
 
-**na Początku tury, jeżeli Licznik [Przełączanie Wspomnień] wynosi 0, wycofuje się, a mapa ulega zmianie**
+**Jeśli na początku tury [Przełączenie Wspomnień] wynosi 0, wycofuje się, a mapa się zmienia**
 
-przy powrocie na pole walki zyskuje albo traci [Rodzima Szermierka [Sal]] zależnie od bieżącej Formy Bojowej Ojczyzny
-- w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
-- w [Rodzima Postawa Bojowa - Polowanie na tygrysa]: traci Liczniki
-- **Brygantyna dujeong [Sal] - Żelazny mur** — otrzymuje o 30% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglane w dół)
+Po powrocie, za tyle tur, ile trwało wycofanie, zyskuje lub traci [Ojczysta Szermierka [Sal]] zależnie od ojczystej postawy
+- [Ojczysta Postawa - Polowanie na Niedźwiedzia]: zyskuje
+- [Ojczysta Postawa - Polowanie na Tygrysa]: traci
+- **Brygantyna dujeong [Sal] - Żelazny mur** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -30% (z zaokrągleniem w dół)
 
-korzysta z efektu [Stała panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
+Działa efekt [Stała Panika]; jeśli na koniec tury trwa Panika, Poczytalność zmienia się na 45
 
-przy pierwszym pojawieniu się w walce zyskuje 5 [Kolczuga Dujeong [Sal]]
+Przy 1. pojawieniu się na etapie zyskuje: [Brygantyna Dujeong [Sal]] 5
 
-**po wygaśnięciu [Kolczuga Dujeong [Sal]] kończy walkę**
-- **Ojczysta szermierka [Sal] - Wielka szabla** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+**Gdy [Brygantyna Dujeong [Sal]] zniknie, walka się kończy**
+- **Ojczysta szermierka [Sal] - Wielka szabla** — Na początku etapu zyskuje: [Ojczysta Szermierka [Sal]] 5
 
-**co 3 tury zmienia Formę Bojową Ojczyzny**
+**Co 3 tury zmienia ojczystą postawę**
 
-na koniec tury, jeżeli jednostka ma Tarczę, zyskuje 5 [Oddech] i +2 Licznika [Oddech] w następnej turze
+Jeśli na koniec tury ma Tarczę, zyskuje na następną turę: [Oddech] 5 (licznik +2)
 
-przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”
-- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)
-- w turze następującej po turze spędzonej w Przełamaniu
-- przy Niskim Morale albo w Panice
-- **Rozbieżne wspomnienia** — na Początku tury stosowane są następujące efekty:
-- w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
-- w [Rodzima Postawa Bojowa - Polowanie na tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
-- **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
+Po spełnieniu poniższych warunków używa układu z umiejętnością ‘Ojczysty łuk - Wypuszczenie strzały’
+- Po przegraniu wszystkich starć przez 2 tury z rzędu (bez ataków jednostronnych)
+- W turze po przełamaniu
+- Przy niskim morale i Panice
+- **Rozbieżne wspomnienia** — Na początku tury działają poniższe efekty
+- Jeśli to [Ojczysta Postawa - Polowanie na Niedźwiedzia] i wartość [Ojczysta Szermierka [Sal]] jest mniejsza niż 5,
+zyskuje: **[Podatność]** w wartości (5 - wartość [Ojczysta Szermierka [Sal]])
+- Jeśli to [Ojczysta Postawa - Polowanie na Tygrysa] i wartość [Ojczysta Szermierka [Sal]] jest większa niż 5,
+zyskuje: **[Podatność]** w wartości nadwyżki
+- **Szlifowanie sztuk walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
 
-jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
-- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
+Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniżej 5, po ataku nakłada na cel: [Krwawienie] 1, [Krwawienie] (licznik +2) (1 raz na umiejętność, 2 razy na turę, najpierw główny cel)
+- **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1 (1 raz na turę)
 
 #### Łowca zbiegów - Obezwładnienie (wariant 2)
 
@@ -502,24 +504,24 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~3, [Spadek Poziomu Obrony] 1~3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~5, [Spadek Poziomu Obrony] 1~5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -555,8 +557,8 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### Łowca zbiegów - Pojmanie (wariant 2)
 
@@ -570,24 +572,24 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Pomieszane Wspomnienia                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1~3 [Wzrost Poziomu Ataku] i 1~3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1~5 [Wzrost Poziomu Ataku] i 1~5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~3, [Spadek Poziomu Obrony] 1~3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1~5, [Spadek Poziomu Obrony] 1~5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -605,9 +607,9 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 ##### Umiejętność: Obława łowcy
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Piętnowanie
 
@@ -623,8 +625,8 @@ jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niżs
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Konwoju] na czas tej walki
+- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### jednostka 1460
 
@@ -632,12 +634,12 @@ ZAYIN · LU-14-37
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Cechy      | —                     |
-| Poziom     | 60                    |
-| HP         | 150 (+5 za poziom)    |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość              |
+| ---------- | -------------------- |
+| Cechy      | —                    |
+| Poziom     | 60                   |
+| HP         | 150 (+5 za poziom)   |
+| Odporności | wszystkie ×1 (Norma) |
 
 ##### Dziennik obserwacji
 
@@ -660,12 +662,12 @@ ZAYIN · LU-14-37
 
 ##### Tułów
 
-| Parametr   | Wartość                                                               |
-| ---------- | --------------------------------------------------------------------- |
-| Poziom     | —                                                                     |
-| HP         | 150 (+5 za poziom)                                                    |
-| Szybkość   | 1–1                                                                   |
-| Odporności | Gniew ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                     |
+| ---------- | --------------------------------------------------------------------------- |
+| Poziom     | —                                                                           |
+| HP         | 150 (+5 za poziom)                                                          |
+| Szybkość   | 1–1                                                                         |
+| Odporności | Gniew ×1,25; Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -675,7 +677,7 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Od wspomnienia do zapisu** — Początek walki: jeżeli pole bitwy wróciło w tej turze z korporacji S do korporacji N, wszystkie Grzeszniki przywracają 15 SP
+- **Od wspomnienia do zapisu** — Jeśli w tej turze walka wróciła z S Corp. do N Corp., na początku walki wszyscy Grzesznicy odzyskują 15 pkt Poczytalności
 
 #### Lodowaty pracownik 2. klasy N Corp. (wariant 2)
 
@@ -683,32 +685,32 @@ ZAYIN · LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | N Corp., Les Clous                             |
+| Cechy        | N Corp., Gwoździe                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Obsesja Informacji                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
+**Efekt Niskiego Morale:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +10%
+- Na początku tury zyskuje: [Podatność] 1
+**Efekt Paniki:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +20%
+- Na początku tury zyskuje: [Podatność] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 60% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 60% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -738,8 +740,8 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 #### Milczący pracownik 2. klasy N Corp. (wariant 2)
 
@@ -747,32 +749,32 @@ ZAYIN · LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | N Corp., Les Clous                             |
+| Cechy        | N Corp., Gwoździe                              |
 | Poziom       | 60                                             |
 | HP           | 56 (+2,88 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Obsesja Wywiadowcza                            |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Obsesja Informacji                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +10%
-- Początek Tury: zyskaj 1 [Wrażliwość]
-**Efekt Paniki:** - W Starciu z celami mającymi [Zbieranie Informacji]: Moc Bazowa +1 i zadawane obrażenia +20%
-- Początek Tury: zyskaj 2 [Wrażliwość]
+**Efekt Niskiego Morale:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +10%
+- Na początku tury zyskuje: [Podatność] 1
+**Efekt Paniki:** - W starciu z celem z efektem [Zbieranie Informacji] moc bazowa +1, zadawane obrażenia +20%
+- Na początku tury zyskuje: [Podatność] 2
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 56 (+2,88 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                   |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 56 (+2,88 za poziom)                                                                                                                                     |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -802,22 +804,22 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — przy śmierci daje +1 zasób E.G.O Afinności, której ma najmniej
-- **Wykonanie rozkazów** — zyskuje [Rozkaz Śledztwa] na czas tej walki
+- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
-### Etap 11 · Głębia ???
+### Etap 11 · Wyobrażenia ???
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-### Rozdz. 9.5 — Loch Pamięci doświadczeń
+### Intervallo VII - loch Pamięci doświadczeń
 
-**Rozdz. 9.5 — Loch Pamięci doświadczeń — walki i wydarzenia**
+**Intervallo VII - loch Pamięci doświadczeń — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Wybór na start lochu fabularnego** (sektor 1) — *Głębia ???*
+**Wydarzenie · Wybór na start lochu fabularnego** (sektor 1) — *Wyobrażenia ???*
 
 Gdy weszliśmy do środka, ukazała się ciemna jaskinia pełna gryzącego, dusznego powietrza.
 
@@ -870,7 +872,7 @@ Nie wiadomo kiedy przed nami pojawił się kamienny postument.
 
 Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękojeści.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia ???*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
@@ -878,22 +880,22 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 *Wystąpienia w tej części: ×56 w 5 spotkaniach (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Cechy             | Syndykat, Ród Ostrza                                                                                                                  |
-| Poziom            | —                                                                                                                                     |
-| HP                | 90 (+2,41 za poziom)                                                                                                                  |
-| Szybkość          | 1–4                                                                                                                                   |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                |
-| Progi przełamania | 40% / 0%                                                                                                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                        |
-| Typ paniki        | Zadrza                                                                                                                                |
-| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Ród Ostrza                                                                                                                                    |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 90 (+2,41 za poziom)                                                                                                                                     |
+| Szybkość          | 1–4                                                                                                                                                      |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                   |
+| Progi przełamania | 40% / 0%                                                                                                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                           |
+| Typ paniki        | Uraza                                                                                                                                                    |
+| Odporności        | Cięcie ×1,25; Gniew ×1,25; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Postawa do ciosu (×3)
 
@@ -903,9 +905,9 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 ##### Umiejętność: Akupunktura (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |         12 |         −3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |         12 |         −3 |      2 |    1 |
 
 ##### Umiejętność: Ciąg cięć
 
@@ -921,24 +923,24 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 **Pasywki:**
 
-- **Ostatni oddech** — jeżeli jednostka zostanie pokonana, na następnym Początku tury nakłada 5 [Oddech] i +2 Licznika [Oddech] wszystkim sojusznikom z Linii Miecza
+- **Ostatni oddech** — Po śmierci na początku następnej tury nakłada na wszystkich sojuszników z Rodu Ostrza: [Oddech] 5 (licznik +2)
 
-na Początku tury przy 20+ Siły [Oddech] wyposaża „Ciąg cięć” w skrajnie lewy Slot
-- **Postawa zabójcy** — przy 1 Liczniku [Oddech] zamiast tracić Licznik [Oddech] traci 10 HP (ten efekt nie Przełamie jednostki i nie obniży jej HP poniżej 1)
+Jeśli na początku tury [Oddech] ma moc co najmniej 20, w skrajnym lewym slocie umieszcza ‘Ciąg cięć’
+- **Postawa zabójcy** — Jeśli [Oddech] na sobie ma licznik 1, zamiast zmniejszać licznik traci 10 pkt HP (ten efekt nie przełamuje i nie zbija HP poniżej 1)
 
-Umiejętnościami bazowymi zadaje +((procent brakującego HP jednostki) / 2) obrażeń przy trafieniu krytycznym (maks. 50%)
-- **Wspólnie zaczerpnięty oddech** — zyskując Siłę [Oddech] efektami własnych Umiejętności i Monet, nakłada 1 [Oddech] sojusznikowi bez [Oddech] albo z najniższą Siłą [Oddech] (maks. 5 razy na turę)
+Obrażenia krytyczne umiejętności podstawowych rosną o połowę procentu utraconego HP (maks. 50%)
+- **Wspólnie zaczerpnięty oddech** — Gdy zyskuje [Oddech] (moc) z własnych umiejętności i monet, nakłada na 1 sojusznika bez efektu [Oddech] lub z najniższą jego mocą: [Oddech] 1 (maks. 5 razy na turę)
 
-na Początku tury, jeżeli Kim w Bambusowym Kapeluszu jest na polu walki, zyskuje 1 [Wzrost Obrażeń Cięcia] i nakłada +2 Licznika [Krwawienie]
-- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie]
+Jeśli na początku tury na polu walki jest Kim w Kapeluszu, zyskuje: [Wzrost Obrażeń od Cięcia] 1, [Krwawienie] (licznik +2)
+- **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia ???*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Wydarzenie · Przeszłość Kima w Kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 1** (sektor 3; ścieżka 1 z 2) — *Wyobrażenia ???*
 
 “Przepraszam, czy mogę…”
 
@@ -1038,7 +1040,7 @@ Kim w Kapeluszu wyrzucił to z siebie, jakby nic go to nie obchodziło, jakby ż
 
 …szybko chowając za plecami lekko drżące dłonie.
 
-**Wydarzenie · Przeszłość Kima w Kapeluszu 2** (sektor 3; ścieżka 2 z 2) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 2** (sektor 3; ścieżka 2 z 2) — *Wyobrażenia ???*
 
 Przy drodze siedzi niedbale ktoś z mieczem przy piersi i bezmyślnie patrzy w niebo.
 
@@ -1125,19 +1127,19 @@ Młodzieniec… nie, dawny Kim w Kapeluszu, chyba niezadowolony, że Kim w Kapel
 
 Machnął ręką, jakby odganiał muchy, i znów klapnął na ziemię, a my bez słowa odeszliśmy.
 
-**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia ???*
+**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia ???*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Mściwy zabójca Rodu Ostrza ×4 (poz. 60); Mściwy zabójca Rodu Ostrza ×3 (poz. 60); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie); Mściwy zabójca Rodu Ostrza ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Wydarzenie · Przeszłość Kima w Kapeluszu 3** (sektor 5) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 3** (sektor 5) — *Wyobrażenia ???*
 
 W mrocznym więzieniu ktoś siedzi z nieobecnym spojrzeniem.
 
@@ -1230,25 +1232,25 @@ Nie dając nam czasu na żadne wyjaśnienia, rzuciła się na nas, a jej ataki b
 
 Razem z Grzesznikami, z duszą na ramieniu, mogłem tylko uciec gdzie indziej…
 
-**Spotkanie 5 · Trudna walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Głębia ???*
+**Spotkanie 5 · Trudna walka z Anomalią** (sektor 6; ścieżka 1 z 3) — *Wyobrażenia ???*
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Spotkanie 6 · Trudna walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Głębia ???*
+**Spotkanie 6 · Trudna walka z Anomalią** (sektor 6; ścieżka 2 z 3) — *Wyobrażenia ???*
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Spotkanie 7 · Trudna walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Głębia ???*
+**Spotkanie 7 · Trudna walka z Anomalią** (sektor 6; ścieżka 3 z 3) — *Wyobrażenia ???*
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Wydarzenie · Przeszłość Kima w Kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Głębia ???*
+**Wydarzenie · Przeszłość Kima w Kapeluszu 4** (sektor 7; ścieżka 1 z 2) — *Wyobrażenia ???*
 
 Przez zatłoczone targowisko przybiega ktoś z mieczem u pasa i workiem na plecach i w pośpiechu chowa się w kopie siana.
 
@@ -1329,7 +1331,7 @@ Grzesznik dał z siebie wszystko, odgrywając tę scenę, ale chyba nie dość w
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Wydarzenie · Ród Ostrza** (sektor 7; ścieżka 2 z 2) — *Głębia ???*
+**Wydarzenie · Ród Ostrza** (sektor 7; ścieżka 2 z 2) — *Wyobrażenia ???*
 
 Mężczyzna z mieczem u pasa brutalnie próbuje wyrwać starej kobiecie tobołek.
 
@@ -1431,19 +1433,19 @@ Kim w Kapeluszu jednym ruchem dobył miecza i wymierzył w nich ostrze.
 
 *Opis przy wcześniejszym spotkaniu: Mściwy zabójca Rodu Ostrza.*
 
-**Spotkanie 8 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia ???*
+**Spotkanie 8 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Spotkanie 9 · Trudna walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia ???*
+**Spotkanie 9 · Trudna walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia ???*
 
 - **Fala 1:** Łowca zbiegów - Obezwładnienie ×3 (poz. 50); Łowca zbiegów - Pojmanie ×3 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Łowca zbiegów - Obezwładnienie, Łowca zbiegów - Pojmanie.*
 
-**Spotkanie 10 · Walka z bossem** (sektor 9) — *Głębia ???*
+**Spotkanie 10 · Walka z bossem** (sektor 9) — *Wyobrażenia ???*
 
 - **Fala 1:** Wyobrażony Im Gyeong-eop ×1 (poz. 66)
 
@@ -1455,18 +1457,18 @@ ZAYIN · LU-14-37
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
-| Cechy        | S Corp., Stronnictwo Dworskie - Sal            |
+| Cechy        | S Corp., Stronnictwo Ciała                     |
 | Poziom       | 60                                             |
 | HP           | 720 (+82 za poziom)                            |
 | Sloty akcji  | start: 9 · maks. 9                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wywołane wspomnienia                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wywołane Wspomnienia                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +15%
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość], zadawane obrażenia +10%, obrażenia krytyczne +30% oraz **podwój efekty nakładane przez Monety umiejętności „Łuk Ojczyzny [Sal] - Spuszczenie Strzały”**
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1, obrażenia +10%, obrażenia krytyczne +15%
+**Efekt Paniki:** Zyskuje: [Podatność] 2, obrażenia +10%, obrażenia krytyczne +30%, **efekty nakładane monetami ‘Ojczysty łuk [Sal] - Wypuszczenie strzały’ są podwojone**
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Dziennik obserwacji
 
@@ -1489,13 +1491,13 @@ ZAYIN · LU-14-37
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                       |
-| HP                | 720 (+82 za poziom)                                                                                                     |
-| Szybkość          | 2–3                                                                                                                     |
-| Progi przełamania | 40%                                                                                                                     |
-| Odporności        | Gniew ×1,25; Lenistwo ×0,5 (Nieskut.); Obżar. ×0,5 (Nieskut.); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                  |
+| HP                | 720 (+82 za poziom)                                                                                                                |
+| Szybkość          | 2–3                                                                                                                                |
+| Progi przełamania | 40%                                                                                                                                |
+| Odporności        | Gniew ×1,25; Lenistwo ×0,5 (Odporność); Obżarstwo ×0,5 (Odporność); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1567,48 +1569,50 @@ ZAYIN · LU-14-37
 
 ##### Umiejętność: Obrona
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |         10 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: blok |         10 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: kontra |          4 |         +4 |      2 |    1 |
 
 **Pasywki:**
 
-- **Ojczysta szermierka [Sal] - Zmiana postawy** — **na Początku tury zyskuje albo traci 2 Liczniki [Rodzima Szermierka [Sal]] zależnie od Formy Bojowej Ojczyzny (nie uruchamia się w pierwszej turze walki)**
-- w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia]: zyskuje Liczniki
-- w [Rodzima Postawa Bojowa - Polowanie na tygrysa]: traci Liczniki
+- **Ojczysta szermierka [Sal] - Zmiana postawy** — **Na początku tury zależnie od ojczystej postawy zyskuje lub traci [Ojczysta Szermierka [Sal]] 2 (nie działa w 1. turze)**
+- [Ojczysta Postawa - Polowanie na Niedźwiedzia]: zyskuje
+- [Ojczysta Postawa - Polowanie na Tygrysa]: traci
 
-w turze, w której jednostka wyposażyła Umiejętności Zazdrości, nie podlega efektom korekty Licznika [Rodzima Szermierka [Sal]] i **resetuje Licznik [Rodzima Szermierka [Sal]] do 5 w następnej turze**
-- **Brygantyna dujeong [Sal] - Wielka góra** — otrzymuje o 30% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglane w dół)
+W turze z wyposażoną umiejętnością typu Zazdrość zmiany wartości [Ojczysta Szermierka [Sal]] nie działają, a **w następnej turze [Ojczysta Szermierka [Sal]] wraca do 5**
+- **Brygantyna dujeong [Sal] - Wielka góra** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -30% (z zaokrągleniem w dół)
 
-korzysta z efektu [Stała panika]; jeżeli na koniec tury jednostka jest w Panice, SP wraca do 45
+Działa efekt [Stała Panika]; jeśli na koniec tury trwa Panika, Poczytalność zmienia się na 45
 
-na Początku tury stosowane są następujące efekty:
+Na początku tury działa
 
-- w [Rodzima Postawa Bojowa - Polowanie na Niedźwiedzia], jeżeli Licznik [Rodzima Szermierka [Sal]] jest niższy niż 5, zyskuje (5 - Licznik [Rodzima Szermierka [Sal]]) **[Wrażliwość]**
+- Jeśli to [Ojczysta Postawa - Polowanie na Niedźwiedzia] i wartość [Ojczysta Szermierka [Sal]] jest mniejsza niż 5,
+zyskuje: **[Podatność]** w wartości (5 - wartość [Ojczysta Szermierka [Sal]])
 
-- w [Rodzima Postawa Bojowa - Polowanie na tygrysa], jeżeli Licznik [Rodzima Szermierka [Sal]] przekracza 5, zyskuje **[Wrażliwość]** równe nadmiarowi Licznika [Rodzima Szermierka [Sal]] ponad 5
-- **Ojczysta szermierka [Sal] - Oddzielić ciało od ciała** — Początek walki: zyskuje 5 [Rodzima Szermierka [Sal]]
+- Jeśli to [Ojczysta Postawa - Polowanie na Tygrysa] i wartość [Ojczysta Szermierka [Sal]] jest większa niż 5,
+zyskuje: **[Podatność]** w wartości nadwyżki
+- **Ojczysta szermierka [Sal] - Oddzielić ciało od ciała** — Na początku etapu zyskuje: [Ojczysta Szermierka [Sal]] 5
 
-co 3 tury zmienia Formę Bojową Ojczyzny
+Co 3 tury zmienia ojczystą postawę
 
-przy trafieniu Umiejętnością Cięcia zyskuje 1 Siły [Oddech] (1 raz na Umiejętność)
+Po trafieniu umiejętnością typu Cięcie zyskuje: [Oddech] (moc 1) (1 raz na umiejętność)
 
-przy spełnieniu poniższych warunków używa wzorca zawierającego Umiejętność „Bow of the Homeland - Arrowloose”
-- po przegraniu wszystkich Starć przez 2 tury z rzędu (Ataki Jednostronne nie są sprawdzane)
-- w turze po Przełamaniu
-- przy Niskim Morale albo w Panice
+Po spełnieniu poniższych warunków używa układu z umiejętnością ‘Ojczysty łuk - Wypuszczenie strzały’
+- Po przegraniu wszystkich starć przez 2 tury z rzędu (bez ataków jednostronnych)
+- W turze po przełamaniu
+- Przy niskim morale i Panice
 
-na Początku tury, jeżeli Licznik [Rodzima Szermierka [Sal]] jednostki osiąga minimum albo maksimum, używa potężnej Umiejętności
-jeżeli w poprzedniej turze użyto Umiejętności „Bow of the Homeland - Arrowloose”, używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
-przy HP równym 55% lub mniej używa potężnej Umiejętności niezależnie od Licznika [Rodzima Szermierka [Sal]]
-- **Szlifowanie sztuk walki** — po wygranej w Starciu nakłada +2 Licznika [Oddech] (2 razy na turę)
+Jeśli na początku tury [Ojczysta Szermierka [Sal]] ma wartość minimalną lub maksymalną, używa potężnej umiejętności
+Po użyciu ‘Ojczysty łuk - Wypuszczenie strzały’ w poprzedniej turze używa potężnej umiejętności bez względu na [Ojczysta Szermierka [Sal]]
+Przy HP 55% lub mniej używa potężnej umiejętności bez względu na [Ojczysta Szermierka [Sal]] (1 raz na walkę)
+- **Szlifowanie sztuk walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
 
-jeżeli Siła [Krwawienie] celu trafionego Umiejętnością jednostki jest niższa niż 5, na koniec Ataku nakłada 1 [Krwawienie] i +2 Licznika [Krwawienie] (1 raz na Umiejętność, 2 razy na turę, priorytet: główny cel)
-- **Rozsadzające głowę wspomnienie** — po przegranej w Starciu zyskuje 1 [Rozsadzające głowę wspomnienie] (1 raz na turę)
-- **Poświęcić ciało** — zadaje i otrzymuje +20% obrażeń przy trafieniu krytycznym w starciu z Kimem w Bambusowym Kapeluszu
+Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniżej 5, po ataku nakłada na cel: [Krwawienie] 1, [Krwawienie] (licznik +2) (1 raz na umiejętność, 2 razy na turę, najpierw główny cel)
+- **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1 (1 raz na turę)
+- **Poświęcić ciało** — Obrażenia krytyczne zadawane Kimowi w Kapeluszu +20%, otrzymywane od niego +20%

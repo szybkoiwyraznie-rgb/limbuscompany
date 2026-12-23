@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To…",
+      "kr_sha256": "378eddc99ed2a72594aca3c6576ea1ec28cde5a1be36878a6953dd5e9265860d",
+      "en_sha256": "3366cba801dd0ad5a52d2159fbc48b3b0004361f1c5be83456343ac7a47058bd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Można toczyć dalej przygodę, której nie wstyd opowiedzieć…",
+      "kr_sha256": "ce0d3dda46de88b255228e03efd79b93f4ddccc5a4fc5d3f50008c18b529f791",
+      "en_sha256": "7f8c6bb341b709815f606062cc1cdd2398abeee6cc0998624e13dca151f8e16b"
+    },
+    "dataList[id=11].content": {
+      "pl": "I można marzyć o tym, kim chce się zostać.",
+      "kr_sha256": "b3efbea487b082a17b50fdd202a2dea0cb9774ad5180dba86ffacbe909b3a0bd",
+      "en_sha256": "76008d18b62587339018b29a407abd5e8f47b742c1f373b504c320704a67f251"
+    },
+    "dataList[id=12].content": {
+      "pl": "A kiedyś z dumą opowiedzieć komuś tę historię.",
+      "kr_sha256": "645bb8ef66608826430379f7cdff74a971fb1117cb1bd03de4af3e45a551670b",
+      "en_sha256": "3d4126811a227cd633cdfe5bb2c3d486ff49f509b0c44c4e3713a72194277d67"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kim chcę zostać…",
+      "kr_sha256": "d8ce222f0e3bfc61a4a29b19ab5746dfd7680dc30aaa240bf1eec69ad48f670f",
+      "en_sha256": "4f58449b1e65f5627e9725c21cf79859c14be554d906ac8facaabc1ca4eed5ca"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pwie długo się im przyglądała…",
+      "kr_sha256": "f7958389b36ab89ac636c0ff2bdbd821e3481281c361945a5c59418a85932e72",
+      "en_sha256": "c882a7388c7ca133bed11f6e3c0a1799ef5bb4bda4de5508006dbe679d24300f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Aż powoli podeszła i włożyła buty.",
+      "kr_sha256": "d9317447687498d732fd5e278be901e31521e75cca0bdaab3c4bdb1ae805ca55",
+      "en_sha256": "d3435ed3f29aa9e05d5ba1bdacc18d0657b0c930027bff113307f64a06fc9092"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Dziwnie. Tak nowo.",
+      "kr_sha256": "fb7442fc33883ee08c354ecd01e553eff81bf63b2292f4fa9e15077431bfd975",
+      "en_sha256": "d235adf69252abfe6267b6fcf295a6cc9a95cf0e97552ef6e91378ee2cd75da7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Teraz możesz kroczyć raźniej! Masz przecież buty!",
+      "kr_sha256": "6fdbf464dff4c4c27cfa4a7d5811800337218acc1ad60dad817412bcd9b6251e",
+      "en_sha256": "0f81d99e7f91e730ed00f19ed93c1611024a1ca3d053d5c650035c2275fa2585"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Meursault, może mi się tylko wydaje, ale…>",
+      "kr_sha256": "a3ec7bd04e9548412da2277b77617de96b071eb229fade847c56c6d8f7117b3c",
+      "en_sha256": "8ab8ecf6d9f27bd0c6467e5e576fdb19b2fb066bc5ce9ccd277b61463525a16e"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Czy ona nie idzie za nami… trochę bliżej?>",
+      "kr_sha256": "eb24f1a851331f0b83cde0929df2d2a74a07ca056dc8506ffa5b2a77be679b7f",
+      "en_sha256": "411b3e6cc5a1b13d567dc4df7d049e12be8b251b46144533823b5c7e56c55428"
+    },
+    "dataList[id=1].content": {
+      "pl": "…się je?",
+      "kr_sha256": "36b2e9444feb0593f6f19df21c7c5a281faf28a5b0ebcd4e5befa4179e81018e",
+      "en_sha256": "c99b4991813ffcb1d629241d3170a657d7804fee588308e2d4c26b4de8493931"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "dc7fb5b1aaf94eb569178e3d554b44a4151bbc5e9d45f3c9fe44cf572d6dbe67",
+      "en_sha256": "f96b098b15d40b9a3667e0183ce6f64384448e4919f9e50f1c60132ec38b98f7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ach, mości Pwie… to są chyba buty.",
+      "kr_sha256": "9d17f62a509e02643db8ee65ac0ba5f6b47ac752691b7166c057ccf3be4680e1",
+      "en_sha256": "3cd911cce56f0ec6235165620c9883a2e9fa914928f6723586a4bd9c3db1b28f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Chronią stopy przed bólem… i sprawiają, że ani zimny wiatr, ani śnieg, ani deszcz nie przemoczą ci nóg. A nadto… biega się w nich raźniej. Przeto każdy poszukiwacz przygód nosić winien dobre obuwie.",
+      "kr_sha256": "da46124a6926c34f2934e4f42374c2782024bb037c69bb27398043d8008ecc5c",
+      "en_sha256": "b9b2c7dabd4105f257926bd7fb13565f916214df3a9e8403418e698f92dc854f"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak je włożę, to już nie będę głodna?",
+      "kr_sha256": "efa8b32f552d2ffa775ac29af6d79918351e1cc09dec1ded3742c5e15d5c8749",
+      "en_sha256": "3eb9b5794bdf7d153491a02a9dd66c3add5f9480b26646bbf68640f2ef9563e2"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tego… zapewne nie sprawią.",
+      "kr_sha256": "3b35980af6d653cff7cc206d83047ea89506532fc86144c1fcfd563983edc7cf",
+      "en_sha256": "2d4b2ab4b9c35bbfbad504d77cd1d201b03bf02d2d33eb1a6fb13f30a748e1a3"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pragnienie… nie, głód, którego nie sposób znieść, to ciężka próba. Przeto… bez ustanku staram się poskramiać ową chętkę i ją przetrzymać.",
+      "kr_sha256": "0247bbf5e09cd399772795166253140338ab3ce1e81939199fbe349b3f306ee0",
+      "en_sha256": "b236167e4bb6855ca105b1e85e0705af628c9adaf67e59c04edb007d4b4fe4a3"
+    },
+    "dataList[id=9].content": {
+      "pl": "A co dobrego jest w tym, że się ją poskramia?",
+      "kr_sha256": "e077e6e8df75946c578f96ae72229c041e70ec9e77f6ff7fa9f88aba6062b909",
+      "en_sha256": "e8b46512f22efdf8776292a3ceb75ef7b1223298b4637d589f0cfcd10735fc77"
+    }
+  }
+}

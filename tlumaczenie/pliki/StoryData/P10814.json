@@ -1,9 +1,464 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wrócisz dziś późno? Czemu?",
+      "kr_sha256": "f1eb56cdf347858b8b17cb8e637d7df32716df99d08da1e485a700b55ab3457f",
+      "en_sha256": "f38e46f791b965460d6fb7f0e086a0f89dd322cbcde551739a6e403ea767f296"
+    },
+    "dataList[id=10].content": {
+      "pl": "Bez względu na to, z jakiego powodu Ojców zaczęto nazywać wysłużonymi, ich siła i doświadczenie nie zniknęły przecież bez śladu.",
+      "kr_sha256": "65a1621f4975afec39c906780af8fc5c9506587e9bdab739e364a679b9119353",
+      "en_sha256": "2674dd4433372121fb6a244b7ad008ae1302a6f8d7c8045f57852c245bc9e00c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Dlatego… Palce trzymały ich na uwięzi w tej otchłani, ale wedle własnej woli zlecały im sprawy do załatwienia na zewnątrz.",
+      "kr_sha256": "1b37765b984d2bc90f852182f7ba74d5b72532784cbba0bb330bef544768506b",
+      "en_sha256": "b6f1e3024206e2ac333dbc31081188561d3f358caeb21e3f431854b1ddd5723f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Lekcje, zadania, a czasem nawet misje nazywane dziełami… Te zlecenia ciągną się od chwili, w której narodził się Dom Pająków, aż po dziś dzień.",
+      "kr_sha256": "a664a8eab935e111a319944816c79a4740a750fa5c23ad64634e285620e8b58e",
+      "en_sha256": "7dd16ada28686e9b424b7e27ea086036b6d1bf6392e38ce61c6d231134c99d1d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Bo tylko ty masz mega dużo roboty, mamo…",
+      "kr_sha256": "76ad71f72ecd42b21d0e3f318e2b08b902897cba2c9158a09303a4deb8cb6a15",
+      "en_sha256": "c57ed3ae6e74caff8f00a35219044fed0f1e311335096c740fc432fe9bc1f543"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ha, ha… Mama ma tej roboty akurat tak w sam raz, pośrodku.",
+      "kr_sha256": "4fa47740252eae029ce8c770c57044bc2286d42b91415af989b6525227ca40d8",
+      "en_sha256": "ea51f0a41069f4bedace4564d80179c561dd516bd4e1dd8f06e0ea3c0595f029"
+    },
+    "dataList[id=15].content": {
+      "pl": "Oczywiście ilość lekcji zależy od Palca, do którego kto należy, i bywa przeróżna.",
+      "kr_sha256": "81c3b2854d98c4b95ce4ce3b471e198808b0c69012400f8037c34ba0eda14f3a",
+      "en_sha256": "2c7ee9b812379bd0fa31ecd0861451370a7ae26c8811c7d8f22af1a68b40dd03"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jeden Ojciec na rozkaz Ojca Chrzestnego wyrusza na pierwszą linię wojny, inny na polecenie Nakazów co dzień znika z domu…",
+      "kr_sha256": "e4d5fdc05e55e5e46a1982acc33921f4393d14bdd64f13d193a17e43e8313c7c",
+      "en_sha256": "7b62e77c9da0850d9ccfde2485282025da666d576cd7304488eb38183705a2ce"
+    },
+    "dataList[id=17].content": {
+      "pl": "A inni odpowiadają listownie, wyrażając zdanie o badaniach i prowadzeniu galerii, albo przez dość długi czas nie dostają żadnych lekcji.",
+      "kr_sha256": "5616d422fd191ea800cfe26594f8d989c1657751f804a0d3a1f06b613c99ddb6",
+      "en_sha256": "dddf89a3fed062005361c69a50ecfddca7f2cd6ae94be19687ddf35480f5d82f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Za to w drodze powrotnej kupić ci coś, co córcia lubi?",
+      "kr_sha256": "ea392dbec927c1487aa9cfa3edc85eefe7c6d5cfbb61a2bb2cc57fbe12abf24d",
+      "en_sha256": "9f576cb40f21fc7be7e2869bfdc3ab6a3194d67de161b6f4b62340728c41c1aa"
+    },
+    "dataList[id=19].content": {
+      "pl": "Serio?",
+      "kr_sha256": "5ccb6bd70ceac34790d3e18ab220783c03a9cb57e5149a02c9a81b7d47b13997",
+      "en_sha256": "22b439eb8a7c14b81c8290469560575ca8ae015e6a1214b1e6b1eb43992ea4e0"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jest jedna paskudna zemsta, z którą nie mogą sobie poradzić.",
+      "kr_sha256": "a6d2a174799478dc62e32e6fa195b06d1fd7da2224b9d5ff677ad576dd9ec7de",
+      "en_sha256": "f668dfbc4b6b2fea627e88bfc9c7e281fc9a07ccfcfcc71a6a226942f7ac8cc3"
+    },
+    "dataList[id=20].content": {
+      "pl": "To kupisz mi trzydziesty piąty i trzydziesty szósty numer tego magazynu o Fikserach?",
+      "kr_sha256": "f9eb1f5cabec2bb4c7c66956d9364485f47e18a25cd8dc4511ab533103e82875",
+      "en_sha256": "4d672bcf47a43a8167a356d4bdd9144866eace7819c0e2ca139e9e4a994c5dd4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ha, ha, jasne, że tak.",
+      "kr_sha256": "31343a9ba92cfbf7e2646b8d1a9793dd4b8e295551afaaf7844c13e7bcfe0692",
+      "en_sha256": "88995f0213cf42644026553d3d07e1cd632d58618596e22e367808b5017910b5"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ach, córcia. Jak ci się będzie nudzić, możesz wyjść na dwór. Powiem innym Ojcom.",
+      "kr_sha256": "1751766ed34ab84cd08d5db3e3e4201b4493fc9d3497d4f3b26934462a4ca7bf",
+      "en_sha256": "6725934ca2c4956fcd4de49e5a57095931468b94175f80920ac1cb7fa3f1622b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Mhm.",
+      "kr_sha256": "8025c713f26164a6787608a6cbce1b8ac0cfe963a42e1416578db60193e95224",
+      "en_sha256": "fa6bb507275539764d28626ec38495b292f2c405017ac0dc77e3a1336c41355a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kiedy jej mama wychodzi z domu, ogromna pusta przestrzeń w jednej chwili cichnie.",
+      "kr_sha256": "0ad92da197bd6cfd4042cb55c82b9d91d91c389552b6e1b42889619f8590e46b",
+      "en_sha256": "4a342451d7d851462bbf4303e152bf6ce33e663d4ae5996aa61311a293d87d36"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ishmael nie znosiła tej ciszy, więc włączyła telewizor, grała w ulubione gry i czytała komiksy.",
+      "kr_sha256": "ea8fb4c6d80212ec62db31725b019d0b2bbb468fcfc40aaa196d6c77399b1782",
+      "en_sha256": "38e45adad4b53e3944694547b30aa64778ff7b7938a0bee6abd6065bcfb35199"
+    },
+    "dataList[id=26].content": {
+      "pl": "Może dlatego, że wszystko to już znała? A może po prostu jej się przejadło.",
+      "kr_sha256": "d23bf83c190ba0f062468a79797dd4b94c899507c84c52fdf31d97b6de4f7646",
+      "en_sha256": "0ea7bb773a17b1806557d2805b9bde54cd0c16b70753ed28ad6f2e6536a9e424"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ech, mega nuda…",
+      "kr_sha256": "4d365183c2c1dca2cb360106895664a585c681410ec7480a6d0e229e11343845",
+      "en_sha256": "7aa872889c436d4176d24a86d1907aa4b98a3572fa86080293509e0a6e5fdb6a"
+    },
+    "dataList[id=28].content": {
+      "pl": "Może wyjdę…",
+      "kr_sha256": "cce252c7e0df457cddcef5dcae7a32d0f077191baf3c1ebd1eabd746fed8c2bf",
+      "en_sha256": "6c4430c16ac66a5690c2144df9def37f93caf7b39954d3c1307da67fd394a503"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ulubione gry, komiksy, filmiki z Fikserami…",
+      "kr_sha256": "e5607a6db618edc6caa4bba5c516f1f4320b35f19dfaf7e65e3a2242718f40ac",
+      "en_sha256": "b6b6ef217c4a4838f5199fcb3ec29e3c0fd4b7805761225f2c9f71815fbdd334"
+    },
+    "dataList[id=2].content": {
+      "pl": "Więc ja, Wielka Siostra, postanowiłam to za nich załatwić.",
+      "kr_sha256": "22d5696e76493da87b5ce5f973c3ef135999dab35e4584b39bc82a50b70c0d53",
+      "en_sha256": "a4b7612496964895de57729ebd243646366a655c0a321cd312e4c2d55df3ff9e"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dziś jakoś żadna z tych rzeczy jej nie bawiła.",
+      "kr_sha256": "775dca20f959a266159974b5184987f80146ea7af032f05a735ca520788400c9",
+      "en_sha256": "3931f95372cf5e674978d1dffd4aa8a548f07e63a99ae322bc489aa34fdab8e6"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Przecież mama mówiła, że mogę wyjść.",
+      "kr_sha256": "91d0bdc66587950d8a8f20ba54f4e6449801f3f7b6efe39e99e3513188a0a59b",
+      "en_sha256": "60653c9276bd93db20811f7d18ce22e918fccfb474c430b11c039d3d4904f23a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Z nadąsaną miną wyłączyła telewizor, jak urzeczona otworzyła i przeczytała księgę, po czym wstała z bronią w ręku.",
+      "kr_sha256": "f6fb367e9d2f0563484add042eafa081625bea2a5f21b9d61c177979f64fad37",
+      "en_sha256": "c4b88b24e0abc82bb313c700077e8787df5d1cbd5ac1572c8ab5b16fcc034ee4"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jakby uciekała z pokoju zbyt dużego, by siedzieć w nim samej.",
+      "kr_sha256": "459e3f1e6c34fc5a4f4f144f34a4768c8eb12b3e94a414484838d90267a16cd3",
+      "en_sha256": "775d910b89c538ff4231691cb0fa8466c7351a5902825f573907cd364f19e80d"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm? Ten łańcuch…",
+      "kr_sha256": "f1a6ffedcae7ed4c9671fe5f7a28f970e1fa931c7676c5c3a7e1a801bc7c326b",
+      "en_sha256": "11f93de3ecf9679a3a7a78e7f4bc9a8ffbae9156643e5c63a4591cc99ab817a6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Zemsty zapisane w księdze są wspólne, więc czasem trafia na innych członków Środkowego Palca.",
+      "kr_sha256": "42ea014e67738263edc9dd395825f49e6c1e03639f07fd81cef06103f2801973",
+      "en_sha256": "5e632a2b399d213ebfd2b2eb60ba6c6946313d4bbcba52c532fb5957c766c9cc"
+    },
+    "dataList[id=36].content": {
+      "pl": "Na szczęście albo na nieszczęście, większość z nich nie wie, kim ona jest ani dokąd należy.",
+      "kr_sha256": "20d382515a9b72ce15ea311c8054339e8356e699afe9f51ae8671375df75d516",
+      "en_sha256": "594e7ac01b3ba176f8ccb1f72b2ed478a93f8e5426547d8a8f002ad95734a9c7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Widzą tylko Łańcuch lojalności owinięty ciasno wokół ręki i z góry zakładają, że należy do Środkowego Palca.",
+      "kr_sha256": "602738b475217358fb904768d658ee5f5bdae83efa4160ce33c864d8f6523ce5",
+      "en_sha256": "d88c2074e68d83947a3d9553a82653190103ce87c2ec04afa4788b8b0c974b52"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nie widziałem cię tu wcześniej. Nowa jesteś?",
+      "kr_sha256": "0d9463888c91f0e1c0d21fce241fcc43871393ada33535ff814ba1fa2b3f444a",
+      "en_sha256": "3434f464de35534fb7634a542c7f15c690f49a353d74d039cf6121c1d4c07a53"
+    },
+    "dataList[id=39].content": {
+      "pl": "Tej zemsty nie da się załatwić w pojedynkę… Kto wysłał nowicjuszkę samą?",
+      "kr_sha256": "3f5e69c801b4fa312e8a83ee0be16368f9a4a87db489dda5802fa0f78346f400",
+      "en_sha256": "b81e6d2524fa9f2435e0233e8c07bac4d67070436c5164547c37e3062cf1a98b"
+    },
+    "dataList[id=3].content": {
+      "pl": "A co… potrzebujesz w czymś pomocy? Myślałam, że córcia odrobiła już wszystkie lekcje na ten tydzień.",
+      "kr_sha256": "0b32a1e571be7e177dcd2f7c6d40b307cf59699b0c43748703ecab99a7ea8db2",
+      "en_sha256": "45b3804fa7d8c715eeb97d2cbc92158d1c9340000f2f47da8f7a02110f07b750"
+    },
+    "dataList[id=40].content": {
+      "pl": "J-ja? Ach… no bo…",
+      "kr_sha256": "5936f32e3d05dc86080e09f92f70266c14e4f2f3f168afe0402b7ba5798096a3",
+      "en_sha256": "81cf87815b6b9ea2c9b62dc1cdafc815726775d85dbdf695be8d609a1c3895c5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ale ktoś na poziomie Starszego Brata czy Starszej Siostry wie pewne rzeczy, nawet jeśli wcale nie chce o nich wiedzieć.",
+      "kr_sha256": "9876760764da622f68de09fc22e12ed342f5ab4c0e6460d630b1b68f46a97486",
+      "en_sha256": "d4e48f509069ce978e195c2d492b063692560d0ad158858fd563cc15b534d265"
+    },
+    "dataList[id=42].content": {
+      "pl": "Na przykład o małym ostrzeżeniu zapisanym w rogu księgi albo o plotkach na temat pewnej Wielkiej Siostry, która sprzeniewierzyła się lojalności.",
+      "kr_sha256": "0d7dde335a9ed15dfc59041b424587633bd13bfe7f10e8e523c93e1c67d5ce72",
+      "en_sha256": "214f1fbd2a79e6e37bca85368a160026560c975733a4a3c2059c7f2fcbf46935"
+    },
+    "dataList[id=43].content": {
+      "pl": "Chwila, ty… jesteś córką Wielkiej Siostry Outis?",
+      "kr_sha256": "a156d355cacf9ec60ecc5807493d14139b5a2f21bf17402a2bfb14099da79285",
+      "en_sha256": "f59756d28ca3303af8f5adf3847ee641348eba6a28073a3cb0f4cac99cc3638b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Zna pan mamę?",
+      "kr_sha256": "c611bfb21ae0149cc7e94323e54b070fbdbea084ae5771f1aa72cf47f49f557e",
+      "en_sha256": "e9daef863233794c3bd1f825a668bf6714976ea136baa11026e714b4a52bdf08"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Tak, znam.",
+      "kr_sha256": "6bfbae4c9d0cfe5241198b2a8a9e3f8b6c4486a914140f08796efdfc4320ffed",
+      "en_sha256": "336c7a1d60d065e33016a633beb793e1b02c2a50759fdf4229df0e55e6735b73"
+    },
+    "dataList[id=46].content": {
+      "pl": "Na wszelki wypadek sprawdzę. Jaką zemstę przyszłaś wyrównać?",
+      "kr_sha256": "75717f1db56433d7037a86189ee7d016f6cbd8bd1337fcb35c7804407e411434",
+      "en_sha256": "37fec2a2eed0c796a390007be3a5e9d4efb3d8a51013f7bb308f566b5963fe2b"
+    },
+    "dataList[id=47].content": {
+      "pl": "Przyszłam się odegrać na Biurze Sol. No bo zalegają z haraczem, a jeszcze zabili człowieka ze Środkowego Palca, który do nich poszedł…",
+      "kr_sha256": "e96d99e247b209f8e1ae816fa0acebea069cf9488352fd4926b102e54d7bb181",
+      "en_sha256": "bd715268c3fecbf820160b8d2bcf9a1d17c1c8e0c7c5edae07e7eba6799a1547"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tsk. To samo.",
+      "kr_sha256": "2c49f248210a6a6cace2a540484044fa388caa05b226af966230a40dbace3923",
+      "en_sha256": "fef707f83adb7ee977196172b21b14d2db622998fa73fe2eaa2554d2a0199dfd"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ech, siostra. Prosiłem, żeby uważała, by nam się rewiry nie nakładały.",
+      "kr_sha256": "2eb070801ed2620febb3808acfe3b42ca736eae60091c606658c8a7b1445164d",
+      "en_sha256": "7d3ab36eb89ddc3e6525ad05c48e31e3017127e3c3a78e69d1ccd68573ec235b"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nieee… Po prostu nudno mi samej w domu…",
+      "kr_sha256": "61983431e8d34957ea7613660ea2ecfd2d49949fd74e33b606f794bae490c54f",
+      "en_sha256": "6cfd322d8604cfc1116bb8e8d23f1be60896c3b0b104106fdfba95d0c5165d96"
+    },
+    "dataList[id=50].content": {
+      "pl": "Eee… A nie mogłabym walczyć z wami?",
+      "kr_sha256": "ead1d3103789b16d80c1ef6b48f3fa1969fb1c9dab55da5d1c706b0526518511",
+      "en_sha256": "10dea3cb9a4ac8d430a4a6bdddc1c398caf0c51820a185bdbd0600689bb2c013"
+    },
+    "dataList[id=51].content": {
+      "pl": "Bo ja wiem. Formalnie jesteś ze Środkowego Palca, ale rodziną to znowu nie jesteś.",
+      "kr_sha256": "dbec1d50a5d42aed81032bfddfeea947d947e66d677fa7bff4c82d5e366ca213",
+      "en_sha256": "6683c78c204d8c28b255bb3ab4c21ca1a2a04e6533894dba6e8a31962cefc811"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tak jak powiedział, trudno uznać, że w pełni należy do Środkowego Palca.",
+      "kr_sha256": "0e583d579d7377f1cd9f363869f73f3795eaf85177ebc15691259332daab4909",
+      "en_sha256": "f93893409e45f855f9e7e63ddddf2e5ec3bf90e9f8fd9dce2b03f1996a5e844a"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nosi Łańcuch lojalności, ale nie mogła wytatuować sobie tatuażu zemsty, więc ma inne tatuaże wzmacniające w stylu Środkowego Palca…",
+      "kr_sha256": "d8bc89ded160d645aa65fc408241e84feb9c3eaa9d98891482adbd1bf87c7b9c",
+      "en_sha256": "5bb0e783d0365eb6e2d77dce7e95e995908bfddb19f1fa60ed777626ee5f8606"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nigdy też nie dostała miana siostry czy młodszej siostry.",
+      "kr_sha256": "d4089e015ec6c5575fd8298aeaae07529c29c71d202b75130f6780044a7d7e56",
+      "en_sha256": "9737a5a0a872bd96fa674ff9bab8e7c9665490e1945fae267f2664d003dd4310"
+    },
+    "dataList[id=56].content": {
+      "pl": "Jeśli już rozstrzygać, dokąd należy, to bardziej pasuje do Domu Pająków niż do Środkowego Palca.",
+      "kr_sha256": "2196ace11cfbbd1d1857a7be3a0dd1bff9183d52e4983b1b4abb2614b0dade69",
+      "en_sha256": "dfa82df1d9d61f4609aa5e335f69c381ad9c1981a5bc926fad44c590f57df31e"
+    },
     "dataList[id=57].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=58].content": {
+      "pl": "Przeżycie młodszych braci i pewny odwet.",
+      "kr_sha256": "675caee05123c52883757e209ff6527e57c07ed8af7091a36b1152a6a366340e",
+      "en_sha256": "ecdc04ce0a0774fe8957de9dde7af908e34228965438e7a5dd5c9ae4b2c1d912"
+    },
+    "dataList[id=59].content": {
+      "pl": "By osiągnąć ten cel, jej siła na pewno bardzo się przyda.",
+      "kr_sha256": "f2c5348db203490c3e63a0b5676ff5ee1acbb2edcb161d6fc6bc73d3b556be68",
+      "en_sha256": "5c5e14023798a260b673bf6ed7ada2cc65ec22ace6c965ca88abc1ec1e29bef8"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pograsz w coś, poczytasz komiksy i ani się obejrzysz, jak wrócę.",
+      "kr_sha256": "f8932d0df4002be1a4c0b44243ab404bcaed154d5eca6581656e2ed77debea21",
+      "en_sha256": "7d61066a63d7f5c4c0248beb51d716aa5ae249da3aded68b0d0a302ef8b446a0"
+    },
+    "dataList[id=60].content": {
+      "pl": "Dlatego Starszy Brat ze Środkowego Palca postanowił przymknąć oko na to, że będzie walczyć razem z nimi.",
+      "kr_sha256": "d1f9c49e9ee49ff77aaf71aa394de0f0e556a9107d75fb37d43eb3e2730f864c",
+      "en_sha256": "a635030f629322237b04848069d5554f0e2ba30d6f480377d59f6508caf90de5"
+    },
+    "dataList[id=61].content": {
+      "pl": "Dopóki nie załatwimy zemsty zapisanej w Księdze zemsty… możesz iść z nami.",
+      "kr_sha256": "f6e52ca20f1ef2159573c7f5456bcf7b65b3a17bd0c8bb8d2a8bb84cde42298a",
+      "en_sha256": "1113881dad9f9f1f5deab99fca5a3ff9abd335349e9a84c68647c0985c9a6382"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ale pod warunkiem, że nie będziesz rozmawiać z moimi młodszymi braćmi ani opowiadać im o miejscu, z którego jesteś.",
+      "kr_sha256": "6ce5b831cb7bfb7584a86a66ae8df5073f058b7e431b3ba9876cdcdaefd2eb55",
+      "en_sha256": "befa1ee0be4eab28ca131c3baa4e257b9fb98bd01f11aa7c1dc39779cf40c962"
+    },
+    "dataList[id=63].content": {
+      "pl": "…Dobrze. Obiecuję.",
+      "kr_sha256": "a9356a2a001a2ca65b1bea55f4195de094ceb8e7c7263bef328f91055c6eb1c2",
+      "en_sha256": "118272bcc047f87ef5fd410c01b9d32dde3873a8199a7bf7697797ce90b42f30"
+    },
+    "dataList[id=64].content": {
+      "pl": "O, akurat wyłażą Fikserzy.",
+      "kr_sha256": "1fa4f2a42c0c3914559c2cb1491cfe52e21553d46096b07cf5c1cad7522d7746",
+      "en_sha256": "1eb9b0bd964e1554f4a7da476f87687a1ee877cea8d3f6a7c66474b1c3af367f"
+    },
+    "dataList[id=66].content": {
+      "pl": "Zabili kogoś z rodziny, więc i tak egzekucja na miejscu. Nie ma się nad czym zastanawiać, bić!",
+      "kr_sha256": "ec8a0adc95db859404d6004409b45a0dfb8e6d5ef125b74b54833d332c1f412d",
+      "en_sha256": "a7485bd999df82af2191392740dc7d60c6aa275be8ceeeed2463ef1b27c87c32"
+    },
+    "dataList[id=67].content": {
+      "pl": "Tak jest, bracie!",
+      "kr_sha256": "2ec237ba51f14146a9adf5d6e879ddcf1f16c709938ef59c9b2337b43d075875",
+      "en_sha256": "9e24681b0f700df64be83dfc0881dc8a62faa41e9437063b829c72b4032cf136"
+    },
+    "dataList[id=68].content": {
+      "pl": "Walka, w którą się wmieszała, skończyła się szybko.",
+      "kr_sha256": "7885c97a53ab14d4993d038c9bb179699b0ac84e00d7c1c9285de1d737b8657c",
+      "en_sha256": "e01941614134df8ab373ca04008a76f46b7c00fc6f1891e51d63b3c66fa78320"
+    },
+    "dataList[id=69].content": {
+      "pl": "Jej ostrze, które znienacka spadało w środku zamętu, w jednej chwili przechyliło szalę bitwy…",
+      "kr_sha256": "d3d5a080905703c9a6209ba57fc0e67263d32a5eba7589221f3549fe50428319",
+      "en_sha256": "0d6a29de7176fb488500bc3e1e63ac25ced432a1e759c9d6b4efa3999839baf2"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mama też musi odrobić lekcje.",
+      "kr_sha256": "52dd03e3462714a320ab2d58e744cd8bcb0ebe21079aa072e623af17ee87ffb2",
+      "en_sha256": "b39fcf36ecdd75b2fc66823102669db96e937f62bebae844c752438c34421c98"
+    },
+    "dataList[id=70].content": {
+      "pl": "A ponieważ znała techniki Fikserów na wylot, w mgnieniu oka ścięła głowę przedstawiciela biura.",
+      "kr_sha256": "94d948abd7f380fd8195d4254630cf6b4f10d6a1a2e35e317d8f388dc96640b8",
+      "en_sha256": "2b09cb07a2248a33eda4a95485848f74207e3e3377c3ee2e535d73cc0e0c9fdc"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ha. Ale czad. Serio, to ja tu ciągnęłam ca…",
+      "kr_sha256": "8a245e5da9e4ed8c55af2505d1f2b4e017a163c24eac229631d53b6a3d827cf4",
+      "en_sha256": "12f95b180baa249527404b7c394fedb4456074d38a831b76a03ac42aed00e994"
+    },
+    "dataList[id=72].content": {
+      "pl": "Eee… Eee…?",
+      "kr_sha256": "6ba7326b733dff6c17ece595765f615591e5434399990ece5604e7645eb4840c",
+      "en_sha256": "6164192f40db35c0334ce71c0ccf657ffa44a595685e92883420df5a8788f86c"
+    },
+    "dataList[id=73].content": {
+      "pl": "To by było na tyle. Wracamy.",
+      "kr_sha256": "2aad3b2434a6b2122c6f076b11ff4960cc4168afc1648a2e6586e105719ecc4e",
+      "en_sha256": "a27b86039fe92c03f2a02fa04553ae993bf27c26f1d767e3b649d2c1f1f6371a"
+    },
+    "dataList[id=74].content": {
+      "pl": "Ale ponieważ jej położenie było kłopotliwe, nie usłyszała ani słowa pochwały.",
+      "kr_sha256": "a8da8169608cdb774af4ed0367af8cae316c414b0da286d61e7bb8c58eeff87e",
+      "en_sha256": "58ae28c36bbdf27b2c9a62f3c49151b4b2831d9387acebdc16b385b729dd7753"
+    },
+    "dataList[id=75].content": {
+      "pl": "Nim zdążyła się pożegnać, członkowie Środkowego Palca poszli za Starszym Bratem i zniknęli jej z oczu.",
+      "kr_sha256": "f461bcb0294865fe9fdaeeb93884b3cf82a9fe63b1023102b2fc2bcdbf5823bc",
+      "en_sha256": "a677b00257a31e1028d76b6cf5118fb2ea5b59f76f88abc4c52836a3a918cfab"
+    },
+    "dataList[id=76].content": {
+      "pl": "Poszli sobie…",
+      "kr_sha256": "e6cb095f335fb1a7ecc7fdedda6a26f87ca9a4f718309b450f1984d52b588cf4",
+      "en_sha256": "e84b75f245e394c0efa84c46b3552378263c067e4f19445ac14849a51b5aa04c"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ach… Trzeba było wziąć autograf na plakacie, zanim ich zabiłam.",
+      "kr_sha256": "eccfabe4a1235db04cd72561fb7d82482e96ddfef3bff95da3afd631cfa00575",
+      "en_sha256": "7285c6c9904f3e0a7af1fd413a9b989d1aa9275b83a9fffa3f5918694214c78f"
+    },
+    "dataList[id=78].content": {
+      "pl": "Mama wróci jeszcze nieprędko… Co tu robić…",
+      "kr_sha256": "6fc5f71e39bfb25816ac51a3e299f6a13ab10302987829a086377d4d5f5e65e3",
+      "en_sha256": "7f5354545b2166ab69e298a8abbe8cba95092087f1ff0dc303fbd81b1dd012e1"
+    },
+    "dataList[id=79].content": {
+      "pl": "I tak nie mam z kim się bawić, jak wrócę… No ale na dworze też nie ma nic do roboty…",
+      "kr_sha256": "f356834e31637c12abb3999b906256aab15bc77b16e10f26a8517b49df99bf50",
+      "en_sha256": "7357657f56e0d896c0af4bcae22c1d6e9fc8c5c27f56c403c483a04aee35dcf0"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ojcowie Domu Pająków.",
+      "kr_sha256": "9ea790a8dc44645c9d61ac778828cd5bedeedc968175eba005ffc5f1a0f11802",
+      "en_sha256": "6bab0c0ab0c3e887d0e019c7ae15e408418eb8d377e56656af642d5127e68b0c"
+    },
+    "dataList[id=80].content": {
+      "pl": "E, kurczę… Wracam do domu…",
+      "kr_sha256": "42671efb1acff17f43ccfda98ad853c956ad515d92f7bc526da8e9eac00e0e5f",
+      "en_sha256": "a0309b4eb34c8ba0e66254ea327fd479a4de34c1d4a6afcca022efe492b2334e"
+    },
+    "dataList[id=81].content": {
+      "pl": "Kilka godzin po powrocie do domu.",
+      "kr_sha256": "07f968b48ce1a2063731be0e705f29bcaa3522b0caec08d66cde410f1ee4fed3",
+      "en_sha256": "2306901b9bc552a7948f109304890e52d38a3f43f42ae815b18431669cda4a84"
+    },
+    "dataList[id=82].content": {
+      "pl": "Córcia. Co ty tu robisz?",
+      "kr_sha256": "b2e1b64e09cbe0346163aa3809ddbff9bcd10d9cd351449d1b339971287be354",
+      "en_sha256": "077cedc33a7824ea6602749b8c77022f42c637bcbdb1acee9d8cb0886e5d4cf6"
+    },
+    "dataList[id=83].content": {
+      "pl": "Na dźwięk znajomych kroków Ishmael wstała z sofy i podniosła głowę.",
+      "kr_sha256": "1f716ad4a720e1317d00e94696a875d062d00fda6d1d5fdb4325b66ff7e05fb4",
+      "en_sha256": "f1aa46f496a18ee6954d5e190202f48ef8a5170e922abe30cf8119cbb7741b83"
+    },
+    "dataList[id=84].content": {
+      "pl": "Mama!",
+      "kr_sha256": "ae079b25629ff8ca622e63e38d4f9ab1c851a297a9935859e56b59fbc126e2d8",
+      "en_sha256": "9dad42699f4770d6bb8162c75425ebb979291d9ebc5f3056d5a618d73fb749f0"
+    },
+    "dataList[id=85].content": {
+      "pl": "Grzeczna byłaś, jak mamy nie było? Proszę, magazyn o Fikserach, który moja córcia tak chciała.",
+      "kr_sha256": "86e36cee3b8a5a9f5a90501d4cfe17262087cb3afc2baaae63c113da4c7a75fe",
+      "en_sha256": "e058913241c0386c9d23ca67b4f3722f7b60a90edee3ca80d5d671af4f7b08b8"
+    },
+    "dataList[id=86].content": {
+      "pl": "Łaaa… Hm?",
+      "kr_sha256": "21647e2ba7019b8c64bf64500bd5e47810328b1aa4f4c86c0b60e11d226f758c",
+      "en_sha256": "054304256c047932a7ec3235054638412a61a69f6ffb7c396f872351c63b8088"
+    },
+    "dataList[id=87].content": {
+      "pl": "“Miesięcznik Fikserów”…?",
+      "kr_sha256": "7aafa92605d32dd33272507a16855bc6610e0cc067f9a779f093d72c63b757b7",
+      "en_sha256": "22ba1e6f89880ec7af61306c41fc196e5f519fc8ff8c1aefdfeee9f6c125b457"
+    },
+    "dataList[id=88].content": {
+      "pl": "Heh. Po drodze wykupiłam wszystko, co było. W środku powinny być jeszcze komiksy.",
+      "kr_sha256": "bd1aa45b87e7e91ef9e937a6cb0864c676007170f3a5124cd3dfc35e3a467331",
+      "en_sha256": "757204fa499c48e37c8b865f4aed56e65e32486a2307a0b7c1deb3d7cf0bc44d"
+    },
+    "dataList[id=89].content": {
+      "pl": "Magazyny i komiksy trochę inne niż te, których chciała.",
+      "kr_sha256": "44b30d61573d59cc83b2a0335debf40d0e31e5913c2eebfb2d1c07722f1ad7ef",
+      "en_sha256": "630fc403ea4ebf59e7712205ddf7ee9f44acf020e2416fd7aa421e43474c2f47"
+    },
+    "dataList[id=8].content": {
+      "pl": "Prawdą jest, że odsunięto ich od pierwszej linii i że teraz trzymają się nieco z boku od porachunków w Zaułkach.",
+      "kr_sha256": "0f86980a7fda0b6950bd22ea83901207315c8f4010abf96e686350eadb759095",
+      "en_sha256": "d0ac0e5680b47ec2b0e6cf099c2a10f1738ab202fe87389d3fa3849a7bbd5325"
+    },
+    "dataList[id=90].content": {
+      "pl": "Niektóre były dość dalekie od jej gustu, ale…",
+      "kr_sha256": "f03f6f44a007375b766ab471448f9c0aa67ad09092c2c2ac254dc0cf8fb0bfa1",
+      "en_sha256": "f959064885cac7b3ecf55c1121648d927b1e8863b9b31076a040cc4367ec0d23"
+    },
+    "dataList[id=91].content": {
+      "pl": "Jednak mama jest najlepsza.",
+      "kr_sha256": "cef466f914e8d9bc6e55567c3f33544d480929db45ec06bf766962672d2da668",
+      "en_sha256": "04231479d8b7d74de9a6020ef146050d9b2498538716db3a83585f5047d5d50e"
+    },
+    "dataList[id=92].content": {
+      "pl": "Mimo to śmiała się radośnie.",
+      "kr_sha256": "1e209545706025b89fea031c32c86e9d64b4b024831bd49da3c8902b8ebb87d7",
+      "en_sha256": "2f0fcaa5f450a95014532c72fe77a24def89d2aa11aeb9eff2bc0550bb6c6c1e"
+    },
+    "dataList[id=93].content": {
+      "pl": "Bo były inne, niż chciała, ale wierzyła, że mama kupiła je specjalnie dla niej.",
+      "kr_sha256": "b16005881704a9812ab4f53427853c90fc4d950e6a0f4d249712ec7e93894ac7",
+      "en_sha256": "e0d88218b9eaa78e56b4a680b4b129e0278ae13aa32151d298a1494077a66da4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale zostawić ich w zupełnym spokoju byłoby dla Palców czystym marnotrawstwem.",
+      "kr_sha256": "d51cfae970e68a9983eca8d39ac35e5342eb2df7dc70fe9545ce1c26034408de",
+      "en_sha256": "2aa652f4c83185cd0c72153adb6e8f1866db8be0ea06a63d2de837af1e5dc492"
     }
   }
 }

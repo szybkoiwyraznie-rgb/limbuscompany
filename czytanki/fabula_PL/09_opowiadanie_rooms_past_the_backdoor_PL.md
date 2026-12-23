@@ -102,7 +102,7 @@ Wpatrywałem się chwilę w tę bezładną plątaninę, aż w końcu potrząsną
 Z trudem tłumiąc nadciągające zawroty głowy, postanowiłem powoli wrócić do pokoju.
 Dziś… położę się wcześnie.
 
-### Etap 5 · 1. Noc Walpurgii
+### Etap 5 · Pierwsza Noc Walpurgii
 
 Autobusołódź wciąż tylko dryfuje przy brzegu, znudzona i bezczynna.
 Był czas, gdy na nudę narzekało tylko kilkoro Grzeszników, ale utyskiwań przybywało z dnia na dzień. Właśnie wtedy to się stało.

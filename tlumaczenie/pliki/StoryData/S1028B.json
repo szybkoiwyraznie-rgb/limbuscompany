@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pwie wciąż zdawała się pogrążona w głębokiej zadumie.",
+      "kr_sha256": "61598ba8d1dc8ae350da68b9f342218f2fcdee11df57159c5e66c292f1ea9bd0",
+      "en_sha256": "3aa8e9840b9179f21ad4031f270d15c0d02908ce1686cf38778fc1bc3ed4d278"
+    },
+    "dataList[id=10].content": {
+      "pl": "Myślę, że każdemu choć raz zdarza się wpaść w szaleństwo, w które sam by nie uwierzył.",
+      "kr_sha256": "fe347eda12c9366f2f80c3797f24e00060ea27c4266f0095358d2eab208f94d1",
+      "en_sha256": "0ae482d474b2ef95344f97a0e3b40ad8e758061b151345001ff043bd6a9abf4c"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Może to instynkt, z którym się urodziłaś, tak jak mówisz, a może pragnienie, które się zrodziło, bo dojście na 5. piętro było ważniejsze niż Wiercik.",
+      "kr_sha256": "a52a9f09ef72d4d5c6442abd507f3d235c90f619ef1317d10c96f92c1be62d71",
+      "en_sha256": "50283857833e5cc3415786bdd0b1f930a310cf5a4ad22d2ca1d051647e8402f7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Mmm…",
+      "kr_sha256": "1c63c0d6bdb0b67b8253cef86765e3a689afd4217d7b333795274945d79bb115",
+      "en_sha256": "a4262a81e3cd36e1af6d1fa130b1878e43a41002a4528f343ad55387dc2d7af6"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nawet jeśli to naprawdę wina instynktu… jeśli za każdym razem będziesz winić tylko instynkt…",
+      "kr_sha256": "f7ebd9cb3e751d3a8179dbe275eebb45d18196a2fec72ca30eec66cac7fa894f",
+      "en_sha256": "b6f41c1176ab7aa1af9f13082cd5415c8542e34c42482f6e047880b39f398fe8"
+    },
+    "dataList[id=14].content": {
+      "pl": "mimo pragnienia przemiany naprzód nie postąpisz.",
+      "kr_sha256": "a10c3937e89e579e5d9ad7a44b68917928fa4e1dd513fa5f7e83730098b63072",
+      "en_sha256": "fb8903cab7705a5842c1aab82f0ac94dffe0dc67f0b8b85bc8ee328fc785aea6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pwie nie zadała Ishmael żadnego pytania.",
+      "kr_sha256": "9cd3721fc8f18a97f38bd9dff7e5eea155115a395cac7d209ce208df380c6fdb",
+      "en_sha256": "4628a5fd83ba2e8b169eb6faf82fb0d8337c05bf9088d26641f746b4f94f9b0f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tylko… wpatrywała się w swoje dłonie… pogrążona w myślach.",
+      "kr_sha256": "de60a24fc32f6fdd8cb8b136a175b8b720a2efc14bfcbf9e17b5921993d89233",
+      "en_sha256": "5a19035222a9800248f19a4764a5fa5d0ccb332e0e0713631bc286f3dc2676b0"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Co to za dźwięk? Jakby coś się waliło…",
+      "kr_sha256": "55e04cff3be58029759b5836084488694c40c454527f34f3b8d7b4a7d0a108dd",
+      "en_sha256": "1a90528a15fea7a2bd84add2703306d0c49ca3e32ddd424104d9957ca747dd99"
+    },
+    "dataList[id=18].content": {
+      "pl": "Słychać… chyba też jakiś potworny wrzask…",
+      "kr_sha256": "143f15432d7d95b4121c2e68808830a36abf9b70733062b324ecf6efc3c75b5a",
+      "en_sha256": "3e31e2bc78ca07d389b8179b8cea6f558aecf14f3602cd36963c849f8a2b9d87"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Płacze.",
+      "kr_sha256": "0fe7ae978204b744095d69199b269a508491f8a395e00d8d1ebeaba83328b0de",
+      "en_sha256": "9306cdae7241dbc760d10936c26bb5ff902ea87b1a39a4677e0437f8790e41e8"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Pa… pasuje ci…>",
+      "kr_sha256": "68ddeec6739d2f28f3b8b34b8650b43ecedd0793d5e61b8c624192b20ed16632",
+      "en_sha256": "53bf2f1a0880a3ab4b817ea26e934add3f3a85ef9deeb7ad35d699e0bffa1f17"
+    },
+    "dataList[id=20].content": {
+      "pl": "Kokon cierpi… więc chyba cierpi razem z nim.",
+      "kr_sha256": "f005cd78c330ee5329e197263e56f9c1b7773db3c0bcf2391d524e9160cd28a1",
+      "en_sha256": "e9aac325198f7f4187ba618939d025f8a8f2a5488f5b4276ab4ed283c3e0c5a2"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…Meursault, ten dźwięk… to ten sam płacz, który słyszeliśmy na poziomie -2, prawda? Coś, co nie należy ani do Le Rouge, ani do Le Noir, ani do żadnej innej frakcji…>",
+      "kr_sha256": "c273b25d0b27761bf13375f5be009099e1a9144f1ef1913f2827296dba0f5abd",
+      "en_sha256": "aa0e15bbb6860b5b9086f3cf5f1bc55c131376eeda0acf91fded708daf7495b6"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "dc7fb5b1aaf94eb569178e3d554b44a4151bbc5e9d45f3c9fe44cf572d6dbe67",
+      "en_sha256": "f3eeae812f16588110697e1a86e969ab48909dcd2a795d9243804166b91aa173"
+    },
+    "dataList[id=2].content": {
+      "pl": "Prawda… Warto było się namęczyć…",
+      "kr_sha256": "c4bb98c4e34c4c2754639d9b2cf1a5f2bd7927818754957194af9045ca8504f0",
+      "en_sha256": "3048cf7429bacd6e67798c32fc1e26d0333b5dca40cdc289c423e096e96ff19f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Włożyła upragnione ubranie, a ono leżało na niej jak ulał, ale…",
+      "kr_sha256": "5031913d114c0d5260502d178b168d860b18d3910594de90cb2d33df579212ec",
+      "en_sha256": "477b3ccdd06fb302168fb90b4f71a9c4d19a60b2f79b090f6df0476a2b22c6d6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pwie nie okazała ani szczególnego wzruszenia, ani radości.",
+      "kr_sha256": "c6115cef3705795cbd403027879f266960e1e838705144c32bbeaea56bee9619",
+      "en_sha256": "229691f56d60b1ad6eb71e7cd8b0cf4d7a7d1e21195d7bddd8595972c32f49a0"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wiercika… nie chciałam… skrzywdzić.",
+      "kr_sha256": "0f6ce32acf0e35fc9fc24459eb8c6f7a2c864880e61e8f1c8410f5a333ff3256",
+      "en_sha256": "536c2a5b2e42e816fe0d0e08d850ea841783659849fca27da7ca5c1130115ef2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale… kiedy tylko pomyślałam, że mogę się tu zatrzymać… coś wybuchło mi w głowie.",
+      "kr_sha256": "adf4c87db49ffe558ffa1ef2529c82ba631af45dcf86cb6ac29873c8873337ad",
+      "en_sha256": "345c26964458712f2b9f6d0f295693b3e855b57a05c68827eabc3c8c8d8228b4"
+    },
+    "dataList[id=8].content": {
+      "pl": "Że trzeba iść naprzód… że trzeba wypełnić każdą lukę…",
+      "kr_sha256": "dc9b0a51af70b677cfa800e8f1937c2217bd19613ba1bae2718d2567b45390c3",
+      "en_sha256": "7fea9e39012db0c94bea4750172fd16a431a675bd79612f6af06ebd8e2de0778"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Czy to moja natura?",
+      "kr_sha256": "ed0bce4a0a85c0e5e0d3053c40adcbcea94f95c56568337bd7fa60aa1f043ba2",
+      "en_sha256": "b761aebce7b8c9de7b745fedebf5ec23d5cf7d90284dc751dfd6099b4e6b61c9"
+    }
+  }
+}

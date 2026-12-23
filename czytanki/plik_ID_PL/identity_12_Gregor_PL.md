@@ -9,7 +9,7 @@
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Podatność, ×0,5 = Wytrzymałość).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -28,9 +28,9 @@
 | -------: | ---------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------------- |
 |        0 | Grzesznik LCB                                  | Standard                                                   | Przygnębienie     | Rozerwanie                   |
 |       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                                   | Gniew             | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                                      | Obżar.            | Rozerwanie                   |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                                      | Obżarstwo         | Rozerwanie                   |
 |       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Hell’s Chicken]                     | Żądza             | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                                     | Obżar.            | Ładunek, Drżenie, Rozerwanie |
+|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                                     | Obżarstwo         | Ładunek, Drżenie, Rozerwanie |
 |      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                                   | Lenistwo          | —                            |
 |      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                                       | Żądza             | Oddech, Krwawienie           |
 |       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Żądza             | Krwawienie                   |
@@ -42,25 +42,25 @@
 |      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA                         | Przygnębienie     | Zatonięcie, Oparzenie        |
 |      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]  | Zazdrość          | Ładunek, Rozerwanie          |
 |      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                                        | Gniew             | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                                          | Obżar.            | Krwawienie, Ładunek          |
+|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                                          | Obżarstwo         | Krwawienie, Ładunek          |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Gregor
 Standard · Limbus Company, LCB
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 0                                                                     |
-| Sezon                     | Standard                                                              |
-| HP                        | 72 (+2,48 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom +0                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70% / 30%                                                             |
-| Grzech wyróżniony         | Przygnębienie                                                         |
-| Słowa kluczowe            | Rozerwanie                                                            |
-| Data aktualizacji         | 20230227                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 0                                                                          |
+| Sezon                     | Standard                                                                   |
+| HP                        | 72 (+2,48 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom +0                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 70% / 30%                                                                  |
+| Grzech wyróżniony         | Przygnębienie                                                              |
+| Słowa kluczowe            | Rozerwanie                                                                 |
+| Data aktualizacji         | 20230227                                                                   |
 
 #### Umiejętność 1 (×3): Zamach
 
@@ -70,26 +70,26 @@ Standard · Limbus Company, LCB
 |          3 | Przygnębienie | Cięcie |          3 |         +7 |      1 |           −1 |    1 |
 |          4 | Przygnębienie | Cięcie |          4 |         +7 |      1 |           −1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 2 Rozerwania
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 2
 
-*Od ulepszenia 2:* Moneta 1: [Trafienie Awersem] Nakłada 4 Rozerwania
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 4
 
 #### Umiejętność 2 (×2): Dźgnięcie
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Przebicie |          3 |        +10 |      1 |           −1 |    1 |
-|          3 | Obżar. | Przebicie |          4 |        +10 |      1 |           −1 |    1 |
-|          4 | Obżar. | Przebicie |          5 |        +10 |      1 |           −1 |    1 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Przebicie |          3 |        +10 |      1 |           −1 |    1 |
+|          3 | Obżarstwo | Przebicie |          4 |        +10 |      1 |           −1 |    1 |
+|          4 | Obżarstwo | Przebicie |          5 |        +10 |      1 |           −1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Zwiększa Licznik Rozerwania o 1
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie (licznik +1)
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 1  
-Moneta 1: [Trafienie Awersem] Nakłada 1 Wrażliwości na Przebicie
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Podatność na Przebicie 1
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 1  
-Moneta 1: [Trafienie Awersem] Nakłada 1 Wrażliwości na Przebicie  
-Moneta 1: [Trafienie Awersem] Nakłada 2 Rozerwania
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Podatność na Przebicie 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 2
 
 #### Umiejętność 3 (×1): Siekanie
 
@@ -98,9 +98,9 @@ Moneta 1: [Trafienie Awersem] Nakłada 2 Rozerwania
 |          3 | Lenistwo | Przebicie |          5 |         +4 |      2 |           −1 |    1 |
 |          4 | Lenistwo | Przebicie |          6 |         +4 |      2 |           −1 |    1 |
 
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje +10% obrażeń  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje +10% obrażeń  
-Moneta 2: [Trafienie Awersem] Odzyskuje HP równy 30% zadanych obrażeń
+Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie]: obrażenia +10%  
+Moneta 2: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie]: obrażenia +10%  
+Moneta 2: [Przy trafieniu orłem] Odzyskuje HP równe 30% zadanych obrażeń
 
 #### Obrona: Garda
 
@@ -113,13 +113,13 @@ Moneta 2: [Trafienie Awersem] Odzyskuje HP równy 30% zadanych obrażeń
 
 *od ulepszenia 1; posiadane 3× Przygnębienie*
 
-Odzyskuje 5 HP na początku fazy walki
+Na początku walki odzyskuje 5 pkt HP
 
 #### Pasywka wsparcia: Kod genowy G-0
 
 *od ulepszenia 3; posiadane 3× Przygnębienie*
 
-Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
+1 sojusznik z najniższym obecnym HP na początku walki odzyskuje 5 pkt HP
 
 #### Kwestie
 
@@ -150,18 +150,18 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Gregor
 Standard · Fikserzy, Stowarzyszenie Liu
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 00                                                                    |
-| Sezon                     | Standard                                                              |
-| HP                        | 63 (+2,17 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom −4                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Gniew                                                                 |
-| Słowa kluczowe            | Oparzenie                                                             |
-| Data aktualizacji         | 20230227                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 00                                                                         |
+| Sezon                     | Standard                                                                   |
+| HP                        | 63 (+2,17 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom −4                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×2 (Podatność), Uderzenie ×0,5 (Wytrzymałość) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Gniew                                                                      |
+| Słowa kluczowe            | Oparzenie                                                                  |
+| Data aktualizacji         | 20230227                                                                   |
 
 #### Umiejętność 1 (×3): Pchnięcie w jeden punkt
 
@@ -170,17 +170,17 @@ Standard · Fikserzy, Stowarzyszenie Liu
 |          1 | Gniew  | Uderzenie |          3 |         +2 |      2 |           +5 |    1 |
 |          3 | Gniew  | Uderzenie |          4 |         +2 |      2 |           +5 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 2: [Trafienie Awersem] Nakłada 1 Oparzenia
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu orłem] Nakłada: Oparzenie 1
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Oparzenia
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Oparzenie 1
 
-*Od ulepszenia 4:* Jeżeli cel ma 6+ [Oparzenie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 1: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 2: [Trafienie Awersem] Nakłada 1 Oparzenia
+*Od ulepszenia 4:* Jeśli [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu orłem] Nakłada: Oparzenie 1
 
 #### Umiejętność 2 (×2): Nawała
 
@@ -190,18 +190,18 @@ Moneta 2: [Trafienie Awersem] Nakłada 1 Oparzenia
 |          3 | Żądza  | Uderzenie |          5 |         +1 |      3 |           +5 |    1 |
 |          4 | Żądza  | Uderzenie |          5 |         +2 |      3 |           +5 |    1 |
 
-*Od ulepszenia 1:* Moneta 3: [Przy Trafieniu] Nakłada 3 Oparzenia
+*Od ulepszenia 1:* Moneta 3: [Przy trafieniu] Nakłada: Oparzenie 3
 
-*Od ulepszenia 2:* Moneta 1: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 2: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 3: [Przy Trafieniu] Nakłada 3 Oparzenia  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Oparzenie], zyskuje 1 Wzrost Mocy Ataku w następnej turze
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 3: [Przy trafieniu] Nakłada: Oparzenie 3  
+Moneta 3: [Przy trafieniu] Jeśli [Oparzenie] celu wynosi co najmniej 6, zyskuje na następną turę: Wzrost Mocy Ataku 1
 
-*Od ulepszenia 4:* Jeżeli cel ma 6+ [Oparzenie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 3: [Przy Trafieniu] Nakłada 3 Oparzenia  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Oparzenie], zyskuje 1 Wzrost Mocy Ataku w następnej turze
+*Od ulepszenia 4:* Jeśli [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 3: [Przy trafieniu] Nakłada: Oparzenie 3  
+Moneta 3: [Przy trafieniu] Jeśli [Oparzenie] celu wynosi co najmniej 6, zyskuje na następną turę: Wzrost Mocy Ataku 1
 
 #### Umiejętność 3 (×1): Doskonały cios dłonią
 
@@ -209,16 +209,16 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 6+ [Oparzenie], zyskuje 1 Wzrost Mocy 
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Lenistwo | Uderzenie |          4 |         +2 |      4 |           +5 |    1 |
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 2: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 3: [Trafienie Awersem] Nakłada 1 Oparzenia  
-Moneta 4: [Przy Trafieniu] Nakłada 3 Oparzenia
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 3: [Przy trafieniu orłem] Nakłada: Oparzenie 1  
+Moneta 4: [Przy trafieniu] Nakłada: Oparzenie 3
 
-*Od ulepszenia 4:* Jeżeli cel ma 6+ [Oparzenie], zadaje +10% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 3: [Przy Trafieniu] Nakłada 1 Oparzenia  
-Moneta 4: [Przy Trafieniu] Nakłada 3 Oparzenia
+*Od ulepszenia 4:* Jeśli [Oparzenie] celu wynosi co najmniej 6: obrażenia +10%  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 3: [Przy trafieniu] Nakłada: Oparzenie 1  
+Moneta 4: [Przy trafieniu] Nakłada: Oparzenie 3
 
 #### Obrona: Garda
 
@@ -231,13 +231,13 @@ Moneta 4: [Przy Trafieniu] Nakłada 3 Oparzenia
 
 *od ulepszenia 2; posiadane 3× Lenistwo*
 
-Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
+Od 3. monety umiejętności przy trafieniu nakłada: Oparzenie 1
 
 #### Pasywka wsparcia: Pędzące serce
 
 *od ulepszenia 3; posiadane 5× Lenistwo*
 
-1 Sojusznik z najniższą Szybkością zadaje +30% obrażeń monetami po 3 pierwszych monetach
+1 najwolniejszy sojusznik: od 3. monety obrażenia +30%
 
 #### Kwestie
 
@@ -269,35 +269,35 @@ Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
 ### 000 Zastępca kierownika pierwszej klasy G Corp. — Gregor
 Season 1: Orientation · G Corp.
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 1: Orientation                                                 |
-| HP                        | 66 (+2,28 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom −2                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Obżar.                                                                |
-| Słowa kluczowe            | Rozerwanie                                                            |
-| Data aktualizacji         | 20230227                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 1: Orientation                                                      |
+| HP                        | 66 (+2,28 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom −2                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Obżarstwo                                                                  |
+| Słowa kluczowe            | Rozerwanie                                                                 |
+| Data aktualizacji         | 20230227                                                                   |
 
 #### Umiejętność 1 (×3): Rozcięcie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          3 |         +3 |      2 |           +5 |    1 |
-|          3 | Obżar. | Cięcie |          4 |         +3 |      2 |           +5 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |           +5 |    1 |
+|          3 | Obżarstwo | Cięcie |          4 |         +3 |      2 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Wygrane Starcie] Zadaje +20% obrażeń  
-Moneta 1: [Trafienie Awersem] Odzyskuje HP równy 30% zadanych obrażeń
+*Od ulepszenia 1:* [Po wygranym starciu] Obrażenia +20%  
+Moneta 1: [Przy trafieniu orłem] Odzyskuje HP równe 30% zadanych obrażeń.
 
-*Od ulepszenia 2:* [Wygrane Starcie] Zadaje +40% obrażeń  
-Moneta 1: [Trafienie Awersem] Odzyskuje HP równy 50% zadanych obrażeń
+*Od ulepszenia 2:* [Po wygranym starciu] Obrażenia +40%  
+Moneta 1: [Przy trafieniu orłem] Odzyskuje HP równe 50% zadanych obrażeń
 
-*Od ulepszenia 4:* [Wygrane Starcie] Zadaje +40% obrażeń  
-Jeżeli cel ma 5+ [Rozerwanie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
+*Od ulepszenia 4:* [Po wygranym starciu] Obrażenia +40%  
+Jeśli [Rozerwanie] celu wynosi co najmniej 5: moc monety +1  
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
 #### Umiejętność 2 (×2): Odcięcie kończyn
 
@@ -306,14 +306,14 @@ Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 |          1 | Lenistwo | Cięcie |          5 |        +10 |      1 |           +5 |    1 |
 |          3 | Lenistwo | Cięcie |          6 |        +10 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 5 Rozerwania
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 5
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 5 Rozerwania  
-Moneta 1: [Trafienie Awersem] Odzyskuje HP równy 50% zadanych obrażeń
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 5  
+Moneta 1: [Przy trafieniu orłem] Odzyskuje HP równe 50% zadanych obrażeń
 
-*Od ulepszenia 4:* Jeżeli cel ma 5+ [Rozerwanie], zadaje +50% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 5 Rozerwania  
-Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
+*Od ulepszenia 4:* Jeśli [Rozerwanie] celu wynosi co najmniej 5: obrażenia +50%  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 5  
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
 #### Umiejętność 3 (×1): Wypatroszenie
 
@@ -321,35 +321,35 @@ Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Żądza  | Przebicie |          4 |         +2 |      4 |           +5 |    1 |
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 4: [Trafienie Awersem] Odzyskuje HP równy 100% zadanych obrażeń
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 2: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 4: [Przy trafieniu orłem] Odzyskuje HP równe 100% zadanych obrażeń
 
-*Od ulepszenia 4:* Jeżeli cel ma 5+ [Rozerwanie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma [Rozerwanie], zadaje dodatkowe obrażenia równe 30% zadanych obrażeń  
-Moneta 4: [Przy Trafieniu] Odzyskuje HP równy 100% zadanych obrażeń
+*Od ulepszenia 4:* Jeśli [Rozerwanie] celu wynosi co najmniej 5: moc monety +1  
+Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 2: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Rozerwanie], dodatkowe obrażenia równe 30% zadanych obrażeń  
+Moneta 4: [Przy trafieniu] Odzyskuje HP równe 100% zadanych obrażeń
 
 #### Obrona: Garda
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |         10 |         +4 |      1 |           +0 |    1 |
-|          4 | Obżar.  | obrona: blok |         10 |         +4 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral   | obrona: blok |         10 |         +4 |      1 |           +0 |    1 |
+|          4 | Obżarstwo | obrona: blok |         10 |         +4 |      1 |           +0 |    1 |
 
 #### Pasywka bojowa: Awaryjne racje żywnościowe
 
-*od ulepszenia 2; posiadane 4× Obżar.*
+*od ulepszenia 2; posiadane 4× Obżarstwo*
 
-Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
+Jeśli HP jest poniżej 25%, po wygranym starciu odzyskuje 5% HP
 
 #### Pasywka wsparcia: Kod genowy G-3
 
-*od ulepszenia 3; posiadane 4× Obżar.*
+*od ulepszenia 3; posiadane 4× Obżarstwo*
 
-1 Sojusznik z najniższym HP odzyskuje 5 HP po wygranej w starciu
+1 sojusznik z najniższym obecnym HP po wygranym starciu odzyskuje 5 pkt HP
 
 #### Kwestie
 
@@ -379,20 +379,20 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 - **Porażka:** Więc… tak wygląda wojna. Nie nadawałem się.
 
 ### 00 Pomoc kuchenna R.P.M. — Gregor
-Season 1: Orientation [Hell’s Chicken] · Syndykat, Zaułki, R.P.M.
+Season 1: Orientation [Hell’s Chicken] · Syndykaty, Zaułki, R.P.M.
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 1: Orientation [Hell’s Chicken]                                |
-| HP                        | 76 (+2,7 za poziom)                                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom +0                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
-| Progi Przełamania (HP)    | 70% / 30%                                                             |
-| Grzech wyróżniony         | Żądza                                                                 |
-| Słowa kluczowe            | Krwawienie                                                            |
-| Data aktualizacji         | 20230420                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 00                                                                         |
+| Sezon                     | Season 1: Orientation [Hell’s Chicken]                                     |
+| HP                        | 76 (+2,7 za poziom)                                                        |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom +0                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×2 (Podatność), Uderzenie ×1 (Norma) |
+| Progi Przełamania (HP)    | 70% / 30%                                                                  |
+| Grzech wyróżniony         | Żądza                                                                      |
+| Słowa kluczowe            | Krwawienie                                                                 |
+| Data aktualizacji         | 20230420                                                                   |
 
 #### Umiejętność 1 (×3): Świeżość przede wszystkim
 
@@ -401,29 +401,29 @@ Season 1: Orientation [Hell’s Chicken] · Syndykat, Zaułki, R.P.M.
 |          1 | Żądza  | Uderzenie |          3 |         +2 |      2 |           +1 |    1 |
 |          3 | Żądza  | Uderzenie |          4 |         +2 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 1 Paraliżu  
-Moneta 2: [Trafienie Awersem] Nakłada 1 Krwawienia
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 1  
+Moneta 2: [Przy trafieniu orłem] Nakłada: Krwawienie 1
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Paraliż]. Jeżeli cel ma [Krwawienie], nakłada 1 [Paraliż] w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu] Nakłada: Paraliż 1. Jeśli cel ma efekt [Krwawienie], nakłada na następną turę: Paraliż 1  
+Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 1
 
-*Od ulepszenia 4:* Jeżeli cel ma 4+ [Spętanie], zadaje +30% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Paraliż]. Jeżeli cel ma [Krwawienie], nakłada 1 [Paraliż] w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
+*Od ulepszenia 4:* Jeśli [Spętanie] celu wynosi co najmniej 4: obrażenia +30%  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 1. Jeśli cel ma efekt [Krwawienie], nakłada na następną turę: Paraliż 1  
+Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 1
 
 #### Umiejętność 2 (×2): Świeży jesteś?
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          5 |         +8 |      1 |           +0 |    1 |
-|          3 | Obżar. | Cięcie |          6 |         +8 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          5 |         +8 |      1 |           +0 |    1 |
+|          3 | Obżarstwo | Cięcie |          6 |         +8 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik Krwawienia o 1, nakłada 1 [Spętanie] w następnej turze
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Licznik Krwawienia +1, nakłada na następną turę: Spętanie 1
 
-*Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik Krwawienia o 2, nakłada 2 [Spętanie] w następnej turze
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu] Licznik Krwawienia +2, nakłada na następną turę: Spętanie 2
 
-*Od ulepszenia 4:* Jeżeli Szybkość jest o 3 lub więcej wyższa niż celu, Moc Monet +3  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Krwawienia o 2, nakłada 2 [Spętanie] w następnej turze
+*Od ulepszenia 4:* Jeśli szybkość jest o co najmniej 3 większa niż celu: moc monety +3  
+Moneta 1: [Przy trafieniu] Licznik Krwawienia +2, nakłada na następną turę: Spętanie 2
 
 #### Umiejętność 3 (×1): Rozbiór składnika
 
@@ -431,16 +431,16 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik Krwawienia o 2, nakłada 2 [Spętan
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Zazdrość | Cięcie |          5 |         +1 |      4 |           +3 |    1 |
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Nakłada 1 Krwawienia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Paraliżu  
-Moneta 3: [Przy Trafieniu] Nakłada 1 Paraliżu  
-Moneta 4: [Przy Trafieniu] Odzyskuje HP zależnie od [Krwawienie] celu (maks. 20%)
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Paraliż 1  
+Moneta 3: [Przy trafieniu] Nakłada: Paraliż 1  
+Moneta 4: [Przy trafieniu] Odzyskuje HP proporcjonalnie do efektu [Krwawienie] celu (maks. 20%)
 
-*Od ulepszenia 4:* Jeżeli cel ma 10+ Licznika Krwawienia, Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Krwawienia  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Paraliżu  
-Moneta 3: [Przy Trafieniu] Nakłada 1 Paraliżu  
-Moneta 4: [Przy Trafieniu] Odzyskuje HP zależnie od [Krwawienie] celu (maks. 20%)
+*Od ulepszenia 4:* Jeśli licznik Krwawienia celu wynosi co najmniej 10: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 1  
+Moneta 2: [Przy trafieniu] Nakłada: Paraliż 1  
+Moneta 3: [Przy trafieniu] Nakłada: Paraliż 1  
+Moneta 4: [Przy trafieniu] Odzyskuje HP proporcjonalnie do efektu [Krwawienie] celu (maks. 20%)
 
 #### Obrona: Garda
 
@@ -453,14 +453,14 @@ Moneta 4: [Przy Trafieniu] Odzyskuje HP zależnie od [Krwawienie] celu (maks. 20
 
 *od ulepszenia 2; posiadane 4× Żądza*
 
-Odzyskuje 8 HP na początku fazy walki
+Na początku walki odzyskuje 8 pkt HP
 
 #### Pasywka wsparcia: Pomoc w kuchni
 
 *od ulepszenia 3; posiadane 5× Żądza*
 
-Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP  
-Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.O.P. o 5
+1 sojusznik z najniższym HP na początku walki odzyskuje 5 pkt HP  
+Ryōshū, Szef kuchni R.P.M.: leczenie HP z pasywki Improwizacja w kuchni +5
 
 #### Kwestie
 
@@ -492,34 +492,34 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 ### 00 Fikser Warsztatu Różany Klucz — Gregor
 Season 2: Reminiscence · Fikserzy, Warsztat Różany Klucz
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 2: Reminiscence                                                |
-| HP                        | 69 (+2,39 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
-| Poziom obrony             | poziom −2                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
-| Grzech wyróżniony         | Obżar.                                                                |
-| Słowa kluczowe            | Ładunek, Drżenie, Rozerwanie                                          |
-| Data aktualizacji         | 20230608                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 00                                                                         |
+| Sezon                     | Season 2: Reminiscence                                                     |
+| HP                        | 69 (+2,39 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                      |
+| Poziom obrony             | poziom −2                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×2 (Podatność), Uderzenie ×1 (Norma) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                            |
+| Grzech wyróżniony         | Obżarstwo                                                                  |
+| Słowa kluczowe            | Ładunek, Drżenie, Rozerwanie                                               |
+| Data aktualizacji         | 20230608                                                                   |
 
 #### Umiejętność 1 (×3): Odpalenie silnika
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          2 |         +4 |      2 |           +1 |    1 |
-|          3 | Obżar. | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          2 |         +4 |      2 |           +1 |    1 |
+|          3 | Obżarstwo | Cięcie |          3 |         +4 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* Moneta 2: [Przy Trafieniu] Nakłada 2 Rozerwania
+*Od ulepszenia 1:* Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 2
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje +2 Licznika Ładunku  
-Moneta 2: [Przy Trafieniu] Nakłada 2 Rozerwania
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Ładunek (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 2
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje +2 Licznika Ładunku  
-Moneta 2: [Przy Trafieniu] Nakłada 2 Rozerwania  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 5+ Licznika [Drżenie], nakłada 3 Rozerwania
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje: Ładunek (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 2  
+Moneta 2: [Przy trafieniu] Jeśli licznik Drżenia celu wynosi co najmniej 5, nakłada: Rozerwanie 3
 
 #### Umiejętność 2 (×2): Smarowanie łańcucha
 
@@ -528,16 +528,16 @@ Moneta 2: [Przy Trafieniu] Jeżeli cel ma 5+ Licznika [Drżenie], nakłada 3 Roz
 |          1 | Zazdrość | Przebicie |          3 |        +12 |      1 |           +1 |    1 |
 |          3 | Zazdrość | Przebicie |          4 |        +12 |      1 |           +1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Drżenia  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 1
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: Drżenie (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +1)
 
-*Od ulepszenia 2:* [Przy Użyciu] Zwiększa własny Licznik Ładunku o 3  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Drżenia  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 1
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Ładunek (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: Drżenie (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +1)
 
-*Od ulepszenia 4:* [Przy Użyciu] Zwiększa własny Licznik Ładunku o 3  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Drżenia  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 2
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje: Ładunek (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: Drżenie (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +2)
 
 #### Umiejętność 3 (×1): Zmielmy ich
 
@@ -545,41 +545,41 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 2
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Przygnębienie | Cięcie |          4 |         +3 |      3 |           +1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Wywołuje Wybuch Drżenia. Po Wybuchu Drżenia zmniejsza Licznik Drżenia o 2 i  
-zużywa do 4 Licznika [Ładunek], zwiększając Licznik Rozerwania o zużyte Liczniki [Ładunek]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Rozerwania  
-Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +10% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada 1 Rozerwania  
-Moneta 3: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +10% obrażeń
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia. Przy Wybuchu Drżenia licznik Drżenia -2, a  
+zużywa licznik Ładunku (maks. 4) i zwiększa licznik Rozerwania o zużytą wartość  
+Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 1  
+Moneta 2: [Przy trafieniu] Jeśli cel jest przełamany: obrażenia +10%  
+Moneta 3: [Przy trafieniu] Nakłada: Rozerwanie 1  
+Moneta 3: [Przy trafieniu] Jeśli cel jest przełamany: obrażenia +10%
 
-*Od ulepszenia 4:* Jeżeli cel ma 5+ Licznika Drżenia, Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Wywołuje Wybuch Drżenia. Po Wybuchu Drżenia zmniejsza Licznik Drżenia o 2 i  
-zużywa do 4 Licznika [Ładunek], zwiększając Licznik Rozerwania o zużyte Liczniki [Ładunek]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Rozerwania  
-Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +10% obrażeń  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 5+ Licznika [Drżenie], nakłada 3 Rozerwania  
-Moneta 3: [Przy Trafieniu] Nakłada 1 Rozerwania  
-Moneta 3: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +10% obrażeń  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma 5+ Licznika [Drżenie], nakłada 3 Rozerwania
+*Od ulepszenia 4:* Jeśli Drżenie celu ma licznik co najmniej 5: moc monety +1  
+Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia. Przy Wybuchu Drżenia licznik Drżenia -2, a  
+zużywa licznik Ładunku (maks. 4) i zwiększa licznik Rozerwania o zużytą wartość  
+Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 1  
+Moneta 2: [Przy trafieniu] Jeśli cel jest przełamany: obrażenia +10%  
+Moneta 2: [Przy trafieniu] Jeśli licznik Drżenia celu wynosi co najmniej 5, nakłada: Rozerwanie 3  
+Moneta 3: [Przy trafieniu] Nakłada: Rozerwanie 1  
+Moneta 3: [Przy trafieniu] Jeśli cel jest przełamany: obrażenia +10%  
+Moneta 3: [Przy trafieniu] Jeśli licznik Drżenia celu wynosi co najmniej 5, nakłada: Rozerwanie 3
 
 #### Obrona: Garda
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          8 |         +5 |      1 |           −1 |    1 |
-|          4 | Obżar.  | obrona: blok |          8 |         +8 |      1 |           −1 |    1 |
+| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral   | obrona: blok |          8 |         +5 |      1 |           −1 |    1 |
+|          4 | Obżarstwo | obrona: blok |          8 |         +8 |      1 |           −1 |    1 |
 
 #### Pasywka bojowa: Odpalona piła
 
-*od ulepszenia 2; posiadane 4× Obżar.*
+*od ulepszenia 2; posiadane 4× Obżarstwo*
 
-Nakłada +1 Rozerwania na cele posiadające [Drżenie]
+Rozerwanie nakładane na cele z efektem [Drżenie] +1
 
 #### Pasywka wsparcia: Konserwacja piły
 
-*od ulepszenia 3; posiadane 4× Obżar.*
+*od ulepszenia 3; posiadane 4× Obżarstwo*
 
-1 Sojusznik z najniższą Szybkością nakłada +1 Rozerwania na cele posiadające [Drżenie]
+Rozerwanie nakładane przez 1 najwolniejszego sojusznika na cele z efektem [Drżenie] +1
 
 #### Kwestie
 
@@ -611,18 +611,18 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 ### 000 Południowa Sekcja 4 Stowarzyszenia Zwei — Gregor
 Standard · Fikserzy, Stowarzyszenie Zwei
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Standard                                                              |
-| HP                        | 90 (+3 za poziom)                                                     |
-| Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                                 |
-| Poziom obrony             | poziom +5                                                             |
-| Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
-| Progi Przełamania (HP)    | 50%                                                                   |
-| Grzech wyróżniony         | Lenistwo                                                              |
-| Słowa kluczowe            | —                                                                     |
-| Data aktualizacji         | 20230810                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Standard                                                                   |
+| HP                        | 90 (+3 za poziom)                                                          |
+| Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                                      |
+| Poziom obrony             | poziom +5                                                                  |
+| Odporności                | Cięcie ×2 (Podatność), Przebicie ×1 (Norma), Uderzenie ×0,5 (Wytrzymałość) |
+| Progi Przełamania (HP)    | 50%                                                                        |
+| Grzech wyróżniony         | Lenistwo                                                                   |
+| Słowa kluczowe            | —                                                                          |
+| Data aktualizacji         | 20230810                                                                   |
 
 #### Umiejętność 1 (×3): Starcie
 
@@ -631,41 +631,41 @@ Standard · Fikserzy, Stowarzyszenie Zwei
 |          1 | Lenistwo | Cięcie |          3 |         +3 |      2 |           +0 |    1 |
 |          3 | Lenistwo | Cięcie |          4 |         +3 |      2 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje 2 Wzrost Poziomu Obrony  
-Moneta 2: [Trafienie Awersem] Zyskuje 1 [Pośpiech] w następnej turze
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 2  
+Moneta 2: [Przy trafieniu orłem] Zyskuje na następną turę: Przyspieszenie 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje 2 Wzrost Poziomu Obrony  
-[Przegrane Starcie] Zyskuje Tarczę równą (Wzrost Poziomu Obrony x 3). Zyskuje 1 Wzrost Poziomu Obrony w następnej turze.  
-Moneta 2: [Przy Trafieniu] Zyskuje 1 [Pośpiech] w następnej turze
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 2  
+[Po przegranym starciu] Zyskuje Tarczę równą (Wzrost Poziomu Obrony na sobie x 3). Zyskuje na następną turę: Wzrost Poziomu Obrony 1.  
+Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Przyspieszenie 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje 2 Wzrost Poziomu Obrony  
-[Przegrane Starcie] Zyskuje Tarczę równą (Wzrost Poziomu Obrony x 5). Zyskuje 2 Wzrost Poziomu Obrony w następnej turze.  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Pośpiech] w następnej turze
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 2  
+[Po przegranym starciu] Zyskuje Tarczę równą (Wzrost Poziomu Obrony na sobie x 5). Zyskuje na następną turę: Wzrost Poziomu Obrony 2.  
+Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Przyspieszenie 2
 
 #### Umiejętność 2 (×2): Elastyczne obezwładnienie
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          3 |         +2 |      4 |           +0 |    1 |
-|          3 | Obżar. | Cięcie |          3 |         +3 |      4 |           +0 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          3 |         +2 |      4 |           +0 |    1 |
+|          3 | Obżarstwo | Cięcie |          3 |         +3 |      4 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje 2 Wzrost Poziomu Obrony  
-Moneta 1: [Trafienie Awersem] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 2: [Trafienie Awersem] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 4: Przy 6+ Wzrostu Poziomu Obrony zadaje +20% obrażeń
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 2  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 2: [Przy trafieniu orłem] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 4: Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 6: obrażenia +20%
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje 3 Wzrost Poziomu Obrony  
-[Przy Użyciu] Zwiększa Wartość Prowokacji tego slotu o 2 w następnej turze  
-Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 4: Przy 6+ Wzrostu Poziomu Obrony zadaje +30% obrażeń
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 3  
+[Przy użyciu] W następnej turze Prowokacja tego slotu umiejętności +2  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 4: Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 6: obrażenia +30%
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje 3 Wzrost Poziomu Obrony  
-[Przy Użyciu] Zwiększa Wartość Prowokacji tego slotu o 3 w następnej turze  
-Przy 6+ Wzrostu Poziomu Obrony Moc Starcia +1  
-Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 1 Wzrost Poziomu Obrony  
-Moneta 4: Przy 6+ Wzrostu Poziomu Obrony zadaje +40% obrażeń
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje: Wzrost Poziomu Obrony 3  
+[Przy użyciu] W następnej turze Prowokacja tego slotu umiejętności +3  
+Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 6: siła starcia +1  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 1  
+Moneta 4: Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 6: obrażenia +40%
 
 #### Umiejętność 3 (×1): Obrońca
 
@@ -673,15 +673,15 @@ Moneta 4: Przy 6+ Wzrostu Poziomu Obrony zadaje +40% obrażeń
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Przygnębienie | Cięcie |          5 |         +3 |      3 |           +0 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Nakłada 2 Wzrost Mocy Obrony i 3 Wzrost Poziomu Obrony na wszystkich Sojuszników  
-Przy 6+ Wzrostu Poziomu Obrony Moc Monet +1  
-Przy 10+ Wzrostu Poziomu Obrony zadaje +30% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada 3 Wzrost Poziomu Obrony na wszystkich Sojuszników w następnej turze
+*Od ulepszenia 3:* [Przy użyciu] Nakłada na wszystkich sojuszników: Wzrost Mocy Obrony 2, Wzrost Poziomu Obrony 3.  
+Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 6: moc monety +1  
+Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 10: obrażenia +30%  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę na wszystkich sojuszników: Wzrost Poziomu Obrony 3
 
-*Od ulepszenia 4:* [Przy Użyciu] Nakłada 2 Wzrost Mocy Obrony i 3 Wzrost Poziomu Obrony na wszystkich Sojuszników  
-Moc Monet +1 za każde 6 Wzrostu Poziomu Obrony (maks. 3)  
-Przy 10+ Wzrostu Poziomu Obrony zadaje +50% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada 3 Wzrost Poziomu Obrony na wszystkich Sojuszników w następnej turze
+*Od ulepszenia 4:* [Przy użyciu] Nakłada na wszystkich sojuszników: Wzrost Mocy Obrony 2, Wzrost Poziomu Obrony 3.  
+Za każde 6 pkt Wzrostu Poziomu Obrony na sobie: moc monety +1 (maks. 3)  
+Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 10: obrażenia +50%  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę na wszystkich sojuszników: Wzrost Poziomu Obrony 3
 
 #### Obrona: Najlepsza obrona
 
@@ -690,23 +690,23 @@ Moneta 3: [Przy Trafieniu] Nakłada 3 Wzrost Poziomu Obrony na wszystkich Sojusz
 |          1 | Neutral  | obrona: blok |         12 |         +5 |      1 |           +5 |    1 |
 |          4 | Lenistwo | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Zyskuje Tarczę równą (Wzrost Poziomu Obrony x 2)
+*Od ulepszenia 1:* [Na początku walki] Zyskuje Tarczę równą (Wzrost Poziomu Obrony na sobie x 2)
 
-*Od ulepszenia 4:* [Początek Walki] Zyskuje Tarczę równą (Wzrost Poziomu Obrony x 2)  
-[Przy Użyciu] Zwiększa Wartość Prowokacji tego slotu Umiejętności o 5 w następnej turze
+*Od ulepszenia 4:* [Na początku walki] Zyskuje Tarczę równą (Wzrost Poziomu Obrony na sobie x 2)  
+[Przy użyciu] W następnej turze Prowokacja tego slotu umiejętności +5
 
 #### Pasywka bojowa: Tarcza bojowa
 
 *od ulepszenia 2; posiadane 5× Lenistwo*
 
-Na początku fazy walki, jeżeli jest celem 2 lub więcej ataków, zyskuje 2 Wzrost Poziomu Obrony  
-Na początku fazy walki, jeżeli HP wynosi 50% lub mniej, zyskuje 3 Wzrost Poziomu Obrony
+Jeśli na początku walki jest celem co najmniej 2 ataków, zyskuje: Wzrost Poziomu Obrony 2.  
+Jeśli na początku walki HP jest poniżej 50%, zyskuje: Wzrost Poziomu Obrony 3.
 
 #### Pasywka wsparcia: Twoja tarcza
 
 *od ulepszenia 3; posiadane 5× Lenistwo*
 
-Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zyskuje 3 Wzrost Poziomu Obrony
+Jeśli 1 sojusznik z najwyższym maks. HP jest celem co najmniej 2 ataków, zyskuje: Wzrost Poziomu Obrony 3
 
 #### Kwestie
 
@@ -736,20 +736,20 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 - **Porażka:** Sss… Misja nieudana… Tsk. Zapłaty nie będzie… Przyjdzie mi przy okazji rzucić palenie na siłę.
 
 ### 000 Zastępca kapitana Piratów Dwóch Haków — Gregor
-Season 3: Bon Voyage · Syndykat, Piraci Dwóch Haków
+Season 3: Bon Voyage · Syndykaty, Piraci Dwóch Haków
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage                                                  |
-| HP                        | 66 (+2,28 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom −3                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Żądza                                                                 |
-| Słowa kluczowe            | Oddech, Krwawienie                                                    |
-| Data aktualizacji         | 20231116                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 3: Bon Voyage                                                       |
+| HP                        | 66 (+2,28 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom −3                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×1 (Norma), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Żądza                                                                      |
+| Słowa kluczowe            | Oddech, Krwawienie                                                         |
+| Data aktualizacji         | 20231116                                                                   |
 
 #### Umiejętność 1 (×3): Początek negocjacji
 
@@ -758,19 +758,19 @@ Season 3: Bon Voyage · Syndykat, Piraci Dwóch Haków
 |          1 | Lenistwo | Przebicie |          3 |         +3 |      2 |           +2 |    1 |
 |          3 | Lenistwo | Przebicie |          4 |         +3 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje 2 Oddechu  
-Moneta 2: [Trafienie Awersem] Zwiększa własny Licznik [Oddech] o 1
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje: Oddech 2  
+Moneta 2: [Przy trafieniu orłem] Zyskuje: Oddech (licznik +1)
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje 3 Oddechu  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
-Moneta 1: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Oddech 3  
+Moneta 1: [Przy trafieniu] Zyskuje: Oddech (licznik +1)  
+Moneta 1: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje 3 Oddechu  
-Jeżeli cel ma 7+ Krwawienie, Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
-Moneta 1: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje: Oddech 3  
+Jeśli Krwawienie celu wynosi co najmniej 7: moc monety +1  
+Moneta 1: [Przy trafieniu] Zyskuje: Oddech (licznik +1)  
+Moneta 1: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2
 
 #### Umiejętność 2 (×2): Jednostronny interes
 
@@ -779,25 +779,25 @@ Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia
 |          1 | Pycha  | Przebicie |          4 |         +5 |      2 |           +3 |    1 |
 |          3 | Pycha  | Przebicie |          4 |         +6 |      2 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje +2 Licznika Oddechu  
-Moneta 1: [Trafienie Awersem] Zyskuje 3 Oddechu  
-Moneta 2: [Przy Trafieniu] Nakłada 3 Krwawienia  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje: Oddech (licznik +2)  
+Moneta 1: [Przy trafieniu orłem] Zyskuje: Oddech 3  
+Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 3  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje +3 Licznika Oddechu  
-Moneta 1: [Trafienie Awersem] Zyskuje 4 Oddechu  
-Moneta 1: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: [Przy Trafieniu] Nakłada 3 Krwawienia  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: Zadaje +30% obrażeń przy trafieniu krytycznym
+*Od ulepszenia 2:* [Przy użyciu] Zyskuje: Oddech (licznik +3)  
+Moneta 1: [Przy trafieniu orłem] Zyskuje: Oddech 4  
+Moneta 1: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 3  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: Obrażenia krytyczne +30%
 
-*Od ulepszenia 4:* Moc Monet +1 za każde 7 Krwawienia celu (maks. 2)  
-[Przy Użyciu] Zyskuje +3 Licznika Oddechu  
-Moneta 1: [Przy Trafieniu] Zyskuje 4 Oddechu  
-Moneta 1: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: [Przy Trafieniu] Nakłada 3 Krwawienia  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 Krwawienia  
-Moneta 2: Zadaje +50% obrażeń Krytycznych
+*Od ulepszenia 4:* Za każde 7 pkt Krwawienia celu: moc monety +1 (maks. 2)  
+[Przy użyciu] Zyskuje: Oddech (licznik +3)  
+Moneta 1: [Przy trafieniu] Zyskuje: Oddech 4  
+Moneta 1: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 3  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie 2  
+Moneta 2: Obrażenia krytyczne +50%
 
 #### Umiejętność 3 (×1): Przesądzony wynik
 
@@ -805,18 +805,18 @@ Moneta 2: Zadaje +50% obrażeń Krytycznych
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Przygnębienie | Przebicie |          5 |         +6 |      2 |           +5 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Zyskuje 1 Oddechu za każde 3 Krwawienia celu (maks. 5)  
-Przy 7+ Oddechu Moc Monet +1  
-Moneta 1: [Trafienie Krytyczne] Zwiększa Licznik Krwawienia o 2  
-Moneta 2: Zużywa 1 amunicji  
-Moneta 2: Zadaje +50% obrażeń Krytycznych
+*Od ulepszenia 3:* [Przy użyciu] Za każde 3 pkt Krwawienia celu zyskuje: Oddech 1 (maks. 5)  
+Jeśli Oddech na sobie wynosi co najmniej 7: moc monety +1  
+Moneta 1: [Przy trafieniu krytycznym] Licznik Krwawienia +2  
+Moneta 2: Zużywa: Amunicja 1  
+Moneta 2: Obrażenia krytyczne +50%
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje 1 Oddechu za każde 3 Krwawienia celu (maks. 10)  
-Moc Monet +1 za każde 7 Oddechu (maks. +3)  
-Moneta 1: [Trafienie Krytyczne] Zwiększa Licznik Krwawienia o 2  
-Moneta 2: Zużywa 1 amunicji  
-Moneta 2: Zadaje +100% obrażeń przy trafieniu krytycznym  
-Moneta 2: [Przy Zabiciu] Zyskuje 1 Wzmocnienie Monet Plus w następnej turze
+*Od ulepszenia 4:* [Przy użyciu] Za każde 3 pkt Krwawienia celu zyskuje: Oddech 1 (maks. 10)  
+Oddech na sobie: za każde 7 pkt moc monety +1 (maks. 3)  
+Moneta 1: [Przy trafieniu krytycznym] Licznik Krwawienia +2  
+Moneta 2: Zużywa: Amunicja 1  
+Moneta 2: Obrażenia krytyczne +100%  
+Moneta 2: [Po zabiciu wroga] Zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1
 
 #### Obrona: Chwila oddechu
 
@@ -825,31 +825,31 @@ Moneta 2: [Przy Zabiciu] Zyskuje 1 Wzmocnienie Monet Plus w następnej turze
 |          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           −3 |    1 |
 |          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           −3 |    1 |
 
-*Od ulepszenia 1:* [Udany Unik] Zyskuje 1 Oddechu (maks. 3 na turę)
+*Od ulepszenia 1:* [Po udanym uniku] Zyskuje: Oddech 1 (maks. 3 na turę)
 
-*Od ulepszenia 4:* [Udany Unik] Zyskuje 1 Oddechu (maks. 5 na turę)
+*Od ulepszenia 4:* [Po udanym uniku] Zyskuje: Oddech 1 (maks. 5 na turę)
 
 #### Pasywka bojowa: Kule są drogie
 
 *od ulepszenia 2; posiadane 2× Pycha*
 
-- Przy trafieniu orłem w cele posiadające Krwawienie zyskuje Nieprawne Wzbogacenie. (maks. 4)  
-- Jeżeli nie ma [Amunicja], przy trafieniu krytycznym zamiast tego zużywa całe Nieprawne Wzbogacenie, zadając dodatkowe obrażenia równe (5 x zużyte Nieprawne Wzbogacenie)% zadanych obrażeń.
+- Po trafieniu orłem celu z efektem Krwawienie zyskuje: Nieuczciwy Zysk. (maks. 4)  
+- Bez efektu [Amunicja]: zamiast tego przy trafieniu krytycznym zużywa w całości: Nieuczciwy Zysk i zadaje dodatkowe obrażenia równe (5 x zużyta wartość: Nieuczciwy Zysk)% obrażeń.
 
 #### Pasywka bojowa: Kule są drogie
 
 *od ulepszenia 3; posiadane 2× Pycha*
 
-- Zawsze Aktywne: Rozpoczyna spotkania z 7 Amunicją  
-- Przy trafieniu orłem w cele posiadające Krwawienie zyskuje Nieprawne Wzbogacenie. (maks. 4)  
-- Przy trafieniu monetą zużywającą Amunicję zużywa całe Nieprawne Wzbogacenie, zadając dodatkowe obrażenia równe (25 x zużyte Nieprawne Wzbogacenie)% zadanych obrażeń.  
-- Jeżeli nie ma [Amunicja], przy trafieniu krytycznym zamiast tego zużywa całe Nieprawne Wzbogacenie, zadając dodatkowe obrażenia równe (5 x zużyte Nieprawne Wzbogacenie)% zadanych obrażeń
+- Stale: ma 7 sztuk Amunicji  
+- Po trafieniu orłem celu z efektem Krwawienie zyskuje: Nieuczciwy Zysk. (maks. 4)  
+- Po trafieniu monetą zużywającą Amunicję zużywa w całości: Nieuczciwy Zysk i zadaje dodatkowe obrażenia równe (25 x zużyta wartość: Nieuczciwy Zysk)% obrażeń.  
+- Bez efektu [Amunicja]: zamiast tego przy trafieniu krytycznym zużywa w całości: Nieuczciwy Zysk i zadaje dodatkowe obrażenia równe (5 x zużyta wartość: Nieuczciwy Zysk)%
 
 #### Pasywka wsparcia: Nowa dziurka do oddychania
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
-Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu Obrażeń Przebijających w nast. turze. (1 raz na turę)
+Gdy zabije wroga 1 sojusznik, u którego Oddech ma największą wartość, zyskuje na następną turę: Wzrost Obrażeń od Przebicia 1. (1 raz na turę)
 
 #### Kwestie
 
@@ -879,20 +879,20 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
-Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, Klan Kurokumo
+Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykaty, Klan Kurokumo
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]            |
-| HP                        | 76 (+2,6 za poziom)                                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
-| Poziom obrony             | poziom +1                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
-| Grzech wyróżniony         | Żądza                                                                 |
-| Słowa kluczowe            | Krwawienie                                                            |
-| Data aktualizacji         | 20240222                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 00                                                                         |
+| Sezon                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]                 |
+| HP                        | 76 (+2,6 za poziom)                                                        |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                      |
+| Poziom obrony             | poziom +1                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                                            |
+| Grzech wyróżniony         | Żądza                                                                      |
+| Słowa kluczowe            | Krwawienie                                                                 |
+| Data aktualizacji         | 20240222                                                                   |
 
 #### Umiejętność 1 (×3): Cięcie chmur
 
@@ -901,20 +901,20 @@ Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykat, 
 |          1 | Lenistwo | Cięcie |          4 |         +5 |      1 |           +1 |    1 |
 |          3 | Lenistwo | Cięcie |          5 |         +5 |      1 |           +1 |    1 |
 
-*Od ulepszenia 1:* [Wygrane Starcie] Nakłada 1 [Krwawienie]  
-Moneta 1: [Trafienie Awersem] Nakłada +1 Licznik [Krwawienie]
+*Od ulepszenia 1:* [Po wygranym starciu] Nakłada: [Krwawienie] 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] (licznik +1)
 
-*Od ulepszenia 2:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +1  
-[Wygrane Starcie] Nakłada 1 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli [Krwawienie] celu to min. 7: siła starcia +1  
+[Po wygranym starciu] Nakłada: [Krwawienie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 
-*Od ulepszenia 3:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +1  
-[Wygrane Starcie] Nakłada 1 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
+*Od ulepszenia 3:* [Przy użyciu] Jeśli [Krwawienie] celu to min. 7: siła starcia +1  
+[Po wygranym starciu] Nakłada: [Krwawienie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 
-*Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +2  
-[Wygrane Starcie] Nakłada 1 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
+*Od ulepszenia 4:* [Przy użyciu] Jeśli [Krwawienie] celu to min. 7: siła starcia +2  
+[Po wygranym starciu] Nakłada: [Krwawienie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 
 #### Umiejętność 2 (×2): Czarna chmura
 
@@ -924,18 +924,18 @@ Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
 |          3 | Żądza  | Uderzenie |          4 |         +5 |      2 |           +2 |    1 |
 |          4 | Żądza  | Uderzenie |          5 |         +5 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 10+ [Krwawienie], nakłada 1 Spadek Mocy Ataku w następnej turze
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 10, nakłada na następną turę: Spadek Mocy Ataku 1
 
-*Od ulepszenia 2:* Moneta 1: [Trafienie Awersem] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 10+ [Krwawienie], nakłada 1 Spadek Mocy Ataku w następnej turze
+*Od ulepszenia 2:* Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 10, nakłada na następną turę: Spadek Mocy Ataku 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +2  
-Moneta 1: [Trafienie Awersem] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Mocy Ataku w następnej turze
+*Od ulepszenia 4:* [Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 7: siła starcia +2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 7, nakłada na następną turę: Spadek Mocy Ataku 1
 
 #### Umiejętność 3 (×1): Rozłupanie czarnej chmury
 
@@ -943,21 +943,21 @@ Moneta 2: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Moc
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Przygnębienie | Cięcie |          4 |         +3 |      3 |           +2 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma 10+ [Krwawienie], nakłada 1 Osłabienie Monet Plus w następnej turze
+*Od ulepszenia 3:* [Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 7: siła starcia +1  
+Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 1: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 7, nakłada na następną turę: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 7, nakłada na następną turę: Spadek Poziomu Ataku 1  
+Moneta 3: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 10, nakłada na następną turę: Osłabienie Monet Dodatnich 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 7+ [Krwawienie], Moc Starcia +1  
-[Przy Użyciu] Jeżeli cel ma 10+ [Krwawienie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada 1 Spadek Poziomu Ataku  
-Moneta 2: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze  
-Moneta 3: [Trafienie Awersem] Nakłada 3 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Osłabienie Monet Plus w następnej turze
+*Od ulepszenia 4:* [Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 7: siła starcia +1  
+[Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 10: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 1: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 7, nakłada na następną turę: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 1  
+Moneta 2: [Przy trafieniu] Jeśli [Krwawienie] celu wynosi co najmniej 7, nakłada na następną turę: Spadek Poziomu Ataku 1  
+Moneta 3: [Przy trafieniu orłem] Nakłada: [Krwawienie] 3  
+Moneta 3: [Przy trafieniu] Jeśli [Krwawienie] celu to min. 7, nakłada na następną turę: Osłabienie Monet Dodatnich 1
 
 #### Obrona: Garda
 
@@ -970,19 +970,19 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 7+ [Krwawienie], nakłada 1 Osłabieni
 
 *od ulepszenia 2; posiadane 4× Żądza*
 
-Przy wygranej w starciu nakłada 1 [Krwawienie] (3 razy na turę)
+Po wygranym starciu nakłada: [Krwawienie] 1 (3 razy na turę)
 
 #### Pasywka wsparcia: Styl miecza Kurokumo
 
 *od ulepszenia 3; posiadane 4× Żądza*
 
-Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 10+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze (3 razy na turę)
+Gdy 1 sojusznik o najniższej szybkości trafia wroga z efektem [Krwawienie] co najmniej 10, nakłada na następną turę: Spadek Poziomu Ataku 1 (3 razy na turę)
 
 #### Pasywka wsparcia: Styl miecza Kurokumo
 
 *od ulepszenia 4; posiadane 4× Żądza*
 
-Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakłada 1 Spadek Poziomu Ataku w następnej turze (3 razy na turę)
+Gdy 1 sojusznik o najniższej szybkości trafia wroga z efektem [Krwawienie] co najmniej 7, nakłada na następną turę: Spadek Poziomu Ataku 1 (3 razy na turę)
 
 #### Kwestie
 
@@ -1014,18 +1014,18 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 ### 000 Dziedzic Rodu Edgarów — Gregor
 Season 4: Clear All Cathy · Ród Edgarów
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 4: Clear All Cathy                                             |
-| HP                        | 66 (+2,28 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
-| Poziom obrony             | poziom −4                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Przygnębienie                                                         |
-| Słowa kluczowe            | Zatonięcie                                                            |
-| Data aktualizacji         | 20240404                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 4: Clear All Cathy                                                  |
+| HP                        | 66 (+2,28 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                      |
+| Poziom obrony             | poziom −4                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×2 (Podatność), Uderzenie ×0,5 (Wytrzymałość) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Przygnębienie                                                              |
+| Słowa kluczowe            | Zatonięcie                                                                 |
+| Data aktualizacji         | 20240404                                                                   |
 
 #### Umiejętność 1 (×3): Sabre Slash
 
@@ -1034,14 +1034,14 @@ Season 4: Clear All Cathy · Ród Edgarów
 |          1 | Zazdrość | Cięcie |          4 |         +6 |      1 |           +5 |    1 |
 |          3 | Zazdrość | Cięcie |          5 |         +6 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 3
 
-*Od ulepszenia 2:* [Przy Użyciu] Jeżeli cel ma 6+ [Zatonięcie], Moc Monet +2  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli [Zatonięcie] celu wynosi co najmniej 6: moc monety +2  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 3
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 3 [Zatonięcie] celu (maks. 2)  
-[Przy Użyciu] Moc Starcia +1 za każde 3 Licznika [Zatonięcie] celu (maks. 2)  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
+*Od ulepszenia 4:* [Przy użyciu] Moc monety +1 za każde 3 punkty efektu [Zatonięcie] celu (maks. 2)  
+[Przy użyciu] Siła starcia +1 za każde 3 licznika efektu [Zatonięcie] celu (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 3
 
 #### Umiejętność 2 (×2): Remise
 
@@ -1050,20 +1050,20 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
 |          1 | Przygnębienie | Cięcie |          4 |         +5 |      2 |           +5 |    1 |
 |          3 | Przygnębienie | Cięcie |          4 |         +6 |      2 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Wygrane Starcie] Zwiększa Licznik [Zatonięcie] o 1  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma 5+ [Zatonięcie], zyskuje 1 [Pośpiech] w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
+*Od ulepszenia 1:* [Po wygranym starciu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 5, zyskuje na następną turę: [Przyspieszenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 2:* [Przy Użyciu] Moc Starcia +1 za każde 3 Licznika [Zatonięcie] celu (maks. 2)  
-[Wygrane Starcie] Zwiększa Licznik [Zatonięcie] o 1  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma 5+ [Zatonięcie], zyskuje 1 [Pośpiech] w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
+*Od ulepszenia 2:* [Przy użyciu] Siła starcia +1 za każde 3 licznika efektu [Zatonięcie] celu (maks. 2)  
+[Po wygranym starciu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 5, zyskuje na następną turę: [Przyspieszenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 4:* [Przy Użyciu] Jeżeli cel ma 6+ [Zatonięcie], Moc Monet +1  
-[Przy Użyciu] Moc Starcia +1 za każde 3 Licznika [Zatonięcie] celu (maks. 2)  
-[Wygrane Starcie] Zwiększa Licznik [Zatonięcie] o 2  
-Moneta 1: [Przy Trafieniu] Jeżeli cel ma 5+ [Zatonięcie], zyskuje 1 [Pośpiech] w następnej turze  
-Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
+*Od ulepszenia 4:* [Przy użyciu] Jeśli [Zatonięcie] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Siła starcia +1 za każde 3 licznika efektu [Zatonięcie] celu (maks. 2)  
+[Po wygranym starciu] Nakłada: [Zatonięcie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 5, zyskuje na następną turę: [Przyspieszenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
 #### Umiejętność 3 (×1): Łowy na koszmary
 
@@ -1071,21 +1071,21 @@ Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Żądza  | Cięcie |          4 |         +3 |      4 |           +5 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Moc Starcia +1 za każde 3 Licznika [Zatonięcie] celu (maks. 2)  
-[Koniec Ataku] Jeżeli cel jest Przełamany, zwiększa Licznik [Zatonięcie] o 3  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa Licznik [Zatonięcie] o 3 u 1 losowego wroga  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 4: [Przy Trafieniu] Absorbuje 10 [Zatonięcie] celu i zyskuje 1 [Wzmocnienie Monet Plus] oraz 1 [Wzrost Obrażeń] w następnej turze. 50% szans na uruchomienie powyższego efektu bez absorbowania [Zatonięcie]
+*Od ulepszenia 3:* [Przy użyciu] Siła starcia +1 za każde 3 licznika efektu [Zatonięcie] celu (maks. 2)  
+[Po ataku] Jeśli cel jest w stanie przełamania, nakłada: [Zatonięcie] (licznik +3)  
+[Po ataku] Jeśli cel zginął, nakłada na 1 losowego wroga: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 4: [Przy trafieniu] Wchłania [Zatonięcie] celu (wartość 10) i zyskuje na następną turę: [Wzmocnienie Monet Dodatnich] 1, [Wzrost Obrażeń] 1. 50% szans, że powyższy efekt zadziała bez wchłaniania efektu [Zatonięcie]
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Starcia +1 za każde 3 Licznika [Zatonięcie] celu (maks. 3)  
-[Koniec Ataku] Jeżeli cel jest Przełamany, zwiększa Licznik [Zatonięcie] o 3  
-[Koniec Ataku] Jeżeli cel ginie, zwiększa Licznik [Zatonięcie] o 3 u 2 losowych wrogów  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 4: [Przy Trafieniu] Absorbuje 10 [Zatonięcie] celu i zyskuje 1 [Wzmocnienie Monet Plus] oraz 3 [Wzrost Obrażeń] w następnej turze. 50% szans na uruchomienie powyższego efektu bez absorbowania [Zatonięcie]
+*Od ulepszenia 4:* [Przy użyciu] Siła starcia +1 za każde 3 licznika efektu [Zatonięcie] celu (maks. 3)  
+[Po ataku] Jeśli cel jest w stanie przełamania, nakłada: [Zatonięcie] (licznik +3)  
+[Po ataku] Jeśli cel zginął, nakłada na 2 losowych wrogów: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 4: [Przy trafieniu] Wchłania [Zatonięcie] celu (wartość 10) i zyskuje na następną turę: [Wzmocnienie Monet Dodatnich] 1, [Wzrost Obrażeń] 3. 50% szans, że powyższy efekt zadziała bez wchłaniania efektu [Zatonięcie]
 
 #### Obrona: Też chcesz płakać?
 
@@ -1094,35 +1094,35 @@ Moneta 4: [Przy Trafieniu] Absorbuje 10 [Zatonięcie] celu i zyskuje 1 [Wzmocnie
 |          1 | Neutral       | obrona: unik |          3 |        +10 |      1 |           −4 |    1 |
 |          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           −4 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Jeżeli cel ma 5+ [Zatonięcie], Moc Monet +1
+*Od ulepszenia 1:* [Przy użyciu] Jeśli [Zatonięcie] celu wynosi co najmniej 5: moc monety +1
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 3 [Zatonięcie] celu (maks. 3)
+*Od ulepszenia 4:* [Przy użyciu] Moc monety +1 za każde 3 punkty efektu [Zatonięcie] celu (maks. 3)
 
 #### Pasywka bojowa: Niekończące się koszmary
 
 *od ulepszenia 2; rezonans 3× Przygnębienie*
 
-- Na początku walki zyskuje 1 [Wzrost Obrażeń] i 1 [Wrażliwość] za każde 5 różnicy Poczytalności względem ostatniego początku tury (maks. 3)  
-- Zadaje +1% obrażeń za każde 1 Mocy [Zatonięcie] celu (maks. 20%)
+- Na początku walki za każde 5 pkt różnicy Poczytalności względem początku poprzedniej tury zyskuje: [Wzrost Obrażeń] 1, [Podatność] 1 (maks. 3)  
+- Obrażenia +1% za każdy punkt mocy efektu [Zatonięcie] celu (maks. 20%)
 
 #### Pasywka bojowa: Niekończące się koszmary
 
 *od ulepszenia 4; rezonans 3× Przygnębienie*
 
-- Na początku walki zyskuje 1 [Wzrost Obrażeń] i 1 [Wrażliwość] za każde 5 różnicy Poczytalności względem ostatniego początku tury (maks. 5)  
-- Zadaje +2% obrażeń za każde 1 Mocy [Zatonięcie] celu (maks. 40%)
+- Na początku walki za każde 5 pkt różnicy Poczytalności względem początku poprzedniej tury zyskuje: [Wzrost Obrażeń] 1, [Podatność] 1 (maks. 5)  
+- Obrażenia +2% za każdy punkt mocy efektu [Zatonięcie] celu (maks. 40%)
 
 #### Pasywka wsparcia: Udręka
 
 *od ulepszenia 3; posiadane 3× Przygnębienie*
 
-Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 7 Poczytalności i zyskuje 1 [Wzrost Obrażeń Przygnębienia]
+Na początku walki 1 sojusznik z najniższą Poczytalnością traci 7 pkt Poczytalności i zyskuje: [Wzrost Obrażeń od Przygnębienia] 1
 
 #### Pasywka wsparcia: Udręka
 
 *od ulepszenia 4; posiadane 3× Przygnębienie*
 
-Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalności i zyskuje 1 [Wzrost Obrażeń Przygnębienia]
+Na początku walki 1 sojusznik z najniższą Poczytalnością traci 5 pkt Poczytalności i zyskuje: [Wzrost Obrażeń od Przygnębienia] 1
 
 #### Kwestie
 
@@ -1152,50 +1152,50 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 - **Porażka:** Widać to jeszcze nie był ten czas.
 
 ### 000 Proboszcz La Manchalandu — Gregor
-Season 5: Oblivion · Krwiopijca, Trzeci krewniak, La Manchaland
+Season 5: Oblivion · Krwiopijcy, Trzeci krewniacy, La Manchaland
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion                                                    |
-| HP                        | 108 (+3,41 za poziom)                                                 |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
-| Poziom obrony             | poziom +5                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
-| Progi Przełamania (HP)    | 80%                                                                   |
-| Grzech wyróżniony         | Przygnębienie                                                         |
-| Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
-| Data aktualizacji         | 20241031                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 5: Oblivion                                                         |
+| HP                        | 108 (+3,41 za poziom)                                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                      |
+| Poziom obrony             | poziom +5                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×2 (Podatność), Uderzenie ×0,5 (Wytrzymałość) |
+| Progi Przełamania (HP)    | 80%                                                                        |
+| Grzech wyróżniony         | Przygnębienie                                                              |
+| Słowa kluczowe            | Krwawienie, Rozerwanie                                                     |
+| Data aktualizacji         | 20241031                                                                   |
 
 #### Umiejętność 1 (×3): Poświęcenie dla rodziny
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Uderzenie |          3 |         +3 |      2 |           +1 |    1 |
-|          3 | Obżar. | Uderzenie |          3 |         +4 |      2 |           +1 |    1 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Uderzenie |          3 |         +3 |      2 |           +1 |    1 |
+|          3 | Obżarstwo | Uderzenie |          3 |         +4 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-- Przy HP 50% lub wyższym zyskuje dodatkowo 15 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 1 [Ręka zbroczona krwią]
+*Od ulepszenia 1:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+- Jeśli własne HP wynosi 50% lub więcej, dodatkowo zyskuje: [Krwawienie] 15  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-- Przy HP 50% lub wyższym zyskuje dodatkowo 15 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Ręka zbroczona krwią]
+*Od ulepszenia 2:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Jeśli [Krwawienie] celu to min. 6: moc monety +1  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+- Jeśli własne HP wynosi 50% lub więcej, dodatkowo zyskuje: [Krwawienie] 15  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 2
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-- Przy HP 50% lub wyższym zyskuje dodatkowo 15 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 3 [Ręka zbroczona krwią]
+*Od ulepszenia 4:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Moc monety +1 co 6 pkt efektu [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+- Jeśli własne HP wynosi 50% lub więcej, dodatkowo zyskuje: [Krwawienie] 15  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 3
 
 #### Umiejętność 2 (×2): Dusząca wina
 
@@ -1204,31 +1204,31 @@ Moneta 2: [Przy Trafieniu] Zyskuje 3 [Ręka zbroczona krwią]
 |          1 | Pycha  | Uderzenie |          4 |         +5 |      2 |           +1 |    1 |
 |          3 | Pycha  | Uderzenie |          4 |         +6 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-[Przy Użyciu] Przy 5+ stosach [Zużyte serce] zużywa do 60 [Krwawa uczta], zyskując 1 [Ręka zbroczona krwią] za każde zużyte 6 [Krwawa uczta]  
-- Przy mniej niż 5 stosach [Zużyte serce] zyskuje 10 [Krwawienie] i 2 [Ręka zbroczona krwią]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 1 [Ręka zbroczona krwią]
+*Od ulepszenia 1:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+[Przy użyciu] Jeśli [Zużyte Serce] na sobie wynosi co najmniej 5, zużywa: [Krwawa Uczta] (maks. 60); za każde 6 punktów zużytego efektu [Krwawa Uczta] zyskuje: [Ręka Zbroczona Krwią] 1  
+- Jeśli [Zużyte Serce] wynosi mniej niż 5, zyskuje: [Krwawienie] 10 i [Ręka Zbroczona Krwią] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-[Przy Użyciu] Przy 5+ stosach [Zużyte serce] zużywa do 60 [Krwawa uczta], zyskując 1 [Ręka zbroczona krwią] za każde zużyte 6 [Krwawa uczta]  
-- Przy mniej niż 5 stosach [Zużyte serce] zyskuje 10 [Krwawienie] i 2 [Ręka zbroczona krwią]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 2 [Ręka zbroczona krwią]
+*Od ulepszenia 2:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Jeśli [Krwawienie] celu to min. 6: moc monety +1  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+[Przy użyciu] Jeśli [Zużyte Serce] na sobie to min. 5, zużywa: [Krwawa Uczta] (maks. 60); za każde 6 punktów zużytego efektu [Krwawa Uczta] zyskuje: [Ręka Zbroczona Krwią] 1  
+- Jeśli [Zużyte Serce] wynosi mniej niż 5, zyskuje: [Krwawienie] 10 i [Ręka Zbroczona Krwią] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 2
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje +3 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze  
-[Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-[Przy Użyciu] Przy 5+ stosach [Zużyte serce] zużywa do 60 [Krwawa uczta], zyskując 1 [Ręka zbroczona krwią] za każde zużyte 6 [Krwawa uczta]  
-- Przy mniej niż 5 stosach [Zużyte serce] zyskuje 10 [Krwawienie] i 3 [Ręka zbroczona krwią]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje 3 [Ręka zbroczona krwią]
+*Od ulepszenia 4:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +3  
+[Przy użyciu] Moc monety +1 co 6 pkt efektu [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+[Przy użyciu] Jeśli [Zużyte Serce] na sobie to min. 5, zużywa: [Krwawa Uczta] (maks. 60); co 6 punktów zużytego efektu [Krwawa Uczta] zyskuje: [Ręka Zbroczona Krwią] 1  
+- Jeśli [Zużyte Serce] wynosi mniej niż 5, zyskuje: [Krwawienie] 10 i [Ręka Zbroczona Krwią] 3  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 3
 
 #### Umiejętność 3 (×1): Niezmywalny grzech
 
@@ -1236,34 +1236,34 @@ Moneta 2: [Przy Trafieniu] Zyskuje 3 [Ręka zbroczona krwią]
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Żądza  | Uderzenie |          5 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 3:* Przy trafieniu tą Umiejętnością odzyskuje HP równy 50% zadanych obrażeń HP (maks. 100 na Umiejętność)  
-[Przy Użyciu] Zadaje +1% obrażeń za każde 1% brakującego HP (maks. 60%)  
-[Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zużywa stosy [Ręka zbroczona krwią] ponad 10, aby zyskać poniższe efekty  
-- Odzyskuje HP równy (zużyte stosy x 3)  
-- Przy zużyciu 10+ stosów Moc Monet +1  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-[Koniec Ataku] Odzyskuje 10% Maks. HP  
-Moneta 1: [Przy Trafieniu] Zyskuje 2 [Ręka zbroczona krwią]  
-Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
+*Od ulepszenia 3:* Przy trafieniu tą umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 100 na umiejętność)  
+[Przy użyciu] Obrażenia +1% za każdy 1% utraconego HP (maks. 60%)  
+[Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zużywa: [Ręka Zbroczona Krwią] w ilości powyżej 10 i zyskuje poniższe efekty  
+- Odzyskuje HP równe (zużyta wartość x 3)  
+- Jeśli zużyta wartość wynosi co najmniej 10: moc monety +1  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+[Po ataku] Odzyskuje HP równe 10% maks. HP  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-*Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równy 50% zadanych obrażeń HP (maks. 100 na Umiejętność)  
-[Przy Użyciu] Zadaje +1.5% obrażeń za każde 1% brakującego HP (maks. 90%)  
-[Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zużywa stosy [Ręka zbroczona krwią] ponad 10, aby zyskać poniższe efekty  
-- Odzyskuje HP równy (zużyte stosy x 3)  
-- Przy zużyciu 10+ stosów Moc Monet +1  
-- Przy zużyciu 20 stosów ponownie używa ostatnią monetę tej Umiejętności  
-[Przy Użyciu] Zyskuje 10 [Krwawienie]  
-[Koniec Ataku] Odzyskuje 10% Maks. HP  
-Moneta 1: [Przy Trafieniu] Zyskuje 3 [Ręka zbroczona krwią]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
+*Od ulepszenia 4:* Przy trafieniu tą umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 100 na umiejętność)  
+[Przy użyciu] Obrażenia za każdy 1% utraconego HP +1,5% (maks. 90%)  
+[Przy użyciu] Jeśli [Krwawienie] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zużywa: [Ręka Zbroczona Krwią] w ilości powyżej 10 i zyskuje poniższe efekty  
+- Odzyskuje HP równe (zużyta wartość x 3)  
+- Jeśli zużyta wartość wynosi co najmniej 10: moc monety +1  
+- Jeśli zużyta wartość wynosi 20: ponowne użycie ostatniej monety tej umiejętności  
+[Przy użyciu] Zyskuje: [Krwawienie] 10  
+[Po ataku] Odzyskuje HP równe 10% maks. HP  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ręka Zbroczona Krwią] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 
 #### Obrona: Wyblakła cierpliwość
 
@@ -1272,59 +1272,59 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
 |          1 | Neutral | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 |          4 | Żądza   | obrona: blok |         15 |         +5 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Zyskuje 3 [Zużyte serce] (1 raz na turę)
+*Od ulepszenia 1:* [Na początku walki] Zyskuje: [Zużyte Serce] 3 (1 raz na turę)
 
-*Od ulepszenia 4:* [Początek Walki] Przy HP 40% lub wyższym zyskuje 5 [Krwawienie] i uruchamia [Krwawienie] na sobie do 3 razy (1 raz na turę; traci Licznik [Krwawienie] równy liczbie uruchomień)  
-[Początek Walki] Przy HP poniżej 40% zużywa do 20 [Krwawa uczta] i odzyskuje tyle samo HP (1 raz na turę)  
-[Początek Walki] Zyskuje 3 [Zużyte serce] (1 raz na turę)
+*Od ulepszenia 4:* [Na początku walki] Jeśli obecne HP to min. 40% maks. HP, zyskuje: [Krwawienie] 5 i wywołuje efekt [Krwawienie] na sobie maks. 3 razy (1 raz na turę. Licznik efektu [Krwawienie] maleje o liczbę wywołań)  
+[Na początku walki] Jeśli obecne HP wynosi mniej niż 40% maks. HP, zużywa: [Krwawa Uczta] (maks. 20) i odzyskuje HP równe zużytej wartości efektu [Krwawa Uczta] (1 raz na turę)  
+[Na początku walki] Zyskuje: [Zużyte Serce] 3 (1 raz na turę)
 
 #### Pasywka bojowa: Krwawa uczta
 
 *od ulepszenia 1*
 
-Jeżeli ta jednostka jest na polu albo znajduje się wśród jednostek mogących wejść na pole w tym spotkaniu, od 1. tury zwiększa [Krwawa uczta] o wartość obrażeń [Krwawienie] otrzymanych łącznie przez wszystkie jednostki.  
-Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].  
+Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się jeszcze wyraźniej.
 
 #### Pasywka bojowa: Krwawa uczta
 
 *od ulepszenia 2*
 
-Jeżeli ta jednostka jest na polu albo znajduje się wśród jednostek mogących wejść na pole w tym spotkaniu, od 1. tury zwiększa [Krwawa uczta] o wartość obrażeń [Krwawienie] otrzymanych łącznie przez wszystkie jednostki.  
-Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].  
+Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się jeszcze wyraźniej.
 
 #### Pasywka bojowa: Samoniszczące oddanie
 
 *od ulepszenia 2; posiadane 5× Żądza*
 
-Na koniec tury odzyskuje Sojusznik z najniższą Poczytalnością ((10 - stosy [Zużyte serce])/2) Poczytalności (z wyłączeniem siebie oraz sojuszników w stanie Paniki lub Korozji E.G.O; zaokrąglone w dół)  
-W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje ich, a jego HP utrzymuje się na poziomie 1 przez turę. (1 raz na spotkanie)
+Na koniec tury sojusznik z najniższą Poczytalnością odzyskuje (10 - wartość efektu [Zużyte Serce] na sobie)/2 pkt Poczytalności (z wyjątkiem siebie oraz sojuszników w Panice lub Korozji E.G.O. Z zaokrągleniem w dół)  
+W tej walce po otrzymaniu obrażeń, które sprowadziłyby HP do 0, nie przyjmuje ich, a HP utrzymuje się na 1 do końca tej tury. (1 raz na walkę)
 
 #### Pasywka bojowa: Krwawa uczta
 
 *od ulepszenia 4*
 
-Jeżeli ta jednostka jest na polu albo znajduje się wśród jednostek mogących wejść na pole w tym spotkaniu, od 1. tury zwiększa [Krwawa uczta] o wartość obrażeń [Krwawienie] otrzymanych łącznie przez wszystkie jednostki.  
-Gdy ta jednostka wchodzi na pole, śpiąca krew przesiąkająca pole bitwy wynurza się na powierzchnię.
+Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].  
+Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się jeszcze wyraźniej.
 
 #### Pasywka bojowa: Samoniszczące oddanie
 
 *od ulepszenia 4; posiadane 5× Żądza*
 
-Na koniec tury odzyskuje Sojusznik z najniższą Poczytalnością (10 - stosy [Zużyte serce]) Poczytalności (z wyłączeniem siebie oraz sojuszników w stanie Paniki lub Korozji E.G.O)  
-W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje ich, a jego HP utrzymuje się na poziomie 1 przez turę. (1 raz na spotkanie)
+Na koniec tury sojusznik z najniższą Poczytalnością odzyskuje (10 - wartość efektu [Zużyte Serce] na sobie) pkt Poczytalności (z wyjątkiem siebie oraz sojuszników w Panice lub Korozji E.G.O)  
+W tej walce po otrzymaniu obrażeń, które sprowadziłyby HP do 0, nie przyjmuje ich, a HP utrzymuje się na 1 do końca tej tury. (1 raz na walkę)
 
 #### Pasywka wsparcia: Twarda Krew Don Quixote, forma 6 - Bicz
 
 *od ulepszenia 3; rezonans 3× Żądza*
 
-1 Sojusznik z najniższym procentem HP odzyskuje 3 HP przy trafieniu (3 razy na turę)
+Gdy sojusznik z najniższym odsetkiem HP trafia atakiem, odzyskuje 3 pkt HP (3 razy na turę)
 
 #### Pasywka wsparcia: Twarda Krew Don Quixote, forma 6 - Bicz
 
 *od ulepszenia 4; rezonans 3× Żądza*
 
-1 Sojusznik z najniższym procentem HP odzyskuje 3 HP przy trafieniu (3 razy na turę)  
-- Jeżeli trafiony cel miał [Krwawienie], odzyskuje dodatkowo 3 HP
+Gdy sojusznik z najniższym odsetkiem HP trafia atakiem, odzyskuje 3 pkt HP (3 razy na turę)  
+- Jeśli trafiony cel ma efekt [Krwawienie], dodatkowo odzyskuje 3 pkt HP
 
 #### Kwestie
 
@@ -1356,18 +1356,18 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 ### 000 Ocalały z Biura Ognista Pięść — Gregor
 Season 5: Oblivion · Fikserzy, Biuro Ognista Pięść
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion                                                    |
-| HP                        | 82 (+2,95 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
-| Poziom obrony             | poziom +3                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
-| Progi Przełamania (HP)    | 70% / 0%                                                              |
-| Grzech wyróżniony         | Żądza                                                                 |
-| Słowa kluczowe            | Oparzenie                                                             |
-| Data aktualizacji         | 20250306                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 5: Oblivion                                                         |
+| HP                        | 82 (+2,95 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                      |
+| Poziom obrony             | poziom +3                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×2 (Podatność), Uderzenie ×1 (Norma) |
+| Progi Przełamania (HP)    | 70% / 0%                                                                   |
+| Grzech wyróżniony         | Żądza                                                                      |
+| Słowa kluczowe            | Oparzenie                                                                  |
+| Data aktualizacji         | 20250306                                                                   |
 
 #### Umiejętność 1 (×3): Strumień ognia
 
@@ -1376,17 +1376,17 @@ Season 5: Oblivion · Fikserzy, Biuro Ognista Pięść
 |          1 | Żądza  | Uderzenie |          2 |         +4 |      2 |           +2 |    1 |
 |          3 | Żądza  | Uderzenie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* Jeżeli cel ma 6+ [Oparzenie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zużywa 15 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 1
+*Od ulepszenia 1:* Jeśli [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 15, by nałożyć: [Oparzenie] (licznik +1)
 
-*Od ulepszenia 2:* Jeżeli cel ma 3+ [Oparzenie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zużywa 15 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 1
+*Od ulepszenia 2:* Jeśli [Oparzenie] celu wynosi co najmniej 3: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 15, by nałożyć: [Oparzenie] (licznik +1)
 
-*Od ulepszenia 4:* Moc Monet +1 za każde 3 Oparzenia celu (maks. 2)  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zużywa 15 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 2
+*Od ulepszenia 4:* Moc monety +1 za każde 3 punkty Oparzenia celu (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 15, by nałożyć: [Oparzenie] (licznik +2)
 
 #### Umiejętność 2 (×2): Spalę każdą kroplę twojej plugawej krwi
 
@@ -1395,28 +1395,28 @@ Moneta 2: [Przy Trafieniu] Zużywa 15 [Paliwo Dystryktu 12], zwiększając Liczn
 |          1 | Gniew  | Uderzenie |          4 |         +5 |      2 |           +3 |    1 |
 |          3 | Gniew  | Uderzenie |          4 |         +6 |      2 |           +3 |    1 |
 
-*Od ulepszenia 1:* Jeżeli cel ma 6+ [Oparzenie], Moc Monet +1  
-W stanie [Przegrzane Paliwo] monety zużywające [Paliwo Dystryktu 12] zadają +10% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], nakładając 1 [Oparzenie] na 2 wrogów z najniższą Mocą [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 2: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 1 u 1 wroga z najniższym Licznikiem [Oparzenie]
+*Od ulepszenia 1:* Jeśli [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+Jeśli ma efekt [Przegrzane Paliwo]: przy zużyciu efektu [Paliwo z 12. Dzielnicy] obrażenia tej monety +10%  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] 1 na 2 wrogów z najniższą mocą efektu [Oparzenie]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] (licznik +1) na 1 wroga z najniższym licznikiem efektu [Oparzenie]
 
-*Od ulepszenia 2:* Jeżeli cel ma 6+ [Oparzenie], Moc Monet +1  
-Monety zużywające [Paliwo Dystryktu 12] zadają +10% obrażeń  
-- W stanie [Przegrzane Paliwo] zadają zamiast tego +20% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], nakładając 1 [Oparzenie] na 2 wrogów z najniższą Mocą [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 2: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 1 u 2 wrogów z najniższym Licznikiem [Oparzenie]
+*Od ulepszenia 2:* Jeśli [Oparzenie] celu to min. 6: moc monety +1  
+Przy zużyciu efektu [Paliwo z 12. Dzielnicy] obrażenia tej monety +10%  
+- Jeśli ma efekt [Przegrzane Paliwo], zamiast tego obrażenia +20%  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] 1 na 2 wrogów z najniższą mocą efektu [Oparzenie]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] (licznik +1) na 2 wrogów z najniższym licznikiem efektu [Oparzenie]
 
-*Od ulepszenia 4:* Moc Monet +1 za każde 6 [Oparzenie] celu (maks. 2)  
-Monety zużywające [Paliwo Dystryktu 12] zadają +15% obrażeń  
-- W stanie [Przegrzane Paliwo] zadają zamiast tego +30% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], nakładając 2 [Oparzenie] na 2 wrogów z najniższą Mocą [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], zwiększając Licznik [Oparzenie] o 1 u 2 wrogów z najniższym Licznikiem [Oparzenie]
+*Od ulepszenia 4:* Moc monety +1 co 6 punktów efektu [Oparzenie] celu (maks. 2)  
+Przy zużyciu efektu [Paliwo z 12. Dzielnicy] obrażenia tej monety +15%  
+- Jeśli ma efekt [Przegrzane Paliwo], zamiast tego obrażenia +30%  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] 2 na 2 wrogów z najniższą mocą efektu [Oparzenie]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zużywa: [Paliwo z 12. Dzielnicy] 10, by nałożyć: [Oparzenie] (licznik +1) na 2 wrogów z najniższym licznikiem efektu [Oparzenie]
 
 #### Umiejętność 3 (×1): Ognista Pięść
 
@@ -1425,25 +1425,25 @@ Moneta 2: [Przy Trafieniu] Zużywa 10 [Paliwo Dystryktu 12], zwiększając Liczn
 |          3 | Gniew  | Uderzenie |          4 |         +4 |      3 |           +5 |    1 |
 |          4 | Gniew  | Uderzenie |          5 |         +4 |      3 |           +5 |    1 |
 
-*Od ulepszenia 3:* Jeżeli cel ma 3+ Licznika [Oparzenie], Moc Monet +1  
-[Przy Użyciu] Moc Bazowa +1 za każde 6 [Oparzenie] celu (maks. 2)  
-[Przy Użyciu] Zużywa do 25 [Paliwo Dystryktu 12], zadając +1% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 25%)  
-- W stanie [Przegrzane Paliwo] zadaje zamiast tego +3% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 75%)  
-[Koniec Ataku] Jeżeli cel ginie albo ta Umiejętność zużyła [Paliwo Dystryktu 12], zyskuje 1 [Wzrost Obrażeń Uderzenia] w następnej turze  
-Moneta 1: [Przy Trafieniu] Jeżeli zużyto [Paliwo Dystryktu 12], nakłada 1 [Oparzenie] i zwiększa Licznik [Oparzenie] o 1  
-Moneta 2: [Przy Trafieniu] Jeżeli zużyto [Paliwo Dystryktu 12], nakłada 1 [Oparzenie] i zwiększa Licznik [Oparzenie] o 1  
-Moneta 3: [Przy Trafieniu] Zadaje +1% obrażeń za każde [Paliwo Dystryktu 12] zużyte przez tę Umiejętność (maks. 25%)  
-- W stanie [Przegrzane Paliwo] zadaje zamiast tego +3% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 75%)
+*Od ulepszenia 3:* Jeśli [Oparzenie] celu ma licznik co najmniej 3: moc monety +1  
+[Przy użyciu] Moc bazowa +1 za każde 6 punktów efektu [Oparzenie] celu (maks. 2)  
+[Przy użyciu] Zużywa: [Paliwo z 12. Dzielnicy] (maks. 25); obrażenia +1% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 25%)  
+- Jeśli ma efekt [Przegrzane Paliwo]: obrażenia +3% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 75%)  
+[Po ataku] Jeśli cel zginął lub ta umiejętność zużyła efekt [Paliwo z 12. Dzielnicy], zyskuje na następną turę: [Wzrost Obrażeń od Uderzenia] 1  
+Moneta 1: [Przy trafieniu] Jeśli zużyto efekt [Paliwo z 12. Dzielnicy], nakłada: [Oparzenie] 1, [Oparzenie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Jeśli zużyto efekt [Paliwo z 12. Dzielnicy], nakłada: [Oparzenie] 1, [Oparzenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Obrażenia +1% za każdy punkt efektu [Paliwo z 12. Dzielnicy] zużytego przez tę umiejętność (maks. 25%)  
+- Jeśli ma efekt [Przegrzane Paliwo]: obrażenia +3% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 75%)
 
-*Od ulepszenia 4:* Moc Monet +1 za każde 3 Licznika [Oparzenie] celu (maks. 2)  
-[Przy Użyciu] Moc Bazowa +1 za każde 6 [Oparzenie] celu (maks. 3)  
-[Przy Użyciu] Zużywa do 25 [Paliwo Dystryktu 12], zadając +2% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 50%)  
-- W stanie [Przegrzane Paliwo] zadaje zamiast tego +4% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 100%)  
-[Koniec Ataku] Jeżeli cel ginie albo ta Umiejętność zużyła [Paliwo Dystryktu 12], zyskuje 2 [Wzrost Obrażeń Uderzenia] w następnej turze  
-Moneta 1: [Przy Trafieniu] Jeżeli zużyto [Paliwo Dystryktu 12], nakłada 2 [Oparzenie] i zwiększa Licznik [Oparzenie] o 1  
-Moneta 2: [Przy Trafieniu] Jeżeli zużyto [Paliwo Dystryktu 12], nakłada 2 [Oparzenie] i zwiększa Licznik [Oparzenie] o 1  
-Moneta 3: [Przy Trafieniu] Zadaje +2% obrażeń za każde [Paliwo Dystryktu 12] zużyte przez tę Umiejętność (maks. 50%)  
-- W stanie [Przegrzane Paliwo] zadaje zamiast tego +4% obrażeń za każde zużyte [Paliwo Dystryktu 12] (maks. 100%)
+*Od ulepszenia 4:* Moc monety +1 za każde 3 licznika efektu [Oparzenie] celu (maks. 2)  
+[Przy użyciu] Moc bazowa +1 co 6 pkt efektu [Oparzenie] celu (maks. 3)  
+[Przy użyciu] Zużywa: [Paliwo z 12. Dzielnicy] (maks. 25); obrażenia +2% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 50%)  
+- Jeśli ma efekt [Przegrzane Paliwo]: obrażenia +4% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 100%)  
+[Po ataku] Jeśli cel zginął lub ta umiejętność zużyła efekt [Paliwo z 12. Dzielnicy], zyskuje na następną turę: [Wzrost Obrażeń od Uderzenia] 2  
+Moneta 1: [Przy trafieniu] Jeśli zużyto efekt [Paliwo z 12. Dzielnicy], nakłada: [Oparzenie] 2, [Oparzenie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Jeśli zużyto efekt [Paliwo z 12. Dzielnicy], nakłada: [Oparzenie] 2, [Oparzenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Obrażenia +2% za każdy pkt efektu [Paliwo z 12. Dzielnicy] zużytego przez tę umiejętność (maks. 50%)  
+- Jeśli ma efekt [Przegrzane Paliwo]: obrażenia +4% za każdy punkt zużytego efektu [Paliwo z 12. Dzielnicy] (maks. 100%)
 
 #### Obrona: Muszę iść dalej, za siostrę
 
@@ -1451,45 +1451,45 @@ Moneta 3: [Przy Trafieniu] Zadaje +2% obrażeń za każde [Paliwo Dystryktu 12] 
 | ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | obrona: kontra |          9 |         +7 |      1 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Kontra Starciowa]  
-[Początek Walki] Zyskuje 100 [Paliwo Dystryktu 12]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]
+*Od ulepszenia 1:* [Kontra podejmująca starcie]  
+[Na początku walki] Zyskuje: [Paliwo z 12. Dzielnicy] 100  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
-*Od ulepszenia 4:* [Kontra Starciowa]  
-[Początek Walki] Zyskuje 100 [Paliwo Dystryktu 12]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]
+*Od ulepszenia 4:* [Kontra podejmująca starcie]  
+[Na początku walki] Zyskuje: [Paliwo z 12. Dzielnicy] 100  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
 #### Pasywka bojowa: Specjalne paliwo warsztatowe z Dystryktu 12
 
 *od ulepszenia 1*
 
-Rozpoczyna spotkania ze 100 [Paliwo Dystryktu 12]  
-- Przy ponad 50 stosach pozostaje [Paliwo Dystryktu 12]  
-- Przy 50 lub mniej stosach każde [Paliwo Dystryktu 12] staje się [Przegrzane Paliwo]
+Na start ma: [Paliwo z 12. Dzielnicy] 100  
+- Gdy wartość przekracza 50, zamienia się w: [Paliwo z 12. Dzielnicy]  
+- Gdy wartość wynosi 50 lub mniej, [Paliwo z 12. Dzielnicy] zamienia się w: [Przegrzane Paliwo]
 
 #### Pasywka bojowa: Specjalne paliwo warsztatowe z Dystryktu 12
 
 *od ulepszenia 2*
 
-Rozpoczyna spotkania ze 100 [Paliwo Dystryktu 12]  
-- Przy ponad 50 stosach pozostaje [Paliwo Dystryktu 12]  
-- Przy 50 lub mniej stosach każde [Paliwo Dystryktu 12] staje się [Przegrzane Paliwo]
+Na start ma: [Paliwo z 12. Dzielnicy] 100  
+- Gdy wartość przekracza 50, zamienia się w: [Paliwo z 12. Dzielnicy]  
+- Gdy wartość wynosi 50 lub mniej, [Paliwo z 12. Dzielnicy] zamienia się w: [Przegrzane Paliwo]
 
 #### Pasywka bojowa: Tylko ja przeżyłem…
 
 *od ulepszenia 2; rezonans 3× Gniew*
 
-Zadaje +0.2% obrażeń za każde [Paliwo Dystryktu 12] i [Przegrzane Paliwo] zużyte w tym spotkaniu (maks. 40%)  
-- Jeżeli główny cel jest \<Krwiopijcą>, \<Bukłakiem Krwi> albo ma 30+ (suma [Oparzenie] i Licznika [Oparzenie]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)  
+Obrażenia +0,2% za każdy punkt efektów [Paliwo z 12. Dzielnicy], [Przegrzane Paliwo] zużytych w tej walce (maks. 40%)  
+- Jeśli główny cel to \<Krwiopijca> lub \<Bukłak Krwi> albo suma efektu [Oparzenie] i licznika efektu [Oparzenie] celu wynosi co najmniej 30, zamiast tego obrażenia +0,3% (maks. 60%)  
   
-Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo pokonuje wrogów posiadających [Oparzenie], zwiększa Licznik [Oparzenie] o 2 u 2 losowych wrogów bez [Oparzenie] albo z najniższym Licznikiem [Oparzenie] (1 raz na turę)  
-- W walkach skupionych Party nakłada na Party
+Jeśli [Paliwo z 12. Dzielnicy], [Przegrzane Paliwo] wynosi co najmniej 1, to po przełamaniu lub zabiciu wroga z efektem [Oparzenie]: u 2 losowych wrogów bez efektu [Oparzenie] lub z najniższym licznikiem efektu [Oparzenie]: [Oparzenie] (licznik +2) (1 raz na turę)  
+- W skupionej walce nakłada na części
 
 #### Pasywka wsparcia: Oby to były stroje naszego biura…
 
 *od ulepszenia 3; rezonans 3× Gniew*
 
-1 Tożsamość z najwyższą Szybkością: przy trafieniu zadaje +5% obrażeń Gniewu za każde 6 [Oparzenie] celu (maks. 20%)
+Gdy 1 najszybsza Tożsamość trafia atakiem: za każde 6 punktów efektu [Oparzenie] celu obrażenia od Gniewu +5% (maks. 20%)
 
 #### Kwestie
 
@@ -1519,20 +1519,20 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 - **Porażka:** …Następnym razem spalę więcej. Nie zostawię wam ani kropli krwi do picia, nic.
 
 ### 000 Wataha Heishou - Gałąź Si — Gregor
-Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.
+Season 6: Zàng Huā Yín · Heishou, Wataha Heishou - Gałąź Si, H Corp.
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín                                                |
-| HP                        | 69 (+2,39 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom +0                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Pycha                                                                 |
-| Słowa kluczowe            | Rozerwanie, Oddech                                                    |
-| Data aktualizacji         | 20250515                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 6: Zàng Huā Yín                                                     |
+| HP                        | 69 (+2,39 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom +0                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×1 (Norma), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Pycha                                                                      |
+| Słowa kluczowe            | Rozerwanie, Oddech                                                         |
+| Data aktualizacji         | 20250515                                                                   |
 
 #### Umiejętność 1 (×3): Wężowy kieł
 
@@ -1541,55 +1541,55 @@ Season 6: Zàng Huā Yín · Wataha Heishou, Wataha Heishou - Gałąź Si, H Cor
 |          1 | Pycha  | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
 |          3 | Pycha  | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje: [Oddech] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Przy 10+ (suma własnej Mocy [Oddech] i Mocy [Rozerwanie] celu) Moc Monet +1  
-[Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Trafienie Krytyczne] Jeżeli ma [Wężowe Ramię], zwiększa Licznik [Rozerwanie] o 1
+*Od ulepszenia 2:* [Przy użyciu] Jeśli suma mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu to min. 10: moc monety +1  
+[Przy użyciu] Zyskuje: [Oddech] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu krytycznym] Jeśli ma efekt [Wężowe Ramię], nakłada: [Rozerwanie] (licznik +1)
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 10 (suma własnej Mocy [Oddech] i Mocy [Rozerwanie] celu) (maks. 2)  
-[Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Trafienie Krytyczne] Jeżeli ma [Wężowe Ramię], zwiększa Licznik [Rozerwanie] o 1
+*Od ulepszenia 4:* [Przy użyciu] Co 10 pkt sumy mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu: moc monety +1 (maks. 2)  
+[Przy użyciu] Zyskuje: [Oddech] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu krytycznym] Jeśli ma efekt [Wężowe Ramię], nakłada: [Rozerwanie] (licznik +1)
 
 #### Umiejętność 2 (×2): Cięcie spoza pola widzenia
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          3 |         +3 |      3 |           +3 |    1 |
-|          3 | Obżar. | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
-|          4 | Obżar. | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          3 |         +3 |      3 |           +3 |    1 |
+|          3 | Obżarstwo | Cięcie |          3 |         +4 |      3 |           +3 |    1 |
+|          4 | Obżarstwo | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Wygrane Starcie] Zwiększa Licznik [Rozerwanie] o 1  
-[Wygrane Starcie] Zwiększa Licznik [Oddech] o 1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]
+*Od ulepszenia 1:* [Po wygranym starciu] Nakłada: [Rozerwanie] (licznik +1)  
+[Po wygranym starciu] Zyskuje: [Oddech] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
-*Od ulepszenia 2:* [Przy Użyciu] Przy 10+ (suma [Oddech] własnej i [Rozerwanie] celu) Moc Monet +1  
-[Wygrane Starcie] Zwiększa Licznik [Rozerwanie] o 1  
-[Wygrane Starcie] Zwiększa Licznik [Oddech] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Przy 30+ [Oddech] zużywa 10 [Oddech], aby ponownie użyć monetę 1 raz (maks. 1 raz)  
-Moneta 3: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli suma mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu to min. 10: moc monety +1  
+[Po wygranym starciu] Nakłada: [Rozerwanie] (licznik +1)  
+[Po wygranym starciu] Zyskuje: [Oddech] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Przy trafieniu] Jeśli [Oddech] to min. 30, zużywa: [Oddech] 10, by ponownie użyć monety (maks. 1 raz)  
+Moneta 3: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 10 (suma [Oddech] własnej i [Rozerwanie] celu) (maks. 2)  
-[Wygrane Starcie] Zwiększa Licznik [Rozerwanie] o 2  
-[Wygrane Starcie] Zwiększa Licznik [Oddech] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Przy 30+ [Oddech] zużywa 10 [Oddech], aby ponownie użyć monetę 1 raz (maks. 1 raz)  
-Moneta 3: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]  
-Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Wężowe Ramię]
+*Od ulepszenia 4:* [Przy użyciu] Co 10 pkt sumy mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu: moc monety +1 (maks. 2)  
+[Po wygranym starciu] Nakłada: [Rozerwanie] (licznik +2)  
+[Po wygranym starciu] Zyskuje: [Oddech] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Przy trafieniu] Jeśli [Oddech] to min. 30, zużywa: [Oddech] 10, by ponownie użyć monety (maks. 1 raz)  
+Moneta 3: [Przy trafieniu] Nakłada: [Wyrok [Jad]]  
+Moneta 3: [Przy trafieniu krytycznym] Zyskuje: [Wężowe Ramię] 1
 
 #### Umiejętność 3 (×1): Przebijające ramię wężowych nożyc [絶巳捥徹]
 
@@ -1598,55 +1598,55 @@ Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Wężowe Ramię]
 |          3 | Zazdrość | Przebicie |          8 |        +12 |      1 |           +4 |    1 |
 |          4 | Zazdrość | Przebicie |          8 |        +14 |      1 |           +4 |    1 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Moc Monet +1 za każde 8 (suma Mocy [Oddech] własnej i Mocy [Rozerwanie] celu) (maks. 4)  
-- Jeżeli ma [Wężowe Ramię], zamiast tego Moc Monet +1 za każde 5 (suma Mocy [Oddech] własnej i Mocy [Rozerwanie] celu) (maks. 6)  
-[Przy Użyciu] Zyskuje 3 [Wężowe Ramię]  
-[Wygrane Starcie] Jeżeli cel ma 5+ [Rozerwanie], zyskuje 5 [Oddech]  
-Moneta 1: Zadaje +5% obrażeń za każde 1 (Moc [Rozerwanie] celu + własna Moc [Oddech]) (maks. 150%)  
-Moneta 1: Jeżeli ma [Wężowe Ramię], zadaje +75% obrażeń przy trafieniu krytycznym  
-Moneta 1: [Przy Trafieniu] Zużywa 2 [Obrzęd Śmierci【Jad】] celu  
-Moneta 1: [Trafienie Krytyczne] Zużywa 3 [Obrzęd Śmierci【Jad】] celu  
-Moneta 1: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]
+*Od ulepszenia 3:* [Przy użyciu] Za każde 8 pkt sumy mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu: moc monety +1 (maks. 4)  
+- Jeśli ma efekt [Wężowe Ramię], zamiast tego za każde 5 pkt tej sumy mocy efektów [Oddech] i [Rozerwanie]: moc monety +1 (maks. 6)  
+[Przy użyciu] Zyskuje: [Wężowe Ramię] 3  
+[Po wygranym starciu] Jeśli [Rozerwanie] celu wynosi co najmniej 5, zyskuje: [Oddech] 5  
+Moneta 1: Obrażenia +5% za każdy punkt sumy (moc efektu [Rozerwanie] celu + moc efektu [Oddech] na sobie) (maks. 150%)  
+Moneta 1: Jeśli ma efekt [Wężowe Ramię]: obrażenia krytyczne +75%  
+Moneta 1: [Przy trafieniu] Zużywa: [Wyrok [Jad]] 2  
+Moneta 1: [Przy trafieniu krytycznym] Zużywa: [Wyrok [Jad]] 3  
+Moneta 1: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 8 (suma Mocy [Oddech] własnej i Mocy [Rozerwanie] celu) (maks. 4)  
-- Jeżeli ma [Wężowe Ramię], zamiast tego Moc Monet +1 za każde 5 (suma Mocy [Oddech] własnej i Mocy [Rozerwanie] celu) (maks. 6)  
-[Przy Użyciu] Zyskuje 3 [Wężowe Ramię]  
-[Wygrane Starcie] Jeżeli cel ma 5+ [Rozerwanie], zyskuje 5 [Oddech]  
-Moneta 1: Zadaje +10% obrażeń za każde 1 (Moc [Rozerwanie] celu + własna Moc [Oddech]) (maks. 200%)  
-Moneta 1: Jeżeli ma [Wężowe Ramię], zadaje +100% obrażeń przy trafieniu krytycznym  
-Moneta 1: [Przy Trafieniu] Zużywa 2 [Obrzęd Śmierci【Jad】] celu  
-Moneta 1: [Trafienie Krytyczne] Zużywa 3 [Obrzęd Śmierci【Jad】] celu  
-Moneta 1: [Trafienie Krytyczne] Zwiększa Licznik [Rozerwanie] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]
+*Od ulepszenia 4:* [Przy użyciu] Za każde 8 pkt sumy mocy efektu [Oddech] na sobie i efektu [Rozerwanie] celu: moc monety +1 (maks. 4)  
+- Jeśli ma efekt [Wężowe Ramię], zamiast tego za każde 5 pkt tej sumy mocy efektów [Oddech] i [Rozerwanie]: moc monety +1 (maks. 6)  
+[Przy użyciu] Zyskuje: [Wężowe Ramię] 3  
+[Po wygranym starciu] Jeśli [Rozerwanie] celu wynosi co najmniej 5, zyskuje: [Oddech] 5  
+Moneta 1: Obrażenia za każdy punkt sumy (moc efektu [Rozerwanie] celu + moc efektu [Oddech] na sobie) +10% (maks. 200%)  
+Moneta 1: Jeśli ma efekt [Wężowe Ramię]: obrażenia krytyczne +100%  
+Moneta 1: [Przy trafieniu] Zużywa: [Wyrok [Jad]] 2  
+Moneta 1: [Przy trafieniu krytycznym] Zużywa: [Wyrok [Jad]] 3  
+Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Rozerwanie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
 #### Obrona: Kopnięcie z obrotu [反蹴]
 
-| Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Neutral | obrona: blok |          2 |         +8 |      1 |           +0 |    1 |
-|          4 | Obżar.  | obrona: blok |          3 |        +10 |      1 |           +0 |    1 |
+| Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Neutral   | obrona: blok |          2 |         +8 |      1 |           +0 |    1 |
+|          4 | Obżarstwo | obrona: blok |          3 |        +10 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Blok Zdatny do Starcia]  
-[Początek Walki] Zyskuje 3 [Wężowe Ramię] w następnej turze  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 1:* [Garda Podejmująca Starcie]  
+[Na początku walki] Zyskuje na następną turę: [Wężowe Ramię] 3  
+Moneta 1: [Niezniszczalna Moneta]
 
-*Od ulepszenia 4:* [Blok Zdatny do Starcia]  
-[Początek Walki] Zyskuje 3 [Wężowe Ramię] w następnej turze  
-[Przy Użyciu] Przy 10+ Liczniku [Oddech] Moc Monet +1  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 4:* [Garda Podejmująca Starcie]  
+[Na początku walki] Zyskuje na następną turę: [Wężowe Ramię] 3  
+[Przy użyciu] Jeśli [Oddech] na sobie to min. 10: moc monety +1  
+Moneta 1: [Niezniszczalna Moneta]
 
 #### Pasywka bojowa: Mutacja Heishou [Si]
 
-*od ulepszenia 2; posiadane 5× Obżar.*
+*od ulepszenia 2; posiadane 5× Obżarstwo*
 
-Jeżeli cel ma [Obrzęd Śmierci【Jad】], zadaje +5% obrażeń za każde 1 stosu [Wężowe Ramię] (maks. 15%)  
-Jeżeli zużycie [Obrzęd Śmierci【Jad】] obniżyło jego wartość do 0, zyskuje 1 [Wzrost Obrażeń Przebicia] w następnej turze (maks. 2)
+Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 15%)  
+Gdy po zużyciu efektu [Wyrok [Jad]] przez tę jednostkę jego wartość spada do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
 
 #### Pasywka wsparcia: Jak wąż: giętki, rozciągliwy i nieprzewidywalny
 
-*od ulepszenia 3; posiadane 4× Obżar.*
+*od ulepszenia 3; posiadane 4× Obżarstwo*
 
-Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddech] na 1 Tożsamość, która Weszła z rezerwy, spośród najwcześniejszych w kolejności Przydziału
+Po śmierci tej jednostki w walce nakłada co turę na początku walki: [Oddech] 2 na 1 Tożsamość o najwcześniejszej pozycji w składzie spośród później wchodzących z rezerwy
 
 #### Kwestie
 
@@ -1676,20 +1676,20 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 - **Porażka:** Przez jakiś czas trzeba będzie pełzać z opuszczoną głową. Zawaliłem nie takie znowu trudne zadanie, to chyba długo z tym panem nie pobędę, co?
 
 ### 000 Capitano Nocnych Szydeł — Gregor
-Walpurgisnacht - VII · Syndykat, Nocne szydło
+Walpurgisnacht - VII · Syndykaty, Nocne szydło
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Walpurgisnacht - VII                                                  |
-| HP                        | 69 (+2,39 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                                 |
-| Poziom obrony             | poziom −2                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
-| Grzech wyróżniony         | Lenistwo                                                              |
-| Słowa kluczowe            | Drżenie, Krwawienie                                                   |
-| Data aktualizacji         | 20251106                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Walpurgisnacht - VII                                                       |
+| HP                        | 69 (+2,39 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                                      |
+| Poziom obrony             | poziom −2                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                            |
+| Grzech wyróżniony         | Lenistwo                                                                   |
+| Słowa kluczowe            | Drżenie, Krwawienie                                                        |
+| Data aktualizacji         | 20251106                                                                   |
 
 #### Umiejętność 1 (×3): Cios w szczelinę
 
@@ -1698,20 +1698,20 @@ Walpurgisnacht - VII · Syndykat, Nocne szydło
 |          1 | Lenistwo | Przebicie |          2 |         +4 |      2 |           +2 |    1 |
 |          3 | Lenistwo | Przebicie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Jeżeli cel ma 6+ (suma [Krwawienie] i [Drżenie]), Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli suma efektów [Krwawienie] i [Drżenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Krwawienie] i [Drżenie] celu) (maks. 2)  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 4:* [Przy użyciu] Zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)  
+[Przy użyciu] Moc monety +1 co 6 punktów sumy efektów [Krwawienie] i [Drżenie] celu (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1
 
 #### Umiejętność 2 (×2): Stiletto Doppio
 
@@ -1720,23 +1720,23 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
 |          1 | Żądza  | Przebicie |          3 |         +4 |      3 |           +3 |    1 |
 |          3 | Żądza  | Przebicie |          4 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Wygrane Starcie] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 1:* [Po wygranym starciu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Jeżeli cel ma 6+ (suma [Krwawienie] i [Drżenie]), Moc Monet +1  
-[Wygrane Starcie] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]  
-Moneta 3: [Przy Trafieniu] Jeżeli wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”
+*Od ulepszenia 2:* [Przy użyciu] Jeśli suma efektów [Krwawienie] i [Drżenie] celu wynosi co najmniej 6: moc monety +1  
+[Po wygranym starciu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1  
+Moneta 3: [Przy trafieniu] Jeśli HP wroga (Korpusu) wynosi 20% lub mniej, używa ‘Mercé’
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Monet +1 za każde 6 (suma [Krwawienie] i [Drżenie] celu) (maks. 2)  
-[Wygrane Starcie] Nakłada 1 [Drżenie]. Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]  
-Moneta 3: [Przy Trafieniu] Jeżeli wróg (Rdzeń) ma 20% HP lub mniej albo cel ma [Rana Śmiertelna], stosuje „Mercé”
+*Od ulepszenia 4:* [Przy użyciu] Moc monety +1 co 6 punktów sumy efektów [Krwawienie] i [Drżenie] celu (maks. 2)  
+[Po wygranym starciu] Nakłada: [Drżenie] 1. Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rana] 1  
+Moneta 3: [Przy trafieniu] Jeśli HP wroga (Korpusu) wynosi 20% lub mniej lub cel ma efekt [Śmiertelna Rana], używa ‘Mercé’
 
 #### Umiejętność 3 (×1): Execution
 
@@ -1745,25 +1745,25 @@ Moneta 3: [Przy Trafieniu] Jeżeli wróg (Rdzeń) ma 20% HP lub mniej albo cel m
 |          3 | Pycha  | Przebicie |          3 |         +3 |      4 |           +4 |    1 |
 |          4 | Pycha  | Przebicie |          4 |         +3 |      4 |           +4 |    1 |
 
-*Od ulepszenia 3:* [Przed Użyciem] Jeżeli cel ma [Głęboka Rana], zamiast tego stosuje „Szydło Nocy” (1 raz na turę)  
-[Przy Użyciu] Jeżeli cel ma 6+ (suma [Krwawienie] i [Drżenie]), Moc Monet +1  
-[Wygrane Starcie] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Krwotok]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Jeżeli cel jest Przełamany, ma [Rana Śmiertelna] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”
+*Od ulepszenia 3:* [Przed użyciem] Jeśli cel ma efekt [Głęboka Rana], aktywuje się zamiast tego jako ‘Nocne szydło’ (1 raz na turę)  
+[Przy użyciu] Jeśli suma efektów [Krwawienie] i [Drżenie] celu wynosi co najmniej 6: moc monety +1  
+[Po wygranym starciu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Rana] 1  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli cel jest w stanie przełamania, HP wroga (Korpusu) wynosi 20% lub mniej lub cel ma efekt [Śmiertelna Rana], używa ‘Mercé’
 
-*Od ulepszenia 4:* [Przed Użyciem] Jeżeli cel ma [Głęboka Rana], zamiast tego stosuje „Szydło Nocy” (1 raz na turę)  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Krwawienie] i [Drżenie] celu) (maks. 2)  
-[Wygrane Starcie] Nakłada 2 [Drżenie]. Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Drżenie] i zwiększa Licznik [Drżenie] o 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Krwotok]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Jeżeli cel jest Przełamany, ma [Rana Śmiertelna] albo wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé”
+*Od ulepszenia 4:* [Przed użyciem] Jeśli cel ma efekt [Głęboka Rana], aktywuje się zamiast tego jako ‘Nocne szydło’ (1 raz na turę)  
+[Przy użyciu] Moc monety +1 co 6 punktów sumy efektów [Krwawienie] i [Drżenie] celu (maks. 2)  
+[Po wygranym starciu] Nakłada: [Drżenie] 2. Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3, [Drżenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Rana] 1  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli cel jest w stanie przełamania, HP wroga (Korpusu) wynosi 20% lub mniej lub cel ma efekt [Śmiertelna Rana], używa ‘Mercé’
 
 #### Umiejętność 4 (×0): Mercé
 
@@ -1772,21 +1772,21 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel jest Przełamany, ma [Rana Śmiertelna] a
 |          2 | Lenistwo | Przebicie |          3 |         +6 |      1 |           +2 |    1 |
 |          4 | Lenistwo | Przebicie |          4 |         +6 |      1 |           +2 |    1 |
 
-*Od ulepszenia 2:* [Niestarciowy]  
-Ta Umiejętność nie uruchamia Umiejętności obrony i nie może zyskiwać zasobów E.G.O  
-Moc Monet +1 za każde 20% brakującego HP wroga (Rdzeń) (maks. 2)  
-Jeżeli wróg (Rdzeń) ma 20% HP lub mniej, zadaje +80% obrażeń  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 2:* [Wyklucza starcie]  
+Ta umiejętność nie aktywuje umiejętności obronnych i nie pozwala zdobywać zasobów E.G.O  
+Za każde 20% HP utraconego przez wroga (Korpus): moc monety +1 (maks. 2)  
+Jeśli HP wroga (Korpusu) wynosi 20% lub mniej: obrażenia +80%  
+Moneta 1: [Przy trafieniu] Nakłada: [Rana] 1
 
-*Od ulepszenia 4:* [Niestarciowy]  
-Ta Umiejętność nie uruchamia Umiejętności obrony i nie może zyskiwać zasobów E.G.O  
-Moc Monet +1 za każde 20% brakującego HP wroga (Rdzeń) (maks. 4)  
-Zadaje +1% obrażeń za każde 1% brakującego HP wroga (Rdzeń)  
-- Jeżeli wróg (Rdzeń) ma 20% HP lub mniej, zamiast tego zadaje +120% obrażeń  
-[Przy Użyciu] Zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
+*Od ulepszenia 4:* [Wyklucza starcie]  
+Ta umiejętność nie aktywuje umiejętności obronnych i nie pozwala zdobywać zasobów E.G.O  
+Co 20% HP utraconego przez wroga (Korpus): moc monety +1 (maks. 4)  
+Obrażenia rosną o odsetek HP utraconego przez wroga (Korpus)  
+- Jeśli HP wroga (Korpusu) wynosi 20% lub mniej, zamiast tego obrażenia +120%  
+[Przy użyciu] Zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rana] 1
 
 #### Umiejętność 5 (×0): Nocne szydło
 
@@ -1795,38 +1795,38 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Otwarta Rana]
 |          3 | Pycha  | Przebicie |          3 |         +3 |      4 |           +4 |    1 |
 |          4 | Pycha  | Przebicie |          4 |         +3 |      4 |           +4 |    1 |
 
-*Od ulepszenia 3:* Zadaje +10% obrażeń za każde 1 (suma [Pośpiech] własnej i [Spętanie] celu) (maks. 40%)  
-Zadaje +50% obrażeń jeżeli wróg (Rdzeń) ma 20% HP lub mniej  
-[Przy Użyciu] Moc Monet +1 za każde 4 (suma [Krwawienie] i [Drżenie] celu) (maks. 2)  
-[Wygrane Starcie] Wywołuje [Wybuch Drżenia]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 4 [Drżenie] i zwiększa Licznik [Drżenie] o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Krwotok]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Spętanie], wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Zamienia [Głęboka Rana] celu w [Rana Śmiertelna] w następnej turze
+*Od ulepszenia 3:* Obrażenia +10% za każdy punkt sumy efektu [Przyspieszenie] na sobie i efektu [Spętanie] celu (maks. 40%)  
+Jeśli HP wroga (Korpusu) wynosi 20% lub mniej: obrażenia +50%  
+[Przy użyciu] Moc monety +1 za każde 4 punkty sumy efektów [Krwawienie] i [Drżenie] celu (maks. 2)  
+[Po wygranym starciu] Wywołuje: [Wybuch Drżenia]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 4  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 4, [Drżenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli cel ma efekt [Spętanie], wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] W następnej turze efekt [Głęboka Rana] celu zmienia się w: [Śmiertelna Rana]
 
-*Od ulepszenia 4:* Zadaje +15% obrażeń za każde 1 (suma [Pośpiech] własnej i [Spętanie] celu) (maks. 60%)  
-Jeżeli cel ma Tarczę, zadaje +30% obrażeń (w walkach skupionych: Rdzeń albo Party)  
-Zadaje +1% obrażeń za każde 1% brakującego HP wroga (Rdzeń)  
-- Jeżeli wróg (Rdzeń) ma 20% HP lub mniej, zamiast tego zadaje +100% obrażeń  
-[Przy Użyciu] Nakłada 5 [Spadek Poziomu Obrony]  
-[Przy Użyciu] Moc Monet +1 za każde 4 (suma [Krwawienie] i [Drżenie] celu) (maks. 3)  
-[Wygrane Starcie] Nakłada 4 [Drżenie]. Wywołuje [Wybuch Drżenia]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Krwawienie] i zwiększa Licznik [Krwawienie] o 1  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 4 [Drżenie] i zwiększa Licznik [Drżenie] o 2  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Krwotok]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Spętanie], wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Zamienia [Głęboka Rana] celu w [Rana Śmiertelna] w następnej turze
+*Od ulepszenia 4:* Obrażenia +15% za każdy punkt sumy efektu [Przyspieszenie] na sobie i efektu [Spętanie] celu (maks. 60%)  
+Jeśli cel ma Tarczę: obrażenia +30% (w skupionej walce liczy się Korpus lub część)  
+Obrażenia rosną o odsetek HP utraconego przez wroga (Korpus)  
+- Jeśli HP wroga (Korpusu) wynosi 20% lub mniej, zamiast tego obrażenia +100%  
+[Przy użyciu] Nakłada: [Spadek Poziomu Obrony] 5  
+[Przy użyciu] Moc monety +1 co 4 punkty sumy efektów [Krwawienie] i [Drżenie] celu (maks. 3)  
+[Po wygranym starciu] Nakłada: [Drżenie] 4. Wywołuje: [Wybuch Drżenia]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 4, [Krwawienie] (licznik +1)  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 4, [Drżenie] (licznik +2)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli cel ma efekt [Spętanie], wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] W następnej turze efekt [Głęboka Rana] celu zmienia się w: [Śmiertelna Rana]
 
 #### Obrona: W potrzasku
 
@@ -1835,56 +1835,56 @@ Moneta 4: [Przy Trafieniu] Zamienia [Głęboka Rana] celu w [Rana Śmiertelna] w
 |          1 | Neutral | obrona: blok |          2 |        +10 |      1 |           +0 |    1 |
 |          4 | Żądza   | obrona: blok |          3 |        +10 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Blok Zdatny do Starcia]  
-[Początek Walki] Zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)  
-[Przy Użyciu] Jeżeli cel ma 6+ (suma [Krwawienie] i [Drżenie]), Moc Monet +1  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 1:* [Garda Podejmująca Starcie]  
+[Na początku walki] Zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)  
+[Przy użyciu] Jeśli suma efektów [Krwawienie] i [Drżenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Niezniszczalna Moneta]
 
-*Od ulepszenia 4:* [Blok Zdatny do Starcia]  
-[Początek Walki] W tej turze zwiększa liczbę możliwych użyć „Mercé” uruchamianego efektem „Czyściciel Famiglie” do 2 na turę  
-[Początek Walki] Zyskuje 1 [Pośpiech] w następnej turze (1 raz na turę)  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Krwawienie] i [Drżenie] celu) (maks. 2)  
-[Wygrane Starcie] Nakłada 2 [Drżenie]  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 4:* [Garda Podejmująca Starcie]  
+[Na początku walki] W tej turze limit użyć ‘Mercé’ z efektu ‘Czyściciel Famiglie’ rośnie do 2 na turę  
+[Na początku walki] Zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)  
+[Przy użyciu] Moc monety +1 za każde 6 punktów sumy efektów [Krwawienie] i [Drżenie] celu (maks. 2)  
+[Po wygranym starciu] Nakłada: [Drżenie] 2  
+Moneta 1: [Niezniszczalna Moneta]
 
 #### Pasywka bojowa: Bezbolesna litość
 
 *od ulepszenia 2*
 
-Umiejętność „Mercé” Tożsamości Capitano Nocnego szydła Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
+‘Mercé’ Gregora, Capitano Nocnych Szydeł, można użyć maks. 2 razy na turę, nie licząc ponownych użyć przez efekty zewnętrzne
 
 #### Pasywka bojowa: Czyściciel Famiglie
 
 *od ulepszenia 2; posiadane 2× Lenistwo, posiadane 2× Żądza*
 
-Przy pokonaniu wroga albo zniszczeniu Party zyskuje 1 [Wzrost Mocy Przebicia] w następnej turze (1 raz na turę)  
+Gdy zabija wroga lub niszczy część, zyskuje na następną turę: [Wzrost Mocy Przebicia] 1 (1 raz na turę)  
   
-Przy użyciu podstawowej Umiejętności ataku, jeżeli Szybkość celu jest niższa, nakłada 1 [Spadek Mocy Obrony] na cel za każde 2 różnicy Szybkości (maks. 1 na turę)  
+Przy użyciu podstawowej umiejętności ataku, jeśli cel jest wolniejszy od tej jednostki, nakłada na cel: [Spadek Mocy Obrony] 1 za każde 2 pkt różnicy szybkości (maks. 1 na turę)  
   
-Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé” na celu (1 raz na turę)
+Gdy sojusznik kończy podstawową umiejętność ataku przeciw wrogowi, a HP wroga (Korpusu) wynosi 20% lub mniej, używa na nim ‘Mercé’ (1 raz na turę)
 
 #### Pasywka bojowa: Bezbolesna litość
 
 *od ulepszenia 4*
 
-Umiejętność „Mercé” Tożsamości Capitano Nocnego szydła Gregor może być użyta maks. 2 razy na turę, z wyjątkiem ponownego użycia zewnętrznymi efektami
+‘Mercé’ Gregora, Capitano Nocnych Szydeł, można użyć maks. 2 razy na turę, nie licząc ponownych użyć przez efekty zewnętrzne
 
 #### Pasywka bojowa: Czyściciel Famiglie
 
 *od ulepszenia 4; posiadane 2× Lenistwo, posiadane 2× Żądza*
 
-Przy pokonaniu wroga albo zniszczeniu Party zyskuje 2 [Wzrost Mocy Przebicia] w następnej turze (1 raz na turę)  
+Gdy zabija wroga lub niszczy część, zyskuje na następną turę: [Wzrost Mocy Przebicia] 2 (1 raz na turę)  
   
-Przy użyciu podstawowej Umiejętności ataku, jeżeli Szybkość celu jest niższa, nakłada 1 [Spadek Mocy Obrony] na cel za każde 2 różnicy Szybkości (maks. 2 na turę)  
+Przy użyciu podstawowej umiejętności ataku, jeśli cel jest wolniejszy od tej jednostki, nakłada na cel: [Spadek Mocy Obrony] 1 za każde 2 pkt różnicy szybkości (maks. 2 na turę)  
   
-Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) ma 20% HP lub mniej, stosuje „Mercé” na celu (1 raz na turę)  
-- Jeżeli po ataku przeżył tylko 1 wróg, ta pasywka uruchamia się także wtedy, gdy cel jest Przełamany
+Gdy sojusznik kończy podstawową umiejętność ataku przeciw wrogowi, a HP wroga (Korpusu) wynosi 20% lub mniej, używa na nim ‘Mercé’ (1 raz na turę)  
+- Jeśli po ataku przeżył 1 wróg, aktywuje się także, gdy cel jest w stanie przełamania
 
 #### Pasywka wsparcia: Celowanie w szczelinę
 
 *od ulepszenia 3; rezonans 3× Lenistwo*
 
-1 Sojusznik z najwyższą Szybkością: przy użyciu podstawowej Umiejętności ataku, jeżeli Szybkość głównego celu jest niższa, nakłada 1 [Spadek Mocy Obrony] na cel za każde 3 różnicy Szybkości (maks. 2 na turę)
+Gdy 1 najszybszy sojusznik używa podstawowej umiejętności ataku, a główny cel jest od niego wolniejszy, nakłada na cel: [Spadek Mocy Obrony] 1 za każde 3 pkt różnicy szybkości (maks. 2 na turę)
 
 #### Kwestie
 
@@ -1914,20 +1914,20 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 - **Porażka:** Do Biblioteki czy przez Zaułki… niepotrzebnie się głowiłem… Fuu… choćbym uciekał przed czystką Kciuka… przed wyznaczoną śmiercią… uciec się nie dało.
 
 ### 000 Lobotomy E.G.O:: Lamp — Gregor
-Season 7: Kumo no ito · oti on akA · Sprzęt E.G.O, Limbus Company, LCE
+Season 7: Kumo no ito · oti on akA · Ekwipunek E.G.O, Limbus Company, LCE
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
-| HP                        | 86 (+3,14 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                                 |
-| Poziom obrony             | poziom +5                                                             |
-| Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 40%                                                                   |
-| Grzech wyróżniony         | Przygnębienie                                                         |
-| Słowa kluczowe            | Zatonięcie, Oparzenie                                                 |
-| Data aktualizacji         | 20260205                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                         |
+| HP                        | 86 (+3,14 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                                      |
+| Poziom obrony             | poziom +5                                                                  |
+| Odporności                | Cięcie ×1 (Norma), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 40%                                                                        |
+| Grzech wyróżniony         | Przygnębienie                                                              |
+| Słowa kluczowe            | Zatonięcie, Oparzenie                                                      |
+| Data aktualizacji         | 20260205                                                                   |
 
 #### Umiejętność 1 (×3): Intensywne spojrzenie: zero dystansu
 
@@ -1936,25 +1936,25 @@ Season 7: Kumo no ito · oti on akA · Sprzęt E.G.O, Limbus Company, LCE
 |          1 | Gniew  | Przebicie |          2 |         +4 |      2 |           +1 |    1 |
 |          3 | Gniew  | Przebicie |          3 |         +4 |      2 |           +1 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Zyskuje 1 [Spętanie] w następnej turze  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]
+*Od ulepszenia 1:* [Przy użyciu] Zyskuje na następną turę: [Spętanie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 2
 
-*Od ulepszenia 2:* Po spełnieniu któregokolwiek z poniższych warunków Moc Monet +1  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-[Przy Użyciu] Zyskuje 1 [Spętanie] w następnej turze  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]
+*Od ulepszenia 2:* Po spełnieniu choć jednego z warunków: moc monety +1  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+[Przy użyciu] Zyskuje na następną turę: [Spętanie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 2
 
-*Od ulepszenia 4:* Po spełnieniu któregokolwiek z poniższych warunków Moc Monet +1  
-- Jeżeli Szybkość celu jest o 3 lub więcej wyższa niż własna  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-[Przy Użyciu] Jeżeli cel ma 6+ (suma [Zatonięcie] i [Oparzenie]), Moc Monet +1  
-[Przy Użyciu] Zyskuje 1 [Spętanie] w następnej turze  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
+*Od ulepszenia 4:* Po spełnieniu choć jednego z warunków: moc monety +1  
+- Cel jest szybszy od tej jednostki o co najmniej 3  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+[Przy użyciu] Jeśli suma efektów [Zatonięcie] i [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zyskuje na następną turę: [Spętanie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 3
 
 #### Umiejętność 2 (×2): Niewidzialnym zniszczyć widzialne
 
@@ -1963,33 +1963,33 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Zatonięcie]
 |          1 | Przygnębienie | Przebicie |          2 |         +3 |      4 |           +2 |    1 |
 |          3 | Przygnębienie | Przebicie |          3 |         +3 |      4 |           +2 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 1: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Oparzenie]
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 2: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2
 
-*Od ulepszenia 2:* Po spełnieniu któregokolwiek z poniższych warunków Moc Starcia +2  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1
+*Od ulepszenia 2:* Po spełnieniu choć jednego z warunków: siła starcia +2  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 2: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 
-*Od ulepszenia 4:* Po spełnieniu któregokolwiek z poniższych warunków Moc Starcia +2  
-- Jeżeli Szybkość celu jest o 3 lub więcej wyższa niż własna  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-[Przy Użyciu] Jeżeli cel ma 6+ (suma [Zatonięcie] i [Oparzenie]), Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Zadaje obrażenia Uderzenia równe 30% końcowych obrażeń tej monety  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2
+*Od ulepszenia 4:* Po spełnieniu choć jednego z warunków: siła starcia +2  
+- Cel jest szybszy od tej jednostki o co najmniej 3  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+[Przy użyciu] Jeśli suma efektów [Zatonięcie] i [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 2  
+Moneta 2: [Przy trafieniu] Obrażenia od Uderzenia równe 30% końcowych obrażeń tej monety  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)
 
 #### Umiejętność 3 (×1): Zbawienie dla oczarowanych lampą
 
@@ -1998,29 +1998,29 @@ Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2
 |          3 | Pycha  | Przebicie |          4 |         +4 |      3 |           +5 |    1 |
 |          4 | Pycha  | Przebicie |          5 |         +4 |      3 |           +5 |    1 |
 
-*Od ulepszenia 3:* Po spełnieniu któregokolwiek z poniższych warunków Moc Monet +1 i zadaje +20% obrażeń  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-[Przy Użyciu] Jeżeli cel ma [Omam], wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami i Moc Starcia +3  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 3: Jeżeli cel (Rdzeń) ma 25% HP lub mniej albo cel ma [Omam], zadaje +60% obrażeń  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma [Omam], zadaje obrażenia Przygnębienia równe 60% końcowych obrażeń tej monety
+*Od ulepszenia 3:* Po spełnieniu choć jednego z warunków: moc monety +1, obrażenia +20%  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+[Przy użyciu] Jeśli cel ma efekt [Oczarowanie], wszystkie monety tej umiejętności zmieniają się w: [Niezniszczalna Moneta], a siła starcia +3  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
+Moneta 3: Jeśli HP celu (Korpus) wynosi 25% lub mniej albo cel ma efekt [Oczarowanie]: obrażenia +60%  
+Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Oczarowanie]: obrażenia od Przygnębienia równe 60% końcowych obrażeń tej monety
 
-*Od ulepszenia 4:* Po spełnieniu któregokolwiek z poniższych warunków Moc Monet +1 i zadaje +40% obrażeń  
-- Jeżeli Szybkość celu jest o 3 lub więcej wyższa niż własna  
-- Jeżeli Szybkość wynosi 1 lub mniej  
-- Jeżeli cel ma [Omam]  
-[Przy Użyciu] Jeżeli cel ma 6+ (suma [Zatonięcie] i [Oparzenie]), Moc Monet +1  
-[Przy Użyciu] Jeżeli cel ma [Omam], wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami i Moc Starcia +3  
-[Koniec Ataku] Jeżeli cel ginie albo ma 3 stosy [Omam], zyskuje 1 [Wzmocnienie Monet Plus] w następnej turze (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 3: Jeżeli cel (Rdzeń) ma 25% HP lub mniej albo cel ma [Omam], zadaje +60% obrażeń  
-Moneta 3: [Przy Trafieniu] Jeżeli cel ma [Omam], zadaje obrażenia Przygnębienia równe 80% końcowych obrażeń tej monety
+*Od ulepszenia 4:* Po spełnieniu choć jednego z warunków: moc monety +1, obrażenia +40%  
+- Cel jest szybszy od tej jednostki o co najmniej 3  
+- Własna szybkość wynosi 1 lub mniej  
+- Cel ma efekt [Oczarowanie]  
+[Przy użyciu] Jeśli suma efektów [Zatonięcie] i [Oparzenie] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Jeśli cel ma efekt [Oczarowanie], wszystkie monety tej umiejętności zmieniają się w: [Niezniszczalna Moneta], a siła starcia +3  
+[Po ataku] Jeśli cel zginął lub [Oczarowanie] celu wynosi 3, zyskuje na następną turę: [Wzmocnienie Monet Dodatnich] 1 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
+Moneta 3: Jeśli HP celu (Korpus) wynosi 25% lub mniej albo cel ma efekt [Oczarowanie]: obrażenia +60%  
+Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Oczarowanie]: obrażenia od Przygnębienia równe 80% końcowych obrażeń tej monety
 
 #### Obrona: Knot z palonych piór
 
@@ -2029,184 +2029,184 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma [Omam], zadaje obrażenia Przygnębien
 |          1 | Neutral       | obrona: blok |          3 |         +9 |      1 |           +5 |    1 |
 |          4 | Przygnębienie | obrona: blok |          3 |        +10 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Blok Zdatny do Starcia]  
-[Początek Walki] Zyskuje [Lampa] do 8 stosów; za każdy zyskany stos otrzymuje obrażenia HP równe 1% Maks. HP (ten efekt nie obniża HP poniżej 1)  
-[Koniec Tury] Nakłada 1 [Pośpiech] w następnej turze na ([Spętanie] / 3) innych Sojuszników z najniższą Szybkością (1 raz na turę, zaokrąglone w dół)  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 1:* [Garda Podejmująca Starcie]  
+[Na początku walki] Zyskuje: [Lampa], aż będzie 8, i otrzymuje obrażenia HP równe 1% maks. HP za każdy zyskany punkt (ten efekt nie obniża HP poniżej 1)  
+[Na koniec tury] Nakłada na następną turę: [Przyspieszenie] 1 na najwolniejszych sojuszników poza sobą (liczba: [Spętanie] na sobie / 3) (1 raz na turę, z zaokrągleniem w dół)  
+Moneta 1: [Niezniszczalna Moneta]
 
-*Od ulepszenia 4:* [Blok Zdatny do Starcia]  
-[Początek Walki] Zyskuje [Lampa] do 8 stosów; za każdy zyskany stos otrzymuje obrażenia HP równe 1% Maks. HP (ten efekt nie obniża HP poniżej 1)  
-[Koniec Tury] Nakłada 1 [Pośpiech] w następnej turze na ([Spętanie] / 2) innych Sojuszników z najniższą Szybkością (1 raz na turę, zaokrąglone w dół)  
-Moneta 1: [Moneta Niezniszczalna]
+*Od ulepszenia 4:* [Garda Podejmująca Starcie]  
+[Na początku walki] Zyskuje: [Lampa], aż będzie 8, i otrzymuje obrażenia HP równe 1% maks. HP za każdy zyskany punkt (ten efekt nie obniża HP poniżej 1)  
+[Na koniec tury] Nakłada na następną turę: [Przyspieszenie] 1 na najwolniejszych sojuszników poza sobą (liczba: [Spętanie] na sobie / 2) (1 raz na turę, z zaokrągleniem w dół)  
+Moneta 1: [Niezniszczalna Moneta]
 
 #### Pasywka bojowa: Lamp oczarowania
 
 *od ulepszenia 1*
 
-Na początku tury zyskuje 1 [Lampa]  
+Na początku tury zyskuje: [Lampa] 1  
   
-Minimalna i maksymalna Szybkość nie podlegają zmianom zewnętrznych efektów  
+Minimalna i maksymalna szybkość nie zmieniają się pod wpływem efektów zewnętrznych  
   
-Przy łańcuchowaniu Umiejętności może przekierować celowanie Umiejętności ataku na siebie niezależnie od Szybkości (wyłącznie w walkach skupionych)  
+Przy wyznaczaniu umiejętności może niezależnie od szybkości przekierować na siebie atak wroga (tylko w skupionej walce)  
   
-Zamiast zyskiwać [Pośpiech], zyskuje 1 [Wzrost Mocy Starcia] (1 raz na turę)  
-- Po uruchomieniu tego efektu nie może zyskiwać [Pośpiech] do końca tury
+Zamiast zyskać efekt [Przyspieszenie] zyskuje: [Wzrost Siły Starcia] 1 (1 raz na turę)  
+- Potem w tej turze nie może zyskać efektu [Przyspieszenie]
 
 #### Pasywka bojowa: Instrukcja biegłości w sprzęcie E.G.O
 
 *od ulepszenia 1*
 
-Na początku tury zyskuje 1 [Wzrost Poziomu Obrony] za każdego sojusznika wyposażonego w Sprzęt E.G.O (maks. 3)  
+Na początku tury za każdego sojusznika noszącego sprzęt E.G.O zyskuje: [Wzrost Poziomu Obrony] 1 (maks. 3)  
   
-Gdy sojusznik ginie, zyskuje 2 [Wzrost Obrażeń Przebicia] w następnej turze (1 raz na turę)
+Gdy zginie sojusznik, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 2 (1 raz na turę)
 
 #### Pasywka bojowa: Lamp oczarowania
 
 *od ulepszenia 2*
 
-Na początku tury zyskuje 1 [Lampa]  
+Na początku tury zyskuje: [Lampa] 1  
   
-Minimalna i maksymalna Szybkość nie podlegają zmianom zewnętrznych efektów  
+Minimalna i maksymalna szybkość nie zmieniają się pod wpływem efektów zewnętrznych  
   
-Przy łańcuchowaniu Umiejętności może przekierować celowanie Umiejętności ataku na siebie niezależnie od Szybkości (wyłącznie w walkach skupionych)  
+Przy wyznaczaniu umiejętności może niezależnie od szybkości przekierować na siebie atak wroga (tylko w skupionej walce)  
   
-Zamiast zyskiwać [Pośpiech], zyskuje 1 [Wzrost Mocy Starcia] (1 raz na turę)  
-- Po uruchomieniu tego efektu nie może zyskiwać [Pośpiech] do końca tury
+Zamiast zyskać efekt [Przyspieszenie] zyskuje: [Wzrost Siły Starcia] 1 (1 raz na turę)  
+- Potem w tej turze nie może zyskać efektu [Przyspieszenie]
 
 #### Pasywka bojowa: Instrukcja biegłości w sprzęcie E.G.O
 
 *od ulepszenia 2*
 
-Na początku tury zyskuje 1 [Wzrost Poziomu Obrony] za każdego sojusznika wyposażonego w Sprzęt E.G.O (maks. 3)  
+Na początku tury za każdego sojusznika noszącego sprzęt E.G.O zyskuje: [Wzrost Poziomu Obrony] 1 (maks. 3)  
   
-Gdy sojusznik ginie, zyskuje 2 [Wzrost Obrażeń Przebicia] w następnej turze (1 raz na turę)
+Gdy zginie sojusznik, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 2 (1 raz na turę)
 
 #### Pasywka bojowa: Oczy jasne jak lampy
 
 *od ulepszenia 2; rezonans 2× Przygnębienie*
 
-Na początku walki zyskuje 1 [Lampa]  
+Na początku walki zyskuje: [Lampa] 1  
   
-Na początku walki odzyskuje 3 Poczytalności, jeżeli istnieje wróg z [Omam]  
+Jeśli na początku walki któryś wróg ma efekt [Oczarowanie], odzyskuje 3 pkt Poczytalności  
   
-Na koniec tury nakłada [Strażnik Lasu] w następnej turze na sojusznika z najwcześniejszą kolejnością Przydziału, który nie spełnia poniższych warunków:  
-- Jest tą jednostką  
-- Jest sojusznikiem posiadającym [Strażnik Lasu]  
-- Jest sojusznikiem, który nie może odzyskiwać Poczytalności przez stany takie jak Panika lub Korozja
+Na koniec tury nakłada na następną turę: [Strażnicy Lasu] na sojusznika o najwcześniejszej pozycji w składzie, który nie spełnia poniższych warunków  
+- Ta jednostka  
+- Sojusznik mający efekt [Strażnicy Lasu]  
+- Sojusznik niezdolny odzyskać Poczytalności (Panika, Korozja itp.)
 
 #### Pasywka bojowa: Lamp oczarowania
 
 *od ulepszenia 4*
 
-Na początku tury zyskuje 1 [Lampa]  
+Na początku tury zyskuje: [Lampa] 1  
   
-Minimalna i maksymalna Szybkość nie podlegają zmianom zewnętrznych efektów  
+Minimalna i maksymalna szybkość nie zmieniają się pod wpływem efektów zewnętrznych  
   
-Przy łańcuchowaniu Umiejętności może przekierować celowanie Umiejętności ataku na siebie niezależnie od Szybkości (wyłącznie w walkach skupionych)  
+Przy wyznaczaniu umiejętności może niezależnie od szybkości przekierować na siebie atak wroga (tylko w skupionej walce)  
   
-Zamiast zyskiwać [Pośpiech], zyskuje 1 [Wzrost Mocy Starcia] (1 raz na turę)  
-- Po uruchomieniu tego efektu nie może zyskiwać [Pośpiech] do końca tury
+Zamiast zyskać efekt [Przyspieszenie] zyskuje: [Wzrost Siły Starcia] 1 (1 raz na turę)  
+- Potem w tej turze nie może zyskać efektu [Przyspieszenie]
 
 #### Pasywka bojowa: Instrukcja biegłości w sprzęcie E.G.O
 
 *od ulepszenia 4*
 
-Na początku tury zyskuje 1 [Wzrost Poziomu Obrony] za każdego sojusznika wyposażonego w Sprzęt E.G.O (maks. 3)  
+Na początku tury za każdego sojusznika noszącego sprzęt E.G.O zyskuje: [Wzrost Poziomu Obrony] 1 (maks. 3)  
   
-Gdy sojusznik ginie, zyskuje 2 [Wzrost Obrażeń Przebicia] w następnej turze (1 raz na turę)
+Gdy zginie sojusznik, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 2 (1 raz na turę)
 
 #### Pasywka bojowa: Oczy jasne jak lampy
 
 *od ulepszenia 4; rezonans 2× Przygnębienie*
 
-Na początku walki zyskuje 1 [Lampa] za każde 2 Rezonansu Przygnębienia (maks. 3)  
+Na początku walki co 2 rezonansu Przygnębienia zyskuje: [Lampa] 1 (maks. 3)  
   
-Na początku walki odzyskuje 5 Poczytalności, jeżeli istnieje wróg z [Omam]  
+Jeśli na początku walki któryś wróg ma efekt [Oczarowanie], odzyskuje 5 pkt Poczytalności  
   
-Na koniec tury nakłada [Strażnik Lasu] w następnej turze na sojusznika z najwcześniejszą kolejnością Przydziału, który nie spełnia poniższych warunków:  
-- Jest tą jednostką  
-- Jest sojusznikiem posiadającym [Strażnik Lasu]  
-- Jest sojusznikiem, który nie może odzyskiwać Poczytalności przez stany takie jak Panika lub Korozja
+Na koniec tury nakłada na następną turę: [Strażnicy Lasu] na sojusznika o najwcześniejszej pozycji w składzie, który nie spełnia poniższych warunków  
+- Ta jednostka  
+- Sojusznik mający efekt [Strażnicy Lasu]  
+- Sojusznik niezdolny odzyskać Poczytalności (Panika, Korozja itp.)
 
 #### Pasywka wsparcia: Czy zostały jeszcze życia do ocalenia?
 
 *od ulepszenia 3; rezonans 3× Gniew*
 
-Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejnością Przydziału, który posiada negatywne efekty  
-- Zyskuje +4 [Wartość Prowokacji] do lewego slotu w następnej turze  
-- Zyskuje 1 [Wzrost Obrażeń Uderzenia] w następnej turze
+Na koniec tury sojusznik o najwcześniejszej pozycji w składzie spośród tych z negatywnym efektem zyskuje poniższe efekty  
+- W następnej turze skrajnie lewy slot zyskuje: [Prowokacja] 4  
+- W następnej turze zyskuje: [Wzrost Obrażeń od Uderzenia] 1
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Despite the popular sentiment, "next time, some other time" rarely do come around. So this time, I'm going to do something about it. Overdue regrets leave behind only that... hideous emotion, after all.
-- **Poranne powitanie:** I'll be taking charge of the Research Facility's morning patrol today. I have to confirm with my own eyes that every intruder has left the premises... and ensure that none of them are still lurking somewhere in here.
-- **Popołudniowe powitanie:** Haven't I always warned you that overindulgence in carbohydrates is what causes postprandial somnolence? Please bring three cups of coffee for my team as well, if you don't mi— ... Huh. No, don't worry about it. Forget what I said, I'll get my own coffee.
-- **Wieczorne powitanie:** I see. So they chose to deny my letter of resignation in return for accepting the mission plan. They made me wait until evening for so plain an answer? How predictable.
-- **Rozmowa 1:** While the facility has been fully restored, research activities can't be immediately resumed. We need time to get things back on track, fill the new vacancies... ... I'll have much to do once we complete this operation—I'll redesign the facility from the ground up. ... Spiderweb, huh? Right, I'd best put to use what I learned.
-- **Rozmowa 2:** I heard a ridiculous rumor, originating from some other department, that I am actually a high-Level Agent who somehow managed to escape the Headquarters when it fell. It must've started making the rounds sometime around yesterday, I believe. I understand that many are curious as to where I might've got my hands on this Headquarters gear, but do any of you really think that conjecture makes any sense? *puff* ... Please, shoot down those unproductive rumors whenever you hear them.
-- **Rozmowa 3:** I am indeed proud of every scholastic success I have achieved in my life dedicated to research, but not once did I think them to be radiant. ... Perhaps that is what made me curious to know what the so-called "radiant pride" of this E.G.O Gear is.
-- **Rozmowa po synchronizacji 1:** Do you truly believe me to be in the dark about the higher-ups' machinations? I'm just keeping my mouth shut because... Because what good would I do by pointing that out? But I hope they won't forget that *somebody* is always watching, scrutinizing as they scheme.
-- **Rozmowa po synchronizacji 2:** I know that killing the so-called "Ring Nursefather" won't change a thing. That's why my participation amounts to nothing but a blind chase for self-satisfaction, a hideous act of cowardice with avenging the dead as a convenient excuse to soothe my conscience.
-- **Bezczynność:** One mustn't stop vocalizing their thoughts like this, lest they are dazzled by the Abnormality's whispers. The strangeness of unusual thoughts becomes more obvious when spoken aloud, and it will help you realize that déjà vu is only an illusion of the mind.
-- **Synchronizacja:** I can see everything with utter clarity, no matter the distance—things I couldn't see before, things that were shrouded in shadows. ... That's enough testing. It's obvious that I have enough aptitude to wield both this E.G.O and the Gift at the same time.
-- **Wybór do składu:** The mission'll be starting soon. Everyone— ... Don't let me lose sight of you.
-- **Wejście na etap:** It's you... You are the beast of this forest.
-- **Wybór w walce:** Sadly, only the dead live in my forest. Now, the only thing I can do... is kill the beast.
-- **Rozpoczęcie ataku:** Boosting E.G.O Attunement...
-- **Przełamanie wroga:** Sit still.
-- **Przełamanie:** No to klops…
-- **Pokonanie wroga:** I'm here to save you.
-- **Własna śmierć:** So... this is how it ends, huh...
-- **Udana próba:** If this should help raise the chance of our success, then why not.
-- **Nieudana próba:** No need to comfort me over this. We researchers consider such failure nothing more than a harmless goof.
-- **Zwycięstwo:** You know what's really devastating? That it's going to be my own hands that scribble "Mission Accomplished" on the post-mortem report. *sigh* There are more names to be erased. Actually, I think I'll discard that research proposal entirely.
-- **Zwycięstwo EX CLEAR:** I wasn't actually trying to teach you life lessons like "there's always more to reality than what meets the eye" or "the really important things are invisible to the eye." I just wanted to try slamming this invisible weapon over your head.
-- **Porażka:** Hah... I see. There never was any beast... in this forest...
+- **Pozyskanie Tożsamości:** Wbrew powszechnemu przekonaniu ‘następny raz’ zwykle nie nadchodzi. Dlatego tym razem zamierzam coś zrobić. Spóźniony żal zostawia po sobie tylko paskudne uczucie.
+- **Poranne powitanie:** Poranny obchód laboratorium biorę na siebie. Muszę osobiście sprawdzić, czy wszyscy intruzi na pewno się wynieśli i czy któryś gdzieś się nie ukrywa.
+- **Popołudniowe powitanie:** Ile razy mam powtarzać, że nadmiar węglowodanów wywołuje senność poposiłkową? Dla mojego zespołu wystarczą trzy kawy na tamto biurko… …Ha. Nie, nieważne. Sami sobie weźmiemy, więc proszę puścić to mimo uszu.
+- **Wieczorne powitanie:** No tak, zamiast planu operacji odrzucili wypowiedzenie. Jak na to, że kazali mi czekać do wieczora, nic szczególnego. Ani trochę nie odbiega od przewidywań.
+- **Rozmowa 1:** Instalacje odbudowano, ale badań nie da się od razu wznowić. Stabilizacja potrwa, a wolne etaty trzeba obsadzić na nowo. …Po tej operacji zaprojektuję obiekt od nowa. …Pajęczyna, tak. Czego się człowiek nauczył, to trzeba wykorzystać.
+- **Rozmowa 2:** Od wczoraj, zdaje się, w innym dziale krąży kapitalna plotka, że jestem pracownikiem wysokiej rangi, który uciekł z siedziby głównej. Abstrahując od tego, że nie umiem wyjaśnić, skąd mam ten sprzęt z siedziby głównej, czy ktoś naprawdę uważa, że to ma sens? Fuu… Niech im ktoś powie, żeby darowali sobie te bezproduktywne bzdury.
+- **Rozmowa 3:** Przez całe życie oddawałem się badaniom i to prawda, że jestem dumny z ich wyników… ale ręczę, że nigdy nie uważałem ich za olśniewające. …Może dlatego jestem ciekaw, czym jest ta olśniewająca duma, która podobno przylgnęła do tego sprzętu E.G.O.
+- **Rozmowa po synchronizacji 1:** Myślicie, że nie wiem, że góra kombinuje coś podejrzanego? Po prostu… gadanie o tym niczego nie zmieni, więc trzymam gębę na kłódkę. Ale nie zapominajcie. Ktoś obserwuje każdy wasz podejrzany ruch.
+- **Rozmowa po synchronizacji 2:** Wiem. Wiem, że jeśli zabiję tak zwanego Ojca Serdecznego Palca, nic się nie zmieni. Więc to pewnie tylko samozadowolenie. A jeśli nie, to zwyczajnie… paskudna ucieczka, w której zasłaniam się zmarłymi, żeby ulżyć własnemu sumieniu.
+- **Bezczynność:** Żeby nie dać się omamić słowom Anomalii, najlepiej wypowiadać myśli na głos, o tak. W przeciwieństwie do myśli, obce słowa powiedziane na głos niosą ze sobą déjà vu.
+- **Synchronizacja:** Widzę wszystko wyraźnie, nawet w oddali. Także to, czego dotąd nie mogłem dostrzec, i to, czego nie widziałem przez ciemność. …Na tym zakończmy test. Wygląda na to, że mam dość predyspozycji, by używać jednocześnie tego E.G.O i E.G.O Gift.
+- **Wybór do składu:** Zaraz zaczyna się operacja. Więc wszyscy… nie znikajcie mi z oczu.
+- **Wejście na etap:** To ty… jesteś potworem z tego lasu.
+- **Wybór w walce:** Niestety wszyscy w moim lesie już nie żyją. Mogę tylko zabić potwora.
+- **Rozpoczęcie ataku:** Wzmocnienie dostrojenia E.G.O…
+- **Przełamanie wroga:** Nie ruszaj się.
+- **Przełamanie:** Niedobrze…
+- **Pokonanie wroga:** Zaraz cię uratuję.
+- **Własna śmierć:** Więc to… koniec…
+- **Udana próba:** …Jeśli to podniesie szanse powodzenia operacji, czemu nie.
+- **Nieudana próba:** Pocieszanie zbędne. Dla badacza taka porażka to tylko żart.
+- **Zwycięstwo:** Wiesz, co jest dla mnie teraz najżałośniejsze? Że w raporcie, który napiszę po powrocie do firmy, będę musiał własną ręką wpisać słowa ‘misja zakończona sukcesem’. Fuu… Przybyło nazwisk do wykreślenia. Plan badań chyba po prostu wyrzucę.
+- **Zwycięstwo EX CLEAR:** Że nie wszystko jest takie, jakim się wydaje, albo że najważniejsze jest niewidoczne dla oczu. Nie, nie chodziło mi o taki morał. Chciałem ci po prostu przyłożyć własnym ciosem, którego nikt nie zobaczy.
+- **Porażka:** Ha… rozumiem. W tym lesie nie było… żadnego potwora…
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB] · Sprzęt E.G.O, Limbus Company, LCE
+Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB] · Ekwipunek E.G.O, Limbus Company, LCE
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]             |
-| HP                        | 86 (+3,14 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                                 |
-| Poziom obrony             | poziom +3                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 60% / 30%                                                             |
-| Grzech wyróżniony         | Zazdrość                                                              |
-| Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
-| Data aktualizacji         | 20260319                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]                  |
+| HP                        | 86 (+3,14 za poziom)                                                       |
+| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                                      |
+| Poziom obrony             | poziom +3                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×1 (Norma), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 60% / 30%                                                                  |
+| Grzech wyróżniony         | Zazdrość                                                                   |
+| Słowa kluczowe            | Ładunek, Rozerwanie                                                        |
+| Data aktualizacji         | 20260319                                                                   |
 
 #### Umiejętność 1 (×3): Uwolnienie prądu
 
-| Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
-|          3 | Obżar. | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
+| Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
+|          3 | Obżarstwo | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Przy 3+ [Ładunek] Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
+*Od ulepszenia 1:* [Przy użyciu] Jeśli [Ładunek] na sobie wynosi co najmniej 3: moc monety +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Przy 3+ [Ładunek] Moc Monet +1  
-[Przy Użyciu] Przy 5+ Licznika [Ładunek] Moc Starcia +1  
-Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli [Ładunek] na sobie to min. 3: moc monety +1  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 5: siła starcia +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Zadaje +6% obrażeń za każde 1 [Ładunek] (maks. 30%)  
-[Przy Użyciu] Przy [Ładunek] 3/5+ Moc Monet +1/+2  
-[Przy Użyciu] Moc Starcia +1 za każde 5 Licznika [Ładunek] (maks. 2)  
-[Przy Użyciu] Przy mniej niż 10 Licznika [Ładunek] zyskuje +2 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
+*Od ulepszenia 4:* [Przy użyciu] Obrażenia +6% za każdy pkt efektu [Ładunek] na sobie (maks. 30%)  
+[Przy użyciu] Jeśli [Ładunek] na sobie to min. 3/5: moc monety +1/+2  
+[Przy użyciu] Co 5 licznika efektu [Ładunek] na sobie: siła starcia +1 (maks. 2)  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik poniżej 10: [Ładunek] (licznik +2)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
 #### Umiejętność 2 (×2): Odwrócenie prądu stałego
 
@@ -2215,33 +2215,33 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 |          1 | Przygnębienie | Cięcie |          4 |         +3 |      3 |           +2 |    1 |
 |          3 | Przygnębienie | Cięcie |          4 |         +4 |      3 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Przy 3+ [Ładunek] Moc Monet +1  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 5 Licznika [Ładunek], aby zyskać Moc Bazowa +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 3  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje +([Ładunek]) Licznika [Ładunek] (maks. 3)  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Fotopobudzenie]
+*Od ulepszenia 1:* [Przy użyciu] Jeśli [Ładunek] na sobie to min. 3: moc monety +1  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 5), by zyskać moc bazową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +[Ładunek], maks. 3)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Przy 3+ [Ładunek] Moc Monet +1  
-- Przy 3+ [Ładunek] ostatnia moneta staje się [Moneta Niezniszczalna]em  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 5 Licznika [Ładunek], aby zyskać Moc Bazowa +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 4  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Zyskuje +([Ładunek] + 1) Licznika [Ładunek] (maks. 4)  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]
+*Od ulepszenia 2:* [Przy użyciu] Jeśli [Ładunek] na sobie to min. 3: moc monety +1  
+- Jeśli [Ładunek] to min. 3, ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 5), by zyskać moc bazową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +4)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +([Ładunek]+1), maks. 4)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 2
 
-*Od ulepszenia 4:* [Przy Użyciu] Zadaje +3% obrażeń za każde 1 [Ładunek] (maks. 15%)  
-[Przy Użyciu] Przy [Ładunek] 3/5+ Moc Monet +1/+2  
-- Przy 3+ [Ładunek] ostatnia moneta staje się [Moneta Niezniszczalna]em  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 5 Licznika [Ładunek], aby zyskać Moc Bazowa +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 5  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zyskuje +([Ładunek] + 2) Licznika [Ładunek] (maks. 5)  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]  
-- Przy 3+ [Ładunek] zamiast tego nakłada 3 [Fotopobudzenie]
+*Od ulepszenia 4:* [Przy użyciu] Obrażenia +3% za każdy pkt efektu [Ładunek] na sobie (maks. 15%)  
+[Przy użyciu] Jeśli [Ładunek] na sobie to min. 3/5: moc monety +1/+2  
+- Jeśli [Ładunek] to min. 3, ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 5), by zyskać moc bazową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +([Ładunek]+2), maks. 5)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 2  
+- Jeśli [Ładunek] to min. 3, zamiast tego nakłada: [Fotoelektryczność] 3
 
 #### Umiejętność 3 (×1): Rozładowanie prądu wysokiego napięcia
 
@@ -2250,30 +2250,30 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]
 |          3 | Zazdrość | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
 |          4 | Zazdrość | Cięcie |          5 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 3:* [Początek Walki] Zyskuje [Pancerz Wysokiego Napięcia] równy [Ładunek] (maks. 3, 1 raz na turę)  
-[Przed Użyciem] Przy 3+ [Ładunek] stosuje „Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia” (1 raz na turę)  
-[Przy Użyciu] Przy 3+ [Ładunek] Moc Monet +1  
-- Przy 3+ [Ładunek] ostatnia moneta staje się [Moneta Niezniszczalna]em  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 10 Licznika [Ładunek], aby zyskać Moc Monet +2  
-Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Ładunek]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie] i zwiększa Licznik [Rozerwanie] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]  
-- Przy 3+ [Ładunek] zamiast tego nakłada 3 [Fotopobudzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze równy [Ładunek] (maks. 3)  
-- Przy 5+ [Ładunek] zamiast tego nakłada 3 [Naładowane Żądło] w tej i następnej turze (1 raz na turę)
+*Od ulepszenia 3:* [Na początku walki] Zyskuje: [Pancerz Wysokiego Napięcia] o wartości równej [Ładunek] (maks. 3, 1 raz na turę)  
+[Przed użyciem] Jeśli [Ładunek] na sobie to min. 3, aktywuje się jako ‘Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia’ (1 raz na turę)  
+[Przy użyciu] Jeśli [Ładunek] na sobie to min. 3: moc monety +1  
+- Jeśli [Ładunek] to min. 3, ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 10), by zyskać moc monety +2  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2, [Rozerwanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 2  
+- Jeśli [Ładunek] wynosi co najmniej 3, zamiast tego nakłada: [Fotoelektryczność] 3  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Żądło Ładunku] o wartości [Ładunek] na sobie (maks. 3)  
+- Jeśli [Ładunek] wynosi co najmniej 5, zamiast tego nakłada na tę i następną turę: [Żądło Ładunku] 3 (1 raz na turę)
 
-*Od ulepszenia 4:* [Początek Walki] Zyskuje [Pancerz Wysokiego Napięcia] równy [Ładunek] (maks. 5, 1 raz na turę)  
-[Przed Użyciem] Przy 3+ [Ładunek] stosuje „Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia” (1 raz na turę)  
-[Przy Użyciu] Przy [Ładunek] 3/5+ Moc Monet +1/+2  
-- Przy 3+ [Ładunek] ostatnia moneta staje się [Moneta Niezniszczalna]em  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 10 Licznika [Ładunek], aby zyskać Moc Monet +2  
-Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Ładunek]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Rozerwanie] i zwiększa Licznik [Rozerwanie] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]  
-- Przy 3+ [Ładunek] zamiast tego nakłada 3 [Fotopobudzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze równy [Ładunek] (maks. 5)  
-- Przy 5+ [Ładunek] zamiast tego nakłada 5 [Naładowane Żądło] w tej i następnej turze (1 raz na turę)
+*Od ulepszenia 4:* [Na początku walki] Zyskuje: [Pancerz Wysokiego Napięcia] o wartości równej [Ładunek] (maks. 5, 1 raz na turę)  
+[Przed użyciem] Jeśli [Ładunek] na sobie to min. 3, aktywuje się jako ‘Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia’ (1 raz na turę)  
+[Przy użyciu] Jeśli [Ładunek] na sobie to min. 3/5: moc monety +1/+2  
+- Jeśli [Ładunek] to min. 3, ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 10), by zyskać moc monety +2  
+Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 3, [Rozerwanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 2  
+- Jeśli [Ładunek] to min. 3, zamiast tego nakłada: [Fotoelektryczność] 3  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Żądło Ładunku] o wartości [Ładunek] na sobie (maks. 5)  
+- Jeśli [Ładunek] to min. 5, zamiast tego nakłada na tę i następną turę: [Żądło Ładunku] 5 (1 raz na turę)
 
 #### Umiejętność 4 (×0): Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia
 
@@ -2282,28 +2282,28 @@ Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze r�
 |          3 | Zazdrość | Cięcie |          4 |         +5 |      3 |           +4 |    3 |
 |          4 | Zazdrość | Cięcie |          5 |         +5 |      3 |           +4 |    3 |
 
-*Od ulepszenia 3:* [Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 10 Licznika [Ładunek], aby zyskać Moc Bazowa +1 i Moc Monet +2  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Rozerwanie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Fotopobudzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze równy [Ładunek] (maks. 3)  
-- Przy 5+ [Ładunek] zamiast tego nakłada 3 [Naładowane Żądło] w tej i następnej turze (1 raz na turę)
+*Od ulepszenia 3:* [Przy użyciu] Jeśli [Ładunek] na sobie ma licznik co najmniej 10, zużywa: [Ładunek] (licznik 10), by zyskać moc bazową +1, moc monety +2  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 3  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Żądło Ładunku] o wartości [Ładunek] na sobie (maks. 3)  
+- Jeśli [Ładunek] wynosi co najmniej 5, zamiast tego nakłada na tę i następną turę: [Żądło Ładunku] 3 (1 raz na turę)
 
-*Od ulepszenia 4:* Zadaje +50% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)  
-[Przy Użyciu] Przy 5+ [Ładunek] Moc Monet +1  
-[Przy Użyciu] Przy 10+ Licznika [Ładunek] zużywa 10 Licznika [Ładunek], aby zyskać Moc Bazowa +1 i Moc Monet +2  
-- Jeżeli pozostał Licznik [Ładunek], zużywa do 10 Licznika [Ładunek], zadając +(dodatkowo zużyte z tego efektu Liczniki [Ładunek] x 1.5)% obrażeń (maks. 15%)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Fotopobudzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze równy [Ładunek] (maks. 5)  
-- Przy 5+ [Ładunek] zamiast tego nakłada 5 [Naładowane Żądło] w tej i następnej turze (1 raz na turę)
+*Od ulepszenia 4:* Za każdy cel ataku poniżej wagi ataku tej umiejętności: obrażenia +50% (w skupionej walce liczone wg części)  
+[Przy użyciu] Jeśli [Ładunek] na sobie to min. 5: moc monety +1  
+[Przy użyciu] Jeśli [Ładunek] na sobie ma licznik min. 10, zużywa: [Ładunek] (licznik 10), by zyskać moc bazową +1, moc monety +2  
+- Jeśli zostaje licznik efektu [Ładunek], zużywa: [Ładunek] (licznik maks. 10) i obrażenia +(licznik efektu [Ładunek] dodatkowo zużyty w ten sposób x 1,5)% (maks. 15%)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 3  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Fotoelektryczność] 3  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Żądło Ładunku] o wartości [Ładunek] na sobie (maks. 5)  
+- Jeśli [Ładunek] to min. 5, zamiast tego nakłada na tę i następną turę: [Żądło Ładunku] 5 (1 raz na turę)
 
 #### Obrona: Możliwości obronne tego sprzętu E.G.O są wyjątkowo dobre
 
@@ -2312,159 +2312,169 @@ Moneta 3: [Przy Trafieniu] Nakłada [Naładowane Żądło] w następnej turze r�
 |          1 | Neutral  | obrona: blok |          5 |         +8 |      1 |           +2 |    1 |
 |          4 | Zazdrość | obrona: blok |          5 |        +10 |      1 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Zyskuje 1 [Pancerz Wysokiego Napięcia] (1 raz na turę)  
-[Przy Użyciu] Zyskuje +2 Licznika [Ładunek] (2 razy na turę)  
-[Przy Użyciu] Zyskuje +5 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze
+*Od ulepszenia 1:* [Na początku walki] Zyskuje: [Pancerz Wysokiego Napięcia] 1 (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ładunek] (licznik +2) (2 razy na turę)  
+[Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +5
 
-*Od ulepszenia 4:* [Początek Walki] Zyskuje 2 [Pancerz Wysokiego Napięcia] (1 raz na turę)  
-[Przy Użyciu] Zyskuje Moc Monet równą [Ładunek] (maks. 5)  
-[Przy Użyciu] Zyskuje +2 Licznika [Ładunek] (2 razy na turę)  
-[Przy Użyciu] Zyskuje +5 [Wartość Prowokacji] do tego slotu Umiejętności w następnej turze
+*Od ulepszenia 4:* [Na początku walki] Zyskuje: [Pancerz Wysokiego Napięcia] 2 (1 raz na turę)  
+[Przy użyciu] Moc monety rośnie o wartość efektu [Ładunek] na sobie (maks. 5)  
+[Przy użyciu] Zyskuje: [Ładunek] (licznik +2) (2 razy na turę)  
+[Przy użyciu] W następnej turze [Prowokacja] tego slotu umiejętności +5
 
 #### Pasywka bojowa: Niezłomna żywotność
 
 *od ulepszenia 1*
 
-Zyskuje 1 [Ładunek] za każde łączne zużycie 10 Licznika [Ładunek] podczas walki  
-Każdy zyskiwany [Bariera Ładunku] jest przekształcany w [Pancerz Wysokiego Napięcia]  
+Za każde 10 licznika efektu [Ładunek] zużytego łącznie w walce zyskuje: [Ładunek] 1  
+Zyskiwany efekt [Pole Siłowe Ładunku] zmienia się w: [Pancerz Wysokiego Napięcia]  
   
-Przy 3+ [Ładunek] Minimalna i Maksymalna Szybkość +1  
+Jeśli [Ładunek] na sobie wynosi co najmniej 3: minimalna i maksymalna szybkość +1  
   
-W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, zyskuje (5 + [Ładunek] x 3) [Samoładowanie] (maks. 20, 1 raz na spotkanie)
+Po otrzymaniu w tej walce obrażeń, które sprowadziłyby HP do 0,  
+zyskuje: [Samoładowanie] (wartość: 5 + [Ładunek] na sobie x3; maks. 20, 1 raz na walkę)
 
 #### Pasywka bojowa: Wsparcie wyładowaniem przemiennym
 
 *od ulepszenia 1*
 
-Na początku tury, jeżeli 3+ sojuszników (włącznie z tą jednostką) nosi Sprzęt E.G.O, ona i wszyscy ci sojusznicy zyskują 1 [Wzrost Poziomu Ataku]  
+Jeśli na początku tury co najmniej trzech sojuszników (wliczając tę jednostkę) nosi sprzęt E.G.O,  
+ta jednostka i wszyscy ci sojusznicy zyskują: [Wzrost Poziomu Ataku] 1  
   
-Gdy zużywa Licznik [Ładunek] efektem pasywki E.G.O AEDD Gregor i ma 12 lub mniej Licznika [Ładunek], przy trafieniu orłem zamiast zużywać 2 Licznika [Ładunek], traci po 4 Tarczy albo HP, aby uruchomić efekt pasywki E.G.O  
-- Uruchamia się wyłącznie przy HP 25% lub wyższym
+Gdy pasywka AEDD, E.G.O Gregora, zużywa licznik efektu [Ładunek], a licznik efektu [Ładunek] na sobie wynosi 12 lub mniej: zamiast zużyć 2 licznika efektu [Ładunek] przy trafieniu orłem, aktywuje efekt kosztem 4 pkt Tarczy lub HP  
+- Działa tylko przy HP co najmniej 25%
 
 #### Pasywka bojowa: Niezłomna żywotność
 
 *od ulepszenia 2*
 
-Zyskuje 1 [Ładunek] za każde łączne zużycie 10 Licznika [Ładunek] podczas walki  
-Każdy zyskiwany [Bariera Ładunku] jest przekształcany w [Pancerz Wysokiego Napięcia]  
+Za każde 10 licznika efektu [Ładunek] zużytego łącznie w walce zyskuje: [Ładunek] 1  
+Zyskiwany efekt [Pole Siłowe Ładunku] zmienia się w: [Pancerz Wysokiego Napięcia]  
   
-Przy 3+ [Ładunek] Minimalna i Maksymalna Szybkość +1  
+Jeśli [Ładunek] na sobie wynosi co najmniej 3: minimalna i maksymalna szybkość +1  
   
-W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, zyskuje (5 + [Ładunek] x 3) [Samoładowanie] (maks. 20, 1 raz na spotkanie)
+Po otrzymaniu w tej walce obrażeń, które sprowadziłyby HP do 0,  
+zyskuje: [Samoładowanie] (wartość: 5 + [Ładunek] na sobie x3; maks. 20, 1 raz na walkę)
 
 #### Pasywka bojowa: Wsparcie wyładowaniem przemiennym
 
 *od ulepszenia 2*
 
-Na początku tury, jeżeli 3+ sojuszników (włącznie z tą jednostką) nosi Sprzęt E.G.O, ona i wszyscy ci sojusznicy zyskują 1 [Wzrost Poziomu Ataku]  
+Jeśli na początku tury co najmniej trzech sojuszników (wliczając tę jednostkę) nosi sprzęt E.G.O,  
+ta jednostka i wszyscy ci sojusznicy zyskują: [Wzrost Poziomu Ataku] 1  
   
-Gdy zużywa Licznik [Ładunek] efektem pasywki E.G.O AEDD Gregor i ma 12 lub mniej Licznika [Ładunek], przy trafieniu orłem zamiast zużywać 2 Licznika [Ładunek], traci po 4 Tarczy albo HP, aby uruchomić efekt pasywki E.G.O  
-- Uruchamia się wyłącznie przy HP 25% lub wyższym
+Gdy pasywka AEDD, E.G.O Gregora, zużywa licznik efektu [Ładunek], a licznik efektu [Ładunek] na sobie wynosi 12 lub mniej: zamiast zużyć 2 licznika efektu [Ładunek] przy trafieniu orłem, aktywuje efekt kosztem 4 pkt Tarczy lub HP  
+- Działa tylko przy HP co najmniej 25%
 
 #### Pasywka bojowa: Prowadź. Zapewnię wsparcie.
 
 *od ulepszenia 2; posiadane 2× Przygnębienie, posiadane 2× Zazdrość*
 
-Na początku walki zyskuje +5 Licznika [Ładunek] (1 raz na spotkanie)  
+Na początku walki: [Ładunek] (licznik +5) (1 raz na walkę)  
   
-Na koniec walki, przy ponad 12 Licznika [Ładunek], zużywa nadmiarowe Liczniki [Ładunek] do 8 i zwiększa Licznik [Ładunek] 1 sojusznika o połowę zużytych z tego efektu Liczników (min. 1, zaokrąglone w dół)  
-- Ten efekt najpierw wybiera sojusznika z najniższym Licznikiem [Ładunek] spośród sojuszników z wcześniejszą kolejnością Przydziału  
-- Jeżeli na polu nie ma sojuszników z wcześniejszą kolejnością Przydziału albo ma 3+ [Ładunek], ten efekt jest nieaktywny  
+Jeśli na koniec walki licznik efektu [Ładunek] na sobie przekracza 12,  
+zużywa nadwyżkę licznika efektu [Ładunek] (maks. 8), a u 1 sojusznika licznik efektu [Ładunek] rośnie o połowę zużytej w ten sposób wartości (licznik efektu [Ładunek] sojusznika rośnie co najmniej o 1, z zaokrągleniem w dół)  
+- Pierwszeństwo mają sojusznicy z niskim licznikiem efektu [Ładunek] spośród wcześniejszych w składzie  
+- Efekt jest nieaktywny, jeśli na polu walki nie ma sojusznika o wcześniejszej pozycji w składzie lub [Ładunek] na sobie wynosi co najmniej 3  
   
-Przy Rezonansie Przygnębienia lub Zazdrości 3+, zwiększa Licznik [Ładunek] sojuszników z wcześniejszą kolejnością Przydziału o 2 w następnej turze  
-- Nakłada w kolejności Przydziału na (wyższy Rezonans spośród Przygnębienia i Zazdrości - 2) sojuszników (maks. 3)  
-- Przy 3+ [Ładunek] zamiast tego zwiększa Licznik [Ładunek] sojuszników o 4  
-- Jeżeli na polu nie ma sojuszników z wcześniejszą kolejnością Przydziału, zamiast tego zwiększa własny Licznik [Ładunek] o 4
+Przy rezonansie Przygnębienia lub Zazdrości 3 lub wyższym  
+w następnej turze u sojuszników o wcześniejszej pozycji w składzie: [Ładunek] (licznik +2)  
+- Działa w kolejności składu na tylu sojuszników: wyższy z rezonansów Przygnębienia i Zazdrości - 2 (maks. 3)  
+- Jeśli [Ładunek] na sobie wynosi co najmniej 3, zamiast tego u sojuszników: [Ładunek] (licznik +4)  
+- Jeśli na polu walki nie ma sojusznika o wcześniejszej pozycji w składzie, zamiast tego na sobie: [Ładunek] (licznik +4)
 
 #### Pasywka bojowa: Niezłomna żywotność
 
 *od ulepszenia 4*
 
-Zyskuje 1 [Ładunek] za każde łączne zużycie 10 Licznika [Ładunek] podczas walki  
-Każdy zyskiwany [Bariera Ładunku] jest przekształcany w [Pancerz Wysokiego Napięcia]  
+Za każde 10 licznika efektu [Ładunek] zużytego łącznie w walce zyskuje: [Ładunek] 1  
+Zyskiwany efekt [Pole Siłowe Ładunku] zmienia się w: [Pancerz Wysokiego Napięcia]  
   
-Przy 3+ [Ładunek] Minimalna i Maksymalna Szybkość +1  
+Jeśli [Ładunek] na sobie wynosi co najmniej 3: minimalna i maksymalna szybkość +1  
   
-W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, zyskuje (5 + [Ładunek] x 3) [Samoładowanie] (maks. 20, 1 raz na spotkanie)
+Po otrzymaniu w tej walce obrażeń, które sprowadziłyby HP do 0,  
+zyskuje: [Samoładowanie] (wartość: 5 + [Ładunek] na sobie x3; maks. 20, 1 raz na walkę)
 
 #### Pasywka bojowa: Wsparcie wyładowaniem przemiennym
 
 *od ulepszenia 4*
 
-Na początku tury, jeżeli 3+ sojuszników (włącznie z tą jednostką) nosi Sprzęt E.G.O, ona i wszyscy ci sojusznicy zyskują 1 [Wzrost Poziomu Ataku]  
+Jeśli na początku tury co najmniej trzech sojuszników (wliczając tę jednostkę) nosi sprzęt E.G.O,  
+ta jednostka i wszyscy ci sojusznicy zyskują: [Wzrost Poziomu Ataku] 1  
   
-Gdy zużywa Licznik [Ładunek] efektem pasywki E.G.O AEDD Gregor i ma 12 lub mniej Licznika [Ładunek], przy trafieniu orłem zamiast zużywać 2 Licznika [Ładunek], traci po 4 Tarczy albo HP, aby uruchomić efekt pasywki E.G.O  
-- Uruchamia się wyłącznie przy HP 25% lub wyższym
+Gdy pasywka AEDD, E.G.O Gregora, zużywa licznik efektu [Ładunek], a licznik efektu [Ładunek] na sobie wynosi 12 lub mniej: zamiast zużyć 2 licznika efektu [Ładunek] przy trafieniu orłem, aktywuje efekt kosztem 4 pkt Tarczy lub HP  
+- Działa tylko przy HP co najmniej 25%
 
 #### Pasywka bojowa: Prowadź. Zapewnię wsparcie.
 
 *od ulepszenia 4; posiadane 2× Przygnębienie, posiadane 2× Zazdrość*
 
-Na początku walki zyskuje +10 Licznika [Ładunek] (1 raz na spotkanie)  
+Na początku walki: [Ładunek] (licznik +10) (1 raz na walkę)  
   
-Na koniec walki, przy ponad 12 Licznika [Ładunek], zużywa nadmiarowe Liczniki [Ładunek] do 8 i zwiększa Licznik [Ładunek] 1 sojusznika o połowę zużytych z tego efektu Liczników (zaokrąglone w górę)  
-- Ten efekt najpierw wybiera sojusznika z najniższym Licznikiem [Ładunek] spośród sojuszników z wcześniejszą kolejnością Przydziału  
-- Jeżeli na polu nie ma sojuszników z wcześniejszą kolejnością Przydziału albo ma 3+ [Ładunek], ten efekt jest nieaktywny  
+Jeśli na koniec walki licznik efektu [Ładunek] na sobie przekracza 12,  
+zużywa nadwyżkę licznika efektu [Ładunek] (maks. 8), a u 1 sojusznika licznik efektu [Ładunek] rośnie o połowę zużytej w ten sposób wartości (z zaokrągleniem w górę)  
+- Pierwszeństwo mają sojusznicy z niskim licznikiem efektu [Ładunek] spośród wcześniejszych w składzie  
+- Efekt jest nieaktywny, jeśli na polu walki nie ma sojusznika o wcześniejszej pozycji w składzie lub [Ładunek] na sobie wynosi co najmniej 3  
   
-Przy Rezonansie Przygnębienia lub Zazdrości 2+, zwiększa Licznik [Ładunek] sojuszników z wcześniejszą kolejnością Przydziału o 2 w następnej turze  
-- Nakłada w kolejności Przydziału na (wyższy Rezonans spośród Przygnębienia i Zazdrości - 1) sojuszników (maks. 3)  
-- Przy 3+ [Ładunek] zamiast tego zwiększa Licznik [Ładunek] sojuszników o 4  
-- Jeżeli na polu nie ma sojuszników z wcześniejszą kolejnością Przydziału, zamiast tego zwiększa własny Licznik [Ładunek] o 4
+Przy rezonansie Przygnębienia lub Zazdrości 2 lub wyższym  
+w następnej turze u sojuszników o wcześniejszej pozycji w składzie: [Ładunek] (licznik +2)  
+- Działa w kolejności składu na tylu sojuszników: wyższy z rezonansów Przygnębienia i Zazdrości - 1 (maks. 3)  
+- Jeśli [Ładunek] na sobie wynosi co najmniej 3, zamiast tego u sojuszników: [Ładunek] (licznik +4)  
+- Jeśli na polu walki nie ma sojusznika o wcześniejszej pozycji w składzie, zamiast tego na sobie: [Ładunek] (licznik +4)
 
 #### Pasywka wsparcia: Defibrylacja
 
 *od ulepszenia 3; rezonans 4× Zazdrość*
 
-Na koniec tury 2 sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Ładunek] i zużytego Specjalnego Ładunku przez ich własne Umiejętności ataku w tej turze (maks. 10)
+Na koniec tury 2 sojuszników o najwcześniejszej pozycji w składzie odzyskuje HP równe sumie licznika efektu [Ładunek] i specjalnego Ładunku zużytych w tej turze przez ich własne umiejętności ataku (maks. 10)
 
 #### Pasywka wsparcia: Defibrylacja
 
 *od ulepszenia 4; rezonans 4× Zazdrość*
 
-Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każdy odzyskuje HP równy sumie Licznika [Ładunek] i zużytego Specjalnego Ładunku przez ich własne Umiejętności ataku w tej turze (maks. 10)
+Na koniec tury 3 sojuszników o najwcześniejszej pozycji w składzie odzyskuje HP równe sumie licznika efektu [Ładunek] i specjalnego Ładunku zużytych w tej turze przez ich własne umiejętności ataku (maks. 10)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Alright, let me welcome you to our humble research team. Take this—I lost a bet today, so I've got to buy everyone a cup of joe.
-- **Poranne powitanie:** Ah... Is it time for my lab rounds? I'm sorry, but do you mind filling in for me for the morning rounds? I'll do another this afternoon. I might be at a point where I must seriously consider my mortality if I were to deny my body's appeal for sleep.
-- **Popołudniowe powitanie:** See? Our bodies are presently overwhelmed with postprandial somnolence caused by overindulgence in carbohydrates—now is the prime time for caffeination. My recommended coffee recharge times are as follows: in 1 hour, in 2 hours and 30 minutes, in 4 hours, in 6 hours, and in 6 hours and 30 minutes.
-- **Wieczorne powitanie:** Still haven't clocked out? I had a hunch I would find you here. Well, as it seems to be a foregone conclusion that we'll both be spending the night here at work, why don't you come over here for a minute? Let me show you something interesting—though hardly an apt compensation for overtime, of course. Another department will soon pay us a visit to undergo a regular check-up...
-- **Rozmowa 1:** Indeed, to lead others is to suffer... though I don't mind the incongruence that may exist between my coworkers and me. But being pushed against my will to take the lead before everyone else... that, I can't stand.
-- **Rozmowa 2:** Potentialities... a cruel word. It gives rise to that delusion of optimism, like a curse... or a wraith. Well, to be fair... Life *would* become more fascinating if we were to believe that sorcery and spirits are real, wouldn't it?
-- **Rozmowa 3:** Hold on. This report—are you the one who filed this? Either sleep deprivation's finally gotten the better of me, or the figures you've recorded here are ridiculously off-target... And don't get me started on the slipshod design of the experiment itself which is, I might add, devoid of any logical thought. ... Ah. Still, I can see you've put in some effort. Go get some rest, why don't you? Staying up all night won't magically produce a good report. These things require a clearer, more intellectual mind.
-- **Rozmowa po synchronizacji 1:** This isn't the first Peccatula containment breach we've had to deal with, but... *puff* Class 3 Peccatula breach is... a tough challenge. Yi Sang, Faust—I'll leave the battle to the two of you for now. I would be remiss to waste an opportunity to compile a damage report on E.G.O engagements against multiple opponents.
-- **Rozmowa po synchronizacji 2:** ... So the pebbles rolled and rolled, eventually amassing into this mountainous pile—the terminus of dregs that could not even become Distortions. Their potentialities must have manifested as an unstoppable, downhill inertia, and... *exhale*
-- **Bezczynność:** I must've dreamed. *sigh* I still remember... everything.
-- **Synchronizacja:** Activating structural analyzer... Mm. It's operational. Alright, drill that shape into your heads, because if I flip a tail with the Monolith... this may very well be what I become. Take a good look at the vulnerabilities now, so you can take me out in one fell swoop later. Got it?
-- **Wybór do składu:** Entrusting the exertion of physical force to a researcher, I must say, is a rather ill-considered arrangement.
-- **Wejście na etap:** If there is no one equal to the task... then it's up to me to resolve this predicament.
-- **Wybór w walce:** Experiment is underway. Do practice caution when controlling the variables.
-- **Rozpoczęcie ataku:** Let us run a test and trial.
-- **Przełamanie wroga:** Admirable effort. However...
-- **Przełamanie:** Ngh... Hah.
-- **Pokonanie wroga:** ... Nothing too remarkable.
-- **Własna śmierć:** Well... I don't suppose I was all that exceptional either...
-- **Udana próba:** Work Result: Good. Hm. Faster reaction speed, as expected.
-- **Nieudana próba:** Work Result: Bad. Well, I'll take it. Production rate has increased.
-- **Zwycięstwo:** It would seem there is a bit of questionable irregularity in the test results. That's fine. Failure is expected of ordinary minds; making the effort to overcome it is what defines the ideal researcher. I must admit, I find such an effort rather impressive. Amending failure is something I have never done—never had to do myself.
-- **Zwycięstwo EX CLEAR:** Hm... Very well. I'll forward this report directly to the higher-ups. The figures look promising. Ah, you there, are you well-rested now? Then deliver this report for me... and take this, too. It's a report on your experiment. I made a few adjustments—run the test again. Hmm...? Why thank me? I lent you my aid simply by virtue of my superior mind.
-- **Porażka:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
+- **Pozyskanie Tożsamości:** No dobrze, na początek powiedzmy, że witam w zespole badawczym. Bierz ten kubek. Przegrałem dzisiejszy zakład, więc stawiam wszystkim kawę.
+- **Poranne powitanie:** Ach… obchód kontrolny instytutu? Przykro mi, ale zrobię go po południu, więc rano zajmij się tym, proszę. Jeśli teraz też odpuszczę sen… chyba mogę umrzeć.
+- **Popołudniowe powitanie:** Rozumiesz? Teraz jest najlepszy moment, żeby kupić sobie kawę. Pora, kiedy po dawce węglowodanów szybko robi się sennie. Inne dobre momenty… za godzinę, za dwie i pół godziny, za cztery, za sześć i za sześć i pół.
+- **Wieczorne powitanie:** Jednak jeszcze nie wyszedłeś. Z powrotem do domu chyba nici, więc może podejdziesz na chwilę? Żadna to rekompensata, ale pokażę ci coś ciekawego. Podobno ma do nas przyjść inny dział na badania okresowe…
+- **Rozmowa 1:** Przewodzenie innym to męka… Rozumiem, że trzeba pracować z ludźmi, z którymi trudno się zgrać, ale być wypchniętym przed wszystkich, kiedy się tego nie chce… to nieprzyjemne.
+- **Rozmowa 2:** Możliwości to okrutne słowo. Sprawiają, że w głowie wciąż chodzi za człowiekiem nadzieja na dobry wynik. Jak klątwa albo upiór… Ale cóż. Wiara, że istnieje magia czy duchy, jest jednak ciekawsza. Nie sądzisz?
+- **Rozmowa 3:** Chwileczkę, ten raport to ty przygotowałeś? Albo jestem zmęczony i źle widzę, albo liczby są wpisane bez sensu… A projekt eksperymentu nie ma w sobie logiki. …No. Cóż, starałeś się. Idź odpocznij. Takich rzeczy nie rozwiązuje się długim czuwaniem. To praca, która wymaga trochę więcej intelektu.
+- **Rozmowa po synchronizacji 1:** Ucieczki Peccatula to nie pierwszyzna, ale… fuu, kiedy pada izolatka typu 3, robi się ciężko… Yi Sang, Faust. Przejmijcie na chwilę walkę. Koniecznie muszę zebrać dane o obrażeniach z walki z wieloma przeciwnikami przy użyciu E.G.O w takich warunkach.
+- **Rozmowa po synchronizacji 2:** …Toczący się kamyk aż tak urósł? Kres odpadów, które nie zdołały stać się nawet Zniekształceniem. Najwyraźniej możliwości potoczyły się w złą stronę. A potem siłą bezwładności toczyły się dalej w tym kierunku… fuu.
+- **Bezczynność:** Śniło mi się coś? Haa… Wciąż… pamiętam, tak.
+- **Synchronizacja:** Uruchamiam analizator struktury… Hm. Działa. Zapamiętajcie dobrze tę strukturę. Jeśli w ruletce Monolithu trafię pusty los… mogę się w coś takiego zmienić. Zaznaczcie sobie słabe punkty i załatwcie mnie za jednym zamachem. Jasne?
+- **Wybór do składu:** Kiepsko, że badacza ciągle zmusza się do używania siły.
+- **Wejście na etap:** Skoro nie ma nikogo lepszego… sam muszę się tym zająć.
+- **Wybór w walce:** Trwa eksperyment, więc pilnuj kontroli zmiennych.
+- **Rozpoczęcie ataku:** No, sprawdźmy.
+- **Przełamanie wroga:** Wysiłek godny pochwały, ale…
+- **Przełamanie:** Kh… ha.
+- **Pokonanie wroga:** …Przeciętniak.
+- **Własna śmierć:** Cóż… widać ja też nie byłem aż tak wybitny…
+- **Udana próba:** Wynik pracy: Dobry. Hm, zgodnie z przewidywaniem rośnie szybkość reakcji.
+- **Nieudana próba:** Wynik pracy: Zły. Cóż, to też dobrze. Wzrosła produkcja.
+- **Zwycięstwo:** W wynikach eksperymentu chyba trochę szumu. Nic nie szkodzi. Porażki przeciętnych to rzecz naturalna, a wytrwała praca mimo porażek to wzór idealnego badacza. Uważam, że to imponujące. Sam nigdy tego nie robiłem.
+- **Zwycięstwo EX CLEAR:** Hm… dobrze. Ten raport od razu przekażę wyżej. Liczby są dobre. Ach. Ty, odpocząłeś już? To zajmij się tym raportem, proszę. To też weź. Twój raport z eksperymentu. Trochę go poprawiłem. Powtórz eksperyment. Hm…? Pomogłem, bo jestem lepszy, i tyle. Po co dziękować?
+- **Porażka:** Gniew to tylko szpetne uczucie, ale… takie powtarzanie przeszłości wywołuje wzburzenie emocji… fuu…
 
 ### 000 Szef Biura Jutrzenka — Gregor
 Walpurgisnacht - IX · Fikserzy, Biuro Jutrzenka
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Walpurgisnacht - IX                                                   |
-| HP                        | 85 (+3,1 za poziom)                                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
-| Poziom obrony             | poziom +4                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 55%                                                                   |
-| Grzech wyróżniony         | Gniew                                                                 |
-| Słowa kluczowe            | Oparzenie, Drżenie                                                    |
-| Data aktualizacji         | 20260709                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Walpurgisnacht - IX                                                        |
+| HP                        | 85 (+3,1 za poziom)                                                        |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                      |
+| Poziom obrony             | poziom +4                                                                  |
+| Odporności                | Cięcie ×0,5 (Wytrzymałość), Przebicie ×1 (Norma), Uderzenie ×2 (Podatność) |
+| Progi Przełamania (HP)    | 55%                                                                        |
+| Grzech wyróżniony         | Gniew                                                                      |
+| Słowa kluczowe            | Oparzenie, Drżenie                                                         |
+| Data aktualizacji         | 20260709                                                                   |
 
 #### Umiejętność 1 (×3): Błysk świtu
 
@@ -2473,22 +2483,22 @@ Walpurgisnacht - IX · Fikserzy, Biuro Jutrzenka
 |          1 | Lenistwo | Cięcie |          3 |         +3 |      2 |           +2 |    1 |
 |          3 | Lenistwo | Cięcie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Przy 30+ stosach [Płomień Świtu] ta Umiejętność zyskuje dodatkową monetę 2 jako [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
+*Od ulepszenia 1:* [Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 30: dodatkowa moneta 2 jako [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
-*Od ulepszenia 2:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma [Oparzenie] i [Drżenie] celu) (maks. 3)  
-[Przy Użyciu] Przy 30+ stosach [Płomień Świtu] ta Umiejętność zyskuje dodatkową monetę 2 jako [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
+*Od ulepszenia 2:* [Przy użyciu] Moc końcowa +1 za każde 4 pkt sumy [Oparzenie] i [Drżenie] celu (maks. 3)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 30: dodatkowa moneta 2 jako [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma [Oparzenie] i [Drżenie] celu) (maks. 3)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] ta Umiejętność zyskuje dodatkową monetę 2 jako [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
+*Od ulepszenia 4:* [Przy użyciu] Moc końcowa +1 za każde 4 pkt sumy [Oparzenie] i [Drżenie] celu (maks. 3)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20: dodatkowa moneta 2 jako [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
 #### Umiejętność 2 (×2): Ostrze barwy zachodu
 
@@ -2497,30 +2507,30 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 |          1 | Pycha  | Cięcie |          4 |         +3 |      3 |           +3 |    1 |
 |          3 | Pycha  | Cięcie |          4 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Przy Użyciu] Przy 20+ stosach [Płomień Świtu] ta Umiejętność zyskuje dodatkową monetę 3 jako [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]
+*Od ulepszenia 1:* [Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20: dodatkowa moneta 3 jako [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 
-*Od ulepszenia 2:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma [Oparzenie] i [Drżenie] celu) (maks. 4)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] ta Umiejętność zyskuje dodatkową monetę 3 jako [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]
+*Od ulepszenia 2:* [Przy użyciu] Moc końcowa +1 za każde 4 pkt sumy [Oparzenie] i [Drżenie] celu (maks. 4)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20: dodatkowa moneta 3 jako [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 
-*Od ulepszenia 4:* [Przy Użyciu] Moc Końcowa +1 za każde 4 (suma [Oparzenie] i [Drżenie] celu) (maks. 4)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] uruchamia poniższe efekty  
-- Ta Umiejętność zyskuje dodatkową monetę 3 jako [Moneta Niezniszczalna]  
-- Przy trafieniu dodatkową monetą wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]
+*Od ulepszenia 4:* [Przy użyciu] Moc końcowa +1 za każde 4 punkty sumy efektów [Oparzenie] i [Drżenie] celu (maks. 4)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20, działają poniższe efekty  
+- Umiejętność zyskuje 1 dodatkową monetę 3 jako [Niezniszczalna Moneta]  
+- Przy trafieniu dodaną monetą wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 
 #### Umiejętność 3 (×1): Ostrze rozcinające świt
 
@@ -2528,38 +2538,38 @@ Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Gniew  | Cięcie |          4 |         +3 |      4 |           +4 |    1 |
 
-*Od ulepszenia 3:* [Początek Walki] Nakłada 2 [Ochrona] na 2 losowych sojuszników poza tą jednostką  
-(najpierw sojusznicy bez [Ochrona]; wśród nich sojusznicy Biura Jutrzenka; 1 raz na turę)  
-[Przed Użyciem] Przy 30 stosach [Płomień Świtu] stosuje „Brzask” zamiast tego (1 raz na turę)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] uruchamia poniższe efekty  
-- Moc Końcowa +1  
-- Wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami  
-[Koniec Ataku] Nakłada 1 [Powitanie Świtu] w następnej turze na wszystkich Sojuszników  
-- Przy 20+ stosach [Płomień Świtu] nakłada dodatkowo 1 [Powitanie Świtu]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2  
-Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Żar]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+*Od ulepszenia 3:* [Na początku walki] Nakłada na 2 losowych innych sojuszników: [Ochrona] 2  
+(najpierw na sojuszników bez efektu [Ochrona], a wśród nich na sojuszników z Biura Jutrzenka; 1 raz na turę)  
+[Przed użyciem] Jeśli [Ogień Jutrzenki] wynosi 30, uruchamia się jako ‘Brzask’ (1 raz na turę)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20, działają poniższe efekty  
+- Moc końcowa +1  
+- Wszystkie monety tej umiejętności to teraz [Niezniszczalna Moneta]  
+[Po ataku] Nakłada na wszystkich sojuszników na następną turę: [Witanie Brzasku] 1  
+- Jeśli [Ogień Jutrzenki] wynosi co najmniej 20, nakłada dodatkowo: [Witanie Brzasku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Żar])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 4:* Zadaje +(suma Mocy [Oparzenie] własnej i celu)% obrażeń (maks. 30%)  
-[Początek Walki] Nakłada 2 [Ochrona] na 2 losowych sojuszników poza tą jednostką  
-(najpierw sojusznicy bez [Ochrona]; wśród nich sojusznicy Biura Jutrzenka; 1 raz na turę)  
-[Przed Użyciem] Przy 30 stosach [Płomień Świtu] stosuje „Brzask” zamiast tego (1 raz na turę)  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Oparzenie] i [Drżenie] celu) (maks. 2)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] uruchamia poniższe efekty  
-- Moc Końcowa +1  
-- Wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami  
-- Przy trafieniu ostatnią monetą uruchamia [Oparzenie] celu. Zmniejsza Licznik Oparzenia celu o 1  
-[Koniec Ataku] Nakłada 1 [Powitanie Świtu] w następnej turze na wszystkich Sojuszników  
-- Przy 20+ stosach [Płomień Świtu] nakłada dodatkowo 1 [Powitanie Świtu]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2  
-Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Żar]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+*Od ulepszenia 4:* Obrażenia +(suma mocy efektu [Oparzenie] na sobie i u celu)% (maks. 30%)  
+[Na początku walki] Nakłada na 2 losowych innych sojuszników: [Ochrona] 2  
+(najpierw na sojuszników bez efektu [Ochrona], a wśród nich na sojuszników z Biura Jutrzenka; 1 raz na turę)  
+[Przed użyciem] Jeśli [Ogień Jutrzenki] wynosi 30, uruchamia się jako ‘Brzask’ (1 raz na turę)  
+[Przy użyciu] Moc monety +1 za każde 6 punktów sumy efektów [Oparzenie] i [Drżenie] celu (maks. 2)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20, działają poniższe efekty  
+- Moc końcowa +1  
+- Wszystkie monety tej umiejętności to teraz [Niezniszczalna Moneta]  
+- Przy trafieniu ostatnią monetą wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1  
+[Po ataku] Nakłada na wszystkich sojuszników na następną turę: [Witanie Brzasku] 1  
+- Jeśli [Ogień Jutrzenki] wynosi co najmniej 20, nakłada dodatkowo: [Witanie Brzasku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Żar])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
 #### Umiejętność 4 (×0): Brzask
 
@@ -2567,46 +2577,46 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Gniew  | Cięcie |          5 |         +3 |      4 |           +4 |    3 |
 
-*Od ulepszenia 3:* Zadaje +50% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)  
-[Przy Użyciu] Nakłada 2 [Ochrona] w następnej turze na 2 losowych sojuszników poza tą jednostką  
-(najpierw sojusznicy bez [Ochrona]; wśród nich sojusznicy Biura Jutrzenka; 1 raz na turę)  
-[Przy Użyciu] Przy 15+ Mocy [Oparzenie] Moc Monet +1  
-[Koniec Ataku] Uruchamia poniższe efekty  
-- Nakłada 3 [Powitanie Świtu] w następnej turze na wszystkich Sojuszników  
-- Zużywa do 15 Mocy [Oparzenie], odzyskując HP równy (15 + zużyta Moc [Oparzenie])% Maks. HP  
-- Zużywa wszystkie stosy [Płomień Świtu]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] o 3  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Drżenie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Żar]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Uruchamia [Oparzenie] celu. Zmniejsza Licznik [Oparzenie] o 1
+*Od ulepszenia 3:* Obrażenia +50% za każdy brakujący cel względem wagi ataku tej umiejętności (w skupionej walce liczą się części)  
+[Przy użyciu] Nakłada na 2 losowych innych sojuszników na następną turę: [Ochrona] 2  
+(najpierw na sojuszników bez efektu [Ochrona], a wśród nich na sojuszników z Biura Jutrzenka; 1 raz na turę)  
+[Przy użyciu] Jeśli moc efektu [Oparzenie] na sobie wynosi co najmniej 15: moc monety +1  
+[Po ataku] Działają poniższe efekty  
+- Nakłada na wszystkich sojuszników na następną turę: [Witanie Brzasku] 3  
+- Zużywa do 15 mocy efektu [Oparzenie] na sobie, by odzyskać HP równe (15 + zużyta moc efektu [Oparzenie])% maks. HP  
+- Zużywa w całości: [Ogień Jutrzenki]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +3)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Żar])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: licznik -1
 
-*Od ulepszenia 4:* Zadaje +75% obrażeń za każdy nadmiarowy Waga ataku ponad liczbę rzeczywistych celów (w walkach skupionych Party)  
-[Przy Użyciu] Nakłada 2 [Ochrona] w następnej turze na 2 losowych sojuszników poza tą jednostką  
-(najpierw sojusznicy bez [Ochrona]; wśród nich sojusznicy Biura Jutrzenka; 1 raz na turę)  
-[Przy Użyciu] Przy 15+ Mocy [Oparzenie] Moc Monet +1  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Oparzenie] i [Drżenie] głównego celu) (maks. 2)  
-[Koniec Ataku] Uruchamia poniższe efekty  
-- Nakłada 3 [Powitanie Świtu] w następnej turze na wszystkich Sojuszników  
-- Zużywa do 15 Mocy [Oparzenie], odzyskując HP równy (15 + zużyta Moc [Oparzenie])% Maks. HP  
-- Zużywa wszystkie stosy [Płomień Świtu]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] o 3  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Drżenie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Konwersja Amplitudy] do [Drżenie - Żar]  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] Uruchamia [Oparzenie] celu. Zmniejsza Licznik [Oparzenie] o 1
+*Od ulepszenia 4:* Obrażenia +75% za każdy brakujący cel względem wagi ataku tej umiejętności (w skupionej walce: części)  
+[Przy użyciu] Nakłada na 2 losowych innych sojuszników na następną turę: [Ochrona] 2  
+(najpierw na sojuszników bez efektu [Ochrona], wśród nich na tych z Biura Jutrzenka; 1 raz na turę)  
+[Przy użyciu] Jeśli moc efektu [Oparzenie] na sobie wynosi co najmniej 15: moc monety +1  
+[Przy użyciu] Moc monety +1 za każde 6 pkt sumy [Oparzenie] i [Drżenie] głównego celu (maks. 2)  
+[Po ataku] Działają poniższe efekty  
+- Nakłada na wszystkich sojuszników na następną turę: [Witanie Brzasku] 3  
+- Zużywa do 15 mocy [Oparzenie] na sobie, by odzyskać HP równe (15 + zużyta moc [Oparzenie])% maks. HP  
+- Zużywa w całości: [Ogień Jutrzenki]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +3)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 5  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Żar])  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: licznik -1
 
 #### Umiejętność 5 (×0): 1121607
 
@@ -2620,35 +2630,35 @@ Moneta 4: [Przy Trafieniu] Uruchamia [Oparzenie] celu. Zmniejsza Licznik [Oparze
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | obrona: kontra |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Kontra Starciowa]  
-[Początek Walki] Zyskuje 1 [Obrona Wsparcia] (1 raz na turę)  
-[Przy Użyciu] Zyskuje 5 stosów [Płomień Świtu] (1 raz na turę)  
-[Wygrane Starcie] Traci 2 Licznika [Oparzenie] (1 raz na turę)  
-[Koniec Umiejętności] Traci 5 Mocy [Oparzenie] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1
+*Od ulepszenia 1:* [Kontra podejmująca starcie]  
+[Na początku walki] Zyskuje: [Osłanianie] 1 (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ogień Jutrzenki] 5 (1 raz na turę)  
+[Po wygranym starciu] [Oparzenie] na sobie: licznik -2 (1 raz na turę)  
+[Na koniec umiejętności] [Oparzenie] na sobie: moc -5 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 
-*Od ulepszenia 3:* [Kontra Starciowa]  
-[Początek Walki] Zyskuje 1 [Obrona Wsparcia] (1 raz na turę)  
-[Przed Użyciem] Przy 30 stosach [Płomień Świtu] stosuje „Brzask” zamiast tego (1 raz na turę)  
-[Przy Użyciu] Zyskuje 5 stosów [Płomień Świtu] (1 raz na turę)  
-[Wygrane Starcie] Traci 2 Licznika [Oparzenie] (1 raz na turę)  
-[Koniec Umiejętności] Traci 5 Mocy [Oparzenie] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1
+*Od ulepszenia 3:* [Kontra podejmująca starcie]  
+[Na początku walki] Zyskuje: [Osłanianie] 1 (1 raz na turę)  
+[Przed użyciem] Jeśli [Ogień Jutrzenki] wynosi 30, uruchamia się jako ‘Brzask’ (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ogień Jutrzenki] 5 (1 raz na turę)  
+[Po wygranym starciu] [Oparzenie] na sobie: licznik -2 (1 raz na turę)  
+[Na koniec umiejętności] [Oparzenie] na sobie: moc -5 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 
-*Od ulepszenia 4:* [Kontra Starciowa]  
-[Początek Walki] Zyskuje 1 [Obrona Wsparcia] (1 raz na turę)  
-[Przed Użyciem] Przy 30 stosach [Płomień Świtu] stosuje „Brzask” zamiast tego (1 raz na turę)  
-[Przy Użyciu] Zyskuje 5 stosów [Płomień Świtu] (1 raz na turę)  
-[Przy Użyciu] Moc Końcowa +1 za każde 4 (suma [Oparzenie] i [Drżenie] celu) (maks. 2)  
-[Wygrane Starcie] Traci 2 Licznika [Oparzenie] (1 raz na turę)  
-[Koniec Umiejętności] Traci 5 Mocy [Oparzenie] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1
+*Od ulepszenia 4:* [Kontra podejmująca starcie]  
+[Na początku walki] Zyskuje: [Osłanianie] 1 (1 raz na turę)  
+[Przed użyciem] Jeśli [Ogień Jutrzenki] wynosi 30, uruchamia się jako ‘Brzask’ (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ogień Jutrzenki] 5 (1 raz na turę)  
+[Przy użyciu] Moc końcowa +1 za każde 4 punkty sumy efektów [Oparzenie] i [Drżenie] celu (maks. 2)  
+[Po wygranym starciu] [Oparzenie] na sobie: licznik -2 (1 raz na turę)  
+[Na koniec umiejętności] [Oparzenie] na sobie: moc -5 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 
 #### Obrona: Drżenie powietrza
 
@@ -2656,188 +2666,188 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | obrona: kontra |          4 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Kontra Starciowa]  
-Umiejętność wyłącznie dla stanu [Obrona Wsparcia]  
-[Przy Użyciu] Zyskuje 5 stosów [Płomień Świtu] (1 raz na turę)  
-[Przy Użyciu] Zyskuje 2 [Ochrona] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Drżenie]
+*Od ulepszenia 1:* [Kontra podejmująca starcie]  
+Umiejętność tylko dla efektu [Osłanianie]  
+[Przy użyciu] Zyskuje: [Ogień Jutrzenki] 5 (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ochrona] 2 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1
 
-*Od ulepszenia 4:* [Kontra Starciowa]  
-Umiejętność wyłącznie dla stanu [Obrona Wsparcia]  
-[Przy Użyciu] Zyskuje 5 stosów [Płomień Świtu] (1 raz na turę)  
-[Przy Użyciu] Zyskuje 2 [Ochrona] (1 raz na turę)  
-[Przy Użyciu] Moc Monet +1 za każde 6 (suma [Oparzenie] i [Drżenie] celu) (maks. 2)  
-[Przy Użyciu] Przy 20+ stosach [Płomień Świtu] albo jeżeli użyła Umiejętności „Brzask” w tej turze, wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Drżenie]
+*Od ulepszenia 4:* [Kontra podejmująca starcie]  
+Umiejętność tylko dla efektu [Osłanianie]  
+[Przy użyciu] Zyskuje: [Ogień Jutrzenki] 5 (1 raz na turę)  
+[Przy użyciu] Zyskuje: [Ochrona] 2 (1 raz na turę)  
+[Przy użyciu] Moc monety +1 za każde 6 punktów sumy efektów [Oparzenie] i [Drżenie] celu (maks. 2)  
+[Przy użyciu] Jeśli [Ogień Jutrzenki] wynosi co najmniej 20 lub w tej turze padła umiejętność ‘Brzask’, wszystkie monety tej umiejętności to teraz [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1
 
 #### Pasywka bojowa: Fikser o brzasku
 
 *od ulepszenia 1*
 
-Przy pierwszym wejściu na scenę zyskuje 0 stosów [Płomień Świtu]  
+Przy pierwszym pojawieniu się na etapie zyskuje: [Ogień Jutrzenki] 0  
   
-Nie może zostać Przełamana obrażeniami [Oparzenie] ani stracić HP poniżej 1 przez obrażenia [Oparzenie]  
-Otrzymuje -50% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)  
-- Przy HP poniżej 50% efekt wzmacnia się: otrzymuje -75% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)
+Obrażenia od efektu [Oparzenie] nie powodują przełamania ani nie obniżają HP poniżej 1  
+Obrażenia otrzymywane od efektu [Oparzenie] -50% (z zaokrągleniem w dół)  
+- Jeśli HP wynosi poniżej 50%, efekt się wzmacnia: obrażenia otrzymywane od efektu [Oparzenie] -75% (z zaokrągleniem w dół)
 
 #### Pasywka bojowa: Biuro Jutrzenka
 
 *od ulepszenia 1*
 
-Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka (włącznie z tą jednostką), nakłada stosy [Biuro Jutrzenka] na wszystkie Tożsamości Biura Jutrzenka równy ich liczbie na polu  
+Przy pierwszym pojawieniu się na etapie, jeśli na polu walki są co najmniej 2 Tożsamości Biura Jutrzenka (wliczając tę), nakłada na wszystkie Tożsamości Biura Jutrzenka: [Biuro Jutrzenka] w liczbie równej ich liczbie  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
-- Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
-- Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
+Jeśli Sinclair, Fikser Biura Jutrzenka, jest na polu walki, działa, co następuje  
+- Sinclair, Fikser Biura Jutrzenka, zyskuje: [Od Brzasku po Zachód]  
+- Jeśli Gregor, szef Biura Jutrzenka, nie żyje, na początku tury [Od Brzasku po Zachód] u Sinclaira, Fiksera Biura Jutrzenka, przechodzi w nowy efekt: [Płonący Zachód]  
+- Jeśli na początku tury HP Sinclaira, Fiksera Biura Jutrzenka, wynosi poniżej 50%, nakłada: [Mechanizm Ucieczki] (1 raz na walkę)
 
 #### Pasywka bojowa: Fikser o brzasku
 
 *od ulepszenia 2*
 
-Przy pierwszym wejściu na scenę zyskuje 0 stosów [Płomień Świtu]  
+Przy pierwszym pojawieniu się na etapie zyskuje: [Ogień Jutrzenki] 0  
   
-Nie może zostać Przełamana obrażeniami [Oparzenie] ani stracić HP poniżej 1 przez obrażenia [Oparzenie]  
-Otrzymuje -50% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)  
-- Przy HP poniżej 50% efekt wzmacnia się: otrzymuje -75% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)
+Obrażenia od efektu [Oparzenie] nie powodują przełamania ani nie obniżają HP poniżej 1  
+Obrażenia otrzymywane od efektu [Oparzenie] -50% (z zaokrągleniem w dół)  
+- Jeśli HP wynosi poniżej 50%, efekt się wzmacnia: obrażenia otrzymywane od efektu [Oparzenie] -75% (z zaokrągleniem w dół)
 
 #### Pasywka bojowa: Biuro Jutrzenka
 
 *od ulepszenia 2*
 
-Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka (włącznie z tą jednostką), nakłada stosy [Biuro Jutrzenka] na wszystkie Tożsamości Biura Jutrzenka równy ich liczbie na polu  
+Przy pierwszym pojawieniu się na etapie, jeśli na polu walki są co najmniej 2 Tożsamości Biura Jutrzenka (wliczając tę), nakłada na wszystkie Tożsamości Biura Jutrzenka: [Biuro Jutrzenka] w liczbie równej ich liczbie  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
-- Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
-- Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
+Jeśli Sinclair, Fikser Biura Jutrzenka, jest na polu walki, działa, co następuje  
+- Sinclair, Fikser Biura Jutrzenka, zyskuje: [Od Brzasku po Zachód]  
+- Jeśli Gregor, szef Biura Jutrzenka, nie żyje, na początku tury [Od Brzasku po Zachód] u Sinclaira, Fiksera Biura Jutrzenka, przechodzi w nowy efekt: [Płonący Zachód]  
+- Jeśli na początku tury HP Sinclaira, Fiksera Biura Jutrzenka, wynosi poniżej 50%, nakłada: [Mechanizm Ucieczki] (1 raz na walkę)
 
 #### Pasywka bojowa: Morgenfeuer [Warsztat Stigma]
 
 *od ulepszenia 2; posiadane 2× Gniew, posiadane 2× Lenistwo*
 
-Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
-- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi  
-(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)  
-- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit” i „Rozczłonkowanie w samo południe” Biura Jutrzenka Fikser Faust albo „Stygmatyzacja” i „Płonący Cios” Biura Jutrzenka Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)  
+Gdy inna Tożsamość Biura Jutrzenka spełni poniższy warunek, Gregor, szef Biura Jutrzenka, używa umiejętności ‘Błysk świtu’ na wrogim celu (1 raz na turę na Tożsamość)  
+- Jeśli po ataku umiejętnością podstawową trafiony wróg zostaje przełamany, używa jej na ten cel  
+(nie aktywuje się, jeśli cel był przełamany jeszcze przed atakiem)  
+- Po ataku umiejętnością ‘Wyrzut’, ‘Wyrzut - samo południe’ lub ‘Rozczłonkowanie w samo południe’ Faust, Fikserki Biura Jutrzenka, albo ‘Piętno’ lub ‘Płonący cios’ Sinclaira, Fiksera Biura Jutrzenka, używa jej na trafionego wroga (najpierw przełamane cele)  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
-- Traktowane jako uruchomienie [Oparzenie]
+Jeśli Sinclair, Fikser Biura Jutrzenka, jest na polu walki, trafienie dodaną monetą umiejętności podstawowej Gregora, szefa Biura Jutrzenka, zadaje dodatkowe obrażenia typu Gniew równe mocy efektu [Oparzenie] celu (maks. 10, maks. 20 na turę)  
+- Liczy się to jako wywołanie efektu [Oparzenie]
 
 #### Pasywka bojowa: Fikser o brzasku
 
 *od ulepszenia 3*
 
-Przy pierwszym wejściu na scenę zyskuje 0 stosów [Płomień Świtu]  
+Przy pierwszym pojawieniu się na etapie zyskuje: [Ogień Jutrzenki] 0  
   
-Nie może zostać Przełamana obrażeniami [Oparzenie] ani stracić HP poniżej 1 przez obrażenia [Oparzenie]  
-Otrzymuje -50% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)  
-- Przy HP poniżej 50% efekt wzmacnia się: otrzymuje -75% obrażeń z efektów [Oparzenie] (zaokrąglone w dół)
+Obrażenia od efektu [Oparzenie] nie powodują przełamania ani nie obniżają HP poniżej 1  
+Obrażenia otrzymywane od efektu [Oparzenie] -50% (z zaokrągleniem w dół)  
+- Jeśli HP wynosi poniżej 50%, efekt się wzmacnia: obrażenia otrzymywane od efektu [Oparzenie] -75% (z zaokrągleniem w dół)
 
 #### Pasywka bojowa: Biuro Jutrzenka
 
 *od ulepszenia 3*
 
-Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka (włącznie z tą jednostką), nakłada stosy [Biuro Jutrzenka] na wszystkie Tożsamości Biura Jutrzenka równy ich liczbie na polu  
+Przy pierwszym pojawieniu się na etapie, jeśli na polu walki są co najmniej 2 Tożsamości Biura Jutrzenka (wliczając tę), nakłada na wszystkie Tożsamości Biura Jutrzenka: [Biuro Jutrzenka] w liczbie równej ich liczbie  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
-- Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
-- Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
+Jeśli Sinclair, Fikser Biura Jutrzenka, jest na polu walki, działa, co następuje  
+- Sinclair, Fikser Biura Jutrzenka, zyskuje: [Od Brzasku po Zachód]  
+- Jeśli Gregor, szef Biura Jutrzenka, nie żyje, na początku tury [Od Brzasku po Zachód] u Sinclaira, Fiksera Biura Jutrzenka, przechodzi w nowy efekt: [Płonący Zachód]  
+- Jeśli na początku tury HP Sinclaira, Fiksera Biura Jutrzenka, wynosi poniżej 50%, nakłada: [Mechanizm Ucieczki] (1 raz na walkę)
 
 #### Pasywka bojowa: Morgenfeuer [Warsztat Stigma]
 
 *od ulepszenia 3; posiadane 2× Gniew, posiadane 2× Lenistwo*
 
-Posiadając [Powitanie Świtu], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [Płomień Świtu]  
+Mając efekt [Witanie Brzasku], przy trafieniu podstawową umiejętnością ataku zyskuje: [Ogień Jutrzenki] 2  
   
-Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
-- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi  
-(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)  
-- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit” i „Rozczłonkowanie w samo południe” Biura Jutrzenka Fikser Faust albo „Stygmatyzacja” i „Płonący Cios” Biura Jutrzenka Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)  
+Gdy inna Tożsamość Biura Jutrzenka spełni poniższy warunek, Gregor, szef Biura Jutrzenka, używa umiejętności ‘Błysk świtu’ na wrogim celu (1 raz na turę na Tożsamość)  
+- Jeśli po ataku umiejętnością podstawową trafiony wróg zostaje przełamany, używa jej na ten cel  
+(nie aktywuje się, jeśli cel był przełamany jeszcze przed atakiem)  
+- Po ataku umiejętnością ‘Wyrzut’, ‘Wyrzut - samo południe’ lub ‘Rozczłonkowanie w samo południe’ Faust, Fikserki Biura Jutrzenka, albo ‘Piętno’ lub ‘Płonący cios’ Sinclaira, Fiksera Biura Jutrzenka, używa jej na trafionego wroga (najpierw przełamane cele)  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
-- Traktowane jako uruchomienie [Oparzenie]
+Jeśli Sinclair, Fikser Biura Jutrzenka, jest na polu walki, trafienie dodaną monetą umiejętności podstawowej Gregora, szefa Biura Jutrzenka, zadaje dodatkowe obrażenia typu Gniew równe mocy efektu [Oparzenie] celu (maks. 10, maks. 20 na turę)  
+- Liczy się to jako wywołanie efektu [Oparzenie]
 
 #### Pasywka wsparcia: Proteza Warsztatu Stigma
 
 *od ulepszenia 3; rezonans 3× Gniew*
 
-1 Sojusznik z najwyższym obecnym HP nakłada 2 [Drżenie] przy trafieniu wrogów posiadających [Oparzenie] (1 raz na turę)  
-- Jeżeli ten wróg ma 10+ [Oparzenie], przy trafieniu ostatnią monetą wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1 (1 raz na turę)
+Gdy 1 sojusznik o najwyższym aktualnym HP trafia atakiem wroga z efektem [Oparzenie], nakłada: [Drżenie] 2 (1 raz na turę)  
+- Jeśli [Oparzenie] celu wynosi co najmniej 10, przy trafieniu ostatnią monetą wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1 (1 raz na turę)
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ooh... Is that Ssanghwa-cha I smell? It's got a strong aroma and taste today, I like it. Look at that, the egg yolk's sitting right in the center again—very nice.
-- **Poranne powitanie:** Clocked in early this morning, eh, Sinclair? I thought I announced a late start today, what with yesterday's contract going late into the night and all. Morning, Frau Faust. Did the Thousand Needles contract wrap up all right?
-- **Popołudniowe powitanie:** Feel free to grab lunch outside—I'll just scrounge something up here at the office. Hm? Yeah, I just need to go over the logistics of our next contract. Know what I'm talking about, right? It's about this invitation.
-- **Wieczorne powitanie:** *Ooooooof*... I can't even stay seated for long at my age. Days like this, stuck behind a desk, my back feels like it's about to give out by the time dinner rolls around. How about you call it here and head home too, Frau Faust? I'll help you track down where that resonator came from. You need not be concerned about me, Herr Gregor. - No, I mean... I can't just lock the place up and head home with you still sitting here, can I?
-- **Rozmowa 1:** Hm? Oh, this obituary? Pay it no mind. I was never that fond of this "friend," anyway. Foolish old pal... Always saw things so one-dimensionally.
-- **Rozmowa 2:** During those days... The luxury of Ssanghwa-cha this fragrant, or steam this gentle, was beyond anything I could imagine. I only remember the stench of smoke that burned my eyes and throat... and the smell of *humans*—in a bad way.
-- **Rozmowa 3:** Honor, status... You two better not get too hung up on stuff like that. I can't quite put it into words, but the more I wonder about what keeps the City prosperous, a strange sense of dreadful nausea settles in.  I don't remember every detail of what happened, or what I saw, but the body remembers what it experienced. Whatever I can't verbalize can't be linked to anything good, no sir.
-- **Rozmowa po synchronizacji 1:** Say, why don't you think about how many people you have killed so far... and ask yourself whether your life is worth more than theirs?
-- **Rozmowa po synchronizacji 2:** An old body holds as much experience as it has aged. You know what they say, don't you? "It's not the strong who survive... it's the survivors who are strong."
-- **Bezczynność:** *sip* *sigh* ... Man, that boy's a Color Fixer-level when it comes to brewing tea...
-- **Synchronizacja:** ... *puff* Well, I hope you weren't looking forward to a peaceful end after imbruing your hands in so much blood. Gird your loins, rookie. It's about to get real.
-- **Wybór do składu:** Ready, team?
-- **Wejście na etap:** Then let's enter.
-- **Wybór w walce:** Don't waste time worrying about me—focus inward. You wouldn't want to miss the things that really matter.
-- **Rozpoczęcie ataku:** Like the first light...
-- **Przełamanie wroga:** Hm, you must've gotten tired.
-- **Przełamanie:** Just gotta... power through it with a good *oomph*.
-- **Pokonanie wroga:** What a feeble bunch.
-- **Własna śmierć:** There's... no need for all of us... to share the same fate.
-- **Udana próba:** Did you really need an old guy like me to do this for you, Kid?
-- **Nieudana próba:** Uhm... Boy, I can never get the hang of all this new tech stuff.
-- **Zwycięstwo:** I pay much respect to your courage—takes a lot to keep on fighting, especially after those first few clashes must've taught you how outclassed you were. The wounds you've left on this little Office family have taught us a valuable lesson.
-- **Zwycięstwo EX CLEAR:** Must've been a bad day for these fellas or something... I wouldn't have hesitated to take on this contract had I known it would be this easy. Shall we secure the Books of other individuals while the opportunity permits? Sure, why not. Might as well make some extra cash while we're here. Ah, and do make sure to collect every last Zwei book. Those'll fetch a pretty penny.
-- **Porażka:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
+- **Pozyskanie Tożsamości:** Och… ziołowa herbata? Dziś ma wyjątkowo mocny smak i aromat, to lubię. I żółtko znowu ładnie pływa na samym środku, co?
+- **Poranne powitanie:** Sinclair, chłopcze, od rana się napracujesz. Wczoraj zlecenie skończyło się późno, mówiłem, że możecie przyjść później. O, panno Faust. Zlecenie Tysiąc Igieł… dobrze poszło?
+- **Popołudniowe powitanie:** Idźcie zjeść na mieście. Ja coś przekąszę w biurze. No. Muszę się zastanowić, co z następnym zleceniem. Wiecie, prawda? Ostatnio dużo się o nim mówi. O tym zaproszeniu.
+- **Wieczorne powitanie:** Ojej… Już nawet długo usiedzieć na krześle to dla mnie męka. Na starość, jak popracuję do wieczora, to krzyż mi pęka. Panno Faust, ty też nie przesadzaj i wracaj do domu. Pochodzenie tego rezonatora sam sprawdzę. Nie musi się pan o mnie martwić, Gregor. Nie… po prostu jak nie wyjdziesz, to nie zamknę biura…
+- **Rozmowa 1:** Hm? Ten nekrolog? Ach, nie przejmuj się. Ten typ zawsze działał mi na nerwy. Marny był z niego kolega… Zawsze myślał tak płytko.
+- **Rozmowa 2:** Za moich czasów… o takim aromacie ziołowej herbaty można było tylko pomarzyć. Zamiast unoszącej się pary był tylko gryzący dym, a ludźmi pachniało, ale wyłącznie w złym sensie.
+- **Rozmowa 3:** Nie gońcie za bardzo za samą sławą i awansem, dzieciaki. Nie umiem tego dobrze wytłumaczyć… ale kiedy pomyślę o tym, czego mam coraz więcej, nagle robi mi się niedobrze. Pewnie choć ja nie pamiętam… to ciało przypomina sobie z doświadczenia. Że to wszystko nie było niczym dobrym.
+- **Rozmowa po synchronizacji 1:** Policz życia, które odebrałeś… I zadaj sobie pytanie. Czy twoje życie naprawdę jest warte więcej niż one wszystkie razem?
+- **Rozmowa po synchronizacji 2:** Ile lat człowiek nazbierał… tyle doświadczeń wyryło mu się na całym ciele. Przecież się mówi, nie? Że w Mieście silny jest ten, kto przeżył.
+- **Bezczynność:** Uff… No, to już naprawdę klasa Barwnego Fiksera…
+- **Synchronizacja:** …Uff. No i co, myślałeś, że nałykawszy się tyle śmierci, spokojnie to sobie zakończysz? Tym razem lepiej się przygotuj. Żółtodziobie.
+- **Wybór do składu:** Wszyscy gotowi?
+- **Wejście na etap:** No to wchodzimy.
+- **Wybór w walce:** Zamiast przejmować się mną, lepiej pomyśl o sobie. Bo przegapisz to, co najważniejsze.
+- **Rozpoczęcie ataku:** Jak światło brzasku.
+- **Przełamanie wroga:** Bardzo się zmęczyłeś, co?
+- **Przełamanie:** Takie coś… trzeba przetrzymać siłą ducha.
+- **Pokonanie wroga:** Co za cherlaki.
+- **Własna śmierć:** Nie trzeba… dzielić losu… ze wszystkimi.
+- **Udana próba:** Ha, młody człowiek, a nawet tego nie umie.
+- **Nieudana próba:** Hmm… Czemu te dzisiejsze rzeczy są takie skomplikowane?
+- **Zwycięstwo:** Wyrazy szacunku dla waszej odwagi. Po kilku starciach ostrzy powinniście byli zrozumieć… a mimo to nie cofnęliście się do końca. Dzięki wam moi też dostali nauczkę razem z ranami.
+- **Zwycięstwo EX CLEAR:** Coś dziś byli nie w formie…? Gdybym wiedział, że to takie zlecenie, nie musiałbym się nawet zastanawiać. Poszukać też ksiąg innych? Tak, tak. Przy okazji zgarnijmy dodatkowy zarobek. Ach, tę od Zwei koniecznie weź. Sporo za nią dostaniemy.
+- **Porażka:** Myślałem… że kiedyś do tego końca dotrę. Nie żal mi tego, co zostało z życia. Martwi mnie tylko… przyszłość tego młodzika…
 
 ### 000 Haute Couture:: Le Rouge B2F Kłębowisko Kłębek — Gregor
 Season 8: Punctum · Le Rouge, Sisyphe
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 8: Punctum                                                     |
-| HP                        | 80 (+3,2 za poziom)                                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
-| Poziom obrony             | poziom +3                                                             |
-| Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
-| Progi Przełamania (HP)    | 50% / 30%                                                             |
-| Grzech wyróżniony         | Obżar.                                                                |
-| Słowa kluczowe            | Krwawienie, Ładunek                                                   |
-| Data aktualizacji         | 20261126                                                              |
+| Parametr                  | Wartość bazowa                                                             |
+| ------------------------- | -------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                        |
+| Sezon                     | Season 8: Punctum                                                          |
+| HP                        | 80 (+3,2 za poziom)                                                        |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                      |
+| Poziom obrony             | poziom +3                                                                  |
+| Odporności                | Cięcie ×2 (Podatność), Przebicie ×0,5 (Wytrzymałość), Uderzenie ×1 (Norma) |
+| Progi Przełamania (HP)    | 50% / 30%                                                                  |
+| Grzech wyróżniony         | Obżarstwo                                                                  |
+| Słowa kluczowe            | Krwawienie, Ładunek                                                        |
+| Data aktualizacji         | 20261126                                                                   |
 
 #### Umiejętność 1 (×3): Pulsująca Nicią
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Przebicie |          2 |         +2 |      3 |           +3 |    1 |
-|          3 | Obżar. | Przebicie |          2 |         +3 |      3 |           +3 |    1 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Przebicie |          2 |         +2 |      3 |           +3 |    1 |
+|          3 | Obżarstwo | Przebicie |          2 |         +3 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy Użyciu] Przy mniej niż 5 Licznika [Pulsacja] zużywa (2 x (5 - obecne Liczniki [Pulsacja]))% Maks. HP, aby zwiększyć Licznik [Pulsacja] do 5  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 1:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
+[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
+Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
-*Od ulepszenia 2:* [Początek Walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy Użyciu] Przy mniej niż 5 Licznika [Pulsacja] zużywa (2 x (5 - obecne Liczniki [Pulsacja]))% Maks. HP, aby zwiększyć Licznik [Pulsacja] do 5  
-[Przy Użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 2:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
+[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
+[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
+Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
-*Od ulepszenia 4:* [Początek Walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy Użyciu] Przy mniej niż 5 Licznika [Pulsacja] zużywa (2 x (5 - obecne Liczniki [Pulsacja]))% Maks. HP, aby zwiększyć Licznik [Pulsacja] do 5  
-[Przy Użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsacja] (maks. 2)  
-[Przy Użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Pulsacja] o 2  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 4:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
+[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
+[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 2)  
+[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
+Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
+Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
 #### Umiejętność 2 (×2): Tęsknotę i Pożądanie w Jedną Nić
 
@@ -2846,35 +2856,35 @@ Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 |          1 | Żądza  | Przebicie |          4 |         +5 |      2 |           +4 |    1 |
 |          3 | Żądza  | Przebicie |          4 |         +6 |      2 |           +4 |    1 |
 
-*Od ulepszenia 1:* [Początek Walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Początek Walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 1:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
+[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
   
-[Przy Użyciu] Zużywa 4 Licznika [Pulsacja], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
+Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
+Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
-*Od ulepszenia 2:* [Początek Walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Początek Walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 2:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
+[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
   
-[Przy Użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zużywa 4 Licznika [Pulsacja], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
+Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
+Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
-*Od ulepszenia 4:* [Początek Walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Początek Walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 4:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
+[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
   
-[Przy Użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsacja] (maks. 2)  
-[Przy Użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zużywa 4 Licznika [Pulsacja], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 2)  
+[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
+Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
+Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
 #### Umiejętność 3 (×1): Olśniewająco Splątana Nić
 
@@ -2883,33 +2893,33 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 |          3 | Żądza  | Przebicie |          4 |         +4 |      3 |           +5 |    1 |
 |          4 | Żądza  | Przebicie |          5 |         +4 |      3 |           +5 |    1 |
 
-*Od ulepszenia 3:* [Początek Walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
-[Początek Walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
+*Od ulepszenia 3:* [Na początku walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
+[Na początku walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
 - Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [Wzrost Obrażeń]  
   
-[Przy Użyciu] Przy 2+ Mocy [Pulsacja] Moc Końcowa +1  
-[Przy Użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-[Przy Użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
+[Przy użyciu] Przy 2+ Mocy [Pulsowanie] Moc Końcowa +1  
+[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
+[Przy użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
   
-[Koniec Ataku] Zużywa do 15 Licznika [Pulsacja], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
+[Po ataku] Zużywa do 15 Licznika [Pulsowanie], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
 - Jeżeli ten efekt przekroczył maksymalny limit Licznika [Ładunek] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP  
-Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Pulsacja]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Pulsowanie]  
+Moneta 2: [Przy trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
+Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
-*Od ulepszenia 4:* [Początek Walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
-[Początek Walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
+*Od ulepszenia 4:* [Na początku walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
+[Na początku walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
 - Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [Wzrost Obrażeń]  
   
-[Przy Użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsacja] (maks. 3)  
-[Przy Użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
+[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 3)  
+[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
   
-[Koniec Ataku] Zużywa do 15 Licznika [Pulsacja], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
+[Po ataku] Zużywa do 15 Licznika [Pulsowanie], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
 - Jeżeli ten efekt przekroczył maksymalny limit Licznika [Ładunek] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP  
-Moneta 1: [Przy Trafieniu] Zyskuje +8 Licznika [Pulsacja]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
+Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Pulsowanie]  
+Moneta 2: [Przy trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
+Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
 #### Umiejętność 4 (×0): Wiązanie Luźnych Końców
 
@@ -2917,21 +2927,21 @@ Moneta 3: [Przy Trafieniu] Nakłada 3 [Krwawienie]
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Przebicie |          4 |         +4 |      1 |           +0 |    1 |
 
-[Bez Rozróżnienia]  
-[Niestarciowy]  
+[Na oślep]  
+[Wyklucza starcie]  
 Ta Umiejętność ma poniższe właściwości  
 - Nie uruchamia Umiejętności obrony  
 - Zewnętrzne efekty nie mogą ponownie jej użyć  
 - Jej atak nie trafia  
   
-[Przed Użyciem] Jeżeli celem jest sojusznik, zmienia rodzaj własnej Nići  
+[Przed użyciem] Jeżeli celem jest sojusznik, zmienia rodzaj własnej Nići  
 - [Czerwona Nić Pożądania] -> [Złota Nić Tęsknoty]  
 - [Złota Nić Tęsknoty] -> [Błękitna Nić Ukojenia]  
 - [Błękitna Nić Ukojenia] -> [Czerwona Nić Pożądania]  
   
-[Przy Użyciu] Jeżeli nie ma Nići, zyskuje [Czerwona Nić Pożądania]  
+[Przy użyciu] Jeżeli nie ma Nići, zyskuje [Czerwona Nić Pożądania]  
   
-[Koniec Ataku] Jeżeli celem jest sojusznik, nakłada na niego [Połączona Nić] i uruchamia poniższe efekty według posiadanej Nići  
+[Po ataku] Jeżeli celem jest sojusznik, nakłada na niego [Połączona Nić] i uruchamia poniższe efekty według posiadanej Nići  
 - [Czerwona Nić Pożądania]: Zwiększa Licznik [Ładunek] celu o 6  
 - [Złota Nić Tęsknoty]: Nakłada 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] na cel  
 - [Błękitna Nić Ukojenia]: Odzyskuje 15% Maks. HP ona i cel
@@ -2942,14 +2952,14 @@ Ta Umiejętność ma poniższe właściwości
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Przebicie |          6 |         +2 |      2 |           +3 |    3 |
 
-[Niestarciowy]  
+[Wyklucza starcie]  
   
 Przy trafieniu tą Umiejętnością odzyskuje 8% Maks. HP (1 raz na monetę)  
   
-[Przy Użyciu] Zyskuje +3 Licznika [Pulsacja]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Zużywa 5 Licznika [Pulsacja], aby ponownie użyć tę monetę (1 raz na Umiejętność)
+[Przy użyciu] Zyskuje +3 Licznika [Pulsowanie]  
+Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
+Moneta 2: [Przy trafieniu] Nakłada 1 [Krwawienie]  
+Moneta 2: [Przy trafieniu] Zużywa 5 Licznika [Pulsowanie], aby ponownie użyć tę monetę (1 raz na Umiejętność)
 
 #### Obrona: Tam, gdzie Nić Splata Się
 
@@ -2958,38 +2968,38 @@ Moneta 2: [Przy Trafieniu] Zużywa 5 Licznika [Pulsacja], aby ponownie użyć t�
 |          1 | Neutral | obrona: blok |          3 |        +10 |      1 |           +3 |    1 |
 |          4 | Żądza   | obrona: blok |          3 |        +10 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Blok Zdatny do Starcia]  
-[Dwubiegunowość]  
-Jeżeli celuje w sojusznika, ta Umiejętność staje się [Niestarciowy]  
+*Od ulepszenia 1:* [Garda Podejmująca Starcie]  
+[Biegunowość]  
+Jeżeli celuje w sojusznika, ta Umiejętność staje się [Wyklucza starcie]  
   
-[Początek Walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
-[Początek Walki] Zyskuje +4 Licznika [Pulsacja] (2 razy na turę)  
-[Początek Walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]
+[Na początku walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
+[Na początku walki] Zyskuje +4 Licznika [Pulsowanie] (2 razy na turę)  
+[Na początku walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]
 
-*Od ulepszenia 4:* [Blok Zdatny do Starcia]  
-[Dwubiegunowość]  
-Jeżeli celuje w sojusznika, ta Umiejętność staje się [Niestarciowy]  
+*Od ulepszenia 4:* [Garda Podejmująca Starcie]  
+[Biegunowość]  
+Jeżeli celuje w sojusznika, ta Umiejętność staje się [Wyklucza starcie]  
   
-[Początek Walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
-[Początek Walki] Nakłada +2 Licznika [Ładunek] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
-[Początek Walki] Zyskuje +4 Licznika [Pulsacja] (2 razy na turę)  
-[Początek Walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]
+[Na początku walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
+[Na początku walki] Nakłada +2 Licznika [Ładunek] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+[Na początku walki] Zyskuje +4 Licznika [Pulsowanie] (2 razy na turę)  
+[Na początku walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]
 
 #### Pasywka bojowa: Nowy Głos... Nowy, *Szkarłatny* Głos
 
 *od ulepszenia 1*
 
-Zyskuje 1 Mocy [Pulsacja] za każde łączne zużycie 10 Licznika [Pulsacja] podczas walki  
+Zyskuje 1 Mocy [Pulsowanie] za każde łączne zużycie 10 Licznika [Pulsowanie] podczas walki  
   
 Jeżeli Haute Couture::Szkarłatny Bóg Le Rouge Sinclair jest na polu bitwy, nakłada 1 [Złoty Całun]  
   
-Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Duma] (1 raz na spotkanie)  
+Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Godność] (1 raz na spotkanie)  
   
-- Zyskuje 1 [Czerwona Kołyska]  
-- Maksymalny limit Licznika [Pulsacja] +5  
-- Zyskuje +5 Licznika [Pulsacja] przed użyciem Umiejętności „La Voracité” i „La Castration”
+- Zyskuje 1 [Szkarłatna Kołyska]  
+- Maksymalny limit Licznika [Pulsowanie] +5  
+- Zyskuje +5 Licznika [Pulsowanie] przed użyciem Umiejętności „La Voracité” i „La Castration”
 
 #### Pasywka bojowa: Kłębek Splątany w Węzeł
 
@@ -3005,15 +3015,15 @@ Na koniec ataku Umiejętnością Żądzy użytej na wrogu przez sojusznika posia
 
 *od ulepszenia 2*
 
-Zyskuje 1 Mocy [Pulsacja] za każde łączne zużycie 10 Licznika [Pulsacja] podczas walki  
+Zyskuje 1 Mocy [Pulsowanie] za każde łączne zużycie 10 Licznika [Pulsowanie] podczas walki  
   
 Jeżeli Haute Couture::Szkarłatny Bóg Le Rouge Sinclair jest na polu bitwy, nakłada 1 [Złoty Całun]  
   
-Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Duma] (1 raz na spotkanie)  
+Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Godność] (1 raz na spotkanie)  
   
-- Zyskuje 1 [Czerwona Kołyska]  
-- Maksymalny limit Licznika [Pulsacja] +5  
-- Zyskuje +5 Licznika [Pulsacja] przed użyciem Umiejętności „La Voracité” i „La Castration”
+- Zyskuje 1 [Szkarłatna Kołyska]  
+- Maksymalny limit Licznika [Pulsowanie] +5  
+- Zyskuje +5 Licznika [Pulsowanie] przed użyciem Umiejętności „La Voracité” i „La Castration”
 
 #### Pasywka bojowa: Kłębek Splątany w Węzeł
 
@@ -3030,7 +3040,7 @@ Na koniec ataku Umiejętnością Żądzy użytej na wrogu przez sojusznika posia
 *od ulepszenia 2; rezonans 3× Żądza*
 
 Na początku walki zyskuje 1 [Zaszyty]  
-Na początku walki zwiększa Licznik [Pulsacja] o Rezonans Żądzy (maks. 7)
+Na początku walki zwiększa Licznik [Pulsowanie] o Rezonans Żądzy (maks. 7)
 
 #### Pasywka wsparcia: Łatanie
 

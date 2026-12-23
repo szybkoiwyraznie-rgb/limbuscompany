@@ -1,0 +1,29 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Uleczę umierającą ludzkość, gasnące dusze.",
+      "kr_sha256": "efce7770bec168a6b58f604ac9878d4e95aaf45d8ba151163cccd004ee00ca14",
+      "en_sha256": "f5a023a3d9823ebbc7a2738691aa5a4d919e6506515e9743424e5da69d0e1861"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie każdemu spodoba się mój sposób. Ktoś może wyznawać inne wartości niż ja i nie godzić się na prawa i świat, które przyniesiemy.",
+      "kr_sha256": "0b5611a8c5760bf43492d3e131af5a18857172e34fede6c3aad9809a53ea78db",
+      "en_sha256": "1d8cf145aae245c3178b97505d8eeabe692a7bbbb78d45ba2e53c347cf69059e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale… ja tego pragnę. To ja tego pragnę.",
+      "kr_sha256": "3e257aba975e0f1dd43c3891298d0e56f090d73d4b7069c69105b3cdfb76efaf",
+      "en_sha256": "0208cc920ec3a0f63fdc06b5a540e078ce1fbb99e3a65f962461f2c8394ad85f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nawet jeśli dla kogoś to nie będzie sprawiedliwe, i tak będę świecić. Dam ciepło.",
+      "kr_sha256": "22dea09d6f7c4b424f1f1ea953c2c7545e073381f1eda18c486313e07d526219",
+      "en_sha256": "fae3e2449b04a578e3f960ac4ff63f210f9ffede33a7cf6cdbc56e334f61be36"
+    },
+    "dataList[id=4].content": {
+      "pl": "Moją siłą, moim planem.",
+      "kr_sha256": "e3cc3feddfb1e4571816eeed778af210dd03d63a2ab92e421d9f07a8a11d45f2",
+      "en_sha256": "686401d9e53905462a0786b568533b8af8d09f6197fead18a301bbe510245aa1"
+    }
+  }
+}

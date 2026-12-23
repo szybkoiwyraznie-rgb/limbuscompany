@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Serdecznie witamy wszystkich klientów, którzy i dziś odwiedzają nasz Dom Towarowy Sisyphe.",
+      "kr_sha256": "d2eb5726ac21ef5e58e99fbf991128b751d52301234f70edc01af11c6015ef33",
+      "en_sha256": "fadee642bc8dd8ae05ce78353827c6ef550f038f5715701ab7037647eedabc23"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dom Towarowy Sisyphe zawsze dokłada wszelkich starań, by otaczać troską każde doświadczenie, które zdobywają nasi klienci.",
+      "kr_sha256": "1407fbaad07bd3eeb22bf52d365181338a323cd8be64e0b73c5d04bc588d1c3a",
+      "en_sha256": "772ca20c36dcce059844e7c721a77d91732233222dcd30b60949307a1a9c0aef"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nasz Dom Towarowy Sisyphe nieustannie zachęca różnorodne sklepy, by otwierały się i zamykały w rytm najnowszych trendów. Prosimy uważać, by nie zabłądzić, i pamiętać, że plan orientacyjny na 1. piętrze nie został jeszcze do końca zawiązany.",
+      "kr_sha256": "3ded11811581fb25c6057abc7536e07076f08df67a6764a23ce7db507b3cee98",
+      "en_sha256": "abfe09bbe131fe8ff73f717482c4c74230313ae009578d4ba84525b8da147320"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jak zawsze, toalety na wszystkich piętrach domu towarowego są obecnie w remoncie. Prosimy wziąć to pod uwagę.",
+      "kr_sha256": "d13eaca7b2a0f0e94ae609496e527a36018369936044e5e81e0b5b8c76b4e5f0",
+      "en_sha256": "d328171352195f6730b0378290f3f17f6d0c777b2346491846dbe9498a65674c"
+    },
+    "dataList[id=4].content": {
+      "pl": "W celu zapobiegania skażeniom wstęp na podziemny parking mają obecnie wyłącznie wybrani klienci. Klientów, którzy potrzebują karty parkingowej, zapraszamy do Biura Obsługi Klienta na 5. piętrze.",
+      "kr_sha256": "ebafe9678b6406b89a636c9e4906611bcd19c63538459bccf88991b94d148da7",
+      "en_sha256": "cd19dafedc1d84d94326566bee098fc774dad0482b83123013d728d0182cbe22"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ponadto dotykanie wystawionych manekinów jest całkowicie dozwolone. W sprawie produktów noszonych przez manekiny prosimy zwracać się do personelu sklepu, który chętnie udzieli wszelkiej pomocy.",
+      "kr_sha256": "5af2c4ea40645a668a0657c1206303219e24059a3f9d304de06115583eeeeacf",
+      "en_sha256": "1cdf27406a068366dd30fad280ea6bf3c258b57840bab53189e39b5f0cb3c1eb"
+    },
+    "dataList[id=6].content": {
+      "pl": "Prosimy zatem wszystkich, by i dziś dołożyli wszelkich starań, aby zakupy naszych klientów były wartościowe. Życzymy udanych zakupów.",
+      "kr_sha256": "c782355e48b811730d268df4cbd353f4cea12e532f5ffff79d1684105d753268",
+      "en_sha256": "64c4381558a17db8cbcbbf8d795b84dc246c7c8f2b036a4d47cf1de0fdb63c00"
+    }
+  }
+}

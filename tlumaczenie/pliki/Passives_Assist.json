@@ -23,10 +23,9 @@
       "en_sha256": "d0015ee87d8a5e8dcea7f6c1a7d66dc9a10f1d142e65bcde4e6187d570ec03a7"
     },
     "dataList[id=40000103].desc": {
-      "pl": "Po przegranej starciu: zyskuje 3 [DefenseUp] (2 razy na turę)",
+      "pl": "Po przegranym starciu zyskuje: [DefenseUp] 3 (2 razy na turę)",
       "kr_sha256": "89cb6561000be0262fe3819b5aee6d35bafbdfdfaef27ed54957dd91113a6dda",
-      "en_sha256": "714e38abb467d4a19572c37647dc56f512793b6640d09f96a16b4c8c2ff69c89",
-      "origin": "ai"
+      "en_sha256": "714e38abb467d4a19572c37647dc56f512793b6640d09f96a16b4c8c2ff69c89"
     },
     "dataList[id=40000103].name": {
       "pl": "Pigułka Jin Gang",

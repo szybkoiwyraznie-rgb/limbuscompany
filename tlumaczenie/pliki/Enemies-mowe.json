@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=835001].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=835001].name": {
       "pl": "Tułów",
@@ -12,10 +11,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8350].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8350].name": {
       "pl": "Cassetti",
@@ -23,10 +21,9 @@
       "en_sha256": "026a718f6e5a701bf83037df61579c846c4ccaf24bb16d8a8ec05041a4ba7c5b"
     },
     "dataList[id=90145].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90145].name": {
       "pl": "Łaknący pasażer-Bukłak Krwi",
@@ -34,10 +31,9 @@
       "en_sha256": "6fc2ad7d190922734de6e06e6d9e0b4be378980e83115681b3a5bebcbcdace4c"
     },
     "dataList[id=90146].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90146].name": {
       "pl": "Brutalny pasażer-Bukłak Krwi",
@@ -45,10 +41,9 @@
       "en_sha256": "3dec67bd8968f88597ccd2cdf54a4db2c2bf35c9eed06c4c7a1deb27e29f5889"
     },
     "dataList[id=90147].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90147].name": {
       "pl": "Szarżujący pasażer-Bukłak Krwi",
@@ -56,10 +51,9 @@
       "en_sha256": "e58d94f1698ec5355f2df6ed52996969cc1ffb7f10d275b60bdc5a9c7e759791"
     },
     "dataList[id=90148].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90148].name": {
       "pl": "Bezlitosny agent porządkowy-Bukłak Krwi",
@@ -67,10 +61,9 @@
       "en_sha256": "e537d525f36712e90bfd9f7fd941e66f49b7382ce10badf0ee25367ef72e80a3"
     },
     "dataList[id=90149].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90149].name": {
       "pl": "Zażarty agent porządkowy-Bukłak Krwi",
@@ -78,10 +71,9 @@
       "en_sha256": "2117cc88542d3156806f00287b921fa14aedb9a1f783988e1c36503cf6b4a4c5"
     },
     "dataList[id=90150].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90150].name": {
       "pl": "Wygłodniały agent porządkowy-Bukłak Krwi",
@@ -89,10 +81,9 @@
       "en_sha256": "6609c0a0c0da55d8bdf13ca574ceb6306ae1f0088a09d2cfbd5f267a1f3ffd1d"
     },
     "dataList[id=90151].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=90151].name": {
       "pl": "Fikser z protezą-Bukłak Krwi",
@@ -100,10 +91,9 @@
       "en_sha256": "2ed9270c676c3cb56ea5648156eaaca7b4d11edbe8c837e548dbf9cff240cde1"
     },
     "dataList[id=91018].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=91018].name": {
       "pl": "Sasha",

@@ -780,385 +780,385 @@ Widzę kilka kogutów, ledwie żywych.
 ## P10715 — Starszy Brat Środkowego Palca
 
 **???:** …
-**Heathcliff** (*Starszy Brat Środkowego Palca*): Thought you could get away that easy, eh?
-**Heathcliff:** I bring the suffering that was promised to you when you cast me into the world of the *bristly*!
-Bringing punishment to the thief who stole the child's hair salon coupons was a long and arduous journey.
-If all the child wanted was simply revenge, it would have been more efficient to rely on the element of surprise to capture and mete out the deserved consequences.
-But that simply would not do. "Uncool" solutions were not an option for the child.
-Heart-pumping electronic dance music, fully slicked-back hair, and flashy sunglasses still worn even in the dark of the night...
-These were the hallmarks of a "badass" and "cool" entrance befitting a Big Brother of the Middle, thought the child.
-**Heathcliff:** Oi, half-pint... You the one who nicked my coupons?
-**???** (*Złodziej kuponów fryzjerskich*): W-what the hell... I'd heard you might still be in pursuit, but... You came all the way here for that, you damn stalker?!
-**Heathcliff:** ... Stalker? Mate, you seem to be under some grave misconception, 'cuz goin' after a thief ain't the same thing as stalkin' someone.
-**Heathcliff:** ... It's terminal audacity to think that, innit?
-**???:** Well, what else am I supposed to call an obsessed freak who chased me all the way across the City from U Corp. Great Lake?
-**???:** It gets to a point, man.
-**Heathcliff:** Failure to recognize your own crimes... Blatant lack of apology or any sign of remorse for *stealing* the victim's deserved *lusciousness*... Insistence on contentious behaviour...
-**Heathcliff:** Looks like you're gettin' another line in the Book—
-**Heathcliff:** ... Eh?
-**Heathcliff:** Oi, who added this already?
-**Meursault** (*Młodszy Brat Środkowego Palca*): This individual's violation was logged for later punishment in accordance with Title 6, Section 2, Row A.
-**Heathcliff:** ... Yeah?
-**Meursault:** Yes. Because the individual's behavior met the specific conditions required to invoke the aforementioned article.
-**Heathcliff:** But... this bloke's... Eh, nevermind. You did good, lad.
-**Heathcliff:** Alright, let's get this back on track...! The point is, you've just bought yourself another line in the book.
-**???:** ... All this over a lousy coupon to a hair salon, you crazy bastard?
-**???:** I told you I'll pay you back for it, didn't I? Time and time again, I asked if we could make a deal, and you refused to listen every damn time...
-**Heathcliff:** A lousy hair coupon, really? After narkin' me, insulting me by assuming this grudge could be swept under the rug with bribery? A *lousy* hair coupon?
-**Meursault:** Searching for sections relevant to "narking."
-**Heathcliff:** No, forget it. I think I can forgive that minor slight as long as he returns a little something.
-**Heathcliff:** That hair coupon you nicked from me... Hand it over.
+**Heathcliff** (*Starszy Brat Środkowego Palca*): No i proszę… w końcu przyszedłem.
+**Heathcliff:** Żeby wyryć w tobie tyle bólu, ile ja się nacierpiałem, żyjąc jak siano!
+Żeby złapać złodzieja, który ukradł mu kupon fryzjerski, Heathcliff przebył bardzo daleką drogę.
+Najprościej byłoby podkraść się po cichu i za jednym zamachem wykonać wyrok z księgi, ale…
+…to byłaby chyba najbardziej obciachowa decyzja, jaka mogła mu przyjść do głowy.
+Ostra muzyka elektroniczna. Włosy zaczesane do tyłu. I okulary przeciwsłoneczne, z których nie umiał zrezygnować nawet w ciemną noc.
+W jego mniemaniu właśnie tak wyglądało najbardziej szpanerskie, efektowne… wejście godne Starszego Brata.
+**Heathcliff:** Co jest, taki kurdupel… To ty?
+**???** (*Złodziej kuponu fryzjerskiego*): T-ty stalkerze… Słyszałem plotki, że mnie szukasz, ale żeby naprawdę przyleźć aż tutaj…
+**Heathcliff:** …Stalkerze? Od kiedy tak się mówi na kogoś, kto goni złodzieja?
+**Heathcliff:** Strasznie mało ci kultury…
+**???:** A jak mam nazwać gościa, który gonił mnie od samego Wielkiego Jeziora U Corp. aż dotąd?
+**???:** Uparty to można być, ale bez przesady…
+**Heathcliff:** Przez ciebie straciłem puch-, a ty nie dość, że nie przepraszasz, to jeszcze pyskujesz.
+**Heathcliff:** To też zapiszę w księ…
+**Heathcliff:** …Hę?
+**Heathcliff:** Co jest. Kiedy to dopisano?
+**Meursault** (*Młodszy Brat Środkowego Palca*): Zapisałem w księdze do wykonania zgodnie z tytułem 6, ustęp 2, kolumna A.
+**Heathcliff:** …Tak?
+**Meursault:** Tak. Sytuacja odpowiadała przepisowi.
+**Heathcliff:** No… ten tu… nie, dobra, dobrze zrobiłeś.
+**Heathcliff:** W każdym razie…! Właśnie urosło to, co mam od ciebie ściągnąć.
+**???:** …Ale z was zawzięte typy. Tyle zachodu o jeden głupi kupon fryzjerski?
+**???:** Ile razy mówiłem, że zapłacę, żebyśmy się dogadali, a ty nawet nie słuchałeś…
+**Heathcliff:** Już samo to, że myślałeś, że wymażesz wyrytą urazę takim tanim chwytem, jest bezczelne… a teraz co? Głupi kupon fryzjerski?
+**Meursault:** Wyszukam przepisy dotyczące bezczelności.
+**Heathcliff:** Nie, daj spokój. Taką bezczelność… chyba mogę darować, jak tylko odzyskam jedną rzecz.
+**Heathcliff:** Ukradziony kupon fryzjerski. Oddaj mi go grzecznie i tyle.
 **???:** …
-**Heathcliff:** Get your noggin ready, 'cuz this ain't just about the coupon anymore.
-**Heathcliff:** It's about the shame of having to show myself under the sun day after day with a hairdo that has slid so far into the world of the bristly... It's about the desperation of wanting to hide under a cap, yet having to parade around my humiliation... because wearing a cap would've sapped even more vitality from my hair!
-**Heathcliff:** ... All of that has coalesced into this simmering wrath as I journeyed to the east... And I haven't even begun my Pilgrimage of Loyalty to earn the right to become a Great Brother!
-**Heathcliff:** The only thing that'll put this righteous anger to sleep is... to become *luscious*.
-**Heathcliff:** That's right, you daft bastard. That hair coupon you stole from me is now *lusciousness* incarnate.
-**Heathcliff:** What I'm sayin' is that I'm generous enough to turn a blind eye to your... minor insults as long as you return an object of such significance back to my hands. So quit stallin' and cough it up.
-**???:** Huh. And what if I said I can't even if I wanted to? What then?
-**Don Quixote** (*Młodszy Brat Środkowego Palca*): Art thou refusing to return what belongeth to the rightful owner?
-**Heathcliff:** No, as much as it narks me to admit it... That wasn't a refusal.
-**Heathcliff:** Your hair, it's become...
-**Heathcliff:** ... *luscious*.
-The Little Siblings' eyes instantly darted toward the coupon thief's hair at the child's comment.
-The hair looked as though it would flow and wrap gently around the hand when one combs through it with their fingers...
-... Frankly, the subtleties of hairstyling weren't immediately apparent, but borrowing the child's vocabulary, the thief's hair must have become... *luscious*.
-And the fact that such an elevated state was attained not by the child but the thief meant that—
-**Sinclair** (*Młodszy Brat Środkowego Palca*): You little shit! Just stealing Big Bro's hair coupons wasn't enough, huh? You just *had* to use it too, huh?!
-**???:** 'Course I did! Why do you think I stole it in the first place?
-**???:** I mean, just think about it in my shoes. There's really no point in getting a single line forgiven when I'm already neck-deep in your Book of Vengeance, get what I'm saying?
-**???:** And hey, thought I might as well go enjoy a nice visit to the private hair salon when I got the chance, since you're gonna come after me for the rest of my life anyway. Salon du Moelleux, was it? Sure lived up to its name, hah!
-**Meursault:** ... He must be mad.
-Was it wisdom, or foolishness?
-The thief's name was indeed attached to a countless number of Vengeances in the Book, which included stealing from the child's safe, fleeing from the Middle's Vengeance—and everything that happened between then and now.
-Like he said, getting a single Vengeance forgiven wouldn't make a nick of difference anyway.
-Because whichever excuse he had to give, it would end in his execution.
-**Heathcliff:** He sure is awfully mouthy for a bloke about to pop his clogs... You lads reckon he's got Life Insurance or somethin'?
-**Meursault:** A single execution may not be a sufficient counterweight that negates the grudge. However...
-**Meursault:** Mm. There exists precedent for a crime not entirely dissimilar to the one currently being addressed, in which a subject whose life was Insured was killed over a dozen times to be rendered into a state of post-resuscitation mental degradation and punch-drunkenness prior to complete and total extermination.
-**Don Quixote:** Y-yet the villain doth persist in uttering such vile insults to our Big Brother!
-**Don Quixote:** In moments such as this, m-methinks justice ought to be delivered posthaste...
-**Heathcliff:** Hmm... goin' off Great Brother's advice, either way's decent enough...
-**Heathcliff:** What's your take, Sinclair?
-**Sinclair:** Um... How about tenderizing him half-dead first? You'll have an easier time deciding what to do with him once he's too busy swallowing teeth to talk back.
+**Heathcliff:** Wiesz w ogóle? To już nie jest zwykły kupon.
+**Heathcliff:** Upokorzenie każdego dnia, kiedy wiedziałem, że zrobiło mi się siano, a i tak musiałem łazić z taką głową… Nie mogłem jej nawet schować pod czapką, bo bałem się, że jeszcze bardziej oklapnie.
+**Heathcliff:** Jeszcze nawet nie pora na pielgrzymkę lojalności, żeby zostać Wielkim Bratem… a ja osobiście przyjechałem aż na wschód, dusząc w sobie gniew…
+**Heathcliff:** A tak nagromadzony gniew może ugasić tylko puch-.
+**Heathcliff:** Tak jest. Kupon fryzjerski, który mi zwinąłeś, stał się samym puchem-, który straciłem!
+**Heathcliff:** Jak odzyskam coś takiego, to tę odrobinę bezczelności… jestem gotów przeboleć. Więc nie przeciągaj i dawaj.
+**???:** Ha. A co, jeśli nawet gdybym chciał, to już nie mogę go oddać?
+**Don Quixote** (*Młodszy Brat Środkowego Palca*): Nie chcesz oddać, waćpan?
+**Heathcliff:** Nie. Bezczelność polega chyba na czymś innym.
+**Heathcliff:** Twoje włosy… jak śmiesz…
+**Heathcliff:** Mają puch-.
+Na te słowa młodsze rodzeństwo z osłupiałymi minami jak jeden mąż spojrzało na głowę złodzieja kuponu.
+Fryzura sprawiała wrażenie pewniejszej, jakby miękko układała się w dłoni.
+Szczerze mówiąc, trudno było dostrzec różnicę, ale mówiąc słowami Heathcliffa, złodziej najwidoczniej dorobił się puchu-.
+A skoro ten puch- miał złodziej, a nie Heathcliff, to znaczyło…
+**Sinclair** (*Młodszy Brat Środkowego Palca*): Ten sukinsyn! Nie dość, że ukradł Starszemu Bratu kupon fryzjerski, to jeszcze zdążył go wykorzystać?
+**???:** Pewnie, że wykorzystałem! Po co bym kradł, jakbym nie miał wykorzystać?
+**???:** Zresztą, co mi da, że teraz jedną linijkę mi odpuścicie?
+**???:** I tak będziecie mnie gonić do śmierci, to chociaż skorzystam z tej słynnej prywatnej usługi w Salon du Moelleux! Ha, no słynna, słynna, nie powiem!
+**Meursault:** …Najwyraźniej oszalał.
+Nazwać to sprytem czy głupotą?
+Od kradzieży z sejfu Heathcliffa po ucieczkę przed wykonaniem wyroku. A pomiędzy tym gęsto upchane najróżniejsze urazy.
+Jak sam złodziej powiedział, zniknięcie jednej czy dwóch linijek nic by nie zmieniło.
+Bo jakie wymówki by nie wymyślił, na końcu i tak czekała go egzekucja z ręki Heathcliffa.
+**Heathcliff:** …Ma wykupione ubezpieczenie na życie czy co? Cholernie się stawia.
+**Meursault:** Jedna egzekucja raczej się nie zbilansuje. Jednakże…
+**Meursault:** Hm. Odnalazłem precedens, w którym osobnika z podobnym przewinieniem zabito kilkanaście razy, by go otępić, a dopiero potem stracono.
+**Don Quixote:** A-ale on wciąż obraża Starszego Brata tak haniebnymi słowami!
+**Don Quixote:** J-jam zdania, że w takich chwilach tym prędzej należy przywrócić sprawiedliwość…
+**Heathcliff:** Według rady Wielkiego Brata jedno i drugie to niezła interpretacja…
+**Heathcliff:** Sinclair. A ty co myślisz?
+**Sinclair:** Hm… Może najpierw stłuc go prawie na śmierć, a potem się zastanowić?
 **Heathcliff:** …
-**Heathcliff:** ... Hah! I like the sound of that!
-**Sinclair:** Oh! Th-that's...!
-Perhaps the child was pleased with the suggestion,
-Because he produced an adorably tiny sticker from the inside of his coat and pressed it neatly onto his Little Brother's Book.
-**Sinclair:** Thank you, Big Bro...!
-**Heathcliff:** Right, let's crack on with it, then. Let's give him a proper thrashin' before thinkin' about what comes next.
-**???:** You seriously think Life Insurance's what I'm planning to fall back on?
-**???:** You don't actually believe that I spotted you chasing me across half the City and just... didn't bother setting anything up, do you?
-**Sinclair:** That sound... Something's closing in. Meursault, what time is it?
-**Meursault:** It is currently 3:13 in the morning. The Night in the Backstreets has begun.
-A tremor spread through the ground, drawing closer with every passing second. It was the sound of the Sweepers flooding through the roads—for Backstreets residents, a rumble on the road as familiar as the rumble of one's own breath.
-Still... there was something off about this whole situation. The entrance through which the child and his Little Siblings chased their mark looked hastily put together, and the thief was already sprinting toward another room.
-It didn't take long for the child to piece things together. His voice sharply cut through the air as soon as he realized what exactly the thief had in store.
-**Heathcliff:** ...! Grab that bastard! Now!
-**Heathcliff:** Bollocks, I knew somethin' about the entrance looked makeshift...
-**???:** Hahaha!! Too slow!!
-**???:** Have fun getting *swept* away, dumbasses! They won't even leave a bloodstain behind once they're done with you!
-**Don Quixote:** Fie! The wretched villain hath fled into the adjacent room! Our righteous fury shall smite through the door and—
-**Heathcliff:** *fume* ... Nah. That ain't some hideout—that's a proper residential area.
-**Heathcliff:** That cheeky half-pint used his noggin, didn't he.
-**Sinclair:** ... Looks like we're gonna have to hold out against the Sweeper waves, Big Bro.
-**Heathcliff:** Don't ya worry your little head now, lad.
-**Heathcliff:** Even if we get swept away by the waves... the Middle'll settle that score proper. Nobody walks away from the Vengeance.
-The Night in the Backstreets passed, as it always does.
-The thief stepped out from his building, bold and smug.
-He congratulated himself for this well-thought-out plan that finally shook the persistent stalker. No one can survive the tides of Sweepers that consume everything and everyone in their path, he believed. Not even the child.
-However... he seemed to have underestimated the child's tenacity—the unyielding doggedness of the Syndicate that calls itself the Middle.
-**???:** Y-you... Stalker freak! How are you still alive?!
-**Heathcliff:** That it, then? All that prep and you're already done?
-**???:** Shit... Damn it!
-**???:** L-look, don't kill me just yet. There's something you should know...
-**Heathcliff:** Wha, that you weren't actually the one who nicked the coupon?
-**???** (*Złodziej kuponów fryzjerskich?*): Exactly, I'm not the thie—wait... Y-you already knew?!
-**Heathcliff:** Course I did. That bloke in the security footage wasn't anywhere near as tiny as you, half-pint. Gives it away, innit?
-**???:** Ah... Ahh...!
-**Heathcliff:** Been givin' it a think, yeah. Whether I ought to crack your skull open like an egg... or just keep killin' you over and over till this burning anger's spent and satisfied.
-**???:** W-wait! I'll talk. I'll tell you everything, so please...
-**Heathcliff:** It ain't my business findin' out what bloody ties you've got to the real thief now. My lads'll dig 'em up soon enough.
-**Heathcliff:** And you *not* bein' the thief makes no difference either. You've already gone and earned yourself a fresh grudge with me with that little trick you pulled.
-**Heathcliff:** Truth be told, I'm sick of this whole mess givin' me a headache. Got a Pilgrimage of Loyalty comin' up, yeah? Proper nightmare, that Labor. I'd rather clear out all the useless rubbish clutterin' my path before I dedicate myself to it.
-**???:** I... I can help you! Let me ditch that fucking thief and work for you instead...
-**Heathcliff:** That does it.
-**Heathcliff:** You flapping your lying gob, baskin' in that lusciousness like you're the only one who earned it...
-**Heathcliff:** That's about enough to get you and every last sod tied to you...
-**Heathcliff:** ... IMMEDIATE, COMPLETE, AND TOTAL EXTERMINATION!
+**Heathcliff:** …Ha. Dobre, nie?
+**Sinclair:** To, to jest…
+Może spodobała mu się odpowiedź młodszego brata?
+Heathcliff wyjął zza pazuchy naklejkę z uroczym wzorkiem i nakleił ją w księdze młodszego brata.
+**Sinclair:** Dziękuję, Starszy Bracie…!
+**Heathcliff:** No, to najpierw go trochę stłuczmy, a potem pomyślimy.
+**???:** Myślicie, że polegam na jakimś głupim ubezpieczeniu na życie…
+**???:** Myślicie, że skoro wiedziałem, że mnie gonicie, to niczego nie przygotowałem?
+**Sinclair:** Ten dźwięk… Meursault, która godzina?
+**Meursault:** 3:13 nad ranem… Zaczęła się Noc w Zaułkach.
+Drżenie ziemi, kiedy nadciągają Zamiatacze. Dla tych, którzy żyją w Zaułkach Miasta, to pewnie znajomy dźwięk.
+Ale… jakieś byle jakie wejście. I plecy złodzieja, który w pośpiechu biegnie do drzwi innego pokoju.
+Heathcliff bez długiego namysłu chyba przejrzał, o co złodziejowi chodziło, bo podniósł głos.
+**Heathcliff:** …! Łapać gnoja!
+**Heathcliff:** Tak myślałem, że to wejście jakieś lipne…
+**???:** Ha, ha, ha!! Za późno!!
+**???:** Niech was Zamiatacze stratują, aż nie zostanie po was śladu!
+**Don Quixote:** Łotr uciekł do pokoju obok! Wystarczy rozbić to jednym ciosem…
+**Heathcliff:** Fuu… Odpuść. Tam w środku to pewnie prawdziwa strefa mieszkalna.
+**Heathcliff:** Kurdupel, a jednak ruszył głową.
+**Sinclair:** …W takim razie nie zostaje nic innego, jak przetrwać.
+**Heathcliff:** Bez obaw.
+**Heathcliff:** Nawet jak nas porwie… Środkowy Palec na pewno wyrówna tę urazę.
+Po Nocy w Zaułkach.
+Złodziej kuponu fryzjerskiego pewnym krokiem wyszedł z budynku.
+Sądził, że fala Zamiataczy wystarczy, by pozbyć się Heathcliffa.
+Ale… chyba nie docenił uporu Heathcliffa, uporu Środkowego Palca.
+**???:** T… ty stalkerski sukinsynu! Jeszcze nie zdechłeś…
+**Heathcliff:** To wszystko, co przygotowałeś?
+**???:** Cholera… cholera…!
+**???:** N-na razie mnie oszczędź. Bo widzisz, prawda jest taka…
+**Heathcliff:** No co. Że tak naprawdę wcale nie jesteś złodziejem?
+**???** (*Złodziej kuponu fryzjerskiego?*): Wcale nie ukradłem… Co?! T-ty wiedziałeś?
+**Heathcliff:** Typ, którego nagrała kamera, wcale nie był taki mikry jak ty.
+**???:** Ach, aaach…!
+**Heathcliff:** Trochę się zastanawiałem. Rozwalić ci łeb czy zabijać cię, aż mi przejdzie.
+**???:** Z-zaczekaj! Wszystko, wszystko, co wiem, powiem…
+**Heathcliff:** Co cię łączy z tym złodziejem, to już mnie nie obchodzi. Moje chłopaki to porządnie wywęszą.
+**Heathcliff:** To, że nie jesteś złodziejem, też nie ma znaczenia… Już i tak narobiłeś sobie u mnie innej urazy.
+**Heathcliff:** Ja też chciałbym już przestać łamać sobie głowę tym bajzlem…? Niedługo pielgrzymka lojalności, a zanim wezmę się za to ciężkie zadanie… chcę się pozbyć całej drobnicy.
+**???:** P-pomogę ci! Zdradzę tego złodzieja i przejdę na twoją stronę, to…!
+**Heathcliff:** A przede wszystkim.
+**Heathcliff:** Ty. Nie zdzierżę widoku, jak mielisz kłamliwym ozorem i w pojedynkę masz puch-.
+**Heathcliff:** Więc… ty i wszyscy, którzy mają z tobą coś wspólnego…
+**Heathcliff:** Egzekucja na miejscu!
 
-## P10716 — Dom Pająków: Uczeń z Kciuka
+## P10716 — Dom Pająków: Uczeń Kciuka
 
-She leans forward, going for the kill. I see it then—imbalance. A split-second opening. Narrow, but an opportunity nonetheless.
-It's the only pathway to the impossible future I had imagined tens of thousands of times in my mind...
-... the future I had put off time and again, now merely milliseconds away, waiting for me to seize it.
-Maybe I can end it now. Maybe this is my chance.
-That wandering thought cuts deeply through my psyche. As if possessed by some ghost, I raise my sword arm.
-**Rodion** (*Ojciec Kciuka*): Y-you...
-I blink. Before I knew it, the sword in my hand had run through Master's heart.
-It wasn't as if I had a momentary burst of determination, no.
-My body moved on its own—like a creature flinching and curling up just moments before a brutal thrashing. Only this time, it took the shape of a sword driven outward.
-**Rodion:** You... you little...! Heathcliff... You... You dare betray me, after everything...?
-Her eyes widen, almost bulging out of their sockets with shock and resentment. I look on quietly, trying to capture every last detail as Master screams what will be her last words.
-I thought maybe I would feel the urge to pour out my anger on her, laying into her all the resentment I held in my heart. But I find neither there.
-Unlike all those times I imagined it, there is no catharsis. No laughter.
-Not even the sudden surge of tears welling at the corners of my eyes. Nothing.
-Nothing but silence. All that noise in my head, gone. It's so quiet up there that even my heartbeat feels sedate.
-**Yoshihide** (*Dom Pająków*): ... Hah.
-**Yoshihide:** Yeah, well... Not a bad hell... to throw yourselves into.
+Zobaczyłem ułamek sekundy odsłonięcia, kiedy jej ciężar przesunął się do przodu.
+Przyszłość, którą wyobrażałem sobie tysiące, dziesiątki tysięcy razy… a mimo to myślałem, że nigdy nie nadejdzie…
+…ta jedna jedyna przyszłość, którą tyle razy odkładałem, staje przede mną.
+Czy teraz nie dałbym rady jej zabić?
+Ledwie ta krótka myśl przemknęła mi przez głowę, jak opętany pchnąłem mieczem przed siebie i…
+**Rodion** (*Ojciec Kciuka*): Ty…
+…nim się obejrzałem, przebiłem serce mistrzyni.
+Niczego nie postanowiłem.
+Ciało ruszyło się samo… jak wtedy, gdy człowiek kuli się, zanim spadnie cios.
+**Rodion:** Ty…! Heathcliff, ty… jak śmiesz mnie…!
+Patrzyłem na mistrzynię, która z oczami pełnymi żalu darła się na całe gardło, i chłonąłem ten widok, niczego nie pomijając.
+Nie miałem ochoty wylewać gniewu ani okazywać żalu.
+Wbrew wyobrażeniom, że poczuję satysfakcję, nie chciało mi się śmiać…
+…nawet niespodziewany smutek nie napłynął mi do oczu.
+W głowie jest tak cicho, że bicie własnego serca wydaje się zupełnie spokojne.
+**Yoshihide** (*Dom Pająków*): …Ha.
+**Yoshihide:** No… takie piekło… też nie jest… złe.
 **Yoshihide:** …
-Like an ungrateful hound, I sank my fangs into the jugular of the woman who raised me.
-But... this didn't feel like something I'd come to regret down the line.
-As to why that might be...
-... I suppose I must retrace this tale from the very beginning—starting with Yoshihide, the woman who has brought this hellish scene to the House of Spiders.
-The Nursefathers hardly got along amongst themselves.
-It did not take long for me to learn as much after my arrival at the House of Spiders.
-Master spent most days hurling profanities at the other Nursefathers, and they would always return the favour by shooting demeaning looks at her as she drunkenly stumbled around.
-Whenever their look of contempt fell on her (and fall harshly they did), she would snap at me instead, picking apart my behaviour to find the tiniest fault and slapping me across the face.
-I used to believe it was a punishment for my lack of "propriety," but...
-... Well, it's become rather obvious now that she just needed a punchbag to vent her frustrations on.
+Niewdzięcznik, który rzucił się do gardła tej, która go wychowała.
+Ale… nie sądziłem, żebym miał tego kiedyś żałować.
+Żeby wyjaśnić dlaczego, pewnie…
+…trzeba wrócić do opowieści o tej, która stworzyła ten piekielny krajobraz: o Yoshihide.
+Ojcowie nie żyją ze sobą w zgodzie.
+Dowiedziałem się tego już kilka dni po przybyciu do Domu Pająków.
+Mistrzyni codziennie im wymyślała, a Ojcowie patrzyli spode łba na pijaną mistrzynię, jakby była żałosna.
+Ilekroć czuła te spojrzenia, mistrzyni z irytacją wytykała mi błędy i biła mnie po twarzy.
+Z początku myślałem, że to kara za mój brak manier, ale…
+Cóż, po prostu potrzebowała miejsca, żeby wyładować złość.
 **Rodion:** …
-Though the Nursefathers were far from fond of each other, there was one exception.
-The Nursefather of the Pinky.
-They were all careful around her, that woman whose face was always shrouded under a veil.
-The Middle Nursefather, whenever she left the House for whatever reason, would never forget to bring fruits or health supplements for the Pinky Nursefather...
-... and the Index Nursefather prepared and brought her delicious food every meal, or sometimes sat by the shut door of her room to read her a book.
-Even the Ring Nursefather would sometimes hesitate and pace in front of her Corridor, before finally deciding to slip a neatly folded message under the door that he had completed a new piece of art.
-My master, the Thumb Nursefather... also seemed to harbour a similar affection for the veiled woman.
-The difference was that she did not seem willing to go and see the Pinky Nursefather herself, whether because she could not be bothered to do so or couldn't swallow her own pride.
-She'd always send me instead to check in on the Pinky Nursefather and deliver the news back to her.
-It was hardly any trouble, but I never liked doing it. It always made my skin crawl, for whatever reason.
-**???** (*Ojciec Małego Palca*): ... So, she has sent you here again?
-**???:** Sinclair. See your fellow Apprentice away, if you would.
-**???:** I... am not in the mood to receive a guest.
-**Sinclair** (*Uczeń Małego Palca*): ... It will be done, Master.
-**Sinclair:** Pray walk with this humble self of mine, Heathcliff. Master has no wish to converse with anyone today.
-There was always a look of pity in her eyes that gleamed from behind the veil. Pity meant for me, for Sinclair, and all of us Apprentices.
-Why would a prisoner of the House of Spiders, forced to helplessly watch the fast-approaching end of her own life, still have pity to spare for us?
-None of the Apprentices seemed to know the answer to that question.
-Not even Sinclair, her own Apprentice and caretaker.
-I had long given up on having that part of the mystery answered, but... as it turns out, whenever Master began to ramble, she had a hard time stopping herself.
-It was one of those days when Master beat me until the bones of my limbs cracked and fractured, this time because I accidentally spoke too casually to... Miss Don Quixote, having mistaken her to be a fellow titleless Apprentice and not an officially anointed Proxy of the Index.
-Downing a few bottles of liquor had activated her tongue, and she began telling another story she could not end. I braced myself, expecting another long-winded recounting of the Smoke War, only to be struck by something else entirely...
-It was about her "Golden Ticket."
-**Rodion:** Ya... Ya gotta thank Ticket, ya hear me?
-**Rodion:** She's the only reason ya didn't end up another dead vagrant in that Backstreets...
-**Rodion:** It's all 'cuz of what happened to Ticket after she ran away from home.
-**Heathcliff** (*Uczeń Kciuka*): Ran away from home, Master? The very same who fled from the House after "completing all of those tasks single-handedly"?
-**Rodion:** ... Fuck, Heathcliff. Didya really have to bring up that bitch when I'm drinkin'? Ya sure know how to make good booze taste like shit, don'tcha?
-**Heathcliff:** Apologies, Master.
-**Rodion:** Bitch takes after her mommy, that's why.
-**Rodion:** Yeah, come to think of it... Ticket couldn't take it either. Scampered off alone into that wide, unforgiving world out there as if that place was any kinder.
-**Rodion:** *puff*
-**Rodion:** See, though the House of Spiders is kinda like a retirement home for the has-beens... We ain't nobodies, ya know?
-**Rodion:** This is the Finger's casino, and they're all waiting for the Jackpot to drop, ya catch my drift? All five Fingers've got their eyes on this project.
-**Rodion:** Someone with such aptitude just up and leaving the House of Spiders... You can imagine the kind of shit that stirred up.
-**Heathcliff:** The Fingers... tracked her down?
-**Rodion:** Yeah. The Thumb, the Index, and all kinds of motherfuckers the City has to offer went snappin' at her heels until she couldn't take it anymore... and returned home.
-**Rodion:** Comin' home with a baby in her arms was a bit fucked up, but... Whatever, right?
-**Rodion:** She wasn't dead, and the Project was now back on track. Or so we thought.
-**Rodion:** 'Cuz it was "too late" or something, accordin' to Yi Sang.
-**Rodion:** That's when I first learned that the Pinky motherfuckers can't use another Relic once they've chosen one for themselves.
-**Rodion:** And Ticket, well... Tsk, she picked the Dihui Star's Blade over Tiansha Star's.
-**Rodion:** We were fucked beyond any chance of redemption. Whatever our bosses ended up dishing out, we had to take it.
-**Rodion:** Good thing she ended up passing on that unique aptitude to that mongrel brat of hers.
-**Rodion:** So, we decided to start over from scratch with the new girl.
-**Rodion:** Speeding things along with a workaround.
-**Heathcliff:** Ah, then the "new girl," is the one who is currently away from the House—?
-**Rodion:** Yeah. Yoshihide, that bitch.
-**Heathcliff:** What if she chooses to simply... never return, Master?
-**Rodion:** Hah, I'm not worried. She'll be back.
-**Rodion:** 'Cuz she's got somethin' Ticket doesn't.
-And that's all she ever said on that matter. She quietly downed a few more bottles before sleep took her.
-Something "Ticket" doesn't have, but Yoshihide does...
-It was a riddle without a clue, let alone an answer.
-The first threads that formed the solution came later, when I had the opportunity to face Yoshihide as her "Textbook."
-**Heathcliff:** I won't lose... Not to *you*.
-**Heathcliff:** I've watched and heard the same things you've been taught until they're etched into my memories.
-**Yoshihide:** ... Get out of my way.
-**Yoshihide:** I'm not wasting any more time on my inferior copy.
-**Heathcliff:** ... Oi, lass. Lemme ask ya somethin'.
-Yoshihide had sought asylum in an upstart enterprise called Limbus Company.
-I found the records of the assistance they provided her—securing an infiltration route into the House of Spiders, in-depth research projects into Relics, and the like.
-In short, it seemed at the time that the company was committed to helping Yoshihide.
-When I'd first begun my investigation at the behest of my master, it felt as though I was uncovering the fringes of an unknown, significant force gearing up to help Yoshihide strike the House of Spiders down with overwhelming might.
-But the more my investigation progressed, it soon became obvious that no such calamity would come to pass.
-Limbus Company refused to provide Yoshihide any further support beyond that,
-and they'd even cancelled the so-called "Operation Spider Pyre."
-So... what is it that keeps her moving?
-**Heathcliff:** ... Why are you clawin' your way back home, anyway?
-**Heathcliff:** After the way they've treated you... why?
-Now that her plan to involve an external party had fallen through...
-... there was no chance that Yoshihide, no matter how hard she tried, would be able to overcome the combined might of all Nursefathers and Apprentices.
-Yoshihide had to have known that—she was no fool. But she pursued the Backdoor to the House of Spiders nonetheless.
-As though it had always been her plan to take on the House all by herself.
-**Yoshihide:** Because, in that hell...
-**Yoshihide:** ... awaits someone who is more precious to me than anything in the world.
-**Yoshihide:** And the monsters I hate just as much.
-**Yoshihide:** Because without severing all of those threads that bind me...
-**Yoshihide:** ... I can never truly be free from there.
+Wśród Ojców, którzy nie darzyli się sympatią, był jeden wyjątek.
+Ojciec Małego Palca.
+Ją jedną, zawsze z twarzą zasłoniętą tkaniną, wszyscy Ojcowie traktowali z ostrożnością.
+Ojciec Środkowego Palca, ilekroć dokądś wychodziła, przynosiła Ojcu Małego Palca owoce albo zioła lecznicze…
+Ojciec Wskaziciela za każdym razem dbał o jej posiłki, a czasem siadał pod drzwiami i czytał jej książkę.
+Ojciec Serdecznego Palca też czasem krążył przed jej Korytarzem i zostawiał starannie złożoną kartkę z wiadomością, że ukończył nowe dzieło.
+Moja mistrzyni, Ojciec Kciuka… też nie odbiegała zbytnio od tej łagodnej postawy.
+Różnica polegała na tym… że może nie chciało się jej chodzić osobiście, a może uważała, że to uwłacza jej dumie.
+Zawsze posyłała mnie, żebym dowiedział się, jak się czuje Ojciec Małego Palca.
+Nie było to trudne, ale zawsze czułem się przy tym nieswojo.
+**???** (*Ojciec Małego Palca*): …Znowu cię przysłała.
+**???:** Sinclair. To twój kolega uczeń, odprowadź go chociaż.
+**???:** Teraz… nie mam ochoty oglądać gości.
+**Sinclair** (*Uczeń Małego Palca*): …Rozumiem.
+**Sinclair:** Heathcliff, raczże pójść za mną, nędznym. Moja pani nie życzy sobie dziś rozmowy.
+Oczy widoczne zza tkaniny zawsze patrzyły z litością na mnie, a raczej na uczniów, z tym gnojkiem Sinclairem na czele.
+Dlaczego ktoś zamknięty w Domu Pająków, kto marnieje i umiera, tak bardzo się nad nami lituje?
+Uczniowie chyba tego nie wiedzieli.
+Nawet Sinclair, który usługiwał Ojcu Małego Palca z najbliższa.
+Myślałem, że nigdy nie będę miał okazji tego się dowiedzieć, ale… mistrzyni czasem robiła się gadatliwa.
+Tego dnia, kiedy dostałem łomot, aż połamała mi ręce i nogi, bo nie wiedząc, że ta cała Don Quixote jest oficjalną Pełnomocniczką, mówiłem do niej na ty.
+Mistrzyni opróżniła kilka butelek i zaczęła opowiadać o czymś innym niż zwykle o Wojnie Dymnej.
+O swoim ‘wygranym losie’.
+**Rodion:** Ty też… powinieneś dziękować Losowi. Wiesz?
+**Rodion:** Że ty, co zdechłbyś nędznie w Zaułkach, możesz tu być…
+**Rodion:** …to w sumie dlatego, że Los uciekła z domu i miała przechlapane.
+**Heathcliff** (*Uczeń Kciuka*): Uciekła… z domu? Czy to nie ta, która przeszła wszystkie próby i odeszła z domu?
+**Rodion:** …Szlag, po co gadasz o tej gnidzie, aż mi wódka zbrzydła?
+**Heathcliff:** Przepraszam…
+**Rodion:** Ta gnida uciekła, bo wdała się w matkę.
+**Rodion:** Bo już Los nie wytrzymała i chyłkiem dała nogę.
+**Rodion:** Fuu…
+**Rodion:** Ale wiesz, ten Dom Pająków to może i przechowalnia dla starych pryków… ale jakieś wpływy ma, nie?
+**Rodion:** I tak to tutaj… jest ziemia obiecana. Ważny projekt, na który patrzą wszystkie Palce.
+**Rodion:** A z takiego Domu Pająków nagle zwiała ta z predyspozycjami… co było dalej… cholera, wiadomo.
+**Heathcliff:** Palce… ją ścigały?
+**Rodion:** No. Kciuk, Wskaziciel… gonili ją różni psubraci… aż wróciła do domu.
+**Rodion:** To, że wróciła z bachorem na rękach, to było przegięcie, ale… mniejsza.
+**Rodion:** Wróciła żywa… i myśleliśmy, że projekt idzie zgodnie z planem.
+**Rodion:** Tylko że… Yi Sang, ten gnojek, powiedział, że chyba jest za późno czy coś.
+**Rodion:** Wtedy się dowiedziałam, że jak gnidy z Małego Palca wybiorą jeden Relikt, to innego już nie mogą używać.
+**Rodion:** Los… tsk, wybrała nie Miecz Gwiazdy Rzezi Niebios, tylko Miecz Gwiazdy Mądrości Ziemi.
+**Rodion:** Myślałam, że po nas… W tej sytuacji nie zdziwiłoby mnie żadne pieprzenie z góry.
+**Rodion:** Na szczęście… ten bachor z jej krwi miał talent.
+**Rodion:** Więc postanowiliśmy uczyć od nowa.
+**Rodion:** Na skróty, trochę szybciej.
+**Heathcliff:** To znaczy, że ta, która teraz jest poza domem…
+**Rodion:** Tak. Yoshihide, ta gnida.
+**Heathcliff:** A jeśli nie wróci… co wtedy?
+**Rodion:** Ha. Nie, ta gnida wróci na sto procent.
+**Rodion:** Bo Yoshihide ma coś, czego nie miała Los.
+Na tym mistrzyni skończyła, w milczeniu opróżniła jeszcze kilka butelek i zasnęła.
+Coś, czego nie ma Los, a ma Yoshihide.
+Odpowiedź na tę zagadkę usłyszałem…
+…dużo później, kiedy stanąłem przed tą Yoshihide jako Podręcznik.
+**Heathcliff:** Jeśli to ty… przynajmniej nie przegram.
+**Heathcliff:** Do znudzenia słuchałem i do znudzenia patrzyłem.
+**Yoshihide:** …Z drogi.
+**Yoshihide:** Nie mam czasu marnować na jakąś moją podróbkę, więc z drogi.
+**Heathcliff:** …Ej. Jedno pytanie.
+Yoshihide uciekła i ukryła się w… nowej firmie o nazwie Limbus Company.
+Droga powrotna do Domu Pająków, szczegółowe badania Reliktów.
+Zostały też zapiski o innej pomocy, dużej i małej, jaką tam dostała.
+Kiedy z rozkazu mistrzyni zacząłem to badać, pomyślałem, że może Yoshihide naprawdę wróci na czele jakiejś potężnej siły.
+Ale im głębiej kopałem, tym jaśniej było, że do tego nie dojdzie.
+Limbus Company odmówiła dalszej współpracy.
+Operację o nazwie Spalenie Domu Pająków całkowicie zarzucono.
+Czyli… sprawa skończona, nie?
+**Heathcliff:** …Czemu chcesz wrócić?
+**Heathcliff:** Tak podle cię traktowali, to czemu… właściwie?
+Skoro nie udało się jej ściągnąć sił z zewnątrz…
+…choćby nie wiem jak się szamotała, w pojedynkę nie da rady wszystkim Ojcom i uczniom.
+Nie mogła tego nie wiedzieć, a mimo to Yoshihide chciała iść do Tylnych Drzwi prowadzących do Domu Pająków.
+Jakby od początku zamierzała sama zawiązać ten węzeł.
+**Yoshihide:** W tej otchłani…
+**Yoshihide:** …została osoba, która jest dla mnie najcenniejsza.
+**Yoshihide:** I zostały najbardziej znienawidzone potwory.
+**Yoshihide:** Dopóki nie skończę z tymi wszystkimi więzami…
+**Yoshihide:** …nie będę wolna.
 **Heathcliff:** …
-**Yoshihide:** ... Why don't you run away yourself?
-**Yoshihide:** It's obvious they're treating you like an animal. I can see it on you. That's how bad it is.
-**Heathcliff:** That's...
-I could not answer Yoshihide's question, even as our duel came to an end with her shoving me to the ground.
-How could I, when even my own heart was foreign to me then?
-When I did not recognize all the times I had decided to put an end to it, only to find a convenient excuse to dally and postpone?
-The first time I truly began to ponder Yoshihide's question...
-... was after the Pinky Nursefather and Sinclair had betrayed the House of Spiders.
-**Heathcliff:** You serious about goin' with that lady? Turnin' your back on us?
-**Heathcliff:** C'mon. I know your master don't beat you like mine does, but she's hardly been kind to you.
-**Sinclair:** Because this moment, had I allowed it to pass, would have lingered for the rest of my life as a profound regret.
-**Heathcliff:** What?
-**Sinclair:** My master treated me with such aversion, yes...
-**Sinclair:** Yet it was not for the lack of affection, as it is with your own Nursefather.
-**Sinclair:** It is only that she has seen far too often what happens to those she cares about.
-**Sinclair:** Thus I pose the selfsame question to you:
-**Sinclair:** Why do you pledge your loyalty to her, still?
-**Sinclair:** You have already done all the duty that true propriety demands of you. What more ought you repay?
-**Heathcliff:** I've... I have? Me?
-**Sinclair:** ... Let the end of your wandering be swift and conclusive.
-**Sinclair:** When that time comes, even the simplest causality shall appear opaque, even the path laid before you cloaked as though under a haze.
-**Sinclair:** My humble self shall now depart. Pray, do not pursue us.
-I have already given her all that my heart could pour out,
-and I have served her with utter propriety that my mind could afford.
-If all of that were still insufficient to fill the void in her heart, then what could?
-What she wanted—fame, honour, recognition—I could not give.
-Acknowledgement from a thing so lowly as myself would mean nothing to her.
-Then...
-If there really is no other way...
-I sink deeper into the well of my own mind, and at its bed I find Yoshihide's parting words to me.
-Will Master one day come to regret her actions and change herself?
-**Heathcliff:** ... No, she won't.
-Should I choose to leave, here and now, would I find true freedom?
-**Heathcliff:** No, I can... never truly be free like that.
-**Heathcliff:** ... Maybe the only way to really be free is... to end it all with my own hands.
-Even on that day, I could not say out loud what or whom it was that I wanted to end.
-But whether that was my master or myself...
-... there was a low but impulsive voice, a tight pull from the pit of my stomach telling me maybe I could finally put an end to this, whatever that looked like.
-So, I put a makeshift splint on my broken leg and hobbled through the Backdoor.
-And that brings us to the present.
-First came the self-loathing.
-Then the exhilaration of finally having gotten it over with.
-And... now that all was said and done, came aimlessness.
-**Heathcliff:** ... What do I do now?
-I stand before Yoshihide and watch as she endlessly severs away at the world around her. There is no light behind her eyes.
-A sad end to someone who has lost the most precious thing in the world to her. A living corpse animated only by its unquenchable wrath and hatred until even that fury lost any meaning it once had.
-**Heathcliff:** I... don't want to be here anymore.
-This place has a way of driving people completely mad.
-Suddenly, a terrible omen strikes through me—if I dally here any longer, it will mean my ruin. I hurriedly scan around me for what remains of the House.
-After all, the Backstreets makes for a cold home for the poor, no matter what terrible violence I have suffered here.
+**Yoshihide:** …A ty czemu nie uciekasz?
+**Yoshihide:** Widać to nawet z wierzchu. Że nie traktują cię jak należy.
+**Heathcliff:** To…
+Ja… nie potrafiłem porządnie odpowiedzieć na to pytanie… nawet wtedy, gdy padłem pod ciosami miecza Yoshihide.
+Bo za każdym razem przysięgałem sobie, że zabiję, a za każdym razem szukałem wymówki, żeby to odłożyć…
+…a ja z tamtych czasów nie rozumiałem, co czuję.
+Nad odpowiedzią na to pytanie zacząłem się głęboko zastanawiać…
+…chyba dopiero wtedy, kiedy Ojciec Małego Palca i Sinclair zdradzili Dom Pająków.
+**Heathcliff:** Czemu zdradzasz?
+**Heathcliff:** Może nie spuszczali ci łomotu… ale też nie traktowali cię jakoś dobrze.
+**Sinclair:** Bo jeślibym minął tę drogę, żałowałbym, zda się, do końca życia.
+**Heathcliff:** Co?
+**Sinclair:** Moja pani obchodziła się ze mną, nędznym, surowo nie dlatego…
+**Sinclair:** …że brak jej uczucia jak twemu Ojcu.
+**Sinclair:** Lecz dlatego, że wie, jaki kres czeka tych, których traktowała ciepło.
+**Sinclair:** …Zapytam przeto ja.
+**Sinclair:** Z jakiej przyczyny… idziesz za nią?
+**Sinclair:** Wszelkie powinności winieneś już wypełnić… Cóż jeszcze zostało do spłacenia?
+**Heathcliff:** Wszystkie… wypełniłem…? Ja?
+**Sinclair:** …Obyś nie błądził zbyt długo.
+**Sinclair:** Gdy ów czas nadejdzie, trudno będzie rozważyć nawet najprostszą przyczynę i skutek.
+**Sinclair:** Ja, nędzny, odchodzę już. Racz, jeśli można, nie iść za nami.
+Oddałem jej całe serce, jakie mogłem oddać,
+okazałem jej cały szacunek, na jaki było mnie stać.
+Jeśli i to jej nie zadowoliło… czym można by wypełnić mistrzynię?
+Sławy, chwały, zasług nie mogę jej dać.
+Byłem zbyt nikczemną istotą, by moje uznanie coś dla niej znaczyło.
+W takim razie…
+Jeśli naprawdę nie ma sposobu…
+Kiedy pogrążyłem się w myślach, nagle przypomniałem sobie słowa, które zostawiła Yoshihide.
+Czy nadejdzie kiedyś dzień, w którym mistrzyni… zmieni zdanie i pożałuje tego, co robiła?
+**Heathcliff:** Pewnie nie nadejdzie…
+A gdybym tak po prostu uciekł, czy byłbym wolny?
+**Heathcliff:** Do końca życia… nie będę wolny.
+**Heathcliff:** …Czy nie muszę zabić? Żeby wszystko skończyć.
+Tego dnia też nie potrafiłem powiedzieć, kogo muszę zabić.
+Ale czy mistrzynię, czy samego siebie.
+Pchany impulsem, że przynajmniej to jedno potrafię zakończyć…
+…usztywniłem złamaną nogę łubkiem i ruszyłem do Tylnych Drzwi.
+A wynik jest taki jak teraz.
+Odraza do samego siebie.
+Ulga, że wreszcie to zrobiłem.
+I… bezradność, która przychodzi, bo nie wiem, co mam teraz robić.
+**Heathcliff:** …Co ja mam teraz robić.
+Yoshihide, która zatrzymała się przede mną, z pustymi oczami tnie tylko wszystko, czego dosięgnie.
+Taki jest kres kogoś, kto stracił nawet to, co najcenniejsze, i machał mieczem, oddawszy się wyłącznie gniewowi i nienawiści.
+**Heathcliff:** Nie chcę tu… dłużej zostać.
+To miejsce czasem doprowadza ludzi do szaleństwa.
+Czując, że jeśli zostanę tu dłużej, nie skończy się to dobrze, rozejrzałem się wokół.
+Bo choćby tutejsze życie było splamione przemocą, w Zaułkach nie będzie przez to mniej zimno.
 **Heathcliff:** …
-**Heathcliff:** ... I ain't sure which of these'll fetch me a nice coin.
-**Heathcliff:** Guess I'll pocket them shiny bits, and those expensive bottles of liq—
-My heart sinks the moment I catch a glimpse of her liquor bar.
-A mere glance, and the floodgate of my memories cracks open with little resistance; I recall the sensation of those same glass bottles breaking into a thousand, lacerating shards against my head... and Master, downing bottle after bottle like she was throwing back water.
-Revulsion, too, rears its head. Reality settles around me, and I am nothing but a disgusting traitor who has acted out of impulse and run his sword through his master's heart, all for a desperate struggle to end it all.
-**Heathcliff:** Ah, I see...
-**Heathcliff:** If I am to be happy...
-I shoved everything that seemed even remotely expensive into my pack.
-I took Master's swords. Her eye, too.
-I don't know if I'll pawn them off or use them myself, but...
-... they're questions for another day. Today, I make a decision for myself.
+**Heathcliff:** …Nie wiem, co jest drogie.
+**Heathcliff:** To, co się błyszczy… i te butelki też są drogie, więc…
+W chwili, gdy dostrzegłem butelki, poczułem, jakby serce mi zamarło.
+Wystarczy na nie spojrzeć, a wracają wspomnienia, jak obrywałem tymi butelkami… wspomnienia mistrzyni, która z nich piła.
+I podeszła mi do gardła odraza do samego siebie, do tego, że wbiłem miecz w serce mistrzyni, żeby to wszystko zakończyć.
+**Heathcliff:** Ach…
+**Heathcliff:** Żebym mógł być szczęśliwy…
+Spakowałem to, co mogło być coś warte.
+Spakowałem też miecz mistrzyni i jej oko.
+Nie wiem, gdzie mam to sprzedać ani jak tego używać, jeśli zostawię to sobie, ale…
+…odłożywszy te rozterki na później, w duchu podjąłem inną decyzję.
 **Heathcliff:** …
-Yoshihide continues to cut away at nothing and everything all at once.
-And there lies a cold, lifeless corpse at my feet...
-I'll probably find more dead bodies not so far from here.
-**Heathcliff:** Yeah. I know what I must do. It's never been clearer than this.
-**Heathcliff:** If I do this, it'll all go away forever. No matter what I look at, it won't come back.
-Free of desires, free of remorse.
-Feeling the tangled web of emotions that once bound me fall away, unraveling...
-... I leave my home in silence.
+Yoshihide, która tylko tnie wszystko.
+Tuż przed nią leży jeden trup…
+A niedaleko… pewnie wielu innych zmarłych.
+**Heathcliff:** Tak. Chyba wiem już na pewno, co mam zrobić.
+**Heathcliff:** Wtedy, na co bym nie spojrzał… nic mi się nie przypomni.
+Niczego nie pragnąc, na nic się nie oglądając.
+Czując, jak splątane uczucia powoli się rozplątują…
+…po cichu odszedłem z domu.
 
 ## P10717 — Haute Couture:: Król Szycia Le Rouge
 
-**Dubois** (*Le Kaki*): N-no, you've got the wrong idea... I'm not here to file a complaint...!
-**Heathcliff** (*???*): Bollocks! You're here to pick holes in my stitching style, ain't ya? Gonna find somethin' wrong with the yarn too, eh? Gonna keep on till my bloody head boils over, I bet! Same as all the rest!
-**Dubois:** W-well, of course the stitching style is important. But I'm the designer, so it's up to me to decide on a style before commissioning you, isn't it...? Same with the yarn, so you know what to do without worrying about follow-up complaints... right?
-**Heathcliff:** ...?
-It had taken season after season, but I'd finally made it all the way down to B2F.
-I'd come to discuss the sewing for a new outfit. Nothing complicated about it, I'd thought—until I saw the supplier.
-It was a man perched on... something between a chair and thick bundles of needles, propped up in a vague imitation of a throne, twitching erratically without a moment's rest.
-**Heathcliff:** ... Now I'm hearin' things.
-**Dubois:** Huh...?
-**Heathcliff:** This one standin' here... he just said the "right" thing, didn't he? Or are my ears havin' me on?
+**Dubois** (*Le Kaki*): N-nie, nie… Ja wcale nie przyszedłem z reklamacją…!
+**Heathcliff** (*???*): Nie ściemniaj! Znowu będziesz truł o szwach i przędzy, żeby mi się tylko łeb zagotował!
+**Dubois:** S-szwy są ważne, owszem, ale to ja jako projektant je wybieram… Przędzę też chyba sam powinienem wybrać i o nią poprosić, prawda…?
+**Heathcliff:** …?
+Poziom -2, do którego z trudem dotarłem po wielu sezonach.
+Zszedłem tu omówić szycie tkaniny na nowe ubranie, a spotkałem…
+…kogoś, kto siedział na krześle gęsto najeżonym igłami i bez przerwy dygotał na całym ciele.
+**Heathcliff:** Mam omamy słuchowe czy co…
+**Dubois:** Słucham…?
+**Heathcliff:** Ten typ przede mną chyba właśnie powiedział coś… ‘z sensem’. Przesłyszałem się, tak?
 **???:** @*#&*!
-**Heathcliff:** Yeah, thought as much. That's it, then. Finally gone clean off my rocker.
-**Dubois:** ... You actually got an answer out of them? I thought those were Mannequins...
-Little figures no bigger than my palm, all bundled up in hooded cloaks, were squeaking away at the man on the needle throne.
-Between how quietly they spoke and how quickly the words came tumbling out, I couldn't understand any of it...
-Still, whatever they were squeaking into his ear, I had a feeling this was turning into the kind of misunderstanding that could get me in serious trouble unless I cleared it up from the get-go.
-**Dubois:** Okay, look... let's—let's try this again from the beginning. I'm here to talk about having my fabric sewn. That's all I'm here to do.
-**Dubois:** I don't know what counts as saying "the right thing" around here, or what doesn't. I was just answering honestly, that's all.
-**Dubois:** Actually... you know what? This is pretty frustrating for me, too. What'd I do to deserve this kinda grilling, when I haven't even had the chance to bring up my request? I *just* got here! Back in the Backstreets—
-**Dubois:** "Back—" Hang on, what did I do there again? "Backstreets"... uh... Whatever, that's not important! The point is, I've sold things before, and I can say pretty confidently that your sales attitude is way out of line.
+**Heathcliff:** No nie? Czyli jednak w końcu mi odbiło.
+**Dubois:** …Pan się z nimi naprawdę dogaduje? Myślałem, że to manekiny…
+Okutane w peleryny istotki wielkości dłoni piszczały coś do tego, który siedział na igłowym tronie.
+Mówiły cicho i szybko, więc nie zrozumiałem, co dokładnie…
+W każdym razie, jeśli zaraz tego nie wyjaśnię, zdaje się, że wpakuję się w niepotrzebne kłopoty…!
+**Dubois:** Eee, powtórzę jeszcze raz: przyszedłem tylko porozmawiać o uszyciu tkaniny.
+**Dubois:** Z sensem czy bez sensu… Nie wiem, co tu jest z sensem, po prostu szczerze powiedziałem, co myślę.
+**Dubois:** …Jak się nad tym zastanowić, to mnie też to trochę złości. Przychodzę zlecić robotę, a od progu jestem wyrzucany, zanim w ogóle zdążę coś powiedzieć? W Zaułkach…
+**Dubois:** W Zau… Co ja tam robiłem? Co to w ogóle są te Zaułki… A, w każdym razie, nawet kiedy to ja coś sprzedawałem, nigdy tak nie traktowałem klientów.
 **Heathcliff:** …
-The man went still and studied me for a while. Then, slowly, he settled his chin into his hand.
-**Heathcliff:** ... Well, ain't that a bleedin' novelty. You really are talkin' sense.
+Zamarł, przyjrzał mi się, a potem powoli oparł brodę na dłoni i zaczął mówić.
+**Heathcliff:** Dziwne. Naprawdę nie gada bzdur.
 **Dubois:** …
-**Heathcliff:** It's usually the gits who call themselves "designers" that take the bloody biscuit. Come traipsin' down here, chuck a design at me, and tell me to get on with it.
-**Heathcliff:** So I do. Whatever's on that bit of paper, that's what they get.
-**Heathcliff:** Send it back upstairs, job done. A f-few seasons go by... and what comes back down? A note.
-**Heathcliff:** Won't even come downstairs themselves. Heh... hehehe! Oh, no, can't be arsed with that...! Just fill a bloody note top-to-bottom with "feedback" and send it down for me to choke on.
-**Heathcliff:** But d'you know the best bit...? Here's what—get this... Hah... hahah!
-**Heathcliff:** You can't make head nor tail of it! They want one thing at the start, then the bloody opposite by the end!
-He sprang out of the throne and started howling at the ceiling, cackling so hard that I wasn't sure whether he was laughing or screaming.
-The sudden movement shook loose dozens of little paper slips from wherever they'd been wedged, sending them scattering through the air...
-I picked one up and slowly read it aloud.
-**Dubois:** "I specifically requested a selvedge finish that stayed true to the original, and that all sewing be done with green thread. So why have you used red thread to finish the seam allowances?"
-**Heathcliff:** What the FUCK is he talking about?! RUBBISH! That's what it is!
-**Heathcliff:** Authentic selvedge has a red edge, you pillock! That's common knowledge! "Keep it true to the original," you said! SO I DID!
-**Heathcliff:** And... and... before you even get to that...!
-**Dubois:** ... Wait. Isn't the selvedge finished when the cloth is woven? Before any of the sewing happens?
-**Dubois:** I thought that was the point... the edge is made so it doesn't need finishing afterward. That's what makes it selvedge, right?
-**Heathcliff:** You... Y-you...!
-**Dubois:** And it's the Floor Manager down here on B2F who does the weaving, isn't it? So shouldn't the customers take it up with the Floor Mana—wait, whoa!
-He rushed straight at me, stopping practically nose-to-nose. Had I said the wrong thing? Had he finally snapped? The way he was coming at me, I thought he was going to knock me flat...
-**Heathcliff:** Bloody hell... I can touch you...! You're real! You're actually real...!
-But instead, his arms closed around me in a fierce embrace.
-**Dubois:** Um... hello...?
-**Heathcliff:** Thought I'd finally lost my marbles... But I haven't! You're not just my imagination takin' the piss!
-**???:** Shaddap! Shaddap! King too noisy!
-**Heathcliff:** NO, *YOU* SHUT YOUR GOBS!!! Not now... no one's ruinin' this moment. No one, no one...
-... The decorations on his shoulders and all over his body were digging into me, and it was starting to get a little uncomfortable—actually, pretty painful. But when he started sobbing uncontrollably, I figured... I could endure a bit of discomfort and let him get it out of his system.
-A little later...
-**Heathcliff:** Whew...
-**Heathcliff:** Made a proper show of myself there—but I won't be sayin' sorry. You heard the kind of shite I've got to deal with. Tell me you'd be any different with that lot on your back! Can hardly blame a bloke, can you?
-**Dubois:** N-no... I guess not.
-**Heathcliff:** But I'm not about to fob you off with a few words and nothing to show for it. That job you came in with? Won't cost you a thing. I'll throw in up to three rounds of revisions to the design, too.
-**Dubois:** You'd really do all that...?
-**Heathcliff:** Well, 'cause you won't come back flappin' your gob about some absolute dogshite and have the brass neck to call it "feedback"...
-... His teeth ground together with an angry crunch. Before I knew it, I was drawing my shoulders in.
-**Dubois:** There's something I should mention, though... I might need you to sew on some leather as well. Would that be okay?
-**Dubois:** From what I'd heard, your expertise is fabric-exclusive, so I'm not sure if...
-**Heathcliff:** Hah! You've timed that a treat. Picked just the right season to come knockin'!
-**Dubois:** ...! Wait, does that mean you work with leather now, too? But isn't that Le Rouge's...
-**Heathcliff:** Most of the work's been fabric, so I wound up doin' plenty for Le Noir. But all I do is sew the stuff together. Rouges, Noirs... Never had any call to nail my colours to either of 'em.
-**Heathcliff:** But them Le Noir's orders've been thin on the ground lately. Gives a bloke time to think.
-**Heathcliff:** Why am I sittin' here at the beck and call of those stuck-up sods? Talk like they know everythin', but they know fuck all, and I ain't heard a single word out of their mouths that don't send me up the wall!
-**Heathcliff:** I can see they're scared shitless just from their eyes, mate. The Voice's gone, they say. But since they're on the basement floors, they've got to put on a brave front, eh? Can't appear weak before us plebs, can they? If neutrality's meant to be me sittin' here waitin' for that lot...
-**Heathcliff** (*Le Rouge*): Might as well chew my way round the department store and do what I bloody well please. Sounds a damn sight better, innit?
-There was a greedy glint in his eyes as he spoke, as if he were already getting a taste of what he wanted.
-And... honestly, I could see where he was coming from.
-**Dubois:** ...Yeah. Making the clothes I want to make... that's what all of this comes down to for me, too.
-**Dubois:** What I'm saying is... You've got a point.
-**Heathcliff:** ... I like you, mate! Okay, let's get down to brass tacks!
-**Dubois:** Oh, right! So, the hem on this dress... I want to run a band of leather all the way around it...
-**Heathcliff:** Huh. Can't say I've ever seen anyone stick leather round that bit...
-**Dubois:** It'll give the dress a heavier, more defined shape. Everyone else's just sways and flutters around, so this way mine would have a bit more... presence.
-**Dubois:** And with what's left over... I'll make a huge sunhat! A nice wide brim, all in leather. Nobody else even seems to think of using leather for one!
-**Dubois:** Sure, it'll be heavy. The brim might end up drooping, too... but that's all part of a "fresh approach," wouldn't you agree?
-A sharp grin tugged at the corners of his mouth—whatever I said seemed to strike a chord.
-And somehow, I could see it too. The outfit I'd set my heart on, the one I just had to finish.
-All that was left was to talk it through with him and place the order...
-And I'd be another step closer to the "runway."
-**Dubois:** Wait, there's another thing.
-**Dubois:** We wouldn't want top-grain, would we? I mean, that's like erasing every trace of the life the hide lived. Calling it "leather" seems a bit...
+**Heathcliff:** Zwykle to te gnoje projektanci są najgorsi. Złażą aż do podziemi, rzucają mi sam wykrój i każą uszyć.
+**Heathcliff:** To szyję. Tak, jak jest napisane.
+**Heathcliff:** I wiesz, co się dzieje, jak to odeślę na górę? P-po paru sezonach przychodzi liścik.
+**Heathcliff:** Sami… khe, khe! Sami nawet nie przyjdą…! Tylko piszą tego pełno, niby jako ‘feedback’, i przysyłają.
+**Heathcliff:** Ale wiesz, wiesz co…? Ha… ha, ha?!
+**Heathcliff:** Tam nic… nic się kupy nie trzyma!
+Nagle zerwał się z tronu i zaczął wrzeszczeć w niebo, śmiejąc się jak opętany.
+Wtedy kilkadziesiąt małych karteczek, gdzieś tam zatkniętych, wzleciało w powietrze i rozsypało się dookoła…
+Podniosłem jedną z nich i powoli przeczytałem.
+**Dubois:** ‘Prosiłem, żeby brzeg fabryczny był wykończony oryginalnie, i prosiłem, żeby wszystkie nici do szycia były zielone. Dlaczego zapasy szwów obrzucono czerwoną nicią?’
+**Heathcliff:** Co za! Psie! Brednie! Gada!
+**Heathcliff:** Oryginalny brzeg fabryczny to przecież czerwony?! To chyba oczywiste?! Sam chciał oryginał!!!
+**Heathcliff:** A poza tym, poza tym… w ogóle…!
+**Dubois:** …Brzeg fabryczny to przecież wykończenie tkaniny przy tkaniu, prawda?
+**Dubois:** Z założenia jest tak zrobiony, żeby nie trzeba było go obrzucać, dlatego jest brzegiem fabrycznym… tak mi się zdawało.
+**Heathcliff:** …Ty, ty…!
+**Dubois:** A tka tu menedżer poziomu -2, więc… z tym trzeba się zwracać do… Ej?!
+Czyżby w końcu mu odbiło i chciał mnie zaatakować? Dobiegł do mnie, jakby miał mnie staranować, stanął tuż przed moim nosem i…
+**Heathcliff:** Matko… Da się dotknąć…! Istnieje naprawdę…!
+…mocno mnie objął.
+**Dubois:** E-eee…
+**Heathcliff:** A ja… a ja myślałem, że zwariowałem?! A jednak nie! To nie… halucynacja!
+**???:** Cisia! Cisia! Król za głośno!
+**Heathcliff:** Zamknąć się!!! Nikt… nikt nie zepsuje tej chwili…
+…Ozdoby na jego ramionach i całym ciele wbijały się we mnie boleśnie, ale postanowiłem dać mu chwilę, bo zaczął już nawet szlochać.
+Po chwili…
+**Heathcliff:** Haaa…
+**Heathcliff:** Wygłupiłem się, ale przepraszać nie zamierzam. Sam powiedz, jak ktoś jest w mojej sytuacji, to co ma innego zrobić?
+**Dubois:** N-no, w sumie tak…
+**Heathcliff:** Ale nie będę skąpił i zbywał cię gołymi słowami. To zlecenie, o którym mówiłeś, robię za darmo, a do tego do trzech poprawek projektu.
+**Dubois:** Aż tyle…?
+**Heathcliff:** Bo ty przynajmniej nie będziesz mi tu ujadał jakichś psich bredni i nazywał ich ‘feedbackiem’…
+…Zgrzyt zębów sprawia, że mimowolnie się kulę.
+**Dubois:** Eee, tylko że… do tego zamówienia chyba trzeba będzie podszyć trochę skóry. Da się?
+**Dubois:** Słyszałem, że zwykle zajmuje się pan wyłącznie szyciem tkanin.
+**Heathcliff:** Ha! Trafiłeś z sezonem jak w dziesiątkę.
+**Dubois:** …! Czyżby teraz zajmował się pan też skórą? Ale przecież to domena Le Rouge…
+**Heathcliff:** Szycia tkanin było zawsze więcej, więc sporo robiłem dla Le Noir… ale ja tylko szyłem, więc nie musiałem się pchać ani do Rouge, ani do Noir.
+**Heathcliff:** Tylko widzisz, ostatnio tamci jakoś rzadziej coś zlecają, to pomyślałem sobie.
+**Heathcliff:** Po cholerę mam tu siedzieć i użerać się z typami, co tylko nosy zadzierają, psiakrew, mądrzą się i doprowadzają mnie do szału?
+**Heathcliff:** Zamiast czekać na gnojków, co przyłażą z gadką, że Głos zniknął, i nawet nie umieją ukryć strachu i drżenia w oczach, a w głowie mają tylko to, żeby nie wyjść na słabych przed kimś z podziemi…
+**Heathcliff** (*Le Rouge*): …to chyba lepiej wyżerać dom towarowy kawałek po kawałku i robić to, na co mam ochotę, nie?
+Kiedy to mówił, jego oczy błyszczały tłusto, jakby już się czymś rozkoszował.
+A ja… nie mogłem się z tym nie zgodzić.
+**Dubois:** …Tak. Ja też w końcu robię to wszystko dla ubrań, które chcę uszyć.
+**Dubois:** Mogę tylko przytaknąć.
+**Heathcliff:** …Podoba mi się! Dobra, to gadamy o robocie!
+**Dubois:** A, tak jest! No więc, to dół tej sukni, chcę go obszyć dookoła skórą…
+**Heathcliff:** Ho, ho, jeszcze nie widziałem, żeby ktoś tam coś podszywał…
+**Dubois:** Dzięki temu suknia będzie miała ciężar i wyraźny kształt, w przeciwieństwie do sukienek innych ludzi, które tylko powiewają.
+**Dubois:** A z resztek skóry… zrobię wielki kapelusz z szerokim rondem! Nikomu jakoś nie przyszło do głowy zrobić go ze skóry!
+**Dubois:** Oczywiście będzie ciężki, a rondo może opadać… ale to wszystko też należy do ‘świeżego podejścia’.
+Najwyraźniej nadawaliśmy na tych samych falach, bo kąciki jego ust uniosły się pod ostrym kątem.
+Ja też jakby widzę już przed oczami ubranie, które muszę skończyć.
+Teraz wystarczy wszystko z nim omówić i złożyć zamówienie…
+…a będę jeszcze bliżej ‘wybiegu’.
+**Dubois:** A, tylko że…
+**Dubois:** Skóra licowa szlifowana to jednak nie to, prawda? Nazywać skórą coś, z czego starto całe przeżyte lata…
 **Heathcliff:** …
-**Dubois:** Um... did I say something wrong?
-**Heathcliff:** NOT THIS BLOODY LARK AGAIN!!!!!!
-... Okay. Talking him around might take a little longer than I'd hoped.
+**Dubois:** E-ej?
+**Heathcliff:** Znowu się zaczyna!!!!!!!!
+…Wygląda na to, że przekonanie go zajmie jeszcze trochę czasu.
 
 
 ---

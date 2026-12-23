@@ -1,0 +1,204 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dom towarowy musi zostać skonsumowany.",
+      "kr_sha256": "adcb3608dc4c7f8775a3123827712fb3b1b4dd8a8afbdc928896f46e68f00b0f",
+      "en_sha256": "14e4e4d11e03b636a42d63d60bb41a45d7afad78a2f58eeb2ebe8bf6b112d4fb"
+    },
+    "dataList[id=10].content": {
+      "pl": "I tak będą zjadać jedni drugich, aż zostanie tylko jedna istota.",
+      "kr_sha256": "c69b0c637df533baad686862caeec68331f96f26ef3619d652d0a47219751c74",
+      "en_sha256": "ebddf65e5431d553a02d754ce4c5a82f128d9b8d1e87cc8faff70542fd87a4fc"
+    },
+    "dataList[id=11].content": {
+      "pl": "A na końcu zostanie tylko Buffet. Bez nikogo obok.",
+      "kr_sha256": "69d6d960d7a671ada757fd3b73fa7c03b51a4304bdb978cdff78ce265e8e5d2c",
+      "en_sha256": "d932d3b2698f2ff29f7953f8cebef707a8cae2631573dc6d69f69cce2918645d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Doświadczenie, za którym gonią, to nie po prostu życie pełnią teraz.",
+      "kr_sha256": "fab3039b844abe990a9ec0f5ec1e7ad1bfb478e1f502210f1fe104655d2c76df",
+      "en_sha256": "6d3a6a34200e6708772b07b2f8158c059240680d95f75e515692cacfc677db02"
+    },
+    "dataList[id=13].content": {
+      "pl": "Smak, który poczuli ostatnio. Sytość. Rozkosz.",
+      "kr_sha256": "f5f5adbeba918e039a7aa3ee7da2344de099d7a190e7832c088636768806d431",
+      "en_sha256": "e64fa077bbac6b76f1a67d2e58a2916b324f98b4286d6ac810740e01a7b55611"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chcą doświadczać, żeby to poczuć znowu.",
+      "kr_sha256": "1bee301a505ccc4ac9ab6d40cd8846120b18a0d31db8abe71c0d56bca36b0943",
+      "en_sha256": "4a44b8d8d7d7c35f0a84302c6924aefa5fde0515f3bc28fbbefcb49a918abef3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Napełniasz, a i tak się opróżnia, więc napełniasz znowu.",
+      "kr_sha256": "627552ee98b8841fe81a6cfb9c1ba13adc0e4696e3dc2893f070fdcbe732d5ed",
+      "en_sha256": "69df03aa6bf78ea84f1b5b9c4d857e6204c33d061a992ee52d2ab34f414edea8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Człowieka zrobiono tak, żeby ciągle czegoś łaknął.",
+      "kr_sha256": "089d248c677d0bb43483f4cb5ba9808cc4aa711dfd779304b88d43da3836bf88",
+      "en_sha256": "fc8515b401f31c2e39616bd81ecec1e4fb3be1f29728f8200feb8d5699263402"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czy to nie okrutne?",
+      "kr_sha256": "8e37aadc0792ca8e6221c7daaebb46a429805b8b766baf9b79e04346cdbd08dd",
+      "en_sha256": "f772c4f9ffe44386d770bc233360ec0fad804ddc39af2d523da0d3655b850760"
+    },
+    "dataList[id=18].content": {
+      "pl": "Los, który nie zna nasycenia.",
+      "kr_sha256": "56e2df53e91cf6194500d5450539ff1f6c147b9938a3b1222452ed43643ea860",
+      "en_sha256": "b0ac95ff66ab995055eeb397cec49728f9f0ce5203b4a5cb9c65adf5214f6bf5"
+    },
+    "dataList[id=19].content": {
+      "pl": "Pamiętasz? Dlatego ludzie z Le Noir wybrali bezruch.",
+      "kr_sha256": "ed73d1f6f9625f4bd2475242a5159ff7d862e1ed0e8032e461de9db713e4af92",
+      "en_sha256": "8701fb454be78002ea78be168135ce8d1f1accb7ea23e9bdcc619a4b987f8788"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wszyscy jedzą i jedzą.",
+      "kr_sha256": "a2cdd8cd8228627ec92ab0cd64c47419ab2fde96ad6f1cebfabffcbbe0008278",
+      "en_sha256": "80776ab40b91a986e886f2ba38ffee169017062d44a6c1544f8cfc84eb97bcdb"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wszystko ze strachu.",
+      "kr_sha256": "0afe5ca3e13266bc9b079036b06a522fc7d6dd02eb8b6c5a82cdae18a36153e1",
+      "en_sha256": "4f5e8338c9e94a2c5c027dd23ca04125c19e90277aba5b95f248b7eaed1cf22b"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ze strachu przed śmiercią przybić się do wspomnień sprzed jej nadejścia.",
+      "kr_sha256": "7da197f37960e51bc463d1f9497c0540d9def78c9ccc83aa9711ad9167802786",
+      "en_sha256": "6a20d11542ebb0830388228dffb125fbc1052057f8e3d7ce4937581f348c1484"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ze strachu przed śmiercią ciągle się wypełniać innymi doświadczeniami, by o niej zapomnieć, i porzucić samego siebie.",
+      "kr_sha256": "b8b283b2f5efab0933f55dd4fda67ace473508ec3ea2b954eaaa25e94ba38ee5",
+      "en_sha256": "136f537edef9e179d67859ccc4c77763fc5035603c6d186b7b06366ede33eb69"
+    },
+    "dataList[id=23].content": {
+      "pl": "Sposoby i drogi ucieczki przed śmiercią wyglądają różnie, ale ich skutek jest nieskończenie taki sam.",
+      "kr_sha256": "1d3585144f90c8b517df1a0f4904299e8e8d08cb19bc56246b409fc20f2c2394",
+      "en_sha256": "756898c534837abd091721f296f09393dbd3caba45ccd3716942eb3031eaaa28"
+    },
+    "dataList[id=24].content": {
+      "pl": "A to, co nieskończenie takie samo…",
+      "kr_sha256": "0494021ab081ee2d875aea08e413ba91f3fb7ba614b5463d2a678c050f4179b4",
+      "en_sha256": "5e4a1d90995f8154f6ce8f95e3248f4ebb284a4719e26a518894e79e69e8686e"
+    },
+    "dataList[id=25].content": {
+      "pl": "<Mówiłaś, że póki jesteśmy ludźmi, nie potrafimy tego odróżnić.>",
+      "kr_sha256": "8f171b72f3d50b7e11ed0e13517bdbd3512523036aacdb875b55296b36a8bfe8",
+      "en_sha256": "67fccc045d418271a22e159c10c346db31817e349fc39365db32c0856504131a"
+    },
+    "dataList[id=26].content": {
+      "pl": "Poza domem towarowym nie jest inaczej.",
+      "kr_sha256": "80b9c4352a89695a2ffc43d2d12ee24dec524c267457d27f26acacc9124d09f0",
+      "en_sha256": "9bb8f12908f32dd376d04e2c85208c2149f2a44faef56c6f6385ae48879cf01c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tylko droga i forma wyglądają inaczej.",
+      "kr_sha256": "8bf09d688dab0ab597e4481ff923fb88dcee2138b5d34cbfc487366c90b3f8ef",
+      "en_sha256": "de3a8d96927c577dc12bc097bfc4f72d7d0f7a7d396869b0f98fa4421ede3c04"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wszyscy boją się śmierci i każdy szamocze się na swój sposób.",
+      "kr_sha256": "a3184db02695dd038b49011145a5a80600f362646ac1108071daa38506ff9b2a",
+      "en_sha256": "0f40d56f99f232953dd6e7bb81e16d1484f9880e0e3ae67dbe1e9a2588f8bdaf"
+    },
+    "dataList[id=29].content": {
+      "pl": "Skoro już cię urodzono, czeka śmierć.",
+      "kr_sha256": "609f339d4523aecc6685dd7912d2ad71928c7aa67935c3cef666cf5d375d4a76",
+      "en_sha256": "c5b6eab6f95ce5ab6cbda24e6d62ffb16af7ddaed6cdcf8af318b513a8a2461d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ktoś pragnie, by ta chwila się nie skończyła.",
+      "kr_sha256": "edb6f925638288d5e0a550abffa5f2b904cc4cc9510bbd57e6ef3355759d8699",
+      "en_sha256": "869d6276123cc2f810367eef448e6cee8fbd3f53bc5e40025ea07f6ff14bfaf4"
+    },
+    "dataList[id=30].content": {
+      "pl": "A w drodze do śmierci człowiek nie potrafi się nasycić. Po prostu tak go zrobiono i tak się urodził.",
+      "kr_sha256": "1a1b7e613d16e2c6f4f7ff174afbcf14a56abb29e4e5cab7ee2a7e8c82dcd7d5",
+      "en_sha256": "00b836a5a5515b5a3fd90f3d0e0c8b94a2e5e2f9cb43c10f77ca43e5cb489ced"
+    },
+    "dataList[id=31].content": {
+      "pl": "Jak myślisz, dlaczego tak go zrobiono? Czy jest jakiś powód?",
+      "kr_sha256": "55ea066c1a9764b8964b623d84742532d20e96d7a6ee1ac1fe4252bc0103efc7",
+      "en_sha256": "5ce740397a47ec40596ea56ef3a5a5eb363539cd0ec9bbe7f4ff628a75815afe"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ale ja nie chcę nic robić z powodem istnienia człowieka, z jego pierwotnym początkiem. Ani z samym jego projektem.",
+      "kr_sha256": "8dc3a4915f3fbae832384b3ca12885c78bd59d683189d8a58a795d35d19c0d4f",
+      "en_sha256": "2b68836ee2e100dd3fb62e774999e43245bb92a805dfd615dfede73d0fdb3636"
+    },
+    "dataList[id=33].content": {
+      "pl": "Na drodze, która zaczyna się życiem i prowadzi do śmierci… chcę przynajmniej sprawić, żeby na niej człowiek mógł być ‘sobą’.",
+      "kr_sha256": "75bafc5bc1781bb3ac5c134c1a58a4bcafc6495b9a3eb4bef1b3244a0c00ddbb",
+      "en_sha256": "b753b2360a1c14479b7e2169fdbebb2d8d5616f3d75164fcd2e402eb8efb354a"
+    },
+    "dataList[id=34].content": {
+      "pl": "No cóż, nakarmienie głodnego dziecka nie może być grzechem, ale…",
+      "kr_sha256": "c6485ee2f2e84344c64386e725989c0154935761c51ed78bfc15334bdcb14d64",
+      "en_sha256": "c6243a9eb4a6114a45c21d47d2dc613719a57f1f4b107ac82cd6db21af01aa4d"
+    },
+    "dataList[id=35].content": {
+      "pl": "to dziecko niczego nie zostawi.",
+      "kr_sha256": "e222ad3167810142a1a0a0f109085d0a02ce827270b7042b83cc321bf43192a0",
+      "en_sha256": "fab765f6e5972e971d5dd06ecb9a96ae794539c3809ef1cb917de496b1477638"
+    },
+    "dataList[id=36].content": {
+      "pl": "Złoto zdarto do ostatniej nitki,",
+      "kr_sha256": "f47ee8faee1af30273931fc0a908dfb30f2dca640c24d821e19f25658831e049",
+      "en_sha256": "7ac1255736e19d3a8b9dffdecd120f97aa136dab696b367191afe3a0355f77ee"
+    },
+    "dataList[id=37].content": {
+      "pl": "a dom towarowy, odarty z mięsa… chudnie i wyczerpuje się do cna.",
+      "kr_sha256": "5d3eb8564c747ebfc89f57c4ea1c899c9423cc7494678d71993fb64efe4d0eb1",
+      "en_sha256": "a702d6ead1dfbc256aecd96a25ef74f7e8535977b2d97ef5299c5f5a97fa0403"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nigdy nie osiągną sytości, ale…",
+      "kr_sha256": "29cac48f278cfbae56d3af1fefa548d98bdd8e795234587095a8e5db2510cf68",
+      "en_sha256": "639f985a27c67514cbe1a074d54506dc75720633fc3b89d19749fee0eb1f8dca"
+    },
+    "dataList[id=39].content": {
+      "pl": "Smacznego.",
+      "kr_sha256": "457c4ffbf7180b54b6b013ee5b8b2c3dec7859bbebceb81347ff75ffad8db2ad",
+      "en_sha256": "b220b7f9e7cacd40cfe6eaf1e65333f8ea5ce3f398161863b529d39d25cf1fd5"
+    },
+    "dataList[id=3].content": {
+      "pl": "By to wypełniające uczucie sytości się nie skończyło.",
+      "kr_sha256": "6ec76bd64c0d99fc5c7c4deb9c67337dff8ee4329d4e37a388acce626252ece5",
+      "en_sha256": "06cd7e9d3d494f1349a13ae6afff9b1f387c179d81edb83cf2520c47ebfd97ac"
+    },
+    "dataList[id=4].content": {
+      "pl": "Teraz wszyscy w domu towarowym tylko konsumują, jakby ktoś puścił im cugle.",
+      "kr_sha256": "fc1253aa85600022713dfaa1c0fe9ed368893478d1071bab87fa8f2438f45e3f",
+      "en_sha256": "060893f019d1f814d9627bf6421b72b9fd18d1822c026e62929519927b46ea8c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie zostaje nikt, kto cokolwiek tworzy.",
+      "kr_sha256": "1787b9ad0fd2eeec75e2f47c5d2f3f344c9895d4db7e092ba3ab9282d83254af",
+      "en_sha256": "87c344432e75eaf8460915ac076a3a8131271dd278b31bf8a6d31f26f5da3292"
+    },
+    "dataList[id=6].content": {
+      "pl": "Po prostu jedzą, noszą, wydalają i tylko konsumują.",
+      "kr_sha256": "c3fd8fa84325b9dd75fe172dd5496fe28d0fff2a39d3458c8e3e26a307f5a864",
+      "en_sha256": "b5a2cce748269071c022220e713b40d27750ff6db23023f9bc1a697902fc65df"
+    },
+    "dataList[id=7].content": {
+      "pl": "Najpierw zjedzą ludzi z drugiej strony, z Le Noir i Le Kaki.",
+      "kr_sha256": "b435aa9184099fdd6b5e0104f29829524a212d821c614b6d7824f97588e22c4c",
+      "en_sha256": "2cf6e722e6160d470da30bc1548eddf0653c20b3be2e935cc6353440a12984b8"
+    },
+    "dataList[id=8].content": {
+      "pl": "A kiedy zabraknie jedzenia, zaczną zjadać jedni drugich.",
+      "kr_sha256": "f5a447432e64373288f39ed404b252087a75d5f855bcefd8fb7d0bcb9eb5a1fc",
+      "en_sha256": "4a0632492ebdeb066b8674fbbdc4646e5537c92f03e0af9f9b73420aab43cc7d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tej bezwładności nie da się już zatrzymać.",
+      "kr_sha256": "36fbc4a6f56546b73102b57d72418725f4c34fad2c6b69ce47718c603e4603bf",
+      "en_sha256": "df18f7ebdd3d93d4f104b75d568190a9666e61fb6806f36197f96d80ca8d8304"
+    }
+  }
+}

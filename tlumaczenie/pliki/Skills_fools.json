@@ -3,20 +3,17 @@
     "dataList[id=899901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=899901].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [CandyForCharon], w następnej turze wpada w Przełamanie.",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [CandyForCharon], w następnej turze wpada w stan przełamania.",
       "kr_sha256": "12893f9060f1592716ad8b2a9b456c9ec3bc74b696ccac963a1414d1fde26c11",
-      "en_sha256": "bb2d2acc097888708a1ec3c1cab3e0ebf37b212b0c765485e435345496e0b3ff",
-      "origin": "ai"
+      "en_sha256": "bb2d2acc097888708a1ec3c1cab3e0ebf37b212b0c765485e435345496e0b3ff"
     },
     "dataList[id=899901].levelList[level=1].desc": {
-      "pl": "priorytet: cele z [CandyForCharon]\n[EndSkill] jeżeli cel nie ma [CandyForCharon], nakłada [CandyForCharon]",
+      "pl": "Atakuje najpierw cel z efektem [CandyForCharon]\n[EndSkill] Jeśli cel nie ma efektu [CandyForCharon], nakłada: [CandyForCharon]",
       "kr_sha256": "b0354879cfa59ec465f9fe7a0bf680331588e07c49a4b0e14302be7b4e5604a4",
-      "en_sha256": "527af17523f960a515c5b6997f1b93d078cbad12c4f99b9e96ad7751b978e75e",
-      "origin": "ai"
+      "en_sha256": "527af17523f960a515c5b6997f1b93d078cbad12c4f99b9e96ad7751b978e75e"
     },
     "dataList[id=899901].levelList[level=1].name": {
       "pl": "Daj cukierka.",
@@ -31,14 +28,12 @@
     "dataList[id=899903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=899903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=899903].levelList[level=1].name": {
       "pl": "Wy…",
@@ -48,20 +43,17 @@
     "dataList[id=899904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=899904].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=899904].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] zyskuje Wagę Ataku równą liczbie wrogów z [CandyForCharon]\n[WhenUse] zyskuje Moc Starcia równą liczbie wrogów z [CandyForCharon]",
+      "pl": "[BeforeAttack] Waga ataku rośnie o liczbę Tożsamości z efektem [CandyForCharon]\n[WhenUse] Siła starcia rośnie o liczbę Tożsamości z efektem [CandyForCharon]",
       "kr_sha256": "ceeb598936d1de0c3cca80eed99f3a6154b5114e8b76b5bd04971f24dd891fe9",
-      "en_sha256": "9722e899598c780dc22d02b8e1bb521373df6dd9c0b9ffc10db3f0f7d2418dce",
-      "origin": "ai"
+      "en_sha256": "9722e899598c780dc22d02b8e1bb521373df6dd9c0b9ffc10db3f0f7d2418dce"
     },
     "dataList[id=899904].levelList[level=1].name": {
       "pl": "…Kkomi się gniewa.",
@@ -69,10 +61,9 @@
       "en_sha256": "522331898015a3ea2f3344cd2a975ca010af0f9af5156b86a7a1c57a8294826c"
     },
     "dataList[id=899905].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje Moc Starcia równą liczbie Tożsamości z [CandyForCharon]\nzadaje +10% obrażeń za każdą Tożsamość z [CandyForCharon] (maks. 100%)",
+      "pl": "[WhenUse] Siła starcia rośnie o liczbę Tożsamości z efektem [CandyForCharon]\nObrażenia +10% za każdą Tożsamość z efektem [CandyForCharon] (maks. 100%)",
       "kr_sha256": "1d6f3de5645c41a0ad02d89762d4dc1b15b72f66c0dee8398a44f9d4627a15d8",
-      "en_sha256": "b9dd71356b3617aed940abee76c22489c66fe9ea3a85e31bc5a0658cd238a193",
-      "origin": "ai"
+      "en_sha256": "b9dd71356b3617aed940abee76c22489c66fe9ea3a85e31bc5a0658cd238a193"
     },
     "dataList[id=899905].levelList[level=1].name": {
       "pl": "Brum-brum",
@@ -80,10 +71,9 @@
       "en_sha256": "4bb14541b5cb7c31e204a12d3818397c296854cb3cea5a1929c583195f4b9248"
     },
     "dataList[id=899906].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 2 [ParryingResultUp] i 2 [Agility] w następnej turze",
+      "pl": "[WhenUse] Zyskuje na następną turę: [ParryingResultUp] 2, [Agility] 2",
       "kr_sha256": "73f01977bfec2e80208c38ed9c8b945fed6b186c21dab12e0401370f907a4c8c",
-      "en_sha256": "99e8320072d5af66d0349ec1ba8637adec2414c4c765ea2c3e7e1c4a3bf9b10d",
-      "origin": "ai"
+      "en_sha256": "99e8320072d5af66d0349ec1ba8637adec2414c4c765ea2c3e7e1c4a3bf9b10d"
     },
     "dataList[id=899906].levelList[level=1].name": {
       "pl": "Uderzyliście. Kkomi.",

@@ -3,146 +3,242 @@
     "dataList[id=battle_break_11115_1].desc": {
       "pl": "Przełamanie",
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
-      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
-      "origin": "ai"
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_11115_1].dlg": {
+      "pl": "Ha-ha! Dawno się tak nie zasapałam!",
+      "kr_sha256": "bd5597dcb6a5669d8cbe20a615619bb19c0508ff519b2c386e962fc4b3dd292a",
+      "en_sha256": "77764f3baa6e09976502ae51bf1e372cf02423328b39de2302e3f9d35da925b1"
     },
     "dataList[id=battle_clear_11115_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
-      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
-      "origin": "ai"
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11115_1].dlg": {
+      "pl": "Na koniec bez krzty wyczucia. Gdybym wiedziała, że to taka marna strategia, nawet bym się z tobą nie bawiła.\nKończmy. Robi się nudno.",
+      "kr_sha256": "1c108b3d920946cec59afa873420db699490934d896aa04455bd9d090675136f",
+      "en_sha256": "724a75e1212096704ed8ad1e77acb358f43bfcb4c78ec57316ebefd67254b319"
     },
     "dataList[id=battle_clear_ex_11115_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
-      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
-      "origin": "ai"
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_11115_1].dlg": {
+      "pl": "Hhha-ha-ha-ha! I jak, córcia? Mama jest najlepsza, nie?",
+      "kr_sha256": "fdcd5e40516ce23d5dc6b82132ac29c57186ad23b9695115821ba91a1aa9c0ab",
+      "en_sha256": "2f6da08ef2bc7407c604b7721a43728ba6e33ab50f7d9e265838ab79720de776"
     },
     "dataList[id=battle_dead_11115_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_11115_1].dlg": {
+      "pl": "…Mojego miecza… nie zabierzesz… nigdy…",
+      "kr_sha256": "22d33ab5acd29dc0a7b8460e5653a98f99715fa40f428cedbd355330f3226e41",
+      "en_sha256": "cab0c600be890146c1385c4d317743280260c92245cde4fd50a9c8b53a07a88d"
     },
     "dataList[id=battle_defeat_11115_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
-      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
-      "origin": "ai"
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_11115_1].dlg": {
+      "pl": "Taki gimmick to chyba trochę podłe? Tsk. Teraz jestem zajęta, więc tylko zapiszę to w księdze.\nTy… nie podskakuj za bardzo.",
+      "kr_sha256": "8a8adeb8f8494964c9dcae147de418253b413ed0b2372dba07faf801c95d09e6",
+      "en_sha256": "cdefcd4fe8a7ad2f9231a1fc099027773b138f93d3b7e075e7c6a37f9c666ef2"
     },
     "dataList[id=battle_endcommand_11115_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11115_1].dlg": {
+      "pl": "Tam jest kill zone!",
+      "kr_sha256": "25613c2bfc6df75f09decebfd935d6a46c5d87cb8eddd6aa8c4e832a4de8cf99",
+      "en_sha256": "7fd66109981561bb200dc4917399eca15c9a06e40bdddda5a1e1f9923cd0afde"
     },
     "dataList[id=battle_enemy_break_11115_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
-      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
-      "origin": "ai"
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_11115_1].dlg": {
+      "pl": "To wszystkie gimmicki, jakie przygotowałeś?",
+      "kr_sha256": "7b836349f58a9cbd3e38507cc7a3dca7789f8918b6ba45a904bb6041b205ffbd",
+      "en_sha256": "f2e142d1220f64dfa4ef191e2452c4f4549920c19ec3c2f2675d7bc5acb342ab"
     },
     "dataList[id=battle_kill_11115_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
-      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
-      "origin": "ai"
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11115_1].dlg": {
+      "pl": "To koniec!",
+      "kr_sha256": "966bb8773c6ac5e04f8c947e6c9217d392e28c22a82b7957c5e88605cfbc54a4",
+      "en_sha256": "e9bc77ebc03c2e53cb4f7ea1e43843f92713577488da4eec48cbbcd8de88e5f2"
     },
     "dataList[id=battle_select_11115_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
-      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
-      "origin": "ai"
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_11115_1].dlg": {
+      "pl": "Złowróżbny dźwięk… Mam złe przeczucie. Nie tracić czujności.",
+      "kr_sha256": "bfb7fa4c7a7ffec76d33c0ee3e009b6252afc005fa22304be83a178f3d5838e6",
+      "en_sha256": "ac24ce68a43e24e5cb1204b64592d2710dc5034744ee0387d57ad5ad5a9cd490"
     },
     "dataList[id=battleentry_11115_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
-      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
-      "origin": "ai"
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11115_1].dlg": {
+      "pl": "Nie ma co sprawdzać, egzekucja!",
+      "kr_sha256": "7806fc539cbd610a29490a641df15b8858ce1032380bf3abea6d645620755b46",
+      "en_sha256": "39f0407997a35abbd78f139e3d38681fa8260c7b049996476080500de69842f2"
     },
     "dataList[id=choice_fail_n_11115_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
-      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
-      "origin": "ai"
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_11115_1].dlg": {
+      "pl": "W Mieście taka porażka to żadna tragedia.",
+      "kr_sha256": "2d9b054b49e5d43f9911cc59b8f21338c2ad9ef9e10850368dad1dd1c70ffa25",
+      "en_sha256": "c438dadd2e9c54c30ef9cf976a2fb908016eb47d2758ed066a10d56fee1fc50f"
     },
     "dataList[id=choice_success_p_11115_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
-      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
-      "origin": "ai"
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11115_2].dlg": {
+      "pl": "Heh. Dlatego jak się ma dobre ciało, nie trzeba ruszać głową.",
+      "kr_sha256": "a907d29aa9a20192cc98f752311321e8ff87fe70eaff4edc2b9c62526d1eee6e",
+      "en_sha256": "42a5bc5eb8e09296f775b8646477d864726b5ab5cd66dd655e4cbc1c35b28cf5"
     },
     "dataList[id=formation_11115_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
-      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
-      "origin": "ai"
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_11115_1].dlg": {
+      "pl": "Zobaczmy. Zgodnie z przepisem szczególnym w sprawie Domu Pająków…",
+      "kr_sha256": "9096dfc3b78fca15fe5481944827493886fbfa48e87d0a113785d0adeeedf214",
+      "en_sha256": "748414e6ee2dd26952d6fe9cf17aadf44ad24e598c1334221293d60c905e8cf6"
     },
     "dataList[id=gacksung_11115_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
-      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
-      "origin": "ai"
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11115_1].dlg": {
+      "pl": "…Dobra robota, córcia!",
+      "kr_sha256": "1773816d6c455b160026c67733f9889fc778b0c7a6bc0b26446b3082d3d4f1a1",
+      "en_sha256": "7eeb5de4c61df7b831aed95fbd87139520624c7967a35d398b9a3701ea639d04"
     },
     "dataList[id=get_11115_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
-      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
-      "origin": "ai"
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_11115_1].dlg": {
+      "pl": "Córcia! Mama mówiła, prawda? Jak coś ci się nie podoba! Mów od razu!",
+      "kr_sha256": "193f9476ac76bf17b2d0d4ebda9cb26b2bae2f273b56f39a716b74e09ecfc825",
+      "en_sha256": "24b4447b0d261b4f6cc5cf0bd6c707f5c5d4ede92bbefb771f0c307adda3d52c"
     },
     "dataList[id=lobby_morning_11115_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
-      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
-      "origin": "ai"
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11115_1].dlg": {
+      "pl": "Córcia. Dziś masz wolne, prawda? Filmiki z Fikserami… to możesz nagrać i obejrzeć później, nie?\nHm… Dzisiaj gramy w Kriegsspiel. Przygotujesz wcześniej figurki i mapę, żebyśmy mogły zacząć od razu, jak mama wróci z egzekucji? Hhha-ha-ha! No właśnie. To jest moja córcia.",
+      "kr_sha256": "06bf558bd58fd47ef6a1ab0fc9435426d60166935da59ca07fd4ad51a2c2183c",
+      "en_sha256": "22890214241b7aaaa32a049a437510bf233d1d48fcf118aa5701198f77764972"
     },
     "dataList[id=lobby_night_11115_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
-      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
-      "origin": "ai"
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_11115_1].dlg": {
+      "pl": "…Mama nie śpi.\nHop. Jest transmisja na żywo z Fikserami, którą chcesz zobaczyć? Hm. Jak tylko skończę oglądać to, co oglądam, możesz włączyć, co chcesz. Za godzinę koniec, dobrze?",
+      "kr_sha256": "9a91248c41b6612f781440b5ced81980f9e77354c0f6742d63aeb3ad3b04af18",
+      "en_sha256": "57a0b5ec62b5b7a5d782ccaac6cc1e330b1b5c8a0c2ad31a78310414f79836e0"
     },
     "dataList[id=lobby_noon_11115_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
-      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
-      "origin": "ai"
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11115_1].dlg": {
+      "pl": "Odrabiać znowu samej lekcje po takiej przerwie to było nudziarstwo, ale jak córcia pomaga, to jakoś lepiej. Szybko skończymy.\nHm… Magazyn o Fikserach i komiksy, o które prosiła córcia, mam, owoców dla chorej córci też chyba wystarczy… Heh. Już widzę, jak się ucieszy.",
+      "kr_sha256": "186f8d65fc6eb9b8399b8be77eae02ffc5b6c0281bb3c6e08b47bf0d2d727ee3",
+      "en_sha256": "60e4503ac7d2995d29f267363fb60afe88d33f610e734de466c0a53d02e0c241"
     },
     "dataList[id=neglect_11115_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
-      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
-      "origin": "ai"
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_11115_1].dlg": {
+      "pl": "Jeden, dwa, trzy… Tsk. Komu oni to chcą wcisnąć. Jakby nie było, jestem Wielką Siostrą, mogli włożyć z dziesięć banknotów na zapas.",
+      "kr_sha256": "60a19c01a7bdeb411f18031e5df5d9ee4add580a11b5cc353d3068737d32cf40",
+      "en_sha256": "253a161d95ebcb32516ef8ea3e957f0fe11ee12e020a3fd1aa157228dd0d99af"
     },
     "dataList[id=smalltalk_11115_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
-      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
-      "origin": "ai"
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11115_1].dlg": {
+      "pl": "Podle, mówisz. Widać ta gnida nic ci o mnie nie mówiła. Myślałeś, że Środkowy Palec będzie się bił jeden na jeden jak Fikserzy ze Stowarzyszenia Cinq?\nHhha-ha-ha! No to pech! Ja tu akurat lubię takie zadymy, gdzie wszyscy tłuką się naraz!",
+      "kr_sha256": "bebe9d13f9cd9e2764144f2e7244773b5f52ae4042648bca493978afee08345f",
+      "en_sha256": "0424a45a410ce2074eefff7472a18c6baac12b78bb85df1110bffae72a26e926"
     },
     "dataList[id=smalltalk_11115_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
-      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
-      "origin": "ai"
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_11115_2].dlg": {
+      "pl": "To Żelazo Kruszone. Nogi ma dziwne, ale to jedna z figurek serii Żelazne Zastępy. A to Żelazo Kute. Oczywiście, że to Żelazne Zastępy.\n…Córcia, mówiłam ci chyba, że Żelazo Meteorytowe wygląda jak Żelazne Zastępy i bywa tak nazywane, ale Żelaznymi Zastępami nie jest. Haa… Odłóż na półkę po drugiej stronie.",
+      "kr_sha256": "c858c81a95341ab4c2405708d1d38adf0a80f619cb06c4d10805a4a76ee9bb52",
+      "en_sha256": "2dabc2c8e3f04003185d0dac829a810bd46fa1886141f005653ae2333933ea69"
     },
     "dataList[id=smalltalk_11115_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
-      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
-      "origin": "ai"
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11115_3].dlg": {
+      "pl": "Czy na południu nie ma za dużo paskudnych zemst? Niektóre wyglądają nawet na dzieła.\n…Po tamtym zdarzeniu chyba nie ma tam nikogo, kto mógłby odbyć pielgrzymkę lojalności. Ha. Nie ma rady. Dla rodziny ta oto Wielka Siostra musi sama wkroczyć do akcji.",
+      "kr_sha256": "7034bb455646fb0803a78f7b7bb18cc63344d8108416b07e3a1afa45df3fafcd",
+      "en_sha256": "5047005923c63228c6edb02910d52f379261cf0645ea14784d4c8e030678d769"
     },
     "dataList[id=smalltalk_11115_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
-      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
-      "origin": "ai"
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_11115_4].dlg": {
+      "pl": "Hm… Dowodów rzeczowych pewnie nie ma. W moich zeznaniach… też nic się nie kłóci. A mimo to… mnie podejrzewają?\nHa. No i co z tego, że trochę podejrzewają? Ten legendarny miecz… trafił w moje ręce.",
+      "kr_sha256": "9b9806e209c729869488cb236d749c4ec168cf869d5f2e3fba942b26564eeb87",
+      "en_sha256": "3363e61e4e94e50211d01cc6d9788a6935824376d576e4814603c45764bc7ce5"
     },
     "dataList[id=smalltalk_11115_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
-      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
-      "origin": "ai"
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11115_5].dlg": {
+      "pl": "Dla innych członków rodziny poświęcić się trochę nie boli.\nSkoro więc ja byłam szczera wobec rodziny, to chyba oczywiste, że i Brat, i Siostra, i młodsi, i córcia też powinni znieść dla mnie małe poświęcenie, nie? To przecież… lojalność.",
+      "kr_sha256": "2774b95453c5a0795b921138b6420d32ca5593f13fd6312e9a5dba5bec429e5d",
+      "en_sha256": "4c0769bebb432d5505347dd7959554fc3f2a3ff33df310885a93afadeea7f3b2"
     }
   }
 }

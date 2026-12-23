@@ -16,16 +16,16 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |  10 | Canto V: Uznana za zło                              |    70 |    3757 | [10_canto_v_the_evil_defining_PL.md](10_canto_v_the_evil_defining_PL.md)                               |
 |  11 | Opowiadanie: Znacząca zmiana                        |     1 |      80 | [11_opowiadanie_a_notable_change_PL.md](11_opowiadanie_a_notable_change_PL.md)                         |
 |  12 | Intervallo III: Cud w Dystrykcie 20                 |    13 |     849 | [12_intervallo_iii_miracle_in_district_20_PL.md](12_intervallo_iii_miracle_in_district_20_PL.md)       |
-|  13 | Opowiadanie: 2. Noc Walpurgii                       |     2 |     130 | [13_opowiadanie_the_2nd_walpurgis_night_PL.md](13_opowiadanie_the_2nd_walpurgis_night_PL.md)           |
+|  13 | Opowiadanie: Druga Noc Walpurgii                    |     2 |     130 | [13_opowiadanie_the_2nd_walpurgis_night_PL.md](13_opowiadanie_the_2nd_walpurgis_night_PL.md)           |
 |  14 | Opowiadanie: Znowu do autobusu.                     |     1 |      97 | [14_opowiadanie_back_to_the_bus_PL.md](14_opowiadanie_back_to_the_bus_PL.md)                           |
 |  15 | Intervallo III: Poświęcić ciało, by zmiażdżyć kości |    15 |     848 | [15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md](15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md) |
 |  16 | Opowiadanie: Klasy zagrożenia i numery seryjne      |     1 |     162 | [16_opowiadanie_risk_levels_classifications_PL.md](16_opowiadanie_risk_levels_classifications_PL.md)   |
 |  17 | Canto VI: Rozdarty                                  |    64 |    3254 | [17_canto_vi_the_heartbreaking_PL.md](17_canto_vi_the_heartbreaking_PL.md)                             |
-|  18 | Opowiadanie: 3. Noc Walpurgii                       |     2 |     103 | [18_opowiadanie_the_3rd_walpurgis_night_PL.md](18_opowiadanie_the_3rd_walpurgis_night_PL.md)           |
+|  18 | Opowiadanie: Trzecia Noc Walpurgii                  |     2 |     103 | [18_opowiadanie_the_3rd_walpurgis_night_PL.md](18_opowiadanie_the_3rd_walpurgis_night_PL.md)           |
 |  19 | Intervallo IV: Czas zabijania czasu                 |    19 |    1315 | [19_intervallo_iv_timekilling_time_PL.md](19_intervallo_iv_timekilling_time_PL.md)                     |
 |  20 | Opowiadanie: Znajomy alarm                          |     1 |     163 | [20_opowiadanie_a_familiar_siren_PL.md](20_opowiadanie_a_familiar_siren_PL.md)                         |
 |  21 | Intervallo IV: Morderstwo w Warp Expressie          |    15 |    1294 | [21_intervallo_iv_murder_on_the_warp_express_PL.md](21_intervallo_iv_murder_on_the_warp_express_PL.md) |
-|  22 | Opowiadanie: 4. Noc Walpurgii                       |     2 |     155 | [22_opowiadanie_the_4th_walpurgis_night_PL.md](22_opowiadanie_the_4th_walpurgis_night_PL.md)           |
+|  22 | Opowiadanie: Czwarta Noc Walpurgii                  |     2 |     155 | [22_opowiadanie_the_4th_walpurgis_night_PL.md](22_opowiadanie_the_4th_walpurgis_night_PL.md)           |
 |  23 | Canto VII: Przebudzona                              |    66 |    3812 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
 |  24 | Opowiadanie: Piąta Noc Walpurgii                    |     2 |     160 | [24_opowiadanie_the_5th_walpurgis_night_PL.md](24_opowiadanie_the_5th_walpurgis_night_PL.md)           |
 |  25 | Intervallo V: Okresowe badania LCB                  |    23 |    1338 | [25_intervallo_v_lcb_regular_check_up_PL.md](25_intervallo_v_lcb_regular_check_up_PL.md)               |
@@ -35,9 +35,9 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |  29 | Intervallo VI: Wiosenne szlify                      |    47 |    2054 | [29_intervallo_vi_spring_cultivation_PL.md](29_intervallo_vi_spring_cultivation_PL.md)                 |
 |  30 | 8.5-EX: Pielgrzymka dobrej woli                     |    19 |    2164 | [30_8_5_ex_pilgrimage_of_compassion_PL.md](30_8_5_ex_pilgrimage_of_compassion_PL.md)                   |
 |  31 | Canto IX: Nierozerwana                              |    60 |    4793 | [31_canto_ix_the_unsevering_PL.md](31_canto_ix_the_unsevering_PL.md)                                   |
-|  32 | Opowiadanie: 8. Noc Walpurgii                       |     2 |     201 | [32_opowiadanie_the_8th_walpurgis_night_PL.md](32_opowiadanie_the_8th_walpurgis_night_PL.md)           |
-|  33 | Intervallo VII: Splatanie nici                      |    17 |    2076 | [33_intervallo_vii_twining_threads_PL.md](33_intervallo_vii_twining_threads_PL.md)                     |
-|  34 | Intervallo VII: Pamięć doświadczeń                  |    18 |    1812 | [34_intervallo_vii_mnestic_experience_PL.md](34_intervallo_vii_mnestic_experience_PL.md)               |
-|  35 | Canto X: Obserwowany                                |    59 |    2894 | [35_canto_x_the_gaze_bearing_PL.md](35_canto_x_the_gaze_bearing_PL.md)                                 |
-|  36 | Opowiadanie: 10. Noc Walpurgii                      |     4 |     202 | [36_opowiadanie_the_10th_walpurgis_night_PL.md](36_opowiadanie_the_10th_walpurgis_night_PL.md)         |
+|  32 | Opowiadanie: Ósma Noc Walpurgii                     |     2 |     202 | [32_opowiadanie_the_8th_walpurgis_night_PL.md](32_opowiadanie_the_8th_walpurgis_night_PL.md)           |
+|  33 | Intervallo VII: Splatanie nici                      |    17 |    2085 | [33_intervallo_vii_twining_threads_PL.md](33_intervallo_vii_twining_threads_PL.md)                     |
+|  34 | Intervallo VII: Pamięć doświadczeń                  |    18 |    1814 | [34_intervallo_vii_mnestic_experience_PL.md](34_intervallo_vii_mnestic_experience_PL.md)               |
+|  35 | Canto X: Obserwowany                                |    64 |    3046 | [35_canto_x_the_gaze_bearing_PL.md](35_canto_x_the_gaze_bearing_PL.md)                                 |
+|  36 | Opowiadanie: Dziesiąta Noc Walpurgii                |     4 |     202 | [36_opowiadanie_the_10th_walpurgis_night_PL.md](36_opowiadanie_the_10th_walpurgis_night_PL.md)         |
 

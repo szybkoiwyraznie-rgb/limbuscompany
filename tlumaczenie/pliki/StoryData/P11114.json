@@ -1,44 +1,514 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Nie rozumiem, co jest przyczyną.",
+      "kr_sha256": "939f65ced3437a9abdbcee0e854f90d3b7ac508d7aaeaf3371695fa502be992c",
+      "en_sha256": "bdf484cbd13aa619c3f80d90caaf6276c3742c8a4c08b720f234c01d64367e2c"
+    },
+    "dataList[id=100].content": {
+      "pl": "w tej chwili mogę powiedzieć tylko jedno.",
+      "kr_sha256": "624faf4de2833ad9d18b6586da0bfe38fea05ea99a25fccd9bff74802c98cce5",
+      "en_sha256": "bf7dfaf448c709a7bf1bc646844013f70ecd80eada711f5f05a53aa0d6f1aeb0"
+    },
+    "dataList[id=101].content": {
+      "pl": "…Tak jest.",
+      "kr_sha256": "da5bf484f5d576935f71c61738c10ab4a33a0c56be32b0c5561b5bf33558af7b",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak to w ogóle możliwe?",
+      "kr_sha256": "ebc78485fd37e46439774b602fef76a00196623a2d5f5a70ce7dd2076de2c85d",
+      "en_sha256": "ee79ef0f6112bf1c0a96f63e209a872aaa30ea3941aec29059d5c5b595b5d5a4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Co takiego, pani dowódco?",
+      "kr_sha256": "10bd09bc0f20981e2a76d7f10cc9d8b785c30871315d3069f942df1357d3659b",
+      "en_sha256": "ee3797d8e1921a57d653a4dd84c3b505f62519c2c9ab0619b87ca8cfc86410dd"
+    },
     "dataList[id=12].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pukanie… jak rozumiem, było zbędne.",
+      "kr_sha256": "41f50bfd5699bd94c6c232208c7f37b51cc84325bbff37a1086fad7d567ea47b",
+      "en_sha256": "43249b8c59404848c9b101d2889746cc58eadce6cfdc564170427fb21b31c72f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak jest. W zbrojowni się nie puka.",
+      "kr_sha256": "1ab635b17f9c215d6f36a2449b2d791be2e96bba1f70dbc1f5fcfc84d9881f6f",
+      "en_sha256": "b77ef845dcef4f0bcfbd5c2b9e81c6941a416d4e10eef3afe51d980047d1f9e6"
+    },
+    "dataList[id=15].content": {
+      "pl": "…No więc z czym przychodzisz?",
+      "kr_sha256": "16f40916c27fdbc2454e84fdf7440569426eb0a462048f673ad14bfcce0954b6",
+      "en_sha256": "a3f3913f3c39f0ec88ecbc9535040360d89de597619dd1280860064a9521485f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Mam dokument do przekazania.",
+      "kr_sha256": "b3d60b190dfe30874db72f469a6937fa6f1da64bb66c26dce08343927557843f",
+      "en_sha256": "54c9cfe8f6701d9e98ae0cf969543aca65fd7b6f994333a78a538a894619c2b7"
+    },
+    "dataList[id=17].content": {
+      "pl": "To pismo służbowe… “Informacja o procedurze wydawania teczek wymiarowych nowego typu”.",
+      "kr_sha256": "4737ccf5f21f8bfdd67b552f84dcaeb8c1f6d625bb05f0b414199601a5f1e09e",
+      "en_sha256": "aa295e11f8fa2e95c35f8bf7e9d4d51b7f1240ce66207646b8691f449993d9cf"
+    },
+    "dataList[id=18].content": {
+      "pl": "Teczki wymiarowe nowego typu… Pewnie chodzi o ten model w formie portfela, który niedawno widziałam w broszurze.",
+      "kr_sha256": "852f48e2806c05ef6bcaa2ee2f6a47970ebe9f64a1237be5978133f09051e640",
+      "en_sha256": "6c4c5a60acc0fe72d68e7636001e21b820c150e988910fc02f035baf66b63ae2"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wymienialiśmy je przecież w zeszłym miesiącu… ale nie ma powodu odmawiać.",
+      "kr_sha256": "c8e56dc8778064a7e9cd73902c12abdd2f9b168c5ab566d8d1bb5be4674ce6d7",
+      "en_sha256": "6c0dbd3d25761adbb2968bd7b8470827a12f8875cea1017834f138c16c277b8e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wszystko w tej zbrojowni to sprzęt, którego jeszcze kilka dni temu używałam razem z moim zespołem.",
+      "kr_sha256": "5faf51f8c4397abc42b2a23f9d3f8173ab92813f530e8b58a1444e5b74f52131",
+      "en_sha256": "71659c5b11c01d2b22dcd110a28df021478636a7cdbff028fa532cebdb61f65f"
+    },
+    "dataList[id=20].content": {
+      "pl": "W tej firmie… pieniędzy jest tyle, że aż gniją.",
+      "kr_sha256": "8f47a6cbcda2f2db24a11e5ded20a0808c47b5bd20be6362aabd0ec3a2b291a8",
+      "en_sha256": "3f232c4079ede2068b7d7740713b2c60a2e59f5f1d771d8993c4c34db16af36e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie wiem, skąd ciągle bierze nowych partnerów, ale testowo wydaje nam produkty Warsztatów i korporacji, których jeszcze nie ma na rynku…",
+      "kr_sha256": "a933b525ce21b3f27b7266f11a976062d62344738fb0e936624b0fc5d9228aa0",
+      "en_sha256": "9a5aed144f004791b8989dffa0dfce17810a03e6d43fbbc54a6cff3a67bebc18"
+    },
+    "dataList[id=22].content": {
+      "pl": "i ochoczo używa sprzętu z technologią Osobliwości innych Skrzydeł, jakby w ogóle nie brała pod uwagę horrendalnych opłat licencyjnych.",
+      "kr_sha256": "975bb95aa4d139e780c6dad807a8a53e69e0ca9aaa63a614e28c737064382ebb",
+      "en_sha256": "4cd79d2bfacd696455d09eb7ffd9edcab5fc11ca10d36a49213877f452772e1e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wystarczy spojrzeć na sprzęt w tej zbrojowni: wszystko najwyższej klasy, a właściwie bez przesady można to nazwać towarem luksusowym.",
+      "kr_sha256": "c551e4a735dfe06708d649537a44292d76d368518a5e3d4c568f0a313aeb6ae4",
+      "en_sha256": "7fac0d10b2bcd8c09b6afb80396853dedc70af8159b6379696243080b4547bcd"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zostaw na biurku…",
+      "kr_sha256": "46443cfe873c142e9b0aa05a2fc7b6c0bf7f9a13443999c2e418cabe5fbd06cb",
+      "en_sha256": "c0745462b86b5b4f30bb524ced7d6a072d7eeecef03cd498837ed2ef4bc8f1bd"
+    },
+    "dataList[id=25].content": {
+      "pl": "Chwileczkę. Wiesz może, kto przeprowadzał ostatnią kontrolę sprzętu?",
+      "kr_sha256": "19e64da1b1c70782137e0a522835f6696ee47ca12d17250cbb8834b7dbfa6db5",
+      "en_sha256": "edc4df23ed73d78ee36edb53d5b4d8667cd9d612776adfa7e835a71f21497654"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tutaj? Kilka dni temu technicy przysłani przez kogoś wysoko postawionego w LCA sprawdzali działanie funkcji.",
+      "kr_sha256": "85ba3b4afd64ae14f76196db52a0deef4610ac64d32d0e7612562c0f2c0dfe75",
+      "en_sha256": "ecf5ecaf7a7069490a0f57ef7acf539b6071f04335f3285f7232021a1c39ed53"
+    },
+    "dataList[id=27].content": {
+      "pl": "Z siedziby głównej?",
+      "kr_sha256": "dc8648c72f65f06146784835dfddee3ca5397268995534fab89f78749cf6580d",
+      "en_sha256": "34bfbaf4c75cdda1076ca3ca13805c96f58427699272a40724459f274197512f"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tak jest. Ach, czy może… mamy przeprowadzić osobną kontrolę…",
+      "kr_sha256": "a412c6683db75d25a73d08acebd613f2f02adf49f7fc5c0ba11c5d90cae4cd91",
+      "en_sha256": "0f4e4703ced3e9cf94c70ddb05b4ec5087a0e356e4c514ed6c1b3743a74eece7"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Nie. Skoro kilka dni temu była kontrola, nie ma powodu, żebyście i wy robili niepotrzebne zamieszanie.",
+      "kr_sha256": "515ed10ced4031c25606f87386b1400d846d5c4df2eb5adb3e1e86467bab7c6e",
+      "en_sha256": "ad6e111d06144f2a723c14a06ae57840e6a12da23d23e7a538c827f000eb1580"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wyraźnie pamiętam, że dostaliśmy meldunek o Anomaliach i Zniekształceniach, które trzeba stłumić siłą,",
+      "kr_sha256": "b58b38ac357e58e2fc85362a366b848ca412bb2875fb5132fec0899fe098b682",
+      "en_sha256": "ad5114eba2c555f4fec35c67fbbe61269e7e0f6d3842e682a2633a56125e3945"
+    },
+    "dataList[id=30].content": {
+      "pl": "A tak przy okazji… jak sytuacja w laboratorium?",
+      "kr_sha256": "f4bf9f79596c9758ee99c047b85d9ee44a73155cacf1783f0f310bc20632c036",
+      "en_sha256": "f4735aff6d91f81987097db428e387c35f2c4a51650c6f37ee90e8c6294f9177"
+    },
+    "dataList[id=31].content": {
+      "pl": "Według komunikatu radiowego zespołu Before trudno im dokładnie ocenić sytuację.",
+      "kr_sha256": "f20d61dc4d8d66edb06da232dd828118537852111c4f6ca557367568e60a54e1",
+      "en_sha256": "1659cf09d6886ff8c327efc7870ac14527a9c6530b9600830c8ced4cd36ddaa8"
+    },
+    "dataList[id=32].content": {
+      "pl": "Mówi się jednak, że wkrótce wyślą tam zwiadowców z zespołu operacji specjalnych.",
+      "kr_sha256": "b097d4b43bad0965c10a7334310e83b328b90d47bc591454bce38396e3bb66e1",
+      "en_sha256": "e8029b452fa028b6b6daf83753d3cc5da16f654c9dc1ff4ad22f7c48d6d0d561"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zespół operacji specjalnych? Portale znów działają?",
+      "kr_sha256": "5097a3ffce3520e7cba8dcb2b7b5564002ccfec479d89656e9b05f2c5f7887f9",
+      "en_sha256": "bb3a47b143b6faefc874830373debc69373fb7fc695f2160d39eede98e273b3b"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie.",
+      "kr_sha256": "a59592ebff5460ca1a22166a572ba20e81a12d14685446453d2622421d583d5f",
+      "en_sha256": "766f2fc34205bbca5d6c36a87cf0112e2f6c33fac41ccf8a0a4ee55942490a26"
+    },
+    "dataList[id=35].content": {
+      "pl": "Mimo ataku na laboratorium LCE reakcja siedziby głównej jest stanowczo zbyt letnia.",
+      "kr_sha256": "586169c309820bb327f1ef1c81ee66b5e963ec2815d79791c124b9e10545b7ba",
+      "en_sha256": "c8e82eb606f5b7e18b3814f13d1952b9f75ffa2aaeb83a50a2cdd4fdb85e4570"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeszcze dziwniejsze, że mimo tak poważnego problemu z bezpieczeństwem Wayfarer Company, która opracowała technologię stabilizacji portali Tylnych Drzwi i dostarczyła ją siedzibie głównej, również nie reaguje w żaden szczególny sposób.",
+      "kr_sha256": "b797959c0384907803e235715d8e467703efd63ab1089de138a04154b833b6d6",
+      "en_sha256": "d0ea31ec5a17d3006e37664a655ce0fbd2c4fa3ec31927adfc43cb0fe561fb88"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie można wykluczyć, że wszystko już uzgodniono z górą, ale…",
+      "kr_sha256": "f64bd791f0c5ad7a8ea75a9dcfe53d925a0bc2dc31c0b4a0a4799974377fad51",
+      "en_sha256": "724b0a754cf5966710de829e86b9e6463f237d3e9b2f9535fbd4efacca0147f3"
+    },
+    "dataList[id=38].content": {
+      "pl": "…nie jest to problem, nad którym powinien łamać sobie głowę zwykły dowódca zespołu, taki jak ja.",
+      "kr_sha256": "5b25fa7d7122dec52a9a15d2a50321a305fb39c5cd300e85d782313262506cb7",
+      "en_sha256": "dad919857d9ab8b11d2f7abfcaa4a58cd32ea06dac443ca904c9f4daf30ecdab"
+    },
+    "dataList[id=39].content": {
+      "pl": "Mimo to na wszelki wypadek mamy pozostać w gotowości?",
+      "kr_sha256": "68ae6ff2f0723a8c8446f484e97c8eb2819f5e72368ae07af3f185e9a0cc919f",
+      "en_sha256": "f9980848a110f28ae2ef82905bd6da917d650b2946264104d70b1d2962b5f97c"
+    },
+    "dataList[id=3].content": {
+      "pl": "i że po tym meldunku zabrałam kilka skrzynek amunicji przeciw Anomaliom.",
+      "kr_sha256": "a81eba178e46e69973732a26604d96b1a85b9d8830c57a7fc0d8784e9649833b",
+      "en_sha256": "dbe2e35571e3395d1352ea52abf8e71ed648f75273f8c339b92904ec507422d7"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ha. Nie mów czegoś, czego nie myślisz.",
+      "kr_sha256": "a08759160c88941137bffd7037cd9571905dff862ccbc97989a5fdf49fd46031",
+      "en_sha256": "86cb4c8994e773517eba1210623484a68b726c958fe72d5c337a649753a89fc1"
+    },
+    "dataList[id=41].content": {
+      "pl": "Odpoczywajcie, ile trzeba.",
+      "kr_sha256": "508de647087845c6b22b91a353744142aedb9fa938da602f1f171bf0437c1991",
+      "en_sha256": "c0900aaf903a7e92363404042f9a0f2627b26ffe31f31e9bd397fd7873380aa7"
+    },
+    "dataList[id=42].content": {
+      "pl": "Tak jest.",
+      "kr_sha256": "31ed163142377e5da9a129edb7c078710db5f96062f71485607a1f8aa0b9d91b",
+      "en_sha256": "c4796e7d3bbc7c935d8e4eb5482418b1752973c08c4a70c35ead06536e990e06"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Dokończę przegląd sprzętu.",
+      "kr_sha256": "4814a83cd0a6636537d4954fab127f73ff7a9de54780c929c05c6e2351fe11b7",
+      "en_sha256": "ce0068f22a20892261d7af28e6dec91889d8e65ac95d9034e74b11e980ca6a3c"
     },
     "dataList[id=44].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=45].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    },
     "dataList[id=46].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Koniec.",
+      "kr_sha256": "47a38a4e4b20429098339c6fdf3c6b04f539b96bd78c8d335ce2c90789c83b6f",
+      "en_sha256": "fb3ccc7fc14eb9d7d834ace1d0f42b764af5f600afde5e24bc30581cd344c495"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kontrolę robili ludzie z siedziby głównej… a sprzęt jest w takim stanie.",
+      "kr_sha256": "0ccf4eda788213b60949bd52d6043be99e7efd838c299f2f4c8c977923e02822",
+      "en_sha256": "e3a5bbc86dbaf8cfe245152a6fa7159909645f29a339342be0907e5dbfae7302"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jak na zwykłe niedbalstwo, robota jest zbyt czysta.",
+      "kr_sha256": "5061e6a40cf7e11d93921b7926597bd0ed2be48ce8225a462704f01a59b27d4d",
+      "en_sha256": "022423976d6bfb16b0c6c6cadf2de6a590d3fe3ad5f0b4cd168774d7b5d1a6e5"
+    },
+    "dataList[id=4].content": {
+      "pl": "Więc dlaczego, do licha… żaden sprzęt nie działa jak należy?",
+      "kr_sha256": "4dbb2477e5a7e39e6e08b50e2ec52b8e0e9b9e108d347c55cae60f536a363e2e",
+      "en_sha256": "fc37ce7eb6e294c309ffd51f17bb69327d47caeb10091be0d7a425c7d9aed9ab"
+    },
+    "dataList[id=50].content": {
+      "pl": "Co znowu knuje ta podejrzana firma…",
+      "kr_sha256": "3b4c1804e01469f9c2d6d7517722ec6929ac443408a9a5508cbf2453abd40d78",
+      "en_sha256": "dabc7f60404f822383cbfee0486bac7f4be57b7001e215a5a3f59ddab58a438e"
+    },
+    "dataList[id=51].content": {
+      "pl": "Po zakończeniu Wojny Dymnej.",
+      "kr_sha256": "bdc658df44ad2d848bda2c111caeda09a3b3937190c1fd3f7d7be72f52984253",
+      "en_sha256": "97b2deaafddaac54d5fec72f391b1578ba06da64437b1a3ff0250ad67c09aa16"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tułałam się, nie mogąc nigdzie osiąść, aż…",
+      "kr_sha256": "ceedb940e6f51a5fc5b8a110aba27eb750661f57f63b7517e31f94adae110f55",
+      "en_sha256": "bf01ab1e788cba68e5003968d3fab6329df90a7d342c12a0b1eab9df2e6acded"
+    },
+    "dataList[id=53].content": {
+      "pl": "…z polecenia znajomego zwerbowało mnie dziwne biuro Fikserów 1. stopnia, które ani sławą, ani dorobkiem nie grzeszyło, a jakimś cudem utrzymywało swój stopień.",
+      "kr_sha256": "915355bb57b1a5a1643cf4c0c78151c7a501351f17ebfe02afabb41ea9447afa",
+      "en_sha256": "1ab561088b1fd9cfe585753e63105981cf2faa9df82a85d2efd1d7e0936c26fd"
+    },
+    "dataList[id=54].content": {
+      "pl": "Warunki w umowie, którą dostałam wraz z informacją, że w przyszłości wejdziemy w skład firmy o nazwie Limbus Company, były niewiarygodnie dobre.",
+      "kr_sha256": "57394e7afa31e4629e6e937ceb8e4bd6bca3b4ab7d0d3ca13805ed691d0eec6e",
+      "en_sha256": "68d7879dce5016cebbaa96d913f2ba1ccc653c3f17634bc60b9dbe89742af949"
+    },
+    "dataList[id=55].content": {
+      "pl": "Choć miałam być nie komendantem, tylko zwykłym dowódcą zespołu w firmie, o której pierwszy raz słyszałam, zaproponowano mi zawrotną pensję…",
+      "kr_sha256": "2e9ef1f92b11882918329c81929be75a966f7ad950de2c8d72b317fff6edfe3c",
+      "en_sha256": "ac6af4c6927eb3afa7520bd1370a048305cc214363f74433225d92fa756f804a"
+    },
+    "dataList[id=56].content": {
+      "pl": "a ludzie, których przydzielono mi do zespołu, bez wyjątku zasługiwali na miano elity.",
+      "kr_sha256": "fbb1c97deecdcdb62d85e55c9ac381268744fa4f5703c1ea24b031bbb379a82c",
+      "en_sha256": "c078c6830e53ed08c955f0d54937c93995fa15fb3ce0fa0642150fd5d724f10d"
+    },
+    "dataList[id=57].content": {
+      "pl": "Tylko że czasem, gdy wykonuję misje zlecone przez górę… przechodzi mnie dreszcz.",
+      "kr_sha256": "442b84e8e03485320eef91492ec4229382cead7b279963955ae37309741d96f9",
+      "en_sha256": "10295dd7abe60b643884d849b93c9887e70b9970386c33cc0fa3735f64c778b5"
+    },
+    "dataList[id=58].content": {
+      "pl": "Następna misja to… z tego, co wiem, likwidacja organizacji podległej Palcom, zwanej Domem Pająków.",
+      "kr_sha256": "1187f316e09ee37ce5b65b386034294137b3c1608a4d686c3dbb83a72e6ab883",
+      "en_sha256": "8b72faa7edf4d125177246ae00969f3a94d13bbcd756f0e17ffecd318d36dae6"
+    },
+    "dataList[id=59].content": {
+      "pl": "Tak, jak teraz.",
+      "kr_sha256": "630c06ae35f6f2d6bbf6ef96d3630c1bf4568c13e711ebf0d79b22d8a848ce68",
+      "en_sha256": "988422e64c2c0d62fbdc29dd7de85d7b4372deefc3fbfc97c0db3648822e3aff"
+    },
+    "dataList[id=5].content": {
+      "pl": "Moduł zakłóceń akustycznych ma odłączony napęd… a rozpraszającego modułu tłumienia uderzeń… w ogóle nie ma.",
+      "kr_sha256": "b100cb4a5971436738ce8a72705b91ab922cdfc90bd7c609e929c3896834741b",
+      "en_sha256": "7d89ef9a961fe1b549cc97d890adf73a56ba67ddcaa04b76333ed31ec0327e92"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ten złowieszczy dreszcz, jakby miał mnie porwać ogromny nurt.",
+      "kr_sha256": "d687a5de199641b9d159dac84cce9b686e828dec4bdb08e6a968ea4525e3a2b1",
+      "en_sha256": "f43835fa46184faf495744a0b7a537629c3fb3814eaa43069f59d2d0ed884807"
+    },
+    "dataList[id=61].content": {
+      "pl": "W naszym sektorze jest… Pełnomocnik Wskaziciela, który był niegdyś Gwiazdą Miasta?",
+      "kr_sha256": "0bd30e174917ff69479f48f541ae99fa9620949ef7d4cdfbbb82947bc4189acd",
+      "en_sha256": "0bff8ccd1275fbcb5c20b083d9aca52285290d0a2fab6fa41677d02ea0a619f1"
     },
     "dataList[id=62].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=63].content": {
+      "pl": "…Trzeba zmienić plan operacji.",
+      "kr_sha256": "dde850773f1dbc7ad9c5d4d158570c694e426d2267fde7f61df4e4cbdcf338ee",
+      "en_sha256": "13f19029e28df23e929b38703892a66d0c6402adff706c062b7b0c2337df778d"
+    },
     "dataList[id=64].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=65].content": {
+      "pl": "Udjat Talata. Zapełnić lukę po lewej.",
+      "kr_sha256": "01b3662af2c81ca1abe4380846fa6091a405ded8e0fdc8ee0aa338e81909afab",
+      "en_sha256": "328577c727e4c4cc30ba53194ebef1e33cd3b84f93b396dec6dbd50f78b2ba41"
+    },
+    "dataList[id=66].content": {
+      "pl": "Prawą stronę wesprę ja.",
+      "kr_sha256": "1b7aa1b6225e49448f2d5df87b9a7c9024a92c259a1afc69363fa527713b7031",
+      "en_sha256": "895052ccebd6e749d179b7b664aca86525bf3e2a6b9242159868c2351a781204"
     },
     "dataList[id=67].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=68].content": {
+      "pl": "Cholera. Uciekł.",
+      "kr_sha256": "22c5cbb77307febc5c49cc1b79bfee9feeb3f450fe2f30391fcf1c5eccebb086",
+      "en_sha256": "252b69daf3ecaa787795771f3cfdaf557cd215f6affe3efb9d4944944536512c"
+    },
+    "dataList[id=69].content": {
+      "pl": "Skąd Prozelici wiedzieli o tym miejscu, że tu wtargnęli?",
+      "kr_sha256": "771877900f3cfbb3a2647f4975eb96c63ee410f94fdb1b411e945b7edc9fbe53",
+      "en_sha256": "49c627ce992f56d29afe630d12efc3df631bd513d8dde604cb76010ee1626d84"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czemu domyślne ustawienia filtra percepcji są w takim stanie…",
+      "kr_sha256": "9191f4c1488aab46424c4c73ece088783d65df47befc2c263bd060dcbf5868f4",
+      "en_sha256": "33b2eee52e2c631a48e03c3500cdbacd25eacc0c59b76a833688e99aae8bb342"
+    },
+    "dataList[id=70].content": {
+      "pl": "Dostali Nakaz. Nic innego nie przychodzi mi do głowy.",
+      "kr_sha256": "2f8fa5a2cc390465abffb3e525b527acd9a358f5bf69bf58a1c84a12ee774ffe",
+      "en_sha256": "110db494db72117b3caeaa0c5dce94aba06298461bae6df053415038a8502dbf"
+    },
+    "dataList[id=71].content": {
+      "pl": "Spośród Wskazicieli, którzy wtargnęli, ci w wyjątkowo długich płaszczach nie podjęli walki, tylko zniknęli, idąc za tak zwanym Ojcem Wskaziciela.",
+      "kr_sha256": "da70ca783b30b65c692b0985c12190bb667d0a9b3c37d0edc7e388ccce516039",
+      "en_sha256": "3bf6a6240c4e69fca87797d6a6f825d596daac3645bc921a599ca529fc37fdc7"
+    },
+    "dataList[id=72].content": {
+      "pl": "Rana była poważna, niemal śmiertelna…",
+      "kr_sha256": "2d918ae9845e73e6a0ccc69fd1955834014713553a6f8affe8218cc047f9494a",
+      "en_sha256": "459e199550d77368cc1843c247c4658d5d8fda70890e34bc68983ff035741531"
+    },
+    "dataList[id=73].content": {
+      "pl": "ale jeśli zapewnili mu należytą pomoc, pewnie uszedł z życiem.",
+      "kr_sha256": "0e5827b1ad53dfecb087052d0aed140f6da420f17213e49a0695021d964d1df1",
+      "en_sha256": "6f0190413fcd11004fa4a92dc254e2efc86b239347acd7ff306d3b5f7cd5c04e"
+    },
+    "dataList[id=74].content": {
+      "pl": "Poległych jest sporo… ale i tak poszło nam nieźle.",
+      "kr_sha256": "e46cd03a6c9f3546a861678585c7148c15387ef6d97a55e4316a30caa50e7486",
+      "en_sha256": "fc2b034f1d550840c21c6c461ba7c819be34aff51d283dd109bea61c6d71f20d"
+    },
+    "dataList[id=75].content": {
+      "pl": "Sprzęt z Warsztatów, który pani dowódca dodatkowo zabrała, i funkcje, których normalnie nie używamy w operacjach, okazały się bardzo skuteczne.",
+      "kr_sha256": "306aaf139867ccfe21af3586694cfa70ccc318eb0c0d9231a95628f138e075c9",
+      "en_sha256": "448d3f7ea1808a3a76e4796fb3214c87cddac8eedfb72d1e674c82d15bacb68f"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Skoro to wróg nieprzewidywalny, uznałam po prostu, że im więcej środków zaradczych, tym lepiej.",
+      "kr_sha256": "a4ac249a744d184f86734413ad011addb54940cbd2596d3e7189141bc1e4efa2",
+      "en_sha256": "b0718618bce8738da33f4be2fdbfc11b9f0e6e8a0937d905a6c8eab26f056547"
+    },
+    "dataList[id=77].content": {
+      "pl": "Sprzęt poległych zabrać co do sztuki…",
+      "kr_sha256": "05bfc065af23ce8d846e6516279795c34a2c4f41368bf52da44914eca67eb6d8",
+      "en_sha256": "a453ae2c6f041b713973879d2398a36181419c3f96faee9ebc05b6710f7daaa8"
+    },
+    "dataList[id=78].content": {
+      "pl": "a zwłokom spalić albo zmiażdżyć twarze.",
+      "kr_sha256": "593660eafa5ff2925680d898d7e0beae5c6d1ff4061f4145c6f5639e4be618fe",
+      "en_sha256": "92ba9e3565f2bc2276ed1734d401f47a7bd3c59c0c5cccc1ad4b3530173c5da9"
+    },
+    "dataList[id=79].content": {
+      "pl": "No to… zostaje tylko meldunek.",
+      "kr_sha256": "0331604a67b5483869b9d64706e9517e44bacac690e90cb832a6a8a7a4366214",
+      "en_sha256": "7eea334d923d5802cc7722bd38576473f480aa19bc508a6903333f6aca6be6fb"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie działają akurat funkcje, których nie używa się często, ale które w trakcie operacji od czasu do czasu bywały niezbędne. Jakby ktoś wybrał je celowo.",
+      "kr_sha256": "943e4a85835bb5baf6073bc73f3742f6d22829f1cb74d7bafad99928ca7732e0",
+      "en_sha256": "a0b164bccc914d4af769cbea63e08644dd2e4362a3594e97cd1798f5e3bedc14"
+    },
+    "dataList[id=80].content": {
+      "pl": "Tu Awangarda LCA, Udjat.",
+      "kr_sha256": "74bbff4a8394e24180d998d76b996dc57729090cc6336ca19341c05df6e578c2",
+      "en_sha256": "7686f11c11bb29cc19a697c7a3f7dfbf8602c3d5b2733a317b840486edb0acbb"
+    },
+    "dataList[id=81].content": {
+      "pl": "Cel zajęty.",
+      "kr_sha256": "58835ca87bf9e45ca726f1e39365a36f94688f2b04d7bbdff0706c0bc0fe83c0",
+      "en_sha256": "0a22b9a11e38e4a367ae94387a7b2970ac05b62951071d1dbbc3d77c7970c44e"
+    },
     "dataList[id=82].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=83].content": {
+      "pl": "Wystarczy mi krótki oddech po drugiej stronie radiostacji, żeby to wyczuć.",
+      "kr_sha256": "83747e61c725d807835074a44d8430435d4f3f74e9fd8703f212eef779c71eb1",
+      "en_sha256": "2ef7186376a090f2f3a188e284a927a4906eff609f0b83e3d8c04fb9a3aaf877"
+    },
+    "dataList[id=84].content": {
+      "pl": "Zaskoczenie. Podziw. A pośród nich… subtelna irytacja.",
+      "kr_sha256": "45b010ca0bede32ae983842b9de0321c84ee2fd5a60318eb8a7106b2b7b2b870",
+      "en_sha256": "327ee12c309d7b8bc104788790ea8235baa47c6ada6364af555d8b8089a66b68"
+    },
+    "dataList[id=85].content": {
+      "pl": "Sam nieoczekiwany sukces zapewne budzi podziw…",
+      "kr_sha256": "83adcdbc2e77fccc915a2b2e405f454278cf6fda87acbf10f2273d60802b556f",
+      "en_sha256": "3ac61e16c47ef7b744e8b2e602dfaf71c196029274763cbeec2b2d3f1bfe8833"
+    },
+    "dataList[id=86].content": {
+      "pl": "ale to, że wynik rozminął się z pierwotnym zamiarem, jest nieprzyjemne.",
+      "kr_sha256": "10caefd1fbb00aa7783183e9bd34e4d55eb58f3dc271e897cb551327217a308f",
+      "en_sha256": "19c66bb6111c5aa2f7bbcf0db5b8ee9499f8694448aeb17951163c2c1d1d9023"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ach tak.",
+      "kr_sha256": "e5ae932e123a53e7dade6bd23ab81a35d006fba9e8791213e8d52941d101c007",
+      "en_sha256": "78a5922a416b93018dd93e6a1e11a74303e49150e8b0adea83e3bb32a4bc0dbc"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Teraz mogę już mieć pewność.",
+      "kr_sha256": "68460b7b210df640ff71acd281ce91e981d567052a0da700155953c6a98b74ae",
+      "en_sha256": "c92e218c3f018c62a20dd285c02f004ee17391c73708ca3dc34cf277045046b4"
+    },
+    "dataList[id=89].content": {
+      "pl": "Kto doprowadził sprzęt w zbrojowni do takiego stanu.",
+      "kr_sha256": "f7ef532246dff6ce493988751e53e9c2bacca69ce09a49df92e5f41a25403dcb",
+      "en_sha256": "be5416c5f031d7e3189c2cbcc1de8fa6d996e5f660de01faea1a9a9b56e77b0d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jak na przypadek, było to zbyt precyzyjne i złośliwe.",
+      "kr_sha256": "b63c1a50aeed4800a40e0c5506248ed8eeefbf3f36264f5f43e6237166007ffd",
+      "en_sha256": "43deba11e3f7b1994331dad8d442cdcd1823b50e13bbf049152aa3ad9989a049"
+    },
+    "dataList[id=90].content": {
+      "pl": "Dokumenty wewnętrzne i zwłoki odzyska zespół After.",
+      "kr_sha256": "a0e29e1638fb74874174c1d58d5d3a6099d24d80d1f7910b92753368b4425010",
+      "en_sha256": "897493d4b85f6546dcfe629c455db230f60fabd4589fb31d3f7b9c4bed91798f"
+    },
+    "dataList[id=91].content": {
+      "pl": "Znalezione relikty przekażemy Zespołowi Badawczo-Rozwojowemu LCA…",
+      "kr_sha256": "075c3d0c7b0d6be18e4c5c7a205ff7f39815ed1b03d97326311baa1e176284d3",
+      "en_sha256": "228bf5fd4ddac0e7207d6cd132a7809dd58ac20f71fdcd4d4af0e80e970a1fcc"
+    },
+    "dataList[id=92].content": {
+      "pl": "Po relikty wezwiemy osobno własnych ludzi.",
+      "kr_sha256": "45f6046c8c9d603940e0fc4907f93aaa0947d326cfde63d7a64f41ef46c7f13e",
+      "en_sha256": "559ec71c544eed5f141f39ab5d7ccdfbfd24b8fbdd3c91acadf88df064e53953"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Przyjęłam.",
+      "kr_sha256": "ffa301897f46a62017c4f558b0e667103fc5651160c0c7c1022b847247abbdea",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0"
+    },
     "dataList[id=94].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=95].content": {
+      "pl": "Czy ma pani jeszcze jakieś pytania?",
+      "kr_sha256": "4197abb4ced290a1b362d9da9d9280fa98d7cb9c0a43f58e432ba9242a84a07d",
+      "en_sha256": "31b9eda69b5fc94db307159d1ceb470ae6fcf253cdd551e14c394ce75c281073"
+    },
+    "dataList[id=96].content": {
+      "pl": "…Nie mam.",
+      "kr_sha256": "7010bcdc864ca9da1d73d03f9b4da0a535c2753890bd937d66cca6deb9d9baec",
+      "en_sha256": "efb003c2696d6f945bef2406b979643fe028e2bf2dd1cda75db55f7bd7f8f501"
+    },
+    "dataList[id=97].content": {
+      "pl": "Pani dowódco.",
+      "kr_sha256": "98e48f96bfa66505e214e38d8acd003f057453552d1d1bf8f709bd3b024f4d6e",
+      "en_sha256": "99df53d7d622beb455ec4fb8471504a768a376acaeb33e6546d2a0e718f165a0"
+    },
+    "dataList[id=98].content": {
+      "pl": "Proszę i w przyszłości postępować dokładnie tak jak teraz.",
+      "kr_sha256": "b0c075a7fe3aa3c990650b461331a5e1e1b544492798a8a3d2c61755226e015b",
+      "en_sha256": "090247da0bc8f8a85ce9541c971d90baead06c5ba13cae4e44467e90473c0e82"
+    },
+    "dataList[id=99].content": {
+      "pl": "Po powrocie będzie mnóstwo do wyjaśnienia, ale…",
+      "kr_sha256": "b7ee69acd4b93a4d8f70eed20fe2865242d3366b9dd146ef99899f5fe2efd4ab",
+      "en_sha256": "2493ec1b4d1a059e16bb630cf01ab6caed62ec95d062a0753a1109211de2987c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jakby… majstrował przy tym ktoś, kto zna na wylot szczegółową specyfikację sprzętu i kontekst taktyczny.",
+      "kr_sha256": "496a4b46389ffecac4cb021f132ac8d97af7f1193a4c10c206730879e67da80e",
+      "en_sha256": "96b149bc2574189661bae0cbfe3b307acd78ca122f73937abf11a3ef5ea5f4d9"
     }
   }
 }

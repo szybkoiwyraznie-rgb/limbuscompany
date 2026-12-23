@@ -4,13 +4,13 @@
   "zrodlo_localize": "zbieracz LCB_DANE_20261217_102744_b7e9a2.zip (build Steam 27436545, SHA-256 e6d81a238e654bfed48dcafb01e895f2fbc843fa117b6ceab359ae14d3aa4704)",
   "localize_kr_sha256": "7f9a036d1ad35fe047639d983689dc3c242570e998629345c9e11b1495793059",
   "localize_en_sha256": "095678c52b0a3fcf1a9951d6157feaf4729e57aaaa105b094011dee0ce969cb4",
-  "translated_files": 2241,
-  "translated_addresses": 152015,
-  "human_addresses": 79468,
-  "ai_addresses": 72547,
-  "story_glossary_entries": 1383,
-  "ai_story_glossary_entries": 111,
-  "view_glossary_entries": 0,
+  "translated_files": 2416,
+  "translated_addresses": 170021,
+  "human_addresses": 160581,
+  "ai_addresses": 9440,
+  "story_glossary_entries": 1542,
+  "ai_story_glossary_entries": 9,
+  "view_glossary_entries": 129,
   "ai_view_glossary_entries": 0,
-  "story_repeat_links": 1992
+  "story_repeat_links": 2648
 }

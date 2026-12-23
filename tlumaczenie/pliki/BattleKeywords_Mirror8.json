@@ -91,10 +91,9 @@
       "origin": "ai"
     },
     "dataList[id=SoundOfStorm].name": {
-      "pl": "Grzmot",
+      "pl": "Grom",
       "kr_sha256": "b556aac493e21658cc5f43f98a0093fad78c6e8888e9101d8faca3c4247164a0",
-      "en_sha256": "ada8fdda594e59a9b83252dc66306b5c337334df8d4b37eedc20538e38aba9af",
-      "origin": "ai"
+      "en_sha256": "ada8fdda594e59a9b83252dc66306b5c337334df8d4b37eedc20538e38aba9af"
     },
     "dataList[id=YesDragonGift].desc": {
       "pl": "- Maks.: 1\n- Monety skrajnie lewej Podstawowej Umiejętności ataku na panelu tej jednostki stają się Monetami Niezniszczalnymi\n- Na początku tury zyskuje 6 Wzrostów Poziomu Ataku i 6 Spadków Poziomu Obrony\n- Znika po śmierci lub Odwrocie",

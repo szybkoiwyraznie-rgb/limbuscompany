@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8630].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8630].name": {
       "pl": "Załamany Strzelec Złowieszczej Kuli",
@@ -12,10 +11,9 @@
       "en_sha256": "d1e43beb0c6534905702c9f7eda1056bd5041cfc10b198b7dfe8285c1cdcd582"
     },
     "dataList[id=8631].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8631].name": {
       "pl": "Załamany Dyrektor z dawnego G Corp.",
@@ -25,8 +23,7 @@
     "dataList[id=863201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=863201].name": {
       "pl": "Głowa",
@@ -36,8 +33,7 @@
     "dataList[id=863202].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=863202].name": {
       "pl": "Tułów",
@@ -47,8 +43,7 @@
     "dataList[id=863203].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=863203].name": {
       "pl": "Człowiek",
@@ -56,10 +51,9 @@
       "en_sha256": "6007db63e18e532c7399975ed77d2e3900810aa75cad165b8d2e5d8b08085c3d"
     },
     "dataList[id=8632].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8632].name": {
       "pl": "Załamany Śpiwór Minionych Dni",
@@ -69,8 +63,7 @@
     "dataList[id=863301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=863301].name": {
       "pl": "Tułów",
@@ -80,8 +73,7 @@
     "dataList[id=863302].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=863302].name": {
       "pl": "Głowa",
@@ -89,10 +81,9 @@
       "en_sha256": "9bb0aacc6d51f1408ed983b84c42e941fca204de70ff5595a4d1b7cff8b22815"
     },
     "dataList[id=8633].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8633].name": {
       "pl": "Załamane Czterysta Róż",
@@ -100,10 +91,9 @@
       "en_sha256": "d21874e281fb6e4db6ab3ef55c117fdcd232f5adf6a134d025fd3d54c5a71115"
     },
     "dataList[id=8634].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8634].name": {
       "pl": "Załamany Balwierz",
@@ -111,10 +101,9 @@
       "en_sha256": "bf7c2d660fdd5346568bda4c38fdcc75ac39759b35a5ee3854152dd2db745df8"
     },
     "dataList[id=8635].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8635].name": {
       "pl": "Załamany Obolały Miś",
@@ -122,10 +111,9 @@
       "en_sha256": "f2b575e8dd893cba4e0bfef8014790b9448e3b96f2ec3febbb4da03ab3e6c15a"
     },
     "dataList[id=8636].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8636].name": {
       "pl": "Załamana Łowczyni Róż",
@@ -133,10 +121,9 @@
       "en_sha256": "3e58fbadc22b256e05bf0dc6e1e51cf9f7e70db33a1bbed1a0e3f5fc2296fa31"
     },
     "dataList[id=8637].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8637].name": {
       "pl": "Załamana Kolczasta Pętla",
@@ -144,10 +131,9 @@
       "en_sha256": "47580f32c18b1e670306ec35323421687a00a7569f5f4351cc5edfbd8caf5109"
     },
     "dataList[id=8638].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8638].name": {
       "pl": "Załamana Dulcynea",
@@ -155,10 +141,9 @@
       "en_sha256": "764c35322496ad8cbbdf00537c5d12aa9f27f75d94f4c096441b213436fca322"
     },
     "dataList[id=8639].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8639].name": {
       "pl": "Załamany Bukłak Krwi z Bolesnego Pochodu",
@@ -166,10 +151,9 @@
       "en_sha256": "36664438459a28c3bb95da56b5dd4cd9ebab752ccfe7c803357c767b4148cc17"
     },
     "dataList[id=8640].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8640].name": {
       "pl": "Załamany Bukłak Krwi z Ogona Pochodu",
@@ -177,10 +161,9 @@
       "en_sha256": "7b1d89570c3d5412948943fc518981486ceaa589809bb1fe2574968b5d98ea38"
     },
     "dataList[id=8641].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8641].name": {
       "pl": "Załamany Krwiopijca ze Szczęśliwego Pochodu",
@@ -188,10 +171,9 @@
       "en_sha256": "15e7be4f94ac69fc660d5345dfcf21439017707ea7d9a86ddab6f0ca58bc805d"
     },
     "dataList[id=8642].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8642].name": {
       "pl": "Załamany Krwiopijca z Radosnego Pochodu",
@@ -199,10 +181,9 @@
       "en_sha256": "eb7c31c47dd6449bd945d69483f77bba7384e99d0fec2cf18e0adb3f4f36e6b3"
     },
     "dataList[id=8643].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8643].name": {
       "pl": "Załamany Proboszcz",
@@ -210,10 +191,9 @@
       "en_sha256": "0f8c116cf250f88196894f632cbee83cc4a560d8d8b30e7cc2d86f6f03b2e1c8"
     },
     "dataList[id=8644].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8644].name": {
       "pl": "Załamany Balwierz",
@@ -221,10 +201,9 @@
       "en_sha256": "bf7c2d660fdd5346568bda4c38fdcc75ac39759b35a5ee3854152dd2db745df8"
     },
     "dataList[id=8645].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8645].name": {
       "pl": "Załamana Dulcynea",
@@ -232,10 +211,9 @@
       "en_sha256": "764c35322496ad8cbbdf00537c5d12aa9f27f75d94f4c096441b213436fca322"
     },
     "dataList[id=8646].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8646].name": {
       "pl": "Załamany Zadziorny Fikser z Biura Łowców Kłów",
@@ -243,10 +221,9 @@
       "en_sha256": "9e622f1d2ee18a19f6a7d4425762314b965262408c70ae68dd395a572cf90878"
     },
     "dataList[id=8647].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8647].name": {
       "pl": "Załamany Dumny Fikser z Biura Łowców Kłów",
@@ -254,10 +231,9 @@
       "en_sha256": "80c1382628b23014eebe751240bd9eaf107ed53119282ec7a25aab106f400b48"
     },
     "dataList[id=8648].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8648].name": {
       "pl": "Załamane Peccatulum Pigritiae??",
@@ -265,10 +241,9 @@
       "en_sha256": "8c0375c00d2a98e55343f9f2dc65c7be18426d5fc6d52eddf0243c99eac4218e"
     },
     "dataList[id=8649].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8649].name": {
       "pl": "Załamane Peccatulum Morositatis??",
@@ -276,10 +251,9 @@
       "en_sha256": "9b8d0f2d2e0b7eb86f4cdfd21ab44f8c838258d23560dd38bc103ba58fd9b406"
     },
     "dataList[id=8650].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8650].name": {
       "pl": "Załamany Zniekształcony Hohenheim",
@@ -287,10 +261,9 @@
       "en_sha256": "00ba9a026a05f7d1c6e1da2279ee6110048f69aff51330160588369685ece8e6"
     },
     "dataList[id=8651].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8651].name": {
       "pl": "Załamany Zrozpaczony Bukłak Krwi",
@@ -298,10 +271,9 @@
       "en_sha256": "383528b77739eb04a5c36863d885a18e8bb9d4d4f7c62fd33cb242d0f0c107cd"
     },
     "dataList[id=8652].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8652].name": {
       "pl": "Załamany Upadły Bukłak Krwi",
@@ -309,10 +281,9 @@
       "en_sha256": "9509c67c537b0c83f3a72f7d15797c345c45f5f86ff8c1945f45145d50d1aef4"
     },
     "dataList[id=8683].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8683].name": {
       "pl": "Załamane Peccatulum Irae??",
@@ -320,10 +291,9 @@
       "en_sha256": "23c3a02433bc419e13881bb3a163f9bdea6e26cc59e8b24c03880de6882030a4"
     },
     "dataList[id=8684].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8684].name": {
       "pl": "Załamany Posępny weteran",

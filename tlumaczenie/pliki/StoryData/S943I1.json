@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=11].content": {
+      "pl": "Powietrze jest tu czyste.",
+      "kr_sha256": "3526f933d9264cd18c02f0a4b8683adccf30c1c171cad019ac5b9565fe9854dd",
+      "en_sha256": "c908283f2f440ecceeeb58e96adb6c14bd89e35f2faaba5b3c6657a8c4b34c82"
+    },
+    "dataList[id=12].content": {
+      "pl": "Chyba pierwszy raz od dawna oddycham pełną piersią.",
+      "kr_sha256": "7f66135000eb77eccc535d4c2c8bc3e32c835c421465b746b2a95bb9800496cb",
+      "en_sha256": "4e7ebb4a6ebfab5d0c482e3cf88cd0e359f5a036c1c190dc4dc8d60704b3a2f2"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Fa… Fascia?",
+      "kr_sha256": "69a571c4a99c99fa2964e29c7f11773090f0ee86b6d7ce76736b7cb6d9e55b06",
+      "en_sha256": "609622ae89a5ce1b2e9690c2ff7185bf71229d750e3cf2359cd60ad211a5f989"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dlaczego… Jeśli nie chciałeś się zaprzyjaźnić, wystarczyło zabić mnie. Czemu Fascię…",
+      "kr_sha256": "0c5f590b498780834e19c686d4044db83267cc33c6bfef0b437b3a0d55a02058",
+      "en_sha256": "96cdb29a568b8ede2ce218be81b45e250bf26dafeb24559c3a0cb371c4b075bd"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=4].content": {
+      "pl": "I tak właśnie miałem to zrobić.",
+      "kr_sha256": "d0f1779761ec527114e1a77925ad2522fcad23b2296bb87537711361a807d2ab",
+      "en_sha256": "dc9f2bffbc62ffc0d01b1e560bf74de403e9b37aebd5b8e7f115476f47730a5e"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ach… Widać zawiodło mnie… oko…",
+      "kr_sha256": "a74f51a5964c3e370cbdd0970d415acf71129313bab7ed283ae1a196c057223a",
+      "en_sha256": "dbb23348e4ee8799dc712aced53a3644b86e156772830be35f17ae719492aea0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Proszę wybaczyć… tę nieuprzejmość…",
+      "kr_sha256": "2c1b3cb76b17e003bf9dfed050c458036d11edea587a00181b9b18ec70564e99",
+      "en_sha256": "8c1a346a9b5b368a1b33079b09e421921a52b5bbad3fa1766ee18967c49e03d9"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wybaczam.",
+      "kr_sha256": "a6c44b9b1343ef39fc70c0bab9658231c7a1a41f05701e8d029864113da13ae1",
+      "en_sha256": "2832ef6de0ac325c7e8c5f507655b67b2176db3f5827c5f4588612aa843e5824"
+    }
+  }
+}

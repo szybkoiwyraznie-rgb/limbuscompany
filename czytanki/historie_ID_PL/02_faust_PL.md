@@ -458,7 +458,7 @@ W pewnym sensie to sposób użycia bliższy… samej istocie E.G.O niż w E.G.O 
 **Faust:** Im bardziej się bada i im głębiej się w tym zatapia… tym bardziej E.G.O z wolna zawłaszcza noszącego.
 **Faust:** O, w ten sposób.
 Ruchy Faust, która jedno po drugim spopielała Peccatula, stają się coraz bardziej wystawne.
-Trzepocząc jak Anomalia… jak Ćma Szkarłatnego Płomienia, rozsiewała wokół iskry.
+Trzepocząc jak Anomalia… jak Ćma Płomiennego Kwiatu, rozsiewała wokół iskry.
 W tej samej chwili laboratorium wypełnił suchy trzask.
 Przy wnętrzu pełnym ognia nie był to żaden szczególny dźwięk, ale…
 przez straszną opowieść, którą wcześniej uraczył go inny badacz, nowy badacz musiał się wzdrygnąć.
@@ -670,203 +670,203 @@ I już układała w głowie pierwsze zdanie artykułu.
 
 ## P10214 — Prozelita Wskaziciela: [Karteczka]
 
-【To Faust】
-【Consume your vocal cords, boiled for 14 seconds in simmering salt water, as part of your dinnertime meal】
-**Bojaźliwy posłaniec** (*Posłaniec Wskaziciela*): .......
-**Bojaźliwy posłaniec:** Will you be all right?
-**Faust** (*Prozelita Wskaziciela*): It is the Will of the Prescript. I merely ensure that it is fulfilled.
-**Bojaźliwy posłaniec:** ... There seem to be more Prescripts of this sort lately.
-**Bojaźliwy posłaniec:** Last time, a Proselyte received a Prescript telling them to grill their own head medium-rare and serve it to their neighbor...
-**Bojaźliwy posłaniec:** Does that not make you... scared?
-**Faust:** The Prescript knows it all.
-**Faust:** And consequently, Faust, who submits to the Prescript, is equivalent to knowing it all.
-**Faust:** As such, there can be no place for fear.
-【To Faust】
-【Access the Gesellschaft and convert three unknown things into known things】
-**Faust:** Once again, they refused to engage me, saying that there is nothing to discuss with a blindfolded Faust.
-**Faust:** And yet, their inability to lower my access right or revoke it completely... must owe to the fact that I am a Faust who follows the Prescript.
-**Faust:** So be it. So long as information remains available, the Prescript's execution will proceed unhindered.
-**Faust:** "The Index's Fabric... is woven by looms..."
-**Faust:** Hmm... fabrics are, obviously, made by machines such as looms.
-**Faust:** If such mundane knowledge was recorded... then it is highly possible that the "looms" mentioned must conceal an alternate meaning.
-**Faust:** ... But just in case, I will set aside this particular piece of information and select another three.
-【To Faust】
-【Within 1 week, rendezvous with other Proselytes at the intersection at Block B and walk the streets】
-【Postscript: Walk by following the Proselyte who arrives last】
-**Faust:** The texture of the slip is different.
-**Bojaźliwy posłaniec:** It was given to me by a Messenger of another District.
-**Bojaźliwy posłaniec:** Wait... The Prescript you received yesterday—didn't it tell you to eat your...
-**Faust:** It is rather outdated to think that one cannot vocalize without vocal cords.
-**Bojaźliwy posłaniec:** A-apologies.
-**Faust:** That wasn't meant as a demand for apology, but... very well.
-**Faust:** Hmm... I think I now understand how to carry out this Prescript.
-**Bojaźliwy posłaniec:** Really? But it seemed... quite cryptic...
-**Bojaźliwy posłaniec:** How do you plan to execute it?
-**Faust:** ... I'll tell you when we meet again.
-【To Faust】
-【Climb to the rooftop of a building 3 stories or higher and wave your hand while looking down for 1 minute】
-**Faust:** A simple enough Prescript. And that is...?
-**Bojaźliwy posłaniec:** I received a Prescript telling me to deliver extra fabric to you.
-**Faust:** ... It has been a while since I last received more fabric for patching.
-**Bojaźliwy posłaniec:** Congratulations. If you receive it just once more, you might be able to lengthen your cloak.
-**Faust:** Perhaps.
-**Bojaźliwy posłaniec:** By the way, how did you carry out the Prescript from last time?
-**Bojaźliwy posłaniec:** You said you'd tell me when we met again.
-**Faust:** ... For an entire week, I kept walking around the intersection at Block B.
-**Faust:** I walked in a wide loop with neither a start nor finish. In that way, I was able to fulfill the Prescript even when new Proselytes joined the group.
-**Bojaźliwy posłaniec:** ......
-**Bojaźliwy posłaniec:** The way you're progressing, the Prescript may grant you a sword of your own rather than mere fabric.
-**Faust:** If that is where the Prescript leads me.
-**Krawiec** (*Karnawał*): Got Prescript? Not much time. Need tailoring? Give fabric.
-**Faust:** The Tailor has arrived. I must take my leave.
-【To Faust】
-【Enter as the third customer of the day to a restaurant that sells chickens, and leave last】
-【Start a game of hide-and-seek with at least three people, then return home as the "it."】
-【Read six books, then visit the District that appears in the last book read. No time limit】
-**Faust:** This means...
-【To Faust】
-【Kill the liar within the alley within alleys】
-**Faust:** It seems you haven't followed the Prescript for quite some time.
-**Faust:** There is no other explanation as to why a Messenger's long cloak could be sliced through with such ease.
-**Bojaźliwy posłaniec:** Gah...
-**Faust:** The different texture of the paper slip. The instructions that have become too intuitive. The unlimited deadline—as though someone had intended to allow me some room for flexibility. It all seemed too convenient to be true.
-**Faust:** It wasn't hard to deduce the liar's identity.
-**Bojaźliwy posłaniec:** Ngh... W-wait!
-**Faust:** ... With this, I will be able to "kill the liar."
-**Bojaźliwy posłaniec:** I... I was only undertaking the Prescript myself!
-**Bojaźliwy posłaniec:** I was told to make false Prescripts and distribute them to the Proselytes... h-here, look—
-**Faust:** Interesting. That, however, doesn't seem to be the direction to which the Prescript intended to lead you.
-**Bojaźliwy posłaniec:** ... What?
-**Faust:** I mean to say that *not* following the Prescript could have been a way to serve its Will.
-**Bojaźliwy posłaniec:** B-but... That makes no sense! That's not—
-**Faust:** A warning, perhaps, that one must not be so easily swayed by what is visible.
+[Do Faust]
+[Zjedz do kolacji własne struny głosowe, obgotowane przez 14 sekund we wrzącej solance]
+**Lękliwy posłaniec** (*Posłaniec Wskaziciela*): …
+**Lękliwy posłaniec:** Czy nic pani nie będzie?
+**Faust** (*Prozelita Wskaziciela*): Jeśli taka jest wola Nakazu. Po prostu go wykonam.
+**Lękliwy posłaniec:** …Ostatnio takich Nakazów jest coraz więcej.
+**Lękliwy posłaniec:** Poprzednio… pewien Prozelita dostał Nakaz, by upiec własną głowę na medium rare i poczęstować nią sąsiada…
+**Lękliwy posłaniec:** Pani się nie boi?
+**Faust:** Nakaz wie wszystko.
+**Faust:** A skoro Faust jest posłuszna Nakazowi, to tak, jakby i ona wiedziała wszystko…
+**Faust:** Nie ma więc żadnego powodu do strachu.
+[Do Faust]
+[Połącz się z Gesellschaft i spraw, by trzy rzeczy nieznane stały się znane]
+**Faust:** Znów mnie zignorowały, twierdząc, że z Faust z zasłoniętymi oczami nie mają o czym rozmawiać.
+**Faust:** A jednak nie potrafią obniżyć mi uprawnień dostępu ani całkiem mnie odciąć… Zapewne właśnie dlatego, że jestem Faust posłuszną Nakazowi.
+**Faust:** Cóż. Skoro część informacji pozostała, wykonanie Nakazu nie napotka przeszkód.
+**Faust:** Materiał Wskaziciela… powstaje na krosnach…
+**Faust:** Hm… Materiał z natury rzeczy powstaje na maszynach takich jak krosna.
+**Faust:** Skoro ktoś zadał sobie trud, by zamieścić tak oczywistą informację… to najpewniej ‘krosna’ znaczą tu coś innego.
+**Faust:** …Na wszelki wypadek pominę to i wybiorę trzy…
+[Do Faust]
+[W ciągu tygodnia dołącz do Prozelitów na skrzyżowaniu w Bloku B i przechadzaj się ulicami]
+[PS Idź za Prozelitą, który przybędzie ostatni]
+**Faust:** Karteczka jest w dotyku inna.
+**Lękliwy posłaniec:** Dostałem ją od Posłańca z innego sektora.
+**Lękliwy posłaniec:** Hm…? Przecież wczorajszy Nakaz kazał pani struny gło…
+**Faust:** Sądzić, że bez strun głosowych nie da się wydobyć głosu, to myślenie przestarzałe.
+**Lękliwy posłaniec:** P-przepraszam…
+**Faust:** Nie była to uwaga, która domagała się przeprosin, ale tak. Cóż.
+**Faust:** Hm… Chyba wiem, jak wykonać ten Nakaz.
+**Lękliwy posłaniec:** Naprawdę? Wydał mi się dość… zawiły…
+**Lękliwy posłaniec:** Jak zamierza pani go wykonać?
+**Faust:** …Jeśli spotkamy się ponownie, wtedy powiem.
+[Do Faust]
+[Wejdź na dach budynku mającego co najmniej 3 piętra i przez 1 minutę machaj ręką, patrząc w dół]
+**Faust:** Prosty Nakaz. Ale to…
+**Lękliwy posłaniec:** Dostałem Nakaz, żeby przekazać pani dodatkowy materiał.
+**Faust:** …Dawno nie dostałam materiału na łatę.
+**Lękliwy posłaniec:** Gratuluję. Jeszcze jeden raz i chyba będzie pani mogła wydłużyć płaszcz?
+**Faust:** Możliwe.
+**Lękliwy posłaniec:** Ach. Jak wykonała pani poprzedni Nakaz?
+**Lękliwy posłaniec:** Mówiła pani, że powie, jeśli się znowu spotkamy…
+**Faust:** …Przez tydzień chodziłam bez przerwy po skrzyżowaniu w Bloku B.
+**Faust:** Szłam po szerokim okręgu, który nie miał początku ani końca, więc mogłam wykonywać Nakaz, nawet gdy dołączał nowy Prozelita.
+**Lękliwy posłaniec:** …
+**Lękliwy posłaniec:** Może niedługo zamiast materiału dostanie pani od Nakazu własny miecz.
+**Faust:** Jeśli Nakaz tak poprowadzi… zapewne tak będzie.
+**Krawiec** (*Karnawał*): Dostała Nakaz? Mało czasu. Trzeba skroić? Proszę materiał.
+**Faust:** Zdaje się, że przyszedł Krawiec. Zatem żegnam.
+[Do Faust]
+[Wejdź do restauracji sprzedającej kurczaki jako trzeci klient tego dnia i wyjdź jako ostatni]
+[Zacznij grać w chowanego z co najmniej trzema ludźmi, a potem wróć do domu jako szukający.]
+[Przeczytaj sześć książek i odwiedź Dystrykt, który pojawił się w ostatniej przeczytanej. Termin nieograniczony]
+**Faust:** To…
+[Do Faust]
+[Zabij kłamcę w zaułku zaułków]
+**Faust:** Najwyraźniej od dawna nie słuchał pan Nakazów.
+**Faust:** Inaczej długi płaszcz Posłańca nie dałby się przeciąć tak łatwo.
+**Lękliwy posłaniec:** Khh…
+**Faust:** Inna w dotyku karteczka. Treść, która stała się oczywista. Nawet nieograniczony termin, jakby ktoś chciał mi dać więcej swobody.
+**Faust:** Wydedukowanie, kim jest kłamca, nie było trudne.
+**Lękliwy posłaniec:** Ugh… P-proszę zaczekać!
+**Faust:** …Tym sposobem zdołam zabić kłamcę.
+**Lękliwy posłaniec:** Ja… ja chciałem tylko wykonać Nakaz!
+**Lękliwy posłaniec:** Kazano mi sporządzać fałszywe Nakazy i rozdawać je Prozelitom… P-proszę spojrzeć…
+**Faust:** Ciekawe. Choć wola Nakazu chyba nie zamierzała prowadzić pana w tę stronę.
+**Lękliwy posłaniec:** …Słucham?
+**Faust:** Mówię o tym, że niewykonanie Nakazu mogło być drogą do spełnienia jego woli.
+**Lękliwy posłaniec:** Co… przecież to bez sensu…
+**Faust:** Zapewne chodziło o to, by nie dać się zbytnio zwodzić temu, co widać.
 
-## P10215 — Dom Pająków: Uczeń z Serdecznego Palca
+## P10215 — Dom Pająków: Uczeń Serdecznego Palca
 
-A Faust posed a contemplative query.
-"What, among all conceivable artwork, would constitute the *true* apogee of art—the one absolute piece that an artist could possibly create?"
-And that singular inquiry is where the beginning of *this* Faust's record is situated.
-**Faust** (*Uczennica Serdecznego Palca*): How do you find the intercostal musculature, Fascia?
-Fragments of flesh, caged between plates of dull iron, quivered intermittently.
-The heart melodized an arrhythmic cadence, while the vasculature, arborizing in no particular order, convulsed and twitched liberally.
-The thing gave no response. Or perhaps "could not respond" would be a more precise statement,
-as no apparatus capable of producing vocal timbres was attached to the construct.
-And yet, to Faust, the thing's corporal oscillations seemed to come across as some sort of parsable linguistic discourse. She was, after all, nodding her head to it, all the while focusing her gaze on the mass of twitching muscles as one would on a person with whom one is engaged in a particularly lovely conversation.
-**Faust:** I see. But I no longer have much flesh left to give. It's a pity to have to make this request to you, but please temper your cravings for a short while.
-**Faust:** The cerebrum...? Oh, I'm afraid that necessitates further study. For now, only segments that are nonessential to Faust's continued existence have been excised.
-**Faust:** ... There is no certainty to be had yet.
-Faust delivered her words in a remarkably amicable tone as her hands worked without rest.
-With a razor-sharp scalpel in one hand and forceps in the other, she methodically pushed the blade through the incision on her abdomen. An uninformed observer would think she were carrying out a surgical procedure on herself.
-If one were permitted a closer look, however, one would soon learn that the prodding and slicing of the flesh more closely resembled the measured enthusiasm of a gourmet slicing her choice cut of meat in a haute-cuisine affair—the colorless passion on her face made such an interpretation even more convincing.
-**Faust:** In return, the cut will be made along the vertical grain this time. You will find it more efficient to absorb and assimilate.
-**Faust:** With this, Fascia, all constituent elements of Faust's corpus—excluding the cephalic region—have been transferred to you.
-Faust's observation does justice to the present state of being. The only remaining human tissue within that "body" is now a brain with partially degraded function.
-*At this point, the pronoun "I" might as well represent the greatsword designated as "Fascia" in all but name.*
-... Perhaps this very same impression is one that Faust wished to inspire through Fascia, who will one day be exhibited on a pedestal for her audience to appraise.
-**Faust:** ... Hmm. As expected, Faust's ability to construct an impromptu dialogue has measurably declined following the excision of brain slices last time.
-**Faust:** Sorry, Fascia. Your absorption of the corpus ought to be accompanied by a more stimulating conversation...
-**Faust:** The wait won't be long, though. A critique symposium is scheduled for today with the other Apprentices.
-**Faust:** It did require some degree of effort to convince those laypeople who have no interest in this study of art, but...
-**Don Quixote** (*Uczennica Wskaziciela*): Ah...! Y-Young Faust.
-**Faust:** How puzzling. Faust does not recall extending an invitation to Don Quixote.
-**Don Quixote:** V-verily, that is... I did ch-chance to overhear thee c-conversing with another Apprentice... a-and... uh, I, too, have a g-goodly store of s-stories for thee, so... Hehe...
-**Don Quixote:** F-few there be that lend an ear to m-my words... and I y-yet have many a tale to recount about Fixers. F-forsooth, the thirst for the lore of Fixers is not s-sated easily, no matter h-how much one learneth...
-**Faust:** ... Are the others on their way?
-**Don Quixote:** Hm...? Oh, I-I sh-shan't say I'm certain...
-**Don Quixote:** Th-they grant me not m-much time to converse with them, so... Y-Young Ishmael and Sinclair d-did seem to contend in a d-duel of words, and, uh...
-**Faust:** I... see.
-This Faust directed a brief, apologetic look toward Fascia, which was pulsating with a stronger beat next to her.
-The Apprentice designated as Don Quixote had, for several months, been persistently visiting Faust and Fascia uninvited, telling streams of wild tales that ended neither here nor there.
-At first, Faust found an intellectual satisfaction in discovering that a singular thematic axis of "Fixers" could generate thousands of narrative variations, and that there was plenty of new information to be garnered from Don Quixote's tales...
-... However, it wasn't long before Faust learned that the pieces of information overlapped in the multiple variations of those stories. Faust decided redundancy was best left unentertained.
-**Faust:** Approximately an hour remains until the Maestro's lecture. You may tell your story... but please see that it ends before.
-**Don Quixote:** H-huzzah! I-I shall not d-disappoint...!
-Faust had no choice but to listen in silence.
-That is, until the time finally arrived...
-... for the practical session of her art.
-**Faust:** There, Fascia. Your coat is taken off. Absorb as much as you can.
-**Faust:** Please do as the entity designated as Faust did—in her hunger, she absorbed every piece of knowledge she came across. So must you with your pieces of corpus.
-They moved through rows and rows of specimens—slicing, tearing, and absorbing.
-Fascia's heart pulsed louder and hotter, while Faust, in tandem with Fascia's hunger, synchronized her movements. It was a vivacious waltz.
-**Faust:** Oh, you have grown so much in such a short span of time. A restaging is in order...!
-**Faust:** Yes, Fascia. Your performance is most excellent. Faust would have elected the same course of action.
-Faust never stopped talking to Fascia, even as an entire specimen was being sectioned and grafted onto Fascia.
-The tremors of Fascia's musculature almost seem to function as a coherent language now.
-It's almost... *human*.
-... Alas, such a designation is still too premature.
-**Faust:** You see, Fascia...
-**Faust:** ... Many in the City believe that the brain alone suffices for the "human" classification, regardless of any other modifications applied to the corpus.
-**Faust:** You now possess the entirety of Faust's blood and flesh. But in the absence of a brain, you are not perceived as human, even though 90% of the physical composition that constitutes Faust—a "human"—resides in you.
-**Faust:** Faust has only the brain... and Fascia lacks only the brain.
-**Faust:** Faust is confident that this artwork will, from its thematic inquiry alone, yield far more than a passing grade from the Maestro. For both evaluation of the assignment and appreciation of the piece, of course.
-**Faust:** But... Faust can't help but remain curious:
-**Faust:** If all of the components constituting Faust's corpus are present in a given object, only arranged in a structure and form different from Faust's original corpus... Would such a thing still be called "Faust"?
-**Faust:** Your name may be "Fascia" at the moment, Fascia... but in the near future, once the day of your exhibition finally comes, your pedestal will bear another name: "Artwork: Faust?" with the question mark.
-A Faust at some point in the future will apply her final touch to the masterpiece.
-But if even the brain, the final remnant of Faust's corpus, is transferred to Fascia... Will it remain Fascia, or will it become Faust?
-Would it become human in the eyes of the City?
-Or...
-Finding herself unable to arrive at a clear answer, the smile on Faust's face grows even more pronounced,
-along with the conviction that this here, this mystery, this query—is precisely the unique brand of aesthetics that she has been pursuing all along.
-An artwork through which the self becomes the self by means of total self-consumption.
-The one true magnum opus that an artist could create only once in her life, alone in its uniqueness.
-Even today, in this very moment, Faust stands in anticipation of the day that is yet to come, quietly mouthing the word that her future self, if not some observer before the pedestal, would whisper in wonder:
-**Faust:** "... Faust...?"
-With a question mark.
+Jedna z wielu Faust pomyślała kiedyś:
+Jakie dzieło byłoby prawdziwie ostatecznym dziełem, które może stworzyć jeden artysta?
+Historia tej Faust zaczyna się właśnie od tego jednego pytania.
+**Faust** (*Uczeń Serdecznego Palca*): Jak ci smakują mięśnie przy żebrach, Fascia?
+Uwięzione w płaskich stalowych płytach strzępy mięsa co jakiś czas drżały.
+Serce pulsowało w dziwnym rytmie, a naczynia krwionośne, rozpełznięte bezładnie na wszystkie strony, bulgotały, jak im się podobało.
+To coś nie odpowiedziało. A może trafniej byłoby powiedzieć, że nie mogło odpowiedzieć.
+Ta konstrukcja nie miała przecież żadnego narządu zdolnego wydać dźwięk.
+Ale dla Faust te ruchy najwyraźniej były jakimś językiem, bo kiwała głową i patrzyła na te zwały mięśni rozmarzonym wzrokiem.
+**Faust:** Rozumiem. Tylko że i mnie zostało już niewiele mięsa. Szkoda, ale musisz się powstrzymać.
+**Faust:** Nad istotą szarą… muszę się jeszcze zastanowić. Odcięłam tylko te części, bez których Faust może się obejść.
+**Faust:** …Pewności wciąż nie mam.
+Faust odpowiadała ciepłym tonem, a jej ręce nie ustawały w pracy.
+W jednej dłoni ostry skalpel, w drugiej szczypce, oba wsunięte w jej własny otwarty brzuch; mogłoby się zdawać, że sama siebie leczy.
+Lecz gdy lekko przyciskała szczypcami mięso i odkrawała kęsy w sam raz do zjedzenia, z rozpaloną twarzą, wyglądała raczej, jakby jadła obiad w wykwintnej restauracji.
+**Faust:** Za to tym razem przytnę wzdłuż włókien. Tak będzie ci łatwiej to wchłonąć.
+**Faust:** I tym sposobem wszystkie elementy ciała Faust poza tym, co powyżej szyi, przeniosłam już do ciebie, Fascia.
+Tak jak mówi Faust, z ludzkich tkanek zostało w tamtym ciele już tylko częściowo uszkodzony mózg.
+Może teraz należałoby raczej uznać, że ‘ja’ to w istocie wielki miecz o imieniu Fascia.
+…Faust chyba ma nadzieję, że właśnie taka myśl przyjdzie do głowy widzom, którzy kiedyś zobaczą wystawioną Fascię.
+**Faust:** Hm… zgodnie z oczekiwaniami zdolność prowadzenia rozmowy na bieżąco nieco spadła. Wybacz, Fascia.
+**Faust:** Powinnam umilać ci ten czas wchłaniania ciała ciekawszymi opowieściami.
+**Faust:** Ale dziś znów urządzamy dyskusję z innymi uczniami, więc wytrzymaj jeszcze chwilę.
+**Faust:** Przekonanie tych, których ta dziedzina nie interesuje, kosztowało mnie sporo wysiłku…
+**Don Quixote** (*Uczeń Wskaziciela*): Ach…! Wa- waćpanno Faust.
+**Faust:** Dziwne. Faust nie zapraszała tym razem pani Don Quixote.
+**Don Quixote:** B-bo… słyszałam, jak rozmawiasz z innym u- uczniem… a ja z-znam mnóstwo pięknych historii… He. He, he.
+**Don Quixote:** Niewielu jest takich, co chcą mnie wysłuchać… a o F-Fikserach zostało jeszcze tyle do opowiedzenia. Tej wiedzy, choćby się ją gromadziło i gromadziło… wciąż za mało.
+**Faust:** …Czy inni uczniowie są już w drodze?
+**Don Quixote:** Hm? Ach… n-nie wiem…
+**Don Quixote:** Waćpanna Ishmael i mości Sinclair chyba są zajęci przepychankami… a p-pozostali… z n-nimi i tak mało się widuję…
+**Faust:** Rozu… miem.
+Tamta Faust spojrzała przepraszająco na Fascię, która drgała obok niej.
+Prawdę mówiąc, uczennica imieniem Don Quixote już od kilku miesięcy wciąż ją odwiedzała i zasypywała Fascię i Faust wszelkimi możliwymi opowieściami.
+Z początku Faust była zadowolona: przekonała się, że na jeden tylko temat, Fikserów, da się opowiedzieć tysiące historii, i za każdym razem zdobywała kilka nowych informacji.
+…Ale im dalej, tym częściej informacje się powtarzały, aż w końcu i Faust miała tego serdecznie dość.
+**Faust:** Do zajęć u Maestra została mniej więcej godzina, więc do tego czasu… proszę bardzo.
+**Don Quixote:** Hu… ra! Zgoda…!
+Cóż było robić. Pozostało słuchać w milczeniu.
+…Aż wreszcie.
+Nadszedł czas zajęć praktycznych.
+**Faust:** Zdjęłam z ciebie wierzchnie okrycie, więc przyjmij jak najwięcej, Fascia.
+**Faust:** Tak jak istota zwana Faust bez ustanku łaknęła wiedzy i ją przyjmowała… ty po prostu rób to samo.
+Pora krążenia między rzędami ciał: ciąć, wyrywać, wchłaniać.
+Im goręcej łomocze serce Fascii, tym żwawiej Faust dotrzymuje jej kroku.
+**Faust:** Znowu tak urosłaś w tak krótkim czasie. Skoro tak, tym razem ponowny pokaz…!
+**Faust:** Właśnie tak, Faust zrobiłaby to samo. Dobrze ci idzie, Fascia.
+Nawet kiedy kroi jedno ciało i przyszywa je do Fascii, Faust nie przestaje do niej mówić.
+Teraz naprawdę można ulec złudzeniu, że drżenie tych mięśni działa jak jakiś język.
+Że to już prawie… człowiek.
+Ale jeszcze nie.
+**Faust:** Widzisz, Fascia, w Mieście…
+**Faust:** …są tacy, którzy uznają coś za ‘człowieka’, dopóki ma mózg, choćby całą resztę wymienić.
+**Faust:** Ty masz całą krew i całe mięso Faust, ale nie masz mózgu… Masz dziewięć dziesiątych tego, z czego składa się człowiek zwany Faust, a jednak nikt nie nazwie cię człowiekiem.
+**Faust:** Faust, której został tylko mózg… Fascia, której brakuje tylko mózgu.
+**Faust:** Prawdę mówiąc, Faust uważa, że już sam taki temat z pewnością zostanie wysoko oceniony, zarówno jako zadanie, jak i jako dzieło.
+**Faust:** Ale… Faust wciąż jest ciekawa.
+**Faust:** Czy ktoś, kto zobaczy coś, co ma wszystko, z czego składa się Faust, tylko w innym układzie i kształcie, nazwie to Faust.
+**Faust:** Teraz nazywasz się Fascia… ale gdy w niedalekiej przyszłości nadejdzie dzień twojej wystawy, pod tobą zawiśnie tytuł dzieła: ‘Faust?’.
+Ostatnie pociągnięcie pędzla, które kiedyś zrobi któraś Faust.
+Gdy nawet mózg zostanie przeniesiony do tego, co zwie się Fascią, czy będzie to Fascia? Czy może Faust?
+Czy Miasto uzna to za człowieka?
+A może…
+Odpowiedź nie przychodzi łatwo, a uśmiech Faust tylko się od tego pogłębia.
+Pogłębia się też jej pewność, że estetyka, do której dążyła, była właśnie tym.
+Dzieło, które staje się sobą, całkowicie się zużywając.
+Jedyne i niepodzielne dzieło, jakie może stworzyć artysta.
+Także dziś Faust wyczekuje tego dnia… i bezgłośnie powtarza ruch ust swojej przyszłej siebie albo kogoś, kto stanie przed tym dziełem.
+**Faust:** Fau… st?
+Ze znakiem zapytania na końcu.
 
 ## P10216 — Fikser Biura Jutrzenka
 
-**Faust** (*Fikser Biura Jutrzenka*): [.......]
-**Faust:** [It has been determined that this case merits preservation as a record. The following is the case record pertaining to today's request.]
-**Faust:** [Case Name: Thousand Needles.] [Serial Code: Dn-00113.] [Grade: Urban Legend.]
-**Faust:** [The case has now developed to a point where assigning codes beginning with "A-" to the victims no longer serves any practical purpose.]
-**Faust:** ["Catastrophic propagation via a series of random chain reactions" would be an appropriate description for the nature of this case. As such, it would be both inefficient and impossible to assign individual serial codes to every victim scattered throughout this street.]
-**Faust:** [The circumstances surrounding the case align with both the information gathered from rumors and the case report compiled by Representative Gregor of the Dawn Office.]
-**Faust:** [Now briefly recording the state of the case scene.]
-**Faust:** [Sections of the building have been liquefied...]
-**Faust:** [And beneath the damaged structure, traces in the form of human remains can be observed.]
-**Faust:** [Many of the victims' remains are no more than distal extremities of the human body.]
-**Faust:** [By contrast, it is rare to find torsos and internal organs that maintain even a moderate resemblance to their original forms. Given this fact, it is reasonable to infer that the prevailing cause of death in this case is something of an explosive nature.]
-**Faust:** [Remaining bits and pieces of human flesh also indicate that the said explosion was accompanied by countless shrapnel tearing the bodies inside-out.]
-**Faust:** [Faust determines that all of these observations indeed point to a single property: omnidirectional fragmentation of this pitch-black matter from within the body...]
-**Faust:** [A presentation identical to that of prior cases.]
-**Faust:** [Hm. The matter is abnormally dense compared to its mass. Its material strength is also unnaturally high—merely touching the surface of the wall permits the matter to drill through it with negligible resistance.]
-**Faust:** [... Immediately after making contact, the matter begins to melt an area several times larger than the point of contact. It is difficult to believe that such a material could have been produced by the human body.]
-**Faust:** [It is certain that this matter is identical to the one currently under Faust's investigation as an object of interest—designated as "needles."]
-**Faust:** [... Yes, that is correct. Symbols of an irregular, atypical pattern, which Faust had repeatedly received on-site verification requests for, are present on the material.]
-**Faust:** [Now cross-referencing this observation against Faust's information.]
-**Faust:** [... No matching information found. In that case, the minority hypothesis, which alleges that the symbol points to a "malicious advertisement attempt by a certain upstart Workshop," may be dismissed as false.]
-**Faust:** [Now moving on to the next proposed hypothesis. "Yesterday's Promise and Demonic Magic"... Has the presently recorded case's scene yielded any verifiable fact that substantiates the said hypothesis?]
-**Faust:** [... Understood. Faust recalls having stored a piece of information regarding the body of a corporate employee found in the Backstreets—a victim of the so-called "gut-harvesting." The corpse also bore a much similar symbol.]
-**Faust:** [... Gut-harvesting refers to the criminal act of the Backstreets Syndicates by which corpses are stripped of anything considered to have monetary value. Fausts who limit themselves to observing Nest-sourced information may have been unsuitable participants in the discussion of this particular subject.]
-**Faust:** ["Magic"...?]
-**Faust:** [It strains the realm of believability... But if such an incomprehensible phenomenon does indeed exist, perhaps this would be one of the ways by which it is manifested.]
-**Faust:** ["Balloons popping"... would be the closest approximation. The radius of the damage is far too great for such a seemingly weightless impact force.]
-**Faust:** [Does the entity designated as "Yesterday's Promise"... truly employ a power that may be termed as "magic"?]
-**Faust:** [Perhaps access to some more pieces of information... would help Faust thread together the truth of the matter...]
-**Faust:** [... Yes, of course. Faust is aware that access to any information beyond this point is prohibited.]
-**Faust:** [However, it is an established fact that the entity's ability concerns "contracts"... In which case, working as a Fixer should bring Faust closer to an answer.]
-**Faust:** [Understood. Then the discussion regarding this record will conclude here. Faust will need to head to the Office and submit a report.]
-**Faust:** [.......]
-**Faust:** [Sinclair said he had something he wished to say to Faust once this was over... However, it appears Faust will not be able to hear it.]
-**Faust:** [And it seems probable...]
-**Faust:** [It seems probable that this will be Faust's final record.]
-**Faust:** [Current location: The "Library," as per the popular denomination.]
-**Faust:** [Correct. This is the same place that has recently been reclassified as an Urban Plague.]
-**Faust:** [Faust confirms that writing one's name on the invitation alone is sufficient to transport the invitee to this place. This record is best shared with the other Fausts in advance...]
-**Faust:** [Ah.]
-**Faust:** [Access rights received. Faust cannot help but notice that access is granted to Faust... when it is already too late.]
-**Faust:** [Would that mean—no, please disregard that.]
-**Faust:** [Concentrating on the battle at hand would be the more rational choice.]
-**Faust:** [Yes. The opponents seem determined to make Faust their initial target. It is unlikely that Faust will be able to fend off the entirety of their focused offense.]
-**Faust:** [They are healing themselves merely by grabbing pebbles in their hands.]
-**Faust:** [And Faust hears... the incomprehensible ringing of a cry, a song, or perhaps just an echo... The mind feels as though it were shaking and staggering just by hearing the sound...]
-**Faust:** [Is this an attack launched by utilizing the properties of Abnormalities? If so, what could this place possibly be...?]
-**Faust:** [.......]
-**Faust:** [Though I find this development disappointing... I should think of this as a fortunate outcome that has availed me the opportunity to leave an account, at the very least.]
-**Faust:** [Because even should this Faust fail here... The grand objective of Faust must be preserved at all costs.]
-**Faust:** [Faust only has one wish—to know all of the City.]
-**Faust:** [... Ending record.]
+**Faust** (*Fikser Biura Jutrzenka*): […]
+**Faust:** [Uznając, że warto zachować zapis, rejestruję informacje dotyczące dzisiejszego zlecenia.]
+**Faust:** [Nazwa zlecenia: Tysiąc Igieł. Numer seryjny Dn-00113, klasa… Legenda Miasta.]
+**Faust:** [Nadawanie ofiarom kodów zaczynających się od A- straciło, jak się zdaje, wszelki sens.]
+**Faust:** [Szkody narastają łańcuchowo, toteż nie sposób oznaczyć z osobna każdej ofiary porozrzucanej po tej ulicy.]
+**Faust:** [Wszystko zgadza się zarówno z krążącymi dotąd pogłoskami, jak i z danymi o sprawie, które zebrał szef biura, Gregor.]
+**Faust:** [Pokrótce zarejestruję stan miejsca zdarzenia…]
+**Faust:** [Część budynku jest stopiona…]
+**Faust:** [Pod nią widać szczątki ciał.]
+**Faust:** [Często zachowały się kończyny, a ślady tułowia…]
+**Faust:** [Oraz nienaruszone narządy wewnętrzne należą do rzadkości, można więc wnioskować, że ciała eksplodowały od środka na zewnątrz.]
+**Faust:** [Ponadto… liczne fragmenty ciał, jak ten tutaj, pozwalają przypuszczać, że wybuch rozdarł je niczym ostrymi przedmiotami.]
+**Faust:** [Na podstawie powyższych dowodów należy uznać, że w tym zleceniu… szkody spowodował ten czarny materiał, rozpryskując się z wnętrza ciała.]
+**Faust:** [Ten sam przebieg co w poprzednich sprawach.]
+**Faust:** [Hm. Gęstość nienaturalnie wysoka w stosunku do masy. Osobliwa twardość: wystarczy zetknąć go ze ścianą, by się w nią wwiercił.]
+**Faust:** […A to, że zaraz potem topi obszar kilkakrotnie większy niż miejsce styku… trudno uwierzyć, by wytworzyło go po prostu ciało.]
+**Faust:** [Ergo jest pewne, że to ten sam materiał, który Faust obserwuje obecnie jako szczególnie podejrzany, zwany potocznie ‘igłami’.]
+**Faust:** […Tak, zgadza się. Potwierdzam też obecność nieregularnego wzoru, o którego sprawdzenie na miejscu raz po raz proszono.]
+**Faust:** [Sprawdźmy, czy coś zgadza się z informacjami Faust.]
+**Faust:** […Nic. W takim razie hipotezę mniejszości, ‘podejrzenie złośliwej kampanii reklamowej pewnego nowego Warsztatu’, można uznać za nieprawdziwą.]
+**Faust:** [A druga hipoteza… ‘Wczorajsza Obietnica i demoniczna magia’: czy obecne oględziny dowiodły w tej kwestii czegokolwiek?]
+**Faust:** […Tak, rozumiem. Faust przechowuje chyba informację, że podobny nieregularny wzór miał też pracownik korporacji, znaleziony w Zaułkach po ‘patroszeniu’.]
+**Faust:** […Patroszenie to wyrywanie przez Syndykaty z Zaułków ze zwłok wszystkiego, co ma jakąś wartość. Faust, które przeglądają wyłącznie informacje z Gniazd, nie byłyby zapewne właściwymi uczestniczkami tej dyskusji.]
+**Faust:** [Magia… powiadacie.]
+**Faust:** [Tak, trudno w to uwierzyć, ale… gdyby coś tak niepojętego istniało naprawdę, mogłoby działać właśnie w ten sposób.]
+**Faust:** [Jakby pękł balon… promień zniszczeń zbyt wielki w porównaniu z pozornie lekkim uderzeniem.]
+**Faust:** [Czyżby Wczorajsza Obietnica… naprawdę władała czymś, co zwie się magią?]
+**Faust:** [Wydaje się, że po zestawieniu posiadanych informacji można by dotrzeć do prawdy, ale…]
+**Faust:** […Tak, oczywiście. Dostęp do dalszych informacji jest zabroniony.]
+**Faust:** [Wiadomo jednak, że ta zdolność wiąże się z kontraktami… pracując jako Fikser, z pewnością można do niej dotrzeć.]
+**Faust:** [Zrozumiałam. Na tym zakończmy ten zapis. Trzeba jeszcze złożyć raport w biurze…]
+**Faust:** […]
+**Faust:** [Sinclair mówił chyba, że ma coś do powiedzenia, kiedy to się skończy… ale wygląda na to, że trudno będzie to usłyszeć.]
+**Faust:** […Być może.]
+**Faust:** [Być może ten zapis okaże się ostatnim.]
+**Faust:** [Miejsce… Biblioteka.]
+**Faust:** [Właśnie tak. Ta, której klasę podniesiono niedawno do Plagi Miasta.]
+**Faust:** [Wystarczy naprawdę wpisać swoje imię na zaproszeniu, by zostać tu przeniesionym… Ten zapis należałoby zawczasu przekazać innym Faust…]
+**Faust:** [Ach, rozumiem.]
+**Faust:** [Tak, potwierdzam. Dopiero w tej chwili… odblokowuje się dostęp do informacji?]
+**Faust:** [W takim razie… nie, nic.]
+**Faust:** [Lepiej skupić się na walce, która jest przed nami.]
+**Faust:** [Tak, wygląda na to, że najpierw wezmą na cel mnie… Odparcie całego skupionego ataku wydaje się mało prawdopodobne.]
+**Faust:** [Wystarczy, że ścisną w dłoni… kamyk, a ich rany się goją,]
+**Faust:** [do tego ten upiorny płacz nie wiadomo skąd… od którego umysł zdaje się odpadać…]
+**Faust:** [Czy to atak za pośrednictwem Anomalii? W takim razie czym jest to miejsce…]
+**Faust:** […]
+**Faust:** [Szkoda mi, ale… lepiej uznać za szczęście, że mogę zostawić ten zapis.]
+**Faust:** [Bo nawet jeśli ta Faust poniesie porażkę… wielki cel Faust musi przetrwać.]
+**Faust:** [Faust wciąż pragnie jedynie poznać całe Miasto.]
+**Faust:** […Koniec zapisu.]
 
 
 ---

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#0].text": {
-      "pl": "<Miałem przeczucie, że to się stanie... i jak zwykle, znowu tu jesteśmy.>",
+      "pl": "<Spodziewałem się tego, ale jednak wracamy tutaj.>",
       "kr_sha256": "3e5809087a837fd5bd94331ec1735ca2bef9383163fe84a5e52688a3bac0beb7",
-      "en_sha256": "e354acdbc73d4f8c298a163d8cef31d485e4f9be27635186800c9f6cf85856c0",
-      "origin": "ai"
+      "en_sha256": "e354acdbc73d4f8c298a163d8cef31d485e4f9be27635186800c9f6cf85856c0"
     },
     "dataList[key=D999998].texts[#10].speaker": {
       "pl": "Dante",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#10].text": {
-      "pl": "<Tak... nie róbmy z tego nawyku. Ale jeśli zrobi się dość źle, powinniśmy przynajmniej pamiętać, że to opcja.>",
+      "pl": "<W zależności od sytuacji… weźmy to po prostu pod uwagę.>",
       "kr_sha256": "a6a336d4e356b6ba625cd65953af74600473565f404afb1de6c6fa3fb80ca2fc",
-      "en_sha256": "68018a78248b47d70b82c703bd29a73e0eee0ca8a5297b4118ef5d091734beb9",
-      "origin": "ai"
+      "en_sha256": "68018a78248b47d70b82c703bd29a73e0eee0ca8a5297b4118ef5d091734beb9"
     },
     "dataList[key=D999998].texts[#1].speaker": {
       "pl": "Dante",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#1].text": {
-      "pl": "<Zaraz, to każe mi się dziwić... Czemu reszta nas jest wleczona z powrotem do toalety, gdy umiera jedynie Meursault?>",
+      "pl": "<A właściwie, zginął tylko Meursault, to czemu my też wracamy do toalety?>",
       "kr_sha256": "c7a95ec7b82cc198067171973f8f7a588df1904917e1a8d23f500b64373c9a05",
-      "en_sha256": "2c3afb14a734fb3ec16ee865b678d7d2c4c45be81eafa7c661b443906d039281",
-      "origin": "ai"
+      "en_sha256": "2c3afb14a734fb3ec16ee865b678d7d2c4c45be81eafa7c661b443906d039281"
     },
     "dataList[key=D999998].texts[#2].speaker": {
       "pl": "Meursault",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#2].text": {
-      "pl": "Bo ja jestem podmiotem, do którego symbol jest związany. W związku z tym, gdy umieram, zdaje się, że i wy, i pozostali Grzesznicy, również wracacie do tej toalety, Kierowniku.",
+      "pl": "Ponieważ podmiotem symbolu jestem ja. Dlatego, gdy umieram, zarówno Kierownik, jak i Grzesznicy wracają chyba do tej toalety.",
       "kr_sha256": "1b3b225f1c4c18d5765da9f32c344c36035c5124117af7f83fc45fab62a256f5",
-      "en_sha256": "229c1f854249ae94bf522d7c65b884db8daa9b89f4932b67ea65d23f53b3d7f8",
-      "origin": "ai"
+      "en_sha256": "229c1f854249ae94bf522d7c65b884db8daa9b89f4932b67ea65d23f53b3d7f8"
     },
     "dataList[key=D999998].texts[#3].speaker": {
       "pl": "Rodion",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#3].text": {
-      "pl": "No i co, to czyni nas jakimiś tam duchami teraz?",
+      "pl": "Czyli jesteśmy czymś w rodzaju duchów?",
       "kr_sha256": "6aab820599edf4aad703a69c10024023670a733793d81b6cb212791192a4b126",
-      "en_sha256": "860ca71f0dbb2d45ff848d188ab8d9f7ca964433af4339f4beb6d1256562a729",
-      "origin": "ai"
+      "en_sha256": "860ca71f0dbb2d45ff848d188ab8d9f7ca964433af4339f4beb6d1256562a729"
     },
     "dataList[key=D999998].texts[#4].speaker": {
       "pl": "Meursault",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#4].text": {
-      "pl": "... To byłaby niedokładna klasyfikacja. Jakkolwiek, jeśli to pomaga waszemu rozumieniu, nie ma praktycznego problemu z uznawaniem tego za takie.",
+      "pl": "…To co innego, ale można to tak rozumieć.",
       "kr_sha256": "f27d3f56d2eefb50470a7cf6ecb3a47fbec10e6936b14d957f79c57963ba6d75",
-      "en_sha256": "5b3a1e5ae6a22bc4ec7413fb0bf98e99b9474ec3f7f1672a68240add8962133c",
-      "origin": "ai"
+      "en_sha256": "5b3a1e5ae6a22bc4ec7413fb0bf98e99b9474ec3f7f1672a68240add8962133c"
     },
     "dataList[key=D999998].texts[#5].speaker": {
       "pl": "Outis",
@@ -79,10 +73,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#5].text": {
-      "pl": "Jeśli faktycznie tak działa ten mechanizm... wtedy może mieć wartość taktyczną, zależnie od okoliczności.",
+      "pl": "Jeśli to tak działa… może da się to wykorzystać w razie potrzeby.",
       "kr_sha256": "cbef2b352cdc31ccced43a45ca04821f38d802862d8785ad5e072553695a4c2e",
-      "en_sha256": "5372ca5fbae1ec0fda23b8264bca49b47ed1a66d62cd39f20b7e6d2dbd2650ef",
-      "origin": "ai"
+      "en_sha256": "5372ca5fbae1ec0fda23b8264bca49b47ed1a66d62cd39f20b7e6d2dbd2650ef"
     },
     "dataList[key=D999998].texts[#6].speaker": {
       "pl": "Sinclair",
@@ -91,10 +84,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#6].text": {
-      "pl": "Wartość taktyczna...?",
+      "pl": "Wykorzystać…?",
       "kr_sha256": "dd562021d56b26a9af182293b962d56e4311361e5c7351cdd3541f8a89d422f9",
-      "en_sha256": "07ba58498ecd25d4b888e61b0faa9da18706d9399ca642bedf97dd2c9c859555",
-      "origin": "ai"
+      "en_sha256": "07ba58498ecd25d4b888e61b0faa9da18706d9399ca642bedf97dd2c9c859555"
     },
     "dataList[key=D999998].texts[#7].speaker": {
       "pl": "Yi Sang",
@@ -103,10 +95,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#7].text": {
-      "pl": "Istynie. Co zwraca uwagę, to to, że niezależnie od okoliczności, nasz kurs zdaje się pewien przywiedzenia nas do tej kloaki.",
+      "pl": "Zapewne o to, iż niechybnie powraca się do wychodka.",
       "kr_sha256": "814efa859c6922745c8d7520c08eb3cfdbb1e1d9d5c98928a6454a88a113fb62",
-      "en_sha256": "c8c0b412b9ca188cf9a8152abfec17fc17b36d4db02eb931248203fc38cb2283",
-      "origin": "ai"
+      "en_sha256": "c8c0b412b9ca188cf9a8152abfec17fc17b36d4db02eb931248203fc38cb2283"
     },
     "dataList[key=D999998].texts[#8].speaker": {
       "pl": "Outis",
@@ -115,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#8].text": {
-      "pl": "Dokładnie. Jeśli zostaniemy zaatakowani poza rozsądną ucieczką, albo nasza droga stanie się nieodzyskiwalnie stracona... to mogłoby służyć jako środek wycofania.",
+      "pl": "Tak. Gdy znajdziemy się w sytuacji bez wyjścia albo zabłądzimy… można by z tego pożytecznie skorzystać.",
       "kr_sha256": "2ee1ae94b21e9fefe93e9d5c57d7c364685493b0481f141833880352f40b805e",
-      "en_sha256": "58ef325705bd59f787007042a6c7bf8226b66aaaa0109155122a19ac9256bda6",
-      "origin": "ai"
+      "en_sha256": "58ef325705bd59f787007042a6c7bf8226b66aaaa0109155122a19ac9256bda6"
     },
     "dataList[key=D999998].texts[#9].speaker": {
       "pl": "Sinclair",
@@ -127,10 +117,9 @@
       "origin": "ai"
     },
     "dataList[key=D999998].texts[#9].text": {
-      "pl": "Naprawdę wolałbym, żebyśmy... nie zaczęli traktować tego jak drogi ucieczki.",
+      "pl": "Wolałbym… raczej unikać takiego sposobu.",
       "kr_sha256": "d80e5561ec7ab4e68ff8eee5afa2dd3a683887ca2e1af7073a204bb474c73dcd",
-      "en_sha256": "e1ccb60dd3825a2d02951743e5f541d3fa7a164f0b24c4d8221402d82ded20fe",
-      "origin": "ai"
+      "en_sha256": "e1ccb60dd3825a2d02951743e5f541d3fa7a164f0b24c4d8221402d82ded20fe"
     },
     "dataList[key=D999999].texts[#0].speaker": {
       "pl": "Dante",
@@ -141,8 +130,7 @@
     "dataList[key=D999999].texts[#0].text": {
       "pl": "<…>",
       "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
-      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286",
-      "origin": "ai"
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
     },
     "dataList[key=D999999].texts[#10].speaker": {
       "pl": "Yi Sang",
@@ -151,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#10].text": {
-      "pl": "Taki byt... nie wszedł ani raz w mój wzrok przed naszym przybyciem do toalety.",
+      "pl": "Takiej istoty… nie ujrzałem ani razu, zanim przybyliśmy do toalety.",
       "kr_sha256": "8878e18320950115c18adf1d7190e4ae8b3d9eb0779ba780df12e23841be6b11",
-      "en_sha256": "d656286e2bfb87344116e9635b7773e24d70facae61f269c01d482490a4de38f",
-      "origin": "ai"
+      "en_sha256": "d656286e2bfb87344116e9635b7773e24d70facae61f269c01d482490a4de38f"
     },
     "dataList[key=D999999].texts[#11].speaker": {
       "pl": "Dante",
@@ -163,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#11].text": {
-      "pl": "<Hę...?>",
+      "pl": "<Co…?>",
       "kr_sha256": "1127c744765fa61dc6c420659e1f0a93a0dea90b10b5174ad2595602b178508d",
-      "en_sha256": "efd6473e6e370ed21060485ba60461ab69adb85f3db9063ee81d8efc8b2d54ed",
-      "origin": "ai"
+      "en_sha256": "efd6473e6e370ed21060485ba60461ab69adb85f3db9063ee81d8efc8b2d54ed"
     },
     "dataList[key=D999999].texts[#12].speaker": {
       "pl": "Rodion",
@@ -175,10 +161,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#12].text": {
-      "pl": "...Dante, czemu nie odpoczniesz trochę dłużej, jeśli skończył ci się prąd? Znaleźliśmy już Meura, więc...",
+      "pl": "…Jak jesteś zmęczony, odpocznij jeszcze trochę, Dante. Meura już znaleźliśmy…",
       "kr_sha256": "c960b2ff5ed39413c2f40ceb6caf2a9a3036e74489d23d099fa8e0a899aceca5",
-      "en_sha256": "e3f24230379d6cda8063d52ade9597dbc29cfd4c8245e7ac41cf634d114cfa39",
-      "origin": "ai"
+      "en_sha256": "e3f24230379d6cda8063d52ade9597dbc29cfd4c8245e7ac41cf634d114cfa39"
     },
     "dataList[key=D999999].texts[#13].speaker": {
       "pl": "Dante",
@@ -189,14 +174,12 @@
     "dataList[key=D999999].texts[#13].text": {
       "pl": "<…>",
       "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
-      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286",
-      "origin": "ai"
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
     },
     "dataList[key=D999999].texts[#14].text": {
-      "pl": "Grzesznicy wciąż rzucali zmartwione spojrzenia na ręce mojego zegara. Gdy w końcu odeszli, poszedłem prosto do Meursaulta i zapytałem go, co się dzieje.",
+      "pl": "Grzesznicy z zatroskanymi minami przyjrzeli się wskazówkom mojego zegara, a gdy tylko się oddalili, od razu zapytałem Meursaulta, o co chodzi.",
       "kr_sha256": "443f69a767e92d27397f5f30ac3912c92cb594f1542525b5e3ccd2c59cc4563d",
-      "en_sha256": "49c8a0455d8e5095f6a2926a163d26443915199c458a956679d4772ab337e0a3",
-      "origin": "ai"
+      "en_sha256": "49c8a0455d8e5095f6a2926a163d26443915199c458a956679d4772ab337e0a3"
     },
     "dataList[key=D999999].texts[#15].speaker": {
       "pl": "Dante",
@@ -205,10 +188,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#15].text": {
-      "pl": "<Co do diabła się właśnie stało, Meursault? Czy ty—>",
+      "pl": "<Meursault. Co się stało? Czy ty też…>",
       "kr_sha256": "bb21e163fe7d01663dcbea9fb470df203415dbba20a5e4720870d5b4877371d5",
-      "en_sha256": "8eec378bf3f88018e287371f9da49f14ec219ab732dc158e42be1ef06401d777",
-      "origin": "ai"
+      "en_sha256": "8eec378bf3f88018e287371f9da49f14ec219ab732dc158e42be1ef06401d777"
     },
     "dataList[key=D999999].texts[#16].speaker": {
       "pl": "Meursault",
@@ -217,10 +199,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#16].text": {
-      "pl": "... Pamiętam, Kierowniku.",
+      "pl": "…Ja pamiętam, Kierowniku.",
       "kr_sha256": "96497f0eb6f897125d951e0c608152a94c2e3006991e8469ba442e6d44a931ef",
-      "en_sha256": "c15df444289e2d9067175a65a5dd30001d57eae1f56f2f1279c7adbbfabbe804",
-      "origin": "ai"
+      "en_sha256": "c15df444289e2d9067175a65a5dd30001d57eae1f56f2f1279c7adbbfabbe804"
     },
     "dataList[key=D999999].texts[#17].speaker": {
       "pl": "Meursault",
@@ -229,10 +210,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#17].text": {
-      "pl": "By odpowiedzieć na wasze pytanie, powód, dla którego pozostali Grzesznicy nie mają pamięci o tym, co nastąpiło, jest taki, że zostaliśmy „zwróceni”.",
+      "pl": "Odpowiadając na pytanie: Grzesznicy nie pamiętają, ponieważ wróciliśmy.",
       "kr_sha256": "664df94ad34f2fe43f531e4c2322bf28e9ad098521e5fe8c58c553df5b9e8d30",
-      "en_sha256": "cd4bd196d8c60c9cf37cd2cf2268b648479309ad95040c64c4486d4f5491dd10",
-      "origin": "ai"
+      "en_sha256": "cd4bd196d8c60c9cf37cd2cf2268b648479309ad95040c64c4486d4f5491dd10"
     },
     "dataList[key=D999999].texts[#18].speaker": {
       "pl": "Dante",
@@ -241,10 +221,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#18].text": {
-      "pl": "<„Zwróceni”...?>",
+      "pl": "<Wróciliśmy, czyli…?>",
       "kr_sha256": "48bd15e4ca0ca1cd1f6f1f16892e6fad5830697f41c12cb0d13229a26e6f3fc7",
-      "en_sha256": "ca2aeb59b232fe361982d69f054762f5c4d54eacfb3b1e4be7e00b0c67ac2821",
-      "origin": "ai"
+      "en_sha256": "ca2aeb59b232fe361982d69f054762f5c4d54eacfb3b1e4be7e00b0c67ac2821"
     },
     "dataList[key=D999999].texts[#19].speaker": {
       "pl": "Meursault",
@@ -253,10 +232,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#19].text": {
-      "pl": "To znaczy, że Grand Magasin został zresetowany do punktu przed podjęciem szczególnego wyboru.",
+      "pl": "To znaczy, że dom towarowy został zresetowany do chwili, zanim Kierownik dokonał pewnego wyboru.",
       "kr_sha256": "6ccf8240a8d44da3bfce5c3b90757147dcf3be91127f66fbe656d350709d12f0",
-      "en_sha256": "c2738e6cea358fe6be674220b07ff94aad0bf9cb66273af8c34bec9d875ee413",
-      "origin": "ai"
+      "en_sha256": "c2738e6cea358fe6be674220b07ff94aad0bf9cb66273af8c34bec9d875ee413"
     },
     "dataList[key=D999999].texts[#1].speaker": {
       "pl": "Dante",
@@ -265,10 +243,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#1].text": {
-      "pl": "<Po prostu pojawiło się znikąd i zabiło Meursaulta. Nawet zablokowało drogę wyjścia, więc nie mogliśmy uciec...>",
+      "pl": "<Pojawiło się znikąd i zabiło Meursaulta. Do tego zablokowało drogę, żebyśmy nie mogli uciec…>",
       "kr_sha256": "37c44bc685292c6b73b26ae1bf4524f8149ee359a0cb1614450917a5f4ee38b9",
-      "en_sha256": "1b6d0527dd6939bcb8ff67105299040f1ad7c9cf3ab6baff553b8713d6a3a951",
-      "origin": "ai"
+      "en_sha256": "1b6d0527dd6939bcb8ff67105299040f1ad7c9cf3ab6baff553b8713d6a3a951"
     },
     "dataList[key=D999999].texts[#20].speaker": {
       "pl": "Meursault",
@@ -277,10 +254,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#20].text": {
-      "pl": "Zdaje się, że to fenomen, którego większość nie jest zdolna postrzegać. Wy i ja, jednakże, zdajemy się być wyjątkami.",
+      "pl": "To zjawisko, którego większość istot nie jest w stanie dostrzec, ale ja i Kierownik jesteśmy chyba wyjątkami.",
       "kr_sha256": "fa8fecb909deabee334a1540bac78f5faa4efdc97f42f66b58fa6c37e65c43a0",
-      "en_sha256": "b69dac712fc8168b3001183ae21f26f4cb0359ac5303eeb9a5f23118f89c19af",
-      "origin": "ai"
+      "en_sha256": "b69dac712fc8168b3001183ae21f26f4cb0359ac5303eeb9a5f23118f89c19af"
     },
     "dataList[key=D999999].texts[#21].speaker": {
       "pl": "Dante",
@@ -289,10 +265,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#21].text": {
-      "pl": "<Okej, dobrze, odkładając to... co spowodowało ten reset w pierwszej kolejności...?>",
+      "pl": "<Dobra, powiedzmy… Ale czemu w ogóle nastąpił reset…?>",
       "kr_sha256": "985fda728c7ffc7953ca7adba57de749414f1213e54f9b647cadf3cd6182e010",
-      "en_sha256": "92dec929109984e8d57dd769928741b600860a1ea0c637be68e7ab920c5508ee",
-      "origin": "ai"
+      "en_sha256": "92dec929109984e8d57dd769928741b600860a1ea0c637be68e7ab920c5508ee"
     },
     "dataList[key=D999999].texts[#22].speaker": {
       "pl": "Meursault",
@@ -301,10 +276,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#22].text": {
-      "pl": "Ono prawdopodobnie chciało, byś podjął inny wybór.",
+      "pl": "Zapewne chciano, by Kierownik dokonał innego wyboru.",
       "kr_sha256": "c6f0183a4d5abecb5d3f41d65e920a3944c732680510f1c24e9b71ba81145093",
-      "en_sha256": "6d4c7360de39f271d7523e041fb659ba69d6b3e5bc8cf568b29fdb309a4e98db",
-      "origin": "ai"
+      "en_sha256": "6d4c7360de39f271d7523e041fb659ba69d6b3e5bc8cf568b29fdb309a4e98db"
     },
     "dataList[key=D999999].texts[#23].speaker": {
       "pl": "Meursault",
@@ -313,10 +287,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#23].text": {
-      "pl": "... Bo wybór, który podjąłeś przedtem, nie był związany łańcuchami.",
+      "pl": "…Bo poprzedni wybór nie był skuty łańcuchem.",
       "kr_sha256": "c0be9c9aed32646da66eda02ac44b3ce9911481d39d559126329163e27275257",
-      "en_sha256": "4b3db085897570cf673e1b2ce0a4e3e769dd57d696d0f2bb6cd0366e387290bb",
-      "origin": "ai"
+      "en_sha256": "4b3db085897570cf673e1b2ce0a4e3e769dd57d696d0f2bb6cd0366e387290bb"
     },
     "dataList[key=D999999].texts[#24].speaker": {
       "pl": "Dante",
@@ -327,26 +300,22 @@
     "dataList[key=D999999].texts[#24].text": {
       "pl": "<…>",
       "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
-      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286",
-      "origin": "ai"
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
     },
     "dataList[key=D999999].texts[#25].text": {
-      "pl": "Powinienem chyba wziąć moment, by zebrać myśli, zanim wyjdziemy.",
+      "pl": "Zanim wyjdziemy, chyba lepiej na chwilę uporządkować myśli.",
       "kr_sha256": "bf7f032bd9d3417225d61e93004b326c65204e3909df9e1e1f93b30c6fbd9b83",
-      "en_sha256": "478d337a8146057c5a3fee5d1832d0f8060658221af3d0dd2f5afe12bdebc3b9",
-      "origin": "ai"
+      "en_sha256": "478d337a8146057c5a3fee5d1832d0f8060658221af3d0dd2f5afe12bdebc3b9"
     },
     "dataList[key=D999999].texts[#26].text": {
-      "pl": "Czemu tamten byt się pojawił...",
+      "pl": "Czemu to coś się pojawiło…",
       "kr_sha256": "8d865cdf193ff39c49921a6627b27021a9a4bfde57fb3e781a50c4806f587fbd",
-      "en_sha256": "466aea8f9498bd6cddca542e7ad4da0ca324dbf17a93cb9d4ac99c1f8a5cc370",
-      "origin": "ai"
+      "en_sha256": "466aea8f9498bd6cddca542e7ad4da0ca324dbf17a93cb9d4ac99c1f8a5cc370"
     },
     "dataList[key=D999999].texts[#27].text": {
-      "pl": "... i czemu zostaliśmy odesłani...?",
+      "pl": "Czemu wróciliśmy…",
       "kr_sha256": "f2f83adfbdfd5c4d7b4bee6f8af1de79da39d5b8e849e746978faaba8671ffe6",
-      "en_sha256": "b9a3ce45801768b9076bdd384329527038e539cc6a192b55bbd1430ea7c54cb7",
-      "origin": "ai"
+      "en_sha256": "b9a3ce45801768b9076bdd384329527038e539cc6a192b55bbd1430ea7c54cb7"
     },
     "dataList[key=D999999].texts[#2].speaker": {
       "pl": "Dante",
@@ -355,10 +324,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#2].text": {
-      "pl": "<Czemu coś takiego w ogóle wałęsałoby się po domu towarowym...?>",
+      "pl": "<Czemu coś takiego krąży po domu towarowym…?>",
       "kr_sha256": "24c356643736aa3ed6e15b15d8f3849946170f2d015c15640e8142dbe5ff0816",
-      "en_sha256": "3e9e728a3416837802849f0ca3c91286ebc31feec8071ffd9d303b0c24aae4ba",
-      "origin": "ai"
+      "en_sha256": "3e9e728a3416837802849f0ca3c91286ebc31feec8071ffd9d303b0c24aae4ba"
     },
     "dataList[key=D999999].texts[#3].speaker": {
       "pl": "Ishmael",
@@ -367,10 +335,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#3].text": {
-      "pl": "... Przepraszam, o czym rozmawiamy?",
+      "pl": "…O czym pan nagle mówi?",
       "kr_sha256": "25251a069fd2c78749ffd1b066bf68dbd3e34c0a94842d7f7b41d54726af8804",
-      "en_sha256": "82cf39ffd38a567c4ad28b782f2e5e1a0fe31135dde3b886ff26fb69815e330e",
-      "origin": "ai"
+      "en_sha256": "82cf39ffd38a567c4ad28b782f2e5e1a0fe31135dde3b886ff26fb69815e330e"
     },
     "dataList[key=D999999].texts[#4].speaker": {
       "pl": "Dante",
@@ -379,22 +346,19 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#4].text": {
-      "pl": "<Wiesz, tamten byt, którego właśnie napotkaliśmy, był...>",
+      "pl": "<No o tym, co przed chwilą spotkaliśmy…>",
       "kr_sha256": "685a30f19859d947e43ce5ecc382cc0a26694a449eefd1a5fa29e338c38253d7",
-      "en_sha256": "c67bd901bfa7c80dc870d323b9ddae1edbd51b7d1b966dc8b7e539bd43c07507",
-      "origin": "ai"
+      "en_sha256": "c67bd901bfa7c80dc870d323b9ddae1edbd51b7d1b966dc8b7e539bd43c07507"
     },
     "dataList[key=D999999].texts[#5].text": {
-      "pl": "... nie był ani Zniekształceniem, ani Osobliwością.",
+      "pl": "Nie było to ani Zniekształcenie, ani Anomalia.",
       "kr_sha256": "de402c9afc490b6092ac4ad15e59ead91d6ce605383e6e553b33224cef832a80",
-      "en_sha256": "4001b8210f1573780941435f450c6a6c9409589dda64c55bed4c5fd1a50ab1f8",
-      "origin": "ai"
+      "en_sha256": "4001b8210f1573780941435f450c6a6c9409589dda64c55bed4c5fd1a50ab1f8"
     },
     "dataList[key=D999999].texts[#6].text": {
-      "pl": "A jednak... nie zdołam rzec z jakąkolwiek pewnością, czy naprawdę powinienem zwie go...",
+      "pl": "Ale nie jestem pewien, czy naprawdę wolno to tak nazwać.",
       "kr_sha256": "11f83c84f688b645242d3d9261d52eb383dbffbc3d8e159d7a2f3ef17fd532ba",
-      "en_sha256": "151f3df97743792674f5a299c5f1a6cf18bac859d3cb50e538b3e4b08f33123a",
-      "origin": "ai"
+      "en_sha256": "151f3df97743792674f5a299c5f1a6cf18bac859d3cb50e538b3e4b08f33123a"
     },
     "dataList[key=D999999].texts[#7].speaker": {
       "pl": "Gregor",
@@ -403,10 +367,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#7].text": {
-      "pl": "No dalej. Nie możecie zainteresować nas wszystkich i wtedy po prostu urywać tak, Szefie kolego.",
+      "pl": "No weź, szefie, narobiłeś nam smaku i urywasz w pół słowa.",
       "kr_sha256": "83541e388f096e836a1fc86aa540f2d380343f21998bb9512d3e3d06254ffea2",
-      "en_sha256": "f6daa7e6c5177e208dcc6e19378266a0b11b72f65cd1b32bade041640929073e",
-      "origin": "ai"
+      "en_sha256": "f6daa7e6c5177e208dcc6e19378266a0b11b72f65cd1b32bade041640929073e"
     },
     "dataList[key=D999999].texts[#8].speaker": {
       "pl": "Dante",
@@ -415,10 +378,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#8].text": {
-      "pl": "<... człowiekiem.>",
+      "pl": "<…Człowiekiem.>",
       "kr_sha256": "75784a738976edeac9c450bb1dbd0593f9787b07bb49e0e600e7c307f5fbdf9c",
-      "en_sha256": "bf5748c7e378ed5782825caf528ae64716e97bb3122561a71b0db414b7f717c4",
-      "origin": "ai"
+      "en_sha256": "bf5748c7e378ed5782825caf528ae64716e97bb3122561a71b0db414b7f717c4"
     },
     "dataList[key=D999999].texts[#9].speaker": {
       "pl": "Dante",
@@ -427,10 +389,9 @@
       "origin": "ai"
     },
     "dataList[key=D999999].texts[#9].text": {
-      "pl": "<Mówię o tym potworze ze wszystkimi tymi gwoździami wbitymi w jego plecy.>",
+      "pl": "<Mówię o tym potworze, który miał plecy naszpikowane gwoździami.>",
       "kr_sha256": "1b130dbd1cba4482e9299fb12baeee9a9c4280890fe962a63813060698d00545",
-      "en_sha256": "7187362fd34e3049796cc2ccab13984248835662f995c67f30692b3829f297d2",
-      "origin": "ai"
+      "en_sha256": "7187362fd34e3049796cc2ccab13984248835662f995c67f30692b3829f297d2"
     }
   }
 }

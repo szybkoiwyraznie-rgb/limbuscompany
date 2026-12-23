@@ -1,0 +1,269 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=10].content": {
+      "pl": "A… ale…",
+      "kr_sha256": "2e5f75d366f48ac3018a0807c8d6a81642f3b0e6c19d2e619778b7163d2b162b",
+      "en_sha256": "f3781b4bd4f77bf14363d82d1a89dac5e0addff57333bc4ed80929459b604326"
+    },
+    "dataList[id=11].content": {
+      "pl": "Sinclair wtrącił się ostrożnie.",
+      "kr_sha256": "e5dcba0222f0d9fa20ac41728acb00687f670f9074a411f02eab1a50fc1a988f",
+      "en_sha256": "cef87d489e4b7373ad2f8cf2852b1504e60f1328d8f03fb5ff1a5080ea436a9b"
+    },
+    "dataList[id=12].content": {
+      "pl": "Skoro kiedyś… byliście parą, to teraz…",
+      "kr_sha256": "b50528d8cdd3a62ca4a72c9263694cabe9dc3401bf5fae5248e68a0edf9ff2c4",
+      "en_sha256": "6b13b4b490e0f2caa0cf5ab9cd4363c7b2ebdeafb9cd723ac89343939d9b7b31"
+    },
+    "dataList[id=13].content": {
+      "pl": "<color=#a5ab8e>Dokładnie to, co mówię. Pragnęliśmy się nawzajem gorąco i nie marnowaliśmy na nic innego ani chwili, aż… pewnego dnia odszedłeś z N Corp. na zawsze, nawet się porządnie nie pożegnawszy.</color>",
+      "kr_sha256": "a136ae1cea481106e67255e0930cab3958e541a18a97ab2481a2a6a9b2480604",
+      "en_sha256": "c52b877c1ad75b5d99c93f286b066e3970f6e1f5ac84a28d2b3877bbe18ae5a9"
+    },
+    "dataList[id=14].content": {
+      "pl": "<color=#a5ab8e>Prawda?</color>",
+      "kr_sha256": "f6e12cc9379ba2d01adc72a58ee69bdb98dc5692a8a2d2b74909342c3452c8ae",
+      "en_sha256": "0c8e1afe1a771dc5dacd4f01a6b4e20288b0c7084ee7e151bdcf11f7a340bc6c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "0adff56da4c96d106adeacd15750e179fadfd961d36779f75603fa0eed5aee24"
+    },
+    "dataList[id=16].content": {
+      "pl": "<color=#a5ab8e>Skoro likwidacja zapasów się skończyła, muszę zapytać jeszcze raz. Wróciłeś, bo za mną tęskniłeś?</color>",
+      "kr_sha256": "17d26423af64c6e54ec976bbc31c58efe25d0239c0db528b37e272b0b9963cc8",
+      "en_sha256": "c0a6e0b5894888f2d76c654c50caec2dd67c51de48f944646725a9cf3e9f9736"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jeśli zachować podstawowe maniery wobec dawnej ukochanej…",
+      "kr_sha256": "97c15a45e27ec70090d6a4b1c716a064545c2e6903e9bb4618f7b19d6f6c9f55",
+      "en_sha256": "fa774c3197c40982592edfca6d01016f88580bdb15896b037f35228938d5f378"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tęskniłem. Tak odpowiem.",
+      "kr_sha256": "d02879ac6fec8c52140ac22945831de02550637d27a4e522f8648e8a1869b950",
+      "en_sha256": "bbaa540cac1e2281c3f13395875c3a2bb8fc6eb1410d53ddd5bc906d2e0faa49"
+    },
+    "dataList[id=19].content": {
+      "pl": "<color=#a5ab8e>Hi, hi, dobrze, zadowolę się tą odpowiedzią.</color>",
+      "kr_sha256": "32e5f565d2b3d8f8d4fff2d0a002d6e95df90525808e1a8197ef97c4f50fd63b",
+      "en_sha256": "0ff1130d940a8f758e3423119830264df89665a61f67c6665e6b2ae1465613b4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Podstawą dobrych…",
+      "kr_sha256": "35fffd286a7b6dcfaeabc49b93ad0c1791d6e33a0d56feb93fad8f1084a9fe8c",
+      "en_sha256": "b25d10111f665531cec7070f83e167453ed8c896c32e51e1efe2fd30bd2631ca"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie wiem, co wy dwoje knujecie, ale…",
+      "kr_sha256": "ba300206aa6dc35d6fc55ac0dbd12237aa4ba0a1268ce3b818e72e5ab65a0cca",
+      "en_sha256": "6016fcc5c0da3e41ccccb7c75074fe58d2d079ee357130ecfeb219962398418c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jeśli Olbrzym to ktoś w rodzaju zarządcy tego miejsca… to może nas stąd wypuścić?",
+      "kr_sha256": "b310d50d15cf9723ac873db1818a480c93cc463f9cc13da7fd2bb47bc86f7704",
+      "en_sha256": "e51c20cabcdc8e5e07c129de4cb8788b35e99c8108c4598039f3272f21d310cb"
+    },
+    "dataList[id=22].content": {
+      "pl": "…To niemożliwe. A nawet gdyby było możliwe, nie zrobi tego.",
+      "kr_sha256": "a357a5923962b1b5d6806675e80f92308867ecce9c35de95c6928c8e0007f6f2",
+      "en_sha256": "075e549b331e79f7d0bf6aa05233cf1f8c33a10e17c456def1d9b2540ce56e75"
+    },
+    "dataList[id=23].content": {
+      "pl": "No tak… pewnie tak.",
+      "kr_sha256": "7649bcd755589f8ca1d55a0d222e71c3bcfb0d18d64838f4ed0d5b6aef674f57",
+      "en_sha256": "5e6c1efbba2587d0187c8f01af2576cde7205874e77487f12ea0124505de6627"
+    },
+    "dataList[id=24].content": {
+      "pl": "Outis łypnęła na Meursaulta podejrzliwie.",
+      "kr_sha256": "56b53ccfad25ceee58840adb4e592925d3643ef0438bb246f03bff1b7f92f1ec",
+      "en_sha256": "3afd43d2f398fc730d48a274f2a726b86c8acc3a3032255c53301d42a49617b3"
+    },
+    "dataList[id=25].content": {
+      "pl": "<color=#a5ab8e>Twoja koleżanka zawsze jest taka podejrzliwa.</color>",
+      "kr_sha256": "2db72d5b848c6d4b8527fd781fce07883119930bf83a74b07ad73ef09505160e",
+      "en_sha256": "6617776b828d6f7b30936cbcb738a82c903e28ce9539a054e5afcc8db0aca97c"
+    },
+    "dataList[id=26].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=27].content": {
+      "pl": "<color=#a5ab8e>Jestem Olbrzymem, który ma obowiązek strzec domu towarowego i dbać o jego funkcjonowanie. Mogę was obserwować i opowiadać wam to i owo o domu towarowym, ale…</color>",
+      "kr_sha256": "aa66cc07136e0e2aea47f75caf8df33fb44415309594207a3d88bbc1a10805c3",
+      "en_sha256": "f5908e7d861fd1fb6202526a0a874109d90e87b9cea441755c5a20ca2e402e68"
+    },
+    "dataList[id=28].content": {
+      "pl": "<color=#a5ab8e>…nie mogę wyłowić tylko was jak pluszaków z automatu.</color>",
+      "kr_sha256": "06c2468cb6b456f62810e4d98d5eed7defb5d6b9ef084b3ee52e6b240a32942b",
+      "en_sha256": "faeb0137c6e9bfcc950e8878e14eeb6e7e16766b34e49f311bd23363c0e9e9b3"
+    },
+    "dataList[id=29].content": {
+      "pl": "Wszechmocna z pozoru, a jednak obwarowana ograniczeniami i warunkami. Nic nadzwyczajnego.",
+      "kr_sha256": "95ebafb011787d14c162dcf61107be88a2410de02b0248dda1ae13132c583def",
+      "en_sha256": "8dfaa07c4f84363162fb57538c59611d160cbf8947df9bde5e63c371d69c7b3c"
+    },
+    "dataList[id=2].content": {
+      "pl": "<color=#a5ab8e>Słyszałam, że podstawą dobrych manier jest pokazać się rozmówcy, ale ja, w odróżnieniu od was, nie przebywam w domu towarowym.</color>",
+      "kr_sha256": "318c0cd8e0f76e25ba7caf969f63006d0bf8363dd1f42e83b23bbd51e152fea4",
+      "en_sha256": "ec2b46bf9f3acd92d814da463c12f393b004dffbc579cd417b1968066ddbcbfe"
+    },
+    "dataList[id=30].content": {
+      "pl": "<…Nie przez cały czas. Musi zarządzać domem towarowym, więc nie może patrzeć tylko na nas.>",
+      "kr_sha256": "83f2a78e47956816ebed6baad9384ebb733c5be2e93fcc6375847955ce7dc783",
+      "en_sha256": "8923085679046b290f9e6ce32f73de27162791e304399471ddfb91f0ea13ab0c"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ogólnie rozumiem sytuację, Kierowniku. Wygląda też na to, że każdy Olbrzym nadzoruje swój obszar.",
+      "kr_sha256": "501c3050180f43b5c41031ac3003324deb0c84f7cf2cdf45cfe4b45f811237a7",
+      "en_sha256": "e9aa55924e77048137aa88baae4efc9b07d41cce2102be59badc0ac74785b59e"
+    },
+    "dataList[id=32].content": {
+      "pl": "<color=#a5ab8e>Nie tylko podejrzliwa… Pff, każdy z twoich przyjaciół ma w sobie coś niezwykłego.</color>",
+      "kr_sha256": "1a7b270ddd610f6ad4bf7bbf1483da048de5722adb5b0a1a42433a4ae15be9ed",
+      "en_sha256": "0bd6eba46319325ec571b9e6ebd84d111e72b49842481c5289627dca8a963d46"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=34].content": {
+      "pl": "Eee… To dlaczego pani Jeanne pozwoliła nam usłyszeć swój głos? Po prostu ucieszyła się pani na widok pana Meursaulta…?",
+      "kr_sha256": "80e7f99bfee6bc961cd72fdb45087a4a7ce36c525e517fec60d872e883ad5252",
+      "en_sha256": "adc55d90bf44bbe25fda132afc94d5d43ab4a79c5d4d8bb9bb21746bff5f730a"
+    },
+    "dataList[id=35].content": {
+      "pl": "<color=#a5ab8e>W pracy… zwykle jestem sama.</color>",
+      "kr_sha256": "e82f24b5e22da1e212daa8d49acde1affabff61c06ebf2f1c9f7241715701045",
+      "en_sha256": "8cda1bff23febdf7135ec6e070dc329b44d62ef4384476cd358aa7292b5d573a"
+    },
+    "dataList[id=36].content": {
+      "pl": "<color=#a5ab8e>W kącie pokoju ani dużego, ani małego obserwuję ten szeroki, ogromny dom towarowy, jakby to była najzwyklejsza rzecz pod słońcem.</color>",
+      "kr_sha256": "daa14ebc6372470def2f4fb1381607b33aa7f675976344cd56b06772c3f76df2",
+      "en_sha256": "46ecedba722f788cd6db6239aee6201c5b9692e6c577ec89443e8fdd2dc786c4"
+    },
+    "dataList[id=37].content": {
+      "pl": "…I co z tego?",
+      "kr_sha256": "6e19baca94d09913b5e01f99f0044649ade7e1b849a642e38b9edc2f361d9e2e",
+      "en_sha256": "60fed35917c9e0bc83f9adda450bf170beeb190ef80645d329415be60def6344"
+    },
+    "dataList[id=38].content": {
+      "pl": "<color=#a5ab8e>Po prostu czasami…</color>",
+      "kr_sha256": "80a713c858aeca818ab2c9f91a997dcff86762126140aa93247d396e27d426db",
+      "en_sha256": "dbb72b3f87c8d804144615157fac3d5b8c4013536cd836ee25e3241599aa5e3d"
+    },
+    "dataList[id=39].content": {
+      "pl": "<color=#a5ab8e>…chciałabym z kimś o tym uczuciu porozmawiać.</color>",
+      "kr_sha256": "6a7263819fc720101860b9a44a430b2941c6f579df9a8e21facbab0b94451707",
+      "en_sha256": "07b34d201db0f38d9953c27a8aabb2d9e86dbc4b4da4f026d605ca7cacb6f788"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#a5ab8e>Nie jestem klientką, tylko jednym z Olbrzymów, na których wspiera się ten Dom Towarowy Sisyphe.</color>",
+      "kr_sha256": "d3ae6c34eeab8c58c9d8035a448b22fd50aa63ff578963fe5f9764e795b9b0ad",
+      "en_sha256": "998a4f9ecf4ae11377c5d255984a4cfd32ee1977efe49daf5bab9b5cff11f279"
+    },
+    "dataList[id=40].content": {
+      "pl": "Co to znowu ma…",
+      "kr_sha256": "f1f91c2dbbcf5a49e05c88f3cadf87de3f55afdeb99c5ee4bb778e1b6c4427e0",
+      "en_sha256": "662e3a0e869a26d70d2a00eeb479d29449e9bc51631fbf3df12285cdf7d8d03f"
+    },
+    "dataList[id=41].content": {
+      "pl": "<color=#a5ab8e>Na mnie już czas. Choćbyś tęsknił, wytrzymaj troszkę.</color>",
+      "kr_sha256": "56a4f8c621d9c1f775b3af089710aa76e1631765c54fd5b44232469262afd26e",
+      "en_sha256": "a6b2815610ac0a6cd7cad8597d5e0190ee0d05a4b05fd9630273f394194f4804"
+    },
+    "dataList[id=42].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Niemożliwe, żebyś odeszła. Na pewno patrzysz.",
+      "kr_sha256": "fa7f2f31d3740341eb2193092e4d74a6578681d3f8c21345810ee58cee1a9e82",
+      "en_sha256": "2d13fd4af4ce0fc899e96a6b5b48a4cdd55fd7c30fbba69c82fcdc3eab7f710a"
+    },
+    "dataList[id=44].content": {
+      "pl": "<color=#a5ab8e>…Ale z ciebie nudziara.</color>",
+      "kr_sha256": "fd58c075dc6456d1ea2a60391f744878a236359bfd481c0bf6bd8cd0ea82a9be",
+      "en_sha256": "4cbaa7856fba4ce4bbe81f9897d775ab579b181949e88df63c6463d4b8d1bc9c"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Znam takich jak ty.",
+      "kr_sha256": "13816ccc9e77eb963c14fc6644d107ed6dad328dcc5e821aaef347013b6d1a8c",
+      "en_sha256": "d233efc5bd1bc972be75d2d315ee2a77a8e4c1ddbfd4409318ed9fe81cb98fa2"
+    },
+    "dataList[id=46].content": {
+      "pl": "<color=#a5ab8e>Nie bądź taka poważna. To żart. W pracy rzadko mam okazję z kimś tak pożartować.</color>",
+      "kr_sha256": "7c832f38c1e65bfc07c5d2798490f2fd283b82879d3f0bea18f42813cc38a5c3",
+      "en_sha256": "45116387ee83e32d11a268898bc7436c7344f593c45bc1d0bc61cb0268316a60"
+    },
+    "dataList[id=47].content": {
+      "pl": "<color=#a5ab8e>To teraz naprawdę idę.</color>",
+      "kr_sha256": "795dae8ab4f4ce2576d2963ad5c743243d059dc65d3cf15471dcc0a4b0c07b1f",
+      "en_sha256": "7691973a42dd04c0fb82240214dfb284a477599388cf05db9f5829b06e3d8081"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Jakoś nie mogę w to uwierzyć.",
+      "kr_sha256": "fa2bd16ef185b159928f5fca2c888a3e507706fc4c97bff1860b61902ed3c4ce",
+      "en_sha256": "36e8b08c4c00dee0212d51a8ff8029835b0e0f39c0719da3f64a76ede3d53164"
+    },
+    "dataList[id=49].content": {
+      "pl": "<W co?>",
+      "kr_sha256": "9d7d1e6500a24bd11203b9e9bb75d78e46a905fd78bf2229dbfd44c6c1f292b8",
+      "en_sha256": "6b445f26793dfa87dd420e1efd02ae74aaf5ecf5e2d88021abcbbc614ca58d72"
+    },
+    "dataList[id=4].content": {
+      "pl": "Olbrzym, czyli…",
+      "kr_sha256": "82910b2a9235fad968df6030b9c91341ca6f3079833c7d3463f6cfc6cca40b8f",
+      "en_sha256": "d463a8a6e06fd9a1284d832d179ec8f61dca4faeec856ed01cf22dcd73adda3b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Że pan Meursault był z kimś w związku…",
+      "kr_sha256": "c98f764abe8268bd54fb8fc735cd976d56e48ad9da977cba033f4de10e518bd0",
+      "en_sha256": "9fef684271d543b2aea6e969826c2787356c0b884442b09fa1a9ae57b1971d82"
+    },
+    "dataList[id=51].content": {
+      "pl": "Niczym nie różniliśmy się od zwykłych par.",
+      "kr_sha256": "5a2e0792ed9e959c49230a595a6ed02034026efdcf622d3f1a57d52d0e38ef3f",
+      "en_sha256": "80ad1e361b2ddcd034debfde6ae6db611c2fc44fc4104dd2c34a7b5fb672fde3"
+    },
+    "dataList[id=52].content": {
+      "pl": "Chodziliśmy na randki i spędzaliśmy razem czas.",
+      "kr_sha256": "725d90bfeb718efdeb9dfd083e630177c497fd3516261a56147d7242452df0f9",
+      "en_sha256": "4b93df9daa98c4dcc8f1f449cd0f03d601e58916271fe114336e22c2cce42546"
+    },
+    "dataList[id=5].content": {
+      "pl": "<color=#a5ab8e>To nie frakcja, raczej ktoś, kto zarządza. Dom towarowy kręci się i działa dzięki nam, Olbrzymom. Dlatego nie możemy nawet brać urlopu, kiedy chcemy.</color>",
+      "kr_sha256": "aa332813650aafcc67ff9591a65a0a477fda80cb8eef83c45d5abde7bdc7e400",
+      "en_sha256": "44d25fd4bd9b43ce9d705fa1ef9eb6f05c3ad357de93e7f706985c71db943c2d"
+    },
+    "dataList[id=6].content": {
+      "pl": "<color=#a5ab8e>Ach, to właśnie Olbrzymów klienci nazywają czasem Głosem. Choć nieraz bywa inaczej.</color>",
+      "kr_sha256": "f7e42cf28561dffd3208ed3933080ac2e8a8b2516c165a944f5310b4591682b9",
+      "en_sha256": "af7e814fe86577fe4198f9ed944111342c1eb762f48df8a828dd2b09a3b559a9"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Ty.",
+      "kr_sha256": "938e5846f598c50b31ee937d6f780314a338acbd203c81c97b44a0f9007fb0a0",
+      "en_sha256": "7ace196bfc8a39e281c262314b1dca430b8291d4e3e4dab69db08e0424223e0c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czytasz w myślach?",
+      "kr_sha256": "a78c4d151e5cb7c8fd0174f3c31d021464785aa962e5a9e9615d8d9dac6f2fe1",
+      "en_sha256": "f8742c04aa3930365260045e7419515684f2f3887366f0a06c4bcdb6f62a3a08"
+    },
+    "dataList[id=9].content": {
+      "pl": "<color=#a5ab8e>Hi, hi, skądże. Po prostu często słyszę te pytania, więc łatwo je przewidzieć.</color>",
+      "kr_sha256": "2d408503bd2e18d71b34145e8a3e05aad895e57dec4467cf40f1e8681cdf3991",
+      "en_sha256": "4c68b6003ebd7d5cea54749797ccbbc51c1828f1b925b0c7ccb2f07a0d529bda"
+    }
+  }
+}

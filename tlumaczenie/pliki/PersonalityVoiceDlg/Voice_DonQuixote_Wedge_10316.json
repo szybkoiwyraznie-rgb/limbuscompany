@@ -5,45 +5,90 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10316_1].dlg": {
+      "pl": "Ugh… męczące to.",
+      "kr_sha256": "8ab541b54bf296d4d2bd8052a93d3db2a12ab627481edebf8172fd23935e8527",
+      "en_sha256": "713d754972f2724d131f8d55bd3769fb0f9846ae19c05b080766f992a3bafa39"
+    },
     "dataList[id=battle_clear_10316_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10316_1].dlg": {
+      "pl": "Uff… jedno z głowy, może odpoczniemy? Mości Sinclairze. <color=#8b9c15>Zostało jeszcze parę kłopotów… ale cóż, tyle wystarczy.</color>",
+      "kr_sha256": "f259d54ee2022a95c70c62ffc41993e7b8bf355eaf7d5d3a7473f9680afd611c",
+      "en_sha256": "4bc9f7a71cee3420e416b1e7aac904a11b0a75bb58d531ef189d97a82894c0a5"
     },
     "dataList[id=battle_clear_ex_10316_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10316_1].dlg": {
+      "pl": "<color=#8b9c15>Upierdliwi byli, ale…</color> …podjęte zlecenie wykonuje się należycie! <color=#8b9c15>To zlecenie też…</color> …załatwione, jak przystało na Klin! <color=#8b9c15>Aaa!!! Niech pani przestanie mi przerywać!</color>",
+      "kr_sha256": "880e5bca8f411412997d014f7b196b013357fe48d6f428e3aa936663b66cec8b",
+      "en_sha256": "077ef0fc7f4e9d90135e75d268bd87f9ed0dd3bbf62af4b23f2c6913ad276360"
+    },
     "dataList[id=battle_dead_10316_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10316_1].dlg": {
+      "pl": "Cóż… za błąd…",
+      "kr_sha256": "b106fee46b2d23d650f39240e6b4b57f1bfd5a8bcb07dfff097aabc5ccc2b0d9",
+      "en_sha256": "106e5037161187dbe76ed27fd3328f3a911fdc9252c4756c84448cf25a545e68"
     },
     "dataList[id=battle_defeat_10316_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10316_1].dlg": {
+      "pl": "<color=#8b9c15>Ten gnój… wiedziałem, że w końcu zwieje…</color> I tak… wszak wiedzieliśmy… <color=#8b9c15>Tsk, proszę leżeć spokojnie…! Jak się pani wykrwawi od gadania, to nawet ubezpieczenia nie dostanie…</color>",
+      "kr_sha256": "7581037b28088036d6fd7cb17a11fa3ec24b9cc02114a13076e1aa5b05e2c292",
+      "en_sha256": "1a4f98b6ef4e4bec125934bf76c2fa44cde58f7fde0df96447b6b73af2dfdc17"
+    },
     "dataList[id=battle_endcommand_10316_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10316_1].dlg": {
+      "pl": "Przeszywam!",
+      "kr_sha256": "941b0e249dfe73c9f97324bebd751a66bc2bea346e3a9e7ef5fa48d5476730f4",
+      "en_sha256": "748627252c45253fcda5065c329a36a2a23f58fcd09c9cf65a57398a8d29e92a"
     },
     "dataList[id=battle_enemy_break_10316_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10316_1].dlg": {
+      "pl": "Jakże przewidywalnie!",
+      "kr_sha256": "fa59f529113de4faf75bfda628f21cc1d5acb745b060dbf977e4ba31df4e6ea8",
+      "en_sha256": "0cdc6b4bcd25cbb3513006f508e4edcfaf674b64e4a272537fb04d935763b74a"
+    },
     "dataList[id=battle_kill_10316_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
+    "dataList[id=battle_kill_10316_1].dlg": {
+      "pl": "Hu! Nie było trudno!",
+      "kr_sha256": "d9b35e4b71b502a4b7d26fa16eb70938053da4676c96ca9a92ef268e94580a14",
+      "en_sha256": "98db943da329f4af8db80ac0be0c3af17943a6f691ef5a8d6abd9003b175a93d"
+    },
     "dataList[id=battle_select_10316_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10316_1].dlg": {
+      "pl": "Nie mogę się skupić, pilne sprawy zgłaszaj mości Sinclairowi!",
+      "kr_sha256": "a4860a6faabf67fa693df013592cd083ad8b59556897e0d230cc54582c569588",
+      "en_sha256": "159f1e68d1f6677c2ee463fb3cced2d2049577d9474f1d6d56c42c21d7050767"
     },
     "dataList[id=battleentry_10316_1].desc": {
       "pl": "Wejście na etap",
@@ -51,80 +96,149 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10316_1].dlg": {
-      "pl": "Otworzę drogę!",
+      "pl": "Utoruję drogę!",
       "kr_sha256": "e99cb674128d23a2fad93df97c398bd8af2a0c5c1cc655fd58043d897a7ae66e",
-      "en_sha256": "fea83e654b2c3d62c960323267ed2c83eb3727a37f94c194c38e5604696fdc53",
-      "origin": "ai"
+      "en_sha256": "fea83e654b2c3d62c960323267ed2c83eb3727a37f94c194c38e5604696fdc53"
     },
     "dataList[id=choice_fail_n_10316_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10316_1].dlg": {
+      "pl": "Przecież mówiłam, że nie tak-",
+      "kr_sha256": "4b07c174974b668c641d229416486e7acf6b4aa80a41bca82eb324202fa35a88",
+      "en_sha256": "f8b0e6c3eb8a0c88247bc80b4f6c02a981d698eba42c39fe5021e816eb8252cf"
+    },
     "dataList[id=choice_success_p_10316_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10316_2].dlg": {
+      "pl": "Ach! Do połowy to ja pomagałam, a ty, jakbyś sam wszystko załatwił-!!",
+      "kr_sha256": "bb91da3090ef70b560034c1dd7eaa33373e5c93832268f053bbd277fef5fafac",
+      "en_sha256": "905afe193340e0dcf04919a6a931a516f0c1315bbe8f6ef5b22feace106bf241"
     },
     "dataList[id=formation_10316_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10316_1].dlg": {
+      "pl": "Nie wchodź mi w drogę, mości Sinclairze!",
+      "kr_sha256": "867bacd1833e3047776036e8a8889f780bf32307958631ad6fe05adb42577a5e",
+      "en_sha256": "1d74c3ffca074e2eb16e97c2fe762b0412e93edef18aae08e86ac39c43fbaf2d"
+    },
     "dataList[id=gacksung_10316_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10316_1].dlg": {
+      "pl": "<color=#8b9c15>Niech pan tak nie łypie. Tylko szturchnęliśmy na próbę.</color> He, he. Słyszałam, żeś łagodny, przeto z pewnością nas zrozumiesz, czyż nie?",
+      "kr_sha256": "607ee96a51f1fcadd2ba50f6f7648050ebd983d9a530bd82bbba623ee95ce232",
+      "en_sha256": "cdf6ef30e47f08ad66407c62a4bcf9c12cbb5e29566d3e75488a2a1e9d09e888"
     },
     "dataList[id=get_10316_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10316_1].dlg": {
+      "pl": "Wszak to moja włócznia przebiła ostatni dech, przeto i ostatni łotr to moja zasługa, czyż nie? Mości Sinclair ma dwóch. <color=#8b9c15>Co to za bzdury? Przebiliśmy go razem! Po dwa i pół. Ma pani w ogóle sumienie?</color>",
+      "kr_sha256": "d2c021b30e1f6374dea9fb244ebbc76aea2892f1e1aba907b545145ab172bb9f",
+      "en_sha256": "87d462296953a2fac8d25b0649c179704595b86f5ccbb934bd9f1ecbc4a5811e"
+    },
     "dataList[id=lobby_morning_10316_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10316_1].dlg": {
+      "pl": "Mości Sinclairze!! Z kredensu…! Zdejmij no płatki…! Któż je postawił tak wysoko…! <color=#8b9c15>…Kiedyś tam sięgałem. Teraz nie sięgam.</color> T-to… <color=#8b9c15>Gdyby pani porządnie sprawdziła warunki ubezpieczenia, nie musiałbym żyć w takim stanie…</color>",
+      "kr_sha256": "ac3bbe325f99d9c062a27e1f16f2218229d1a65db48214a5585162b4cde64994",
+      "en_sha256": "03308099a557588cc44f3ef69df1fae32501f040965b9aa9b5a6c839fbcf978a"
     },
     "dataList[id=lobby_night_10316_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10316_1].dlg": {
+      "pl": "Uuugh…! Hah, hah… Ha, co wieczór to samo… ciągle mi się śni, jak tamci dranie rozrywają mości Sinclaira na strzępy… <color=#8b9c15>…? Wołała mnie pani?</color> N-nie~! Nic, zupełnie nic!",
+      "kr_sha256": "94d90a2a0c4af8f57964e12d1a1487ba90dae049bd285ca1cc651744df7d9904",
+      "en_sha256": "01f61931b4c070946a188f0cb962f9edc05fad0d37a468564bc76ff4dca3df89"
+    },
     "dataList[id=lobby_noon_10316_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10316_1].dlg": {
+      "pl": "<color=#8b9c15>Kebab.</color> Barszcz! <color=#8b9c15>Zabaione.</color> E… E-ska-lop-ki! <color=#8b9c15>Ech… i… i… Imbir?</color> R… Rrrisotto! Co ty na to? <color=#8b9c15>…Hm, orzechy.</color> Hę?! A cóż się zaczyna na ‘y’?! <color=#8b9c15>Yakitori. Takie szaszłyki. No to dziś pani stawia obiad, tak?</color> Uch… niech ci będzie. Rrrisotto… przyniosę na wynos.",
+      "kr_sha256": "60b3eb584e73c94f556a4ec84588602c8a68a3df3a34c736807a8d4cece21e10",
+      "en_sha256": "11f82fabb7e8956152cdd28942ac859679b1a038879ae19a91182a4520d01737"
     },
     "dataList[id=neglect_10316_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10316_1].dlg": {
+      "pl": "<color=#8b9c15>…Długo jeszcze ten typ będzie się czepiał naszego biura?</color> Ejże, szef mówił, że to tylko na to jedno zlecenie, przeto wytrzymaj trochę.",
+      "kr_sha256": "4c75502d4c03a95308ca70b92dc98ca75d6f64e4c01825a472d2672a3fe9d7a1",
+      "en_sha256": "f4d0ecfff22c484c6d718da2bcd46b67966b6de8bcdbb807be14f844dc8edfe9"
+    },
     "dataList[id=smalltalk_10316_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10316_1].dlg": {
+      "pl": "<color=#8b9c15>…Pani Don Quixote, nie zapomniała pani chyba przedłużyć ubezpieczenia?</color> Hę?! O-oczywiście…! <color=#8b9c15>…I proszę jeszcze raz sprawdzić klauzule dodatkowe. Jak pani znowu pominie zastrzyki wzrostowe dla sklonowanego ciała… to naprawdę… ech…</color> To m-moja wina… wszak powtarzam to bez ustanku…",
+      "kr_sha256": "9dc9f415ba04b09d87914d751e35f442c713cc0c2a4196c4f0033b03ca733e03",
+      "en_sha256": "6f16e38182ec5eaa7195a4e878b1b0c390abae580174005e372bd0e48118fc4f"
     },
     "dataList[id=smalltalk_10316_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10316_2].dlg": {
+      "pl": "<color=#8b9c15>Ach… to już zaczyna wkurzać. Ktoś panu powiedział, że źle myśli?</color> Daj mu spokój, mości Sinclairze… wszak dopiero się z tego otrząsa. <color=#8b9c15>Nie, wszystko ma swoje granice. Powiedzieliśmy tylko, że nasze biuro nie pasuje do ludzi takich jak pan, więc to tylko jedno wspólne zlecenie, a ten się sam wścieka… Pan… nie, ej, ty. Nie rozchmurzysz się?</color>",
+      "kr_sha256": "46521df1e031fd734da0400ef1a61cfe7f8d6860509d8c972a1454f51e7511b1",
+      "en_sha256": "0f6f7fc1479f42a5e46457e369278ee7a0a5008840321cfb951ded09d2d0bfc5"
+    },
     "dataList[id=smalltalk_10316_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10316_3].dlg": {
+      "pl": "Klin, widzisz, to rzecz daleka od cięcia i kruszenia. Tą oto ostrą włócznią! Przeszyć jeden punkt najoszczędniejszym ciosem, oto robota godna ‘Klina’.\nPrzeto! Ci, co nam zlecają sprawy, nie szukają wielkiej siły. Szybkie i pewne wykonanie zlecenia… dzięki trafnej ocenie sytuacji. He, he. Oto, czym jest nasze biuro.",
+      "kr_sha256": "e702703a94961acb65e29f290f9f3bdc00734dc27498904742d8f5ac5ca87559",
+      "en_sha256": "d9ce8bcaf9790006151cd3703bdc4dfddcc7b34a80f368192ba91c3fee268ee0"
     },
     "dataList[id=smalltalk_10316_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10316_4].dlg": {
+      "pl": "<color=#8b9c15>Sytuacja nie bardzo pozwala na grzeczności. Przeszyję od razu, bez ceregieli.</color> Gdy na szali leży życie, grzeczność Fiksera bardzo uwiera! Zrozum to, proszę!",
+      "kr_sha256": "c3aa4b18789067d2cf15cb9eedac1a6b2569e23ba4521e06699e5daab6c334f1",
+      "en_sha256": "84818c2dbb4df6a3c93f9b01aae9a0d3d7fc6af640cfd700982e0cb38e334de8"
+    },
     "dataList[id=smalltalk_10316_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10316_5].dlg": {
+      "pl": "<color=#8b9c15>Nasze biuro najbardziej nie znosi gości, którzy owijają wszystko w słówko ‘altruizm’. A zwłaszcza takich, co nie wiedzą, że sami są najbardziej samolubni… to jeszcze gorsze.</color>",
+      "kr_sha256": "6747bbc0bc384151e66b34769f172938c37ef7b88af45484749e217846980901",
+      "en_sha256": "3fea9eecd9a3bdebd231adefb21dfe35375685d85bc89f6a3d95b2d9206f306c"
     }
   }
 }

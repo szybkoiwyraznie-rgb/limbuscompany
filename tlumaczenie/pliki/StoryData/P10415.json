@@ -1,9 +1,814 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Odetnijmy.",
+      "kr_sha256": "76a63404e489296f78f95ff46624902e5b996247dffe61038244cf21e7b9453a",
+      "en_sha256": "d2903a71a6abe70a422e5e9bd107b5412049233e3673714c07c4366c772b2e6d"
+    },
+    "dataList[id=100].content": {
+      "pl": "Wdech, wydech, zaciśnięcie i rozprostowanie dłoni: nawet przy tak drobnych ruchach czuję wręcz rześkość.",
+      "kr_sha256": "e8a7b1ca0957186de57e1b061d9ea68f5319fef7af73a15ddd2120f341068eed",
+      "en_sha256": "111ef822d451223d046c818f1106f2f5c65abbd7e8ee4717c1ae1839b3b37083"
+    },
+    "dataList[id=101].content": {
+      "pl": "Yoshihide. Yoshihide. Yoshihide.",
+      "kr_sha256": "99506e5452df3a72e49a3b7d00c30a487d1b8b5eed2e2f59f76c7fe09494dd6f",
+      "en_sha256": "9edad777754420fc0f951832c0aae799d4a694e64cd8cc72ac49864cc6fabdda"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ojcowie bez przerwy wołają moje imię. Co takiego stracili, że Ojcowie, którzy nie odezwali się słowem, kiedy wiłam się z bólu, wołają tak rozpaczliwie?",
+      "kr_sha256": "3cef5496debfb52fab7bb94a386d6588799b5ba27f2cce77d307c9a9785513ff",
+      "en_sha256": "1c69e51f4b91cfcbfcc02ac2b425e8500d96bbbb84e95f26547ec6f6dad7e0e9"
+    },
+    "dataList[id=103].content": {
+      "pl": "Ten dźwięk wwiercał mi się w uszy dziesiątki tysięcy razy, a jednak jego echo jest mi tylko nieprzyjemne.",
+      "kr_sha256": "ffd6219d9cf4765dbc859f75fb948fe03d3450caf6d340eba7f03ff7bdc2c9fe",
+      "en_sha256": "edd18124fde83aec4ea7320e47a1ce869bf3f4fa08f1b2477cedf80c20c5afe4"
+    },
+    "dataList[id=104].content": {
+      "pl": "Więc czekałam, aż ten ból się skończy.",
+      "kr_sha256": "d800be9ff7997fb1c8fe97193f0a93056a0a5ba08d70fdec99b6dfc1fe860d8e",
+      "en_sha256": "f4a5cbaa32c2e56d1984257ff4f128e9402cb25d5088574669933b35e2cfa03c"
+    },
+    "dataList[id=105].content": {
+      "pl": "Nie, w tym sformułowaniu jest oczywista sprzeczność. Co mogłabym zrobić, gdyby ból się skończył?",
+      "kr_sha256": "8178dac1bd7d7e9a2d81e064ac5fee646e26b8f8dac3dca8b9bb143d20a12350",
+      "en_sha256": "e818f4cdb2cfb62bd26e0c65c953cf68e45b7529d41fdac15193800b023ed756"
+    },
+    "dataList[id=106].content": {
+      "pl": "Ból, który się skończył, to tylko pusty pokój bez jednego mebla. Jak w baśniach, które czytał mi Ojciec, po zakończeniu nie zostaje nic. Co by się zmieniło, gdybym teraz stanęła przed zakończeniem?",
+      "kr_sha256": "bc9cc8f03da7c6d061a28cda9c5596ac09e2b07349beff684a5cbc2b5f2a2212",
+      "en_sha256": "194cf846a1fcf1778e33198117edbe11db5db9f75fa25a9a5cd2b741096edcd3"
+    },
+    "dataList[id=107].content": {
+      "pl": "Nie znalazłszy odpowiedzi, miotałam się uwięziona w bólu. Drapałam ściany, połykałam płacz, czasem bez żadnego wyrazu twarzy, nie wiedząc, co począć, drżałam z niepokoju.",
+      "kr_sha256": "d6c7bcc571cacfc529d774e4c6cd114f309df10a9160d2b75b8ac47f0330c89f",
+      "en_sha256": "41ca67c960bec3b20e1a06acfde6a3b854ce37e76f13df423ccc5a0aa1d6a122"
+    },
+    "dataList[id=108].content": {
+      "pl": "Baśń, którą pewnego dnia przeczytał mi Ojciec.",
+      "kr_sha256": "e89ff8ecd6b32024f8a992e63ac7d8855a000fa46560ab9bb0fe1ffbda6a577a",
+      "en_sha256": "fa6c134f44d0f285d568f3a80f68f10d1115f3e34254397ff5582117ac6e9f4f"
+    },
+    "dataList[id=109].content": {
+      "pl": "Ktoś zrobił sobie skrzydła i wzleciał wysoko, stanął przed oślepiającym światłem, ale opowieść się na tym nie skończyła: na końcu skrzydła spłonęły, a ten, kto wzleciał, runął w fale, które go pochłonęły. Ojciec nie przerwał opowieści, dopóki nie dotarła do tej nieprzyjemnej, strasznej tragedii.",
+      "kr_sha256": "c68622995df1e98efd07f70c3640a8a1424f7a2493af725d3f63c16e33b5b565",
+      "en_sha256": "65e06dbf338b379a85151f0a7fca63f254ed6edbf796a567bb8249eff6251f76"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie ma tu kalendarza, a jednak wiem, ile dni minęło.",
+      "kr_sha256": "b2bdaeac2106047d31911e99897afae9970c8a3d720ca92bf7138df76730a13b",
+      "en_sha256": "a8aaddf40837cf15245daa854683b300bdada504ece311477fe68c7d2b697985"
+    },
+    "dataList[id=110].content": {
+      "pl": "Choć podsuwałam inne baśnie, żeby zapomnieć o tym przygnębieniu, nic się nie zmieniało.",
+      "kr_sha256": "625e4c240149d2d9b1972b06106bed89ac696c52f639d6f8b3fe4fba4d6e23a4",
+      "en_sha256": "f12432ed7229b0b723326e14e9b9475cb60afd38fb7cf7767cf310551e10c3de"
+    },
+    "dataList[id=111].content": {
+      "pl": "Każda baśń, którą brałam do ręki, jak mi się zdawało, z własnej woli, kończyła się tragicznie. Wybierałam, a jednak niczego nie wybrałam. W tym ciasnym świecie mogłam wybierać tylko spośród tego, co rozłożyli przede mną Ojcowie.",
+      "kr_sha256": "ab57695a1fee6a7bfc7ca1ba6f52838b8bd97f3704120182822c6bf6333804d8",
+      "en_sha256": "a5109c7c9730bf5d9328fa754e955868d8beb6cd449f17844da1e44548a9aff7"
+    },
+    "dataList[id=112].content": {
+      "pl": "Tak, którędy bym nie poszła, jestem w Domu Pająków. W samym środku pajęczyny.",
+      "kr_sha256": "6872f684350db64d85c62022f36860e95642c41bf9f2509206a904816dd284c2",
+      "en_sha256": "a887c58d35bf59d7d1c0e37820ab15b61951e3990f63c84b6c6f3018fa02a102"
+    },
+    "dataList[id=113].content": {
+      "pl": "Jedynym sposobem, by otrząsnąć się z tej wilgotnej, ciężkiej rozpaczy, była ucieczka w sen, ale w chwilach, które nadchodziły znienacka, nie mogłam zasnąć i musiałam się męczyć.",
+      "kr_sha256": "7daa5d3ae45f0bbdbd70f72e1a0dac67060a7b9915cb4b05d85e5b41df7eb938",
+      "en_sha256": "f144251da9f8b7a1e7c916d2c0413d6548ccf1b7109804488e2068e589d4759e"
+    },
+    "dataList[id=114].content": {
+      "pl": "Nie. Może wcale nie chodziło o to, że teraz nie mogę zasnąć. Zasnęłam wczoraj, więc dziś po prostu nie zasnęłam.",
+      "kr_sha256": "348f3634ffff03e1e281928ea5ee0d6433493382cb240aa170925c16d8151f91",
+      "en_sha256": "34975ee25bf607728067fc8dddf250584ecfc50f206da0316fd071672e3853b7"
+    },
+    "dataList[id=115].content": {
+      "pl": "Po dzisiaj nie przychodzi jutro, tylko wczoraj, więc wkrótce, wbrew mojej woli, nadejdzie też chwila zaśnięcia.",
+      "kr_sha256": "d99e2905e06824e1e72b35b5c2c16d811b0858f3896b23fbfe1977052434d102",
+      "en_sha256": "656c5d9f4073a809bfd80fe7e07238457f04068860a4379766f8f3555707dd5b"
+    },
+    "dataList[id=116].content": {
+      "pl": "Tak, witając chwilę, której nie da się uniknąć ani powstrzymać, otwieram oczy w niebieskim, tu i ówdzie przygasłym świetle.",
+      "kr_sha256": "4fae63485399aead1f7fcbcc27c3603d203b26189ce93e3376efff31f408606f",
+      "en_sha256": "65199ae0330c2442231472899a7eed414b6b3fe47dab54859ed6a3e9c9b81bd0"
+    },
+    "dataList[id=117].content": {
+      "pl": "Każda opowieść ma zakończenie.",
+      "kr_sha256": "1d09970791c07cc8b23c048f327047915bdfa2183975438566c67480b7b3fc61",
+      "en_sha256": "45a216900d105135e7658c19a8c46b36f4f9b69938d822c5ee6e284fb83fb893"
+    },
+    "dataList[id=118].content": {
+      "pl": "Bo choćby wszystko się splątało, świat, który oglądałyśmy, jest ten sam, jeden.",
+      "kr_sha256": "c06bb4efe1b3b8a84c9df3b7637f644fd42ec1376fde26e7ea7b002b46396cd0",
+      "en_sha256": "e1d497b193f6d1f85ce35f4def9bc153354dc7288d19f3e6124ce637258cf65f"
+    },
+    "dataList[id=119].content": {
+      "pl": "Żeby żaden splątany czas nie był samotny.",
+      "kr_sha256": "46411fe0ae23bb03c0f37f6eb89c3de718180d126231a3ba799422c2fd36cd4d",
+      "en_sha256": "f7b8f76678772e11b74196353e19d6e2857ef8dcd47e3cf495878ed77399dac6"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie ma zegara, a jednak wiem, czy jest dzień, czy noc.",
+      "kr_sha256": "75cbe5f589e65d477cbe823a27048a9aa34505d44b3da3c679d6d8afa48922b8",
+      "en_sha256": "d95babc41d1ea4aa9daee80b8733fe30a9b534b225d5b76c33ef7a106072ad06"
+    },
+    "dataList[id=120].content": {
+      "pl": "Żebym ja, żeby żadna ja nie była samotna.",
+      "kr_sha256": "08bd67c44e20174760046e6969976de887d86855da81a2aeb182063e2930506c",
+      "en_sha256": "de203f60eade90cfb32fbf8afc23b48653c20c2fdea29b7f3a2e7d60ca2428a4"
+    },
+    "dataList[id=121].content": {
+      "pl": "Muszę przeczytać zakończenie. Muszę przełknąć tragedię, którą znam.",
+      "kr_sha256": "9e53ca0b553eb5b801eae07da4407b531a1b009725b8cc3f877a0d10feb328d0",
+      "en_sha256": "5694661bd5188dbf0878a9932690274bf26bbd375de4a85089115f176ce1e102"
+    },
+    "dataList[id=122].content": {
+      "pl": "Wy tego nie wiecie, ale na każdej nici każda ja trzymała się każdej mnie.",
+      "kr_sha256": "9f197feda5c98872ad17179c583d54b58478b4c8f864c08b5d071aed3fb7ce69",
+      "en_sha256": "b6a05fc2479cfcb82509393e8de628363c6a9b23b7b4308a6b6dea7fc40a7df5"
+    },
+    "dataList[id=123].content": {
+      "pl": "Dlatego wiem już, gdzie kończy się i gdzie zaczyna ten Dom Pająków, który mnie oplata.",
+      "kr_sha256": "0283e6621af35c75f9103ce852d1332d1e0a232bfae6dd3b56938f4d669fd5d0",
+      "en_sha256": "07d6de624f63839135801d07c16ca398a8ae9a00d93f1e173f4634fe5e5a4acf"
+    },
+    "dataList[id=124].content": {
+      "pl": "Mały świat, który dostałam, bo się urodziłam, bo istnieję, bo ktoś mnie zapamiętał.",
+      "kr_sha256": "aeaa7e3e7f76c8508788dabd505b46ed378ff1f21f78e75a24bad937e01e0f83",
+      "en_sha256": "ae79a959e87c79761fcdb53cd3da099c554fb23bb2330cc0bf7851455c93f6e0"
+    },
+    "dataList[id=125].content": {
+      "pl": "W każdym obrazie, który tu przeżyłam, zawsze byli Ojcowie.",
+      "kr_sha256": "e02aa968fe91c9fbc7d8b940f4258fd95b0d6b4b6065c498f203193d783fec91",
+      "en_sha256": "06914e51f2d729cab09b93fcb52af31dc9541c8ce0c76191242e82558a2e6138"
+    },
+    "dataList[id=126].content": {
+      "pl": "Ani jednego dnia, ani jednej godziny nie byłam z dala od nich.",
+      "kr_sha256": "70fd7547dfbe2426013fc0e31696802f56e34b671cea4ca90602e9003870f1ab",
+      "en_sha256": "d43c2bac51015094fa282c0fdf20f4b77eba9f4fed8fbead66d5c6c31f4d34da"
+    },
+    "dataList[id=127].content": {
+      "pl": "W tym samym czasie moje wspomnienia całe są poplamione Domem Pająków i Ojcami.",
+      "kr_sha256": "a2371fc51de99698393aeaae5f7f78599f2e2cd353d31d7afc7c62421fc55ca8",
+      "en_sha256": "280eadd2befae23363533ae8650cdee6a8d802fcac8281c03386ea4b9f811bc4"
+    },
+    "dataList[id=128].content": {
+      "pl": "Oczywiście nawet tych wspomnień nienawidzę, więc nie zawahałam się machnąć mieczem.",
+      "kr_sha256": "8fa59c6608f1d1a86bc0053bdb61cf5e8b710927570ab3ad3775d9f564f54aff",
+      "en_sha256": "682df4e9b9a86b4101cd4d5b211a3448412171c96afb24a45e56218a7ca5e0b3"
+    },
+    "dataList[id=129].content": {
+      "pl": "Mój świat był pełen was, więc stał się światem, w którym jest tylko ból rosnący ku śmierci.",
+      "kr_sha256": "2a6dfd2c5d1eb385242f65c81086ea340bc6f5fef4fdfdf4ff57e3278a1db402",
+      "en_sha256": "3548df51498a4f04858647950990755a643a0e4e62630d8c0e5e6889ccbc86ff"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale… dlaczego muszę siedzieć zamknięta w sejfie, dlaczego mamy i tatowie nie pozwalają mi wyjść.",
+      "kr_sha256": "006e3e504f113f9ba8dc3d40c0dfdadcab6e9a3bef8e2d8f9048d6a811ad44b8",
+      "en_sha256": "cc366d8ffdc85d689711e2361636f556fa7eeac87704efc28d2f6b2a49a5f0bc"
+    },
+    "dataList[id=130].content": {
+      "pl": "Zakończmy tę uporczywą tragedię.",
+      "kr_sha256": "772bc03336a120d805ce142c7285b3267213111dcce1bb404e8566f77e362ef6",
+      "en_sha256": "8ad91d6b5cd3c74bfd84239b268423bdb8fb57422fac64c7db5091456edcbd45"
+    },
+    "dataList[id=131].content": {
+      "pl": "Wszystko… odetnijmy.",
+      "kr_sha256": "bec4b05cd8f7d5c8c136d872abb0b94aea21a652b3101f1fa467e87a48b62612",
+      "en_sha256": "a229103f6dd0bb57bd9aaa1eae7c871d87e42113ec2f438be4d489f750d63c88"
+    },
+    "dataList[id=132].content": {
+      "pl": "Bo za każdym cięciem cieszy mnie cisza, która zostaje, kiedy was wykroję.",
+      "kr_sha256": "969ca738a21939f1c9e5c6dd0ca059a8ea93e85a4a8468ee6b9aece3b3698718",
+      "en_sha256": "9f67f628f1bf4077b59c56de2496d1896afb58e25509ec50bc45d2b3f04fbf0f"
+    },
+    "dataList[id=133].content": {
+      "pl": "Nawet w chwilach, które nadchodzą znienacka, głosy Ojców słabną.",
+      "kr_sha256": "e156f2b3b33b9d2a6831b497e23716d56bacea82c7e48658e95c1192d68d9a37",
+      "en_sha256": "d83556ea58d8891978da4a55187d43b78c3f37820d0e84d4a46391acc2eb15e9"
+    },
+    "dataList[id=134].content": {
+      "pl": "Wszystko zostaje odcięte. Spala się do bieli i odkleja od świata.",
+      "kr_sha256": "e616797fd8e8b8c14991b7f12d866a8233c29544855157dba07a9dc0befe3f76",
+      "en_sha256": "55ae42c3d18ad95e75444dcb049ef727e48be55daa765e76c1e5179ee6f41b77"
+    },
+    "dataList[id=135].content": {
+      "pl": "W tak pokruszonych wspomnieniach zostają tylko mgnienia.",
+      "kr_sha256": "c07b85723f4badd5bdeeab1f976ea3c5680668f98540c24c7bb96c50f53618f6",
+      "en_sha256": "2c45ae8853c2ecdd6301e65c364f9c02ff6f4e8354747faccd40294f59aed03e"
+    },
+    "dataList[id=136].content": {
+      "pl": "Z krzyków i szamotaniny zostają tylko mgnienia, pogrzebane poza granicą poznania.",
+      "kr_sha256": "b84d85ea78714a1ad8c353d3856a04867c242a6c47cc8d342a241516960b7388",
+      "en_sha256": "37f23bd9b2c06c4e4b41e80bde832d459a983ff7f1e0f259c91794b998581f99"
+    },
+    "dataList[id=137].content": {
+      "pl": "Odcinam nici.",
+      "kr_sha256": "dc76d5f3c4b816d197d7d17939877c29cea5f7ec2f4471bcc9f4dbb3f3fac01d",
+      "en_sha256": "39f283b0df522d8f2892da6b54311e56fb91a07ff301f0256226fb67c67e0806"
+    },
+    "dataList[id=138].content": {
+      "pl": "Odcinam wspomnienia, odcinam Ojców, odcinam siebie.",
+      "kr_sha256": "fea422e797bd97bb7fdd4106ef6ab12d50fbd8879dffe9ea1943353cf89ade51",
+      "en_sha256": "e9a65650bebcf6a72a8ad36ecf168c9469ad21962da230139b3d5ed7a250f461"
+    },
+    "dataList[id=139].content": {
+      "pl": "Wszystko, czym jest człowiek, zostaje pocięte na kawałki i pustoszeje. Pustoszeje nawet wszystko, co mogłoby wszystko wypełnić.",
+      "kr_sha256": "ec74307f33752ca3252c345fc17b535e55ecfa656e393af186e5afec4c0ea862",
+      "en_sha256": "4dcc805f869c332fb2e5490c7a6188baaebcfc2a3208d47d28999dfabe7ddf6a"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tego jednego nie wiem.",
+      "kr_sha256": "7e4af0dde6ba5e42c58b9fb53c017e269a9f933b9458d8ec2946b2689eb8cfcb",
+      "en_sha256": "a6df7570be3b3f3ff0d071e1611763a52f0ff2c1f8d960153ef8bc2fe632d5c5"
+    },
+    "dataList[id=140].content": {
+      "pl": "Niczego nie pragnąc.",
+      "kr_sha256": "4cdd98c68fb8eef08d5da83566d583552c50f8d65e8a61b24c33704ebd6a56d8",
+      "en_sha256": "790d0bf5df7b6b0ec276f7a6fc12f6742224f840e7ce383ad8985d9b74509d10"
+    },
+    "dataList[id=141].content": {
+      "pl": "Na nic się nie oglądając.",
+      "kr_sha256": "4f895163eaf55f5d1daeab7c80b5673a490734a463d45ee4843c22cb8d391053",
+      "en_sha256": "ef7a4b4b74d40fe80cdb8ebb3cf482934480db5cccae936872a0708b794685a0"
+    },
+    "dataList[id=142].content": {
+      "pl": "Nadchodzi majestat, którego nie wyrażę do końca. Nadchodzi zachwyt, którego nie wyrażę do końca.",
+      "kr_sha256": "9a96b344490e243806aa5d2d16e4508bb148d3a4162742a691f23a444ffc20c3",
+      "en_sha256": "bba2ce56d8aa5368821739d4a89536eebbf8218700e0a09a6fa643c2102a8ac3"
+    },
+    "dataList[id=143].content": {
+      "pl": "Nadchodzi nicość, której nie wyrażę do końca. Nadchodzi ból, którego nie wyrażę do końca.",
+      "kr_sha256": "cd8a090ba966730451f54941288e0efadad70adf83eb89a55514d0d82f769332",
+      "en_sha256": "4f016ef09d5bb133200f0a31981e5ab7db94b91320c14e6d6bac40c527591877"
+    },
+    "dataList[id=144].content": {
+      "pl": "Nie do wyrażenia do końca.",
+      "kr_sha256": "e0fd86556039c6dfaa13bd8c748c2af3449cd12d42eb8795533a8a9114d1a8ae",
+      "en_sha256": "e31ee27a4264775b8f8453af2f4bf1320fd6e27f2ebf695807934cb4081c66f9"
+    },
+    "dataList[id=145].content": {
+      "pl": "Do samego końca.",
+      "kr_sha256": "c7728e9dd9ceecc907a220624836ae422a2e79c63627c176ffb483dcf2a36806",
+      "en_sha256": "74e988ce3a9ffb421ed6928feb4262860ed82d9776b00dceeed0cfb33706f74c"
+    },
+    "dataList[id=149].content": {
+      "pl": "Projekt wreszcie się zakończył. Fuu… Ale wyszło tak, jak życzył sobie Ojciec Chrzestny.",
+      "kr_sha256": "53b458d62c1ece0a89f5d876dec4f8009e9a96be458674bf31b0d8aaf82a3ff2",
+      "en_sha256": "25bc2ef142a7f3cc7ebc204c238aa6717ff62f9cbbca64b0c9c9c45f489b7839"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chcą mnie ukarać? A może… przestałam być im potrzebna?",
+      "kr_sha256": "11343bbe76a36f7ff209558dad4168533e18db0c482ec6211ee461c19bf97e44",
+      "en_sha256": "2c1d128b38b5ef2de1ea36d5a1df768ea8f86a9b2db284de774b778bb8a162cf"
+    },
+    "dataList[id=150].content": {
+      "pl": "Piękne. Gdyby tylko dało się to przenieść, chciałbym wystawić to w głównej galerii.",
+      "kr_sha256": "6d7c3d5d7b5095c47c317dbcb1fba1d68d477c3d1f32835b1fe4206c568a2095",
+      "en_sha256": "0670304a55e94eeea77d09d3beb6a0b6dba21b3139f76efbc13365f9384530c9"
+    },
+    "dataList[id=151].content": {
+      "pl": "…Gwiazda Rzezi Niebios. Gwiazda, która postrzega wszelkie istnienie i wszelki czas jako jedno… i świeci nakładającym się światłem.",
+      "kr_sha256": "6d9b0d72adf93566c9131d7b3d051af5ecd6c57cb7278e85066b9f1ecfdf7c0f",
+      "en_sha256": "8ca6b62a2fdadc757d3b6e6d20d31e614b7cbe99de49b6b8302e4bc3ce1dd570"
+    },
+    "dataList[id=152].content": {
+      "pl": "Jakby ta gwiazda we własnej osobie wzeszła przed moimi oczami. Światło smutne jak perła.",
+      "kr_sha256": "2edc022aa1564f6bec85bd4309c7d4a4b155f1c0ebe31311a4c8aeccf6ac55eb",
+      "en_sha256": "3549b7507d3f4946423851b64b326b5481cd55f55195339b171c36e33285a4c7"
+    },
+    "dataList[id=153].content": {
+      "pl": "Ważniejsze, co zrobić z zasługą za ukończenie.",
+      "kr_sha256": "f370c3ed63f93aa6656f14358d54c3bff18bfda8891ff8f2c42626ff041f48f2",
+      "en_sha256": "ab5251b6d5d650d5d9f32dfa54264a4b67f040a09f9638930094b9dfb32c1d8b"
+    },
+    "dataList[id=154].content": {
+      "pl": "Ktoś przecież musiał ukończyć projekt Dom Pająków, ale najwyraźniej sam już tam wpadł.",
+      "kr_sha256": "73dd645bea2f25c449820a4bba37921b230e1fd17454cecb41e4c954cfb69f7a",
+      "en_sha256": "4c8f111c1eecde33c1eea43c9d03f36176ffd16d1c79731c618b42dfd027a9e8"
+    },
+    "dataList[id=155].content": {
+      "pl": "E tam, pewnie wyrzucili, co trzeba było wyrzucić.",
+      "kr_sha256": "fb6f103e2b1cbcc8b6b65c5346b2d10671fecf42e763716cdc1862b2beee19f0",
+      "en_sha256": "972a008690c7a4cbf7a82914d0eb78693d770a1bef1fc18c65959c79d5d8fba4"
+    },
+    "dataList[id=156].content": {
+      "pl": "Toż to śmietnik, nie?",
+      "kr_sha256": "e2bacf8a688ee60e9612eecd45c5b74fb8d95cb9f37453283c878ebc06d27ae5",
+      "en_sha256": "4ed37a4740fbccb05d6b26afe98feb0e43874a404c09379ee46ca0b950478043"
+    },
+    "dataList[id=157].content": {
+      "pl": "Na pewno było tam coś paskudnego, co zasłużyło, żeby to wywalić.",
+      "kr_sha256": "3d0f8b8f107e9e62acb3399a21767208e17182677b096a9d3876dce5da8e3421",
+      "en_sha256": "b9b36f3bc6b3d1b246b645ee5f7b614e20bf7c73bba59802c095b5748e06ca49"
+    },
+    "dataList[id=158].content": {
+      "pl": "…Nadszedł Nakaz. Za trzy dni zarządzanie tym zjawiskiem przejmuje Wskaziciel.",
+      "kr_sha256": "9729c94b4e4fe119ebae559fcc7f8e509ecc36333289e33e4b5b3f5dc1d3c1c8",
+      "en_sha256": "34ee8633133a30ea0da93e07bd86ad6547e6f0d24fa4e189f9b46e8eb0c3ef4a"
+    },
+    "dataList[id=159].content": {
+      "pl": "Wskaziciel. Te gnoje…",
+      "kr_sha256": "9fcc40f0803cb6edd84cb3a596f804c351fd0271981e6ab901c87b985dcb23f5",
+      "en_sha256": "154af5694d7abd862e5113f3fd0a21a519c5a970b3833ce44e447b84ed2fb14b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Z pytaniami, na które nie będzie odpowiedzi,",
+      "kr_sha256": "17f49d37b445a5472357702c29488d80ea5790f862ab0e798ee25f1661caa295",
+      "en_sha256": "e87ed1ea61a03f9b6f772b7f972341b8935514001e3675d5097a79839fe0d272"
+    },
+    "dataList[id=160].content": {
+      "pl": "Khh…!",
+      "kr_sha256": "d289192d9b2d45318c66f125476b2320748f56823924042486b8eb67dac3294d",
+      "en_sha256": "efa57fcd211cf92769431c9c8cd331de4259ac7dd5a75a3a2a4ebaca0435a0e8"
+    },
+    "dataList[id=161].content": {
+      "pl": "Żaden Palec nie powinien był w żadnych okolicznościach nawet wspominać, że chce zagarnąć to dobro wspólne dla siebie. Śmierć Posłańca nic dla nich nie znaczy? Nie rozumiem, czego chce Nakaz.",
+      "kr_sha256": "a5df7a487aa1319270aa2f7881255785525e7ecd62f42e44b5a50d36dfc6275f",
+      "en_sha256": "596281e4773e4b5c4216db405661a1a2916ecd5994386560a05af8993331c922"
+    },
+    "dataList[id=162].content": {
+      "pl": "I tak może się okazać, że zanim miną trzy dni, przyjdzie Nakaz, by się tym podzielić, więc po co się od razu gorączkować?",
+      "kr_sha256": "b0cafacf58cbd0555dd80cb24fb7241d97d03281e617cc4aafe750dfd07aa545",
+      "en_sha256": "9eb52a336294574b632c2205ee641f713b2deb1afe984934fb2842ad1f97ca9d"
+    },
+    "dataList[id=163].content": {
+      "pl": "Tego Posłańca… wyrzućmy do tamtego śmietnika. Śmieci do śmietnika, no nie?",
+      "kr_sha256": "bfa44b0e348ff1dcd630e93f316a7009d06640aacabd63e5f6446ba730715992",
+      "en_sha256": "e602b59f36984f900384cb5173cdd3709aa47ea559f11e27afedd83f37bceaa9"
+    },
+    "dataList[id=164].content": {
+      "pl": "…Gwiazda zaświeci jeszcze odrobinę dłużej.",
+      "kr_sha256": "7bf83ab0785111908d452c206875878c175266c1d34e9d49fe2acd257b54031e",
+      "en_sha256": "6222e9750e36ecd900ed37e02e5b7f1cd9cf937a7cb58e13e3654022122b0733"
+    },
+    "dataList[id=16].content": {
+      "pl": "ciągnął się dzień, o którym wiedziałam, że kiedyś się skończy, choć nie wiedziałam kiedy.",
+      "kr_sha256": "cd48e6d777eb92baf2c622a4fa60070aadcf3477c51a42b572d0d8a01731dbb9",
+      "en_sha256": "e2ce2e128527e83dc296f4223ccebf1e1d239121a561020158962698fdf837c6"
+    },
+    "dataList[id=17].content": {
+      "pl": "J-już nigdy nie pisnę, nawet jak będę się bać.",
+      "kr_sha256": "e177a270a192e9151dc92441249404db2181f7561de993531fc8bfae0d5fa90a",
+      "en_sha256": "3ca666d3d10f5584df9c29791c0f43dcad9ce46c16aff061c60d4bd4e87198c8"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nauczę się na pamięć wszystkiego, co lubicie.",
+      "kr_sha256": "5a27a3b4348a5492c2d02b4cd5343f50654f47bb58341b414558e72cc409b703",
+      "en_sha256": "da3bba3d09aea6a8bdea66786a8993bd310dc190b51bd8a3f422f4d014dd3f79"
+    },
+    "dataList[id=19].content": {
+      "pl": "Szermierki też… szybko się nauczę.",
+      "kr_sha256": "77525d61813779287ddf9f12d2e7813aa4fdaa1e97467440ffbaddcf59a65d36",
+      "en_sha256": "177a25c31d4ad6a927324bbcd65ae3bccd9e482c0d76bc11786a2dd0350d4c83"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wszystko wyciąć i wypalić, żeby nie została ani jedna nitka.",
+      "kr_sha256": "d0ab3b06c9d01839bb7fbf12b8e08c18419fe9faf48f5cc0cb508e088ddf6f17",
+      "en_sha256": "40d50b60dfedcd7f10cb5a94eb6d17d2c1c71ee92553794c1c5da539ee02662f"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie ucieknę, nawet jak będzie bolało.",
+      "kr_sha256": "6ffef845e54158eb3be10b78072863371790cf7aa4a7b61b6cbd7bc785d648c6",
+      "en_sha256": "308d6680ebc28411b090ac30759033fbf9c466f94acb6f75a0fe1a16c33e3bcc"
+    },
+    "dataList[id=21].content": {
+      "pl": "Więc… wypuśćcie mnie…",
+      "kr_sha256": "2b8d679112621f3da398827b3d2abdbc6596a80298320317f925039dfbd6af35",
+      "en_sha256": "95abd7930cad8add69d038e8712e53bff22f86b89f89146cacb42962558a4bbd"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tato… mamo…",
+      "kr_sha256": "6a99e62cdaac8c56581d3f98a0d51158f0a12489b72ff3c10d491e306cf8ac38",
+      "en_sha256": "4abf0177477d9bdb53b794808d4622d89d62b11a28020b09367d3813b0f7733f"
+    },
+    "dataList[id=23].content": {
+      "pl": "I kiedy już niemal zobojętniałam na wszelką ciemność,",
+      "kr_sha256": "3afc14eb4f1e3c7fbedd5043dc5b47e17af3381d077801869d56577f57eb46c1",
+      "en_sha256": "d5282f28ad230e901146224d54c7afc95e986949bf40813cd7418c80be778c70"
+    },
+    "dataList[id=24].content": {
+      "pl": "drzwi, które nie drgnęły, choć tyle razy w nie waliłam i drapałam, otworzyły się tak łatwo, że aż śmiesznie.",
+      "kr_sha256": "3c7756404acf641c6866bbebd5ff92db65b0de0ee250ce2d1199e6d95435a00d",
+      "en_sha256": "b5d3c5da8567ccca8d9db830ba4513a9643ac435835d282769f84203b1eea9af"
+    },
+    "dataList[id=25].content": {
+      "pl": "T-tato… ja… od teraz…",
+      "kr_sha256": "e63b2f5b0499d854bd0d387a0f2b3fcb5cdc7a1d76623ad23849aac1661dafae",
+      "en_sha256": "c1db63046db20b9de1ab409be1865b5bf236be63cf2966c7f617ca55a0c0b6c4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Niczego się nie spodziewałam.",
+      "kr_sha256": "0c381fdcc938dac38c7ffcc71506ac5da1ac0586136447523abff08dc4cfacb3",
+      "en_sha256": "8752306d1aaeb133ecc94a6e38b7dd93744d5a347d974f479a1e2a22d17fca03"
+    },
+    "dataList[id=27].content": {
+      "pl": "Czułe słowa czy zatroskane spojrzenie były czymś równie odległym jak jeden koniec Korytarza od drugiego.",
+      "kr_sha256": "15ebb19f5f902801d65fbe416f18315d9560b9fd2242f36fc6fec7350feebbd2",
+      "en_sha256": "39e286389c2742d3db6e8dccfd28535e25b807c90590d483fdca9c78169190a7"
+    },
+    "dataList[id=28].content": {
+      "pl": "Chciałam tylko poznać powód.",
+      "kr_sha256": "2db0b656a88916a2b33c21cdf6388ac683cd2c1ce120642991a551266090c75e",
+      "en_sha256": "7cacf7cd5c7efaeea74ddf181c80b210340f449a6a434066560839ecd79792fd"
+    },
+    "dataList[id=29].content": {
+      "pl": "Chciałam wiedzieć, dlaczego zablokowali drzwi sejfu, co zrobiłam źle, co mam robić od teraz.",
+      "kr_sha256": "010ce18dbfaf11cf89257d48e3c559a3f3ca4e6704e0e451e980d5a284300fd1",
+      "en_sha256": "2b9d7a0ab662d13b211ea2a6daccf41810cbfbedab154a9d99f66cfb89211d85"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dom Pająków.",
+      "kr_sha256": "9c3285904a998ecfcb99bd35d1337f8d0c378456fc5c81dcc968e4da3a5d2114",
+      "en_sha256": "ac208f9a5f0666c5d593fce57026dc7e80fc6b1215541bf29ca1f4d643573eb2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ale… jakby nawet to było pytaniem ponad miarę.",
+      "kr_sha256": "607d82992f2f36257e8a1c355f6212e4a0b8029ebb7177da4dd246984b16a8e2",
+      "en_sha256": "d5da980e0613f1b16f622b110e3ba6f05e3d004aa6bb43475171fa0bce7b2622"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nie splątała się.",
+      "kr_sha256": "23662ed5c1b556135468b0b7da586d13c7ac4239bfcde9ce2466420291ad690b",
+      "en_sha256": "e70a6d4eea3036fe4f03de597e74a12119dcb593c62d8a0017b8bc8e7eb2a069"
+    },
+    "dataList[id=32].content": {
+      "pl": "Spróbujmy znowu za dwa dni.",
+      "kr_sha256": "cd0adef99c06609091c56c028e65705a110e23bb756e6367af17f3cfeab0664b",
+      "en_sha256": "64d7115a15780b197c5b450d15a8fdda428c4195989dd8bb0643f52d4d877e31"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zostawiwszy jedną suchą uwagę, Ojcowie rozeszli się do swoich Korytarzy.",
+      "kr_sha256": "d822abf5fdafdfe8719853d63d76333a5857703db98e913616131dba6a757129",
+      "en_sha256": "6d99654e97d603ceb33c93783c2a679c1fcfb1400c71ec27514199ce4be23ff6"
+    },
+    "dataList[id=34].content": {
+      "pl": "Okowy przemocy, która trwa bez powodu.",
+      "kr_sha256": "6e99da4814ff124fbc290242c0783461370c228acac0d4b586eccd75d42ee389",
+      "en_sha256": "571ac872ad7576e956852b5267cdea579d402d2777e76fab215dbb8f9cea0187"
+    },
+    "dataList[id=35].content": {
+      "pl": "Kaprys, który chce mnie dopasować do własnego gustu.",
+      "kr_sha256": "6bc69850945204031c123d20bd6f1cd515c84659cd4b3dad240b8ecccff6a26c",
+      "en_sha256": "d87aef5c5bdcecf01275f71139a9d3e3170a2d2357c0df4325a00e6151d16b5b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Kontemplacja kogoś, kto patrzy i klaszcze z uciechy.",
+      "kr_sha256": "60b4c0a22dd5e58e4c3f5acd5e8be70003bcf3a8ba44a0366b7f9468f13ea814",
+      "en_sha256": "060f2914bbdc73ae9792a9ac609d6d0e3b8ea83c2014ea6b3c941d3c2d8910a4"
+    },
+    "dataList[id=37].content": {
+      "pl": "Straszliwy ból kogoś, kogo traktuje się jak materiał.",
+      "kr_sha256": "dedd9c2947622233642a54bcbba56c13895eee10f05bcb05a575645b38fd4e4c",
+      "en_sha256": "7019eafb70bab3e5dce841ec98023f08cefa924abba11bad1ac1f3b4fb3d36b8"
+    },
+    "dataList[id=38].content": {
+      "pl": "Te cztery nici to sznur, który zaciska mi się na szyi.",
+      "kr_sha256": "2fc03e265e3cb9e9541e32a404f964984c213658b44d3cbe8d6797d5b244861b",
+      "en_sha256": "e3e43974686065b392be35e8ce45dde08553b4a7bf964a0f38a8f484af5bb3a0"
+    },
+    "dataList[id=39].content": {
+      "pl": "Bez przerwy szarpią z różnych stron i są tak bardzo…",
+      "kr_sha256": "9987b75dc578c372baf8883faf2cf0eb4b77891c75d52631d0629929eb563827",
+      "en_sha256": "db302cc4915f08a55861a175d6b9a3a9c58aa07bf29700540f7c89defde3c3f0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Was.",
+      "kr_sha256": "fa281f5e17c213940cd57d94161ffcdfe6c0c4abfb20bca7a19fe7b697709204",
+      "en_sha256": "180a9d9ffbe9e6306f3323e09889f6c596b547f578ae3f7ddd98d0967ec63f26"
+    },
+    "dataList[id=40].content": {
+      "pl": "…drażniące.",
+      "kr_sha256": "c99ea09737679985d8326807b5a344d0e09e7062788d85df8a36c2145cad3ff4",
+      "en_sha256": "348dac0059261046f84932e803a36780f1223b4b273e0aa36520b3cd93dab383"
+    },
+    "dataList[id=41].content": {
+      "pl": "Właśnie dlatego oni nie przeżyją beze mnie.",
+      "kr_sha256": "327db07c67f30347a49ce57582151ddf4fb5337b286b1eb8070f0a7ece5dd174",
+      "en_sha256": "8fd779351448498e1422bd40550233b4ff799b020ed2ff2d7906d8dd9e3227db"
+    },
+    "dataList[id=42].content": {
+      "pl": "Zostali już porzuceni, nie mają nikogo, przez kogo mogliby trwać dalej.",
+      "kr_sha256": "e49740fdb6d4f2d401b809c0707e8669a0ded20322d72b84756506d6dcbd0e90",
+      "en_sha256": "21b1d9cc68070cd51bb56b0b24f673e16c39cd3b665a67c8d6a1df77d000c444"
+    },
+    "dataList[id=43].content": {
+      "pl": "Więc tnę.",
+      "kr_sha256": "08b14076f753384dffecc19b92bce24a2f5437523b33cbad0064ef4a6af4e18e",
+      "en_sha256": "e968ba76eea18f4e420e56a7775a7601b12a8b584b403cb7f93a35294c2092b1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Bo żeby odciąć siebie, muszę odciąć coś innego.",
+      "kr_sha256": "f9e1552ff2167c724fcf28004df59e7ebd0741fe343885a931ca85dae431cd1b",
+      "en_sha256": "c1880b22990e0a39ee0c238d42b9053ca3ce4643869715624392cdf07bc3f8ef"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bez celu tnę wszystko, co widzę, na tyle, na ile zdołam machnąć ostrzem.",
+      "kr_sha256": "8b1903811d9f874fa14c46f3de3424d924386f8e30a95921f43bf56962124114",
+      "en_sha256": "57ab2e9b2b3233b0bd0fcdfca44516fc268a62457109723f29f735a2d77b815c"
+    },
+    "dataList[id=46].content": {
+      "pl": "Tępy Ojciec, który nie umie namalować piekła, którego nie widział.",
+      "kr_sha256": "d4a4656ce9f2ece7b16fd6a63b3cadfc6b085592ce2652ae3298575acf01d53e",
+      "en_sha256": "5f849cd4612fc7c4e9f8869c99aff9c1d39b66046f45cadee1f01d19825be85a"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie wie nawet, że koniec jego pędzla dawno stwardniał, a mimo to rozpaczliwie pożąda wyschniętego natchnienia, martwej inwencji.",
+      "kr_sha256": "3487812d367aa242a1541d37bb581d1257d548a3d57f9205f319f27c5e91c7c0",
+      "en_sha256": "5349de505237a01aa9cd622fa44cc68087bf59669e7b10b9e2747367441cdd55"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ilekroć otwieram oczy, zawsze stoję na progu śmierci, już na tamtym brzegu.",
+      "kr_sha256": "04a5460c22b13dce4839ebcab31abc5861f898b6af735741b402c6602d2d90e1",
+      "en_sha256": "73222c4cd782b9d8035fb510a7a6988e1a9bcfa7538e89080aad77a989917f20"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ilekroć Ojciec pieczołowicie wydłubuje ze mnie odpadki kamienia i domalowuje na kartonie kolejne potworności piekła, gardło mi się zdziera, a serce bije tak szybko, jakby miało rozerwać klatkę piersiową.",
+      "kr_sha256": "f23ab11f6ebf6b9cf8c61a16178c9ea95d8067d19c6e59e853020a327dd7db1a",
+      "en_sha256": "c0d363020dac47b01fc129083b4e2e1bb81362dcff7d7cc32a430c94892c1cc9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wszystko wykroić.",
+      "kr_sha256": "324d1e87b195c8cf60246c4ac18a51c067d2ccfe22ba088c4f620c2880203e40",
+      "en_sha256": "f2979b303c5eeb18708fac5d167075901720c972005f483edfa307af18c41861"
+    },
+    "dataList[id=50].content": {
+      "pl": "Inscenizacja dla okrutnego widowiska.",
+      "kr_sha256": "436386ef46ef118f7fdfea8c64f765386636cf8b12ed266c1dd6f97fba08063a",
+      "en_sha256": "390fafe776355648df7b90d8edd28d4b5f84797f0a1ef7fbb97c0bf403e97631"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ból jest tak straszny, że myślę, że zaraz umrę, ale Ojciec aż za dobrze zna granice mojego ciała.",
+      "kr_sha256": "bb9bf317ae8dd3b365e256be1978f479732e9e68a165a4c5fa95258300ec4972",
+      "en_sha256": "4fe5392e3a6ae17022e3f930c1ac33ecde30c65919cef21fc1629e9c4b183de7"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ociosuje mnie, materiał, tak, żebym nie umarła i nie straciła przytomności, ale wydała z siebie najboleśniejszy krzyk.",
+      "kr_sha256": "06fb770e5bd79c0c4aa675fe6efbef343d5dcf72f1985a946dfea233bfc6789c",
+      "en_sha256": "4a94cb1af2415dba4ecf7b85ca80e750d3b39df7e974abf08dd83a2c38285304"
+    },
+    "dataList[id=53].content": {
+      "pl": "Dlatego.",
+      "kr_sha256": "9ac5dcb097940f1f2ae928a33d868af80f38dedd43b9bf5a8ede43e77b5da52f",
+      "en_sha256": "ac42df133c41e0419f653a2c58420a2fff945a6d92e3bce44f7d7fd5dca4c905"
+    },
+    "dataList[id=54].content": {
+      "pl": "Dlatego, kiedy pulsują mi sine siniaki na ciele, przeszukuję posiekane wspomnienia.",
+      "kr_sha256": "b0d73b664e4ad48e7dfae73ad69a51fd3a8f75560d9006ff5ace0f0cc74004b8",
+      "en_sha256": "bc1b7f9297cda686394d7e69cac7c775c49eb7056be6e833c75516acc379b760"
+    },
+    "dataList[id=55].content": {
+      "pl": "Z kiedy jest ten ból? Z teraz? Sprzed dawna? Z dnia, który jeszcze nie nadszedł? To “teraz” jest tak krótkie, że ledwie je wypowiem, już przemija i staje się przeszłością.",
+      "kr_sha256": "ba07857c2b2999b7635fdabf287f7ad1c0d2442cf988db0406f1a319acb23bf0",
+      "en_sha256": "f1a7cbeda5af4e446994746129cb2ea100774e42d2ac836aeb297955771ebfe1"
+    },
+    "dataList[id=56].content": {
+      "pl": "A jednak ból, rana, blizna nie przemijają. Zostają tam, gdzie widać, a czasem tam, gdzie nie widać. Ból zawsze przychodzi trochę za późno albo za wcześnie, więc żyję, nigdy nie poznając bólu teraz.",
+      "kr_sha256": "1c7e07e72e6b01c320c7e05dfbd76222057db8e4e0895def18f8b316791af26b",
+      "en_sha256": "e33a6491d77d565746a4c64c37f2ee84a8edfbdd6c85a248770dc95155479125"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jak motyl, który traci ciało, a wciąż żal mu kwiatu.",
+      "kr_sha256": "ee48d485de842ad487b43fc2bdc27f950c5d99fdef53b043ea770612f8b5369a",
+      "en_sha256": "f0b035d64a54c3ce4ba24da9e50c1f5419de491a4c0904416ad485f2b1e8ae56"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jak motyl, który nie odlatuje, choćby nie wiem ile razy go uderzyć.",
+      "kr_sha256": "384553a91341bc56c22d312aeaf17cee724df6ca4f10fc0c589570a27ae40a95",
+      "en_sha256": "c150c81152970a94de1d9bee232504970b434c9e150703fb60b19867cd30b1e7"
+    },
+    "dataList[id=59].content": {
+      "pl": "Motyl nie został, nie zapomniał też, jak odlecieć; po prostu nigdy się tego nie nauczył. Skrzydła motyla, który wykluł się w pajęczynie i tylko w niej trzepocze, nazywa się skrzydłami, ale skrzydłami nie są.",
+      "kr_sha256": "e5d9b13ace87a752f34d5a894efabe3d6c401081ad7a0324865f850d6c6315bc",
+      "en_sha256": "e6bf106dc3646d1acc816dd5f83b4465a4a0196434844b3ba62335cac26d1305"
+    },
+    "dataList[id=5].content": {
+      "pl": "Widzę nić.",
+      "kr_sha256": "faa7ad9df8fbaccd958b3cf52c4182781a217a6c5290bfe17f95d5db0f077895",
+      "en_sha256": "2399fb6d2bd6e414e8a5936636b4c2036209f82fc02d32c2de9fe707f2e01e50"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ten motyl, ja, nie umiem być sobą ani latać, więc nie mogę przeminąć i zostaję tutaj.",
+      "kr_sha256": "aebc15773494ea011039cc2300a024687de3f49e4ec89abbaf578976e00b6d4b",
+      "en_sha256": "97f26276ea2866c7eada16eb8a9b545f9e9e70d3febf38818b8e9ed8f29941e6"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ojciec wie o tym lepiej niż ktokolwiek. Pewnie dlatego bez chwili wahania podnosi na mnie rękę.",
+      "kr_sha256": "126ef3003505bd30aeb390630cbb3718362c1c22a5e20cbff552d21d3664c2b5",
+      "en_sha256": "a8a9836d00904642b871297dc8e4e74c32922ce93cea6a20a316474b69ef69e4"
+    },
+    "dataList[id=62].content": {
+      "pl": "Bije mnie, ile dusza zapragnie, rzuca we mnie, czym popadnie.",
+      "kr_sha256": "62d3958df3b76faab08bbcaefc9b65aaabe630ca9024572f080c61ba84af1067",
+      "en_sha256": "6ed4ecd4890fc09ebd0f59a69bb328ac41508c74e74ad9dc4ca297165f6a9453"
+    },
+    "dataList[id=63].content": {
+      "pl": "Wylewa na mnie raniące słowa, bo wie, że nigdy nie ucieknę.",
+      "kr_sha256": "472fbbcbb05bc25da6056d20249dcfabdbe1c9accf6b15bf0ffbef017aa52348",
+      "en_sha256": "1a4b0444d2a82049276a496a9125292e1482da8da7f913bb39a7c8d322e4b9dd"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tylko że choć codziennie biorę cięgi, aż złość Ojca opadnie, wciąż nie wiem, skąd ta złość się bierze i dlaczego właściwie muszę znosić całą tę przemoc.",
+      "kr_sha256": "fee8365cf5ff34e3402541d6c28a9c1a17d01dafcb7d885c5b9e7a989e0dd1ed",
+      "en_sha256": "0970166f87fce5ed0b5bf43c142fab85d87c56f94ff9f616180c586c118ff41c"
+    },
+    "dataList[id=65].content": {
+      "pl": "Gdy gniew bez powodu wciąż wyrzyna się we mnie razem z bólem jak blizna,",
+      "kr_sha256": "42494cf65ed5f4c31acfcbb42e9262dfc6da1c34cd8cef1ee735bd6c741c56c4",
+      "en_sha256": "87beb7e8c61e2aed8d946a613d171e6e7f5077259b7f7251378f5ec448242b90"
+    },
+    "dataList[id=66].content": {
+      "pl": "gdy wyrzyna się razem z bólem, można coś zrozumieć.",
+      "kr_sha256": "43dfbce043a28b44f9c24eb723aa4a06bf29f8a36c4343ee70bfd8997e9a67cc",
+      "en_sha256": "537f8beb98dd765fa82ee5798e678daf39b96120ae747d63ceda24ed391d8e00"
+    },
+    "dataList[id=67].content": {
+      "pl": "Żyć na tamtym brzegu to tyle co próbować przeżyć ciemną noc przy jednej lampie.",
+      "kr_sha256": "6d347d8315da6a4b3a6cb93b32c7fd150a7f17592f030efcc26415d75e5fbd72",
+      "en_sha256": "c588dd855c6a80e08083a858b3336f35d63ea3399ec4bf2ef03f8fb3673575e6"
+    },
+    "dataList[id=68].content": {
+      "pl": "Mogłam się przenieść w dowolny czas, ale w żadnym nie mogłam opuścić tego Korytarza, więc próbowałam znaleźć powód, by żyć: coś, za czym bym tęskniła, kajdany, lampę.",
+      "kr_sha256": "4c8257d1c3eefa49cab45ba9a226801b61addaa8e2da1a4168d2d8da253bd83d",
+      "en_sha256": "4d665dc91a385330a3ce22d394cd60d315fe123a010f887c113642bf5644e3fd"
+    },
+    "dataList[id=69].content": {
+      "pl": "Czasem w kimś, kto przyszedł jako przyjezdny nauczyciel, czasem w jakimś przedmiocie leżącym na podłodze.",
+      "kr_sha256": "b12d03351ac5b0739c20edb371f56dee6aa123ba76c5b4a79f13f53f6a4ceffc",
+      "en_sha256": "67c5f55dd8e73630392f288134cba702e7b96dbed03e8cda17be3e5ccd79a750"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wyraźnie widzę nić, której nie zdołałam odciąć, a którą muszę odciąć.",
+      "kr_sha256": "4aa53de7bc1c0acbe34a041b2eeb87fb31da974350c79816b495aeacdb19a4bc",
+      "en_sha256": "e1e6c7563394037e1180235dc4b9e40467b5651b88535831ce2798c501194656"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ale to wkrótce oddalało się ode mnie i rozpadało tylko dlatego, że komuś było nie w smak. Wszystko, co mi współczuło, i wszystko, czemu ja współczułam, psuło się od jednego kaprysu Ojca.",
+      "kr_sha256": "5efad47ae9f0214d8e3b5abb18ebf8d75593b8bcea818decbeac66677189acf4",
+      "en_sha256": "0779682eb4149a9bfce1db45c33d62735257e8a607fb5ed8e74bdea93270062d"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ociosane, nie, posiekane, nie, ścięte, odcięte w barbarzyńskim uniesieniu… a jednak nie do odcięcia. Niespokojne, nieprzyjemne poczucie, że coś zostało.",
+      "kr_sha256": "543c1c1104d84068c1a6c3431552db9d96dbf4b41a02ef5fd7df01961652e365",
+      "en_sha256": "b4118dd01ccb5eee4d2c1d6858015b628b8894db091f8881c74985703c197b2c"
+    },
+    "dataList[id=72].content": {
+      "pl": "Niedojrzały, tchórzliwy umysł, który nie znosi nawet drobnej niewygody i nie zazna spokoju, dopóki nie rozbije wszystkiego, co mu się nie podoba. Ojciec samym tym, że żył, plątał i skręcał wszystkie nici wokół mnie.",
+      "kr_sha256": "cb83cb7e01f3a8a73afd3427f58a524d7f796f04245322e0d86892e595ab3db3",
+      "en_sha256": "175efa13607bb5f979b0b3b16eb8ad6e37a1f42d3ad49abfadc1eb23f3b05c12"
+    },
+    "dataList[id=73].content": {
+      "pl": "W takich chwilach zawsze nie mogłam powstrzymać łez w pustym pokoju, z którego wyszedł Ojciec, ale…",
+      "kr_sha256": "4245649898177967d191d4f7b2d234b825e07ff5ea44b73e4ff6ae5f4b0111ae",
+      "en_sha256": "5779c275ec702c876946a97faf31b9edee3a22ac54c3b78d6783c02770f940b4"
+    },
+    "dataList[id=74].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=75].content": {
+      "pl": "Może dlatego, że jutrzejsza ja zagarnęła i roztrwoniła już cały smutek,",
+      "kr_sha256": "b29945fb01cdc7e85c1950ca18470a5fbc3ee34c556db5e51e4c005743a574a0",
+      "en_sha256": "ac785535e8ba9ec1ba5ec9f84d685454732d20a90d4a16cb9c0e5806b867e463"
+    },
+    "dataList[id=76].content": {
+      "pl": "tego jednego dnia płacz nie przychodził, jakby źródło wyschło.",
+      "kr_sha256": "239a6660a07d934e39b07c145e455fee3713c69ef1dc6c8ffd351f67408cd800",
+      "en_sha256": "d61075826cbb660218b9921d851c441089c632e1d0faf470c0a11b792ba5498f"
+    },
+    "dataList[id=77].content": {
+      "pl": "Słyszę. Zardzewiałe, ciężkie kajdany.",
+      "kr_sha256": "c2dcebd6fe4034725c96a7b31655de610421c56995994ad66f768fd46ff8a271",
+      "en_sha256": "1948fba355a1cda3f1cd4bccfefe9df41783d88aca6eea194a59b7d82d3a9951"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ich dźwięk nie dochodzi spod kostek.",
+      "kr_sha256": "d2fedf3fa44692110a47934b3d89b594c5bbadbcc6842d1795178bb931225983",
+      "en_sha256": "719e63d468b0cde3be1f45c6c0d900c2ae71bd926e03709c4987f186f62cf0e3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Szeleści z najgłębszych wspomnień.",
+      "kr_sha256": "1f702d2a0986644ab3cdd818bed0d0a2f85e117bb032ca62935856bcf852b249",
+      "en_sha256": "fa89e71f070c70cc9a5687ff4fd1c198725c6997f6c085c4f45528e26157c354"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zarazem napływają na mnie falami obrazy, których nie chcę oglądać.",
+      "kr_sha256": "75f7578d110e37c1967b98ecee138c35903dde8d6d1bf99f714f21a383b6ceae",
+      "en_sha256": "f48a227c1d253737daba6d32bd639fe6457ece63b43b138dad396cda06842170"
+    },
+    "dataList[id=80].content": {
+      "pl": "To, co otacza mnie warstwa po warstwie, jest pełne kłamstw. Jakby chcąc przykryć strach, rzeczy zamalowane cierpieniem zaprawionym cierpieniem plączą się w moim życiu i skręcają tak zawile, że nie da się ich rozplątać. Tak gęsto, że brak tchu.",
+      "kr_sha256": "81b50682f3cc1915ee317b15ccf8e5e9e7f0d115818d248dc5d69469360cc72e",
+      "en_sha256": "36299792e12198f29e870d3f41f0cd090041da6b82b83614a814bbfff407a22e"
+    },
+    "dataList[id=81].content": {
+      "pl": "Muszę wyjść. Chcę wyjść.",
+      "kr_sha256": "71c70b17a1da2632deeeb6ed66746e59227b80f852bba975d2963e1a257749db",
+      "en_sha256": "6ac492b41add8ba1f397b4054ff37ab44b33e297a820316932ad17989ca31f09"
+    },
+    "dataList[id=82].content": {
+      "pl": "Samo pragnienie nie otworzy drzwi.",
+      "kr_sha256": "a8af55b5e6e2fdd1c0bdf318e93d157605ea0d11c0b382b6d7bd24c1a652a05e",
+      "en_sha256": "e055d3cee881aa4400eaa07ff4956634ec74eab235a94a29bd2dc2def817de25"
+    },
+    "dataList[id=83].content": {
+      "pl": "Ciemność bez jednej szczeliny. Rozdęta cisza. Urosłam i nie zmieszczę się w tym małym sejfie. A gdybym nawet wyszła, w tamtym ciasnym pokoju nie ma dla mnie miejsca. Mimo to żyję w ciasnym pokoju, żyję w Domu Pająków, i weszłam do tego małego, ciemnego sejfu.",
+      "kr_sha256": "f50ca24e63bc0a0246dca7f69290d1ad4a5a1017c5172cd0001bfa2a67033d16",
+      "en_sha256": "d1c4d6c8f490fefdbf4fb27b5b85ab81f823b6f532bc2ca4080d1562c2f78c1c"
+    },
+    "dataList[id=84].content": {
+      "pl": "Mój mały świat, mój ciasny pokój, klatka, z której nigdy nie wyjdę. Może miejsce, za którym tęsknię. Miejsce, które mnie nie chce. Dlaczego próbuję wyjść? Przecież drzwi wciąż się nie otwierają.",
+      "kr_sha256": "c8aec630e6177455f2597c7739b5237afa70ec91d3700bf08017bcb54a546823",
+      "en_sha256": "4eaf811fa9d03a0bda938a5cc023397895f158ded3f82ba3b5e05a5c9ffc4497"
+    },
+    "dataList[id=85].content": {
+      "pl": "A nawet jeśli wyjdę, kto się ucieszy na mój widok?",
+      "kr_sha256": "34b4d3a8dda3215ca0ec071ec218ebf3c928549a950e57e70a78aaed6759157d",
+      "en_sha256": "281335ce39f7685f18cd028ff0b76030a40cbf33f3cbb6eaef15ac8801477a40"
+    },
+    "dataList[id=86].content": {
+      "pl": "Jakby chcąc przykryć strach, który przyjdzie po tym pytaniu, powidoki zamalowane cierpieniem zaprawionym cierpieniem plączą się w moim życiu, skręcają tak zawile, że nie da się ich rozplątać, i spadają na mnie.",
+      "kr_sha256": "ce0c7252a3f3f951f9a8f950295ae69f692777c6f6456cf8951f9a42d7855668",
+      "en_sha256": "2d67c410608a107735f7c27653852ab00e824a1792ba3afd471085f192853a4b"
+    },
+    "dataList[id=87].content": {
+      "pl": "Tak gęsto, że brak tchu. Powidoki otaczające mnie warstwa po warstwie, życia, ja.",
+      "kr_sha256": "f986129a2745a8461ff572b129a14092639fe31b4c60e8ec65427fa8dd250a65",
+      "en_sha256": "1e4d0a38e87394e4a6b426d897cea39aa2741014febe02e34a878156c6f476e9"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ja rodzę się z siebie i rosnę, bezradnie.",
+      "kr_sha256": "83e0176b242bc20b659998428fd646de70fd199c3af184c9b1e5d766679665d3",
+      "en_sha256": "c2d63d7393bb2e94a45e127b9317e26723cb8a755589ddcae59b45a5ff64e350"
+    },
+    "dataList[id=89].content": {
+      "pl": "<i>Wpadłaś w splątanie czasu, Yoshihide.</i>",
+      "kr_sha256": "68b8a5c96d36b6eea2ea7367e5c889d922544b7396a2d3082fa5bb32e4099eea",
+      "en_sha256": "2cff1a094a3742951508b2f2aed8799f20f6c94fc11abd1842e31683c0fa72bb"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zostawiają po sobie tylko płonne pragnienie, żeby nie wracać, jak muszlę na brzegu,",
+      "kr_sha256": "ff695fd2bb7130272e61548e026f5c45531c490c6963ed40045e8a6d8c6d2512",
+      "en_sha256": "e1f7f9de382e43bd72fe537763a333a6baf521538d7fa6b9448d6918d9e20b81"
+    },
+    "dataList[id=90].content": {
+      "pl": "Dopiero wtedy sączy się do środka cienka smuga światła.",
+      "kr_sha256": "504cbf15fe77f53b5b8d488edea877e287eac20612ce5fe6603287317d92acf3",
+      "en_sha256": "968600fd459f63c01b2a8de0bb6c61f15b28118876faa828ce0000c84030217d"
+    },
+    "dataList[id=91].content": {
+      "pl": "Początek i koniec, które mnie czekają, nici, które tylko bolą, kłują w oczy jak igły.",
+      "kr_sha256": "741d68f87b8fe6761cab0579a779bec158e09b97aa41a677c755ab81a06d85f8",
+      "en_sha256": "8e21e59730210c34c22948e50e9d5fa904d1c1e8f124af0a4d742b16b92edf89"
+    },
+    "dataList[id=92].content": {
+      "pl": "Samo zapomnienie nie sprawi, że coś się straci. Są rzeczy, które można zapomnieć dopiero wtedy, gdy się je straci.",
+      "kr_sha256": "65776e945aae0d9a954827750959a2e374d29e0b45b5aa9df8e1e5d6828e3846",
+      "en_sha256": "9c6a856442f43ad45f8109828b7ed9b81c2e1c948fad2ba0cf7c044984d9b72b"
+    },
+    "dataList[id=93].content": {
+      "pl": "Muszę odciąć wszystkie nici, które mnie oplatają.",
+      "kr_sha256": "0ea9f443de402a13c100058629a2805f5295c4ab5d5099e6f5c4cbe4e889b624",
+      "en_sha256": "ae952e2fef61a8f2bf6ef4ff75aa68f1f84ed80e6ea1baa0a4acfbfdda02bcb7"
+    },
+    "dataList[id=94].content": {
+      "pl": "Muszę ściąć Ojców.",
+      "kr_sha256": "c89f32b5730fcc7d69bfc428460939e4251415f922d90fa45f4b3718c4c8187a",
+      "en_sha256": "9e76bd92a79208fb6873041c0302ec7f33c1a795c773451b521f96560ffb1503"
+    },
+    "dataList[id=95].content": {
+      "pl": "Tak, żeby nic nie mogło wypłynąć, żeby nikt nie mógł spojrzeć w niebo, żeby nic nie mogło mnie przywołać.",
+      "kr_sha256": "82a1ef21f34872bdb69dcbf660d5561499de49fc73e9c432db0a9bdcc8b74951",
+      "en_sha256": "93e2943176e16f3733ab7911d9313d2b012055088adab97b4bcc687478970f28"
+    },
     "dataList[id=96].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=97].content": {
+      "pl": "W głowie lekko.",
+      "kr_sha256": "096fd8664a295e8447757cf442280182a31f7c3d026c882e2d8eed76731a32af",
+      "en_sha256": "0e6075e08873c553cb4cc01cc6a2d0cd646f67340a2ae8bc1141f8b0963fa05e"
+    },
+    "dataList[id=98].content": {
+      "pl": "Może dlatego, że tyle machałam mieczem, Arayashiki, okropne wspomnienia, które zajmowały niezliczone chwile, w ogóle nie przychodzą mi na myśl.",
+      "kr_sha256": "62eb72ad8c1fdf6d2f7432e2f1800c018a1b980b0253823d4d3e9786a09dadc5",
+      "en_sha256": "f1ddd37b0e2ea7815e4c0e0a53af418f953d532069252915ce8e1da5656fd6ce"
+    },
+    "dataList[id=99].content": {
+      "pl": "Jakby wykrojono ciężką nić, która mnie oplatała.",
+      "kr_sha256": "834ce3990d2d2bfc651245ff7b73748399a9c762ce7d5c60113b1261f330efc7",
+      "en_sha256": "1e1cd1e8b8d1cd2cb20ae0dc8f43228cf2aa47e7e26fb29f5181bb79be958a90"
+    },
+    "dataList[id=9].content": {
+      "pl": "a splątany czas pochłania świadomość.",
+      "kr_sha256": "85140c2443d617c4bfbc0193e0e085baffdcb0576ef9357270805e560d3738ad",
+      "en_sha256": "778e636380097fdbb783fcff08a19f2b9e24e9485ee81f28aea5cf604db00a4f"
     }
   }
 }

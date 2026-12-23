@@ -1,114 +1,229 @@
 {
   "entries": {
+    "dataList[id=battle_react_400005_101].desc": {
+      "pl": "Jia Xichun - Szkarłatny cios, poziomy 2-3",
+      "kr_sha256": "5e310bf6f0fef9d1dafebe0842c89b991d7883aeaaa2d0997d3ae79c0a6a3198",
+      "en_sha256": "5e310bf6f0fef9d1dafebe0842c89b991d7883aeaaa2d0997d3ae79c0a6a3198"
+    },
     "dataList[id=battle_react_400005_101].dlg": {
       "pl": "Krok po kroku, naprzód!",
       "kr_sha256": "37aaae240b5f0fc95d0e9332661d3945c493767e88d0f49f10aa65b74ff6e51e",
       "en_sha256": "6de802559ded9cadb4a79b5b8085a8ffbb867e3e82596cb8dd5fbe8e999e157c"
+    },
+    "dataList[id=battle_react_400005_102].desc": {
+      "pl": "Jia Xichun - Szkarłatny cios, poziomy 4-5",
+      "kr_sha256": "809fb74a1e6e63adac0db3c62fc12aa0f19c991b558beb5267b3d1404f9f2758",
+      "en_sha256": "809fb74a1e6e63adac0db3c62fc12aa0f19c991b558beb5267b3d1404f9f2758"
     },
     "dataList[id=battle_react_400005_102].dlg": {
       "pl": "Już się nie boję!",
       "kr_sha256": "e79f9430575190d506766f5745edcff3592a912960c8e7e6cda0563d8e5d3f9a",
       "en_sha256": "3b94b9728035a01819665ff83cd07402730a2edc75d0f1c082d4a8814609e6f3"
     },
+    "dataList[id=battle_react_400005_10].desc": {
+      "pl": "Jia Xichun - pasywka: Rodion",
+      "kr_sha256": "b337af2ea74aaab74b292c6cf12d55fd3f8dd60809e4ea4f0fecad4acb51856d",
+      "en_sha256": "b337af2ea74aaab74b292c6cf12d55fd3f8dd60809e4ea4f0fecad4acb51856d"
+    },
     "dataList[id=battle_react_400005_10].dlg": {
       "pl": "To jest to…? Jackpot!",
       "kr_sha256": "4689e995ec2e6f415baf18f2148deff0d0cb8965825b7c2bdc35ddbe95ab5833",
       "en_sha256": "684bb68744bba2d44c4380125b2b54589e5c9c50a080f408ff340af5d835d46d"
+    },
+    "dataList[id=battle_react_400005_11].desc": {
+      "pl": "Jia Xichun - pasywka: Heathcliff",
+      "kr_sha256": "a9299ffccce7da53c2928f0b8d7dded1363deeb2dfba9941a2ed9cbce546418a",
+      "en_sha256": "a9299ffccce7da53c2928f0b8d7dded1363deeb2dfba9941a2ed9cbce546418a"
     },
     "dataList[id=battle_react_400005_11].dlg": {
       "pl": "Pora wykorzystać to, czego się razem nauczyliśmy!",
       "kr_sha256": "2058b67e0f103e183827d33a1ab9cc242836cfbf2702023b3c11a6cfde4c02ac",
       "en_sha256": "da04aa8726036c94f97f4c7b314e7710e7200e0ef56cd4b3ec6635b86d299f24"
     },
+    "dataList[id=battle_react_400005_1].desc": {
+      "pl": "Jia Xichun - pasywka: Yi Sang",
+      "kr_sha256": "9984a5bcb0e0f3e71e3f414a48836da5029cde4d267190b68c787c8e47c76078",
+      "en_sha256": "9984a5bcb0e0f3e71e3f414a48836da5029cde4d267190b68c787c8e47c76078"
+    },
     "dataList[id=battle_react_400005_1].dlg": {
       "pl": "Nie na nikogo innego… muszę spojrzeć w siebie.",
       "kr_sha256": "631a6cb4208990b18fe950319de7ae7fa7ce717d691de2f85e15f90a066f5d24",
       "en_sha256": "d6cc502dd3f6474e09635d9c55a58b2e2ca3a51f6e594ca6dd2ea8a7849f1411"
+    },
+    "dataList[id=battle_react_400005_201].desc": {
+      "pl": "Jia Xichun - Szkarłatne cięcie, poziomy 2-3",
+      "kr_sha256": "b2301a32a1ba5450deadc2c2176d01414799449216fb695a482bab1d9f825f84",
+      "en_sha256": "b2301a32a1ba5450deadc2c2176d01414799449216fb695a482bab1d9f825f84"
     },
     "dataList[id=battle_react_400005_201].dlg": {
       "pl": "Bez wahania, za jednym zamachem…",
       "kr_sha256": "df65ad58d59eeabfd8cb63a610805757d175167a917cf85c6deb04a73f6067b3",
       "en_sha256": "176ad6ded0106711efd4a845bf75710db481128dad06925f351b3d20b506778f"
     },
+    "dataList[id=battle_react_400005_202].desc": {
+      "pl": "Jia Xichun - Szkarłatne cięcie, poziomy 4-5",
+      "kr_sha256": "bc81436791449d02f66ac6d413dbbe0ca168939bbe83ebb057360e150e54b227",
+      "en_sha256": "bc81436791449d02f66ac6d413dbbe0ca168939bbe83ebb057360e150e54b227"
+    },
     "dataList[id=battle_react_400005_202].dlg": {
       "pl": "Jak skrzydła feniksa!",
       "kr_sha256": "0973cfc614dcdecc1ed4a08325a9c0183a2b58ca21f6a34858e7e582f97506d4",
       "en_sha256": "58bec6bb7ef13540d32ff2344845016f3331dad4a6c045c4b7e7b3c641a05244"
+    },
+    "dataList[id=battle_react_400005_2].desc": {
+      "pl": "Jia Xichun - pasywka: Faust",
+      "kr_sha256": "68af95cc450fc1e99b00afb18d7ec22f220a337e829bd651db304a93e0bfe3c6",
+      "en_sha256": "68af95cc450fc1e99b00afb18d7ec22f220a337e829bd651db304a93e0bfe3c6"
     },
     "dataList[id=battle_react_400005_2].dlg": {
       "pl": "Dobra, struktura rozpracowana!",
       "kr_sha256": "b79d6f034e92a6bf18498cfdc02b48e4047aa40cf543690e6f4ad565eff600be",
       "en_sha256": "4b6fd02060426908a8b598a24aa890a71b70a8c73b995f5730094c022abb718f"
     },
+    "dataList[id=battle_react_400005_301].desc": {
+      "pl": "Jia Xichun - Szkarłatna wiosna, poziom 3, moneta 1",
+      "kr_sha256": "6259c52dc3e5a9dcee7c62f697810edf250bf000e3713250d1d63d35afe37d56",
+      "en_sha256": "6259c52dc3e5a9dcee7c62f697810edf250bf000e3713250d1d63d35afe37d56"
+    },
     "dataList[id=battle_react_400005_301].dlg": {
       "pl": "Barwnie jak kwiat,",
       "kr_sha256": "962a7bda7bc5211f2639cbebab1a36ccb06d36fdd031aa3c166fa68220207f8d",
       "en_sha256": "88d7235eb4bc3b1019aa0b4eda99f5eb62d27f9779305fa916ba1d1f933342ae"
+    },
+    "dataList[id=battle_react_400005_302].desc": {
+      "pl": "Jia Xichun - Szkarłatna wiosna, poziom 3, moneta 2",
+      "kr_sha256": "1f0396afd459b50e5f1d4714ff0de6852064c44a550d5175bdb994197ab59d36",
+      "en_sha256": "1f0396afd459b50e5f1d4714ff0de6852064c44a550d5175bdb994197ab59d36"
     },
     "dataList[id=battle_react_400005_302].dlg": {
       "pl": "lekko jak wiatr!",
       "kr_sha256": "b8b76f6e52c6a40c096ca32fe301b57287d67cd26743432b54bcabfb688d15b7",
       "en_sha256": "099245329d2bf0ac913b441a490cd478b185845810a26a9fe2ab072b70522678"
     },
+    "dataList[id=battle_react_400005_303].desc": {
+      "pl": "Jia Xichun - Szkarłatna wiosna, poziom 5, moneta 1",
+      "kr_sha256": "bf17ee3ce3a14465f1e4cfa484e4edb0c1e609ab6d6d8b24c6b0b59e41ae8f61",
+      "en_sha256": "bf17ee3ce3a14465f1e4cfa484e4edb0c1e609ab6d6d8b24c6b0b59e41ae8f61"
+    },
     "dataList[id=battle_react_400005_303].dlg": {
       "pl": "Barwnie jak kwiat…",
       "kr_sha256": "2d1356f2eb1decfe30411cf7b45e4103dda2a285a392a8b0f24d06cfa1699294",
       "en_sha256": "88d7235eb4bc3b1019aa0b4eda99f5eb62d27f9779305fa916ba1d1f933342ae"
+    },
+    "dataList[id=battle_react_400005_304].desc": {
+      "pl": "Jia Xichun - Szkarłatna wiosna, poziom 5, moneta 2",
+      "kr_sha256": "f2cdfb35efe1cfdf7c71c07ea3a0da88bc8a9d09d9c8ed99c91102c5b27f6185",
+      "en_sha256": "f2cdfb35efe1cfdf7c71c07ea3a0da88bc8a9d09d9c8ed99c91102c5b27f6185"
     },
     "dataList[id=battle_react_400005_304].dlg": {
       "pl": "lekko jak wiatr…",
       "kr_sha256": "04ac9cd86eafde0ee2c17ef61de7630b59865c3a6731eca683c16bec652c0366",
       "en_sha256": "85497cccac6e311fe2ec61342ccfcde9360c33aba730c3bc441f622e37022f72"
     },
+    "dataList[id=battle_react_400005_305].desc": {
+      "pl": "Jia Xichun - Szkarłatna wiosna, poziom 5, moneta 3",
+      "kr_sha256": "41f26e43bf31971f6dc971e600599077bec1a5e077c6d4b8bb7ca01aa4b7972f",
+      "en_sha256": "41f26e43bf31971f6dc971e600599077bec1a5e077c6d4b8bb7ca01aa4b7972f"
+    },
     "dataList[id=battle_react_400005_305].dlg": {
       "pl": "a ostro jak żądło pszczoły!",
       "kr_sha256": "dc28b9a388bf2a888bbeb5aa73b8da841207ab2b7ed186f9b110270ee3e36b31",
       "en_sha256": "d6c2f7390e90eda074fdbc258c8985bc7bcc34a3381b7d370166da0728dc8318"
+    },
+    "dataList[id=battle_react_400005_3].desc": {
+      "pl": "Jia Xichun - pasywka: Don Quixote",
+      "kr_sha256": "9cbb086d9f8f1ba4e8a5d4e82d6a9bac80fb6c1d60013fcfb86dad42a64161e2",
+      "en_sha256": "9cbb086d9f8f1ba4e8a5d4e82d6a9bac80fb6c1d60013fcfb86dad42a64161e2"
     },
     "dataList[id=battle_react_400005_3].dlg": {
       "pl": "W porównaniu z próbami tamtego Fiksera…!",
       "kr_sha256": "7c31f2bab16d2d8d0114c27d6b4b1212dc2f12e058ae889c5fa10aabfe499da1",
       "en_sha256": "561968b43afeb06de5f756b953b684fbc9422decabd9dd1529a183607aa84fd8"
     },
+    "dataList[id=battle_react_400005_401].desc": {
+      "pl": "Jia Xichun - Wprawny unik",
+      "kr_sha256": "0a17d7d15c2b88dbddf4c3d3033d11dc4d292011256409ab490aa0b87e91f970",
+      "en_sha256": "0a17d7d15c2b88dbddf4c3d3033d11dc4d292011256409ab490aa0b87e91f970"
+    },
     "dataList[id=battle_react_400005_401].dlg": {
       "pl": "Jeśli obejrzę ruch do samego końca…!",
       "kr_sha256": "7d8336f897fc9bfe0d1202195690ff2d0a03358d1dee31c7720800f966829911",
       "en_sha256": "b08daaa6dd158e7a5d20d843d07fbd8cae385f5ab33c6658e2db3f1de6a9073e"
+    },
+    "dataList[id=battle_react_400005_402].desc": {
+      "pl": "Jia Xichun - Pijacki sen, rozkołysane fale",
+      "kr_sha256": "0fe881f2410970fd8a8bb20b5a7a5c5ec8cbb592fb57e73f255d495f60ca3f25",
+      "en_sha256": "0fe881f2410970fd8a8bb20b5a7a5c5ec8cbb592fb57e73f255d495f60ca3f25"
     },
     "dataList[id=battle_react_400005_402].dlg": {
       "pl": "Bez dźwięku… bez formy… a na końcu… bez myśli.",
       "kr_sha256": "23a04e3935ef92fec7e20d4df7e88a7601ca46af673a0b5ded2e749e33eeb86f",
       "en_sha256": "ceaeb97fc81d59945bb8806985bc79d3a31ddf0fe446a145a94ccb7a036f29f8"
     },
+    "dataList[id=battle_react_400005_4].desc": {
+      "pl": "Jia Xichun - pasywka: Ishmael",
+      "kr_sha256": "7832c644c461d96aba68b3aed2962ef2b0b77ce12d52f108b7bd68c74c3de7f4",
+      "en_sha256": "7832c644c461d96aba68b3aed2962ef2b0b77ce12d52f108b7bd68c74c3de7f4"
+    },
     "dataList[id=battle_react_400005_4].dlg": {
       "pl": "Przywódca… nie porzuca towarzyszy.",
       "kr_sha256": "d166ac33f97d5bdde9fed63b5c289d5ac31ba7cceb55b3eec7b006abb554a7f3",
       "en_sha256": "c2db165b857cbd1e7fe8c841e453a8149569555bac3394698ba5292e885c9b6a"
+    },
+    "dataList[id=battle_react_400005_501].desc": {
+      "pl": "Jia Xichun - Szkarłatne cięcie",
+      "kr_sha256": "c580731ba5a9c1eb4ecee56fc3b20075fa4ee3a9e0b71b28b18b9ee9c32c7ac1",
+      "en_sha256": "c580731ba5a9c1eb4ecee56fc3b20075fa4ee3a9e0b71b28b18b9ee9c32c7ac1"
     },
     "dataList[id=battle_react_400005_501].dlg": {
       "pl": "Ha! Widzę wszystko…!",
       "kr_sha256": "cad9a83a81e9f102dcb97edc7b402779dba98c325a0f80edb63bf02e79f8ad12",
       "en_sha256": "90fbdcb7de878105c0894fdc853a872f6c98a9a8309bdcc6a666e9a657c12062"
     },
+    "dataList[id=battle_react_400005_5].desc": {
+      "pl": "Jia Xichun - pasywka: Gregor",
+      "kr_sha256": "2ffea22c1119755db0658856afa4b05751dfb8e433758356985fdbc9b355d82d",
+      "en_sha256": "2ffea22c1119755db0658856afa4b05751dfb8e433758356985fdbc9b355d82d"
+    },
     "dataList[id=battle_react_400005_5].dlg": {
       "pl": "Najlepsza strategia… to nie dopuścić do wojny!",
       "kr_sha256": "8ccf2f8b5a6e899e0913d717a0464b5af59d2a9117584d4596319d28f601e091",
       "en_sha256": "b01a6dff648ccdcbd528b3b8c7194842233f641b567884c79eb392bc06104b92"
+    },
+    "dataList[id=battle_react_400005_6].desc": {
+      "pl": "Jia Xichun - pasywka: Hong Lu",
+      "kr_sha256": "374e6334e63791be2609f6a9b64357647c956221e333c65629c8b78f26a3e0e1",
+      "en_sha256": "374e6334e63791be2609f6a9b64357647c956221e333c65629c8b78f26a3e0e1"
     },
     "dataList[id=battle_react_400005_6].dlg": {
       "pl": "Kh, coś mi tu nie grało… Dobrze, że wyćwiczyłam przeczucie.",
       "kr_sha256": "280b75e8fc775c48d9d970414d0628307b1b0ccade9d7c54067dbb0ad78f25ba",
       "en_sha256": "86661326bef548fe2d65688ba6ec3f4a49619bd287da66fffcbb2688e47914ec"
     },
+    "dataList[id=battle_react_400005_7].desc": {
+      "pl": "Jia Xichun - pasywka: Meursault",
+      "kr_sha256": "b8ad59836114e97891e5bc28a6a20e27ea43d5b3f0d784f7b43a41e6be8f5b48",
+      "en_sha256": "b8ad59836114e97891e5bc28a6a20e27ea43d5b3f0d784f7b43a41e6be8f5b48"
+    },
     "dataList[id=battle_react_400005_7].dlg": {
       "pl": "…Nie mogę dać się zbić z tropu.",
       "kr_sha256": "d5720357328f3656ddf9b9bf28b3fda70fcca1fb064cf4196aeabc55612eb0f6",
       "en_sha256": "e68d78cfac84efa46f824f7f5d14464b56b83d68d4a1e72417d54d5948c30f3a"
     },
+    "dataList[id=battle_react_400005_8].desc": {
+      "pl": "Jia Xichun - pasywka: Outis",
+      "kr_sha256": "def5441a00ff38549fbe8f2555d92c059a93df76a360427d6aec2d57956dc3a6",
+      "en_sha256": "def5441a00ff38549fbe8f2555d92c059a93df76a360427d6aec2d57956dc3a6"
+    },
     "dataList[id=battle_react_400005_8].dlg": {
       "pl": "No, mów wszystko, co wiesz.",
       "kr_sha256": "68149bd3ce3419b308b238b17c7a82bda39bf1b1ca3c532795e9381ed020433a",
       "en_sha256": "a68f11be6e55c89b5882c7eb87794f2aafd7682f5830d7d0b36c6265af434cc3"
+    },
+    "dataList[id=battle_react_400005_9].desc": {
+      "pl": "Jia Xichun - pasywka: Ryōshū",
+      "kr_sha256": "e1b9361b0fc43823aaee5a6fbd420aa9bec2e8a2246b5eb6069d4183b40dd04d",
+      "en_sha256": "e1b9361b0fc43823aaee5a6fbd420aa9bec2e8a2246b5eb6069d4183b40dd04d"
     },
     "dataList[id=battle_react_400005_9].dlg": {
       "pl": "Ważne, żeby wiedzieli, z kim mają do czynienia.",

@@ -1,0 +1,254 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Szefowo!",
+      "kr_sha256": "6f87e30e9c9ddc8d2832902a2cb576418224790dd3aef8533333b69e250fcb66",
+      "en_sha256": "973962ee983c9e3a7fb17f7dccf1501acae9f6f5a101f036f3dc1a110b893481"
+    },
+    "dataList[id=10].content": {
+      "pl": "Coś na siebie narzuciła i jej obecność zniknęła. Pewnie “Zasłona” albo sprzęt z Warsztatu o podobnej technice.",
+      "kr_sha256": "4968fd048834eb3a3134f3af41e536d8a1d0791cf82ac1272a5ce27158759738",
+      "en_sha256": "dcdd4aea7bb472b5f7e62821f0010e01164d5d6fea599553b5ad4565d7d87266"
+    },
+    "dataList[id=11].content": {
+      "pl": "Unieruchamiać kogoś tym, co leży dookoła… Wyglądało czadowo, co?",
+      "kr_sha256": "e39d10363763b581833fa598cfccbbf3fc7ae9c669a85804a2778affb24d6338",
+      "en_sha256": "9f37aed955c65f63fba82c144b49c5731cdf97f00e4cdac8b4fe2400468fc262"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hej, hej! Mości Barwny Fikserze! W górę! W górę spojrzyj!",
+      "kr_sha256": "9d5f799d8b10b4439264be17a6796f1850540256ea44aaae1c30bb8bc49ec790",
+      "en_sha256": "b39c93e0ed26ebdb7f74e5775ca80b66c994a3077615ebe6f93305ceeba495ff"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ugh…!",
+      "kr_sha256": "af5f1b79faa03b21e7636e06dc9d72e80218ca64609f456de6f29c2af809c044",
+      "en_sha256": "b213c7e7993e936effdc4fe9dae25637d28218fd9a25038360b573dd9f05e216"
+    },
+    "dataList[id=15].content": {
+      "pl": "Mam go! Tato! Teraz!",
+      "kr_sha256": "38c0bdffd3c1c5004c85693460f2a2891bec37a93dd10219b117a56323a99955",
+      "en_sha256": "f39e5630d6297b9113af32c742a444885fe12bc538a1fe5e59a46dce92fdb2df"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=17].content": {
+      "pl": "Dobra robota, córcia.",
+      "kr_sha256": "aa1833b9fc1bdf86be86e916ecd1a11eeb9a7e62ea228d1967e8c20de54e5afe",
+      "en_sha256": "eb9412b2aa41bc691207c9faed990b2dab951fc98131ae0c21a7ecf91a092dda"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nawet Barwny Fikser nic nie poradzi na tę Relikwię… Co…?",
+      "kr_sha256": "48a7c75fe6a19baa3a9132c16f8f9e83197795d4a3fbee4d65e6a795bd0165f4",
+      "en_sha256": "1e61d8e320b9cf13d8d4ef060fb1c66796acc3751ea8b042de69a51a0d035262"
+    },
+    "dataList[id=19].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=1].content": {
+      "pl": "Fuu… Pudło.",
+      "kr_sha256": "6d46e6ad75b7506eedcf6f929bff38afec0c00f2b25b4adcb8ed976f964a629b",
+      "en_sha256": "e8197396eea915c90c14ee12cbcbcaf076a286fbb367ca10a6418c6884021857"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tato…?",
+      "kr_sha256": "35bc64f9b4f5501004701b9c16960abda93e37ab7e2789b4d9dc31200966b676",
+      "en_sha256": "e4b0b465853cdf65529f593e95af03d7bb91ac67e025339b223f28edcee30953"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pamiętasz, córcia?",
+      "kr_sha256": "21a01107156ad84b7430b115f610e16f091c9e70638a0d2e91bebc590c2ab48b",
+      "en_sha256": "17323cac67dde87c5ecf9dd8dc604eef854950d69e5cc4944d8e27f5a37b8d88"
+    },
+    "dataList[id=23].content": {
+      "pl": "W rodzinie… nawet jak się poświęcasz dla kogoś z rodziny, to nie boli.",
+      "kr_sha256": "1b447d980acefa9653d6c1752b194dd5f312f68e751f3d770e4c30edb5be472c",
+      "en_sha256": "75549c4ff16cd80219972e48069e25b631c5f615bf6b9729afe70d68a052fbc6"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Cóż to za nikczemność!",
+      "kr_sha256": "6758393971887f90ad9bff42bcc9bacd7b7f0e0a22079329788908f909984da6",
+      "en_sha256": "3b1d29194c0a58affac014ee9f2825c51eac463788f3c8bafe6e3d685e795290"
+    },
+    "dataList[id=25].content": {
+      "pl": "Własne dziecię na przynętę… Jakoż Palec, co ponoć wierność nade wszystko ceni, może się dopuszczać niegodziwości tak tchórzliwej i podłej…",
+      "kr_sha256": "e4a02c356c66950bb09366ae279c3111b28f5c54b0b55e1e3d671d707b10828f",
+      "en_sha256": "1150100986e434f1bfd47dc66734213585e982c10740047b298e858eda8caf78"
+    },
+    "dataList[id=26].content": {
+      "pl": "Fuu… Wierność, powiadasz.",
+      "kr_sha256": "f518f5a1e77882dc6053cfc8c7ddfe6ab148b08621291c118f1476ec549d7c2e",
+      "en_sha256": "a16ea7511168f41fc0d86a1bfc7a4691e5d6dfe931541ad4a6d197e00ecd2a00"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wierność czy nie, Środkowy Palec ma to w gruncie rzeczy w nosie.",
+      "kr_sha256": "380e4dec5b87ad63ead6dc51910f899180f78f9a37ab4ab0c54e5124292ae91c",
+      "en_sha256": "bae356887d95bebc00d59f3d4b50e3d3b825bf5fb0f154e048c9656916653640"
+    },
+    "dataList[id=28].content": {
+      "pl": "Oni po prostu… chcą się popisać.",
+      "kr_sha256": "97a215dec830a38aa0d04241a3bbd6b04e3dc449c3cf0fa01b9025c06d73e36d",
+      "en_sha256": "752b9619134a4ff0820ae06f8e92f1197541b60bae89aedcd0638a02e100e949"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tym, jacy są wierni. I tym, co spotyka każdego, kto nas tknie.",
+      "kr_sha256": "bdcbe54b02f3c3929e3a832d99be34fab5228959314e7b633809fe7a6a8c887d",
+      "en_sha256": "854eb38371d209239b5adcb3948c40c68c9ce2ad28cbad52e36f70b17593aa18"
+    },
+    "dataList[id=2].content": {
+      "pl": "Próbowałem jak najbardziej odwrócić jego uwagę, ale chyba uniknął tego instynktownie.",
+      "kr_sha256": "41a78501e62311f896821c07391b447e353d59e8cc4fbd654b912441994b4150",
+      "en_sha256": "e72c173c84c2e888fb58e24deea5657e37ab5431d449c64b17a7a24286cd79fa"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Jak te rzędy wystawionych opakowań z zabawkami?",
+      "kr_sha256": "76fc8abaf66bf5a07e80e438d3f46f32ef3e1d18f059c15884f0738905770296",
+      "en_sha256": "4aca223bc15f4461221a69685530217eb6a0199ad9689ac243be71ba9433719a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Co ty tam trzymasz w łapie, takie śnieżnobiałe? Moja córcia przecież… prosiła o czarny.",
+      "kr_sha256": "3f792a526a9da99ceaaac306b297fdba2762e0eff1fc2bd6ceff3ee8dd926f19",
+      "en_sha256": "8b536bd2dffd9acb3b1dc1132087d1bd59489066a4dfd3d15b3f75b58e069782"
+    },
+    "dataList[id=32].content": {
+      "pl": "Prze… przepraszam… przepraszam… błagam… tylko ten raz… Aaaaa!",
+      "kr_sha256": "2eb53bca8619ba3bf623adaf69184a1c8aad6c6245d52fa91f1a12c3dff7c7a7",
+      "en_sha256": "345be35347c2684ba22038875d68e3e6d783711d4af1cb21e8d43e95fd19e28a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wydłubałem ci jedną gałę, co kolorów nie odróżnia, a ten się maże…",
+      "kr_sha256": "8aa8740aded10cea76abbbb806bb76b59aa4dbcc6a861d6cd13feb173e4ef3b6",
+      "en_sha256": "d542619b0ca6508d129df9f29cf102a6af0bbfd1cbf77b88e1bdbca3668371fa"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przestań.",
+      "kr_sha256": "ebb1b82a0786c22946e25f90880df43556370f204dc38cfdc1c456bd68403b74",
+      "en_sha256": "c04e409325f37a51409aa99661fa7ef194d119a7bf45c227eda3742a80ba9b6b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ten kolor też mi się podoba. Więc przestań.",
+      "kr_sha256": "3359cc290914d3b1dcb2b70b920de50deb76163cd31ad91d69b9cb896c332453",
+      "en_sha256": "99e3da07137a8c9cfa9e5157863dc0f98b73ede678bd504d71d76f6d612d365e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Biały ci się podoba? Moja córcia… wreszcie ma choć trochę gust jak tata?",
+      "kr_sha256": "dce9d06a94c5827d3144434eb5487c064ec3f364b14f8f67b073a0feb04f18f0",
+      "en_sha256": "2a92b864299755fac23b91479a937297376bbda8e1c3b4ad5dd4b4795f2cdf98"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ale za pomyłkę i tak trzeba zapłacić…",
+      "kr_sha256": "8bb9e5d6fd621b1931e8fb894eaf50d2ad9fb83e848ce74e83c054d6d3aed50b",
+      "en_sha256": "1456352c3e298ed47b765701fe7018bc10068db1addc9f771b000527be41e7e2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jak tu dłużej posiedzimy, będą korki i nici z przejażdżki.",
+      "kr_sha256": "cb5c4176101e2889b980cb3c92b653d6a151f96f9f6d9268b1054f154f4e7a70",
+      "en_sha256": "d5aa23ad1221ff138dcac5fa659d80da53321531ca603929d57e37268e99096a"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Idę, więc ty też chodź, tato.",
+      "kr_sha256": "737a1456ada57a33d8ba5e5097016b6db20a51668732261a23273bc0d9e04653",
+      "en_sha256": "5105a397f2e9283d2a77a52043c577e17447feb2602deacb968de2563c14b7b1"
+    },
+    "dataList[id=3].content": {
+      "pl": "Może trzeba było mocniej uwzględnić przewidywanie.",
+      "kr_sha256": "f162796ce7f83c1f0d67152ed47bf937a6d71dcfab986c981bc466d9ebc0f605",
+      "en_sha256": "b8435ebcb16573b35eee30c26d159ca1a3637fdf34093b1e655a09e6bb47303d"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak czy inaczej, dziękuję. Dzięki tobie… te okropne wspomnienia nie chcą mi wyjść z głowy.",
+      "kr_sha256": "b4f02c608d347b87f4445eb1a41ed1e610d9eb7b782a94c8a7d1a68865d48b13",
+      "en_sha256": "b62b21a338e04d9a0ce6c39c9d75fb2b4f0c1bacb5b3c830c867564581d4eb38"
+    },
+    "dataList[id=42].content": {
+      "pl": "Fuu… Jeszcze raz dam radę użyć Szkarłatnego punktu.",
+      "kr_sha256": "fcafef6cd9ca87104a5b440b244943a8b1430265ecf9f290c11b90fed695cc02",
+      "en_sha256": "dc1b7fcd848ab7e9e3b6510bbf5f3bc37bcce29d2b13e6b8eaf97b41e4741a23"
+    },
+    "dataList[id=43].content": {
+      "pl": "Khh… khh…",
+      "kr_sha256": "9d097cc6be1ece09390abde9da35268144baf31fcc8e061c9a9abfb0001c9470",
+      "en_sha256": "fcd51ee84ccf489354a555ee7795c038ee85ddf7e26df503edee9420ab8ae125"
+    },
+    "dataList[id=44].content": {
+      "pl": "Co z nią robimy?",
+      "kr_sha256": "0e2cf961bd04bcb16235b74af54c58a07a7ef8458f85bf38cb51b5f59299f821",
+      "en_sha256": "c4e90fd71507b87c6a7074a65429bbc707a7adcf354c63ca5b89f19241d57666"
+    },
+    "dataList[id=45].content": {
+      "pl": "Dział LCC życzy sobie, by pojmać ją żywą, jeśli to możliwe. Mają doń wiele pytań…",
+      "kr_sha256": "473683fe2f53f51ffe792b4656d810da31970a2710e38c05223aad3ef0d0efd4",
+      "en_sha256": "145b0ecb5f1b8dde349efa85f5af2e2dd057712dc13872c3fbb90d83945fc6a2"
+    },
+    "dataList[id=46].content": {
+      "pl": "…Podam jej lekarstwo.",
+      "kr_sha256": "3f86bebdbd34d4ad5cc9c0ab814c6b120dd381dfe34f4c32938c73fde40584ac",
+      "en_sha256": "b77196ddc34a7447618c9a27b7377a891a2651566295216e23bda8659ceae5ad"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Tato… czemu… mnie…",
+      "kr_sha256": "ee71bfe61acd6bc7025c9fea08ccd25bb734e99b16766e26ccbf259651dce56a",
+      "en_sha256": "d1ed3fe43b8da2a9e7aeefeaf3ac34e7158fb5f6644a1731965da6a4122d2f60"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Ciało twe przecięte na poły, przeto ruszyć się już nie zdołasz.",
+      "kr_sha256": "d7b1e3cf88ebb867bbe58d1bc59e6f5cb3d8d63eb040e3b2cda901c12ea3e70c",
+      "en_sha256": "dfd2d9129b5415285de93ac2af624c2469ae3929e868b1be53f9c117779df615"
+    },
+    "dataList[id=4].content": {
+      "pl": "A pani impulsy… w porządku?",
+      "kr_sha256": "f91226d08ce31579524cc6fa0d93281989fd09b0c9ac375d73fabe51eb24fabd",
+      "en_sha256": "0318d3a3ba8c3ed11bc712b8c54c994141f5f58353d3aa9b883646e7bacaaca4"
+    },
+    "dataList[id=50].content": {
+      "pl": "Leż zatem i patrz.",
+      "kr_sha256": "eb3c3d01f923464d9581a7da019b256d6d9719cb961c132262d7901ee7b4bb3b",
+      "en_sha256": "cc007cf2feb69a900ee64522eae4cea9675480cfda213ef608f426227df89016"
+    },
+    "dataList[id=51].content": {
+      "pl": "Odtąd… zacni towarzysze pokażą ci, co jest naprawdę czadowe.",
+      "kr_sha256": "f2343b62bd3f35988dda33d6467982be41ba8b3fbc7a6ca013b9f183d405392f",
+      "en_sha256": "f3e414c07ad560458000e70e5fe8b17c3fea614d5542048d15c2607597b19f1c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chyba potrzebuję trochę czasu… ale nie ma powodu do zmartwień.",
+      "kr_sha256": "4f5d2d194afe2a75bde9446e512f591784e67658cccac166031c8555ac491eca",
+      "en_sha256": "9faece774bf1aba974256e4ee9e5032be17d85966ca4477f95bc85e74728edf9"
+    },
+    "dataList[id=6].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=8].content": {
+      "pl": "Sygnał ucznia zniknął w okamgnieniu! Proszę szykować się na atak z zaskoczenia!",
+      "kr_sha256": "36ce66900dbdd1181d86916b9b6a6a8a8f2d25aaa0d8bcc09d52f8e2707ae1b9",
+      "en_sha256": "3aa6d3dd93fef3a81ed67ae691e6e93fe0781e02d9cb7128c5206436f5fd3408"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Vespa, widzisz ją?",
+      "kr_sha256": "eab2c9cf9dc1ad054fd1a2c73943349e11bf79ef7f027f0421221675c03031b5",
+      "en_sha256": "f8dd93bb15898b0180c510c57adb2674dfb944bb0b826af2f583a802ce71cbff"
+    }
+  }
+}

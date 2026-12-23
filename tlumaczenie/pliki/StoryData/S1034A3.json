@@ -1,0 +1,59 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Przeciągająca się walka trwa.",
+      "kr_sha256": "dab13d0275ccb28d1ec9f24d129c80e81379ac287366c2047c0825103a6d4c1d",
+      "en_sha256": "7844aad9da6f67da187db8a1e28157fef2627b7355a2e60cbc8c7a59dde83036"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak zawsze.",
+      "kr_sha256": "b447202b98535356e6911ebc9494dfcf2603ded5038da106989d55c4ea268934",
+      "en_sha256": "e5c6ed34c0e003432c80678107473db903d8b4d8650c9e854a501b61170f3c74"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdy rozpaczliwie go skruszymy, kapelan jednym gestem odbudowuje wszystko z powrotem.",
+      "kr_sha256": "74fe8bad09d04d72ba764b546dfb1d02bcf97746a9191e32f60281c0a81de83c",
+      "en_sha256": "544bfba44d95f4edc9d80306a2598966dcdb8724ec25b063683f8cb9c48dcaf1"
+    },
+    "dataList[id=2].content": {
+      "pl": "W tym beznadziejnym położeniu, wsparci na wspomnieniach z przeszłości, burzymy to, co znów zostało odbudowane.",
+      "kr_sha256": "f4afb6973bf376ef2ee754f0a4984d1fe7a492281059477a1cc6785de87faf63",
+      "en_sha256": "84c2d4a8e38dafda96a50c84ef891d134b09fff97e949ca74fb1819ac566219d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Meursault nie przestaje otwierać drzwi.",
+      "kr_sha256": "b59009a64d2919cf0586c526777f9828512a9e5bc49a97bb7a928f1b55c6fb22",
+      "en_sha256": "52ada6809e21456d4decb014cf4455e42bae15c1c4d31753db89d93681d99e6e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Choć staje twarzą w twarz z krzykiem matki, z poczuciem winy, bez końca otwiera drzwi i wchodzi do środka.",
+      "kr_sha256": "2889148b64ef8291717ccb9b0c6651cb3f51d7a57c0e97a2b9271baa490f77a5",
+      "en_sha256": "4e95a2a48421c71292c15be9c8146c6c312135a26dc03d646652d09b8e35d9f3"
+    },
+    "dataList[id=5].content": {
+      "pl": "Razem… powtarzamy bezsensowne czynności.",
+      "kr_sha256": "c0c64e37d2a2873c7060d5880c705c85e5df18deb3dab27636b22241e35f23d0",
+      "en_sha256": "ddb71a28a0766203dd40168583ab4586ef6b3a2277738991929618de3da6033d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Grzesznicy nie mówią ani słowa o tym powtarzaniu.",
+      "kr_sha256": "c206bb71db20030e20860ef9738d6dc2397bb7482732b0a795f882d5d0031e1c",
+      "en_sha256": "86497b558922855e79f12e9b5100038c1d4d72d517420a538407614b0bd983b3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czas płynie bezradnie. Zmieniają się epoki.",
+      "kr_sha256": "db02640a76408cec98d268c570837331b12201845cead1b895589f1cb31ccf17",
+      "en_sha256": "1ee18bca26c806783417ad21aab508825e74c550b63439ac4c71864d9647fbdb"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie wiedząc nawet, czy to wszystko, cały ten bieg… oznacza nasz sukces czy porażkę.",
+      "kr_sha256": "53fe6eb5be8d6c543366b55dd198ad39064130146ff954de2b1486068e98dbeb",
+      "en_sha256": "8e75067078cb664085f06c4e4026c942c89fceee5582f4630ccb2da3e9a25a91"
+    },
+    "dataList[id=9].content": {
+      "pl": "Po prostu wytrzymujemy.",
+      "kr_sha256": "1193906f82d1112933fa86938ad11dd3a25c5e94ccee84267f9b844427e0779d",
+      "en_sha256": "c3bd38eaca6620a99fc67685ea550c2416fd5fff06bf874d76bbce78aa32dd47"
+    }
+  }
+}

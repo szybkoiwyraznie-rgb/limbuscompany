@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ze wszystkich stron zwisały kłębki nici i wycięte skrawki materiału, a pośrodku ktoś miarowo unosił i opuszczał ręce, coś zszywając.",
+      "kr_sha256": "0fc71aea022cf13fc316011c99af80c758ae0f20fb2d2a0fad974a31d11e6044",
+      "en_sha256": "d5b2bb28a1dfbbc4065e51b704c59e3cfd0a42c8a29d08aa3b76625d0872d61c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tutaj nie sprzedaje się strojnych ubrań, tak jak w innych sklepach. To nie miejsce, w którym wiesza się i pokazuje gotowe rzeczy.",
+      "kr_sha256": "350b3f30d44c91ee695397ff1b77848e020cbacee2f0a5393b9e7eb6590c2639",
+      "en_sha256": "6dd9ff250699651ec34a34f61c88caf8fc990413bdb70e34f6152a012a66a5b8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ja tylko w milczeniu zszywam i poprawiam materiał.",
+      "kr_sha256": "fd02c3c629ce4c905caa9a7384c0dfe6dccbf18c1f4535611cbdc62772e7559b",
+      "en_sha256": "28f1b5bcee56f7e61397ccd4b5a31cfe55848824e9ba1018d6cd643d1ec2da71"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale sprzedaję też coś, co może wam się przydać. Może gruba, wytrzymała tkanina, która tak łatwo się nie przetrze?",
+      "kr_sha256": "0900e787e371d25306263a0ec6de74adac0602f77de22405f7adaea91fef102c",
+      "en_sha256": "431d5012040b420b1d30ea2795bce7a1b98bb13cc85099f393e7f6dfc0a4327b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Do ochrony ciała nada się lepiej niż obcisłe ubrania. To, co przylega do ciała, jest zaczepne, ale trudne w obsłudze i nie nadaje się do obrony.",
+      "kr_sha256": "8998db69a23effb01066fefb765e70d39a747b4c40f1730d9a236360e7f6dc47",
+      "en_sha256": "89ddf4cc074d6dd5a49297a9ae19715a2842aa917fdc97ea035affb9a25d939d"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Tkanina niezła… ale wybór mały… I czemu te nożyce są takie drogie?>",
+      "kr_sha256": "ec61111d420180dea4d2cb2386a57dbded9a861b78cf16e9ea2fe1b4cfa007ef",
+      "en_sha256": "bb91eb744501dd10d0e989896d1811c82126fbd8835c7c0eba98fa55203fdf72"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przychodźcie do mnie też wtedy, gdy będzie trzeba coś zacerować. W domu towarowym nie ma tkaniny, której nie potrafiłabym utkać koniuszkami palców.",
+      "kr_sha256": "4ea41d19c103c186e8e0357401c35630c622bdcb8ed6333f8c67767daa1b303a",
+      "en_sha256": "3d15d1ed3d026fb4421fee514f97f0b1a8254987f896d84e9902234e555ecf72"
+    },
+    "dataList[id=16].content": {
+      "pl": "Choć oczywiście… teraz muszę najpierw zająć się tkaniną, którą hurtowo zamówili ludzie z Le Noir.",
+      "kr_sha256": "eea99314e565baf36adde61cecfbd89812d93b3af4c508b492b42594b37b8229",
+      "en_sha256": "90407d94bb15144f9935a1023d1047ed1f9a9c18a67af1f878c070bd65232fc4"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wasze drobne prośby mogę spełnić w wolnej chwili.",
+      "kr_sha256": "1acdc3c487685c935aea200ad727cbd0655791bcb904566059bfad3b2d96643a",
+      "en_sha256": "6a4a8fb2799b63cbc2761a1669dfb1ff28cec41b8e8e6de7f6ef5567c9b63dea"
+    },
+    "dataList[id=1].content": {
+      "pl": "Eee… Dzień dobry.",
+      "kr_sha256": "76cb6726617ecec69cd613915a4e3308bca55f520cbccbd0a9adb311ae7d3dda",
+      "en_sha256": "f7e1d9dcba8e1a71d33032970b30abf28a33f3cf5684818bcd2094c2efe7c63d"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Linia ramion trochę opadnięta, a rękawy krótsze o piędź. Tak, obcy, przy którym jest dużo roboty. Co przyszedłeś poprawić?",
+      "kr_sha256": "a9229522f2b01440a0ff0ebc7eea6f896eb80e2e5e0705dd95687a01295c6ca6",
+      "en_sha256": "076d232dbf95a1d09b165ef9a20a4619b07e2c9dcb99761dd8c75124a4561b74"
+    },
+    "dataList[id=3].content": {
+      "pl": "Właściwie nie przynieśliśmy nic do poprawki. Przyszliśmy za odgłosem nożyczek.",
+      "kr_sha256": "bcef9e7df5302aeb739c240ec42d8da3cc362521f491dddd0eeed73bd6ec6e67",
+      "en_sha256": "3af86c48e864c76fd4d797b6b263b5d01c886be69174cb6ea0da73e925670786"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przyszliście za odgłosem przecinania. Jeśli nie macie nic do przeróbki, nie powinniście mieć powodu, żeby mnie szukać…",
+      "kr_sha256": "cc1a0d023f381f442246788bfab5804e9a76298ad7e892bd62be2c613a4607c6",
+      "en_sha256": "97d1eabb8ef8e30d2a48d34653a0f4fa998839f9d5a44bfd3d0756cd1de8d392"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Kim jesteś?",
+      "kr_sha256": "8463fec9428ae86c39ac35871aca4476eec8ee994b88d6c31e787fd76a8528ac",
+      "en_sha256": "e6e3044c68c4d934a516fa3118369196f0b57fd08fdc9dc78414ea26c8251a5a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jestem Annette, Krawcowa Annette. A wy… nie trzeba nawet pytać, jesteście obcymi.",
+      "kr_sha256": "4563a9194f71b3edd3241113e05c9ddc821381ae345605d6074727390fc800c8",
+      "en_sha256": "8d7082527a2e6cc8f62130bd872d9ff028b0069ffd85692dadad037e961ce518"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Ta też nazywa nas obcymi, Kierowniku.",
+      "kr_sha256": "b2d62b54b13f6778cfafc414fab07610123602ec37acf83057ba0bb9183a5190",
+      "en_sha256": "2e21855d7031db307c86e93fd2e5ec1c4235dbc9685521bacdcd9eb01de1663e"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Hm… Może różni się od innych pracowników domu towarowego.>",
+      "kr_sha256": "d248ce242279ff079755636ce2ed82c8568e50162b554b1a8d0841ead365c0e4",
+      "en_sha256": "b06df323df05a8938303c97a21e22d11d1bd61625bd1542abba6ee9a45eeb77e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kupujemy ubrania, żeby podnieść status klienta. Chciałbym zapytać, czy tutaj również są ubrania na sprzedaż.",
+      "kr_sha256": "d3c824b3f525a5e7bbc13f675b7b1317aad79685cef717bfd9c090bed175cdbb",
+      "en_sha256": "3f57e8f26734402b26c580fc0e6e582b243a6b020655a1fc35a382cf58658ef4"
+    }
+  }
+}

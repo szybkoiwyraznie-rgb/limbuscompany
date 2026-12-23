@@ -1,22 +1,19 @@
 {
   "entries": {
     "dataList[id=9015801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9015801].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 1",
       "kr_sha256": "d682ba8189394bc77f79535ff626971d37784241da00aaa48a0030db194d8f4b",
-      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d",
-      "origin": "ai"
+      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d"
     },
     "dataList[id=9015801].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli ta jednostka ma [HardenedBlood] i efekt Monety tej Umiejętności nakłada [Burst], dodatkowo nakłada 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Jeśli ma na sobie [HardenedBlood] i moneta tej umiejętności nakłada [Burst], dodatkowo: [Laceration] (licznik +1)",
       "kr_sha256": "a7d9a56e212c99fedc3f34a270968378ff08f1ed626a951bd5037be92ba71866",
-      "en_sha256": "85ac2bfc4e43724af35da70877da775160f5c19fe99beb19ea6d86e4e010ce3b",
-      "origin": "ai"
+      "en_sha256": "85ac2bfc4e43724af35da70877da775160f5c19fe99beb19ea6d86e4e010ce3b"
     },
     "dataList[id=9015801].levelList[level=1].name": {
       "pl": "Grzmotnięcie Twardej Krwi",
@@ -24,34 +21,29 @@
       "en_sha256": "1f8328267472d792828b24ed44f941b398fcdd8c738dfcfc1d1fc777923398c1"
     },
     "dataList[id=9015802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
       "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
-      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
-      "origin": "ai"
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=9015802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
       "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
-      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
-      "origin": "ai"
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=9015802].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9015802].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [Laceration], zyskuje: [HardenedBlood] 1",
       "kr_sha256": "1f28ff28c183d28c87142db1ec8b21a0179d979f74274b6d8156edc9b6b95cbe",
-      "en_sha256": "207cccf076dd41864db86c865094f91b573ca88ba5d81eb3f2c2606b07e8d780",
-      "origin": "ai"
+      "en_sha256": "207cccf076dd41864db86c865094f91b573ca88ba5d81eb3f2c2606b07e8d780"
     },
     "dataList[id=9015802].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1\n[WhenUse] jeżeli ta jednostka ma 3+ [HardenedBlood] i efekt Monety tej Umiejętności nakłada [Burst], dodatkowo nakłada 2 [Laceration]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1\n[WhenUse] Jeśli [HardenedBlood] na sobie wynosi co najmniej 3 i moneta tej umiejętności nakłada [Burst], dodatkowo nakłada: [Laceration] 2",
       "kr_sha256": "ba7e128ad3c468ac79667b8102e29d7d87f5e7196b9bcf8ba84dd4b345f6b6ce",
-      "en_sha256": "2e7a5952e0c670d6ceabbc9c85922d210045faf220f1af1cd84daa07a0598b2d",
-      "origin": "ai"
+      "en_sha256": "2e7a5952e0c670d6ceabbc9c85922d210045faf220f1af1cd84daa07a0598b2d"
     },
     "dataList[id=9015802].levelList[level=1].name": {
       "pl": "Bezcelowy gniew",
@@ -59,46 +51,39 @@
       "en_sha256": "0b8deef183f22cf9ab80fa71e3e963509101ebb1273e446acc89b9b8908f9200"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vulnerable] 1",
       "kr_sha256": "1ef2cb4ccce0ad445521511f2d936d966565989a6318c9c4c870647828f1740e",
-      "en_sha256": "4fc40fe44f33fe8a19b77bbc111e5ec57f7d11ace5a97f948d5d8da75da5826b",
-      "origin": "ai"
+      "en_sha256": "4fc40fe44f33fe8a19b77bbc111e5ec57f7d11ace5a97f948d5d8da75da5826b"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 1",
       "kr_sha256": "d682ba8189394bc77f79535ff626971d37784241da00aaa48a0030db194d8f4b",
-      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d",
-      "origin": "ai"
+      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9015803].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 10+ [Laceration], zadaje +20% obrażeń",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 10: obrażenia +20%",
       "kr_sha256": "67c544780449a88819406c5b77f97627d28251841e8bc8e7cc42bf67345d88e6",
-      "en_sha256": "34ecbc5babc3ded60ab4591bf68f7193b1bb4f2e7288b096b2064f9df4063c48",
-      "origin": "ai"
+      "en_sha256": "34ecbc5babc3ded60ab4591bf68f7193b1bb4f2e7288b096b2064f9df4063c48"
     },
     "dataList[id=9015803].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "1cde7ac53d60f60bd6dc1029a8a500055377335c30caa54bbc659dba3335c457",
-      "en_sha256": "695ee3c72e5c15f59ea8694ca20271ae38d46f34f7b5373231033ec529e41034",
-      "origin": "ai"
+      "en_sha256": "695ee3c72e5c15f59ea8694ca20271ae38d46f34f7b5373231033ec529e41034"
     },
     "dataList[id=9015803].levelList[level=1].name": {
       "pl": "Niepohamowane uderzenie z góry",
@@ -106,10 +91,9 @@
       "en_sha256": "afa66675c74d3cd5e934f03f08edd06a243c110d744c8a7de6751ee370c8cec1"
     },
     "dataList[id=9015804].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[WhenUse] Jeśli cel ma efekt [Laceration], zyskuje: [HardenedBlood] 1",
       "kr_sha256": "b1dfc6a0fc8dbbea2b9c97941ba777c05fab64df9084d2999c5cda8ed3d53a92",
-      "en_sha256": "c97b629473e051b28dec5afdfb4f0bff5fda5b1ae4a7a35d114141fd1cb68cbc",
-      "origin": "ai"
+      "en_sha256": "c97b629473e051b28dec5afdfb4f0bff5fda5b1ae4a7a35d114141fd1cb68cbc"
     },
     "dataList[id=9015804].levelList[level=1].name": {
       "pl": "Garda",
@@ -117,22 +101,19 @@
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9015901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9015901].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +1)",
       "kr_sha256": "b204b8da0a1e39d33e047e709b130778052fb30c79e33af882d0d3ba7fdc895c",
-      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8",
-      "origin": "ai"
+      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8"
     },
     "dataList[id=9015901].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli ta jednostka ma [HardenedBlood] i efekt Monety tej Umiejętności nakłada [Burst], dodatkowo nakłada 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Jeśli ma na sobie [HardenedBlood] i moneta tej umiejętności nakłada [Burst], dodatkowo: [Laceration] (licznik +1)",
       "kr_sha256": "a7d9a56e212c99fedc3f34a270968378ff08f1ed626a951bd5037be92ba71866",
-      "en_sha256": "85ac2bfc4e43724af35da70877da775160f5c19fe99beb19ea6d86e4e010ce3b",
-      "origin": "ai"
+      "en_sha256": "85ac2bfc4e43724af35da70877da775160f5c19fe99beb19ea6d86e4e010ce3b"
     },
     "dataList[id=9015901].levelList[level=1].name": {
       "pl": "Grzmotnięcie Twardej Krwi",
@@ -140,34 +121,29 @@
       "en_sha256": "1f8328267472d792828b24ed44f941b398fcdd8c738dfcfc1d1fc777923398c1"
     },
     "dataList[id=9015902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
       "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
-      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
-      "origin": "ai"
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a"
     },
     "dataList[id=9015902].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
       "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
-      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
-      "origin": "ai"
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a"
     },
     "dataList[id=9015902].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +1)",
       "kr_sha256": "b204b8da0a1e39d33e047e709b130778052fb30c79e33af882d0d3ba7fdc895c",
-      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8",
-      "origin": "ai"
+      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8"
     },
     "dataList[id=9015902].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [Laceration], zyskuje: [HardenedBlood] 1",
       "kr_sha256": "1f28ff28c183d28c87142db1ec8b21a0179d979f74274b6d8156edc9b6b95cbe",
-      "en_sha256": "207cccf076dd41864db86c865094f91b573ca88ba5d81eb3f2c2606b07e8d780",
-      "origin": "ai"
+      "en_sha256": "207cccf076dd41864db86c865094f91b573ca88ba5d81eb3f2c2606b07e8d780"
     },
     "dataList[id=9015902].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1\n[WhenUse] jeżeli ta jednostka ma 3+ [HardenedBlood] i efekt Monety tej Umiejętności nakłada [Burst], dodatkowo nakłada 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1\n[WhenUse] Jeśli [HardenedBlood] na sobie wynosi co najmniej 3 i moneta tej umiejętności nakłada [Burst], dodatkowo nakłada: [Laceration] 1",
       "kr_sha256": "aa92ab5db2baee712d4806a97d1f943acd7adb0c8bb551c1d6f15b1f2165728e",
-      "en_sha256": "838e7a66ce24ce4257b650b628a08b814db528965f6ac157061127aee3fd2153",
-      "origin": "ai"
+      "en_sha256": "838e7a66ce24ce4257b650b628a08b814db528965f6ac157061127aee3fd2153"
     },
     "dataList[id=9015902].levelList[level=1].name": {
       "pl": "Bezcelowy gniew",
@@ -175,46 +151,39 @@
       "en_sha256": "0b8deef183f22cf9ab80fa71e3e963509101ebb1273e446acc89b9b8908f9200"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vulnerable] 1",
       "kr_sha256": "1ef2cb4ccce0ad445521511f2d936d966565989a6318c9c4c870647828f1740e",
-      "en_sha256": "4fc40fe44f33fe8a19b77bbc111e5ec57f7d11ace5a97f948d5d8da75da5826b",
-      "origin": "ai"
+      "en_sha256": "4fc40fe44f33fe8a19b77bbc111e5ec57f7d11ace5a97f948d5d8da75da5826b"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +1)",
       "kr_sha256": "b204b8da0a1e39d33e047e709b130778052fb30c79e33af882d0d3ba7fdc895c",
-      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8",
-      "origin": "ai"
+      "en_sha256": "4e6210a6e93bdca6ebf45c81a4434362ab1ec33090580e3ab742eb37ca3aaff8"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9015903].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 10+ [Laceration], zadaje +20% obrażeń",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 10: obrażenia +20%",
       "kr_sha256": "67c544780449a88819406c5b77f97627d28251841e8bc8e7cc42bf67345d88e6",
-      "en_sha256": "34ecbc5babc3ded60ab4591bf68f7193b1bb4f2e7288b096b2064f9df4063c48",
-      "origin": "ai"
+      "en_sha256": "34ecbc5babc3ded60ab4591bf68f7193b1bb4f2e7288b096b2064f9df4063c48"
     },
     "dataList[id=9015903].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "1cde7ac53d60f60bd6dc1029a8a500055377335c30caa54bbc659dba3335c457",
-      "en_sha256": "695ee3c72e5c15f59ea8694ca20271ae38d46f34f7b5373231033ec529e41034",
-      "origin": "ai"
+      "en_sha256": "695ee3c72e5c15f59ea8694ca20271ae38d46f34f7b5373231033ec529e41034"
     },
     "dataList[id=9015903].levelList[level=1].name": {
       "pl": "Niepohamowane uderzenie z góry",
@@ -222,10 +191,9 @@
       "en_sha256": "afa66675c74d3cd5e934f03f08edd06a243c110d744c8a7de6751ee370c8cec1"
     },
     "dataList[id=9015904].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[WhenUse] Jeśli cel ma efekt [Laceration], zyskuje: [HardenedBlood] 1",
       "kr_sha256": "b1dfc6a0fc8dbbea2b9c97941ba777c05fab64df9084d2999c5cda8ed3d53a92",
-      "en_sha256": "c97b629473e051b28dec5afdfb4f0bff5fda5b1ae4a7a35d114141fd1cb68cbc",
-      "origin": "ai"
+      "en_sha256": "c97b629473e051b28dec5afdfb4f0bff5fda5b1ae4a7a35d114141fd1cb68cbc"
     },
     "dataList[id=9015904].levelList[level=1].name": {
       "pl": "Garda",
@@ -233,22 +201,19 @@
       "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9016901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9016901].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 10 [Laceration] i 1 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 10, [BloodyHand] 1",
       "kr_sha256": "7a3ffda0b5b96580a756807115d5f862d095fb475b31da3c0e6f96f895302cf9",
-      "en_sha256": "3a1bbbea7ee5f5f86a48a0c45e315aaf0bcb91aba6021d49946493d9bcb972f5",
-      "origin": "ai"
+      "en_sha256": "3a1bbbea7ee5f5f86a48a0c45e315aaf0bcb91aba6021d49946493d9bcb972f5"
     },
     "dataList[id=9016901].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zyskuje 10 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[DefeatDuel] Zyskuje: [Laceration] (moc 10, licznik 1)",
       "kr_sha256": "164d3d2b6aa16ff848d3d1fdc61095fe5d7e273b752498cf11d252676520f4e0",
-      "en_sha256": "fa287a6715da9e120c7f5680a4fc58810dd579d31b474a99bdc650531b270d5b",
-      "origin": "ai"
+      "en_sha256": "fa287a6715da9e120c7f5680a4fc58810dd579d31b474a99bdc650531b270d5b"
     },
     "dataList[id=9016901].levelList[level=1].name": {
       "pl": "Smagnięcie Twardej Krwi",
@@ -256,40 +221,34 @@
       "en_sha256": "197986e8970dede6b277d9e90b9ce6481aab258b0c4d100e99f61f165fea5ff9"
     },
     "dataList[id=9016902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9016902].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9016902].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 6+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 6, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9d13e1bb3938fb2566002d11cd1624ec3e8c7fc04955aeb340ef3de49f40d939",
-      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909",
-      "origin": "ai"
+      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909"
     },
     "dataList[id=9016902].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9016902].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 20 [Laceration] i 2 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 20, [BloodyHand] 2",
       "kr_sha256": "f3d47a2f1cd01643d892b03b0083038a2c9444c0f4db83545e2fe2ddaab0c5a1",
-      "en_sha256": "d1e0ab98524454c34ab1518ef1a439abe32b9b97be5695d9cbe89fa736b42d56",
-      "origin": "ai"
+      "en_sha256": "d1e0ab98524454c34ab1518ef1a439abe32b9b97be5695d9cbe89fa736b42d56"
     },
     "dataList[id=9016902].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 8+ [Laceration], zadaje +20% obrażeń",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 8: obrażenia +20%",
       "kr_sha256": "45c591e07a55ad2780d76d9360809d4c442dd820bd7a6bad6b2d9aa4b30bec5b",
-      "en_sha256": "682e2d876292e32c47ceb64a71f6c821a9384a7955a1bf39d4bb688dcf9b1499",
-      "origin": "ai"
+      "en_sha256": "682e2d876292e32c47ceb64a71f6c821a9384a7955a1bf39d4bb688dcf9b1499"
     },
     "dataList[id=9016902].levelList[level=1].name": {
       "pl": "Zamach Twardej Krwi",
@@ -297,28 +256,24 @@
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4"
     },
     "dataList[id=9016903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9016903].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9016903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([Laceration] celu)% Maks. HP (maks. 20%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([Laceration] celu)% maks. HP (maks. 20%)",
       "kr_sha256": "e82268a93728b66bd0932f03c0e86e2ad4802503afde9e1d2c9cf3b880fcf434",
-      "en_sha256": "4b1e9dc165d853a14c01ceaba1270b4789fa2f8811811121cc07c1f1d2b93050",
-      "origin": "ai"
+      "en_sha256": "4b1e9dc165d853a14c01ceaba1270b4789fa2f8811811121cc07c1f1d2b93050"
     },
     "dataList[id=9016903].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Bazowa +1\n[WhenUse] nakładając [Laceration] tą Umiejętnością, dodatkowo nakłada na siebie [Burst] w wysokości własnego [HardenedBlood]\n[EndSkill] zużywa całe [HardenedBlood] i [BloodyHand]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 6: moc bazowa +1\n[WhenUse] Gdy ta umiejętność nakłada [Laceration], dodatkowo nakłada: [Burst] o wartości efektu [HardenedBlood] na sobie\n[EndSkill] Zużywa całość: [HardenedBlood], [BloodyHand]",
       "kr_sha256": "e3981e18865da96f3999b55f15a0616d25406a4a937e2d44962ccef462a31286",
-      "en_sha256": "43c7ac12e480310096c3631797ff8d3004562fa7e6b98142016bd0c01cba3efb",
-      "origin": "ai"
+      "en_sha256": "43c7ac12e480310096c3631797ff8d3004562fa7e6b98142016bd0c01cba3efb"
     },
     "dataList[id=9016903].levelList[level=1].name": {
       "pl": "Wzmocnione uderzenie Twardej Krwi",
@@ -326,16 +281,14 @@
       "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3"
     },
     "dataList[id=9016904].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Laceration] 2",
       "kr_sha256": "f57b8d3c5003cf40bf19533198932431a07e5e8647f7ab0c01d8647b61c81116",
-      "en_sha256": "f8b2ecdf9efc30a8f16e03255f91b08d962add2a52be935933758f7b9adfbe3f",
-      "origin": "ai"
+      "en_sha256": "f8b2ecdf9efc30a8f16e03255f91b08d962add2a52be935933758f7b9adfbe3f"
     },
     "dataList[id=9016904].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każde [HardenedBlood] tej jednostki",
+      "pl": "[WhenUse] Moc bazowa +1 za każdy punkt efektu [HardenedBlood] na sobie",
       "kr_sha256": "4c45c2e9d7038b86233024f6aa5921028648e6d476598fbcbb574ed24f41ea94",
-      "en_sha256": "9b1247e17ebbdc244d51e52825febd159f36cbeaa6131668bf800aab79db9b9e",
-      "origin": "ai"
+      "en_sha256": "9b1247e17ebbdc244d51e52825febd159f36cbeaa6131668bf800aab79db9b9e"
     },
     "dataList[id=9016904].levelList[level=1].name": {
       "pl": "Kontra",
@@ -343,22 +296,19 @@
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9017001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017001].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 10 [Laceration] i 1 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 10, [BloodyHand] 1",
       "kr_sha256": "ce2cd437eecf9d13c4095f01f5dcb45ab9ded131fb87eabdd6b624f88e5a91c2",
-      "en_sha256": "3a1bbbea7ee5f5f86a48a0c45e315aaf0bcb91aba6021d49946493d9bcb972f5",
-      "origin": "ai"
+      "en_sha256": "3a1bbbea7ee5f5f86a48a0c45e315aaf0bcb91aba6021d49946493d9bcb972f5"
     },
     "dataList[id=9017001].levelList[level=1].desc": {
-      "pl": "[DefeatDuel] zyskuje 10 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[DefeatDuel] Zyskuje: [Laceration] (moc 10, licznik 1)",
       "kr_sha256": "164d3d2b6aa16ff848d3d1fdc61095fe5d7e273b752498cf11d252676520f4e0",
-      "en_sha256": "fa287a6715da9e120c7f5680a4fc58810dd579d31b474a99bdc650531b270d5b",
-      "origin": "ai"
+      "en_sha256": "fa287a6715da9e120c7f5680a4fc58810dd579d31b474a99bdc650531b270d5b"
     },
     "dataList[id=9017001].levelList[level=1].name": {
       "pl": "Smagnięcie Twardej Krwi",
@@ -366,40 +316,34 @@
       "en_sha256": "197986e8970dede6b277d9e90b9ce6481aab258b0c4d100e99f61f165fea5ff9"
     },
     "dataList[id=9017002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017002].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017002].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 6+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 6, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9d13e1bb3938fb2566002d11cd1624ec3e8c7fc04955aeb340ef3de49f40d939",
-      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909",
-      "origin": "ai"
+      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909"
     },
     "dataList[id=9017002].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017002].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 20 [Laceration] i 2 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 20, [BloodyHand] 2",
       "kr_sha256": "f8ceb731c3869eb26b22334d226b153f5d6baf3f422cb4a304edfc4c4dbba8f1",
-      "en_sha256": "d1e0ab98524454c34ab1518ef1a439abe32b9b97be5695d9cbe89fa736b42d56",
-      "origin": "ai"
+      "en_sha256": "d1e0ab98524454c34ab1518ef1a439abe32b9b97be5695d9cbe89fa736b42d56"
     },
     "dataList[id=9017002].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 4+ [Laceration], zadaje +10% obrażeń",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 4: obrażenia +10%",
       "kr_sha256": "c063ab842ec7f8f107d387cd5a3e0772578a1f99d19357cd0b80b5b5251c14d3",
-      "en_sha256": "c8f3367150637878f5db3b92d08df430b7783f4a6f2c8bb5ed862aa7e42fb27f",
-      "origin": "ai"
+      "en_sha256": "c8f3367150637878f5db3b92d08df430b7783f4a6f2c8bb5ed862aa7e42fb27f"
     },
     "dataList[id=9017002].levelList[level=1].name": {
       "pl": "Zamach Twardej Krwi",
@@ -407,28 +351,24 @@
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4"
     },
     "dataList[id=9017003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017003].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017003].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([Laceration] celu)% Maks. HP (maks. 20%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([Laceration] celu)% maks. HP (maks. 20%)",
       "kr_sha256": "e82268a93728b66bd0932f03c0e86e2ad4802503afde9e1d2c9cf3b880fcf434",
-      "en_sha256": "4b1e9dc165d853a14c01ceaba1270b4789fa2f8811811121cc07c1f1d2b93050",
-      "origin": "ai"
+      "en_sha256": "4b1e9dc165d853a14c01ceaba1270b4789fa2f8811811121cc07c1f1d2b93050"
     },
     "dataList[id=9017003].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Bazowa +1\n[WhenUse] nakładając [Laceration] tą Umiejętnością, dodatkowo nakłada na siebie [Burst] w wysokości własnego [HardenedBlood]\n[EndSkill] zużywa całe [HardenedBlood] i [BloodyHand]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 6: moc bazowa +1\n[WhenUse] Gdy ta umiejętność nakłada [Laceration], dodatkowo nakłada: [Burst] o wartości efektu [HardenedBlood] na sobie\n[EndSkill] Zużywa całość: [HardenedBlood], [BloodyHand]",
       "kr_sha256": "e3981e18865da96f3999b55f15a0616d25406a4a937e2d44962ccef462a31286",
-      "en_sha256": "43c7ac12e480310096c3631797ff8d3004562fa7e6b98142016bd0c01cba3efb",
-      "origin": "ai"
+      "en_sha256": "43c7ac12e480310096c3631797ff8d3004562fa7e6b98142016bd0c01cba3efb"
     },
     "dataList[id=9017003].levelList[level=1].name": {
       "pl": "Wzmocnione uderzenie Twardej Krwi",
@@ -436,16 +376,14 @@
       "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3"
     },
     "dataList[id=9017004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Laceration] 2",
       "kr_sha256": "f57b8d3c5003cf40bf19533198932431a07e5e8647f7ab0c01d8647b61c81116",
-      "en_sha256": "f8b2ecdf9efc30a8f16e03255f91b08d962add2a52be935933758f7b9adfbe3f",
-      "origin": "ai"
+      "en_sha256": "f8b2ecdf9efc30a8f16e03255f91b08d962add2a52be935933758f7b9adfbe3f"
     },
     "dataList[id=9017004].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Bazowa +1 za każde [HardenedBlood] tej jednostki",
+      "pl": "[WhenUse] Moc bazowa +1 za każdy punkt efektu [HardenedBlood] na sobie",
       "kr_sha256": "4c45c2e9d7038b86233024f6aa5921028648e6d476598fbcbb574ed24f41ea94",
-      "en_sha256": "9b1247e17ebbdc244d51e52825febd159f36cbeaa6131668bf800aab79db9b9e",
-      "origin": "ai"
+      "en_sha256": "9b1247e17ebbdc244d51e52825febd159f36cbeaa6131668bf800aab79db9b9e"
     },
     "dataList[id=9017004].levelList[level=1].name": {
       "pl": "Kontra",
@@ -453,22 +391,19 @@
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9017101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9017101].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9017101].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 5 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 5, licznik 1)",
       "kr_sha256": "61d626c87d23ea269b183a7ccacc1d6f57a0061549551f6ab80ef5b0b7ac7e04",
-      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1",
-      "origin": "ai"
+      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1"
     },
     "dataList[id=9017101].levelList[level=1].name": {
       "pl": "Proszę odpowiedzieć na pytania.",
@@ -476,22 +411,19 @@
       "en_sha256": "d08ca47432d4b3aa7849f4d01737f2bb24253cb8da1edf64de38873c78e15990"
     },
     "dataList[id=9017102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017102].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Laceration], zyskuje 1 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 5, zyskuje: [BloodyHand] 1",
       "kr_sha256": "55b16dc1225e119c4873346f7b00ae34fe7b4b02d95c2098cac763ac192970dd",
-      "en_sha256": "fbcdc9b24a7e5e87ad035f5246a09e9ba3b43863edc1a66ecf9f47bb9aba0412",
-      "origin": "ai"
+      "en_sha256": "fbcdc9b24a7e5e87ad035f5246a09e9ba3b43863edc1a66ecf9f47bb9aba0412"
     },
     "dataList[id=9017102].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 5 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 5, licznik 1)",
       "kr_sha256": "61d626c87d23ea269b183a7ccacc1d6f57a0061549551f6ab80ef5b0b7ac7e04",
-      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1",
-      "origin": "ai"
+      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1"
     },
     "dataList[id=9017102].levelList[level=1].name": {
       "pl": "Proszę mi nie przerywać!",
@@ -499,22 +431,19 @@
       "en_sha256": "f589b81adf86f0a5ba09b6e83d93b966fdb4b7d73a6a27bc80713d724221bac7"
     },
     "dataList[id=9017103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9017103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[EndSkill] jeżeli ta Umiejętność nie zużyła [BloodDinner], zyskuje 10 [Laceration] i 1 [BloodyHand].",
+      "pl": "[EndSkill] Jeśli ta umiejętność nie zużywa efektu [BloodDinner], zyskuje: [Laceration] 10, [BloodyHand] 1.",
       "kr_sha256": "2e4d160ef46de5dc16273293ab14c8cff635fd23f2e9f22f15b7a4b0e9b10636",
-      "en_sha256": "cfedab00f896410c341c08bfb8dd70aa28cd7963967519127670d89c8b51249b",
-      "origin": "ai"
+      "en_sha256": "cfedab00f896410c341c08bfb8dd70aa28cd7963967519127670d89c8b51249b"
     },
     "dataList[id=9017103].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa do 50 [BloodDinner]; zyskuje 1 [BloodyHand] za każde 10 zużytych [BloodDinner]\n[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1",
+      "pl": "[WhenUse] Zużywa do 50: [BloodDinner]; za każde 10: [BloodyHand] 1\n[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "03ba6961ae4fd6953e502f1c95b19d961b007b602336b6785494f3fab5d6f523",
-      "en_sha256": "caa8153f3be6993db6d33f61e9a610b06865300f688fed60f451d59ccce53f8d",
-      "origin": "ai"
+      "en_sha256": "caa8153f3be6993db6d33f61e9a610b06865300f688fed60f451d59ccce53f8d"
     },
     "dataList[id=9017103].levelList[level=1].name": {
       "pl": "Wyblakła cierpliwość",
@@ -522,40 +451,34 @@
       "en_sha256": "7599e2c4ce214846fd0ad2872409bbe9941727009a47e695b17a56f50d96be87"
     },
     "dataList[id=9017104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017104].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017104].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zużywa całe [BloodyHand], by nałożyć 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Zużywa całość: [BloodyHand]; [Laceration] celu: licznik +3",
       "kr_sha256": "568f6abae56dc93261fba35fec01598f874305396d54a3f4db8c240ee0389a4b",
-      "en_sha256": "88fc5147609653bf05508a68d729a99a80f4306c0361f2ebf4dedd551c8e1389",
-      "origin": "ai"
+      "en_sha256": "88fc5147609653bf05508a68d729a99a80f4306c0361f2ebf4dedd551c8e1389"
     },
     "dataList[id=9017104].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zużywa całe własne [HardenedBlood], zwiększa [BloodDinner] o (zużyte [HardenedBlood] x 3) i zyskuje 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Zużywa cały efekt [HardenedBlood] na sobie; [BloodDinner] rośnie o (zużyta wartość x 3) i zyskuje: [Laceration] 5",
       "kr_sha256": "d7bbc69ef971c30a054750820303ac8b290f310d94eb29e0ddbb1c7acac425fe",
-      "en_sha256": "8d5f12d9d9ff88b2a5d7162f59fb8e094deee8e7803dca2998d0d17c7c13c038",
-      "origin": "ai"
+      "en_sha256": "8d5f12d9d9ff88b2a5d7162f59fb8e094deee8e7803dca2998d0d17c7c13c038"
     },
     "dataList[id=9017104].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([Laceration] celu)% Maks. HP (maks. 30%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([Laceration] celu)% maks. HP (maks. 30%)",
       "kr_sha256": "0407249e113b935f8836995c3dffe3b9582276231967a4377b4d0813621baa49",
-      "en_sha256": "3ca3ab60b01285cc0c414cf135109120642e0f55524fe3cae35b8bf81c3b4543",
-      "origin": "ai"
+      "en_sha256": "3ca3ab60b01285cc0c414cf135109120642e0f55524fe3cae35b8bf81c3b4543"
     },
     "dataList[id=9017104].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1\n[WhenUse] Moc Starcia +1 za każde [HardenedBlood] tej jednostki\n[DefeatDuel] traci 2 [BloodyHand]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1\n[WhenUse] Siła starcia +1 za każdy punkt efektu [HardenedBlood] na sobie\n[DefeatDuel] [BloodyHand] -2",
       "kr_sha256": "9749645cf43a0b614367a760c75408bb84355748bde70377c4ab7e687d5b502d",
-      "en_sha256": "61355fd8e20400899c8848e47943f8adae1480a842090db1efff39031171371e",
-      "origin": "ai"
+      "en_sha256": "61355fd8e20400899c8848e47943f8adae1480a842090db1efff39031171371e"
     },
     "dataList[id=9017104].levelList[level=1].name": {
       "pl": "Niekończąca się spowiedź",
@@ -563,16 +486,14 @@
       "en_sha256": "3882660f351574d0dbbd4303fa627aad946c05363ae4b0b9369e7b97ec0d0ea0"
     },
     "dataList[id=9017105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9017105].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 1+ [BloodyHand], Moc Bazowa +1\n[WhenUse] przy 3+ [HardenedBlood], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [BloodyHand] wynosi co najmniej 1: moc bazowa +1\n[WhenUse] Jeśli [HardenedBlood] na sobie wynosi co najmniej 3: moc monety +1",
       "kr_sha256": "acc4c237f50b7b27b3e104ca4dbcf1d58729a8c676b9f900f2cf37aa7a430530",
-      "en_sha256": "e6cda58d6d13865fa5a5a5f93189a8abd524e790bce77d8bc9218f2c858c50a1",
-      "origin": "ai"
+      "en_sha256": "e6cda58d6d13865fa5a5a5f93189a8abd524e790bce77d8bc9218f2c858c50a1"
     },
     "dataList[id=9017105].levelList[level=1].name": {
       "pl": "Kontra",
@@ -580,22 +501,19 @@
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9017201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017201].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=9017201].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 5 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 5, licznik 1)",
       "kr_sha256": "61d626c87d23ea269b183a7ccacc1d6f57a0061549551f6ab80ef5b0b7ac7e04",
-      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1",
-      "origin": "ai"
+      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1"
     },
     "dataList[id=9017201].levelList[level=1].name": {
       "pl": "Proszę odpowiedzieć na pytania.",
@@ -603,22 +521,19 @@
       "en_sha256": "d08ca47432d4b3aa7849f4d01737f2bb24253cb8da1edf64de38873c78e15990"
     },
     "dataList[id=9017202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9017202].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 5+ [Laceration], zyskuje 1 [BloodyHand]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 5, zyskuje: [BloodyHand] 1",
       "kr_sha256": "55b16dc1225e119c4873346f7b00ae34fe7b4b02d95c2098cac763ac192970dd",
-      "en_sha256": "fbcdc9b24a7e5e87ad035f5246a09e9ba3b43863edc1a66ecf9f47bb9aba0412",
-      "origin": "ai"
+      "en_sha256": "fbcdc9b24a7e5e87ad035f5246a09e9ba3b43863edc1a66ecf9f47bb9aba0412"
     },
     "dataList[id=9017202].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 5 [Laceration] i 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 5, licznik 1)",
       "kr_sha256": "61d626c87d23ea269b183a7ccacc1d6f57a0061549551f6ab80ef5b0b7ac7e04",
-      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1",
-      "origin": "ai"
+      "en_sha256": "30a9c58a8934252059e9756cc220fe22da4e473fe82170d2b3c6c3c4baefdfc1"
     },
     "dataList[id=9017202].levelList[level=1].name": {
       "pl": "Proszę mi nie przerywać!",
@@ -626,22 +541,19 @@
       "en_sha256": "f589b81adf86f0a5ba09b6e83d93b966fdb4b7d73a6a27bc80713d724221bac7"
     },
     "dataList[id=9017203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9017203].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[EndSkill] jeżeli ta Umiejętność nie zużyła [BloodDinner], zyskuje 10 [Laceration] i 1 [BloodyHand].",
+      "pl": "[EndSkill] Jeśli ta umiejętność nie zużywa efektu [BloodDinner], zyskuje: [Laceration] 10, [BloodyHand] 1.",
       "kr_sha256": "2e4d160ef46de5dc16273293ab14c8cff635fd23f2e9f22f15b7a4b0e9b10636",
-      "en_sha256": "cfedab00f896410c341c08bfb8dd70aa28cd7963967519127670d89c8b51249b",
-      "origin": "ai"
+      "en_sha256": "cfedab00f896410c341c08bfb8dd70aa28cd7963967519127670d89c8b51249b"
     },
     "dataList[id=9017203].levelList[level=1].desc": {
-      "pl": "[WhenUse] zużywa do 50 [BloodDinner]; zyskuje 1 [BloodyHand] za każde 10 zużytych [BloodDinner]\n[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1",
+      "pl": "[WhenUse] Zużywa do 50: [BloodDinner]; za każde 10: [BloodyHand] 1\n[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "03ba6961ae4fd6953e502f1c95b19d961b007b602336b6785494f3fab5d6f523",
-      "en_sha256": "caa8153f3be6993db6d33f61e9a610b06865300f688fed60f451d59ccce53f8d",
-      "origin": "ai"
+      "en_sha256": "caa8153f3be6993db6d33f61e9a610b06865300f688fed60f451d59ccce53f8d"
     },
     "dataList[id=9017203].levelList[level=1].name": {
       "pl": "Wyblakła cierpliwość",
@@ -649,40 +561,34 @@
       "en_sha256": "7599e2c4ce214846fd0ad2872409bbe9941727009a47e695b17a56f50d96be87"
     },
     "dataList[id=9017204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017204].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9017204].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zużywa całe [BloodyHand], by nałożyć 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Zużywa całość: [BloodyHand]; [Laceration] celu: licznik +3",
       "kr_sha256": "568f6abae56dc93261fba35fec01598f874305396d54a3f4db8c240ee0389a4b",
-      "en_sha256": "88fc5147609653bf05508a68d729a99a80f4306c0361f2ebf4dedd551c8e1389",
-      "origin": "ai"
+      "en_sha256": "88fc5147609653bf05508a68d729a99a80f4306c0361f2ebf4dedd551c8e1389"
     },
     "dataList[id=9017204].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zużywa całe własne [HardenedBlood], zwiększa [BloodDinner] o (zużyte [HardenedBlood] x 3) i zyskuje 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Zużywa cały efekt [HardenedBlood] na sobie; [BloodDinner] rośnie o (zużyta wartość x 3) i zyskuje: [Laceration] 5",
       "kr_sha256": "d7bbc69ef971c30a054750820303ac8b290f310d94eb29e0ddbb1c7acac425fe",
-      "en_sha256": "8d5f12d9d9ff88b2a5d7162f59fb8e094deee8e7803dca2998d0d17c7c13c038",
-      "origin": "ai"
+      "en_sha256": "8d5f12d9d9ff88b2a5d7162f59fb8e094deee8e7803dca2998d0d17c7c13c038"
     },
     "dataList[id=9017204].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([Laceration] celu)% Maks. HP (maks. 30%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([Laceration] celu)% maks. HP (maks. 30%)",
       "kr_sha256": "0407249e113b935f8836995c3dffe3b9582276231967a4377b4d0813621baa49",
-      "en_sha256": "3ca3ab60b01285cc0c414cf135109120642e0f55524fe3cae35b8bf81c3b4543",
-      "origin": "ai"
+      "en_sha256": "3ca3ab60b01285cc0c414cf135109120642e0f55524fe3cae35b8bf81c3b4543"
     },
     "dataList[id=9017204].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Laceration], Moc Monety +1\n[WhenUse] Moc Starcia +1 za każde [HardenedBlood] tej jednostki\n[DefeatDuel] traci 2 [BloodyHand]",
+      "pl": "[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 5: moc monety +1\n[WhenUse] Siła starcia +1 za każdy punkt efektu [HardenedBlood] na sobie\n[DefeatDuel] [BloodyHand] -2",
       "kr_sha256": "9749645cf43a0b614367a760c75408bb84355748bde70377c4ab7e687d5b502d",
-      "en_sha256": "61355fd8e20400899c8848e47943f8adae1480a842090db1efff39031171371e",
-      "origin": "ai"
+      "en_sha256": "61355fd8e20400899c8848e47943f8adae1480a842090db1efff39031171371e"
     },
     "dataList[id=9017204].levelList[level=1].name": {
       "pl": "Niekończąca się spowiedź",
@@ -690,16 +596,14 @@
       "en_sha256": "3882660f351574d0dbbd4303fa627aad946c05363ae4b0b9369e7b97ec0d0ea0"
     },
     "dataList[id=9017205].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
-      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9",
-      "origin": "ai"
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
     },
     "dataList[id=9017205].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 1+ [BloodyHand], Moc Bazowa +1\n[WhenUse] przy 3+ [HardenedBlood], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [BloodyHand] wynosi co najmniej 1: moc bazowa +1\n[WhenUse] Jeśli [HardenedBlood] na sobie wynosi co najmniej 3: moc monety +1",
       "kr_sha256": "acc4c237f50b7b27b3e104ca4dbcf1d58729a8c676b9f900f2cf37aa7a430530",
-      "en_sha256": "e6cda58d6d13865fa5a5a5f93189a8abd524e790bce77d8bc9218f2c858c50a1",
-      "origin": "ai"
+      "en_sha256": "e6cda58d6d13865fa5a5a5f93189a8abd524e790bce77d8bc9218f2c858c50a1"
     },
     "dataList[id=9017205].levelList[level=1].name": {
       "pl": "Kontra",
@@ -707,22 +611,19 @@
       "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9017301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2 (licznik +2)",
       "kr_sha256": "f76c48b344cd949a575e57028b98ef18cde770a4ee65e7d3a756f5ca1c90ba82",
-      "en_sha256": "428b0c474658408ab45d35b7285985a412fb748436c4051589d487ca6f8d97ff",
-      "origin": "ai"
+      "en_sha256": "428b0c474658408ab45d35b7285985a412fb748436c4051589d487ca6f8d97ff"
     },
     "dataList[id=9017301].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [Burst]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Burst] 2",
       "kr_sha256": "4edb09530cff5586b613402655aa5e0149cfa3549fc09fd51d79f54870dd6dc4",
-      "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f",
-      "origin": "ai"
+      "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f"
     },
     "dataList[id=9017301].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +1",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +1",
       "kr_sha256": "eb45df0c0ddc3ead9883f4edbd3308976dbcdf4e04a34812eafd0eb23a4c037a",
-      "en_sha256": "6ee4aa7326c6e0b3a1fe8d47867cfe61f429d05ed862640832a81b00c3d39217",
-      "origin": "ai"
+      "en_sha256": "6ee4aa7326c6e0b3a1fe8d47867cfe61f429d05ed862640832a81b00c3d39217"
     },
     "dataList[id=9017301].levelList[level=1].name": {
       "pl": "Cięcie w dół Twardej Krwi",
@@ -730,28 +631,24 @@
       "en_sha256": "69f65a4cdcf9492742f37cc61ad3da9b791ef6f0a290531e5f1c920398ace150"
     },
     "dataList[id=9017302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 6+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 6, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9d13e1bb3938fb2566002d11cd1624ec3e8c7fc04955aeb340ef3de49f40d939",
-      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909",
-      "origin": "ai"
+      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909"
     },
     "dataList[id=9017302].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration] i 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3 (licznik +2)",
       "kr_sha256": "fdcf7493894efbe53ee728f047380a1dcd798949feb28cb02cf8ae4aa43b5131",
-      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5",
-      "origin": "ai"
+      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5"
     },
     "dataList[id=9017302].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 1 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 1",
       "kr_sha256": "2cb9db591ff8efc9c784caae2feb92b2cfbed0a4387b7870977548e55d38a2b9",
-      "en_sha256": "052df4b06ed96ec8277861b78e55b27d12e088d2b2abcbc6fb865c1b942cf9dc",
-      "origin": "ai"
+      "en_sha256": "052df4b06ed96ec8277861b78e55b27d12e088d2b2abcbc6fb865c1b942cf9dc"
     },
     "dataList[id=9017302].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 5 [FestivalFever] tej jednostki lub 6 [Laceration] celu (maks. 2)\n[WhenUse] zyskuje 15 [Laceration], natychmiast uruchamia je raz i traci 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Za każde 5 pkt efektu [FestivalFever] na sobie lub 6 pkt efektu [Laceration] celu: moc końcowa +1 (maks. 2)\n[WhenUse] Zyskuje: [Laceration] 15, od razu wywołuje ten efekt (1 raz), po czym licznik -1",
       "kr_sha256": "8f7dbffd03c95dd5b25cb5dcdc9880df837cee6a8e48480d66b14a8cc09244da",
-      "en_sha256": "2e966e21f03cb67591c69bb079f8b33651ae3575ffc7269a5b1176720fc14ea1",
-      "origin": "ai"
+      "en_sha256": "2e966e21f03cb67591c69bb079f8b33651ae3575ffc7269a5b1176720fc14ea1"
     },
     "dataList[id=9017302].levelList[level=1].name": {
       "pl": "Strugnięcie Twardej Krwi",
@@ -759,28 +656,24 @@
       "en_sha256": "1c377d31fdd08fdf8ae69200db9b12e37038455561097f32fc780e60085f9fee"
     },
     "dataList[id=9017303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada na siebie [Laceration] i [Burst] w wysokości własnego [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration], [Burst] o wartości efektu [HardenedBlood] na sobie",
       "kr_sha256": "37cc50f70c33a6dcd9ae9f4bf640eb02224b7e979b3ef6130f6ed1e9ba9091b8",
-      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3",
-      "origin": "ai"
+      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3"
     },
     "dataList[id=9017303].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([FestivalFever] x 2.5)% Maks. HP (maks. 20%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([FestivalFever] x 2,5)% maks. HP (maks. 20%)",
       "kr_sha256": "e7279df306b187854f2e818c492f4f528a00f2e0c27550adebc5203347db92b6",
-      "en_sha256": "f73007d9816256b4eebb312dad1cac9c94abb6baef43b36e90fe4054093fd957",
-      "origin": "ai"
+      "en_sha256": "f73007d9816256b4eebb312dad1cac9c94abb6baef43b36e90fe4054093fd957"
     },
     "dataList[id=9017303].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 2 [FestivalFever]",
+      "pl": "[OnSucceedAttack] Zyskuje: [FestivalFever] 2",
       "kr_sha256": "7a9e7e5bf8f7136408e8a2534469e935875cb6ef89d40c5bee5f06100c361c91",
-      "en_sha256": "f26fa1e8b123ed116484823dadadb5c9b05f15ed189d8467035a2eafa75e39af",
-      "origin": "ai"
+      "en_sha256": "f26fa1e8b123ed116484823dadadb5c9b05f15ed189d8467035a2eafa75e39af"
     },
     "dataList[id=9017303].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 15 [Laceration] i 2 Licznika [Laceration], natychmiast uruchamia je 2 razy, po czym traci 2 Licznika [Laceration]\n[EndBattle] zużywa całe [HardenedBlood] i [FestivalFever]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 15, licznik 2), od razu wywołuje ten efekt (2 razy), po czym licznik -2\n[EndBattle] Zużywa całość: [HardenedBlood], [FestivalFever]",
       "kr_sha256": "b82e21590b68ff29be2481b62ce957a8a568aca09b8ed91552eec0134d3af89b",
-      "en_sha256": "0ee8d1f92f556bcefecdb41d121f791716e8e0494e94e0435a2c642101c745e7",
-      "origin": "ai"
+      "en_sha256": "0ee8d1f92f556bcefecdb41d121f791716e8e0494e94e0435a2c642101c745e7"
     },
     "dataList[id=9017303].levelList[level=1].name": {
       "pl": "Wzmocnione rozwinięcie Twardej Krwi",
@@ -788,10 +681,9 @@
       "en_sha256": "011c12ac42421403c4a0fc8e61c167a9351e3b371c6272a1214067d2c6d13840"
     },
     "dataList[id=9017304].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +1\n[StartBattle] zyskuje 2 [FestivalFever]\n[OnDefeatEvade] traci 2 [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +1\n[StartBattle] Zyskuje: [FestivalFever] 2\n[OnDefeatEvade] Traci: [FestivalFever] 2",
       "kr_sha256": "edd89b76d2078de26650ad4ea9225fd7a32a41660c28df734f4cb9d4a92b5338",
-      "en_sha256": "a9e3d8faab110c8b866d82c7686289efb0801be101daa75ee9148f4618cda26a",
-      "origin": "ai"
+      "en_sha256": "a9e3d8faab110c8b866d82c7686289efb0801be101daa75ee9148f4618cda26a"
     },
     "dataList[id=9017304].levelList[level=1].name": {
       "pl": "Unik",
@@ -799,22 +691,19 @@
       "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9017401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9017401].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [Burst]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Burst] 2",
       "kr_sha256": "4edb09530cff5586b613402655aa5e0149cfa3549fc09fd51d79f54870dd6dc4",
-      "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f",
-      "origin": "ai"
+      "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f"
     },
     "dataList[id=9017401].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +1",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +1",
       "kr_sha256": "eb45df0c0ddc3ead9883f4edbd3308976dbcdf4e04a34812eafd0eb23a4c037a",
-      "en_sha256": "6ee4aa7326c6e0b3a1fe8d47867cfe61f429d05ed862640832a81b00c3d39217",
-      "origin": "ai"
+      "en_sha256": "6ee4aa7326c6e0b3a1fe8d47867cfe61f429d05ed862640832a81b00c3d39217"
     },
     "dataList[id=9017401].levelList[level=1].name": {
       "pl": "Zamach Twardej Krwi",
@@ -822,28 +711,24 @@
       "en_sha256": "9145122c58dc25b258899fba4c535906cfc9696352e49cb98ef17451f73a7dd4"
     },
     "dataList[id=9017402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma 6+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Jeśli [Laceration] celu wynosi co najmniej 6, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9d13e1bb3938fb2566002d11cd1624ec3e8c7fc04955aeb340ef3de49f40d939",
-      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909",
-      "origin": "ai"
+      "en_sha256": "95954774f05546e7cdb52a937346cf022e50f2d5dc5eff31645a78488b36f909"
     },
     "dataList[id=9017402].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration] i 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3 (licznik +2)",
       "kr_sha256": "fdcf7493894efbe53ee728f047380a1dcd798949feb28cb02cf8ae4aa43b5131",
-      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5",
-      "origin": "ai"
+      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5"
     },
     "dataList[id=9017402].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 1 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 1",
       "kr_sha256": "2cb9db591ff8efc9c784caae2feb92b2cfbed0a4387b7870977548e55d38a2b9",
-      "en_sha256": "052df4b06ed96ec8277861b78e55b27d12e088d2b2abcbc6fb865c1b942cf9dc",
-      "origin": "ai"
+      "en_sha256": "052df4b06ed96ec8277861b78e55b27d12e088d2b2abcbc6fb865c1b942cf9dc"
     },
     "dataList[id=9017402].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 5 [FestivalFever] tej jednostki lub 6 [Laceration] celu (maks. 2)\n[WhenUse] zyskuje 15 [Laceration], natychmiast uruchamia je raz i traci 1 Licznika [Laceration]",
+      "pl": "[WhenUse] Za każde 5 pkt efektu [FestivalFever] na sobie lub 6 pkt efektu [Laceration] celu: moc końcowa +1 (maks. 2)\n[WhenUse] Zyskuje: [Laceration] 15, od razu wywołuje ten efekt (1 raz), po czym licznik -1",
       "kr_sha256": "8f7dbffd03c95dd5b25cb5dcdc9880df837cee6a8e48480d66b14a8cc09244da",
-      "en_sha256": "2e966e21f03cb67591c69bb079f8b33651ae3575ffc7269a5b1176720fc14ea1",
-      "origin": "ai"
+      "en_sha256": "2e966e21f03cb67591c69bb079f8b33651ae3575ffc7269a5b1176720fc14ea1"
     },
     "dataList[id=9017402].levelList[level=1].name": {
       "pl": "Dzikie dźgnięcia Twardej Krwi",
@@ -851,28 +736,24 @@
       "en_sha256": "658ddfb6729a0bc079734b285e249b6b96a1abfceab89bc83cd05f15b0ed8cf5"
     },
     "dataList[id=9017403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada na siebie [Laceration] i [Burst] w wysokości własnego [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration], [Burst] o wartości efektu [HardenedBlood] na sobie",
       "kr_sha256": "37cc50f70c33a6dcd9ae9f4bf640eb02224b7e979b3ef6130f6ed1e9ba9091b8",
-      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3",
-      "origin": "ai"
+      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3"
     },
     "dataList[id=9017403].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([FestivalFever] x 2.5)% Maks. HP (maks. 20%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([FestivalFever] x 2,5)% maks. HP (maks. 20%)",
       "kr_sha256": "e7279df306b187854f2e818c492f4f528a00f2e0c27550adebc5203347db92b6",
-      "en_sha256": "f73007d9816256b4eebb312dad1cac9c94abb6baef43b36e90fe4054093fd957",
-      "origin": "ai"
+      "en_sha256": "f73007d9816256b4eebb312dad1cac9c94abb6baef43b36e90fe4054093fd957"
     },
     "dataList[id=9017403].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 2 [FestivalFever]",
+      "pl": "[OnSucceedAttack] Zyskuje: [FestivalFever] 2",
       "kr_sha256": "7a9e7e5bf8f7136408e8a2534469e935875cb6ef89d40c5bee5f06100c361c91",
-      "en_sha256": "f26fa1e8b123ed116484823dadadb5c9b05f15ed189d8467035a2eafa75e39af",
-      "origin": "ai"
+      "en_sha256": "f26fa1e8b123ed116484823dadadb5c9b05f15ed189d8467035a2eafa75e39af"
     },
     "dataList[id=9017403].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 15 [Laceration] i 2 Licznika [Laceration], natychmiast uruchamia je 2 razy, po czym traci 2 Licznika [Laceration]\n[EndBattle] zużywa całe [HardenedBlood] i [FestivalFever]",
+      "pl": "[WhenUse] Zyskuje: [Laceration] (moc 15, licznik 2), od razu wywołuje ten efekt (2 razy), po czym licznik -2\n[EndBattle] Zużywa całość: [HardenedBlood], [FestivalFever]",
       "kr_sha256": "b82e21590b68ff29be2481b62ce957a8a568aca09b8ed91552eec0134d3af89b",
-      "en_sha256": "0ee8d1f92f556bcefecdb41d121f791716e8e0494e94e0435a2c642101c745e7",
-      "origin": "ai"
+      "en_sha256": "0ee8d1f92f556bcefecdb41d121f791716e8e0494e94e0435a2c642101c745e7"
     },
     "dataList[id=9017403].levelList[level=1].name": {
       "pl": "Wzmocnione rozwinięcie Twardej Krwi",
@@ -880,10 +761,9 @@
       "en_sha256": "011c12ac42421403c4a0fc8e61c167a9351e3b371c6272a1214067d2c6d13840"
     },
     "dataList[id=9017404].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +1\n[StartBattle] zyskuje 2 [FestivalFever]\n[OnDefeatEvade] traci 2 [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +1\n[StartBattle] Zyskuje: [FestivalFever] 2\n[OnDefeatEvade] Traci: [FestivalFever] 2",
       "kr_sha256": "edd89b76d2078de26650ad4ea9225fd7a32a41660c28df734f4cb9d4a92b5338",
-      "en_sha256": "a9e3d8faab110c8b866d82c7686289efb0801be101daa75ee9148f4618cda26a",
-      "origin": "ai"
+      "en_sha256": "a9e3d8faab110c8b866d82c7686289efb0801be101daa75ee9148f4618cda26a"
     },
     "dataList[id=9017404].levelList[level=1].name": {
       "pl": "Unik",
@@ -891,22 +771,19 @@
       "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9017501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration] i 2 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3 (licznik +2)",
       "kr_sha256": "fdcf7493894efbe53ee728f047380a1dcd798949feb28cb02cf8ae4aa43b5131",
-      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5",
-      "origin": "ai"
+      "en_sha256": "77ea60a941795d57129e3200a940be704d9141aaa876ab3a25c1006ae3cd33c5"
     },
     "dataList[id=9017501].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Burst] 3",
       "kr_sha256": "266586e38d78f602a258f2a40cf9a971484fd3341b577eca3566f3aedac3a539",
-      "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26",
-      "origin": "ai"
+      "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26"
     },
     "dataList[id=9017501].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +2",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +2",
       "kr_sha256": "7b791b611e0f4f93c5e87ec8a7f37a102ab6775d91d66c426a6d9f2900785944",
-      "en_sha256": "daef1286f39a1a358816d60cde4efa082cb10d0922fa11b34920c3f94b6bfb24",
-      "origin": "ai"
+      "en_sha256": "daef1286f39a1a358816d60cde4efa082cb10d0922fa11b34920c3f94b6bfb24"
     },
     "dataList[id=9017501].levelList[level=1].name": {
       "pl": "Zapraszamy na Festyn Cudów!",
@@ -914,34 +791,29 @@
       "en_sha256": "fc6279358997db45678d1033737162d7c6e1c7d0f03c80b052733a3c91d071ba"
     },
     "dataList[id=9017502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 1 [HardenedBlood] za każde 6 [Laceration] celu (maks. 2)",
+      "pl": "[OnSucceedAttack] Za każde 6 pkt efektu [Laceration] celu zyskuje: [HardenedBlood] 1 (maks. 2)",
       "kr_sha256": "59ad86e6fcd6f663edd852e05f75eeb4bd78fa8c48def53e0dd5a40f5902db0c",
-      "en_sha256": "546a26ba684cf0c95ebafdecf735e42a5ccbb636be539a392178f6a9d42ca7ea",
-      "origin": "ai"
+      "en_sha256": "546a26ba684cf0c95ebafdecf735e42a5ccbb636be539a392178f6a9d42ca7ea"
     },
     "dataList[id=9017502].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9017502].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[WinDuelAttack] nakłada 4 [Laceration] i 3 Licznika [Laceration]",
+      "pl": "[WinDuelAttack] Nakłada: [Laceration] 4 (licznik +3)",
       "kr_sha256": "d4e0df1c327bdcd7121de8d960069c7498f3803e6583d8cf2682f5350f58e155",
-      "en_sha256": "6937375a1607d0e87f2d874d972ece9c24252575a59b2c4619a47c2217436da4",
-      "origin": "ai"
+      "en_sha256": "6937375a1607d0e87f2d874d972ece9c24252575a59b2c4619a47c2217436da4"
     },
     "dataList[id=9017502].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 2~3 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 2 ~ 3",
       "kr_sha256": "cacf8a1feab38055d373f6a88739735e4479e3633bdcedc80af02a144d293e0d",
-      "en_sha256": "13b139ded6749a35b04d62c564ff846447a700f73bf3cb1f1b6f382a8d01c2ab",
-      "origin": "ai"
+      "en_sha256": "13b139ded6749a35b04d62c564ff846447a700f73bf3cb1f1b6f382a8d01c2ab"
     },
     "dataList[id=9017502].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 5 [FestivalFever] tej jednostki lub 6 [Laceration] celu (maks. 3)\n[WhenUse] przy mniej niż 20 [BloodDinner], zyskuje 20 [Laceration], natychmiast uruchamia je raz, po czym traci 1 Licznika [Laceration]\n[EndSkill] zużywa 20 [BloodDinner]",
+      "pl": "[WhenUse] Za każde 5 pkt efektu [FestivalFever] na sobie lub 6 pkt efektu [Laceration] celu: moc końcowa +1 (maks. 3)\n[WhenUse] Jeśli [BloodDinner] jest poniżej 20, zyskuje: [Laceration] 20, od razu wywołuje ten efekt (1 raz), po czym licznik -1\n[EndSkill] Zużywa: [BloodDinner] 20",
       "kr_sha256": "5e56862c1f6ca45562776936bc69e90e2808416180e4a6d3d56bd5ba168413a8",
-      "en_sha256": "d4764409864068cec144c7950afb321d358a746157762628269cc7d2c4416a0b",
-      "origin": "ai"
+      "en_sha256": "d4764409864068cec144c7950afb321d358a746157762628269cc7d2c4416a0b"
     },
     "dataList[id=9017502].levelList[level=1].name": {
       "pl": "Dołącz do radosnego pochodu!",
@@ -949,22 +821,19 @@
       "en_sha256": "eeb0b067b2551c3c9fe3387db9f2ae08c78a50b0ff55db449458344a2313206d"
     },
     "dataList[id=9017503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9017503].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[WinDuelAttack] zyskuje 2 [FestivalFever]",
+      "pl": "[WinDuelAttack] Zyskuje: [FestivalFever] 2",
       "kr_sha256": "24b767914b46889bec2e668d064883eaebc733b4447275001fd66693643ce3f9",
-      "en_sha256": "a23ec6f088acbd541f5ea9dbd370f5df629fdf6fd535f5fed853d9f96d4f9872",
-      "origin": "ai"
+      "en_sha256": "a23ec6f088acbd541f5ea9dbd370f5df629fdf6fd535f5fed853d9f96d4f9872"
     },
     "dataList[id=9017503].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Monety +1\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Starcia +1",
+      "pl": "[WhenUse] Jeśli [FestivalFever] wynosi co najmniej 5: moc monety +1\n[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 6: siła starcia +1",
       "kr_sha256": "4a4986c7c19a5cc6eb950dc0a24fb27ee1c2b4d1fdc59d8f9a30432d835f4667",
-      "en_sha256": "cef2d8a42eb13361ec39758015730ea27097ff43ed1f591a76f8702268f4363b",
-      "origin": "ai"
+      "en_sha256": "cef2d8a42eb13361ec39758015730ea27097ff43ed1f591a76f8702268f4363b"
     },
     "dataList[id=9017503].levelList[level=1].name": {
       "pl": "Niech zakwitną uśmiechy radości!",
@@ -972,34 +841,29 @@
       "en_sha256": "f50af7623b2b19241f9064465dfbb00b9e1866ae9c73e47693b14f974f200354"
     },
     "dataList[id=9017504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada na siebie [Laceration] i [Burst] w wysokości własnego [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration], [Burst] o wartości efektu [HardenedBlood] na sobie",
       "kr_sha256": "37cc50f70c33a6dcd9ae9f4bf640eb02224b7e979b3ef6130f6ed1e9ba9091b8",
-      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3",
-      "origin": "ai"
+      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3"
     },
     "dataList[id=9017504].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([FestivalFever] x 4)% Maks. HP (maks. 40%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([FestivalFever] x 4)% maks. HP (maks. 40%)",
       "kr_sha256": "7c8386b64d2f8da17a841bb1af206270b1c207bb515fe981a624ad9016e0ecaf",
-      "en_sha256": "99d468e8dca8a2f29daf98afa5970107ee8049d6252905da332475ca2c958339",
-      "origin": "ai"
+      "en_sha256": "99d468e8dca8a2f29daf98afa5970107ee8049d6252905da332475ca2c958339"
     },
     "dataList[id=9017504].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9017504].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 5 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 5",
       "kr_sha256": "2e40d2b2019fbcca6182447de6331d63dfe21f616c8d4e22547751e398988b44",
-      "en_sha256": "baa28fb30af85940cd6ce26c0115979e4c7210693b71eb34aa397db95aaf985c",
-      "origin": "ai"
+      "en_sha256": "baa28fb30af85940cd6ce26c0115979e4c7210693b71eb34aa397db95aaf985c"
     },
     "dataList[id=9017504].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy mniej niż 40 [BloodDinner], zyskuje 20 [Laceration] i 2 Licznika [Laceration], natychmiast uruchamia je 2 razy, po czym traci 2 Licznika [Laceration]\n[EndSkill] zużywa 40 [BloodDinner]\n[EndBattle] zużywa całe [HardenedBlood] i [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [BloodDinner] jest poniżej 40, zyskuje: [Laceration] (moc 20, licznik 2), od razu wywołuje ten efekt (2 razy), po czym licznik -2\n[EndSkill] Zużywa: [BloodDinner] 40\n[EndBattle] Zużywa całość: [HardenedBlood], [FestivalFever]",
       "kr_sha256": "67f6cf01f5686b213272e1587bf050b6c7e269532335b3c5f31a7cd9bb88c4db",
-      "en_sha256": "ba22f57e5a007439904a0f9644194dc055c113f178f0fe199aa09f2c6161f1ab",
-      "origin": "ai"
+      "en_sha256": "ba22f57e5a007439904a0f9644194dc055c113f178f0fe199aa09f2c6161f1ab"
     },
     "dataList[id=9017504].levelList[level=1].name": {
       "pl": "Wieczne Królestwo Szczęścia, La Manchaland!",
@@ -1007,10 +871,9 @@
       "en_sha256": "9c6d1a6d8a64cb4dff2b1897ae8c7c9be54fc7cea7495c232493ccaab294eeb7"
     },
     "dataList[id=9017505].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +2\n[StartBattle] zyskuje 3 [FestivalFever]\n[OnDefeatEvade] traci 3 [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +2\n[StartBattle] Zyskuje: [FestivalFever] 3\n[OnDefeatEvade] Traci: [FestivalFever] 3",
       "kr_sha256": "721cf0639c3a292a85744248d0ba3f3a56e629e3ca650101caee712a9495b978",
-      "en_sha256": "089851f60f26cb65999672fbe09f4a399ed53d5c773ab826d30b5416c6d246f3",
-      "origin": "ai"
+      "en_sha256": "089851f60f26cb65999672fbe09f4a399ed53d5c773ab826d30b5416c6d246f3"
     },
     "dataList[id=9017505].levelList[level=1].name": {
       "pl": "Unik",
@@ -1018,22 +881,19 @@
       "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9017601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Laceration] i 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2 (licznik +3)",
       "kr_sha256": "eb64c2dd89818c574aac4f8c911c87cf762d3417a45b1cb992b2fa86135de07b",
-      "en_sha256": "2d07348573724f0217a7286f58fb5753e05260013fc9d80d3c10e2be0a380229",
-      "origin": "ai"
+      "en_sha256": "2d07348573724f0217a7286f58fb5753e05260013fc9d80d3c10e2be0a380229"
     },
     "dataList[id=9017601].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttackHead] Nakłada: [Burst] 3",
       "kr_sha256": "266586e38d78f602a258f2a40cf9a971484fd3341b577eca3566f3aedac3a539",
-      "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26",
-      "origin": "ai"
+      "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26"
     },
     "dataList[id=9017601].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +2",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +2",
       "kr_sha256": "7b791b611e0f4f93c5e87ec8a7f37a102ab6775d91d66c426a6d9f2900785944",
-      "en_sha256": "daef1286f39a1a358816d60cde4efa082cb10d0922fa11b34920c3f94b6bfb24",
-      "origin": "ai"
+      "en_sha256": "daef1286f39a1a358816d60cde4efa082cb10d0922fa11b34920c3f94b6bfb24"
     },
     "dataList[id=9017601].levelList[level=1].name": {
       "pl": "Zapraszamy na Festyn Cudów!",
@@ -1041,34 +901,29 @@
       "en_sha256": "fc6279358997db45678d1033737162d7c6e1c7d0f03c80b052733a3c91d071ba"
     },
     "dataList[id=9017602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 1 [HardenedBlood] za każde 6 [Laceration] celu (maks. 2)",
+      "pl": "[OnSucceedAttack] Za każde 6 pkt efektu [Laceration] celu zyskuje: [HardenedBlood] 1 (maks. 2)",
       "kr_sha256": "59ad86e6fcd6f663edd852e05f75eeb4bd78fa8c48def53e0dd5a40f5902db0c",
-      "en_sha256": "546a26ba684cf0c95ebafdecf735e42a5ccbb636be539a392178f6a9d42ca7ea",
-      "origin": "ai"
+      "en_sha256": "546a26ba684cf0c95ebafdecf735e42a5ccbb636be539a392178f6a9d42ca7ea"
     },
     "dataList[id=9017602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9017602].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[WinDuelAttack] nakłada 4 [Laceration] i 3 Licznika [Laceration]",
+      "pl": "[WinDuelAttack] Nakłada: [Laceration] 4 (licznik +3)",
       "kr_sha256": "d4e0df1c327bdcd7121de8d960069c7498f3803e6583d8cf2682f5350f58e155",
-      "en_sha256": "6937375a1607d0e87f2d874d972ece9c24252575a59b2c4619a47c2217436da4",
-      "origin": "ai"
+      "en_sha256": "6937375a1607d0e87f2d874d972ece9c24252575a59b2c4619a47c2217436da4"
     },
     "dataList[id=9017602].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 2~3 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 2 ~ 3",
       "kr_sha256": "cacf8a1feab38055d373f6a88739735e4479e3633bdcedc80af02a144d293e0d",
-      "en_sha256": "13b139ded6749a35b04d62c564ff846447a700f73bf3cb1f1b6f382a8d01c2ab",
-      "origin": "ai"
+      "en_sha256": "13b139ded6749a35b04d62c564ff846447a700f73bf3cb1f1b6f382a8d01c2ab"
     },
     "dataList[id=9017602].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 5 [FestivalFever] tej jednostki lub 6 [Laceration] celu (maks. 3)\n[WhenUse] przy mniej niż 20 [BloodDinner], zyskuje 20 [Laceration], natychmiast uruchamia je raz, po czym traci 1 Licznika [Laceration]\n[EndSkill] zużywa 20 [BloodDinner]",
+      "pl": "[WhenUse] Za każde 5 pkt efektu [FestivalFever] na sobie lub 6 pkt efektu [Laceration] celu: moc końcowa +1 (maks. 3)\n[WhenUse] Jeśli [BloodDinner] jest poniżej 20, zyskuje: [Laceration] 20, od razu wywołuje ten efekt (1 raz), po czym licznik -1\n[EndSkill] Zużywa: [BloodDinner] 20",
       "kr_sha256": "5e56862c1f6ca45562776936bc69e90e2808416180e4a6d3d56bd5ba168413a8",
-      "en_sha256": "d4764409864068cec144c7950afb321d358a746157762628269cc7d2c4416a0b",
-      "origin": "ai"
+      "en_sha256": "d4764409864068cec144c7950afb321d358a746157762628269cc7d2c4416a0b"
     },
     "dataList[id=9017602].levelList[level=1].name": {
       "pl": "Tańczmy wszyscy krok w krok!",
@@ -1076,22 +931,19 @@
       "en_sha256": "95a6e7f6e406e8b87ddb98150abc653d54b6d69a7db6c1c7b2ea3c5f57809f3f"
     },
     "dataList[id=9017603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9017603].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[WinDuelAttack] zyskuje 2 [FestivalFever]",
+      "pl": "[WinDuelAttack] Zyskuje: [FestivalFever] 2",
       "kr_sha256": "24b767914b46889bec2e668d064883eaebc733b4447275001fd66693643ce3f9",
-      "en_sha256": "a23ec6f088acbd541f5ea9dbd370f5df629fdf6fd535f5fed853d9f96d4f9872",
-      "origin": "ai"
+      "en_sha256": "a23ec6f088acbd541f5ea9dbd370f5df629fdf6fd535f5fed853d9f96d4f9872"
     },
     "dataList[id=9017603].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Monety +1\n[WhenUse] jeżeli cel ma 6+ [Laceration], Moc Starcia +1",
+      "pl": "[WhenUse] Jeśli [FestivalFever] wynosi co najmniej 5: moc monety +1\n[WhenUse] Jeśli [Laceration] celu wynosi co najmniej 6: siła starcia +1",
       "kr_sha256": "4a4986c7c19a5cc6eb950dc0a24fb27ee1c2b4d1fdc59d8f9a30432d835f4667",
-      "en_sha256": "cef2d8a42eb13361ec39758015730ea27097ff43ed1f591a76f8702268f4363b",
-      "origin": "ai"
+      "en_sha256": "cef2d8a42eb13361ec39758015730ea27097ff43ed1f591a76f8702268f4363b"
     },
     "dataList[id=9017603].levelList[level=1].name": {
       "pl": "Śpiewajmy radośnie!",
@@ -1099,34 +951,29 @@
       "en_sha256": "d683a36914faf975c5a3cafe71412982d372c7a37b37ab6bfb7ca9a9766f26ff"
     },
     "dataList[id=9017604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada na siebie [Laceration] i [Burst] w wysokości własnego [HardenedBlood]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration], [Burst] o wartości efektu [HardenedBlood] na sobie",
       "kr_sha256": "37cc50f70c33a6dcd9ae9f4bf640eb02224b7e979b3ef6130f6ed1e9ba9091b8",
-      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3",
-      "origin": "ai"
+      "en_sha256": "afc0440800a39834ac4f7754c65c9ffc3fb90c076e26c04312b11e87f4b861c3"
     },
     "dataList[id=9017604].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe ([FestivalFever] x 4)% Maks. HP (maks. 40%)",
+      "pl": "[OnSucceedAttack] Odzyskuje ([FestivalFever] x 4)% maks. HP (maks. 40%)",
       "kr_sha256": "7c8386b64d2f8da17a841bb1af206270b1c207bb515fe981a624ad9016e0ecaf",
-      "en_sha256": "99d468e8dca8a2f29daf98afa5970107ee8049d6252905da332475ca2c958339",
-      "origin": "ai"
+      "en_sha256": "99d468e8dca8a2f29daf98afa5970107ee8049d6252905da332475ca2c958339"
     },
     "dataList[id=9017604].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9017604].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 5 [BloomingThorns]",
+      "pl": "[OnSucceedAttack] Zyskuje: [BloomingThorns] 5",
       "kr_sha256": "2e40d2b2019fbcca6182447de6331d63dfe21f616c8d4e22547751e398988b44",
-      "en_sha256": "baa28fb30af85940cd6ce26c0115979e4c7210693b71eb34aa397db95aaf985c",
-      "origin": "ai"
+      "en_sha256": "baa28fb30af85940cd6ce26c0115979e4c7210693b71eb34aa397db95aaf985c"
     },
     "dataList[id=9017604].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy mniej niż 40 [BloodDinner], zyskuje 20 [Laceration] i 2 Licznika [Laceration], natychmiast uruchamia je 2 razy, po czym traci 2 Licznika [Laceration]\n[EndSkill] zużywa 40 [BloodDinner]\n[EndBattle] zużywa całe [HardenedBlood] i [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [BloodDinner] jest poniżej 40, zyskuje: [Laceration] (moc 20, licznik 2), od razu wywołuje ten efekt (2 razy), po czym licznik -2\n[EndSkill] Zużywa: [BloodDinner] 40\n[EndBattle] Zużywa całość: [HardenedBlood], [FestivalFever]",
       "kr_sha256": "67f6cf01f5686b213272e1587bf050b6c7e269532335b3c5f31a7cd9bb88c4db",
-      "en_sha256": "ba22f57e5a007439904a0f9644194dc055c113f178f0fe199aa09f2c6161f1ab",
-      "origin": "ai"
+      "en_sha256": "ba22f57e5a007439904a0f9644194dc055c113f178f0fe199aa09f2c6161f1ab"
     },
     "dataList[id=9017604].levelList[level=1].name": {
       "pl": "Wieczne Królestwo Szczęścia, La Manchaland!",
@@ -1134,10 +981,9 @@
       "en_sha256": "9c6d1a6d8a64cb4dff2b1897ae8c7c9be54fc7cea7495c232493ccaab294eeb7"
     },
     "dataList[id=9017605].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 5+ [FestivalFever], Moc Końcowa +2\n[StartBattle] zyskuje 3 [FestivalFever]\n[OnDefeatEvade] traci 3 [FestivalFever]",
+      "pl": "[WhenUse] Jeśli [FestivalFever] na sobie wynosi co najmniej 5: moc końcowa +2\n[StartBattle] Zyskuje: [FestivalFever] 3\n[OnDefeatEvade] Traci: [FestivalFever] 3",
       "kr_sha256": "721cf0639c3a292a85744248d0ba3f3a56e629e3ca650101caee712a9495b978",
-      "en_sha256": "089851f60f26cb65999672fbe09f4a399ed53d5c773ab826d30b5416c6d246f3",
-      "origin": "ai"
+      "en_sha256": "089851f60f26cb65999672fbe09f4a399ed53d5c773ab826d30b5416c6d246f3"
     },
     "dataList[id=9017605].levelList[level=1].name": {
       "pl": "Unik",

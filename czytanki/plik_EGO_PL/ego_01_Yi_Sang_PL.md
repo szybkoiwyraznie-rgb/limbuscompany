@@ -16,24 +16,24 @@
 
 ## Katalog E.G.O
 
-| Karta                      | Podtytuł                       |
-| -------------------------- | ------------------------------ |
-| Z Lotu Wrony               | Podstawowe E.G.O Yi Sanga      |
-| Płomień Czwartej Zapałki   | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Kamień Życzeń              | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Rozdzieracz Wymiarów       | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Ślepy Deszcz               | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Minione Dni                | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Złowieszcza Kula           | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Wielki Trzytysięczny Świat | Wyłączny Sprzęt E.G.O Yi Sanga |
-| Uroczysta Żałoba           | Wyłączny Sprzęt E.G.O Yi Sanga |
+| Karta                      | Podtytuł              |
+| -------------------------- | --------------------- |
+| Z Lotu Wrony               | Bazowe E.G.O: Yi Sang |
+| Płomień Czwartej Zapałki   | E.G.O: Yi Sang        |
+| Kamień Życzeń              | E.G.O: Yi Sang        |
+| Rozdzieracz Wymiarów       | E.G.O: Yi Sang        |
+| Ślepy Deszcz               | E.G.O: Yi Sang        |
+| Minione Dni                | E.G.O: Yi Sang        |
+| Złowieszcza Kula           | E.G.O: Yi Sang        |
+| Wielki Trzytysięczny Świat | E.G.O: Yi Sang        |
+| Uroczysta Żałoba           | E.G.O: Yi Sang        |
 
 ## Karty
 
 ### Z Lotu Wrony
 ZAYIN · Standard
 
-*Podstawowe E.G.O Yi Sanga*
+*Bazowe E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -49,15 +49,15 @@ ZAYIN · Standard
 |          1 | Lenistwo | Penetrate |         14 |         +6 |      1 |           −4 |    1 |
 |          3 | Lenistwo | Penetrate |         18 |         +6 |      1 |           −4 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 2 Spadku Mocy Ataku  
-Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 1 Pośpiechu następnej tury
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Spadek Mocy Ataku 2  
+Moneta 1: [Przy trafieniu] Nakłada na wszystkich sojuszników na następną turę: Przyspieszenie 1
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Nakłada 2 Spadek Mocy Ataku  
-Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 Pośpiechu następnej tury
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Nakłada: Spadek Mocy Ataku 2  
+Moneta 1: [Przy trafieniu] Nakłada na wszystkich sojuszników na następną turę: Przyspieszenie 3
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Nakłada 2 Spadek Mocy Ataku  
-Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 Pośpiechu następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 2 Spętania następnej tury
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada: Spadek Mocy Ataku 2  
+Moneta 1: [Przy trafieniu] Nakłada na wszystkich sojuszników na następną turę: Przyspieszenie 3  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 2
 
 #### Wariant inscenizacyjny: Z Lotu Wrony
 
@@ -68,19 +68,19 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Spętania następnej tury
 |          1 | Lenistwo | Penetrate |         14 |         +6 |      1 |           −4 |    1 |
 |          3 | Lenistwo | Penetrate |         18 |         +6 |      1 |           −4 |    1 |
 
-Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] w tej i następnej turze  
-Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]
+Moneta 1: [Przy trafieniu] Nakłada na tę i następną turę: [Spadek Mocy Ataku] 2  
+Moneta 1: [Przy trafieniu] Nakłada na wszystkich sojuszników na następną turę: [Przyspieszenie] 3  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 2
 
 #### Pasywka: Milczenie
 
-Po otrzymaniu obrażeń następna tura zyskuje 3 Spętania; zadaje +20% obrażeń, atakując Typem ataku lub Grzechem, na który odporność celu to Zabójcza lub Słaba  
-(wywołuje 1 raz na turę)
+Po przyjęciu ciosu zyskuje na następną turę: Spętanie 3; przy ataku typem, na który cel ma Słaby punkt lub Podatność, obrażenia +20%  
+(1 raz na turę)
 
 ### Płomień Czwartej Zapałki
 TETH · Spalona Dziewczynka · Season 1: Orientation
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -95,18 +95,18 @@ TETH · Spalona Dziewczynka · Season 1: Orientation
 |          4 | Gniew  | Slash |         12 |         +8 |      1 |           +2 |    5 |
 |          5 | Gniew  | Slash |         14 |        +12 |      1 |           +3 |    5 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 2 Oparzenia
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 2
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 4 Oparzenia
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 4
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Trafienie Awersem] nakłada 6 Oparzeń
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 6
 
-*Od ulepszenia 5:* [Przed Atakiem] suma [Oparzenie] wszystkich celów ataku:  
-- za każde 6: +1 do Mocy Końcowej (maks. 4)  
-- za każde 1: +1% obrażeń (maks. 30%)  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]  
-Moneta 1: [Trafienie Awersem] nakłada 6 [Oparzenie]
+*Od ulepszenia 5:* [Przed atakiem] Suma efektów [Oparzenie] wszystkich celów ataku  
+- za każde 6: moc końcowa +1 (maks. 4)  
+- za każdy 1: obrażenia +1% (maks. 30%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 4  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Oparzenie] 6
 
 #### Erozja: Płomień Czwartej Zapałki
 
@@ -116,46 +116,46 @@ Moneta 1: [Trafienie Awersem] nakłada 6 [Oparzenie]
 |          4 | Gniew  | Slash |         24 |        −12 |      1 |           +2 |    5 |
 |          5 | Gniew  | Slash |         26 |        −12 |      1 |           +3 |    5 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] Nakłada 2 Oparzenia
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Trafienie Awersem] nakłada 6 Oparzeń
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Oparzenie 6
 
-*Od ulepszenia 5:* [Bez Rozróżnienia]  
+*Od ulepszenia 5:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] suma [Oparzenie] wszystkich celów ataku:  
-- za każde 6: +1 do Mocy Końcowej (maks. 6)  
-- za każde 1: +1,5% obrażeń (maks. 45%)  
-[Przegrane Starcie] Moc Bazowa -12  
-[Koniec Ataku] następna tura zyskuje [Zapłon] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]  
-Moneta 1: [Trafienie bez Pęknięcia] nakłada 6 [Oparzenie]
+[Przed atakiem] Suma efektów [Oparzenie] wszystkich celów ataku  
+- za każde 6: moc końcowa +1 (maks. 6)  
+- za każdy 1: obrażenia +1,5% (maks. 45%)  
+[Po przegranym starciu] Moc bazowa -12  
+[Po ataku] Zyskuje na następną turę: [Płomienny Zryw] (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 4  
+Moneta 1: [Przy trafieniu całą monetą] Nakłada: [Oparzenie] 6
 
 #### Pasywka: Iskra
 
-Po wygranym Starciu nakłada na cel (Rezonans Absolutny Gniewu/2) Oparzenia (1 raz na Umiejętność)
+Po wygranym starciu nakłada na cel Oparzenie równe (pełny rezonans Gniewu / 2) (1 raz na umiejętność)
 
 #### Pasywka: Iskra (wersja rozszerzona)
 
-*Skrót: Zyskuje Moc Starcia Nakłada [Oparzenie] przy spełnionych warunkach*
+*Skrót: Siła starcia rośnie Po spełnieniu warunku nakłada: [Oparzenie]*
 
-Przy użyciu Umiejętności Gniewu lub nakładającej Siłę, Licznik [Oparzenie]: przy sumie [Oparzenie] wszystkich celów ataku 6+ +1 do Mocy Starcia  
+Przy użyciu umiejętności typu Gniew lub nakładającej moc bądź licznik efektu [Oparzenie]: jeśli suma efektów [Oparzenie] wszystkich celów ataku wynosi co najmniej 6, siła starcia +1  
   
-Po wygranym Starciu nakłada na cel główny (Rezonans Gniewu x 2) [Oparzenie] (na Umiejętność maks. 8)
+Po wygranym starciu nakłada na główny cel efekt [Oparzenie] równy (rezonans Gniewu x 2) (na umiejętność maks. 8)
 
 ### Kamień Życzeń
-TETH · Układanie Pagodek · Standard
+TETH · Okrążanie Pagody · Standard
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -170,13 +170,13 @@ TETH · Układanie Pagodek · Standard
 |          3 | Lenistwo | Penetrate |         22 |         +4 |      1 |           −2 |    1 |
 |          4 | Lenistwo | Penetrate |         22 |         +4 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
-Moneta 1: [Przy Trafieniu] nakłada 1 Wrażliwości na Lenistwo  
-Moneta 1: [Trafienie Awersem] nakłada 2 Paraliżu
+*Od ulepszenia 1:* Atakuje najdalej stojący cel (tylko w zwykłej walce)  
+Moneta 1: [Przy trafieniu] Nakłada: Podatność na Lenistwo 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 2
 
-*Od ulepszenia 3:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
-Moneta 1: [Przy Trafieniu] nakłada 2 Wrażliwości na Lenistwo  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
+*Od ulepszenia 3:* Atakuje najdalej stojący cel (tylko w zwykłej walce)  
+Moneta 1: [Przy trafieniu] Nakłada: Podatność na Lenistwo 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3
 
 #### Erozja: Kamień Życzeń
 
@@ -186,25 +186,25 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 |          3 | Lenistwo | Hit |         24 |        −10 |      1 |           −2 |    3 |
 |          4 | Lenistwo | Hit |         29 |        −10 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 1 Wrażliwości na Lenistwo  
-Moneta 1: [Trafienie Awersem] nakłada 2 Paraliżu
+Moneta 1: [Przy trafieniu] Nakłada: Podatność na Lenistwo 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 1 Wrażliwości na Lenistwo  
-Moneta 1: [Przy Trafieniu] nakłada 2 Paraliżu  
-Moneta 1: [Trafienie Awersem] nakłada 3 Spętania następnej tury
+Moneta 1: [Przy trafieniu] Nakłada: Podatność na Lenistwo 1  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada na następną turę: Spętanie 3
 
 #### Pasywka: Dol hareubang
 
-Co turę zyskuje 3 Ochrony przed Uderzeniem i Ochrony przed Lenistwem
+Co turę zyskuje po 3: Ochrona przed Uderzeniem, Ochrona przed Lenistwem
 
 ### Rozdzieracz Wymiarów
 HE · Zabłąkany Pasażer · Standard
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -218,22 +218,22 @@ HE · Zabłąkany Pasażer · Standard
 |          1 | Pycha  | Penetrate |         15 |        +18 |      1 |           +3 |    1 |
 |          3 | Pycha  | Penetrate |         20 |        +18 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
+*Od ulepszenia 1:* Atakuje najdalej stojący cel (tylko w zwykłej walce)  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 50%)  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia rosną o zużytą ilość (maks. 50%)  
+Moneta 1: [Przy trafieniu] Zadaje dodatkowe obrażenia od Pychy równe (Rozerwanie celu x 7,5)% obrażeń i zużywa licznik Rozerwania: 5 (maks. 75%)
 
-*Od ulepszenia 3:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
+*Od ulepszenia 3:* Atakuje najdalszy cel (tylko w zwykłej walce)  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 3 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia +zużyta ilość (maks. 75%)  
+Moneta 1: [Przy trafieniu] Jeśli zużyto licznik Ładunku, nakłada: Pęknięcie Wymiaru 3  
+Moneta 1: [Przy trafieniu] Dodatkowe obrażenia od Pychy: (Rozerwanie celu x 10)% obrażeń; zużywa licznik Rozerwania: 5 (maks. 100%)
 
-*Od ulepszenia 4:* Atakuje jednostkę najdalej z tyłu (tylko w zwykłych walkach)  
+*Od ulepszenia 4:* Atakuje najdalszy cel (tylko w zwykłej walce)  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 5 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia +zużyta ilość (maks. 75%)  
+Moneta 1: [Przy trafieniu] Jeśli zużyto licznik Ładunku, nakłada: Pęknięcie Wymiaru 5  
+Moneta 1: [Przy trafieniu] Zadaje dodatkowe obrażenia od Pychy równe (Rozerwanie celu x 10)% obrażeń i zużywa licznik Rozerwania: 5 (maks. 100%)
 
 #### Erozja: Rozdzieracz Wymiarów
 
@@ -242,38 +242,38 @@ Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie 
 |          1 | Pycha  | Penetrate |         36 |        −24 |      1 |           +5 |    1 |
 |          3 | Pycha  | Penetrate |         42 |        −24 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 50%)  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Rozerwania  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 7,5)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 75%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia rosną o zużytą ilość (maks. 50%)  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 3  
+Moneta 1: [Przy trafieniu] Zadaje dodatkowe obrażenia od Pychy równe (Rozerwanie celu x 7,5)% obrażeń i zużywa licznik Rozerwania: 5 (maks. 75%)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 3 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia + zużyta ilość (maks. 75%)  
+Moneta 1: [Przy trafieniu] Jeśli zużyto licznik Ładunku, nakłada: Pęknięcie Wymiaru 3  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 6  
+Moneta 1: [Przy trafieniu] Dodatkowe obrażenia od Pychy: (Rozerwanie celu x 10)% obrażeń; zużywa licznik Rozerwania: 5 (maks. 100%)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
   
-[Przed Atakiem] zużywa Liczniki [Ładunek], zadając więcej obrażeń (maks. 75%)  
-Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 5 Szczeliny Wymiarowej  
-Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania  
-Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
+[Przed atakiem] Zużywa licznik Ładunku; obrażenia + zużyta ilość (maks. 75%)  
+Moneta 1: [Przy trafieniu] Jeśli zużyto licznik Ładunku, nakłada: Pęknięcie Wymiaru 5  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 6  
+Moneta 1: [Przy trafieniu] Zadaje dodatkowe obrażenia od Pychy równe (Rozerwanie celu x 10)% obrażeń i zużywa licznik Rozerwania: 5 (maks. 100%)
 
 #### Pasywka: Błądzący
 
-Na początku tury: jeżeli w poprzedniej turze nie otrzymano obrażeń, +4 do własnych Liczników Ładunku.  
-Przy trafieniu atakiem we wroga o wolniejszej Prędkości +1 do Licznika Rozerwania celu (maks. 3 razy na turę).
+Na początku tury, bez obrażeń otrzymanych w poprzedniej turze: licznik Ładunku na sobie +4  
+Przy trafieniu wroga wolniejszego od tej jednostki: licznik Rozerwania celu +1 (maks. 3 razy na turę)
 
 ### Ślepy Deszcz
 WAW · Włóczęga Lis · Season 2: Reminiscence
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -288,10 +288,10 @@ WAW · Włóczęga Lis · Season 2: Reminiscence
 |          3 | Lenistwo | Penetrate |         17 |        +10 |      1 |           −1 |    5 |
 |          4 | Lenistwo | Penetrate |         17 |        +15 |      1 |           −1 |    7 |
 
-*Od ulepszenia 1:* [Przed Atakiem] daje w tej i następnej turze wszystkim sojusznikom 1 Wzrostu Mocy Lenistwa, 1 Wzrostu Obrażeń Lenistwa i 2 Ochrony
+*Od ulepszenia 1:* [Przed atakiem] Nakłada na wszystkich sojuszników na tę i następną turę: Wzrost Mocy Lenistwa 1, Wzrost Obrażeń od Lenistwa 1, Ochrona 2
 
-*Od ulepszenia 3:* [Przed Atakiem] daje w tej i następnej turze wszystkim sojusznikom 1 Wzrostu Mocy Lenistwa, 2 Wzrosty Obrażeń Lenistwa i 3 Ochrony  
-Moneta 1: [Trafienie Awersem] odzyskuje 15 SP
+*Od ulepszenia 3:* [Przed atakiem] Nakłada na wszystkich sojuszników na tę i następną turę: Wzrost Mocy Lenistwa 1, Wzrost Obrażeń od Lenistwa 2, Ochrona 3  
+Moneta 1: [Przy trafieniu orłem] Odzyskuje 15 pkt Poczytalności
 
 #### Erozja: Ślepy Deszcz
 
@@ -301,24 +301,24 @@ Moneta 1: [Trafienie Awersem] odzyskuje 15 SP
 |          3 | Lenistwo | Penetrate |         30 |        −10 |      1 |           +3 |    5 |
 |          4 | Lenistwo | Penetrate |         35 |        −15 |      1 |           +3 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] w tej i przez następne 2 tury zyskuje 1 Wzrostu Mocy Lenistwa i 1 Wzrostu Obrażeń Lenistwa  
-Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 1 Wrażliwości na Lenistwo i 1 Wrażliwości na Przebicie
+[Przed atakiem] W tej i 2 następnych turach zyskuje: Wzrost Mocy Lenistwa 1, Wzrost Obrażeń od Lenistwa 1  
+Moneta 1: [Przy trafieniu] Nakłada na tę i następną turę: Podatność na Lenistwo 1, Podatność na Przebicie 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] w tej i przez następne 2 tury zyskuje 2 Wzrosty Mocy Lenistwa i 2 Wzrosty Obrażeń Lenistwa  
-Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Przebicie
+[Przed atakiem] W tej i 2 następnych turach zyskuje: Wzrost Mocy Lenistwa 2, Wzrost Obrażeń od Lenistwa 2  
+Moneta 1: [Przy trafieniu] Nakłada na tę i następną turę: Podatność na Lenistwo 2, Podatność na Przebicie 2
 
 #### Pasywka: Słońce po deszczu
 
-Na początku tury wszyscy sojusznicy odzyskują 3 SP
+Na początku tury wszyscy sojusznicy odzyskują 3 pkt Poczytalności
 
 ### Minione Dni
 ZAYIN · Portret Pewnego Dnia · Season 4: Clear All Cathy
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -331,14 +331,14 @@ ZAYIN · Portret Pewnego Dnia · Season 4: Clear All Cathy
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Penetrate |         15 |         +8 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Koniec Ataku] losowo nakłada (6 + Rezonansu Przygnębienia) [Zatonięcie] między cele ataku  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 1 [Spętanie] następnej tury
+*Od ulepszenia 1:* [Po ataku] Rozdziela losowo między cele ataku: [Zatonięcie] 6 + (rezonans Przygnębienia)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 3:* [Koniec Ataku] losowo nakłada (6 + Rezonansu Przygnębienia) [Zatonięcie] między cele ataku  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętanie] następnej tury
+*Od ulepszenia 3:* [Po ataku] Rozdziela losowo między cele ataku: [Zatonięcie] 6 + (rezonans Przygnębienia)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 2
 
-*Od ulepszenia 4:* [Koniec Ataku] losowo nakłada (6 + (Rezonans Przygnębienia x 1,5)) [Zatonięcie] między cele ataku  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętanie] następnej tury
+*Od ulepszenia 4:* [Po ataku] Rozdziela losowo między cele ataku: [Zatonięcie] 6 + (rezonans Przygnębienia x 1,5)  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 2
 
 #### Erozja: Minione Dni
 
@@ -346,33 +346,33 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętani
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Hit |         22 |         −6 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]. Nakłada 2 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 1 [Spętanie] następnej tury
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2. Nakłada na następną turę: [Spętanie] 2  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy Rezonansie Przygnębienia 3+ Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]. Nakłada 2 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 1 [Spętanie] następnej tury
+[Przed atakiem] Przy rezonansie Przygnębienia 3 lub wyższym: waga ataku +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2. Nakłada na następną turę: [Spętanie] 2  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy Rezonansie Przygnębienia 3+ Waga Ataku +1  
-[Przed Atakiem] przy Rezonansie Przygnębienia 5+ dodatkowo Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]. Nakłada 2 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętanie] następnej tury
+[Przed atakiem] Przy rezonansie Przygnębienia 3 lub wyższym: waga ataku +1  
+[Przed atakiem] Przy rezonansie Przygnębienia 5 lub wyższym: waga ataku +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2. Nakłada na następną turę: [Spętanie] 2  
+Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 2
 
 #### Pasywka: Rozbite wczoraj
 
-Jeżeli cel ma 6+ Siły [Zatonięcie], +1 do Mocy Starcia  
-Jeżeli cel ma 4+ Licznika [Zatonięcie], +1 do Mocy Starcia
+Jeśli moc efektu [Zatonięcie] celu wynosi co najmniej 6: siła starcia +1  
+Jeśli [Zatonięcie] celu ma licznik co najmniej 4: siła starcia +1
 
 ### Złowieszcza Kula
 HE · Strzelec Złowieszczej Kuli · Season 5: Oblivion
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -385,47 +385,47 @@ HE · Strzelec Złowieszczej Kuli · Season 5: Oblivion
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Penetrate |         18 |         +6 |      2 |           +5 |    7 |
 
-*Od ulepszenia 1:* Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +8% obrażeń za każdy [Naderwane Wspomnienie] (maks. 56%)  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 2 [Oddech] sobie i 2 losowym sojusznikom  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 1 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +2% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 14%)  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 [Krwawienie]
+*Od ulepszenia 1:* Atakuje najpierw cel z najniższym HP (najpierw sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: obrażenia +8% za każdy punkt efektu [Rozdarte Wspomnienia] (maks. 56%)  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 2 losowych sojuszników: [Oddech] 2  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 1  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +2% (maks. 14%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 2
 
-*Od ulepszenia 3:* Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +10% obrażeń za każdy [Naderwane Wspomnienie] (maks. 70%)  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 3 [Oddech] sobie i 2 losowym sojusznikom  
-Moneta 1: [Przy Zabiciu Sojusznika] +1 zasobu E.G.O Grzechu Umiejętności 1 zabitego sojusznika  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 3 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +5% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 35%)  
-Moneta 2: [Trafienie Krytyczne] Nakłada 2 [Krwawienie]
+*Od ulepszenia 3:* Atakuje najpierw cel z najniższym HP (najpierw sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: za 1 pkt efektu [Rozdarte Wspomnienia] obrażenia +10% (maks. 70%)  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 2 losowych sojuszników: [Oddech] 3  
+Moneta 1: [Po zabiciu sojusznika] +1 zasób E.G.O typu Umiejętności 1 zabitego sojusznika  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 3  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +5% (maks. 35%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 2
 
-*Od ulepszenia 4:* Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to Rezonans Pychy, zamiast tego zyskuje (najwyższy Rezonans x 2) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +15% obrażeń za każdy [Naderwane Wspomnienie] (maks. 105%)  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 3 [Oddech] sobie i 2 losowym sojusznikom  
-Moneta 1: [Przy Zabiciu Sojusznika] +1 zasobu E.G.O Grzechów Umiejętności 1 i 2 zabitego sojusznika  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 3 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +9% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 63%)  
-Moneta 2: [Trafienie Krytyczne] nakłada 3 [Krwawienie]
+*Od ulepszenia 4:* Atakuje najpierw cel z najniższym HP (najpierw sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+- jeśli to rezonans Pychy, zamiast tego zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans x 2) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: za 1 pkt efektu [Rozdarte Wspomnienia] obrażenia +15% (maks. 105%)  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 2 losowych sojuszników: [Oddech] 3  
+Moneta 1: [Po zabiciu sojusznika] +1 zasób E.G.O typów Umiejętności 1 i 2 zabitego sojusznika  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 3  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +9% (maks. 63%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 3
 
 #### Erozja: Złowieszcza Kula
 
@@ -433,70 +433,70 @@ Moneta 2: [Trafienie Krytyczne] nakłada 3 [Krwawienie]
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Penetrate |         30 |         −8 |      2 |           +5 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zadaje +2% obrażeń za każdy [Naderwane Wspomnienie] (maks. 14%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +10% obrażeń za każdy [Naderwane Wspomnienie] (maks. 70%)  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +2% obrażeń za każdy własny [Oddech] (maks. 50%)  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 2 [Oddech] sobie i 3 losowym sojusznikom  
-Moneta 1: [Przy Zabiciu Sojusznika] następna Moneta zadaje +2% obrażeń za każdy [Naderwane Wspomnienie] (maks. 14%)  
-Moneta 1: [Przy Zabiciu Sojusznika] +1 zasobu E.G.O Grzechów Umiejętności 1 i 2 zabitego sojusznika  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 1 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +2% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 14%)  
-Moneta 2: [Trafienie Krytyczne] nakłada 3 [Krwawienie]
+*Od ulepszenia 1:* [Na oślep]  
+Atakuje najpierw cel z najniższym HP (w pierwszej kolejności sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia]: obrażenia +2% (maks. 14%)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: za każdy punkt efektu [Rozdarte Wspomnienia] obrażenia +10% (maks. 70%)  
+Moneta 1: Jeśli główny cel to sojusznik: obrażenia +2% za każdy punkt efektu [Oddech] na sobie (maks. 50%)  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 3 losowych sojuszników: [Oddech] 2  
+Moneta 1: [Po zabiciu sojusznika] Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia następnej monety +2% (maks. 14%)  
+Moneta 1: [Po zabiciu sojusznika] +1 zasób E.G.O typów Umiejętności 1 i 2 zabitego sojusznika  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 1  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +2% (maks. 14%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zadaje +3% obrażeń za każdy [Naderwane Wspomnienie] (maks. 21%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +12% obrażeń za każdy [Naderwane Wspomnienie] (maks. 84%)  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +2% obrażeń za każdy własny [Oddech] (maks. 50%)  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 3 [Oddech] sobie i 4 losowym sojusznikom  
-Moneta 1: [Przy Zabiciu Sojusznika] następna Moneta zadaje +5% obrażeń za każdy [Naderwane Wspomnienie] (maks. 35%)  
-Moneta 1: [Przy Zabiciu Sojusznika] +1 zasobu E.G.O Grzechów Umiejętności 1, 2 i 3 zabitego sojusznika  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 2 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +3% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 21%)  
-Moneta 2: [Trafienie Krytyczne] nakłada 4 [Krwawienie]
+*Od ulepszenia 3:* [Na oślep]  
+Atakuje najpierw cel z najniższym HP (najpierw sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia]: obrażenia +3% (maks. 21%)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: za 1 pkt efektu [Rozdarte Wspomnienia] obrażenia +12% (maks. 84%)  
+Moneta 1: Jeśli główny cel to sojusznik: obrażenia +2% za 1 pkt efektu [Oddech] na sobie (maks. 50%)  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 3 losowych sojuszników: [Oddech] 3  
+Moneta 1: [Po zabiciu sojusznika] Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia następnej monety +5% (maks. 35%)  
+Moneta 1: [Po zabiciu sojusznika] +1 zasób E.G.O typów Umiejętności 1, 2 i 3 zabitego sojusznika  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 2  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +3% (maks. 21%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 4
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najniższym HP (najpierw sojusznicy)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to Rezonans Pychy, zamiast tego zyskuje (najwyższy Rezonans x 2) [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zadaje +4% obrażeń za każdy [Naderwane Wspomnienie] (maks. 28%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każdy [Naderwane Wspomnienie] (maks. 7)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: Ta Moneta zadaje obrażenia tylko celowi głównemu.  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +15% obrażeń za każdy [Naderwane Wspomnienie] (maks. 105%)  
-Moneta 1: Jeżeli cel główny jest sojusznikiem, zadaje +2% obrażeń za każdy własny [Oddech] (maks. 50%)  
-Moneta 1: Zadaje +30% obrażeń przy trafieniu krytycznym  
-Moneta 1: [Przy Zabiciu Sojusznika] nakłada 3 [Oddech] sobie i 4 losowym sojusznikom  
-Moneta 1: [Przy Zabiciu Sojusznika] następna Moneta zadaje +7% obrażeń za każdy [Naderwane Wspomnienie] (maks. 49%)  
-Moneta 1: [Przy Zabiciu Sojusznika] +1 zasobu E.G.O Grzechów Umiejętności 1, 2 i 3 zabitego sojusznika  
-Moneta 1: [Nieudane Zabicie Sojusznika] zyskuje 3 [Oddech]  
-Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym  
-- jeżeli pierwsza Moneta nie zabiła sojusznika, 1 losowy cel poboczny otrzymuje obrażenia  
-Moneta 2: +4% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 28%)  
-Moneta 2: [Trafienie Krytyczne] nakłada 5 [Krwawienie]
+*Od ulepszenia 4:* [Na oślep]  
+Atakuje najpierw cel z najniższym HP (najpierw sojusznika)  
+[Przed atakiem] Zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans + 1) (maks. 7)  
+- jeśli to rezonans Pychy, zamiast tego zyskuje efekt [Rozdarte Wspomnienia] o wartości (najwyższy rezonans x 2) (maks. 7)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia]: obrażenia +4% (maks. 28%)  
+[Przed atakiem] Za 1 pkt efektu [Rozdarte Wspomnienia] zyskuje: [Oddech] 1 (maks. 7)  
+[Po ataku] Zużywa całość efektu [Rozdarte Wspomnienia]  
+Moneta 1: Obrażenia tej monety otrzymuje tylko główny cel.  
+Moneta 1: Jeśli główny cel to sojusznik: za 1 pkt efektu [Rozdarte Wspomnienia] obrażenia +15% (maks. 105%)  
+Moneta 1: Jeśli główny cel to sojusznik: obrażenia +2% za 1 pkt efektu [Oddech] na sobie (maks. 50%)  
+Moneta 1: Obrażenia krytyczne +30%  
+Moneta 1: [Po zabiciu sojusznika] Nakłada na siebie i 3 losowych sojuszników: [Oddech] 4  
+Moneta 1: [Po zabiciu sojusznika] Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia następnej monety +7% (maks. 49%)  
+Moneta 1: [Po zabiciu sojusznika] +1 zasób E.G.O typów Umiejętności 1, 2 i 3 zabitego sojusznika  
+Moneta 1: [Gdy sojusznik przeżyje] Zyskuje: [Oddech] 3  
+Moneta 2: Obrażenia tej monety otrzymują tylko cele poboczne  
+- jeśli pierwsza moneta nie zabiła sojusznika, obrażenia otrzymuje 1 losowy cel poboczny  
+Moneta 2: Za każdy punkt efektu [Rozdarte Wspomnienia]: obrażenia krytyczne +4% (maks. 28%)  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 5
 
 #### Pasywka: Dalej
 
-Koniec Ataku: jeżeli cel zginął, zyskuje +2 Licznika [Oddech] (maks. 2 razy na turę)
+Po ataku, jeśli cel zginął: [Oddech] (licznik +2) (maks. 2 razy na turę)
 
 ### Wielki Trzytysięczny Świat
-WAW · Motyl Splątanych Żywotów [羅生蝶] · Season 7: Kumo no ito · oti on akA
+WAW · Motyl Splątanych Żywotów · Season 7: Kumo no ito · oti on akA
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -515,46 +515,46 @@ WAW · Motyl Splątanych Żywotów [羅生蝶] · Season 7: Kumo no ito · oti o
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Penetrate |          4 |         +3 |      4 |           +3 |    7 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+*Od ulepszenia 1:* [Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, w dół)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu całą monetą] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] w liczbie ([Zatonięcie] celu / 3) (maks. 5, w dół)  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
-*Od ulepszenia 3:* [Przed Atakiem] jeżeli suma [Oparzenie] i [Zatonięcie] celu głównego wynosi 15+, +1 do Mocy Monety  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+*Od ulepszenia 3:* [Przed atakiem] Jeśli suma efektów [Oparzenie] i [Zatonięcie] głównego celu wynosi co najmniej 15: moc monety +1  
+[Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, w dół)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu całą monetą] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] w liczbie ([Zatonięcie] celu / 3) (maks. 5, w dół)  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
-*Od ulepszenia 4:* [Przed Atakiem] jeżeli cel główny ma 10+ ([Oparzenie] + [Zatonięcie]), +1 do Mocy Monety  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie bez Pęknięcia] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada [Oparzenie] równe ([Zatonięcie] na celu / 3) (maks. 5, zaokrąglone w dół)  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+*Od ulepszenia 4:* [Przed atakiem] Jeśli suma efektów [Oparzenie] i [Zatonięcie] głównego celu wynosi co najmniej 10: moc monety +1  
+[Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, w dół)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu całą monetą] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] w liczbie ([Zatonięcie] celu / 3) (maks. 5, w dół)  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
 #### Erozja: Wielki Trzytysięczny Świat
 
@@ -562,69 +562,69 @@ Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; nastę
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Penetrate |         12 |         −2 |      4 |           +3 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 5 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 40%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+Przy każdym trafieniu monetą zyskuje: [Oparzenie] 5, a przy użyciu ostatniej monety moc końcowa +1 (maks. 3, 1 raz na monetę)  
+[Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -1 za każdą zniszczoną monetę (maks. -4)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy rzucie monetą] Obrażenia +10% za każde 10 punktów sumy mocy efektów [Oparzenie] i [Zatonięcie] wszystkich celów (maks. 40%)  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 4 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 50%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+Każde trafienie monetą: zyskuje: [Oparzenie] 4, a przy użyciu ostatniej monety moc końcowa +1 (maks. 3, 1 raz na monetę)  
+[Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, w dół)  
+[Przed atakiem] Moc bazowa -1 za każdą zniszczoną monetę (maks. -4)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy rzucie monetą] Obrażenia +10% za każde 10 pkt sumy mocy efektów [Oparzenie] i [Zatonięcie] wszystkich celów (maks. 50%)  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Przy każdym trafieniu Monety zyskuje 3 [Oparzenie]; przy użyciu ostatniej Monety +1 do Mocy Końcowej (maks. 3, 1 raz na Monetę)  
-[Przed Atakiem] zyskuje (najwyższego Rezonansu) [Oddech] (maks. 7)  
-- jeżeli to Rezonans Absolutny, dodatkowo zyskuje +(najwyższy Rezonans / 3) Licznika [Oddech] (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -1 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -4)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 1 [Rozbity Świat] w tej i następnej turze  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 4 [Oparzenie]  
-Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 60%)  
-Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+Każde trafienie monetą: zyskuje: [Oparzenie] 3, a przy użyciu ostatniej monety moc końcowa +1 (maks. 3, 1 raz na monetę)  
+[Przed atakiem] Zyskuje efekt [Oddech] o wartości najwyższego rezonansu (maks. 7)  
+- jeśli to pełny rezonans, dodatkowo [Oddech] (licznik + najwyższy rezonans / 3) (maks. 2, w dół)  
+[Przed atakiem] Moc bazowa -1 za każdą zniszczoną monetę (maks. -4)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada na tę i następną turę: [Rozbity Świat] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 4  
+Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy rzucie monetą] Obrażenia +10% za każde 10 pkt sumy mocy efektów [Oparzenie] i [Zatonięcie] wszystkich celów (maks. 60%)  
+Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
 #### Pasywka: Tkanie nieba
 
-Jeżeli cel posiada [Rozbity Świat], Umiejętności Podstawowego Ataku tej jednostki nakładają +1 więcej Siły [Oparzenie] i Siły [Zatonięcie] (do maks. 8 dodatkowej Siły na turę)  
-Za każdego wroga zmarłego od obrażeń [Oparzenie] następnej tury zyskuje 1 Wzrost Obrażeń losowego Typu ataku (maks. 3 na turę; za każdym razem losowo)
+Jeśli cel ma efekt [Rozbity Świat], nakładana przez własne bazowe umiejętności ataku moc efektów [Oparzenie], [Zatonięcie] +1 (dodatkowo maks. 8 na turę)  
+Za każdego wroga zabitego obrażeniami od efektu [Oparzenie] zyskuje na następną turę: Wzrost Obrażeń losowego typu fizycznego 1 (maks. 3 na turę, losowane przy każdym zyskaniu)
 
 ### Uroczysta Żałoba
 HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IX
 
-*Wyłączny Sprzęt E.G.O Yi Sanga*
+*E.G.O: Yi Sang*
 
 *Kwestie bojowe tej karty:*
 
@@ -645,81 +645,81 @@ HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IX
 |          1 | Przygnębienie | Penetrate |          6 |         +2 |      5 |           +4 |    3 |
 |          4 | Przygnębienie | Penetrate |          6 |         +3 |      5 |           +4 |    3 |
 
-*Od ulepszenia 1:* [Ostrzał Bez Celowania]  
-Przy nakładaniu [Motyl] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [Motyl] liczony osobno)  
+*Od ulepszenia 1:* [Rozproszony Ostrzał]  
+Gdy efekt tej umiejętności nakłada losowy [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl (osobny rzut na każdego Motyla)  
   
-Jeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:  
-- [Przed Atakiem] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [Żywe i Martwe Motyle] (maks. 7)  
-- [Koniec Ataku] [Przeładowanie]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] nakłada 3 losowych [Motyl]  
-Moneta 5: [Moneta Niezniszczalna]  
-Moneta 5: Zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+U Yi Sanga z Lobotomy E.G.O::Uroczysta Żałoba:  
+- [Przed atakiem] Zyskuje losowo efekt [Żywe i Martwe Motyle] o wartości (rezonans Przygnębienia + 1) (maks. 7)  
+- [Po ataku] [Przeładowanie]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada losowo: [Motyl] 3  
+Moneta 5: [Niezniszczalna Moneta]  
+Moneta 5: Zużywa całość efektu [Żywe i Martwe Motyle]  
+Moneta 5: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 2  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 2  
+Moneta 5: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 3:* [Ostrzał Bez Celowania]  
-Przy nakładaniu [Motyl] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [Motyl] liczony osobno)  
+*Od ulepszenia 3:* [Rozproszony Ostrzał]  
+Gdy efekt tej umiejętności nakłada losowy [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl (osobny rzut na każdego Motyla)  
   
-Jeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:  
-- [Przed Atakiem] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [Żywe i Martwe Motyle] (maks. 7)  
-- [Koniec Ataku] [Przeładowanie]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] nakłada 3 losowych [Motyl]  
-Moneta 5: [Moneta Niezniszczalna]  
-Moneta 5: zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
-Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
-Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe ([Żywe i Martwe Motyle] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety
+U Yi Sanga z Lobotomy E.G.O::Uroczysta Żałoba:  
+- [Przed atakiem] Zyskuje losowo efekt [Żywe i Martwe Motyle] o wartości (rezonans Przygnębienia + 1) (maks. 7)  
+- [Po ataku] [Przeładowanie]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada losowo: [Motyl] 3  
+Moneta 5: [Niezniszczalna Moneta]  
+Moneta 5: Zużywa całość posiadanego efektu [Żywe i Martwe Motyle]  
+Moneta 5: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 2  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 2  
+Moneta 5: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 5: [Przy trafieniu] Obrażenia od Przygnębienia równe wszystkim efektom [Motyl] celu  
+Moneta 5: [Przy trafieniu] Obrażenia od Przygnębienia równe (zużyte tą monetą [Żywe i Martwe Motyle] x 2)% końcowych obrażeń tej monety
 
-*Od ulepszenia 4:* [Ostrzał Bez Celowania]  
-Przy nakładaniu [Motyl] efektami tej Umiejętności: (szansa na wypadnięcie awersu)% szansy na nałożenie Zmarłego. Jeżeli ta jednostka nie nałożyła Zmarłego, nakłada Żyjącego. (każdy stos [Motyl] liczony osobno)  
-+1 do Mocy Starcia za każde 4 (sumy [Zatonięcie] i obu [Motyl]) na celu głównym (maks. 4)  
+*Od ulepszenia 4:* [Rozproszony Ostrzał]  
+Gdy efekt tej umiejętności nakłada losowy [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl (osobny rzut na każdego Motyla)  
+Siła starcia +1 za każde 4 punkty sumy efektu [Zatonięcie] i wszystkich [Motyl] głównego celu (maks. 4)  
   
-Jeżeli tej Umiejętności użyło Lobotomy E.G.O::Solemn Lament Yi Sang:  
-- [Przed Atakiem] zyskuje losowy zestaw (Rezonansu Przygnębienia + 1) [Żywe i Martwe Motyle] (maks. 7)  
-- [Koniec Ataku] [Przeładowanie]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 2 losowych [Motyl]  
-Moneta 3: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] nakłada 3 losowych [Motyl]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1  
-Moneta 4: [Przy Trafieniu] nakłada w tej i następnej turze 1 [Wrażliwość na Przygnębienie] i 1 [Osłabienie Odporności na Przygnębienie]  
-Moneta 5: [Moneta Niezniszczalna]  
-Moneta 5: zużywa wszystkie posiadane [Żywe i Martwe Motyle]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Zatonięcie]  
-Moneta 5: [Przy Trafieniu] Nakłada 3 [Drżenie]  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Żyjącego)  
-Moneta 5: [Przy Trafieniu] nakłada 2 [Motyl] (Zmarłego)  
-Moneta 5: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
-Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
-Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe ([Żywe i Martwe Motyle] zużyte przez tę Monetę x 2)% końcowych obrażeń tej Monety
+U Yi Sanga z Lobotomy E.G.O::Uroczysta Żałoba:  
+- [Przed atakiem] Zyskuje losowo efekt [Żywe i Martwe Motyle] o wartości (rezonans Przygnębienia + 1) (maks. 7)  
+- [Po ataku] [Przeładowanie]  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 2  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada losowo: [Motyl] 3  
+Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
+Moneta 4: [Przy trafieniu] Nakłada na tę i następną turę: [Podatność na Przygnębienie] 1, [Osłabienie Odporności na Przygnębienie] 1  
+Moneta 5: [Niezniszczalna Moneta]  
+Moneta 5: Zużywa całość posiadanego efektu [Żywe i Martwe Motyle]  
+Moneta 5: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Drżenie] 3  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 2  
+Moneta 5: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 2  
+Moneta 5: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 5: [Przy trafieniu] Obrażenia od Przygnębienia równe wszystkim efektom [Motyl] celu  
+Moneta 5: [Przy trafieniu] Obrażenia od Przygnębienia równe (zużyte tą monetą [Żywe i Martwe Motyle] x 2)% końcowych obrażeń tej monety
 
 #### Erozja: Uroczysta Żałoba
 
@@ -727,66 +727,66 @@ Moneta 5: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe ([Żywe i Mar
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Penetrate |         16 |         −3 |      3 |           +4 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Motyl] (Żyjącego)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 3  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 3  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Motyl] (Żyjącego)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
-Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 3  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 3  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 3: [Przy trafieniu] Obrażenia od Przygnębienia równe wszystkim efektom [Motyl] celu
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-+1 do Mocy Starcia za każde 4 (sumy [Zatonięcie] i obu [Motyl]) na celu głównym (maks. 4)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Motyl] (Żyjącego)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Motyl] (Zmarłego)  
-Moneta 2: [Przy Trafieniu] nakłada w tej i następnej turze 1 [Wrażliwość na Przygnębienie] i 1 [Osłabienie Odporności na Przygnębienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 3: [Przy Trafieniu] nakłada 5 [Drżenie]  
-Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
-Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
-Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe Siły [Zatonięcie] celu
+Siła starcia +1 za każde 4 punkty sumy efektu [Zatonięcie] i wszystkich [Motyl] głównego celu (maks. 4)  
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywy Motyl) 3  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Motyl] (Martwy Motyl) 3  
+Moneta 2: [Przy trafieniu] Nakłada na tę i następną turę: [Podatność na Przygnębienie] 1, [Osłabienie Odporności na Przygnębienie] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 3: [Przy trafieniu] Obrażenia od Przygnębienia równe wszystkim efektom [Motyl] celu  
+Moneta 3: [Przy trafieniu] Obrażenia od Przygnębienia równe mocy efektu [Zatonięcie] celu
 
 #### Pasywka: MotylOZwiędłychSkrzydłachPije UbogąRosęZamglonegoOddechu
 
-Jeżeli cel posiada [Motyl], +1 do Mocy Starcia  
+Jeśli cel ma efekt [Motyl]: siła starcia +1  
   
-Przy trafieniu atakiem celu, którego suma [Zatonięcie] i wszystkich [Motyl] wynosi 15+, nakłada 1 [Motyl] (Żyjącego) i 1 [Motyl] (Zmarłego) (1 raz na turę; w walkach skupionych liczone per Część)  
+Przy trafieniu celu, u którego suma efektu [Zatonięcie] i wszystkich [Motyl] wynosi co najmniej 15, nakłada: [Motyl] (Żywy Motyl) 1, [Motyl] (Martwy Motyl) 1 (1 raz na turę; w skupionej walce liczone dla części)  
   
-[Efekt Stały - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]  
+[Efekt stały: tylko Lobotomy E.G.O::Uroczysta Żałoba Yi Sang]  
   
-Przy trafieniu Umiejętności Podstawowe nakładają na cel 2 [Drżenie] (1 raz na Umiejętność)  
+Przy trafieniu umiejętnością bazową nakłada na cel: [Drżenie] 2 (1 raz na umiejętność)  
   
-Ta Tożsamość liczy się jako „Tożsamość nakładająca [Drżenie] i [Zatonięcie]”  
-- przez ten efekt Umiejętności Podstawowe tej Tożsamości liczą się jako „Umiejętności nakładające [Drżenie] i [Zatonięcie]”  
+Ta Tożsamość liczy się jako nakładająca: [Drżenie], [Zatonięcie]  
+- przez ten efekt bazowe umiejętności liczą się jako nakładające: [Drżenie], [Zatonięcie]  
   
-[Efekt Użycia - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]  
+[Efekt użycia: tylko Lobotomy E.G.O::Uroczysta Żałoba Yi Sang]  
   
-Maksymalny limit sumy Siły i Licznika własnych [Żywe i Martwe Motyle] +10  
-Po [Przeładowanie] odzyskuje 10 SP i odrzuca przez [Odrzut] 1 Umiejętność Podstawowego Ataku najniższej rangi ze wszystkich Slotów Umiejętności tej jednostki (z wyjątkiem „Goodbye Now, a Sorrow in You”) (2 razy na turę)  
-Na koniec tury: jeżeli jednostka miała w tej turze wyposażoną Umiejętność Obrony, odzyskuje 10 SP  
-Na koniec tury: jeżeli jednostka jest Przełamana, usuwa Przełamanie, po czym wykonuje [Przeładowanie] (1 raz na walkę; nie licząc wymuszonych Przełamań)
+Własna maks. wartość efektu [Żywe i Martwe Motyle] (moc + licznik) +10  
+Po efekcie [Przeładowanie] odzyskuje 10 pkt Poczytalności i we wszystkich własnych slotach umiejętności: [Odrzucenie] 1 bazowej umiejętności ataku najniższej rangi, z wyjątkiem ‘Pogrzeb skończony. To cały Yi Sang.’ (2 razy na turę)  
+Na koniec tury z założoną umiejętnością obronną odzyskuje 10 pkt Poczytalności  
+Jeśli na koniec tury jest w stanie przełamania, wychodzi z przełamania i: [Przeładowanie] (1 raz na walkę; z wyjątkiem wymuszonego przełamania)

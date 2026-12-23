@@ -3885,3 +3885,59 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   wolnych wierszy), `docs/STATUS.md` (v62), `README.md` (v62).
 - **Ograniczenia:** patch do gry bez zmian (v55) — to wyłącznie rending
   Czytanek; jednorazowe listy poza zakresem tej poprawki.
+
+## E-142 · 2026-12-17 · Zwrotka Tłumacza LC_PL12 (pełne tłumaczenie) — patch v56, Czytanki v63
+
+- **Rodzaj dowodu:** `LC_PL12.zip` z Dysku właściciela (`16 040 814` B,
+  SHA-256 `1e4db3c4…bf348`, folder kanału) — pełne tłumaczenie gry razem
+  ze wszystkimi wcześniejszymi paczkami: **169 plików** (96 scen fabuły
+  + 73 widoki), ten sam format paczki (`PL/sceny/…`, `PL/widoki/…`).
+- **Import (`import_zwrotki.py --allow-older-package`):** cała paczka —
+  157 612 pozycji: **129 942 przetłumaczone + 27 560 odziedziczonych
+  powtórzeń**, 160 581 adresów, 0 bez przekładu, 0 błędów, 389 ostrzeżeń
+  (250 przekroczeń limitu znaków, 99 pozycji ze zmienionym tekstem
+  źródłowym w nowszym buildzie — pominięte, 35 zmienionych referencji EN,
+  3 ślady Hangul, 1 zmieniony oryginał KR, 1 wpis bez pary).
+- **Do repozytorium 127 plików** (47 nowych, 80 zmienionych; **42 identyczne**
+  z wcześniejszymi zwrotkami — pominięte, jak przy LC_PL10). Nowe treści:
+  Canto IX „The Unsevering” b–c, opowiadanie 8. Walpurgisnacht, Intervallo VII
+  „Twining Threads” a–b i „Mnestic Experience”, Canto X „The Gaze-Bearing” a–b,
+  opowiadanie 10. Walpurgisnacht, sceny pozostałe, słownik bojowy, dary E.G.O,
+  muzyka i teksty piosenek, tryb RPG Canto X a–l, Loch Lustra / kolej i rajdy,
+  interfejs i ustawienia, przedmioty i sklep, samouczki, wydarzenia sezonowe
+  i przepustka. Zmienione: historie 12 Tożsamości, karty Tożsamości, E.G.O
+  postaci, przewodnik po Anomaliach, jednostki wsparcia, wrogowie, wydarzenia
+  Anomalii i interaktywne, komentatorzy bitwy, Notatki Dantego, rozdziały,
+  etapy i zdolności Dantego, mówcy RPG i Anomalii.
+- **Poprawki techniczne znaczników TMP (4 elementy, 3 pliki, treść bez zmian):**
+  `02_tozsamosc_02_Faust_a.md` el. 384 i `04_wrogowie_dymki_i_umiejetnosci_t.md`
+  el. 8 — zamknięcia `</color></link></u>` → `</link></u></color>`;
+  `05_muzyka_i_piosenki.md` el. 208 i 213 — `</style></size>` → `</size></style>`
+  (jak w EN). Źródło KR ma tam zagnieżdżenie krzyżowe, a importer wymaga
+  strumienia tagów 1:1 z KR tylko przy braku błędów LIFO — po naprawie
+  zagnieżdżenie jest poprawne, a zbiory znaczników bez zmian.
+- **Magazyn:** wpis `LC_PL12` w `zwrotki/REJESTR.json` (ze `starszy_pakiet`),
+  `rebuild_store.py --write` (2 min), `--check` **bajt w bajt**; MANIFEST:
+  plików `2 241 → 2 416`, adresów `152 015 → 170 021`, **Tłumacz
+  `79 468 → 160 581`**, AI `72 547 → 9 440`, słownik fabuły `1 383 → 1 542`,
+  słownik widoków `0 → 129`, powtórzeń fabuły `1 992 → 2 648`.
+- **Patch v56:** `dist/LCB_PL_Polski_27436545_v56.zip` — `7 434 295` B,
+  SHA-256 `b22132dd…0af79b000a4d`, 2 451 plików JSON (2 420 zmienionych),
+  **`194 765 / 195 581` = `99,58%`** liści po polsku (Tłumacz `185 228`,
+  AI `9 537`, fallback EN `816`), fabuła `87 655 / 88 134` = `99,46%`,
+  0 znaczników diagnostycznych. Wobec v55 (`176 224 / 195 421` = `90,18%`,
+  Tłumacz `101 198`, AI `75 026`, EN `19 197`) — **+18 541 liści**; mianownik
+  urósł o 160 liści, bo doszły 8 plików JSON, których magazyn wcześniej nie
+  miał (`RPGSystem/rpg-loc-dialogue-theater*`, sceny `E…X`).
+- **Czytanki v63:** `dist/LCB_Czytanki_PL_2026-12-17_v63.zip` — 112 plików MD,
+  `3 033 621` B, SHA-256 `640d3e8c…9defe3` (v62: `3 140 047` B, `b93f87dd…8740`);
+  wszystkie 6 serii przebudowane (polski tekst zastąpił fallback EN w plikach
+  E.G.O, ID, META, fabule i deploymentach). Reguła E-141 (dziennik obserwacji
+  bez wolnych wierszy) zachowana.
+- **Testy:** `run_tests.py` **155/155**, `check_repository.py` OK
+  (11 130 wpisów indeksu).
+- **Dokumentacja:** ten wpis, `docs/STATUS.md` (patch v56, Czytanki v63,
+  E-142), `README.md` (v56/v63, zwrotki `LC_PL1`–`LC_PL12`).
+- **Ograniczenia:** 816 liści pozostaje po angielsku — w większości pozycje
+  pominięte przy imporcie (zmieniony tekst źródłowy w nowszym buildzie gry);
+  uzupełni je następna zwrotka. Patch wymaga testu w grze przez właściciela.

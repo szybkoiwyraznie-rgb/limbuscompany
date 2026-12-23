@@ -3,8 +3,7 @@
     "dataList[id=141301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=141301].name": {
       "pl": "Tułów",
@@ -14,8 +13,7 @@
     "dataList[id=1413].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=1413].name": {
       "pl": "Impulsywny Student fowizmu Serdecznego Palca",
@@ -25,8 +23,7 @@
     "dataList[id=141401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=141401].name": {
       "pl": "Tułów",
@@ -36,8 +33,7 @@
     "dataList[id=1414].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=1414].name": {
       "pl": "Instynktowny Student fowizmu Serdecznego Palca",
@@ -47,8 +43,7 @@
     "dataList[id=141501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=141501].name": {
       "pl": "Tułów",
@@ -58,8 +53,7 @@
     "dataList[id=1415].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=1415].name": {
       "pl": "Dziki Student fowizmu Serdecznego Palca",
@@ -69,8 +63,7 @@
     "dataList[id=141601].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=141601].name": {
       "pl": "Tułów",
@@ -80,8 +73,7 @@
     "dataList[id=1416].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=1416].name": {
       "pl": "Spontaniczny Student fowizmu Serdecznego Palca",
@@ -91,8 +83,7 @@
     "dataList[id=142201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=142201].name": {
       "pl": "Tułów",
@@ -100,10 +91,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1422].desc": {
-      "pl": "Przewodnik Fowizmu",
+      "pl": "Docent fowizmu",
       "kr_sha256": "63c9b717770a57383ab6677d8fa211e4719d834b09520e8443aa6e64e695037e",
-      "en_sha256": "08b23043763c9f6c058c4a9988474e38983fc8ef51108dadd651e144dc2fa20f",
-      "origin": "ai"
+      "en_sha256": "08b23043763c9f6c058c4a9988474e38983fc8ef51108dadd651e144dc2fa20f"
     },
     "dataList[id=1422].name": {
       "pl": "Rufo",
@@ -113,8 +103,7 @@
     "dataList[id=142301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=142301].name": {
       "pl": "Tułów",
@@ -122,10 +111,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1423].desc": {
-      "pl": "Przewodnik Fowizmu",
+      "pl": "Docent fowizmu",
       "kr_sha256": "63c9b717770a57383ab6677d8fa211e4719d834b09520e8443aa6e64e695037e",
-      "en_sha256": "08b23043763c9f6c058c4a9988474e38983fc8ef51108dadd651e144dc2fa20f",
-      "origin": "ai"
+      "en_sha256": "08b23043763c9f6c058c4a9988474e38983fc8ef51108dadd651e144dc2fa20f"
     },
     "dataList[id=1423].name": {
       "pl": "Rufo",
@@ -135,8 +123,7 @@
     "dataList[id=142801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=142801].name": {
       "pl": "Tułów",
@@ -146,8 +133,7 @@
     "dataList[id=1428].desc": {
       "pl": "Prozelita Wskaziciela",
       "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
-      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef",
-      "origin": "ai"
+      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
     },
     "dataList[id=1428].name": {
       "pl": "Prozelita Wskaziciela podążający za Rozkazem",
@@ -157,8 +143,7 @@
     "dataList[id=142901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=142901].name": {
       "pl": "Tułów",
@@ -168,8 +153,7 @@
     "dataList[id=1429].desc": {
       "pl": "Prozelita Wskaziciela",
       "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
-      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef",
-      "origin": "ai"
+      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
     },
     "dataList[id=1429].name": {
       "pl": "Prozelita Wskaziciela posłuszny Rozkazowi",
@@ -179,8 +163,7 @@
     "dataList[id=91034].desc": {
       "pl": "Prozelita Wskaziciela",
       "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
-      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef",
-      "origin": "ai"
+      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
     },
     "dataList[id=91034].name": {
       "pl": "Prozelita Wskaziciela podążający za Rozkazem",
@@ -190,8 +173,7 @@
     "dataList[id=91035].desc": {
       "pl": "Prozelita Wskaziciela",
       "kr_sha256": "158b461e848274187881367884d81027e7d4161ca66894b790f5e887feb09e20",
-      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef",
-      "origin": "ai"
+      "en_sha256": "42dda4e91a60a95ad9f90a1a8f2614a12316e254fd63cfb9c7d85785ea3e4aef"
     },
     "dataList[id=91035].name": {
       "pl": "Prozelita Wskaziciela posłuszny Rozkazowi",
@@ -201,8 +183,7 @@
     "dataList[id=91043].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=91043].name": {
       "pl": "Impulsywny Student fowizmu Serdecznego Palca",
@@ -212,8 +193,7 @@
     "dataList[id=91044].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=91044].name": {
       "pl": "Instynktowny Student fowizmu Serdecznego Palca",
@@ -223,8 +203,7 @@
     "dataList[id=91045].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=91045].name": {
       "pl": "Dziki Student fowizmu Serdecznego Palca",
@@ -234,8 +213,7 @@
     "dataList[id=91046].desc": {
       "pl": "Student fowizmu",
       "kr_sha256": "43bce1357e1dada91bed6318ce193ac1ef0bd3aca1ab15bfad6d114ea11f0136",
-      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b",
-      "origin": "ai"
+      "en_sha256": "66888d5236bc214bb764c36d3a537bdfa263b43f6933aed48336f6c51d72206b"
     },
     "dataList[id=91046].name": {
       "pl": "Spontaniczny Student fowizmu Serdecznego Palca",

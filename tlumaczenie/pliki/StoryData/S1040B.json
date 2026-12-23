@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Dokąd chcesz pójść, skoro tak rozpaczliwie ode mnie uciekasz?",
+      "kr_sha256": "126b2829c2bd3be630f9d3e68e12cf64ee953b7b1d1f91edf0cb21beb4463b6b",
+      "en_sha256": "783a81b0b413602bc19cad7c898aa2d00c0f4e10a2394cd85db5777d0b8ef748"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dlatego… wciąż ich nie rozumiem.",
+      "kr_sha256": "599f7605e238c4ce49810d6f7bdb2ac93f1d28e3f2965be1362d3bc8012a2e26",
+      "en_sha256": "f03947addbadb206028732e6303f3ee3b0f21718867669557aeca9e0d3ce3feb"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie rozumiałem ich, kiedy czepiali się wartości, które tylko udają, że mają sens, a nie potrafią wypełnić go treścią…",
+      "kr_sha256": "1eef8ccf4635d07336d220523fc0fd1eacb254316d50557fbc1fc0716947707e",
+      "en_sha256": "8212b2c5e9ff591cccdfc4c702b785afd228de9999524692751733d305556519"
+    },
+    "dataList[id=12].content": {
+      "pl": "…A mimo to chcesz z nimi wyjść na zewnątrz?",
+      "kr_sha256": "6b4c41eaded1573341fe779249c8190bc3b5f83f0424bec54f8e6489106c4f05",
+      "en_sha256": "2cf955b1ebce2a731f830a273e166402c34fe42f3f4775e654f3b37a1eea5e26"
+    },
+    "dataList[id=13].content": {
+      "pl": "Meursault patrzył na nas wzrokiem pełnym niezrozumienia i odpowiedział Jeanne.",
+      "kr_sha256": "89990f01689ef80aabe9783090076297a7db71d6797fef3ca84d0de4fa34c567",
+      "en_sha256": "617dd6512e6f52461f3a8b35aa959c64267251135721d82fbd75438801e6a7f5"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Tak.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "bd2f188162f959f60b4adfdd0ef49a1c9822afb45ff275c4ea701070d2872d08"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ha, ha, ha!",
+      "kr_sha256": "9833a8e42be6c2bd7a9511cdc2eea659afed5a1b36975f2fb425e025d289cee8",
+      "en_sha256": "3a5d97448310574b932f04c0a7eb2cab3149986194378bb6090f59d2e3f2a894"
+    },
+    "dataList[id=16].content": {
+      "pl": "Chyba zapomniałeś, że jestem Olbrzymem. Nie, ty niczego nie zapominasz, więc nie zapomniałeś. Po prostu na chwilę dałeś się porwać.",
+      "kr_sha256": "99313da3d4b17d6161e1e608a5247650cf71a5cf360f500ca0120842001ab57b",
+      "en_sha256": "9fffbf21470a2c8dc942f12c1f94f82f5ac07213eb47ba6f0cc6422ef1b9612e"
+    },
+    "dataList[id=17].content": {
+      "pl": "…To oszustwo, ma puce.",
+      "kr_sha256": "ba37b33c4ee0f111ba988377c1f6ac47d24398821d3ec40940566aeded860191",
+      "en_sha256": "8804e61d7626545cbdacfa73308a9aaa220f3f300763f37ec8f996849c008561"
+    },
+    "dataList[id=18].content": {
+      "pl": "Oni będą cię tylko obserwować. Nigdy cię nie zrozumieją. Ani ty nie zrozumiesz ich.",
+      "kr_sha256": "98a130f9d8fb3787e99e4881266ca638913f91943fff5100ae80f74232e66373",
+      "en_sha256": "35ba7e9241d9f1d972c9016e727307bcf0f5faf430f221678799fa9ff2fb5b93"
+    },
+    "dataList[id=19].content": {
+      "pl": "Bo oni są dla ciebie tylko piekłem, które przybija cię gwoździami!",
+      "kr_sha256": "346e64fe7ab4d3b9be468052b56cd1b6d8ea26566eacdc74a41484d47875186a",
+      "en_sha256": "b293a765b074e8f40e71333795c363f3c64d69b1acbb103534ccc67ff1e9218e"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Nie wiem.",
+      "kr_sha256": "6764b8fc89c8cc13f3d08e3ec1ea58e9ce29ada7ac47627a72f0359fddb67e84",
+      "en_sha256": "fe072046be87e943286b29046abed3627753e97e6ca3ab7b8f03c6fbb02af8e7"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nawet tego nie wiesz, a mimo to chcesz gdzieś iść…",
+      "kr_sha256": "198d54a00829f034187ba48ea83d3ad1ace60f4976584fb80daf3e9fda2a4ba2",
+      "en_sha256": "034f44839f40db6801e27eb38fc694c57a610c210d02b09a9247535793be8993"
+    },
+    "dataList[id=3].content": {
+      "pl": "W tym świecie jak bezkresne morze… robiliśmy, co w naszej mocy, żeby znaleźć choćby jeden marny sens.",
+      "kr_sha256": "4e84fdf2e803a5d4b5f85654c278ce1dfec2b7dc389a547c0f1b3f7d973cc9b0",
+      "en_sha256": "4d6272ef720627a6a78d61a67795838f9fa366c20082a2ca07272034080b3084"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale nigdzie go nie było. Bo sens nigdzie nie istniał.",
+      "kr_sha256": "83f97b9d0b180f5cafeccd948d866e704260b2c9c33d796ffc487c4dab2440d2",
+      "en_sha256": "63c5f4422a535f1ece5e93bb5ef69522d43991f14c9db6d0967df123ad9f2500"
+    },
+    "dataList[id=5].content": {
+      "pl": "Znalazłeś w nich… jakiś sens?",
+      "kr_sha256": "b511869683fef89c538992f4dbf1b0b81d802f0ef5767184f41f19120a132671",
+      "en_sha256": "cb22cd032cccbc8101b9a12e096de36b90e6d45691900bb8cb731435d7de6022"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "e058dd1ae1e9dd7bf4454339cf0113f057155adaacd4ba554379d3131cd9b182",
+      "en_sha256": "6ab5696281fbb3c372ffe992a648424284e45d4a3b393f3065ce530fffe9294f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Oni po prostu… idą dalej, nic więcej.",
+      "kr_sha256": "ee8846736d81bebe60788e04ae9e1d90429e293b10a130947acd71ab6031b6cc",
+      "en_sha256": "a7806554672cd31ac3fe342c7c2eedb13dd151fa2ad5ed97c8a20e682799b0da"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie wiedząc, co mają przed sobą, stawiają wszystko, z całej duszy, na minione wspomnienia, na ludzi, których miną, na sens, który zaraz się zmieni, i wyczerpują się do cna.",
+      "kr_sha256": "3bbc9be546e18feef300d24798604d0eacb3e6e82f7b0bea5ad00ded71ca0da2",
+      "en_sha256": "4bdb9357a8dc1d5ed5a751ce5eb3de1332a7178ac7fe4863206607676c0708fe"
+    },
+    "dataList[id=9].content": {
+      "pl": "Oni… nie zostaną bohaterami. Zostali… rzuceni w ten świat tak samo jak ja, który nie potrafi go zmienić.",
+      "kr_sha256": "e3c91c21b30b155ec0591e4837e8cc983293f7932628a64483a4e98722ec8cfe",
+      "en_sha256": "3358bafe83bba703af7d1af5a9dfa6ed9b71c3ea17957add139148f4b17f1df8"
+    }
+  }
+}

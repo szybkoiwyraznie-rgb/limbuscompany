@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Świat jest straszny.",
+      "kr_sha256": "0c4db2ea5a14d4c8b9d13707a2bf97c3b6802cca11ea5c3e99d24a55f59a0f7b",
+      "en_sha256": "35fe02c3408aea7b114cee56bfbf6b6a48f154307c3ec184d1d67dd01883389e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Pragnę… żeby każdy żył w kształcie, który sam sobie namalował.",
+      "kr_sha256": "e7f59e65b15c178982a0a77013f6a0d8f03b023e9dc13ff4c93742d46edb6769",
+      "en_sha256": "d8b81e15df8d0ad10ac3446d9854a1e96099cd7a2f499be12642798b3d5831b4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Żeby pomalować ten zimny, obojętny świat ciepłem.",
+      "kr_sha256": "447d643695bdde5b79bff304f6665aab1dc70f174424830f65ba95dfc49e4827",
+      "en_sha256": "4bf4e138565aa14c2291918462b24cb74ae2b18c3992a1280f03a102136efcbb"
+    },
+    "dataList[id=12].content": {
+      "pl": "Żeby ludzkości, porwanej i miażdżonej przez koło wartości, dać sposób, by się wyrwała.",
+      "kr_sha256": "853e2fd69e427956250b1a3fd7f9bacfb7dc37d6ebb7c9fa4535164720aa0931",
+      "en_sha256": "d1b600f5009897df1e3e250a20d8d44023df5d1eaa052c57f4f0bb4cb6050652"
+    },
+    "dataList[id=16].content": {
+      "pl": "Oto moje marzenie, mój dar, który chcę ofiarować.",
+      "kr_sha256": "11cfb68cb112f41ae466b091911a70b9d4d42cbbf432cf2e3bf8ce88d21d0fb6",
+      "en_sha256": "649b8c349681376fe525182d7b36aa998c8db5be3fee33e0ad957e3b169a0824"
+    },
+    "dataList[id=17].content": {
+      "pl": "Uleczenie, które chcę przynieść.",
+      "kr_sha256": "d74de42715c396f91be7fcc6960ec95ca3e6a7b429e932debaad34efa15eb012",
+      "en_sha256": "b05d8fdaa6c050cd1ea1e3ed2b3f56db051558a9cb2237816688c86dccb2c07d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Od pewnej chwili po prostu istniejemy, a bezwładność wciąga nas w siebie.",
+      "kr_sha256": "8e5a4a3711cc005db5e4078a18bbc3f7f99fd590eda17c7f7e6437a15412c8ae",
+      "en_sha256": "ec3312a6f36d01cdec53f89c061cb81c47b4762e74d31bc4ea2379aa0abf25d4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gonimy za wartością i oddajemy serce zastanym znaczeniom, a przecież te znaczenia po prostu ciągną się od dawien dawna.",
+      "kr_sha256": "9fb9d35ca705a20448b5fe66b5163e775c8154e8127bd3a70856b70540f567fa",
+      "en_sha256": "dab6445b3334c0c610bdc8820ee0fbd8e2796a4f01136217c6a8025ccab0e7b7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Powstałe gdzieś przypadkiem w ludzkich życiach…",
+      "kr_sha256": "e2f63d7cf7a8cf26c254617e8548d145c0bd4442a47b371f39d71649dbf9a7ed",
+      "en_sha256": "87781a8cd05be7ffd3c072ee0dbc789d7b9634676e08ab72e1c4469191b70389"
+    },
+    "dataList[id=4].content": {
+      "pl": "Znaczenia, które po prostu się toczyły, aż przybrały jakiś niezgrabny kształt.",
+      "kr_sha256": "442191b5e0917be720545cdff8c5568b6f5c4c5cd9446d3c164689cc9318ba8d",
+      "en_sha256": "ff6fa0daa570c60a67da69f6842f7ce1d1a44ca82e714ce3c9eb4952f46866cd"
+    },
+    "dataList[id=5].content": {
+      "pl": "Przygnieciona i porwana przez takie wartości ludzkość wyczerpuje swoje uczucia i trwoni dany jej czas.",
+      "kr_sha256": "579aab4a5a90050a834f7bbabb4ab95f68ec7f997ebf512bc868f7dd78edcb2c",
+      "en_sha256": "d96a605ff91148f40e60a7d02fb5701b23b8034bdcedabae62194c4853602d3f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nowo narodzone niemowlę nie zna świata.",
+      "kr_sha256": "5e10e87b3bde45867c7719634583a2cbe13c7edc2009f5886fd447faee966acb",
+      "en_sha256": "dc88a2dab7d82c7fae749d61b689b95151426283a69d567a95bd1fdff71a4940"
+    },
+    "dataList[id=7].content": {
+      "pl": "Na puls jego życia, które niesie w sobie tylko ludzką naturę, daną mu bez pytania o zgodę…",
+      "kr_sha256": "64a350e4fc62ac7d70eabebb9966d837644e8d07c2145a674ad1cb1d0bdcfcd8",
+      "en_sha256": "c397b703717687d1391e9fe9c7fc41e11e3c3ec61b3300eaf812c27e1e79dc52"
+    },
+    "dataList[id=8].content": {
+      "pl": "…świat bezlitośnie nakłada odzież, kajdany zwane wartościami ludzkości.",
+      "kr_sha256": "63312ae0c21faa5549d5878ecdded6077a20f3cd1ac642d0bca0356e04f7a1c4",
+      "en_sha256": "b02ab8f13974ba640cf43ce88b970974de609737ab1459d4dd58df8bed346fbe"
+    },
+    "dataList[id=9].content": {
+      "pl": "Wychowanie i nauka. Pod tymi dwoma szyldami człowieka wtłacza się w formę i odbija jak spod sztancy.",
+      "kr_sha256": "0567f39e0b1279494ff2b458ee7e3aa98fab8148c248db40dc1abc9cfbd1da95",
+      "en_sha256": "ea5c5aa6962952138db791f2bd403217976f3074b3feb94edc8b8a498cb14bdb"
+    }
+  }
+}

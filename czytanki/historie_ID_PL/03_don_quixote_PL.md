@@ -852,311 +852,311 @@ Im mocniejsza zapora, tym większą siłę z siebie dobywają, więc nic nie mog
 
 ## P10314 — Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo
 
-**???:** ... Whoever... art thou?
+**???:** …Kimże ty jesteś?
 **???:** Hm.
-**???** (*Pełnomocnik Wskaziciela*): I was bidden to introduce myself a Proxy of the Index, the one who will guide you to an abode of your dwelling.
-**Yi Sang** (*Pełnomocnik Wskaziciela*): Or perhaps you could call me "Yi Sang" should that be to your preference.
-**Yi Sang:** Hermes—hm, I meant to say—the Prescript. By the Prescript's own implication, extrapolated from its wording... a Second Kindred you must be.
-**???:** "Second... Kindred?" Whatever art thou referring to? And... my fellow Fixers here have warned me that I mustn't leave the confines of this—
-**Yi Sang:** Hm... there is little cause for you to be so fixated on these so-called Fixers and the things they utter.
-**???:** A-and why is that?
-**Yi Sang:** Because they do not have the answers.
-**Yi Sang:** I, on the other hand... can give you the only answers—only the answers.
-**???:** H-how is such a thing possible?
-**Yi Sang:** Hm... you endeavored to lull even the beckoning aroma of blood to silence. Thus, were I to speak upon a plane within your grasp...
-**Yi Sang:** You might wish to think it this way: it is thanks to this device—the Great Magicked Beeper.
-**Yi Sang:** Here... do you see it? Its beeps and bleeps carry along certain words to be displayed...
-**???:** Ooh... Ooooh!!
-**Don Quixote** (*Uczennica Wskaziciela*): R-Rocinante... V-verily, I deem this not the right path...
-**Don Quixote:** I w-wish to set forth anon and fulfill the task of which m-my master hath laid upon me...
-**Don Quixote:** And yet, the G-Great Magicked Beeper is still...
+**???** (*Pełnomocnik Wskaziciela*): Każą mi przedstawić się jako Pełnomocnik Wskaziciela, który zaprowadzi cię do domu, gdzie zamieszkasz.
+**Yi Sang** (*Pełnomocnik Wskaziciela*): Możesz też zwać mnie Yi Sang.
+**Yi Sang:** Hermes… hm. Wedle Nakazu jesteś, jak sądzę, Drugą krewniaczką…
+**???:** Drugą krewniaczką? Cóż to znaczy? A poza tym… Fikserzy, którzy tu są… mówili, że lepiej nie wychodzić…
+**Yi Sang:** Hm… Nie trzeba zanadto słuchać tego, co mówią owi tak zwani Fikserzy.
+**???:** A-a to czemuż?
+**Yi Sang:** Albowiem oni nie podają właściwych odpowiedzi.
+**Yi Sang:** Ja zaś mogę podawać ci wyłącznie właściwe odpowiedzi.
+**???:** J-jakże to możliwe?
+**Yi Sang:** Hm… Gdybym miał wyjaśnić to na miarę twego pojmowania, ty, która pragnęłaś uśpić nawet woń krwi…
+**Yi Sang:** Wystarczy, że pomyślisz, iż to zasługa tego oto Czcigodnego Czarodziejskiego Pikacza.
+**Yi Sang:** O, tu… widzisz? Pika, pika, a wraz z tym pojawiają się takie słowa…
+**???:** O… Ooo…
+**Don Quixote** (*Uczeń Wskaziciela*): R-Rosynancie… t-to chyba nie tędy…
+**Don Quixote:** Ja ch-chciałabym szybko wypełnić zadanie, które p-powierzył mi mój pan…
+**Don Quixote:** A Czcigodny Czarodziejski P-Pikacz jeszcze nie…
 **Don Quixote:** …
-**Don Quixote:** Ah!
-**Don Quixote:** Th-this is it!
-**Don Quixote:** Nngh... Master, the c-ciphers, verily, they appear too intricate...
-**Don Quixote:** Should I, by mischance, let them slip from my memory, would I then be lost to this place forevermore?
-**Yi Sang** (*Ojciec Wskaziciela*): Be at ease, for naught here calls for your concern.
-**Yi Sang:** Once you have carried out the Prescript, the Great Magicked Beeper will lead you back home.
-**Yi Sang:** You need only gallop on to where the Prescript points, astride the saddle of Rocinante the faithful.
+**Don Quixote:** Ach.
+**Don Quixote:** Z-znalazłam.
+**Don Quixote:** Ugh… Mości panie. Hasło jest chyba zbyt trudne…
+**Don Quixote:** A jeśli zapomnę, to czyż już nigdy tu nie wrócę?
+**Yi Sang** (*Ojciec Wskaziciela*): Nie ma się czym martwić.
+**Yi Sang:** Gdy wypełnisz zadanie, Czcigodny Czarodziejski Pikacz zaprowadzi cię z powrotem do tego domu.
+**Yi Sang:** Ty zaś pędź z Rosynantem tam, dokąd wskazuje Nakaz.
 **Don Quixote:** …
-**Don Quixote:** Pray... w-wouldst thou open this door for me?
-**Don Quixote:** 'Tis locked, forbidding my passage.
-**Don Quixote:** Nngh... 'tis a grievous hindrance indeed. I would f-fain step within...
+**Don Quixote:** Proszę… c-czy mógłbyś mi to otworzyć?
+**Don Quixote:** Drzwi są zamknięte, n-nie mogę wejść.
+**Don Quixote:** Hmm… K-kłopot. Ja ch-chciałabym w-wejść do środka…
 **Don Quixote:** …
-**Don Quixote:** Hark, Rocinante. To c-cast all caution aside and ch-charge forth with reckless abandon... 'tis a thing most unwise.
-**Don Quixote:** I... I am not well-versed in the s-speechcraft of persuasion, but...
-**Don Quixote:** A-ahem.
-**Don Quixote:** Um... I am a-already aware of thy presence within.
-**Don Quixote:** P-perchance these lifeless bodies have struck fear into thee...?
-**Don Quixote:** F-fear not, friend. Thou needst not q-quake so. These were but unkind s-souls—most unkind.
-**Don Quixote:** A-as I observed upon my way hither... I did notice th-the researchers here to be... uhm, kind. Aye, they were kind, forsooth, each and all of them.
-**Don Quixote:** Verily, I am q-quite fond of those who are kind! I p-pray thee, open the door. I sh-shall do thee no harm...
+**Don Quixote:** Rosynancie. Szarżować n-na oślep to n-niedobry pomysł.
+**Don Quixote:** P-przekonywać… nie umiem, ale… mimo to…
+**Don Quixote:** E-ehem.
+**Don Quixote:** Ja… już w-wiem, żeś ty w środku.
+**Don Quixote:** C-czyżbyś przeląkł się tych trupów…?
+**Don Quixote:** N-nie trzeba się tak l-lękać. Ci tutaj po prostu nie byli m-mili.
+**Don Quixote:** W-widziałam po drodze, że tutejsi b-badacze są wszyscy… hm. Mili. Tak, mili.
+**Don Quixote:** Ja l-lubię miłych ludzi! N-nic ci nie zrobię, przeto otwórz drzwi…
 **Don Quixote:** …
 **Don Quixote:** …
-**Yi Sang:** Has aught gone awry? You look as though you are sunken beneath a heavy gloom.
-**Yi Sang:** It mirrors the memory of your disappointment a few months ago when you told me that the just and heroic Fixers inked in pages failed to take flesh among those you met.
-**Don Quixote:** W-well...
-**Don Quixote:** Th-the other compatriots of m-mine at the House of Spiders...
-**Don Quixote:** Th-they lend not their ears unto m-my voice... All they do is bully me.
-**Don Quixote:** They are always vexed by my s-stammering tongue, and c-cut me off even though I h-haven't finished speaking...
-**Yi Sang:** Don't let yourself be saddened overmuch.
-**Yi Sang:** They are all... fierce of character, with a singular disposition.
-**Don Quixote:** I meant only... to c-converse with them awhile.
-**Don Quixote:** Would they b-but speak as kindly as thou dost, my kind master...
-**Don Quixote:** I... I cannot understand w-why they are so eager to wound m-me with their sharp words.
-**Don Quixote:** Wh-wherefore... Wherefore dost thou not answer me?
-**Don Quixote:** ... Th-thou...
-**Don Quixote:** So thou hast resolved to... to not open this door.
-**Don Quixote:** D-denying it shall profit thee naught.
-**Don Quixote:** ... The Great Magicked Beeper h-hath made known to me all thy designs.
-**Don Quixote:** Ah... it c-cannot be helped.
-**Don Quixote:** Th-there is one I must needs meet.
-**Don Quixote:** My m-master would have it so, and I do wish it as well. 'Tis a fate p-preordained by the Great Magicked Beeper.
-**Don Quixote:** ... Thus, thou art in the w-wrong... for denying m-me entry.
-**Don Quixote:** Decide.
-**Don Quixote:** Unlock.
-**Don Quixote:** Transcend.
-**Don Quixote:** H-hast thou the conviction?
-**Don Quixote:** The absolute, unbreakable c-conviction on the definitions of Good and Evil?
-**Yi Sang:** Many are those who have come to *accept* the Prescripts.
-**Yi Sang:** Those who gladly wear the blindfold of faith in service of the Prescripts are, indeed, also quite prevalent in the ranks of the Index.
-**Yi Sang:** Yet, the efflorescence of your E.G.O signifies a conception of a most unusual perspective within you.
-**Yi Sang:** Your conviction lies beyond the mere *acceptance* of Prescripts, beyond ordinary fatalism.
-**Yi Sang:** Only when the infinite verisimilitude of one's own immanent yearning and the Prescript is attained, that the procuration of one is akin to the procuration of the other...
-**Yi Sang:** ... does the will of the Prescript become one's own ego.
-**Don Quixote:** T-then, hath mine efforts finally begun to shine through?
-**Yi Sang:** Nay, that is not entirely correct; for endeavors to shape one's own cerebration are oft exercises in futility.
-**Yi Sang:** Hm... An apt explanation would say that such a state is not something that can be consciously striven toward.
-**Don Quixote:** Y-yet I have it.
-If only blind, obsessive faith were the therapy to one's soul... the lives of City dwellers could have improved, if to a nigh-indiscernible degree.
-One cannot blossom an E.G.O merely by believing in or by adhering to the delineation of Good and Evil as defined by the Prescript.
-To quote a certain child... it is possible only when the infinite verisimilitude to one's own immanent yearning and the Prescripts are attained.
-Like a looping echo...
-... the Prescripts and the child's consciousness must interlock with the infinitesimal difference.
-**Badacz** (*LCE*): ... These security walls are useless without the emergency defensive systems, huh... She ripped right through it.
-**Badacz:** But as long as I have this E.G.O Gear...
-**Don Quixote:** Thus spake my Master:
-**Don Quixote:** Bring the outfit of the one who walketh the path full of dazzling colors... the path intent on thwarting all attempts to memorize it.
-**Don Quixote:** 'Tis by great fortune that I found it in time.
-**Badacz:** Attunement level at 70%... With this, I can...
-The researcher, who lost all will to fight as soon as he saw the child tear through the security wall, raised his Attunement level with the E.G.O.
-He must've been rather optimistic about his chance of survival and escape, especially with an E.G.O extracted from the wayward child.
-However...
+**Yi Sang:** Czy coś się stało? Czemuż tak pogrążona w zadumie?
+**Yi Sang:** Masz tę samą minę, co przed kilkoma miesiącami, gdy posmutniałaś, bo zdało ci się, że nie ma prawych Fikserów, o których czytałaś w książkach.
+**Don Quixote:** B-bo…
+**Don Quixote:** Inni u-uczniowie z Domu Pająków…
+**Don Quixote:** M-mówią, że nie chcą s-słuchać, co mówię… i ciągle mi dokuczają…
+**Don Quixote:** Mówią, że to męczące, i c-ciągle… przerywają mi w p-pół słowa…
+**Yi Sang:** Nie smuć się tak bardzo.
+**Yi Sang:** Oni wszyscy… to ludzie o krewkim i osobliwym usposobieniu.
+**Don Quixote:** Ja… chciałam tylko z n-nimi porozmawiać.
+**Don Quixote:** Gdyby wszyscy mówili do mnie tak m-miło jak mój pan…
+**Don Quixote:** Nie w-wiem, czemu tak im p-pilno do ostrych słów.
+**Don Quixote:** Czemuż… n-nie odpowiadasz?
+**Don Quixote:** …T-ty.
+**Don Quixote:** Nie zamierzasz otworzyć… nie zamierzasz.
+**Don Quixote:** T-teraz zaprzeczać już na nic.
+**Don Quixote:** …Czcigodny Czarodziejski Pikacz w-wszystko mi wyjawił.
+**Don Quixote:** N-nie ma rady.
+**Don Quixote:** J-ja muszę się z kimś spotkać.
+**Don Quixote:** Pragnie tego mój p-pan. Pragnę ja. I p-pragnie tego Czcigodny Czarodziejski Pikacz. Taki to l-los.
+**Don Quixote:** …Przeto ty, który nie otwierasz tych drzwi… b-błądzisz.
+**Don Quixote:** Decyzja.
+**Don Quixote:** Odblokowanie.
+**Don Quixote:** Transcendencja.
+**Don Quixote:** C-czy ty ją masz?
+**Don Quixote:** N-niezłomną pewność, czym jest dobro, a czym zło.
+**Yi Sang:** Takich, co przystali na Nakazy, jest bez liku.
+**Yi Sang:** Tych, którzy ślepo w Nakazy wierzą, również we Wskazicielu nie brak.
+**Yi Sang:** Lecz to, że twoje E.G.O rozkwitło… znaczy, iż zagościło w tobie spojrzenie niezwyczajne.
+**Yi Sang:** Gdy wyjdziesz poza wiarę, że Nakaz jest losem, i poza samo godzenie się z tym losem…
+**Yi Sang:** Gdy twoje własne pragnienie i Nakaz staną się bezgranicznie tożsame… tak że jedno może wykonywać wolę drugiego w zastępstwie.
+**Yi Sang:** Dopiero wtedy wola Nakazu może stać się twoim ja.
+**Don Quixote:** C-czyli moje starania przyniosły owoce?
+**Yi Sang:** Niezupełnie. Same starania, by tak myśleć, nie uczynią nikogo niczym.
+**Yi Sang:** Hm… Słuszniej rzec, że to nie jest kraina, do której można dojść świadomie.
+**Don Quixote:** J-ja… ją mam.
+Gdyby ślepa wiara potrafiła uleczyć duszę, ludziom w Mieście żyłoby się choć trochę lepiej.
+Wiara w granicę między dobrem a złem, którą wyznacza Nakaz, ani posłuszeństwo wobec niej nie sprawią, że rozkwitnie E.G.O.
+Jak powiedział pewien ktoś, to możliwe dopiero wtedy, gdy własne pragnienie i Nakaz staną się bezgranicznie tożsame.
+Niczym echo…
+Nakaz i jej świadomość muszą się zazębić z bardzo drobną… ledwie uchwytną różnicą jednej chwili.
+**Badacz** (*LCE*): …Skoro awaryjny system obrony nie działa, przebiła się nawet przez grodzie.
+**Badacz:** Ale dopóki mam sprzęt E.G.O…
+**Don Quixote:** Mój pan rzekł…
+**Don Quixote:** Mam przynieść strój kogoś, kto chodzi drogą mieniącą się wszystkimi barwami… drogą, której nie da się zapamiętać.
+**Don Quixote:** Szczęście, żem znalazła na czas.
+**Badacz:** Dostrojenie 70%… Przy takim…
+Badacz, który na widok rozbitej grodzi stracił wolę walki, od razu podniósł współczynnik zespolenia z E.G.O.
+Musiał sądzić, że z mocą E.G.O wydobytego z kogoś, kto zabłądził, bez trudu zdoła uciec.
+Jednakże…
 **Don Quixote:** …
-**Don Quixote:** 30 seconds.
-**Badacz:** Gah...!
-The distorted and pulverized vibrations of the City contain more than just the present.
-In the flutterings of anticipation lies the future... and in the reverberations of regret the past.
-Thus, in between the myriad vibrations...
-... are faint frequencies that have escaped the laws of causality, captured then by a god of the City and written into Prescripts in which causes and effects are enmeshed in disarray.
-It has-It might-It may have actualized-actualize-actualized...
-The echoes of fate.
-**Don Quixote:** "K-kill all the doors of the c-ceiling."
-**Don Quixote:** Thou hast fled a-above mine head.
-Effloresced E.G.O::Procuration.
-That E.G.O, which is a proxy of ***, a god of the City, is quite similar to a Distortion.
-A concept, perceived as "Prescripts", ***—
-Oh. This isn't yet…
-Effloresced E.G.O::Procuration.
-Just as it was the case with the Nursefather of the Index, whom the child follows as her "Master..."
-... it is interesting, how even the E.G.O that bloomed from her own heart is but an... imitation of something else.
-**Don Quixote:** There are no attachments or s-sentimentalities when M-master kills.
-**Don Quixote:** P-prithee, I beg thy understanding that there is no ill-will to my killing of th-thee just the s-same.
-**Don Quixote:** M-much b-blood hath been spilled on my cloak.
-His head smashed to unrecognizable mulch, the researcher slumps to the floor.
-The child takes the E.G.O gear off the dead researcher for herself before looking around helplessly.
-She has come across a fork in the road: a choice must be made.
-**Don Quixote:** U-uhm. To sally forth, or to r-retreat...
-**Don Quixote:** I would much prefer to s-sally forth, yet...
+**Don Quixote:** 30 sekund.
+**Badacz:** Khh…!
+W wibracjach Miasta, pokręconych i zmiażdżonych, kryje się nie tylko teraźniejszość.
+W drżeniu pełnym oczekiwań jest przyszłość, a w pogłosie pełnym żalu przeszłość.
+Dlatego… pośród niezliczonych wibracji…
+W Nakazach spisanych przez pewnego boga Miasta, który wyłowił słabe częstotliwości wymykające się przyczynowości, przyczyny i skutki mieszają się ze sobą.
+Coś, co pewnego dnia powstało, co może pewnego dnia powstać, co mogłoby pewnego dnia powstać…
+Ten pogłos losu.
+**Don Quixote:** Z-zabij wszystkie drzwi sufitu.
+**Don Quixote:** Uciekłeś w-w górę.
+Rozkwitłe E.G.O:: Pełnomocnictwo.
+Owo E.G.O, które w zastępstwie wykonuje całą wolę pewnego boga Miasta, ***, przypomina Zniekształcenie.
+Pojęcie, które samo uznało się za Nakaz, ***…
+Ach. To jeszcze nie…
+Rozkwitłe E.G.O:: Pełnomocnictwo.
+Jak Ojciec Wskaziciela, którego nazywa swoim panem i za którym podąża…
+Zabawne, że nawet postać E.G.O, które rozkwitło w jej sercu, coś naśladuje.
+**Don Quixote:** M-mój pan nie wkłada w zabijanie u-uczuć.
+**Don Quixote:** Ja t-także. P-proszę, zrozum… ż-że nie żywię do ciebie urazy.
+**Don Quixote:** N-na płaszczu jest dużo k-krwi.
+Gdy badacz ze zmiażdżoną głową spada bezwładnie w dół…
+Don Quixote niezdarnie wkłada sprzęt E.G.O, który miał na sobie, i rozgląda się dookoła.
+Droga rozwidla się na dwoje, czas dokonać wyboru.
+**Don Quixote:** H-hmm. Iść naprzód czy w-wrócić…
+**Don Quixote:** Mnie co prawda b-bardziej odpowiada naprzód, ale…
 **Don Quixote:** …!
-**Don Quixote:** Th-The Great Magicked Beeper hath spoken! I am to sally forth!
-**Don Quixote:** Hee hee. H-hast thou borne witness to it, O Rocinante?
-**Don Quixote:** Once again, the Will of the P-Prescript did align with mine own.
+**Don Quixote:** C-Czcigodny Czarodziejski Pikacz każe iść naprzód!
+**Don Quixote:** Hi, hi. W-widziałeś, Rosynancie?
+**Don Quixote:** I tym razem w-wola Nakazu była taka sama jak moja.
 
 ## P10315 — Haute Couture:: Le Noir Menedżer marki
 
-**Don Quixote** (*Menedżer marki Le Noir*): How fareth the recall upon the fourth floor?
-**Sprzedawca** (*Maison du Noir*): The Footwear Hall has completed its mass recall and begun inspections. The Handbags Hall, however... says it will need a little more time.
-**Don Quixote:** Dispatch a few sales associates to the Handbags Hall. Should we tarry much longer, the Rouges shall drive us from the fourth floor as well.
-**Don Quixote:** As for the third floor... Was Two-piece not hired to bar the corridor? Yet our foes have broken through still.
-**Sprzedawca:** There was an incident involving a stranger who assisted the Rouges, but most of the trouble came from those who infiltrated through the Public Address Room route.
-**Don Quixote:** ... This new Voice hath turned the Rouges' ears from the broadcasts. Convey this to the third floor's Floor Manager: I would have them pledge allegiance to Le Noir, and bar those intruders from our stores.
-**Sprzedawca:** Understood.
-**Don Quixote:** Hmm. And what tidings of the first floor?
-Plans for running each store, plans for taking back the Luxury Hall...
-The conversation beside me just kept going, filling my ears with all sorts of rumors that were all equally beyond my league.
-**Dubois** (*Le Kaki*): Um... You seem pretty busy. Would it be okay if I went on ahead by myself?
-**Dubois:** I really only came to pass on that rumor from Miss Alterationist. That's all...
-**Don Quixote:** ... Aye. The Voice hath already revealed that to me.
-I'd waited for the season to change so I could make my way down to the first floor, then head for the basement floors...
-... only to get stopped by Le Noir's Brand Manager. Now I was stuck tagging along with her.
-**Don Quixote:** Yet thou art a Kaki, art thou not? Adrift, with no devotion to the exalted Obsidian God to guide thy path.
-**Don Quixote:** Until thou departest this floor, thou shalt remain at my side, where I may keep watch over thee; for I know not the definition of thy justice.
-**Dubois:** My definition of... justice?
-**Don Quixote:** There is naught in the Grand Magasin of which one may be certain.
-**Don Quixote:** Once, the names of Le Noir and Le Rouge upheld values of their own. Yet even these were dismantled by those profane souls known as Le Néant.
-**Don Quixote:** Even if thou dost take the disorder of Le Kaki as thine order and live by it, the scales upon which chaos balances itself are uneven.
-**Dubois:** You mean... like how Miss Alterationist helps the Noirs?
-Ever since word got around that the Rouges had a new god...
-... people in this department store started caring less and less about keeping up with the latest trends. Instead, they'd pick either Le Rouge or Le Noir, then throw themselves into that brand's fashion—and that brand's alone.
-But... that wasn't what I wanted.
-Red or black. I'd never be able to make the clothes I had in mind by limiting myself to only one of them.
-The two colors might clash in the same outfit. They might not blend well together, but I'd still take the chance and mix them up to make something out of both.
-**Dubois:** I...
-**Dubois:** I just wanna see all sorts of things that exist here—hear about them, try them for myself... and use all that to make beautiful clothes.
-**Don Quixote:** Much as thy present attire maketh no distinction between Noir and Rouge?
-**Dubois:** ... Yeah.
+**Don Quixote** (*Menedżer marki Le Noir*): Jakże się ma wycofywanie towaru na czwartym piętrze?
+**Sprzedawca** (*Maison du Noir*): Dział obuwia zakończył już szeroko zakrojone wycofanie i przystąpił do kontroli. Dział torebek natomiast… twierdzi, że potrzebuje jeszcze trochę czasu.
+**Don Quixote:** Poślij tedy kilku sprzedawców do Działu torebek. Jeśli zwłoka się przedłuży, ludzie z Le Rouge wyprą nas i z czwartego piętra.
+**Don Quixote:** Trzecie piętro… Wszak najęto Two-piece, by zatarasował korytarz, a mimo to go przełamano.
+**Sprzedawca:** Raz zdarzyło się, że jakiś obcy pomógł ludziom z Le Rouge, ale głównym problemem byli ci z Le Rouge, którzy obeszli nas przez Radiowęzeł.
+**Don Quixote:** …Przez nowy Głos ludzie z Le Rouge nie słuchają już komunikatów. Przekaż przeto menedżerowi trzeciego piętra, niechaj przejdą na stronę Le Noir i zagrodzą im drogę do sklepów Le Noir.
+**Sprzedawca:** Tak jest.
+**Don Quixote:** Hm. A jak rzeczy stoją na pierwszym piętrze?
+Od planów prowadzenia każdego ze sklepów po plany odbicia Działu luksusowego.
+Obok mnie wciąż padały kolejne pogłoski, zbyt ciężkie jak na moje uszy.
+**Dubois** (*Le Kaki*): Eee… Widzę, że jest pani bardzo zajęta… Może pójdę już sam, dobrze?
+**Dubois:** Ja naprawdę przyszedłem tylko po to, żeby rozpuścić pogłoskę, o której mówiła pani Krawcowa…
+**Don Quixote:** …O tym już mi Głos oznajmił.
+Czekałem na zmianę sezonu, żeby zejść aż na pierwsze piętro, a stamtąd do podziemi…
+…i dałem się złapać menedżerce marki Le Noir. Teraz idę u jej boku.
+**Don Quixote:** Aleć ty nie podążasz za szlachetnym Czarnym Bogiem. Jesteś jeno dryfującym człowiekiem Le Kaki, czyż nie?
+**Don Quixote:** Nie mogę odgadnąć, czym jest twoja sprawiedliwość, przeto zatrzymam cię przy sobie i będę cię miała na oku, dopóki nie opuścisz tego piętra.
+**Dubois:** Moja… sprawiedliwość?
+**Don Quixote:** W tym domu towarowym nic nie jest pewne.
+**Don Quixote:** Ongiś imiona Le Noir i Le Rouge strzegły wartości, lecz rozbili je bezbożnicy zwani Le Néant.
+**Don Quixote:** Choćbyś nawet nieład Le Kaki uczynił swoim ładem i za nim podążał, szale nie zrównają się z sobą.
+**Dubois:** Tak jak… pani Krawcowa, która pomaga Le Noir?
+Odkąd rozeszła się pogłoska, że narodził się nowy bóg Le Rouge…
+…dom towarowy coraz mniej gonił za modą, a coraz bardziej zatracał się w modzie jednej ze stron, Le Rouge albo Le Noir, i tylko do niej dążył.
+Ale… mnie to nie pociągało.
+Czerwień i czerń. Samym jednym z tych kolorów nie uszyję ubrań, jakich chcę.
+Uważałem, że trzeba je oba mieszać i oba wykorzystywać, nawet jeśli będą się z sobą gryzły.
+**Dubois:** Ja…
+**Dubois:** Ja po prostu chcę dużo zobaczyć, usłyszeć, doświadczyć… i szyć piękne ubrania.
+**Don Quixote:** Tak jak ten twój strój, w którym nie czynisz różnicy między Noir a Rouge?
+**Dubois:** …Tak.
 **Don Quixote:** …
-**Don Quixote:** The more thou dost shop, and shop again for all eternity within the Grand Magasin, the finer a designer thou shalt become.
-**Dubois:** I... I think so too. I could become a really great one someday.
-**Dubois:** And I mean... good enough that even the models on 6F would ask for my brand!
-**Dubois:** You know, I was something of an artist outside.
-**Don Quixote:** ... "Outside"? How distant a word that hath become.
-**Don Quixote:** Tell me, what manner of person wert thou in that world?
-Walking through a corridor where the sunshine was especially stinging, the Brand Manager asked the question without so much as looking my way.
-"Outside." I could barely remember what it'd been like anymore.
-**Dubois:** ... A pretty sorry one, I guess.
-**Dubois:** All I could ever create out there... were fakes.
-**Don Quixote:** I can offer thee no comforting words, for I have never led so wretched a life myself.
-**Don Quixote:** Nor shall I ever know such a life, so long as I heed the Obsidian God's words and abide by the order our Lord hath proclaimed—the one true order of this department store.
-**Don Quixote:** However... I wish thee a better lot here.
-**Dubois:** This, uh, "Obsidian God"... What's he like? I've heard his Voice in the Noir stores a few times, but...
-**Don Quixote:** Shh.
-As we were heading to the escalator, the Manager suddenly came to a halt before the storefront of Le Rouge Contemporary Hall.
-**Don Quixote:** Witness ye in silence,
-**Don Quixote:** for the Obsidian God to me speaketh.
-Just when the Manager closed her eyes and knelt down as though to pray...
-... a familiar silhouette came into view, past the dormant wallets littering the corridor.
+**Don Quixote:** Im dłużej będziesz robił zakupy w tym domu towarowym, na wieki, wciąż od nowa, tym lepszym projektantem się staniesz.
+**Dubois:** M-myślę, że kiedyś mogę zostać naprawdę wielkim projektantem.
+**Dubois:** Takim… że modelki z szóstego piętra będą szukać moich ubrań!
+**Dubois:** Na zewnątrz też miałem trochę talentu do sztuki.
+**Don Quixote:** …Na zewnątrz. Jakież to odległe słowo.
+**Don Quixote:** Kimże byłeś na zewnątrz?
+Idąc korytarzem, w którym promienie słońca biły wyjątkowo mocno, pani menedżer zadała mi to pytanie, nawet na mnie nie patrząc.
+Zewnątrz… Pamiętam je już tylko jak przez mgłę.
+**Dubois:** …Chyba nikim szczególnym. Kimś marnym.
+**Dubois:** Bo na zewnątrz… potrafiłem robić tylko podróbki.
+**Don Quixote:** Sama nigdy nie wiodłam marnego żywota, przeto nie umiem cię pocieszyć.
+**Don Quixote:** I póki podążam za słowem Czarnego Boga i poddaję się ładowi domu towarowego… takiego żywota nie zaznam.
+**Don Quixote:** Mimo to życzę ci, byś tutaj marnym nie był.
+**Dubois:** A ten Czarny Bóg… jaki on jest? W sklepach Le Noir nieraz słyszałem jego Głos…
+**Don Quixote:** Cicho.
+W drodze do schodów ruchomych pani menedżer zatrzymała się przed Działem Contemporary Le Rouge.
+**Don Quixote:** Zamilknij i patrz.
+**Don Quixote:** Albowiem oto Czarny Bóg przemawia do mnie…
+Kiedy pani menedżer zamknęła oczy i schyliła głowę jak do modlitwy…
+…za korytarzem, pośród portfeli, mignęła znajoma, już kiedyś widziana sylwetka.
 **???:** …
 **Dubois:** …!
-Last season, I had no idea who he was—but I've had the time to learn more about him since then.
-The false god of Le Rouge, their new "Voice."
-I didn't realize it then, but back at the Alteration Shop, his appearance was what indicated that the Rouges' assault was imminent.
-**Dubois:** Manager...! Open your eyes! They're here...!
-And wouldn't you know it—Le Rouge sales associates, wearing pincer-like bracelets, began marching across the corridor toward us...
-... but the Manager's eyes remained shut, focused entirely on hearing the Voice.
-I cursed under my breath. I really didn't want to use it here, but there wasn't much else I could do... So I swallowed back the tears and brought out the fabric I'd picked up on the third floor.
+W poprzednim sezonie tego nie wiedziałem, ale teraz wiem, kim on jest i czym jest.
+Fałszywy bóg Le Rouge. Ich nowy Głos.
+W Pracowni przeróbek atak ludzi z Le Rouge też zaczął się, gdy on się pojawił.
+**Dubois:** Pani menedżer, tam z przodu…!
+I rzeczywiście: korytarz zaczęli przecinać sprzedawcy Le Rouge w bransoletach przypominających szczypce.
+A pani menedżer wciąż, jakby się modliła, wsłuchiwała się w Głos.
+Nie miałem wyboru. Przełykając łzy, wyciągnąłem tkaninę zdobytą na trzecim piętrze.
 **Don Quixote:** …
-As my fabric managed to briefly repel the first wave of the Rouges...
-The Brand Manager slowly opened her eyes and raised her greathammer, her audience with the Voice concluded.
-**Don Quixote:** I proclaim this land a hallowed sanctum.
-I shut my eyes, momentarily stunned by a burst of light. It was unlike the sunshine of this department store, but it was still blinding.
-Strange symbols began creeping along my clothes—the parts that were woven from Le Noir fabric, to be specific.
-**Don Quixote:** ... The Obsidian God hath already promised me eternity and preservation.
-**Don Quixote:** Thou needst not have stood in my defense. Alas...
-**Don Quixote:** Just what be that... thing?
-**Dubois:** I-it's a Mannequin in my storage.
-**Dubois:** I've dressed it up with clothes I designed, what with it being fabric and all...
-**Don Quixote:** ... I cannot say that thy design is much to my liking, yet the quality is quite adequate.
-With each wave of the Manager's hand, brilliant nails of light materialize from thin air.
-The way they came into being almost looked as though threads of light were weaving them into existence, each grain falling into an orderly pattern of warps and wefts. And just as I realized every nailpoint was angled toward a different Rouge assailant...
-... there was a blur, followed by a powerful gust, as the hammer struck the head of each nail as though drawn by some gravity.
-After a veritable storm of nails and hammers reduced the onslaught of Rouges into red paste... the false god could not be seen anywhere.
-**Don Quixote:** ... We must lay siege upon the second floor anon.
-**Don Quixote:** Though I had intended to descend to B2F abreast thee, one of Le Kaki...
-**Don Quixote:** 'tis evident to me that now is the time to rise.
-**Dubois:** Did the Obsidian God tell you to... climb?
-**Don Quixote:** ... Nay.
-**Don Quixote:** Concerning the false god... the Lord has said that...
-**Don Quixote:** ... Tut, I shan't let doubt taint my lips, for this ordeal be but a test of my faith.
-**Don Quixote:** Prithee, let this rumor spread far and wide.
-Well, now that I've seen the Brand Manager up the escalator...
-... it's time to head downsta—
-**Dubois:** ... Huh, was this always here?
-**Dubois:** "The human forms... converge again and again... upon the structure of a... tree..."
-**Dubois:** "Past life." Past life, in a past life, I...
+W chwili, gdy tkanina na moment odepchnęła nacierających ludzi z Le Rouge…
+…pani menedżer, jakby wysłuchała już Głosu do końca, powoli otworzyła oczy i wzniosła młot.
+**Don Quixote:** Ogłaszam święty przybytek.
+Wybucha światło, inne niż promienie słońca, a mimo to olśniewające.
+Dziwne wzory zaczynają spływać po moim ubraniu, po tkaninie Le Noir.
+**Don Quixote:** …Moją wieczność i moje zachowanie Czarny Bóg już mi przyobiecał.
+**Don Quixote:** Nie musiałeś przeto ważyć się stawać przede mną, lecz…
+**Don Quixote:** Cóż… to jest…?
+**Dubois:** T-to manekin, którego przechowuję.
+**Dubois:** Jest z tkaniny, więc ubrałem go w ubranie… mojego projektu…
+**Don Quixote:** …Projekt nie w moim guście, ale wykończenie niezgorsze.
+Za każdym gestem pani menedżer pojawiają się gwoździe bijące olśniewającym blaskiem.
+Gwoździe, ułożone w ład, jakby ktoś je utkał nić po nici, stają naprzeciw ludzi z Le Rouge…
+…a młot, jak gdyby to było oczywiste, wbija je jeden po drugim.
+Kiedy wszyscy ludzie z Le Rouge zostali zmiażdżeni, fałszywego boga nie było już nigdzie widać.
+**Don Quixote:** …Trzeba pośpieszyć z odbiciem drugiego piętra.
+**Don Quixote:** Zamierzałam zejść z tobą, człowieku Le Kaki, na poziom -2, lecz…
+**Don Quixote:** …zda się, że teraz czas iść w górę.
+**Dubois:** Czy tak powiedział Czarny Bóg?
+**Don Quixote:** …Nie.
+**Don Quixote:** Czarny Bóg… o fałszywym bogu…
+**Don Quixote:** Nie, i to jest próba zesłana przez Boga. Nie powinnam brać zwątpienia na usta.
+**Don Quixote:** Ufam, że dobrze rozpuścisz tę pogłoskę.
+Odprowadziłem wzrokiem panią menedżer, która wjeżdżała schodami ruchomymi w górę,
+a teraz i ja w dół…
+**Dubois:** …Czy to tu było?
+**Dubois:** Postać ludzka… zbiegała się w strukturę drzewa… i powtarzała się…
+**Dubois:** Poprzednie życie… W poprzednim życiu ja…
 
 ## P10316 — Fikser Biura Klin
 
-**Sinclair** (*Fikser Biura Klin*): Look. You've got some *weird* frame of reference, okay? We took 'em out together with a joint move, and you're taking all the credit for it?
-**Don Quixote** (*Fikser Biura Klin*): 'Tis known in all the corners of the City in all of its vastness, elevation, and depth—the warrior who hath pierced the heart last taketh the final glory and credit! Fair is fair, wouldst thou not say?
-**Don Quixote:** I beseech thee to consider this counterpoint mine. Recall our slaying of the second foe: despite my spear pulverizing the bones of its limbs quadruple and hips painful, 'twas thou who had delivered the final blow by piercing its throat, was it not?
-**Sinclair:** ... Okay, and?
-**Don Quixote:** Continue the search within thy recollection, and thou may recall that I deigned to defer that glory mine to thee; in short, 'twas a fair and just accrediting of glory to thee, for thine was the thrust that put an end to its lifebreath!
-**Sinclair:** ... And the rest of them—*four*, in fact—I pretty much left them hanging by a thread for you to swoop in and finish them off.
-**Don Quixote:** ... *cough*
-**Sinclair:** But guess what? I was going to report that we took down 2.5 targets each. I didn't even stop to consider the alternative, because why would I? We did the job together, didn't we?
-**Sinclair:** And *now* you wanna insist on picking things apart? You wanna nickel and dime this?
-**Don Quixote:** Prithee, acquaint thyself with the old maxim that the heart groweth the more its master giveth!
-**Sinclair:** Yeah, growing. Wouldn't that be nice. It still feels so weird swinging these weapons with these stubby limbs...
-**Don Quixote:** ... 'T-twas but—
-**Sinclair:** Watch yourself, huh? Don Quixote.
-**Don Quixote:** Hnnnh... V-verily, I understand!
-Two children, each wielding a rather sizable spear, were pitter-pattering across the wet floor.
-From a bird's-eye view, it looked as though someone had spilled a bucketful of red paint over a rusted metal plate. If red paint could curdle into a dark brown color as it oxidized, that is.
-The two were surrounded by bodies they skewered and tore through together, but nothing in that sight held an ounce of interest for the two as they were far too busy bickering and arguing with each other.
-**Sinclair:** *sigh* Didn't I spell it out for you back then? Clearly and coherently, too. You *need* to check the box for the growth shots add-on for me or I'll get the same body I had cloned when I signed up for the insurance... Which was a damn while ago.
-**Don Quixote:** Forsooth, thou hast brought this matter up over 40 times since...
-**Don Quixote:** ... And if we were to count since the incident, today would mark the 35th time thou hast harrowed mine ears with—
-**Sinclair:** Oh yeah? Harrowing your ears, am I?
-**Don Quixote:** N-nay, of course not!
-... Perhaps "bickering" is too generous a word; it seems fairer to say that the passive-aggressive bursts of frustration were quite one-sided.
-**Sinclair:** Man... How long have we been fighting side-by-side now? Do we really need to keep going over stuff like this? That damn leech tagging along is already getting on my last nerve, and I don't need you adding to it.
-**Don Quixote:** Then perchance thou needst not allow this awful talk of insurance to haunt thy mind...?
-**Sinclair:** Oh, come on!
-**Don Quixote:** Ahem...
-**Sinclair:** *sigh* Forget it, it's no use crying over spilled milk, anyway.
-With all the frustration spent, the child let out a defeated sigh and slumped onto a metal stool he dragged from nearby.
-The Office rep was going to rendezvous with them here anyway, so he wasn't in any rush.
-**Sinclair:** I really don't gel with that guy, you know...?
-**Sinclair:** Did you see him go from moping around, all depressed, to self-righteous moralizing at the drop of a hat? ... Did we tell him off, heaping all the blame on his head? No! All we said was we don't want to accept him at our Office because he won't be a good fit.
-**Don Quixote:** Hm... 'Tis true, indeed. We spoke no falsehood, but neither did we wrap it in velvet, did we?
-**Don Quixote:** I daresay the young man is under quite the palpable pressure! 'Tis only natural that even the teensiest prick would burst the proverbial dam.
-**Don Quixote:** Ah, this bringeth to mind how thou— *cough* Never thou mind. I fear I may be putting my cranium at risk by continuing this line of thought.
-**Sinclair:** ... Did you just compare me to a punk like him?
-**Don Quixote:** Hoyday! Perish the thought, perish it.
-**Sinclair:** Whatever. I just don't think people like him are built for this line of work. Being a Fixer, I mean. I'm sure he's been hearing nothing but nice things about him, because that's just the way the City is. Full of people trembling in their boots because they might piss off the wrong, unassuming guy in the streets.
-**Sinclair:** "I'd never let a Fixer like you join my Office. You'd give us a bad name and trip us up." Sure, it's not a nice thing to say, but it's also an invitation to read between the lines, improve himself, and— Ugh, I just don't like him.
-**Don Quixote:** Ah! I see how it is, young Sinclair. I recognize it!
-**Don Quixote:** Though thy tongue speaketh contempt... deeper within the cages of thy ribs beateth a heart most caring for that young man's plight!
-**Sinclair:** ... Do you have an inexplicable need to get punched in the face?
-**Don Quixote:** I take offense to that! I was simply— In other words— Mm, indeed. Merely attempting to... gauge what lieth in the depth of thy person!
-**Sinclair:** I could almost see the gears turning in your head to come up with that lame excuse.
-**Don Quixote:** Hm, hm hm.
-**Don Quixote:** No matter; I beseech thee to think like a Citizen, that is, like a *Fixer*.
-**Don Quixote:** I see little reason for thee to concern thyself with him until thy temper frayeth so.
-**Don Quixote:** He is but a transient stranger, to be out of our sights and minds once this task is behind us. So long as he bringeth us no grief, it would be of no concern nor consequence to us whether he perisheth or thriveth.
-**Don Quixote:** And if he doth bring us grief... Well, the lady shall stab him dead afore either of us even grabeth our spears.
+**Sinclair** (*Fikser Biura Klin*): Nie, przecież mówię, że te zasady są dziwne, tak? Załatwiliśmy ich we dwoje wspólnym atakiem, to czemu przypisuje to pani tylko sobie?
+**Don Quixote** (*Fikser Biura Klin*): Od wieków i pod każdym niebem! Chwała przypada temu, kto ostatni przeszył serce. Czyż nie jest to prawo ze wszech miar sprawiedliwe?
+**Don Quixote:** Pomyśl jeno: przy drugim łotrze to wszak ja połamałam mu kończyny i skruszyłam nawet kości miednicy, a czyż to nie ty na koniec przebiłeś mu krtań?
+**Sinclair:** …No i?
+**Don Quixote:** Ale jam wówczas nie rzekła, że to moja zasługa! Albowiem uznałam, że zasługa należy do ciebie, któryś przebił mu gardziel!
+**Sinclair:** …A pozostałą czwórkę to ja załatwiłem tak, że ledwie dychali.
+**Don Quixote:** …Hmhm!
+**Sinclair:** A mimo to nawet się nie kłóciłem, tylko jak gdyby nigdy nic chciałem zgłosić po dwa i pół na głowę. Bo zlecenie wykonaliśmy razem. Prawda?
+**Sinclair:** A pani koniecznie, ale to koniecznie chce dzielić zasługi… tak?
+**Don Quixote:** Wszak dzielenie się ogrzewa serce!
+**Sinclair:** Jakby mało było tego, że przez skrócone ręce i nogi machanie bronią to jakaś męczarnia…
+**Don Quixote:** …To, to jest~
+**Sinclair:** Może by się pani postarała? Pani Don Quixote.
+**Don Quixote:** Ugh… R-rozumiem!
+Pośrodku rdzawobrunatnego morza krwi, jakby ktoś wylał farbę na zardzewiałe tu i ówdzie stalowe płyty.
+Dwie drobne postaci z wielkimi włóczniami szły przez nie, chlupocząc przy każdym kroku.
+Wokół walały się zwłoki, które tamci dwoje podziurawili i porąbali, ale oni nie zwracali na nie najmniejszej uwagi, zbyt zajęci przepychanką.
+**Sinclair:** Haa… Przecież wtedy wyraźnie mówiłem, prawda? Że wykupiłem to ubezpieczenie dawno temu, więc jak przedłuży się je bez klauzuli o zastrzykach wzrostowych, wrócę w ciele sklonowanym w dniu, w którym je wykupiłem…
+**Don Quixote:** Słyszałam to już ze czterdzieści razy…
+**Don Quixote:** …a licząc od tamtego zdarzenia, to już trzydziesty piąty… nawet mnie zaczynają boleć uszy…
+**Sinclair:** Ma pani jakieś pretensje?
+**Don Quixote:** Nie to chciałam rzec~
+…Choć może raczej to tylko jedna strona się złości.
+**Sinclair:** Ha… I bez tego ten przybłęda działa mi na nerwy, to niech chociaż pani mi ich nie szarpie… Ile to już razem walczymy?
+**Don Quixote:** Gdybyś nie wspominał o ubezpieczeniu, nic by ci nie szarpało nerwów…?
+**Sinclair:** No błagam!
+**Don Quixote:** Ekhm…
+**Sinclair:** Ech… Nieważne. Co się stało, to się nie odstanie.
+Złoszczący się Fikser westchnął ciężko, jakby już go to zmęczyło, przyciągnął porzucone nieopodal metalowe krzesło i usiadł.
+Szef biura i tak zapowiedział, że dołączy do nich tutaj, więc nie miał się do czego śpieszyć.
+**Sinclair:** Naprawdę do nas nie pasuje, ten typ…
+**Sinclair:** Raz chodzi jak zbity pies, a za chwilę skacze do gardła o byle co… Czy myśmy mu powiedzieli, że zawinił i ma spadać? Powiedzieliśmy tylko, że do nas nie pasuje, więc biuro go nie przyjmie.
+**Don Quixote:** Cóż… nie skłamaliśmy, ale też nie rzekliśmy tego łagodnie, nieprawdaż?
+**Don Quixote:** Zdał mi się przyparty do muru, nic przeto dziwnego, że wybucha przy byle zaczepce!
+**Don Quixote:** Zupełnie jak… ekhm, nieważne. Gdybym rzekła to raz jeszcze, rozpłatałbyś mi głowę.
+**Sinclair:** …Wrzuca mnie pani do jednego worka z tym gościem?
+**Don Quixote:** Ejże, skądże. Skądże znowu.
+**Sinclair:** Moim zdaniem z takim charakterem nie nadaje się na Fiksera. Szczerze mówiąc, wszędzie indziej mówią mu pewnie tylko to, co miło słyszeć. Bo w Mieście jak ktoś jest nieprzyjemny, to sam na tym traci.
+**Sinclair:** Jak mu ktoś mówi: ‘Psujesz nam opinię, więc cię nie przyjmiemy’, to powinien zrozumieć, o co chodzi, i się poprawić… Ach, w każdym razie nie podoba mi się i tyle.
+**Don Quixote:** Aha, czyli mości Sinclair… już wiem!
+**Don Quixote:** Na zewnątrz udajesz, że ci się nie podoba… a w głębi duszy się o niego martwisz, czyż nie?
+**Sinclair:** …Szuka pani zaczepki?
+**Don Quixote:** Ależ skąd! Jam jeno… hm, tak, właśnie. Próbuję zgłębić twą istotę, mości Sinclairze!
+**Sinclair:** Jak nic, przed chwilą pani to wymyśliła.
+**Don Quixote:** Hm, hmhm.
+**Don Quixote:** Ale jeśli pomyśleć po miejsku, to jest… jak przystało na Fiksera.
+**Don Quixote:** Nie ma potrzeby tak się o niego troszczyć, aż do złości.
+**Don Quixote:** Wszak po tym zleceniu i tak się rozstaniemy. Byle nam nie szkodził, wszystko nam jedno, czy gdzieś zginie, czy przeżyje.
+**Don Quixote:** A jeśliby miał nam zaszkodzić… szef pierwszy przeszyje go na wylot.
 **Sinclair:** …
-**Don Quixote:** Ah, now I reminisce upon my past, in which I harbored naught but blind adoration for the Fixers. I had once believed Fixers to be paragons of justice, armed with the virtue of loyalty... Alas, I was quickly dispelled of that notion.
-**Don Quixote:** I had never once imagined I would be—as you put it—nickel-and-diming my share.
-**Don Quixote:** ... All that once seemed noble was but a façade, every act of justice weighed upon the scales of profit margins. In the end, no "professional" Fixer is driven by such emotional fervor.
-**Sinclair:** No shit. I'm not trusting an emotion-driven wreck like him to watch my back in a battle.
-**Don Quixote:** Indeed. I know that quite well myself.
-**Don Quixote:** I know that nothing is more selfish than to act solely in a way one sees as just.
-**Sinclair:** ... He's buying into his own deception, that's what. That's where all of his moralizing comes from, wrapped in pretty words alone. He doesn't even understand how much harm he's causing to everyone around...
-**Don Quixote:** Hmm hmm, thou speaketh true, indeed...!
-**Sinclair:** ... Hold on. What's up with that patronizing tone you've suddenly picked up? Are you some kinda guru now? You know all the answers to life's questions, huh?
-**Don Quixote:** Hnngh... Thou'rt a wily one, scurrying from one subject to the next when on an intellectual back foot...!
-... What is selflessness?
-The leader of these two children often insists that there is no such thing as selflessness in this world, only delusional selfishness that mistakes itself for altruism.
-And I do agree with that.
-Perhaps that child's irate tantrums house what people commonly term "selflessness."
-The child's words may have sounded like annoyance; he says that he would prefer the "punk" not to cause his Office further grief... But words are only layers that mask our intent. Beneath it all, the child hopes that the young man will stop going down this self-destructive path. Beneath it all, he is *concerned* for the young man.
-Even that, however, must amount to no more than another form of selfishness that demands he give voice to the thoughts that arise in his mind.
-**Outis** (*Szef Biura Klin*): Hm. All present, I see.
-**Sinclair:** Ah, you're here.
-The child rises from the stool, dusting off his clothes to greet a distant figure wielding a spear much like their own.
-Closely following is another figure, this one wearing a gray jacket and an expression just as colorless and grim.
-... Like a swirling pit of vengeance and anxiety personified.
-**Don Quixote:** As thou hast commanded, we have completed our final quest, felling a grand total of five foes! Two of which were felled by young Sinclair, and the remaining three vanquished handily by none other than myself.
-**Sinclair:** Again, what the hell's wrong with your math?! It's 2.5 each!
-**Outis:** You two don't ever get tired of this squabbling, do you?
-**Sinclair:** ... Hey, someone shit on your breakfast? Stop frowning already, would you?
+**Don Quixote:** Gdy wspominam dawne czasy, kiedy jeno wzdychałam do Fikserów… myślałam, że są wśród nich sami sprawiedliwi i wierni honorowi, ale rzeczywistość okazała się inna.
+**Don Quixote:** I nawet we śnie nie przyszło mi do głowy, że sama będę tak myśleć i żyć.
+**Don Quixote:** …Każdy szlachetny czyn dokonywał się wewnątrz już wykonanego rachunku zysków i strat. ‘Zawodowiec’, który kieruje się uczuciami, nie istniał.
+**Sinclair:** No pewnie. Jak można powierzyć swoje plecy komuś, kim miotają emocje?
+**Don Quixote:** Tak, teraz i ja to dobrze wiem…
+**Don Quixote:** Że postępowanie wyłącznie tak, jak się uważa za słuszne, to właśnie najbardziej samolubny czyn.
+**Sinclair:** …On okłamuje sam siebie. Dlatego nawet nie widzi, jak szkodzi innym, tylko gada ładne słówka…
+**Don Quixote:** Mhm, mhm, jakże dobrze to znam!
+**Sinclair:** …Chwila, a czemu od dłuższego czasu mówi pani takim pouczającym tonem? Co, jest pani jakimś świętym mędrcem?
+**Don Quixote:** Grr… Znowu, gdy brak ci argumentów, w mig zmieniasz temat…!
+…Czym jest altruizm?
+Szef tych dwojga mówi, że na świecie nie ma altruizmu, jest tylko egoizm ludzi, którzy uważają się za altruistów.
+Ja też tak uważam.
+Może to, jak ten młody Fikser marszczy brwi i się złości, to właśnie to, co zwykle nazywa się altruizmem.
+Troska o to, by tamten tak nie postępował, opakowana w słowa o tym, żeby im nie szkodził.
+Ale i to jest z pewnością tylko kolejny egoizm, który każe mu wypowiadać własne myśli.
+**Outis** (*Szef Biura Klin*): Hm. Wszyscy na miejscu.
+**Sinclair:** Ach, jest pani?
+Tam, dokąd spojrzał, wstając z krzesła, ktoś miarowym krokiem zbliżał się z włócznią podobną do ich włóczni.
+Za nim szedł jeszcze ktoś: w popielatej kurtce, a z twarzą jeszcze bardziej popielatą.
+…Wyglądał, jakby zebrano w jedno żądzę zemsty i niepokój.
+**Don Quixote:** Zgodnie z rozkazem dokończyliśmy ostatnie zlecenie! Rozprawiliśmy się z pięcioma łotrami! Ach, jam załatwiła trzech, a mości Sinclair dwóch.
+**Sinclair:** Przecież mówię, że po dwa i pół?!
+**Outis:** Naprawdę nigdy wam się nie nudzą te przepychanki?
+**Sinclair:** …Ej, ty dalej masz taką minę, jakbyś zjadł gówno? Nie rozchmurzysz się?
 **???:** …
-**Don Quixote:** He recovereth still. Prithee, give the boy quarter.
-**Don Quixote:** Forsooth, thou needst not latch onto another opportunity to change the subject.
-**Sinclair:** ... I swear, once we're back in the Office...
-The child glared at the other child, his teeth audibly grinding, but it wasn't long before he decided to let all that anger dissipate through a deep, resigned sigh. He looked at the two latecomers as though he were anticipating something.
-**Sinclair:** Well, then our next destination should be...
-**Outis:** Correct. The Library.
-**Outis:** Get your wits about you, everyone. As always, whoever it is...
-**Sinclair:** ... as soon as you get in our way,
-**Don Quixote:** we shall skewer thee clean!
-The Invitation flutters for a moment before shimmering as though it were surrounded by a heat haze—and the children are transported to an unfamiliar environment.
-And to the children who will soon find themselves characters in a tale, I would say...
-Ah yes, of course. *That* child would say...
-"May you find your book in this place."
+**Don Quixote:** Wszak dopiero się z tego otrząsa, miejże wzgląd, mości Sinclairze.
+**Don Quixote:** I nie musisz zmieniać tematu bez potrzeby, nieprawdaż?
+**Sinclair:** …Pogadamy po powrocie.
+Zgrzytnął zębami i łypnął na stojącego obok towarzysza, ale zaraz chyba uznał, że to nie pora, bo znów westchnął i spojrzał na dwoje spóźnionych.
+**Sinclair:** No to teraz…
+**Outis:** Tak. Idziemy do Biblioteki.
+**Outis:** Trzymajcie się w garści. Jak zawsze, ktokolwiek by to był…
+**Sinclair:** …jeśli będzie nam kulą u nogi,
+**Don Quixote:** …przeszyjemy wszystkich na wylot!
+Łopoczące Zaproszenie zafalowało i zaraz potem otoczenie wokół nich się zmieniło.
+A co powiedzieć tym, którzy mają się teraz znaleźć wewnątrz opowieści…
+Hm, tak. Tamta osoba pewnie powiedziałaby tak:
+Oby każdy z was znalazł tu swoją księgę.
 
 
 ---

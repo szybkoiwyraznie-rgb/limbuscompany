@@ -656,142 +656,142 @@ Stwórz swoje królestwo.
 
 ## P10514 — Lobotomy E.G.O:: Hornet [Modyfikacja]
 
-**Meursault** (*Szef Zespołu Socjalnego*): Victim #4 already.
-**???** (*Urzędniczka Zespołu Socjalnego*): Hnnngh...
-**Meursault:** I had dispatched a clear warning to all relevant personnel that they must steer clear of the Abnormality's containment unit while Work is in progress, as the biohazardous material the entity secretes could permeate through the barrier.
-**Meursault:** ... Perhaps it could not be helped, as the authority to physically quarantine a section of the facility lies with the manager.
-**???:** Itchy... Captain, I'm so itchy...
-**Meursault:** The subject complained of the pruritus of her nape for the 27th time.
-**???:** I probably shouldn't scratch the itch, right...? Captain...?
-**Meursault:** Scratching your skin to address the itchiness will not be a problem.
-**Meursault:** There is no need for you to worry about the bleeding or excoriation of your skin.
-**???:** Ah... Agh...
-**Meursault:** "Amber" of the Clerical staff. That is you, correct?
-**Amber** (*Urzędniczka Zespołu Socjalnego*): Tha-that's correct... Agh...
-**Meursault:** The subject complained of pruritus for the 28th time since the beginning of this interview. Primary memory retention ability remains in good condition.
-**Meursault:** With that, I record that 10 or more casualties have shown no changes to the brain activity at the 23 hours, 06 minutes, and 21 seconds mark since spore inhalation.
-**Meursault:** Extrapolation: Occipital lobe hypertrophy, observed in the late stages of spore infection—henceforth the "pre-hatch" state—accelerates rapidly at an undetermined time since initial contact. This finding boosts the value of "early egg identification & extermination" protocol research by 7.1409%.
-**Amber:** Sorry, what are you... saying...?
-**Meursault:** Nothing that requires your comprehension.
-**Amber:** No, I mean... I can't seem to... hear you clearly...
-**Amber:** Ngh... Ow... Ow, my belly hurts...!
-**Meursault:** Loss of hearing identified. This is the first recorded instance of such a symptom among the casualties.
-**Meursault:** Hold still. I will use a bioscanner on your abdomen.
-**Amber:** Is that... ngh... Is that gonna... make whatever this is go away?
-**Meursault:** It will not. Remove your hands from your abdomen.
-**Amber:** Agh...
-**Meursault:** Larva activity observed at the 23 hours, 07 minutes, and 01 seconds mark since spore inhalation. This instance has occurred 33% earlier compared to the average extrapolated from the preexisting data's standard normal distribution.
-**Meursault:** Slight palpitations of the occipital lobe area have been observed concurrently. The palpitation is currently traveling to the subject's auditory organ, which leads one to conjecture that it is related to the victim's hearing loss.
-**Amber:** There's... There's something skittering around in there...
-**Meursault:** The interval of its molting process from instar 2 to instar 3 remains the same within the margin of error.
-**Amber:** C-Captain, there's this guy I hang out with all the time... Jacob. He was with me when it happened... Is he... okay?
-**Meursault:** ... "Okay" in what sense?
-**Amber:** Uh...? Sorry, I can't... hear you. Ah, that's better. It doesn't hurt as much...
-**Meursault:** Nullification of pain receptors identified. I will now post any subsequent questions in writing.
-**Amber:** Ah... Is he "okay" as in "HE'S NOT SICK," RIGHT?!
-**Meursault:** ... I drew an "X" on paper to relay to the victim that Jacob was indeed not sick.
-**Amber:** Oh, that's... good... Huh, I feel funny. Like I'm bloated—
-**Amber:** Uh, Captain Meursault, what's up with the E.G.O Weapon—
-**Meursault:** Immediate pre-eclosion symptoms identified. Preparing for battle.
-**Amber:** Oh, that's... right... She's so close by...
-**Amber:** ... My Queen.
-**Meursault:** It's hatching.
-**Amber:** .......
+**Meursault** (*Szef Zespołu Socjalnego*): To już czwarta ofiara.
+**???** (*Personel biurowy Zespołu Socjalnego*): Uuuch…
+**Meursault:** Ostrzegałem, że podczas pracy zagrożenie biologiczne może sięgać poza izolatkę, więc pod żadnym pozorem nie wolno przechodzić w pobliżu.
+**Meursault:** …Fizyczne odcięcie określonej strefy leży jednak wyłącznie w gestii Kierownika, można więc powiedzieć, że nic nie dało się zrobić.
+**???:** Strasznie… swędzi…
+**Meursault:** Świąd naskórka w okolicy szyi, zgłoszony po raz 27.
+**???:** Nie wolno drapać…? Szefie…?
+**Meursault:** Drapanie skóry w celu złagodzenia swędzenia nie stanowi problemu.
+**Meursault:** Uszkodzeniami skóry od tarcia, krwawieniem i tym podobnymi nie musisz się martwić.
+**???:** Ach… aaa…
+**Meursault:** Personel biurowy, Amber. Czy to na pewno ty?
+**Amber** (*Personel biurowy Zespołu Socjalnego*): T-tak… Uuu…
+**Meursault:** Świąd zgłoszony po raz 28. od początku wywiadu. Zdolność pamiętania podstawowych informacji: dobra.
+**Meursault:** Tym samym od ponad dziesięciu ofiar zebrano informację, że aktywność mózgu w chwili, gdy od wdychania zarodników mijają 23 godziny 6 minut i 21 sekund, pozostaje bez zmian.
+**Meursault:** Wniosek: przerost płata potylicznego, widoczny w końcowej fazie po wdychaniu zarodników… w objawach ‘ostatecznego wylęgu’, postępuje gwałtownie w nieokreślonym momencie, co oznacza, że wartość badawcza protokołu wykrywania i usuwania ‘jaj’ we wczesnej fazie wzrosła o 7,1409%.
+**Amber:** Co… pan mówi…?
+**Meursault:** Nie musisz rozumieć.
+**Amber:** Nie… ja… ja słabo słyszę…
+**Amber:** Uuu… boli… brzuch mnie boli…!
+**Meursault:** Stwierdzono utratę słuchu. To pierwsze takie zjawisko odnotowane w dotychczasowych danych ofiar.
+**Meursault:** Chwileczkę. Użyję skanera biologicznego.
+**Amber:** To… kh… ugh… pomoże?
+**Meursault:** Nie pomoże. Zabierz obie ręce z brzucha.
+**Amber:** Uuuch…
+**Meursault:** 23 godziny 7 minut 1 sekunda: stwierdzono aktywność larwy. Odnotowuję rozpoczęcie aktywności o około 33% wcześniej niż w standardowym rozkładzie dotychczasowych danych.
+**Meursault:** Jednocześnie stwierdzono drobne drgania w okolicy płata potylicznego. Ponieważ drgania przesuwają się w stronę uszu, wydają się ściśle powiązane z utratą słuchu.
+**Amber:** Coś… coś tam ciągle chrobocze…
+**Meursault:** Tempo przeobrażenia z 2. do 3. stadium larwalnego zgodne z dotychczasowymi danymi w granicach błędu.
+**Amber:** Ten… Jacob, z którym często chodziłam… on też tam był… Czy z nim wszystko w porządku?
+**Meursault:** …W jakim sensie ‘w porządku’?
+**Amber:** Co…? Nie… słyszę… Och, już tak nie boli…
+**Meursault:** Stwierdzono blokadę nerwów bólowych. Wywiad z ofiarą… będzie kontynuowany na piśmie.
+**Amber:** Ach… no, czy nic go nie boli!
+**Meursault:** …Narysowałem ptaszka, przekazując potwierdzenie.
+**Amber:** Całe… szczęście… Tylko coś mnie tak wzdęło…
+**Amber:** Co, szefie Meursault… czemu broń E.G.O…
+**Meursault:** Stwierdzono objawy bezpośrednio poprzedzające ostateczny wylęg. Gotowość do walki.
+**Amber:** No tak… przecież niedaleko…
+**Amber:** jest nasza królowa.
+**Meursault:** Wylęga się.
+**Amber:** …
 …!
-**Meursault:** … Eclosion of entity T-04-50-2 identified and eliminated.
-**Meursault:** And the subsequent emergence of Amber Ordeal, also identified.
-…! ……. …!
-**Meursault:** ... Eliminated.
-**Meursault:** Reporting test results of conducting an interview near T-04-50's containment unit. While no variance in the interval between contraction and the late stage of infection has been observed, it can be said that the subject perceives the "Queen" at a relatively earlier point.
-**Meursault:** Recording an observation of note: the entity spoke through the victim immediately before eclosion, suggesting that it has the capability to seize the victim's nervous system.
-**Meursault:** And...
-**Ryōshū** (*Agent Zespołu Socjalnego*): Hey, Captain.
+**Meursault:** …Stwierdzono wylęg T-04-50-2, jednocześnie zakończono eliminację.
+**Meursault:** Stwierdzono również pojawienie się Bursztynowej Próby.
+…! … …!
+**Meursault:** …Wyeliminowano.
+**Meursault:** Raport z wyników testu wywiadu przeprowadzanego w pobliżu izolatki T-04-50. Bliskość nie wpływa istotnie na czas dojścia do fazy końcowej w porównaniu ze średnią, ale tempo rozpoznawania ‘królowej’ wydaje się stosunkowo wysokie.
+**Meursault:** Uwaga szczególna: skoro tuż przed wylęgiem przemówiło ustami ofiary, istnieją przesłanki, że choć na bardzo krótko przejmuje układ nerwowy mózgu.
+**Meursault:** Ponadto…
+**Ryōshū** (*Agent Zespołu Socjalnego*): Ej, szefie.
 **Meursault:** Hm.
-**Ryōshū:** You know W.I.H.
-**Meursault:** Another containment breach.
-**Ryōshū:** Don't fault me, Captain.
-**Ryōshū:** No matter what I do, whether I do good or bad, it goes apeshit. It's shit luck, that's what.
-**Meursault:** The difficulty of managing the Abnormality is acknowledged. However, continued shirking and offloading of your suppression responsibility to other employees is inappropriate.
-**Meursault:** I believe former Captains should be held to a higher degree of accountability.
-**Ryōshū:** Take a good look at these weapons the fool of a manager gave me, and say that again.
-**Ryōshū:** Its creepy face didn't change one bit, no matter how many bullets I blasted into it.
-**Meursault:** ... I have shared the absurdity of your weapon assignment with Mister Chesed, but it appears that he has not yet found the time to pay the manager a visit.
-**Ryōshū:** The manager... the B.T.C.... Bunch of slackers, all of them.
-**Ryōshū:** Well... not that I mind. The more they laze about, the more opportunities for art appreciation time I get.
-**Meursault:** ... The Dusk Ordeal is still in progress. Search for other hallways to assist.
-**Ryōshū:** You're B.A.H. as always, Captain.
+**Ryōshū:** B. G.
+**Meursault:** Znowu uciekła.
+**Ryōshū:** To chyba nie moja wina, szefie?
+**Ryōshū:** Czy się ją dobrze traktuje, czy źle, i tak szaleje na wszystkie strony. Pech i tyle.
+**Meursault:** Przyznaję, że opieka nad nią jest wymagająca. Jednak ciągłe zrzucanie tłumienia na innych jest niewłaściwe.
+**Meursault:** Od byłej szefowej zespołu wymaga się, moim zdaniem, większego poczucia odpowiedzialności.
+**Ryōshū:** To przez broń, jaką ten Kierownik wcisnął mi w obie ręce.
+**Ryōshū:** Ile bym nie strzelała, nie cięła i nie robiła rozróby, ta paskudna gęba ani drgnie.
+**Meursault:** …Zgłosiłem panu Chesedowi tę niedorzeczność, ale najwyraźniej nie znalazł czasu, by spotkać się z Kierownikiem.
+**Ryōshū:** Kierownik, N. P., wszyscy to lenie i tyle.
+**Ryōshū:** Cóż… mnie to akurat odpowiada: im bardziej ci dwaj się lenią, tym więcej mam okazji do podziwiania sztuki.
+**Meursault:** …Próba Zmierzchu jeszcze się nie skończyła, więc poszukaj innych korytarzy, które potrzebują wsparcia.
+**Ryōshū:** Wciąż… N. Z. Szefie.
 **Meursault:** Hm.
-**Meursault:** ... Welfare Team hallways are clear.
-**Meursault:** As for the interview subject's corpse— Hm.
-**Meursault:** ... It will be cremated alongside victim Jacob's cadaver.
-**Meursault:** Concluding the interview.
-**Meursault:** .......
-**Meursault:** ... What is the meaning of your gaze?
+**Meursault:** …Wnętrze korytarza Zespołu Socjalnego: stwierdzono brak nieprawidłowości.
+**Meursault:** Pozostałe zwłoki obiektu wywiadu, hm.
+**Meursault:** …zostaną spalone razem z ofiarą, Jacobem.
+**Meursault:** Na tym kończę wywiad.
+**Meursault:** …
+**Meursault:** …Co oznacza to spojrzenie?
 **Meursault:** T-04-50.
-**Meursault:** Is it wrath? Because I killed your worker bee with the very weapon extracted from your essence?
-**Meursault:** Or... does it look like just another "redemption" or "love" from where you stand?
-**Meursault:** I am curious. How does it all appear in your eyes?
-**Meursault:** Does it appear as inscrutable as my gaze is to you?
-**Meursault:** ... Didn't expect to get sentimental. I will have to check my Corrosion rate.
-**Meursault:** However, the first order of business is completing the suppression effort.
-**Meursault:** End of recording.
+**Meursault:** Gniewasz się, że zabiłem twoją robotnicę bronią, którą z ciebie wydobyto?
+**Meursault:** A może… widzisz w tym kolejne zbawienie czy miłość?
+**Meursault:** Ciekawi mnie, jak to wygląda w twoich oczach.
+**Meursault:** Tak samo jak ty nie możesz poznać tego, co widzą moje.
+**Meursault:** …Nie spodziewałem się po sobie sentymentalnej wypowiedzi. Trzeba będzie ponownie sprawdzić poziom Korozji E.G.O.
+**Meursault:** Najpierw dokończę tłumienie.
+**Meursault:** Koniec nagrania.
 
 ## P10515 — Student fowizmu Serdecznego Palca
 
-First, thread the suture through the eye of the needle.
-#27 suturing sinew is a synthetic z-twist fiber assembled by using the ingredient's coracobrachialis muscle and calcaneal tendon. It is to be threaded through the #2 bodkin needle.
-Then, suture and close the fascial incision located on the interior.
-The feedback received at the Critique session was that the animal in focus is to be made "more obvious." Therefore, parts taken from other animals have been removed wholesale, and additional primary material has been procured to compensate for the missing components.
-Now, place a thick patch of reasonably pre-trimmed material over the fascial incision and suture it shut.
-Using only the primary ingredient will fall short of the tensility goal established when my original blueprint was conceived, which was designed with access to a wider variety of ingredients in mind; still, this technique will allow me to achieve a similar effect.
-The current objective remains the same.
-Receive an evaluation higher than a B- and attain a measurable improvement beyond the status quo.
-Because it is customary for individuals who have chosen to join this collective to engage themselves with a consistent output schedule and steady improvement in evaluations, further adjustments to this objective seem unnecessary.
-The Docent has advised that I could perhaps use the desire to coil the ring twice, thrice around my ring finger as fuel to "obsess" myself with completing the work. However, I have no desires of the kind.
-Other points of feedback from the Docent were likewise executed without issue. I have watched 62 videos of dog fighting pits, paid 7 visits to the Fauvist animal conservatory, watched 71 documentaries on predatory animals, and spent 284 hours living alongside the primary material candidate. However, none of these advised activities has led to observable improvements in the evaluations of my work.
-The purpose of this assignment is to "feel" what it is to be Fauve (wild, beastly), to be impulsive in a way that only animals can.
-However, as the instruction manual did not include any references to how the aforementioned "feel" could be applied to artwork, I have been unable to identify a measurable means by which it may be translated to the physical medium.
+Nawinąć nić chirurgiczną na ucho igły.
+Wybór: iglica nr 2; nić: ścięgno szewne nr 27, skręcone w Z z mięśnia kruczo-ramiennego i ścięgna piętowego tylnej kończyny materiału.
+Szycie zaczynam od otwartej wcześniej powięzi wewnętrznej.
+Podczas ‘critique’ przed kilkoma dniami otrzymałem uwagę, że należy wyraźnie zaznaczyć zwierzę, na którym się skupiam. Usunąłem więc cały materiał z innych zwierząt i przygotowałem dodatkowy.
+Odpowiednio przycięty materiał nakładam grubą warstwą na wcześniej wyciętą powięź i zszywam.
+Nadal nie osiąga to napięcia materiału, który pierwotnie zamierzałem dodać, ale można oczekiwać zbliżonego efektu.
+Cel tym razem jest taki sam jak zwykle.
+Wyjść poza ocenę B- i osiągnąć postęp względem stanu dotychczasowego.
+Kto dołącza do tej grupy, powinien stale wykonywać zadania i podnosić oceny prac, więc zmiana celu nie wydaje się konieczna.
+Rozważyłem radę pani Docent, by oprzeć obsesję na punkcie dzieła na pragnieniu nawinięcia pierścienia dwa, trzy razy na palec, ale stwierdzam, że nie mam takiego pragnienia.
+Inne zalecenia wykonałem bez zastrzeżeń: 62 obejrzane nagrania walk psów, 7 wizyt w zwierzyńcu podległym fowistom, 71 obejrzanych filmów dokumentalnych o drapieżnikach, 284 godziny życia razem z kandydatem na materiał. Nie przyniosło to wyraźnej poprawy ocen.
+Intencją tego zadania cząstkowego było poczuć dzikość i impulsywność, ale…
+Instrukcja nie opisywała sposobu przeniesienia tego odczucia na dzieło, a ja nie znalazłem metody, którą dałoby się ująć ilościowo.
 …Hm.
-I have punctured the transfusion bag. Blood prepared for curatorial staging is leaking out.
-Revisiting these memories must have made me somewhat emotional—the touch of my fingertips has become too rough.
-In such a case, temporarily seal the perforation with a large gauze sheet. According to instructions, materials with this level of thinness require #21 ultrafine needles and 6-times-delaminated nerve fiber thread to handle.
-... This fiber is too brittle.
-Experience dictates that employing the #18 bone needle with myofiber thread would be most effective for this task.
-I will continue to attempt the current method nonetheless, as I must work in accordance with the instruction manual.
-This work will require a longer time investment than initially calculated.
-Enough blood has now leaked to drench the material's auburn fur. While this has the potential to partially constitute an expression of "le Fauve," the instruction manual did not state that products of happenstance can be used for this assignment. As such, the blood will be removed.
-... Perhaps the veracity of these instructions is to be doubted and reviewed.
-The concept of "le Fauve," conceived as a product of my experiences, does not seem to agree with what is conveyed by the instruction manual.
-Because what *is* more fauve than the crimson that so insidiously encroaches upon the brownish pelt like that of a wild hound that has just torn open its prey's jugular?
-Yet...
-... how much faith can one put in what their gaze has beheld?
-There is no empirical method by which this perception can be impartially confirmed.
-Then...
-... judgment will be reserved.
-My ability to patch the perforation on the transfusion bag before the complete loss of blood is limited by my insufficient skill.
-Which means that... more of the ingredient must be gathered.
-This artwork's aesthetic qualities have not met the standards, but its functional merits have been field-tested and proven.
-Its claws extend near-instantaneously from their retracted position when the starter cord is pulled—it is highly functional. Each claw on this work has a sharp edge, making it a most suitable tool for harvesting ingredients.
-The artwork's inner lining is a subcutaneous fatty layer that has been rearranged for a comfortable fit when equipped over an arm, and beneath the enveloping fur is an enclosure made from mesentery to minimize damage to its interior.
-My submissions have consistently scored a series of B-, which can evince that there is a degree of objectivity to my aforementioned assessment.
-... However...
-... I have been unable to address the feedback that my work "lacks punch," which is an evaluation that has little to do with the artwork's functionalities.
-Just what am I supposed to—
+Uszkodziłem worek z krwią. Krew przygotowana do aranżacji wycieka.
+Najwyraźniej podczas przywoływania wspomnień popadłem w stan nieco gwałtowny. Ruchy palców stały się szorstkie.
+Zatkać okolicę worka dużym gazikiem… Według instrukcji materiał o tak cienkiej grubości zszywa się igłą ultracienką nr 21 i nicią z włókna nerwowego rozwarstwionego sześciokrotnie.
+…Łatwo się zrywa.
+Z doświadczenia… pamiętam, że w takich przypadkach sprawdzała się igła kostna nr 18 i nić z włókna mięśniowego.
+Należy działać według ustalonej instrukcji, więc trzeba próbować dalej.
+Zszycie całości zajmie więcej czasu.
+Rdzawobrązowa sierść zalana tryskającą krwią wygląda dość dziko, ale… instrukcja nie zawiera ustępu dopuszczającego techniki przypadkowe, więc należy ją zetrzeć.
+…Czy nie należałoby sprawdzić, czy ta instrukcja jest prawidłowa?
+Odnoszę wrażenie, że dzikość, którą odczuwam z własnego doświadczenia, różni się od dzikości, którą można uzyskać z instrukcji.
+Czy ten kolor sierści, rozlany jak krew na całym ciele dzikiego psa, który przed chwilą upolował ofiarę, nie jest dzikością autentyczniejszą?
+Ale…
+Na ile można ufać temu, co widzą oczy?
+Nie ma sposobu, by to potwierdzić.
+W takim razie…
+…ocenę się odracza.
+Przy moich umiejętnościach nie zdołam zszyć worka z krwią nicią nerwową na czas.
+Trzeba więc… uzupełnić materiał.
+Zmysł estetyczny nie wydaje się zaspokojony, ale elementy funkcjonalne tego dzieła zdają się sprawdzone.
+Pazury wysuwają się sprawnie po pociągnięciu linki, ich końce są ostre i nadają się do pozyskiwania materiału.
+Warstwę tłuszczu przemieszczono tak, by wygodnie wsuwało się w dzieło ramię, co amortyzuje także uderzenia; z zewnątrz dzieło otoczono krezką, co maksymalnie ogranicza odsetek uszkodzeń zawartości.
+To, że stale otrzymuję ocenę B-, można uznać za dowód, że ta weryfikacja nie jest wyłącznie moim zdaniem.
+…A jednak.
+Poza funkcjonalnością niezmiennie nie potrafię przekroczyć uwagi, że brakuje mi wyrazistości.
+Co właściwie mam…
 Hm.
-Injection needles inside the helmet have been activated.
-The paint enters my bloodstream, reinforcing the connection between me and my work,
-and myofibers—the material used to carefully construct the artwork's interior—firmly wrap around my hand, allowing me to wield this tool as if it were a part of me.
-The injections ensure an easier time collecting my ingredient, even as dozens of assailants present in the harvesting grounds pursue me.
-However, mm...
-A disadvantage of such a method is that it instills excitability in the user.
-*huff* Emotional excitement begets impulsivity, which makes the prospects of clawing things into unrecognizable red paste...
-... a rather irresistible proposition.
-If only I could paint them over... with my brush...
-Wouldn't that, too... make for a fine piece of art...?
-What a shame.
-**Meursault** (*Student fowizmu Serdecznego Palca*): *Grrr...*
-If only the instruction manual specified that such a moment of passion could be redirected toward my work...
-... it would have enabled the composition of... better art.
+Zadziałały igły iniekcyjne umieszczone w masce.
+Farba, która ma trwale połączyć dzieło ze mną, krąży we krwi…
+…a włókna mięśniowe wbudowane w dzieło zaciskają się mocno w mojej dłoni, tak że mogę władać tym narzędziem, jakbyśmy stanowili jedność.
+Dzięki temu zastrzykowi nawet na tym terenie pozyskiwania, gdzie zbiegają się dziesiątki osobników, mogę swobodniej zbierać materiał.
+Ale, hmm…
+Wadą jest efekt uboczny w postaci pobudzenia…
+Fuuu… Skłania do działania bardziej impulsywnego… Odczucie, że chce się drapać… rozrywać…
+…jest… dość trudne do stłumienia.
+Gdybym tak zamalował ich… tym moim wielkim pędzlem…
+To też byłoby swego rodzaju… dzieło.
+Szkoda.
+**Meursault** (*Student fowizmu Serdecznego Palca*): Grrr…
+Gdyby w instrukcji był punkt, że wolno przelać na dzieło to uczucie, które przelewa się we mnie w tej chwili.
+Wydaje mi się… że powstałoby lepsze dzieło.
 
 ## P10516 — Wataha Heishou - Przodownik Gałęzi Si
 

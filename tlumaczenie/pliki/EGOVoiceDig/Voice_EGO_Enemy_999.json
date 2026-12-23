@@ -126,10 +126,9 @@
       "en_sha256": "862f588902ac61a81f1940e5dffcca762d323f1f624858d78c4dc811ea210e65"
     },
     "dataList[id=battle_8099_s2_2-01].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_8099_s2_2-01].dlg": {
       "pl": "Wszystkich…",
@@ -137,10 +136,9 @@
       "en_sha256": "3f8a7a63fa3e072eb2366c6beded935ee4b0f1dcdd069c85579d42ca3bbbcdf1"
     },
     "dataList[id=battle_8099_s2_2-02].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_8099_s2_2-02].dlg": {
       "pl": "…stracić!",
@@ -148,10 +146,9 @@
       "en_sha256": "bd6910b574877ce1108f19d12d5f24b062fd761d33fc50a3b77fa1705c2d24b0"
     },
     "dataList[id=battle_8099_s4_1-02].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_8099_s4_1-02].dlg": {
       "pl": "Dość tych zabaw.",
@@ -219,10 +216,9 @@
       "en_sha256": "7c42bf304cf43d91a41013210363719a47ef4821b26c85f3667104f234e42dda"
     },
     "dataList[id=battle_ak_8105_1-02].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_ak_8105_1-02].dlg": {
       "pl": "Ja steruję Jeziorem… steruję tym Miastem…\nChwycę serce tej bestii i wyrwę zło z korzeniem…!",
@@ -230,10 +226,9 @@
       "en_sha256": "eb9eb2618309164462aeb62b3024e5bbd102a72fc8c213edcb546f755d288a84"
     },
     "dataList[id=battle_entry_10001_1].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_entry_10001_1].dlg": {
       "pl": "Kiedy nie widać drogi,\nkiedy nie wiadomo, dokąd i jak iść…",
@@ -241,10 +236,9 @@
       "en_sha256": "4c269b0c12709b831cecde8615a066cc22c894e0c7a8e299014e52987bb80d90"
     },
     "dataList[id=battle_entry_10001_2].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_entry_10001_2].dlg": {
       "pl": "Po to właśnie jest przewodnik,",
@@ -252,10 +246,9 @@
       "en_sha256": "dde533dac4a9f09d63ef584d35528b522fcb55bf25a54c4e7e9fe595cf9dd4fa"
     },
     "dataList[id=battle_entry_10001_3].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_entry_10001_3].dlg": {
       "pl": "Dante.",
@@ -263,10 +256,9 @@
       "en_sha256": "07ca28a6406c422a07c7dc76b404adc1ccbe91f0e5ce4f24e84198d3865133f3"
     },
     "dataList[id=battle_order_attack_8106].desc": {
-      "pl": "Atak Wsparcia",
+      "pl": "Atak Wspierający",
       "kr_sha256": "93c704af4d99c24746ac3b0411049b05b6aa579f4ed1000117d6d30658e18ffe",
-      "en_sha256": "d0bb0f597419f3332e1f4f11c4999a016843d1d445d32f639639f57bd95d45c6",
-      "origin": "ai"
+      "en_sha256": "d0bb0f597419f3332e1f4f11c4999a016843d1d445d32f639639f57bd95d45c6"
     },
     "dataList[id=battle_order_attack_8106].dlg": {
       "pl": "Osłaniać mnie!",
@@ -274,10 +266,9 @@
       "en_sha256": "d0335d68f7fdbfeec4d9dcec755fd2523d030f1bcd7ad48abd6439d03681ead9"
     },
     "dataList[id=battle_order_defence_8106].desc": {
-      "pl": "Obrona Wsparcia",
+      "pl": "Osłanianie",
       "kr_sha256": "9e36da243e5c0232d53d43ac5ed413f105e0b3d197de38609bb3bff49e0726d4",
-      "en_sha256": "de461859082d74863600cac17287fc4f6a7233a57e38e69d688120398466d004",
-      "origin": "ai"
+      "en_sha256": "de461859082d74863600cac17287fc4f6a7233a57e38e69d688120398466d004"
     },
     "dataList[id=battle_order_defence_8106].dlg": {
       "pl": "Dalej, odeprzeć ich!",
@@ -285,10 +276,9 @@
       "en_sha256": "142088697a96394f27dd88984b0d87116c68c266eff7a5abd1ba2b7b435f94e7"
     },
     "dataList[id=battle_sacrifice_8106_1].desc": {
-      "pl": "Początek Fazy",
+      "pl": "Początek fazy",
       "kr_sha256": "043cbce1c5e330e0660ad1a8f3a1a9652d939001cfd01b9665adeee237513e52",
-      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8",
-      "origin": "ai"
+      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8"
     },
     "dataList[id=battle_sacrifice_8106_1].dlg": {
       "pl": "Dalej, oddaj cząstkę siebie!",
@@ -296,10 +286,9 @@
       "en_sha256": "5a712a3aef6dd7e0dfa460fd5c8723b4d5a4e12c9d865150ea556de821ff3097"
     },
     "dataList[id=battle_sacrifice_8106_2].desc": {
-      "pl": "Początek Fazy",
+      "pl": "Początek fazy",
       "kr_sha256": "043cbce1c5e330e0660ad1a8f3a1a9652d939001cfd01b9665adeee237513e52",
-      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8",
-      "origin": "ai"
+      "en_sha256": "6c3cc54d5212dea34532cb770e5777b07ac09ce675491363ef356e8d0b13dcf8"
     },
     "dataList[id=battle_sacrifice_8106_2].dlg": {
       "pl": "Nadszedł czas, załogo!",
@@ -307,10 +296,9 @@
       "en_sha256": "e790eb1b251ab227065bd830ecb427ff61bafa69dcb97ba4b1510dc77084f950"
     },
     "dataList[id=battle_selection1_8105_1].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_selection1_8105_1].dlg": {
       "pl": "Tak… roztrzaskaj mi serce… i przebij czaszkę, Ishmael…!",
@@ -318,10 +306,9 @@
       "en_sha256": "cb368eaec92bf95f150325c0ed97eadf4604a53e7fad386e577d45b2b28a4c99"
     },
     "dataList[id=battle_selection2_8105_1].desc": {
-      "pl": "Aktywacja Umiejętności",
+      "pl": "Użycie umiejętności",
       "kr_sha256": "3db490eadbedc8ab54d556f73b732044fee529a7823ce086770a2b669ade9211",
-      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955",
-      "origin": "ai"
+      "en_sha256": "ca66077d9e8ebaed65da4ae83ab3c1e99a74820d33d84f8853b3c92da1c4a955"
     },
     "dataList[id=battle_selection2_8105_1].dlg": {
       "pl": "Ahab na wieki… pozostanie Ahab…!",

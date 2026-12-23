@@ -1,9 +1,34 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-141).
+Stan na **2026-12-17** (E-133…E-142).
 
 ## Gdzie jesteśmy
 
+- **Paczka do gry — patch v56:** `LCB_PL_Polski_27436545_v56.zip` (Dysk,
+  folder kanału; `7 434 295` B, SHA-256 `b22132dd…0af79b000a4d`, build Steam
+  **`27436545`**): 2 451 plików JSON (2 420 zmienionych), **`194 765 / 195 581`
+  = `99,58%`** liści po polsku (Tłumacz **`185 228`**, AI `9 537`, fallback
+  EN `816`), fabuła `87 655 / 88 134` = `99,46%`, 0 znaczników
+  diagnostycznych. Źródło: zwrotka **LC_PL12** (E-142) — pełne tłumaczenie gry;
+  wobec v55 (`176 224 / 195 421`, Tłumacz `101 198`, AI `75 026`) **+18 541
+  liści**.
+- **E-142 (2026-12-17): zwrotka Tłumacza LC_PL12 — pełne tłumaczenie gry** —
+  `LC_PL12.zip` z Dysku (`16 040 814` B, SHA-256 `1e4db3c4…bf348`) ma 169
+  plików (96 scen, 73 widoki); import `--allow-older-package`: **129 942
+  przetłumaczone + 27 560 odziedziczonych powtórzeń**, 160 581 adresów,
+  0 błędów, 389 ostrzeżeń (w tym 99 pozycji ze zmienionym tekstem źródłowym
+  — zachowane dotychczasowe przekłady). W repozytorium 127 plików (47 nowych,
+  80 zmienionych; 42 identyczne pominięte): Canto IX b–c, Walpurgisnacht 8
+  i 10, Intervallo VII ×2, Canto X a–b, słownik bojowy, dary E.G.O, piosenki,
+  tryb RPG Canto X, Loch Lustra, UI, sklep, samouczki, wydarzenia sezonowe.
+  4 elementy w 3 plikach dostały poprawkę znaczników TMP (`</link></u></color>`,
+  `</size></style>`) bez zmiany treści. Magazyn z rejestru bajt w bajt:
+  MANIFEST adresów `152 015 → 170 021` (Tłumacz `79 468 → 160 581`,
+  AI `72 547 → 9 440`), plików `2 241 → 2 416`. Testy 155/155.
+- **Czytanki PL v63:** `LCB_Czytanki_PL_2026-12-17_v63.zip` — 112 plików MD,
+  `3 033 621` B, SHA-256 `640d3e8c…9defe3`, na Dysku obok v62; wszystkie
+  6 serii przebudowane z magazynu LC_PL12 (polski zastąpił fallback EN
+  w fabule, E.G.O, ID, META i deploymentach); reguła E-141 zachowana — E-142.
 - **Wydania w GitHub Releases (D-17, E-124):** `.github/workflows/release.yml`
   publikuje paczkę, Czytanki PL, `PL_COVERAGE.json` i `SHA256SUMS.txt` po
   każdym scaleniu do `main` i na żądanie (Actions → *Wydanie* → *Run
@@ -179,7 +204,7 @@ Stan na **2026-12-17** (E-133…E-141).
   komentatorzy bitwy, dymki wrogów) i **`73 137` wpisów AI**
   (`"origin": "ai"`), `1 272` mówców/tytułów/miejsc Tłumacza (+ `111` AI).
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
-  `LC_PL10`, `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `LC_PL10`, `LC_PL11`, `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`, `K26`, `LC_PL12`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Audyt po pierwszym wydaniu (E-125):** wydanie `pl-build-2-c364e53f`
   odtworzone lokalnie bajt w bajt (oba ZIP-y), `rebuild_store.py --write`
   bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul w treści

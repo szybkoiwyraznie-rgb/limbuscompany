@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Okresowe badania LCB
 
-*rok 984-12 · P Corp. · Dystrykt 16*
+*rok 984-12 · P Corp. · Dzielnica 16*
 
 > **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 

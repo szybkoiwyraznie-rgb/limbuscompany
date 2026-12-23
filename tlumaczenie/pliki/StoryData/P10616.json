@@ -1,0 +1,544 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Aha, naprawdę~",
+      "kr_sha256": "6747ca411b84cd7b00f13094fb3df1e83552480e5e0011daadbc810741b48c26",
+      "en_sha256": "1900d701cd298cff15b280ab5bfc44be67ea41341418a68997ad8be65da0eba4"
+    },
+    "dataList[id=100].content": {
+      "pl": "Bardzo panu dziękuję~",
+      "kr_sha256": "c8b421de491480aa0273988085ac4a0e0e21f8af0e871618777ab57b7b7325b0",
+      "en_sha256": "05200aa6be6f06e8c6c6c30f1962ceb1f93e012e818a8cb55d99e6134a341d45"
+    },
+    "dataList[id=101].content": {
+      "pl": "Oczywiście, gdyby zleceniodawca wykupił klauzulę przedłużenia pojedynku, siłą rzeczy musiałbym się panem zajmować nawet do godziny.",
+      "kr_sha256": "55751991f6b5d125021a15c4738bc1371f606e7b274ad8b4dad488e1d12678b6",
+      "en_sha256": "d56da9561f2c96a38de6b4ffc2c0da096e77339e23650ead4e48c3947cd78b6a"
+    },
+    "dataList[id=102].content": {
+      "pl": "Jest i coś takiego…?",
+      "kr_sha256": "c226430a47dd0cdf7afdfd769182f20042b502b66df261f026beef684f611ed0",
+      "en_sha256": "ab98a074a7245ff1e56fe9d58ccb3d8b227f875ab20097ca6563e3ccaace689e"
+    },
+    "dataList[id=103].content": {
+      "pl": "Jest pan… zainteresowany?",
+      "kr_sha256": "cc3bcc48987be8dcb6f3426bbc3c0cdc755aa1d5cc306a7bb5a20fd24972085f",
+      "en_sha256": "64a3d4df03f052d3c7c8978e87bbd64cdae8de03ab41239fe7122314ffe66716"
+    },
+    "dataList[id=104].content": {
+      "pl": "W gospodzie trwało niesłychane przedstawienie targowania się.",
+      "kr_sha256": "ac57ef8f66b2e03b3bdb46746843906e68f4caa252b7efe8b1d923f2d942a154",
+      "en_sha256": "ea7b9962a285352547c4e21f0e16aa2e407a36363e310d52195a28e3a15b444a"
+    },
+    "dataList[id=105].content": {
+      "pl": "Dziennikarka, która przy stole na chwilę oniemiała na ten widok, wzięła się w garść i chwyciła notes.",
+      "kr_sha256": "ad43d11bbebea071c60459f7145457b5ce03e7b5aab8ff055ae55cab4f652656",
+      "en_sha256": "d944fe666115c963639e3d29663a0424aa8369a371dc76bd6d25cd24c4dfcc27"
+    },
+    "dataList[id=106].content": {
+      "pl": "I postanowiła zapisać wszystko jak najdokładniej.",
+      "kr_sha256": "320d30b3670e50aeff62dcafcc88bf469643dcd4ce6fa51ee4de3798439f34b1",
+      "en_sha256": "211bb0af2ec4f60a052f68cb4886a8d3f746eadd55eaa7f72ba5438e45a5649d"
+    },
+    "dataList[id=107].content": {
+      "pl": "Jak Fikser z Miasta… ‘załatwia’ dwie osoby naraz: zleceniodawcę i przeciwnika w pojedynku.",
+      "kr_sha256": "aaeb98d672a545485047a11399fa682232e8b488d6b685bf69b3e6d68563fc9e",
+      "en_sha256": "6b380a114606910d2602e64f2f04241ff47e60d32cca20a95fb8114ba9b63730"
+    },
+    "dataList[id=10].content": {
+      "pl": "Po jednej stronie dziennikarka z dyktafonem, która kiedyś przeprowadziła już wywiad z kimś ze wschodniego Stowarzyszenia Cinq.",
+      "kr_sha256": "90c4affeeb71ed30d74fb7d78f35424408e208f220700709892d74d306b8377d",
+      "en_sha256": "137486e8315b4bf8990ce3459e2cc1b48148e775acfc4d83dc54f51f2370f120"
+    },
+    "dataList[id=11].content": {
+      "pl": "Po drugiej Hong Lu, ktoś inny z tego samego Stowarzyszenia Cinq, pracujący w tym samym miejscu.",
+      "kr_sha256": "7ffeb30b984f83a42607d1b66428b2d377fcd96a9c92f506737d6ef55e5d0758",
+      "en_sha256": "593d203c1e8138a05af0d9c6a717cf86cc41bb321358a5424dbc006777d6c396"
+    },
+    "dataList[id=12].content": {
+      "pl": "Siedzieli naprzeciw siebie przy drewnianym stole, popijali tanią herbatę i ciągnęli rozmowę.",
+      "kr_sha256": "4f87649891075e80e8f022ae223fc4231a05917de89df16d171e8fd330f1d40d",
+      "en_sha256": "aed9b172ef9761677573a0776ffe3cfb4d07e83c4d854bfaf7b551d0ee5fb7a0"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale czy nie robiła już pani wywiadu z Don Quixote? Ostatnio podsuwała mi pod nos czasopismo, w którym się ukazała, i trzymała je tak długo, aż je otworzyłem i przeczytałem.",
+      "kr_sha256": "717e03ca3ea40061ed790ee55b257b683eab7c65c94b9543fe107c2068c22f9a",
+      "en_sha256": "06ec5cdc771e59281e2bf6be8808be26bfde4cfc52b0a19e529604d6384e25ea"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ach, zgadza się. Artykuł przyjął się lepiej, niż sądziliśmy… No, chyba się pan domyśla? Ha, ha.",
+      "kr_sha256": "293302f57a8ebaa196086fbaad638571d64c9444b33d73813c50cabe4c986a96",
+      "en_sha256": "c311d918dd69eaa06120e0aad0a608ffdb0876b7488041b144f96a8252659614"
+    },
+    "dataList[id=15].content": {
+      "pl": "Aha… Skoro był popularny, kazali pani przynieść ciąg dalszy, jak rozumiem.",
+      "kr_sha256": "2021d33182f1f2d6308e8861e16a76549cf239c10267059c44de64390ba5f998",
+      "en_sha256": "0322e6cadb227a0c74576ff5df85a4223f63d75c5ba2fd9588fd68e960538157"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dziennikarka machnęła ręką, westchnęła i pokręciła głową, po czym upiła łyk herbaty.",
+      "kr_sha256": "bb0f784e278ecc24e4e246e8a945ca42107ae12549269b2a5a8cb77d8ef26924",
+      "en_sha256": "3a19fbef0d2170cfbe6087179af6e280ec1eb15493c533692fe56ff85e81eafc"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pewnie i jej nie było lekko. Wszystko, co mogło zaciekawić ludzi, już upchnęła w poprzednim numerze specjalnym, a z góry na siłę każą jej przynieść cokolwiek nowego…",
+      "kr_sha256": "8f3f3ef0f7753cb1ebfda147f44a4791e7fdebfdf873d17b455a05e81c30adb8",
+      "en_sha256": "6adf42c0d84ef994ecaea13f75b248d6aed64b58b645d56e39556088c2ca22b4"
+    },
+    "dataList[id=18].content": {
+      "pl": "Wbrew dziennikarskim przekonaniom miałaby teraz zgarniać nawet byle plotki? W głowie kłębiły jej się same zmartwienia.",
+      "kr_sha256": "259c8aadc16158c8203234488ce475a2c454ee3b80bc245e694f29497b5cabc8",
+      "en_sha256": "5b1ebf9ea86d499f37a8a2ba541432c6fff558cbf22fb4558504329ab0519f82"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hm… Musi pani mieć wiele zmartwień.",
+      "kr_sha256": "deb5893cf5dd5e7948eae9f4ce3962c1cd32433233d092f9239351ef5d2ad532",
+      "en_sha256": "234206f593145ce155cde44ed5f846ce32d9468880cc1860d54482c45b62fe58"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak, tak. Wtedy sytuacja też nie była inna niż teraz.",
+      "kr_sha256": "a138afbaf6fd31d6043f4f2326cd87c59b2f763ca93db7d235bbf4a796a6b56e",
+      "en_sha256": "126b89d1208fffdd51c9beb4a697725108f38c5cfab58de9f8461349355c77cb"
+    },
+    "dataList[id=20].content": {
+      "pl": "To może taki sposób?",
+      "kr_sha256": "679cc2e63b1d2620e134869d437cec15cdd8d22aaf821802399e923bea8fd04c",
+      "en_sha256": "a774ada5720bddc45530f3b509257f20973c1a8926ce74cc35ffbb8ca60cfcb0"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hong Lu jednak, jakby się tego spodziewał, uśmiechnął się łagodnie i skądś wyjął czasopismo.",
+      "kr_sha256": "f14087965f40a60429824ed83baffad231c9913c8de3cc94095b8113e4267f81",
+      "en_sha256": "778cd74f49e0f2d285d3e6441bc7b373103c2a96c17196b8f4298230befc477e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Och! Nasze czasopismo…",
+      "kr_sha256": "743cef520972f04e463faaeaf115efa31b5034a7704bae8bb1585943aeef9511",
+      "en_sha256": "026c7f74fc19960d8e4f578aebc4df94811fbbf1a03060a8ababaf690f9871e1"
+    },
+    "dataList[id=23].content": {
+      "pl": "Skoro byliśmy umówieni, uczono mnie, że wypada choć raz zajrzeć, z kim ma się do czynienia.",
+      "kr_sha256": "c250c5a5c98551b838176912555e1ed8e8bdf09ea50ab507ef5175e886ee13bb",
+      "en_sha256": "1f52446f1112c84bc9b555590cd28a264b2a46a7f562eaecab40fc7c7c6c2a7d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Pięknie z pana strony…",
+      "kr_sha256": "070514e010e8261b2672de72df14373c67c0a80be048f3ff5099735635251a4b",
+      "en_sha256": "71ca1bfbd5075d428f8ec380d8e077545625ecbc59dde627a41b73a4280d3f43"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tutaj… ta strona, prawda? ‘Poznajemy przez Stowarzyszenie Cinq! Wnikliwie o różnicach kulturowych między Wschodem a Zachodem.’",
+      "kr_sha256": "da822157d94055b9b186b31c298aa3ff12596ccfc927482ed2b00e21e635cadb",
+      "en_sha256": "75c7eeafb4fb43c9f5b3eff6e256eb1084d2e6038d106b37f7c8f7c270e232bb"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Kto by pomyślał, że to takie krępujące, kiedy ktoś czyta na głos twój tytuł…",
+      "kr_sha256": "56cddbd02de2a074531106f80ac16e290e1fc0cdc4308f129b8bcf91ab41a943",
+      "en_sha256": "ae72a44e0966c9428606ef60b50dea51c70b0dea3c129ed0f3aa1d477e8c8d5c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Bardzo szczegółowo, tylko… jest tu jednak kilka rzeczy, które wyglądają inaczej.",
+      "kr_sha256": "26192c855ae581080116844646326c4b0bbb3726c8dd710571e8eb5f2447c11a",
+      "en_sha256": "8619be8bb7437de197b5dfb7822b8c676a4c0bd5fa3b67ad85fbd0d3dd99187d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Co?! Naprawdę? To szybko sprostowanie…",
+      "kr_sha256": "56747730ac62015d0461f7f8eefb81ad7d4154a90928c51884946f159780fe02",
+      "en_sha256": "51c417019b6d96bf1692d8400b6abfb6548150d6eee5a8b71c1d3d1c1199db99"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ach, nie, nie~ Nie chodzi o to, że treść jest błędna, tylko że niektóre fragmenty sugerują, że wszyscy w naszej sekcji tacy są.",
+      "kr_sha256": "d4070ade02dcc18276018902d6a44466c62d7a4b6e40da79479d066ca416cc14",
+      "en_sha256": "03bea31c65732a08e05003b7c160653819dc4c227c8e01d86b49c7434b8dc39f"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ważniejsze jest znaleźć temat na artykuł uzupełniający. Ojej! Głowa…",
+      "kr_sha256": "e6d6c03f47eb267e31530d17cce1fb42421270a8303f450364c74aabdf3e0fed",
+      "en_sha256": "ac39b280aa96b279d10af6aa761d7249c72af6c4022e3cd82d58250318c6fe15"
+    },
+    "dataList[id=30].content": {
+      "pl": "Gdyby w ciągu dalszym je rozwinąć, treść byłaby bogatsza, a i odzew pewnie lepszy, nie sądzi pani?",
+      "kr_sha256": "b5c036cf2f9eaf2433918046e7d1f1c441acd5cc9f4eba95f89c546603aeac41",
+      "en_sha256": "eb27d7872de56dbc576b17330ab2850c384feeeee19681d57e82a631fec5abf3"
+    },
+    "dataList[id=31].content": {
+      "pl": "Dziennikarka ledwo się powstrzymała, by z wdzięczności nie chwycić go za obie dłonie.",
+      "kr_sha256": "79a5c7f1a4f0f50737c0f883e4d0f09f83f30da02b70a6e2ff5fb6a88bcefdae",
+      "en_sha256": "f62d2b9a231d2e99c8881c3472fc52fa41edd3ae1095989a4f0eafde6ae7ec00"
+    },
+    "dataList[id=32].content": {
+      "pl": "Jakkolwiek by było, aż tak zdać się na rozmówcę nie pozwalała jej dziennikarska duma.",
+      "kr_sha256": "00831d85a5133b4ca4491f08474130540ecd354d8a0e2f480141d2535310e254",
+      "en_sha256": "bdcc4f1b4660cd83694dc8b8600dbf3553120825d0314132012f9b7bcfddf4f6"
+    },
+    "dataList[id=33].content": {
+      "pl": "Pytam tak na wszelki wypadek… Nie myślał pan, żeby kiedyś rzucić pracę w Stowarzyszeniu i pracować z nami?",
+      "kr_sha256": "ce10733c411b0b3ae30d18b52f548e2d93a5f84b5f9ed036756285fcfe1b1349",
+      "en_sha256": "4dc14c0f29df99041146b626b71e7dfae7bc2dd7e0691e36b125bf27bc2d7e14"
+    },
+    "dataList[id=34].content": {
+      "pl": "Taki… łakomy kąsek z pana talentu… Ha, ha.",
+      "kr_sha256": "0119e12e43a474eef7eb1c96f9dc119cfb467c880889a6f5ba107891a1a9bba0",
+      "en_sha256": "1cf772978e9933600b9f2cbf086b32b2d8c80d1fac9b46c7d42744e7bb0e840c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Hi, hi, kto wie. Nie mam pojęcia, jak będzie kiedyś.",
+      "kr_sha256": "e2be11cc313ed7abdfb5739844630f489109b61c5d06fa5db4e2d5dffcd30a15",
+      "en_sha256": "7767057a7f92313127eaa0694a8a7e8e7a80e466a411852f6b41520a1a666132"
+    },
+    "dataList[id=36].content": {
+      "pl": "To jak już przyjdzie to ‘kiedyś’, rozważy to pan na poważnie, dobrze?",
+      "kr_sha256": "dc994e9cc4f01be5e6fe6fe520d1bae92e1f786117ea5d4a6ca6b79f290bfef4",
+      "en_sha256": "95158b21e37a87ad637e7732a7d667e5bc7ea73e731fc1c7d1a29e0cd99dc4b6"
+    },
+    "dataList[id=37].content": {
+      "pl": "Rzuciwszy tak pół żartem, pół serio, dziennikarka wcisnęła na dyktafonie przycisk nagrywania.",
+      "kr_sha256": "90f4ac87c112b92b1b84a4bfae4d2ad652a225b49169f644c2eb9d379e59fd73",
+      "en_sha256": "901570acbd4e0d6ddb9afc1f69ffe53d91601f03776bff082f9dbaeaaa5047a1"
+    },
+    "dataList[id=38].content": {
+      "pl": "W takim razie, czy może pan powiedzieć, które fragmenty się różnią?",
+      "kr_sha256": "8d727bbe36d1b9f0974710aa0ed7f8cea46c9b5f1a43f0a98d217912d24c15cc",
+      "en_sha256": "e07be5ff9cc57819f6d4493d203e243e795078e5880b8f3dbe38404122f6091a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Oczywiście~ Po pierwsze…",
+      "kr_sha256": "27776d3b2c2c449994e4722fbcd2b9a1d7dde592357f3d5581fc96241b2c10eb",
+      "en_sha256": "0a38f3119c02896476f47124f8d4b42c464bfa916a250a69638f6353dec1cf91"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hi, hi, martwi się pani o mnie… Nic mi nie grozi~",
+      "kr_sha256": "c458399d999cf09cbf8ad3e1b1f47d29530e63c1a53bc0e6367a6da4edc91515",
+      "en_sha256": "d415e51faad8f8e9dd16b38f48f40f42cf9965092521b9c5b74b7a669b0287fe"
+    },
+    "dataList[id=40].content": {
+      "pl": "‘Fikserom ze Stowarzyszenia Cinq na widok bójki gotuje się krew i rwą się do pojedynku!’… Chyba bardzo łatwo to opacznie zrozumieć~",
+      "kr_sha256": "95f34bc27156f245f39089e0a943d9720b460345ee588b83e81be25ccc991e47",
+      "en_sha256": "618faa7010ca331591958b56cd48ad6c7294c54fb81cf7bf56bc87af8c58dfe9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ach! T-to redakcja kazała dać trochę bardziej chwytliwy tytuł…",
+      "kr_sha256": "54639cfc84d4df353ddc3ffc7c93b3c30b638074318104275cfc3122ae12ba4e",
+      "en_sha256": "29a2b1a5c580d53b8441d88c3f3af8e83291b72aca11a467d30b476f3dabcec0"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ale jeśli spojrzy pan niżej, napisałam też, że to dusza Wschodu, która płonie poczuciem sprawiedliwości i nie znosi niesprawiedliwości…!",
+      "kr_sha256": "cd7bd95e0220bcf4abf6571bae2102dac0c0d71d60cdbf2f52cbbd7da054378b",
+      "en_sha256": "3573ffb0d41612f2c5609e3d08d23e3c00de770f247ece6cee142fb8bd6396cb"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ach~ Oczywiście, wiem, hi, hi.",
+      "kr_sha256": "13255e4aff9c357671361f579211216f3ad7909a0ef011669335ce574a596dd4",
+      "en_sha256": "5f2d9733f8a3317c121b0b5737aab4cac0ede5366f5e83f2794d9ff38a739b86"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tyle że płonięcie poczuciem sprawiedliwości to też cecha samej Don Quixote.",
+      "kr_sha256": "2b018a5ce3ed22f3ab46408a34a505bfb38bac86caf05b6a05f6589c1aad3b99",
+      "en_sha256": "75edc2c985b70ebfbc81c5047269d8ff903b6d393208ba6e5d19638fd8bdc5bf"
+    },
+    "dataList[id=45].content": {
+      "pl": "Aha.",
+      "kr_sha256": "0415d0d081db66e334ecf918d93960972e4ca4c1d401076713cf7a1887022da2",
+      "en_sha256": "62991c199e7fec0ffbd83281fe8a6242e522309d690b4898d85b2dfd787d995a"
+    },
+    "dataList[id=46].content": {
+      "pl": "A poza tym~ Ach, ten fragment. ‘Na koniec pojedynku zawsze unoszą prawą rękę i przybierają zwycięską pozę!’~",
+      "kr_sha256": "f8aa056893103c71819eec61875287750cc83ab64707894301027aaadd8db27f",
+      "en_sha256": "e7834d30c1ccf2abcbbe341043690106c2534629c64ea0dbda2c9e5d579aebec"
+    },
+    "dataList[id=47].content": {
+      "pl": "To też Don Quixote…",
+      "kr_sha256": "cc2699af9cc3cfa28386d034d3baed915e4947493a4bfa1a099229af30a2b57f",
+      "en_sha256": "a372cd49dba69446a77896787f3362d7f82e5e49efd552c2ad650d534d31a44e"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tak~",
+      "kr_sha256": "74e2ed28b4eab067231f30d5247d5afdc15d178f0bdcd4823f610a3a3a662eca",
+      "en_sha256": "b3ea8d272e74c805ed83a8f1aaaef310584a9b5b22c810ea34f7ad6b46f310be"
+    },
+    "dataList[id=49].content": {
+      "pl": "Aha.",
+      "kr_sha256": "0415d0d081db66e334ecf918d93960972e4ca4c1d401076713cf7a1887022da2",
+      "en_sha256": "62991c199e7fec0ffbd83281fe8a6242e522309d690b4898d85b2dfd787d995a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Prędzej boję się, że to pani przez przypadek oberwie.",
+      "kr_sha256": "6c146ac554a7aa569e458cbfd8e40f0f792a4b65509d4cefc041d2284da74383",
+      "en_sha256": "eaeef338436182c97560c41c46f5806526bac6dd65d655f345eda2033f88b6a0"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ach, ale oczywiście przedstawienie się z imienia i przynależności na początku pojedynku to kwestia dobrych manier, robią to wszyscy.",
+      "kr_sha256": "b9d55a28207221382523c192058468b9878cf4dcbf82326c3e06d62b889c6e0a",
+      "en_sha256": "290cbfef0f6d0fc5296b66ac7450a4d1aaa1970192ef0fdcbbade4630adcd05f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Skreśl, skreśl.",
+      "kr_sha256": "a2f451c949a68f235a0ba09c95a81ab2607fd72a5c0441ed18063c96ee666cfb",
+      "en_sha256": "ae5364e9f22bb33f958ddd66b92d3e5d74583c0f8eacd3e84af762f3f2153b04"
+    },
+    "dataList[id=52].content": {
+      "pl": "Z każdą chwilą w notesie dziennikarki przybywało skreśleń.",
+      "kr_sha256": "aaae854075be6a7455f8ef977a0d540ce1380d25944c16d4d3cee7e607e0cad4",
+      "en_sha256": "f6e0c2fb276932672d8be726cb89884d54fe313f4bff2b96fc3d4a7d03be4c8a"
+    },
+    "dataList[id=53].content": {
+      "pl": "Owszem, przyszło jej do głowy, że przy tym dziwnym zapale coś mogło być przesadzone… ale wspaniałe umiejętności bojowe i ten pewny siebie ton kazały jej wierzyć, że to prawda…",
+      "kr_sha256": "1d0a55dfe836d73b7b83810310d288dafe34902e6e5a99b7cca425f22bd7bcd0",
+      "en_sha256": "45e8cf0a31a251b3736e759379dc8de601474007fd6796cc4c227b42161fec85"
+    },
+    "dataList[id=54].content": {
+      "pl": "Gdyby nie siedzący naprzeciw rozmówca, najchętniej westchnęłaby przeciągle; tymczasem tylko uciskała długopisem miejsce między brwiami i z trudem się powstrzymywała.",
+      "kr_sha256": "1377a217b8de2f9a609f688fbd79f8c423e028c5b7d56153d3fd85ebffbcdecc",
+      "en_sha256": "32f601d77285061b2759c0ac5457e2c831c4b55ee6f95c3ca279c9f206689292"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ach… To chyba będzie nie tyle ciąg dalszy, ile numer specjalny z przeprosinami…",
+      "kr_sha256": "4edc0166adb2b70540ce94643b2d4d98886ce70cc434864578b4450b080609f1",
+      "en_sha256": "9b797a6e62a2e949e37255b2008bbff5a35554e198a3cdd0fe0adbce3da8d8dd"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ale przecież nie napisała pani nieprawdy~",
+      "kr_sha256": "2e59bc541c155032a36fb13f84ea8988e4534d55b110e2af0c4600bbbfea2ba5",
+      "en_sha256": "314c16aa891b78aa1b6fc6c0478b999c58565f14ca43f591f3429be8fc7e217c"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wystarczy, że zrobi pani jedno. Dopisze na końcu: ‘Z zastrzeżeniem, że dotyczy wyłącznie Don Quixote’. I wszystko będzie się zgadzać.",
+      "kr_sha256": "8078078ad6192f6bca140b0fc49767fb92ce4c4e215b11adf8b19efcd1c0f62e",
+      "en_sha256": "cb404329db9735ceede8ddc732229e0a8d773bc60e420e5bdf390a9b81cdaaa1"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Tak zrobię, obiecuję.",
+      "kr_sha256": "0c351f25356088d2b91bfd51f4a12e8194dca44abcfce273d0be312c8f92e353",
+      "en_sha256": "91ac0062e28322d97a7739f10e463476d2518411dff0254c8d3d4a90f717b31e"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ach~ I jeszcze sposób rozliczania.",
+      "kr_sha256": "eab5ca5d0c23b67b25a65af62790eb5ca6459cdb20eb66f1e961c0896343e99d",
+      "en_sha256": "b04170b0daac7f61c333825bffe43386c0851b416de1652caf474cb133945caa"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ehem, mówiłam już przy poprzednim wywiadzie, że jako dziecko też w sali gimnastycznej przy Stowarzyszeniu…",
+      "kr_sha256": "0934c5d12df3327dda08edf2788ef7bc7ca4c74edc40ef1692319e34bfb18354",
+      "en_sha256": "649cac265318a83307f8f2fe77495af3980ec66c268b41d2ed1bc16dff4ab50c"
+    },
+    "dataList[id=60].content": {
+      "pl": "Don Quixote pod hasłem ‘zlecenia pilnego’ bierze podwójną stawkę, prawda?",
+      "kr_sha256": "3121d72e2a38f6884360092c5010f1a20150deb2211d6542718c07d94f3b40df",
+      "en_sha256": "4a74ab7bbba6c3f9a9bcae7b293e818632f8269594d796ede48a1aebebc5fbcc"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ojej… Byłam pewna, że to akurat nie może być błędne. Skoro ktoś, kto tak głośno woła o sprawiedliwość, pilnuje też pieniędzy, uznałam, że to prawdziwa profesjonalistka…",
+      "kr_sha256": "7290f905cda9ecbdc10a9b96951eecdb288c9ed112938a9b444b77f7136768cc",
+      "en_sha256": "3d852af0ba9b609c181ea59562ca757839c862ff8227774617d2578993388a37"
+    },
+    "dataList[id=62].content": {
+      "pl": "Kłopot w tym, że kiedy ona tak…",
+      "kr_sha256": "f4c7f8d6fb994cd2fe62e05dcef59234d496615f9b62eaeb069567fcc75f4dd3",
+      "en_sha256": "eeef0f83a15577495300fa4965589cb6bb2ef4bc74a33409f0484ef4d3936701"
+    },
+    "dataList[id=63].content": {
+      "pl": "Chyba nie… samowolnymi dopłatami nabija sobie kieszeń…",
+      "kr_sha256": "065b3b7a28fa025cea223a2a4e2e2c10382758dfae0aeb3b71b56929e5462c66",
+      "en_sha256": "a5228e65bd0b57dc0a8dbca467ea7c51081e586c1ea2068182facb1526d172df"
+    },
+    "dataList[id=64].content": {
+      "pl": "…bierze mniej~",
+      "kr_sha256": "c680289dd5065c2f8bec6f2e924cf4169084d221161f335574fbfac4fe0ad5f3",
+      "en_sha256": "c1027d6270ed6280717d10f138cb4e3fb8687fe133bc36de55a5e6ce1948e290"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Aha.",
+      "kr_sha256": "2eb3f98e9ee2933c13e56c24fb94dd4aaa464417c9c1257b514bd21d0e8ebc5a",
+      "en_sha256": "b356a126e4318643dbf54db33635cfdeb6f432960fe14752ab6caeec04b5dbfe"
+    },
+    "dataList[id=66].content": {
+      "pl": "A czasem jeszcze, z litości dla zleceniodawcy, wykonuje zlecenia za darmo… a ja, zastępca księgowego, mam przez to kłopot~",
+      "kr_sha256": "52345d1a94526064c53a822d5cc62346a775ab75f30a3edf1e44c42e8d6e2ad7",
+      "en_sha256": "9f0a12ec527dcd75fe4fd06dc71b9b24722b9d3f89ffeb9f9b0031d12619ca68"
+    },
+    "dataList[id=67].content": {
+      "pl": "Po lekturze czasopisma coraz więcej osób pyta, czemu biorę od nich tak drogo, więc bardzo panią proszę!",
+      "kr_sha256": "da44d28ca102acb20fee7c6e5ff95633809c5dd0237eb62878049fcccd7d1c55",
+      "en_sha256": "8986cbd0f82e0785eb688be76e28d643893222bd9e25d69154b8b68657eb3d41"
+    },
+    "dataList[id=68].content": {
+      "pl": "Przepraszam… Napiszę i opublikuję ten artykuł najszybciej, jak się da.",
+      "kr_sha256": "2871dd5320418d8b274ce774b99e74f7f0e915a6229f2f5e31b380d84ad65d3e",
+      "en_sha256": "db0d49b904469f6e83378d3b4b1558089feb13520b2741199aa15762134242ff"
+    },
+    "dataList[id=69].content": {
+      "pl": "Hi, hi, nie ma za co przepraszać.",
+      "kr_sha256": "93af1694d76c6da2df855bea24d61e3e2c6d10cb3f2c4a0901f9e8e834bb10b8",
+      "en_sha256": "b188d7dd63d0328c22d99041fc3d3efe1942fd742bf320b3ddaa2f9e3d5d6c9c"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Uff, naprawdę mało brakowało, a by pani oberwała.",
+      "kr_sha256": "a70f4544e791943a93194a7b4412a4b34d836220c233d3de6c5e907e5509ea28",
+      "en_sha256": "fc23157aaaa06c92bd02701aee9eb9efda22d8e564b8c0eacbdc6b38686c58b4"
+    },
+    "dataList[id=70].content": {
+      "pl": "Hong Lu, jakby nigdy nic, uniósł filiżankę i lekko wychylił łyk.",
+      "kr_sha256": "52b845d6ad0e8dab85716edffd91a262b217915cdf7fdf31685bfbc5ad01343b",
+      "en_sha256": "9f34ad2574e137705f6e9b71fc58490f665fc702a87826941bfcbc4cee3be753"
+    },
+    "dataList[id=71].content": {
+      "pl": "A potem powiedział.",
+      "kr_sha256": "76fe40d9f5c62494363294107d9f3883ae173345a0b8b2f640864b7f85911432",
+      "en_sha256": "79dce9e7738a9e22c1c08f6f11c9fba49fc256f12d69ea4848ed8c90d361a980"
+    },
+    "dataList[id=72].content": {
+      "pl": "A właśnie, czytelnicy będą pewnie ciekawi, ile właściwie bierze Sekcja 3?",
+      "kr_sha256": "7783c1e8bf8475a95ce4fa47cf4083e68628b0db428474c54297820e144fb14d",
+      "en_sha256": "6d9daa51db8ba9efb115e8ade202b22c44ad485fdafb22d8a3b2a62fd2b9e188"
+    },
+    "dataList[id=73].content": {
+      "pl": "Wstając przy tym z miejsca…",
+      "kr_sha256": "02f7a61abfee367d58a54d018ca5b9a4a4df6ba2b57312d37e8461d43d9e6955",
+      "en_sha256": "4702ba603f81b3d1d48daef4c27abcf87964f059e68e9103faa941806f6eb78d"
+    },
+    "dataList[id=74].content": {
+      "pl": "No, dosyć tego.",
+      "kr_sha256": "5e247a6beb6db55c894b27744673b06bafe309fa11a0aacb904ae9719627c0cb",
+      "en_sha256": "8e7e12eb1e59a01ccc28f1709f128861dcdfca9176e5d52b0d4634452a495ccd"
+    },
+    "dataList[id=75].content": {
+      "pl": "Kheh…",
+      "kr_sha256": "1c4ae9321405dc546e428f3125c04b94e585a1b87242f56cb38b58ce68380b5c",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=76].content": {
+      "pl": "Co…? Było jakieś zlecenie?",
+      "kr_sha256": "1f69c6fd39ca73f93374e527902bbf67b39fb88d2dadcc4e087b468361d3d428",
+      "en_sha256": "2de28eb466b43167eae4594c6d93966e3917f5639d2c6b0ecbc577fcf3dc80b5"
+    },
+    "dataList[id=77].content": {
+      "pl": "Tak~ Proszę spojrzeć tam. Ten pan dał mi znak dłonią, o tak, widziała pani?",
+      "kr_sha256": "ab36865433a04ccbc95cb599795a5eff26422b89db96c75e950a30b541515601",
+      "en_sha256": "437c34f871415343774d7387a525db80edf5c4d60d287a67ee8216c13243ca3d"
+    },
+    "dataList[id=78].content": {
+      "pl": "Na wypadek, gdy okoliczności nie pozwalają złożyć zlecenia ustnie, nasze wschodnie Stowarzyszenie Cinq przyjmuje też zlecenia na znak ręką.",
+      "kr_sha256": "d11cecfbc1841bea936fb9859569961a57a0bbaa1cb5370e36df9b4a13528636",
+      "en_sha256": "49006eb072de1d84a111733c1d0f890ced002519c1403d30b8d7e2a389891958"
+    },
+    "dataList[id=79].content": {
+      "pl": "Och… Jeśli to opiszę, wiele osób może z tego skorzystać.",
+      "kr_sha256": "0da35c7798334647012033830337dfbbeda31f86b2393c4900948a3bf0e5b797",
+      "en_sha256": "4c762795b3877acc9604341c18519249ecf4697fb365b9b5974a0658a8c961c9"
+    },
+    "dataList[id=7].content": {
+      "pl": "D-dziękuję.",
+      "kr_sha256": "e8e3d05aa7068aa215624c39ada428405ffdc1f43eff4a63f1e22d32c7607f2c",
+      "en_sha256": "2557c85afd4af26d25e66915917e858b7294bc9017a5c5724ac0e54dbf0a5a0f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Oczywiście obowiązuje dopłata za znak ręką, półtorej stawki~",
+      "kr_sha256": "99799ba7e70cd3baebf3f647bbabfb61fff33f5c3ed200792f653fe2a49c77b3",
+      "en_sha256": "1e4b3f275ec3b94b33c77b9c4878947dd655eec214325a224e31fb518f1a12e9"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ty… ugh… Co to… ma znaczyć! Tchórzu, nie podałeś ani imienia, ani przynależności…",
+      "kr_sha256": "96101038e0dd4e461641d5bd2ceaedd86cc34adeb706640497100aedc1400dfd",
+      "en_sha256": "6dbb79bb22c73e4322764f2f6a06dc470c5020da9832c97d07c594426259e3c9"
+    },
+    "dataList[id=83].content": {
+      "pl": "Skoro za zlecenie na znak ręką jest dopłata, przez jedno starcie wolno pominąć zasady pojedynku~",
+      "kr_sha256": "2916ed3e203ee1827138960f73c8e1e4c1e582d6d5fe1278d6974e25d0e7ff05",
+      "en_sha256": "23a8d94959dfcea170802d560f31a09dcf5b63279e6d5eebef233423d4a2c40b"
+    },
+    "dataList[id=84].content": {
+      "pl": "Więc zrobię to teraz. Wschodnie Stowarzyszenie Cinq, Sekcja 3. Hong Lu.",
+      "kr_sha256": "c72cb3fca08c1e9e97039c6fb9d4a875c7ad30dbaf9c3beb82036858d0188251",
+      "en_sha256": "d2192db3cab325688c9cbba736ff8aea4cea9b4cc630de6baafa6a138e82c04b"
+    },
+    "dataList[id=85].content": {
+      "pl": "Mam nadzieję, że się dogadamy?",
+      "kr_sha256": "2e5b62d768804b34e41d5df358719681a69175b5246e8202bca8283201fcc5f3",
+      "en_sha256": "d2372eaba2a85066aa65d1fd46f3bf37f7d862183ebd07ce132cb3186f2c5911"
+    },
+    "dataList[id=86].content": {
+      "pl": "D-dziękuję… Zapłacę, ile trzeba, tylko tego gbura…",
+      "kr_sha256": "0be9b350ce05d78b9eb64055d4892f6df443c18c0e76bab44f13c966f31ca181",
+      "en_sha256": "feb7610ca0de41dc494fcfb9115a011628099f32ec0ced5e5ce02581414df6a4"
+    },
+    "dataList[id=87].content": {
+      "pl": "Tak~ Oczywiście. Dopłata za tryb ekspresowy wynosi 3,7 stawki podstawowej~",
+      "kr_sha256": "1a62d01dbb9ecc04872ff13fe6e309ff7db11531d57ce79b8ba547131d8cb728",
+      "en_sha256": "a118c9da19777c7443fcb4985688d66a7d04099597f0f19977c882363990a27a"
+    },
+    "dataList[id=88].content": {
+      "pl": "Kh… D-dobrze! Widziałem już w broszurze, że to standardowa dopłata…",
+      "kr_sha256": "188feae3e33c9afa3e10aea7271342bc2d29aedfac8c26926bd02ca43b87ed80",
+      "en_sha256": "0aa563cd1cebaedc5c9dc144cd5701d12181362bff7fbd19d5229daf94db81f1"
+    },
+    "dataList[id=89].content": {
+      "pl": "Do tego byłem akurat na przerwie, więc…?",
+      "kr_sha256": "9410e0cd1e8f115bef541526f70f2cc2611d284efa93177ba687d6d0dec8ac98",
+      "en_sha256": "8eec609a060ef2a62c9cfee6602e4cdeefe03ac8bb46ea33adcb350b4f675411"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pewna wschodnia gospoda, do której wpadają krzyki, drewniane sprzęty, a od czasu do czasu i jedzenie.",
+      "kr_sha256": "72de07537be255b5967184916ef358209a8396bbf649f7eb768bcb871c268838",
+      "en_sha256": "c5098f50534d28e7fec76143402a0627281caf86cfb9edb795afcd259c4eb5f3"
+    },
+    "dataList[id=90].content": {
+      "pl": "Doliczamy też dopłatę za zlecenie w czasie przerwy!",
+      "kr_sha256": "529f72627adf114520bfd2a2b4f96516fbc7282821d63be2834f8a09b83619f4",
+      "en_sha256": "3d25fbfe13c8e23ef0481f7aa109eb5ecbf746ed0f199160208a3888ea6ad00f"
+    },
+    "dataList[id=91].content": {
+      "pl": "J-jeszcze więcej?!",
+      "kr_sha256": "61b264648eaed5d4ffb7832b1b18e816c62d60cd296d12d1d0bf51ecb555835a",
+      "en_sha256": "93e42b3e85e1d66579ccc9b231ea239b1abf47831b7a1723102b275179a9b062"
+    },
+    "dataList[id=92].content": {
+      "pl": "Taaak, i jeszcze dopłata za pojedynek w lokalu usługowym 3. kategorii~ Za zniszczenia w lokalu odpowiadamy przecież my, więc to chyba oczywiste?",
+      "kr_sha256": "2b185ac3e526c567b4b7cc0704809f904787938533f4524859c98487e5e46887",
+      "en_sha256": "8a9d9d7d66b78af5e27c96292dab0920000647bf4454f5160a89a94a9ae35b43"
+    },
+    "dataList[id=93].content": {
+      "pl": "Ach, ach…",
+      "kr_sha256": "bcc47baf97d4e7fca8a19610e8cd79b052fc5201b5ff925a17d3037aa09a3e18",
+      "en_sha256": "0404521d772450e7372ab8fe601b92815246f331be4bc8ee1b649973097eb76b"
+    },
+    "dataList[id=94].content": {
+      "pl": "Proszę się nie martwić, i tak przysługuje panu 50% zniżki dla nowego klienta.",
+      "kr_sha256": "1ad7cd200535a0a4cfbc5151622cbc70157c7bc70b58f38beb9466f69364f333",
+      "en_sha256": "776c5bc53751f1274876e5b315906d24012b241bb2f63b06136b004c67bfec18"
+    },
+    "dataList[id=95].content": {
+      "pl": "Tyle że maksymalnie do 10 000 ahn.",
+      "kr_sha256": "7099c712cc627becb178c62f7537790cf1363a3ab1165f4ccfc9e5debd94c9ce",
+      "en_sha256": "544821d7c48bab106a69413106bbcea3b94a85e5a185c56c0406f50a45f480d8"
+    },
+    "dataList[id=96].content": {
+      "pl": "To przecież żadne 50%!!!",
+      "kr_sha256": "842d6f2f420334627acba6fbbb819d2e6590a1f226bf2a30271d8047ea45a072",
+      "en_sha256": "b22e6d820eb4bb5a735b5d7de8db964874257aac377b5692892de572c8e687e0"
+    },
+    "dataList[id=97].content": {
+      "pl": "Khe, khe, khe… No i po co… zaczynałeś…?",
+      "kr_sha256": "d0efadc4e7063eff6d5d32dfe9b458affdcc0b48965888551f0a65ed35b973c5",
+      "en_sha256": "76847b28b9768ac2653698503bd882b0294fb7bbe4873aa70c9b47d660efce50"
+    },
+    "dataList[id=98].content": {
+      "pl": "Ej… panie Fikser… mnie już i tak ulżyło, wie pan?",
+      "kr_sha256": "3ac0befa6b012689b1b9ec231e3ba3939742b87086d157c3e8761a44bee2aa11",
+      "en_sha256": "5bb726ba36b58fcca6dddf4b511c8003ebf55fa24195f3d39d762d3cb63403df"
+    },
+    "dataList[id=99].content": {
+      "pl": "Nie będę się stawiał, więc załatw to szybko. Dobra?",
+      "kr_sha256": "4ba1db018fa6901ffc5229ffe1785b0dea73847e8cb10d46afb51a8597700dfc",
+      "en_sha256": "5a37d4ebea361702ea736de805020cf6155624096037d6c9e90129816fb6a2f8"
+    },
+    "dataList[id=9].content": {
+      "pl": "W tym miejscu, gdzie nie ma dnia bez rozgardiaszu, dwie osoby siedziały i rozmawiały, jakby nigdy nic.",
+      "kr_sha256": "1a7a4f78557f86f49cf5813ba85423d521930f3a7fa456f6ee9836bb94aa10fd",
+      "en_sha256": "0ffd98448c69ee296d1334c6156bfd54f810c4b3e2a18021b78018c52f34ce42"
+    }
+  }
+}

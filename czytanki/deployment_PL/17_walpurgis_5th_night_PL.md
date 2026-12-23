@@ -12,24 +12,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×102 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 20 (+0,64 za poziom)                                      |
-| Szybkość          | 1–4                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 70% / 0%                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 20 (+0,64 za poziom)                                            |
+| Szybkość          | 1–4                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 70% / 0%                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Dokąd prowadzi Zębatka
 
@@ -39,9 +39,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Para
 
@@ -57,34 +57,34 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Czujny wyznawca Zębatki
 
 *Wystąpienia w tej części: ×72 w 4 spotkaniach (poz. 40, 41, 42, 43, 44, 45, 46, 47, 48, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 20 (+0,64 za poziom)                                      |
-| Szybkość          | 2–4                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 70% / 0%                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 20 (+0,64 za poziom)                                            |
+| Szybkość          | 2–4                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 70% / 0%                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Za Zębatką
 
@@ -94,9 +94,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Pochwycenie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz zasadzki
 
@@ -112,34 +112,34 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Szarżujący fanatyk Zębatki
 
 *Wystąpienia w tej części: ×40 w 4 spotkaniach (poz. 40, 41, 42, 44, 45, 46, 47, 48, 49, 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 54 (+1,86 za poziom)                                      |
-| Szybkość          | 1–3                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 40% / -20%                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 54 (+1,86 za poziom)                                            |
+| Szybkość          | 1–3                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 40% / -20%                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Mięsna zębatka: Rozkaz
 
@@ -149,9 +149,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Myślowa zębatka: Pobór
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Ograniczenie
 
@@ -173,11 +173,11 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
-- **Myślowa zębatka: Opóźnienie** — jeżeli ta jednostka żyje, na koniec tury nie generowani są wrogowie.
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1
+- **Myślowa zębatka: Opóźnienie** — Dopóki ta postać żyje, na koniec tury nie pojawiają się nowi wrogowie.
 
 ### Etap 5-63
 
@@ -203,24 +203,24 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 40 (+1,33 za poziom)                                      |
-| Szybkość          | 1–4                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 70% / 0%                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 40 (+1,33 za poziom)                                            |
+| Szybkość          | 1–4                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 70% / 0%                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Dokąd prowadzi Zębatka
 
@@ -230,9 +230,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Zatrzymanie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Para
 
@@ -248,34 +248,34 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Czujny wyznawca Zębatki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 40 (+1,33 za poziom)                                      |
-| Szybkość          | 2–4                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 70% / 0%                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 40 (+1,33 za poziom)                                            |
+| Szybkość          | 2–4                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 70% / 0%                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Za Zębatką
 
@@ -285,9 +285,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Mięsna zębatka: Pochwycenie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Rozkaz zasadzki
 
@@ -303,34 +303,34 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka** — przy użyciu Umiejętności Uniku: Moc Bazowa +1
-- **Awaria silnika spalinowego** — po wpadnięciu w Przełamanie traci wszystkie [Dym] na sobie
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Szarżujący fanatyk Zębatki
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                   |
-| ----------------- | --------------------------------------------------------- |
-| Cechy             | —                                                         |
-| Poziom            | 3                                                         |
-| HP                | 90 (+3,1 za poziom)                                       |
-| Szybkość          | 1–3                                                       |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                  |
-| Progi przełamania | 40% / -20%                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45            |
-| Typ paniki        | Kościół                                                   |
-| Odporności        | Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                         |
+| ----------------- | --------------------------------------------------------------- |
+| Cechy             | —                                                               |
+| Poziom            | 3                                                               |
+| HP                | 90 (+3,1 za poziom)                                             |
+| Szybkość          | 1–3                                                             |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                        |
+| Progi przełamania | 40% / -20%                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                  |
+| Typ paniki        | Kościół                                                         |
+| Odporności        | Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +1.
-Początek Tury: zyskaj 3 [Wrażliwość], 2 [Wzrost Obrażeń] i 1 [Wzrost Mocy Obrony]
-**Efekt Paniki:** Zyskując [Dym] lub Licznik [Dym] w walce, zyskaj dodatkowo +2.
-Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy Obrony]
+**Efekt Niskiego Morale:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 1 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 2, [Wzrost Mocy Obrony] 1
+**Efekt Paniki:** Gdy w walce zyskuje efekt [Dym] lub jego licznik, zyskuje o 2 więcej.
+Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy Obrony] 2
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Mięsna zębatka: Rozkaz
 
@@ -340,9 +340,9 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 ##### Umiejętność: Myślowa zębatka: Pobór
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Mięsna zębatka: Ograniczenie
 
@@ -364,7 +364,7 @@ Początek Tury: zyskaj 3 [Wrażliwość], 4 [Wzrost Obrażeń] i 2 [Wzrost Mocy 
 
 **Pasywki:**
 
-- **Kłęby dymu** — zamiast otrzymywać większe obrażenia z powodu [Dym] na sobie, zadaje większe obrażenia.
-- **Silnik spalinowy** — przy zdobywaniu [Dym] zyskuje dodatkowo 1 [Dym]
-- **Mięsna zębatka** — pierwsza moneta trafiająca w walce zadaje +10% obrażeń
-- **Myślowa zębatka: Ryzyko** — przy użyciu Umiejętności obronnej: Moc Bazowa Umiejętności obronnej +1
+- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1

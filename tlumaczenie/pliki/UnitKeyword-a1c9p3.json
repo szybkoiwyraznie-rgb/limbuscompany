@@ -3,8 +3,7 @@
     "dataList[id=UnitKeyword_ABRAXAS_CHARIOT].content": {
       "pl": "Rydwan Abraxasa",
       "kr_sha256": "194f2e17abe69cfda076b17bae7325d5a043ba82f643539578aa94b5725b977f",
-      "en_sha256": "160541228e6d0c7926559ea5e6cea1bf984f97c9e2291681b9decb8b755fa577",
-      "origin": "ai"
+      "en_sha256": "160541228e6d0c7926559ea5e6cea1bf984f97c9e2291681b9decb8b755fa577"
     },
     "dataList[id=UnitKeyword_BIG_BROTHER_PAST].content": {
       "pl": "<color=#7d7d7d><s>Wielki brat</s></color>",
@@ -13,40 +12,34 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_EMPEROR_OF_PESTS].content": {
-      "pl": "Cesarz Szkodników",
+      "pl": "Cesarz szkodników",
       "kr_sha256": "a9f418653d36be209910d7a0d62e1e962cf06d489f3fcd1498cf68a00e82c2b2",
-      "en_sha256": "b486ed917749b5726d504406b7c64ea324ddbfe1c793084f7d80caff427b04e6",
-      "origin": "ai"
+      "en_sha256": "b486ed917749b5726d504406b7c64ea324ddbfe1c793084f7d80caff427b04e6"
     },
     "dataList[id=UnitKeyword_G_CORP_FORMER].content": {
-      "pl": "Dawne G Corp.",
+      "pl": "dawne G Corp.",
       "kr_sha256": "515b94d450476c4a0488fa6e5b8647af34821a7c65ee8cef95518746af8cc905",
-      "en_sha256": "a76ef99e2d000c0da834754d6adbf3d708b8defa1b0da0dedb01c99bb640ffe7",
-      "origin": "ai"
+      "en_sha256": "a76ef99e2d000c0da834754d6adbf3d708b8defa1b0da0dedb01c99bb640ffe7"
     },
     "dataList[id=UnitKeyword_HEAVENLY_KILLING_STAR].content": {
-      "pl": "Gwiazda Tiansha",
+      "pl": "Gwiazda Rzezi Niebios",
       "kr_sha256": "acb79368d87755b1ead527ca271cbe316cabfffec8a67bb979e16e46b6fbd671",
-      "en_sha256": "837b87eb984fabcb4ccf21996379b39c689e521d0707277d49d3e9d9fb546bcc",
-      "origin": "ai"
+      "en_sha256": "837b87eb984fabcb4ccf21996379b39c689e521d0707277d49d3e9d9fb546bcc"
     },
     "dataList[id=UnitKeyword_HIDDEN_KEYWORD].content": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=UnitKeyword_HIDDEN_KEYWORD_2ND].content": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=UnitKeyword_KING_OF_ALL_COCKROACHES].content": {
-      "pl": "Władca Wszystkich Karaluchów",
+      "pl": "Król wszystkich karaluchów",
       "kr_sha256": "593a32d760c243f4e8423f9c6caa942d423d9d3911bdc513524eaabb497fb6d3",
-      "en_sha256": "3d56443c1ad1ea74b5d9155dc23a015535f788d549579cba59103172ff8ad3dd",
-      "origin": "ai"
+      "en_sha256": "3d56443c1ad1ea74b5d9155dc23a015535f788d549579cba59103172ff8ad3dd"
     },
     "dataList[id=UnitKeyword_MAESTRO_FORMER].content": {
       "pl": "<color=#7d7d7d><s>Maestro</s></color>",
@@ -55,10 +48,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_ROYAL].content": {
-      "pl": "Ród Królewski",
+      "pl": "Ród królewski",
       "kr_sha256": "5884f0252dc82d19e85a11c666c1418a898610484b50e42f736d5fed6fe224de",
-      "en_sha256": "a843fa0bbda9464a562e189eb2c88c7b0ccba2d733890a2d0a195f97cf15fa12",
-      "origin": "ai"
+      "en_sha256": "a843fa0bbda9464a562e189eb2c88c7b0ccba2d733890a2d0a195f97cf15fa12"
     },
     "dataList[id=UnitKeyword_SEVENFAMILIES_CANCELED].content": {
       "pl": "<color=#7d7d7d><s>Siedem Rodzin</s></color>",
@@ -69,20 +61,17 @@
     "dataList[id=UnitKeyword_SIGN_FUTURE].content": {
       "pl": "Znak [Przyszłość]",
       "kr_sha256": "fb138b3900e24a7b863480e6225f91ed95f1ecaeb1ffd4415caf039a880b6514",
-      "en_sha256": "1a29d6b83b0ff6bd8f7154b2b0c2ebd497e8ae47fafa3ceb05b358a40cf39543",
-      "origin": "ai"
+      "en_sha256": "1a29d6b83b0ff6bd8f7154b2b0c2ebd497e8ae47fafa3ceb05b358a40cf39543"
     },
     "dataList[id=UnitKeyword_SMOKE_WAR].content": {
       "pl": "Wojna Dymna",
       "kr_sha256": "4d3711e0243d394a7368d5c1bcad3d7d166193ca226576966941f1c414bb0a14",
-      "en_sha256": "1d2427ddcc91c5b04d373ed49b4d3a59bcf1e298076262cdcf8f529ba77f476c",
-      "origin": "ai"
+      "en_sha256": "1d2427ddcc91c5b04d373ed49b4d3a59bcf1e298076262cdcf8f529ba77f476c"
     },
     "dataList[id=UnitKeyword_SMOKE_WAR_2ND].content": {
       "pl": "Druga Wojna Dymna",
       "kr_sha256": "f0a085c35208d28f81324fb64f912704e4de8f60360e5542aa2139c0a597e492",
-      "en_sha256": "a032d04645b2c6bddde32b41242a6217fb760a05a46304e0673c339e6083cb35",
-      "origin": "ai"
+      "en_sha256": "a032d04645b2c6bddde32b41242a6217fb760a05a46304e0673c339e6083cb35"
     },
     "dataList[id=UnitKeyword_UNDERBOSS_FIRED].content": {
       "pl": "<color=#7d7d7d><s>Sottocapo</s></color>",
@@ -91,16 +80,14 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WAR_HERO].content": {
-      "pl": "Bohater Wojenny",
+      "pl": "Bohater wojenny",
       "kr_sha256": "4f42f691cfd4c8ef1003b4eb6689f6b517e08fc90a24573d9b3fe34820ac04cd",
-      "en_sha256": "6ba41fe765294db8990dbb1dd31221ee54700d17b4e1ca526d5454bdef14c635",
-      "origin": "ai"
+      "en_sha256": "6ba41fe765294db8990dbb1dd31221ee54700d17b4e1ca526d5454bdef14c635"
     },
     "dataList[id=UnitKeyword_WINGS_ULTIMATEWEAPON].content": {
-      "pl": "Broń Ostateczna Skrzydła",
+      "pl": "Broń ostateczna Skrzydła",
       "kr_sha256": "4d9350df305583b58d85d31d4caf3d49f8d1b30108c96b6c93381077dab4064d",
-      "en_sha256": "5db4c9a14ba72ea09244d8cd33932787cada6469bf6309c7fa8b8f39ee049821",
-      "origin": "ai"
+      "en_sha256": "5db4c9a14ba72ea09244d8cd33932787cada6469bf6309c7fa8b8f39ee049821"
     }
   }
 }

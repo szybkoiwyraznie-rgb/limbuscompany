@@ -1,34 +1,459 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Chyba jesteśmy. Laboratorium.",
+      "kr_sha256": "3d19fc539cc3cced39820ada33eae4357445f0183dc4c34c58601e927108e943",
+      "en_sha256": "1c9f9816587019a6502d32603e67aefcbaa220ddc943c315b551c88d4c879e57"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeśli intruzom naprawdę chodziło o Złote Gałęzie… to co zamierzali z nimi zrobić?",
+      "kr_sha256": "4db24c28abcc48ca0923e3b32b6f241b92bd78b693dbea59eb8146d05737a809",
+      "en_sha256": "b269130db554c9c9869dbc27f28772c16aff6bf5d80510fd80f9795b8308cffc"
+    },
     "dataList[id=11].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=12].content": {
+      "pl": "Rozmyślałem nad tym, gdy zauważyłem, że Ryōshū przystanęła.",
+      "kr_sha256": "5abedc113cb1582d91e3ac6b8f281e05c5dfd3d2fae04a80cbc4516fd9dd3d0f",
+      "en_sha256": "6a3860834cbc5a484c60b5ae7e6faf4095ad398f49a00ac9b5747fb7cecbd7c2"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Ryōshū?>",
+      "kr_sha256": "4b1169532ac2cd1f6b179a329285061c4e83034f89d66e330e231bdee63f8871",
+      "en_sha256": "95d6cc07734277aea27c86cbd92b9f7df8de653e857a01f636d5f51bf98f78af"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tam dalej… czuć zapach. Znajomy aż do obrzydzenia.",
+      "kr_sha256": "917766cdb14e79e14e988399463fa868a3ed79f2112c96aeef166b9f1a720618",
+      "en_sha256": "0c17a583d6e7289969a9d8df064b531f4ad5f84242adbcbeb9116126445f26cf"
+    },
+    "dataList[id=15].content": {
+      "pl": "W laboratorium wypełnionym gęstą ciemnością Ryōshū wpatruje się w pustkę, jakby wypatrywała czegoś obcego, co wsiąkło w mrok.",
+      "kr_sha256": "0538910374d6004b7a97dff1977369df817b93bcee623829bfe54239ad196461",
+      "en_sha256": "cb1bd79296a22fd9ad01fbc33bf91efbe3edc12ffeee07b3c42aa2effd522032"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zapach? Przecież oprócz twoich papierosów nic tu…",
+      "kr_sha256": "18456a988a800ef154a7d5fd2b3c35a377ae795fe2a99df604848a236b6dfa1e",
+      "en_sha256": "c670ae58df9f934ee194c99b571ada6f637c7d607e3b1c409ac88de54fc4063c"
     },
     "dataList[id=17].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=18].content": {
+      "pl": "…No tak, ty… przecież nie palisz.",
+      "kr_sha256": "4f2ff782486508d0f45e4495b8a03ba7a163aa936916ae5bff220b2a4029f9f9",
+      "en_sha256": "ca3a95ceb9c47b155fce9498967282504332f2e5b13bcb37d9cfe7c0676e9412"
+    },
+    "dataList[id=19].content": {
+      "pl": "Przed nami panowała cisza.",
+      "kr_sha256": "0e2ffa9bb8cf531c5e9a14526dce20a9fece53bc0a50dadbea9138f106ea51b4",
+      "en_sha256": "43ce5f062b4cbd84b7229b6abcb86e32d9691de067bf6f3f45637a87e155469b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Od tamtego meldunku ani LCD, ani LCE już się nie odezwali.",
+      "kr_sha256": "d7474da95ffe0fd8180b60d59dc0e5e7dfadf548a7d46913643656e598206cd3",
+      "en_sha256": "0c73497be42fc2d1a068244b97dd99ad50065856190e947c4f654e8593fe4c99"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie było słychać niczyjego oddechu, a mimo to napływał ku nam ów ironiczny zapach papierosów i niepojęty chłód.",
+      "kr_sha256": "6dac72ddf99d1f1b340e390432812255e82c2b71405ceb657449f9fc7fce025c",
+      "en_sha256": "d3c8764ecbd30ac7d8b2d6a44b4ca6ee4cbb26a99704da8da94cc2cfb3542fa6"
+    },
     "dataList[id=21].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=22].content": {
+      "pl": "Kiedy stamtąd wychodziłam…",
+      "kr_sha256": "b8ee781ac47655ff402576ef12907448c11446cf46a90993a87c0cf5fcb9d599",
+      "en_sha256": "693dbae6c551910526dc81f3539a2c592181bc00f4f3db5c55ed782a76b8dba1"
+    },
+    "dataList[id=23].content": {
+      "pl": "…kimś gardziłam.",
+      "kr_sha256": "37b14b65b9320688b29582101761e994094ecbded2c4c97cff401e498a3b316e",
+      "en_sha256": "d360987e8583a9c2022d42dbf39a507cd1027a5afeed0772798474060b34263f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Na pewno…",
+      "kr_sha256": "64dc3087bc91647b22bc874480019bb0261a048d5bd280c777e8b58216b9bda4",
+      "en_sha256": "e1160bc326fc42f56b072573d31065a497032e53d1ecd4dcfdc416a4e10228ab"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ryōshū mruknęła, jakby owładnął nią ten chłód.",
+      "kr_sha256": "66c6784b27d1952a0b27a0da12852acfffcbcd48eb2a8c63b3c5689bfc8998db",
+      "en_sha256": "00d652db8c9dd133fc92d61b3a74d08424845014b017f9c5ac910c0ef7ec05d9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Miałem wrażenie, że nie mówi do mnie, tylko do siebie samej. Jakby powtarzała to sobie, żeby nie zapomnieć tamtego uczucia.",
+      "kr_sha256": "e5419916551d13f040f53eb97ef48872f4ea61008c5e6b6e51aad6e8195705bb",
+      "en_sha256": "6b1479af51049988af84bcd8f49cbc8f4323a55dd83b9f09c43c7346bdec265a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Gwiazdo Mądrości Ziemi, do samego końca ty…",
+      "kr_sha256": "0db29273e6795d32163c63ec7d2e5cf0d4dd0048e2f4d4d5e8f60a79e7f8c6c7",
+      "en_sha256": "eaa83709bac9efa8dabba075c4a4f702ea32f502e67253b18b5f7a69d907a584"
+    },
+    "dataList[id=28].content": {
+      "pl": "…myślałaś tylko o tym, żeby mnie dręczyć. Prawda?",
+      "kr_sha256": "3187c8faa3c54a94dc6709931aa50031c06117aeff9992f96f0c7c74705057ac",
+      "en_sha256": "5083dfec2fb21a920c8e217f11d4b308c1fdb105fa9fe765f30c08dae930ae11"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przeze mnie? To ja powinnam tak mówić, Yoshihide.",
+      "kr_sha256": "357d40dc3b3b3485017827cebb50f617dcb3f9723217f3aaa096b51a4db85280",
+      "en_sha256": "a966311dc03ac4136605ac35c936d11d8c9bc7ba3619a57801966b84036374c3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oby tylko nie wplątali się w nic złego…",
+      "kr_sha256": "2474aaa9449b944020535373572019560e46261ee1f431368e030dadcc344bea",
+      "en_sha256": "73d1973467ea0e4804ea9f72cab1571f5cb701c8b2c31ecdcff708625f6df773"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wiesz chyba, że to twoje istnienie od zawsze zagradza mi każdą drogę?",
+      "kr_sha256": "6b142d03454c668c94473fdc1de92f98ba996d8c5998306c9a4c9ef2a7356b05",
+      "en_sha256": "056253af1ff34a0361ee41ae74e6f5fd9ca5666f8c926d276dbe3dd60b35fbb7"
+    },
+    "dataList[id=31].content": {
+      "pl": "Więc tak przynajmniej będzie sprawiedliwie.",
+      "kr_sha256": "e11cf5d5714234962579081d45b9e1dd160b5af48406f1c9af5f8cae79afbb6e",
+      "en_sha256": "778ed7ed343d55ffc5ffbc2c940418a421762bcf578fbaab5444350b3e8aa70b"
+    },
+    "dataList[id=32].content": {
+      "pl": "Yoshihide… ja…",
+      "kr_sha256": "36f6f2618ef28aece0134b7bf701171caf37492401a1d798ef21b4ed421c4de5",
+      "en_sha256": "f095ef2f6da24f29860dbda7e50896ad6c1970fc9f667f1684f079fb4d7daf5a"
+    },
+    "dataList[id=33].content": {
+      "pl": "wciąż to słyszę.",
+      "kr_sha256": "6fd277fa80343ac91ccb9dfcec07674c936ddfd6ed6ceb2796573c436889a9de",
+      "en_sha256": "4862c49b55a9d22a41f0a0da8220e8d72e9daa508e5655f77a1b595c3b0b004c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Szczęk zardzewiałych, ciężkich kajdan… brzęk, brzęk…",
+      "kr_sha256": "4e811bc147d3697f42e41a3f86b127d3842578a342e3983ff2f9a221f67d6f30",
+      "en_sha256": "4a14338369898f1efd1d1858e709000be39f31a73a4b42c67a5c0f5d5cb9b61f"
+    },
+    "dataList[id=35].content": {
+      "pl": "W tej scenie Ryōshū bardzo powoli unosi miecz i obnaża ostrze, którego przy nas nigdy nie dobyła.",
+      "kr_sha256": "831a56b2e767db38cb896aa43b94c8110bdc6680322201285a3bc3f4163ca37d",
+      "en_sha256": "e17788456d5d06046556e24e364a18b9cb56785d7c75f026713d8b5f3419f9cb"
+    },
+    "dataList[id=36].content": {
+      "pl": "Miecz tak śnieżnobiały, że przez to aż okrutny.",
+      "kr_sha256": "351542d15af32ccac673e3efe9e32a39b55cd3718c2787c72be2bd1a76b91f3a",
+      "en_sha256": "c413102799ceb69a0a41f267c097f11362de8cb470d5da4587d6a808bacfbdd6"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ledwie mignął mi błysk na końcu ostrza…",
+      "kr_sha256": "18de7ce4534f8348d82861c5b501ae31a39fd4360e34b41470babb2007bcda8a",
+      "en_sha256": "8050eaf716fbf9a94a3f13a86b70a6f342733c3c0f563b2ba5ffa26dbe5a6730"
+    },
+    "dataList[id=38].content": {
+      "pl": "…a Ryōshū w okamgnieniu unosi rękę i chwyta tamtą za szczękę.",
+      "kr_sha256": "a267fd80399427d62388245e3bb99cd7cd284e7b7ed5c3ace2ac0b44efcf158e",
+      "en_sha256": "829a02b57b105baf55a6281835d6ac75da9107a6f06b5475f5f4a457803e6b37"
+    },
+    "dataList[id=39].content": {
+      "pl": "Lodowato lśniący miecz bez wahania wdziera się w jej usta.",
+      "kr_sha256": "3c7463671c39d47c305e730e853b0d9b143dccb0cec415a73b767db1627a6a42",
+      "en_sha256": "7689b37819df90371794eef303084128f72f071781f606aded6f2b0ccf881762"
+    },
+    "dataList[id=3].content": {
+      "pl": "Szefie, czujesz coś? Złotą Gałąź, znaczy… Jeśli tamci zabrali ją pierwsi…",
+      "kr_sha256": "53eac33cc0ff1e4e35d0e3f94e28c18a7aaa78845a94501efb9071ec985882d7",
+      "en_sha256": "aa1e8763f4a4fab4ed49c44c5cbfe5959b4c02fdfd003db822289da9ee799cee"
+    },
+    "dataList[id=40].content": {
+      "pl": "Kh… khhh…",
+      "kr_sha256": "9fa74a27eec31ccddced5f98ed9e9da6191b441caeb90bcc7d88321800611f97",
+      "en_sha256": "004257d0c08a1cf5dc3f59c69bb7f87162f1a92ad290b7b06809fcbca7bddce6"
+    },
+    "dataList[id=41].content": {
+      "pl": "Khh… kh…",
+      "kr_sha256": "f4aabd946dcb928b4d304532f86da4b4d3b76342061d28d77982b847dcedf197",
+      "en_sha256": "9dea020d7a9638ff8a419843f362d4bd6887eeaaaa88ec0cfe96ca6c2b0b0c4b"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ryōshū wyciąga miecz.",
+      "kr_sha256": "a08c33a0246cdabd90a0ff5e2727bafaad547d04b106d8c20a848cc9f5410ff8",
+      "en_sha256": "71ef5240b36e1d805c43cd1996e641d4fec6f837e68ef169bebfe1b40a84957a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tfu…",
+      "kr_sha256": "e7e99e6f01311c7c3bf743f911e4824d4ba9fa96407a4a2bfb60091112051d6f",
+      "en_sha256": "b1b02be5c3ac98078cb13d8367d33032f4c207cd36200b3f0b7c76a26c10ac99"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tym, co tamta z trudem wypluła razem z krwią, był język.",
+      "kr_sha256": "0fb7e6312637ac24e6249694976c11d49064026911e433f6f76f601ad63bd55a",
+      "en_sha256": "f88bc71336922ece97650ecf7972f3a53c90fe990f7be426f5105902b3775b17"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "65bd3533781b0d8fd6f06ae78e8685605bd0aabd5b679172bef1eb206edc4adf"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ha! Ha… ha, ha! Ha!",
+      "kr_sha256": "1896f88b1f44abba5404dba80cd9c2cb9c0ae8dec2658bbdf6236840b4ff7edf",
+      "en_sha256": "bcf31f01bd2aeb84a12794303cb54080af7dadcfe5b5f2446a808cf7a9e19df3"
+    },
+    "dataList[id=47].content": {
+      "pl": "Patrząc na ochłap, który przed chwilą był jej językiem, wyrzuca z siebie coś na kształt śmiechu.",
+      "kr_sha256": "c1ac74a690705b4165ced9142a4a7ad462f19d091c16942c091c8efd306f23b9",
+      "en_sha256": "3499e00b185340c08d26ce4076a1bfd3c75f5f52cf49267010dd5843af140a86"
+    },
+    "dataList[id=48].content": {
+      "pl": "I to śmiechu zwycięzcy, który nie mógłby być bardziej zadowolony.",
+      "kr_sha256": "35bebf58b30f4a8abb06748f7d45e08476d518fa531d35188980b206fd61ef72",
+      "en_sha256": "40f4f2318602bbfb48a761da8607875abe9ef1b894fc6997b658bedeaf0f883b"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ryōshū, dysząc ciężko, wypuszcza miecz z ręki.",
+      "kr_sha256": "da0b63636b25757476edc28c8a67a6c0bd545a1fd0a825c434d8537df4fbb394",
+      "en_sha256": "e7440461c8a591b34a41170e4a12aefe167cf29cab5e7588ff5835167caae6b0"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Nie, jeszcze nie…>",
+      "kr_sha256": "c0fbcc8469098edd6f33816540113fa39391c6f49dd24fdcf8f81b9778b3c5a9",
+      "en_sha256": "e9698f49b9df55fb96682c9db8c1f295b6945587324ec0508f42c672383e8cf0"
+    },
+    "dataList[id=50].content": {
+      "pl": "Zmieszana… jak ktoś, kto zabłądził, Ryōshū długo patrzy, jak tamta się dusi.",
+      "kr_sha256": "9b2e1401530e4dc091a0ba064bc8a3a9dcecdbfab537c38a7e60fe162a13fc18",
+      "en_sha256": "8299b243653b1013fb8a55221ec94d2559ffe4961e2530220b60dd1ee5b26e1b"
+    },
+    "dataList[id=51].content": {
+      "pl": "… W.S.P.",
+      "kr_sha256": "020181ebe3de3cd7b294ede914d49d84f482273127e7b4679b2a5bb8dda757cf",
+      "en_sha256": "10139e884fdc75837c669834dff0d78b21b6c2720dbcd3bd835002c4afa656db"
+    },
+    "dataList[id=52].content": {
+      "pl": "Wszędzie… smród przeszłości.",
+      "kr_sha256": "e9ca4d9cf9891849a081139bb263bec4b5a685c457ee5905a6c0ff4d5d9d7171",
+      "en_sha256": "f73e4aa0a0f38c0ae11ca0142aaf20eed947e97b6a4730cb65e8ed041a8ebc93"
+    },
+    "dataList[id=53].content": {
+      "pl": "A teraz przed Ryōshū…",
+      "kr_sha256": "02f3a42d351b758511507b5985a8b4131299c7046f4abc6c9db69ee33b26235d",
+      "en_sha256": "ea8500d7e4fa32c137f4f9bbbf694abdc707e37dd7b84fc2d0feb8dc8cdb7afd"
+    },
+    "dataList[id=54].content": {
+      "pl": "…ta sama obecność, tak wyrazista we wspomnieniu, nadchodziła jako biała sylwetka.",
+      "kr_sha256": "88ec4a4be0f83e79bf18f6ed45fe4110f7a4730c586bce446de13adb7d46bf23",
+      "en_sha256": "16ca2ffebc344fc112786516dee8d0ac0813965cd9196e4bd78e1f71a291e756"
+    },
+    "dataList[id=55].content": {
+      "pl": "Powoli gładziła dłonią usta, jakby sprawdzała brak języka, który Ryōshū kiedyś bez litości odcięła…",
+      "kr_sha256": "d19d8cdbbb7c200bd2bf07c06339e4029dbc4e46b5e6762aa01d968cf495cd0f",
+      "en_sha256": "f3fd647200094f2da50ee9c08a1af8c661dee15c8bccf1c11bfc33809be416f4"
+    },
+    "dataList[id=56].content": {
+      "pl": "…jakby od bardzo, bardzo dawna czekała tam na nas.",
+      "kr_sha256": "3374ee58a2c03093326a4e3ea3dceb27cfdf9fca9b1db881f2eb12ea3f65213a",
+      "en_sha256": "4d282f80acce6d6b0b88f407e06510c611752dc9a05e2888106487ba4b2733e1"
     },
     "dataList[id=57].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=58].content": {
+      "pl": "…Ha.",
+      "kr_sha256": "99d3df3e9d3dc42998572851bcffbb2a7a345117408e467fd42fea4c94a94e80",
+      "en_sha256": "9b876843238d0f27002c776f8b79d5c2e00f179f12a49aa31a3e1dae26503c77"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nie otwierając ust, które straciły język, patrzyła na Ryōshū.",
+      "kr_sha256": "9d8db59f8cdeaeb6aec2c2b24bac28bd85907fed3c196de827429d47d880abb4",
+      "en_sha256": "a5e8f225d305511d421435a8b46c5dfa3fc3c4730b3e745808ca0e039dcb84dd"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Jest tam, w środku.>",
+      "kr_sha256": "2b2ff557111476246f695d20e78073141702f6f84607ad0f6b8a3595fc0c2cc6",
+      "en_sha256": "f472f863b1c6d5a8d44f25b7284c242bf57927ee8f144b685f5e61810a5b6b28"
+    },
+    "dataList[id=60].content": {
+      "pl": "Zarazem miałem wrażenie, że spomiędzy jej warg wymknęło się westchnienie, jakby lekko zawiedzione.",
+      "kr_sha256": "d6e1e7bd2c5f4a94509da49ffd864785ef400869dcd545882e6ce8b5ec4f471b",
+      "en_sha256": "23a3ac055624c13b065a690d80345538aa09815795d91d9b5c782f681edb4c86"
+    },
+    "dataList[id=61].content": {
+      "pl": "Przez moich pięciu ojców… zostawiłam za sobą to, co najcenniejsze na świecie.",
+      "kr_sha256": "819de16ce1e33a6f8d20154485eadf772b2f1e4f3b0b6ab43d83afe52f2da297",
+      "en_sha256": "131c86dfe544b4062df834be21143eb0b9ed72a1d6ea6ab1659c31515b06a483"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dlatego…",
+      "kr_sha256": "44d3c08717b1efbfbdcf02906381e22019eb1dea6e0aa885b247e21e854a199a",
+      "en_sha256": "5cc1970bc69d6893f9a70ede5c62abb9d66140e5802e3847d7a67bf19620cc9e"
+    },
+    "dataList[id=63].content": {
+      "pl": "…muszę to odzyskać.",
+      "kr_sha256": "535152c720bddf033b7d25a503ba3f6e42b90f52a6fd68143e8a53f02c4afde6",
+      "en_sha256": "39a8452e0d8203bdae483b2c136e24d80cebb181f61dcd17aaeabfe59a976678"
+    },
+    "dataList[id=64].content": {
+      "pl": "Szczerze się cieszę, że znów się widzimy, Ryōshū.",
+      "kr_sha256": "88e34af5d346ee4d75ade5a42d1c53e494354f4a8a75efda77bb13bca4d4b742",
+      "en_sha256": "6ac4a504ac83541bc4dbeb5877542d47351eb982d13f6d89fc2cef3e441ee559"
+    },
+    "dataList[id=65].content": {
+      "pl": "…tak oto moja pani poleciła mi przekazać.",
+      "kr_sha256": "e3fc636e3149fcc8e7ccb313fe11db9e7427ec53deaa98b225ce8bbe0ee4fa7c",
+      "en_sha256": "88e45d351db522c5b41dfa14b51c81a4fc64e9a23c12c7d8e0f27696d7a699de"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Ojciec Małego Palca.",
+      "kr_sha256": "dd3ca2b056d8fecce81346ebb6a16d245d9aadfa0d6bd2e73c020279ce4d695e",
+      "en_sha256": "a8c179bc5046137728698a69ee2b054ea4c5f7b1d1ae80223fceb118e82183cb"
+    },
+    "dataList[id=67].content": {
+      "pl": "Moja pani… od tej nędznej istoty niczego szczególnego nie żąda…",
+      "kr_sha256": "a76a6dbc33253393f0629e8f1c6c09b50c5456f4e354cc4964d3f7266a28b4df",
+      "en_sha256": "ffb52079124a4447a0839507d3c7c1ad8ca7326cf0b6ea50c42a46034e46bf88"
+    },
+    "dataList[id=68].content": {
+      "pl": "Toteż ja, nędzny, niczym miecz rdzewiejący w ciszy, dzień miałem nużący, a jutro czcze.",
+      "kr_sha256": "849b571c35d54cc293d667e83c6d10f4bf2000b033296ba3eb7679b941a08f71",
+      "en_sha256": "70e0db044fc82a1b61acb8f9666be1f2ca6a6619791fe3e037a47592177a23b3"
+    },
+    "dataList[id=69].content": {
+      "pl": "Aż oto ty, idąc za pajęczą nicią, łaskawie tu przybyłaś…",
+      "kr_sha256": "3c1a2ed128fd914b8843fd7547dca8578b5fe8dc4f14234000228d9e4edfd1cf",
+      "en_sha256": "dafe76d9aa3253ac2f234aaddfe7871b2307980e23814314736e91952ad257bf"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ech… tak? To chyba trzeba uznać za szczęście w nieszczęściu.",
+      "kr_sha256": "fb88585886f6dd7d11ddf1208fbc688b46522a464d6e0d234a953c5e607e756b",
+      "en_sha256": "6939c092f5c033d8794bdc824fb41a983b39eb4d72ac8b95e9e7baf079cf30d2"
+    },
+    "dataList[id=70].content": {
+      "pl": "i tak dana mi została sposobność, by raz jeszcze pełnić wolę mojej pani.",
+      "kr_sha256": "216459e464ff94c9386159fd54fb3a8ba9dc28920636d4c345fceda080f039a4",
+      "en_sha256": "5b16e4282d1221152f9dd00650c68ec10046eca247747abf11b874bd263ff418"
+    },
+    "dataList[id=71].content": {
+      "pl": "…Długi masz jęzor. Z drogi.",
+      "kr_sha256": "b2653b0f7c9a2a219315eb1ee7095ff1b8df9a3edb98575d4a7e53c4c4e2799c",
+      "en_sha256": "45709b29878086079171ba22955bd916117d11140b06504c0936f138d319e6fa"
+    },
+    "dataList[id=72].content": {
+      "pl": "Za plecami tej zbliżającej się postaci… ta, którą Ryōshū zwała Ojcem, powoli ruszyła z miejsca.",
+      "kr_sha256": "b67702d381c47a3d3d8a4cec515179e953a9783e07253d577734557cc3377e64",
+      "en_sha256": "9dd7f89b4ad19adc26b5b24abacc1eb3d841812c8fa83d075c78b8c0b9680787"
+    },
+    "dataList[id=73].content": {
+      "pl": "Tam, gdzie stał pojemnik… z którego sączył się blask Złotych Gałęzi.",
+      "kr_sha256": "97e93da12a4d7b4b65c903aae82a463af94132afcc0343ba9a61248abef91692",
+      "en_sha256": "f39bce1400b75fc4a445a9441da1f24100b50571349da29a78aea8aa286b0c09"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Przygotowania ukończone. Ufam, że moja pani nie zapomniała o planie.",
+      "kr_sha256": "2f973d08665f7fb787df32316e777a7978f224b97eaf6c663d92297999507505",
+      "en_sha256": "6fc09c79f7b5c27229c73c3b642f18ce6523db4bc36b62cf89a2bd15a9e59fe4"
+    },
     "dataList[id=75].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
+    "dataList[id=76].content": {
+      "pl": "Na jej miejsce… wkroczyła postać zakuta od stóp do głów w stalową zbroję.",
+      "kr_sha256": "006dcde23d0be28d7b3a7aaf0d5d00346c67c57de64b1ce0765ab1d3e253049b",
+      "en_sha256": "44bc92c82cfa6eb948de56e854021716fb8baca99c3253aa16e1a3fdd3ecb171"
+    },
+    "dataList[id=77].content": {
+      "pl": "<Co to, do licha…>",
+      "kr_sha256": "2ac469870aef4fd8e762302ddbe4982aa1b29be6f2c275f5529d7222a3624380",
+      "en_sha256": "fa8092f66ad045219132e542dc6eb8d2f4980dd49ba57bb2a7f36aa428de9922"
+    },
+    "dataList[id=78].content": {
+      "pl": "Jak na oręż wsparty techniką… wygląda nader toporny.",
+      "kr_sha256": "cfdb5ef10f8f1a75df74606fab4f0b14ae696d6571812266bf4016d8e00dd1e6",
+      "en_sha256": "348c37f0856ffe63908227b89758d5b3c37b8373152b081288e3e24d61253131"
+    },
+    "dataList[id=79].content": {
+      "pl": "…Przypomina narzędzie tortur, które widzieliśmy w piwnicy domu pana Sinclaira.",
+      "kr_sha256": "a4bf66e4fd4c60d17a4b4356b27d1af4aba3f66e06e0cf219e363e45bf08b9e6",
+      "en_sha256": "658a3db0d00285022202412184328a08ca1595a82e7c0ba408aa22b0cd05dee3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gregor ciągnął posępnym tonem.",
+      "kr_sha256": "9cc1e66fc37a43a0cc461b9ba9446381cd08419df018cb29183b843784c0d667",
+      "en_sha256": "932aaa44ccc00369ff0d9e423cda687805eb0bc231fde8b5b01667e61fec517f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Bez ciała, bez krwi, bez kości… niczego nie odsłaniając… chcesz walczyć, tak?",
+      "kr_sha256": "750f7e326cf1b86ebda67bd4a561080e6a54f0e3a9a6552c169ddf622660807f",
+      "en_sha256": "9b083c21f5426927b64b3db09b41894d23e97c773e82cf2bbc01f6a165ae55d8"
+    },
+    "dataList[id=81].content": {
+      "pl": "Jak na dzieło przeznaczone dla moich oczu… estetyka marnych lotów.",
+      "kr_sha256": "5a3eb5f3f14b0b0d66e4f529fe1bbcb9abbb9c17aa38a8ce66f7c7eb7f8f9813",
+      "en_sha256": "58a704b1e7353f98c21768af0463145820a9c33eb0fad0a3021efc3b1a1625cd"
+    },
     "dataList[id=82].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nie nauczył cię, że milczenie w takiej chwili… nie jest piękne?",
+      "kr_sha256": "dfd27eb387d6de1037b98e27b74cfeba75f524bf1bededf7428ef57da22fdaa0",
+      "en_sha256": "b116285a4480b7705d6eca90c61a7fe7773c877d5e768e8c65947cbe6e8f5ef6"
+    },
+    "dataList[id=84].content": {
+      "pl": "On. Gdzie jest Ojciec Serdecznego Palca?",
+      "kr_sha256": "895351820ac8f89c803d2035d3b00defb2a9e4b82dcfa32956a7ed7ec2979b83",
+      "en_sha256": "b3c4b487c782001290b11a1380cc535a8a50965e45258b3af774747057159c4f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Na słowa Ryōshū zakuta w zbroję postać nie odpowiedziała ani słowem…",
+      "kr_sha256": "aeadd3056f0f59b99e7b4ec31bd7b85b2f36ab64dbb98a0003bdabf612d59aaf",
+      "en_sha256": "20b69369ae3080166bb18427bdf67f0ad9d8fb6835fa62a1967e88a2f9ed4f9f"
+    },
+    "dataList[id=86].content": {
+      "pl": "…tylko zamachnęła się potężnym mieczem.",
+      "kr_sha256": "0303ce9f3988b4e2d3fc22a734587845dd53bf039834c40019e30543625c154c",
+      "en_sha256": "249e15b34c201f99e835f1ab532843117b15530ca70d33a29f5a829ba1604c5c"
+    },
+    "dataList[id=87].content": {
+      "pl": "<Trzeba to szybko załatwić… i zabezpieczyć Złotą Gałąź.>",
+      "kr_sha256": "a56509616f02d5f4ec3b5e903ac399ad78fc3a5efeb624d19b42f63041486f75",
+      "en_sha256": "5ea4fd496c58f96a2ea909192ad9078a6fb4ade77be1ee8723f2fc353e63eb11"
+    },
+    "dataList[id=88].content": {
+      "pl": "<Przegońmy ich wszystkich.>",
+      "kr_sha256": "64d00b8262f6c11f506c7e961d05a6b891d465464e9f40132648f25cd2b4ca92",
+      "en_sha256": "3e9998c1779d8fac36b9ba999031d3541f19a573044af7c1fc0e88ca5f0ac022"
+    },
+    "dataList[id=89].content": {
+      "pl": "Zaczynasz pojmować estetykę, Zegarze.",
+      "kr_sha256": "2fc80344af8ed1295ccc32ea0fe916a8e5d3b47bfb0f29495bd2f8a1d4a8e17b",
+      "en_sha256": "b1714d9b81c59d4d01de7d5b3d86278d43f756e758e9cd9a17203a0cf81441a0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hohenheim, jak się o tym dowie, to chociaż trochę odetchnie, no.",
+      "kr_sha256": "c9382e046070568d271b8d4f8274da85e12102a04cd29d0199ad374d5537fb90",
+      "en_sha256": "e69a8216a5b4935530dcf72031a676cfc6f241b02fd7e16c05616a85902f983f"
+    },
+    "dataList[id=90].content": {
+      "pl": "Pokażę ci, co to jest S. C.",
+      "kr_sha256": "47374cf2be6f1b76367b42ddb17862ce3057e0d50aa13d26084f6db63bc9273e",
+      "en_sha256": "43485b7f978f66183a88341b1ab19d2a9970d15190ed8962912fbbd8322fb307"
+    },
+    "dataList[id=9].content": {
+      "pl": "Weszliśmy do laboratorium, w którym nie paliło się światło.",
+      "kr_sha256": "8e3d8a1457e3e47e33a9a4b4bddf6acf9a0f23ded3d1a26735cd91ee43b46fd4",
+      "en_sha256": "27ff51f49948f17252291de1dbc3bb7ed2655af184975dfc458a616ab1b86664"
     }
   }
 }

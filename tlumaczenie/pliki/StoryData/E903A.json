@@ -1,0 +1,264 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Już przy pierwszych drzwiach wynik przerósł przewidywania.",
+      "kr_sha256": "327f061ae2f6e3007404fdc621a092d1fdbd751b266689b9a072c6ec24bfb27c",
+      "en_sha256": "f904afe30e37432bad3a05c3f2cd955bd8de846e4044ee0c373c17e00bfc43d8"
+    },
+    "dataList[id=10].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Dobra robota. U nas w firmie też jest zespół, który zajmuje się wyłącznie takimi zadaniami… ale śmiertelność jest dość wysoka, więc byłem przygotowany na najgorsze.",
+      "kr_sha256": "f44a3752d4cdec9eb147f9d85302dc567a02d26f33ac53dab34d3252f60e1281",
+      "en_sha256": "7820cabbb8ab2ed9bcadb0de31424d4b262558f8650c0f85d09e930d8748f937"
+    },
+    "dataList[id=12].content": {
+      "pl": "Szansa, że przy pierwszych drzwiach nikt nie zginie, wynosi poniżej 15%, więc można mówić o pełnym sukcesie.",
+      "kr_sha256": "307e8037e704b91974fdd2f8bce03393a1862063caf1f9d5e7ca55a8f396df60",
+      "en_sha256": "b89c0f5995ceddf04ae52b90b3b3f7c23923528bd2f786af1ec93f030fd8310d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Po brutalności, jaką okazał Kirze, nie został nawet ślad: Alan z uprzejmym uśmiechem wystukiwał coś na małym terminalu.",
+      "kr_sha256": "379f34add0591a9cc81b42b6eb6301d45fcf82809b20c4bda763768d51abb09e",
+      "en_sha256": "119b7dbed3f813dae5f652ebfbcf8f69c97e73ea5f1bc6bc04dfac4683d98dfd"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Ci cali fowiści. Skoro drzwi zamknięto, nie wrócą już tutaj, prawda?>",
+      "kr_sha256": "a5d561ae8a94a58ea50e8520a65a77224f61476fe5380dad7bcdcc573e40a4a5",
+      "en_sha256": "40c65286c7230e57f547ef76cdc6681ceaf01f1c7d0cc6bf572cdba69f736ec7"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tego… nie da się stwierdzić z pewnością.",
+      "kr_sha256": "5ed7d73c490291b24ca22a4a4b38c2939091711c5353c98d80fdd611a370bcd4",
+      "en_sha256": "dbbb8f8781f875923b79a074d6084002fee294b0d218b370425dcb41b8155792"
+    },
+    "dataList[id=16].content": {
+      "pl": "<…Czyli mogą wrócić?>",
+      "kr_sha256": "6ddf1f3c872fd2625a8c4192037c2db058869019b753786e8477ab3c838729fc",
+      "en_sha256": "29e6b5302fa4db6f095345cf67705defd1ebb22b88883f3901d584b3aa5170ef"
+    },
+    "dataList[id=17].content": {
+      "pl": "Korytarze i Tylne Drzwi to od zawsze terytorium Serdecznego Palca, Zegarze.",
+      "kr_sha256": "907aac97acad20ff468c71ef46f57315a3e6d5006bad0010bd5e16bf6364dc21",
+      "en_sha256": "e014d69805828255654b766297c0cbcadf37faaea7eec65f2250b733a428b674"
+    },
+    "dataList[id=18].content": {
+      "pl": "A te bestie z fowizmu… to stara frakcja z tradycjami, która trzyma się przy życiu od dawna.",
+      "kr_sha256": "9614f58a195e9261bcf480c38a7754014676f6e269bfcf3544b86c0e9ecc62e8",
+      "en_sha256": "da352979af2b5bda2c0850f26005d006a76decfda0ef9719a1069ec701900994"
+    },
+    "dataList[id=19].content": {
+      "pl": "Skoro to frakcja z długą historią…",
+      "kr_sha256": "94cec71c2fe26e162ed0d812fd03e307eac2e2051cec38b86b9b8cf31a39d4f6",
+      "en_sha256": "cce583719f7e0e7a4ca745ea67bce0bf341b0dc8aa0f203615307547c7c0155b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Serio myślałam, że tam zdechnę…",
+      "kr_sha256": "e5b046a3cfd7ab792078612975fb49f20aee018d948349d2a700c598360cb1d9",
+      "en_sha256": "7f5061de99c5da82b557336a27419196f3fa9c57b014e0a6f8eb112546175ffd"
+    },
+    "dataList[id=20].content": {
+      "pl": "to zapewne znają wiele Tylnych Drzwi, i to wraz z punktem wyjścia i celu.",
+      "kr_sha256": "134fbf9f5b4d73777d72c6949751b01d408b514ff77c60c399ada3f4a49272db",
+      "en_sha256": "ca49cce951022c3b6e5b6f3a2c85bd3ee3861efe8637ab445fa6ff388fb8e6bf"
+    },
+    "dataList[id=21].content": {
+      "pl": "Alan dokończył myśl Ryōshū, jakby ją uzupełniał.",
+      "kr_sha256": "68964a03e9f32cc99d506aa22f437ed5e2a365bccbe35e7315091b59e69555a2",
+      "en_sha256": "c4f0702a0dc55bf7c72d713f290290e523dd9181a7e7800d2649bb0100025930"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tak. A my, którzy mamy stosunkowo mało informacji o drogach okrężnych, raczej nie zdołamy całkowicie odciąć im wstępu.",
+      "kr_sha256": "354987cd4c754ee1e38cf69b55864213dafa09fd1392bfaf59947adc9954c8c3",
+      "en_sha256": "05bcb5491cc7269233dcd27b4a02e84dca68fac6d2a7fb7bfd06af437bdcbb07"
+    },
+    "dataList[id=23].content": {
+      "pl": "Cóż. Nie martwcie się za bardzo.",
+      "kr_sha256": "f90e0893ef1d6d3b691290ca5e6c2f48c9268a7f026a385eba6b4c3bfab57da2",
+      "en_sha256": "4670cc91859806f7e3336bbe9f0c18ecf818898ea1aa3bd45f7f58288ba32d0c"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nawet jeśli tak jest, sądzę, że raczej nie zwalą się od razu do Domu Pająków.",
+      "kr_sha256": "0c54c64a61e0576113432c06fb3f44b0e4cc95ca141381fa659f37965cf84094",
+      "en_sha256": "c8d42664d7546f0fe1fd15a5bf50a5bf39690f6890f8e3a5475bd4f2148619ad"
+    },
+    "dataList[id=25].content": {
+      "pl": "Czemu? Przecież mogą nagle wpaść całą bandą.",
+      "kr_sha256": "4ad05198a31126848d594ebd076174cbeddcddc1e7b8d2c8aa1de25ddeaead17",
+      "en_sha256": "79239cdafb05131dbf26dd0702947f92a5f4cc8702bbbbb497f3b7c8ee2f4bd1"
+    },
+    "dataList[id=26].content": {
+      "pl": "Choćby ta cała Maestro: nie miała pewnych informacji o tym, w jakiej sytuacji znalazł się Dom Pająków.",
+      "kr_sha256": "5f58c484b1dbbc3af9c475dcc9e9712d8bbe9af22e33eb2b5a2450ec9b584145",
+      "en_sha256": "7c69fd08780aadfb4b3ab948024c30bde424528228047de79a804dc958ecad10"
+    },
+    "dataList[id=27].content": {
+      "pl": "Skoro tak, oni też będą potrzebować czasu do namysłu.",
+      "kr_sha256": "e1f0b64acc41f61f718a10818a3a73aa46e513abf1d8645ddb8769a5abf43d3d",
+      "en_sha256": "04880bb3df237ad60fd4cdd7dd0c07be82e5d2805fb928cc6a9a25b42bc4385c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Do namysłu…?",
+      "kr_sha256": "2ab49748e84d67c3ae89fdbc4512817826b467b44e7b67226c0721dfd9202b79",
+      "en_sha256": "6f923b6450c2a21f29cd99ae9ea012d16dc6780d01282c21f9f452da8c40314b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Jakie siły mogły się teraz usadowić w Domu Pająków. Czy za Tylnymi Drzwiami nie czyha jakaś inna pułapka. Cóż, takie rozważania.",
+      "kr_sha256": "f7c4283c1ade750355f75216b0f0d92e0603b33c865c1ccb0626f2a1a2b0f384",
+      "en_sha256": "70e2c0393a433628c48c593110f1c82b6b0825ef42b0250f5c7838e37b2e6117"
+    },
+    "dataList[id=2].content": {
+      "pl": "Takie sytuacje… fuu… nie zdarzają się często. Mieliśmy pecha.",
+      "kr_sha256": "119f20d41bf0f17dd8d8770fd2324e2ca2f05471b4f84b698695312a76943cf8",
+      "en_sha256": "8eb51155d399b3a4f69f4625fb6f68178350431b95858ad5e939ea3a9423d5a2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jeśli przedtem zakończymy wszystkie prace przy Tylnych Drzwiach połączonych z Domem Pająków, zabezpieczenia powstrzymają każde wtargnięcie.",
+      "kr_sha256": "6aaaa5408436d91ed73982e51b197e8082c1d3bdbae597510b71d0f5b7354e79",
+      "en_sha256": "dd9ffaf560636f0e58651baa13347fcdfdf2ec1fdc8f4fdefcda1b8684cc8344"
+    },
+    "dataList[id=31].content": {
+      "pl": "<To ważniejsza robota, niż myślałem.>",
+      "kr_sha256": "41475bcc23e0685f752727d31c061c1ee7197fa90817dcb5a98a4f09a6d8c188",
+      "en_sha256": "45b85d9e53cbf985f618a162f9daf87e415c2361a37029cd615916f046ceed04"
+    },
+    "dataList[id=32].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
+      "en_sha256": "0daa8b10abc44ba1d0308b5f3cee5a4b207d5e8091aeebde571a56e2cad45eb4"
+    },
+    "dataList[id=33].content": {
+      "pl": "A swoją drogą… czemu nie mogłam dobyć miecza?",
+      "kr_sha256": "676f4d233b97c8b920b7e82d473fbc9404e07f9687174275ad449ee9ac6a6bf9",
+      "en_sha256": "f9f25c1fc78e47af28891b2bfe81446216506ef1fd47aeaa1dc21439d437be8c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przez to, że zmieniła się pochwa?",
+      "kr_sha256": "7d4f0aef1e5312a3268c0e92ed363a024f873d6963e9c9ceb2dcbf418fb33b55",
+      "en_sha256": "1b15ef099ca27ca2283ffc8bd9623624eab47874bb19956eb79c2e013e001abf"
+    },
+    "dataList[id=35].content": {
+      "pl": "Kiedy Ryōshū z niezadowoleniem w głosie lekko uniosła pochwę…",
+      "kr_sha256": "7517c469ece8087381f7c58769f472be1c33ecf2145eb1c54a79e54c384f5cc3",
+      "en_sha256": "181703c3166bdc0b394c0d4d16bc63a83d8d749a8f1d60fcaf4d0f3b3aba99d5"
+    },
+    "dataList[id=36].content": {
+      "pl": "miecz drgnął krótko, z cichym drżeniem.",
+      "kr_sha256": "3db498f47f62b89f9218abcfca280a6ba83986e582e580b6a7c9eb30b5b6b391",
+      "en_sha256": "2f2111f53d5f0ab93217be36b76a0dfd9bfc2280bef56a67966f8e49ce122c8a"
+    },
+    "dataList[id=37].content": {
+      "pl": "T-to przed chwilą… zdaje się, że nie tylko ja to widziałam…",
+      "kr_sha256": "d8b7ce40a7477849247e1984e364fc719602f0f45240a68db0a0251af945fa12",
+      "en_sha256": "fe8044768e3e97dc012eee67ae3464423df22ca25eb371093eaa943fc5bc4e95"
+    },
+    "dataList[id=38].content": {
+      "pl": "O kurde, ja też widziałam. Jest nawiedzony czy co?",
+      "kr_sha256": "2902dfc2be0f13c94470d2e847ecaff035fd99c15ee92b035f92785a4f7f27a4",
+      "en_sha256": "6f9fa7404e021d07b0905c77b98e4c8f844883f5861e868a52da8f49d38dae22"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Najwyraźniej nie tylko ja zauważyłem, że miecz poruszył się, jakby czuł się niesprawiedliwie oskarżony.",
+      "kr_sha256": "48e966bc11ac3f5ba3da6ac67071baf23bc9ac254f8a819a7fb60290af3c6b44",
+      "en_sha256": "68541630928b0c071d4bfcd3c17f54ddec1c795525bd14192788ffce46493a82"
+    },
+    "dataList[id=3].content": {
+      "pl": "No właśnie, gdybyście mi uwierzyli i poszli do innych drzwi, nie trzeba by się tak męczyć od samego początku, nie?",
+      "kr_sha256": "a25645405403d399b45ca4bc0458092cd4623fe71e3c4410c022946414b624d3",
+      "en_sha256": "f2adabd11fed41c54597437420410ec1064cc965db2c6a8df95062296ded94ab"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ryōshū przez chwilę wpatrywała się w miecz, a potem powoli przeniosła wzrok na Tylne Drzwi.",
+      "kr_sha256": "7c5d4a6accd3003b1f7c59758e88f77422c487885dbb26bedde4deaa3b2c90a8",
+      "en_sha256": "d34a53c8fb508f03f5b04c713130b1532c212d9bec435a52448f22f499b73fd4"
+    },
+    "dataList[id=42].content": {
+      "pl": "Czyżby na widok pochwy… przypomniała sobie choć trochę Arayę?",
+      "kr_sha256": "f553eac3952f83b4e765381dff5ab44acae63cefcbfb483142a65686d0fbe800",
+      "en_sha256": "6e332727640c0ddad9d51061b4d6839c768e38da7ded4d96378577b8c1936d73"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Ryōshū… czyżbyś…>",
+      "kr_sha256": "9bc575e0abf842e655042050936fce8f3164d2dd314687ddf58d64551aa1f770",
+      "en_sha256": "77b52c5d5e9f520ae1b96e26e118fb0e7630291e2bc355e5ea7016c69f4403ef"
+    },
+    "dataList[id=44].content": {
+      "pl": "M. Ś.?",
+      "kr_sha256": "ba3ab80c7ac64c7a057d49ebba28f048541016ecc144f552dddd147cca5ead10",
+      "en_sha256": "33d82a9f3e5939b63968f34c235d635ed35f63c9e0aee95cc1610fef3dfed361"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nie, może to demoniczny miecz albo przeklęte ostrze. Które z nich?",
+      "kr_sha256": "be844e5f1cea556410d8525efebd86f9449d0784eb858269e3e14e7eab0c32be",
+      "en_sha256": "9295809cef40dc771c0ca3e55227343a7ac5ec60217051aaca4f1028d17b2b6a"
+    },
+    "dataList[id=46].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=47].content": {
+      "pl": "<Raczej… żadne z trzech.>",
+      "kr_sha256": "3f1f0aca89b9ecca4c2aa1fb0a046cdc0ec50f8aa5ddf743654ced777c5d08dc",
+      "en_sha256": "5aca08511860fd68a3d9b00dbc4fb38a27017484cc89dcee4cac5f4813b783cb"
+    },
+    "dataList[id=48].content": {
+      "pl": "Przy okazji warto by znów zbadać ten miecz. Szefie zespołu Alanie, na chwilę się oddalimy.",
+      "kr_sha256": "51bdc0e03c2f31023abccf4c6c0f093c2533988eb24bf54b5ce61ce34cd8c941",
+      "en_sha256": "bb45ce69693c34ea8f3b38d87617a2b7fef53cd9c6b854a1556c8848856d3703"
+    },
+    "dataList[id=49].content": {
+      "pl": "Muszę naprawić urządzenia, które ucierpiały podczas napaści… a poza tym mam mnóstwo innej pracy. Proszę iść.",
+      "kr_sha256": "356b5e3e5f7b72fda60bcce2c5349b8a5c975e765e2393f2224708d273b09b8c",
+      "en_sha256": "bfa8a9717eb240dfcb2be6cefd16753b388c884a705d0cf8d82b40c155634666"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak nie zamierzacie mi wierzyć, to po co mnie wołaliście? Serio nie kumam…",
+      "kr_sha256": "8534e6017b9d8da83b6898cbdceca6558a6ab318397bb33f2867d7c474dce36c",
+      "en_sha256": "70ff0bc96c30781c8dcff6fef1d83b68707b137675f41fc1d47ee25ef6beb3dd"
+    },
+    "dataList[id=50].content": {
+      "pl": "To znaczy, że wracamy do laboratorium w centrali?",
+      "kr_sha256": "fa6c286dba05eb380f099fe9974c95a2208ec910cd9e325becaa213a829c5323",
+      "en_sha256": "790c0a253ddc8213196133149a00f1295a05e3575afe549f295f9bff95b8d89a"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie. Nie ma takiej potrzeby. Tutaj także jest całkiem przydatna placówka.",
+      "kr_sha256": "bd81cc1367b23d4fe4c8aa048808f0404f9a461483a1d32a3f0f35a6d67ff569",
+      "en_sha256": "09e0afe1c7fcb6d28cbe7d1b17d60d7c6216e6a38fbe8ccb3fe5331a4ce5b239"
+    },
+    "dataList[id=5].content": {
+      "pl": "Koniec końców i tak otworzylibyśmy wszystkie, więc N. J. W.",
+      "kr_sha256": "b9eb785798b7c864279bbea8ba06d119c46933cb71d844a171ba8e36c3779e86",
+      "en_sha256": "c403ef94a0e07c50bd296dc63e02913a51a574834cff6a3bcdbf1f2cbc098889"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co to jest N. J. W.?",
+      "kr_sha256": "3b5fc8387bfdd1f54e1dec603b41779bb651cfc26c10ce46fa509beddf62f898",
+      "en_sha256": "5b284631b5da334fac43ae8f5400481d52c75be2853fd3862c6c92e4a6ef6d64"
+    },
+    "dataList[id=7].content": {
+      "pl": "Znaczy: na jedno wychodzi.",
+      "kr_sha256": "9ada88f59e535cd282fb61541b217d1acbe3c55efc354b96d34db52ee44690dc",
+      "en_sha256": "5f0754320a6789c56493027bd2ba607aeb96e9772cd3259e2d2ed6b190cf520c"
+    },
+    "dataList[id=8].content": {
+      "pl": "No ale czemu ty tak to skracasz? Wystarczy powiedzieć ‘wszystko jedno’.",
+      "kr_sha256": "8cb3459a4305453ab3542aa8f9131712f0e74a5e5efb2886d7296e4760addf7e",
+      "en_sha256": "add6f67297f3d664292e63e091f0afda07a4108bb3324e2ce09f4b394b4493e0"
+    },
+    "dataList[id=9].content": {
+      "pl": "To by było ‘W. J.’.",
+      "kr_sha256": "c940d1d57c70c73aa46590f0ea5e620bd53b0a6e8959c557f5a7599780f0ca4a",
+      "en_sha256": "5025b957b01c6fda142d95001136efe1fbad98ee50aaa619245807bec1b5d8cf"
+    }
+  }
+}

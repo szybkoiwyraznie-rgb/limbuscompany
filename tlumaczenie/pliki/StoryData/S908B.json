@@ -1,0 +1,104 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ishmael, która szła korytarzem z mapą od Alyssy w ręku, nagle przystanęła.",
+      "kr_sha256": "b8dab4a3a43111a608c4992a615d2a9c9b9fd7d42cba20c0c2980a6d5fd2cbec",
+      "en_sha256": "d46de57aca4b09c9ad1f5816c62db047a3ab1c02e3df73e039ae8c19fc523cad"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Właśnie. Jakbyśmy szli za przynętą… którą ktoś nam podrzucił.",
+      "kr_sha256": "6b34443a863631ed0d98e93f236dbb220bedaa1db7e41a7db0fd83ee034d6d37",
+      "en_sha256": "1ca1458c5dd2f943f5e0d4e3358ddeee6b93d242a5413ffb764199de2cf3abc7"
+    },
+    "dataList[id=11].content": {
+      "pl": "No, ale i tak nie mamy innego wyjścia, jak iść tędy.",
+      "kr_sha256": "0e154324eecff59e3eb5a2cd9905ff88b0cf3cfd042d512dca528fd9a7fcc7b4",
+      "en_sha256": "ec35bbaf72ca7c8b5f1f0429944fedbedc25faa559a258d6bcd8be067f288ac8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Paskudne uczucie, ale co zrobisz.",
+      "kr_sha256": "0cf16eadffc5cee031a965199c610949582167177caa94a6e4b48e2bf8285142",
+      "en_sha256": "cd4e283d49ba9e1382c3e4d69445faa6e1e4525aadfb32e84295407dd217369e"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Trzeba się mieć na baczności.",
+      "kr_sha256": "682069d6f380b7537ba3f9deecc0fb63d90bfde178a3fb5737249785b09f2c47",
+      "en_sha256": "e496274535d1fe81b5121ed07bad3d49d174312cd16c074a599a25f8ee23653a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Chwila, Fau. Zobacz no.",
+      "kr_sha256": "cfa66a46adc739ebc08de1f5077b7ca4a1c66993bdd39978a0347d9b1c59a25d",
+      "en_sha256": "8d014c40cceaa4dbacbec5675cba502706d3eb363a17d8826c7acb19450663ea"
+    },
+    "dataList[id=15].content": {
+      "pl": "Widać ślady po ucieczce Anomalii.",
+      "kr_sha256": "c8f7099712f25072b71eb3396e83b77581c1ae0aab1552e7c20df70eee0eea8e",
+      "en_sha256": "04ad1de4a7c3b8d06eaafdb07e1b37614d0eddedab036b263cd68503efe48ca9"
+    },
+    "dataList[id=16].content": {
+      "pl": "…To Wróżkowa Latarnia. Anomalia, którą kilka razy spotkaliśmy w Lochach Lustra.",
+      "kr_sha256": "ffd4b99af726ea81ff4d1fda3de6d9565e8914a95ea5d52b9ae9f914968db60e",
+      "en_sha256": "f6a755da506cae5067ff39907fe5932f717142a8428c8d207910af64070296d1"
+    },
+    "dataList[id=17].content": {
+      "pl": "A, to drzewo… To jest oryginał?",
+      "kr_sha256": "81171a52754a1b5e295ae7d624eb8e56d1e30718421ec8648233cdf787b27de4",
+      "en_sha256": "ba8cdb7c6343908e633a5762a497164b42b0e43bd4f471c2ab33102d7c3c5222"
+    },
+    "dataList[id=18].content": {
+      "pl": "<…Zdaje się, że oprócz Wróżkowej Latarni uciekło tu więcej Anomalii.>",
+      "kr_sha256": "842a61e905dc214f8836c22ee905c94e1180d54800f215b91f054d997d325512",
+      "en_sha256": "4acd720a28a76471eda41a85666532bf29795d5e015c47f09aca14c876892ca0"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Pokonajmy je i zamieńmy z powrotem w jaja. Gdyby napadły na kogoś, kto przeżył i tu trafi… byłoby źle.>",
+      "kr_sha256": "2ff60bb04b4b8af0b80cf2cad8bef7e3f60303cdec01ba57a32b553c5cd0a6d9",
+      "en_sha256": "00749081c06f20a67f86ef494bf0c300583469b1bf54c78505d305d3dbc96d97"
+    },
+    "dataList[id=1].content": {
+      "pl": "Eee, pani Ishmael, co się stało?",
+      "kr_sha256": "7075aea7821ca0d1032c0a6da31f913431f613246f447b93405c2a8b266e863f",
+      "en_sha256": "ae6c01293fbd66ee64f0c2857340e6a5f62a8b5f0716f8ae253f7c3017c5ff2c"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Coś mi tu nie pasuje.",
+      "kr_sha256": "7e42e9970e5dc634858e084144d8d9acad72ff289c05696562d8b58a26c4ec4a",
+      "en_sha256": "13e94ffd61bd28185da1d6401bbdca84c693e1098317b4898a79a1733572c412"
+    },
+    "dataList[id=3].content": {
+      "pl": "Isia patrzy w mapę, więc zgubić się nie mogliśmy… To o co chodzi?",
+      "kr_sha256": "76e4e550a188477492cff2862fc423058e80e16997f44df2093c0c92aedff0b7",
+      "en_sha256": "a1b73c1cce88dc26b11e7232aff9cb4970c719693eb007749abe9b71ed1e4de0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Idziemy dobrze, tylko że…",
+      "kr_sha256": "7c6c5957df76035676555e2b544e2e1ae3ff6abd07624426b987406c11ce88f9",
+      "en_sha256": "f418a4fe65a60c5bafd7faf0a4fb1cf72f92ec5a4a95262e6356aca32ad109c5"
+    },
+    "dataList[id=5].content": {
+      "pl": "Idzie nam za łatwo. I to jest problem.",
+      "kr_sha256": "ce6470b7ebc82edea75ea0195e46825640d44aea6dd8cbb21b8b4ac01577c4ef",
+      "en_sha256": "d76ce5f6aa05a74fcf321bfd7712f668c2bdb469092143a27c03a5b93ba735a2"
+    },
+    "dataList[id=6].content": {
+      "pl": "<A co w tym złego?>",
+      "kr_sha256": "8386a6d12db0c3a7a2071ff001ca865a8c30c692296cbe4e8b0058485c641430",
+      "en_sha256": "c36e3681f4332fce866be48ab582d937f2ff44143ef83e3968771587c14e9a50"
+    },
+    "dataList[id=7].content": {
+      "pl": "Proszę sobie przypomnieć, którędy szliśmy. Wszystkie inne drogi były czymś zablokowane, każda na inny sposób.",
+      "kr_sha256": "28a6dad7c25e85d4ac850081d2eecb54448f6ab4fc422813f0fdd9d0dcf80596",
+      "en_sha256": "2e771163efb49b67002b7948e70bb2cf2dacc3d935ada54a8cc2d40521af1569"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przejście w lewo, do działu socjalnego, było zamknięte, a drogę w prawo, w stronę sterowni, zasypały gruzy.",
+      "kr_sha256": "b832235d64cb56a35cfaf718d47e0a0f949a36b90e84097e345209455e1d1010",
+      "en_sha256": "ca912ea66e9fd4de108b25da4bb1509171fc05d3361bc2297b5284a725acee7c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jakby ktoś chciał, żebyśmy szli tylko jedną drogą…",
+      "kr_sha256": "b2084aed2562d6aae65a4951f6b592f0c1eba1f86f098940e2708182006081e4",
+      "en_sha256": "99502916a6613914e8727697a17ab3b429618d978f20a0a5fe38f0f921fc2875"
+    }
+  }
+}

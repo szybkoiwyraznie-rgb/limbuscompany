@@ -16,25 +16,25 @@
 
 ## Katalog E.G.O
 
-| Karta                  | Podtytuł                       |
-| ---------------------- | ------------------------------ |
-| Pewnego dnia, nagle    | Podstawowy Sprzęt E.G.O Gregor |
-| Mydlenie Oczu          | Wyłączny Sprzęt E.G.O Gregor   |
-| Latarnia               | Wyłączny Sprzęt E.G.O Gregor   |
-| AEDD                   | Wyłączny Sprzęt E.G.O Gregor   |
-| Ogród Cierni           | Wyłączny Sprzęt E.G.O Gregor   |
-| Minione Dni            | Wyłączny Sprzęt E.G.O Gregor   |
-| Uroczysta Żałoba       | Wyłączny Sprzęt E.G.O Gregor   |
-| Świąteczny Koszmar     | Wyłączny Sprzęt E.G.O Gregor   |
-| Nieolśniewająca Chwała | Wyłączny Sprzęt E.G.O Gregor   |
-| Zameldowanie           | Wyłączny Sprzęt E.G.O Gregor   |
+| Karta                  | Podtytuł             |
+| ---------------------- | -------------------- |
+| Pewnego dnia, nagle    | Bazowe E.G.O: Gregor |
+| Mydlenie Oczu          | E.G.O: Gregor        |
+| Latarnia               | E.G.O: Gregor        |
+| AEDD                   | E.G.O: Gregor        |
+| Ogród Cierni           | E.G.O: Gregor        |
+| Minione Dni            | E.G.O: Gregor        |
+| Uroczysta Żałoba       | E.G.O: Gregor        |
+| Świąteczny Koszmar     | E.G.O: Gregor        |
+| Nieolśniewająca Chwała | E.G.O: Gregor        |
+| Zameldowanie           | E.G.O: Gregor        |
 
 ## Karty
 
 ### Pewnego dnia, nagle
 ZAYIN · Standard
 
-*Podstawowy Sprzęt E.G.O Gregor*
+*Bazowe E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -47,21 +47,21 @@ ZAYIN · Standard
 |          1 | Lenistwo | Hit |         12 |        +12 |      1 |           −1 |    1 |
 |          3 | Lenistwo | Hit |         14 |        +14 |      1 |           −1 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] nakłada 3 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada 1 losowy efekt: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie 3
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] nakłada 6 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Nakłada 1 losowy efekt: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie 6
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada 1 losowy efekt: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie 10
 
 #### Pasywka: Niekontrolowana przemiana
 
-na początku tury, przy HP niższym niż 25%, odzyskuje 15 HP i zyskuje 2 [Ochrona]  
-gdy ten efekt się uruchomi, nakłada +2 [Wydajność Spadku Poczytalności] na 1 innego losowego sojusznika i 1 losowego wroga
+Jeśli na początku tury HP jest poniżej 25%, odzyskuje 15 pkt HP i zyskuje: Ochrona 2.  
+Gdy ten efekt zadziała, 1 losowy inny sojusznik i 1 losowy wróg: Skuteczność Utraty Poczytalności +2
 
 ### Mydlenie Oczu
 ZAYIN · Złote Jabłko · Season 1: Orientation
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -70,54 +70,54 @@ ZAYIN · Złote Jabłko · Season 1: Orientation
 
 #### Przebudzenie: Mydlenie Oczu
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Hit |         15 |         +5 |      1 |           −2 |    3 |
-|          3 | Obżar. | Hit |         18 |         +5 |      1 |           −2 |    3 |
+| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Hit |         15 |         +5 |      1 |           −2 |    3 |
+|          3 | Obżarstwo | Hit |         18 |         +5 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 2 [Paraliż]
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada: Drżenie 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 2
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] Wybuch Drżenia  
-Moneta 1: [Przy Trafieniu] Nakłada 4 Drżenia  
-Moneta 1: [Trafienie Awersem] nakłada 4 [Paraliż]
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia  
+Moneta 1: [Przy trafieniu] Nakłada: Drżenie 4  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 4
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Wybuch Drżenia  
-Moneta 1: [Przy Trafieniu] Nakłada 6 [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia  
+Moneta 1: [Przy trafieniu] Nakłada: Drżenie 6  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 4
 
 #### Erozja: Mydlenie Oczu
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Hit |         25 |        −14 |      1 |           −2 |    3 |
-|          3 | Obżar. | Hit |         28 |        −14 |      1 |           −2 |    3 |
+| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Hit |         25 |        −14 |      1 |           −2 |    3 |
+|          3 | Obżarstwo | Hit |         28 |        −14 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] Nakłada 2 Krwawienia  
-Moneta 1: [Trafienie Awersem] nakłada 2 [Paraliż]
+Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Czerwie]
+Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 4  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 4  
+Moneta 1: [Przy trafieniu] Nakłada: Czerwie 4
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] Nakłada 4 Krwawienia  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]  
-Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
+Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 4  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 4  
+Moneta 1: [Przy trafieniu] Nakłada: Czerwie 6
 
 #### Pasywka: Czerwie
 
-przy trafieniu nakłada 5 [Czerwie] z szansą (Rezonans Absolutny Obżarstwa x 8)%
+Przy trafieniu atakiem nakłada: Czerwie 5 z szansą (pełny rezonans Obżarstwa x 8)%
 
 ### Latarnia
 TETH · Wróżkowa Latarnia · Standard
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -126,42 +126,42 @@ TETH · Wróżkowa Latarnia · Standard
 
 #### Przebudzenie: Latarnia
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Penetrate |         14 |         +8 |      1 |           −3 |    1 |
-|          3 | Obżar. | Penetrate |         16 |         +8 |      1 |           −3 |    1 |
-|          4 | Obżar. | Penetrate |         16 |         +8 |      1 |           −3 |    3 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Penetrate |         14 |         +8 |      1 |           −3 |    1 |
+|          3 | Obżarstwo | Penetrate |         16 |         +8 |      1 |           −3 |    1 |
+|          4 | Obżarstwo | Penetrate |         16 |         +8 |      1 |           −3 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] leczy własne HP o 40% zadanych obrażeń
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Odzyskuje HP równe 40% zadanych obrażeń
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] leczy własne HP o 60% zadanych obrażeń
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Odzyskuje HP równe 60% zadanych obrażeń
 
 #### Erozja: Latarnia
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Penetrate |         17 |         +4 |      1 |           −3 |    3 |
-|          3 | Obżar. | Penetrate |         19 |         +4 |      1 |           −3 |    3 |
-|          4 | Obżar. | Penetrate |         19 |         +4 |      1 |           −3 |    5 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Penetrate |         17 |         +4 |      1 |           −3 |    3 |
+|          3 | Obżarstwo | Penetrate |         19 |         +4 |      1 |           −3 |    3 |
+|          4 | Obżarstwo | Penetrate |         19 |         +4 |      1 |           −3 |    5 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje cel z najwyższym HP  
-Moneta 1: [Przy Trafieniu] leczy własne HP o 20% zadanych obrażeń  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 20% zadanych obrażeń  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 3
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje cel z najwyższym HP  
-Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń  
-Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 30% zadanych obrażeń  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 5
 
 #### Pasywka: Wchłanianie składników odżywczych
 
-po pokonaniu wroga posiadającego [Rozerwanie], odzyskuje HP równe (Rezonans Absolutny Obżarstwa)% Maks. HP.
+Po zabiciu wroga z efektem Rozerwanie odzyskuje HP równe (pełny rezonans Obżarstwa)% maks. HP
 
 ### AEDD
 HE · Skolopendra Porażająca · Season 2: Reminiscence
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -175,14 +175,14 @@ HE · Skolopendra Porażająca · Season 2: Reminiscence
 |          1 | Przygnębienie | Hit |         20 |         +5 |      1 |           +0 |    1 |
 |          3 | Przygnębienie | Hit |         22 |         +5 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu]
+*Od ulepszenia 1:* [Przed atakiem] Zyskuje: Ładunek (licznik +5)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 5
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje +7 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu]
+*Od ulepszenia 3:* [Przed atakiem] Zyskuje: Ładunek (licznik +7)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 10
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu]
+*Od ulepszenia 4:* [Przed atakiem] Zyskuje: Ładunek (licznik +10)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 15
 
 #### Erozja: AEDD
 
@@ -192,29 +192,29 @@ Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu]
 |          3 | Przygnębienie | Hit |         24 |         +7 |      1 |           +0 |    1 |
 |          4 | Przygnębienie | Hit |         24 |         +7 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładunek]  
-[Przed Atakiem] zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Wyładowanie Prądu] i +5 Licznika [Ładunek] celu
+*Od ulepszenia 1:* [Na oślep]  
+Atakuje najpierw losowy cel z efektem Ładunek  
+[Przed atakiem] Zyskuje: Ładunek (licznik +5)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 5. Ładunek celu: licznik +5
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładunek]  
-[Przed Atakiem] zyskuje +7 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 10 [Wyładowanie Prądu] i +5 Licznika [Ładunek] celu
+*Od ulepszenia 3:* [Na oślep]  
+Atakuje najpierw losowy cel z efektem Ładunek  
+[Przed atakiem] Zyskuje: Ładunek (licznik +7)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 10. Ładunek celu: licznik +5
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
-priorytetowo atakuje jednostki posiadające [Ładunek]  
-[Przed Atakiem] zyskuje +10 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładunek] celu
+*Od ulepszenia 4:* [Na oślep]  
+Atakuje najpierw losowy cel z efektem Ładunek  
+[Przed atakiem] Zyskuje: Ładunek (licznik +10)  
+Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 15. Ładunek celu: licznik +7
 
 #### Pasywka: Wyładowanie przemienne
 
-przy trafieniu Orłem zużywa 2 Licznika [Ładunek], by nakładać +1 Licznika [Ładunek] na sojusznika posiadającego [Ładunek] z najniższym Licznikiem [Ładunek]
+Przy trafieniu orłem zużywa: Ładunek (licznik 2); 1 sojusznik z najniższym licznikiem Ładunku spośród mających ten efekt: licznik Ładunku +1
 
 ### Ogród Cierni
 WAW · Znak Róż · Season 3: Bon Voyage
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -227,26 +227,26 @@ WAW · Znak Róż · Season 3: Bon Voyage
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Slash |         20 |        +10 |      1 |           +0 |    4 |
 
-*Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 3+ Waga Ataku +1  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (1 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
-Moneta 1: [Koniec Ataku] leczy 1 sojusznika z najniższym aktualnym procentem HP o 15% jego Maks. HP  
-- leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
+*Od ulepszenia 1:* [Przed atakiem] Przy najwyższym rezonansie co najmniej 3: waga ataku +1  
+[Przy użyciu] Nakłada na 1 + (najwyższy rezonans) sojuszników: Wzrost Obrażeń i Wzrost Mocy od typu tego rezonansu 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Wzrost Obrażeń od tego typu 1  
+Moneta 1: [Po ataku] 1 sojusznik z najniższym procentem HP odzyskuje HP równe 15% maks. HP  
+- Liczba leczonych rośnie o (najwyższy rezonans - 2) (maks. 3)
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (2 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi  
-Moneta 1: [Koniec Ataku] leczy 2 sojuszników z najniższym aktualnym procentem HP o 18% ich Maks. HP  
-- leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
+*Od ulepszenia 3:* [Przed atakiem] Waga ataku rośnie o (najwyższy rezonans - 2) (maks. 2)  
+[Przy użyciu] Nakłada na 2 + (najwyższy rezonans) sojuszników: Wzrost Obrażeń i Wzrost Mocy od typu tego rezonansu 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Wzrost Obrażeń od tego typu 1  
+- Jeśli ten rezonans wynosi co najmniej 5, nakłada dodatkowo: Wzrost Mocy tego typu 1  
+Moneta 1: [Po ataku] 2 sojuszników z najniższym procentem HP odzyskuje HP równe 18% maks. HP  
+- Liczba leczonych rośnie o (najwyższy rezonans - 2) (maks. 3)
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)  
-[Przy Użyciu] nakłada 1 zwiększenia zadawanych obrażeń i 1 zwiększenia Mocy Umiejętności odpowiadającego Atrybucie tego Rezonansu na (4 + najwyższy Rezonans) sojuszników  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 zwiększenia zadawanych obrażeń odpowiadającego temu Atrybutowi  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 zwiększenia Mocy Umiejętności odpowiadającego temu Atrybutowi  
-- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury  
-Moneta 1: [Koniec Ataku] leczy 4 sojuszników z najniższym aktualnym procentem HP o 22% ich Maks. HP  
-- leczy (najwyższy Rezonans - 2) dodatkowych sojuszników (maks. 3)
+*Od ulepszenia 4:* [Przed atakiem] Waga ataku rośnie o (najwyższy rezonans - 2) (maks. 3)  
+[Przy użyciu] Nakłada na 4 + (najwyższy rezonans) sojuszników: Wzrost Obrażeń i Wzrost Mocy od typu tego rezonansu 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Wzrost Obrażeń od tego typu 1  
+- Jeśli ten rezonans wynosi co najmniej 5, nakłada dodatkowo: Wzrost Mocy tego typu 1  
+- Przy pełnym rezonansie tego typu 6 lub wyższym nakłada te same efekty także na następną turę  
+Moneta 1: [Po ataku] 4 sojuszników z najniższym procentem HP odzyskuje HP równe 22% maks. HP  
+- Liczba leczonych rośnie o (najwyższy rezonans - 2) (maks. 3)
 
 #### Erozja: Ogród Cierni
 
@@ -254,39 +254,39 @@ Moneta 1: [Koniec Ataku] leczy 4 sojuszników z najniższym aktualnym procentem 
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Slash |         30 |        −10 |      1 |           +0 |    4 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy najwyższym Rezonansie 3+ Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie].  
-Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi
+[Przed atakiem] Przy najwyższym rezonansie co najmniej 3: waga ataku +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Spadek Obrażeń] 1. Nakłada na następną turę: [Spętanie] 2.  
+Moneta 1: [Przy trafieniu] Nakłada: Podatność i Spadek Mocy od typu o najwyższym rezonansie 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Podatność na ten typ 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie]  
-Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższym Rezonansem  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans - 2) (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Spadek Obrażeń] 1. Nakłada na następną turę: [Spętanie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: Podatność i Spadek Mocy od typu o najwyższym rezonansie 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Podatność na ten typ 1  
+- Jeśli ten rezonans wynosi co najmniej 5, nakłada dodatkowo: Spadek Mocy tego typu 1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 3)  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Spadek Obrażeń]. następnej tury nakłada 2 [Spętanie]  
-Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadającej Grzechowi z najwyższą liczbą Rezonansu  
-- przy odpowiednim Rezonansie 4+ dodatkowo nakłada 1 Kruchości odpowiadającej temu Atrybutowi  
-- przy odpowiednim Rezonansie 5+ dodatkowo nakłada 1 Redukcji Mocy odpowiadającej temu Atrybutowi  
-- przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans - 2) (maks. 3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Spadek Obrażeń] 1. Nakłada na następną turę: [Spętanie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: Podatność i Spadek Mocy od typu o najwyższym rezonansie 1  
+- Jeśli ten rezonans wynosi co najmniej 4, nakłada dodatkowo: Podatność na ten typ 1  
+- Jeśli ten rezonans wynosi co najmniej 5, nakłada dodatkowo: Spadek Mocy tego typu 1  
+- Przy pełnym rezonansie tego typu 6 lub wyższym nakłada te same efekty także na następną turę
 
 #### Pasywka: Korona z róż
 
-na początku tury nakłada 2 Siły [Rozerwanie] na 1 losowego wroga.(w walkach skupionych na wszystkie Części)  
-jeżeli wywołano Rezonans Absolutny, na początku walki nakłada 2 Siły [Rozerwanie] na wszystkich wrogów.
+Na początku tury nakłada na 1 losowego wroga: moc Rozerwania 2. (W skupionej walce: na wszystkie części)  
+Jeśli uruchomiono pełny rezonans, na początku walki nakłada na wszystkich wrogów: moc Rozerwania 2.
 
 ### Minione Dni
 TETH · Portret Pewnego Dnia · Season 4: Clear All Cathy
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -299,17 +299,17 @@ TETH · Portret Pewnego Dnia · Season 4: Clear All Cathy
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Penetrate |         20 |         +4 |      1 |           −3 |    1 |
 
-*Od ulepszenia 1:* [Koniec Ataku] odzyskuje 10 SP dla siebie i 2 sojuszników z najniższym SP innych niż ta jednostka  
-- jeżeli cel przeżył ten atak, zużywa 5 Licznika [Zatonięcie] celu i dodatkowo leczy SP (siebie oraz wskazanych sojuszników) o wartość Siły [Zatonięcie] celu (maks. leczenia SP: 20)  
-- jeżeli cel został pokonany, nakłada 3 [Zatonięcie] na 2 losowych wrogów (w walkach skupionych na losowe Części)
+*Od ulepszenia 1:* [Po ataku] Ta jednostka i 2 innych sojuszników z najniższą Poczytalnością odzyskują 10 pkt Poczytalności  
+- Jeśli cel przeżył, zużywa: [Zatonięcie] celu (licznik 5); leczeni odzyskują dodatkowo Poczytalność równą mocy [Zatonięcie] celu (maks. 20)  
+- Jeśli cel zginął, nakłada na 2 losowych wrogów: [Zatonięcie] 3 (w skupionej walce: na losowe części)
 
-*Od ulepszenia 3:* [Koniec Ataku] odzyskuje 12 SP dla siebie i 2 sojuszników z najniższym SP innych niż ta jednostka  
-- jeżeli cel przeżył ten atak, zużywa 5 Licznika [Zatonięcie] celu i dodatkowo leczy SP (siebie oraz wskazanych sojuszników) o wartość Siły [Zatonięcie] celu (maks. leczenia SP: 20)  
-- jeżeli cel został pokonany, nakłada 3 [Zatonięcie] i 1 [Klątwa] na 2 losowych wrogów (w walkach skupionych na losowe Części)
+*Od ulepszenia 3:* [Po ataku] Ta jednostka i 2 innych sojuszników z najniższą Poczytalnością odzyskują 12 pkt Poczytalności  
+- Jeśli cel przeżył, zużywa: [Zatonięcie] celu (licznik 5); leczeni odzyskują dodatkowo Poczytalność równą mocy [Zatonięcie] celu (maks. 20)  
+- Jeśli cel zginął, nakłada na 2 losowych wrogów: [Zatonięcie] 3, [Klątwa] 1 (w skupionej walce: na losowe części)
 
-*Od ulepszenia 4:* [Koniec Ataku] odzyskuje 15 SP dla siebie i 2 sojuszników z najniższym SP innych niż ta jednostka  
-- jeżeli cel przeżył ten atak, zużywa 3 Licznika [Zatonięcie] celu i dodatkowo leczy SP (siebie oraz wskazanych sojuszników) o wartość Siły [Zatonięcie] celu (maks. leczenia SP: 20)  
-- jeżeli cel został pokonany, nakłada 3 [Zatonięcie] i 1 [Klątwa] na 3 losowych wrogów (w walkach skupionych na losowe Części)
+*Od ulepszenia 4:* [Po ataku] Ta jednostka i 2 innych sojuszników z najniższą Poczytalnością odzyskują 15 pkt Poczytalności  
+- Jeśli cel przeżył, zużywa: [Zatonięcie] celu (licznik 3); leczeni odzyskują dodatkowo Poczytalność równą mocy [Zatonięcie] celu (maks. 20)  
+- Jeśli cel zginął, nakłada na 3 losowych wrogów: [Zatonięcie] 3, [Klątwa] 1 (w skupionej walce: na losowe części)
 
 #### Erozja: Minione Dni
 
@@ -317,35 +317,35 @@ TETH · Portret Pewnego Dnia · Season 4: Clear All Cathy
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Hit |         27 |         −8 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. przy Rezonansie Przygnębienia 3+ dodatkowo nakłada 1 [Wrażliwość na Przygnębienie]  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Klątwa]
+Moneta 1: [Przy trafieniu] Nakłada: [Podatność na Przygnębienie] 2. Przy rezonansie Przygnębienia 3 lub wyższym dodatkowo 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Klątwa] 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatkowo nakłada 1 [Wrażliwość na Przygnębienie] za każde 3 Rezonansu Przygnębienia (maks. 2)  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Klątwa]
+Moneta 1: [Przy trafieniu] Nakłada: [Podatność na Przygnębienie] 2. Dodatkowo 1 za każde 3 rezonansu Przygnębienia (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Klątwa] 2
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli cel ma [Klątwa], zadaje +50% obrażeń  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość na Przygnębienie]. dodatkowo nakłada 1 [Wrażliwość na Przygnębienie] za każde 2 Rezonansu Przygnębienia (maks. 2)  
-Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
+Jeśli cel ma efekt [Klątwa]: obrażenia +50%  
+Moneta 1: [Przy trafieniu] Nakłada: [Podatność na Przygnębienie] 2. Dodatkowo 1 za każde 2 rezonansu Przygnębienia (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Klątwa] 3
 
 #### Pasywka: Gdybym mógł cofnąć czas…
 
-na koniec ataku tej jednostki, jeżeli cel został pokonany, zyskuje 1 zasobu najmniej posiadanego Atrybutu E.G.O.  
-dodatkowo zyskuje 1 zasobu za każde 5 (Siła [Zatonięcie] celu + Licznik) (maks. 3)  
-(jeżeli najmniej posiadanych Atrybutów E.G.O jest 2 lub więcej, zyskuje losowo zasób 1 z nich)
+Jeśli po własnym ataku cel zginął, zyskuje 1 z najsłabiej zgromadzonych zasobów E.G.O.  
+Za każde 5 punktów ([Zatonięcie]: moc + licznik) celu zyskuje o 1 więcej (maks. 3)  
+(Jeśli najsłabiej zgromadzonych zasobów E.G.O jest co najmniej 2, wybiera spośród nich losowo)
 
 ### Uroczysta Żałoba
 HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -359,37 +359,37 @@ HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 |          1 | Przygnębienie | Hit |          8 |         +1 |      3 |           +2 |    3 |
 |          4 | Przygnębienie | Hit |          8 |         +2 |      3 |           +2 |    3 |
 
-*Od ulepszenia 1:* gdy ta Umiejętność rzuca Monety, każda Moneta trafia losowo wybranego wroga wśród celów ataku.  
-- pierwsza Moneta zawsze trafia cel główny.  
-- wszystkie efekty przy trafieniu i obrażenia danej Monety działają wyłącznie na losowo wybranego przez nią cel.  
-gdy nakłada [Motyl] efektami tej Umiejętności, z szansą równą szansie na Orła nakłada Odeszli. jeżeli nie nakłada Odeszli, nakłada zamiast tego Żywi. (osobne rozstrzygnięcie dla każdego 1 [Motyl])  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 2: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 3: [Przy Trafieniu] nakłada 1 ~ 2 losowych [Motyl]  
-Moneta 3: [Przy Trafieniu] traci 2 ~ 6 SP  
-Moneta 3: [Przy Trafieniu] przy SP 0 lub wyższym, ponownie używa tej Monety (maks. 5 razy na Umiejętność)
+*Od ulepszenia 1:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze trafia w główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
+Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
+Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6  
+Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
-*Od ulepszenia 3:* gdy ta Umiejętność rzuca Monety, każda Moneta trafia losowo wybranego wroga wśród celów ataku.  
-- pierwsza Moneta zawsze trafia cel główny.  
-- wszystkie efekty przy trafieniu i obrażenia danej Monety działają wyłącznie na losowo wybranego przez nią cel.  
-gdy nakłada [Motyl] efektami tej Umiejętności, z szansą równą szansie na Orła nakłada Odeszli. jeżeli nie nakłada Odeszli, nakłada zamiast tego Żywi. (osobne rozstrzygnięcie dla każdego 1 [Motyl])  
-[Koniec Ataku] odzyskuje (liczba trafień 3. Monety x 2) SP  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 2: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 3: [Przy Trafieniu] nakłada 1 ~ 2 losowych [Motyl]  
-Moneta 3: [Przy Trafieniu] traci 2 ~ 6 SP  
-Moneta 3: [Przy Trafieniu] przy SP 0 lub wyższym, ponownie używa tej Monety (maks. 5 razy na Umiejętność)
+*Od ulepszenia 3:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze trafia w główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
+Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień 3. monetą x 2)  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
+Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6  
+Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
-*Od ulepszenia 4:* gdy ta Umiejętność rzuca Monety, każda Moneta trafia losowo wybranego wroga wśród celów ataku.  
-- pierwsza Moneta zawsze trafia cel główny.  
-- wszystkie efekty przy trafieniu i obrażenia danej Monety działają wyłącznie na losowo wybranego przez nią cel.  
-gdy nakłada [Motyl] efektami tej Umiejętności, z szansą równą szansie na Orła nakłada Odeszli. jeżeli nie nakłada Odeszli, nakłada zamiast tego Żywi. (osobne rozstrzygnięcie dla każdego 1 [Motyl])  
-[Koniec Ataku] odzyskuje (liczba trafień 3. Monety x 3) SP  
-Moneta 1: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 2: [Przy Trafieniu] nakłada 1 losowego [Motyl]  
-Moneta 3: [Przy Trafieniu] nakłada 1 ~ 2 losowych [Motyl]  
-Moneta 3: [Przy Trafieniu] traci 2 ~ 6 SP  
-Moneta 3: [Przy Trafieniu] przy SP 0 lub wyższym, ponownie używa tej Monety (maks. 5 razy na Umiejętność)
+*Od ulepszenia 4:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze trafia w główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
+Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień 3. monetą x 3)  
+Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
+Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
+Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6  
+Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
 #### Erozja: Uroczysta Żałoba
 
@@ -397,42 +397,42 @@ Moneta 3: [Przy Trafieniu] przy SP 0 lub wyższym, ponownie używa tej Monety (m
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Hit |         32 |         −8 |      1 |           +0 |    5 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-w przypadku celów będących jednostkami bez SP, zadaje +1% obrażeń za każde 2 [Zatonięcie] na celu (maks. 45%)  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Motyl] (Żywi)  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Motyl] (Odeszli)
+Jeśli Poczytalność celu jest poniżej 0, im niższa, tym większe obrażenia (maks. 45%)  
+Przeciw celom bez Poczytalności obrażenia +1% za każde 2 punkty efektu [Zatonięcie] (maks. 45%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywe Motyle) 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Martwe Motyle) 4
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-w przypadku celów będących jednostkami bez SP, zadaje +1% obrażeń za każde 2 [Zatonięcie] na celu (maks. 45%)  
-[Przy Zabiciu] odzyskuje 5 SP  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Motyl] (Żywi)  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Motyl] (Odeszli)  
-Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Zatonięcie]
+Jeśli Poczytalność celu jest poniżej 0, im niższa, tym większe obrażenia (maks. 45%)  
+Przeciw celom bez Poczytalności obrażenia +1% za każde 2 punkty efektu [Zatonięcie] (maks. 45%)  
+[Po zabiciu wroga] Odzyskuje 5 pkt Poczytalności  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywe Motyle) 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Martwe Motyle) 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-w przypadku celów będących jednostkami bez SP, zadaje +1% obrażeń za każde 2 [Zatonięcie] na celu (maks. 45%)  
-[Przy Zabiciu] odzyskuje 5 SP  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Motyl] (Żywi)  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Motyl] (Odeszli)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3  
-Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażenia Przygnębienia równe wszystkim wartościom [Motyl] na celu  
-- obliczane jako suma Żywych i Odeszłych
+Jeśli Poczytalność celu jest poniżej 0, im niższa, tym większe obrażenia (maks. 45%)  
+Przeciw celom bez Poczytalności obrażenia +1% za każde 2 punkty efektu [Zatonięcie] (maks. 45%)  
+[Po zabiciu wroga] Odzyskuje 5 pkt Poczytalności  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Żywe Motyle) 5  
+Moneta 1: [Przy trafieniu] Nakłada: [Motyl] (Martwe Motyle) 5  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Jeśli HP celu wynosi 50% lub mniej, zadaje obrażenia od Przygnębienia równe wszystkim [Motyl] celu  
+- Liczone jako suma Żywych i Martwych Motyli
 
 #### Pasywka: Żałoba
 
-na koniec tury, jeżeli ta jednostka ma negatywny efekt, następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-przy atakowaniu celów w panice lub w erosji E.G.O, zadaje +15% obrażeń
+Jeśli na koniec tury ma negatywny efekt, zyskuje na następną turę: [Wzrost Mocy Ataku] 1  
+Przy ataku na cel w stanie Paniki lub Korozji E.G.O obrażenia +15%
 
 ### Świąteczny Koszmar
 HE · Przytulne Łóżko · Season 5: Oblivion [Cud w Dystrykcie 20]
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -445,27 +445,27 @@ HE · Przytulne Łóżko · Season 5: Oblivion [Cud w Dystrykcie 20]
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Slash |         12 |         +4 |      2 |           +1 |    5 |
 
-*Od ulepszenia 1:* [Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+*Od ulepszenia 1:* [Po ataku] Przy pełnym HP na koniec tury +10 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1
 
-*Od ulepszenia 3:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-[Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+*Od ulepszenia 3:* Poczytalność celu poniżej 0: obrażenia +1% za pkt poniżej 0 (maks. 45%)  
+[Po ataku] Przy pełnym HP na koniec tury +10 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Odzyskuje (2 + najwyższy rezonans)% utraconego HP (maks. 30% na umiejętność)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1
 
-*Od ulepszenia 4:* jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-[Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 15 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 1 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
+*Od ulepszenia 4:* Poczytalność celu poniżej 0: obrażenia +1% za pkt poniżej 0 (maks. 45%)  
+[Po ataku] Przy pełnym HP na koniec tury +15 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Odzyskuje (3 + najwyższy rezonans)% utraconego HP (maks. 30%/umiejętność)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1, Podatność na typ o najwyższym rezonansie 1
 
 #### Erozja: Świąteczny Koszmar
 
@@ -473,46 +473,46 @@ Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w P
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Slash |         22 |         −6 |      2 |           +2 |    5 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] odzyskuje 10 HP  
-[Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 10 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+[Przed atakiem] Odzyskuje 10 pkt HP  
+[Po ataku] Przy pełnym HP na koniec tury +10 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-[Przed Atakiem] odzyskuje 10 HP  
-[Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 15 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (2 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku]
+Poczytalność celu poniżej 0: obrażenia +1% za pkt poniżej 0 (maks. 45%)  
+[Przed atakiem] Odzyskuje 10 pkt HP  
+[Po ataku] Przy pełnym HP na koniec tury +15 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Odzyskuje (2 + najwyższy rezonans)% utraconego HP (maks. 30% na umiejętność)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-jeżeli SP celu jest niższe niż 0, zadaje +1% obrażeń za każdy 1 SP poniżej 0 (maks. 45%)  
-[Przed Atakiem] odzyskuje 10 HP  
-[Koniec Ataku] przy pełnym HP, na koniec tury odzyskuje 20 SP i następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 2: [Przy Trafieniu] leczy własne brakujące HP o (3 + najwyższy Rezonans)% (maks. 30% na Umiejętność)  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
+Poczytalność celu poniżej 0: obrażenia +1% za pkt poniżej 0 (maks. 45%)  
+[Przed atakiem] Odzyskuje 10 pkt HP  
+[Po ataku] Przy pełnym HP na koniec tury +20 pkt Poczytalności; na następną turę zyskuje: [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 2: [Przy trafieniu] Odzyskuje (3 + najwyższy rezonans)% utraconego HP (maks. 30%/umiejętność)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1, Podatność na typ o najwyższym rezonansie 2
 
 #### Pasywka: Bezsenna noc
 
-na początku walki nakłada na wszystkich wrogów po 1 [Spadek Poziomu Ataku] lub 1 [Spadek Poziomu Obrony] (tyle razy, ile wynosi liczba wrogów Przełamanych, w Niskim Moralu lub w Panice). (maks. 2 razy na turę)  
-- nie kumuluje się z Prezentami E.G.O o tym samym efekcie.
+Na początku walki nakłada na wszystkich wrogów: [Spadek Poziomu Ataku] 1 lub [Spadek Poziomu Obrony] 1, tyle razy, ilu wrogów jest w stanie przełamania, niskiego morale lub Paniki. (maks. 2 razy na turę)  
+- Nie sumuje się z E.G.O Giftami o takim samym efekcie.
 
 ### Nieolśniewająca Chwała
 WAW · Młynar · Collaboration - Limited
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -532,29 +532,29 @@ WAW · Młynar · Collaboration - Limited
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Slash |          5 |         +5 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Niestarciowy]  
-przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
-ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Ataku] odzyskuje 25 SP  
-[Koniec Ataku] następnej tury zyskuje 1 [Wzrost Poziomu Ataku]
+*Od ulepszenia 1:* [Wyklucza starcie]  
+Przy pierwszym użyciu w walce potrzebne zasoby E.G.O: Gniew -1, Lenistwo -2, Pycha -1  
+Jeśli [Człowiek w Pochwie] wynosi co najmniej 1, aktywuje się Nieolśniewająca Chwała - Blask  
+Ta umiejętność nie trafia wrogów, nie uruchamia umiejętności obronnych i nie da się jej ponownie użyć za sprawą zewnętrznych efektów  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Po ataku] Odzyskuje 25 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Wzrost Poziomu Ataku] 1
 
-*Od ulepszenia 3:* [Niestarciowy]  
-przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
-ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Ataku] odzyskuje 25 SP  
-[Koniec Ataku] następnej tury zyskuje 2 [Wzrost Poziomu Ataku]
+*Od ulepszenia 3:* [Wyklucza starcie]  
+Przy pierwszym użyciu w walce potrzebne zasoby E.G.O: Gniew -1, Lenistwo -2, Pycha -1  
+Jeśli [Człowiek w Pochwie] wynosi co najmniej 1, aktywuje się Nieolśniewająca Chwała - Blask  
+Ta umiejętność nie trafia wrogów, nie uruchamia umiejętności obronnych i nie da się jej ponownie użyć za sprawą zewnętrznych efektów  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Po ataku] Odzyskuje 25 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Wzrost Poziomu Ataku] 2
 
-*Od ulepszenia 4:* [Niestarciowy]  
-przy pierwszym użyciu w walce wymagane zasoby E.G.O są niższe o 1 Gniew, 2 Lenistwo i 1 Pychę  
-przy 1+ [Człowiek w Pochwie] zamiast tego wywołuje „Nieolśniewająca Chwała - Blask"  
-ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zewnętrzne efekty nie mogą ponownie jej użyć  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Ataku] odzyskuje 25 SP  
-[Koniec Ataku] następnej tury zyskuje 2 [Wzrost Poziomu Ataku] i 1 [Wzrost Obrażeń]
+*Od ulepszenia 4:* [Wyklucza starcie]  
+Przy pierwszym użyciu w walce potrzebne zasoby E.G.O: Gniew -1, Lenistwo -2, Pycha -1  
+Jeśli [Człowiek w Pochwie] wynosi co najmniej 1, aktywuje się Nieolśniewająca Chwała - Blask  
+Ta umiejętność nie trafia wrogów, nie uruchamia umiejętności obronnych i nie da się jej ponownie użyć za sprawą zewnętrznych efektów  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Po ataku] Odzyskuje 25 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Wzrost Poziomu Ataku] 2, [Wzrost Obrażeń] 1
 
 #### Wymiana umiejętności: Nieolśniewająca Chwała - Blask
 
@@ -562,73 +562,73 @@ ta Umiejętność nie trafia wrogów, nie uruchamia Umiejętności Obrony, a zew
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Slash |         10 |         +5 |      1 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Niestarciowy]  
-zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
-przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
+*Od ulepszenia 1:* [Wyklucza starcie]  
+Tej umiejętności nie da się ponownie użyć za sprawą zewnętrznych efektów  
+Jeśli [Człowiek w Pochwie] wynosi 40, może podjąć starcie  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40, do końca tej umiejętności obrażenia nie powodują przełamania, a siła starcia +20  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
-- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)  
-- za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, 4. użyta Moneta zadaje +50% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zwraca po 1 zużytym zasobie E.G.O: (zużyta wartość / 20) razy (kolejno Pycha, Gniew)  
+- Waga ataku rośnie o (zużyta wartość / 10) (maks. 4)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia 4. używanej monety +50%, zyskuje: [Ochrona] 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 5)
+[Przed atakiem] Obrażenia +5% za każde 8 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 25%)  
+[Po ataku] Odzyskuje 5 pkt Poczytalności za każdy cel przełamany lub zabity obrażeniami tej umiejętności (maks. 25)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność nie zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +4 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ponowne użycie tej monety (zużyta wartość [Człowiek w Pochwie] / 10) - 1 razy (maks. 3 razy)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 1: [Przy trafieniu całą monetą] Jeśli to ostatnia używana moneta, a [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu całą monetą] Po 4 użyciach tej monety zadaje obrażenia od Lenistwa równe wartości [Drżenie] celu (maks. 5)
 
-*Od ulepszenia 3:* [Niestarciowy]  
-zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
-przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
+*Od ulepszenia 3:* [Wyklucza starcie]  
+Tej umiejętności nie da się ponownie użyć za sprawą zewnętrznych efektów  
+Jeśli [Człowiek w Pochwie] wynosi 40, może podjąć starcie  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40, do końca tej umiejętności obrażenia nie powodują przełamania, a siła starcia +20  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
-- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)  
-- za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, 4. użyta Moneta zadaje +80% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zwraca po 1 zużytym zasobie E.G.O: (zużyta wartość / 20) razy (kolejno Pycha, Gniew)  
+- Waga ataku rośnie o (zużyta wartość / 10) (maks. 4)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia 4. używanej monety +80%, zyskuje: [Ochrona] 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
-Moneta 1: [Początek Monety] jeżeli ta Moneta nie została zniszczona i atakuje 3+ wrogów, ostatnia używana Moneta zadaje +10% obrażeń (w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 5)
+[Przed atakiem] Obrażenia +5% za każde 8 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 25%)  
+[Po ataku] Odzyskuje 5 pkt Poczytalności za każdy cel przełamany lub zabity obrażeniami tej umiejętności (maks. 25)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność nie zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +4 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ponowne użycie tej monety (zużyta wartość [Człowiek w Pochwie] / 10) - 1 razy (maks. 3 razy)  
+Moneta 1: [Przy rzucie monetą] Jeśli ta moneta nie jest zniszczona, a celów ataku jest co najmniej 3, obrażenia ostatniej używanej monety +10% (w skupionej walce każda część liczy się jako 1 cel)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 1: [Przy trafieniu całą monetą] Jeśli to ostatnia używana moneta, a [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu całą monetą] Po 4 użyciach tej monety zadaje obrażenia od Lenistwa równe wartości [Drżenie] celu (maks. 5)
 
-*Od ulepszenia 4:* [Niestarciowy]  
-zewnętrzne efekty nie mogą ponownie użyć tej Umiejętności  
-przy 40 [Człowiek w Pochwie] staje się zdolna do Starcia  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie], do końca tej Umiejętności ta jednostka nie zostaje Przełamana przez obrażenia i zyskuje Moc Walki +20  
+*Od ulepszenia 4:* [Wyklucza starcie]  
+Tej umiejętności nie da się ponownie użyć za sprawą zewnętrznych efektów  
+Jeśli [Człowiek w Pochwie] wynosi 40, może podjąć starcie  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40, do końca tej umiejętności obrażenia nie powodują przełamania, a siła starcia +20  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- za każde (zużyta wartość / 20) odzyskuje po 1 zasobu E.G.O (w kolejności: Pycha, potem Gniew)  
-- za każde (zużyta wartość / 10) zyskuje +1 Wagi Ataku (maks. 4)  
-- za każde (zużyta wartość / 10) zyskuje [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, 4. użyta Moneta zadaje +100% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zwraca po 1 zużytym zasobie E.G.O: (zużyta wartość / 20) razy (kolejno Pycha, Gniew)  
+- Waga ataku rośnie o (zużyta wartość / 10) (maks. 4)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia 4. używanej monety +100%, zyskuje: [Ochrona] 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +5% obrażeń za każde 8 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 25%)  
-[Koniec Ataku] odzyskuje 5 SP za każdego celu Przełamanego lub pokonanego obrażeniami tej Umiejętności (maks. 25)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność nie zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 4 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ponownie używa tej Monety ((zużyta wartość [Człowiek w Pochwie] / 10) - 1) razy (maks. 3 razy)  
-Moneta 1: [Początek Monety] jeżeli ta Moneta nie została zniszczona i atakuje 3+ wrogów, ostatnia używana Moneta zadaje +20% obrażeń (w walkach skupionych każda Część liczy się jako 1 cel)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Drżenie]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli to ostatnia Moneta i Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, zadaje obrażenia Lenistwa równe wartości [Drżenie] celu (maks. 10)
+[Przed atakiem] Obrażenia +5% za każde 8 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 25%)  
+[Po ataku] Odzyskuje 5 pkt Poczytalności za każdy cel przełamany lub zabity obrażeniami tej umiejętności (maks. 25)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność nie zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +4 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ponowne użycie tej monety (zużyta wartość [Człowiek w Pochwie] / 10) - 1 razy (maks. 3 razy)  
+Moneta 1: [Przy rzucie monetą] Jeśli ta moneta nie jest zniszczona, a celów ataku jest co najmniej 3, obrażenia ostatniej używanej monety +20% (w skupionej walce każda część liczy się jako 1 cel)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
+Moneta 1: [Przy trafieniu całą monetą] Jeśli to ostatnia używana moneta, a [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu całą monetą] Po 4 użyciach tej monety zadaje obrażenia od Lenistwa równe wartości [Drżenie] celu (maks. 10)
 
 #### Erozja: Nieolśniewająca Chwała - Nurt
 
@@ -636,82 +636,82 @@ Moneta 1: [Trafienie bez Pęknięcia] jeżeli ta Moneta została użyta 4 razy, 
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Slash |         20 |         −4 |      4 |           +6 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie] Moc Bazowa +1  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40: moc bazowa +1  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, ostatnia Moneta zadaje +110% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia ostatniej monety +110%, zyskuje: [Ochrona] 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
-[Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Drżenie]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
+[Przed atakiem] Obrażenia +3% za każde 6 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 15%)  
+[Przed atakiem] Moc bazowa -4 za każdą zniszczoną monetę (maks. -16)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +8 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] 5  
+Moneta 4: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 4: [Przy trafieniu całą monetą] Jeśli [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-przy ataku 3+ celów: jeżeli Monety 1~3 trafiły bez zniszczenia, ostatnia Moneta zadaje +25% obrażeń (1 raz na Monetę; w walkach skupionych każda Część liczy się jako 1 cel)  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie] Moc Bazowa +1  
+Przy co najmniej 3 celach ataku: gdy monety 1-3 trafią całe, obrażenia ostatniej monety +25% (1 raz na monetę; w skupionej walce każda część liczy się jako 1 cel)  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40: moc bazowa +1  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, ostatnia Moneta zadaje +130% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia ostatniej monety +130%, zyskuje: Ochrona 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
-[Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
-Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
+[Przed atakiem] Obrażenia +3% za każde 6 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 15%)  
+[Przed atakiem] Moc bazowa -4 za każdą zniszczoną monetę (maks. -16)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +8 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] 5  
+Moneta 4: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 4: [Przy trafieniu całą monetą] Jeśli [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-przy ataku 3+ celów: jeżeli Monety 1~3 trafiły bez zniszczenia, ostatnia Moneta zadaje +30% obrażeń (1 raz na Monetę; w walkach skupionych każda Część liczy się jako 1 cel)  
-[Przy Użyciu] przy 40 [Człowiek w Pochwie] Moc Bazowa +1  
+Przy co najmniej 3 celach ataku: gdy monety 1-3 trafią całe, obrażenia ostatniej monety +30% (1 raz na monetę; w skupionej walce każda część liczy się jako 1 cel)  
+[Przy użyciu] Jeśli [Człowiek w Pochwie] wynosi 40: moc bazowa +1  
   
-[Przed Atakiem] zużywa całe [Człowiek w Pochwie] i zyskuje następujące efekty (wszystkie wartości zaokrąglone w dół)  
-- zyskuje (zużyta wartość / 10) [Wzrost Poziomu Obrony] (1 raz na turę)  
-- jeżeli zużyto 40, ostatnia Moneta zadaje +160% obrażeń, a ta jednostka zyskuje 2 [Ochrona] (1 raz na turę)  
+[Przed atakiem] Zużywa cały efekt [Człowiek w Pochwie] i stosuje poniższe (wszystkie wartości z zaokrągleniem w dół)  
+- Zyskuje: [Wzrost Poziomu Obrony] (zużyta wartość / 10) (1 raz na turę)  
+- Po zużyciu 40: obrażenia ostatniej monety +160%, zyskuje: Ochrona 2 (1 raz na turę)  
   
-[Przed Atakiem] zadaje +3% obrażeń za każde 6 (suma [Oparzenie] i [Drżenie]) na celu głównym (maks. 15%)  
-[Przed Atakiem] -4 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -16)  
-[Koniec Ataku] zyskuje 1 [Człowiek w Pochwie]  
-[Koniec Tury] jeżeli ta Umiejętność zużyła 40 [Człowiek w Pochwie], następnej tury skrajna lewa Umiejętność na Pulpicie zyskuje 8 [Wartość Prowokacji] (1 raz na turę)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Nakłada 5 [Oparzenie]  
-Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]  
-Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
+[Przed atakiem] Obrażenia +3% za każde 6 sumy [Oparzenie] i [Drżenie] głównego celu (maks. 15%)  
+[Przed atakiem] Moc bazowa -4 za każdą zniszczoną monetę (maks. -16)  
+[Po ataku] Zyskuje: [Człowiek w Pochwie] 1  
+[Na koniec tury] Jeśli ta umiejętność zużyła 40 efektu [Człowiek w Pochwie], w następnej turze [Prowokacja] skrajnie lewego slotu umiejętności na panelu sterowania +8 (1 raz na turę)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] 5  
+Moneta 4: [Przy trafieniu] Nakłada: [Drżenie] 5  
+Moneta 4: [Przy trafieniu całą monetą] Jeśli [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
 #### Pasywka: Rycerski wojownik
 
-zyskuje [Człowiek w Pochwie] przy spełnieniu jednego z poniższych warunków  
-- zyskuje 1 za każde 3 otrzymanych obrażeń HP  
-- zyskuje 1 za każde 5 otrzymanych obrażeń Tarczy  
-- zyskuje 10 za każdego sojusznika innego niż ta jednostka, który zostaje Przełamany  
-- zyskuje 20 za każdego sojusznika innego niż ta jednostka, który zostaje pokonany  
+Zyskuje: [Człowiek w Pochwie], gdy spełniony jest warunek poniżej  
+- 1 za każde 3 pkt otrzymanych obrażeń HP  
+- 1 za każde 5 pkt obrażeń Tarczy  
+- 10 za każdego przełamanego sojusznika (poza sobą)  
+- 20 za każdego poległego sojusznika (poza sobą)  
   
-na początku tury, jeżeli ta jednostka jest Przełamana przez obrażenia i ma 40+ [Człowiek w Pochwie], na czas tej tury ustala wartość wszystkich jej Odporności na 2 i zdejmuje z siebie Przełamanie (1 raz na walkę; z wyłączeniem wymuszonego Przełamania)
+Jeśli na początku tury jest w stanie przełamania od obrażeń, a [Człowiek w Pochwie] wynosi 40, na tę turę wszystkie odporności zostają ustawione na 2 i jednostka wychodzi z przełamania (1 raz na walkę; nie dotyczy wymuszonego przełamania)
 
 ### Zameldowanie
 TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
-*Wyłączny Sprzęt E.G.O Gregor*
+*E.G.O: Gregor*
 
 *Kwestie bojowe tej karty:*
 
@@ -724,45 +724,44 @@ TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Hit |          9 |         +6 |      2 |           +3 |    3 |
 
-*Od ulepszenia 1:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +1% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 15%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
-Moneta 2: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
+*Od ulepszenia 1:* Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Moc efektu [Oparzenie] nakładanego tą umiejętnością rośnie o (moc efektu [Ładunek] na sobie - 1) (maks. 2)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 1)) (maks. 7)  
+[Przed atakiem] Zużywa: [Ładunek] (licznik maks. 15); obrażenia +1% za każdy zużyty punkt licznika (maks. 15%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Mikroczip Meldunkowy] lub [Spętanie], nakłada: [Oparzenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 1  
+Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 3:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-- jeżeli Licznik [Ładunek] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +2% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 30%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 2: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
+*Od ulepszenia 3:* Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Moc efektu [Oparzenie] nakładanego tą umiejętnością rośnie o (moc efektu [Ładunek] na sobie - 1) (maks. 2)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 1)) (maks. 7)  
+- Jeśli [Ładunek] na sobie ma licznik 3 lub mniej, dodatkowo licznik +3  
+[Przed atakiem] Zużywa: [Ładunek] (licznik maks. 15); obrażenia +2% za każdy zużyty punkt licznika (maks. 30%)  
+[Po ataku] Jeśli efekt sprzed ataku zużył 15 pkt licznika, zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Mikroczip Meldunkowy] lub [Spętanie], nakłada: [Oparzenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 1  
+Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 4:* Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] ta Umiejętność nakłada dodatkowo tyle Siły [Oparzenie], ile wynosi (Siła [Ładunek] tej jednostki - 1) (maks. 2)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-- jeżeli Licznik [Ładunek] tej jednostki wynosi 3 lub mniej, dodatkowo zyskuje 3  
-[Przed Atakiem] zużywa maks. 15 Licznika [Ładunek] i zadaje +3% obrażeń za każdy zużyty Licznik [Ładunek] (maks. 45%)  
-[Koniec Ataku] jeżeli efekty przed atakiem zużyły 15 Licznika [Ładunek], zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Oparzenie]  
-Moneta 1: [Przy Trafieniu] jeżeli cel ma [Mikrochip Rejestracji Mieszkańców] lub [Spętanie], nakłada +2 Licznika [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Zwiększa własny Licznik [Ładunek] o 2  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
+*Od ulepszenia 4:* Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Moc efektu [Oparzenie] nakładanego tą umiejętnością rośnie o (moc efektu [Ładunek] na sobie - 1) (maks. 2)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 1)) (maks. 7)  
+- Jeśli [Ładunek] na sobie ma licznik 3 lub mniej, dodatkowo licznik +3  
+[Przed atakiem] Zużywa: [Ładunek] (licznik maks. 15); obrażenia +3% za każdy zużyty punkt licznika (maks. 45%)  
+[Po ataku] Jeśli efekt sprzed ataku zużył 15 pkt licznika, zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 3  
+Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Mikroczip Meldunkowy] lub [Spętanie], nakłada: [Oparzenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1
 
 #### Erozja: Zameldowanie
 
@@ -770,54 +769,52 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Hit |          7 |         +7 |      2 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
-[Przed Atakiem] zadaje +(Siła [Ładunek] tej jednostki + Licznik - 1)% obrażeń (maks. 20%)  
-[Przy Zabiciu] zyskuje +4 Licznika [Ładunek]  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 1  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]
+Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 3)) (maks. 10)  
+[Przed atakiem] Obrażenia +(moc + licznik efektu [Ładunek] na sobie - 1)% (maks. 20%)  
+[Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +4)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 1  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
-[Przed Atakiem] zadaje +((Siła [Ładunek] tej jednostki + Licznik - 1) x 2)% obrażeń (maks. 40%)  
-[Przy Zabiciu]  
-- zyskuje +4 Licznika [Ładunek]  
-- następnej tury zyskuje 1 [Wzrost Obrażeń] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 2  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
-Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
+Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 3)) (maks. 10)  
+[Przed atakiem] Obrażenia +(moc + licznik efektu [Ładunek] na sobie - 1) x 2% (maks. 40%)  
+[Po zabiciu wroga]  
+- Zyskuje: [Ładunek] (licznik +4)  
+- Zyskuje na następną turę: [Wzrost Obrażeń] 1 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 1  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 2: [Przy rzucie monetą] Zużywa: [Ładunek] (licznik maks. 8)  
+Moneta 2: [Przy trafieniu] Jeśli ta moneta zużyła licznik efektu [Ładunek], zadaje obrażenia od Zazdrości równe (zużyty licznik x 5)% jej obrażeń końcowych (min. 5%, maks. 40%)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moc Monety +1 przy spełnieniu poniższych warunków (maks. 3)  
-- za każde 6 Siły [Oparzenie] na celu głównym  
-- tyle, ile wynosi (Siła [Ładunek] tej jednostki - 1)  
-[Przed Atakiem] zyskuje +(najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
-[Przed Atakiem] zadaje +((Siła [Ładunek] tej jednostki + Licznik - 1) x 3)% obrażeń (maks. 60%)  
-[Przy Zabiciu]  
-- zyskuje +4 Licznika [Ładunek]  
-- następnej tury zyskuje 1 [Wzrost Obrażeń] (1 raz na turę)  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Oparzenie] celu o 3  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 2: [Początek Monety] zużywa maks. 8 Licznika [Ładunek]  
-Moneta 2: [Przy Trafieniu] jeżeli ta Moneta zużyła Licznik [Ładunek], zadaje obrażenia Zazdrości równe (zużyty Licznik [Ładunek] x 5)% końcowych obrażeń tej Monety (min. 5%, maks. 40%)
+Moc monety +1 za spełnione warunki (maks. 3):  
+- za każde 6 mocy efektu [Oparzenie] głównego celu  
+- tyle razy, ile wynosi (moc efektu [Ładunek] na sobie - 1)  
+[Przed atakiem] Zyskuje: [Ładunek] (licznik +(najwyższy rezonans + 3)) (maks. 10)  
+[Przed atakiem] Obrażenia +(moc + licznik efektu [Ładunek] na sobie - 1) x 3% (maks. 60%)  
+[Po zabiciu wroga]  
+- Zyskuje: [Ładunek] (licznik +4)  
+- Zyskuje na następną turę: [Wzrost Obrażeń] 1 (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 2: [Przy rzucie monetą] Zużywa: [Ładunek] (licznik maks. 8)  
+Moneta 2: [Przy trafieniu] Jeśli ta moneta zużyła licznik efektu [Ładunek], zadaje obrażenia od Zazdrości równe (zużyty licznik x 5)% jej obrażeń końcowych (min. 5%, maks. 40%)
 
 #### Pasywka: Rozpatrzenie zgłoszenia meldunkowego
 
-przy najwyższym Rezonansie 3+: przy trafieniu Umiejętnością, następnej tury nakłada 1 [Spętanie] na cel główny (1 raz na turę)  
+Przy najwyższym rezonansie co najmniej 3: trafienie umiejętnością nakłada na główny cel na następną turę: [Spętanie] 1 (1 raz na turę)  
   
-przy 3+ Siły [Ładunek] następujące Podstawowe Umiejętności zadają +10% obrażeń:  
-- Podstawowe Umiejętności zyskujące lub zużywające Licznik [Ładunek]  
-- Podstawowe Umiejętności nakładające Siłę lub Licznik [Oparzenie] na wrogów
+Jeśli moc efektu [Ładunek] na sobie wynosi co najmniej 3: obrażenia +10% dla umiejętności bazowych, które zyskują lub zużywają licznik efektu [Ładunek], oraz tych, które nakładają na wrogów moc lub licznik efektu [Oparzenie]

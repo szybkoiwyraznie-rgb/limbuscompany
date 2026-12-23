@@ -116,7 +116,7 @@
       "en_sha256": "792e5a9e711e7aef1709257178f619f73ba07fd1acc2ff465c3dd221631ffa75"
     },
     "dataList[id=956401].options[#0].messageDesc": {
-      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przeszłość’\n“Przy każdym ataku na Motyla Splątanych Żywotów rośnie moc i liczba Oparzenia Grzesznika”",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przeszłość’\n“Przy każdym ataku na Motyla Splątanych Żywotów rośnie moc i licznik Oparzenia Grzesznika”",
       "kr_sha256": "de5a6976814a30289cfb0fb6e775ad2862a6c10c9464fb99d68d975bc91d4f85",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705"
     },
@@ -171,7 +171,7 @@
       "en_sha256": "1dcb2b69d214f46036a7b13557ee8604bc69c242dd81ea2c830a30855a1e8fbb"
     },
     "dataList[id=956501].options[#0].messageDesc": {
-      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Teraźniejszość’\n“Gdy Motyl Splątanych Żywotów zada trafienie krytyczne, liczba Oddechu nie spada; na początku tury moc i liczba Oddechu mocno rosną”",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Teraźniejszość’\n“Gdy Motyl Splątanych Żywotów zada trafienie krytyczne, licznik Oddechu nie spada; na początku tury moc i licznik Oddechu mocno rosną”",
       "kr_sha256": "a934fc25f1ec47073221af36072af52fee8403cbf1e72b4155de15c561a38bcb",
       "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "0716c3de9832412866c3e1217e0d84a2b755bb882d791da1550dd51345165902"
     },
     "dataList[id=956601].options[#0].messageDesc": {
-      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przyszłość’\n“Na początku tury liczba Krwawienia Grzeszników rośnie”",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przyszłość’\n“Na początku tury licznik Krwawienia Grzeszników rośnie”",
       "kr_sha256": "de630d013dab652332effb4667ce49a344a30ead08aad3cb2625b8a47bef479f",
       "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c"
     },

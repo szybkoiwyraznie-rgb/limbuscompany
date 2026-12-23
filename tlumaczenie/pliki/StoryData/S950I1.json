@@ -1,0 +1,29 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Jeśli cię teraz puszczę, już nigdy nie wrócisz do domu.",
+      "kr_sha256": "1902015855e10a9674dd3e6f8ec94c1923f8e33cffef447fcb43947c812c7474",
+      "en_sha256": "cb0aca0efdcf0ffa91c54e3aafff08621f16e2b1164de10928ca2ab17a0dd023"
+    },
+    "dataList[id=1].content": {
+      "pl": "A nawet jeśli cię zatrzymam i każę tu zostać, nic mi z tego nie przyjdzie.",
+      "kr_sha256": "f802c9aff5f9b2b110de0c30956cca3a050cfc11406b9c1bed7f31c28524a253",
+      "en_sha256": "cd62c0171ab23106e56fa4df815a36d5d9d460e404c0697b2fa038c5fa3f0c0d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale… to chyba lepsze niż pusty żal, który wwierca się w serce, nie sądzisz?",
+      "kr_sha256": "ef50d5c3ca81ef34d27cc594ddad9fb23038dcdd3b99c1cc57ad8aa9950f35eb",
+      "en_sha256": "6c46aeaf2b493babdadb0ace75434078b93a88fbae64b65ee96107a0d648a23d"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ha. Dobrze, zaczynajmy.",
+      "kr_sha256": "0606d1f769adc7d2cfb57be1cc5d71ed4ca672374f7f2dcce618571d4269ab0c",
+      "en_sha256": "6a71d59ac22f9a2426c5df94efb7268ce25c9fb2f0ac995217d6364f4f48c0d4"
+    }
+  }
+}

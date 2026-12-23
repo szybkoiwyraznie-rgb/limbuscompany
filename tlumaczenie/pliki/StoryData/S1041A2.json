@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To naprawdę… straszny bałagan, a nie taniec. Wiesz o tym?",
+      "kr_sha256": "ca859b91edda82006ef46d709fe66320595b9d67a2a15284f5fb3c67e15bfd5f",
+      "en_sha256": "881e1768033de687a5402e4bdd6a5fc23f4ed686596d2101857056c427696f87"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Nie, przeszły. Ciekawe czemu?",
+      "kr_sha256": "a72790a1fd108490161e0218841758c74a52fb956fe9cafa90340a42e014a729",
+      "en_sha256": "b824d0627097b7e90fccc6ad65fcb7a53e0791a5ec995a54b8760da7fc8f390c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Bo w to, co nie ma sensu, wpisaliśmy takt i nadaliśmy temu rytm…",
+      "kr_sha256": "d27374db2499790137cac9d5ddbcc1f7e076ff3eb3ed9fb5601325412d6328be",
+      "en_sha256": "4d8e138c7b55dcc3e9ff8ae4cec65ed85d7f89b6a671acc1789fc9f2e67a25bd"
+    },
+    "dataList[id=12].content": {
+      "pl": "i… cieszymy się tym wrażeniem, które zaraz zniknie. Pewnie dlatego.",
+      "kr_sha256": "3499bca31b67fdcab66e743aa62f80a5207a3baf6c96a3a661ce53bb5cb8e983",
+      "en_sha256": "6b8c5410382b915950bf090db5b008b1e13c5112c09374778cf5369f6fd6299e"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Na to wygląda.",
+      "kr_sha256": "e6d20d4cc0377179c2f144e32c48d88756bdad451208cf8e175a4d952542c9a1",
+      "en_sha256": "4aad201327488c0821fafa6f3b778b0a49af6f1f9d35ca319245a4ab73dc1de6"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=3].content": {
+      "pl": "Będziemy za sobą tęsknić zawsze.",
+      "kr_sha256": "8ee1901049b7969a8c740a3681fefeac488570984a4a02d9b82fcfeddeea9337",
+      "en_sha256": "ef02d112666dcf5a44b83ad58fe3ca16d193debe580490b3d8df15d3a4347619"
+    },
+    "dataList[id=4].content": {
+      "pl": "Trudno nam będzie wytrzymać bez siebie…",
+      "kr_sha256": "13d3475799aa8460866393e78c7246165378588a2ffc766abeef43457ca709e4",
+      "en_sha256": "1fdda830fc69b5bd81d0a0725143b5b476bc49e1693199c2d27420c41aa236b9"
+    },
+    "dataList[id=5].content": {
+      "pl": "i dalej będziemy żyć, czując ogromny ból.",
+      "kr_sha256": "8a27ea0fc07bd2ad8b56b8e5fc4f9fd2ac1a1b5933c4c1dae02dd6e87270b643",
+      "en_sha256": "d394aee21a9cfccabcf677a578800f80243e9b467b3fc6153dc3cb99abedf00c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kiedy ode mnie odejdziesz… niedługo zaczniesz za mną tęsknić.",
+      "kr_sha256": "09cce34e1873c2a984963ad06715bb6a25ca2c631a5465e025558959019af5a5",
+      "en_sha256": "afd7be9c832a4a2770f0604b17cb6e1471be65fdd1cc7f326005c079653160df"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Pewnie tak.",
+      "kr_sha256": "3c979da4ecff815e7b7d9f4a9c7756d968a23e9f8bff051e41633d391d9b7071",
+      "en_sha256": "e252aec2e025a6c224f7c769e76080f28163e0ec341ebd632eac59b387203124"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale to też jest część, którą muszę udźwignąć.",
+      "kr_sha256": "ad3c5f3e253e32a42acfafb97f535b1c3bf41b1f480cf0e6f22b8022a0d0678d",
+      "en_sha256": "b2501cbb577b68911c571ef42e23091e72af058768b3e4b9efdd401b8e122d42"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeanne, czy wciąż… czujesz mdłości?",
+      "kr_sha256": "a22a24d9c434658b85f8512f3c522a96532b26b799088f54d15b634542bf2bc9",
+      "en_sha256": "4f89d8099791773dad6245f56c32f9712d7c93441343de04ce8de7e8e2a9b9a1"
+    }
+  }
+}
