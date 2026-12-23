@@ -4026,3 +4026,32 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   brzmienie Tłumacza, `ai_leaves == 0`; `run_tests.py` **156/156**.
 - **Dokumentacja:** `docs/LANG_FORMAT.md` (kolejność pierwszeństwa),
   `docs/STATUS.md` (v58), `README.md` (v58).
+
+## E-145 · 2026-12-17 · Ostatnie 27 liści domknięte — patch v59 (100%)
+
+- **Rodzaj dowodu:** polecenie właściciela po E-144 — „To może przetłumacz te
+  27 liści i będziemy mieli 100% i spokój”. Pozostałe 27 liści to **wyłącznie
+  wiersze `dataList[id=-1]`** w 13 plikach `StoryData/` (potwierdzone: w całej
+  fabule tylko te 27 wierszy z `id=-1` ma tekst) — źródła dźwięków („퍽”,
+  „쾅 쾅 쾅”, „털썩”), etykiety odcinków (`S0_1 에피소드`), trzy kwestie
+  bajki „Wilk i Lew” z prologu, `title` `???`, jeden komentarz dewelopera.
+- **Decyzja:** wypełniamy je tymczasowym przekładem AI (`origin: ai`) na
+  wyraźne polecenie właściciela — to **wyjątek od D-11** (fabuła = wyłącznie
+  Tłumacz). Wpisy AI są nadpisywane automatycznie, gdy tylko Tłumacz poda
+  własne brzmienie (E-144: wpis Tłumacza ma pierwszeństwo), więc wyjątek jest
+  w pełni odwracalny.
+- **Narzędzia:** `tools/export_zwrotka_ai.py` dostał dwie opcje: `--tylko-adresy
+  PLIK` (TSV `ścieżka :: adres` — eksport pojedynczych liści) i
+  `--dopusc-storydata` (wyjątek od D-11, domyślnie wyłączony). `build_lang.py`
+  raportuje teraz `fallback_addresses` (do 1000 adresów bez przekładu) — dzięki
+  temu lista braków jest jawna bez ręcznego porównywania ZIP-a.
+- **Zwrotka:** `zwrotki/ai/K27_resztki_id_minus_1/001_StoryData.md` — 24
+  elementy / 27 adresów, import `--ai`, rejestr `REJESTR.json` (51 zwrotek),
+  magazyn `rebuild_store --write` + `--check` bajt w bajt (AI 6 156 → 6 183).
+- **Wynik:** patch v59 — `7 418 368` B, SHA-256 `5f07659e…48c1c1`,
+  **`195 581 / 195 581` = `100,000%`**, Tłumacz `195 554`, **AI `27`**,
+  fallback EN `0`, fabuła `88 107 / 88 134` (różnica to liście puste w źródle),
+  0 znaczników diagnostycznych, 0 ostrzeżeń wersji.
+- **Czytanki bez zmian (v64)** — wiersze `id=-1` nie trafiają do Czytanek
+  (przebudowa dała identyczny ZIP: `4e4a085c…19fb0b`, 3 025 161 B).
+- **Testy:** `run_tests.py` **156/156**, `check_repository.py` OK.

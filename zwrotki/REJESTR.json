@@ -435,6 +435,15 @@
    ],
    "starszy_pakiet": true,
    "opis": "Paczka przyrostowa Tłumacza do builda 27436545 (E-143; z `LC_PL_przyrostowe.zip`, `PL_delta_27436545/`, 11 plików): widoki: słownik bojowy, wspólne karty Tożsamości, dary E.G.O, jednostki wsparcia, wrogowie, wydarzenia interaktywne, Loch Lustra, Notatki Dantego, przedmioty i sklep, samouczki, wydarzenia sezonowe — 261 adresów pakietu przyrostowego `27283367 → 27436545`, który nie został wcześniej zaimportowany."
+  },
+  {
+   "id": "K27",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K27_resztki_id_minus_1"
+   ],
+   "starszy_pakiet": false,
+   "opis": "Resztki dataList[id=-1] w StoryData (24 elementy / 27 liści) — wyjątek od D-11 na polecenie właściciela, E-145."
   }
  ]
 }

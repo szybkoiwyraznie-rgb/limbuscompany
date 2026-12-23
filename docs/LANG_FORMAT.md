@@ -85,6 +85,11 @@ Pełny schemat używany przez grę i narzędzia społeczności (`v.1.119.1`):
   Słownik Tłumacza zastępuje wcześniejsze wpisy AI (inaczej nazwy mówców
   z paczek AI zostawałyby w grze w starszym brzmieniu), ale nigdy nie nadpisuje
   wpisu bezpośredniego Tłumacza.
+- Wyjątek `StoryData` (E-145): wiersze `dataList[id=-1]` (źródła dźwięków,
+  etykiety odcinków, `title`) mogą dostać przekład AI na wyraźne polecenie
+  właściciela — eksport przez `tools/export_zwrotka_ai.py --tryb puste
+  --dopusc-storydata --tylko-adresy <TSV>`; domyślnie fabuła pozostaje
+  wyłącznie domeną Tłumacza (D-11).
 - Dla każdego pliku z `Localize/en` (oraz każdego przetłumaczonego pliku
   obecnego wyłącznie w `Localize/kr`) powstaje plik o tej samej ścieżce
   logicznej i **tej samej strukturze JSON**; podmieniane są tylko pola tekstowe

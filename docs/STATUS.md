@@ -1,9 +1,23 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-144).
+Stan na **2026-12-17** (E-133…E-145).
 
 ## Gdzie jesteśmy
 
+- **Paczka do gry — patch v59 (100%):** `LCB_PL_Polski_27436545_v59.zip`
+  (Dysk, folder kanału; `7 418 368` B, SHA-256 `5f07659e…48c1c1`, build Steam
+  **`27436545`**): 2 451 plików JSON (2 425 zmienionych),
+  **`195 581 / 195 581` = `100,000%`** — Tłumacz `195 554` + **AI `27`**
+  (wiersze `dataList[id=-1]`: źródła dźwięków, etykiety odcinków, `title`,
+  trzy kwestie bajki z prologu — E-145), fallback EN **`0`**, fabuła
+  `88 107 / 88 134` (reszta to liście puste w źródle), 0 znaczników
+  diagnostycznych. Czytanki bez zmian (v64).
+- **E-145 (2026-12-17): domknięcie ostatnich 27 liści** — polecenie właściciela
+  („przetłumacz te 27 liści i będziemy mieli 100%”); zwrotka AI
+  `K27_resztki_id_minus_1` (24 elementy / 27 adresów), wyjątek od D-11
+  udokumentowany w `LANG_FORMAT.md`; nowe opcje
+  `export_zwrotka_ai.py --tylko-adresy/--dopusc-storydata` i raport
+  `fallback_addresses` w `build_lang.py`. Testy **156/156**.
 - **Paczka do gry — patch v58:** `LCB_PL_Polski_27436545_v58.zip` (Dysk,
   folder kanału; `7 418 494` B, SHA-256 `e9bd25ff…52db3`, build Steam
   **`27436545`**): 2 451 plików JSON (2 425 zmienionych), **`195 554 / 195 581`

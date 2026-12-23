@@ -10,6 +10,15 @@ Tryby:
 * ``--tryb puste`` — plik roboczy: przetłumaczalne liście bez żadnego przekładu
   w ``tlumaczenie/`` (puste ``PL:``) w zadanym zakresie ``--pliki``; agent wpisuje
   ``PL:``, a gotowy plik zapisuje jako zwrotkę ``zwrotki/ai/<ID>_<slug>/``;
+* ``--tylko-adresy PLIK`` — zawęź eksport do adresów wymienionych w pliku
+  (linie ``ścieżka logiczna :: adres``, ``#`` = komentarz); przydatne, gdy
+  chcemy objąć pojedyncze liście z plików, których większość renderuje się
+  ze słownika Tłumacza;
+
+* ``--dopusc-storydata`` — wyjątek od D-11 (fabuła = wyłącznie Tłumacz): pozwala
+  objąć eksportem pliki ``StoryData/`` na wyraźne polecenie właściciela
+  (np. resztki ``dataList[id=-1]``, E-145); domyślnie wyłączone;
+
 * ``--tryb ai`` — bieżące wpisy ``"origin": "ai"`` z wypełnionym ``PL:``; służy do
   korekt (wyeksportuj → popraw ``PL:`` → zapisz jako nową zwrotkę korekty) i do
   rekonstrukcji (``R01``); ``--bazowy KATALOG`` ogranicza eksport do wpisów, których
@@ -71,6 +80,8 @@ def collect_items(
     mode: str,
     patterns: list[str],
     base: dict[str, dict[str, dict]] | None = None,
+    allow_story: bool = False,
+    only: dict[str, set[str]] | None = None,
 ) -> tuple[dict[str, list[dict]], dict[str, int]]:
     """Return ``{family: [item, ...]}`` and counters."""
     stats = defaultdict(int)
@@ -81,7 +92,7 @@ def collect_items(
     for logical in files:
         if not matches(logical, patterns):
             continue
-        if logical.startswith("StoryData/"):
+        if logical.startswith("StoryData/") and not allow_story:
             # fabuła (sceny) jest wyłącznie domeną Tłumacza i pakietu scen
             continue
         kr = dict(iter_strings(load_json(snapshot.read("kr", logical)))) if logical in snapshot.files.get("kr", {}) else {}
@@ -102,6 +113,8 @@ def collect_items(
                 addrs = kept
         else:
             addrs = [a for a in list(dict.fromkeys(list(kr) + list(en))) if a not in entries]
+        if only is not None:
+            addrs = [a for a in addrs if a in only.get(logical, ())]
         for addr in addrs:
             if mode == "puste" and not is_translatable(addr):
                 continue
@@ -201,16 +214,41 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--bazowy", type=Path, help="(tryb ai) magazyn odniesienia — eksportuj tylko różnice")
     parser.add_argument("--max-bajty", type=int, default=1_500_000)
     parser.add_argument("--opis", help="akapit nagłówka zwrotki (np. opis korekty); domyślnie opis trybu")
+    parser.add_argument(
+        "--tylko-adresy",
+        type=Path,
+        help="TSV: linie 'ścieżka logiczna :: adres' zawężające eksport (można łączyć z --dopusc-storydata)",
+    )
+    parser.add_argument(
+        "--dopusc-storydata",
+        action="store_true",
+        help="wyjątek od D-11: obejmij też pliki StoryData/ (tylko na polecenie właściciela)",
+    )
     args = parser.parse_args(argv)
     if not ID_RE.match(args.id):
         parser.error("--id musi mieć postać litera + 2–3 cyfry (np. A00, K01)")
     if args.out.exists() and any(args.out.iterdir()):
         parser.error(f"katalog {args.out} nie jest pusty — nie nadpisuję")
 
+    only: dict[str, set[str]] | None = None
+    if args.tylko_adresy:
+        only = defaultdict(set)
+        for raw in args.tylko_adresy.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#"):
+                continue
+            logical, _, addr = line.partition("::")
+            if not addr.strip():
+                parser.error(f"zła linia w {args.tylko_adresy}: {line!r}")
+            only[logical.strip()].add(addr.strip())
+        if not only:
+            parser.error(f"{args.tylko_adresy}: brak adresów")
     store = load_store(args.tlumaczenie)
     with Snapshot.open(args.localize) as snapshot:
         base = load_store(args.bazowy) if args.bazowy else None
-        families, stats = collect_items(snapshot, store, args.tryb, args.pliki, base)
+        families, stats = collect_items(
+            snapshot, store, args.tryb, args.pliki, base, args.dopusc_storydata, only
+        )
     if not stats.get("elementy"):
         print("Brak elementów w zadanym zakresie — nic nie zapisano.")
         return 1

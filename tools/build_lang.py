@@ -150,6 +150,7 @@ class BuildSummary:
     human_leaves: int
     ai_leaves: int
     fallback_leaves: int
+    fallback_addresses: list[str]
     probe_leaves_applied: int
     stale_source_warnings: list[str] = field(default_factory=list)
     build_warnings: list[str] = field(default_factory=list)
@@ -388,6 +389,7 @@ def build_lang_pack(
     human_leaves = 0
     ai_leaves = 0
     fallback_leaves = 0
+    fallback_addresses: list[str] = []
     probe_leaves_applied = 0
     story_translatable = 0
     story_human_leaves = 0
@@ -570,6 +572,8 @@ def build_lang_pack(
                         story_human_leaves += is_story
                 else:
                     fallback_leaves += 1
+                    if len(fallback_addresses) < 1000:
+                        fallback_addresses.append(f"{logical_file} :: {addr}")
 
             if updates:
                 out_doc, applied = transform_strings(base_doc, updates)
@@ -674,6 +678,7 @@ def build_lang_pack(
         human_leaves=human_leaves,
         ai_leaves=ai_leaves,
         fallback_leaves=fallback_leaves,
+        fallback_addresses=fallback_addresses,
         probe_leaves_applied=probe_leaves_applied,
         stale_source_warnings=stale_warnings,
         build_warnings=build_warnings,
