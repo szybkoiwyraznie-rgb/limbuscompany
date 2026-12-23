@@ -1,9 +1,19 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-145).
+Stan na **2026-12-17** (E-133…E-146).
 
 ## Gdzie jesteśmy
 
+- **E-146 (2026-12-17): automatyczna „reszta” w paczce przyrostowej** —
+  `audit_update.py` dokłada do ZIP-a `reszta-bez-tlumacza.md`: liście fabuły
+  bez przekładu Tłumacza (dziś 24 elementy / 27 adresów pokrytych tymczasowym
+  AI). Plik ma format zwrotki (`źródło:`/`limit:`/`EN:`/`PL:`), więc powrót
+  przetłumaczonej wersji to zwykły `import_zwrotki.py`; pola mówców, tytułów
+  i miejsc są pomijane (renderuje je słownik). Zapowiedź właściciela: patch gry
+  przychodzi jutro, a ten plik pojedzie już w jego paczce przyrostowej.
+  Podgląd z dzisiejszego magazynu jest na Dysku w folderze kanału
+  (`reszta-bez-tlumacza_2026-12-17.md`).
+  Testy **157/157**.
 - **Paczka do gry — patch v59 (100%):** `LCB_PL_Polski_27436545_v59.zip`
   (Dysk, folder kanału; `7 418 368` B, SHA-256 `5f07659e…48c1c1`, build Steam
   **`27436545`**): 2 451 plików JSON (2 425 zmienionych),

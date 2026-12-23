@@ -62,8 +62,8 @@ from tools.import_zwrotki import (
     split_item_head,
 )
 from tools.localize import Snapshot, field_name, iter_strings, load_json
-from tools.package_views import (NON_TRANSLATABLE_FIELDS, build_views, encode_view_text,
-                                uwagi_lines)
+from tools.package_views import (NON_TRANSLATABLE_FIELDS, build_views, compute_limit,
+                                encode_view_text, uwagi_lines)
 from tools.static_data import StaticData
 from tools.story_index import IDENTITY_STEM_RE
 
@@ -845,11 +845,88 @@ def _format_incremental_readme(report: dict[str, object], delta_stats: dict[str,
         f"- `widoki.zip` — elementy z **{imp['view_files']}** nowych/zmienionych plików niefabularnych "
         f"(`{delta_stats['view_md_files']}` plików `.md` + `spis-widokow.md`).",
         f"- Łącznie pustych pól `PL:` do przetłumaczenia w całej paczce przyrostowej: **{delta_stats['blank_pl_items']}**.",
+        (
+            f"- `reszta-bez-tlumacza.md` — **{delta_stats['gap_items']}** tekstów fabuły, które w grze są jeszcze"
+            " tymczasowe (przekład AI) albo bez przekładu; po wypełnieniu tego pliku znikają ostatnie luki."
+            if delta_stats.get("gap_items")
+            else "- `reszta-bez-tlumacza.md` — brak: w tej wersji nie ma w fabule ani jednego tekstu bez przekładu Tłumacza."
+        ),
         "- `AUDYT_AKTUALIZACJI.md` — szczegółowe zestawienie liczbowe zmian między wersjami.",
         "- `MANIFEST.json` — metadane wersji i sumy kontrolne do automatycznego importu zwrotki.",
         "",
         *uwagi_lines(),
     ])
+
+
+# Pola fabuły renderowane ze słownika Tłumacza (mówcy, tytuły, miejsca, model):
+# brak wpisu w magazynie nie oznacza tu braku przekładu.
+GAP_GLOSSARY_FIELDS = frozenset({"teller", "title", "place", "name", "nickName"})
+
+
+def _render_gap_md(snapshot: Snapshot, store: TranslationStore) -> tuple[str, int]:
+    """Lista liści fabuły bez przekładu Tłumacza (wpis AI albo brak wpisu, E-146).
+
+    Trafia do pakietu przyrostowego jako ``reszta-bez-tlumacza.md``: Tłumacz
+    dostaje w jednym pliku wszystko, co w grze jest jeszcze tymczasowe, w tym
+    samym formacie co pozostałe pliki pakietu (``źródło:`` … ``PL:``).
+    """
+    logicals = sorted({
+        lf for lang in ("kr", "en") for lf in snapshot.files.get(lang, {}) if lf.startswith("StoryData/")
+    })
+    groups: dict[tuple[str, str, str, str], list[str]] = {}
+    is_ai: dict[tuple[str, str, str, str], bool] = {}
+    for logical in logicals:
+        entries = store.files.get(logical, {})
+        kr = (
+            dict(iter_strings(load_json(snapshot.read("kr", logical))))
+            if logical in snapshot.files.get("kr", {})
+            else {}
+        )
+        en = (
+            dict(iter_strings(load_json(snapshot.read("en", logical))))
+            if logical in snapshot.files.get("en", {})
+            else {}
+        )
+        for addr in sorted(set(kr) | set(en)):
+            field = field_name(addr)
+            if field in NON_TRANSLATABLE_FIELDS:
+                continue
+            src_raw, ref_raw = kr.get(addr, ""), en.get(addr, "")
+            if not src_raw.strip() and not ref_raw.strip():
+                continue
+            entry = entries.get(addr)
+            if entry is not None and not is_ai_entry(entry):
+                continue  # przekład Tłumacza — nie zgłaszamy
+            if entry is None and field in GAP_GLOSSARY_FIELDS:
+                continue  # mówcę/tytuł/miejsce da słownik Tłumacza
+            key = (logical, field, encode_view_text(src_raw), encode_view_text(ref_raw))
+            groups.setdefault(key, []).append(addr)
+            is_ai[key] = is_ai.get(key, False) or is_ai_entry(entry)
+
+    if not groups:
+        return "", 0
+
+    lines = [
+        "# Reszta bez przekładu Tłumacza — Limbus Company",
+        "",
+        "Ten plik zbiera **wyłącznie** teksty fabuły, które nie mają jeszcze przekładu Tłumacza:",
+        "wpisy pokryte tymczasowym przekładem AI (etykieta `[AI · …]`) oraz liście bez żadnego",
+        "przekładu (etykieta `[brak · …]`). Wpisujesz `PL:` dokładnie tak jak w pozostałych plikach",
+        "pakietu, a gotowy plik odsyłasz jak zwrotkę — po imporcie każdy z tych tekstów będzie już",
+        "Twoim tekstem (wpis Tłumacza zawsze wygrywa z AI).",
+        "",
+    ]
+    for number, (key, addrs) in enumerate(sorted(groups.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[1][0])), 1):
+        logical, field, src_enc, ref_enc = key
+        label = "AI" if is_ai[key] else "brak"
+        head = src_enc or ref_enc
+        lines.append(f"{number}. [{label} · {field}] {head}")
+        lines.append(f"   źródło: {logical} :: {' ; '.join(addrs)}")
+        lines.append(f"   limit: do {compute_limit(field, src_enc, ref_enc)} znaków")
+        lines.append(f"   EN: {ref_enc or '(brak wersji angielskiej)'}")
+        lines.append("   PL:")
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n", len(groups)
 
 
 def build_delta_package(
@@ -1011,7 +1088,10 @@ def build_delta_package(
                     blank_total += rem
                     view_content_mds += 1
 
+        gap_md, gap_items = _render_gap_md(new_snap, store)
+
     delta_stats = {
+        "gap_items": gap_items,
         "story_md_files": story_content_mds,
         "story_glossary_items": story_glossary_items,
         "view_md_files": view_content_mds,
@@ -1042,6 +1122,8 @@ def build_delta_package(
         "sceny.zip": pack_zip_bytes(filtered_scenes),
         "widoki.zip": pack_zip_bytes(filtered_views),
     }
+    if gap_items:
+        payload["reszta-bez-tlumacza.md"] = gap_md.encode("utf-8")
     if delta_scope == "items":
         payload["README.md"] = _format_incremental_readme(report, delta_stats).encode("utf-8")
 

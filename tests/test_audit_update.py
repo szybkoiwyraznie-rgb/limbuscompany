@@ -269,6 +269,29 @@ class AuditUpdateTests(unittest.TestCase):
         self.assertEqual(store_after.files["MainUIText.json"]["dataList[id=btn_edit].content"]["pl"], "Po zmianie PL")
         self.assertEqual(store_after.files["MainUIText.json"]["dataList[id=btn_new].content"]["pl"], "Nowy przycisk PL")
 
+    def test_gap_md_lists_only_story_leaves_without_translator_text(self) -> None:
+        """``reszta-bez-tlumacza.md``: AI i brak wpisu tak, wpis Tłumacza i słownik nie (E-146)."""
+        with Snapshot.open(self.old_snap) as snap:
+            store = import_zwrotki.TranslationStore(self.root / "gap_tlum")
+            store.files["StoryData/S001B.json"] = {
+                "dataList[id=0].content": {"pl": "Przekład Tłumacza", "kr_sha256": "k0", "en_sha256": "e0"},
+                "dataList[id=1].content": {
+                    "pl": "Tymczasowy AI",
+                    "origin": "ai",
+                    "kr_sha256": "k1",
+                    "en_sha256": "e1",
+                },
+            }
+            md, count = audit_update._render_gap_md(snap, store)
+        self.assertGreaterEqual(count, 1)
+        self.assertEqual(count, md.count("   PL:"))
+        self.assertIn("[AI · content]", md)
+        self.assertIn("StoryData/S001B.json :: dataList[id=1].content", md)
+        self.assertNotIn("StoryData/S001B.json :: dataList[id=0].content", md)  # wpis Tłumacza
+        self.assertNotIn(".teller", md)  # mówcę da słownik Tłumacza
+        self.assertNotIn("PL: Przekład", md)
+        self.assertTrue(md.endswith("\n"))
+
     def test_incremental_items_scope_excludes_unchanged_items_and_groups_new_identity(self) -> None:
         # Build a patch ZIP adding a brand-new Sinner 01 Identity 10199 (story + card + skill + passive + voice)
         # and modifying one item in MainUIText while leaving btn_keep untouched (with empty tlumaczenie/).
@@ -342,6 +365,11 @@ class AuditUpdateTests(unittest.TestCase):
         self.assertTrue(inc_zip.is_file())
         with zipfile.ZipFile(inc_zip) as dz:
             self.assertIn("README.md", dz.namelist())
+            self.assertIn("reszta-bez-tlumacza.md", dz.namelist())
+            gap_md = dz.read("reszta-bez-tlumacza.md").decode("utf-8")
+            self.assertIn("StoryData/S001B.json :: dataList[id=0].content", gap_md)
+            self.assertIn("[brak · content]", gap_md)
+            self.assertNotIn(".teller", gap_md)
             sceny_raw = dz.read("sceny.zip")
             widoki_raw = dz.read("widoki.zip")
 

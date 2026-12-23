@@ -4055,3 +4055,32 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Czytanki bez zmian (v64)** — wiersze `id=-1` nie trafiają do Czytanek
   (przebudowa dała identyczny ZIP: `4e4a085c…19fb0b`, 3 025 161 B).
 - **Testy:** `run_tests.py` **156/156**, `check_repository.py` OK.
+
+## E-146 · 2026-12-17 · `reszta-bez-tlumacza.md` w każdej paczce przyrostowej
+
+- **Rodzaj dowodu:** zapowiedź właściciela („Jutro będzie patch — wrzucę ci nowe
+  pliki, a ty dodaj proszę do pakiety przyrostowego plik md z tymi 27 brakującymi
+  tekstami od Tłumacza”) → zadanie nie jest jednorazowe, tylko wchodzi na stałe
+  do budowy pakietu przyrostowego.
+- **Reguła:** `tools/audit_update.py` dodaje do ZIP-a przyrostowego
+  `reszta-bez-tlumacza.md` — listę **liści fabuły bez przekładu Tłumacza**:
+  wpisy pokryte tymczasowym AI (`[AI · pole]`, dziś 24 elementy / 27 adresów)
+  oraz liście bez żadnego przekładu (`[brak · pole]`). Format jest identyczny jak
+  w pozostałych plikach pakietu (`źródło:`, `limit:`, `EN:`, `PL:`), więc zwrotka
+  wraca przez `import_zwrotki.py` bez zmian w narzędziach; po imporcie wpis
+  Tłumacza automatycznie wypiera AI (E-144).
+- **Czego plik nie zawiera:** pól renderowanych ze słownika Tłumacza (`teller`,
+  `title`, `place`, `name`, `nickName`) — bez tego zabiegu lista puchła do 441
+  adresów mówców i miejsc, które i tak mają przekład w słowniku; oraz wpisów
+  Tłumacza (nic nie nadpisujemy).
+- **Zakres:** plik trafia do obu rodzajów paczek (`--delta-scope files|items`),
+  a gdy luka jest pusta — README mówi to wprost („brak: w tej wersji nie ma
+  w fabule ani jednego tekstu bez przekładu Tłumacza”). Liczba elementów ląduje
+  w `MANIFEST.json` (`delta_stats.gap_items`).
+- **Sprawdzenie:** `run_tests.py` **157/157** — nowy
+  `test_gap_md_lists_only_story_leaves_without_translator_text` (AI tak, brak
+  wpisu tak, wpis Tłumacza i pola słownikowe nie) plus asercje w teście paczki
+  przyrostowej (`reszta-bez-tlumacza.md` z pustymi `PL:`).
+- **Wydanie dla Tłumacza już teraz:** `reszta-bez-tlumacza_2026-12-17.md`
+  (24 elementy, 4 911 B) na Dysku w folderze kanału — ten sam plik, wygenerowany
+  z bieżącego magazynu; jutro powstanie jego odpowiednik dla nowego builda.
