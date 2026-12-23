@@ -1,189 +1,379 @@
 {
   "entries": {
+    "dataList[id=6SV-001_1].desc": {
+      "pl": "Rozpruwacz Czasu - po przyjęciu ciosu 1",
+      "kr_sha256": "2f67ffdf897aca2f86519dbcd5b3dad6db79bd889b3c7aa148af1aba71f1ac0a",
+      "en_sha256": "2f67ffdf897aca2f86519dbcd5b3dad6db79bd889b3c7aa148af1aba71f1ac0a"
+    },
     "dataList[id=6SV-001_1].dlg": {
       "pl": "Kh, to boli!",
       "kr_sha256": "30c616957b87f7ebf122a1cf89740bbacca358f5421df3048dc66e84e896a291",
       "en_sha256": "aeff2ba5a86a9c054a1a66ce2c56945423a1e009292817dcf28967cc19c67610"
+    },
+    "dataList[id=6SV-001_2].desc": {
+      "pl": "Rozpruwacz Czasu - po przyjęciu ciosu 2",
+      "kr_sha256": "2db338816270be4adf973067df3cf1a4f6d687ad3c1b191e4a33be9d1f450394",
+      "en_sha256": "2db338816270be4adf973067df3cf1a4f6d687ad3c1b191e4a33be9d1f450394"
     },
     "dataList[id=6SV-001_2].dlg": {
       "pl": "“Nie mogłeś tego uniknąć?!”",
       "kr_sha256": "b0d062577d00a95e8ef23f6674ba84a915138d3125f6c1bc06de423ea0936dbc",
       "en_sha256": "05dd4480598410d0b4ef16a64d6abccbd4ec6391583b8751f9f94245a5eaf187"
     },
+    "dataList[id=6SV-001_3-03].desc": {
+      "pl": "Rozpruwacz Czasu - po przyjęciu ciosu 4",
+      "kr_sha256": "b8325de34c0df93a2c987099f62818d1cdd08f8844c4eeec400bb9e4ec11868a",
+      "en_sha256": "b8325de34c0df93a2c987099f62818d1cdd08f8844c4eeec400bb9e4ec11868a"
+    },
     "dataList[id=6SV-001_3-03].dlg": {
       "pl": "A niech to!\n“Cholera…”",
       "kr_sha256": "76937ac04aa88a685bd2ace0962a767279f377447cbd6f9188cf7f83e8b2b977",
       "en_sha256": "39913c0afb20dc49d27ca18d95e4638df8f95ec7e4bb1b99028b6b67f6e26d2b"
+    },
+    "dataList[id=6SV-002_2].desc": {
+      "pl": "Rozpruwacz Czasu - atak 1",
+      "kr_sha256": "a70764b6cf27bdb5ff48ed4cb0bbf1022ba607f0f2263bba5a000f0568c63f15",
+      "en_sha256": "a70764b6cf27bdb5ff48ed4cb0bbf1022ba607f0f2263bba5a000f0568c63f15"
     },
     "dataList[id=6SV-002_2].dlg": {
       "pl": "Rozpłatamy cię.",
       "kr_sha256": "31ef90c561ce6a01628ee04da4a31b909f45d070d3eb7e4269d41deaf816eb54",
       "en_sha256": "b80f57cb7aba32330710155b80cc2d209ef6a1e1effc87e0762d361f01b4aa68"
     },
+    "dataList[id=6SV-002_3].desc": {
+      "pl": "Rozpruwacz Czasu - atak 3",
+      "kr_sha256": "f5e6a20142520e96c3fecee3e2e9b2675923340ed58e4d479df255101d8a225c",
+      "en_sha256": "f5e6a20142520e96c3fecee3e2e9b2675923340ed58e4d479df255101d8a225c"
+    },
     "dataList[id=6SV-002_3].dlg": {
       "pl": "Czas, który i tak by umarł.",
       "kr_sha256": "bee1413b026691e0aaba4d7a67c2800bb01669a23458d7c65161a5a2707901a0",
       "en_sha256": "8d65920c9061efa19f7a63d91e35aa3e4a9924e2e14d6f350739943aad94f2a1"
+    },
+    "dataList[id=6SV-003_1].desc": {
+      "pl": "Rozpruwacz Czasu - pierwsze pojawienie się",
+      "kr_sha256": "da4ec10eb655551b23c58ac1a0306f4afc2e07f5441bf2127ef4113ee6e6de18",
+      "en_sha256": "da4ec10eb655551b23c58ac1a0306f4afc2e07f5441bf2127ef4113ee6e6de18"
     },
     "dataList[id=6SV-003_1].dlg": {
       "pl": "Nie można rozpruć ich czasu…? “Ty durniu…!” “Wykiwali nas!”",
       "kr_sha256": "771ab60e54467d2ae8b0a1acce01eb781a01d899c0225ff1fa677843670f5f04",
       "en_sha256": "d0ab87e0bcac229b44108d3c38d0434edbaabf0dcc0521528837b6a72d66285b"
     },
+    "dataList[id=6SV-004_1].desc": {
+      "pl": "Rozpruwacz Czasu - ponowne pojawienie się",
+      "kr_sha256": "67a4270902b2abb1be730d0a1a18e99a7cda3d24ce332a1f22ea05bb6444e338",
+      "en_sha256": "67a4270902b2abb1be730d0a1a18e99a7cda3d24ce332a1f22ea05bb6444e338"
+    },
     "dataList[id=6SV-004_1].dlg": {
       "pl": "To ratowanie umierającego czasu. “Masz go w nadmiarze! Dawaj!” “500 godzin… nie, wytnijmy 2000.” “Ty! Weź się w garść!”",
       "kr_sha256": "0705b1ad56d9839561d2fb645b6927857802c1e339fb846577c7ad0c075cd39f",
       "en_sha256": "71153bf119cc7bdc9750d31ccdbaa59b01b8871c5d4dc01d99c06e09c7c398b7"
+    },
+    "dataList[id=6SV-005_1].desc": {
+      "pl": "Rozpruwacz Czasu - 2. faza",
+      "kr_sha256": "744be6340c98ee4e117517692da39aaf15083004e597a7aa4bbe5d37babc7f5d",
+      "en_sha256": "744be6340c98ee4e117517692da39aaf15083004e597a7aa4bbe5d37babc7f5d"
     },
     "dataList[id=6SV-005_1].dlg": {
       "pl": "“Cholera… kończmy jak najszybciej.” “Że też musimy dzielić się tyloma godzinami…!” Zysk przewyższy stratę. Spokojnie.",
       "kr_sha256": "01b04363f80116bc1021bf0176f778ca5c42d45799322b18268c5f14953a06d5",
       "en_sha256": "19799ba4e5481dc4b1355b9f461e7926d7efb9884a9ad504f52c3db300c42c8c"
     },
+    "dataList[id=6SV-006_1].desc": {
+      "pl": "Rozpruwacz Czasu - przed użyciem Czasu zabijania czasu",
+      "kr_sha256": "3e98982919660b3418c99bb1f61497ac480964c7fd7a8137292882e880e956e5",
+      "en_sha256": "3e98982919660b3418c99bb1f61497ac480964c7fd7a8137292882e880e956e5"
+    },
     "dataList[id=6SV-006_1].dlg": {
       "pl": "Nie ma wyjścia, trzeba tego użyć.\n“Dziel porządnie. Każdy daje tyle samo godzin!”",
       "kr_sha256": "9b35366220da020bdf3d30f7fb513c5864e3becd1e4ab7ae3633dd7513f75709",
       "en_sha256": "de61d9f13df0c42e0983430f67808f0d76946db9aa4dff4aee54e1363af2b7e0"
+    },
+    "dataList[id=6SV-007].desc": {
+      "pl": "Rozpruwacz Czasu - użycie Czasu zabijania czasu",
+      "kr_sha256": "505cae7e5ff4d88d451c90ea59dcbbebbaf544aeec10e000c6cb97f299dbd7c7",
+      "en_sha256": "505cae7e5ff4d88d451c90ea59dcbbebbaf544aeec10e000c6cb97f299dbd7c7"
     },
     "dataList[id=6SV-007].dlg": {
       "pl": "Głęboko… cię rozpłatamy.",
       "kr_sha256": "a2b6ce4676e21de33a2f109c05ba742a73cf0c512f85ab9e271075b14bb31b64",
       "en_sha256": "d0ae07457da7094e165d6747fa4458d9af867515d7e8a46721a7c5007d9b98e2"
     },
+    "dataList[id=6SV-008].desc": {
+      "pl": "Rozpruwacz Czasu - po użyciu Czasu zabijania czasu",
+      "kr_sha256": "83f9828d5c71a033a258cfb88a1686acedfc661254f8e84863e6ae6c5e5f6d4c",
+      "en_sha256": "83f9828d5c71a033a258cfb88a1686acedfc661254f8e84863e6ae6c5e5f6d4c"
+    },
     "dataList[id=6SV-008].dlg": {
       "pl": "Cicho… cicho! Kłócimy się między sobą… To strata czasu!",
       "kr_sha256": "cea748d6166c947d600f6c416cc08938ec1f5c17c11ab4fbbaf709bb1a0def52",
       "en_sha256": "ae3119fe76989aa350c45b56b368fd50d5b9a0a7a5cbd54df51fe5e38a667707"
+    },
+    "dataList[id=6SV-018-02].desc": {
+      "pl": "Królowa Nienawiści - po przyjęciu ciosu",
+      "kr_sha256": "5b0783984c6ea6e683ebf036cb24fd3d2ee6a9da98fc28d81e18b7f129ee433b",
+      "en_sha256": "5b0783984c6ea6e683ebf036cb24fd3d2ee6a9da98fc28d81e18b7f129ee433b"
     },
     "dataList[id=6SV-018-02].dlg": {
       "pl": "Boli…!",
       "kr_sha256": "ded4da0f87180211d246fdd42e577efbdb3535e7cf7a2bb8f0e69bff80bc20b9",
       "en_sha256": "6518b0d41f1357247db91b67ae9fdd6d9e4378ec0e3d5a3ad9d591b5b2728c17"
     },
+    "dataList[id=6SV-019-003].desc": {
+      "pl": "Królowa Nienawiści - cios",
+      "kr_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8",
+      "en_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8"
+    },
     "dataList[id=6SV-019-003].dlg": {
       "pl": "Miłością!",
       "kr_sha256": "82744ceff18186d629f3cc6dbb951dbf1c89120a29fdbe035280dd21b7c43c88",
       "en_sha256": "37a2a855198299fee8b64125d255387a7421ac88cb24b29b3b2baf83861e809c"
+    },
+    "dataList[id=6SV-019-004].desc": {
+      "pl": "Królowa Nienawiści - cios",
+      "kr_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8",
+      "en_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8"
     },
     "dataList[id=6SV-019-004].dlg": {
       "pl": "W imię sprawiedliwości!",
       "kr_sha256": "2a94f19f9db25aa8fd3a962b908516a32892c1176a7c4d33371d93c447281488",
       "en_sha256": "71d520cbaf5015d02c6be1981a56b3361857e5ba3c52a0c736185443c69ae195"
     },
+    "dataList[id=6SV-020-001-01].desc": {
+      "pl": "Królowa Nienawiści - cios",
+      "kr_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8",
+      "en_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8"
+    },
     "dataList[id=6SV-020-001-01].dlg": {
       "pl": "Arcana Beat~!",
       "kr_sha256": "b39e467def3dfdb4d6b004fd35686a694dd0e9ac63a052f1c11f6e84512c2bd0",
       "en_sha256": "7036b36ec8eb14c1d45c3cd1af351f9da9652d92ed2bd0e366ece4f700db2840"
+    },
+    "dataList[id=6SV-020-001].desc": {
+      "pl": "Królowa Nienawiści - cios",
+      "kr_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8",
+      "en_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8"
     },
     "dataList[id=6SV-020-001].dlg": {
       "pl": "Arcana Beat!",
       "kr_sha256": "06d4fa5ea4c1e0436118eab94f1845d45e1e083f2fed61b37fb48cf615f359da",
       "en_sha256": "90ebf66494fe39b312100ee638b1b1170c615d3650e91391da55564d13d3d0fa"
     },
+    "dataList[id=6SV-020-002].desc": {
+      "pl": "Królowa Nienawiści - cios",
+      "kr_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8",
+      "en_sha256": "d6ade8a8fe95ee055ec19b301671479f9a91d1d0115145faa43fa76864e8e6d8"
+    },
     "dataList[id=6SV-020-002].dlg": {
       "pl": "Znikaj~",
       "kr_sha256": "f3195519e3f7318d9b55910e2c96141171225a35aff4a4d9321b784773fe6779",
       "en_sha256": "a31aa97928e45c8b81af7d8342c272e5c8b4d3686993a7e2416a85316d813aa2"
+    },
+    "dataList[id=6SV-021].desc": {
+      "pl": "Królowa Nienawiści - pierwsze pojawienie się",
+      "kr_sha256": "c3b8ee8017188636b10e089d2303842844b3177443baa08b4484af0f22cfe2cf",
+      "en_sha256": "c3b8ee8017188636b10e089d2303842844b3177443baa08b4484af0f22cfe2cf"
     },
     "dataList[id=6SV-021].dlg": {
       "pl": "W imię miłości i sprawiedliwości~ zjawiam się tu i teraz!",
       "kr_sha256": "b20991a9464f9aaa88639017eee340cab3aacea3692e6689ef475870b127a603",
       "en_sha256": "03add2b644526dd106104c1c614c44f6e62ce15d074207c2e1872ed5d14efa1e"
     },
+    "dataList[id=6SV-022].desc": {
+      "pl": "Rycerz Rozpaczy - wejście we wzorzec przywołania mieczy po pierwszym przełamaniu",
+      "kr_sha256": "d319d79f4b6f0660bdff493c02e5eb23dc4ee88c43c25f6c7199db73aec44491",
+      "en_sha256": "d319d79f4b6f0660bdff493c02e5eb23dc4ee88c43c25f6c7199db73aec44491"
+    },
     "dataList[id=6SV-022].dlg": {
       "pl": "Ciebie też w końcu pochłonęło… Czy z tego kręgu nie ma ucieczki?",
       "kr_sha256": "0d3cd038c0fd7dc225c65270b2a8b2c8b0e1076111cdb28e1681e9fc261ea9f3",
       "en_sha256": "ea06187a0fa40af842796bb9529ec3104d1e4c1e395b85b8c71bf6e4ab3d6013"
+    },
+    "dataList[id=6SV-023].desc": {
+      "pl": "Arcana Slave - rozpoczęcie ładowania",
+      "kr_sha256": "1e263b4d3fb66b782be5da4e78fb72c2dcb76a4740db38c34e1273c07b8a474d",
+      "en_sha256": "1e263b4d3fb66b782be5da4e78fb72c2dcb76a4740db38c34e1273c07b8a474d"
     },
     "dataList[id=6SV-023].dlg": {
       "pl": "Ty, coś bardziej błękitna niż sprawiedliwość, ty, coś bardziej szkarłatna niż miłość",
       "kr_sha256": "494ed59508893663e3a86e35279b112e8d9614aa5b4af8ada5ce531364c6d57f",
       "en_sha256": "9828b5c54f74791183ca2772f97be6b2acc3af8d20fc868623a603d760f3b06e"
     },
+    "dataList[id=6SV-024].desc": {
+      "pl": "Arcana Slave - w trakcie ładowania",
+      "kr_sha256": "ba9d08f0bd1f656a7123e1da8b222bc1702084b9245add2d37fdfad99e02b9dd",
+      "en_sha256": "ba9d08f0bd1f656a7123e1da8b222bc1702084b9245add2d37fdfad99e02b9dd"
+    },
     "dataList[id=6SV-024].dlg": {
       "pl": "W imię twe, pogrzebane w przeznaczeniu, przysięgam tu na światło,",
       "kr_sha256": "4f1b967c67851512a327bd0200fd8cbd17a59b6d5d49f86f68a8602081d4ecb3",
       "en_sha256": "f39d0e9693ee2d6ae49049a5aa2afc9e0aea4a2f624cc08c51c9d356cc1837f2"
+    },
+    "dataList[id=6SV-025].desc": {
+      "pl": "Arcana Slave - w trakcie ładowania",
+      "kr_sha256": "ba9d08f0bd1f656a7123e1da8b222bc1702084b9245add2d37fdfad99e02b9dd",
+      "en_sha256": "ba9d08f0bd1f656a7123e1da8b222bc1702084b9245add2d37fdfad99e02b9dd"
     },
     "dataList[id=6SV-025].dlg": {
       "pl": "że wrogom nienawistnym, co nam drogę zastępują, ukażę z tobą złączoną moc wielkiej miłości!",
       "kr_sha256": "49e7e39b21a29b60e445dee96aca7052a3083006372fc976c3525f3cd90eb327",
       "en_sha256": "902d1a70a97a30a94b716c665fad269945589466e001f2dd2dc91f1b5af97ed0"
     },
+    "dataList[id=6SV-026].desc": {
+      "pl": "Użycie umiejętności wystrzału Arcana Slave",
+      "kr_sha256": "306f86fd1903b8aab8961c337cdee6cd9e518e9fa314f7082a4b4a44064be10a",
+      "en_sha256": "306f86fd1903b8aab8961c337cdee6cd9e518e9fa314f7082a4b4a44064be10a"
+    },
     "dataList[id=6SV-026].dlg": {
       "pl": "Arcana Slave!",
       "kr_sha256": "f4e98db26bb75bd473ea5e85bd4434cee5ca62357953c5a53c565a7aaa8c88d9",
       "en_sha256": "cb9867c33dd79d98917e81804a649b0d8c09852f95c3b0505ab63953e3feea1c"
+    },
+    "dataList[id=6SV-027].desc": {
+      "pl": "Kwestia przy odwrocie po obezwładnieniu",
+      "kr_sha256": "788e0d87fb41881a91745efa6b004666dee39b801836a7bd25e5534387298d6e",
+      "en_sha256": "788e0d87fb41881a91745efa6b004666dee39b801836a7bd25e5534387298d6e"
     },
     "dataList[id=6SV-027].dlg": {
       "pl": "Ty… jednak wstrzymywałaś się, jak tylko mogłaś…",
       "kr_sha256": "456b3291b9cd43e0b0ab0b533ec735c8c0d37bd5dd5053dc8fea8e8811cb98fa",
       "en_sha256": "214596bdd59d7b2ad31e50b716867a267c7f6053cb8ddd4b4a11e8bf84ca3c83"
     },
+    "dataList[id=6SV-028].desc": {
+      "pl": "Bez pełnego obezwładnienia, po wystrzale Arcana Slave",
+      "kr_sha256": "3d78d1fdc63e1efe67c3938556cf22ed2e353c4c585430d7be15732b06916cad",
+      "en_sha256": "3d78d1fdc63e1efe67c3938556cf22ed2e353c4c585430d7be15732b06916cad"
+    },
     "dataList[id=6SV-028].dlg": {
       "pl": "Uff, uff… uff. Załatwiłam… ją?!",
       "kr_sha256": "4273def7f138ed36e0f7a1247c39067e9dc54042946be36226f1e76d1e4618f4",
       "en_sha256": "656739dcf9a949897afeb4dfd5a24d1a5b3f4164ab0e32c8d10f031bae190994"
+    },
+    "dataList[id=6SV-029].desc": {
+      "pl": "Odwrót w stanie bliskim śmierci",
+      "kr_sha256": "c7dc103119cb6e9f060c91c9bd6b8f1daf3722ffe7ae9718dc91a90f6da7df37",
+      "en_sha256": "c7dc103119cb6e9f060c91c9bd6b8f1daf3722ffe7ae9718dc91a90f6da7df37"
     },
     "dataList[id=6SV-029].dlg": {
       "pl": "Do samego końca… ja… obronię wszystkich…",
       "kr_sha256": "6d4fd6acb32819481c8abe90216a5d7365dabd6a707b6c8d6e94fc7d15d3658e",
       "en_sha256": "ebe95b19349bedd3c8b110de64432005b9d603fe182f3a1d76487458040fabd1"
     },
+    "dataList[id=7SV-BV-022].desc": {
+      "pl": "Ricardo - na początku tury z założoną umiejętnością “Koniec testów”",
+      "kr_sha256": "89fc646b2fd0a45f45cf31fffbac7c3989bfc9e3a9e15d2b88843c2ebd2c8824",
+      "en_sha256": "89fc646b2fd0a45f45cf31fffbac7c3989bfc9e3a9e15d2b88843c2ebd2c8824"
+    },
     "dataList[id=7SV-BV-022].dlg": {
       "pl": "Dość tych zabaw.",
       "kr_sha256": "b5d87cd01bf1b767b2d30ad44c6aa09eb040eb2befdf05e66466ea4da19f058d",
       "en_sha256": "fdc70cd1c25a7cc66b917337069f021337a05a037edc45712d60798f8a9a8d55"
+    },
+    "dataList[id=7SV-BV-023-1].desc": {
+      "pl": "Ricardo - przy użyciu Umiejętności 6 (trafienie 1)",
+      "kr_sha256": "e29ef1575304c14452b375c73f80e2d4524230d434dea48991f5809281b2c168",
+      "en_sha256": "e29ef1575304c14452b375c73f80e2d4524230d434dea48991f5809281b2c168"
     },
     "dataList[id=7SV-BV-023-1].dlg": {
       "pl": "Koniec",
       "kr_sha256": "ec9aed668b7dfb16a7bd339b20d91a49a1ed4cc5096cbb7f56e063ec3126a87a",
       "en_sha256": "04e60a3a76d4ddff83a68fa3b8680d6e85e68ac3933162ee0bfbdb787fe0e3dc"
     },
+    "dataList[id=7SV-BV-023-2].desc": {
+      "pl": "Ricardo - przy użyciu Umiejętności 6 (trafienie 2)",
+      "kr_sha256": "779376b0e239837bd97ebe20c3a37be824e6d5ad3f1ef93db240840f83dd0aee",
+      "en_sha256": "779376b0e239837bd97ebe20c3a37be824e6d5ad3f1ef93db240840f83dd0aee"
+    },
     "dataList[id=7SV-BV-023-2].dlg": {
       "pl": "egzaminów!",
       "kr_sha256": "8773bf1053017f21ae976c96f5dc4a24de860a5aaf2eb85195b1bea21c47deec",
       "en_sha256": "ca977434ebc32b5d43f30fb95cce39c8bd8892d84db1bed30db0a4d7e8242343"
+    },
+    "dataList[id=7SV-BV-024-2].desc": {
+      "pl": "Ricardo - przy użyciu Umiejętności 7 (trafienie 2)",
+      "kr_sha256": "2d4543f549560a9525a2941c53b81c3c38008c27ee7e6c6b30b574417fedcfe8",
+      "en_sha256": "2d4543f549560a9525a2941c53b81c3c38008c27ee7e6c6b30b574417fedcfe8"
     },
     "dataList[id=7SV-BV-024-2].dlg": {
       "pl": "Wyryję",
       "kr_sha256": "e726ef66a2ea177b7a0799b00d026ada61afbf9be1499c5b6f99d1533a78bba1",
       "en_sha256": "99ad4d4102bbee2abd42f5890c69fae5060917e7ac3fdee09ee6d618f57ad6ba"
     },
+    "dataList[id=7SV-BV-024-3].desc": {
+      "pl": "Ricardo - przy użyciu Umiejętności 7 (trafienie 3)",
+      "kr_sha256": "270f92d88fa7440a934dd337dba1a7a2273e1f3389adced28c51c7c5ad263196",
+      "en_sha256": "270f92d88fa7440a934dd337dba1a7a2273e1f3389adced28c51c7c5ad263196"
+    },
     "dataList[id=7SV-BV-024-3].dlg": {
       "pl": "ból!",
       "kr_sha256": "9da9dc098fd04d0c2aba57a9cd93a168ddd75df96a28197bd774d4b9a2dbd0bb",
       "en_sha256": "e68e31fa8ebd2ae881cac37b33fd2c5cc037e6dccb3dc9d4594a6690073221ac"
+    },
+    "dataList[id=7SV-BV-025].desc": {
+      "pl": "Ricardo - po śmierci (wycofaniu się) Wernera",
+      "kr_sha256": "ae856a96eda904eafd2e1a45397c568ce70b54c3edab1004fccb1946127ca3a5",
+      "en_sha256": "ae856a96eda904eafd2e1a45397c568ce70b54c3edab1004fccb1946127ca3a5"
     },
     "dataList[id=7SV-BV-025].dlg": {
       "pl": "…Resztę zostaw mnie.",
       "kr_sha256": "997be73026b3f6679eef8eab96baa71d70541d77ef93bb88e1f9f69cfda03eac",
       "en_sha256": "ee5f4d7b8701188af3495a186e7cef07384de50de4a7e20843f8606b961d9112"
     },
+    "dataList[id=7SV-BV-026].desc": {
+      "pl": "Werner - własna śmierć (wycofanie się)",
+      "kr_sha256": "bd1d0248fcc136494f25c62c88bd0164d3d9dc864bafe53ca62700fa399855d4",
+      "en_sha256": "bd1d0248fcc136494f25c62c88bd0164d3d9dc864bafe53ca62700fa399855d4"
+    },
     "dataList[id=7SV-BV-026].dlg": {
       "pl": "Przepraszam… bracie…",
       "kr_sha256": "23faeb45d580912c9ed9efd88642e5dc88d918a289f1b7a9497a8b066422afd4",
       "en_sha256": "69328aae1e852895e57632c24a1b2aaee4c232381347a247592445d1f2fe5a7c"
+    },
+    "dataList[id=7SV-BV-028_3].desc": {
+      "pl": "Werner - Umiejętność 3",
+      "kr_sha256": "ddf834cc077f69e82fa4119cd202d26840cdfa681691ccae3859cce5741b8c04",
+      "en_sha256": "ddf834cc077f69e82fa4119cd202d26840cdfa681691ccae3859cce5741b8c04"
     },
     "dataList[id=7SV-BV-028_3].dlg": {
       "pl": "Zgniotę was!",
       "kr_sha256": "ac5468e5a53f8c6a7bd101d75740f458c7c44ee0670a8ef941ee70afd7d230d8",
       "en_sha256": "692abbc5e711bdcf6977e2e66c24014381517ebe59c46c7ec63fa2b6624277ec"
     },
+    "dataList[id=7SV-BV-029_1].desc": {
+      "pl": "Werner - Umiejętność 4 (trafienie 1)",
+      "kr_sha256": "e04891f4a1f6b9ff4a5dd0764c79399c963f53a29103e2e5f455a1f3ccf2f5bd",
+      "en_sha256": "e04891f4a1f6b9ff4a5dd0764c79399c963f53a29103e2e5f455a1f3ccf2f5bd"
+    },
     "dataList[id=7SV-BV-029_1].dlg": {
       "pl": "Wy",
       "kr_sha256": "ab3c37ad0aa2e0ba11c1d13816c50debae100133f15c410e5b7e3b3e8f6112b0",
       "en_sha256": "d7c8e34ae9e6aee9be03c728979019e16b1779fc86f6ce77d20d3e25470a1ae2"
+    },
+    "dataList[id=7SV-BV-029_2].desc": {
+      "pl": "Werner - Umiejętność 4 (trafienie 2)",
+      "kr_sha256": "9924fad8f8c40efa3d2a6d5881dc2c3e6eb0aec00d5bfc0ee8b1acb4d58092d2",
+      "en_sha256": "9924fad8f8c40efa3d2a6d5881dc2c3e6eb0aec00d5bfc0ee8b1acb4d58092d2"
     },
     "dataList[id=7SV-BV-029_2].dlg": {
       "pl": "wszyscy",
       "kr_sha256": "2576dfb09ecb81b98258b240e3d350f4ede65bbcd6832dd1af9467acd29adb99",
       "en_sha256": "295f7ea7dbc98b858dafb4919cda02f430f7e65427b307f839c8b38527196053"
     },
+    "dataList[id=7SV-BV-029_3].desc": {
+      "pl": "Werner - Umiejętność 4 (trafienie 3)",
+      "kr_sha256": "a84360f552dc39dd5f05812b6a31ed6a6132ea0aaae84512f6ecd3e3c221fc3c",
+      "en_sha256": "a84360f552dc39dd5f05812b6a31ed6a6132ea0aaae84512f6ecd3e3c221fc3c"
+    },
     "dataList[id=7SV-BV-029_3].dlg": {
       "pl": "jesteście celem zemsty!",
       "kr_sha256": "3d80ff8e0727173e92305cd1e1e898d2373a6cf53756dc446258a36c19d43e79",
       "en_sha256": "b0d06370d35faa3924f24083624acbd07b8839fe68e80cc37f83b32798949617"
+    },
+    "dataList[id=7SV-BV-030].desc": {
+      "pl": "Werner - po śmierci Młodszych Braci Środkowego Palca",
+      "kr_sha256": "e44f95d88375fe18fee732957105512831aa70968f24dbd988dd323b4e72e5a8",
+      "en_sha256": "e44f95d88375fe18fee732957105512831aa70968f24dbd988dd323b4e72e5a8"
     },
     "dataList[id=7SV-BV-030].dlg": {
       "pl": "Uff… pomszczę…",
@@ -191,148 +381,129 @@
       "en_sha256": "0d1b891ec39ede89116a89908dcc89da169c1bdf4c5ecdf375a0f21d4d13562e"
     },
     "dataList[id=85SV-001].desc": {
-      "pl": "Shi Huazhen: początek sceny (otwarcie walki)",
+      "pl": "Początek etapu Shi Huazhena (rozpoczęcie walki)",
       "kr_sha256": "a7ff59435e6c7da979ca325f2cda22cbd3347bacc3bea74fff4fc809a6eb3fdd",
-      "en_sha256": "a7ff59435e6c7da979ca325f2cda22cbd3347bacc3bea74fff4fc809a6eb3fdd",
-      "origin": "ai"
+      "en_sha256": "a7ff59435e6c7da979ca325f2cda22cbd3347bacc3bea74fff4fc809a6eb3fdd"
     },
     "dataList[id=85SV-001].dlg": {
       "pl": "Ha, myślisz, że będzie jak ostatnio?",
       "kr_sha256": "6131e1f0ed36ef7e2b3a611ed8afecdeafb61a32a2eac94287b6ae346c824d73",
-      "en_sha256": "b8d4e5306117ccdda281ad69d5570c98cd5bdea84866223acfcc6131c603eaef",
-      "origin": "ai"
+      "en_sha256": "b8d4e5306117ccdda281ad69d5570c98cd5bdea84866223acfcc6131c603eaef"
     },
     "dataList[id=85SV-002].desc": {
-      "pl": "Shi Huazhen: koniec walki (wygrywa Jia Xichun)",
+      "pl": "Koniec walki z Shi Huazhenem (wygrana Jia Xichun)",
       "kr_sha256": "9f3aa4e2a6be6673c283393df5a78477cc4b6b35c4640c4a6a4ac14ab90ec703",
-      "en_sha256": "9f3aa4e2a6be6673c283393df5a78477cc4b6b35c4640c4a6a4ac14ab90ec703",
-      "origin": "ai"
+      "en_sha256": "9f3aa4e2a6be6673c283393df5a78477cc4b6b35c4640c4a6a4ac14ab90ec703"
     },
     "dataList[id=85SV-002].dlg": {
-      "pl": "Cholera… Znowu…?",
+      "pl": "Cholera... znowu...?",
       "kr_sha256": "f98fbf3783f139cd024239dcf76dd4d3e0b1c7457bcce5758a4d4a165732f45d",
-      "en_sha256": "251c643ac5e07f8e1dfe96665ef8815f23c37d333b90b007d720c58364a782c4",
-      "origin": "ai"
+      "en_sha256": "251c643ac5e07f8e1dfe96665ef8815f23c37d333b90b007d720c58364a782c4"
     },
     "dataList[id=85SV-003].desc": {
-      "pl": "Shi Huazhen: koniec walki (wygrywa Shi Huazhen)",
+      "pl": "Koniec walki z Shi Huazhenem (wygrana Shi Huazhena)",
       "kr_sha256": "ad0d54de5246c85c5e82a4dac6b9fb6c300167c20a6fcf45e9489db5863a369d",
-      "en_sha256": "ad0d54de5246c85c5e82a4dac6b9fb6c300167c20a6fcf45e9489db5863a369d",
-      "origin": "ai"
+      "en_sha256": "ad0d54de5246c85c5e82a4dac6b9fb6c300167c20a6fcf45e9489db5863a369d"
     },
     "dataList[id=85SV-003].dlg": {
-      "pl": "Ha, a myślałem, że trochę się zmieniłaś. Pomyliłem się.",
+      "pl": "Ha, już myślałem, że coś się zmieniło. Pomyłka.",
       "kr_sha256": "70f3e53aec60b721fc648acb356c2f805ce638eaabc61b1cabee556fb330c07e",
-      "en_sha256": "4b5616447bbf712b1dd35dc28611fe1cbd380a9f530b4450353b43d424915dc6",
-      "origin": "ai"
+      "en_sha256": "4b5616447bbf712b1dd35dc28611fe1cbd380a9f530b4450353b43d424915dc6"
     },
     "dataList[id=85SV-004].desc": {
-      "pl": "Shi Sijing: początek 2. tury",
+      "pl": "Początek 2. tury walki z Shi Sijingiem",
       "kr_sha256": "4400eadbd45c0dbde9f02ce0168442d0b102a71d321199e53103fcdc15f0999d",
-      "en_sha256": "4400eadbd45c0dbde9f02ce0168442d0b102a71d321199e53103fcdc15f0999d",
-      "origin": "ai"
+      "en_sha256": "4400eadbd45c0dbde9f02ce0168442d0b102a71d321199e53103fcdc15f0999d"
     },
     "dataList[id=85SV-004].dlg": {
-      "pl": "Zobaczymy, jak długo zdołasz trzymać język za zębami!",
+      "pl": "Zobaczymy, jak długo da się tak milczeć!",
       "kr_sha256": "4ebb060519588ebf6d5cd3695ff75077804badfc3158f32d942f42ec9c692790",
-      "en_sha256": "afeaeaec5ad3014881c491903406fbdcb3bfa763042bfcf12a4faefdfc037509",
-      "origin": "ai"
+      "en_sha256": "afeaeaec5ad3014881c491903406fbdcb3bfa763042bfcf12a4faefdfc037509"
     },
     "dataList[id=85SV-005].desc": {
-      "pl": "Shi Sijing: koniec walki (wygrywa Jia Xichun)",
+      "pl": "Koniec walki z Shi Sijingiem (wygrana Jia Xichun)",
       "kr_sha256": "3028e8b3918341bb8336ec56a2cd8975a79f9a16a4d98c3dae89428ae36c689b",
-      "en_sha256": "3028e8b3918341bb8336ec56a2cd8975a79f9a16a4d98c3dae89428ae36c689b",
-      "origin": "ai"
+      "en_sha256": "3028e8b3918341bb8336ec56a2cd8975a79f9a16a4d98c3dae89428ae36c689b"
     },
     "dataList[id=85SV-005].dlg": {
-      "pl": "Matko… Ojcze… Wybaczcie…",
+      "pl": "Mamo.. Tato.. przepraszam..",
       "kr_sha256": "873b7ffa54faa5f8317f4f561918ddebd0ef534a91eb3bf7bfea16212c5d4329",
-      "en_sha256": "868d5fc35ca3bb30ed8534a6311044495a118f1acd65ff8b785276545cd6c1b2",
-      "origin": "ai"
+      "en_sha256": "868d5fc35ca3bb30ed8534a6311044495a118f1acd65ff8b785276545cd6c1b2"
     },
     "dataList[id=85SV-006].desc": {
-      "pl": "Shi Sijing: koniec walki (wygrywa Shi Sijing)",
+      "pl": "Koniec walki z Shi Sijingiem (wygrana Shi Sijinga)",
       "kr_sha256": "5de5bbffb804a34791ef7e989cb6f28f24906fa5e63a229c478b8ff704bdccfe",
-      "en_sha256": "5de5bbffb804a34791ef7e989cb6f28f24906fa5e63a229c478b8ff704bdccfe",
-      "origin": "ai"
+      "en_sha256": "5de5bbffb804a34791ef7e989cb6f28f24906fa5e63a229c478b8ff704bdccfe"
     },
     "dataList[id=85SV-006].dlg": {
-      "pl": "Ktoś, kto ma tylko gadane, jest głową rodu Hongyuan…",
+      "pl": "I ktoś, kto umie tylko mleć językiem, ma być głową rodu Hongyuan..",
       "kr_sha256": "4482898230fedad01ea44ed5a61c7de13117807b0d767b7f827712ab4c458609",
-      "en_sha256": "62a05d5a7e8f06d0daf92616b09c264720a87d8462e5a1ec9c15d5a9faa5c621",
-      "origin": "ai"
+      "en_sha256": "62a05d5a7e8f06d0daf92616b09c264720a87d8462e5a1ec9c15d5a9faa5c621"
     },
     "dataList[id=85SV-007].desc": {
-      "pl": "Wang Qingshan: początek sceny (otwarcie walki)",
+      "pl": "Początek etapu Wang Qingshan (rozpoczęcie walki)",
       "kr_sha256": "389a40318369ac86da5d1996ed845af93e3252e5880b533f34a292a672cdba23",
-      "en_sha256": "389a40318369ac86da5d1996ed845af93e3252e5880b533f34a292a672cdba23",
-      "origin": "ai"
+      "en_sha256": "389a40318369ac86da5d1996ed845af93e3252e5880b533f34a292a672cdba23"
     },
     "dataList[id=85SV-007].dlg": {
       "pl": "Udowodnij, że umiesz tyle, ile gadasz.",
       "kr_sha256": "22517ecccbef33b421ac26a6c640640cdbe9a83cfce11ae7658aabc1b00374c6",
-      "en_sha256": "9e7dfa993bb031cb9073888ff69ecb833efab17e3dd6f2ddd3b02dff2d636ef6",
-      "origin": "ai"
+      "en_sha256": "9e7dfa993bb031cb9073888ff69ecb833efab17e3dd6f2ddd3b02dff2d636ef6"
     },
     "dataList[id=85SV-008].desc": {
-      "pl": "Wang Qingshan: koniec walki (wygrywa Jia Xichun)",
+      "pl": "Koniec walki z Wang Qingshan (wygrana Jia Xichun)",
       "kr_sha256": "978fec353059613c0772f8874641da6e9d719f9aade487963859b5324eb5fb1a",
-      "en_sha256": "978fec353059613c0772f8874641da6e9d719f9aade487963859b5324eb5fb1a",
-      "origin": "ai"
+      "en_sha256": "978fec353059613c0772f8874641da6e9d719f9aade487963859b5324eb5fb1a"
     },
     "dataList[id=85SV-008].dlg": {
-      "pl": "Ugh… ale jeszcze nie…",
+      "pl": "Kh.. ale jeszcze nie..",
       "kr_sha256": "b23d2aacb16c1b336900cb90631b57a750f16ef225d4e27625957e5b5c8d07ee",
-      "en_sha256": "97c385ead36f9f7bce7ab0e06c8fdacedeb8c414e5d8456d0fe6dc960433070a",
-      "origin": "ai"
+      "en_sha256": "97c385ead36f9f7bce7ab0e06c8fdacedeb8c414e5d8456d0fe6dc960433070a"
     },
     "dataList[id=85SV-009].desc": {
-      "pl": "Wang Qingshan: koniec walki (wygrywa Wang Qingshan)",
+      "pl": "Koniec walki z Wang Qingshan (wygrana Wang Qingshan)",
       "kr_sha256": "7ddc4b78524b98f070bcade6f4b960a53ee991bf185257444e5c1e0228d12727",
-      "en_sha256": "7ddc4b78524b98f070bcade6f4b960a53ee991bf185257444e5c1e0228d12727",
-      "origin": "ai"
+      "en_sha256": "7ddc4b78524b98f070bcade6f4b960a53ee991bf185257444e5c1e0228d12727"
     },
     "dataList[id=85SV-009].dlg": {
-      "pl": "Tylko gębą był mocny, co?",
+      "pl": "Więc tylko w gębie takie cuda.",
       "kr_sha256": "039a334a42465e3dcf8c7ae7a7425ab68324da8cd951824816dac5e88b1b2b7e",
-      "en_sha256": "c1acd52f10ae5e43c5fda7b2e326b1a93fbd23cc5711821da115f0647e18a843",
-      "origin": "ai"
+      "en_sha256": "c1acd52f10ae5e43c5fda7b2e326b1a93fbd23cc5711821da115f0647e18a843"
     },
     "dataList[id=85SV-010].desc": {
-      "pl": "Xue Pan: początek 3. tury",
+      "pl": "Początek 3. tury walki z Xue Panem",
       "kr_sha256": "4bec3c19a6452047c63d0f0bbffbe8d76c2998355e5844434f888c1e7c721d4b",
-      "en_sha256": "4bec3c19a6452047c63d0f0bbffbe8d76c2998355e5844434f888c1e7c721d4b",
-      "origin": "ai"
+      "en_sha256": "4bec3c19a6452047c63d0f0bbffbe8d76c2998355e5844434f888c1e7c721d4b"
     },
     "dataList[id=85SV-010].dlg": {
       "pl": "To wszystko, co masz do pokazania?",
       "kr_sha256": "7713eb02172e6e591604566cfbcc48ef989984ac9225765fd693982178f1bb0c",
-      "en_sha256": "58478a84d101afc38b7ec1d220507c96dba3a2126a3b023dd1487703e6bb193b",
-      "origin": "ai"
+      "en_sha256": "58478a84d101afc38b7ec1d220507c96dba3a2126a3b023dd1487703e6bb193b"
     },
     "dataList[id=85SV-011].desc": {
-      "pl": "Xue Pan: koniec walki (wygrywa Jia Xichun)",
+      "pl": "Koniec walki z Xue Panem (wygrana Jia Xichun)",
       "kr_sha256": "6295c25589aac830dbaa26cc53313fd55c8221f72840342fb4ad295f42f352ed",
-      "en_sha256": "6295c25589aac830dbaa26cc53313fd55c8221f72840342fb4ad295f42f352ed",
-      "origin": "ai"
+      "en_sha256": "6295c25589aac830dbaa26cc53313fd55c8221f72840342fb4ad295f42f352ed"
     },
     "dataList[id=85SV-011].dlg": {
-      "pl": "Tak to kończysz? Przecież nikt jeszcze nie zginął.",
+      "pl": "I na tym koniec? Przecież nikt jeszcze nie zginął!",
       "kr_sha256": "609d682f89801357e42a30e240d87f6859dec657ea807e7563cbeb1f553004df",
-      "en_sha256": "37e3be21c84c1e1273534c284629a49052ac32fde3bfa21cd92c6c77f5fb1673",
-      "origin": "ai"
+      "en_sha256": "37e3be21c84c1e1273534c284629a49052ac32fde3bfa21cd92c6c77f5fb1673"
     },
     "dataList[id=85SV-012].desc": {
-      "pl": "Xue Pan: koniec walki (wygrywa Xue Pan)",
+      "pl": "Koniec walki z Xue Panem (wygrana Xue Pana)",
       "kr_sha256": "5e9d794f4d645de0c959098485dbc06f794a288881d081a7800892429353284c",
-      "en_sha256": "5e9d794f4d645de0c959098485dbc06f794a288881d081a7800892429353284c",
-      "origin": "ai"
+      "en_sha256": "5e9d794f4d645de0c959098485dbc06f794a288881d081a7800892429353284c"
     },
     "dataList[id=85SV-012].dlg": {
-      "pl": "Jeśli to wszystko, to szkoda było przyszywać sobie głowę z powrotem.",
+      "pl": "Jeśli to wszystko, to po co było trzymać tę głowę na karku?",
       "kr_sha256": "a4f1fe3d0ef5b4e61056e0ca86765706a7aba0c0f01f3e0115451fbd01934d39",
-      "en_sha256": "f1b972f95beee8b7378c49a53609f519e30551473116de67519300ee5007a4ed",
-      "origin": "ai"
+      "en_sha256": "f1b972f95beee8b7378c49a53609f519e30551473116de67519300ee5007a4ed"
+    },
+    "dataList[id=85SV-065_1].desc": {
+      "pl": "Outis - atak łączony 5 osób",
+      "kr_sha256": "636e12c3480e30daed055d9f3b1d5e936b765b3bb3f9261cd2d1adcba1248f03",
+      "en_sha256": "636e12c3480e30daed055d9f3b1d5e936b765b3bb3f9261cd2d1adcba1248f03"
     },
     "dataList[id=85SV-065_1].dlg": {
       "pl": "Przebiję cię szybko i pewnie.",
@@ -340,333 +511,499 @@
       "en_sha256": "bd5eab11b7fd65c87061e089970d279a74da482003ef4b1454214e03d60c59a0"
     },
     "dataList[id=85SV-074].dlg": {
-      "pl": "Zedrę z was te plugawe łuski… do ostatniej…",
+      "pl": "Te plugawe łuski… zedrę co do jednej…",
       "kr_sha256": "b3c96d46efa9269efad52d98dd779a91fa3db94a88fa3db7c575fd396f5acc1b",
-      "en_sha256": "a0ba0340c58bbb1544dce1b8c44a75e025735eddd1dc0e54fe47be3e1fb1fca8",
-      "origin": "ai"
+      "en_sha256": "a0ba0340c58bbb1544dce1b8c44a75e025735eddd1dc0e54fe47be3e1fb1fca8"
     },
     "dataList[id=85SV-075_1].dlg": {
       "pl": "Kgh…",
       "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
-      "en_sha256": "69b7046d238a757c7e4659faae9431b22418983ad24963d073a93a29669d221f",
-      "origin": "ai"
+      "en_sha256": "69b7046d238a757c7e4659faae9431b22418983ad24963d073a93a29669d221f"
     },
     "dataList[id=85SV-075_2].dlg": {
-      "pl": "Huczy mi w głowie…",
+      "pl": "Dzwoni…",
       "kr_sha256": "42186e86554052de9561349feb520b431735bb2857d35517cdc620639277308f",
-      "en_sha256": "235230a3ea7dcc2b37ab6a257b0a57d560f782e1491fd72e92bc7e3064b5f7a7",
-      "origin": "ai"
+      "en_sha256": "235230a3ea7dcc2b37ab6a257b0a57d560f782e1491fd72e92bc7e3064b5f7a7"
     },
     "dataList[id=85SV-075_3].dlg": {
-      "pl": "Zachwiałeś się?",
+      "pl": "Zachwiało tobą?",
       "kr_sha256": "2e8c3c8ed19581cdb38fb7d427ece4a6de8e8d6132ef589f3cec2ae7655ee96b",
-      "en_sha256": "aa8c0cd6988baaec682d505ee1aba3e968daca99211b674abe74ffa50309e733",
-      "origin": "ai"
+      "en_sha256": "aa8c0cd6988baaec682d505ee1aba3e968daca99211b674abe74ffa50309e733"
     },
     "dataList[id=85SV-076_1].dlg": {
-      "pl": "Choćbym skręcił nogę…!",
+      "pl": "Choćby i skręcona noga…!",
       "kr_sha256": "c20e35d09d68f3707ad3fd142988efad2aac372fd7631c2754f798940fad1dd4",
-      "en_sha256": "9cf9dc7874063c7eaa02d75e2d295804e6755d8fe2cbd3b4c70784ef9ffd2e21",
-      "origin": "ai"
+      "en_sha256": "9cf9dc7874063c7eaa02d75e2d295804e6755d8fe2cbd3b4c70784ef9ffd2e21"
     },
     "dataList[id=85SV-076_2].dlg": {
-      "pl": "Tędy… nie przejdziesz… Nigdy…",
+      "pl": "Dalej… nie przejdziecie… nigdy…",
       "kr_sha256": "72739908616f5d7a82dca040e8c3f685619545bd5f5b6e337beb01574537d945",
-      "en_sha256": "5d53c376fb2691c61b837c10551daab64f5c6c075c9d7b26a1a7a0013d284afa",
-      "origin": "ai"
+      "en_sha256": "5d53c376fb2691c61b837c10551daab64f5c6c075c9d7b26a1a7a0013d284afa"
     },
     "dataList[id=85SV-078].dlg": {
       "pl": "Stratować i ściąć!",
       "kr_sha256": "1ad980cfbe71492077ff470a1b2fdcb577e8ea07b48118e98abd3baa69cdf78e",
-      "en_sha256": "1d3ea687994c6846f7243a407809a4695bf64d519e35bcc21cf041d0d7a64883",
-      "origin": "ai"
+      "en_sha256": "1d3ea687994c6846f7243a407809a4695bf64d519e35bcc21cf041d0d7a64883"
     },
     "dataList[id=85SV-079].dlg": {
-      "pl": "Plugawe węże… Stratuję was.",
+      "pl": "Plugawe węże… wdepczę was w ziemię.",
       "kr_sha256": "30bc9d2684c696c5d895b06dae919814ca1d2935c9f4bc135b39645cea214148",
-      "en_sha256": "049d33b63805255dc53d21e1757c059c5cf80f0d252f7575e412d3b2b3b36c74",
-      "origin": "ai"
+      "en_sha256": "049d33b63805255dc53d21e1757c059c5cf80f0d252f7575e412d3b2b3b36c74"
     },
     "dataList[id=85SV-080].dlg": {
-      "pl": "Niech ci się zatrzęsie w głowie.",
+      "pl": "Niech wami porządnie wstrząśnie.",
       "kr_sha256": "85e3482000d877ce53350c6fea087c1544abaa2118a7250c2ba76063ab235d60",
-      "en_sha256": "8fd1eefef56f1c701aa8dbbe2f56464b7ad93b47e8a851bf89e965c8560a4a4e",
-      "origin": "ai"
+      "en_sha256": "8fd1eefef56f1c701aa8dbbe2f56464b7ad93b47e8a851bf89e965c8560a4a4e"
     },
     "dataList[id=85SV-081].dlg": {
-      "pl": "Nie mogę ustąpić…",
+      "pl": "Nie ustąpię....",
       "kr_sha256": "59447af0f6928e79c8f42761b5014fd545e8679b03731ab4d7feec3d1de63ba9",
-      "en_sha256": "5889f423a97386803c57a4bc537267d97195aa91d19331efabba5a22a1e4b6d7",
-      "origin": "ai"
+      "en_sha256": "5889f423a97386803c57a4bc537267d97195aa91d19331efabba5a22a1e4b6d7"
     },
     "dataList[id=85SV-082].dlg": {
-      "pl": "Jak śmiecie… panienkę… plugawe… bestie…!",
+      "pl": "Jak śmiecie... panienkę... wy plugawe... bestie...!",
       "kr_sha256": "822aadc2edc12a2916e84807fb61cc2bddc1a9a49c9439dd6e9039758ee88603",
-      "en_sha256": "5a74f10eecd296299c214d92145cfee53912bc125c1fe07016495097495e88c3",
-      "origin": "ai"
+      "en_sha256": "5a74f10eecd296299c214d92145cfee53912bc125c1fe07016495097495e88c3"
     },
     "dataList[id=85SV-083].dlg": {
-      "pl": "Ale się ktoś nadąsał… Trzeba jednak zrobić, co trzeba…",
+      "pl": "Ależ nadąsana mina…\nCo trzeba, to trzeba zrobić…",
       "kr_sha256": "c9847d323cb0c0360347e8d891081289582939da90a080c9f61cfb1fec0ec16e",
-      "en_sha256": "bcbf4bc64bc15eaa906e1ec28d3032f4efeb38b359373bf3567a9bb38a8bad05",
-      "origin": "ai"
+      "en_sha256": "bcbf4bc64bc15eaa906e1ec28d3032f4efeb38b359373bf3567a9bb38a8bad05"
     },
     "dataList[id=85SV-084].dlg": {
-      "pl": "No, no… hik. Tak nie można.",
+      "pl": "No, no… (hik) Tak nie wypada.",
       "kr_sha256": "19f7d7f1247094f2608c00c0d52863c2a167fe3d59aa437886d8a08a2a8b47e9",
-      "en_sha256": "0350306bf352700257e4e890d13fd3a499219ec899b90d9a65564335c480d89d",
-      "origin": "ai"
+      "en_sha256": "0350306bf352700257e4e890d13fd3a499219ec899b90d9a65564335c480d89d"
     },
     "dataList[id=85SV-085].dlg": {
-      "pl": "Spojrzenia, presję — porzuć to wszystko… i odłóż nawet samego siebie.",
+      "pl": "Opróżnij to wszystko: spojrzenia, brzemię… i odłóż nawet samego siebie.",
       "kr_sha256": "98c030efcabdc75a0ca81b757992d766d807d9d5d87aaab4e1282cd54e3e8942",
-      "en_sha256": "85aecd4953718e1983a283132735e937db804b6ed2ba6a39685ca72e8398a076",
-      "origin": "ai"
+      "en_sha256": "85aecd4953718e1983a283132735e937db804b6ed2ba6a39685ca72e8398a076"
     },
     "dataList[id=85SV-086].dlg": {
-      "pl": "Nie zmarnuj nauk, które dotąd otrzymałeś.",
+      "pl": "Nie zmarnuj nauk, które ci dano.",
       "kr_sha256": "1edfe54a33f1731e26dd59aa50c54749a8d3009c3b351771948d83550914db40",
-      "en_sha256": "bcb6d1582d94b32ba92be77b5e2fdfab00ddb6bf5fa3fd8d392f5d085de79e4a",
-      "origin": "ai"
+      "en_sha256": "bcb6d1582d94b32ba92be77b5e2fdfab00ddb6bf5fa3fd8d392f5d085de79e4a"
     },
     "dataList[id=85SV-087].dlg": {
-      "pl": "Mówiłem, żebyś zawrócił… Eee, cmok, ale z ciebie uparciuch.",
+      "pl": "Mówiłem, żeby zawrócić…\nEch, tsk, ależ upór.",
       "kr_sha256": "d66a379a69aa6cea943d42ba6078aad86a96b3b4ba6f3c4f22d3cac1e3064013",
-      "en_sha256": "67f15ec1a7cf979d7bcc3a2a05ecccbf05cea71a7f5b5d2d2d0f085a68a486b3",
-      "origin": "ai"
+      "en_sha256": "67f15ec1a7cf979d7bcc3a2a05ecccbf05cea71a7f5b5d2d2d0f085a68a486b3"
     },
     "dataList[id=85SV-088].dlg": {
-      "pl": "A nie mówiłem, żebyś zawrócił?",
+      "pl": "A nie mówiłem, żeby zawrócić?",
       "kr_sha256": "a520ec60fa8fc081b8a748ac7eb1f53c36798a0061de89ad146f34c341371b57",
-      "en_sha256": "ea0825a3ae40b86c005ba59308e00b17133754c714322fcd373f662f590aa93f",
-      "origin": "ai"
+      "en_sha256": "ea0825a3ae40b86c005ba59308e00b17133754c714322fcd373f662f590aa93f"
     },
     "dataList[id=85SV-089].dlg": {
-      "pl": "…Zrób, co do ciebie należy.",
+      "pl": "…Rób, co do ciebie należy.",
       "kr_sha256": "d2e08e8c2f0a12d641eb2ad630ac484513e3865ccb4311883a46e29df389af47",
-      "en_sha256": "96223c03212ce692b76ed678b187b6714c39ccdca5ff84b4971c0fea3775f7c4",
-      "origin": "ai"
+      "en_sha256": "96223c03212ce692b76ed678b187b6714c39ccdca5ff84b4971c0fea3775f7c4"
     },
     "dataList[id=85SV-091].dlg": {
-      "pl": "Kheee, dobre wino.",
+      "pl": "Khh, co za trunek.",
       "kr_sha256": "4b3315172808f4e637c811bc591863f1faa26967c81cf1118d8fd9492ba4acc4",
-      "en_sha256": "dbb261c6e754142753c167be85e9b4edaf9cce2856a84d80c2b28d3a19db5809",
-      "origin": "ai"
+      "en_sha256": "dbb261c6e754142753c167be85e9b4edaf9cce2856a84d80c2b28d3a19db5809"
     },
     "dataList[id=85SV-092].dlg": {
       "pl": "Jest luka.",
       "kr_sha256": "d63a909bef213853efd429c16ef31295d960ed5f9363e0d47b1346d912e526c0",
-      "en_sha256": "c4816ec39b7fa79a2eefa73973a3fe4f7d075f22318367355f387b5503240582",
-      "origin": "ai"
+      "en_sha256": "c4816ec39b7fa79a2eefa73973a3fe4f7d075f22318367355f387b5503240582"
     },
     "dataList[id=85SV-093_4].dlg": {
       "pl": "Ostateczne ścięcie.",
       "kr_sha256": "2222a8427acead2a00f6469ade7ef7b674a02287410734c1a15ba98e08a39c8e",
-      "en_sha256": "e2396c2a86ea3bbac4934031135dd759aeb2ef71330b80d345d338c61badb483",
-      "origin": "ai"
+      "en_sha256": "e2396c2a86ea3bbac4934031135dd759aeb2ef71330b80d345d338c61badb483"
     },
     "dataList[id=85SV-094_4].dlg": {
-      "pl": "Czemu wciąż masz tyle myśli?",
+      "pl": "Czemu ci tak pełno myśli w głowie?",
       "kr_sha256": "7c4da3f402e3ee2f293050a19f63c2f2046ee22c3a824d136965deca8bca8f55",
-      "en_sha256": "a0c1e8f189f7fcda9969d96f2d334be1651dc7056338bffe808ef74edf2dc1da",
-      "origin": "ai"
+      "en_sha256": "a0c1e8f189f7fcda9969d96f2d334be1651dc7056338bffe808ef74edf2dc1da"
     },
     "dataList[id=85SV-095].dlg": {
-      "pl": "Choćby mistrz był nie wiem jak dobry, jeśli małpujesz nawet jego wygląd…",
+      "pl": "Choćby mistrz był najlepszy, żeby naśladować nawet jego postać...",
       "kr_sha256": "147631021645e409baaa576b2d62fc82578f5ea9548ef07474b9bc97175bc292",
-      "en_sha256": "957f858c92daa4b348259430eebeaf395a11540e67ee55abdbb22c0b6a221d30",
-      "origin": "ai"
+      "en_sha256": "957f858c92daa4b348259430eebeaf395a11540e67ee55abdbb22c0b6a221d30"
     },
     "dataList[id=85SV-096].dlg": {
-      "pl": "No proszę… to ja jestem celem…",
+      "pl": "No proszę… akurat na mnie to szykować...",
       "kr_sha256": "30ea4bad6516a263219c28fe88e4235fb3d65ca40123d95ab652c8d8a97504be",
-      "en_sha256": "b4b69a7af0901d103531731483bcd41bbb1f7c678a5e5f8c8b76a1b684deedd5",
-      "origin": "ai"
+      "en_sha256": "b4b69a7af0901d103531731483bcd41bbb1f7c678a5e5f8c8b76a1b684deedd5"
+    },
+    "dataList[id=8SV-015].desc": {
+      "pl": "Jia Qiu - kwestia przy użyciu",
+      "kr_sha256": "874905844195efd226dab965adf3ab582d5a331a202fd4ae67c4a9084e126478",
+      "en_sha256": "874905844195efd226dab965adf3ab582d5a331a202fd4ae67c4a9084e126478"
     },
     "dataList[id=8SV-015].dlg": {
       "pl": "Odsłoń to.",
       "kr_sha256": "597d2fea3088877a4a566a3df8732c882e3e32fb45dcbe4a9f8ae5406fe38478",
       "en_sha256": "138089e90acba2161c3544ed14d8c2246adc39dc23716befa91e44a6536a0d4d"
     },
+    "dataList[id=8SV-016].desc": {
+      "pl": "Jia Qiu - wymuszone namierzenie Hong Lu 1",
+      "kr_sha256": "b259b329885339b6db0f46a9c3848876d7364fc14231c9723366816bdc8dc919",
+      "en_sha256": "b259b329885339b6db0f46a9c3848876d7364fc14231c9723366816bdc8dc919"
+    },
     "dataList[id=8SV-016].dlg": {
       "pl": "Choć tego nie wydobyłeś, nie zniknęło.",
       "kr_sha256": "9b2678556ffb890dd0ea7f4a7c60452a631e6caf474721bb3ae61cf4febd5e85",
       "en_sha256": "fba3ad05bf90183e6b39b30314c915e2afd5ccc14db3990e5158cd71eac9ead0"
+    },
+    "dataList[id=8SV-017].desc": {
+      "pl": "Jia Qiu - wymuszone namierzenie Hong Lu 2",
+      "kr_sha256": "c80399783f80907e87804553dfeca72ed46033a3f1a1e390c6268e92aeacecf9",
+      "en_sha256": "c80399783f80907e87804553dfeca72ed46033a3f1a1e390c6268e92aeacecf9"
     },
     "dataList[id=8SV-017].dlg": {
       "pl": "Jak długo zamierzasz to grzebać?",
       "kr_sha256": "a4d199247da87f5d4723309df455ec9858f82338ab09b174576edf4485a81daf",
       "en_sha256": "42cdd4de7d9e644dfa75ab439424f5278ebc7450fba50d540524e41f6c206b65"
     },
+    "dataList[id=8SV-018].desc": {
+      "pl": "Jia Qiu - wymuszone namierzenie Hong Lu: przegrane starcie",
+      "kr_sha256": "7fa1871e78d1d241c899340791a21362b4f8a71b6a0080fefcaab30193cb1331",
+      "en_sha256": "7fa1871e78d1d241c899340791a21362b4f8a71b6a0080fefcaab30193cb1331"
+    },
     "dataList[id=8SV-018].dlg": {
       "pl": "Pokaż więcej, wedle swej woli.",
       "kr_sha256": "f9e017ffc24e1538d26ff0d2c2cbaac5ab84ce595c9e0b5cab2e76af2e5bdf70",
       "en_sha256": "4f8d823c14362f810ccb693b7e0a7ee813f274395cad6864823577be65d4a099"
+    },
+    "dataList[id=8SV-019].desc": {
+      "pl": "Jia Qiu - wymuszone namierzenie Hong Lu: wygrane starcie",
+      "kr_sha256": "d70c096530fab81c2b352613871053dea2a3d17bd45d0ecb742050c6b862f39e",
+      "en_sha256": "d70c096530fab81c2b352613871053dea2a3d17bd45d0ecb742050c6b862f39e"
     },
     "dataList[id=8SV-019].dlg": {
       "pl": "Ten węzeł… wciąż nie chce się rozsupłać.",
       "kr_sha256": "7fe882d848f225534579b2b3b1d299d11ad8bd65e4f1c3b8991168c80a6dda17",
       "en_sha256": "914785d0f5d2539f4f52990275271a588b8a2c808e8f895668c0b2610366e78f"
     },
+    "dataList[id=8SV-020].desc": {
+      "pl": "Jia Qiu - przy użyciu ataku obszarowego",
+      "kr_sha256": "19d8d505843163b537203e14c14a98841738eca8ebccffe0866e7a4a0312a703",
+      "en_sha256": "19d8d505843163b537203e14c14a98841738eca8ebccffe0866e7a4a0312a703"
+    },
     "dataList[id=8SV-020].dlg": {
       "pl": "Czyżby twoi towarzysze przesłaniali twą wolę?\nZatem… przemówisz dopiero, gdy znajdą się w niebezpieczeństwie.",
       "kr_sha256": "1da790f4f517dcbb9cd1ed5f0cb6fe2bb19409dfdffadc7ea21522c2309612ab",
       "en_sha256": "43a0581c85a3fe6216c8d7307b436dc76b2f6b43b678204c97d4a78f9d1fba75"
+    },
+    "dataList[id=8SV-021].desc": {
+      "pl": "Jia Qiu - następna tura po przegranym starciu atakiem obszarowym",
+      "kr_sha256": "3be21cd22288f91a3e5e3fd00198e082bdeeead951d94ca1207bfa9648d1bf6e",
+      "en_sha256": "3be21cd22288f91a3e5e3fd00198e082bdeeead951d94ca1207bfa9648d1bf6e"
     },
     "dataList[id=8SV-021].dlg": {
       "pl": "Nie lękaj się, że to bez znaczenia. Na to przyjdzie czas, gdy wypowiesz swoje myśli.",
       "kr_sha256": "65964487fadf8090d358b73ad3aa52fe3251654d6a744d2ab0e8dc7e7f1ac933",
       "en_sha256": "68fe732a79e46a095b1448a9ef60fa625346ae4ca198a765a40e1b1352571352"
     },
+    "dataList[id=8SV-022].desc": {
+      "pl": "Jia Qiu - po zabiciu celu",
+      "kr_sha256": "8d221a5b586b5b02484c5702f6cfa892bb29a7e21554b50837968edd9adc94a0",
+      "en_sha256": "8d221a5b586b5b02484c5702f6cfa892bb29a7e21554b50837968edd9adc94a0"
+    },
     "dataList[id=8SV-022].dlg": {
       "pl": "Póki zegar nie tyknie… odpocznij chwilę.",
       "kr_sha256": "c506913990fc9a14d85907f70e864e81bcd2d6ee8b6de348293c2609571205f1",
       "en_sha256": "f439423a06e7c18d676e4706404374058fa0b35f2e3c7ccce1f3c3cc62a24de0"
+    },
+    "dataList[id=8SV-023].desc": {
+      "pl": "Jia Qiu - posługiwanie się Mao",
+      "kr_sha256": "96acf2c6dacc28cd17ecdbce9e5937ef9952f44630ccd0f78c5f9dede8ba3263",
+      "en_sha256": "96acf2c6dacc28cd17ecdbce9e5937ef9952f44630ccd0f78c5f9dede8ba3263"
     },
     "dataList[id=8SV-023].dlg": {
       "pl": "Tnij, Mao.",
       "kr_sha256": "b66053eacd5e654aa120a6010499e665033b5ae351192dc93ca65b679a96b092",
       "en_sha256": "f0a1d67af89bc169b86427a1e8e250d61ed2011039356927fa89542ad4c14b1b"
     },
+    "dataList[id=8SV-024].desc": {
+      "pl": "Jia Qiu - przywołanie Zilu",
+      "kr_sha256": "9aa98f21c9e7b2dfba70e2a9378764d9ced5fce3773ef05a1df9b05b644556a0",
+      "en_sha256": "9aa98f21c9e7b2dfba70e2a9378764d9ced5fce3773ef05a1df9b05b644556a0"
+    },
     "dataList[id=8SV-024].dlg": {
       "pl": "Zilu, słuchaj.",
       "kr_sha256": "6cf7c954712b376e20221506eed5b9d923f4579d194fd03001a06d2105201f88",
       "en_sha256": "1a9cfcf974ce05d154cdba4e1f138cb978220c49836d87f08c840a49061c4268"
+    },
+    "dataList[id=8SV-025].desc": {
+      "pl": "Lei Heng",
+      "kr_sha256": "704fef66e237b3678f20faedc8fcaca4a4c2b5d471640148527c844fdec78aa1",
+      "en_sha256": "704fef66e237b3678f20faedc8fcaca4a4c2b5d471640148527c844fdec78aa1"
     },
     "dataList[id=8SV-025].dlg": {
       "pl": "Ho… cosik umiecie?\nNie żal na was kulek, ady?",
       "kr_sha256": "807542685175e0c4962ad79c8481b94f92d0dbae44b9e5ad6ee7ea3de16e7951",
       "en_sha256": "f82165c8bde1abdbc5d650727f7af37b43d8c3e072c662671c25facd53eee873"
     },
+    "dataList[id=8SV-026].desc": {
+      "pl": "Lei Heng - przy użyciu: dość nabojów - mocna umiejętność",
+      "kr_sha256": "d087501a6167ae19ebc08ed0490d35301d8c561549bfe4fb9e5d659e35453f4e",
+      "en_sha256": "d087501a6167ae19ebc08ed0490d35301d8c561549bfe4fb9e5d659e35453f4e"
+    },
     "dataList[id=8SV-026].dlg": {
       "pl": "Oczy w górę, bo jak tak stać,\nto łeb poleci, ino!",
       "kr_sha256": "d3dd854379d9966c83ed60ff5d4b3a754fb687ea2cb9bedd57782d31ffb3abd4",
       "en_sha256": "03d8e7ae54db851f2be09fa83c87f1e52b811b752fa0a203511bfd3ab33d4b1a"
+    },
+    "dataList[id=8SV-027].desc": {
+      "pl": "Lei Heng - przy użyciu: za mało nabojów - mocna umiejętność",
+      "kr_sha256": "48887a9e0e3d1940b440a1bb708f932fdb5ea490c0c4ecdb1d7de1e33294e1fb",
+      "en_sha256": "48887a9e0e3d1940b440a1bb708f932fdb5ea490c0c4ecdb1d7de1e33294e1fb"
     },
     "dataList[id=8SV-027].dlg": {
       "pl": "No i co? To już cosik da się przyjąć?",
       "kr_sha256": "ab1c7297f9cb3fce3db24c97a383a10ef4b225661805fbb0bd6227bbf8163325",
       "en_sha256": "eac5743b93db0a721c2ab5f94e65e7f49164dcbfdc13b995542105f68f64583e"
     },
+    "dataList[id=8SV-028].desc": {
+      "pl": "Lei Heng - początek tury: bardzo mocna umiejętność",
+      "kr_sha256": "31be712a11c3db6ea911f2e83b258c5d0e988b80e6782955ab3fc62861dfcf19",
+      "en_sha256": "31be712a11c3db6ea911f2e83b258c5d0e988b80e6782955ab3fc62861dfcf19"
+    },
     "dataList[id=8SV-028].dlg": {
       "pl": "Teraz puszczę cosik dużego,\nino nie pozdychajcie i nie popsujcie zabawy!",
       "kr_sha256": "7e8e52e198fe93bfef6ac43ab6445eb816dbb572b8a011d3c3e4b4be3dc530c7",
       "en_sha256": "c21ad1cad1d579f591e386782a0690fc2e66a0721a91190a0ceaa4deb79cde40"
+    },
+    "dataList[id=8SV-029].desc": {
+      "pl": "Lei Heng - wygrane starcie: bardzo mocna umiejętność",
+      "kr_sha256": "0160c662c17c16740d6f30323cfbe778939df392ec154a8fcc9219400beab241",
+      "en_sha256": "0160c662c17c16740d6f30323cfbe778939df392ec154a8fcc9219400beab241"
     },
     "dataList[id=8SV-029].dlg": {
       "pl": "Ady, nie gadajcie,\nże już zmachani?",
       "kr_sha256": "13c010a4240529d4194358254282271221494b3e616a3def4aa1ba020c18a4f8",
       "en_sha256": "3afaff13844869c2d6fc35d3342afa584f92d3c3d84980ce1a3e8000eb720229"
     },
+    "dataList[id=8SV-030].desc": {
+      "pl": "Lei Heng - początek tury: zyskanie wzmocnienia przy [HP n% lub mniej]",
+      "kr_sha256": "fca2f2d53dc21afe735295c546883d50dd80d0192df363fbf06e74ac7f4257c7",
+      "en_sha256": "fca2f2d53dc21afe735295c546883d50dd80d0192df363fbf06e74ac7f4257c7"
+    },
     "dataList[id=8SV-030].dlg": {
       "pl": "No! Jak tak wychodzicie,\nto i mnie krew się grzeje.",
       "kr_sha256": "c565b644309d8a25f8b428ef4fdb3f28fc361bdb245a2cd11626dfe8be80d463",
       "en_sha256": "d8cfdbb49a05e1f4e04bbe4d1550cbde0d0c8760353f038cf921e72e27c52286"
+    },
+    "dataList[id=8SV-031].desc": {
+      "pl": "Lei Heng - przy użyciu: superatak przy [HP n% lub mniej] (",
+      "kr_sha256": "9bf91ace3dc7becf5f976f890dd93db690619d4d9eebbcfeff759bfb82364542",
+      "en_sha256": "9bf91ace3dc7becf5f976f890dd93db690619d4d9eebbcfeff759bfb82364542"
     },
     "dataList[id=8SV-031].dlg": {
       "pl": "Kto na tygrysa idzie!\nTen musi być gotów, że go zeżrą, przeca!",
       "kr_sha256": "aedf6e80daff9a4c88b62761a4ed359984b328e8735d529961b0d1601294b909",
       "en_sha256": "7b9598bf71139235feb865716f985c8fdf38bce9b06d7b44071c730d1c6bd7fc"
     },
+    "dataList[id=8SV-032].desc": {
+      "pl": "Lei Heng - początek tury: zmiana wzmocnienia przy [HP n% lub mniej]",
+      "kr_sha256": "43210ce068d91767a7984646645585314d89a14d94b5570f40146e53055de73f",
+      "en_sha256": "43210ce068d91767a7984646645585314d89a14d94b5570f40146e53055de73f"
+    },
     "dataList[id=8SV-032].dlg": {
       "pl": "Jak żeś zaczął tańce,\nto trza je dokończyć.",
       "kr_sha256": "e3692b09436bdd2ee79d793c88284b6d4b104997fd9aa5c2508990ac857448bc",
       "en_sha256": "9b3dfa698776fc55e9b9732a6be8efbe1c69a53b4c5b211858005255d80d23d5"
+    },
+    "dataList[id=8SV-034].desc": {
+      "pl": "Jia Huan - Stopień korozji E.G.O co najmniej n",
+      "kr_sha256": "343e969d9b8e73305b66a8b9f75eeb186c45ec2eb0f56ebda490dc6cdcc1ae67",
+      "en_sha256": "343e969d9b8e73305b66a8b9f75eeb186c45ec2eb0f56ebda490dc6cdcc1ae67"
     },
     "dataList[id=8SV-034].dlg": {
       "pl": "To obrzydliwe robactwo…\nnie będzie mi już zabierać czasu.",
       "kr_sha256": "df6917d6025a364bfcce91127005238b96c05db2192b89496acb8b9ada90c7ee",
       "en_sha256": "534a323078f2d4efaec089cc77d913b2d68bcb8bd5a433d782c34ee92c1fef34"
     },
+    "dataList[id=8SV-035].desc": {
+      "pl": "Jia Huan - Hong Lu jako główny cel",
+      "kr_sha256": "491191223a11fd05edfeb0a4568ed1119d2e18fe7228a7bac833294a486d3b2d",
+      "en_sha256": "491191223a11fd05edfeb0a4568ed1119d2e18fe7228a7bac833294a486d3b2d"
+    },
     "dataList[id=8SV-035].dlg": {
       "pl": "Nie udawaj, że się zmieniłeś.\nWtedy i teraz… dalej jesteś sukinsynem!",
       "kr_sha256": "e3d39a648da95d260002784adb8d92dc3d79b8ef6e17fb8082907761738f9cbd",
       "en_sha256": "99fd6579d813259c93afcccc7f2b5186a07dc6e87b344a2ec0d292ec6170af60"
+    },
+    "dataList[id=8SV-036].desc": {
+      "pl": "Jia Huan - tryb Spirali Pogardy",
+      "kr_sha256": "932aed94642eed5b3ec868587a27a2e0f658cfb82abcf90d6263cd6846640bea",
+      "en_sha256": "932aed94642eed5b3ec868587a27a2e0f658cfb82abcf90d6263cd6846640bea"
     },
     "dataList[id=8SV-036].dlg": {
       "pl": "…To E.G.O ma i taką moc?",
       "kr_sha256": "152d44a0a38a042d6c83b49f7656b598c82c15e3a874369625c046ccbb0ea6a1",
       "en_sha256": "fe07fbf515763882afe86b26fc6e1123ec7a6bd7abbb6b4f8e9dee21cc82e85c"
     },
+    "dataList[id=8SV-037].desc": {
+      "pl": "Jia Huan - przy użyciu ataku obszarowego",
+      "kr_sha256": "6a459f29cb7c276227cf048088c6c5db0c150b3ad1993895fe657df102e37236",
+      "en_sha256": "6a459f29cb7c276227cf048088c6c5db0c150b3ad1993895fe657df102e37236"
+    },
     "dataList[id=8SV-037].dlg": {
       "pl": "No, patrzcie!\nNa całą tę pogardę, co spadnie na te brudy!",
       "kr_sha256": "1dddad8eda014abb8582d3006c1d2a1e105924a43fff3fb8059952b64a498f6c",
       "en_sha256": "f40e76dc0d601dd5c519c41582298d61cab86f54c182881e45ecac1304c887ba"
+    },
+    "dataList[id=8SV-038].desc": {
+      "pl": "Jia Huan - początek walki: co najmniej n jednostek za cel",
+      "kr_sha256": "920522e1740f3e38f7712596b8c953b90a58ca45424d6b99cd6f6cc594fe2177",
+      "en_sha256": "920522e1740f3e38f7712596b8c953b90a58ca45424d6b99cd6f6cc594fe2177"
     },
     "dataList[id=8SV-038].dlg": {
       "pl": "Głupio zrobiliście.",
       "kr_sha256": "d2c68ada7d244034aad2143a9ec554568e02a044d8b2d5f509cc19e995069ff8",
       "en_sha256": "d38f1ec447e74af7971dedaa408296d8734a91a66b2fca3eaa31eaad0e163d72"
     },
+    "dataList[id=8SV-039].desc": {
+      "pl": "Gubo - Stopień korozji E.G.O co najmniej 10",
+      "kr_sha256": "cc399edb97f2752f8777feea50fbd621c1a31972c90652b200c14a0eccacfda5",
+      "en_sha256": "cc399edb97f2752f8777feea50fbd621c1a31972c90652b200c14a0eccacfda5"
+    },
     "dataList[id=8SV-039].dlg": {
       "pl": "Ponoć podejrzeliście wiosnę tamtego dnia.\nWspomnienie rzadkie nawet dla mnie.",
       "kr_sha256": "6cf9f580504aaa8e00dd374a12b9686333be7299205c330207616aeca4228816",
       "en_sha256": "79fe396e06d82c3093a79312fe71a6642c9bc0af9b4ff2bf592910d3bd54ef71"
+    },
+    "dataList[id=8SV-040].desc": {
+      "pl": "Gubo - wejście we wzorzec ostrzału",
+      "kr_sha256": "9824d83a95efaaa05b1849e07a722d09c383a4a86b2008d70add8ed9f4d4e393",
+      "en_sha256": "9824d83a95efaaa05b1849e07a722d09c383a4a86b2008d70add8ed9f4d4e393"
     },
     "dataList[id=8SV-040].dlg": {
       "pl": "Nie daj się przeszłości zwieść w osądzie.\nBo zachce mi się wszystko wysadzić.",
       "kr_sha256": "804f2b9fc303f28df22205b665e0fd77c292a44a5dbb7af6fcd104f3363545de",
       "en_sha256": "bea9457fed5bba5c79ac545865a3b4a6de2df55527459fa137959342982664ee"
     },
+    "dataList[id=8SV-041].desc": {
+      "pl": "Gubo - wejście we wzorzec zabijania sojuszników",
+      "kr_sha256": "dace17cb0212e1cb1ae78643fb9f2db64e59c5bd9dec48a6193f2ccf8e69de0d",
+      "en_sha256": "dace17cb0212e1cb1ae78643fb9f2db64e59c5bd9dec48a6193f2ccf8e69de0d"
+    },
     "dataList[id=8SV-041].dlg": {
       "pl": "Kto goni za wielką sprawą,\ntemu drobne ofiary zawsze są potrzebne.",
       "kr_sha256": "b0eedbc7f568141059ce5199f4476e3e4f8ef00d078eae93fda0d3db26e8eed3",
       "en_sha256": "b9d605d7bdadb267113838f11ee22ff2a8d8cfa37cf35ddacb9e381f517d828d"
+    },
+    "dataList[id=8SV-042].desc": {
+      "pl": "Gubo - HP poniżej n% / oglądanie trybu Spirali Pogardy",
+      "kr_sha256": "0a9f5cb077e10676e04f50d6c482bf66036f6c192968e38ab173bdf652b86d6c",
+      "en_sha256": "0a9f5cb077e10676e04f50d6c482bf66036f6c192968e38ab173bdf652b86d6c"
     },
     "dataList[id=8SV-042].dlg": {
       "pl": "…Fiu. Udało się.",
       "kr_sha256": "7ae371f639fd291224f11670ac0dc221fdad224ef0f13d3d4293b120d23e2980",
       "en_sha256": "d6a993d6a924df68b992ed4527ef7847410d4858f0af3f0f3698c480be20220c"
     },
+    "dataList[id=8SV-051].desc": {
+      "pl": "Jia Mu - przy użyciu: uwięzienie Hong Lu",
+      "kr_sha256": "0091b9017c423cd8be87a9ac994c9fd375f92daa3ee762efad1a42992cd22c52",
+      "en_sha256": "0091b9017c423cd8be87a9ac994c9fd375f92daa3ee762efad1a42992cd22c52"
+    },
     "dataList[id=8SV-051].dlg": {
       "pl": "Spełnij swoje przeznaczenie!",
       "kr_sha256": "ef86e555bf3b196db9ed7d9a6f5df8cdebe660c56866f8085cb21ec5358aac9b",
       "en_sha256": "fc44a8871c1e0e05d63310ca0040209bffeeab6746b3a3e6b4b2955eefc52883"
+    },
+    "dataList[id=8SV-052].desc": {
+      "pl": "Jia Mu - przy użyciu: nieudane uwięzienie Hong Lu",
+      "kr_sha256": "19e811bc6ec1ceda98fce9cd45acfa2a1fa240345fcefdf2d6aa62a9da2cb483",
+      "en_sha256": "19e811bc6ec1ceda98fce9cd45acfa2a1fa240345fcefdf2d6aa62a9da2cb483"
     },
     "dataList[id=8SV-052].dlg": {
       "pl": "Jak śmiesz!",
       "kr_sha256": "b4de2636b5ac86578fd669681268845a663803fa1cddde29b0b950e88f3d1fba",
       "en_sha256": "77c3a11dc30bab04b2b0c5a3f5c1a3bbd4e46e8db173af922597e368f85bdf05"
     },
+    "dataList[id=8SV-053].desc": {
+      "pl": "Jia Mu - początek tury: utworzenie Baoyu",
+      "kr_sha256": "7fb229f527b404a0a42ffc796ddcfecde397b1628dfe7d01e0a660ac37941a43",
+      "en_sha256": "7fb229f527b404a0a42ffc796ddcfecde397b1628dfe7d01e0a660ac37941a43"
+    },
     "dataList[id=8SV-053].dlg": {
       "pl": "Niebiańscy Starsi! Shi Miyin… znów przyniosła klejnot!\nŚliczny klejnot… co upiększy Hongyuan!",
       "kr_sha256": "1f338e1bc5f4cc9d1c426e259b505b0e5ff230541f0b622ae320ad531805eb01",
       "en_sha256": "b2b882bad0ddd841b2da709eb6658afcd8dde736ce19b5402cbfa192cf662d28"
+    },
+    "dataList[id=8SV-054].desc": {
+      "pl": "Jia Mu - początek tury: zniszczenie Baoyu",
+      "kr_sha256": "afff7c117a5059f9867bc1608e49b93b0112c05cb299de61ec13a4611e5f5239",
+      "en_sha256": "afff7c117a5059f9867bc1608e49b93b0112c05cb299de61ec13a4611e5f5239"
     },
     "dataList[id=8SV-054].dlg": {
       "pl": "Nie może być!\nObcy śmią pożądać skarbu Daguanyuan!",
       "kr_sha256": "9fc6162ed8d5a09888d382fe2ed5b0e63adddefdc58eb4611386461198e95c92",
       "en_sha256": "02f121a6e05fde90127a442b73022de289eb70c7dd33ba18e8bb749eefe81aa6"
     },
+    "dataList[id=8SV-055].desc": {
+      "pl": "Jia Mu - przy użyciu: otrzymanie wzmocnienia",
+      "kr_sha256": "1dfa8c264185a3470183c95bd5a5823bf42a77642eba136dd8e678ce11724851",
+      "en_sha256": "1dfa8c264185a3470183c95bd5a5823bf42a77642eba136dd8e678ce11724851"
+    },
     "dataList[id=8SV-055].dlg": {
       "pl": "Kochacie mnie, prawda?\nWiedziałam, Nieśmiertelny Robaku!",
       "kr_sha256": "f7ab4140707c62175eeca955c7ac6b8181ed6caf27f459678112ecb296124a0c",
       "en_sha256": "ab5e6cbbc4dd55df6c32d1a58b096e972e056d7c4e84cf2ba8dda11cb1f5d0f5"
+    },
+    "dataList[id=8SV-056].desc": {
+      "pl": "Jia Mu - HP Lektyki 0",
+      "kr_sha256": "e2f886221b46a62deb11630a880c14005b826bd2d9cf50e849851773651ab44f",
+      "en_sha256": "e2f886221b46a62deb11630a880c14005b826bd2d9cf50e849851773651ab44f"
     },
     "dataList[id=8SV-056].dlg": {
       "pl": "Nie!!!!!!",
       "kr_sha256": "002b30ca08226aace12866c433997b243780e3b117043cf583eb4526415e717c",
       "en_sha256": "e8105388cf4db4ad4bc9fe994e539f50ca17dd049032a3ba26682fb1975df957"
     },
+    "dataList[id=8SV-057].desc": {
+      "pl": "Jia Mu - przy użyciu: przywołanie Starszego Drzewa",
+      "kr_sha256": "c2a9807993c1046e834b1b4010f59c0d32de4bc37c2a5f34a5df57c39109a686",
+      "en_sha256": "c2a9807993c1046e834b1b4010f59c0d32de4bc37c2a5f34a5df57c39109a686"
+    },
     "dataList[id=8SV-057].dlg": {
       "pl": "Dajcie ją Miyin.\nCałą mądrość Hongyuan…!",
       "kr_sha256": "9c59d7203fde83a9432dab8b8f8f915190ed2ef9a2edd72622093cd46bfed84f",
       "en_sha256": "e9eda9128a7121370d54eab4e91a1cfd38fc4fe558c415b9aac386d1c4d7c02d"
+    },
+    "dataList[id=8SV-058].desc": {
+      "pl": "Jia Mu - przy użyciu: wchłonięcie Starszego Drzewa",
+      "kr_sha256": "b7858a81e125d48e0240aa793fe6b9150076e67cde764ed26d3ecfe66f1f9bb2",
+      "en_sha256": "b7858a81e125d48e0240aa793fe6b9150076e67cde764ed26d3ecfe66f1f9bb2"
     },
     "dataList[id=8SV-058].dlg": {
       "pl": "Stań się jednym z bezkresną historią Hongyuan!",
       "kr_sha256": "44f6353930515f6c7a625c983a9e9a33c33c1fb0062246181cd85ee576749686",
       "en_sha256": "ad78e349cc111eb8d06c002fa93e1b8340ef19efab0517ebb667f2f1ad086895"
     },
+    "dataList[id=8SV-059].desc": {
+      "pl": "Jia Mu - początek tury: Najwyższa Nieśmiertelność, przełamanie nieudane",
+      "kr_sha256": "613362168c2f490561d78baa93a4488a3987257c7e3404589bf048cda5fb02bf",
+      "en_sha256": "613362168c2f490561d78baa93a4488a3987257c7e3404589bf048cda5fb02bf"
+    },
     "dataList[id=8SV-059].dlg": {
       "pl": "Wyrwaliśmy się z kręgu życia i śmierci…\nHongyuan także będzie trwał nieśmiertelny na wieki!",
       "kr_sha256": "3bba0ed4d59494cffc1199fcf07ea2cd8a7c1d878ae0ea49d4851b193ebfbfd4",
       "en_sha256": "6a8c7c2cfb09b8e0c71a2bae9ffbbae191ef6c6e7b4ca1b5d089d6b76d798845"
     },
+    "dataList[id=8SV-060].desc": {
+      "pl": "Jia Mu - początek tury: Najwyższa Nieśmiertelność, przełamanie",
+      "kr_sha256": "a3ab1639b79e8acf21fb37a6e96798767b497e529f51592cd0d1885e15326fe0",
+      "en_sha256": "a3ab1639b79e8acf21fb37a6e96798767b497e529f51592cd0d1885e15326fe0"
+    },
     "dataList[id=8SV-060].dlg": {
       "pl": "Ach… nie dopełniwszy obowiązku… taka hańba…",
       "kr_sha256": "71d12bc311f9f14aca68724d2cff451ef79005d88942254f2bc0a658607f920f",
       "en_sha256": "545034ff4848760afe9680aae0d03c7b0768057a5b4a65530641d2a57a27575e"
+    },
+    "dataList[id=8SV-061].desc": {
+      "pl": "Jia Mu - przy użyciu: mocny atak obszarowy",
+      "kr_sha256": "ddf058bd264c59f9d55be4380ca98715a096818f6a538953d34e8f67e277f25c",
+      "en_sha256": "ddf058bd264c59f9d55be4380ca98715a096818f6a538953d34e8f67e277f25c"
     },
     "dataList[id=8SV-061].dlg": {
       "pl": "Poddaj się!",
@@ -676,8 +1013,12 @@
     "dataList[id=8sv-097].dlg": {
       "pl": "Zanim spadnie deszcz… ja…",
       "kr_sha256": "244b8ebb604736211faaa543a44d2fc98bebbe6d79abbbb24e1a40c66a89078d",
-      "en_sha256": "a857e397669df04bfd6f476c31d072ebbe09ed69e5106c1a44beee233a80e352",
-      "origin": "ai"
+      "en_sha256": "a857e397669df04bfd6f476c31d072ebbe09ed69e5106c1a44beee233a80e352"
+    },
+    "dataList[id=battle_1137_FirstKill].desc": {
+      "pl": "specjalny dymek: Jia Qiu, pierwsze zabicie",
+      "kr_sha256": "755018c6d3fc52f1c9b1d38ed85678937447aacb34899e4c893ddf72098e0287",
+      "en_sha256": "755018c6d3fc52f1c9b1d38ed85678937447aacb34899e4c893ddf72098e0287"
     },
     "dataList[id=battle_1137_FirstKill].dlg": {
       "pl": "Skoro stajecie do ważnej walki,\npostawcie na nią życie, choćby miało zostać cofnięte.",
@@ -709,110 +1050,220 @@
       "kr_sha256": "08f50ace34e6dc9eaccfe878276775203d53a1fd0db6dcaff2c98f0a9bbfd6f3",
       "en_sha256": "fa18964be4bd409db526c98c450e461ffb5a10f10e02623507f6408ceadd12c0"
     },
+    "dataList[id=battle_eE_10415_10].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Araya: 2. faza, 2. tura",
+      "kr_sha256": "05ce342b4c2e1e828d42d41d0f84877807dcc98d032ec706120c644ae72ed51e",
+      "en_sha256": "05ce342b4c2e1e828d42d41d0f84877807dcc98d032ec706120c644ae72ed51e"
+    },
     "dataList[id=battle_eE_10415_10].dlg": {
       "pl": "Kwiaty zakwitną i zwiędną, a i tak nic nie wróci.",
       "kr_sha256": "7adcbe03545f95d7f12aac70d0af965b2778a10e10a05f15d4ed0edbd3914187",
       "en_sha256": "fdae151863abb01e9fa882f54a19c783f909e7e98fdb7b3133eec4f8ef10a001"
+    },
+    "dataList[id=battle_eE_10415_11].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Araya: 2. faza, 3. tura",
+      "kr_sha256": "deda29f1c87ca2038d813058d1ea98f267900615e3cb490a5ff30e46782fd92d",
+      "en_sha256": "deda29f1c87ca2038d813058d1ea98f267900615e3cb490a5ff30e46782fd92d"
     },
     "dataList[id=battle_eE_10415_11].dlg": {
       "pl": "Pewnie nie było dnia, w którym nie chciałaś płakać.",
       "kr_sha256": "412519f37abdbb2b9ecbff341d50e32b1cfc20f77db6195138a7831ffd3a72ab",
       "en_sha256": "d46a824fa9820a7ab8dbd86b20f10c1e1ea920d5895b071678f96a671b4489c8"
     },
+    "dataList[id=battle_eE_10415_12].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Araya: 2. faza, 4. tura (powinno być słychać współczucie / musi być litość)",
+      "kr_sha256": "ddb9988ea752f37f03ea64ca377356ec0505c2ab0b8bb0179a715226fede4591",
+      "en_sha256": "ddb9988ea752f37f03ea64ca377356ec0505c2ab0b8bb0179a715226fede4591"
+    },
     "dataList[id=battle_eE_10415_12].dlg": {
       "pl": "Tak. Przetnij je. Wszystkie, do ostatniej, przetnij tutaj.",
       "kr_sha256": "92ed7db019d1be494573a449dc46d5f40a3d215d62a65be2f8c7c06c281c164e",
       "en_sha256": "a6b46a3ef7255522ccc7a27082765775c6bf0a572759fff6d256d342f5069f30"
+    },
+    "dataList[id=battle_eE_10415_13].desc": {
+      "pl": "Easter egg - walka główna (dolna) - spotkanie z Rien",
+      "kr_sha256": "7566859c66b880bc5ebd77c9adb3c7805cf80fd14bc3687d959d765c8f30bb05",
+      "en_sha256": "7566859c66b880bc5ebd77c9adb3c7805cf80fd14bc3687d959d765c8f30bb05"
     },
     "dataList[id=battle_eE_10415_13].dlg": {
       "pl": "Ten wstrętny hałas… To ty. Byt, który muszę tu przeciąć i wymazać.",
       "kr_sha256": "15ac75c99995e799dd647aa62b870c82a74e72050780bcbd894551f035fe7b62",
       "en_sha256": "afe69bd0c7d6f933625e8234c1010092ada702fc504f2346ea4d23dfb37cdeab"
     },
+    "dataList[id=battle_eE_10415_14].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Rien: założone Furioso (1. faza)",
+      "kr_sha256": "5d59cde6677f983489ec9968aea5846c54dd83abdeb8cf0384219eb49ff266b9",
+      "en_sha256": "5d59cde6677f983489ec9968aea5846c54dd83abdeb8cf0384219eb49ff266b9"
+    },
     "dataList[id=battle_eE_10415_14].dlg": {
       "pl": "Pewnie chciałeś, żeby przyszedł taki dzień. Tak jak chciał ten twój wspaniały bóg.",
       "kr_sha256": "614f79cd55dd46f716f943a24d96ba01398f396366755c8a176bf1613cf68a84",
       "en_sha256": "a19ea50caec866d3d19cf7c6f5090550bbcc60b3b4710854973f6a66af4f9350"
+    },
+    "dataList[id=battle_eE_10415_15].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Rien: założone Furioso (2. faza)",
+      "kr_sha256": "7eabe4a54aa7e683437f66b6e2dfd91644476c88c37ef42dd3acbc4219c803a7",
+      "en_sha256": "7eabe4a54aa7e683437f66b6e2dfd91644476c88c37ef42dd3acbc4219c803a7"
     },
     "dataList[id=battle_eE_10415_15].dlg": {
       "pl": "To ty powinieneś być w piekle, nie ja.",
       "kr_sha256": "fcd378c1f6c2783dffaa9db10e6dcc3d4f46267731dcacb019bc26d8326e2826",
       "en_sha256": "7f30e4d2110021e28d4e77137b9dc341b8976ebd34282c4d929daa274982dde3"
     },
+    "dataList[id=battle_eE_10415_16].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Rien: tura finałowej inscenizacji",
+      "kr_sha256": "b4f4a3999e826580643489332c3778ce09c5da31404e2d8292c79cfcb95a7be0",
+      "en_sha256": "b4f4a3999e826580643489332c3778ce09c5da31404e2d8292c79cfcb95a7be0"
+    },
     "dataList[id=battle_eE_10415_16].dlg": {
       "pl": "Muszę je przeciąć.\nZanim zmiażdżą mnie nici splątane bez pytania… tym mieczem…! Wszystkie…! Muszę je przeciąć!",
       "kr_sha256": "ff0fa76f225eea21816bc4bb1c06f9149794678d88b398b7e1437b4148ca829b",
       "en_sha256": "5f1eee9794d27030a75df3c8d9074729a0fdf0def09c7854cfc4846b88b0c5a1"
+    },
+    "dataList[id=battle_eE_10415_17].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Valenciną",
+      "kr_sha256": "72ce49764a709bcecaa3becf48a59528480e2716b2c9b3d88b3b6f84f1bfe0f1",
+      "en_sha256": "72ce49764a709bcecaa3becf48a59528480e2716b2c9b3d88b3b6f84f1bfe0f1"
     },
     "dataList[id=battle_eE_10415_17].dlg": {
       "pl": "Nie pytaj o powody. Tak jak kopałaś mnie, kiedy tylko miałaś ochotę, ja też po prostu tnę, kiedy mam ochotę.",
       "kr_sha256": "7cf9436a42230dcc44481f3f3396413d03e9715f5224ecc68c91c87747e98d14",
       "en_sha256": "19f726f4a5acc683214fbc30c11c3e503ad7e287ac494646095d188f9f7a76b8"
     },
+    "dataList[id=battle_eE_10415_18].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Rien",
+      "kr_sha256": "2deabe93a1459132b19004a10bf9ce7fb9a014fcb146be8a898ee7771f5e4d4c",
+      "en_sha256": "2deabe93a1459132b19004a10bf9ce7fb9a014fcb146be8a898ee7771f5e4d4c"
+    },
     "dataList[id=battle_eE_10415_18].dlg": {
       "pl": "Oby chociaż twoja śmierć nie była po myśli boga. Tylko wtedy i mnie spotka radość.",
       "kr_sha256": "7fefda0029af646dac679c656ed584b43e37c72372635b4265e41815f25590e1",
       "en_sha256": "1f8da0eb1be388998ba1daf37887595350c8b7c12e9f85c040ce8e2a03ca20f1"
+    },
+    "dataList[id=battle_eE_10415_19].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Matthiasem",
+      "kr_sha256": "5d37841d799aee8567d421261794b90680700ec545c409b045eea972f7d8e41d",
+      "en_sha256": "5d37841d799aee8567d421261794b90680700ec545c409b045eea972f7d8e41d"
     },
     "dataList[id=battle_eE_10415_19].dlg": {
       "pl": "Relikt, łańcuchy, zabawki. I życie. Wszystko, co ci drogie… posiekam i zniszczę.",
       "kr_sha256": "1e3d923d1d5eccb4604004745292d6e68e67d3cafb937042c0ff9d761f144064",
       "en_sha256": "ee5174f48ec2f1877871e2c19b7c7d598663583daabab5433773086395c45edb"
     },
+    "dataList[id=battle_eE_10415_1].desc": {
+      "pl": "Easter egg - walka główna (górna) - spotkanie z Lucio",
+      "kr_sha256": "843d7608594a7b8739c517b29dbba6f84dd95ec30b4858d7553adabb4705fbf0",
+      "en_sha256": "843d7608594a7b8739c517b29dbba6f84dd95ec30b4858d7553adabb4705fbf0"
+    },
     "dataList[id=battle_eE_10415_1].dlg": {
       "pl": "Wytnę cię, żebyś nie śmiał mnie naśladować…",
       "kr_sha256": "05f8ae777f0527b0e969aaf266d6bbb61db8dc67db9144a15dae2c4dc0584bca",
       "en_sha256": "5ff430f79983d781e6dc34402a7e0a858a1a48e25d4c69b5754a0a78b0085bc2"
+    },
+    "dataList[id=battle_eE_10415_20].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Callisto",
+      "kr_sha256": "c9abfb16376a33dd13f537ada6f50696311bdff8b3dd816c86b2c2b1e021eec4",
+      "en_sha256": "c9abfb16376a33dd13f537ada6f50696311bdff8b3dd816c86b2c2b1e021eec4"
     },
     "dataList[id=battle_eE_10415_20].dlg": {
       "pl": "Gdy przetnie cię ten miecz, ucieszysz się, że dzieło zaraz będzie gotowe, czy zasmucisz, że giniesz tuż przed jego ukończeniem?",
       "kr_sha256": "4e24b29cf626d592e5d679c7b9a4de659b70e9ea85a6516e0c9eec987264e205",
       "en_sha256": "2b783b93e4696a6617304808222a10458710447b9e36f37e95ceeb6d5487b1b4"
     },
+    "dataList[id=battle_eE_10415_21].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Sorą",
+      "kr_sha256": "7362c64f522033c490d04934fed58cf6ecd9f74de831b47c49acd384ac1583d1",
+      "en_sha256": "7362c64f522033c490d04934fed58cf6ecd9f74de831b47c49acd384ac1583d1"
+    },
     "dataList[id=battle_eE_10415_21].dlg": {
       "pl": "To irytujące pikanie… Już wiem, czemu Arayashiki cię pocięła.",
       "kr_sha256": "d26535bc02e42dff5439c32072c455f8b432f2d4b7db66a94a2086110dbd5e45",
       "en_sha256": "15413cff9dd46edf8ed512457c4bf0fb621f59db231038b4692eb67e3d1f5e50"
+    },
+    "dataList[id=battle_eE_10415_22].desc": {
+      "pl": "Easter egg - Lustrzany Loch (ukryte) - spotkanie z Ren",
+      "kr_sha256": "0a2c248b2910ff20924c206aa255912fe26f24580748780c55c41575aa1d6d7f",
+      "en_sha256": "0a2c248b2910ff20924c206aa255912fe26f24580748780c55c41575aa1d6d7f"
     },
     "dataList[id=battle_eE_10415_22].dlg": {
       "pl": "…Podobny. Choć nigdy się nie splątaliśmy.",
       "kr_sha256": "0e2b47a29923e6d10e5d68f953def43a6c7fd701b1d5d8d03837d2dfbcc71a25",
       "en_sha256": "3c869910ccaf858668b2aeb90a71fb87ce64126774f2ff9b8f9dffe7c8a79d3c"
     },
+    "dataList[id=battle_eE_10415_2].desc": {
+      "pl": "Easter egg - walka główna (górna) - spotkanie z Ren",
+      "kr_sha256": "ffa4f0f6220469a1c5e19b50db42ab66a6a398e4c64af7a7980cb668a3df803d",
+      "en_sha256": "ffa4f0f6220469a1c5e19b50db42ab66a6a398e4c64af7a7980cb668a3df803d"
+    },
     "dataList[id=battle_eE_10415_2].dlg": {
       "pl": "Ty… kim jesteś? W Domu Pająków nie było nikogo takiego jak ty.",
       "kr_sha256": "5f558499932cdcc7ab1c75a22e7a8ebf97437f39f885919496606b8f1a0e4500",
       "en_sha256": "2be4274272734e5bdb0cacc442f7d1cd61f84fa41e0c00c063565c7463cddbdd"
+    },
+    "dataList[id=battle_eE_10415_3].desc": {
+      "pl": "Easter egg - walka główna (górna) - spotkanie z Albiną",
+      "kr_sha256": "627bbb8878f216a7c2b92f4a5298c0538fa9aa04c7689b85cce9328075dca775",
+      "en_sha256": "627bbb8878f216a7c2b92f4a5298c0538fa9aa04c7689b85cce9328075dca775"
     },
     "dataList[id=battle_eE_10415_3].dlg": {
       "pl": "…Pod zbroją jest przynajmniej mniej obrzydliwa.",
       "kr_sha256": "0426f4a678600ffa4a6a2e88dfba15f09844766953eee6423323311ed0f6dcf9",
       "en_sha256": "e32259e6af8eda69ea4317a7be07eb1d8566c14ee66aa72374d46c5dd68f212e"
     },
+    "dataList[id=battle_eE_10415_4].desc": {
+      "pl": "Easter egg - walka główna (środkowa) - spotkanie z Sorą",
+      "kr_sha256": "bcdb3851cb85f502c62b5c387ae4daeca672fceb71e83ae66e76c565c1a8851e",
+      "en_sha256": "bcdb3851cb85f502c62b5c387ae4daeca672fceb71e83ae66e76c565c1a8851e"
+    },
     "dataList[id=battle_eE_10415_4].dlg": {
       "pl": "Może ten irytujący dźwięk ucichnie, jak cię porzucę tam, gdzie nikt nie szuka, żeby nie został nawet kształt.",
       "kr_sha256": "b8a7bbe73187f8c5bae83931a2db98d595a88f0b6b9a362fca892f067c0f4dfb",
       "en_sha256": "b151b379706d232a87bbe9fea378e60c448a25b5a3c7a589594a6e5f7e6b8c88"
+    },
+    "dataList[id=battle_eE_10415_5].desc": {
+      "pl": "Easter egg - walka główna (środkowa) - 1. spotkanie z Ojcem Małego Palca",
+      "kr_sha256": "b3817254581410a16dd8e479c6bab1a35a35a5b9cc618a0dac3cfcaca80af02a",
+      "en_sha256": "b3817254581410a16dd8e479c6bab1a35a35a5b9cc618a0dac3cfcaca80af02a"
     },
     "dataList[id=battle_eE_10415_5].dlg": {
       "pl": "…I tu jest jeszcze ktoś taki jak ja.",
       "kr_sha256": "c7ca518fad5eb2304db84be3b96759f8d4f75df47641e3139651f3fd68913c95",
       "en_sha256": "dcce90fdcded9408ba4bf81d23d190c6ba3bf162907acbc80bd0a7196dcabac9"
     },
+    "dataList[id=battle_eE_10415_6].desc": {
+      "pl": "Easter egg - walka główna (dolna) - 2. spotkanie z Ojcem Małego Palca",
+      "kr_sha256": "d5d5f0978fd9236e313ddf04405c6f26d158725dcaf39f16f62b7b7acef2e383",
+      "en_sha256": "d5d5f0978fd9236e313ddf04405c6f26d158725dcaf39f16f62b7b7acef2e383"
+    },
     "dataList[id=battle_eE_10415_6].dlg": {
       "pl": "Widzę je. Czasy, które się w ciebie wplątują.",
       "kr_sha256": "97aa00e624c94b7c103ec449f0670f1a14ee7431606b64450960fd68988c0ed3",
       "en_sha256": "353e135a81e3c5443d0f071d2fc5dfe56138ee02c81abed2dc24a48a1430a398"
+    },
+    "dataList[id=battle_eE_10415_7].desc": {
+      "pl": "Easter egg - walka główna (dolna) - 3. spotkanie z Ojcem Małego Palca",
+      "kr_sha256": "eadbeae6ca2a6b99a0cebf75b7750e61eab6d890eea36c3b08bc1dd3edde316d",
+      "en_sha256": "eadbeae6ca2a6b99a0cebf75b7750e61eab6d890eea36c3b08bc1dd3edde316d"
     },
     "dataList[id=battle_eE_10415_7].dlg": {
       "pl": "Ja wymażę siebie, a ty, mam nadzieję, zdołasz wymazać siebie.",
       "kr_sha256": "152aa1b1ed5d2a1bd7b333b660f38e56abacf86b77af323b5a4a1c170ed5f661",
       "en_sha256": "bebdf914f43bc3c3191e978c9395a36d455cc7ffaf486dc6cf4ecce416098d2d"
     },
+    "dataList[id=battle_eE_10415_8].desc": {
+      "pl": "Easter egg - walka główna (dolna) - spotkanie z Arayą",
+      "kr_sha256": "ea639f0222ff8ee09f3fd0e567b41f1248d372fe7a3f033679608c4c09eb6e63",
+      "en_sha256": "ea639f0222ff8ee09f3fd0e567b41f1248d372fe7a3f033679608c4c09eb6e63"
+    },
     "dataList[id=battle_eE_10415_8].dlg": {
       "pl": "Biedactwo, spotkałaś wzrokiem niebo, którego nie chciałaś oglądać, i zaczęłaś mieć nadzieję?",
       "kr_sha256": "39524f764676fb7e93fb0aef8afdc0b084ad3839272d04e107d7ebf5ba03e395",
       "en_sha256": "64ed160dcf6d430b9e9b5ee3712ad5d5f0558c5d265a2b3c5b38c5b80762c1c2"
+    },
+    "dataList[id=battle_eE_10415_9].desc": {
+      "pl": "Easter egg - walka główna (dolna) - Araya: początek 2. fazy",
+      "kr_sha256": "ef05683ef67788977520526f28cc4d6e9182f7fb715e69cd49565944687e73de",
+      "en_sha256": "ef05683ef67788977520526f28cc4d6e9182f7fb715e69cd49565944687e73de"
     },
     "dataList[id=battle_eE_10415_9].dlg": {
       "pl": "Choćby mówić i mówić, nie zapamięta.",
@@ -874,20 +1325,40 @@
       "kr_sha256": "2a4bfaba6913150439a7f504b05909140a622c70a279950a80b3df7e94c2df68",
       "en_sha256": "52a3b500b7ab3896b3a63c3f22a90e542978b07700e7eb88908dcd27b13da676"
     },
+    "dataList[id=battle_react_10310_10].desc": {
+      "pl": "specjalny dymek: Zarządca La Manchalandu Don Quixote",
+      "kr_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220",
+      "en_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220"
+    },
     "dataList[id=battle_react_10310_10].dlg": {
       "pl": "…Marzenie porzucone dla rodziny?\nI to przez kogoś, kto tak głośno wołał o marzeniach…?",
       "kr_sha256": "ac2a71651272d5ebe501f210989b59856d2e025b14efd73ec125dd7ed85ef50c",
       "en_sha256": "634429b9c9969756c2e934feecb655d587601146ba8f1114be56177f0345955e"
+    },
+    "dataList[id=battle_react_10310_11].desc": {
+      "pl": "specjalny dymek: Zarządca La Manchalandu Don Quixote",
+      "kr_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220",
+      "en_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220"
     },
     "dataList[id=battle_react_10310_11].dlg": {
       "pl": "Nie… to nie to samo, co moja siostra.",
       "kr_sha256": "aff35c46bca8d49aadfc96c7ae36b4fe9e757de4fb8f7143fd2f77cf8612df61",
       "en_sha256": "2f1f0c82c8d7c63ad3b2245dfad299221ecc9895b6406d129491da75ade4e586"
     },
+    "dataList[id=battle_react_10310_12].desc": {
+      "pl": "specjalny dymek: Zarządca La Manchalandu Don Quixote",
+      "kr_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220",
+      "en_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220"
+    },
     "dataList[id=battle_react_10310_12].dlg": {
       "pl": "Podnosić ostrze na wyższego krewniaka.\nTaka niegodziwość wymaga kary. Mnie też kiedyś…",
       "kr_sha256": "2727559e054d844d4ec30d75c695374e03b17ef2cf8d4529bce6eea94f44c470",
       "en_sha256": "9a6647f58ad784a90bc223cb45303b2c9a02959fc1d6340288ac691ebd04b9c7"
+    },
+    "dataList[id=battle_react_10310_13].desc": {
+      "pl": "specjalny dymek: Zarządca La Manchalandu Don Quixote",
+      "kr_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220",
+      "en_sha256": "48a666172e6441fb0be01f7df773b2ba4768c91e4a9c262a5771b89b2f8f1220"
     },
     "dataList[id=battle_react_10310_13].dlg": {
       "pl": "Te rany…\nTutejszy Proboszcz też obwinia siebie.",
@@ -964,105 +1435,210 @@
       "kr_sha256": "bd60cc548bc64a937acd2b45b85523f88db8bf1054b481e1aac67645c3b59316",
       "en_sha256": "be0919f72cfa35acbc3a6b95bbe1b642160911ee7e5f9101f16f844857b8ffe2"
     },
+    "dataList[id=battle_react_10613_10].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Huan",
+      "kr_sha256": "87a9efd35f7d6307eb61632b75801f26284c0943e0161499c15d9c1fb9081f1f",
+      "en_sha256": "87a9efd35f7d6307eb61632b75801f26284c0943e0161499c15d9c1fb9081f1f"
+    },
     "dataList[id=battle_react_10613_10].dlg": {
       "pl": "Zemsta za Jia Huana nie powinna już wiele dla ciebie znaczyć… Ty, który rozprawiałeś przede mną o racjach, śmiesz teraz pokazywać tylko podłość i emocje?",
       "kr_sha256": "23b4e116580cca2ca5c0416c82e45073c3ef4b36926ccded3925c1fb2d314a6a",
       "en_sha256": "37c89d01103d151bfa313f2241a65123133738a00c9152894267b4aa43f35e22"
+    },
+    "dataList[id=battle_react_10613_6].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Mu, 1. faza",
+      "kr_sha256": "aa134e31adb4f812e6f6d3a233fa2e8ff0bfbfa2a816dff2144fcda974a54680",
+      "en_sha256": "aa134e31adb4f812e6f6d3a233fa2e8ff0bfbfa2a816dff2144fcda974a54680"
     },
     "dataList[id=battle_react_10613_6].dlg": {
       "pl": "Ha… ha, ha! Znów mogę własnoręcznie ściąć stare upiory omamione nieśmiertelnością? Nic lepszego nie mogło mnie spotkać!",
       "kr_sha256": "2f9413858b466594c28176bd0df80afec3e6eb6abb00cc48a4e5545f2b6b8d8a",
       "en_sha256": "1c089376a18670ced1d10e4a887dc5138edf59def816f5308288478a68a98fea"
     },
+    "dataList[id=battle_react_10613_701].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - ucieczka z Baoyu Jia Mu",
+      "kr_sha256": "bd13e8ad5f5c0eb056cc6f02037c1e128c3425b29bef772b26546529d544edb2",
+      "en_sha256": "bd13e8ad5f5c0eb056cc6f02037c1e128c3425b29bef772b26546529d544edb2"
+    },
     "dataList[id=battle_react_10613_701].dlg": {
       "pl": "Nigdy nie tkwiłem w tej plugawej kołysce i nigdy nie będę! Ani przez chwilę.",
       "kr_sha256": "1e621876cc666d45eca52fde6286b5b8d8cfa202882885eb18a8f83f7c9a96d2",
       "en_sha256": "2bd5a395c4ba9ea818d17783fea15f771d4a694cdec4f9f9c57fb3d83f646155"
+    },
+    "dataList[id=battle_react_10613_7].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Mu, 2. faza",
+      "kr_sha256": "cd0762a5f0726a36d60b9d44058a24db63c8d48e2395fab0e0b848a47512cfe3",
+      "en_sha256": "cd0762a5f0726a36d60b9d44058a24db63c8d48e2395fab0e0b848a47512cfe3"
     },
     "dataList[id=battle_react_10613_7].dlg": {
       "pl": "Szamocz się jeszcze ohydniej, Shi Miyin. Wtedy… radość, gniew, smutek i uciecha, gdy cię zetnę! Będą tym silniejsze!",
       "kr_sha256": "5336e8ca595fb9497259fedbe059f589c1164410ead85f1f32b311a84c53b2ed",
       "en_sha256": "8d6db005b8b327f531b8c1746095b45f55a05725d419c59f8b160a9faa825a73"
     },
+    "dataList[id=battle_react_10613_8].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Qiu, 1. faza",
+      "kr_sha256": "805c3933c09bd50e950f2cd3ee9e7cb9ce53e4ddbec8a3a4c063094bfd58aa17",
+      "en_sha256": "805c3933c09bd50e950f2cd3ee9e7cb9ce53e4ddbec8a3a4c063094bfd58aa17"
+    },
     "dataList[id=battle_react_10613_8].dlg": {
       "pl": "Myślałem, że już nigdy nie zobaczę cię w Hongyuan, bracie… Hm, hm, tutejszy ty nie umarł i, tak jak ja, idziesz własną drogą.",
       "kr_sha256": "371654f2bae9ece920a64b4c5fc38a9034b8050786d9a3159170532f8c2e3e96",
       "en_sha256": "cffc578a2918d7879248152e04289eea4e3edabab05d2fec14cc485fa628c095"
+    },
+    "dataList[id=battle_react_10613_901].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Qiu, Pytania i Odpowiedzi: 1 ładunek",
+      "kr_sha256": "237adc8e4a267a1d06781abd23bce7331e6702c36a293489ae573799f749a7f6",
+      "en_sha256": "237adc8e4a267a1d06781abd23bce7331e6702c36a293489ae573799f749a7f6"
     },
     "dataList[id=battle_react_10613_901].dlg": {
       "pl": "Ciekawe. Czemuż nikt mi nie powiedział, że w tym świecie usłyszę od brata coś tak zabawnego?",
       "kr_sha256": "b9131c9e63e9e69047717549500bc36ee13d422a76311d7b0c73d1cc48005d53",
       "en_sha256": "a80a7400fe18f3e69b431eb35ea3a687a8018f43593283dbb0848f9d8a62539c"
     },
+    "dataList[id=battle_react_10613_902].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Qiu, Pytania i Odpowiedzi: 2 ładunki",
+      "kr_sha256": "5402905f8aaa1c4898c3c88a2167de2c7473762a98ea707abead17ed5083386a",
+      "en_sha256": "5402905f8aaa1c4898c3c88a2167de2c7473762a98ea707abead17ed5083386a"
+    },
     "dataList[id=battle_react_10613_902].dlg": {
       "pl": "Zmazywać dawne zbrodnie nauką człowieczeństwa i obyczaju? Odwrotna kolejność. Dopiero gdy dawne zbrodnie zostaną doszczętnie zdeptane… człowieczeństwo i obyczaj nabierają znaczenia.",
       "kr_sha256": "d129e8ca17722b4be1043152d33307376f9097c6914d94fcac6d6fc809933bce",
       "en_sha256": "bd87b120276d650ed3d41fbd0db163861c66b5cc8c113afa5220d614b3dd9b02"
+    },
+    "dataList[id=battle_react_10613_903].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Qiu, Pytania i Odpowiedzi: 3 ładunki",
+      "kr_sha256": "770c62f82f1b085843125a5e627be3c1ffa27402724eba991fa512537abd9076",
+      "en_sha256": "770c62f82f1b085843125a5e627be3c1ffa27402724eba991fa512537abd9076"
     },
     "dataList[id=battle_react_10613_903].dlg": {
       "pl": "Zło wyplenić do cna, chwast wyrwać z korzeniem. Jako Władca Hongyuan wybrałem drogę, na której nie szukam niczyjego zrozumienia. Więc, bracie… nie, Jia Qiu. Dalszej rozmowy nie będzie.",
       "kr_sha256": "bb66aabfdc62394b3a9a2b8559b95dfe4f80cbd8616bdddf8db186559890fc01",
       "en_sha256": "7f4bb9a1efc89506b3497d9a9d47c1fb66e5df47fdcd4e905febf4c66739c982"
     },
+    "dataList[id=battle_react_10613_9].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Jia Qiu, 3. faza",
+      "kr_sha256": "16fd12dcafd9cb8b7d30a604f155227d194d50d2b9086f86e9aa3abd59800e9a",
+      "en_sha256": "16fd12dcafd9cb8b7d30a604f155227d194d50d2b9086f86e9aa3abd59800e9a"
+    },
     "dataList[id=battle_react_10613_9].dlg": {
       "pl": "Uff… dobrze. W takim razie… to pytanie.\nWysłucham go jako Władca Hongyuan.",
       "kr_sha256": "34eab3cf9b3c6ccebd91e07c8fa8155a982cebc02b19247b87b8d6668d02ee44",
       "en_sha256": "2c6e0c45601394bdf72434d0b73c00020190df040639d2b5b8ba9c998fa1f798"
+    },
+    "dataList[id=battle_react_10710_1].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
     },
     "dataList[id=battle_react_10710_1].dlg": {
       "pl": "Tak się tu wita gości?!",
       "kr_sha256": "dcb63a08014f284aefb11cd9281fe16c3488ac6412cbb86d275b4efa5a99fcee",
       "en_sha256": "12b2ce047e043214650ac0b8ba6b16ea80ae7c1a159106c46ed907c4d23e2b0c"
     },
+    "dataList[id=battle_react_10710_2].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
+    },
     "dataList[id=battle_react_10710_2].dlg": {
       "pl": "…Wyłupię ci\nte pogardliwe oczy.",
       "kr_sha256": "2514f82aba0fe9a425fd316b9a248bf6390e0c761e99294192e41e7950336f4c",
       "en_sha256": "95c1c3474cd880b306440b9628d991254451516a69f8999aa69365e8719cf7fd"
+    },
+    "dataList[id=battle_react_10710_3].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
     },
     "dataList[id=battle_react_10710_3].dlg": {
       "pl": "Wciąż tego nie pojąłeś?\nTy… jesteś tylko moją zwierzyną!",
       "kr_sha256": "d8d6bc9cb43915f326476c50b0a6d2fe0a6ef013f429b4f6fd4ba9b8eb57d9df",
       "en_sha256": "045eafc70a64423358a0e7c8d18bc231f46e40247ba47e6351bd1aec0c7831fa"
     },
+    "dataList[id=battle_react_10710_4].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
+    },
     "dataList[id=battle_react_10710_4].dlg": {
       "pl": "Zmokły pies, co? Zupełnie jak tamtego dnia,\nkiedy zająłem twoje miejsce?! Cha, cha!",
       "kr_sha256": "ad1440bf40c6f51796496c583f2e15e422aa698d15c40aa89f71a71f767db11a",
       "en_sha256": "bd8bc54c0c17c3128889fb72c5286462609b9890a49986084525700ee19a94bc"
+    },
+    "dataList[id=battle_react_10710_5].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
     },
     "dataList[id=battle_react_10710_5].dlg": {
       "pl": "Hm, pomywacze talerzy\nmierzą do mnie nożami.",
       "kr_sha256": "c4821fb78b58ff0302153bac810d79b1e8ef95989811d8cc6f9d58e41923148a",
       "en_sha256": "6fda280f5d219c32e3e8f542261daaa4cde8bfc0475e4c5f32d4f29578f6fb49"
     },
+    "dataList[id=battle_react_10710_6].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
+    },
     "dataList[id=battle_react_10710_6].dlg": {
       "pl": "Catherine…?! To ja, Heathcliff…!\nBłagam, przyjmij mnie z powrotem!!!",
       "kr_sha256": "66aa879427f370c94b8319df98e0829de78769695d2ee493ab46475c2cdd5fe2",
       "en_sha256": "cb84bb4bcb98c8e2866e2d8118825fc27daf7bec0ff68b895f3006fabe70eb6d"
+    },
+    "dataList[id=battle_react_10710_7].desc": {
+      "pl": "specjalny dymek: Wild Hunt Heathcliff",
+      "kr_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad",
+      "en_sha256": "f421ae10f20b4011e1808ad9dbe9ed61b9fd3d5436adc829a145f041e49d13ad"
     },
     "dataList[id=battle_react_10710_7].dlg": {
       "pl": "Nieważne, jakim jesteś Heathcliffem!\nWszystkie Catherine w moje ramiona!!!",
       "kr_sha256": "0b43154ede895de16427e71df02f46310fc30814811b7a1643f9f7213c7403cc",
       "en_sha256": "312a4387b056c333ab02e96620731309dc7338790aedbcc488595f41b36cc05a"
     },
+    "dataList[id=battle_react_noVoice_10613_1].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Shi Huazhen",
+      "kr_sha256": "05a911b406cc96c8a16c2da684bdd011e490700b07e1419dd32c277b67861f0e",
+      "en_sha256": "05a911b406cc96c8a16c2da684bdd011e490700b07e1419dd32c277b67861f0e"
+    },
     "dataList[id=battle_react_noVoice_10613_1].dlg": {
       "pl": "Był i taki kandydat? Doprawdy… w tym lustrzanym świecie przeróżne marności łakomiły się na miejsce głowy rodu.",
       "kr_sha256": "45d87b735fd4e0dae0f2f1713f65371605cb417961ee7ca3e640dcfcef671e39",
       "en_sha256": "1f0dc3a490fe20bb7e5b169acafc88fe8f3e09689c7dd0191f7e48332b8d24a5"
+    },
+    "dataList[id=battle_react_noVoice_10613_2].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Wang Qingshan",
+      "kr_sha256": "38d7f778d0de67207e170ade4239bf71e1d1451a0a3d7b66c8c087286a883cd6",
+      "en_sha256": "38d7f778d0de67207e170ade4239bf71e1d1451a0a3d7b66c8c087286a883cd6"
     },
     "dataList[id=battle_react_noVoice_10613_2].dlg": {
       "pl": "To nie miejsce dla kogoś, kto staje tu dla jakiejś tam rodziny. Kto nie nosi w sobie woli dla Hongyuan, ten nie ma tu czego szukać.",
       "kr_sha256": "aa631ae5e9284188ea1d1aeb9a2b0bf84133c8247ac2d7763e4de8e722800e69",
       "en_sha256": "b7d199c9db3c42b61f84b15f9c19fa13d9f1810a59d751780e0de085fbc547bd"
     },
+    "dataList[id=battle_react_noVoice_10613_3].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Shi Sijing",
+      "kr_sha256": "2e708f88e34d8c839c69a1663d2485660c0f3d98be09f5259d8bfcfe38e906a0",
+      "en_sha256": "2e708f88e34d8c839c69a1663d2485660c0f3d98be09f5259d8bfcfe38e906a0"
+    },
     "dataList[id=battle_react_noVoice_10613_3].dlg": {
       "pl": "Głupiec. Wystarczy wysunąć wielką sprawę i zdobyć słuszny pretekst… a chętnych, by bez słowa oddać życie, będzie aż nadto.",
       "kr_sha256": "4eceb124b40e8201a7bdb61fc095307e0d9eeb1bcb95a6f177311aed1f65b5b1",
       "en_sha256": "76a95f41edf6141298af04aa97ebfecff5930fc52cb03e1fec63206592f3f976"
     },
+    "dataList[id=battle_react_noVoice_10613_4].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Xue Pan",
+      "kr_sha256": "5953394abe05bd3c0129a64e3927ae485276b9ab111f50ec2fbf2ed89fe2841f",
+      "en_sha256": "5953394abe05bd3c0129a64e3927ae485276b9ab111f50ec2fbf2ed89fe2841f"
+    },
     "dataList[id=battle_react_noVoice_10613_4].dlg": {
       "pl": "Mówiłeś, że nie lubisz walki, a jednak masz talent. Nawet ten nędzny tchórz… gdy porwie go nurt, staje się szaleńcem.",
       "kr_sha256": "fdffea89df46f69e5b0b26cc1e264b481edae56a20ea37fc64ed404f10ac3d01",
       "en_sha256": "e0c0aae5fd7de612ad8be1fa68f006ac3cef14b23127b14a4de020893a2d29e2"
+    },
+    "dataList[id=battle_react_noVoice_10613_5].desc": {
+      "pl": "specjalny dymek: Władca Hongyuan Hong Lu - Shi Yihua",
+      "kr_sha256": "f39dcba1cc269ad9648adb674903df4111519164047d04c3dadc37fb1ad44694",
+      "en_sha256": "f39dcba1cc269ad9648adb674903df4111519164047d04c3dadc37fb1ad44694"
     },
     "dataList[id=battle_react_noVoice_10613_5].dlg": {
       "pl": "Istny błazen. Wykrzykuje do nieba, którego nie sięgnie, choćby najwyżej zadzierał głowę.",
@@ -1083,6 +1659,11 @@
       "pl": "Dostarczę amunicję.",
       "kr_sha256": "fc6fc84a2939000de05768ddf5d1306a108b7b102549a525c0e1eaaf2c619992",
       "en_sha256": "5d05b3ccd35223475d0458dd6aaa401c0828b73c00fcfa14e0f123156ed704d2"
+    },
+    "dataList[id=battle_s2_10116_1_1].desc": {
+      "pl": "Przy użyciu Umiejętności 2, wersja 1",
+      "kr_sha256": "51b324b5b120439d2fb7a6e1b106136f29829361d7798390b76d8f8df4a787a9",
+      "en_sha256": "51b324b5b120439d2fb7a6e1b106136f29829361d7798390b76d8f8df4a787a9"
     },
     "dataList[id=battle_s2_10116_1_1].dlg": {
       "pl": "Z największą nadaną prędkością.",
@@ -1309,15 +1890,30 @@
       "kr_sha256": "50033f8e230af53f490bc261dc8c7828ea94d9562383899d0ec7665fef3e45d0",
       "en_sha256": "6952849b07dc9c2f0303aea2db1dc01aa50bbba383d2433c42df8ae5f1c457cc"
     },
+    "dataList[id=battle_s2_11016_1_b].desc": {
+      "pl": "Użycie Umiejętności 2 na sojuszniku",
+      "kr_sha256": "29c16452a52598bd3dfc9c2e4c149f98276e4347eef22b92fad5b790b461f3a0",
+      "en_sha256": "29c16452a52598bd3dfc9c2e4c149f98276e4347eef22b92fad5b790b461f3a0"
+    },
     "dataList[id=battle_s2_11016_1_b].dlg": {
       "pl": "Pomogę.",
       "kr_sha256": "a04f4862bc0a3a64494871807d72b6ad79bb589b266935f507e376c7a9296b52",
       "en_sha256": "5d430b58ad4001b0ed8ccf882140d41cca1921b77263b2ea49d4cd9108b72624"
     },
+    "dataList[id=battle_s2_11016_2_1].desc": {
+      "pl": "Użycie Umiejętności 2-2 (grzech) - trafienie 1",
+      "kr_sha256": "fac6c791136f21713791b4bbb1153484639ff28bf9191c339c6df4cd937027d8",
+      "en_sha256": "fac6c791136f21713791b4bbb1153484639ff28bf9191c339c6df4cd937027d8"
+    },
     "dataList[id=battle_s2_11016_2_1].dlg": {
       "pl": "Accord!",
       "kr_sha256": "ce6a7370d6ea447b8708996f84880c736bbd1c971f4634fd398e359f24210187",
       "en_sha256": "4b77b40d35df5d2724ade0d824512cdaebdf51144ee965c320b57de85d57b9a7"
+    },
+    "dataList[id=battle_s2_11016_2_4].desc": {
+      "pl": "Użycie Umiejętności 2-2 (grzech) - trafienie 3",
+      "kr_sha256": "4ec866fedd7027fd45ecc1485a5c03c4aaad414ec289d80cb9ae3e7577d7d041",
+      "en_sha256": "4ec866fedd7027fd45ecc1485a5c03c4aaad414ec289d80cb9ae3e7577d7d041"
     },
     "dataList[id=battle_s2_11016_2_4].dlg": {
       "pl": "Spływajcie!",
@@ -1325,10 +1921,9 @@
       "en_sha256": "423df6fdc1a90185dbd3861e98223b61d15d759137194bcecdb1854f123c947c"
     },
     "dataList[id=battle_s2_11018_1_5].dlg": {
-      "pl": "Bądź pijany cały dzień.",
+      "pl": "Upijaj się do końca dnia.",
       "kr_sha256": "a09168a386d0cb088c007e249a6e84a88527ae241d0f53c510b46be5a467f208",
-      "en_sha256": "f6337c686ee530e816ebc456ec03b50a341d08ca21999563f6962e2a46b7f758",
-      "origin": "ai"
+      "en_sha256": "f6337c686ee530e816ebc456ec03b50a341d08ca21999563f6962e2a46b7f758"
     },
     "dataList[id=battle_s2_11103_1].dlg": {
       "pl": "Atak!",
@@ -1349,6 +1944,11 @@
       "pl": "Przyspieszenie!",
       "kr_sha256": "44184993d54235c7df294896286b224e579b29cdbc536764ef778a2585479a7c",
       "en_sha256": "3f60233026fee047683add903c009a32664553029d1efb59b393568ba59944a4"
+    },
+    "dataList[id=battle_s2_11216_1_6].desc": {
+      "pl": "Kwestia Umiejętności 2",
+      "kr_sha256": "6b1b1a2b5ddf1a244f5881b9db78ef42929a2c5ab15a45f978cc61ea0e4a1510",
+      "en_sha256": "6b1b1a2b5ddf1a244f5881b9db78ef42929a2c5ab15a45f978cc61ea0e4a1510"
     },
     "dataList[id=battle_s2_11216_1_6].dlg": {
       "pl": "Blaskiem zachodu.",
@@ -1530,27 +2130,45 @@
       "kr_sha256": "d5bd3885aa3e856519070f76034194021cb2ec329df3deade5a4f7145a7fdd43",
       "en_sha256": "7fb79fe052cc4b3b944e746f655ab7cfc190453845de00947823b1b20597bf25"
     },
+    "dataList[id=battle_s3_10116_1_1].desc": {
+      "pl": "Przy użyciu Umiejętności 3, wersja 1",
+      "kr_sha256": "903a538e9d65b3fa66f5edfa65b7e2a166902408846a86ef754ddc445d3df64d",
+      "en_sha256": "903a538e9d65b3fa66f5edfa65b7e2a166902408846a86ef754ddc445d3df64d"
+    },
     "dataList[id=battle_s3_10116_1_1].dlg": {
       "pl": "Punkt przecięcia jednego punktu i trzech linii.",
       "kr_sha256": "1a878e042bfbd7555d96c4ba7ddd6d58653b1a87592c9fa172985f4af143e920",
       "en_sha256": "953a3f90b4eef194f1f84c0fd51e9ee38483452e58f9aafdbc042ba21ef0ad31"
+    },
+    "dataList[id=battle_s3_10116_1_2].desc": {
+      "pl": "Przy użyciu Umiejętności 3, wersja 2",
+      "kr_sha256": "b5422f442296f2696a8a2c05cb5ac74565f0cb8e5f78382ab8baf807868b3991",
+      "en_sha256": "b5422f442296f2696a8a2c05cb5ac74565f0cb8e5f78382ab8baf807868b3991"
     },
     "dataList[id=battle_s3_10116_1_2].dlg": {
       "pl": "Skrzyżuję je.",
       "kr_sha256": "6cbb3309692381ae15a1153c6a7ae314b179dadb82fcf5f1a2f8ec2d0395f520",
       "en_sha256": "33abbbeac3921f3b51d95c615b88e32837852c50b685e8e3235cb3ceca9f92b0"
     },
+    "dataList[id=battle_s3_10117_1_1].desc": {
+      "pl": "3. umiejętność Nadzorcy Yi Sanga",
+      "kr_sha256": "18aaf8efd4610ae56c2b3f6f00d8eae863e0b53deca453db6b8cdbd23549e898",
+      "en_sha256": "18aaf8efd4610ae56c2b3f6f00d8eae863e0b53deca453db6b8cdbd23549e898"
+    },
     "dataList[id=battle_s3_10117_1_1].dlg": {
-      "pl": "<size=150%>C</size>O <size=150%>S</size>KRYWA <size=150%>S</size>IĘ <size=150%>P</size>OD <size=150%>P</size>RACĄ <size=150%>G</size>RZECHU <size=150%>P</size>IERWORODNEGO.",
+      "pl": "WnętrzePracyGrzechuPierworodnego.",
       "kr_sha256": "a32469cace1cc62200e8bd60598009a2b265d18b43b2c6f4bde18c0345d45f42",
-      "en_sha256": "9fa3b1ef8a7422ebf3799a67cc4ca02b1d5ff2488a923637dcb87e5edb831477",
-      "origin": "ai"
+      "en_sha256": "9fa3b1ef8a7422ebf3799a67cc4ca02b1d5ff2488a923637dcb87e5edb831477"
+    },
+    "dataList[id=battle_s3_10117_1_3].desc": {
+      "pl": "3. umiejętność Nadzorcy Yi Sanga",
+      "kr_sha256": "18aaf8efd4610ae56c2b3f6f00d8eae863e0b53deca453db6b8cdbd23549e898",
+      "en_sha256": "18aaf8efd4610ae56c2b3f6f00d8eae863e0b53deca453db6b8cdbd23549e898"
     },
     "dataList[id=battle_s3_10117_1_3].dlg": {
-      "pl": "Pracuj gorliwie, nie znając chwili wytchnienia.",
+      "pl": "Trudź się pilnie bez chwili wytchnienia.",
       "kr_sha256": "b7e144126f2b472f8a57f0280e3d826385b250503bfcd450314c28e369c70a23",
-      "en_sha256": "bc7057bf9becd08b05ee3f013c3a3de9d12f2026fdab14033569d2fb74b17d8f",
-      "origin": "ai"
+      "en_sha256": "bc7057bf9becd08b05ee3f013c3a3de9d12f2026fdab14033569d2fb74b17d8f"
     },
     "dataList[id=battle_s3_10204_1_2].dlg": {
       "pl": "Na rożen…!",
@@ -1862,15 +2480,30 @@
       "kr_sha256": "3aae0cb66d87eca37cb004ce85c52397c80f3cd879ca7b25927794830703511e",
       "en_sha256": "7aaba89f2292f100574eaa18000a6bc045c29567a5f90730e8cd742f468ff5c5"
     },
+    "dataList[id=battle_s3_10416_1_1].desc": {
+      "pl": "Jednonóg Ryōshū - Umiejętność 3, trafienie 1",
+      "kr_sha256": "13d2b94a9ef887d69802e6e8da77f2263958525164c09e53afc71d7611b99bbb",
+      "en_sha256": "13d2b94a9ef887d69802e6e8da77f2263958525164c09e53afc71d7611b99bbb"
+    },
     "dataList[id=battle_s3_10416_1_1].dlg": {
       "pl": "Przy każdym kroku",
       "kr_sha256": "fe4cbcf88217f1f40bc6889d5def5b62be4166951cf247d593013eb4891a8101",
       "en_sha256": "8c3d97b86fafb8960be00583684784fe7dd02eb1c6dee779bce65e3e56c7302b"
     },
+    "dataList[id=battle_s3_10416_1_3].desc": {
+      "pl": "Jednonóg Ryōshū - Umiejętność 3, trafienie 2",
+      "kr_sha256": "67f567ea0a9c224a1fdb7b1f0d89ce3429f81f7430fdddb49537c3ec9c6b0629",
+      "en_sha256": "67f567ea0a9c224a1fdb7b1f0d89ce3429f81f7430fdddb49537c3ec9c6b0629"
+    },
     "dataList[id=battle_s3_10416_1_3].dlg": {
       "pl": "niech całe ciało",
       "kr_sha256": "1aecf8e11a92a99441b2d0cda0c96df4eb2ec0e68f610b16c6668a55228a1f77",
       "en_sha256": "5c997cb777f33170180ad85424516bd4e8caab66f81b8ad5aa5cc6c742e61d08"
+    },
+    "dataList[id=battle_s3_10416_1_4].desc": {
+      "pl": "Jednonóg Ryōshū - Umiejętność 3, trafienie 3",
+      "kr_sha256": "bc77c51b2e77024e2ab6cb2d583473c13c97b4aac24342a7a7ccabb02f165bc4",
+      "en_sha256": "bc77c51b2e77024e2ab6cb2d583473c13c97b4aac24342a7a7ccabb02f165bc4"
     },
     "dataList[id=battle_s3_10416_1_4].dlg": {
       "pl": "to zapamięta!",
@@ -1953,16 +2586,14 @@
       "en_sha256": "22134ba72613e4a9260c00f44c1372fa8b96bc53a5f2c997a2e0592fb78b2fb5"
     },
     "dataList[id=battle_s3_10516_1].desc": {
-      "pl": "Użycie Umiejętności 3 (grzech)",
+      "pl": "Użycie 3. umiejętności (Grzech)",
       "kr_sha256": "49b56ab4b4a20efbaa26ed197f778c953b36ab4058e5f477b52c2ea3e73b439c",
-      "en_sha256": "49b56ab4b4a20efbaa26ed197f778c953b36ab4058e5f477b52c2ea3e73b439c",
-      "origin": "ai"
+      "en_sha256": "49b56ab4b4a20efbaa26ed197f778c953b36ab4058e5f477b52c2ea3e73b439c"
     },
     "dataList[id=battle_s3_10516_1].dlg": {
-      "pl": "Niechlujnie.",
+      "pl": "Niedbale.",
       "kr_sha256": "66ca420a6fe7ccad7ecb30f2cd33e521f81edc3146b3f72478956a1afe1ac2fe",
-      "en_sha256": "9306c08159307598f5ba9a633cba42dc5ab7eec05e82295206910ee2fd3ca8bb",
-      "origin": "ai"
+      "en_sha256": "9306c08159307598f5ba9a633cba42dc5ab7eec05e82295206910ee2fd3ca8bb"
     },
     "dataList[id=battle_s3_10608_1_1-01].dlg": {
       "pl": "Osobiście…!",
@@ -2043,6 +2674,11 @@
       "pl": "Proszę przyjąć powróz!",
       "kr_sha256": "19b69987ec8a7f80bae7265ad1f4a958ce3a2cdac57de9fc49d6895fdb01b135",
       "en_sha256": "9ef069cc884eba3779b03865f9c2e09857faf4d900d7b1a7a29275217d7eb022"
+    },
+    "dataList[id=battle_s3_10616_1_1].desc": {
+      "pl": "Kwestia Umiejętności 3",
+      "kr_sha256": "85f44d90b2626a573ea001724df8e0e662f349dbb0335b30b0dc82f905520cc0",
+      "en_sha256": "85f44d90b2626a573ea001724df8e0e662f349dbb0335b30b0dc82f905520cc0"
     },
     "dataList[id=battle_s3_10616_1_1].dlg": {
       "pl": "Proszę nie uciekać…! Jak źle trafię, to po was, wiecie?",
@@ -2334,40 +2970,80 @@
       "kr_sha256": "83092ba35f6c935e4da08d912d5cb8416ca3fa62b665b52788d0291e4a2afce4",
       "en_sha256": "14b0d043df8aa45544db6c72fbe724d29efd296c0f7ca3648b1f8779900bfd19"
     },
+    "dataList[id=battle_s3_10816_1_2-01].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 2",
+      "kr_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565",
+      "en_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565"
+    },
     "dataList[id=battle_s3_10816_1_2-01].dlg": {
       "pl": "Przyszpilone!",
       "kr_sha256": "51cdf511b83b090cda518a2002b4a37b0c34cd78ba30631866198ca0139686b4",
       "en_sha256": "4834050cd2b89cea660222c62c23faba885c8f66134a33d7328d33e4ff77ccf2"
+    },
+    "dataList[id=battle_s3_10816_1_2-02].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 2",
+      "kr_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565",
+      "en_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565"
     },
     "dataList[id=battle_s3_10816_1_2-02].dlg": {
       "pl": "Przyszpilone!",
       "kr_sha256": "51cdf511b83b090cda518a2002b4a37b0c34cd78ba30631866198ca0139686b4",
       "en_sha256": "4834050cd2b89cea660222c62c23faba885c8f66134a33d7328d33e4ff77ccf2"
     },
+    "dataList[id=battle_s3_10816_1_2].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 2",
+      "kr_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565",
+      "en_sha256": "010c2bcfc1664fe24e1c33b777db29b84a98af0177b6fc0ab2c9a95d24164565"
+    },
     "dataList[id=battle_s3_10816_1_2].dlg": {
       "pl": "Przyszpilone!",
       "kr_sha256": "51cdf511b83b090cda518a2002b4a37b0c34cd78ba30631866198ca0139686b4",
       "en_sha256": "4834050cd2b89cea660222c62c23faba885c8f66134a33d7328d33e4ff77ccf2"
+    },
+    "dataList[id=battle_s3_10816_1_3-01].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 3",
+      "kr_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2",
+      "en_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2"
     },
     "dataList[id=battle_s3_10816_1_3-01].dlg": {
       "pl": "Przygwożdżone!",
       "kr_sha256": "4edaff87948150e7a50bad41f87a7d0664356269807bce0be912ba27206db478",
       "en_sha256": "21348ddcaeaf11d36ac61d4381f6f2b520f7370c2a49b8a8077c9a0df08048af"
     },
+    "dataList[id=battle_s3_10816_1_3-02].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 3",
+      "kr_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2",
+      "en_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2"
+    },
     "dataList[id=battle_s3_10816_1_3-02].dlg": {
       "pl": "Przygwożdżone!",
       "kr_sha256": "4edaff87948150e7a50bad41f87a7d0664356269807bce0be912ba27206db478",
       "en_sha256": "21348ddcaeaf11d36ac61d4381f6f2b520f7370c2a49b8a8077c9a0df08048af"
+    },
+    "dataList[id=battle_s3_10816_1_3].desc": {
+      "pl": "Ishmael z Le Rouge - Umiejętność 3, trafienie 3",
+      "kr_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2",
+      "en_sha256": "f5c083fcd41545af0ba20074ace756ba368d371d3e60ec5bcb7e688171c8e2b2"
     },
     "dataList[id=battle_s3_10816_1_3].dlg": {
       "pl": "Przygwożdżone!",
       "kr_sha256": "4edaff87948150e7a50bad41f87a7d0664356269807bce0be912ba27206db478",
       "en_sha256": "21348ddcaeaf11d36ac61d4381f6f2b520f7370c2a49b8a8077c9a0df08048af"
     },
+    "dataList[id=battle_s3_10816_1_4-01].desc": {
+      "pl": "Ishmael z Le Rouge - ponowne użycie Umiejętności 3",
+      "kr_sha256": "a37a190d72f1531f7dea1c059a523a72235b60937afd58aab915f7353413d663",
+      "en_sha256": "a37a190d72f1531f7dea1c059a523a72235b60937afd58aab915f7353413d663"
+    },
     "dataList[id=battle_s3_10816_1_4-01].dlg": {
       "pl": "I przybite!",
       "kr_sha256": "65b266ea304be3440a829d4102481c82d2c6226059d3a2f211a349a2f7a62f2f",
       "en_sha256": "98da03e85b17c8a3cc43baf53f3b3bb690170cbdea844bccb1d02beeee799c91"
+    },
+    "dataList[id=battle_s3_10816_1_4].desc": {
+      "pl": "Ishmael z Le Rouge - ponowne użycie Umiejętności 3",
+      "kr_sha256": "a37a190d72f1531f7dea1c059a523a72235b60937afd58aab915f7353413d663",
+      "en_sha256": "a37a190d72f1531f7dea1c059a523a72235b60937afd58aab915f7353413d663"
     },
     "dataList[id=battle_s3_10816_1_4].dlg": {
       "pl": "I przybite!",
@@ -2397,8 +3073,7 @@
     "dataList[id=battle_s3_10910_1_1-02].dlg": {
       "pl": "Polu! Dodaj trochę mocy!\n[Potwierdzono żądanie zwiększenia mocy.]",
       "kr_sha256": "f870be2bb56c77cfc50d336d085c9f8b3e4819e922836d63bc6685173a0b08da",
-      "en_sha256": "29ae348f69318084cea636e6e9ab867a8264830400d53a9b56ecd7c60531a3e1",
-      "origin": "ai"
+      "en_sha256": "29ae348f69318084cea636e6e9ab867a8264830400d53a9b56ecd7c60531a3e1"
     },
     "dataList[id=battle_s3_10911_1_6].dlg": {
       "pl": "Rozpocznijmy finał.",
@@ -2560,45 +3235,90 @@
       "kr_sha256": "e9c379c41d19d6fdc0c8bcdbe93463d8653cdced3f658a4f751cd9aaeccfaa9e",
       "en_sha256": "20e8c4d82a20a9f802c9b4952744b3d3ef54ad269910d676e1845e930b2cb174"
     },
+    "dataList[id=battle_s3_11016_1_1].desc": {
+      "pl": "Użycie Umiejętności 3",
+      "kr_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f",
+      "en_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f"
+    },
     "dataList[id=battle_s3_11016_1_1].dlg": {
       "pl": "Nie zatrzymując kroku,",
       "kr_sha256": "e9ea9c7751b5a111246f51a0abd12713bd2510dc8fdb7d44af49c7e0dc391996",
       "en_sha256": "e6dbfd38fe97ef8807aa860d44056974a5df1e9204536f5190708a48b2e80add"
+    },
+    "dataList[id=battle_s3_11016_1_2].desc": {
+      "pl": "Użycie Umiejętności 3",
+      "kr_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f",
+      "en_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f"
     },
     "dataList[id=battle_s3_11016_1_2].dlg": {
       "pl": "dalej,",
       "kr_sha256": "9d056d18739956d45cda5709b8dc8ea75dc0b9088306be0f2fa68b7cb851b68e",
       "en_sha256": "24c4fe3705352c1decde708183c47cb0f3bc94a64c271eee53a8cd6d958b3ef0"
     },
+    "dataList[id=battle_s3_11016_1_3].desc": {
+      "pl": "Użycie Umiejętności 3",
+      "kr_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f",
+      "en_sha256": "bf0100efc51fcf3b112a662a980c308ba07f0d08a833a0f28412acf6d61b221f"
+    },
     "dataList[id=battle_s3_11016_1_3].dlg": {
       "pl": "jeszcze dalej!",
       "kr_sha256": "0ed35c03f58c4671f2708c086f17fd31881233851aa7ad08e9a09f1ad4e6a53e",
       "en_sha256": "8c72498be1a6a4d9a042cb6655c00b2e44feda10fe65121979a717cc2366f912"
+    },
+    "dataList[id=battle_s3_11016_2_1-01].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
     },
     "dataList[id=battle_s3_11016_2_1-01].dlg": {
       "pl": "Przeżuję nawet tę pustkę!",
       "kr_sha256": "95b1fcfa2b04149262ac48f92fc49b8a9421cb63f75171e84296b400c072316d",
       "en_sha256": "d4201b41fe6bc24ea8ceee67ce119ad6c3911fb4b8fba78c0f760da104c00f15"
     },
+    "dataList[id=battle_s3_11016_2_1].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
+    },
     "dataList[id=battle_s3_11016_2_1].dlg": {
       "pl": "Pochłonę nawet ten niedosyt!",
       "kr_sha256": "237645221b2a924f8cd011e10b1c4b6ab84db462223b72ab61f0e1a924beee77",
       "en_sha256": "662c276039fef0d566bef051992c1b6ffe74d31fd3e12ee2010524aa978ea9bc"
+    },
+    "dataList[id=battle_s3_11016_2_2-01].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
     },
     "dataList[id=battle_s3_11016_2_2-01].dlg": {
       "pl": "I wszystko",
       "kr_sha256": "2576dfb09ecb81b98258b240e3d350f4ede65bbcd6832dd1af9467acd29adb99",
       "en_sha256": "426e6e7e8d8b4c576dc24eebb16e8a57b74069f3eead54cff32f11f8a6d3f196"
     },
+    "dataList[id=battle_s3_11016_2_2].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
+    },
     "dataList[id=battle_s3_11016_2_2].dlg": {
       "pl": "I napełnię",
       "kr_sha256": "75820ed7cfd1d3fde1165dc22ca626e1e1b7a81d7173325b675bfe3d1074adc7",
       "en_sha256": "44afa7bf26c93e1b6692695a963af5864efd5c3550dc45b90a2ae00695be6730"
     },
+    "dataList[id=battle_s3_11016_2_3-01].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
+    },
     "dataList[id=battle_s3_11016_2_3-01].dlg": {
       "pl": "napełniając, ruszę naprzód!",
       "kr_sha256": "6151f6177e0262e35a7d92db8be8b0e826973d27a6af424a107d965c1a81239f",
       "en_sha256": "3118378d3d21c2a35b56268065a6556e190501cabc9d23b10eb2611f44fb6f64"
+    },
+    "dataList[id=battle_s3_11016_2_3].desc": {
+      "pl": "Użycie Umiejętności 3-3 (grzech)",
+      "kr_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465",
+      "en_sha256": "915ae008f724c6c847844a0da2249a6321022c5e6fcf8dccb17d4595d4fb8465"
     },
     "dataList[id=battle_s3_11016_2_3].dlg": {
       "pl": "Le Rouge po brzegi!",
@@ -2611,16 +3331,14 @@
       "en_sha256": "87503c3605c7a6a279005fb2548546e7610cdf05114a8ba1b8600619b3b5876d"
     },
     "dataList[id=battle_s3_11018_1_1_4].dlg": {
-      "pl": "Gdzież to tak patrzysz?",
+      "pl": "Gdzież to patrzysz?",
       "kr_sha256": "38cc9e7e6ddd7cdcf0e8e8343f2f28d7a229f020a5072402ea3c3dd435dedc1c",
-      "en_sha256": "ac56925b2324638295d217ac613c51f53b3ca66b48e5f4a5d137bb4a20bf92f6",
-      "origin": "ai"
+      "en_sha256": "ac56925b2324638295d217ac613c51f53b3ca66b48e5f4a5d137bb4a20bf92f6"
     },
     "dataList[id=battle_s3_11018_1_2_4].dlg": {
-      "pl": "Wychyl jeszcze jedną!",
+      "pl": "Napij się jeszcze jednego!",
       "kr_sha256": "6d0ec0998d2012830a3547ae00774965cd5633e07ecb3ce46739e397fc1d0f89",
-      "en_sha256": "98fda378d50fee575e7652aa1841470d543e07e35d35122597ec6c7ab2e27776",
-      "origin": "ai"
+      "en_sha256": "98fda378d50fee575e7652aa1841470d543e07e35d35122597ec6c7ab2e27776"
     },
     "dataList[id=battle_s3_11104_1-01].dlg": {
       "pl": "Zgodnie z przewidywaniami!",
@@ -2847,16 +3565,25 @@
       "kr_sha256": "15e1460fb13101592497f5b6d4fdb181dda71e195cc7558be7de98a19fe1d716",
       "en_sha256": "c25a87e9d164116f20c189fd7e54f7e8054d7fcb64c2930d557fca03c60dad69"
     },
+    "dataList[id=battle_s3_11216_1_1].desc": {
+      "pl": "Kwestia Umiejętności 3",
+      "kr_sha256": "85f44d90b2626a573ea001724df8e0e662f349dbb0335b30b0dc82f905520cc0",
+      "en_sha256": "85f44d90b2626a573ea001724df8e0e662f349dbb0335b30b0dc82f905520cc0"
+    },
     "dataList[id=battle_s3_11216_1_1].dlg": {
       "pl": "…Świt.",
       "kr_sha256": "f6d290d8fb226b45baaff0311a7b892648f77d7daefb528f4b52bc3fab181dcf",
       "en_sha256": "a5fb57b6eb3287dfa465dcbd07f762d029b6e7706bd0389a4c39459a47addc7c"
     },
+    "dataList[id=battle_s3_11217_1].desc": {
+      "pl": "Gregor z Gniazda Kłębków, błękitna nić",
+      "kr_sha256": "9cd5216d2f1d99ea52f9aa7408609fcca5db4c4b91a2611ec8ac579d7b537a5c",
+      "en_sha256": "9cd5216d2f1d99ea52f9aa7408609fcca5db4c4b91a2611ec8ac579d7b537a5c"
+    },
     "dataList[id=battle_s3_11217_1].dlg": {
-      "pl": "Niech się spląta... właśnie wtedy lśni najpiękniej.",
+      "pl": "Kiedy się splącze… lśni najpiękniej.",
       "kr_sha256": "a6a71c00dcc4ac5f9c95be7f012aca9fdc75e6383eabe254a437db79ad8f0d72",
-      "en_sha256": "8d06950a4f91c5484b872f34fbc2af01d47cc1c40acefbbed5d3fdc8948175ff",
-      "origin": "ai"
+      "en_sha256": "8d06950a4f91c5484b872f34fbc2af01d47cc1c40acefbbed5d3fdc8948175ff"
     },
     "dataList[id=battle_s3_30501_1].dlg": {
       "pl": "Choćby blask księżyca był jasny,",
@@ -3078,20 +3805,40 @@
       "kr_sha256": "e22f615a88b71af4b3a411f39ced90fc16257320de3f62ee192196d1b1eee887",
       "en_sha256": "6df6c7c4a54b86b1fa64fc6fca84a9a414a53905ced2844aa6904053497d33e2"
     },
+    "dataList[id=battle_special_10116_1_1].desc": {
+      "pl": "Umiejętność 1 aktywowana zużyciem efektu Dryf Wymiarowy przez pasywkę, wersja 1",
+      "kr_sha256": "30aa6f8cc876409ef92c93257b52175a4541d97686f3fbf49bed502c672b2024",
+      "en_sha256": "30aa6f8cc876409ef92c93257b52175a4541d97686f3fbf49bed502c672b2024"
+    },
     "dataList[id=battle_special_10116_1_1].dlg": {
       "pl": "Czając się w szczelinie,",
       "kr_sha256": "dd7d965dff84aae6f82f8fba327ea48c4adad80246f8c6dfcd678292b966e325",
       "en_sha256": "f4dffc3697902b0979d5d6aca63bc51ad4d2e682263168017a826e2aa687c34f"
+    },
+    "dataList[id=battle_special_10116_1_2].desc": {
+      "pl": "Umiejętność 1 aktywowana zużyciem efektu Dryf Wymiarowy przez pasywkę, wersja 2",
+      "kr_sha256": "934256571e8ad74880ce23ced33ca78de1f445390a8b0be8bd7761f95a0c2e1a",
+      "en_sha256": "934256571e8ad74880ce23ced33ca78de1f445390a8b0be8bd7761f95a0c2e1a"
     },
     "dataList[id=battle_special_10116_1_2].dlg": {
       "pl": "zaktualizowałem współrzędne.",
       "kr_sha256": "5123a9c3987669c155ca24115b5aaf2bd5489d5e1c7831f8a205be5959b8b02b",
       "en_sha256": "63f2d37e38264bad35636c3c8c6ffd6ad8675a4c64033d4227e9058f8ac0d91a"
     },
+    "dataList[id=battle_special_10116_1_3].desc": {
+      "pl": "Umiejętność 1 aktywowana zużyciem efektu Dryf Wymiarowy przez pasywkę, wersja 3",
+      "kr_sha256": "9651cd5a0932b51927412c7b96bf00407585bb446cde71e45678b259579ec338",
+      "en_sha256": "9651cd5a0932b51927412c7b96bf00407585bb446cde71e45678b259579ec338"
+    },
     "dataList[id=battle_special_10116_1_3].dlg": {
       "pl": "Skok udany.",
       "kr_sha256": "82e21a40d63d7028ee407ea7d1aa7ffad46bbfdcb0715495c6f9b291a402a7bd",
       "en_sha256": "ed28faf78080489caceb6efe02ed8020fa6587feb063030d60fc0842618b7ed7"
+    },
+    "dataList[id=battle_special_10116_2].desc": {
+      "pl": "Przy użyciu wzmocnionej Umiejętności 3",
+      "kr_sha256": "d99b8494bf28bc76c82b4ba02017823e489f702c386f44bd8a47e4aeeafde14c",
+      "en_sha256": "d99b8494bf28bc76c82b4ba02017823e489f702c386f44bd8a47e4aeeafde14c"
     },
     "dataList[id=battle_special_10116_2].dlg": {
       "pl": "Przetrawię na nowo wymiar czterech barw.",
@@ -3099,34 +3846,29 @@
       "en_sha256": "bd08eb5cd3beeadbc827403df2acbbf71aec1ca327e86376175c313697e7fbed"
     },
     "dataList[id=battle_special_10117_1_1].dlg": {
-      "pl": "Każda dziwność ponad to kłóci się z dziwnymi regułami, którymi operuję;",
+      "pl": "Cokolwiek ponad ideał",
       "kr_sha256": "851fbee6f9a3744a343e9aa2aa81b8f90cc6c941c466497bdb91887438e152a1",
-      "en_sha256": "54994db4524e9697aa37a00c9475aa40d9e961b1c735a7ac019559989c859541",
-      "origin": "ai"
+      "en_sha256": "54994db4524e9697aa37a00c9475aa40d9e961b1c735a7ac019559989c859541"
     },
     "dataList[id=battle_special_10117_1_4].dlg": {
-      "pl": "to hańba, że twój zapał w istocie najmniej idealny.",
+      "pl": "to naruszenie przepisów dalekie od ideału.",
       "kr_sha256": "bbbc3fc8005a235b96be24fe372498133d4be6f49bc6f3ee5288d8f64d8ebbb4",
-      "en_sha256": "3b1c3e980e5b016cf465c637afcb5a76725dc53eedbd145257f4233acfb515a7",
-      "origin": "ai"
+      "en_sha256": "3b1c3e980e5b016cf465c637afcb5a76725dc53eedbd145257f4233acfb515a7"
     },
     "dataList[id=battle_special_10117_2].dlg": {
-      "pl": "Gorliwość nie uwalnia od drudgery.",
+      "pl": "Pilność nie uchroni od harówki.",
       "kr_sha256": "eb546891cdcf6e682c8094e02f4590dff68f556175182bd50789ad5c6cd204a4",
-      "en_sha256": "b0d352c16a1f1c24c382324c5b5ca032ac29340bfdb438abb9748496efda24ec",
-      "origin": "ai"
+      "en_sha256": "b0d352c16a1f1c24c382324c5b5ca032ac29340bfdb438abb9748496efda24ec"
     },
     "dataList[id=battle_special_10117_3].dlg": {
-      "pl": "<size=150%>P</size>OWTARZAJĄCY <size=150%>P</size>RZYBYT <size=150%>D</size>O <size=150%>P</size>RACY <size=150%>S</size>IĘ POWTARZA.",
+      "pl": "BezKońcaPowtarzającaSięDrogaDoPracy.",
       "kr_sha256": "b24b63e1e47adfcb9a081d35714dc52cc652bdfd65523fdf7f6bebdc0d4dba22",
-      "en_sha256": "6c8db551c5173c7b3b6aca076a6d793e02629d46491a0140aeb1f6ebace56c49",
-      "origin": "ai"
+      "en_sha256": "6c8db551c5173c7b3b6aca076a6d793e02629d46491a0140aeb1f6ebace56c49"
     },
     "dataList[id=battle_special_10117_4].dlg": {
-      "pl": "<size=150%>O</size>STRZEŻENIE.",
+      "pl": "Ostrzeżenie.",
       "kr_sha256": "49f861a4ae2828f0eb05bcd139c631ce7c1fcf77a93fe21d2da63c03b6f885ec",
-      "en_sha256": "88b2774900eaa8b777cfc4aa92ee2edf742ce4e3fcfac84e6b89dbd54df8c623",
-      "origin": "ai"
+      "en_sha256": "88b2774900eaa8b777cfc4aa92ee2edf742ce4e3fcfac84e6b89dbd54df8c623"
     },
     "dataList[id=battle_special_10213_1].dlg": {
       "pl": "Trafię na pewno.",
@@ -3548,15 +4290,30 @@
       "kr_sha256": "02edbbc4f6457c84b9ff7c2c704dc3a2b00384a165b7d995b250fb4835a4a020",
       "en_sha256": "4585f8ae8ca2ca4421c99a3f7e2175b1819b49853224dfa6a333fc6c1c9eb1fb"
     },
+    "dataList[id=battle_special_10416_1_3].desc": {
+      "pl": "Jednonóg Ryōshū - Umiejętność 3-2 (wzmocniona Umiejętność 3), trafienie 3",
+      "kr_sha256": "3e51cb598432449d5fb8d80d0184c23926b6d49d6f0aec12fa230fd1218fc5fa",
+      "en_sha256": "3e51cb598432449d5fb8d80d0184c23926b6d49d6f0aec12fa230fd1218fc5fa"
+    },
     "dataList[id=battle_special_10416_1_3].dlg": {
       "pl": "Z przyjemnością cię zdepczę!",
       "kr_sha256": "f90dfe3d54fde1ad693dcd72da486e64296d482489a345cab702bc11d8b4fb96",
       "en_sha256": "8ac505687b26dcc74766711340db83e8c63b05a481392d86cbf35c7beb279af7"
     },
+    "dataList[id=battle_special_10416_1_4].desc": {
+      "pl": "Jednonóg Ryōshū - Umiejętność 3-2 (wzmocniona Umiejętność 3), trafienie 4",
+      "kr_sha256": "804dab522f3b486f8d56c5c81ce0ff95680bb75a66c77b9767dd072cf59c6a07",
+      "en_sha256": "804dab522f3b486f8d56c5c81ce0ff95680bb75a66c77b9767dd072cf59c6a07"
+    },
     "dataList[id=battle_special_10416_1_4].dlg": {
       "pl": "Eksmisja!",
       "kr_sha256": "0bbc817b937e54fdee7fc58f571e014dfbef9876efbe2ccb6fdc9f2248a09633",
       "en_sha256": "8000842d1b969c5c14a9af2eeb6492f97c946c27f3cf1a29c9820ca15c1e50ee"
+    },
+    "dataList[id=battle_special_10416_2].desc": {
+      "pl": "Jednonóg Ryōshū - początek następnej tury po zyskaniu wzmocnienia Réalisation",
+      "kr_sha256": "bf7852456665048b15affdc3812bf9f62d2935aea7a72372c3bc190d6a9ce964",
+      "en_sha256": "bf7852456665048b15affdc3812bf9f62d2935aea7a72372c3bc190d6a9ce964"
     },
     "dataList[id=battle_special_10416_2].dlg": {
       "pl": "Czyste cięcie.",
@@ -3659,16 +4416,14 @@
       "en_sha256": "aa79ead34b2583eefeedf7218098e07134bfcefaf4824385eab6b605b0ce3f04"
     },
     "dataList[id=battle_special_10516_1].desc": {
-      "pl": "Użycie Umiejętności 3-2",
+      "pl": "Użycie umiejętności 3-2",
       "kr_sha256": "7707623cd66afe604d2081f3172667483af8019dc82179ee5e88b00da774a311",
-      "en_sha256": "7707623cd66afe604d2081f3172667483af8019dc82179ee5e88b00da774a311",
-      "origin": "ai"
+      "en_sha256": "7707623cd66afe604d2081f3172667483af8019dc82179ee5e88b00da774a311"
     },
     "dataList[id=battle_special_10516_1].dlg": {
-      "pl": "Nie oceniłeś ani odległości, ani kierunku, więc musisz oddać głowę.",
+      "pl": "Ani odległości, ani kierunku nie umiesz ocenić. Pozostaje ci tylko oddać głowę.",
       "kr_sha256": "e638bc466a7d0abc6ece917cfc58e80eb8d9e68ef0ec38dd7ff59fb285e53e83",
-      "en_sha256": "adba46cf86eae7a7579ed17f3b6123ef9a3271df81de79b15b6d1dc53d394d1b",
-      "origin": "ai"
+      "en_sha256": "adba46cf86eae7a7579ed17f3b6123ef9a3271df81de79b15b6d1dc53d394d1b"
     },
     "dataList[id=battle_special_10611_1_1].dlg": {
       "pl": "Heathcliff, teraz.",
@@ -3856,7 +4611,7 @@
       "en_sha256": "1678ee84a53131120ced37a89c2c2a3aa11fe340be47439f55536b4ca5481ad4"
     },
     "dataList[id=battle_special_10714_2-02].dlg": {
-      "pl": "Szalone Ostrza Koguta pod Krwawym Niebem!",
+      "pl": "Szaleńcze ostrza koguta pod skrwawionym niebem!",
       "kr_sha256": "81fc9ab1a6cc3b1461c7a53b914bd39e3db6185c8ea69370984092eb8ef9688c",
       "en_sha256": "1edb086c34083671e6f7933a5012d64c5cb2ccc6d73a845dccb0886cd2bc565a"
     },
@@ -4045,10 +4800,20 @@
       "kr_sha256": "cd97f34ccf044f57e42b03b77c102ed5f6dc95ca7b4864e7c30b6c66dce39e9d",
       "en_sha256": "d7d73e2c62e0006e483412dbde0dc63b79fcc6ac6b4ab6486dbd867b59109b3e"
     },
+    "dataList[id=battle_special_10816_1].desc": {
+      "pl": "Wejście w stan kokonu",
+      "kr_sha256": "c566f1de61e1743efc59fccd5b90bd601f27e10b75f7527e27f6b90dc60b6465",
+      "en_sha256": "c566f1de61e1743efc59fccd5b90bd601f27e10b75f7527e27f6b90dc60b6465"
+    },
     "dataList[id=battle_special_10816_1].dlg": {
       "pl": "Chętnie w głąb siebie.",
       "kr_sha256": "775916cc59f61b816392e0bc177cf7cd6468ad96972ef1ddcbd89e061ed45485",
       "en_sha256": "50d8f73617ff109b2216bd7404921e0f19eacec9ef3d2dcfa9f7c9fb46e91456"
+    },
+    "dataList[id=battle_special_10816_2].desc": {
+      "pl": "Wejście w stan przepoczwarzenia",
+      "kr_sha256": "808adcd7cc148b636bad6c2954cc61fba99471ce4e11e29d36d109e0bcb4eae2",
+      "en_sha256": "808adcd7cc148b636bad6c2954cc61fba99471ce4e11e29d36d109e0bcb4eae2"
     },
     "dataList[id=battle_special_10816_2].dlg": {
       "pl": "Zrzucić kłamstwa, które ktoś mi narzucił, i stać się prawdziwą sobą!",
@@ -4240,127 +5005,250 @@
       "kr_sha256": "d4a0468059b1311172ef4e71d8c6f7d0a37b7e630fdd651b935ba7cd15eaf3f8",
       "en_sha256": "76e27ae33faf6cdfc0f0cd295939ef8b94de5bc7a41bf67edbc7f1c4dd77c71e"
     },
+    "dataList[id=battle_special_11016_10_a].desc": {
+      "pl": "Wzmocniona Umiejętność 3 z 5 monetami",
+      "kr_sha256": "b27762ea4bfcd2d9075511f22057ee8379bb6c8c47d77f9449cd8e6cb482f607",
+      "en_sha256": "b27762ea4bfcd2d9075511f22057ee8379bb6c8c47d77f9449cd8e6cb482f607"
+    },
     "dataList[id=battle_special_11016_10_a].dlg": {
       "pl": "Istnienie. Natura. Głód. Jeśli nikt mi nie odpowie! Pożrę! Nawet to pytanie!",
       "kr_sha256": "37e7ac0f11c8c8af22ca36e9c27d3df64de62b0a842877cf3740c0e666c0a175",
       "en_sha256": "e8df2e96aa71ea408f3b51eb3ddf8488df0638bc2acdb38748cb64720ad35e30"
+    },
+    "dataList[id=battle_special_11016_10_b].desc": {
+      "pl": "Wzmocniona Umiejętność 3 z 5 monetami",
+      "kr_sha256": "b27762ea4bfcd2d9075511f22057ee8379bb6c8c47d77f9449cd8e6cb482f607",
+      "en_sha256": "b27762ea4bfcd2d9075511f22057ee8379bb6c8c47d77f9449cd8e6cb482f607"
     },
     "dataList[id=battle_special_11016_10_b].dlg": {
       "pl": "Oczekiwania i pragnienia, z których się składam. Spełnię je. Używajcie rozkoszy życia!",
       "kr_sha256": "2751558b1e80cfac2ee5d8ba1093afacbea4c35d19f0befd310c07ac85b09f94",
       "en_sha256": "527ea54a24fd50e205f38950a7001f15acc8be8c3f3c52ddf0dc72cc054ea05b"
     },
+    "dataList[id=battle_special_11016_11].desc": {
+      "pl": "Prośba o Osłanianie",
+      "kr_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520",
+      "en_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520"
+    },
     "dataList[id=battle_special_11016_11].dlg": {
       "pl": "Przynieście mi to.",
       "kr_sha256": "7fa926a703eebf3839d972b0330fdf36e72e16ec6080b8803684df7c7a95c190",
       "en_sha256": "f104cec682b3b8d4e704cd113d08b16236a1bf9cc31f85f265033a7c05ff2277"
+    },
+    "dataList[id=battle_special_11016_12_a].desc": {
+      "pl": "Na początku tury przemiana z Zarodka Życia w Dojrzałość",
+      "kr_sha256": "90ec690099bacbd3cfa7a0290ff247e0545e6e189459d4354853f5cf7c0eba5b",
+      "en_sha256": "90ec690099bacbd3cfa7a0290ff247e0545e6e189459d4354853f5cf7c0eba5b"
     },
     "dataList[id=battle_special_11016_12_a].dlg": {
       "pl": "Napełniajcie się, aż nie zostanie w was miejsca na chęć, by iść dalej.",
       "kr_sha256": "63afaaef9d8b97a8b2c616a468c13b2aef7e7bbb27e0cd365ad4ef7500151b3a",
       "en_sha256": "3835898a5fcd70d7dd7d7bc0614557c15346327636e7131f705124c79ad9be44"
     },
+    "dataList[id=battle_special_11016_12_b].desc": {
+      "pl": "Na początku tury przemiana z Zarodka Życia w Dojrzałość",
+      "kr_sha256": "90ec690099bacbd3cfa7a0290ff247e0545e6e189459d4354853f5cf7c0eba5b",
+      "en_sha256": "90ec690099bacbd3cfa7a0290ff247e0545e6e189459d4354853f5cf7c0eba5b"
+    },
     "dataList[id=battle_special_11016_12_b].dlg": {
       "pl": "Ja… w pełni dojrzałem, więc nie czekajcie już.",
       "kr_sha256": "324f011f71ff92f89616db59dec98d0b34d419e4d3feb29611fdde70ade15cf5",
       "en_sha256": "6c1ec5611fd14046af8fc869857fc60e18df53f42c3e5061d48167125f887aaa"
+    },
+    "dataList[id=battle_special_11016_13].desc": {
+      "pl": "Rozpostarcie uczty w turze po przemianie",
+      "kr_sha256": "6cdec771640b1313c79ae76572f2c462eae3d3edc97ff84e717b579536fd0aa9",
+      "en_sha256": "6cdec771640b1313c79ae76572f2c462eae3d3edc97ff84e717b579536fd0aa9"
     },
     "dataList[id=battle_special_11016_13].dlg": {
       "pl": "Najwspanialszą ucztę, by jeść bez końca.",
       "kr_sha256": "c6fcf440970264cd7b6f5c83300c42a07b72ebc22db7980e278ba81553d60e14",
       "en_sha256": "324d4b4ac736971077b5491be4643ffac762937e134e57558b43ca5da6e2c152"
     },
+    "dataList[id=battle_special_11016_14_a].desc": {
+      "pl": "Wzmocnienie Ishmael z Le Rouge",
+      "kr_sha256": "fc5ea1954b0a4512957bb0531c63576b29812c21ab79f293d95fb6d2cddf5d2d",
+      "en_sha256": "fc5ea1954b0a4512957bb0531c63576b29812c21ab79f293d95fb6d2cddf5d2d"
+    },
     "dataList[id=battle_special_11016_14_a].dlg": {
       "pl": "Nie noszę na sobie ani jednej warstwy kłamstwa, więc chętnie stanę przed twoją prawdą.",
       "kr_sha256": "501daaf0dd73754d59bf5020dfa2af9b2d1234797edc0bb7fa9a6e35882abef4",
       "en_sha256": "da9b6bd4114c689c6a091cfff046fae14c11fc458b6c51ae678144d025ec5d1e"
+    },
+    "dataList[id=battle_special_11016_14_b].desc": {
+      "pl": "Wzmocnienie Ishmael z Le Rouge",
+      "kr_sha256": "fc5ea1954b0a4512957bb0531c63576b29812c21ab79f293d95fb6d2cddf5d2d",
+      "en_sha256": "fc5ea1954b0a4512957bb0531c63576b29812c21ab79f293d95fb6d2cddf5d2d"
     },
     "dataList[id=battle_special_11016_14_b].dlg": {
       "pl": "Rozebranie. Odrodzenie bez fałszu.",
       "kr_sha256": "00a1bec8607deebb5dec69dd26cd07ad10952e9162920ff173849ec51bd7393c",
       "en_sha256": "668674f4bb58cca6302f3e5bfca684505ee3a8780a3e41730011237e5919c52d"
     },
+    "dataList[id=battle_special_11016_15_a].desc": {
+      "pl": "Wzmocnienie Heathcliffa z Le Rouge",
+      "kr_sha256": "67ad6a126d4aa749f447129fcaaf22d200c0fd7c5d08fc00b472fc43555be5ab",
+      "en_sha256": "67ad6a126d4aa749f447129fcaaf22d200c0fd7c5d08fc00b472fc43555be5ab"
+    },
     "dataList[id=battle_special_11016_15_a].dlg": {
       "pl": "Pożrę nawet wszelką złośliwość, do ostatka.",
       "kr_sha256": "c941b8f255d55935168c9345016b359c72ecd07bd85f20571412a71002e0f3c1",
       "en_sha256": "5ebfc406673ec031c2ee0c018dcce73545eeaaf255c9f899ed8517c8190acafa"
+    },
+    "dataList[id=battle_special_11016_15_b].desc": {
+      "pl": "Wzmocnienie Heathcliffa z Le Rouge",
+      "kr_sha256": "67ad6a126d4aa749f447129fcaaf22d200c0fd7c5d08fc00b472fc43555be5ab",
+      "en_sha256": "67ad6a126d4aa749f447129fcaaf22d200c0fd7c5d08fc00b472fc43555be5ab"
     },
     "dataList[id=battle_special_11016_15_b].dlg": {
       "pl": "Upokorzenie. Hałaśliwa wściekłość.",
       "kr_sha256": "bfcbd967ace63a8a6d21244746ac34ad9b866bba9f77fa59a699a7ed4e2a61f2",
       "en_sha256": "aa0171b15b9099a981d0a2bb35725e6a08884f40a36ed3f1607fc896b7900447"
     },
+    "dataList[id=battle_special_11016_18_a].desc": {
+      "pl": "Wzmocnienie Gregora z Le Rouge",
+      "kr_sha256": "4a8731f160541a62629a54c602bb206ed1f5cfadf94c60b7b52829e33e73ed48",
+      "en_sha256": "4a8731f160541a62629a54c602bb206ed1f5cfadf94c60b7b52829e33e73ed48"
+    },
     "dataList[id=battle_special_11016_18_a].dlg": {
-      "pl": "Skoro nic nie trwa wiecznie, pozostaje nam popaść w obżarstwo.",
+      "pl": "Skoro nic nie trwa wiecznie, trzeba się upajać wszystkim, co widać.",
       "kr_sha256": "79b387e4fc3b874bb26e441842e994c33c530ab23f0f988ba5927db6f6191d40",
-      "en_sha256": "50fe7edb514466189d31595118e68960cdb377c75ff836176c998f8299889ebb",
-      "origin": "ai"
+      "en_sha256": "50fe7edb514466189d31595118e68960cdb377c75ff836176c998f8299889ebb"
+    },
+    "dataList[id=battle_special_11016_18_b].desc": {
+      "pl": "Wzmocnienie Gregora z Le Rouge",
+      "kr_sha256": "4a8731f160541a62629a54c602bb206ed1f5cfadf94c60b7b52829e33e73ed48",
+      "en_sha256": "4a8731f160541a62629a54c602bb206ed1f5cfadf94c60b7b52829e33e73ed48"
     },
     "dataList[id=battle_special_11016_18_b].dlg": {
-      "pl": "Los. Niespokojna plątanina barw.",
+      "pl": "Przeznaczenie. Barwy splątane bez ładu.",
       "kr_sha256": "0393bdd44befb566eb43518e780049536df3ad790512da9030f8015f379bbc57",
-      "en_sha256": "602330ded8e18f62e9f912a05406d8425715b239f416fe420c340767f7dda2cb",
-      "origin": "ai"
+      "en_sha256": "602330ded8e18f62e9f912a05406d8425715b239f416fe420c340767f7dda2cb"
+    },
+    "dataList[id=battle_special_11016_1_a].desc": {
+      "pl": "Biegunowość - przy wyborze sojusznika",
+      "kr_sha256": "e12cfb393f4152eaab9b7d392f39e85b2f66ada63cf8b37d835f8ce8f151b297",
+      "en_sha256": "e12cfb393f4152eaab9b7d392f39e85b2f66ada63cf8b37d835f8ce8f151b297"
     },
     "dataList[id=battle_special_11016_1_a].dlg": {
       "pl": "Niech cię nie boli.",
       "kr_sha256": "846c5117478c56febcdd960fd6b20fae0ab4f13567302d86f75ebbcf7a81062a",
       "en_sha256": "0734b53995d637cd9cef90c5f6d24ab9c571eff8a6223ba547ccd4a7adc17ecf"
     },
+    "dataList[id=battle_special_11016_1_b].desc": {
+      "pl": "Biegunowość - przy wyborze sojusznika",
+      "kr_sha256": "e12cfb393f4152eaab9b7d392f39e85b2f66ada63cf8b37d835f8ce8f151b297",
+      "en_sha256": "e12cfb393f4152eaab9b7d392f39e85b2f66ada63cf8b37d835f8ce8f151b297"
+    },
     "dataList[id=battle_special_11016_1_b].dlg": {
       "pl": "Wszystko będzie dobrze.",
       "kr_sha256": "b7d792005993859d35ac1324b087915a1a7bf8bcb7eff8464931e8f1a62e8fc3",
       "en_sha256": "957cd67e581a964cd75926151d8a3aa9068c7a8bc8b5afd3bdbb5cd0647091e9"
+    },
+    "dataList[id=battle_special_11016_2_a].desc": {
+      "pl": "Dodatkowy atak 1 monetą",
+      "kr_sha256": "c9c1b366d7eff870bc345cf237e4c415651bc95213d265a4857ff4f890d1aacc",
+      "en_sha256": "c9c1b366d7eff870bc345cf237e4c415651bc95213d265a4857ff4f890d1aacc"
     },
     "dataList[id=battle_special_11016_2_a].dlg": {
       "pl": "Pique.",
       "kr_sha256": "4dfe17c8e735c449019d224c9ccb4d3b1b5e095d5f2c0f5689b88b29b3767094",
       "en_sha256": "f4b302cdf2354c46f9c0638c61b4e6965b089640be89d0b22a1b8a7ce1ccb952"
     },
+    "dataList[id=battle_special_11016_2_b].desc": {
+      "pl": "Dodatkowy atak 1 monetą",
+      "kr_sha256": "c9c1b366d7eff870bc345cf237e4c415651bc95213d265a4857ff4f890d1aacc",
+      "en_sha256": "c9c1b366d7eff870bc345cf237e4c415651bc95213d265a4857ff4f890d1aacc"
+    },
     "dataList[id=battle_special_11016_2_b].dlg": {
       "pl": "Do ziemi.",
       "kr_sha256": "d0ac692f07757a6a2b9d4c47b024f84e3afd1862eb18ad02804abf5091adbb5f",
       "en_sha256": "08c592e9da96a6f9974e562da3804b9d770e9565fab3f720b5fce7c1bcbf760d"
+    },
+    "dataList[id=battle_special_11016_3].desc": {
+      "pl": "Usunięcie przełamania sojusznika",
+      "kr_sha256": "9c7d42cc097af952b9f1bf40c303b41e6b3b872a369294657ac439089dd63da6",
+      "en_sha256": "9c7d42cc097af952b9f1bf40c303b41e6b3b872a369294657ac439089dd63da6"
     },
     "dataList[id=battle_special_11016_3].dlg": {
       "pl": "Nie gaśnij.",
       "kr_sha256": "2ad004c43f76700e625aa9649723e2061b4679d778311f4de5b5315498256b61",
       "en_sha256": "630ad858f8081ebabd7af4bab3768e1754d34eafb38e12bf5e87bb3252e4e4b2"
     },
+    "dataList[id=battle_special_11016_4_a].desc": {
+      "pl": "Prośba o Osłanianie",
+      "kr_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520",
+      "en_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520"
+    },
     "dataList[id=battle_special_11016_4_a].dlg": {
       "pl": "Nie chcę, żeby bolało.",
       "kr_sha256": "a476c923160c2804bfcac9a860e1ac1d0c95f89301596b4b476887e7150b9b18",
       "en_sha256": "a3181569be1474eacf4c1b81e6006824754bad4e8de6500213930ecf82015340"
+    },
+    "dataList[id=battle_special_11016_4_b].desc": {
+      "pl": "Prośba o Osłanianie",
+      "kr_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520",
+      "en_sha256": "91d08a8f1df16798b740e864ecec28ada15ad2f06f7bb84453801b958a28f520"
     },
     "dataList[id=battle_special_11016_4_b].dlg": {
       "pl": "…Obronisz mnie?",
       "kr_sha256": "3a198fb8187b3379c7ab9935f87619cd3eb162536f2d74c8f08c8143b9107032",
       "en_sha256": "571a496170ad7fce97817fcac7be5829b4b1b28769fbb8a3ffdbaea54b043b43"
     },
+    "dataList[id=battle_special_11016_5].desc": {
+      "pl": "Na początku etapu, gdy w składzie jest Tożsamość z Le Rouge",
+      "kr_sha256": "2853054b2235d34e6b0294605e6ef26bfb6c792a78c5fe082a5a3198898bbdc3",
+      "en_sha256": "2853054b2235d34e6b0294605e6ef26bfb6c792a78c5fe082a5a3198898bbdc3"
+    },
     "dataList[id=battle_special_11016_5].dlg": {
       "pl": "Czemu… tak cieszy was to, że istnieję? Przecież nic nie zrobiłem…",
       "kr_sha256": "1df9e15ed165dff352c029561ba714617dfb7e8b493df598e5f33987b9289c6f",
       "en_sha256": "17144e7cebc5f6befe4f78ccc53df31f9186e1bf59a8593fda0740fd20f0e7de"
+    },
+    "dataList[id=battle_special_11016_6].desc": {
+      "pl": "Na początku tury po wystawieniu w składzie z Don Quixote z Le Noir",
+      "kr_sha256": "5b7e7c92cedf23c71e607edcdbb67d75be47fb13ab7ff3344c50b751c61d7ad8",
+      "en_sha256": "5b7e7c92cedf23c71e607edcdbb67d75be47fb13ab7ff3344c50b751c61d7ad8"
     },
     "dataList[id=battle_special_11016_6].dlg": {
       "pl": "…Tak się mną brzydziliście, a teraz czemu pomagacie? Bo kazał wam Czarny Bóg? Czy może…",
       "kr_sha256": "e51e7de07cce6831ffc04e8e3eb7397a13113d66ee7009d579b803c6a842fa5c",
       "en_sha256": "a752ca4dafa33cf3f1e63404a99283f5526c7d367c66b926f5fbb0408ce53834"
     },
+    "dataList[id=battle_special_11016_7].desc": {
+      "pl": "Easter egg - Szkarłatny Bóg [Zarodek Życia]",
+      "kr_sha256": "e1b1ad04cf034c77231b2403b9bfc77d8bd140fb11879f271d479ccc2a3eb26f",
+      "en_sha256": "e1b1ad04cf034c77231b2403b9bfc77d8bd140fb11879f271d479ccc2a3eb26f"
+    },
     "dataList[id=battle_special_11016_7].dlg": {
       "pl": "…To życie, ten byt, ten głos, który nie zna jeszcze bólu. Przetnę go.",
       "kr_sha256": "ca594ab6a4a489e77da4e4102dfab1151fac7dfed7d43c9990cbe2712add629f",
       "en_sha256": "761e29fc618346b48f2dd1106db3be0729e8ea7008370589d3e10ccf62269b6d"
+    },
+    "dataList[id=battle_special_11016_8].desc": {
+      "pl": "Easter egg - Buffet",
+      "kr_sha256": "928bc6124f1f6aad21f6b0ef0d07ad32e3bebcd6def35ab0480204109f6fba7c",
+      "en_sha256": "928bc6124f1f6aad21f6b0ef0d07ad32e3bebcd6def35ab0480204109f6fba7c"
     },
     "dataList[id=battle_special_11016_8].dlg": {
       "pl": "Tylko nie wypiękniało, a natura pozostała ta sama…",
       "kr_sha256": "495869f21ed5c911e8b98cb3cf46940ffdc84dff2e687f57417d58aec54d7c1b",
       "en_sha256": "366f308641a4741063fd32d17959f86a2488e1260d376c25d7ba0453ee501b90"
     },
+    "dataList[id=battle_special_11016_9].desc": {
+      "pl": "Po 5 ładunkach L'Abject, dodatkowy atak 2 monetami",
+      "kr_sha256": "3d4ad18afce3e11bc50e7760ff556428ee2960ab4502b48804aaa5fb55639ecf",
+      "en_sha256": "3d4ad18afce3e11bc50e7760ff556428ee2960ab4502b48804aaa5fb55639ecf"
+    },
     "dataList[id=battle_special_11016_9].dlg": {
       "pl": "Rozszarpcie i pożrejcie!",
       "kr_sha256": "c30a855f4e0250f11f67579812477a9f1dc2a46b0bd06c121763a19576c49878",
       "en_sha256": "d14ea183b06fd60e8bed603f8b7c21b73ddc19be9168d0dc3cbd524b0724795f"
+    },
+    "dataList[id=battle_special_11016_9_b_2].desc": {
+      "pl": "Po 5 ładunkach L'Abject, dodatkowy atak 2 monetami",
+      "kr_sha256": "3d4ad18afce3e11bc50e7760ff556428ee2960ab4502b48804aaa5fb55639ecf",
+      "en_sha256": "3d4ad18afce3e11bc50e7760ff556428ee2960ab4502b48804aaa5fb55639ecf"
     },
     "dataList[id=battle_special_11016_9_b_2].dlg": {
       "pl": "Uczta!",
@@ -4420,62 +5308,52 @@
     "dataList[id=battle_special_11018_1_1_2].dlg": {
       "pl": "Bez dźwięku.",
       "kr_sha256": "aca5aa7380820eb5b916fc3a262f6084e0c32f062e0e6f7b24c20a86fcff7802",
-      "en_sha256": "76f6140bd4ff78b208071ce84e0ed7e740229844fdb2f9bb18e29cd56b340c3b",
-      "origin": "ai"
+      "en_sha256": "76f6140bd4ff78b208071ce84e0ed7e740229844fdb2f9bb18e29cd56b340c3b"
     },
     "dataList[id=battle_special_11018_1_1_3].dlg": {
-      "pl": "Bez formy.",
+      "pl": "Bez kształtu.",
       "kr_sha256": "62960dccaa40f1d68020c16c4680e554c5daa0ed835069c3152974f206d53029",
-      "en_sha256": "316452d55a0ff339bf4991e111238d23c613b52f5fd3e4af4f0d6057ef0a0b21",
-      "origin": "ai"
+      "en_sha256": "316452d55a0ff339bf4991e111238d23c613b52f5fd3e4af4f0d6057ef0a0b21"
     },
     "dataList[id=battle_special_11018_1_1_4].dlg": {
-      "pl": "Odsłoń się w pustce myśli.",
+      "pl": "Odsłoń się w nietrwałości.",
       "kr_sha256": "f09939f6b7c777678c723ac620be0e51c130a405f10e1ac60bb0597f453c7c85",
-      "en_sha256": "c82066849822175a30e8913c5bd08b98095ae7a473e7f198d9b9c2baa32853ef",
-      "origin": "ai"
+      "en_sha256": "c82066849822175a30e8913c5bd08b98095ae7a473e7f198d9b9c2baa32853ef"
     },
     "dataList[id=battle_special_11018_1_2_2].dlg": {
       "pl": "Bez echa.",
       "kr_sha256": "cd7d1255e57d6144a14fcbe041a1b9b305f9375f3488829034255bbedc964c39",
-      "en_sha256": "14bab72b8be7fb4a5236c5c7ae154a623a9621359cb2a667264c0fb17b539b95",
-      "origin": "ai"
+      "en_sha256": "14bab72b8be7fb4a5236c5c7ae154a623a9621359cb2a667264c0fb17b539b95"
     },
     "dataList[id=battle_special_11018_1_2_3].dlg": {
-      "pl": "Rozbić formę.",
+      "pl": "Rozbij formę.",
       "kr_sha256": "b0ec494bd39da8c147e99484ae62e721d64c330f19737f5b5dc6e1bbb02593cd",
-      "en_sha256": "89f91860551ad3b9ed78c9c3695ae11026f1dad69c35b5fd2412bd932dd5570e",
-      "origin": "ai"
+      "en_sha256": "89f91860551ad3b9ed78c9c3695ae11026f1dad69c35b5fd2412bd932dd5570e"
     },
     "dataList[id=battle_special_11018_1_2_4].dlg": {
-      "pl": "Bez myśli daj się przeszyć.",
+      "pl": "Bez myśli, bez siebie\ndaj się przebić.",
       "kr_sha256": "c270b67296fb78631a0b0b4e1a2ee05d9e03b7b429a756530c4c4b7956439e09",
-      "en_sha256": "1eaf888ffc0b875a97984a0c83a11d97f398ff64635988865200a4766b6fa10a",
-      "origin": "ai"
+      "en_sha256": "1eaf888ffc0b875a97984a0c83a11d97f398ff64635988865200a4766b6fa10a"
     },
     "dataList[id=battle_special_11018_2_1].dlg": {
-      "pl": "Kheee…",
+      "pl": "Khyy…",
       "kr_sha256": "242990636e5729584327c4c5cb7ea721e6957fad344a8add75adc42582ffdcc6",
-      "en_sha256": "9442ac01d54dec9e98a7c02bd2acda9365a9577f817731995b2323d5b945912b",
-      "origin": "ai"
+      "en_sha256": "9442ac01d54dec9e98a7c02bd2acda9365a9577f817731995b2323d5b945912b"
     },
     "dataList[id=battle_special_11018_2_2].dlg": {
       "pl": "Hija.",
       "kr_sha256": "16d7410836c3174318e997efd9ff84dc5ce6ea3ae79f378f314186057e8e8911",
-      "en_sha256": "659be6e33855d2e3b71e4fdb85402d6d8c56f073358ed860cbc646071b32a884",
-      "origin": "ai"
+      "en_sha256": "659be6e33855d2e3b71e4fdb85402d6d8c56f073358ed860cbc646071b32a884"
     },
     "dataList[id=battle_special_11018_2_3].dlg": {
       "pl": "Fuu…",
       "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
-      "en_sha256": "774e0bf7c11eee7c0ccfd6989bd7abb988c596430339bf84910c0a5071e9540e",
-      "origin": "ai"
+      "en_sha256": "774e0bf7c11eee7c0ccfd6989bd7abb988c596430339bf84910c0a5071e9540e"
     },
     "dataList[id=battle_special_11018_4].dlg": {
-      "pl": "Wreszcie mi się w głowie przejaśnia.",
+      "pl": "Wreszcie trochę się przejaśniło.",
       "kr_sha256": "bed79d048defba7668f641269710341912de905a926031fb93c982a159b00d3d",
-      "en_sha256": "2c147d47e27f9583fbb575a5cc5acac1b225c92402c2b31be3e6d9a26dacee1c",
-      "origin": "ai"
+      "en_sha256": "2c147d47e27f9583fbb575a5cc5acac1b225c92402c2b31be3e6d9a26dacee1c"
     },
     "dataList[id=battle_special_11114_1].dlg": {
       "pl": "Słabe skrzydło wzmocnione.",
@@ -4657,10 +5535,20 @@
       "kr_sha256": "4a21becdc37a1bf049e72af5d6b0886ff6df6c3fb066b0a3123bbb399ab4b285",
       "en_sha256": "5241fdc005c837341d124b9b14bef2bc9ca5681391476360efe1fca60b776b1d"
     },
+    "dataList[id=battle_special_11216_2].desc": {
+      "pl": "Philip Sinclair wycofuje się dzięki urządzeniu ewakuacyjnemu",
+      "kr_sha256": "a37b4e3310047a259efc5001f003a09185e0c01f12c121abbc123d5d90d13123",
+      "en_sha256": "a37b4e3310047a259efc5001f003a09185e0c01f12c121abbc123d5d90d13123"
+    },
     "dataList[id=battle_special_11216_2].dlg": {
       "pl": "Tak, lepiej już… szukać drogi, żeby przeżyć.",
       "kr_sha256": "1c301a5c50a3198662f19a4efc10618bf21e1a96f8c3ec7f26e3e3081ea7a10a",
       "en_sha256": "f03342883d9b380924037d59a39c393d5f5d157b33e5f62fc33b2be4fc00ce4c"
+    },
+    "dataList[id=battle_special_11216_3].desc": {
+      "pl": "Yuna: dodatkowy atak w odpowiedzi na atak Faust",
+      "kr_sha256": "c431cacca01d05b787902ba1d32fc77b72b97cb99b89e8ba99d12032a4d2ea99",
+      "en_sha256": "c431cacca01d05b787902ba1d32fc77b72b97cb99b89e8ba99d12032a4d2ea99"
     },
     "dataList[id=battle_special_11216_3].dlg": {
       "pl": "Heh… Duma naszego biura.",
@@ -4672,65 +5560,120 @@
       "kr_sha256": "ca40d5a84ac70b68089c6848cfb8f3e2178159c54c1393a322dd78f3e4d0d24f",
       "en_sha256": "03a73be54513a7d3a529a7ce0d8e88de27517167bbf8c5b76ccb0fa9c4389350"
     },
+    "dataList[id=battle_special_11216_4_4].desc": {
+      "pl": "Kwestia umiejętności 3-2",
+      "kr_sha256": "70b5e8db1e369c6a5c5498ab98c65c4dad8c660b5cb1b7d496621a20ee6b8671",
+      "en_sha256": "70b5e8db1e369c6a5c5498ab98c65c4dad8c660b5cb1b7d496621a20ee6b8671"
+    },
     "dataList[id=battle_special_11216_4_4].dlg": {
       "pl": "Wkrótce nadejdzie brzask.",
       "kr_sha256": "bcbeb6682da0203ba22bdd7e24162c0f01507fb8fcbba9e744f6092a744e4caf",
       "en_sha256": "1c45fa2fe9d289960c158b10048357be97fa6c8578bef8ebd2d6e0c1ac352967"
+    },
+    "dataList[id=battle_special_11216_5].desc": {
+      "pl": "Aktywacja Osłaniania",
+      "kr_sha256": "b4ed7dcf15023b59c72d0607ed4df5406d89b7c5f6311e200e62fdd616654784",
+      "en_sha256": "b4ed7dcf15023b59c72d0607ed4df5406d89b7c5f6311e200e62fdd616654784"
     },
     "dataList[id=battle_special_11216_5].dlg": {
       "pl": "Takie rzeczy! Zostaw staremu wyjadaczowi.",
       "kr_sha256": "4fbcd524bb9f4b0aaf6d19d19471348e82887afe966a80443d2ee8c779b21fc1",
       "en_sha256": "a64d49ab7852a638522dc654391dd578953d5c71bb6e77508f1e4d8782ce28fb"
     },
+    "dataList[id=battle_special_11216_6].desc": {
+      "pl": "Na początku tury po śmierci Yuny Faust",
+      "kr_sha256": "cd1909697877becc1dd385f15754a4d1fa12903c0ddd78193ddea6f72920e702",
+      "en_sha256": "cd1909697877becc1dd385f15754a4d1fa12903c0ddd78193ddea6f72920e702"
+    },
     "dataList[id=battle_special_11216_6].dlg": {
       "pl": "Dziękuję ci za wszystko, panno Faust. O biuro się nie martw, odpocznij sobie.",
       "kr_sha256": "6e25f1cdd8015c5353bab5c2a2251b3bbc891c2338b20b1145dbfb940f813aa2",
       "en_sha256": "3f97b7c6be2cdcad7ebaefc6f7d2af103b757908b7926d25d7363c39b483f941"
+    },
+    "dataList[id=battle_special_11216_7].desc": {
+      "pl": "Na początku tury po śmierci Philipa Sinclaira",
+      "kr_sha256": "beea0e588998eae2b1b6a0a10f912b988dd4ac44075dd60cd3e64b2c200e377e",
+      "en_sha256": "beea0e588998eae2b1b6a0a10f912b988dd4ac44075dd60cd3e64b2c200e377e"
     },
     "dataList[id=battle_special_11216_7].dlg": {
       "pl": "…Tak, to jeszcze było dla niego za wiele.",
       "kr_sha256": "44a61946d9e993621102e4c91e540a9fe5944101db6867e7aba067521f214231",
       "en_sha256": "158d24eb06fa96b2af4d2163200addb0a435a7189f62d7f19d45bd4e55165c43"
     },
+    "dataList[id=battle_special_11217_1_1].desc": {
+      "pl": "Gregor z Gniazda Kłębków 2-2, 1. cios",
+      "kr_sha256": "85218a1a2eba902161837e806bdc43464280c927fa74a3327eb408de64f28705",
+      "en_sha256": "85218a1a2eba902161837e806bdc43464280c927fa74a3327eb408de64f28705"
+    },
     "dataList[id=battle_special_11217_1_1].dlg": {
-      "pl": "Nawijam...",
+      "pl": "Przędę.",
       "kr_sha256": "843a01f14486e523ae8f49840a0e15d4c71b3526588dd587034126b16ca5a9c9",
-      "en_sha256": "b76cdd2bd4063d521581cde282f161fd7d0cfd1001c743be90a2efdf1d2e4f1e",
-      "origin": "ai"
+      "en_sha256": "b76cdd2bd4063d521581cde282f161fd7d0cfd1001c743be90a2efdf1d2e4f1e"
+    },
+    "dataList[id=battle_special_11217_1_2].desc": {
+      "pl": "Gregor z Gniazda Kłębków 2-2, 3. cios",
+      "kr_sha256": "33af63ed369f38c265a3afa3696362b7c0125c5e1df04a123a037e11a5d6e9b9",
+      "en_sha256": "33af63ed369f38c265a3afa3696362b7c0125c5e1df04a123a037e11a5d6e9b9"
     },
     "dataList[id=battle_special_11217_1_2].dlg": {
-      "pl": "... i opletam.",
+      "pl": "I oplatam.",
       "kr_sha256": "eb0a05e8a379481136efa39909301228003834f5ffa47ce6ec31b03645baf9d6",
-      "en_sha256": "d65087d05791e62efb2e821ebaeed0d7e0a07da612f81f20b5eec1d2ef0cd448",
-      "origin": "ai"
+      "en_sha256": "d65087d05791e62efb2e821ebaeed0d7e0a07da612f81f20b5eec1d2ef0cd448"
+    },
+    "dataList[id=battle_special_11217_2].desc": {
+      "pl": "Gregor z Gniazda Kłębków, czerwona nić",
+      "kr_sha256": "fe19c8c24c1d6470173327d06267dbdc69cabd5fd3aec74a15911dd2e3a1d715",
+      "en_sha256": "fe19c8c24c1d6470173327d06267dbdc69cabd5fd3aec74a15911dd2e3a1d715"
     },
     "dataList[id=battle_special_11217_2].dlg": {
-      "pl": "Tęsknotę.",
+      "pl": "Pragnienie.",
       "kr_sha256": "aaa82d520ec945e72d964f9e769778f10dc2ebe1d30ff781cb1a5ca24d8d77de",
-      "en_sha256": "128982ada7d31e538de7597569ca5e0725d101cc8aec40dceff5efd9d724c87e",
-      "origin": "ai"
+      "en_sha256": "128982ada7d31e538de7597569ca5e0725d101cc8aec40dceff5efd9d724c87e"
+    },
+    "dataList[id=battle_special_11217_3].desc": {
+      "pl": "Gregor z Gniazda Kłębków, żółta nić",
+      "kr_sha256": "b081d1168267d1331cc41229cb0103476b7ff1745276b97ed8de3d4e9cdcb121",
+      "en_sha256": "b081d1168267d1331cc41229cb0103476b7ff1745276b97ed8de3d4e9cdcb121"
     },
     "dataList[id=battle_special_11217_3].dlg": {
       "pl": "Pożądanie.",
       "kr_sha256": "f78003a9f1b7a82a22884a6d08270f65d85569fcf9874723448be6110a85c950",
-      "en_sha256": "6101784edcf4efe41237ec38015af418611b5469a42276eba486dfbd6959da7d",
-      "origin": "ai"
+      "en_sha256": "6101784edcf4efe41237ec38015af418611b5469a42276eba486dfbd6959da7d"
+    },
+    "dataList[id=battle_special_11217_4].desc": {
+      "pl": "Gregor z Gniazda Kłębków, błękitna nić",
+      "kr_sha256": "9cd5216d2f1d99ea52f9aa7408609fcca5db4c4b91a2611ec8ac579d7b537a5c",
+      "en_sha256": "9cd5216d2f1d99ea52f9aa7408609fcca5db4c4b91a2611ec8ac579d7b537a5c"
     },
     "dataList[id=battle_special_11217_4].dlg": {
       "pl": "Ukojenie.",
       "kr_sha256": "fbc6fd456f336f5fd9628319a7c2dccaf45c35b9e25f1ee3585b699d1979a45d",
-      "en_sha256": "ac4825305f3ab2c8577141841d73a5472fe7565e6398c8b1ca5e529e857da235",
-      "origin": "ai"
+      "en_sha256": "ac4825305f3ab2c8577141841d73a5472fe7565e6398c8b1ca5e529e857da235"
+    },
+    "dataList[id=battle_speechbubble_10408_1].desc": {
+      "pl": "specjalny dymek: Chief Butler Rodu Edgarów Ryōshū",
+      "kr_sha256": "57fd7ba499714fb537e00f5511d9a79ffd66e88a553d9210d53e63acb75e05c1",
+      "en_sha256": "57fd7ba499714fb537e00f5511d9a79ffd66e88a553d9210d53e63acb75e05c1"
     },
     "dataList[id=battle_speechbubble_10408_1].dlg": {
       "pl": "N.N.C.B.\nNie nadajesz się na Chief Butler.",
       "kr_sha256": "09b614c0e26cf7c31044ceb3078055af0ba508fa58e361d2b434ecd45f5b5845",
       "en_sha256": "e9abd989f3a1de4db327ed707a144265cfac7b745d808017aa06e15cdf0ca15d"
     },
+    "dataList[id=battle_speechbubble_10808_1].desc": {
+      "pl": "specjalny dymek: Kapitan Pequoda Ishmael",
+      "kr_sha256": "fbcc47e72f2076fc1755ae51513aaca4063fd49e7e6bb150f72ff62efcde096f",
+      "en_sha256": "fbcc47e72f2076fc1755ae51513aaca4063fd49e7e6bb150f72ff62efcde096f"
+    },
     "dataList[id=battle_speechbubble_10808_1].dlg": {
       "pl": "Moja wina… Nie.\nWszystko to moja zasługa.",
       "kr_sha256": "7daf583a532158a705241cb31f51482ceb7541c4ad9a72a0e1f0770a2a39e68f",
       "en_sha256": "a6d265d3dbcf8e00c2f4bede3d8793f22e02f387f6230dc6b088f521946e0e44"
+    },
+    "dataList[id=battle_speechbubble_cromer_1].desc": {
+      "pl": "specjalny dymek: Kromer",
+      "kr_sha256": "3d4d6a64b44853dd765afe1bc97f3fdcda1e9636e927b1da69a8ae15539dbe07",
+      "en_sha256": "3d4d6a64b44853dd765afe1bc97f3fdcda1e9636e927b1da69a8ae15539dbe07"
     },
     "dataList[id=battle_speechbubble_cromer_1].dlg": {
       "pl": "Ach… czyżby… ty…\nmój Sinclair…?!",

@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "<Ja… to zrobiłem?>",
+      "kr_sha256": "657e90af83d1991bfe6c36b51962f6c8a6aa82481a50f695a4f87d62020ccc32",
+      "en_sha256": "a56475e61130ce8b7ac6f95cf89f32605da6c4656d57c63fcebc58e712e84cdf"
+    },
+    "dataList[id=11].content": {
+      "pl": "Owszem, pomyślałem, że potrzebuję tu Grzeszników… Ach, może jak wtedy z Don Quixote albo z Hong Lu zyskałem jakąś nową moc?",
+      "kr_sha256": "9b132dcbe992fda88efdb9cda963f8e89e1d5d529486be963cca0a675d138771",
+      "en_sha256": "e76ed73277ddc3ceb228b2bc482ba8424d6fd47a8cfcb7b54f18608c4822706f"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Wtedy to chyba było inne uczucie… Może to zdolność zwoływania Grzeszników, kiedy robi się groźnie.>",
+      "kr_sha256": "d11665133be185a674161a92e8856157f2cf05a96b028c43fbee79af463bcc5c",
+      "en_sha256": "3174e2ac9d3a7a2acecf9af8e92daec739d73a26cff375c2a10a8f097bde52fc"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Nie, nie sądzę, by tak było, Dante.",
+      "kr_sha256": "e433591d40bda1a0cca3c2f9cad022c6fa1147096e056d1568a52f20888ea81f",
+      "en_sha256": "03ed98bcad532a704123339aab379124e849959fd52e77c6aa5722a6c6d51a9e"
+    },
+    "dataList[id=14].content": {
+      "pl": "To, co pan przywołał, to nie Grzesznicy…",
+      "kr_sha256": "22c0495940a39dbb2e859e478f6b0c811934ee200015dcbebdb4acd4d6406456",
+      "en_sha256": "af259f2adb0222c096966eb28f934d5c3434fca590b7b5803ad386e25f491140"
+    },
+    "dataList[id=15].content": {
+      "pl": "…tylko Tożsamości odbite w lustrze, ulepione mgliście, a jednak bez wątpienia nałożone.",
+      "kr_sha256": "f51616e41e92446637286fadbf90df8f3d3fc4bc9c42ad606f7044ec9dc4f3c5",
+      "en_sha256": "3c65fb97a87476953ebcb8cbbf1d1e1d57aeb0c5876082a636bc5db0ec53d75d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak jak powiedział Yi Sang… przywołani Grzesznicy nie odezwali się do mnie ani słowem.",
+      "kr_sha256": "16bdb144972c36be63e5c08aac133d5a796095fa310e20cfff05fa6f47e06ec4",
+      "en_sha256": "9cda3841c9066125c505ed8940d4264c923725efe910b6caac24a29b6c67fffc"
+    },
+    "dataList[id=17].content": {
+      "pl": "Po prostu… jakbym mówił do ściany… czekali tylko na moje rozkazy.",
+      "kr_sha256": "b10624211c136b93ab5dd9378e10d3263fe056f5b5e83429f94cf9cdf06895a1",
+      "en_sha256": "e980a14105cbb1473e45affa911ada362742f3c7ecd4e7b51e1601be727326d6"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Tożsamości… To co z Grzesznikami, którzy naprawdę tam byli?>",
+      "kr_sha256": "7bbf44d7c650e15f8a949ae1ef133562680182f1cdac217f82fcd588bc87fa98",
+      "en_sha256": "b7a4bc3cb1be03f1cb9bdbb7c366ffa96e030cada8e503e598c8b07e04c658fe"
+    },
+    "dataList[id=19].content": {
+      "pl": "Na razie nie da się tego wiedzieć.",
+      "kr_sha256": "ac32ef0073a82bc58cc7f6dac69eacc5917db8420426814f68e162a9634730b1",
+      "en_sha256": "2ad5677c4195701bf38de39f459cea203accdea1d1218ba32b735a6681fec84b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zamglony obraz znów się wyostrza, otępiały umysł z wolna odzyskuje jasność.",
+      "kr_sha256": "7aac41648cffc714d576767ab25aee43f0cf895c95535832d0b54363f6ebb431",
+      "en_sha256": "12de2c194198742d2ca95742d3d434c818928bc2bb3287dba52e92cf84d2ce65"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Na początek uznajmy, że to szczęście w nieszczęściu. Najważniejsze, żeby nie dać sobie odebrać tych Złotych Gałęzi, nie?",
+      "kr_sha256": "1604b3d695479f78ff966ae97c530ea1231a5eae4d81383c68a95ff239a7e1c7",
+      "en_sha256": "73adad00c2cebc0c23a6c8a3c4894192125ee823eb7e33180ed3a8f218ff342a"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Trudno się nie zgodzić.",
+      "kr_sha256": "5ec8a8f387854c479475f79b6829263b1a3214206569ac1129b17d2f96fb3a02",
+      "en_sha256": "04fc58288f03415e000dbfd6450e72e2e6a6adf3cba5693bc3c28f6da796ba63"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Nie podoba mi się to… ale trzeba użyć wszystkiego, co się da.>",
+      "kr_sha256": "3d6a322bc330d935f801ea44eadda924f7392a4f1d2710cd2328a774d94b6fbe",
+      "en_sha256": "a8f2d6dd0608ac8519a2966ab35c2c7c2420d9f44b98295d22ee501c901d2529"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dwunastu Grzeszników, w końcu zebranych razem, ruszyło na jedynego wroga.",
+      "kr_sha256": "0e60da9763ed95041e7052bc7d54de6f716f9b5345d184eca45c7e2c480dc50a",
+      "en_sha256": "7b38fb6084cf85f2d5d9a6aab489809b0e330c186f8c483bf504cb8ac57c69a8"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jakby ktoś mi porządnie przekopał wnętrze głowy…",
+      "kr_sha256": "2dc844727ff6b50b227e1ed5ad84bb2458c25427bab0b649a5ccbfd3e297b697",
+      "en_sha256": "f643f2233e0c51725a233a83a088ff31edfdffc8c5a1664d78b96eb2ae0688fc"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Faust… wiesz coś o tym zjawisku?>",
+      "kr_sha256": "f2f85feddbd16ddfa32483e57ee6b65da3c79e75ccefad5839e61b008e295645",
+      "en_sha256": "0d0316b021d0452e9207b70dac683f481de21ac4713e17c2e01a6618614ce4f9"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Faust?>",
+      "kr_sha256": "589242e744354e0244d151b058069f6537a2e7d329a003cc581babe5abc58fef",
+      "en_sha256": "9ee0d6386163d7de376c03d417bfc307767834adbb066303bf1fc1ab6d212a0c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Chwila… Właściwie czemu wszyscy tu są?",
+      "kr_sha256": "b51a530304df11356f69f4d528cb8c12b6b37284fe635f56a3d674d4739b567d",
+      "en_sha256": "fd0b7c96da54af64f964e5455a55b85e190faf881e20d983287071c1699522f8"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Eee… Instalację… już naprawiono? Czemu… ci, którzy byli gdzie indziej, są tutaj?>",
+      "kr_sha256": "e2ecc83d1e555324948aabf8301c03abb9e0ddb5ec44d66ffc03cb39ccda56f2",
+      "en_sha256": "2582a56920465acea47e7a803f5efcbe53da7e3f85f6685d165388ae21e9d6cf"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wygląda na to, że i tym razem Kierownik nic nie pamięta, więc wyjaśnię, Kierowniku.",
+      "kr_sha256": "8e4f30812dce647675ce1e080100bc44bb3d703c0dc382af79fcbf537e601202",
+      "en_sha256": "90cd1f83bff9c5d4ea0b24b95ba3bdad4787e664f4c2e08cd60082feabc519da"
+    },
+    "dataList[id=9].content": {
+      "pl": "Około 7 minut temu głowa Kierownika zapłonęła tak jak poprzednio, po czym pojawili się Grzesznicy, których tu nie było, jak gdyby przywołani lub wytworzeni.",
+      "kr_sha256": "459cc77c83e592bf96bf470b001b0ad1ded93ee2bc0eff480df2aaea05d79e8c",
+      "en_sha256": "dcba217866bfc4aadd4928101c71e9bdf87f64aec30f72cb827c6623637fe41d"
+    }
+  }
+}

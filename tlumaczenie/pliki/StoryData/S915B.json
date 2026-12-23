@@ -1,9 +1,129 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Te lalki… od jakiegoś czasu ciągle je widzę…>",
+      "kr_sha256": "e127163611f018d2f300c075dac7f8f96f2e80bb224464f2996d64c240b3e0bc",
+      "en_sha256": "86dc7ce4fe5d028df6a0d917851c18facd8b2ffb1e39371b27989788ed229130"
+    },
+    "dataList[id=10].content": {
+      "pl": "Najdroższa córko nasza.",
+      "kr_sha256": "783f9c977f4b1e7824c02c046a3d2adaa3a3b34ea30dd1f46e75d8813a302bfd",
+      "en_sha256": "5f29ee0dd1f2c679686d32fbb448e1f437fd9ae7ea99ad8786a8715197e69546"
+    },
+    "dataList[id=11].content": {
+      "pl": "Przypatrz się uważnie tej krzywiźnie.",
+      "kr_sha256": "9e4e1485950e820abb5e069d48093129bb4165dec46ac1dc4d9c6fb7fc72cb49",
+      "en_sha256": "0d5ac1efe93818372f7fc3dae9a2b2bccd1337ddcf10c31534dd0872003b4fb7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Żebro, dobrze obrobione, staje się ostrzem ostrzejszym niż cokolwiek, a kość udowa staje się pałką twardszą niż cokolwiek.",
+      "kr_sha256": "8b60fb294662e142c4a3157d8aef6971e97bebca5a8e34b054ce4b67cba6fa45",
+      "en_sha256": "095f9314475f394e09cab32bc3040705ea02d6d6017d71ca7a7b3a856fd78a0c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Klatka piersiowa, by chronić serce i płuca, przybrała kształt tak solidnego i pięknego łuku.",
+      "kr_sha256": "08a63dec7fdf44c10b958d4176fda9d9ac589c23cf4f2a1c52cc3ed16364020e",
+      "en_sha256": "afd4a8577008ece151847dcbdccb7dfc21f6151085926b0f36ad30bcb87d0a6b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zachowując piękną formę tego ciała, nie niszcząc pierwotnej, precyzyjnej wartości, którą ciało w sobie nosi…",
+      "kr_sha256": "cb3331b033610935647d1bde5068efcf3bb99d753d24a5f0c06ec37bce13bbd9",
+      "en_sha256": "c0d486888ca428f997878fec339f4b789c4b3e46fc5b6bb62ae607e96092bff6"
+    },
+    "dataList[id=15].content": {
+      "pl": "trzeba tworzyć tak, jak obchodzi się z cennym instrumentem.",
+      "kr_sha256": "8fc221d620aa0a31c747bd715f65c2dae39d0e5a33f73877f779e3e398e69277",
+      "en_sha256": "63dae09b61c58b33793a6e3799bf9607a4f063830bab113594c4d8438b0a2115"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dotknij. Czy wzdłuż włókien mięśni i ścięgien nie wyczuwasz ostrza?",
+      "kr_sha256": "6df8a092e38df9156362ae919d668677cc2336838cf61473da5cfa32859d1acd",
+      "en_sha256": "c4078512ca2dee76eb4a4070f3c147c333d91c5e3b329e5400123e2e7c25ce9a"
+    },
     "dataList[id=17].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=18].content": {
+      "pl": "Kości tego, kto najbardziej chciał żyć… stały się najlepszym ostrzem do zabijania.",
+      "kr_sha256": "7df918f1612545151a60c205d69f9ca773db29cfd6bf4923e308977f4cc73e20",
+      "en_sha256": "cbd938c172048f6297bf51c8a7cbe4161d05c7ef9c05728be242a82a4301e73b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Prawda? Było wiadomo, że ty, Yoshihide, docenisz prawdziwą wartość tego dzieła.",
+      "kr_sha256": "2ec1ac64ebb3d3c5ae229f87621fb766b8f2eec2edc8ed714129f3c61b2d1fa1",
+      "en_sha256": "1eb46b90f8f006c5a1d19b1a7707a9e8b4a4fe4435a35d8c2d77af5143c6d49a"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Zrobili je ci, których nazywasz Ojcami?>",
+      "kr_sha256": "297b7282ce285393b3d3e0614cdacff38cd03e1a222dc2cf47322105b0863bd3",
+      "en_sha256": "679f7b27723699165e8af1be397910dd6992ecc66b2f0bd9050e246caad15009"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tworzę to dziecię z większą troską niż cokolwiek innego. Wystarczy jedna nadkruszona albo niewyważona kość i wszystko na nic.",
+      "kr_sha256": "b420a4b375d83f50370502903ce278871a4e3c8ab75e1492f766da973617dd5a",
+      "en_sha256": "628d4c9ac921ff08ea3e8b6037ebe58ef0e08d39bdf9958b5b92979be82071c4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kiedy wreszcie będzie gotowe, proszę, Yoshihide, władaj nim ty.",
+      "kr_sha256": "f32e2589096460e5c15f553454f01c0cf618389b32078aeec3a12c92555b9348",
+      "en_sha256": "51eb0406552cb719f979a502e324a0ec9108f4cc1251225a12424f7e32c11f7a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Niech będzie.",
+      "kr_sha256": "ea0b8afe53a2c7bf5a0362e516a8923e26880276cfd4841808d1c9b5c7d416de",
+      "en_sha256": "b6fb1c286b88b03c6656d36f3f05fa32dd889a5da6249c3350e1ddc030c710ad"
+    },
+    "dataList[id=23].content": {
+      "pl": "To dzieło, o którym ciągle tyle trąbił… w końcu go nie skończył?",
+      "kr_sha256": "296ab2ac9c81f84edddefe974bf449a02f022e07d1faf2463d0e13a88ddd22e2",
+      "en_sha256": "a08f155dee98235f1c6549a49a9a72e5238e6ac3383092bd10808157796711fd"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ryōshū mruczała do siebie.",
+      "kr_sha256": "17e620ab02694458da0267d53ac32b55cc6eeefdc577204ac91e82a836215c82",
+      "en_sha256": "cf3242bc63b0c53bd1b43b0adb177377c83bd91eadadf516e1df703e528f740c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak. Dokładniej sam Ojciec Serdecznego Palca.",
+      "kr_sha256": "df849f5c3a4bbd416036fe0ce033eaf3f4d7501f6c17d1198751e700fb0a1965",
+      "en_sha256": "28009f2b43e8361236e09d1f7f59c75197a4db911a2a44a23fc0148b901f55b4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Korporyzm. Sztuka, która wykorzystuje kurczenie się i rozkurczanie ludzkich mięśni i kości. …Z odrobiną kubizmu, zdaje się.",
+      "kr_sha256": "373eeabfd54c04c73fbb1943c81ad447ad2fbbfe5171b5bf99ba7ac0a6bc9364",
+      "en_sha256": "f7e2a9702c346bb4b8f706cdaf44fb6bf69271bcf0a16a828b8eed802f2384d4"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Paskudztwo.",
+      "kr_sha256": "9e5c5c2c5ef027befb8639f43d0f51ec83c24fc2199f334495ff375e17168c8d",
+      "en_sha256": "a95811aac7e8a9eb012c9a00c56e90fb4d7d298f44c808c60da9e4fc912dc3ca"
+    },
+    "dataList[id=5].content": {
+      "pl": "Widzicie?",
+      "kr_sha256": "a10f7e90d20cd23ec906c2645b332752f453dc1520a308639d8ba1876b2513c8",
+      "en_sha256": "93e9f9738f83d3b328d9330bbe6715ea7dfc7e0e08f8b87a8dc955b0185410d7"
+    },
+    "dataList[id=6].content": {
+      "pl": "Na ich… ciałach… zdaje się, coś jest napisane.",
+      "kr_sha256": "5ebc367705be64ac08e3a3cd62de536cc1ed51d38c95e20c33320a141c2625c5",
+      "en_sha256": "6cc65b572e2fe57ce9eeeb11405a6566330a844f13ae5ed919ee5c8b691127ee"
+    },
+    "dataList[id=7].content": {
+      "pl": "Na ciałach trupów wyryto litery, jakby ktoś bez ładu kreślił je nożem.",
+      "kr_sha256": "fce24828bf343495347245d2735d161bf34f281abcf576c3d3d9411b1817e58f",
+      "en_sha256": "5dd4d5e704db5780cd74c4bdecad19db82bc4c865e704dbdd5da7ef898027ed6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zbliżają się do nas ruchem, w którym nie ma ani krzty woli.",
+      "kr_sha256": "d0d50d35dbdf0a8dd501b30b5371a1d45916e7713fb5c4a06312c94500676ebe",
+      "en_sha256": "a80ca5a8d4155d6c9ffe9b86558b4373bc86edd4d401e62b8470a38a21bd0243"
+    },
+    "dataList[id=9].content": {
+      "pl": "Najdroższa…",
+      "kr_sha256": "a00a871e04ed2f978d98ecda138f364f41cf72cef6e450a47e53bcf0156f5091",
+      "en_sha256": "d9c0f8a406a8ed872f5e001a982e9f6fc4b9beae6f886e5a3a5fa16047b3f53e"
     }
   }
 }

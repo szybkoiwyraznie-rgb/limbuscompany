@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W końcu kamień znów zaczyna powoli staczać się w dół.",
+      "kr_sha256": "e66d32a32f30370d10e49ef6d50e01e8c121f87f6f1fda4b92be1127ec14a7cf",
+      "en_sha256": "f718093bba085292baf582d4cb9d18210a4bb30167e13999aa79454216464a81"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Ale… przecież cierpiałeś.>",
+      "kr_sha256": "0e52996488173dc815e8ed6ae210b39a4511b0b91ef10be6a8272a0d539a0a10",
+      "en_sha256": "dc8befe2c94f0a199dfb61c15a5f6d3d0f45c78f9da81eb515ccb593d51ac5f1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak.",
+      "kr_sha256": "7dc9e6ad383d96cb3709c9ecf8f311deaae55e8ae2405cffa47977447d8e4a0d",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale… paradoksalnie… w tej samej mierze, w jakiej wciąż bolało…",
+      "kr_sha256": "364e48591401b9366adc98b14bc1551b9f98a0551193e9fd82685e84d7da6ade",
+      "en_sha256": "ba2c768b65265edbb8ad1bcdbeb077d57d1d632858af3090c019a849d9df7649"
+    },
+    "dataList[id=13].content": {
+      "pl": "sprawiało mi to przyjemność.",
+      "kr_sha256": "783afe70f116acb690eed2f82127c0baba7e9f2882645f62ef6965ad9aafde8e",
+      "en_sha256": "1bbba049b1614489f8a645ab1a39292c48838f3f873046843d69057effeb970b"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…Przyjemność?>",
+      "kr_sha256": "45016c40dc41579f252077a5545fb00f728c9ed72e356abe4efd738289ad135e",
+      "en_sha256": "bc14cee8a59860e389ab20ab5091684af37b19de059fcee4254d39989ef50d07"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak. Kiedy schodziłem z powrotem po kamień, który się stoczył.",
+      "kr_sha256": "7c588cffb0025d1937e38caef56f95ee0cc5726f0c76c46082925826a1ccabf2",
+      "en_sha256": "e46d7fa7455c029577356186d17246b0b4e6ab319b2c2436dba737a5e628f32f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ten czas, kiedy szedłem po niego, wiedząc, że niechybnie znów się stoczy i znów będzie bolało. Bardzo rzadko…",
+      "kr_sha256": "c5902bf3865c64e6a99802aa736d169da8a3e95a1a3011a42d1cb257079f18d5",
+      "en_sha256": "6cd5b0a75ed3883ebd0c4ce27f647931539e6e8b604cc1e2beb7b30461426110"
+    },
+    "dataList[id=17].content": {
+      "pl": "sprawiał mi przyjemność.",
+      "kr_sha256": "42d83ca602989b33d5835e6db89af89c15a7e6ce8ea74ad772d6145fbfe940ca",
+      "en_sha256": "af030ba368bec28fb84470af26ea464e3faf5cd2dac17ca0f0ff47a4d78084c3"
+    },
+    "dataList[id=1].content": {
+      "pl": "Spojrzałem na Meursaulta.",
+      "kr_sha256": "4a2ff9daab2d5e5738fc3194466767605b2e6d2b4bbe1f8349912bb18cd968bb",
+      "en_sha256": "b4887f10336a47a7ee09283d24a36375f387d439a4370251aca041facaeeda86"
+    },
+    "dataList[id=2].content": {
+      "pl": "Twarz ściągnięta skurczem, policzek przywarty do skały, ramię, które przyjmuje na siebie bryłę oblepioną osadem, noga, która ją klinuje, ręce, które na samym końcu znów ją obejmują, dwie dłonie pełne ziemi: we wszystkim tym widać czysto ludzką pewność.",
+      "kr_sha256": "f19c67fe98f0da1390cb371458f2680f33b1ec2f1919e73fbbd882cd1a4f4477",
+      "en_sha256": "c7ed43f19966ce21a6152e34d975a4e4a9d5f1c37b7dcdc719143c4b7e188669"
+    },
+    "dataList[id=3].content": {
+      "pl": "Meursault był teraz człowiekiem zlanym potem.",
+      "kr_sha256": "120ed9a6a88e8f89b5357f549102ea8387c6cbd50cccea676729cd6bf183511b",
+      "en_sha256": "7ad5459ab2d99935ab67db1c29cc4d0acdb0793e72f722706bdda60772201695"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Wszystko w porządku, Meursault?>",
+      "kr_sha256": "32d2960248e650110914bbbfb3e29c413f409bb88f5d557edc8b2e7ae44d1a46",
+      "en_sha256": "beece49305893e940c2b26cc3eb20f7866b2e800c572705f4d690a719c5274a9"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "d09f0ad06d6e59b908037317d6c044f7ababd3466cb46d5b901cf6f0855baf04"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kamień był ciężki, a wystarczył najmniejszy błąd w utrzymaniu równowagi, by znów stoczył się w dół.",
+      "kr_sha256": "3c9fe9fe144580227d0ccd4593bc47bf2d49b19336929fa70669162c08abe997",
+      "en_sha256": "072bd79fc6fe60cfa9835ba18f2bdc87d7dff25ef858152bb5530a167ec243e7"
+    },
+    "dataList[id=7].content": {
+      "pl": "<…To była ciężka kara.>",
+      "kr_sha256": "87a96ef45e92587c710782f51052175ccc29c7cdcf1c9ff5d25d236f718ddab3",
+      "en_sha256": "144301b4771081806e47b3bea6d2b7203e45e1b02050627e21877073bab47296"
+    },
+    "dataList[id=8].content": {
+      "pl": "…To nie była kara, Kierowniku.",
+      "kr_sha256": "0170cb5f35b59a88842245720f9e3f7426f914fd059173024c11858f13ab2932",
+      "en_sha256": "80d1966153e244a8bfcf1aa2dee69fe716f9d00285c8ab4c959328b85faac58b"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nigdy… nie uważałem toczenia tej skały… za karę.",
+      "kr_sha256": "c5a2c9f3cd20930dd067f9febf6a40aafd13621141bbf4dffe3600986d95a7f1",
+      "en_sha256": "ca9f721981388d8c2ac40db01fa002d761da6527cbc09464bc6d170e40475a86"
+    }
+  }
+}

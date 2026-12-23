@@ -1,84 +1,1634 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Na szczęście… nie splątała się.",
+      "kr_sha256": "6fcce9d94143bf25fbdb06429db81e8a5440af2cfb1a3c010c4b565e1154b442",
+      "en_sha256": "ab676312db84d1776669bee2ea6ae7fd290ed29964c315d07fc8ee7633e0a3ec"
+    },
+    "dataList[id=100].content": {
+      "pl": "Tak.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "b3281b9b0cf32e94f636368dcbd3369e6c02398280704b93e585b9315654dec0"
+    },
+    "dataList[id=101].content": {
+      "pl": "Boli…",
+      "kr_sha256": "88e21e41ad962e9e7d306685f3ecab5d76c0e4e5a1e81dd98736b5efc06e0e3d",
+      "en_sha256": "c19e1302cc0ff1c489042caca3669bc8c3fb657c66b4d9067cbabd35b037b6c4"
+    },
+    "dataList[id=102].content": {
+      "pl": "…Znowu jej odbija. Dałam w pysk Podręcznikowi, nie tobie.",
+      "kr_sha256": "ca7c6a268f7adb066b16850d7b9924698f7cc0b425592ce6ac5fe9d703e8606a",
+      "en_sha256": "a876958a6fd7069a7173305f81b0ca3ca2c77c57f1bd1819efdafc7b2899a866"
+    },
+    "dataList[id=103].content": {
+      "pl": "Yoshihide dotknęła policzka, jakby to ją uderzyła dłoń Rodion.",
+      "kr_sha256": "442d829564c5fa8607a8a9542094f870c5aebc00e9345d64721e7e3ae867a02c",
+      "en_sha256": "632b7cd02a06aa34868787b1a7c3045fe8ebf0d1a7f02fa38ea103c177bc5893"
+    },
+    "dataList[id=104].content": {
+      "pl": "Swoją przyszłość.",
+      "kr_sha256": "5fdfae08406fc4074b2164924d415d45069b8d1f572c5c159d641d9b83d9af93",
+      "en_sha256": "24e4401a29159cdf751a9f553c54e9189129dfdd091525d5e1311cb41e50784e"
+    },
+    "dataList[id=105].content": {
+      "pl": "Swoją przeszłość.",
+      "kr_sha256": "13e858e9a009e2a0c59bce1148f3b093a8290e72413c8ddbfa91d1b49ba74609",
+      "en_sha256": "55151dd51e2baeb6a72a8e5332a54cae29def4289e5672b16e4b5c87ef5ac696"
+    },
+    "dataList[id=106].content": {
+      "pl": "Bo wszystkie czasy, do których być może nigdy nie dotrze, wlały się w oczy Yoshihide i wyryły w nich.",
+      "kr_sha256": "8e59676c1c8f32d9e91edd4cd0c52d645d504989a09b7f789f4371317d9f7bc1",
+      "en_sha256": "cd0ab7df00c27f407b1ca54cc3da40dba8785ab57f9672c09dc2fb027cc815b4"
+    },
+    "dataList[id=107].content": {
+      "pl": "Nie wiedząc nawet, z którego czasu jest ten ból, Yoshihide czuła tylko jego wyrazistość.",
+      "kr_sha256": "fe1f23950853f676fc13097e7977f19d024d188af581251d2f6648e4b4047dd9",
+      "en_sha256": "3231a92a1c7b22c6622cd7a57e427728ddc8d207d10a89827138862b7f73a756"
+    },
+    "dataList[id=108].content": {
+      "pl": "Wszystko… wszystko trzeba wykroić.",
+      "kr_sha256": "07bb1aad452b8786f490929bfb2e042ce2856fa5df1549ca66991db506ceaa60",
+      "en_sha256": "77f9f564da6203dd00fcc811bbac01bcc282ed3998991b92994eb904b6db662c"
+    },
+    "dataList[id=109].content": {
+      "pl": "W splątanym czasie Yoshihide nie potrafiła już odróżnić teraźniejszości, tego, co jest teraz.",
+      "kr_sha256": "9dddb7ad5f1b4c38ed267b42631a03a53aeff463e8b2e238c9ec87ba22b754ea",
+      "en_sha256": "ee54b564dd9701702948a1bee16af842ef74e9368ec31f6e9c010314bc35f94f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Yoshihide ma talent do czasu równie wybitny jak ty…",
+      "kr_sha256": "84934b3a49c2aef98f99fad7ea309bb9f2e027268eb4fd66bef553426a0dfa72",
+      "en_sha256": "dea320a7e191b7b077040464c7a8426531c86d78ab2057fc6c7df1db9bcd1d15"
+    },
+    "dataList[id=110].content": {
+      "pl": "Zostały tylko wyryty ból i nienawiść do Ojców.",
+      "kr_sha256": "ae6bb489c28ceff87a0a069ced11f5a26ba422f86b3431fc21f2a060226c3220",
+      "en_sha256": "019f2a7dbef1fccc91154cfd6728e2754feda49123e703a0dbcac64913bfed18"
+    },
+    "dataList[id=111].content": {
+      "pl": "Wszystko, jak mi się podoba, trzeba wyciąć i spalić!!",
+      "kr_sha256": "33fe664b37ed6f37bb8b6379900762cd16a820773c1c20b708cc959519a85859",
+      "en_sha256": "4f7b0244e3dfcea6c26af8b5a5d313e8afe78d5ac73c50e13a87b618089f82e8"
+    },
+    "dataList[id=112].content": {
+      "pl": "I tylko rozpaczliwie wymachiwała mieczem.",
+      "kr_sha256": "d7401db95f32ca85677d7758e446ed5a45c037e581dd28957e8acd5ca4f81e97",
+      "en_sha256": "9a55a25eba0bdea9be0e233ed6f351b2210d37c749b64607afa647f454e7dfbc"
+    },
+    "dataList[id=113].content": {
+      "pl": "Palermo to znakomita szkoła szermierki, ale po co Domowi Pająków?",
+      "kr_sha256": "f9e5fd023097166bf157a475c36156b9b778c66fbfe41373525850a5c102136f",
+      "en_sha256": "814c4b7c5ca2745d910fb3eac153bfd65d7490a038d67967a78285a9a26a6759"
+    },
+    "dataList[id=114].content": {
+      "pl": "Nie żeby to pytanie nie przyszło Rodion do głowy.",
+      "kr_sha256": "1e095e10174dcce443840501245dcc39232ea84f718817fb8caa3d639ba3d386",
+      "en_sha256": "72fb45595bcaef6bd692525c51738ca5acdbf10d2fede76d48869c7d0feb27c1"
+    },
+    "dataList[id=115].content": {
+      "pl": "Nigdy też nie wyzbyła się wątpliwości wobec tego mglistego celu, jakim było ostrze, które tnie wszystko…",
+      "kr_sha256": "57584e8388414505420f6a7e3ae1cf9ad0f826d9fdbb72f640fc88d276da36b3",
+      "en_sha256": "ac97fb07481f6a69ce2ac3985449aa8ffcd72467b58c8f86af0c14ba90976c8f"
+    },
+    "dataList[id=116].content": {
+      "pl": "Dawniej sama próbowała nawet dociec, o co w tym celu chodzi.",
+      "kr_sha256": "f023f710eb03106295ee12ec425c18d488d346bfa92c2d4e27a7abc5322884c7",
+      "en_sha256": "8762ebd5151f3516849dda3530ac3c994074e8b7fd6280284ec67c99cd5d5be0"
+    },
+    "dataList[id=117].content": {
+      "pl": "Ale pośród niezliczonych porażek Rodion zamiast się podnieść, wybrała bezkresny upadek.",
+      "kr_sha256": "e623190636ed2f524f4e957c3a5e7812643fff31382cd594d4ad510e3d9406b4",
+      "en_sha256": "dd4a7cdf95695b22f0c4905273640266dca3828578d0794894c4a3a83390ca5f"
+    },
+    "dataList[id=118].content": {
+      "pl": "I w końcu porzuciła próby zrozumienia tego wszystkiego.",
+      "kr_sha256": "903067698f495e0520fb6f54ae4f66d3ff5df756b374011ea8f46cca46b11b21",
+      "en_sha256": "2b1bfc42be553a8673b1b7246468ff91ba8ec4f782293052a84bf42642e33d64"
+    },
     "dataList[id=119].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=11].content": {
+      "pl": "…ale na to, by perspektywa powoli się w niej utrwaliła, brakuje bezwzględnego czasu. Nie mamy wyjścia, musimy przyspieszyć jej utrwalanie, nawet kosztem splątania czasu.",
+      "kr_sha256": "066cd7488368cb0b174f1f16683e5e1e71552eaa7bbcf52aa5a99cf3fa9601e1",
+      "en_sha256": "92de7e4c0878544d308b2df4345dcbf1cdfc76077c6c54320a7f8da30081c9d9"
+    },
+    "dataList[id=120].content": {
+      "pl": "A mimo to szkoły Palermo uczyła dalej, bo…",
+      "kr_sha256": "803f69cfd8c765d0dc4a971d55ca8dc3975ebc9d9bfa2ab3a661aadf02b400b3",
+      "en_sha256": "4847ad2592809a3c0259432f8ca60544dc972c187b4f945dc675dfabde5a36d2"
+    },
+    "dataList[id=121].content": {
+      "pl": "Najpierw z czystej frustracji, bo myślała, że jeśli chociaż Palermo opanuje do perfekcji, coś się zmieni.",
+      "kr_sha256": "b125cfb20236467145f767cbf2f8b831a78287d56ea6faacf84ae4ce3cb9d919",
+      "en_sha256": "e293eab06da7241d39908ba99f4599e97b6335c63df0fede7008e8d5c8c6be24"
+    },
+    "dataList[id=122].content": {
+      "pl": "Potem dlatego, że uczyła się lepiej, niż Rodion się spodziewała, i podobało jej się, że wciąż trzyma się jej boku, choć nikt inny się do niej nie zbliżał.",
+      "kr_sha256": "ed15238458efa64e56fe2886a4901da7c1c41264baee7d589165b885f73146c1",
+      "en_sha256": "1f1cdacdecdc357d5bae7b7676c81da3dfac6b34d30af9fce7bb18f6f980d5d9"
+    },
+    "dataList[id=123].content": {
+      "pl": "Na koniec… bo nic innego już nie umiała.",
+      "kr_sha256": "c2f9f93be7af7d518b037c0f5bb6c6bb64fb4fd842d4826c8aedfe2a337bcdd3",
+      "en_sha256": "8fef0b9b9ffb36ac97f3fe2ca9c4ebc835717047d7fa86ee94f4ce8ae05818e7"
     },
     "dataList[id=124].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=125].content": {
+      "pl": "Przynajmniej kiedy biła tę, którą uważała za córkę, swój Los, dbała o choćby minimalny pretekst.",
+      "kr_sha256": "6344e67902293ac6e144481b03d049784ef8481fb3ab1fb95375f7b27ad4a9b8",
+      "en_sha256": "525fc49e33ea519c70a9f280167c5d674e5819d39773393bacd15071e5879675"
+    },
+    "dataList[id=126].content": {
+      "pl": "Bo złamała zasady dobrego wychowania Kciuka, bo jest powolna, bo nie robi porządnie, co jej każą, bo płacze, choć niczego nie zrobiła dobrze.",
+      "kr_sha256": "ed9ab1f5d484944ce21493ff29315b8179793d8891a2b9b2486e368f60f80a9b",
+      "en_sha256": "5d2d028ae62a22b689e184ef32adb486c2799e28b9b6c5def56c5ff1e4d351bb"
+    },
+    "dataList[id=127].content": {
+      "pl": "Ale gdy dowiedziała się, że nawet Los, w który wierzyła, nie był złoty…",
+      "kr_sha256": "948e8b1977626039fed8e4a1dce081c1ff08f642ade45a47aa5d27be502ce2b7",
+      "en_sha256": "a0a1d10953aa9066d4085d197da93851bbe11ccfedeacc892ff38e52fd91cf31"
+    },
+    "dataList[id=128].content": {
+      "pl": "Rodion nie umiała opanować kipiącego gniewu.",
+      "kr_sha256": "7050b131b6dbd776234662e99afe43f94790d8f483bc6827af416229c93fe52f",
+      "en_sha256": "260344ad3991af097c14871c6e3db7353a11d723ff9e72455e18694249f2080a"
+    },
+    "dataList[id=129].content": {
+      "pl": "Porzuciła nawet preteksty, które pretekstami nie były, i biła bez powodu.",
+      "kr_sha256": "860b6fa6fa1b94d7f8a5ad2fde4f7e1c054d955a696377e1354f75c68a3e4796",
+      "en_sha256": "e303b058434d90e63ff5dbc6225318a99964fe017a48b732c9e46ba44d0caa3f"
+    },
     "dataList[id=12].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=130].content": {
+      "pl": "Że tą, która spaliła pajęczą nić, być może ukrytą gdzieś pośród niezliczonych szans…",
+      "kr_sha256": "2dd3e3b6cfa7a5c9eccc7f98aedade716a7da768d51f74165f5ece4670088fd6",
+      "en_sha256": "68525a423fa7d1738760721681e37cc9245ab4340b29dc34907b568590b840e2"
+    },
+    "dataList[id=131].content": {
+      "pl": "Przepraszam…",
+      "kr_sha256": "ca6fa0e007c4a3ab69e38eb055ab26c929f4eea0cc99663153b2c20006700c27",
+      "en_sha256": "c444928742941241a1c004c41ab9dc8012aa7a73c11c16221c90f227ef19164f"
+    },
+    "dataList[id=132].content": {
+      "pl": "Proszę, chociaż powód… chociaż powiedz, za co…",
+      "kr_sha256": "581a3cd1f3af1d232e4ed8d0e523d80c82595f83547b68f375c95c268ef2ba9d",
+      "en_sha256": "47cac23e5c80c9350ebdccd423a7a41c84b13191edc7be54e73f6e4c1b3ef3f2"
     },
     "dataList[id=133].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=134].content": {
+      "pl": "Słabeusz.",
+      "kr_sha256": "1a9fe7b714bc4ac2f0e0cb4620c1b13e7cce4e70628f2c78f66a5c4a5df81caa",
+      "en_sha256": "227db8fbcdf26fb514aa7084e05cf5da3538a93e1f7c14587575fe73c247476c"
+    },
+    "dataList[id=135].content": {
+      "pl": "…była sama Rodion.",
+      "kr_sha256": "54f6101ffa3978c3ab164567dc62fc2fdd49053a3cf9207b946f70f5b85ad8c4",
+      "en_sha256": "7713160ad66dc7e117c084b2d84b234fd39b0cf5e3d6af4d51076f57b1ddae9d"
+    },
+    "dataList[id=136].content": {
+      "pl": "…Słabeusz.",
+      "kr_sha256": "e5d8c47e1f16d4d8cb339c6af36a16bbe4ef1323c2c359bf3c6d95d1e470f2d1",
+      "en_sha256": "73e236ba47f6aa328c2db909ba97711b47d6ae5a334bce4d9776198e1ba03f3c"
+    },
+    "dataList[id=137].content": {
+      "pl": "Jak tak wyglądam… ha. Nie mam co odpowiedzieć…",
+      "kr_sha256": "94aca60a62844f0c163363a180ebe6d2c366c8acccdff72983f2f5f888b7bd54",
+      "en_sha256": "dda58ba963b098b197a346b300268e135a8d9b6e9db2e74e47e1302e9f29f42e"
+    },
+    "dataList[id=138].content": {
+      "pl": "Fuu… I tak lepiej niż ci, co padli z wycieńczenia albo zdechli.",
+      "kr_sha256": "d6f6631dbfa63a4a70d2d1a3c0fee0cca94c8e1bdfb7fa2c13db972417cb1544",
+      "en_sha256": "759064267e8adb059d8ef892eba104401fef989adab3034c4d7fea4bf89ed632"
+    },
+    "dataList[id=139].content": {
+      "pl": "Póki masz jeszcze trochę rozumu, mów, co się stało.",
+      "kr_sha256": "89587285dfb4ee38cf3a5b5c13328bb577899cc35b86cc9a959be2d7158aae02",
+      "en_sha256": "6de738b04e74824accd19cf7c5a0e954ca92b8daeb309aac79f2a9d624aa0330"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Spróbujmy znowu za dwa dni.",
+      "kr_sha256": "dd2bd4e5c238c4e2fb65e319ceb1f731d3eed207f8609bd4f8a0447517f230c8",
+      "en_sha256": "64d7115a15780b197c5b450d15a8fdda428c4195989dd8bb0643f52d4d877e31"
+    },
+    "dataList[id=140].content": {
+      "pl": "Skoro skrzydła spalone do cna, to chyba nie skończyłeś w takim stanie, nic nie robiąc?",
+      "kr_sha256": "2f018609e8a5ee90716cfbd3741758e52bd79e589a3019d2ab8841dc6d3f6732",
+      "en_sha256": "eec505b82a03ee7c8c477be21625a1f8587ea9124bc36421f3ea5c82cf47187a"
+    },
+    "dataList[id=141].content": {
+      "pl": "Władca Much.",
+      "kr_sha256": "58fff1a867a75038276114231300f21ec85ec365efeb42bd6afa5bcf90adb9f6",
+      "en_sha256": "d1a3b35802c71dda3020674aa22884a82c81e2611cb74a15bfb4201613536959"
+    },
+    "dataList[id=142].content": {
+      "pl": "Refleks graniczący z jasnowidzeniem i niezwykłe umiejętności walki wręcz.",
+      "kr_sha256": "c53f0fbbce75837e49607f11fc6e47f69095bfb956d4321026b1a2ee39a40a9c",
+      "en_sha256": "7fa585ee1898bfccb5ba7fba9f09a32fd622225e80d025d3718fe0b073e430ed"
+    },
+    "dataList[id=143].content": {
+      "pl": "Do tego żrący płyn, przed którym nie ma obrony, i taktyka uderz-i-uciekaj dzięki zdolności latania: broń ostateczna G Corp.",
+      "kr_sha256": "a461dc08f6d6da5950a1351f296b62e8989df9ccbc6038ae88a1bb48bdb5848f",
+      "en_sha256": "27dfa18d6200ede9e80d05ca4a81ba2e83639c10d3b88de296b5c90bb093c829"
+    },
+    "dataList[id=144].content": {
+      "pl": "Jego siła z pewnością wykraczała poza wszelkie normy, ale…",
+      "kr_sha256": "bd7ec11394c903920f70236e49a8fda24c74a0c71a6c6763dfeeedd21a3ebadc",
+      "en_sha256": "0431e7370981d801712a9608851b01f9e961d435e047235ef4a94bf4be73020b"
+    },
+    "dataList[id=145].content": {
+      "pl": "…nie tylko G Corp. miało takie środki.",
+      "kr_sha256": "e4798130fed595bbfdd11ff057d903ac836dfce00539a9ac9ab4ae6d6acb562d",
+      "en_sha256": "d4cc9f542a4c38c665094fd5b33bd8db08e0784b932b3fc8b18eb71f7c89d53b"
+    },
+    "dataList[id=146].content": {
+      "pl": "Raz zginął z rąk niezliczonych najemników R Corp.",
+      "kr_sha256": "54973a1a685825fde24407939c599d1202d28124e0c0825ce915d6d89ab1ad1c",
+      "en_sha256": "42a077783452d99741c49e18407b4ed1345c4a8d78e8f469d77628b68b298402"
+    },
+    "dataList[id=147].content": {
+      "pl": "Raz za sprawą niedorzecznych wynalazków T Corp. i renomowanych biur Fikserów.",
+      "kr_sha256": "b0d4a1ac71041efa3a501b8804f3dfef76df4ea7dd718c2516fb2dba36c88bf2",
+      "en_sha256": "74cdb7470aaab1ebb57de2f40690477000642b722b62efeaba6a8c9ee2243f9a"
+    },
+    "dataList[id=148].content": {
+      "pl": "Władca Much dokonał już żywota.",
+      "kr_sha256": "b8a001a4689e717d161dc84fa408dafbc49634a52cab3337291080fd3a98fb95",
+      "en_sha256": "1d8bf4cf062f017ff7b74554176120e985db9b0f1a88b62cfae164b882bed879"
+    },
+    "dataList[id=149].content": {
+      "pl": "Ale niedługo potem Władca Much znów pojawił się na froncie.",
+      "kr_sha256": "3d7b4e35eab009b6eeb882c003082522aa8506e8a5f8b780690b552241b54ca5",
+      "en_sha256": "20b728a0cf98a5f2c60537ab0c8ebaecb20631e0c48b116e9462051079638cda"
+    },
+    "dataList[id=14].content": {
+      "pl": "Znowu chcecie jej to zrobić? Nie… Już lepiej ja jeszcze raz… Ugh?!",
+      "kr_sha256": "c6dbae61ba19a1013ac43d9041beb9ef43fcc0223469987775402a3dee3ac744",
+      "en_sha256": "78b0aee4f8d3f47d2282e4b19e024c968d403f582820aa18fd1e72d716682b65"
+    },
+    "dataList[id=150].content": {
+      "pl": "Dowództwo uznało, że bilans strat jest nie do przyjęcia, i zaczęło badać Władcę Much…",
+      "kr_sha256": "ce97ac5b480d33615c2e5ee9bddfe868d2a0c24a06a7e9e82056cad45dc99f80",
+      "en_sha256": "36a0ce2a0420ecae46d6e859d46ddefce46a9cf30b2c8094720e46e7eb116db4"
+    },
+    "dataList[id=151].content": {
+      "pl": "Okazało się, że tuż przed śmiercią Władca Much zostawia osobliwego osobnika, ‘Księcia Czerwi’.",
+      "kr_sha256": "4ad7aef7b89f2a17d69f5e035d8a66c0e893e782bd702aa478e837738abf50ae",
+      "en_sha256": "ff4ed01c11d3dd0d2cac51ac32456f90de9d8fb469b66b1b713a24af6851e5b0"
+    },
+    "dataList[id=152].content": {
+      "pl": "Jaki warunek musi spełnić Książę Czerwi, żeby stać się Władcą Much… tego góra nam nie powiedziała, ale…",
+      "kr_sha256": "d66e8a265b398ea84f7e6d01ea573d1946b1cf38221b83df4440f2fb85bc2c7f",
+      "en_sha256": "165df4df52df63d2ee1c207fe7258beccd0f2094e6bc0cdf0a8be76da57fe9f7"
+    },
+    "dataList[id=153].content": {
+      "pl": "Jak się Księcia Czerwi zostawi w spokoju, może stać się Władcą Much… coś w tym stylu, co?",
+      "kr_sha256": "a233c0f98a3d609be45f250fed40acce720628b2f0a7b1ba8087ec93dec59696",
+      "en_sha256": "e0b794424222a5f9db29b613f7636ecaafad40e80dafed40629f5cf7e5456bf3"
+    },
+    "dataList[id=154].content": {
+      "pl": "Tak. A żeby temu zapobiec… trzeba było jak najbardziej odebrać mu ruchliwość i nie dać Księciu Czerwi szans, żeby się ukrył albo uciekł.",
+      "kr_sha256": "90ceb2c82411a97035ea5b772cf63ce3bdf09cbc128c2cca7752f433051c0c48",
+      "en_sha256": "5842e5c9ca77a353574d0d894807f70232e90a83dd6732a28a34a25a2c4abc63"
+    },
+    "dataList[id=155].content": {
+      "pl": "Zgodnie z planem ogień Liu spalił jedną parę skrzydeł i całą strefę skażenia.",
+      "kr_sha256": "296908331db617cb1c4f858034587b963d9f6792e3f121d18e3b9d0fe64d4da6",
+      "en_sha256": "a0919958dd94bea170546e95e581561fc15a74d8ea6fe0ce73e8495c26e34894"
+    },
+    "dataList[id=156].content": {
+      "pl": "Po drodze szyk się załamał i zrobiło się groźnie, ale…",
+      "kr_sha256": "627fbcdb9dabfa5681d4ae3da8f7a3d199215987c24be977f7c9eb3d8e875fde",
+      "en_sha256": "8c898c33f2c359dfd14f91ee32d1902454f6470f976df50fc47898cc586ca46d"
+    },
+    "dataList[id=157].content": {
+      "pl": "Na szczęście zdążyłem załatwić resztę skrzydeł, zanim przyszłaś.",
+      "kr_sha256": "98574e01b5278ef5f9444d0f17b7aea6b66eb17f6d480c1d47ac522a4090203b",
+      "en_sha256": "257e3caf823ef7ad4df7d0a6f4642abe13cc43d88e7b2a790813d6b2944ecf86"
+    },
+    "dataList[id=158].content": {
+      "pl": "No… na tyle starczyło sił…",
+      "kr_sha256": "50b31bc1ec41665508cbf77ee61ea080086875a1aa5c94f50b1b3c88f24791e6",
+      "en_sha256": "f3706581c121404563892c9ad8ad3a09335bcb3bddad985cbbf161da5c582ed8"
+    },
+    "dataList[id=159].content": {
+      "pl": "Fikser, któremu stopiła się połowa tułowia, rozejrzał się dookoła jakby z kpiną z samego siebie.",
+      "kr_sha256": "04c55880e30bc9280f96aefb9077c4606395a0f44e328673cdf848ddc35f1f5d",
+      "en_sha256": "3a1de62c88fb7c168d91c7893c357add99ae06a0b134badbec8564fc0bd18d66"
+    },
+    "dataList[id=15].content": {
+      "pl": "Szlag. Nie da się tego słuchać… Pieprzenie też musi mieć jakieś granice.",
+      "kr_sha256": "95853e7299820a283abe249b11c952b43bf6620f9b9d7df3a2ee1bb0501fb0af",
+      "en_sha256": "605c375be0447272e95e152e189ed548764895adf11c5a6e1c1811b02049eb41"
+    },
+    "dataList[id=160].content": {
+      "pl": "Choć niezliczeni walczyli ponad własne siły, nie dało się go ubić.",
+      "kr_sha256": "76e2f5cc7cf1036f082841fa06b0fc6c5bf19ea85d786d4e9f449e244de3e7f6",
+      "en_sha256": "6680b755222035dcef7d6c29991fda31df608152dbf09de5881fb5e9ec3ba726"
+    },
+    "dataList[id=161].content": {
+      "pl": "A posiłki, które przybyły w takiej sytuacji… to była tylko jedna osoba.",
+      "kr_sha256": "1a99b2cc944753904125fee29a585d107b072a51480bc4ba627ff5acd1cec8ad",
+      "en_sha256": "6d4e18c5370a057d85196ccd8832900e8d26b1b8df365e38c94752f178908bcd"
+    },
+    "dataList[id=162].content": {
+      "pl": "Fikser stojący w brzasku zadał pytanie ze spojrzeniem pełnym niedowierzania.",
+      "kr_sha256": "8c19129d8c3db4dea590db0a251e13807cbcdc1d2098cf287e80b890d2e5fcaa",
+      "en_sha256": "cd8aca0ded544b5645ae4a04e0f37d9658994404632ff4fef1f46eeb30624c63"
+    },
+    "dataList[id=163].content": {
+      "pl": "Dasz radę… wykończyć… tego potwora?",
+      "kr_sha256": "c4fb3c398f428f7f699dd8ff69d75156908f15865e42c6d5497563a7ee66472c",
+      "en_sha256": "cba1fb712729324e12cb883346211050243167a35efc05011a62ef9a666d3e06"
+    },
+    "dataList[id=164].content": {
+      "pl": "…Ej.",
+      "kr_sha256": "be60caf48252afb924e380c339eea373bdccdbe9c4c8e4f62632e4e048fac63b",
+      "en_sha256": "c8b7e608193012510c918294016916731316e601397c0682d8a12d2ea06c93ca"
+    },
+    "dataList[id=165].content": {
+      "pl": "Na to Rodion z uśmiechem wystąpiła naprzód.",
+      "kr_sha256": "1015d98d832d8bb71c6a1013c42bf06e08b52bbc5f8b3947533711ff8f07b501",
+      "en_sha256": "c961ef806cb7973e1f086d9d6f7bf3f5a5cbc5c618331074a5d741cd75b79650"
+    },
+    "dataList[id=166].content": {
+      "pl": "Butne spojrzenie, którym omiatała wszystko z góry, i bezczelna postawa, jakby szła na czele pochodu triumfalnego.",
+      "kr_sha256": "9421c708fe3ce4eb99edbbbc9ea6fe3288fd03bd57ea72468f1f7e6854627054",
+      "en_sha256": "ae109b6ff250c858f1ed6dc012cea84e2df4dee7b121dc44274429b3c8efdb10"
+    },
+    "dataList[id=167].content": {
+      "pl": "Rodion szła na pole bitwy krokiem pełnym majestatu.",
+      "kr_sha256": "23c2e86526eb1db86e53dabbe043284d8e98ee8cc3805735f2cf108044658b27",
+      "en_sha256": "0c4d7319ae5e3fb3b90a519347dfa4e6f0604469021fb23b00bc375a3437007a"
+    },
+    "dataList[id=168].content": {
+      "pl": "Ty. Nie wiesz, kim jestem?",
+      "kr_sha256": "9211375126304472a314676ed24dcd16c2c5f031de3929ca4eeef5caf302e942",
+      "en_sha256": "57450a9847ded33bacbe6c03a803a9b8d56dc14d0877cd91abdbd7ea3fc8c112"
+    },
+    "dataList[id=169].content": {
+      "pl": "…Wiem. Nawet widziałem.",
+      "kr_sha256": "111ef0e77abcf0b21a975d18258fa9c78e4b242c2244a1ed5a2b3101f5272cbb",
+      "en_sha256": "acacd502c0db9912012682a49d75595a5f0ac4d09e377d0c3bfac3b8e783c57f"
+    },
+    "dataList[id=16].content": {
+      "pl": "C-córcia?!",
+      "kr_sha256": "b990b1559d16d870395faeb82cb4e1124a0f321d256e64b46ccb766dd4d6cf2d",
+      "en_sha256": "c4a93af22a3f86da1f9a373a5b6cc64b57db62a9fe18e8608e857b0cf79bac94"
+    },
+    "dataList[id=170].content": {
+      "pl": "Rodion z rodu Bognatellich… nie ma na tym froncie nikogo, kto by nie znał tego imienia.",
+      "kr_sha256": "501b6580981837780dd55689cd56d79fce376adbc7dd58d8ca943571b0a1f7cf",
+      "en_sha256": "6b0d5dbb8209bd4b428b0fd7752c069ac5ba779659bdc30d37b39863470603a0"
+    },
+    "dataList[id=171].content": {
+      "pl": "No proszę. Dobrze wiesz.",
+      "kr_sha256": "f5a088c0f4be1c1f3336ef6462d2bf4619af631c1a465894670585cde4838aaf",
+      "en_sha256": "a798d00a29374bfa5323936b60145da5c00fb362c4565364192ade39a756f283"
+    },
+    "dataList[id=172].content": {
+      "pl": "To nie zamartwiaj się bez sensu, tylko spadaj na tyły.",
+      "kr_sha256": "ef31e865ca48c1d00e65758699555474329a3f45d988ef7e389bd8b7a603f2b8",
+      "en_sha256": "9c48cdee3fc09af1ab1a2673bf7eecb8af9f5df99270e69649c49c0f707ff0c2"
+    },
+    "dataList[id=173].content": {
+      "pl": "Ci, którzy choć raz widzieli pojedynek Rodion albo jej walkę jeden na jeden, nie brali tego butnego kroku za przechwałki.",
+      "kr_sha256": "2631a6d205704ffc6ece8bac0f754d0a719b620bea80c778df69e59d491e6a31",
+      "en_sha256": "cedee7f9a5dc61f19d8868dfe95e69316c138ddc88c025c9ea3ec24f7f84f629"
+    },
+    "dataList[id=174].content": {
+      "pl": "Bo tym, kto odrąbywał przeciwnikowi głowę i efektownym gestem ogłaszał zwycięstwo,",
+      "kr_sha256": "840d1e290a5b4018eaf7b51a8be8eefb17a5c937ec404b683309133546ce9964",
+      "en_sha256": "4f8988f5da7f77630c1270ffd1d7585a8f1d2e81b424c59b1264ad222424c3fa"
+    },
+    "dataList[id=175].content": {
+      "pl": "zawsze była Rodion…",
+      "kr_sha256": "fbe0e099778a743e3859cf513040f57e2e49c05cd7aa33ae8886eb311fe47489",
+      "en_sha256": "895350913ca9e4dacb80fa87027f586519d4d48f0300e813ce0f3cfd27c8152d"
+    },
+    "dataList[id=176].content": {
+      "pl": "Wiesz co. W przeciwieństwie do was ja jeszcze nigdy nie przegrałam jeden na jeden.",
+      "kr_sha256": "d4c81a72751f76c3a3a3542aab815da6952a825539ecf9e1b3778db6ad9fc6fe",
+      "en_sha256": "d568552cd3a1020cdbb5353ea1894cb34f8b11946959310bcfe023ac74639ecd"
+    },
+    "dataList[id=177].content": {
+      "pl": "Ci, którzy stali na froncie, nie mieli wyjścia: musieli ufać krokom Rodion.",
+      "kr_sha256": "a6815cd686cbc94287ea405bc1398b8f9025ea56a887a1c32b4105b495dae195",
+      "en_sha256": "0ef0d4d0c1ba27854c73ea324e0e2fe53676d3a2405a3dac8b47585e976ff989"
+    },
+    "dataList[id=178].content": {
+      "pl": "Ha-ha.",
+      "kr_sha256": "a56f9786d171b65bfbc44f3ef9f361b22a27491f08565b7d8f95a7eea3b07028",
+      "en_sha256": "75c8cb1bbd0831b2485e386c8eb6ed2328f2962386dbbedb3c8820f43ec70d62"
+    },
+    "dataList[id=179].content": {
+      "pl": "W walce wiedza waży wiele.",
+      "kr_sha256": "9f80c81b891be21840fec8b5a7becb1f36296a3e41ad552f3337a0f6c1c6c271",
+      "en_sha256": "404d85b8a942cf58cd5886cab11260b06f39ac055fc9d2ac96cdb3a64364f750"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ech, nie drzyj się. Tylko ją ogłuszyłam, więc nie skrzecz i rób swoje.",
+      "kr_sha256": "019296fdc079c8516ddc77bbd76c7ed704e4a5219cb5d8b834da890e4294ac2d",
+      "en_sha256": "c6826214b33a0fa25ba63a306f61c35c8356cdfc11278cc1414486f20aa8f86f"
+    },
+    "dataList[id=180].content": {
+      "pl": "Gdzie przeciwnik zwykle celuje, którą nogę pierwszą cofa przy uniku.",
+      "kr_sha256": "7f342a2ef13d39f5235a519aa33a931277a82b2bc76fc0236448d35a9a8f1e05",
+      "en_sha256": "732c11623b76a78f4484283ce0248fef7326a72ee946f0abc83d60bac6455239"
+    },
+    "dataList[id=181].content": {
+      "pl": "Co wybiera przyparty do muru, jakiej postawy używa, gdy oddech się wydłuża.",
+      "kr_sha256": "ca5aa930dc11642ef39af91842eeb50bfed47f1c71b177c7bcfb4c35a58f40eb",
+      "en_sha256": "efe63516391a719a59e76dddee7ec8bb561fa35404110ec0307cb9a725bb3bb3"
+    },
+    "dataList[id=182].content": {
+      "pl": "Kto wie, jak przeciwnik mierzy mieczem, ten w pojedynku jeden na jeden zdobywa przewagę.",
+      "kr_sha256": "54c67e25f37d3f07c1a31c08852d074f29fe74c7987dc5265033c59f68f2bac7",
+      "en_sha256": "4a9de92a451960ca47d8ba4290cd8e43799446a2f2bfabd30e27cb023105aee5"
+    },
+    "dataList[id=183].content": {
+      "pl": "W tym też jesteście podobne, złe nawyki macie takie same.",
+      "kr_sha256": "566d7f227e1962c2d0da308ea7958c2770815b2edef6c8875b38d22fde9569ca",
+      "en_sha256": "2066e0b1bcc9d80620c6190284578f6361e91f190001e39972695aeb84fb4a03"
+    },
+    "dataList[id=184].content": {
+      "pl": "Czego się tak głupio gapisz? Myślałaś, że skoro nie uczyłaś się u mnie, to będzie dobrze?",
+      "kr_sha256": "9688b1c7266b5c55d6f80aaefa6e2eebba3c368cf0198559fa046b54c404dba6",
+      "en_sha256": "e6331f9a4090da15615f7fc51a837883097082411c0c203cdeb15dbee99c6ad6"
+    },
+    "dataList[id=185].content": {
+      "pl": "Żeby wymknąć się temu przewidywaniu, tym prognozom, Yoshihide schowała miecz do pochwy, ale…",
+      "kr_sha256": "9b85ef2ffc4f6a47844731c83084bf09fc223d0c39f6291da3893093d623a053",
+      "en_sha256": "d814c7b28c8d1371d2f1252ead4b4c9b3c02d6aa44851d71b279ecee5ec249d7"
+    },
+    "dataList[id=186].content": {
+      "pl": "Twoją mamę też ja nauczyłam szermierki.",
+      "kr_sha256": "486c81c929a6584a817d24f65cfe3c827117f00ad132dbf7b65da120e61cb27a",
+      "en_sha256": "efdc36b4cc769f69c06398a244dfacb2cc2cd42c36686e09b0a8a9cdbe34105e"
+    },
+    "dataList[id=187].content": {
+      "pl": "…i to zatrzymał rapier Rodion, który wystrzelił o krok szybciej.",
+      "kr_sha256": "1c8a5948a4f797bafb00805484fdfa1f0656c5bc291cf969313c215de1ff7cf5",
+      "en_sha256": "68f16c9fac62e8482a3bdafe4468748734bce2aee3f18950ffc5c70596db8819"
+    },
+    "dataList[id=188].content": {
+      "pl": "Ha. Dlatego ci, co nie przeżyli wojny…",
+      "kr_sha256": "610e76f8ccfbc7653bcd1a85042592cfc25eeaefbc70b78d61ddecbd450d4576",
+      "en_sha256": "b80fa375ed54264a82ea103eb12d8e149f260166a3799fc5f2c4a355719c8656"
+    },
+    "dataList[id=189].content": {
+      "pl": "Trzeba umieć wykorzystać, czego się człowiek nauczył. Nie byle jak, tylko dobrze.",
+      "kr_sha256": "ebbe46412cfbe655bc648a542fc9c723e2e0b0aa60358296f10242b5b74d7c08",
+      "en_sha256": "13d179555025c8bb5b8c0c0a61ac18be99f9d534f989a4ea36b2149735c2f9d1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Sam nigdy nie mówisz, dokąd idziesz, a teraz nagle pytasz?",
+      "kr_sha256": "1a52c204d4603bcdcdd7aa8d8f97c976a29d1e02daa61a1fd2b32c22cd3f1d76",
+      "en_sha256": "d12740c5cd6f2d1365985a21e2c019d4ff63728b3e3c7049e7ca3eadda2cdbb3"
+    },
+    "dataList[id=19#2].content": {
+      "pl": "Wypchaj się.",
+      "kr_sha256": "f278257941cc80f5d1fdd4be77a370e0fe5b3569759ba40425f846a47164480e",
+      "en_sha256": "90777ddbbb78a04604436485f9e2c3b307bc5de91a990d988722e711a9135752"
+    },
+    "dataList[id=190].content": {
+      "pl": "Zamknij się… Takich rad nie chcę słuchać od ciebie.",
+      "kr_sha256": "f6b7b52ac174b956976f14784771f9b867ad64ec71b15be74006249cee4c195c",
+      "en_sha256": "deb65e2f0ea50c0e732ee3f2f05bd2de385d1e0925bcc74814426c64c4515e2c"
+    },
+    "dataList[id=191].content": {
+      "pl": "Podejść nie możesz… a ja nie jestem tępo twarda jak ta gnida Outis…",
+      "kr_sha256": "cf2355850b2c46812b85f14af22de18cf476a7f77795d01c9d36bfc640e5eafe",
+      "en_sha256": "dacc83b29c5b6c4fba894b7f388b2d3725bb7a6cdfbf17eefd7b13e4a89b16f7"
+    },
+    "dataList[id=192].content": {
+      "pl": "Co chcesz zrobić z tym cholernie długim przygotowaniem? Pochwalić się, że ‘umiem ciąć przestrzeń~’?",
+      "kr_sha256": "4fc2b82724c588eac3f8468ad3471411e3a6e3e13f78a79c1b4dd35dd5ea488e",
+      "en_sha256": "a4a8e2f9695377b6f2d80281cb05a5faecba4ba71212cf7118b7b0ee0d83febc"
+    },
+    "dataList[id=193].content": {
+      "pl": "…Chyba nie jesteś w położeniu, żeby się tak rozluźniać?",
+      "kr_sha256": "a96d578b163199e959685774936a1952dda98126096af3098b2ee8ff73140ba0",
+      "en_sha256": "4041c3cffe625b0e3fa415d9ee23a29b0e7f7c1e1ce271e72a8efabf9591fac3"
+    },
+    "dataList[id=194].content": {
+      "pl": "Twoje… oko długo już nie wytrzyma.",
+      "kr_sha256": "2fd369538617a6915d76e8175a401e0373fd080ae86a0c9c92089ed7d7e3fc82",
+      "en_sha256": "4e79c9b63dbe2a18759a2431a7c54a24db7fb232cdf6af7c83c3cc5e47005f1d"
+    },
+    "dataList[id=195].content": {
+      "pl": "Iglica uderza i pocisk przyspieszający odpala.",
+      "kr_sha256": "f699dd381ab130e16e36a18f1671b25822b86b23b5507c36ce8f496eb353ccde",
+      "en_sha256": "db4a3de7e383b40b4ed1fc789f6ed807d4a41b3851ad08d4fc3363f4ae5b0df9"
+    },
+    "dataList[id=196].content": {
+      "pl": "Otwierający cios, który dał Rodion zwycięstwo w niezliczonych pojedynkach.",
+      "kr_sha256": "4ea7a1c70f79a9c93065ec7df5f20ccc3ccdb83a3092cb8d6af208c0e4b4cf8c",
+      "en_sha256": "0e4515f300a715c8028d284fa57a9ff50f29d57b886ce5d7058448772c3cbb06"
+    },
+    "dataList[id=197].content": {
+      "pl": "Rapier w mgnieniu oka wdziera się w stronę serca Władcy Much, który porusza się nieregularnie.",
+      "kr_sha256": "b43fda7e0e5cc3dfd05d231e34fffc08ec886330ee46d0cd33bf8150c8488ae7",
+      "en_sha256": "186177ae11a01d9415474daa361cfe73ed98d0d372ab2ae6eb4662e660cbdebb"
+    },
+    "dataList[id=198].content": {
+      "pl": "Ci o przeciętnych umiejętnościach nie umieli zatrzymać tego ciosu i ginęli, ale…",
+      "kr_sha256": "aa0da3bd67cf1ef6898b6e9f073097e8b0a9fc78e123256f701c7a8e1074c91f",
+      "en_sha256": "9719baea63d2f3fe702cb327460983f7756f592013f1cd9155d7b82de76bba92"
+    },
+    "dataList[id=199].content": {
+      "pl": "…Władcy Much nie dosięga nawet odrobinę.",
+      "kr_sha256": "6dc1d72fe9ef9b71d2feeded7dd517d2b841f810a9e409f5f6e185285621f454",
+      "en_sha256": "94ae47f8c8548a663e9cd14af29273676e934025d9aa4a18290482b25ebdb8bb"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Dokąd się udajesz?",
+      "kr_sha256": "40b7968314c88cf075fd2be3b476d9a50f7a6fe8d83972aa29b4efb4d9bc1c57",
+      "en_sha256": "ccb07b4fec1778dc382b916d986dccbb8c4cee26ffd03207648f17c56f2ed918"
+    },
+    "dataList[id=1].content": {
+      "pl": "Na szczęście? Szlag, ty jeszcze mówisz ‘na szczęście’, Losie?",
+      "kr_sha256": "f61018074f6732506f12cf123f0e70d70c414c55e7e177c9686585ad52fa184a",
+      "en_sha256": "7e317b91e35d5c718423113acfd310fe332a69cd7ab17d0d6fcea28d9f83f506"
+    },
+    "dataList[id=200].content": {
+      "pl": "Szlag, skoro ci spalili skrzydła, to mógłbyś chociaż udawać, że ledwo zipiesz?",
+      "kr_sha256": "25ea1a08429fc5d20da9a3fb8f81eef6b5dc239cd3cb22da563b2f9bea204715",
+      "en_sha256": "9802687f6f352d17d5cc4c65d991de8423a64235aed4b5352a551c1fc2f85322"
+    },
     "dataList[id=201].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=202].content": {
+      "pl": "Tsk, musiałabym ruszać się co najmniej dwa razy szybciej, żeby rapier w ogóle go dosięgnął…",
+      "kr_sha256": "4c75af61ab072a35e01010bed45ed08d0109f6a53cb87d9494d50e9ca455b29c",
+      "en_sha256": "b2405a19bd87a3c6087410ad414f16583349d8464d821f8d7e5ab75b5c0db5e1"
+    },
+    "dataList[id=203].content": {
+      "pl": "Dużo gadasz.",
+      "kr_sha256": "efa5d1109e14e57a9e3f3ed93db5992f05c4d412adfec888e3df25f35eb483d8",
+      "en_sha256": "206f94c66beaa5b7f22ae235c112084417aedd8a1ee84ee25a6d8602327d6fcb"
+    },
+    "dataList[id=204].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=205].content": {
+      "pl": "W jednej chwili przewidywanie się odwraca.",
+      "kr_sha256": "cd11240ee75a5736b1ff65d86f759631e2994d1967cb5da6a6968287bc61dde5",
+      "en_sha256": "330a310bb4396f12bc064daacc07c8965e54d409a55805629f28be36413429ea"
+    },
+    "dataList[id=206].content": {
+      "pl": "Prognoza zupełnie inna niż ta sprzed kilku sekund.",
+      "kr_sha256": "7eef318b0598719def95e10830cab336590b555920d726b78dd68e7e500b8c60",
+      "en_sha256": "b64730e2ce6df629cb11d7344dd090de3142ab3d6d8b0f560a9824e1406e9c33"
+    },
+    "dataList[id=207].content": {
+      "pl": "Oko Rodion porusza się gorączkowo.",
+      "kr_sha256": "71dedcab5ad5994eaa329205c71d0f6b9413762823a0b9e00d01e68d1fc607b7",
+      "en_sha256": "dba34ec88ff1e1e8cbaa94e5b6cb82084f9c0a007328e657b3946c6ac1b63df8"
+    },
+    "dataList[id=208].content": {
+      "pl": "Kierunek wiatru, gęstość kurzu, drżenie kołnierza.",
+      "kr_sha256": "26fb4f13d811139ece48506537ee8b0b6db86fc3cc95770fda6bfa04a2390338",
+      "en_sha256": "3d6db19ed5b9738e9d1f1f0edd7b6dfd238dfb2fb2b98541d491be5a528d861d"
+    },
+    "dataList[id=209].content": {
+      "pl": "Oko przewidywania splata wszystkie te tropy i wyprowadza jeden wynik.",
+      "kr_sha256": "1edf973e2f693a772e1dea680c4b73b2c40baac1dacf20ab8f44fa8cbd4d6e2c",
+      "en_sha256": "c7374dbf4db47b986c467f5865b156493ef3a0e20c23ac5fcddfe911da2db49a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jakby to było wczoraj, jak ryczałaś w ramionach mamusi…",
+      "kr_sha256": "5321972fb3e5a8bb36081e340bc5f6d5ef70a5a1a4b4dce7ce5f77c7c398d2ea",
+      "en_sha256": "d3a726b45e055c8316b9e39b74599b2fe5ef5d9e6026dbf03d49ad07ad630a59"
+    },
+    "dataList[id=210].content": {
+      "pl": "A ten wynik… nigdy dotąd nie zawiódł oczekiwań Rodion.",
+      "kr_sha256": "1d800052ec531f0a9c1490eaa430ad164440427ce653719cb5f416c67b20c4fd",
+      "en_sha256": "aef7de1afa9eb0b6c056020af2400cc16bf90a61721f7735c1437745d74401a5"
+    },
+    "dataList[id=211].content": {
+      "pl": "…Zareagowała?",
+      "kr_sha256": "5ab62f9c6a174107b5d1e6ffc38e26d9697a6ffc75dbdc2283cd12530cf83ed1",
+      "en_sha256": "5f7ee6e85f6128189a8609f0978c1f0346201d596aeae301b927aee2f5b462dd"
+    },
+    "dataList[id=212].content": {
+      "pl": "W chwili, gdy to dostrzegła, Rodion szarpnęła głową w bok, a obok przemknęła czarna linia.",
+      "kr_sha256": "88a7f5ad564ce79bf79c54f0aafa8b128b713d9dcffeece2c7d76cdf7ab1a17c",
+      "en_sha256": "ae87af1169c58793981e3f97ea9bd19967fffcb3675b4809f71c21ce47a6daa4"
+    },
+    "dataList[id=213].content": {
+      "pl": "Na widok kilku obciętych włosów i w zetknięciu z chłodem Rodion parsknęła śmiechem.",
+      "kr_sha256": "a9075407d6c0e4eecd19022697a626a33d2af3801683197b7d077aa5908a7d9e",
+      "en_sha256": "a2f039529ce6a365088416a3f5a79f4a1890ba046d445d0612788e3da62ccbea"
+    },
+    "dataList[id=214].content": {
+      "pl": "Ha. Obrzydliwa mucha.",
+      "kr_sha256": "4e5154accad0fc6f040ffbc500a58d0e26d99994a9370ac57da2b497809f0f6c",
+      "en_sha256": "c38d6c7fa1273c322ea770e3ca76f0b008122a3ba07aed6a1ca73efb5819d076"
+    },
+    "dataList[id=215].content": {
+      "pl": "Zastanawiałam się, czym strzela, a tu szlag… pluje trupami, które przetrawiał?",
+      "kr_sha256": "55e0a87ca9acbe417e0cd56b50f3cde281fe550d11b4bb6416a8ca54cd8e7934",
+      "en_sha256": "7932088110ca74764bf193f8d60c988336f397e77be966c40c50125c373a0fcc"
+    },
+    "dataList[id=216].content": {
+      "pl": "Tam, gdzie padł wzrok Rodion, zbierał się chybiony żrący płyn.",
+      "kr_sha256": "5c718a8e2499d77af7065613a10d5276c3524e1ae5e39b6b0750714331b778ee",
+      "en_sha256": "4fac948433f4432d92e47ccb7e4aea2638ec5eb65976fab4645505d3313e1cf8"
+    },
+    "dataList[id=217].content": {
+      "pl": "W płynie rozpływało się kilka trupów, tracąc kształt.",
+      "kr_sha256": "211850f88159a1cc2937f1c1e3b78a55f78a16034ba4e6929b0db4d5b11aeefd",
+      "en_sha256": "8a436b77fcf8b657a680ad81250794f9dd75516b53b4cf044c090a15aba250e6"
+    },
+    "dataList[id=218].content": {
+      "pl": "Z ciał, w które wsiąkł dym o ludzkim zapachu, bił nieopisany, okropny smród.",
+      "kr_sha256": "37bf00ff18bd1385b7e9f9473ddeb75db1a25ae009b4bcaf04df7b6a77b69a82",
+      "en_sha256": "78047e86bdec467672769469374c8313bad9a80796b611a9b8e605fb1cda30e0"
+    },
+    "dataList[id=219].content": {
+      "pl": "Pięść wymierzoną prosto w nią zbija w bok czubkiem ostrza.",
+      "kr_sha256": "31a8ddb19d374af620a5f8480c0cb9eb56d62938c708442e163206b0ed6e7663",
+      "en_sha256": "f4be8649ffa7b3b817c28750590c50f229fc630c2655a70ad782e8377aece5a0"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wsadziło się cię na trochę do sejfu, a tu proszę, rośniesz jak na drożdżach. Co, dawali ci tam codziennie mleko?",
+      "kr_sha256": "638f3cb4f2d68ae1d062caa6f639f5b68e2964341a9d40b3938ba94a00e6359b",
+      "en_sha256": "5d29a07f32d59e0c6e522fc4e1cc76d8fdfc6e30ee2326a6e627482b136cd108"
+    },
+    "dataList[id=220].content": {
+      "pl": "Przewiduje jeden po drugim nieregularne ruchy i wbija rapier…",
+      "kr_sha256": "3acc23bd701b2143be010f39178d7f71c3517f141b3eb56f4812ae97e94c7af3",
+      "en_sha256": "498e2ca19e775a7eda8cc813a24fdb3e4d91d44c834eac9d00f408d942d28004"
+    },
+    "dataList[id=221].content": {
+      "pl": "A gdy jej ścieżka zostaje odczytana, zmienia rytm odrzutem kuli.",
+      "kr_sha256": "78ae63a2f03f1df23e46a658be1ba2b69b67a1eb16508d22a55a88ececc4f473",
+      "en_sha256": "49f57fecc7d736b4b1e3e0744db0b7b8c557fa37e696343619ead4d1b195184c"
+    },
+    "dataList[id=222].content": {
+      "pl": "Już samo to sprawia, że Palermo stopniowo przyspiesza.",
+      "kr_sha256": "63d5dfc6f63b1e8b2176c666a3be8ce8d4b48e24d066cdc108e3ee14bcd56e72",
+      "en_sha256": "5b37b7cd20b3f62e807f518a8e0d57f4ddf2b34eeb9e306d7d1a347b2a7c5d10"
+    },
+    "dataList[id=223].content": {
+      "pl": "W rezultacie…",
+      "kr_sha256": "63a8813db2644377902eb2b6c874e0e700b0199d29bb9f46fb8b3b4ec2bf83cb",
+      "en_sha256": "9dcd4f169a87159cf45f698a800ee37feec5aef3a64af0702d29f0bd4280325f"
+    },
+    "dataList[id=224].content": {
+      "pl": "W końcu kroki Rodion, które spóźniały się o krok, powoli zaczynają się zazębiać z atakami Władcy Much.",
+      "kr_sha256": "1beeb73cd9528ac84cb10352fb73cc0c25a2ed3c6d0ae1eb8eb78f4771dfa1e2",
+      "en_sha256": "77a92a5e94355b4cfea9d2f3d934afa9a766aa0b4816e81990f10c66ec4ff9ff"
     },
     "dataList[id=225].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=226].content": {
+      "pl": "Władca Much jednym ruchem zawraca za plecy Rodion.",
+      "kr_sha256": "76c343e5dd78b9f4010f860a6b997aeb501bd4a65ba8f4f092bf4bff2c38a699",
+      "en_sha256": "8f3e8c71310b4b44553d5cda622d43cb0f0de25a2f8061a0b0cd480c29b4f1f5"
+    },
+    "dataList[id=227].content": {
+      "pl": "Atak z martwego pola, by przełamać sytuację.",
+      "kr_sha256": "be4fc4bc07c1980d5a36603242bcea47ecd69b474e5178540f24445c15944634",
+      "en_sha256": "cb4a88c0391a185175bc6797b37913fe74e13c8d8dfaf158aac8e485bafc83e5"
+    },
+    "dataList[id=228].content": {
+      "pl": "Jednak…",
+      "kr_sha256": "f8f7171e81ee55227099bfbd7f3e7318d32f4b304a3aa80bee0aaee5e4dce974",
+      "en_sha256": "9da4c08f2c9d94f93f7090740a0b0dcaf087b7532629d6a1968bed765eeadc54"
+    },
+    "dataList[id=229].content": {
+      "pl": "Zwierzyna sama wlazła w sidła?",
+      "kr_sha256": "867beea8e6bd027bb3905764a1a47dc237ac66fda2e569231a204ded6453779c",
+      "en_sha256": "aae24b6df934990885894aca0761333ec5b919be229ad3816b159f475df0ddfa"
+    },
     "dataList[id=22].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=230].content": {
+      "pl": "W chwili, gdy rozległ się zimny metaliczny dźwięk, w oczach Władcy Much wezbrało zdziwienie.",
+      "kr_sha256": "9d94fc292b71487ceb7ee0d9d8ebda244a4562c991ac77fc85a20d90baa5acd2",
+      "en_sha256": "77107a879d60025c9f0d6fc7af7eb7ad9901ccbbe72ed2644f40b21a81a93fdc"
+    },
+    "dataList[id=231].content": {
+      "pl": "Władca Much ocenił wszystko trafnie.",
+      "kr_sha256": "d7d6b68f43cfe4dbadb1415a581fb0aa7688479ee6a7960ff85b752b75e07aa1",
+      "en_sha256": "1d300fa5fe83d4bf3eb8b95605a9103fe6a62be65a3321f24e809b18a977c7fa"
+    },
+    "dataList[id=232].content": {
+      "pl": "Tyle że przez jedną chwilę oko Rodion przewidziało dalszą przyszłość, i to bezbłędnie.",
+      "kr_sha256": "26bf1515fd374ee7b5b1469b1d29c13d8f65af35db13027f6bf4a361bccd69e4",
+      "en_sha256": "0bc3cb0f22ba61f6151955f9aaeaa11d5937d39848d5787a2a8ad8a6528d726f"
+    },
+    "dataList[id=233].content": {
+      "pl": "Jedna kula załadowana zamiast pocisku przyspieszającego.",
+      "kr_sha256": "6fc986c1d79f660dd8a46be52b8dbb564a497275c9ec1b5653ca4552dc1d4121",
+      "en_sha256": "503f79bce69d7ad6715091a0f502fae197e4fd71fa8154ab30e8ac5f7cebeef6"
+    },
+    "dataList[id=234].content": {
+      "pl": "Z hukiem nadlatującego pocisku przeciwpancernego odłamkowego ciało Władcy Much po raz pierwszy w tym pojedynku runęło na ziemię.",
+      "kr_sha256": "b099e2f5e6d964358092b467fdc90d9cf02aa09375955cb1a0bf7507feb12076",
+      "en_sha256": "9b89c2d020205ce126e44befb84637de6c5339566f6f9617df2087883bf6b3bf"
+    },
+    "dataList[id=235].content": {
+      "pl": "Co? To trochę boli?",
+      "kr_sha256": "99a56b033d815bcf55ad9113b168921c718dbfa286b5224376f32537ae4820da",
+      "en_sha256": "8cca4a50ee2bc94354d8a6dba3b2e7b6a1d49f04385c270d007f238da97745ad"
+    },
+    "dataList[id=236].content": {
+      "pl": "Jak śmie jakiś sługus Kciuka…",
+      "kr_sha256": "8cce1bbcac6fe99ce27241d3cdbbeb09d8ea81c2df734e879046dfaea9794cee",
+      "en_sha256": "d2f6b9e2635fc543ef26094c4ec734c32451a7c00ba6df972d147170ea664989"
+    },
+    "dataList[id=237].content": {
+      "pl": "Ale co poradzić. Zaraz zaboli bardziej.",
+      "kr_sha256": "5b7da4494182e862388624a1e839321e13a098eda84436cff72cb4f4d97ebe0d",
+      "en_sha256": "078ff36deaccabf860440f39f418857c2319fc6dee508b96ab0cbd7bf77bc49e"
+    },
+    "dataList[id=238].content": {
+      "pl": "Ostre odłamki rozpryskują się i siekają wszystko dookoła.",
+      "kr_sha256": "afcacf18517f4c6bd6092d62279d4619f7ce9bdc7ccd883014b968b657bc9dac",
+      "en_sha256": "795ee16dc73b6d0e1b3a23d68e59d91ba41516a02804c1ebdd09f69a1250ea68"
+    },
+    "dataList[id=239].content": {
+      "pl": "Pewne zwycięstwo.",
+      "kr_sha256": "1b06ac0298c2f21ad0e13d803cf972f2c11852caeedd79de6b9a0ffff3a339b7",
+      "en_sha256": "19bda5039fd275d9bf4993bbdd528d88d00d2b6bf3252aac5f3a6dce59b2822d"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Zastanawiałam się, co porabiasz, ale nie sądziłam, że siedzisz tu i chlejesz.",
+      "kr_sha256": "63d7d59681b265152a9f62505c452940122e1763dbde329f9d67ccb16644b12b",
+      "en_sha256": "b5dfea70e7a4df9c21c30a4dffbdc11505fbd949d1a67d116df2a5473cbb1f8c"
+    },
+    "dataList[id=240].content": {
+      "pl": "Przekonana o tym Rodion od razu podeszła, żeby odciąć mu głowę, ale…",
+      "kr_sha256": "5555f9d1d76e22255d3d59102998e6debf21627f91a5481affc6b2652f74feed",
+      "en_sha256": "da187610fe89969fab0fd768315f37430b15cf92e468bb62148a01d37b0b75d1"
+    },
+    "dataList[id=241].content": {
+      "pl": "W tej samej chwili jedno ramię Władcy Much nabrzmiało tuż przed nosem Rodion.",
+      "kr_sha256": "88ed8a11a50178435508674917ebf8f095d03b7203e306a1b4d3feaf2e5e3cff",
+      "en_sha256": "7a23683bbe6de76dee2248c6a043f544b82867101af5557e155e4325c765c29f"
+    },
+    "dataList[id=242].content": {
+      "pl": "Ty cholerny…!",
+      "kr_sha256": "c410faff1eae7a16483a9d5253209e9e42e546beb56aee0de53057b0cc770b92",
+      "en_sha256": "2dc8173d243d373c3d2a0a75adb71a6275af8bc1fc9ddf93554444585bba5790"
+    },
+    "dataList[id=243].content": {
+      "pl": "…Reakcja ci zwolniła.",
+      "kr_sha256": "7f1d3feb4e985c6b116c2fab61c8dff20fa72d8b5b6b664d6e080edbbb0f4392",
+      "en_sha256": "4564a58dcf193b428156388d8f3ae51976acde90c4e43e93d9c153017c9f4960"
+    },
+    "dataList[id=244].content": {
+      "pl": "Im więcej trzeba przewidzieć i im trudniejsze to przewidywanie, tym szybciej przegrzewa się oko przewidywania.",
+      "kr_sha256": "d9e3cb61dfe09372d5b6b50f3b7408b8819fbaddc232ba30d467d4f5401bcd81",
+      "en_sha256": "932e33a5b11475d99f0a30ab3773c733a9a9b9f39583f3f79a501ae3ce720259"
+    },
+    "dataList[id=245].content": {
+      "pl": "W tej walce Rodion przełamała już niezliczone zagrożenia dzięki przewidywaniu, ale…",
+      "kr_sha256": "93134ad5bc2a3ed398a27eeaf48b4957d6d752b73f95fb30ae0fdd90aacb9a4b",
+      "en_sha256": "e01a0a8075e07b707843681f609142a1aff1e3858001d2cf89a01e42045ddc57"
+    },
+    "dataList[id=246].content": {
+      "pl": "…gdy przegrzanie na chwilę przerwało przewidywanie, żrący płyn, który trysnął z Władcy Much, stopił jej nogę.",
+      "kr_sha256": "cb1f9b47ebde89d93b1c4adf10f801833b9c56ddfcfe63f59f44d3c79b649443",
+      "en_sha256": "5e19da35ff9fea8353ee6c3131c98e525498ace51f4fa0ad047070efcb14b65f"
+    },
+    "dataList[id=247].content": {
+      "pl": "Żrący płyn Władcy Much jest jak najsilniejszy jad.",
+      "kr_sha256": "b7b7dafce61d9df6376d807e48e0eddc7598c9e824ffb54ee8f6d23a3aeee850",
+      "en_sha256": "ef4f191daaa170fd317c856f2d8b1b0af3654193924d2e3c843dc102bfde3c0f"
+    },
+    "dataList[id=248].content": {
+      "pl": "Zostawia paskudne rany, których nie wyleczą zwykłe leki, a co dopiero tanie Osobliwości.",
+      "kr_sha256": "412c251466197956e16d2fbae89cfdbcb95d2607fcf9793d1199575b9577263a",
+      "en_sha256": "e21f1cf8d91f5f3f8f14a912448c9bf20550e7c6f4378b48e6cad1c076963d80"
+    },
+    "dataList[id=249].content": {
+      "pl": "Jednak sprawni ludzie nie zawsze błyszczą tylko w samym środku pola bitwy.",
+      "kr_sha256": "2ac9ee4db700ae2ac57529315a4500827c943fc552e2511600a8419df14a51e6",
+      "en_sha256": "b0d606141f43b2a1f36be29c04dc8e22e720a277a730bebb4b538ba1f831c881"
+    },
+    "dataList[id=24].content": {
+      "pl": "Te wódki… są stare. Nie zepsuły się?",
+      "kr_sha256": "26a7c3df0328d0e3e29b7362973b2005609b68b25d16cf364e483418bac3691e",
+      "en_sha256": "95f8f74077249dc92a7e29f1ba12c4d3f03c3376955ff0639817820a9884a0bb"
+    },
+    "dataList[id=250].content": {
+      "pl": "Jakby przewidziała to wszystko…",
+      "kr_sha256": "d79feb8427db4db4af32e8a54747d49a083e3ab77090cdbcc7e2391973d56bbf",
+      "en_sha256": "ed52150cdf148b159ff94c01a3428719d61b95568eb74719f9e9c3b87e1f8e61"
+    },
+    "dataList[id=251].content": {
+      "pl": "Uuugh… Ale cholernie boli…",
+      "kr_sha256": "8717f17c24bf51e76336a745ee3e18ddc5e6e68aa1cb579db14f78a60b6c2307",
+      "en_sha256": "2dff8bbf42ab353b0c25d08c33dad1164502278f2b754e84eb353cc0cd3b0f2a"
+    },
+    "dataList[id=252].content": {
+      "pl": "Ale…",
+      "kr_sha256": "2f663fd9389025e1b51aeedcc1ad1a00848415c51406b1846b2b4be361771c12",
+      "en_sha256": "a54a65f062b07a760fb0bd273f4c832d576efbdf3fc8870c05fc2ea7952b73cd"
+    },
+    "dataList[id=253].content": {
+      "pl": "Ale widzisz… jestem dosyć ważną osobą…",
+      "kr_sha256": "6d9799fdfcc1fe658b563550c4bab87a4d7edf6423d49faa15ed68a61135eecb",
+      "en_sha256": "ad35814b68258a4d92d4c1e4e8c6c9eaf8d17f8995c178746b4921fb3546e360"
+    },
+    "dataList[id=254].content": {
+      "pl": "Jedna kula, którą ktoś z dowództwa dał Rodion, odmienia sytuację.",
+      "kr_sha256": "80f7f7bafcdd6fbef3d7102afcdb77d6e5d28fcbafdd14db35b72a2d2d26e008",
+      "en_sha256": "ec34cb1ec8903b5e8928687c4ff7659d655af285f38d073c9c18de96961cf145"
+    },
+    "dataList[id=255].content": {
+      "pl": "Więc noszę… przy sobie… coś takiego?",
+      "kr_sha256": "be1c9206a188fa385477adb4a11d98794648b0ccea4f9d754f858aa5e3fff03a",
+      "en_sha256": "44654e563448e3476def61380226195ff29156558bb56d13019823394e6c6ea9"
+    },
+    "dataList[id=256].content": {
+      "pl": "Po bębenku przemyka zielony błysk i kula wwierca się w serce Rodion.",
+      "kr_sha256": "1c5e50ff6d7447c9ed94c9dcfd5f672d977c213508e9966831bb28188ca5a393",
+      "en_sha256": "7bae7abc6b30f8466d38d850146412136174fcafeadd9f82ba570c5cf877de1c"
+    },
+    "dataList[id=257].content": {
+      "pl": "Łzy, które ktoś kiedyś przelał za kogoś innego, wypływają z kuli i płyną żyłami Rodion.",
+      "kr_sha256": "a019e0080a568b4f85fb7acb667ee7ec195ccdc7db0e7e7a0ed5b3f3bb7768fd",
+      "en_sha256": "72ee332618b51721934bb62f5cf614c2552e6b1e570027d6bc256b5a267c9738"
+    },
+    "dataList[id=258].content": {
+      "pl": "Kula Helapoiesis.",
+      "kr_sha256": "1f03383b97c2e6ac830094cf141d8c5cc2165096c81950faf11d6028b4858810",
+      "en_sha256": "e769135d191e1d1894c1bed7ac8c6d0ddf839f81a38022102e53b1b3772fc0a7"
+    },
+    "dataList[id=259].content": {
+      "pl": "Esencja Osobliwości K Corp. w mgnieniu oka odtwarza stopioną nogę.",
+      "kr_sha256": "00eecf86ed59e06c6e67a05f7737e6c5422e3c1a74e36d22630bf6b74f1e527a",
+      "en_sha256": "02a4935db37c36d7e28ca2ff3a9bb7149642d8869fda77c95e5a5a33a200c361"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ha. Bachor zawsze zostanie bachorem… To mnie trochę wkurza.",
+      "kr_sha256": "820f527ed7c3627c0790e4d234aeca7bd8ca792103cdccff2f6d4a67ea987a68",
+      "en_sha256": "ef73d5172d75a62e546dba462e5c96dba968513afd66357f21c6f73a659de142"
+    },
+    "dataList[id=260].content": {
+      "pl": "Przegrzane oko przewidywania także w jednej chwili się stabilizuje, zgodnie z ‘pierwotnym stanem’, jaki wyobraża sobie Rodion.",
+      "kr_sha256": "d0947e18316a3794a3bc7806ca45b7470f0daf9bb7a8124c1394d05fdfe19550",
+      "en_sha256": "47d6185c281882d147938f00f1a7952dffecf375604d27dc40daa976d508d74c"
+    },
+    "dataList[id=261].content": {
+      "pl": "Fuu… Myślałam, że zdechnę.",
+      "kr_sha256": "7d5237513c0b94bf15807cc645d4bded7f3b6bf47f7e9a6d2f80f959eb9413ac",
+      "en_sha256": "5ff3863770aee6b27893b61291d57b447000f410d04d11c9cd8388f9796d5f1a"
+    },
+    "dataList[id=262].content": {
+      "pl": "Co? Zdziwiony, że nagle jestem cała?",
+      "kr_sha256": "1187fb81b274b025d7a6b5903bf1c8fa5bba9cf89690a3124c64e43fea2716d4",
+      "en_sha256": "f7a7a07d56ceadb7b0cd1689e509af4d1213d8d0d820680d00d4af3747a93c57"
     },
     "dataList[id=263].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=264].content": {
+      "pl": "Jak ci zazdro, przejdź na naszą stronę.",
+      "kr_sha256": "f49dcb53e50f99f156a36a7959c85e52d5f88a5bc3ff470f23358d28487b0f49",
+      "en_sha256": "9a3dd027c94feda7b57702fe10edd1bc268c559d39353f92a219f2f928967a0e"
+    },
+    "dataList[id=265].content": {
+      "pl": "Wykrzyczała to ostentacyjnie, ale sytuacja Rodion nie wyglądała najlepiej.",
+      "kr_sha256": "79719191932703912a8ca32ceb233c4023f9518c10f75cffc37d50fee18672e9",
+      "en_sha256": "0f08949a398d62b777b7036ebb4c2872b72ec9a7977ab6f4bdb8b3050063a7f8"
+    },
+    "dataList[id=266].content": {
+      "pl": "Bez zaopatrzenia od Soldatich zużyła już całą porządną amunicję wysokiej klasy.",
+      "kr_sha256": "0f356d8511f499c57693f23cb5e8cba556818133812b99093b7be9513c87ac73",
+      "en_sha256": "28a89ecf4bb7cf20218f61ef39713dad05e02e992ac76dc8533c8a716d22b5da"
+    },
+    "dataList[id=267].content": {
+      "pl": "Ciało wróciło do pełni sił, ale nie miała żadnego sensownego sposobu na pokonanie Władcy Much.",
+      "kr_sha256": "898eb824eb971831b9c5ad4f8788c10e2b976248d1b215dbf329dff473aae503",
+      "en_sha256": "b12f851a32cdd35d1f7076111a3951474cf381ea2ca0e69334d83b0915993ba1"
+    },
+    "dataList[id=268].content": {
+      "pl": "Mimo to Rodion nie straciła ducha walki i efektownie wywinęła mieczem.",
+      "kr_sha256": "bbc94af649d74390b432dda18e0893441544a200f3222a392acf5ea644c77ea0",
+      "en_sha256": "620733014380c2a4eac2a263ddae9aa4bb93ae4aaee46b14cf469b1150e684ba"
+    },
+    "dataList[id=269].content": {
+      "pl": "…Pieskie życie, naprawdę.",
+      "kr_sha256": "f3a4e84a12e7215534b7196545ff15789a2d2daf3f17788fbfe01fbb07f71cf2",
+      "en_sha256": "c7edc8a27b636d38b649bbf3c0609a766de71774e9fcf8a583ff5106ac986e90"
+    },
+    "dataList[id=26].content": {
+      "pl": "A czemu wódka miałaby się zepsuć? Nie wiesz, co to leżakowanie?",
+      "kr_sha256": "c1a64ad07142bbcf22e51b982199fa9ce42ed356f960ab2cb0462cdaf7aa43ab",
+      "en_sha256": "7140d86ad2a8144a934249184ee0639db066552b198deb73f984f12e1375e84e"
+    },
     "dataList[id=270].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=271].content": {
+      "pl": "Jak dalej będziesz tym machać, zrobisz z siebie kalekę. Wiesz?",
+      "kr_sha256": "a68af0534a4118a9e25db3ffb750544344c5d4146abc9cdece823fac7677f6c5",
+      "en_sha256": "6a7e30355af77bc2b381826e73594b6089b7f5f47beec809093b086de7f78df0"
+    },
+    "dataList[id=272].content": {
+      "pl": "Szlag, nawet jak wygrasz, nic ci z tego nie zostanie!",
+      "kr_sha256": "3b23e0878fead3e74aae7551bfc84af4642609d59154c9b78c60950a7882d249",
+      "en_sha256": "bfd12448497c86910713c0310a4414eb7772454a5f4a8637a12d954aa91dfb5f"
+    },
+    "dataList[id=273].content": {
+      "pl": "Wiem… Dlatego… tnę.",
+      "kr_sha256": "eafa32f7627688f8fbdae2fe59337eee3f887484f88bb5e1a25ba20e4f15118c",
+      "en_sha256": "180c7cd0cc9bb61fd8fd39aefd6cfcf0f2c609cea435680c68712fc14d86d668"
+    },
+    "dataList[id=274].content": {
+      "pl": "Tu… nie może nic zostać.",
+      "kr_sha256": "f1cd46332b7790282b25a099f5b9e0fbd8c63651fb2abc511ec04925b6a70786",
+      "en_sha256": "9938e31b5c4dcbc5a6b1102eb9349a871253356d40d03325ff19255efeda8bf2"
+    },
+    "dataList[id=275].content": {
+      "pl": "Ani wspomnienia, ani czas, ani serce.",
+      "kr_sha256": "7630104bd9f78036d2829fc6c53e5c06b697f1c21cb7cc8957cc92c5d7ed2cce",
+      "en_sha256": "cee402f8efef1e28c5eeef6d81a854d1e7df2e8d0cc2753ab5594093e5a27a8a"
+    },
+    "dataList[id=276].content": {
+      "pl": "To jest koniec, przed którym stanęliście wy, którzy mnie wychowaliście, i ja.",
+      "kr_sha256": "34777c3ff02b2dca62d6345bc657cda64afe28ee96fe7e745873c43369541e27",
+      "en_sha256": "a92801d384c5ed44c75ae839c40a80fe843fba789da9b2cb1f24dad629e47bcb"
+    },
+    "dataList[id=277].content": {
+      "pl": "Pojedynek jeden na jeden.",
+      "kr_sha256": "5f351d54762b1f495d503eae1dfe035632757abc0b3b06cc6cdbd0fb4aa34fc1",
+      "en_sha256": "2e43a2f32b7868e01104a479834768f972efb01820ef620c4f657a4d8c0cbb36"
+    },
+    "dataList[id=278].content": {
+      "pl": "Ruchy, które z biegiem czasu coraz bardziej przyspieszają.",
+      "kr_sha256": "166bc9b9f9d413e9311d38e604f1214630f2750d590e0ca2b70c3ec8589d2153",
+      "en_sha256": "361657a07ad6a15cc5e77d48aac602c4e693cdb0161327b20c58fe7f152ec583"
+    },
+    "dataList[id=279].content": {
+      "pl": "Dla kogoś, kto włada szkołą Palermo, to powinna być najlepsza z możliwych sytuacji, ale…",
+      "kr_sha256": "d202938033a315e1a06bf5647819d9018f590a9d74352e36c66ffa798de5ff48",
+      "en_sha256": "25cf6db3a021556cc1c109df9f92f3e327a77b31f4bb7d2289fbf88f4b209eae"
     },
     "dataList[id=27].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=280].content": {
+      "pl": "Przeklęte ślady ostrza…",
+      "kr_sha256": "acb3fd0efd5e998c7bacb5a703e76baf1690ef30fd1f18c69cf2124100d2407e",
+      "en_sha256": "c22e84080e88c7ef8c02a58d1b82ceedb14c458629bb802e0dbde64ed307c072"
+    },
+    "dataList[id=281].content": {
+      "pl": "Chaotyczne trajektorie i ślady ostrza wyryte szczelnie w przestrzeni hamują przyspieszenie.",
+      "kr_sha256": "fe50e047a62e105a7466b4cc46dcaf6ac51c86b883c6fd5dfb5de11d54c151f3",
+      "en_sha256": "45ee5439bd6b4e863d540c7edaf4123372f3170ed660f0ec8cab4ae791013ba3"
+    },
+    "dataList[id=282].content": {
+      "pl": "Im bardziej przyspiesza, tym mniej miejsca zostaje Rodion, by stać.",
+      "kr_sha256": "9547d0d39c33559505d92f6f45045e408bfd494a069ede2ea7fc7032f62e6486",
+      "en_sha256": "5ea576bc189f231cb11c69e09392b8ff9cc684274f9021c5d396afafba385bfc"
+    },
+    "dataList[id=283].content": {
+      "pl": "Mimo to Rodion nie straciła ducha walki i efektownie wywinęła mieczem.",
+      "kr_sha256": "bbc94af649d74390b432dda18e0893441544a200f3222a392acf5ea644c77ea0",
+      "en_sha256": "620733014380c2a4eac2a263ddae9aa4bb93ae4aaee46b14cf469b1150e684ba"
+    },
+    "dataList[id=284].content": {
+      "pl": "Gdyby tylko udało się na końcu tego przyspieszenia dotrzeć do przyszłości, którą zobaczyła…",
+      "kr_sha256": "278e535c3fe0a316c987719487b992cb7b23800041234c232d46cdff08ce5d4b",
+      "en_sha256": "131cf0f69804200784cb55883ade30e50e3291057ae09c8430e9567e0598d0fe"
+    },
+    "dataList[id=285].content": {
+      "pl": "Rodion pomyślała.",
+      "kr_sha256": "5a0b779d739009bc878ae7f9844d4b90e79777c6bebcfa3af2ce3ede3c93d40b",
+      "en_sha256": "eef05ef61efb97abde1187b8b70adf3570c4e56b24f5739689f2c61b5cbd7210"
+    },
+    "dataList[id=286].content": {
+      "pl": "Nie wiedziała, czego Władca Much nauczył się w walkach z pracownikami Skrzydeł i Stowarzyszeń, ale…",
+      "kr_sha256": "9dde397839db40eab76199205d2163201ce5994ef878cbd687bb06a5b323f6b7",
+      "en_sha256": "64a1c4b029831478ae9f9c5c9af7c66a0f1a949183e7e168b46b6a6e431ba8b0"
+    },
+    "dataList[id=287].content": {
+      "pl": "…wyglądało na to, że nieraz dostał zdradliwy cios od tych, którzy regenerowali się nawet po przebiciu serca.",
+      "kr_sha256": "6cfd08f6a765bd7d6c6f01024efdc680c0588c7cf0ea67658b93aaf53029ba48",
+      "en_sha256": "a767c910b0f2bda19556c87be40238bf23a8d7addc0cbd202348492c0f0a1def"
+    },
+    "dataList[id=288].content": {
+      "pl": "Ha… Ha-ha-ha-ha!!",
+      "kr_sha256": "75b2575ca43c53f1dd8ec3122ea65fedf746245927c8896bdc1d6951ceb7ee21",
+      "en_sha256": "8d7b43341e15e384381aa60ef7a7029cde72eff74339022c774eeb4da3400769"
+    },
+    "dataList[id=289].content": {
+      "pl": "…Hałaśliwa. Nie umiesz walczyć trochę ciszej?",
+      "kr_sha256": "761ca396fe1cbca5d76eee1fa625c8b12198a02c32406bdf07485f3f8aca5b68",
+      "en_sha256": "40f0e8a55fcfa05a56d38c9655edcea12bacbe5b290ab4c337ae7f74ce5f4cfc"
+    },
+    "dataList[id=28].content": {
+      "pl": "Fuu… Dobra. Z tą ćwierćinteligentką od E.G.O i z tą puszką w zbroi… niech ci będzie, że wygrałaś.",
+      "kr_sha256": "d6272d95037ad84ba97dcfeb5ab174fe743b07e9ab625cb38e97652d1376135a",
+      "en_sha256": "e8f53ea216bb6c1007dbe8fd773f3d3ddafd98d1e941648179563af3963a1844"
+    },
+    "dataList[id=290].content": {
+      "pl": "Rodion nie zadała sobie trudu, by wypowiedzieć to na głos.",
+      "kr_sha256": "2d5de2dfebccbcc330ff181eaaff1ac8f5fba92a1b06e70159aeca5b8e4dd545",
+      "en_sha256": "eb27a4a2332616dfb0617cfe7188e51ff45346529b6d7ee475397449773ff300"
+    },
+    "dataList[id=291].content": {
+      "pl": "Śmiertelny cios przeciwnika zawsze celuje w głowę, w mózg.",
+      "kr_sha256": "baa8c47c089624df960ec3ba2a07ac662a2b25cf9627fdd36acdb1ff3e124816",
+      "en_sha256": "bb89de5cd601272ea37a2949959818bbaaa1d622515a934f6c3b67ad6eb0dfb6"
+    },
+    "dataList[id=292].content": {
+      "pl": "Już ten jeden drobny fakt pozwolił Rodion opóźnić przeciążenie oka przewidywania.",
+      "kr_sha256": "44eaf7f336131ec18c6defc56cd2ba4dd0675df9b750cf06f2026157bfeebe56",
+      "en_sha256": "63ceacac8490e71b43d2c3018f6c126f5237307f12ca671586e06664cdc83b05"
+    },
+    "dataList[id=293].content": {
+      "pl": "Jedno starcie. Dwa starcia. Trzy.",
+      "kr_sha256": "539fcc09b777d3eb4a90592fbfbc20df19969ea7d733ea7b8cd28efd789070bc",
+      "en_sha256": "c58bd5b85a39c44f3cf6a4907a590bbe8eef44928fd379309d158ca62881df09"
+    },
+    "dataList[id=294].content": {
+      "pl": "Z każdym zderzeniem dźwięk miecza i huk kul zostają coraz bardziej w tyle.",
+      "kr_sha256": "558fd1ae71c540b9a74be9f16da6d3b89eebf89d101dd588b5f3938dd5311fb1",
+      "en_sha256": "f2dcc4957799c5a4e148fab3078c75baf953e921bb6aa86cfced8ae3b84c2f92"
+    },
+    "dataList[id=295].content": {
+      "pl": "Czas, by dotrzeć do przyszłości ujrzanej okiem przewidywania, coraz bardziej się skraca.",
+      "kr_sha256": "c30496104d46bcd4dd49f5cc8896994ef9d20b2283d7c8127e4de1815aa489c2",
+      "en_sha256": "201d8b7c3c91400f59cf6153bcfbcfa2f363096d9cc0369ef30d951eef4fc2c4"
+    },
+    "dataList[id=296].content": {
+      "pl": "Ku nadchodzącej chwili przyspiesza Palermo, przyspiesza miecz, przyspiesza sama Rodion.",
+      "kr_sha256": "095ae78026a7322262bff0fd34711c798a1689cd2229359df6676cbd1394b10f",
+      "en_sha256": "5152e90814683b394b68e5ee348a1cbbee92605c39d73b176cae8fe277884f15"
+    },
+    "dataList[id=297].content": {
+      "pl": "I na końcu,",
+      "kr_sha256": "24577c0c4da21325aa360b2ee152c28c8fba8458ec8892bca45377359be13965",
+      "en_sha256": "1b0e8be6b231b4874d08d985687a5a7df183ee03213409b1ede6ce6038a0e90a"
+    },
+    "dataList[id=298].content": {
+      "pl": "jakby długa walka dobiegła kresu,",
+      "kr_sha256": "9c64a11f73cdc9281ffe77497facb1d2aa4593115160508069d4f4bd179cf328",
+      "en_sha256": "f12bcafb0a1ede8a0ae23d2058b5b5c73774cddbc75590987e2e6f89f191a985"
+    },
+    "dataList[id=299].content": {
+      "pl": "jeden punkt wwierca się w szyję Władcy Much.",
+      "kr_sha256": "fb2784dedf2bd8cd1d74bf30c1f401a33c727b92a1d39082d14da801f2c6f30c",
+      "en_sha256": "4213c748c4e67d2ce55682f6d06c71072542aecf544f7e8c48eb6051ea7eb38d"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale nie ma mowy, żebyś sama poucinała łby wszystkim Ojcom i doszła aż tutaj…",
+      "kr_sha256": "20eeaa59714b0b6a140e05493a2d70871b67041c862753d94db7c13d4f27e832",
+      "en_sha256": "9ed8c6b5c5e4606939e6a8bebcfcf5dea40e0dcac8641ccb8558ae0b7ae88abe"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wyników nie ma, wyników. I tak już szału dostaję, bo ci z centrali ciągle pytają, jakie są postępy…",
+      "kr_sha256": "a0787792cda7b881e276f2f865e6a7ebf2f45e662f34a3e6dd01dfa93488e68d",
+      "en_sha256": "a27696e6809dde5deb169b318085a8116691eef4a4e2703a6df0b48a1e55e876"
+    },
+    "dataList[id=300].content": {
+      "pl": "Koniec polowania.",
+      "kr_sha256": "233bd64c5777b5a63dbbaac1e16db6fd1de9fb418d7251e1065575e734db6cb6",
+      "en_sha256": "ea11dcdf5f5e984fa2467f112f7c24b781b87b76b9f83aa54de9881e558d90d6"
+    },
+    "dataList[id=301].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=302].content": {
+      "pl": "Jeden punkt, który przebija się przez niezliczone powidoki.",
+      "kr_sha256": "326f1433f5c18dcc0dfa55994117091cdd0e984cfb3afb567171ef7f51347941",
+      "en_sha256": "9f4abe9557e1ad71e1abae3e90d47ddba5c2857d8ebb5d88ad457383a07fbe8e"
+    },
+    "dataList[id=303].content": {
+      "pl": "Tego błyskawicznego ciosu nie da się ani przeciąć, ani uniknąć, ani zablokować.",
+      "kr_sha256": "2b03928214d75c80258def404c193c17c2f1c9c9765fc49b39ca48e10d14569f",
+      "en_sha256": "8861a15ef62e4e6191322aa447f989820b2e35d258d51499d9fbbc7a0774a09d"
+    },
+    "dataList[id=304].content": {
+      "pl": "Rodion wierzyła w nienawiść i wrogość Yoshihide wobec niej i wobec Ojców.",
+      "kr_sha256": "f87edf4b77d732e57a784796f698eb2cc9f878941cf559d8f8ad9a6692f1d8d9",
+      "en_sha256": "6ddc7997202b05ed7115a5b43b7984735d75924f903473ffe51d83f7fe89c244"
+    },
+    "dataList[id=305].content": {
+      "pl": "Wierzyła, że ostatni cios Yoshihide wymierzy na pewno nie Mieczem Gwiazdy Mądrości Ziemi, tylko mieczem, który z pewnością ją zetnie:",
+      "kr_sha256": "c84265356314c9ed79764b30cb87d512665eff1e9b87891d6d08eeaa02dbba37",
+      "en_sha256": "16c30693ae6cc88f81dac67288301d72137569f4ba72d244bd65175c748a2d91"
+    },
+    "dataList[id=306].content": {
+      "pl": "Mieczem Gwiazdy Rzezi Niebios.",
+      "kr_sha256": "6cc1e963c8e6c934cb2cd0c6f8d3c162f1079665b85f916e67d1250c6445bc78",
+      "en_sha256": "da279672c851b2d1662b08ea1b754004cc20cac63f0bff7aa635b76430226c0b"
+    },
+    "dataList[id=307].content": {
+      "pl": "Prognoza zbudowana na tej wierze przebija się przez czasy napierające na Yoshihide i znów prostuje odwróconą przyczynowość.",
+      "kr_sha256": "2507f80876fe5142f53755c76d0087f2bd86171dd888771f0fbc9bb223b7d4a5",
+      "en_sha256": "7c36b39956c53854e2daf6486381c41addb1fa48783e7d1d316504fb1276635c"
+    },
+    "dataList[id=308].content": {
+      "pl": "Koniec polowania.",
+      "kr_sha256": "233bd64c5777b5a63dbbaac1e16db6fd1de9fb418d7251e1065575e734db6cb6",
+      "en_sha256": "ea11dcdf5f5e984fa2467f112f7c24b781b87b76b9f83aa54de9881e558d90d6"
+    },
+    "dataList[id=309].content": {
+      "pl": "Przebłysk, który przychodzi w ułamku sekundy przed śmiercią.",
+      "kr_sha256": "3fbaeb17c09c988c826ff18cb2304737c769524fad6b91fc73b5c6d344560c5c",
+      "en_sha256": "d750e011cb02b3994adb378ac0237e86a54657b2c08318d10d4f5c343a338141"
+    },
+    "dataList[id=30].content": {
+      "pl": "Na to pytanie Heathcliff ostrożnie opisał, co widział.",
+      "kr_sha256": "72945761c0fb233356b38641cc079ce24db9ee49f74350ab3a32036991394618",
+      "en_sha256": "c6795683fc373726068298d26a1d4ebfa56a4468044f58b47921b73230ec99fc"
+    },
+    "dataList[id=310].content": {
+      "pl": "Pewna zwycięstwa Rodion uniosła kąciki ust.",
+      "kr_sha256": "82ec7e5140d704bd33cc038e055ee3a9f48c8f96603957494803d60733267183",
+      "en_sha256": "6fa35505294dd5be2e44bcfedd0a58f543a73703b784d271a8f28337aa140654"
+    },
+    "dataList[id=311].content": {
+      "pl": "Ale na lukę zrodzoną z tej wiary, właśnie na ten ułamek sekundy, czekała jeszcze jedna osoba.",
+      "kr_sha256": "4f24209b870afd05032d8fa2cce5f30f3be90a5e52e57dd13435462d6c111d14",
+      "en_sha256": "24a3b2136d9ae0a9320fded27d8ecebbcd6237962bf1eef053e2b293f7161f37"
+    },
+    "dataList[id=312].content": {
+      "pl": "Była w tym Korytarzu.",
+      "kr_sha256": "b27c33333ee2b6eec50828f84ab3fb42df961e5aacc17f7448fc2955084d52e1",
+      "en_sha256": "159d4493024ec8cf05d7fb8e7f18155f88e69bf3a58c27815fa0c1c964cd1813"
+    },
     "dataList[id=313].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=314].content": {
+      "pl": "Jedna jedyna luka, którą widać tylko wtedy, gdy szlifowało się wyłącznie Palermo.",
+      "kr_sha256": "abba696ff7423c7cea7fd72d91157f7b248e37e831379511757211b485dbcac1",
+      "en_sha256": "943e5c63d757d94eb01745176e29fcc508b03524e8b973783f9d5cff2cc17cae"
+    },
+    "dataList[id=315].content": {
+      "pl": "Martwe pole szkoły Palermo, którego nie da się ani przewidzieć, ani zablokować, chyba że oko przewidywania jest w pełni sprawne.",
+      "kr_sha256": "3c69560f263aa9883145dd230d30612a9e0f5f335b783a3015039d2cbf1b577f",
+      "en_sha256": "043f9277c0b94af859c8c608b80b5056fa302e7410371be3462d93c6849c3296"
+    },
+    "dataList[id=316].content": {
+      "pl": "Jeden miecz, który zakreślił doskonałą trajektorię, przebił serce Rodion.",
+      "kr_sha256": "d2a2f5924bc65b3cf34618a69fba0603ca1e8a53d8987a77ee6d136c32c08e3c",
+      "en_sha256": "2f0d5edba67715752355d2dfc33ea2dce3cd314d2111bd15c78ffccb806b29aa"
+    },
+    "dataList[id=317].content": {
+      "pl": "Ty…",
+      "kr_sha256": "21de7a50ff3ecdc378bf92b1205747e0cdea35ff7a64139bc3010ad9bde35e13",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=318].content": {
+      "pl": "Powoli cichnące bicie serca.",
+      "kr_sha256": "f77bda31471907d8cd8a64e92bac42c9831b78fdbac4474e275f16abf4466ab1",
+      "en_sha256": "9602114f58f55ab2a0ec3b30b338b48abf059c24e436396bfb7a34d8c1922c88"
+    },
+    "dataList[id=319].content": {
+      "pl": "Dopiero gdy usłyszał to ciche echo,",
+      "kr_sha256": "5d33db5c3d80882fdf10e952d5e471a102ade2ba9b91f8ee70853a5125996ee3",
+      "en_sha256": "ecbeb3749401c665aa7e67bf450c8d06e122379643fe1231bf7a570bef470f9b"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ojciec Małego Palca i Sinclair zdradzili razem.",
+      "kr_sha256": "554ba8c8b7ed1e7fa82bd20ac7c874b96c81fc0d353fc583a6fcd180600b63a8",
+      "en_sha256": "92fb9c8b6ec45a5a2ca3aba7a9798d53b46fb30414f47baf511921673b9baf53"
+    },
+    "dataList[id=320].content": {
+      "pl": "w oczach chłopca posiniaczonego na całym ciele po raz pierwszy…",
+      "kr_sha256": "2fd7d3f3471f7af90cc87bb78c515e29ae6c1f430c52415d9298f917e6f94103",
+      "en_sha256": "6d090a19550c63d3b14e8ac702441990f2a11502da6783e2b6d4801d4c204dc8"
+    },
+    "dataList[id=321].content": {
+      "pl": "Ty…! Heathcliff, ty… jak śmiesz mnie…!",
+      "kr_sha256": "ea371eef794213400b1091e0a4a3fffe85433fb047930a7c663d906aebe98693",
+      "en_sha256": "a4121aa7bc502e636b66a282b307b59276e7bbaba01202d8c9615e15c10d59f4"
     },
     "dataList[id=322].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=323].content": {
+      "pl": "…zapłonęło małe światełko.",
+      "kr_sha256": "c3e24ec82e01e1a42626916eb62cc1884b0e1505014c2cfb4887a155f8375fad",
+      "en_sha256": "7fa234044d284945b12065fe44953a454e1019b61ef3b2252b9679c0fad96358"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Zdechła?",
+      "kr_sha256": "989062ee5d36566aa45ee366a1b5956d046c4a67347893b7177531ecc894ba59",
+      "en_sha256": "6ef433f79b84c45acd34578482f84b5076726f26c5b523212d3325c4dfa4e506"
+    },
     "dataList[id=33].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie wiem. Zanim tu przyszedłem, wciąż… trwała walka.",
+      "kr_sha256": "992f692e8d58adfcaecd9d204250203d6015031f34ecd50111eaa72bf5a22246",
+      "en_sha256": "e01be7267f5ff9f9be6ca340f2925c9631d0fb960cc4ea8dfa67f4a0a894c69c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tak? No, to dobrze. Ta trójka to może i wysłużone ofermy, ale z Losem nie przegrają.",
+      "kr_sha256": "8d7e83d4729f87eee501f4e943b0af90a0725db77bb71d898a6f7e073d29c146",
+      "en_sha256": "120f4be970aabb8f9b2535779949ac445fefcb16a17f72a90239c9b6757f1151"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Myśl sobie, co chcesz. Po śmierci możesz ich zapytać w piekle.",
+      "kr_sha256": "581e6eb7723b59a3a44a6d09f57a1ca9c22c21f8eb1321d997bb6daca97582dc",
+      "en_sha256": "1809235b599775eb7a82c44394ba4db799e33f5ba1c999f1a0d5380977e2f562"
+    },
+    "dataList[id=37].content": {
+      "pl": "A tak w ogóle… Ojciec Małego Palca? Przybył jakiś Ojciec poza wami?",
+      "kr_sha256": "3dd51d155c400dfbf0fc0d538f0e2fb5986112978070149666a3673da2db04ac",
+      "en_sha256": "4f6b7c2d693d98d30e216ac9f8833c59066ae19312f953e1f753ca982c9c624a"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie, chwila. Skoro o tym mowa, co to za miecz?",
+      "kr_sha256": "80c2fe2177592b0d4a6ce2ae706d0bb3aec887cb2fbdb620ab0c1c90aea8b0bd",
+      "en_sha256": "c04debd576b7c179891aab308f05b74054ddd3612202de6877232d480773b3fa"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Nie po to wróciłam z własnej woli. Mówiłam, że nie odejdę, że będę robić, co mi każą. To czemu nawet Yoshihide…",
+      "kr_sha256": "d534b35cfbdf4f311e137ebc096e57d933fbced507ba9825ac2f1d9fe4f93cdd",
+      "en_sha256": "ec11abcf9674c7309aab38525128ff2dc15fc3fe3a95a51c9f014a0b5f8497a6"
+    },
+    "dataList[id=4#2].content": {
+      "pl": "Ha. Udajesz, że nie wiesz, że w gruncie rzeczy to wszystko twoja wina, Losie?",
+      "kr_sha256": "09d645134ef43fe022327dc20bc9453da2fef419805f91691a82f724fb16e22c",
+      "en_sha256": "7adf7064b1fc59fa5083ee56cfdd1f62ef2d03c0994732390f9baf48a1b53959"
+    },
+    "dataList[id=40].content": {
+      "pl": "…Uznałam, że ze szkołą Palermo nie dam ci rady.",
+      "kr_sha256": "b9b98590d669ce1604d8f4f1a702eb202c86c00e9be0e66f271121fed217ba40",
+      "en_sha256": "0790dc4a5112eca14cd5eb5fd492fa9c176108310300a91bd9497556f1cc2b8c"
+    },
+    "dataList[id=41].content": {
+      "pl": "Więc nauczyłam się nowej szermierki. Ten miecz dostałam wtedy.",
+      "kr_sha256": "5fc7678f5000484b1a2d788f9ff32d587b92dd2249033bc36555d216a90d8e71",
+      "en_sha256": "bf4c8c0f3dcbaeeb3f0a1c2f7019b5d4e41164b47a52234363d86dffcef4fe01"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Od kogo?",
+      "kr_sha256": "40d59c3cd787975ab4ac92e65fb47343eccfcf67c348df1738ae44d7c9aa1e17",
+      "en_sha256": "347fa6a698607234815d9eff70768159c4e65fbc7714e5e01af2c1ad2b44dd76"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jeśli chcesz się mścić, to na nic. Nie… pamiętam dobrze, ale już nie żyje.",
+      "kr_sha256": "912389db114796f8434879247c6d27e3f94034c67be646c3b1779e623058abeb",
+      "en_sha256": "71d33be4a8ac72017a0695f39531e891800ccef52c2c23d8e39a1ec28b46f25b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "65bd3533781b0d8fd6f06ae78e8685605bd0aabd5b679172bef1eb206edc4adf"
+    },
+    "dataList[id=45].content": {
+      "pl": "Na te słowa Rodion poczuła, jak wzbiera w niej gniew, którego sama nie rozumiała.",
+      "kr_sha256": "9d7e2894bc5c1ed512d64895aa0051c39bb5b5f8f4c6d2bfb2f4f7a752854d46",
+      "en_sha256": "acb5bee72c7fa052a09db19dc72ae25ee973ce13d8b69515a0d44b29537ead31"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ale zamiast zastanawiać się dalej, czemu jest wściekła i czemu drży jej ciało…",
+      "kr_sha256": "c587e7e833f693082c7844ff07cc394307ce3fd548aae4baa5f5ef52fddd09e2",
+      "en_sha256": "243422efaeb01eb4543a0d35be9e511a2be089cd7f5b7c61447704cc5c0f2540"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ha, ha-ha-ha!",
+      "kr_sha256": "fd5a0253e30327fffbe45329ddf9d0658b5c56e154481026a801fbec0401bb58",
+      "en_sha256": "9f7bf5b82da750ba5f497edf7fd7552f07fec9b6b2ab81c3599e63c8c6bc6ec9"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ty… wiesz w ogóle, co zapomniałaś, co poświęciłaś, żeby tu przyjść?",
+      "kr_sha256": "2bc855c3df9a1959ea5fd5e3c2387839f2a677e315d8e0a561af8e87a36da843",
+      "en_sha256": "838058dbd8be5f013dbd8d34d3b209c5c1e9787908da18fb8f6913be22c6fe63"
+    },
+    "dataList[id=49].content": {
+      "pl": "Od dnia, kiedy pierwszy raz chwyciła miecz, aż do dnia, kiedy przyprowadziła cię tutaj… Ja, ja tak ją pielęgnowałam i szlifowałam jak oczko w głowie…",
+      "kr_sha256": "6e2d7d642a58aeddd49285ff8d024af62db6c797d88fb45d69e22f0e5490ea85",
+      "en_sha256": "190ec9466a32e69d86d662e229e1ceaee9ed41348f0ad1c7c675c6776c856167"
+    },
+    "dataList[id=4].content": {
+      "pl": "Rozumiem twój żal. Ale skoro wróciłaś, uciekając przed Palcami… sama wiesz, że to najlepsze wyjście, nieprawdaż?",
+      "kr_sha256": "44b97593105a068e13f55f1ac6b2e3bb097ecb3e0680adcd0384d239d7a52c03",
+      "en_sha256": "dbd0367027ef5b913165c8d385b344be6119857bf80e4756d87736ccc35d4645"
+    },
+    "dataList[id=50].content": {
+      "pl": "…cały gniew wystrzeliła w tę, która ośmieliła się wziąć te słowa na język.",
+      "kr_sha256": "9a06ec7a61dcfea6c1a8af50473b4675df10dce2af701755dcb4a9b0f0bcf547",
+      "en_sha256": "a0c7e9d35825782e1646c5e22f4c84bdbf32ac60a56ea3d458c5bd082a3b0f6f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ty…",
+      "kr_sha256": "839355a1fa727502b0726af8276b2f281e7a75120fed1c2127b7af5e3cc0c67f",
+      "en_sha256": "9a0449b052734c99c887a57f31ab9d2fe0c67428148fc907df6f3dcc8760b9c5"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ty niewdzięczna gnido!!!!",
+      "kr_sha256": "4403cf0717406bb6de5f3399479e9d8e259b0f0c5c63c49fd89ba1c3dc750a25",
+      "en_sha256": "049dfa62ffa4000ecd796d6ec6f4502215126c110997fd06ff221899f411b2a1"
+    },
+    "dataList[id=53].content": {
+      "pl": "A teraz kolejny wywiad… z naszą bohaterką, Rodion Bognatelli…!",
+      "kr_sha256": "67075f68687c0e665dfc25236fd48a179a6b2b5b65bd839e6953b5e2a3548d26",
+      "en_sha256": "729bd5f3a617c0cf188dca61162028beae8add74c059f3b809ad4605c155d920"
+    },
+    "dataList[id=54].content": {
+      "pl": "Co jest? Co robisz w kącie, to do ciebie niepodobne?",
+      "kr_sha256": "334a4e3d3b3ce01b6b7dffaf7c43ca031187ad4d9ec4ad177bdd7eb9e43e8ed6",
+      "en_sha256": "7efbf14273541d08ebaf27c3fdde734c3ae45c2c830bce7e22639588b2d1c470"
     },
     "dataList[id=55].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=56].content": {
+      "pl": "Oglądasz zdjęcie? Rodzinka czy inne takie?",
+      "kr_sha256": "42f9a4b7be289cad67f0ecc2b75afccdc12c9283c77b5a7db9aa18e3bacc4949",
+      "en_sha256": "30e663c33e3fda3a272668cf798f2466cf09329eefb30570f8b5a23a28167ea8"
+    },
+    "dataList[id=57].content": {
+      "pl": "Rodia. Zawsze ci mówiliśmy. Jak ktoś tak siedzi przed wyjściem na front, to na 99% zginie.",
+      "kr_sha256": "4031969502d51c5cd268735a6a5be3d958ffc399534ab0954f31374ab7ea9f05",
+      "en_sha256": "defb4f5eb690cf954c83461f979b1cd17b73b287fe223840e228677f0410c731"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Jak przyszedłeś gadać te durne zabobony, to spadaj.",
+      "kr_sha256": "ac13c7a15fa4239dfa7592d5f90f70a4c5b630ba5193a949f749378cb63fbb7e",
+      "en_sha256": "67ae872f63935130dcf006d741fc714e3e9bdc456c8552efde12398232bf6608"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ktoś mojego kalibru nie umiera od takich bzdur.",
+      "kr_sha256": "fa5deeb64966523b0b36412becd7c384a369bd23d0098c09a2443f44342ddb2c",
+      "en_sha256": "7a0df9c7c48746af8a3fe65ab5fc32c103db52b180e14672b705ecc9930962ee"
+    },
+    "dataList[id=5].content": {
+      "pl": "Włóczyć się po świecie i wybrać inną gwiazdę… ha, ręce opadają.",
+      "kr_sha256": "c33bc54763e26bb25f148a481424ae4b01d54bf292923a4a5902501ee1b42d91",
+      "en_sha256": "fa9fa7b97e8db26eb4e3b4a59786e8b8a5d2676f9bce89dfa700ced15ca0d0fe"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ojej. Pewności siebie to ci nie brakuje.",
+      "kr_sha256": "81d532ccfa40520f0130c0dff142452065a493fab7b28227dc49382ca9fd5425",
+      "en_sha256": "b81378dc2fc87bfb7583b963d32f9abe9963bd4b50946d8523f6e017a9203477"
+    },
+    "dataList[id=61].content": {
+      "pl": "No, w sumie masz prawo. Ile to już zwycięstw z rzędu, licząc pojedynki i walki jeden na jeden? Trzynaście?",
+      "kr_sha256": "bcbe10734f4327963d3566ae7d9e1da0dbc2a62ffe66026406f1ece106fa3b66",
+      "en_sha256": "aaa260b8b2c04732e87b4edb56ba96a906c63bf708309859e05d4dae51311de1"
+    },
+    "dataList[id=62].content": {
+      "pl": "Jak liczysz, to licz porządnie. Piętnaście.",
+      "kr_sha256": "6f7790dcad0debdac40b7db4079ebd4a032c8381dd49245ca045254937ed87b1",
+      "en_sha256": "0535fccaa8dc609f55a5ab11e7f4c1d9862e265c2954a559d0ddb73bef57ae33"
+    },
+    "dataList[id=63].content": {
+      "pl": "Khh… Czy to nie rekord na naszym froncie? I to nie z byle płotkami, wszyscy, których pokonałaś, to były znane, wzięte typy.",
+      "kr_sha256": "9c5bc39c43d7b98ff8f3508be0c7adcbcf859417d903371d504a6f468c46e228",
+      "en_sha256": "c67b8e16a6f0a72c80cd94fab3f8a171112d645831461138ec1cb41899e613ed"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Ha. Oczywista sprawa.",
+      "kr_sha256": "d4ad693300af291a7811afc34b3f6ef3fb8ffe20c2319573c58737872920c221",
+      "en_sha256": "254518df56996f24d6e9832d9c4be1e7fb0127ec0a1fe169c65b08c11fed1354"
+    },
+    "dataList[id=65].content": {
+      "pl": "To kim jest ten szkrab na zdjęciu? Córka?",
+      "kr_sha256": "9d7827f38d3ecec017aef3c13f8cac09589113759c9051dd80136255d0dfec07",
+      "en_sha256": "c6fc3057f66a3e2f5bb5f9377d988a0966d3cd16ced7c9607ee507d6a0ec1052"
+    },
+    "dataList[id=66].content": {
+      "pl": "…No.",
+      "kr_sha256": "3d6c02f1ea3a83e218a96e87f31eb5df2ecbc34f1f9fa043520838122e9211eb",
+      "en_sha256": "755563e38d9c33c1c896446fd1180ad0c574d7dc00b65b0ff282c57e8d93a0db"
+    },
+    "dataList[id=67].content": {
+      "pl": "Na szczęście zupełnie niepodobna do mamy.",
+      "kr_sha256": "8511fe2751e19c0a713704169ce674837bdc153ef14c5584ee2ee9347a6b9778",
+      "en_sha256": "a2f86fc20870bb0c16df37a20fbc59cd7a84b7070201d9e6f91f958b5cc65973"
+    },
+    "dataList[id=68].content": {
+      "pl": "Co?!",
+      "kr_sha256": "3c4e72f402327e183dc6e16bca7fdbbf591442b6e050e610e42b34e41cba3df6",
+      "en_sha256": "3f6e14822311aec9f7e2143f182b719075b49d64bdd84128362ab1767acd4415"
+    },
+    "dataList[id=69].content": {
+      "pl": "To komplement, komplement. Wygląda na słodką i grzeczną, i tyle.",
+      "kr_sha256": "7a89ec77b445375b96b32055df2719b6b4d01a190dd3e3767db8ea50470113a8",
+      "en_sha256": "3ece789c49921fb437369d95f6d253e42dece3ecf7e6c6c1e456085bbee60eef"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ej. Gdybyś wybrała Miecz Gwiazdy Rzezi Niebios, a nie Miecz Gwiazdy Mądrości Ziemi, nie byłoby powodu wpychać tego bachora do sejfu.",
+      "kr_sha256": "49e064809e80257cb902fab63f3bef7c15acc6de2f961d55d765edbeec9d43e0",
+      "en_sha256": "56835c1b18dfed97147d084c214bf510b395e46bd71b08313529933d987f6b3a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ty jeden… Rozpuściłam cię, bo jesteś pracownikiem 5. klasy.",
+      "kr_sha256": "4df34624ea87784ab607e11d3053d5c46801fefb850871be4816efcaf877fb7b",
+      "en_sha256": "03e94d675569507c9f638962bfba2de9635bd881b949e02b18d80d0d86e4e066"
+    },
+    "dataList[id=71].content": {
+      "pl": "Szlag… Dawniej wyrwałabym ci za to rękę. Wiesz? Kiedyś byłam…",
+      "kr_sha256": "73d336191589a501684d647eec49fba154cfc6e74094c004ccdeca5ef49e1c2a",
+      "en_sha256": "fcc20264401ee89376cd3b7168f670db85e2102c58ba0c1d22d7667503f66f89"
+    },
+    "dataList[id=72].content": {
+      "pl": "Wiemy, że byłaś Underbossem. Ale teraz już nie jesteś.",
+      "kr_sha256": "03f17d5b863139e8ef7176960b39a77814daab5fe8b22ee43301794b753c953a",
+      "en_sha256": "1c34ed3b8440887f766095a9e6fe6dd7779be640a4e84505a1c37f899352c63a"
+    },
+    "dataList[id=73].content": {
+      "pl": "Tsk… Już niedługo. Niech tylko ta wojna się skończy…",
+      "kr_sha256": "35e273cc0899f18301045be24742ab8d93162ae62bc854bc208967c9b1037524",
+      "en_sha256": "7d195b1b6a62b2bf02cec9807775c4e7df7dec7c65664050ea5a39d067ae2bbe"
+    },
+    "dataList[id=74].content": {
+      "pl": "To też brzmi strasznie złowróżbnie…",
+      "kr_sha256": "bd95664b2cf06375c2d0d483987cdb803574d6a205973424e328455bf351e9e4",
+      "en_sha256": "01a00857321d8c498359d30ebc293dd760141c02fb584680a8e041f3e19ebed6"
+    },
     "dataList[id=75].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=76].content": {
+      "pl": "Zresztą przy takich wyczynach musisz zostać Underbossem. Wtedy będziemy ci mówić ‘pani Rodion~’ i nadskakiwać, więc się nie martw.",
+      "kr_sha256": "83c83e5d1a860b92b1cda66beb319fe478c9082e21c6d317b170b9ad5a1142ba",
+      "en_sha256": "fe53b0f08131281647c25e9623649b940dc86762cfae1ecb9a750851379c4db4"
+    },
+    "dataList[id=77].content": {
+      "pl": "Ha.",
+      "kr_sha256": "8a6db700e71a625033982f4ea2a72eaf7e512000aa1a9696167b54e58652a943",
+      "en_sha256": "185285d9f35f89ebfa90d6389a1c9cc3d1a87b2c8baf460629004b3d606065d9"
+    },
+    "dataList[id=78].content": {
+      "pl": "Żadna tam ‘pani Rodion’, wystarczy ‘pani Rodia’.",
+      "kr_sha256": "4bcad7f2e386b04c31042897e722cfe2da0fa96cc2fbebb3ae8c8dae1d681984",
+      "en_sha256": "9ddd735cd12d97c6ecfe66e5761ea0050906ead1067ff789f9299070e8fef4d2"
+    },
+    "dataList[id=79].content": {
+      "pl": "…A to nie wszystko jedno?",
+      "kr_sha256": "40f3d209f5139fe66b9a759dac44913db16c682a743748add5a669382c4cd21f",
+      "en_sha256": "ae381a97203f09f14957eb95a67adec4371e4b820a8789a536757332750895c4"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dość już, Rodion.",
+      "kr_sha256": "2e87b826c3aaf58424ac83c0705c1a79a85fe7dd5b3e6be6a2ece7cd8b43869e",
+      "en_sha256": "c342f4a5809af193177cf03c2dac7da7f81f92bdeaa8aa6933d99533346143f4"
+    },
+    "dataList[id=80].content": {
+      "pl": "Podobno inaczej brzmi. No, ‘pani Rodion’ faktycznie brzmi tak sobie.",
+      "kr_sha256": "86c0a40a47123bfbfefc3f456135a1c86450e6ed08c56145eeef79b22d5fb140",
+      "en_sha256": "b32c942c993b65ea3972cfc2ab1430103ed4baae35286f6c48dcc2ddee965a8e"
+    },
+    "dataList[id=81].content": {
+      "pl": "Brzmi?",
+      "kr_sha256": "7eca9e89b0d153077f74c820dbe9f70d5181f80f489455eb56b4288f80f75af3",
+      "en_sha256": "64ca5771b2e18f5917fd2b9b05bf8a575e369a74b30288782fff614c50400aa9"
+    },
+    "dataList[id=82].content": {
+      "pl": "No. Tak czasem mówi Los… znaczy, moja córka.",
+      "kr_sha256": "f1a72b509b915a5768c34ffe9946f2d7e3d5a360cd898464e58013153293077f",
+      "en_sha256": "240c3b96d89261a3d1eac6c6caa0b1a92d0907d0aba67beffe85def357778a54"
+    },
+    "dataList[id=83].content": {
+      "pl": "Pani Rodion. Z obozu wroga wyszedł jeden człowiek.",
+      "kr_sha256": "b047df4a2a755c8048e4fc63f5e668016d674f5fc07a74fd9c03d3361a2e2436",
+      "en_sha256": "51794c55fc97b29ff0487dd3acd906469f4792e056d9d08dcc7cb952ac6bb15f"
+    },
+    "dataList[id=84].content": {
+      "pl": "Sądząc po tym, że szykują sprzęt propagandowy, proszę przygotować się do walki jeden na jeden…",
+      "kr_sha256": "b421f0889f808878ac49b8d870ee15ecf2122e54ac13862190e081d5bb2d71e9",
+      "en_sha256": "309ae7469491ee76484ebd3292df388728fe9c25b89ec324367e2e6da02ab83c"
+    },
+    "dataList[id=85].content": {
+      "pl": "Co to za gnida?",
+      "kr_sha256": "33e8ef6b0fb088aaef1e66545f91619864880758c7baf032d6abac90fb70c8d9",
+      "en_sha256": "ead81f5ef935ec3d8c1853049438e0c138f1051dd24675ef558eaaeb53e51d69"
+    },
+    "dataList[id=86].content": {
+      "pl": "Podobno elitarny pracownik L Corp.",
+      "kr_sha256": "6f1d41fcf274086cb8433397281738b5707c22a556069936259a8f9b882ef4c8",
+      "en_sha256": "03867f44c311bef580aea2f162c12f0015a954cfb3807b3a5b6f6bcecc65930d"
+    },
+    "dataList[id=87].content": {
+      "pl": "Fuu… Trzeba iść.",
+      "kr_sha256": "e9c1da96e57ee80f3f320a4e441c22721fd248d618e06c429c67d699c2605115",
+      "en_sha256": "cac7b2acca77d0138159d6da2d9c6b89bf5112496bb950399c468652513bd209"
+    },
+    "dataList[id=88].content": {
+      "pl": "No~ Wojenna bohaterka wróci z wygraną, to ja sobie tylko postoję z kamerą i popatrzę?",
+      "kr_sha256": "1d62046bf384443d148fd40b99232154900684e8c2a2790a6b926b2da6cef478",
+      "en_sha256": "d03b2960404691bf63c77f39e7731685c4c2855c7c9f6c9248c2e6ddf1f69d63"
+    },
+    "dataList[id=89].content": {
+      "pl": "Ha. No, patrz uważnie i klaszcz głośno.",
+      "kr_sha256": "105ec38dfdf9d503ab5b1b91c017a46f51585d1ce1ad57f4b1bdf5e32ad2f2bd",
+      "en_sha256": "997137580864a367d494139355c29b064f979d92c0ab8569441047c4d5e8cb9d"
+    },
     "dataList[id=8].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=90].content": {
+      "pl": "Bo Rodion z rodu Bognatellich wróci ze wspaniałym zwycięstwem.",
+      "kr_sha256": "e3a18324e8af2b03daaaf6d0f71162662bd5ec8715ba5525d1d7ef323667d4ac",
+      "en_sha256": "71605a132710a8dc9f18751697c1001479ba368ea9a2559ef4b8a3cc0c8ff8e4"
+    },
+    "dataList[id=91].content": {
+      "pl": "Fuu… Podręczniku. Ty sobie tylko popatrz.",
+      "kr_sha256": "481e461eb7d55d22195a2e2ed56efa81157b429f1c2b292acfdacc059582b319",
+      "en_sha256": "be2f97b5232b866aa69c8882a24876e81a716317af51d3bbaee3019508718afe"
+    },
+    "dataList[id=92].content": {
+      "pl": "Ale mistrzyni… ja też…",
+      "kr_sha256": "2f7cb29279aba4d216f9cb1c77360ce1885214d319c5fbe83151acdaa6e73315",
+      "en_sha256": "a449568355ce9a1f549ec0331febfc142024b0d649ffb6669a3e5c8480049a7f"
+    },
+    "dataList[id=93].content": {
+      "pl": "Stul pysk…",
+      "kr_sha256": "5eac8291a0902e883d6a9f123fa798ae7be718be99bc2cf0bc016f0e48e8f92e",
+      "en_sha256": "cc4dd3ee87a620a208bba0410e4f58c0f98dfbaa5e7abd78e13c0b54e6c3d2fa"
+    },
+    "dataList[id=94].content": {
+      "pl": "Nie pyskuj, tylko rób, co każę.",
+      "kr_sha256": "506155452aa925c39de246c5519a314c9e24bf25f462d20e5cce84242a143c5c",
+      "en_sha256": "e7ee6d9ccdb36cdb538e31443be151de4db929acb203dd1e2954ae507fdc9534"
+    },
+    "dataList[id=95].content": {
+      "pl": "Żeby złapać tę gnidę i znowu uczyć ją szkoły Palermo… zejdzie kawał życia…",
+      "kr_sha256": "bea4fcc1016daa666cc85d93274a7f929fc5e97775c27512107193af693f4e31",
+      "en_sha256": "e76d2f650dede8b886b02c70aef22f1be7630c970c9c7c187aebebb13c611c4b"
+    },
+    "dataList[id=96].content": {
+      "pl": "Jak i ty zdechniesz, to będę musiała robić to sama od nowa. Co?",
+      "kr_sha256": "bed74016a2ec668c1e9bf58d639c8bdf5f4d5db3bb4199f0a00fc5d830024650",
+      "en_sha256": "dcc5a235403edd9b375b32f279272b9fd6ab4f9c1a12a89197dc2424fd02364c"
+    },
+    "dataList[id=97].content": {
+      "pl": "…To było krótkowzroczne z mojej strony. Przepraszam.",
+      "kr_sha256": "b057c1df7091d9528f35e03fc1e8ef8a25e503499ec33db1c7a1c7580e104128",
+      "en_sha256": "0b5ad2109dc5528880a9050e436ed354744ce81094c822578c554a6629c2f809"
+    },
+    "dataList[id=98].content": {
+      "pl": "Mówiłam już nie raz… krótkowzrocznie czy dalekowzrocznie, masz po prostu nie myśleć. Zrozumiano?",
+      "kr_sha256": "5807b6ba1db58600a41ced62fbe230a7160bb2affe8325155188abe4b6febb1f",
+      "en_sha256": "cde7bef40e88ee6a9d5ac6f07665fcdd26cd80afd1d37673d7fc2f9b1e17cb1f"
+    },
+    "dataList[id=99].content": {
+      "pl": "Odpowiadaj. Zrozumiano?",
+      "kr_sha256": "ba236efaa304cf02d1c108488e2208a12747efa04fe18e22d72440aed188e856",
+      "en_sha256": "295638d73aa99114957807b5a45d0faf48f0fbc31fb111c7272bd8462b6bdd62"
+    },
+    "dataList[id=9].content": {
+      "pl": "A ty też postaraj się zrozumieć. Tak będzie lepiej również dla niej.",
+      "kr_sha256": "e52bfe840d27121241e51c24b03f4797d3ae948aad9b8c8c9249bc59d7a7c3dc",
+      "en_sha256": "60f42284f5b0a9923e4259c12b7a9b7d99e5d538a05b4c5c0889d36e18abec1c"
     }
   }
 }

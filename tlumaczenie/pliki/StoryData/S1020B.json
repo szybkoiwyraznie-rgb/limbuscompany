@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Eee… Dzień dobry.",
+      "kr_sha256": "76cb6726617ecec69cd613915a4e3308bca55f520cbccbd0a9adb311ae7d3dda",
+      "en_sha256": "f7e1d9dcba8e1a71d33032970b30abf28a33f3cf5684818bcd2094c2efe7c63d"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Może dlatego, że od razu zapytaliśmy o nożyce… Ostatnim razem było inaczej…>",
+      "kr_sha256": "362165e87867902536fca9c55a9c2d3e622d78fc049e2c8746e46d2279062682",
+      "en_sha256": "63dd8825e96a7386607765d23d2d68ad324dc405301332dc5d8a4e422262d886"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nożyce… może spróbujemy zdobyć przy następnej okazji?",
+      "kr_sha256": "d9b4f0ac0014af8ab24e04ebe22c7f19e0fabc363ba3f8f507711f0438fb18c5",
+      "en_sha256": "e27986f535e744e409dd17db1c09507d9dc0fb8fdd9d520887fb079167f47330"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Niech tak będzie.>",
+      "kr_sha256": "9c301faf9bd95a80e3d7baae3c9c073c230040cb108297b775473349df31236c",
+      "en_sha256": "37c6d5554552aabb0e7b6294d6d58e548cc617688c6d6ce07b63a139acf327e5"
+    },
+    "dataList[id=13].content": {
+      "pl": "A po co… nam właściwie te nożyce?",
+      "kr_sha256": "933d09d53be41741f3b9b2dd106c88c14777a515a0655285e1b9ef01d7b6cd7a",
+      "en_sha256": "6a86f3cdbf0caff3f560881e299f3eb675d074d11a6da2ec5fc17d235b618435"
+    },
+    "dataList[id=14].content": {
+      "pl": "Bo dobrze wykonane nożyce to znakomita broń. Kierownik niczego nie robi bez powodu.",
+      "kr_sha256": "7c4b8c8e1f3c775e6c42a2f6154050e142783eb4cbdc23087412d8f016e93e04",
+      "en_sha256": "f51a35c70c55a80e2a36bcaa8c1378941a5a11af5be23271d46dd0c1c538cbce"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Linia ramion trochę opadnięta, a rękawy krótsze o piędź. Tak, klient, przy którym jest dużo roboty. Co przyszedłeś poprawić?",
+      "kr_sha256": "559bf800d702356a5b21928e3e227d8d1c6db58f471b15c027a8de83dc4176f2",
+      "en_sha256": "076d232dbf95a1d09b165ef9a20a4619b07e2c9dcb99761dd8c75124a4561b74"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Przyszliśmy zapytać, czy można tu zdobyć nożyce.",
+      "kr_sha256": "bf12c6c999ee33e5640ca4b659c334271669ae921ef50ee2257af3e097f473a6",
+      "en_sha256": "8a9f383979d5bcdb816afc99608b91ff5c102ca87125532bc43640ae44b277c8"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Słucham? Nożyce?",
+      "kr_sha256": "e56cfbe272c5ed253616ab51b442876c0259a12d8b5727e4b8128af9e2f8bfc6",
+      "en_sha256": "5c8371a3dc60c2645c247f9ec301ccd044c1a60d0a5fd579fa86662097ad4b2a"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Moich nożyc nie wiesza się na wystawie. Nie oddaję swoich ostrzy byle komu.",
+      "kr_sha256": "4ee0432558cdf88423a7f58bb8ebfae7c00411cc276b21183b64006c317f3174",
+      "en_sha256": "5531bdb3c4b443c4f51e8f2346682e1067d6aca72d0679046c70cc579ead41c7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Daję je tylko klientom, w których oczach widać chęć, by coś przeciąć. Na przykład dawnym klientom, którzy przychodzą do mnie, żebym utkała im tkaninę. Takim jak ludzie z Le Noir.",
+      "kr_sha256": "13373214f6b7af66c1404bc3980485b64790f09c916ae75682db13c2bea94b77",
+      "en_sha256": "ee976b9696e72d35abb3e8da8dc62ef612f4bed05770a3f7136935ab41156378"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zna pani… dobrze ludzi z Le Noir?",
+      "kr_sha256": "c6187dc50f949e300f552c5e98ce8f1be4c3fcdf304678924a9724dff790f14f",
+      "en_sha256": "e2b5ff66e159b5c3d1c7f19ceb8798d0de2b4181621724af1e92682b504e8add"
+    },
+    "dataList[id=7].content": {
+      "pl": "Powiedzmy, że współpracujemy. Regularnie robię dla nich tkaniny i im je dostarczam.",
+      "kr_sha256": "c7d06b2ac67f71bf8de2ad9788814e6550b3c6b4ce6cd5e553216d6f684f97f1",
+      "en_sha256": "d0c74a6cf9a7997f4ae3a25de0101e369ae8a265d7da6a67d54aec0a7af23d3f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ostatnio byli wyjątkowo zajęci. Mówili, że czerwoni podejrzanie się ruszają, więc gorliwie rozpuszczali plotki i wyławiali cudze.",
+      "kr_sha256": "059691a2f44ff5007252354ab0d05fa3eb94c8283f097c1f4ff8387184620efd",
+      "en_sha256": "b1f379ed6e95e28dec2cc054c3cfcf1bc6b8a884405952865f77946953be5462"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale w was nie widzę jeszcze tego pragnienia. Za to mogę wam dać coś innego.",
+      "kr_sha256": "7d80b82565d661ea9492c0d850d19445319f18b661116b40158cdcb7325eaf83",
+      "en_sha256": "42fc4756d63ba5d07ef15ae290e8a6973446e846fb5db8d3667392e4b804fc5d"
+    }
+  }
+}

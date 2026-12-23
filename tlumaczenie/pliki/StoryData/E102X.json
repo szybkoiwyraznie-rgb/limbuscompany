@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Nie chcę już tego upiększać gadaniem, że robię to dla kogoś.",
+      "kr_sha256": "8de374054d7aedf05c2317aea32a04efe4cec8b04517ea39919d40e15587a4cd",
+      "en_sha256": "6aefbbdbc74f365a01e8756a5627a108ff2fe75ef2227e290796686593130d5f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jakoś muszę iść naprzód…",
+      "kr_sha256": "4bf9cc4b898a7109ab73d92b0290169c6ac404893a7feb70ac4684b346eb6af5",
+      "en_sha256": "1c71e41caff93910ba5cd03aed78adf89987c7e10b2f728502b2d337ea81a7a8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Bo ta siła to na pewno szansa, którą mi dano.",
+      "kr_sha256": "1191d566a8d7d2cdfbe0c0293e1895a05579b0dfc19f872faddfb9dde10620bf",
+      "en_sha256": "4951a9fd34fbc3d50db7d03a46f759fe11afa46dace8228adf91b94bcb7b6f2c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wszystko robię dla siebie.",
+      "kr_sha256": "6ab0705e824c005540695a330974404f1d6aa2c7c9f0b7c2d44cf545b288fc0b",
+      "en_sha256": "9d0131d6893c57fa64820440c66f4e7409efbde1bee5cdbbb9b9ee77c77c35a4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dla siebie bardziej niż dla czegokolwiek innego.",
+      "kr_sha256": "4cbf5174128ec6bb28b5546e340ee3872735811923e797417660df7c9c0ed421",
+      "en_sha256": "503fa9078e5198b1919afc494ab5cdde2f330e4a51e280d470b4bbeccb815448"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dla siebie, bo smucę się bardziej niż ktokolwiek…",
+      "kr_sha256": "c961d12073986e9b66f3868a1ea66314dd86e59c93289d106e7db9a9552e5348",
+      "en_sha256": "0b850e05dd9f8747305046ca57a506374d8b4a05dac4431eb73324a69bb656ab"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=5].content": {
+      "pl": "<…Czyżby… rozkwit?>",
+      "kr_sha256": "4559cc3177f7cbe032e62a3b44e65747f84d0e4d4a2e991b6eb7012969903818",
+      "en_sha256": "e124ab0affdb2f697659476f689e1aeb3fe867ce488bf3cd48d8959342c5ea95"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Możliwe, że ten scenariusz istniał właśnie po to.",
+      "kr_sha256": "67aa16f797923a68b505a974bce2f97e93cdc2d81b3bfffd8d44d6f9c7ce9191",
+      "en_sha256": "4af55a16a0d87e6988a3e34761565043c67cd2e3d875d373f7f0a5a4c8e8a5af"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Nikt za mnie nie zapłacze, kiedy się smucę.",
+      "kr_sha256": "e5d103fa5eedc7849266e6fb25a99e4e78852d6471b5621d72b58421dc5e358a",
+      "en_sha256": "1e59905babe59516461246bd954136e9c8bc9d1a06455a5af5e34ac8e3fc9d0a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jeśli muszę… dalej nosić w sobie to uczucie, nie mogąc się go pozbyć…",
+      "kr_sha256": "79c540fe3bfa0030baabd100c4e1b8c557929bee769b5d31d144648d4ddc22b5",
+      "en_sha256": "a890c3acf8ebb0d6d95c57097de6951e6227b29fb65840346f73f5324b31c65d"
+    },
+    "dataList[id=9].content": {
+      "pl": "…to wolę wybrać drogę, na której podniosę się razem z tym smutkiem.",
+      "kr_sha256": "0a7ebdad7a7d625a6c87fad5725a4a03ebfae2e74978b5023dce2008880399cc",
+      "en_sha256": "6530276a5afbcfb59bc317a846f6a5ee118fdb6a7dfce85d46e5dd9b92362114"
+    }
+  }
+}

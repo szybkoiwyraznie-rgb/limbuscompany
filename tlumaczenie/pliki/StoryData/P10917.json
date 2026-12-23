@@ -1,5 +1,55 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Chciałem być bogaty.",
+      "kr_sha256": "6a4028cd04b01d25d610c8f7d44bf59e6b29ca6ffbbafafb72f0f8c692435358",
+      "en_sha256": "56feb93b96bb424bb779717e81bb993ad83729b004bb143e192ea66fa5bdf203"
+    },
+    "dataList[id=10].content": {
+      "pl": "Klient z wyblakłą złotą peleryną na ramionach o czymś rozmawia z panią Krawcową.",
+      "kr_sha256": "a2b735f224b1968c7605dda34cf5ad079f91506c4a848ca89f2f9e8fe12f9364",
+      "en_sha256": "872f61986cd64ec2b95b2f385ae6b41913ab4b0cb66cbf92ef10d3e224340378"
+    },
+    "dataList[id=11].content": {
+      "pl": "Myślałem, że trafiłem idealnie w sezon, ale chyba przyszedłem trochę za wcześnie.",
+      "kr_sha256": "62d9e388b677580d211d33f12d2cb5ecc7488109ffab80e14520afc7c5e9152b",
+      "en_sha256": "cdc7d13d25a77137be6015553b44bb6407e93d95e98741a72b1d56cbd6379547"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie wiem, co chcesz zrobić tymi nożyczkami…",
+      "kr_sha256": "733767d35172fa78b08958941987f8608f2e45f5c95f3e6a9138844cfc90a7d0",
+      "en_sha256": "929522170cd95ad6e06f0468746ded2532895ac73044a38107acf4daf3695f29"
+    },
+    "dataList[id=13].content": {
+      "pl": "…ale widzę w tobie pragnienie. Pewnie kiedyś z nim wrócisz, żeby mnie odciąć.",
+      "kr_sha256": "e5161d9e1df1ee29857631ea16ecbcda0013780d28d6d569cabc823dc4b4edc8",
+      "en_sha256": "4f097af3e753f5dd516e64ec7a4d90b5024b4bd2496e2e9cbc287841abd9cd61"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wtedy koniecznie przyjdź do mnie na przeróbkę.",
+      "kr_sha256": "fd1737a262a517625b98566616304226426843ad89ef66cae36d2760bf07af02",
+      "en_sha256": "ad86e73ae6586b1f1ff3eb0e70e3ff88858e3ccda714a4d4bab5e37dbc222bce"
+    },
+    "dataList[id=15].content": {
+      "pl": "Klient, który kiwał głową w odpowiedzi na słowa pani Krawcowej, najwyraźniej skończył, bo idzie w moją stronę.",
+      "kr_sha256": "7e04ad759990ccb60bc1d3a32196271b8e00373616e0fc7b0c8f0f8d6ed4cc5b",
+      "en_sha256": "f47a0778e94e15c13febc8167539967fd1e08f8fe76182bd77353b3418ecc97a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Na mój widok otworzył usta, jakby zaskoczony… i przechylił na chwilę głowę, jakby coś liczył.",
+      "kr_sha256": "ae4930a41a405d917497ebf650123e2f797a58e7fce323949761c80d88224d08",
+      "en_sha256": "d6604abb459ac170cb4b2e0b0234c25e1da235af3da487bdf7a82d2d3de81166"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pomyślałem, że może to znajomy klient, i przetrząsnąłem pamięć… ale takiej mody nigdy w domu towarowym nie widziałem.",
+      "kr_sha256": "450e93c44601aa51e106c61fb3c25851010587a153d56f328355820341726976",
+      "en_sha256": "aa90bd4a54392447f2a087759a41bdcc05921a78faac2e4a3cd3d3a0007a2a46"
+    },
+    "dataList[id=18].content": {
+      "pl": "Eee… d-dzień dobry.",
+      "kr_sha256": "8b144a9c40cf772cb2403b41bf9e7bbe49e0108e7868b0950979b4cc772d6f19",
+      "en_sha256": "08ad4f77c151591e7be8044b61d28e51c472bcfe5947f816a5aa05917bf4bf6c"
+    },
     "dataList[id=19].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
@@ -10,25 +60,405 @@
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=20].content": {
+      "pl": "Przywitałem się, żeby jakoś rozładować niezręczną atmosferę, ale…",
+      "kr_sha256": "03fe04a671aa19d31ece48e2a7f7b08d791c3f1f03fd4f4f14115dc95b6728d7",
+      "en_sha256": "f0b6fef837be2e0f016a39e1517e7ae4db0cb083f61dda25bc15bfaa8c904675"
+    },
+    "dataList[id=21].content": {
+      "pl": "…on parsknął śmiechem, jakby coś zrozumiał, i bez słowa wyszedł.",
+      "kr_sha256": "691afa8d808af815ce6e92e8d5828634daf0313b78350f1590bb25cdeb731f0d",
+      "en_sha256": "b86f32a94bfe0e3fe43b7f2a2a4164604fd47daae6f76c18d9dfa9a1e0ea5c59"
+    },
+    "dataList[id=22].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Promienie słońca są przyjemnie ciepłe, ale nie wygrzewaj się w nich za długo. Chyba że chcesz skończyć jak manekiny, które snują się po sklepach.",
+      "kr_sha256": "729234e07553bbd6d0ce6bfa1af58a78f163ef65bcf3ac74809ab56bce0bf981",
+      "en_sha256": "830b99b4dd4048443feeccbb279e5a355abf728a03c2d5eaa22f72f1b9485326"
+    },
+    "dataList[id=24].content": {
+      "pl": "Podejdź tu bliżej, żeby następni klienci się nie pogubili.",
+      "kr_sha256": "4019117490aa26fb3f4549244c17a9d19fc7f2b16c8db39b25cd02e6b69db4df",
+      "en_sha256": "a28495c90a17d61953b087ebb17e42e17c2337fcf5186506a713f51e07efa5e4"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ach, już!",
+      "kr_sha256": "3320abcf9c8f29e4612a1dcbc7916b518f80660c5762b75d3261f5629f790fd4",
+      "en_sha256": "843a0343e4a1ea641047db78ac432f5c005cdb807934d5e55745a87c9ed1e73f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie daje ci spokoju ten klient, który wyszedł?",
+      "kr_sha256": "7e4f9c1f724bdbf8ec2ab5edc35570cb68424ee1399104acc1b5ca95003b4563",
+      "en_sha256": "ca0a276e430d235b0f35674a6607ad7e71194b3e0cb3c751559ce7de9ba47f40"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ha, ha… Trochę mnie zaskoczył. Myślałem, że klienci z Le Rouge nie mają z panią nic wspólnego.",
+      "kr_sha256": "e0711cb273ebd3d8c831dc72068372763db77aee552fe773c9d9ce01c09af353",
+      "en_sha256": "8fda19ec6a2bd97290e11da1154697be67a2233b791cd96aa554c1c97a8a365c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jeśli ktoś chce materiału, nie przebieram w klientach.",
+      "kr_sha256": "c52fe4a97e79a219e5c9dde0afba00d7ddbc1e45754c1cc258a3ce1eb3661f77",
+      "en_sha256": "bae09a37f8e9b311669a4ca8e76b43a7788dcba6a575d1012d4cf54efef694d5"
+    },
+    "dataList[id=29].content": {
+      "pl": "Dlatego ignoruję ludzi z Le Noir, choćby nie wiem jak nalegali, żebym poprowadziła dla nich sklep.",
+      "kr_sha256": "bef866a6d041844eb21afd8e6b3dd1d036d9d8ca4cd3c85752ff3485366bf00f",
+      "en_sha256": "366276e9302b47fcf1c283298c07822a5621b8ec5ff8bfb8de263e90fd53f66e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Eee… A co potem, jak już będę bogaty?",
+      "kr_sha256": "c7904f0559d52ae73fb6524912bb6467cbce98daade9b4b8fe27794d7d4430c1",
+      "en_sha256": "86d0ef679aba57c1989a3383a6661104b3b9a1df25db6ddd20e3110f85e62023"
+    },
+    "dataList[id=30].content": {
+      "pl": "To, czego chcesz, już czeka. Skończę tylko to i ci dam, poczekaj chwilkę.",
+      "kr_sha256": "f8bf5c8891c333ed75ee71e7ea9c511e2aaf0413f1baaa5f1d8e0b2a4d2e9d38",
+      "en_sha256": "58ca7f3cc35413e9af4216c584e16ff093d973a196926384be96a10f9d178c9d"
+    },
+    "dataList[id=31].content": {
+      "pl": "Z czystym i szlachetnym surowcem trzeba pracować delikatnie… więc trudno przerwać w połowie.",
+      "kr_sha256": "1da8aeb3ab2471cf1b8ca375e79011735fe9d78bf2abf4a24efc289c62c12d5f",
+      "en_sha256": "c6c27e77e79dec34b5c6ab3ab6740d1749260aa824fc5b27f110ad2d588dc2ee"
+    },
+    "dataList[id=32].content": {
+      "pl": "Na kolanach pani Krawcowej leży materiał o olśniewającej barwie, jakiej jeszcze nigdy nie widziałem.",
+      "kr_sha256": "9fbad37fd79be7e94dc2ccbc61d410f9cd7cc9914bd4ed705f0f649c61a4d5bb",
+      "en_sha256": "dab1f369ce64b3816bc61d477b2bc0efd08b9756ca8e648484ec4fbf19f4b8b6"
+    },
+    "dataList[id=33].content": {
+      "pl": "Przy innych materiałach trzeba sprawdzać, ile czego w nich jest… a ten już na pierwszy rzut oka wydaje się niezwykle czysty.",
+      "kr_sha256": "8ce668f0ddba6399de296c94323759bf68325ee73d451f63eaf6dde32e4c22a1",
+      "en_sha256": "2be5b67d96e1dd9109bd4426d68c32a779ba9cbb86d5dbb27e1dfe39be6306a0"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ile gałek ocznych trzeba by dać za taki materiał?",
+      "kr_sha256": "fc50b5964b8404873a361e45c6306358a26aa64d7524cf135d4a9932da3e0509",
+      "en_sha256": "136b63ad194bf77b120f190702408118449256b7c747335bff95d043c9965fab"
+    },
+    "dataList[id=35].content": {
+      "pl": "Gdybym przez setki sezonów krążył po pierwszym piętrze… Nie, i tak chyba nie byłoby mnie stać.",
+      "kr_sha256": "48eee9ff98b82324e1c6cc4e0ab33e643414e565ea2e7a2e2245e71649b10a88",
+      "en_sha256": "4197408b028dc909151e1d24362e967323106ae2a10a91227656599561b911c9"
+    },
+    "dataList[id=36].content": {
+      "pl": "To, co pani teraz szyje… to zamówienie od Le Noir?",
+      "kr_sha256": "4a0f94cb304544efb5cc54cea5e2375195fd646d3c786c310b23f9d5445e6713",
+      "en_sha256": "77694dae513853ea299e2b0ccc079460411584d3255288ecaa3cc9ad7b2733a1"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tak, zamówiła to menedżerka marki Le Noir.",
+      "kr_sha256": "976a6d8c46625c7a38db83dac572ce4aa838373880a8a3e4446641c9984e91bc",
+      "en_sha256": "a1291166e0e7dd2ed7030638450abdbcbcadc90162fc883dcddc09b1d18d96e7"
+    },
+    "dataList[id=38].content": {
+      "pl": "Chciała sprawiedliwej i szlachetnej Złotej Tkaniny na swoją zbroję.",
+      "kr_sha256": "0f8bacb800bc61d38154e2f42265c631ce85d56197abde01572f7a0b525f6675",
+      "en_sha256": "43b5d183e954ef0b766c153d6d9652c3a9656b68ca69a7773672b0543f37dcbe"
+    },
+    "dataList[id=39].content": {
+      "pl": "Z takiego pięknego materiału powstanie zbroja…?",
+      "kr_sha256": "56444bf5a94c2ed1bc33f8c33a19f896aac0c94fc6f3ce90dad27a67a52558e9",
+      "en_sha256": "aa46d7c6f69912e7377e4be2908e025b696ab67bab48cdbeb78761da47fe3928"
+    },
+    "dataList[id=3].content": {
+      "pl": "N-nad tym się nie zastanawiałem…",
+      "kr_sha256": "d5f0c13f21c307e2a6939a20b16284b21d5d69d24b6ced840feaa19c05f00620",
+      "en_sha256": "7c90a7623392f89c0ff8087ba7f1f394efd55185ae47b7c6e3d6902b439e452d"
+    },
+    "dataList[id=40].content": {
+      "pl": "Gdyby uszyć z niego suknię… byłoby o wiele lepiej…",
+      "kr_sha256": "f3cf19d0e07bfde2365d34c700ab8d9ec82e24870fbc1ef1fc6aac8e56a4c70a",
+      "en_sha256": "22cd095e81411b4c10bccb500f9e9ac61442f768e5f3f1bf9ed64dd7ef420854"
+    },
     "dataList[id=41].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nakładasz warstwę na warstwę… i wychodzi z tego lekka, a mocna zbroja.",
+      "kr_sha256": "c8144f3ce6857605b2e9ca664d2055d072df8d7967c51f3daac0639d8fe761fb",
+      "en_sha256": "bc1142c37a5dde49daf27eb45dd1109aafdb88af5b11250b46d832a8daf44d0a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Bardzo im pomoże w rywalizacji z Le Rouge.",
+      "kr_sha256": "bdeaef0126369420adb7a15b38f45581e5efcf80d0b28705b5489cd5c5200355",
+      "en_sha256": "a60cc9c139ac14d6f44ee2ee87a0f7b0f4824bb9bd867f6321879dadd426c198"
+    },
+    "dataList[id=44].content": {
+      "pl": "Rywalizacja… To dlatego ostatnio tak trudno było się zapisać.",
+      "kr_sha256": "b19392ba9d957307850a98a50503388ab36c391cf4589e919b0c349e1522a415",
+      "en_sha256": "c8e864098081c0131b472388a60bd1c403c15260ee68f9796ff8b5907029c33d"
+    },
+    "dataList[id=45].content": {
+      "pl": "Le Noir co sezon składa hurtowe zamówienia, więc nie zostaje mi nawet chwilka na drobne zlecenia.",
+      "kr_sha256": "9df383d3c9862a3c8b79590a02ddc33e6ba385e82005668a1092ab452f5e45bb",
+      "en_sha256": "03508148d6aa832dae7a3263486d54da61f4e828b90e00f3da5848b9e57e3eef"
+    },
+    "dataList[id=46].content": {
+      "pl": "Pani Krawcowa chyba skończyła, bo ostrożnie odłożyła Złotą Tkaninę.",
+      "kr_sha256": "a025144c4f51cbf720d48c6ec83fe1fd66179de853f1c4b00c5c3227f5300418",
+      "en_sha256": "f4196ea0470f32dc49a1d51d8ce3448acb2ca6cdbb69a870dc6a02897cda13f9"
+    },
+    "dataList[id=47].content": {
+      "pl": "Materiał, na który czekałem i czekałem przez kilka sezonów, wreszcie…",
+      "kr_sha256": "67ab068f1a56133fe1c7df8265fc8cff5864977a89539dedf8a6d38569b45e62",
+      "en_sha256": "a771f6b52236a008651191931a077608a278146f164b898aa6e131938702845f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Proszę, oto haftowany materiał, o który prosiłeś. Ze splecionych nici wyszedł wzór gęstego lasu.",
+      "kr_sha256": "e77642a20b3d543d37e55faf82345696cacdacc39187383a8dea38c30aed5c53",
+      "en_sha256": "5846217dd909c303df2577bd941d0a64274e73e7d2223bb4daeceea08fa62854"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ojej… Jak ozdobię tym mankiety… strój nabierze nawet elegancji…",
+      "kr_sha256": "741232bdc7ba97d8e51ed65b8c03fb418ec7b04d9df832d1584f137d65e3de99",
+      "en_sha256": "f8adfc8dfbd61ba1d70145a3d8a8358fa42e14b9bfe8b46ed491fabff54cd64a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ach, no tak! Rezerwacja materiału! Dzięki za przypomnienie. To ja już lecę!",
+      "kr_sha256": "d152d74445ecb8c60be2bbbba0c7544c1aab49e3cdd4bf3471a565fe6d1def47",
+      "en_sha256": "5ab1546f16399b277c8795bde26fbd7072d25069d70fa35561ca69e92110ec3e"
+    },
+    "dataList[id=50].content": {
+      "pl": "Dziękuję! Jeszcze tu wrócę!",
+      "kr_sha256": "310ba9dc68e82e72669adb7d3d4e32ecd5f2548c2573bf84d730c7fd1fa8bddf",
+      "en_sha256": "c3123f73026b0a33a4cac2b3aa94d6cc48574f26af7c406abf904e6517a3f09c"
+    },
+    "dataList[id=51].content": {
+      "pl": "Dokąd teraz pójdziesz?",
+      "kr_sha256": "c3c9ce2a90c769e972dad18b1e17429c96abc38d435fc63d983a0527badb1b95",
+      "en_sha256": "04539857b699475c18b0366d43b9d5717920d2eade994fe799cc3edafcc79d0d"
+    },
+    "dataList[id=52].content": {
+      "pl": "Plan był taki, żeby nazbierać trochę gałek ocznych w dobrym miejscu na pierwszym piętrze, a potem iść na czwarte.",
+      "kr_sha256": "474a3baee127364095e1be19b26854c678d4da48ee203a5aea2676b53a9ba183",
+      "en_sha256": "1ee92829fd5809008bcbd3ee3084c5f31f8a9c72cc7a8f2647c9cdbc17977c39"
+    },
+    "dataList[id=53].content": {
+      "pl": "Chciałem kupić w Dziale torebek torebkę do sukni, którą teraz szyję…",
+      "kr_sha256": "d6408d809d7f4951a331739bd90f406f1ab52adcee678031e3a6e4351f1693da",
+      "en_sha256": "a8c3b6229bec2c711e2f3ee621284760a04414e77f8a2824905270a321612d22"
+    },
+    "dataList[id=54].content": {
+      "pl": "…ale wzrok wciąż ucieka mi do odłożonej Złotej Tkaniny.",
+      "kr_sha256": "91e448ce6f0b4abf03e3824527ecfadd4be27b2f59adedd0cba72319fe3560e7",
+      "en_sha256": "477db6ba819c404bdb7ea00f7f2ab50386d827b0473ddc9145663f0031b72499"
+    },
+    "dataList[id=55].content": {
+      "pl": "Gdybym w podziemiach… też mógł zdobyć taki surowiec…",
+      "kr_sha256": "b3419cdd0bcded27d0c94caeae04bb15e7419d9011cb6b26d8fd1f148e1a8612",
+      "en_sha256": "46504373393b62acfa6609aae3d77522a117c308efcc7d0ff6d61bc32c4678de"
+    },
+    "dataList[id=56].content": {
+      "pl": "Pójdę… do podziemi.",
+      "kr_sha256": "dc2abac38d6b9a9f8a484489202080e9037b3a358f566dd24f346a66fc04c79f",
+      "en_sha256": "2c02de3e881c68efff08e1f94021f6abf962607bc96fd117ee3b3e9f85bdc902"
+    },
+    "dataList[id=57].content": {
+      "pl": "Słyszałem, że… na poziomie -1 jest napój, który smakuje tak, jak się zamarzy.",
+      "kr_sha256": "a5eed010821be935e5f705021997bb52b0945d1b2edc126b40e5ac9e9089ee0b",
+      "en_sha256": "cc7df2a0dd957d573e843cef2eeb181120dd1c065ddd23f9956049ca584f1871"
+    },
+    "dataList[id=58].content": {
+      "pl": "Hm, hm. Wiem, co ci chodzi po głowie, ale… o surowiec na ten materiał będzie trudno.",
+      "kr_sha256": "5820897e164d2de8b316837b32cf35bcb99854f415275819a2d3a3f624dcc674",
+      "en_sha256": "2885170ba8f3174fc6c6a1a01e5d63395871e347d968772e905f1def138441df"
+    },
+    "dataList[id=59].content": {
+      "pl": "Choć… tragarze mówili, że jest tam mnóstwo rzeczy zupełnie innych niż na górze.",
+      "kr_sha256": "557ab9f65ea696e019e2c2a84fce6d0c73911e396506c5fe12f3d409575e6679",
+      "en_sha256": "073c16d0ce06af089ae119b9b747e41af8428cfc13a0b9e4d73d09fb694782b9"
     },
     "dataList[id=5].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
     },
+    "dataList[id=60].content": {
+      "pl": "Ile gałek ocznych mam dać? Ten materiał wydaje się za dobry na 200 gałek, jak ostatnio…",
+      "kr_sha256": "6d5ebaeb63e482a82ffc5802f30434eb0cc0ce20b1a69479b8b6347fc1608aaf",
+      "en_sha256": "17c6d396199ddde5d51de8d89fa9f86c90491e8c7ceeb7490f1e7899252a9544"
+    },
+    "dataList[id=61].content": {
+      "pl": "Ten materiał… po prostu weź. Nie chcę zapłaty.",
+      "kr_sha256": "c924f6381b93f319414e7632a9c5e8d0723ea45cdece6277ef9309549dc3b7bd",
+      "en_sha256": "a4daf2fb53154c72154c415d13b9067ddec0c4464ed35e021571889cc124519a"
+    },
+    "dataList[id=62].content": {
+      "pl": "Co? Naprawdę?!",
+      "kr_sha256": "9a2da747e511c69f76e7de1ef5e2ee10cb3882b3b063f539e465517ed66cf525",
+      "en_sha256": "78a298235b39cb77655b61fb0042c53d4372ec2f51fb592688e5715f944424b9"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ale w zamian, jak zejdziesz na poziom -2, rozpuść wśród ludzi z Le Noir pewną pogłoskę.",
+      "kr_sha256": "73a2b901302b8be4d301357ad1c18182c853558074b141c2cf3595e134ee529e",
+      "en_sha256": "cf6478a476ed05abebe71f7724b1b03bb0121e6562ebb2cb054821220a75e885"
+    },
+    "dataList[id=64].content": {
+      "pl": "W-w rozpuszczaniu pogłosek jestem dobry! Już parę razy to robiłem!",
+      "kr_sha256": "8d89032410b23e865c5a91500174861483e13ebfbde0a6bd109b58b9728571cd",
+      "en_sha256": "25c522d1c26b6b348b1312cac1d604115eb28019bb965aee5e97f6c8cfa8e16b"
+    },
+    "dataList[id=65].content": {
+      "pl": "Pogłoskę o legendarnym mieczu, która krążyła na czwartym piętrze, to ja rozniosłem po pierwszym i trzecim. Może pani słyszała?",
+      "kr_sha256": "ab978c543a43e4e5338f65a41e4888b9fd974cde9779756e54b2a4d8ed88fb0a",
+      "en_sha256": "ab7f686dd4ae7e40172bcf2516dc952580cf647b79e4ff863c6d903e5d9da25a"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Nie słyszałam, ale skoro umiesz, to dobrze.",
+      "kr_sha256": "bd7c422524bae650d7a6cc0a562966f01f12b744bb2f17ea8a94f874e93ce3a6",
+      "en_sha256": "3bf64c733615b0af918394a5e2bbfa29a9f656bac64d328332b1a1238f18a4e3"
+    },
+    "dataList[id=67].content": {
+      "pl": "To przekaż im, że niedługo równowaga na trzecim piętrze całkiem się rozpadnie.",
+      "kr_sha256": "2d90f66f4d0a7da843a52240cc8f8a79256b55825990819c6d1998c08e486b99",
+      "en_sha256": "ae5beefde007a95ad11d929c66deb10d43093ff0aa01d5fd6de5a9a4fbdaa4ee"
+    },
+    "dataList[id=68].content": {
+      "pl": "Równowaga… na trzecim piętrze?",
+      "kr_sha256": "cbc078b5c76119804070a015c39929d3542c67b800c8f438e338547919998219",
+      "en_sha256": "5b324608492b90081ef3ebf9a482efbb1049464efd7a861d17e468da33e64590"
+    },
+    "dataList[id=69].content": {
+      "pl": "Butiki Le Rouge jeden po drugim odzyskują wigor. Śmiało można powiedzieć, że teraz to one dyktują modę.",
+      "kr_sha256": "43766e42eda30b1a84ac19f1cae14b34666746213b9e4315bef1146570502270",
+      "en_sha256": "18b59245d404941ccdc1eb37c4e3f417be6ac406ad783d8dd4757ea57f4a2b31"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dzień dobry! Przyszedłem odebrać zarezerwowany materiał…",
+      "kr_sha256": "b5e27b133f5861608669a075250e57063cfb8ec29f1b4b92b15d39e0a4c51318",
+      "en_sha256": "470978d34c0f4d37a626d3e897844cb8d84b6c309c2d0b0d4a8073c4afb4e438"
+    },
+    "dataList[id=70].content": {
+      "pl": "Menedżerka marki uwija się na wszystkie strony i jakoś reaguje… ale to za mało.",
+      "kr_sha256": "c8bc629a3a98a06753c7ede4b3393be6e1f40aac0c67b57406f993012e9e3f0d",
+      "en_sha256": "f5ccab90b0b78e8c35c34fcbb447b9744fd9c3c479240bed851182c16b49d8a5"
+    },
+    "dataList[id=71].content": {
+      "pl": "Głos, który teraz kieruje Le Rouge… odbija każdy cios bezbłędnie, jakby wszystko przewidział.",
+      "kr_sha256": "e695df86d3e40744ada07b7b948ca14c12c0963542461e6793c110cdddc7952a",
+      "en_sha256": "5fa66941589eeb56bdbef16ac07226c51bd8b7c33dc6454ecc7b844ebcfaecb2"
+    },
+    "dataList[id=72].content": {
+      "pl": "Nawet nie widząc, że nici już się prują.",
+      "kr_sha256": "cff94df63904a7945f9546eef2897c4f175174229b8add5c4697c7925d145a9e",
+      "en_sha256": "6c35b6c3d34e277d4f0ee88c16082a58b4a1915b9b8014797cf207f44e7d5c8b"
+    },
+    "dataList[id=73].content": {
+      "pl": "To wszystko, co masz przekazać. Liczę na ciebie, kliencie.",
+      "kr_sha256": "4b7d18bacab36348b2a86f963c311de828c965c77a598ecf10b0ff7b9c95a11f",
+      "en_sha256": "56ebbe0f55da01f9bdd0fc9c0a575eace86aeb4ae31ec6d57dd7f1e419fbb3b5"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jasne! Na pewno przekażę.",
+      "kr_sha256": "d71d3f65aceebf981d6f6eb49c05965f9bbdd1d6a230e2b1a7c01f80abfb4fb8",
+      "en_sha256": "c9ccddc6fb67f3fd6cb9454fd0c72bde6546f580af989e29780e07e4185ebf40"
+    },
+    "dataList[id=75].content": {
+      "pl": "Kiedy się pożegnałem i już miałem wyjść, do Pracowni przeróbek jeden po drugim weszli ludzie w czerwieni.",
+      "kr_sha256": "50274d55a7825e24b87cc5d1cd5a7f2ea4b187c2d4a8c96611f89a9b7294c596",
+      "en_sha256": "ca18e6ed7c2a5a2f42952453f138dd01b49821e86c68a72c9440e699b8107e36"
+    },
+    "dataList[id=76].content": {
+      "pl": "Więc to tylko kwestia złego wyczucia czasu, a klientów z Le Rouge naprawdę sporo tu zagląda…",
+      "kr_sha256": "edef629684fa5d515c3ac9f12a80842245c133c29d9e4c0665f94248e13594fb",
+      "en_sha256": "c41ef568205eaba392e085884aa72366a8403f875aa69acf5d10918e9ca0a1a6"
+    },
+    "dataList[id=77].content": {
+      "pl": "Tak sobie myślałem, idąc do wyjścia, kiedy tuż przede mną przemknęły nożyczki.",
+      "kr_sha256": "3e290d106efa2c862fa47dfa07a85964c0e80b4cd988f92349c26086c1a729cf",
+      "en_sha256": "a306b62b1ad4e4f6aff8ea4cb6d03877ca5feb6730cbbeeafc910fb7ff367432"
+    },
+    "dataList[id=78].content": {
+      "pl": "W nożyczkach… tkwił kościany gwóźdź, którym ktoś z Le Rouge, nie wiedzieć kiedy, we mnie rzucił.",
+      "kr_sha256": "c247bbe7c7a0c77318d91fb57d06ba57cbee77e90aa9ebd0719a08f2851b15a4",
+      "en_sha256": "607d039ff6b326c9ed66eba2e1e6ae2a65815f6b3e59146ad4302e3e60539500"
+    },
     "dataList[id=79].content": {
       "pl": "Hę…?",
       "kr_sha256": "9ea23b31f4a3bc63a592e5c49dce2cdc61858b8f842a57ac4cc3dd93cb58f0b0",
       "en_sha256": "9176f8a3d9eef25fd99d603ca1ee2be389d84cfdd2220633c064f82a25b7d0b3"
     },
+    "dataList[id=7].content": {
+      "pl": "Ten całun… na pewno nie trzeba go przerobić?",
+      "kr_sha256": "722bbdb83decf4388eb456758dbedda6c062a3e0075b2eb7ad8e2639b2bc8e7d",
+      "en_sha256": "286619ac3eb02d8a7d85b36544591c3a1efa6a178a33f8f49c3258f7a0380703"
+    },
+    "dataList[id=80].content": {
+      "pl": "Masz szczęście, człowieku Le Kaki.",
+      "kr_sha256": "433fd06d978da0b7d52aba1fc3a6a9dc4dedab33f8d16e988c50b3842ff411c7",
+      "en_sha256": "82120116479087df76af7462de5cc4e69c990d7eed6fca20502163fb359a4046"
+    },
+    "dataList[id=81].content": {
+      "pl": "Za skórzany płaszcz Le Rouge zestawiony z butami Le Noir miałeś polecieć na samo dno.",
+      "kr_sha256": "7f1475b49a0e40eed4b31597e3cd0d5d654b814ab384ce7f38d758d6dae730a3",
+      "en_sha256": "e41722cc6b0769534a687a1b0911312d6a480258261a40a853d240adff2f9d50"
+    },
+    "dataList[id=82].content": {
+      "pl": "A-ale w takim zestawieniu jest o wiele ładniej…",
+      "kr_sha256": "78d870ea3240324c1361efe95a83426d7dc19e3fe067e1fcf6c52d38bb5d0a2b",
+      "en_sha256": "f0a9ebe396851bbefe45f8824ce537318706259c08a0ab327e8d746fe68913f2"
+    },
+    "dataList[id=83].content": {
+      "pl": "Haa… kliencie.",
+      "kr_sha256": "c2581ed090e6127e78d9011abf7acbba23f2493fbaf22239762be0c05b21a802",
+      "en_sha256": "f7ba965fec75420ad0a996c8acd2e1755fc8032cf57118fa88dbf0baaf02086c"
+    },
+    "dataList[id=84].content": {
+      "pl": "Nie gadaj po próżnicy, tylko uciekaj za zasłonę, tam, za stosem szpulek. Chyba że chcesz sięgnąć dna.",
+      "kr_sha256": "50181bdec69f7edd966408f5cd6605b0eeb930e7b25c7c6c538784c202a7c75e",
+      "en_sha256": "6a21d2ea3527bf29d2220d8beb886529dfd08cb05c1ae51a2fa4a2a321afd5f1"
+    },
+    "dataList[id=85].content": {
+      "pl": "Nie przyszliście tu po materiał. To ten dzieciak was przysłał?",
+      "kr_sha256": "1cabd0527b09d8a45e8ad3eddbf1061fb75b1d7658b3a895f498f085054a2b73",
+      "en_sha256": "dbe223c7f82c66248aeaa39103bb8cc354d45300181ef2fb7a741bf067121ded"
+    },
+    "dataList[id=86].content": {
+      "pl": "On nam powiedział: żeby zamknąć wszystkie sklepy Le Noir, najpierw trzeba wziąć na cel pracownie przeróbek.",
+      "kr_sha256": "913818a8e3f8f694986d93bbeeecdf296fbeed91c15644eb39df7a2ef4c56872",
+      "en_sha256": "4ef0709c115909c10552711895f23edc906cfd45457fe9dbfad158cb7ef06b27"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Oczy lśniące chciwością i pożądaniem.",
+      "kr_sha256": "feb06ba1e495714f1584b0e493ffe3f48d110bd2ced2b39c75e20d7480885e47",
+      "en_sha256": "2c7aba5ecb925d20a870a668c440307d9d3c9f48a2b611d9e58042ad561f7aed"
+    },
+    "dataList[id=88].content": {
+      "pl": "Może dlatego nigdy w końcu nie przyjęłam mody Le Noir, że podobają mi się takie wasze oczy.",
+      "kr_sha256": "c6a2e25eeb1c327534c81e2169f562193ad95fc57722e08f99bcb12eddb9f857",
+      "en_sha256": "8590e6ad66eeeb49b6cac050899a8e41cae149173ec73f9e14a08fc512f80b2b"
+    },
+    "dataList[id=89].content": {
+      "pl": "Więc wy, ludzie z Le Rouge, wiecie to bez zbędnych słów.",
+      "kr_sha256": "faeaa2820ea2a00e9f419527c1c6a60234ade3d189f6e297d8c818f06edd467c",
+      "en_sha256": "c9ee4c7ff1e96574d6158a3a59c97396704977a0b35cf75412841ef0070fc756"
+    },
     "dataList[id=8].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=90].content": {
+      "pl": "Kto chce odcinać, musi być gotów, że sam zostanie odcięty.",
+      "kr_sha256": "8528cec21a7a16eec911d8a96515d7dd11d9b7d7313cd554d72a3029143e0063",
+      "en_sha256": "c2f8aabc6723f72d7e6eea9db13a71b82ea0857acf6ab2cd676e33d59d7a6eb3"
+    },
+    "dataList[id=91].content": {
+      "pl": "Rassemble.",
+      "kr_sha256": "34ddbdf94b67a05e232a7a25df62b9ec5c3e390594c0c95af1591990d2f7bcd6",
+      "en_sha256": "6df80b34e3f110355a54826ee5b3cd6a65cab40483a113002ea564b8195f6c01"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pracownia przeróbek zalana promieniami słońca.",
+      "kr_sha256": "0c9bc7ea255c5b9443912c99a057c4322bb5558fdbbb2e74fc6a571c7ba15308",
+      "en_sha256": "433a47251369e8e3920fd7e19289de089d0b364d7ba613481bf8be85b5b39ff6"
     }
   }
 }

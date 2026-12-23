@@ -1,5 +1,10 @@
 {
   "entries": {
+    "dataList[id=battle_clear_10301_2].desc": {
+      "pl": "Zwycięstwo_Don Quixote vs Camille",
+      "kr_sha256": "1465b6482bfe14012ba6135ff5eafbeda2b0eab78ec9e2ee0f256b5bf0280634",
+      "en_sha256": "1465b6482bfe14012ba6135ff5eafbeda2b0eab78ec9e2ee0f256b5bf0280634"
+    },
     "dataList[id=battle_clear_10301_2].dlg": {
       "pl": "To jeszcze… nie koniec…",
       "kr_sha256": "e217b781ae1c295f51c652836371202309d9573ab37e0f133c20dd8dd51f348b",

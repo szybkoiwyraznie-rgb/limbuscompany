@@ -10,452 +10,451 @@ Teksty tutoriali bojowych pokazywane w trakcie etapów fabularnych (`TutorialRen
 
 *Miejsce: Ciemny las*
 
-Wyjaśnię teraz, jak przebiega walka.
+Teraz pokażę, jak prowadzić walkę.
 
-Spójrz najpierw na panel dowodzenia.  
+Najpierw spójrz na panel sterowania.  
   
-Za pomocą panelu dowodzenia wydajesz rozkazy Grzesznikom.
+Panelem sterowania wydajesz polecenia Grzesznikom.
 
-Na panelu dowodzenia rozmieszczone są umiejętności Grzeszników.
+Na panelu sterowania leżą umiejętności Grzeszników.
 
-Sterowanie jest proste: połącz umiejętności po kolei od lewej do prawej, aby rozpocząć walkę.
+Sterowanie jest proste. Połącz umiejętności po kolei od lewej do prawej, a walka ruszy.
 
-Wydajmy więc pierwszy rozkaz.  
+Wydajmy więc polecenie.  
   
-Naciśnij i przytrzymaj lewą zębatkę panelu dowodzenia.
+Naciśnij lewą przekładnię panelu sterowania.
 
-Trzymając lewą zębatkę, połącz po kolei umiejętności wzdłuż linii pomocniczej.
+Trzymając lewą przekładnię, łącz po kolei umiejętności wzdłuż linii.
 
-Doskonale. Gdy wszystkie umiejętności są połączone, naciśnij prawą zębatkę, aby rozpocząć walkę.
+Świetnie. Po połączeniu umiejętności naciśnij prawą przekładnię, by zacząć walkę.
 
-Właśnie w ten sposób walka toczy się pod dyktando rozkazów Kierownika.  
+Tak walka toczy się według poleceń Kierownika.  
   
-Spróbujemy jeszcze raz?
+Spróbujesz jeszcze raz?
 
-Połącz umiejętności na panelu dowodzenia po kolei od lewej do prawej, aby wydać rozkaz.
+Wydaj polecenie, łącząc po kolei umiejętności na panelu sterowania od lewej do prawej.
 
-**Panel dowodzenia**
+**Panel sterowania**
 
-Panel dowodzenia służy do kierowania walką.  
+Panelem sterowania prowadzisz walkę.  
   
-Chwyć lewą zębatkę, przeprowadź łańcuch przez kolejne umiejętności aż do prawej zębatki, aby rozpocząć starcie.
+Naciśnij lewą przekładnię, połącz po kolei umiejętności aż do prawej zębatki, a walka ruszy.
 
 ### Etap 0-2 · Prezentacja
 
 *Miejsce: Ciemny las*
 
 Siedmiokątne ikony nad głowami sojuszników i wrogów  
-nazywamy slotami umiejętności.
+to sloty umiejętności.
 
-Ponieważ nie wydano jeszcze rozkazu,  
-sloty umiejętności sojuszników są na razie puste.
+Teraz, zanim Kierownik wyda polecenie,  
+sloty umiejętności sojuszników są puste.
 
-Wybierz i połącz jedną z umiejętności  
-w pierwszej kolumnie panelu dowodzenia.
+Wybierz i podłącz jedną z umiejętności  
+z pierwszej kolumny panelu sterowania.
 
-Wybrana przez Kierownika umiejętność zostaje umieszczona w slocie umiejętności.
+Wybrana przez Kierownika umiejętność trafia do slotu.
 
-**Sloty umiejętności**
+**Slot umiejętności**
 
-Wybrane umiejętności pojawiają się w slotach umiejętności nad głowami Grzeszników.  
+Przypisana umiejętność pojawia się w slocie nad Grzesznikiem.  
   
-Po rozpoczęciu fazy walki Grzesznicy ruszają do boju, używając umiejętności ze swoich slotów.
+Po rozpoczęciu walki Grzesznicy używają umiejętności ze swoich slotów.
 
-Połącz umiejętności na panelu dowodzenia aż do końca, aby obsadzić wszystkie sloty sojuszników.
+Połącz umiejętności na panelu sterowania do końca i wypełnij wszystkie sloty sojuszników.
 
-Świetnie. Wydanie rozkazu w tym stanie sprawi, że Grzesznicy rozpoczną walkę przy użyciu umiejętności ze swoich slotów.
+Świetnie. Gdy teraz wydasz polecenie, walka zacznie się z umiejętnościami przypisanymi do slotów.
 
-Gdy Grzesznik i wróg użyją przeciw sobie umiejętności ataku, dochodzi do „Starcia”.
+Gdy Grzesznik i wróg użyją na sobie umiejętności ataku, dochodzi do \<starcia>.
 
-Podczas „Starcia” na podstawie użytych umiejętności wyznaczana jest Moc obu stron.
+W \<starciu> moc wynika z umiejętności każdej postaci.
 
-„Starcie” wygrywa ta z dwóch umiejętności, która ma wyższą Moc.
+\<Starcie> wygrywa umiejętność o większej mocy.
 
-Po stronie przegranej niszczona jest jedna Moneta umiejętności.
+Przegranemu niszczy się jedna moneta umiejętności.
 
-Dopóki obu stronom pozostają Monety umiejętności, rzucają nimi ponownie i toczą „Starcie” aż do zniszczenia wszystkich Monet jednej ze stron.
+Jeśli zostały monety umiejętności, \<starcie> trwa z kolejnymi rzutami, aż wszystkie zostaną zniszczone.
 
-Strona, która w trakcie „Starcia” straci wszystkie Monety, przegrywa „Starcie”,  
-natomiast zwycięzca „Starcia” wyprowadza atak.
+Po zniszczeniu wszystkich monet w \<starciu> przegrywasz \<starcie>, a zwycięzca \<starcia> ma prawo do ataku.
 
-Sprawdźmy teraz dokładnie, jak wyliczana jest Moc decydująca o wyniku „Starcia”.  
+Czas wyjaśnić, jak ustala się moc w \<starciu>.  
   
-Wydaj ponownie rozkaz do walki.
+Wydaj polecenie.
 
-Tutaj widnieje Moc Bazowa umiejętności przed rzutem Monetami.
+Tu widać moc bazową umiejętności przed rzutem monetami.
 
-Tutaj widnieje Moc Monety umiejętności.
+Tu widać moc monety umiejętności.
 
-Tutaj wyświetlana jest liczba Monet umiejętności.  
+Tu widać liczbę monet umiejętności.  
   
-Oznacza ona liczbę szans w „Starciu” oraz liczbę zadawanych ciosów.
+To szanse na \<starcie> i liczba ataków.
 
-Obie postacie rzucają Monetami i za każdy wyrzucony awers dodają do Mocy Bazowej wartość Mocy Monety.
+Obie postacie rzucają monetami; każdy orzeł dodaje moc monety do mocy bazowej.
 
-**Obliczanie Mocy Końcowej**
+**Obliczanie mocy końcowej**
 
-Dodanie do Mocy Bazowej wartości Mocy Monety za każdą Monetę z awersem wyznacza Moc Końcową.  
+Moc końcową daje moc bazowa plus jedna moc monety za każdą monetę z orłem.  
   
-Monety z awersem świecą jasno, a Monety z rewersem są przyciemnione.
+Monety z orłem są jasne, a z reszką ciemne.
 
-Tutaj widnieje końcowa wyliczona Moc umiejętności.  
+Ostateczna moc umiejętności widnieje tutaj.  
   
-Umiejętność „Mocny Cios” ma wyższą Moc, więc niszczy 1 Monetę wroga.
+‘Mocny cios’ jest silniejszy, więc niszczy 1 monetę wroga.
 
-„Starcie” trwa, dopóki jedna ze stron nie straci wszystkich Monet, a strona z ocalałymi Monetami wygrywa „Starcie”.  
+I tak \<starcie> trwa, aż jedna strona straci wszystkie monety, a strona, której zostały monety, wygrywa \<starcie>.  
   
-Pamiętaj, że kluczem do zwycięstwa jest strategia pozwalająca wygrywać „Starcia”.
+Pamiętaj: najważniejsze to obrać strategię, która pozwoli wygrywać \<starcia>.
 
 ### Etap 0-3 · W drogę
 
 *Miejsce: Ciemny las*
 
-Poznajmy teraz „Poczytalność” (PP).  
+Teraz poznajmy \<Poczytalność>.  
   
-„Poczytalność” rośnie maksymalnie do 45 i spada minimalnie do -45.
+\<Poczytalność> rośnie i maleje w zakresie od -45 do 45.
 
-„Poczytalność” Grzeszników sprawdzisz także na kulach obok ich portretów u dołu ekranu.
+\<Poczytalność> Grzeszników widać też w kulach obok ich ikon u dołu ekranu.
 
-Wydaj rozkaz do walki.
+Wydaj rozkazy bojowe.
 
-„Poczytalność” rośnie w korzystnych sytuacjach (np. po wygraniu Starcia lub pokonaniu wroga)  
-i maleje w sytuacjach niekorzystnych.
+\<Poczytalność>, gdy np. wygrywasz starcia lub zabijasz wrogów,  
+rośnie w korzystnej sytuacji  
+ i maleje w niekorzystnej.
 
-Im wyższa „Poczytalność”, tym większa szansa na awers przy rzucie Monetami.
+Im wyższa \<Poczytalność>, tym większa szansa na orła na monetach.
 
-W poprzedniej turze wszyscy sojusznicy wygrali Starcia, więc mamy przewagę.  
-Wydaj kolejny rozkaz do walki.
+W poprzedniej turze wszyscy sojusznicy wygrali starcia, więc mamy przewagę.  
+Wydaj rozkazy bojowe.
 
-Na pasku PŻ każdej postaci linia oznacza próg „Przełamania”.
+Na pasku HP każdej postaci próg \<przełamania> oznaczono kreską.
 
-Gdy wskutek obrażeń PŻ spadną poniżej progu „Przełamania”, postać wpada w „stan Przełamania”.
+Gdy HP po ciosie spadnie do progu \<przełamania>, następuje \<stan przełamania>.
 
-Cel w „stanie Przełamania” nie może wykonywać akcji i otrzymuje znacznie większe obrażenia, co stawia go w fatalnym położeniu.
+Cel w \<stanie przełamania> nie może działać i otrzymuje o wiele więcej obrażeń, więc to poważna strata w walce.
 
-Pokonanie wroga w poprzedniej turze złamało morale pozostałych,  
-przez co wpadli w stan „Paniki”.
+Po śmierci towarzyszy w poprzedniej turze pozostali wrogowie stracili ducha  
+i wpadli w \<Panikę>.
 
-Wróg, którego PP spadną poniżej określonego progu, wpada w „Niskie Morale” lub „Panikę” i otrzymuje negatywne efekty.
+Wróg z niską Poczytalnością popada w \<Niskie morale> lub \<Panikę> i dostaje negatywne efekty.
 
-Aktywne efekty „Niskiego Morale” lub „Paniki” wyświetlane są w tym miejscu.
+Tu widać efekty \<Niskie morale> i \<Panika>.
 
-Efekty „Niskiego Morale” i „Paniki” różnią się zależnie od jednostki.  
-Kliknij dolną ikonę, aby sprawdzić dokładne działanie efektu.
+\<Niskie morale> i \<Panika> działają różnie u różnych jednostek.  
+Ikona u dołu pokaże, co dokładnie działa.
 
 ### Etap 0-4 · Możliwości
 
 *Miejsce: Ciemny las*
 
-Kliknij postać, aby wyświetlić jej informacje.
+Naciśnij postać, by poznać jej informacje.
 
 Tutaj sprawdzisz podstawowe statystyki postaci.
 
-Tutaj sprawdzisz stan rozwoju oraz posiadane umiejętności postaci.
+Tutaj sprawdzisz stan rozwoju postaci i jej umiejętności.
 
-W ten sam sposób możesz sprawdzić także informacje o wrogach.
+Tak samo sprawdzisz informacje o wrogu.
 
-Każda postać ma określone odporności.  
-Tutaj sprawdzisz, na jakie ataki jest podatna.
+Każda postać ma ustalone odporności.  
+Tutaj zobaczysz, na jaki typ ma Podatność.
 
-**Typy ataków i grzechy**
+**Typ ataku i grzech**
 
-Umiejętności dzielą się na 3 typy ataków oraz 7 grzechów.  
-Zadawane obrażenia zależą od odporności celu na te kategorie.
+Umiejętności dzielą się na 3 typy ataku i 7 typów grzechu.  
+Obrażenia zależą od odporności celu.
 
-Rozpoznawanie słabości wroga i atakowanie odpowiednimi atrybutami zapewni ci przewagę w walce.
+Poznaj słabe strony wroga i atakuj odpowiednim typem, by zdobyć przewagę w walce.
 
-Zazwyczaj najszybciej działa sojusznik zajmujący skrajną lewą kolumnę na dolnym panelu umiejętności.
+Zwykle najszybciej działa umiejętność po lewej stronie paska umiejętności na dole.
 
-Z każdą kolejną turą począwszy od sojuszników z najniższym numerem rozstawienia dodawany jest 1 slot, dając dodatkową okazję do ataku.
+Z każdą turą kolejni sojusznicy, od najwcześniejszych w składzie, zyskują po 1 slocie, a z nim dodatkową okazję do ataku.
 
-Te przyciski powierzają Grzesznikom automatyczny dobór umiejętności.
+Ta funkcja pozwala Grzesznikom samodzielnie dobierać umiejętności.
 
-Pozostawienie decyzji osądowi Grzeszników bez rozkazów Kierownika może jednak skutkować nieoptymalną walką — wybór należy do ciebie.
+Zdanie się na osąd Grzeszników bez rozkazów Kierownika może dać nieskuteczną walkę. Decyzja należy do Kierownika.
 
-**Prognoza Starcia**
+**Szacowanie wygranej**
 
-Szansa wygrania Starcia daną umiejętnością w bieżącej sytuacji obliczana jest automatycznie i wyświetlana w tych dwóch miejscach.  
+Szansa wygrania starcia tą umiejętnością w obecnej sytuacji liczy się sama i widać ją w tych dwóch miejscach.  
   
-Prognoza nie jest nieomylna, lecz pomaga przy podejmowaniu szybkich decyzji.
+Nie jest bezbłędna, ale pomaga przy szybkich decyzjach.
 
 ### Etap 1-2 · Dance Time
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
-Użycie w jednej turze kilku umiejętności tego samego grzechu (koloru) wywołuje „Rezonans”.
+Kilka umiejętności tego samego typu (koloru) w jednej turze wywołuje \<rezonans>.
 
-Połącz umiejętności tego samego grzechu, aby wywołać „Rezonans”.
+Połącz umiejętności tego samego typu, by stworzyć \<rezonans>.
 
-Połączenie obok siebie co najmniej 3 umiejętności tego samego grzechu wywołuje „Rezonans Absolutny”.  
+Min. 3 umiejętności tego samego typu z rzędu dają \<pełny rezonans>.  
   
-Utwórz „Rezonans Absolutny”.
+Stwórz \<pełny rezonans>.
 
-Aktywacja „Rezonansu” oraz „Rezonansu Absolutnego” zapewnia korzystne efekty, takie jak niewielki wzrost Mocy objętych nim umiejętności.
+\<Rezonans> i \<pełny rezonans> dają korzystne efekty, np. lekko zwiększają moc tych umiejętności.
 
 **Rezonans**
 
-Użycie w jednej turze co najmniej 2 umiejętności tego samego grzechu wywołuje „Rezonans”.
+Użycie co najmniej 2 umiejętności tego samego typu w jednej turze wywołuje \<rezonans>.
 
-**Rezonans Absolutny**
+**Pełny rezonans**
 
-Połączenie w jednej turze co najmniej 3 sąsiadujących umiejętności tego samego grzechu  
-wywołuje „Rezonans Absolutny”.
+Połączenie z rzędu co najmniej 3 umiejętności tego samego typu w jednej turze  
+wywołuje \<pełny rezonans>.
 
-**Efekty Rezonansu**
+**Efekty rezonansu**
 
-Umiejętności objęte „Rezonansem” zostają wzmocnione proporcjonalnie do liczby umiejętności w Rezonansie, przy czym umiejętności dalej po prawej zyskują silniejszą premię.  
+Umiejętności w \<rezonansie> lekko się wzmacniają proporcjonalnie do liczby rezonujących umiejętności, a później wprowadzone zyskują więcej.  
   
-Przy „Rezonansie Absolutnym” wzmocnienie otrzymują wszystkie umiejętności w łańcuchu.
+Przy \<pełnym rezonansie> wzmocnienie obejmuje wszystkie rezonujące umiejętności.
 
-Każda postać posiada unikalną pasywkę.
+Każda postać ma własną pasywkę.
 
-Kliknij Faust, aby sprawdzić jej pasywkę.
+Naciśnij Faust, by sprawdzić jej pasywkę.
 
-Kliknij zakładkę umiejętności Grzeszniczki.
+Naciśnij informacje o umiejętnościach Grzesznika.
 
-Kliknij tutaj przycisk pasywki, aby sprawdzić warunek aktywacji oraz efekt.
+Naciśnij tutaj przycisk pasywki, by sprawdzić warunek i efekt.
 
-Pasywka Faust działa w oparciu o „Rezonans”.  
-Aktywujesz ją poprzez wyjaśniony wcześniej „Rezonans”.
+Pasywka Faust działa przez \<rezonans>.  
+Uruchomisz ją omówionym wcześniej \<rezonansem>.
 
-Wywołaj „Rezonans” wymaganego grzechu, aby aktywować „pasywkę Rezonansu”.  
+Wywołaj \<rezonans> danego typu, by włączyć \<pasywkę rezonansu>.  
   
-Pasywka Faust wymaga Rezonansu co najmniej 2 umiejętności Pychy (granatowych).
+Pasywka Faust wymaga rezonansu Pychy (granatowy) min. 2.
 
-Sprawdźmy teraz inny rodzaj pasywki.  
+Teraz sprawdźmy inny rodzaj pasywki.  
   
-Pasywki przejrzysz również pod ikonami w lewym górnym rogu.  
-Kliknij podświetloną ikonę Grzesznika Meursaulta.
+Pasywki zobaczysz też po naciśnięciu ikon w lewym górnym rogu.  
+Naciśnij ikonę Meursaulta.
 
-Pasywka Meursaulta działa w oparciu o „Posiadanie”.  
+Pasywka Meursaulta działa przez \<posiadanie>.  
   
-„Pasywka Posiadania” aktywuje się automatycznie co turę, jeśli posiadasz wymaganą liczbę zasobów E.G.O.
+\<Pasywka posiadania> włącza się sama co turę, gdy masz dość zasobów E.G.O.
 
-Ta pasywka wymaga posiadania 2 zasobów Lenistwa (żółtych).
+Ta pasywka wymaga 2 zasobów Lenistwa (żółty).
 
-Użycie umiejętności zapewnia zasób odpowiadającego jej grzechu.  
+Użycie umiejętności daje zasób jej typu.  
   
-Ponieważ w poprzedniej turze zebraliśmy dość zasobów Lenistwa (żółtych), ta „pasywka Posiadania” jest już aktywna.
+W poprzednich turach zebraliśmy dość zasobów Lenistwa (żółty), więc ta \<pasywka posiadania> jest aktywna.
 
-Aktualnie aktywne pasywki są podświetlone.
+Aktywne pasywki są podświetlone.
 
-Grzesznicy nieuczestniczący bezpośrednio w walce wspierają walczących poprzez „pasywki wsparcia”.  
+Grzesznicy spoza walki wspierają walczących przez \<pasywkę wsparcia>.  
   
-„Pasywki wsparcia” sprawdzisz w tym miejscu.
+\<Pasywki wsparcia> sprawdzisz tutaj.
 
-**Pasywki wsparcia**
+**Pasywka wsparcia**
 
-Odpowiednio rozwinięci Grzesznicy niebiorący udziału w starciu wspierają sojuszników swoimi „pasywkami wsparcia”.  
-Podobnie jak zwykłe pasywki, aktywuje się je poprzez „Rezonans” lub „Posiadanie”.
+Gdy Grzesznicy dostatecznie urosną w siłę, także niewalczący mogą wspierać sojuszników przez \<pasywkę wsparcia>.  
+\<Pasywkę wsparcia>, jak zwykłą, aktywuje \<rezonans> lub \<posiadanie>.
 
 ### Etap 1-3 · Pokład autobusu
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
-Oprócz umiejętności ataku postacie posiadają również „umiejętności obrony”.
+Poza umiejętnościami ataku postacie mają też \<umiejętności obronne>.
 
-Krótkie dotknięcie portretu Grzesznika u dołu ekranu zamienia jego dolny slot na  
-„umiejętność obrony”.
+Krótkie naciśnięcie ikony Grzesznika na dole  
+zmienia ten slot na \<umiejętność obronną>.
 
-Najpierw dotknij portretu Meursaulta, aby wygenerować umiejętność „Gardy”.
+Najpierw naciśnij ikonę Meursaulta, by stworzyć \<Gardę>.
 
-Teraz dotknij portretu Faust, aby wygenerować umiejętność „Uniku”.
+Teraz naciśnij ikonę Faust, by stworzyć \<Unik>.
 
-Na koniec dotknij portretu Heathcliffa, aby wygenerować umiejętność „Kontry”.
+Teraz naciśnij ikonę Heathcliffa, by stworzyć \<Kontrę>.
 
-**Umiejętności obrony — Garda**
+**Umiejętność obronna - Garda**
 
-„Garda” zapewnia Tarczę równą jej Mocy.  
-Przy otrzymywaniu obrażeń w pierwszej kolejności pochłania je Tarcza zamiast PŻ.
+\<Garda> daje Tarczę równą swojej mocy.  
+Obrażenia trafiają najpierw w Tarczę, dopiero potem w HP.
 
-**Umiejętności obrony — Unik**
+**Umiejętność obronna - Unik**
 
-Jeśli Moc Końcowa „Uniku” jest równa lub wyższa od Mocy umiejętności wroga, całkowicie unika on ataku.  
-Test powtarzany jest dla każdej Monety ataku wroga; jeśli Moc Końcowa okaże się niższa od wroga, Unik nie zadziała.
+\<Unik> o mocy końcowej wyższej niż umiejętność przeciwnika lub równej jej całkowicie niweluje atak.  
+Sprawdza się to dla każdej monety wrogiej umiejętności. Uwaga: przy niższej mocy końcowej nie daje nic.
 
-**Umiejętności obrony — Kontra**
+**Umiejętność obronna - Kontra**
 
-„Kontra” po otrzymaniu trafienia wyprowadza atak jednostronny w agresora.  
-Uwaga: jeśli postać ulegnie Przełamaniu od ciosu wroga, nie wykona Kontry.
+\<Kontra>: po przyjęciu ciosu jednostronnie atakujesz cel.  
+Uwaga: jeśli cios cię przełamie, kontry nie będzie.
 
-Ponowne dotknięcie portretu Grzesznika  
-anuluje wygenerowaną „umiejętność obrony”.
+Ponowne naciśnięcie ikony anuluje  
+utworzoną \<umiejętność obronną>.
 
-Sprawdźmy teraz ich działanie bezpośrednio w walce.  
+Teraz zobaczmy te efekty w walce.  
   
-Połącz „umiejętności obrony” i wydaj rozkaz do starcia.
+Połącz \<umiejętności obronne> i wydaj rozkazy bojowe.
 
-Użyte we właściwym momencie „umiejętności obrony” potrafią przynieść większą korzyść niż atak, lecz w nieodpowiedniej sytuacji mogą okazać się ryzykowne.
+\<Umiejętności obronne> użyte we właściwym momencie dają więcej niż atak, lecz czasem bywają wręcz groźniejsze.
 
-Pamiętaj też, że Grzesznicy nie użyją „umiejętności obrony” bez bezpośredniego rozkazu Kierownika — miej to na uwadze podczas korzystania z automatycznego doboru umiejętności.
+Bez rozkazu Kierownika Grzesznicy nie użyją \<umiejętności obronnych>, więc pamiętaj o tym przy automatycznym doborze umiejętności.
 
 ### Etap 1-4 · Enkefalina
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
-**Gęstość informacji na ekranie walki**
+**Ustawienie ilości informacji na ekranie walki**
 
-W prawym górnym rogu ekranu walki znajduje się przycisk regulujący ilość wyświetlanych informacji.  
+W prawym górnym rogu ekranu walki są przyciski sterujące informacjami o walce.  
   
-Przyciski ustawiają odpowiednio minimalną / średnią / maksymalną ilość informacji.
+Wyświetlają odpowiednio minimalną / średnią / maksymalną ilość informacji.
 
 **MAX**
 
-Konfiguracja maksymalnej ilości informacji.  
+To ustawienie maksymalnej ilości informacji.  
   
-Jest to ustawienie domyślne przy pierwszym uruchomieniu gry.  
+Obowiązuje od pierwszego uruchomienia gry.  
   
-Pokazuje więcej szczegółów niż ustawienia średnie i minimalne.  
+Daje więcej informacji niż ustawienie średnie i minimalne.  
   
-Wyświetla także opisy słów kluczowych używanych w umiejętnościach.
+Pokazuje informacje o słowach kluczowych używanych w umiejętnościach.
 
 **MID**
 
-Konfiguracja średniej ilości informacji.  
+To ustawienie średniej ilości informacji.  
   
-W odróżnieniu od ustawienia maksymalnego ukrywa opisy słów kluczowych w umiejętnościach.  
+Różni się od maksymalnego tym, że nie pokazuje informacji o słowach kluczowych używanych w umiejętnościach.  
   
-Poza tym wyświetla te same informacje co ustawienie maksymalne.
+Poza tym pokazuje to samo co maksymalne.
 
 **MIN**
 
-Konfiguracja minimalnej ilości informacji.  
+To ustawienie minimalnej ilości informacji.  
   
-W odróżnieniu od ustawień MAX i MID nie wyświetla opisów efektów ani słów kluczowych umiejętności.
+W przeciwieństwie do maksymalnego i średniego nie pokazuje informacji o efektach umiejętności i słowach kluczowych.
 
 ### Etap 1-8 · Szkodniki
 
 *Miejsce: Gdzieś w Zaułkach Dystryktu 4*
 
-Poznajmy teraz „E.G.O”.
+Teraz opowiemy o \<E.G.O>.
 
-„E.G.O” to unikalne umiejętności Grzeszników, których po wyposażeniu można używać niezależnie od Tożsamości.
+\<E.G.O> to własne umiejętności Grzeszników, działające przy każdej Tożsamości.
 
-Sprawdźmy „E.G.O” Grzesznika Heathcliffa.  
+Sprawdźmy \<E.G.O> Heathcliffa.  
   
-Naciśnij i przytrzymaj portret Heathcliffa u dołu ekranu.
+Naciśnij i przytrzymaj jego ikonę na dole.
 
-Tutaj widnieją wszystkie „E.G.O” wyposażone obecnie przez Heathcliffa.
+Tutaj widać wszystkie \<E.G.O>, które Heathcliff ma wyposażone.
 
-Użycie umiejętności „E.G.O” zużywa  
-zasoby E.G.O oraz PP.  
+Umiejętność \<E.G.O>  
+zużywa zasoby E.G.O i Poczytalność.  
   
-Koszt PP widnieje w lewym górnym rogu karty informacji o „E.G.O”.  
+Koszt Poczytalności widać w lewym górnym rogu informacji o \<E.G.O>.  
   
-Kliknij teraz „E.G.O” Worek na Zwłoki.
+Naciśnij \<E.G.O> Worek na Zwłoki.
 
-Na razie brakuje zasobów, więc nie możemy użyć umiejętności   
-„E.G.O”.  
+Za mało zasobów na umiejętność   
+\<E.G.O>.  
   
-Każda umiejętność „E.G.O” wymaga zasobów E.G.O.
+Każda umiejętność \<E.G.O> wymaga zasobów E.G.O.
 
-Tutaj pokazane są rodzaje i liczba „zasobów E.G.O” wymaganych do użycia tej umiejętności „E.G.O”.  
+Tutaj widać, jakich \<zasobów E.G.O> i ilu wymaga umiejętność \<E.G.O>.  
   
-Potrzebujemy pomarańczowych zasobów „Żądzy” oraz fioletowych zasobów „Zazdrości”.
+Potrzeba pomarańczowych \<Żądzy> i fioletowych \<Zazdrości>.
 
-Posiadane „zasoby E.G.O” sprawdzisz w tym miejscu.  
+Posiadane \<zasoby E.G.O> sprawdzisz tutaj.  
   
-Jeśli nazwy grzechów „zasobów E.G.O” są ci jeszcze obce, możesz kliknąć ikony grzechów w oknie statusu, aby podejrzeć ich nazwy.
+Pojęcie \<zasobów E.G.O> może być jeszcze nowe, ale ich nazwy sprawdzisz, naciskając ikony typów w oknie statystyk.
 
-„Zasoby E.G.O” gromadzisz, używając umiejętności w walce.  
+\<Zasoby E.G.O> zbiera się, używając umiejętności.  
   
-Na szczęście obecni na polu bitwy Grzesznicy dysponują umiejętnościami potrzebnych grzechów — użyj ich.
+Walczący właśnie mają umiejętności potrzebnych typów, więc ich użyj.
 
-Naciśnij przycisk Szansy, aby wydać rozkaz do walki.
+Naciśnij przycisk Szansa wygranej i wydaj rozkazy.
 
-Jeden z wrogów zamierza wyprowadzić przeciwko Heathcliffowi potężny atak, który trudno będzie odeprzeć.
+Jeden z wrogów chce zaatakować Heathcliffa silnym atakiem, który trudno będzie przyjąć.
 
-Gdy trudno wygrać „Starcie”, sytuację może uratować umiejętność „E.G.O”.  
-Jej wysoka Moc świetnie radzi sobie z groźnymi atakami.
+Gdy wygranie \<starcia> jest trudne, jak teraz, z opresji może wybawić umiejętność \<E.G.O>.
 
-Jeśli posiadasz dość zasobów, aby użyć wyposażonego „E.G.O”, zostanie to zasygnalizowane wokół portretu Grzesznika.
+Umiejętności \<E.G.O>, na które starcza zasobów, zaznaczone są wokół ikon Grzeszników.
 
-Ponownie przytrzymaj portret Heathcliffa, aby otworzyć wybór „E.G.O”.
+Przytrzymaj znów ikonę Heathcliffa, by otworzyć wybór \<E.G.O>.
 
-Zebraliśmy dość zasobów, więc umiejętność „E.G.O” jest już dostępna.  
+Zasobów już wystarcza, więc można użyć umiejętności \<E.G.O>.  
   
-Wybierz ponownie Worek na Zwłoki, aby umieścić go w slocie.
+Wybierz ponownie Worek na Zwłoki i umieść go w slocie umiejętności.
 
-Wybrana umiejętność „E.G.O” zostaje automatycznie umieszczona w dolnym slocie danego Grzesznika.
+Wybrana umiejętność \<E.G.O> sama trafia do dolnego slotu.
 
-Jeśli w slocie z „E.G.O” umieścisz inne „E.G.O” lub zamienisz go na umiejętność obrony, poprzednie „E.G.O” zostanie zdjęte, a zasoby E.G.O zwrócone.
+\<E.G.O> w slocie zniknie, a zasoby E.G.O wrócą, gdy włożysz tam inne \<E.G.O> lub zmienisz slot na obronny zamiast \<E.G.O>.
 
-Wznów teraz walkę.
+Teraz wróć do walki.
 
-W momencie rozpoczęcia ataku umiejętnością „E.G.O”  
-zużywane są wymagane PP.  
+Atak umiejętnością \<E.G.O>  
+zużywa Poczytalność.  
   
-Uważaj: przy zbyt niskich PP Grzesznik może wpaść w Panikę lub ulec Korozji swojego „E.G.O”.
+Przy zbyt niskiej grozi Panika lub Korozja \<E.G.O>.
 
-Podniesienie stopnia Interpretacji Anomalii „E.G.O” sprawia, że od następnej tury po użyciu tej umiejętności aktywuje się pasywka „E.G.O”.  
+Po podniesieniu etapu interpretacji \<E.G.O> jego pasywka \<E.G.O> aktywuje się od następnej tury po użyciu umiejętności \<E.G.O>.  
   
-Działanie pasywki „E.G.O” sprawdzisz w oknie informacji o Grzeszniku.
+Efekt pasywki \<E.G.O> sprawdzisz w oknie informacji o Grzeszniku.
 
 *(opisy interfejsu pokazywane w tym etapie)*
 
-W tej walce poznamy „Przeciążenie E.G.O”.  
-Na potrzeby demonstracji wypożyczymy jedno E.G.O Grzeszniczki Ryōshū.
+W tej walce poznamy przetaktowanie E.G.O.  
+Najpierw wypożyczymy Ryōshū jedno E.G.O.
 
-Wyposażmy Ryōshū w to E.G.O.  
-Kliknij górną część jej karty.
+Wyposażymy w nie Ryōshū.  
+Naciśnij górną część profilu.
 
-Kliknij zakładkę E.G.O.
+Naciśnij pole E.G.O.
 
 Wybierz E.G.O.
 
-Tutaj jednym rzutem oka sprawdzisz wyposażone E.G.O.
+Wyposażone E.G.O zobaczysz tutaj na jednym ekranie.
 
-Wróć do podstawowego okna składu.
+Wróć do głównego ekranu składu.
 
-Sprawdzisz tu zasoby potrzebne do użycia wyposażonych E.G.O oraz zasoby generowane przez umiejętności wybranych Grzeszników.
+Tutaj sprawdzisz zasoby potrzebne do użycia wyposażonych E.G.O wybranych Grzeszników oraz zasoby, które mogą wytworzyć ich umiejętności.
 
-Wybierz teraz Grzeszników, którzy wezmą udział w walce.
+Teraz wybierz Grzeszników do walki.
 
-Rozpocznijmy walkę wybranymi Grzesznikami oraz E.G.O.
+Zacznijmy walkę z wybranymi Grzesznikami i E.G.O.
 
 ### Etap 1-9 · Przewodnicy
 
 *Miejsce: Dystrykt 4 - przed filią L Corp.*
 
-W tym starciu przyjrzymy się bliżej działaniu „E.G.O”.  
-Grzeszniczka Ryōshū zaczyna walkę z wysoką wartością PP.
+W tej walce poznamy \<E.G.O> bliżej.  
+Ryōshū zaczyna z wysoką Poczytalnością.
 
-Wszystkie umiejętności E.G.O oprócz podstawowych pozwalają użyć „Przeciążenia E.G.O”.  
-Przytrzymaj portret Ryōshū, aby sprawdzić jej E.G.O.
+Poza podstawowymi umiejętności E.G.O można \<przetaktować E.G.O>.  
+Przytrzymaj ikonę Ryōshū, by zobaczyć E.G.O.
 
-Użyjmy najpierw nowej umiejętności Przebudzenia E.G.O Ryōshū.
+Najpierw użyj nowej umiejętności Przebudzenia E.G.O Ryōshū.
 
-Użycie E.G.O zmienia odporności na grzechy danego Grzesznika.  
-Dopasowując odporności do ataków wroga, zyskasz przewagę w walce.
+Użycie E.G.O zmienia odporności na grzechy tego Grzesznika.  
+Zmieniając je pod wroga, łatwiej zyskasz przewagę.
 
-Użyjmy umiejętności E.G.O jeszcze raz.
+Użyj umiejętności E.G.O jeszcze raz.
 
-Im niższe PP, tym większa szansa, że umiejętność E.G.O wywoła Korozję. Uwaga: przy Korozji używana jest umiejętność Korozji atakująca bez rozróżnienia sojuszników i wrogów.  
+Im niższa Poczytalność, tym większa szansa na Korozję umiejętności E.G.O. Przy Korozji rusza umiejętność, która nie odróżnia swoich od wrogów.  
 Szansę Korozji sprawdzisz tutaj.
 
-Gdy PP spadną do -45, Grzesznik niezawodnie wpada w „stan Korozji E.G.O”.  
-W „stanie Korozji E.G.O” atakuje na oślep zarówno sojuszników, jak i wrogów.
+Przy Poczytalności -45 Grzesznik na pewno wpada w \<stan Korozji E.G.O>.  
+W \<stanie Korozji E.G.O> atakuje i sojuszników, i wrogów.
 
-W następnej turze „stan Korozji E.G.O” dobiega końca,  
-a PP wracają do 0.
+W następnej turze \<stan Korozji E.G.O> mija,  
+a Poczytalność wraca do 0.
 
-Wypróbujmy teraz „Przeciążenie E.G.O”. Przytrzymaj portret Ryōshū.
+Teraz użyj \<przetaktowania E.G.O>. Przytrzymaj ikonę Ryōshū.
 
-Przytrzymaj kartę E.G.O, aby przełączyć ją w stan „Przeciążenia E.G.O”.  
-„Przeciążenie E.G.O” wymusza aktywację E.G.O jako umiejętności Korozji.
+Przytrzymaj umiejętność E.G.O, by włączyć \<przetaktowanie E.G.O>.  
+\<Przetaktowanie E.G.O> wymusza \<E.G.O> w wersji Korozji.
 
-Jeśli masz dość zasobów na Przeciążenie, nastąpi Stabilne Przeciążenie, a w przeciwnym razie — Niestabilne Przeciążenie.
+Przy przetaktowaniu z dostatecznymi zasobami jest ono stabilne, bez nich - niestabilne.
 
-**Stabilne Przeciążenie**
+**Stabilne przetaktowanie**
 
-„Stabilne Przeciążenie” zużywa 1,5 raza więcej zasobów (w tym PP), lecz nie atakuje sojuszników.  
-Uważaj jednak: przy niskich PP nawet Przeciążenie może wpędzić w stan Korozji.
+Przy \<stabilnym przetaktowaniu> zużycie zasobów i Poczytalności rośnie 1,5 raza, a sojusznicy nie są atakowani.  
+Przy niskiej Poczytalności nadal grozi stan Korozji.
 
-**Niestabilne Przeciążenie**
+**Niestabilne przetaktowanie**
 
-Gdy przy „Przeciążeniu E.G.O” brakuje zasobów,  
-uruchamiane jest „Niestabilne Przeciążenie”.  
-Tak jak przy Korozji nie odróżnia ono swoich od wrogów, a brakujące zasoby E.G.O spadają poniżej zera.
+Jeśli przy \<przetaktowaniu E.G.O> brakuje zasobów,  
+działa \<niestabilne przetaktowanie>.  
+Wtedy, jak przy Korozji, nie odróżnia się swoich od wrogów, a brakujące zasoby E.G.O zapisują się na minusie.
 
 ### Etap 1-11 · Filia D-02
 
@@ -465,471 +464,469 @@ Tak jak przy Korozji nie odróżnia ono swoich od wrogów, a brakujące zasoby E
 
 *(skrypt `TutorialRenewal_1_11_Peccatulum`)*
 
-W Lochach napotkasz istoty zwane Anomaliami.
+W lochach żyją istoty zwane Anomaliami.
 
-Walki z Anomaliami przebiegają w innym trybie niż dotychczasowe starcia.
+Walka z Anomalią przebiega inaczej niż dotychczasowe.
 
-Ten tryb walki nazywa się starciem skupionym — wyjaśnię teraz jego zasady.
+To skupiona walka. Zaraz ją objaśnimy.
 
-Każda Anomalia posiada jedną lub więcej części.
+Anomalia ma jedną lub więcej części.
 
-Każdej części przypisywane są osobne sloty umiejętności oraz Szybkość.
+Każda część ma własne sloty umiejętności i szybkość.
 
 **Części Anomalii**
 
-Każda Anomalia składa się z co najmniej 1 części.  
+Każda Anomalia ma co najmniej 1 część.  
   
-Każda część ma własne sloty umiejętności, a jej Szybkość losowana jest co turę.
+Każda część ma sloty umiejętności, a jej szybkość ustala się co turę.
 
-W starciu skupionym musisz wybrać umiejętność sojusznika i bezpośrednio połączyć ją ze slotem umiejętności Anomalii.
+W skupionej walce po wybraniu umiejętności sojusznika musisz ją sam połączyć ze slotem Anomalii.
 
-Wybierz umiejętność Grzesznika z pierwszej kolumny panelu dowodzenia.
+Wybierz umiejętność Grzesznika z pierwszej kolumny panelu sterowania.
 
-Połącz wybraną umiejętność sojusznika ze wskazanym slotem umiejętności wroga.
+Połącz wybraną umiejętność z zaznaczonym slotem wroga.
 
-Bezpośrednie łączenie umiejętności sojuszników ze slotami umiejętności wrogów to podstawa starcia skupionego.
+Ręczne łączenie umiejętności sojuszników ze slotami wroga to podstawa skupionej walki.
 
-Jeśli chcesz oddalić kamerę, aby ogarnąć wzrokiem całe pole bitwy, naciśnij lewą zębatkę.
+Jeśli chcesz wrócić do pierwotnego widoku i ocenić całą sytuację, naciśnij lewą zębatkę.
 
-Naciśnięcie lewej zębatki przy przybliżonym widoku  
-przywraca domyślną kamerę z początku walki.
+Gdy widok jest przybliżony, lewa zębatka  
+przywraca widok z początku walki.
 
-Aby rozpocząć fazę walki, musisz połączyć wszystkie umiejętności sojuszników z panelu dowodzenia.
+By ruszyć do walki, musisz połączyć wszystkie umiejętności sojuszników na panelu sterowania.
 
-Połącz umiejętności wszystkich Grzeszników ze slotami wroga i wydaj rozkaz do walki.
+Połącz umiejętności wszystkich Grzeszników ze slotami wrogów, a potem wydaj rozkaz.
 
-Starcie skupione przebiega w kolejności Szybkości.
+Skupiona walka toczy się według szybkości.
 
-Szybkość każdej jednostki w bieżącej turze widnieje obok jej slotów umiejętności.
+Szybkość postaci w tej turze widać przy slotach bojowych.
 
-Szybkość sojuszników sprawdzisz również na panelu dowodzenia.
+Szybkość sojuszników zobaczysz też na panelu sterowania.
 
-W starciu skupionym musisz w ten właśnie sposób  
-samodzielnie wskazywać cele ataków.
+W skupionej walce, jak przed chwilą,  
+cel ataku trzeba wskazać samemu.
 
-Zobaczmy teraz, jak radzić sobie, gdy wrogowie skupiają ataki na jednym sojuszniku.  
-Sprawdź ten slot ataku.
+Teraz pokażemy, co robić, gdy wróg skupia ataki na jednym sojuszniku.  
+Sprawdź slot ataku.
 
-Jeśli sojusznik jest szybszy od wroga, może przekierować jego cel ataku na siebie i wywołać „Starcie”.
+Gdy sojusznik jest szybszy od wroga, może przekierować na siebie jego atak i stoczyć \<starcie>.
 
-Wskaż umiejętność szybszego Grzesznika przeciw temu wrogowi.
+Wybierz umiejętność szybkiego Grzesznika.
 
-Wskaż umiejętność szybszego Grzesznika przeciw temu wrogowi.
+Wybierz umiejętność szybkiego Grzesznika.
 
-Gdy sojusznik ma wyższą Szybkość od wroga, możesz w ten sposób korzystnie przekierowywać ataki.
+Będąc szybszym, możesz przekierować atak wroga w korzystniejszą stronę.
 
-**Gdy Szybkość jest wyższa**
+**Większa Szybkość**
 
 Gdy sojusznik jest szybszy od wroga, może zmienić cel ataku wroga na siebie.  
   
-Dochodzi wówczas do Starcia.
+Wtedy dochodzi do starcia.
 
-Grzesznik będący pierwotnym celem może stoczyć z tym wrogiem Starcie niezależnie od Szybkości.
+Grzesznik, który był pierwotnym celem, może stoczyć starcie z tym wrogiem bez względu na szybkość.
 
-Wyznacz umiejętności jeszcze raz.
+Wskaż umiejętności jeszcze raz.
 
-Wyznacz umiejętności jeszcze raz.
+Wskaż umiejętności jeszcze raz.
 
-**Gdy sojusznik jest celem umiejętności**
+**Gdy jesteś celem umiejętności**
 
-Sojusznik będący celem ataku wroga może wejść w Starcie niezależnie od Szybkości.
+Sojusznik będący celem ataku może stoczyć starcie bez względu na szybkość.
 
-Gdy Szybkość jest równa lub niższa i nie można przejąć Starcia,  
+Jeśli sojusznik jest tak samo szybki lub wolniejszy i nie przejmie starcia,  
 może dojść do ataku jednostronnego.
 
-**Gdy Szybkość jest równa lub niższa**
+**Szybkość równa lub mniejsza**
 
-Gdy sojusznik ma Szybkość równą lub niższą od wroga, nie może zmienić celu jego ataku.  
-Zamiast Starcia następuje wówczas atak jednostronny (niebieska strzałka).  
+Gdy sojusznik jest tak samo szybki jak wróg lub wolniejszy, nie może zmienić celu jego ataku.  
+Wtedy zamiast starcia następuje atak jednostronny (niebieska strzałka).  
   
-Atak jednostronny pomija Starcie i od razu wyprowadza uderzenie.
+W ataku jednostronnym nie ma starcia, jest sam atak.
 
-Gdy kilka umiejętności celuje w ten sam slot, poza umiejętnością w Starciu pozostałe wykonują atak jednostronny.  
-Czasem warto przyjąć obrażenia i zamiast Starcia rozkazać zmasowany atak jednostronny  
-w jednego groźnego przeciwnika.
+Nawet gdy kilka umiejętności celuje w ten sam slot, poza wskazaną do starcia dochodzi do ataków jednostronnych.  
+Godząc się na obrażenia, możesz zamiast starcia  
+rozkazać skupiony atak jednostronny.
 
 #### Spotkanie 7 · Jabłko Hebanowej Królowej
 
 *(skrypt `TutorialRenewal_1_11_SnowWhite`)*
 
-Pojawiła się nowa Anomalia. Sprawdźmy jej wpis w Kompendium Anomalii.
+Pojawiła się nowa Anomalia. Zajrzyjmy do jej dziennika obserwacji.
 
-**Kompendium Anomalii**
+**Dziennik obserwacji Anomalii**
 
-W Kompendium Anomalii zapisywane są informacje o Anomaliach.  
-Kompendium uzupełnia się stopniowo podczas walk z Anomalią.  
+Dziennik obserwacji Anomalii zawiera informacje o niej.  
+Uzupełnia się w miarę walk z Anomalią.  
   
-Wielokrotne spotkania i walki podnoszą Poziom Obserwacji, co nieznacznie zwiększa obrażenia zadawane danej Anomalii.
+Po wielu spotkaniach i walkach rośnie poziom obserwacji, a zadawane jej obrażenia nieco się zwiększają.
 
-W Lochach spotkasz też Anomalie posiadające wiele części.  
-Każda część może mieć inne odporności, umiejętności oraz pasywki.
+W lochach są też Anomalie o wielu częściach.  
+Każda część może mieć inne odporności, umiejętności i pasywki.
 
-Ustalono, że słabym punktem tej Anomalii jest część Owocu.  
-Zaatakuj część Owocu.
+Słabym punktem tej Anomalii jest część z owocem.  
+Zaatakuj owoc.
 
-Część Anomalii została zniszczona. Sprawdźmy ponownie informacje w Kompendium.
+Część Anomalii została zniszczona. Sprawdźmy informacje jeszcze raz.
 
-Część Owocu została zniszczona.
+Owoc został zniszczony.
 
-Odporności fizyczne zniszczonej części zmieniają się na Podatność.  
-Uwaga: części oznaczonych jako Odcinane nie można atakować po zniszczeniu, dopóki się nie zregenerują.
+Zniszczona część zmienia odporności fizyczne w Podatność. Części wycinanej nie można atakować, dopóki nie odrośnie.
 
-W miarę postępów walki odblokowują się informacje o pasywkach wroga.  
-Dla skutecznej walki wyrób sobie nawyk sprawdzania odkrytych informacji o wrogu.
+W miarę walki odblokowują się informacje o pasywkach wroga.  
+Dla skutecznej walki wyrób sobie nawyk sprawdzania informacji o wrogu.
 
-Kontynuuj tłumienie tej Anomalii.
+Tłum dalej tę Anomalię.
 
-Czasem dochodzi do wydarzenia „Wyboru” wymagającego decyzji Kierownika.  
-Przebieg bitwy może się diametralnie zmienić zależnie od decyzji, więc wybieraj rozważnie.
+Czasem pojawia się zdarzenie z \<wyborem>, które wymaga decyzji Kierownika.  
+Od wyboru może zależeć dalszy bieg sprawy, więc wybieraj rozważnie.
 
-**Wydarzenia wyboru**
+**Wybory**
 
-Każda opcja wyboru wymaga określonego grzechu oraz progu wartości.  
-Grzesznik posiadający umiejętności premiowanego grzechu ma większą szansę powodzenia.  
-Wynik zależy od tego, czy test zakończy się sukcesem.
+Każdy wybór wymaga typu grzechu i pewnej wartości.  
+Grzesznik z umiejętnością korzystnego typu ma większe szanse powodzenia.  
+Wynik testu zmienia skutek.
 
 ### Etap 2-12 · Porywający taniec
 
 *Miejsce: Kasyno - poziom 2*
 
-Zobaczmy teraz, jak poziom Tożsamości wpływa na walkę i umiejętności. Połącz jedną umiejętność.
+Teraz pokażemy, jak poziom Tożsamości wpływa na walkę i umiejętności. Połącz jedną umiejętność.
 
-Każda umiejętność posiada Poziom Ataku oraz Poziom Obrony.
+Każda umiejętność ma poziom ataku i poziom obrony.
 
-Poziom Ataku wpływa na umiejętności ataku oraz umiejętności Kontry.
+Poziom ataku wpływa na umiejętności ataku i Kontry.
 
-Im bardziej Poziom Ataku atakującego przewyższa Poziom Obrony celu, tym bardziej rosną zadawane obrażenia widoczne u góry.
+Im wyższy poziom ataku atakującego od poziomu obrony trafianego, tym większe zadawane obrażenia; widać to u góry.
 
-Ponadto każde 3 punkty przewagi Poziomu Ataku nad celem dają +1 do Mocy Starcia, zapewniając przewagę w Starciu.
+Poza tym za każde 3 poziomy ataku różnicy względem celu siła starcia rośnie o 1, co ułatwia wygraną.
 
-Poziom Obrony posiada każda Tożsamość i wpływa on na otrzymywane obrażenia.
+Poziom obrony ma z natury każda Tożsamość; wpływa on na otrzymywane obrażenia.
 
-Poziom Ataku i Poziom Obrony rosną proporcjonalnie do poziomu Tożsamości.  
-Różnica poziomów względem wrogów mocno wpływa na trudność starcia, więc dbaj o poziom swoich Tożsamości.
+Poziom ataku i poziom obrony rosną wraz z poziomem Tożsamości.  
+Różnica poziomów z wrogiem może zmienić trudność walki, więc pilnuj poziomu Tożsamości.
 
 ## Poradniki poza misjami
 
 ### Lochy Wydobywcze (PD)
 
-Dante, przygotowano nową funkcję Mephistophelesa.  
-Możesz sprawdzić ją tutaj.
-Można wzmacniać drużynę, zdobywając doświadczenie w walkach, lecz zajmuje to sporo czasu.  
-Aby to przyspieszyć, przygotowaliśmy Lochy Wydobywcze.
-Bilety Treningowe zdobywane w Lochach Wydobywczych PD  
-pozwalają znacznie szybciej rozwijać poziomy Tożsamości.
-W odblokowywanych później Lochach Wydobywczych nici zdobędziesz Nici  
-służące do Synchronizacji Tożsamości oraz Interpretacji Anomalii E.G.O.
-Pamiętaj, że wejście do Lochów Wydobywczych wymaga Modułów Enkefaliny.
-Ukończone walki w Lochach Wydobywczych można pomijać.  
-Zużywa to wprawdzie 2 razy więcej Modułów, lecz oszczędza czas i daje 1,5 raza więcej nagród podstawowych.
-Kolejne poziomy Lochów Wydobywczych będą odblokowywać się w miarę dalszej podróży.
-Wyższe poziomy Lochów Wydobywczych zapewniają cenniejsze zasoby,  
-więc warto regularnie tu zaglądać.
+Dante, gotowa jest nowa funkcja Mefistofelesa.  
+Sprawdzisz ją tutaj.
+Można rosnąć w siłę, zdobywając doświadczenie w walce, lecz to długo trwa.  
+Dlatego przygotowaliśmy wydobycie.
+Bilety szkoleniowe z wydobycia doświadczenia  
+pozwalają rozwijać Tożsamości znacznie szybciej.
+Później otworzy się wydobycie nici, skąd weźmiesz  
+nici do synchronizacji Tożsamości i interpretacji Anomalii E.G.O.
+Pamiętaj, że wejście na wydobycie wymaga Modułów Enkefaliny.
+Zaliczone walki wydobycia można pomijać.  
+Kosztuje to 2 razy więcej modułów, ale oszczędza czas i daje 1,5 raza więcej nagród podstawowych.
+Z czasem kolejne etapy wydobycia będą się otwierać.
+Im wyższy etap, tym cenniejsze zasoby, więc warto regularnie tu zaglądać.
 
 ### Lobby — kontynuacja opowieści
 
-Pokażę teraz, jak kontynuować dalszą część opowieści.
-Naciśnij przycisk wejścia, aby przejść do kolejnego etapu historii.
+Pokażemy, jak poznać dalszy ciąg historii.
+Naciśnij przycisk wejścia, by przejść do dalszej historii.
 
 ### Lochy Lustra
 
-Nabierasz wprawy w dowodzeniu, Dante.  
-Teraz możesz już skorzystać z kluczowej funkcji Mephistophelesa.
-Kliknij tutaj, aby wejść do Lochów Lustra.  
-To miejsce badania rozmaitych możliwości, a jego ukończenie zapewnia PD Przepustki Bojowej oraz pewną ilość Szaleństwa.
+Coraz sprawniej dowodzisz, Dante.  
+Teraz możesz już użyć kluczowej funkcji Mefistofelesa.
+Naciśnij tutaj, by wejść do Lochu Lustra.  
+Loch Lustra bada różne możliwości; po ukończeniu dostaniesz doświadczenie przepustki bojowej i trochę Szaleństwa.
 
 ### Tożsamości i E.G.O — przegląd informacji
 
-Sprawdźmy teraz, jak przeglądać informacje o wyposażonych Tożsamościach i E.G.O.
-Naciśnij i przytrzymaj portret Grzesznika Yi Sanga.
-Tutaj możesz sprawdzić informacje  
-o Grzeszniku oraz go rozwijać.
-Kliknij zakładkę, aby przejrzeć dane  
-wyposażonej Tożsamości i E.G.O.
-Ten przycisk służy do podnoszenia  
-poziomu Tożsamości.
-Ten przycisk służy do przeprowadzania  
-Synchronizacji Tożsamości.
-Im wyższy poziom i stopień Synchronizacji,  
-tym silniejsza staje się Tożsamość —  
-dbaj o nie przed walką.
-Kliknij zakładkę E.G.O, aby sprawdzić również dane E.G.O.
-Tutaj sprawdzisz szczegółowe  
+Teraz pokażemy, jak sprawdzić informacje o wyposażonej Tożsamości i E.G.O.
+Naciśnij i przytrzymaj portret Yi Sanga.
+Tutaj sprawdzisz informacje o Grzeszniku  
+i go rozwiniesz.
+Po naciśnięciu zakładki zobaczysz informacje  
+o wyposażonej Tożsamości i E.G.O.
+Ten przycisk pozwala  
+podnieść poziom Tożsamości.
+Ten przycisk pozwala  
+zsynchronizować Tożsamość.
+Im wyższe poziom i synchronizacja,  
+tym silniejsza Tożsamość, więc przed walką  
+zadbaj o oba.
+Naciśnij zakładkę E.G.O, by sprawdzić też E.G.O.
+Tutaj sprawdzisz  
 informacje o E.G.O.
-Kliknij zakładkę, aby wyświetlić  
+Po naciśnięciu zakładki zobaczysz  
 informacje o E.G.O.
-To zasoby wymagane do użycia umiejętności E.G.O.
-To liczba PP zużywanych przy użyciu umiejętności E.G.O.
-To odporności na grzechy Grzesznika zmieniane po użyciu umiejętności E.G.O.
-Ten przycisk służy do przeprowadzania Interpretacji Anomalii E.G.O.
+Zasoby potrzebne do użycia umiejętności E.G.O.
+Poczytalność zużywana przez umiejętność E.G.O.
+Odporności na typy, jakie Grzesznik ma po użyciu umiejętności E.G.O.
+Przycisk interpretacji Anomalii dla E.G.O.
 Interpretacja Anomalii wzmacnia E.G.O,  
-więc zalecamy podnoszenie jego stopnia.
-W przypadku podstawowych E.G.O stopień Interpretacji Anomalii  
-rośnie automatycznie wraz z postępami w fabule.
-Więcej szczegółów znajdziesz również w podręczniku dostępnym w tym miejscu.
+więc warto podnosić jej etap.
+Etap interpretacji Anomalii podstawowego E.G.O  
+rośnie wraz z postępem fabuły.
+Więcej znajdziesz w instrukcji tutaj, zajrzyj do niej.
 
 ## Wskazówki w walce
 
 ### Ogólne
 
-Odebranie nagród po ukończeniu Lochu Lustra wymaga zużycia Modułów Enkefaliny.
+Do odebrania nagród z Lochu Lustra potrzebne są Moduły Enkefaliny.
 
-Wielokrotne pokonanie tej samej Anomalii podnosi jej Poziom Obserwacji, zwiększając zadawane jej obrażenia.
+Wielokrotne pokonywanie tej samej Anomalii podnosi poziom obserwacji i zwiększa zadawane jej obrażenia.
 
-Umiejętność wymagająca zasobów zostanie anulowana, jeśli zabraknie wymaganej ich liczby.
+Uwaga: umiejętność wymagająca zasobów zostaje anulowana, gdy ich brakuje.
 
-Co turę Szybkość jest losowana z przedziału od wartości minimalnej do maksymalnej.
+Szybkość jest co turę losowana między wartością minimalną a maksymalną.
 
-Ustawienie sojuszników i wrogów w szyku bojowym zależy od ich Szybkości.
+Szybkość zmienia ustawienie sojuszników i wrogów w szyku.
 
-Na początku walki Tożsamość przyjmuje odporności na Grzechy z najniższej rangi wyposażonego E.G.O.
+W walce Tożsamość zaczyna z odpornościami na typy od założonego E.G.O o najniższej randze.
 
-Po użyciu E.G.O odporności na Grzechy zostają zaktualizowane do najwyższych wartości spośród użytego i bieżącego E.G.O.
+Po użyciu E.G.O odporności zmieniają się na najwyższe odporności tego E.G.O i tak pozostają.
 
-Wygenerowana umiejętność obrony zastępuje umiejętność lub E.G.O na samym dole kolumny Grzesznika.
+Po użyciu umiejętności obronnej w nią zamienia się umiejętność lub E.G.O na samym dole slotu Tożsamości.
 
-Anulowanie użycia E.G.O przed rozpoczęciem walki zwraca zużyte zasoby.
+Po anulowaniu użycia E.G.O zużyte zasoby wracają.
 
-Połączenie co najmniej 2 umiejętności tego samego Grzechu wyzwala Rezonans Grzechu, wzmacniając ataki.
+Co najmniej 2 połączone umiejętności tego samego typu wywołują rezonans grzechu i mocne obrażenia.
 
-Połączenie pod rząd co najmniej 3 umiejętności tego samego Grzechu wyzwala Pełny Rezonans, jeszcze mocniej wzmacniając ataki.
+Co najmniej 3 kolejne umiejętności tego samego typu wywołują pełny rezonans i jeszcze mocniejsze obrażenia.
 
-Każda umiejętność posiada co najmniej 1 monetę.
+Każda umiejętność ma co najmniej 1 monetę.
 
-Im więcej wymian w Starciu, tym większe obrażenia końcowe zada zwycięzca.
+Im wyższa siła starcia, tym większe końcowe obrażenia otrzymywane i zadawane.
 
-Gdy PŻ spadną poniżej progu Przełamania, odporności fizyczne stają się Podatne, a postać traci możliwość działania do końca kolejnej tury.
+Gdy HP spadnie do progu przełamania, odporności na typy ataku zmieniają się w Podatność, a jednostka nie działa do następnej tury.
 
-W trakcie eksploracji lochu w punktach zapisu możesz uleczyć drużynę i zapisać postęp wyprawy.
+W trakcie lochu w pokoju zapisu można uleczyć obrażenia i zapisać postęp.
 
-Każda Tożsamość posiada pasywkę bojową oraz pasywkę wsparcia.
+Każda Tożsamość ma pasywkę bojową i pasywkę wsparcia.
 
-Tożsamości biorące bezpośredni udział w walce korzystają ze swoich pasywek bojowych.
+Tożsamości biorące udział w walce korzystają z pasywek bojowych.
 
-Pasywki Tożsamości niewystawionych do walki działają jako pasywki wsparcia.
+Pasywki Tożsamości, które nie biorą udziału w walce, działają jako pasywki wsparcia.
 
-Poszczególne części Anomalii różnią się odpornościami oraz używanymi umiejętnościami.
+Anomalie mają na każdej części inne odporności i umiejętności.
 
-Podczas starć skupionych mogą pojawić się wydarzenia wymagające wyboru — w zależności od wyniku można uzyskać rozmaite efekty lub E.G.O Gift.
+W walce skupionej pojawiają się wybory; zależnie od wyniku można zyskać różne efekty lub E.G.O Gifty.
 
-Test w wydarzeniu może zakończyć się powodzeniem nawet bez wymaganego Grzechu.
+Wybór może się udać nawet bez grzechu, którego wymaga.
 
-Podczas eksploracji lochu E.G.O Gift można zdobywać zarówno z wydarzeń, jak i z walk.
+W lochu E.G.O Gifty można zdobywać w wyborach i walkach.
 
-W zależności od tego, czy wypadnie awers, czy rewers, Moc monety wzrasta lub maleje.
+Moc monety maleje lub rośnie zależnie od tego, czy wypadnie orzeł, czy reszka.
 
-Gdy wróg wyczerpie Poczytalność i popadnie w Panikę, otrzymuje negatywne efekty.
+Wróg, który traci Poczytalność i wpada w panikę, dostaje negatywne efekty.
 
-Jeśli PŻ Przełamanej postaci spadną poniżej kolejnego progu Przełamania, otrzyma ona dodatkowe obrażenia.
+Zadając obrażenia przełamanemu wrogowi aż do następnego progu przełamania, zadajesz obrażenia dodatkowe.
 
-Licznik efektu statusu wskazuje liczbę tur jego trwania lub liczbę pozostałych aktywacji.
+Licznik efektu statusu pokazuje, ile tur ten efekt się utrzyma.
 
-Umiejętności E.G.O są generowane od samego dołu kolumny Grzesznika na panelu dowodzenia.
+Umiejętności E.G.O pojawiają się od samego dołu panelu sterowania.
 
-Gdy dwie postacie zaatakują się nawzajem umiejętnościami ataku, dochodzi do Starcia.
+Gdy obie strony atakują umiejętnościami ataku, dochodzi do starcia.
 
-Aktywacja pasywek bojowych i pasywek wsparcia wymaga połączenia lub posiadania zasobów określonych Grzechów.
+Aby pasywki bojowe i wsparcia się aktywowały, trzeba połączyć lub posiadać określone grzechy.
 
-Awers i rewers monety wpływają również na aktywację efektów umiejętności.
+Orzeł i reszka wpływają też na aktywację efektów umiejętności.
 
-Gdy Poczytalność spadnie poniżej określonego progu, postać popada w Panikę.
+Gdy Poczytalność spadnie poniżej pewnego poziomu, jednostka wpada w panikę.
 
-Grzesznik, którego Poczytalność spadnie do minimum, ulega Korozji E.G.O.
+Grzesznik z minimalną Poczytalnością ulega korozji E.G.O.
 
-Uważaj — Grzesznik objęty Korozją E.G.O atakuje na oślep zarówno wrogów, jak i sojuszników.
+Uwaga: Grzesznik w korozji E.G.O atakuje bez różnicy sojuszników i wrogów.
 
-Nasilenie efektu statusu określa wielkość zadawanych przez niego obrażeń.
+Moc efektu statusu pokazuje, ile obrażeń ten efekt zadaje.
 
-Użyte ikony umiejętności (Grzechów) gromadzą się jako zasoby E.G.O potrzebne do wyzwalania E.G.O.
+Ikony (grzechy) użytych umiejętności zbierają się jako zasoby E.G.O, które pozwalają korzystać z E.G.O.
 
 ### Zwykłe walki
 
-Sprawdź wyposażone E.G.O i dobierz do składu Tożsamości pozwalające sprawnie gromadzić potrzebne im zasoby w walce.
+Sprawdź założone E.G.O i ułóż skład z Tożsamości, które zdobywają potrzebne zasoby.
 
-Użycie E.G.O przy wysokiej Poczytalności ułatwia przejęcie inicjatywy w walce.
+E.G.O użyte przy wysokiej Poczytalności pomaga przejąć inicjatywę w walce.
 
-Doprowadzenie wroga do utraty Poczytalności i Paniki nakłada na niego kary, które otwierają drogę do zwycięstwa.
+Wróg, który traci Poczytalność i wpada w panikę, dostaje negatywne efekty, co pozwala przejąć inicjatywę.
 
-Przebicie kolejnego progu Przełamania na już Przełamanym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
+Zadając obrażenia przełamanemu wrogowi aż do następnego progu przełamania, możesz zadać mocniejsze obrażenia dodatkowe.
 
 ### Walki z Anomaliami
 
-W starciach skupionych odkrywaj odporności Anomalii i uderzaj w jej słabe punkty, aby niszczyć poszczególne części ciała.
+W walce skupionej poznawaj odporności, atakuj słabymi typami i celuj w zniszczenie części.
 
-Tożsamości dysponujące Grzechem wymaganym przez wydarzenie mają większą szansę powodzenia.
+Z Tożsamością, która ma grzech wymagany przez wybór, łatwiej sobie z nim poradzić.
 
-Zniszczenie części ciała Anomalii anuluje przypisane do niej umiejętności — wykorzystaj to, by powstrzymać jej najgroźniejsze ataki.
+Umiejętności Anomalii można anulować, niszcząc części, więc by zablokować mocną umiejętność, celuj w zniszczenie części.
 
-Sprawdź wymagane zasoby wyposażonych E.G.O i dobierz Tożsamości, które sprawnie zgromadzą je w walce.
+Sprawdź założone E.G.O i ułóż skład z Tożsamości, które zdobywają potrzebne zasoby.
 
-Użycie E.G.O przy wysokiej Poczytalności pozwala łatwo przechylić szalę zwycięstwa na swoją stronę.
+E.G.O użyte przy wysokiej Poczytalności pomaga przejąć inicjatywę w walce.
 
-Przebicie kolejnego progu Przełamania na już Przełamanym celu zadaje jeszcze dotkliwsze obrażenia dodatkowe.
+Zadając obrażenia przełamanemu wrogowi aż do następnego progu przełamania, możesz zadać mocniejsze obrażenia dodatkowe.
 
-Jeśli Loch Fabularny sprawia trudności, rozwiń swoje Tożsamości — ich poziom ma w nim kluczowe znaczenie.
+Jeśli loch fabularny jest zbyt trudny, rozwiń Tożsamości. Ich rozwój bardzo tam pomaga.
 
 ## Okna pop-up tutoriali
 
-### Wybór celów w walce z Anomalią
+### Umiejętności w walce z Anomalią
 
-Kliknij umiejętność sojusznika i przeciągnij ją na slot umiejętności nad głową Anomalii, aby wyznaczyć cel.  
-Każdy slot umiejętności odpowiada określonej części ciała.
+Kliknij umiejętność sojusznika i włóż ją w slot nad głową Anomalii, by wskazać cel.  
+Każdy slot celuje w inną część.
 
-### Dodatkowe sloty
+### Dodawanie slotów
 
-Liczba slotów akcji wynosi maksymalnie 12; w każdej turze uczestnicy otrzymują dodatkowy slot zgodnie z kolejnością rozstawienia — niezależnie od „Przełamania”, „Paniki” czy „Korozji E.G.O”.  
-Pomijani są ci, którzy zyskali już slot w poprzednich turach, dopóki każdy uczestnik nie otrzyma po jednym.  
-Gdy wszyscy zyskają po slocie, cykl naliczania zaczyna się od nowa.  
-W miarę trwania walki rośnie również liczba slotów wrogów.
+Slotów działań jest maksymalnie 12; co turę dochodzi slot umiejętności według kolejności w składzie, niezależnie od \<przełamania>, \<paniki> i \<korozji E.G.O> Tożsamości.  
+Kto zyskał slot w poprzedniej turze, jest pomijany, a rośnie losowo slot innej Tożsamości.  
+Gdy każda zyska po jednym, sloty znów rosną losowo jak na początku.  
+W miarę walki rosną też sloty wrogów.
 
 ### Zniszczenie części
 
-Gdy PŻ części Anomalii spadną do 0, następuje „Zniszczenie części”.  
-Wszystkie odporności fizyczne zniszczonej części zmieniają się na „Zabójczą”.  
-Zależnie od części jej zniszczenie może zablokować niektóre umiejętności lub usunąć pasywki.  
-Niektóre Anomalie po utracie części wpadają w szał albo regenerują zniszczoną część.
+Gdy HP części Anomalii spadnie do 0, następuje \<zniszczenie części>.  
+Po zniszczeniu części wszystkie jej odporności fizyczne zmieniają się w Podatność.  
+Zależnie od części po jej zniszczeniu umiejętność przestaje działać lub znika pasywka.  
+Niektóre Anomalie po utracie części wpadają w furię albo ją regenerują.
 
-### Kompendium Anomalii
+### Dziennik obserwacji Anomalii
 
-W Kompendium Anomalii zapisywane są informacje o jej poszczególnych częściach.  
-Przy pierwszym spotkaniu wpis w Kompendium jest niepełny  
-i uzupełnia się stopniowo w miarę kolejnych walk z Anomalią.  
-Wielokrotne spotkania i walki z Anomalią podnoszą jej Poziom Obserwacji,  
-a wyższy Poziom Obserwacji zwiększa zadawane jej obrażenia.
+Dziennik obserwacji Anomalii zawiera informacje o każdej części.  
+Wpis o nowo napotkanej Anomalii jest niepełny.  
+Uzupełnia się stopniowo w miarę walk z nią.  
+Kolejne spotkania i walki podnoszą poziom obserwacji.  
+Im wyższy poziom obserwacji, tym większe obrażenia zadajesz Anomalii.
 
 ### Części Anomalii
 
-Każda Anomalia posiada co najmniej 1 część.  
-Poszczególne części różnią się PŻ, odpornościami oraz używanymi umiejętnościami.
+Każda Anomalia ma co najmniej 1 część.  
+Każda część ma własne HP, odporności i umiejętności.
 
-### Wydarzenia wyboru
+### Wybory
 
-Każda opcja wyboru w starciu z Anomalią wymaga określonego grzechu oraz progu wartości.  
-Wskazanie Grzesznika z pasującym grzechem zwiększa szansę powodzenia.  
-Reakcja Anomalii zależy od wybranej opcji oraz wyniku testu:  
-sukces zapewnia zazwyczaj korzyści, a porażka nakłada negatywne efekty.
+Każdy wybór przy Anomalii wymaga określonego typu grzechu i wartości.  
+Wybierz Grzesznika z pasującym typem, by zwiększyć szansę powodzenia.  
+Reakcja Anomalii zależy od treści wyboru i wyniku.  
+Udany test daje efekt pozytywny, nieudany negatywny.
 
 ### Szybkość Anomalii
 
-Każda część Anomalii posiada własne sloty oraz Szybkość.  
-Szybkość części decyduje o kolejności działań i o możliwości przekierowania ataku.  
-Przeciągnięcie umiejętności sojusznika o „wyższej Szybkości” na slot umiejętności Anomalii wywołuje „Starcie” i zmienia cel jej ataku.
+Każda część Anomalii ma slot i szybkość.  
+Szybkość Anomalii wyznacza kolejność działań i decyduje, czy można zmienić jej cel.  
+Przeciągnij umiejętność sojusznika \<szybszego> od Anomalii na jej slot, a dojdzie do \<starcia> i zmienisz jej cel.
 
 ### tutorial_dungeon_entry
 
-Twoim celem jest dotarcie do ostatniej komnaty najniższego piętra i odzyskanie Złotej Gałęzi.  
-Loch składa się z wielu pięter pełnych wydarzeń oraz starć.  
-Ukończenie ostatniej komnaty piętra przenosi na kolejne piętro.
+Trzeba dotrzeć do ostatniego pokoju ostatniego piętra lochu i odzyskać Złotą Gałąź.  
+Loch ma kilka pięter, a na każdym czekają różne wydarzenia i walki.  
+Ukończenie ostatniego pokoju piętra pozwala przejść na następne.
 
-Od każdej komnaty Lochu odchodzi jedna lub więcej ścieżek.  
-Kliknij dowolną komnatę połączoną z bieżącą, aby się do niej przemieścić.  
-Możesz swobodnie wracać po własnych śladach, więc bez obaw wybieraj kierunek eksploracji.
+Z każdego pokoju lochu prowadzi kilka dróg.  
+Naciśnij wybrany pokój połączony z obecnym, by do niego przejść.  
+Przebytą drogą można wrócić, więc śmiało wybieraj pokoje do zbadania.
 
-Po walkach w Lochu PŻ ani PP Grzeszników nie odnawiają się samoczynnie.  
-Grzesznik z 0 PŻ nie może walczyć, więc uważnie śledź stan drużyny.  
-PŻ oraz PP odnowisz w punktach zapisu na piętrze.
+Po walce w lochu HP i Poczytalność Grzeszników się nie odnawiają.  
+Uwaga: Grzesznik z 0 HP nie może walczyć.  
+HP i Poczytalność odzyskasz w punkcie zapisu na piętrze.
 
-W razie porażki walka dobiega końca, a jeśli pozostali przy życiu inni Grzesznicy, możesz spróbować ponownie od początku starcia.
+Po porażce walka się kończy, a jeśli zostali Grzesznicy, możesz spróbować ponownie. Poprzedni przebieg walki zostaje wtedy wyzerowany.
 
-### Struktura Lochu
+### Układ lochu
 
-### Poruszanie się po Lochu
+### Poruszanie się po lochu
 
-### Kumulacja zmęczenia
+### Narastające zmęczenie
 
-### Porażka i ponowienie
+### Porażka i ponowna próba
 
 ### tutorial_dungeon_formation
 
-Na końcu każdego rozdziału czeka dawna placówka oddziału L Corp., którą musimy zbadać — „Loch”.
+Na końcu każdego rozdziału czeka dawna filia L Corp., którą musimy zbadać: \<loch>.
 
-Wybierz Tożsamości Grzeszników, które wyruszą do Lochu.  
-Po wejściu nie będzie można zmienić składu, więc dokonaj wyboru rozważnie.
+Wybierz Tożsamości Grzeszników, którzy będą badać loch.  
+Po wejściu do lochu składu nie można zmienić, więc wybieraj rozważnie.
 
-Po zakończeniu układania składu naciśnij tutaj przycisk [Wejdź].
+Po ułożeniu składu naciśnij tutejszy przycisk wejścia.
 
-### Punkty zapisu
+### Punkt zapisu
 
-W różnych miejscach Lochu znajdują się punkty zapisu.  
-Wejście do punktu zapisu w pełni odnawia PŻ i resetuje PP Grzeszników.  
-Gdy zginą wszyscy Grzesznicy, drużyna odrodzi się w ostatnim punkcie zapisu.  
-Pamiętaj jednak, że postępy poczynione za tym punktem zapisu zostaną zresetowane.
+W różnych miejscach lochu są punkty zapisu.  
+Dotarcie do punktu zapisu w pełni odnawia HP i Poczytalność Grzeszników.  
+Jeśli w lochu zginą wszyscy Grzesznicy, odradzają się w punkcie zapisu.  
+Uwaga: postęp w pokojach za punktem zapisu zostaje wtedy wyzerowany.
 
-W różnych miejscach Lochu znajdują się punkty zapisu.  
-Dotarcie do punktu zapisu w pełni odnawia PŻ i PP Grzeszników oraz zapisuje postęp.  
-Jeśli wszyscy Grzesznicy zginą, odrodzą się w ostatnio odwiedzonym punkcie zapisu,  
-jednak cały postęp za tym punktem zapisu zostanie wówczas zresetowany.
+W różnych miejscach lochu są punkty zapisu.  
+Punkt zapisu w pełni odnawia HP i Poczytalność przybyłych Grzeszników i zapisuje postęp.  
+Jeśli w lochu zginą wszyscy Grzesznicy, odradzają się w ostatnio minionym punkcie zapisu.  
+Po odrodzeniu postęp za tym punktem zapisu zostaje wyzerowany.
 
 ### tutorial_main_low
 
-Samouczek menu głównego #1
+1. objaśnienie samouczka menu głównego
 
-Samouczek menu głównego #2
+2. objaśnienie samouczka menu głównego
 
-Samouczek menu głównego #3
+3. objaśnienie samouczka menu głównego
 
-Samouczek menu głównego #4
+4. objaśnienie samouczka menu głównego
 
-Samouczek menu głównego #5
+5. objaśnienie samouczka menu głównego
 
-### Pasywki
+### Pasywka
 
-Pasywki bojowe oraz pasywki wsparcia aktywują się po połączeniu „umiejętności wymaganych grzechów”.
+Pasywka bojowa i pasywka wsparcia działają dopiero, gdy połączysz “umiejętności typu wymaganego do aktywacji”.
 
 ### Monety umiejętności
 
-Każda umiejętność ma co najmniej 1 Monetę, a liczba Monet oznacza liczbę ciosów.  
-Moneta ma awers i rewers — wynik rzutu zwiększa lub zmniejsza Moc umiejętności.  
-Przy kolejnych Monetach zmodyfikowana Moc przechodzi na następny rzut.  
-Wyróżniamy Monety Dodatnie (+) oraz Monety Ujemne (-).
+Umiejętność ma co najmniej 1 monetę; ich liczba to liczba ataków.  
+Moneta ma orła i reszkę; zależnie od strony moc umiejętności spada lub rośnie.  
+Jeśli jest następna moneta, zmniejszona lub zwiększona moc się utrzymuje.  
+Są monety dodatnie i ujemne.
 
-### Wydawanie rozkazów ataku
+### Wprowadzanie umiejętności ataku
 
-Aby walka mogła się rozpocząć, trzeba wyznaczyć działanie „każdej Tożsamości”.  
-W zwykłych starciach przeciągnij łańcuch od lewej zębatki do prawej na panelu dowodzenia, aby wydać rozkazy.
+Aby walka się zaczęła, trzeba ustalić “działania wszystkich Tożsamości”.  
+W zwykłej walce przeciągasz od lewej zębatki do prawej, ustalając działania, i rozpoczynasz walkę.
 
 ### ui_tutorial_2
 
-Można by wysłać do boju wszystkich Grzeszników naraz, lecz jednoczesne dowodzenie tak licznym oddziałem nie byłoby łatwym zadaniem.
+Można by wystawić do walki wszystkich Grzeszników, ale dowodzić taką gromadą naraz i wydawać im rozkazy to z pewnością niełatwe zadanie.
 
-Dlatego zależnie od sytuacji na polu bitwy wskażę ci optymalną liczbę uczestników.  
-W tym starciu najlepiej sprawdzi się 5 Grzeszników.
+Dlatego zależnie od pola bitwy podpowiadamy liczbę osób wygodną do dowodzenia.  
+Tu najlepiej sprawdzi się 5 osób.
 
-Wybierz 5 Grzeszników do tej walki.  
-Kliknij dolną część karty Grzesznika, aby wystawić go do starcia.
+Wybierz 5 Grzeszników do walki.  
+Naciskając dół panelu Grzesznika, wybierasz go do tej walki.
 
-Najpierw wybierz Grzesznika Yi Sanga.
+Najpierw wybierz Yi Sanga.
 
-Doskonale.  
-Teraz wybierz po kolei pozostałych Grzeszników do walki.
+Zgadza się.  
+Teraz wybieraj po kolei następnych Grzeszników do walki.
 
-Naciśnij przycisk rozpoczęcia walki, aby wyruszyć do boju z wybranymi Grzesznikami.
+Naciśnij przycisk rozpoczęcia walki, by walczyć z wybranymi Grzesznikami.
 
 ### ui_tutorial_3
 
-Skład z poprzedniego starcia zostaje zapamiętany, więc nie musisz za każdym razem wybierać Grzeszników od nowa.
+Zapis Grzeszników z poprzedniej walki zostaje, więc nie trzeba ich za każdym razem żmudnie wybierać.
 
 Naciśnij przycisk rozpoczęcia walki.
 
 ### ui_tutorial_4
 
-Mephistopheles dysponuje funkcją zwaną Ekstrakcją.  
-Dzięki Ekstrakcji możesz zdobywać rozmaite Tożsamości oraz E.G.O.
+Mephistopheles ma funkcję wydobycia.  
+Dzięki wydobyciu zbierzesz różne Tożsamości i E.G.O.
 
-Naciśnij przycisk Ekstrakcji.
+Naciśnij przycisk wydobycia.
 
-Zdobyto nową Tożsamość.  
-Pozyskiwanie nowych Tożsamości i E.G.O przez Ekstrakcję wydatnie wzmocni naszą siłę bojową.
+Masz nową Tożsamość.  
+Gromadząc z wydobycia nowe Tożsamości i E.G.O, znacznie wzmocnisz siły.
 
-Wróćmy teraz do walki.  
-Do starć przejdziesz za pomocą przycisku Jazdy.
+Teraz wróć do walki.  
+Do walki wejdziesz przyciskiem Kierowcy.
 
-Kliknij górną część karty Grzesznika, aby zmienić jego Tożsamość.
+Naciskając górę panelu Grzesznika, możesz zmienić jego Tożsamość.
 
-Wybierz Grzeszniczkę Ishmael.
+Wybierz Ishmael.
 
-Tutaj możesz wybrać jedną ze zdobytych w Ekstrakcji Tożsamości, aby wystawić ją do boju.  
+Możesz tu wybrać inną Tożsamość zdobytą z wydobycia i użyć jej w walce.  
 Wybierz nowo zdobytą Tożsamość Ishmael.
 
-Świetna robota. Dobieranie Tożsamości dopasowanych do specyfiki starcia to najkrótsza droga do zwycięstwa.  
-Naciśnij teraz przycisk rozpoczęcia walki.
+Świetnie. Tożsamości dobrane pod sytuację w walce to prosta droga do zwycięstwa.  
+Teraz naciśnij przycisk rozpoczęcia walki.

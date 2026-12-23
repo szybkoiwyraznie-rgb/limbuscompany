@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=834801].desc": {
-      "pl": "początek walki: przystępuje do walki tylko z połową Maks. HP",
+      "pl": "Rozpoczyna walkę z HP równym połowie maks. HP",
       "kr_sha256": "2157d391457418423a81992d044d6d93b5bcf3dcc14ff633659f640acf9bb68b",
-      "en_sha256": "2c9d648731995513ecee714cd3fde1fe9483c5bc3e8242bd64b23f9f45ccef3f",
-      "origin": "ai"
+      "en_sha256": "2c9d648731995513ecee714cd3fde1fe9483c5bc3e8242bd64b23f9f45ccef3f"
     },
     "dataList[id=834801].name": {
       "pl": "Pęknięty bukłak krwi",
@@ -12,10 +11,9 @@
       "en_sha256": "46895d1faddac8eb67ad9e21b0313b47f9aea1357e1e273f678d5ee6ff4458f2"
     },
     "dataList[id=834802].desc": {
-      "pl": "zyskuje +1 Slot za każdego sojusznika z 1 HP (maks. 2 razy)",
+      "pl": "Za każdego sojusznika z 1 pkt HP: sloty +1 (maks. 2 razy)",
       "kr_sha256": "b6dac01c9906dbd79ab0be35ad41d1cbdd61fcaf7b9828134d727c13f1847801",
-      "en_sha256": "da19334a67e2e27f16ca308fd174cc62588fff7134f925fca70760d1a52a34d0",
-      "origin": "ai"
+      "en_sha256": "da19334a67e2e27f16ca308fd174cc62588fff7134f925fca70760d1a52a34d0"
     },
     "dataList[id=834802].name": {
       "pl": "Siódmy krewniak",
@@ -23,21 +21,19 @@
       "en_sha256": "af704d9ead67f2b3624e8ab6f4f54bf1d15a2386f724488752d4e6c2e25f0ee5"
     },
     "dataList[id=835001].desc": {
-      "pl": "Na koniec tury, w zależności od Licznika [KeptBlood] jednostki:\n- przy 5 lub mniej Liczników: w następnej turze zyskuje 1 [Binding], 1 [Vulnerable] i 1 [AttackDown] za każde (6 - Liczników)\n- przy więcej niż 5 Liczników: w następnej turze zyskuje 2 [AttackUp] i 2 [DefenseUp] za każde (Liczników - 5)",
+      "pl": "Na koniec tury, zależnie od wartości efektu [KeptBlood]:\n- Przy 5 lub mniej: co turę zyskuje na następną turę po [Binding] 1, [Vulnerable] 1, [AttackDown] 1 za każdy punkt różnicy (6 - wartość)\n- Powyżej 5: co turę zyskuje na następną turę po [AttackUp] 2, [DefenseUp] 2 za każdy punkt różnicy (wartość - 5)",
       "kr_sha256": "51b590efb9662467425f6eaa893519cfa0b3bc8bd4c33171478a8afdb2c1aa55",
-      "en_sha256": "38f63e4f9471d3abfe64c06d880da3800a484014753cc447bb290c85df23c9bd",
-      "origin": "ai"
+      "en_sha256": "38f63e4f9471d3abfe64c06d880da3800a484014753cc447bb290c85df23c9bd"
     },
     "dataList[id=835001].name": {
-      "pl": "Zatrzymana krew",
+      "pl": "Zatrzymana Krew",
       "kr_sha256": "4cddfc64fc89594089142ab57f64e0284e2372b3d62ca0c5cb8a5f96e7d010b5",
       "en_sha256": "7ee53fcd551fe6110cbc9814c3ee5ca453bfbd3d86a01699d68bbdcdb2f4c08f"
     },
     "dataList[id=835002].desc": {
-      "pl": "zmienia wzorzec, gdy [KeptBlood] po raz pierwszy spadnie do 0\nustawia Szybkość jednostki na 10 przy użyciu Umiejętności „Jestem… księciem… tej parady…!”",
+      "pl": "Gdy [KeptBlood] po raz pierwszy spadnie do 0, zmienia się wzorzec\nPrzy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10",
       "kr_sha256": "2285a45795ab820faae016c712de449b99e14c21f176116a6c5abad0a62056d9",
-      "en_sha256": "d40277c0198d8ec4a74b6885013830256679af4d106117bc55fa1f43de29fc15",
-      "origin": "ai"
+      "en_sha256": "d40277c0198d8ec4a74b6885013830256679af4d106117bc55fa1f43de29fc15"
     },
     "dataList[id=835002].name": {
       "pl": "Nie wolno stracić krwi",
@@ -45,10 +41,9 @@
       "en_sha256": "955f75e936ebfdb39ba0602335f015026c74b8b4efd1ea8cdd2fb070de721fa2"
     },
     "dataList[id=835003].desc": {
-      "pl": "gdy HP jednostki spadnie do 30%, zyskuje [BloodyCrave]",
+      "pl": "Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [BloodyCrave]",
       "kr_sha256": "a95716a4fdccd015cec2c32576b525c5e74b5d925bb880e427c584cc789da2bc",
-      "en_sha256": "61fa5474443b3f6ea27b21e8d73d823f7e7b7e9a79d2f008d1993a62a01d442e",
-      "origin": "ai"
+      "en_sha256": "61fa5474443b3f6ea27b21e8d73d823f7e7b7e9a79d2f008d1993a62a01d442e"
     },
     "dataList[id=835003].name": {
       "pl": "Szał księcia",
@@ -56,10 +51,9 @@
       "en_sha256": "ee969a3c1b89921d6885338adcd7770df81e22c24982985167eb85425b2b768d"
     },
     "dataList[id=835004].desc": {
-      "pl": "cel: jednostka z najwyższą sumą Siły [Laceration] i Licznika\nprzy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 2% Maks. HP",
+      "pl": "Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Laceration]\nPrzy trafieniu: jeśli cel ma efekt [Laceration], odzyskuje HP równe 2% maks. HP",
       "kr_sha256": "e3a7d7cea286f0d63a3bf4be72cee6498e67cd26da5a3c52cee699ab8cab9c89",
-      "en_sha256": "2f00f855554ff6a748e4b0d537c0a38d69df530d666b18626fdbc7db0d1d065a",
-      "origin": "ai"
+      "en_sha256": "2f00f855554ff6a748e4b0d537c0a38d69df530d666b18626fdbc7db0d1d065a"
     },
     "dataList[id=835004].name": {
       "pl": "Glewia Twardej Krwi",
@@ -67,10 +61,9 @@
       "en_sha256": "d9d54475f244d368e99b2b5079b4e24a7439473817c0b8f9dca257023ce1e413"
     },
     "dataList[id=835005].desc": {
-      "pl": "jeżeli jednostka ma [Laceration]:\n- zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 [Laceration] (maks. 10)\n- zyskuje 1 Wzrost Mocy Starcia za każde 10 [Laceration] (maks. 5)\n- otrzymuje o 50% mniej obrażeń od [Laceration] (zaokrąglone w dół)",
+      "pl": "Gdy ma efekt [Laceration]:\n- Za każde 5 pkt efektu [Laceration] zyskuje Wzrost Poziomu Ataku 1 i Wzrost Poziomu Obrony 1 (maks. 10)\n- Za każde 10 pkt efektu [Laceration] zyskuje Wzrost Siły Starcia 1 (maks. 5)\n- Otrzymywane obrażenia od efektu [Laceration] -50% (z zaokrągleniem w dół)",
       "kr_sha256": "60e73f250c45d50f4ed696c9fad3b897a43655d1d4dbb3f1aa3c8353bbbf0914",
-      "en_sha256": "753de2b6a9575cd2687bcd4a09142e00c5d291c1919a36fdc4922e3f51d22355",
-      "origin": "ai"
+      "en_sha256": "753de2b6a9575cd2687bcd4a09142e00c5d291c1919a36fdc4922e3f51d22355"
     },
     "dataList[id=835005].name": {
       "pl": "Krwiopijstwo - Krzepnięcie",
@@ -78,10 +71,9 @@
       "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd"
     },
     "dataList[id=9014501].desc": {
-      "pl": "zyskuje +1 Licznika [Laceration] za każde otrzymane trafienie\nNa koniec tury: zużywa 3 Liczniki [Laceration] jednostki, by zyskać 1 [HardenedBlood]",
+      "pl": "Po każdym przyjęciu ciosu zyskuje: [Laceration] (licznik +1)\nNa koniec tury zużywa: [Laceration] (licznik 3) i zyskuje: [HardenedBlood] 1",
       "kr_sha256": "87855f5f882daeccebc8dde4ce8a7545daf77d4ba331495a310c4ff43a1e021d",
-      "en_sha256": "c6479207bc275976482b4ce8a59ee73e9285b81d76d1fbe4de4d1564ce268fe6",
-      "origin": "ai"
+      "en_sha256": "c6479207bc275976482b4ce8a59ee73e9285b81d76d1fbe4de4d1564ce268fe6"
     },
     "dataList[id=9014501].name": {
       "pl": "Krzepnięcie krwi",
@@ -89,10 +81,9 @@
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981"
     },
     "dataList[id=9014502].desc": {
-      "pl": "cel: jednostki z [Laceration]\nNa koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Vulnerable] i 2 [AttackUp] w następnej turze",
+      "pl": "Atakuje najpierw cele z efektem [Laceration]\nJeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Vulnerable] 2, [AttackUp] 2",
       "kr_sha256": "da0c5936f01bb8fc6c2ab9e6b8a15e6d0a836edde97d716b5d6e0d9804e4c6ab",
-      "en_sha256": "7049001b14d2cbceddb837cbd3bac8257591c3c04dbba811d32ec7b376df7153",
-      "origin": "ai"
+      "en_sha256": "7049001b14d2cbceddb837cbd3bac8257591c3c04dbba811d32ec7b376df7153"
     },
     "dataList[id=9014502].name": {
       "pl": "Pragnienie krwi",
@@ -100,10 +91,9 @@
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd"
     },
     "dataList[id=9014503].desc": {
-      "pl": "otrzymuje o 10% mniej obrażeń od [Laceration] (zaokrąglone w dół)\nprzy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 10% zadanych obrażeń",
+      "pl": "Obrażenia od efektu [Laceration] na sobie -10% (zaokr. w dół)\nPrzy trafieniu celu z efektem [Laceration] odzyskuje HP równe 10% zadanych obrażeń",
       "kr_sha256": "1961f9b870a4f8b1bd3c7952b9d64db4820b705fc8dc4265106ff0926f382682",
-      "en_sha256": "5157ad4fcbb69363bf094a3fd53eebec2073cc0d379465dee2b5f00d5b66e4c1",
-      "origin": "ai"
+      "en_sha256": "5157ad4fcbb69363bf094a3fd53eebec2073cc0d379465dee2b5f00d5b66e4c1"
     },
     "dataList[id=9014503].name": {
       "pl": "Wysysanie krwi",
@@ -111,10 +101,9 @@
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1"
     },
     "dataList[id=9014801].desc": {
-      "pl": "otrzymuje o 20% mniej obrażeń od [Laceration] (zaokrąglone w dół)\nprzy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 15% zadanych obrażeń",
+      "pl": "Obrażenia od efektu [Laceration] na sobie -20% (zaokr. w dół)\nPrzy trafieniu celu z efektem [Laceration] odzyskuje HP równe 15% zadanych obrażeń",
       "kr_sha256": "8eff0d7bf1eb1b8afb8359fc55aaafc59c33460231aa77b0268c52332b1318b6",
-      "en_sha256": "e5b750d09916c78a827e1117944c0822c0ccce9f1adac386bd72f01b68102d0c",
-      "origin": "ai"
+      "en_sha256": "e5b750d09916c78a827e1117944c0822c0ccce9f1adac386bd72f01b68102d0c"
     },
     "dataList[id=9014801].name": {
       "pl": "Brutalne wysysanie krwi",
@@ -122,10 +111,9 @@
       "en_sha256": "a01364ca5ae905765ae9c6909d46592301bb3a96273c9f27a720bf208f4eef73"
     },
     "dataList[id=9014802].desc": {
-      "pl": "za każde otrzymane trafienie, jeżeli atakujący użył Umiejętności zyskującej [Charge], atakujący zabiera 1 Licznik [Charge] tej jednostki.\n(1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Charge])",
+      "pl": "Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Charge], przekazuje mu: [Charge] (licznik 1) \n(1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Charge])",
       "kr_sha256": "3fb9d1297f28b4cab611a72b4f1866e8b23272ed996f3f31e511b8ae301a384e",
-      "en_sha256": "6834d4ce5e38a797589f662dea024fce733421d1232a1e2d52c20308f4bd8a87",
-      "origin": "ai"
+      "en_sha256": "6834d4ce5e38a797589f662dea024fce733421d1232a1e2d52c20308f4bd8a87"
     },
     "dataList[id=9014802].name": {
       "pl": "Upływ prądu",
@@ -133,10 +121,9 @@
       "en_sha256": "358e536fefa3b3a82814d9f09a9350a794121058ea1d58b4195aecceb3b41076"
     },
     "dataList[id=9014803].desc": {
-      "pl": "obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1",
+      "pl": "Obrażenia od własnych umiejętności nie obniżają HP poniżej 1",
       "kr_sha256": "ff5d009617791747b1cb0804741d7b9bbb23c1a05d6b3c6f541cba33c27611ae",
-      "en_sha256": "77b74aaf34fb9ec0e4f27395b972777a80bbad8eda8525b97da678de75604bea",
-      "origin": "ai"
+      "en_sha256": "77b74aaf34fb9ec0e4f27395b972777a80bbad8eda8525b97da678de75604bea"
     },
     "dataList[id=9014803].name": {
       "pl": "Nieustępliwość",
@@ -144,10 +131,9 @@
       "en_sha256": "bae5b8ace4432d798eada119f65d8b0714903e8a114f28693302fbeb41d1ee58"
     },
     "dataList[id=9015101].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Laceration] (zaokrąglone w dół)\nprzy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 15% zadanych obrażeń",
+      "pl": "Obrażenia od efektu [Laceration] na sobie -30% (zaokr. w dół)\nPrzy trafieniu celu z efektem [Laceration] odzyskuje HP równe 15% zadanych obrażeń",
       "kr_sha256": "5ceebb2cd1a8402f3eda93486c922915c62f3143a0e65c7e4e500db977e87201",
-      "en_sha256": "24f78a7a84fc92aaef48e248406a7bc15016dff0da1bb7d4bc20119dff28219e",
-      "origin": "ai"
+      "en_sha256": "24f78a7a84fc92aaef48e248406a7bc15016dff0da1bb7d4bc20119dff28219e"
     },
     "dataList[id=9015101].name": {
       "pl": "Krew do mózgu",
@@ -155,10 +141,9 @@
       "en_sha256": "cce2a2fd75153ec08fdbf7e34d5bb6f6f6c7c8ebeeb1a0d2d76abe2394cced56"
     },
     "dataList[id=9015102].desc": {
-      "pl": "Na początku tury: jeżeli Licznik [Charge] jest niższy niż 5, nakłada 1 [Reduction]\nNa początku tury: przy 5+ Licznikach [Charge], zyskuje 2 [ParryingResultUp]",
+      "pl": "Początek tury, licznik efektu [Charge] poniżej 5: nakłada na siebie: [Reduction] 1\nPoczątek tury, licznik efektu [Charge] co najmniej 5: zyskuje: [ParryingResultUp] 2",
       "kr_sha256": "4ca43b276ecfb5ac1b07da4f808139e82bd9fefe8a81bb29c3b606d9b5072700",
-      "en_sha256": "6d4fa5261571315020e49a86fb9fc42cfed3bc84540d8e0e7e66be0f88cbce8a",
-      "origin": "ai"
+      "en_sha256": "6d4fa5261571315020e49a86fb9fc42cfed3bc84540d8e0e7e66be0f88cbce8a"
     },
     "dataList[id=9015102].name": {
       "pl": "Proteza model L37",
@@ -166,10 +151,9 @@
       "en_sha256": "bf7ecc627038593b0648f707f4cc767b337bbeec5e3f23b29d53e8b01da9391d"
     },
     "dataList[id=9015201].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Laceration] (zaokrąglone w dół)\nprzy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 25% zadanych obrażeń",
+      "pl": "Obrażenia od efektu [Laceration] na sobie -30% (zaokr. w dół)\nPrzy trafieniu celu z efektem [Laceration] odzyskuje HP równe 25% zadanych obrażeń",
       "kr_sha256": "ab3d75ec2f8688d3ccac08cf4155508bce5fe246dd575898a07231df6a0f92cb",
-      "en_sha256": "96cbb435b64962babb4559e6f0a567683a7cef631e0505010f6aa4751666d17b",
-      "origin": "ai"
+      "en_sha256": "96cbb435b64962babb4559e6f0a567683a7cef631e0505010f6aa4751666d17b"
     },
     "dataList[id=9015201].name": {
       "pl": "Młody krewniak",

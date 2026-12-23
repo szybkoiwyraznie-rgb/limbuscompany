@@ -153,8 +153,10 @@ TETH · Spalona Dziewczynka · Season 1: Orientation         ← typ (E-130) + t
 opis pasywki
 *<flavor>*                                               ← pole `flavor` (są 2 w całej grze)
 #### Pasywka: <nazwa> (wersja rozszerzona)                ← druga pasywka karty; `summary` jako *Skrót:*
-## Kwestie E.G.O bez przypisania do karty   ← tylko wiersze 999 (wrogowie) bez id karty
 ```
+
+Kwestie bez przypisania do karty (wiersz `EGOVoiceDig` bez id karty) **nie
+mają w pliku osobnej sekcji — nie ma ich w Czytankach wcale** (D-20, E-135).
 
 Wiersz „Zakres i zasady odczytu” mówi też, że **Przeciążenie E.G.O** (Stabilne /
 Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność Erozji za
@@ -191,16 +193,22 @@ ma zawsze 5–6 cyfr (`20101`, `201011`). Wiersze powtarzające ten sam tekst po
 wariantami są scalane. Karty spoza gry (sceniczne, `Egos-a1c9p3`) dziedziczą id karty
 bazowej, więc ich kwestia stoi pod kartą bazową i liczy się raz. Tabela
 `Voice_EGO_Common_998` to linie wspólne z przerywnikami — należą do Grzesznika
-z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę, a nie do osobnej
-sekcji. Wiersze `Voice_EGO_Enemy_999` bez id karty (wrogowie, anomalie) lądują
-w sekcji „Kwestie E.G.O bez przypisania do karty”. Razem: 118 kart z kwestiami,
-321 linii w 12 plikach PL/EN (6 wierszy źródła ma puste `dlg`).
+z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę. Wiersze
+`Voice_EGO_Enemy_999` i `Voice_EGO_Common_998` **bez id karty** nie mają
+przypisania, więc nie ma ich w Czytankach wcale (właściciel, D-20, E-135): z 389
+wierszy `EGOVoiceDig` pokazywanych jest 321 w 118 kartach, 12 powtórzeń
+(„…_1” / „…_1-1”) jest scalanych, a 56 wierszy bez przypisania (53 bez id karty,
+w tym linie wrogów i `battle_special_*`, + 3 z kartą spoza gry) jest pomijanych;
+6 wierszy źródła ma puste `dlg`.
 
 **Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
 pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je
-swoją listą. Pasywkę ma 122 z 123 kart (129 sekcji): 115 kart po jednej, 7 po dwie
-(podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem „(wersja
-rozszerzona)”). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
+swoją listą. W danych pasywkę ma 122 z 123 kart (129 sekcji: 115 kart po jednej,
+7 po dwie — podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem
+„(wersja rozszerzona)”); w plikach wychodzi **124 nagłówki `#### Pasywka:` dla
+118 kart katalogu** (110 kart po jednej, 7 po dwie, 1 karta bez pasywki), bo 5
+kart scenicznych (`201011` Yi Sang i pozostałe) dzieli pasywkę z kartą bazową
+i nie jest osobnymi pozycjami (E-126, E-135).
 
 ## Wersja PL (fallback EN)
 
@@ -417,6 +425,36 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   notatkami KR „나오면 안되는 텍스트 (번역 x)”/„(미사용 패시브)”, których gra nie
   pokazuje); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
+* „Cechy” i Dziennik obserwacji (E-136, polecenie właściciela — braki wskazane
+  jako „super istotne”): pierwszy wiersz tabeli karty to **Cechy** — tagi
+  jednostki widoczne w grze po kliknięciu przeciwnika, z pól `unitKeywordList`
+  i `associationList`: nazwy z tabel `UnitKeyword*` (`UnitKeyword_<KOD>` →
+  np. „Zaułki”, „Palce”, „Sprzęt E.G.O”, „Sojusz Wyzwolenia Techniki”),
+  przynależność `X_CORP` bez wpisu → „X Corp.”; kody bez nazwy w plikach gry
+  (`SMALL`, `REGULAR`, `MERMAID`…) są techniczne — gra ich nie pokazuje, więc
+  są pomijane; jednostka bez żadnego widocznego tagu ma „—”. Części Anomalii
+  (anatomia) nie mają wiersza Cech. Pod opisem Anomalii sekcja **Dziennik
+  obserwacji** (`AbnormalityGuides*`): wiersz `codeName · nazwa` (np.
+  `F-04-03-04 · Jabłko Hebanowej Królowej`) i wpisy `storyList` po kolei
+  („Wpis 1”, „Wpis 2”, … w kolejności poziomów — w grze odblokowywane po
+  kolejnych walkach), na końcu poszlaka `clue`; **każdy wiersz wpisu w nowej
+  linii przez jedno `\n`** — bez wolnych wierszy i bez twardych złamań, nawet
+  gdy tekst gry dzieli zdania pustą linią (E-141, tak jak w fabule); pole `clue` ma w danych gry
+  zwykle samą etykietę „Poszlaka” (realnych poszlak są 3) — taka etykieta się
+  nie renderuje; klasa nieznana w grze (`??-??-??-??`, bez cyfr) i nazwa-zaślepka
+  (`???`) są pomijane w tym wierszu (karta nad dziennikiem niesie nazwę
+  jednostki), a klasa częściowo znana (`??-??-??-01`) zostaje jak w danych.
+  **Klasa zagrożenia** stoi **poza tabelą**, w wierszu pod nazwą Anomalii
+  (E-139): `WAW · F-04-03-04` — klasa z Kompendium (`ZAYIN`/`TETH`/`HE`/`WAW`/
+  `ALEPH`, pole `classType`, dosłownie jak w danych, także zapis `ZYAIN`) i kod
+  wpisu (`codeName`), tak jak w kartach E.G.O („`ZAYIN · Standard`”); kod bez
+  cyfr (`??-??-??-??`, `-`) jest pomijany, więc zostaje sama klasa. Dotyczy
+  każdej Anomalii w kartach, także tych o nazwie `Lobotomy E.G.O::…`;
+  przeciwnicy i części Anomalii wiersza nie mają (classType mają tylko
+  Anomalie). Dziennik jest wspólny dla wszystkich wcieleń tej Anomalii,
+  więc pokazuje się w całości przy jej pierwszym wystąpieniu w części
+  (114 bloków w 21 plikach — tylko tam występują Anomalie); wiersze-części mają w przewodniku tylko `desc`
+  (nazwę części) i nie są dziennikami;
 * punkty wyboru (E-096, E-099): pod opisem Anomalii sekcja „Punkty wyboru
   (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*`, **tylko
   narracja** (decyzja właściciela E-099): zapowiedź `prevDesc`, tekst

@@ -3,146 +3,242 @@
     "dataList[id=battle_break_10815_1].desc": {
       "pl": "Przełamanie",
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
-      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6",
-      "origin": "ai"
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_10815_1].dlg": {
+      "pl": "Może pora się wycofać…",
+      "kr_sha256": "93fb4f56195b8acab16dbc422982a409ecf26710ae3705de0f1c786ac00d86ec",
+      "en_sha256": "1e3a22db7c7d3e2b6a268d8844de408cfa2f0f98e78f98793b04f36866f2bb88"
     },
     "dataList[id=battle_clear_10815_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
-      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
-      "origin": "ai"
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10815_1].dlg": {
+      "pl": "Obezwładnienie zakończone. Zlecenie tym samym wykonane, ale już nigdy się nie dowiemy, czemu przybrało taką zniekształconą postać.",
+      "kr_sha256": "b0c17fc9a607d571c91bfdf75a342eb26ea625f244596a7359d7a7f1620f9565",
+      "en_sha256": "fa8badf8cebb86c16edeaa829ed54f08566be607fd8d5ca0fe483b3b6e4aadf6"
     },
     "dataList[id=battle_clear_ex_10815_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
-      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a",
-      "origin": "ai"
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_10815_1].dlg": {
+      "pl": "…Wraca. Ze Zniekształcenia znów do ludzkiej postaci. Drogą zabójczyni nigdy bym tego nie osiągnęła.\n…Teraz chyba już rozumiem. Czego powinnam nauczyć się w Zespole Dedukcji Terenowej, zanim wyruszę do S Corp.",
+      "kr_sha256": "6ebfecc3eb87944d3a742308c1485fad3c0647cbd4d22f391d9f97370ae3069a",
+      "en_sha256": "0d6c03753c45ced2327f04bb1d8003c3df11428f3ee11bde69b54d105fc10ca9"
     },
     "dataList[id=battle_dead_10815_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10815_1].dlg": {
+      "pl": "Prosto… pchnęłam mieczem… to wystarczy…",
+      "kr_sha256": "40175ed90f692f801a8f98952756dc25cc28d82a44c66c8ba3c9896c019b7209",
+      "en_sha256": "c6b737211737695ecfdd7cfc043b21ac4540c405847ca1645fef294fe786987b"
     },
     "dataList[id=battle_defeat_10815_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
-      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
-      "origin": "ai"
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10815_1].dlg": {
+      "pl": "Kamienie przyparte do muru, układ bez wyjścia. Jeśli nie znajdziemy odpowiedniego ruchu… Ach. Notatka wyjaśniająca?\nNie, nie chodzi o to, że nie chcę jej pisać, tylko że nigdy żadnej nie pisałam… Ach… tak. Jeśli tylko poda mi pan wzór, zaraz ją złożę…",
+      "kr_sha256": "95c3ce1d88a3f92bf5efbcccda7c81d67ba83bc83e13211eb9eb0556670e522d",
+      "en_sha256": "1b9f63d397efc30d0e6e522e012ede03458d4108ba3e70956fc53ad8fa4b83c2"
     },
     "dataList[id=battle_endcommand_10815_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "053b948fd924fe757327e81085b33c9f07fb8cbdc9dd3929b759e8d75248ec53",
-      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce",
-      "origin": "ai"
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10815_1].dlg": {
+      "pl": "Dobyć miecza, ściąć!",
+      "kr_sha256": "4a54bb3567c5ab5c4dd1d9065eb2719602c3b70ce7593889346f5073c8ee8557",
+      "en_sha256": "9b854dfc84b8b029ec5b7b8942f88fd98acb11d0199e4f61f9fc4bba3f9bc02f"
     },
     "dataList[id=battle_enemy_break_10815_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
-      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0",
-      "origin": "ai"
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_10815_1].dlg": {
+      "pl": "Gdy zostaje ostatni oddech…",
+      "kr_sha256": "1a5b815c856be55bcbe39a384328a8441fa1b3dc4b5f17850f41e6103503538b",
+      "en_sha256": "67c032f106cb47c22f6bf0e440303deac21a4ece4893b6276f1d6760da710ea0"
     },
     "dataList[id=battle_kill_10815_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
-      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2",
-      "origin": "ai"
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10815_1].dlg": {
+      "pl": "Trzeba je wyłapać do ostatniego!",
+      "kr_sha256": "75c093d39bb0d5440ed93c703206077a98e2abd5ba66462a57c704417d425f8f",
+      "en_sha256": "85d86701df9d1e56c1e850108ca6e45ed822a2a3b8d3856eb82e4f74330262d8"
     },
     "dataList[id=battle_select_10815_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
-      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b",
-      "origin": "ai"
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_10815_1].dlg": {
+      "pl": "…Tu może być dla waści niebezpiecznie, proszę się cofnąć.",
+      "kr_sha256": "3816a54138b63f1ab023ead1db594dacbb51ee742b6982fbc1e05fe45d5d73d4",
+      "en_sha256": "655ac3644d0fd71d4f9a790fc38dd08c0c27dd3f30be19639d5e27c58b240ddb"
     },
     "dataList[id=battleentry_10815_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
-      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206",
-      "origin": "ai"
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10815_1].dlg": {
+      "pl": "Fuu… Zapalcie latarnię i otwórzcie drogę przed nami.",
+      "kr_sha256": "80f835b37dda46c718ccf5098e53f85033c1d32b64a17f98425965eeb9b9d47b",
+      "en_sha256": "5d6015e2741b892441695a145f528c40b06bc78bb1895c595a8feed85e3ff3c3"
     },
     "dataList[id=choice_fail_n_10815_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
-      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443",
-      "origin": "ai"
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_10815_1].dlg": {
+      "pl": "Wciąż za mało się nauczyłam…",
+      "kr_sha256": "5c53f774723961780c0ea3534614262e8bdecda0d90c4965a41cb37b04aea9f0",
+      "en_sha256": "2f677d8e2aba00d8ff2fd0060f76b33b703e375c19c3941079daeed4428f596a"
     },
     "dataList[id=choice_success_p_10815_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
-      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302",
-      "origin": "ai"
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10815_2].dlg": {
+      "pl": "To dzięki temu, że starsi koledzy dobrze mnie uczyli.",
+      "kr_sha256": "b7d7b2dd31597979a78524df735edd1dc89d85b03f4a9d1393278b7540bced81",
+      "en_sha256": "e2425db287d760447d4dc459db402a6c5e767c18beaa638cf28fc9a6919a417a"
     },
     "dataList[id=formation_10815_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
-      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
-      "origin": "ai"
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_10815_1].dlg": {
+      "pl": "…Już? Ach, powinnam dokładniej przeczytać instrukcję… Ach, już idę!",
+      "kr_sha256": "f4770b6698b7701b947783d286a34b8051b82644d8b453180daa075b35274c10",
+      "en_sha256": "ae31349daeb12d5b75de978b61922781cd6552f10db25a51448cccd9beb68836"
     },
     "dataList[id=gacksung_10815_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
-      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34",
-      "origin": "ai"
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10815_1].dlg": {
+      "pl": "Choć ścierał je wiatr i obmywał deszcz, nie stępił się sens ostrza. Wypełnię więc powierzone zadanie wedle zasady.\nFuu… Ishmael z Zespołu Dedukcji Terenowej działu LCD. Zgodnie ze zleceniem rozpoczynam chwytanie Zniekształcenia.",
+      "kr_sha256": "9930647a4a6a20d4391676c9c1f1ce6fa28dcc68320d838e624ebf3ae1bc9c03",
+      "en_sha256": "571c3cb199032e950448fe80f07b51c39f5ce33ca05d76d2c8a8f56ddd8bfa96"
     },
     "dataList[id=get_10815_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
-      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b",
-      "origin": "ai"
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_10815_1].dlg": {
+      "pl": "“Zniekształcenia występujące masowo mają wspólne…” wspólne…\nTsk… Na pewno widziałam to w instrukcji… Wspólne… Ach… Zapomniałam.",
+      "kr_sha256": "edf0f54bf0b01d318370b149bced679a0c7cf597d00806aaf98eb277a63c61f4",
+      "en_sha256": "a8465aaf2967a033c163766e4269797595548f011c707a51c7bad4e45c4b21fd"
     },
     "dataList[id=lobby_morning_10815_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
-      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4",
-      "origin": "ai"
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10815_1].dlg": {
+      "pl": "…Wciąż nie przywykłam, że wstaję o tak późnej porze, przewróciwszy się wpierw z boku na bok. Gdy żyłam w Rodzie Ostrza, od świtu ruszałam, dokąd nogi poniosą…\nTu, w LCD, jest jednak starsza koleżanka, której takie wczesne przychodzenie ciąży, więc staram się zjawiać w pracy punktualnie.",
+      "kr_sha256": "b80951c5d3c4d8dff6da9f8bff79b876650fa16641422f2d81ee1875bfd7b243",
+      "en_sha256": "db980f67785ef170739533fc945df8bea9025c061ad56d8b5bf39c630eec6640"
     },
     "dataList[id=lobby_night_10815_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
-      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982",
-      "origin": "ai"
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_10815_1].dlg": {
+      "pl": "Ach… Nie, pracy nie zostało. Może przez to, że uczę się nowych rzeczy, sen nie przychodzi, więc powtarzałam to, czego się nauczyłam.\nDroga zabójczyni, która mieczem toruje sobie ścieżkę, tak bardzo różni się od zasad tej firmy… Nauka chyba nie będzie krótka.",
+      "kr_sha256": "8b1495c6acf2fec0861ce0fe70da8beba4ba1a456d9ab3c2b655087d9b584bf3",
+      "en_sha256": "4dff71ee8744bd2192ed62e40b5dfcde4b2c71f51ed9f1ebea85cdfa682587ee"
     },
     "dataList[id=lobby_noon_10815_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
-      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d",
-      "origin": "ai"
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10815_1].dlg": {
+      "pl": "Uważam, bo nadmierne objadanie się czyni ciało ociężałym… ale nie tak łatwo za każdym razem odmawiać poczęstunku, którym częstują starsi koledzy.\n…A przede wszystkim w rodzinnych stronach nigdy nie miałam okazji skosztować czegoś tak słodkiego i smacznego, więc słowa odmowy nie chcą mi przejść przez usta.",
+      "kr_sha256": "8994c1e76c571fd30131b5db9fbf6ba82da67661bcd018d5942d977a98bd438d",
+      "en_sha256": "63d1bb4678cafc5a4182d934deaf4985d4de48a77b1292f547632f76c530fca9"
     },
     "dataList[id=neglect_10815_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
-      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd",
-      "origin": "ai"
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_10815_1].dlg": {
+      "pl": "Czy mógłby pan mówić z nieco większej odległości? Słyszałam, że tłoczenie się w kilka osób przed monitorem i gwar są zabronione.",
+      "kr_sha256": "c08a2345b433899612d39089997f8e95b5d63734717296237eed84d2701759b2",
+      "en_sha256": "e0cb75d75ae4b5b5a96ff5c1dd50bd275d9c8ac7188359a4dd8988e1f8275eca"
     },
     "dataList[id=smalltalk_10815_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
-      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
-      "origin": "ai"
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10815_1].dlg": {
+      "pl": "Umysł Przywódcy… wciąż się nie rozjaśnił. Rozmowę o Rodzie Ostrza i o S Corp.… nadal tylko odkłada.\nNie wiem, kiedy mu się poprawi… ale póki nie podejmie decyzji, trzeba trwać przy nim i go wspierać. A potem… nie wiem.",
+      "kr_sha256": "d4d6a7eace8ee5e01a86c6d9c5bbeff113b47342c9be50c20a03dad2f7f94c44",
+      "en_sha256": "38b7f670920990fd8dcd7b46b309ab2a09d2958a2a106cfb64bd78b1cb9a701b"
     },
     "dataList[id=smalltalk_10815_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
-      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
-      "origin": "ai"
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_10815_2].dlg": {
+      "pl": "Przyzwyczajenie to straszna rzecz. Gdy mieszka się w tak ciepłym kącie i co dzień przebywa wśród życzliwych starszych kolegów… nawet postanowienie, by wrócić do S Corp., powoli blednie.\nTym bardziej w takich chwilach… muszę starać się nie zapomnieć. O zamiarze, z którym opuszczałam S Corp.",
+      "kr_sha256": "bbd5bfa4d7764db47e1aa3556bfc659fbaf2a818f58dbd211f59ca872a1affc0",
+      "en_sha256": "36c6cd95eb0c988cf76d9cdadc3df30d97693395b3a8f496af3c2e6a92677252"
     },
     "dataList[id=smalltalk_10815_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
-      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
-      "origin": "ai"
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10815_3].dlg": {
+      "pl": "Ci, dla których liczyło się tylko wywijanie mieczem, odeszli od Przywódcy, a ci, którzy chcieli wrócić do S Corp., zginęli od jego miecza.\nZatem… dziś tylko ja jedna mogę z czystym sumieniem nazywać się Rodem Ostrza.",
+      "kr_sha256": "248673232085b14b81126ad83806885dc7bc7dc439ff7cf135ce211df3d13428",
+      "en_sha256": "73b13046393e3456c8ed752068af7e0a1dd28c1fc345ae1734c89051f229a26b"
     },
     "dataList[id=smalltalk_10815_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
-      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
-      "origin": "ai"
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_10815_4].dlg": {
+      "pl": "Już ręce-protezy od Zespołu Rozszyfrowywania Zjawisk były ponad miarę, a teraz dostałam jeszcze taki wspaniały miecz… Nie wyobrażałam sobie, że ktoś zdany na cudzą gościnę zazna takich względów.\nTrzeba się starać tyle, ile dostałam… nie, dwa razy tyle. …Nie chcę być kimś, kto lekce sobie waży doznane dobro.",
+      "kr_sha256": "a1bacb7a573a602c03317d423c59871c6b2c27921fd523fd095db9a70e9ad04a",
+      "en_sha256": "a72c7b408db08a4f227f06ee07efb3b2b96ce6d355a8364a56da2e298cc0eb1e"
     },
     "dataList[id=smalltalk_10815_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
-      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
-      "origin": "ai"
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10815_5].dlg": {
+      "pl": "Nie jestem tak silna jak starsi koledzy ani nie mam tak znakomitej intuicji i rozumu jak panna Moses.\nZasada zabójczyni. Wywijam mieczem po torze, którym szło moje życie, ścinam, co ściąć należy, i zabijam, kogo zabić należy. Czy to człowiek, czy Zniekształcenie.",
+      "kr_sha256": "75ef8e496a5c8a88ac78f0ba42e5c050fd881aea4932c9dc78047823fde0b452",
+      "en_sha256": "d97e7d3f3b62a2a22aa14809e92b62fa8990861f3e4d43525c37fd961950088d"
     }
   }
 }

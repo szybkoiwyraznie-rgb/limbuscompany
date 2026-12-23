@@ -1,99 +1,199 @@
 {
   "entries": {
+    "dataList[id=9SV-BAT16-01].desc": {
+      "pl": "Uczennica Serdecznego Palca - dołączenie",
+      "kr_sha256": "db18d18b803f6d529575e789a8f54d0fdd5b3b3f47e7f407db355eda456c68fd",
+      "en_sha256": "db18d18b803f6d529575e789a8f54d0fdd5b3b3f47e7f407db355eda456c68fd"
+    },
     "dataList[id=9SV-BAT16-01].dlg": {
       "pl": "Fascia lubi pospać. Dlatego trochę się spóźniłam.",
       "kr_sha256": "6dc8d473f55a5a050e914c163126af1798c9bbd6f7fc8a10443ae757ca52a774",
       "en_sha256": "bf6c1e571a82a317bdb3819cc50c23827bf3aab52a35bbec1593e9a0ac9d9249"
+    },
+    "dataList[id=9SV-BAT16-05-1].desc": {
+      "pl": "Uczennica Serdecznego Palca - przy użyciu 131904, 1",
+      "kr_sha256": "a7139ce8c8a02dccd73159bff6164b8190ffd1fd8f18b5ac74464f5c76d12f29",
+      "en_sha256": "a7139ce8c8a02dccd73159bff6164b8190ffd1fd8f18b5ac74464f5c76d12f29"
     },
     "dataList[id=9SV-BAT16-05-1].dlg": {
       "pl": "Ten materiał mi się przyda.",
       "kr_sha256": "32c4617f080c17bd06f3c0584f3718c461ca8b7b3c02e101a0ec67a564f13311",
       "en_sha256": "fbb3889901faa246127672cf5620bcfbc9233734e6eef387bffc30d3ef298209"
     },
+    "dataList[id=9SV-BAT16-05-2].desc": {
+      "pl": "Uczennica Serdecznego Palca - przy użyciu 131904, 2",
+      "kr_sha256": "0bc9ee7e14c286dbd5b4e79f8a421fc29c1471671fc814c02753a104534461cf",
+      "en_sha256": "0bc9ee7e14c286dbd5b4e79f8a421fc29c1471671fc814c02753a104534461cf"
+    },
     "dataList[id=9SV-BAT16-05-2].dlg": {
       "pl": "Grubość naczyń krwionośnych całkiem niezła.",
       "kr_sha256": "8db6a74a1f83ede85678a7d6f55076695a7930ae8266671c787fc773befac20c",
       "en_sha256": "b90388e688146616def1154391fbc9c01a297ef98c1874e4cceb191be6e19f95"
+    },
+    "dataList[id=9SV-BAT16-06-1].desc": {
+      "pl": "Uczennica Serdecznego Palca - przy użyciu 131905, 1",
+      "kr_sha256": "d54e9fb57bff3dbae750436f5ddd90e8e4820e5dbab4f34ec156b3c299a085aa",
+      "en_sha256": "d54e9fb57bff3dbae750436f5ddd90e8e4820e5dbab4f34ec156b3c299a085aa"
     },
     "dataList[id=9SV-BAT16-06-1].dlg": {
       "pl": "Jeszcze niedokończona.",
       "kr_sha256": "bba01ab62b152f9184f5e14b60faca11153f5cdc2b5917d3aa92c869da2ec99b",
       "en_sha256": "128fcadbb447246e8ce926cee4e56d2c5b4166cc8d8ba84bdf82c33fa19217b9"
     },
+    "dataList[id=9SV-BAT16-06-2].desc": {
+      "pl": "Uczennica Serdecznego Palca - przy użyciu 131905, 2",
+      "kr_sha256": "3bbc150bac30e98ac1022cdb1483002920e84a454dcec7bdf9b3d5f88389dc18",
+      "en_sha256": "3bbc150bac30e98ac1022cdb1483002920e84a454dcec7bdf9b3d5f88389dc18"
+    },
     "dataList[id=9SV-BAT16-06-2].dlg": {
       "pl": "Rama z moich kości, wypełnienie z mojego ciała. Sztuka zewnętrznej formy.",
       "kr_sha256": "78e3398a6e59823809176f611525220b9aa490d3084368836ff9f8e51bb28459",
       "en_sha256": "05b0483ba14312e8eecb89b2f4af24fa87ec8c4337f181ca9f2c723d2fc0c616"
+    },
+    "dataList[id=9SV-BAT16-07].desc": {
+      "pl": "Uczennica Serdecznego Palca - na koniec ataku osłabioną wersją 131905",
+      "kr_sha256": "12ece1689eb46f3ff6090d19c182faee30c56fd45b49d2250c5c26baa2242555",
+      "en_sha256": "12ece1689eb46f3ff6090d19c182faee30c56fd45b49d2250c5c26baa2242555"
     },
     "dataList[id=9SV-BAT16-07].dlg": {
       "pl": "Non è bello. Nie o to chodzi.",
       "kr_sha256": "5d348f5868ce9617f613466f754c8a6e8b881dc92bf805cff660470322d6b412",
       "en_sha256": "bbbe4778b12205375f393507ca011f8ce46f1c94527a8336c23f0a96ac5fa408"
     },
+    "dataList[id=9SV-BAT16-08].desc": {
+      "pl": "Uczennica Serdecznego Palca - przełamanie na początku tury po ataku osłabioną wersją 131905",
+      "kr_sha256": "b399c306782b30ac18d7370f7f7bdbcae36b89f032164d8b4eee5c66ce2742cf",
+      "en_sha256": "b399c306782b30ac18d7370f7f7bdbcae36b89f032164d8b4eee5c66ce2742cf"
+    },
     "dataList[id=9SV-BAT16-08].dlg": {
       "pl": "Nie da rady. Stanąć w takim stanie przed publicznością to nietakt.",
       "kr_sha256": "c2878b00625ddad9e81d7c9a57c67deeb75118e16503c2ec01d97d69a0048eeb",
       "en_sha256": "6f7df4b85e80a39064f1be8084310e59f00fac3355f5d7131e056c662c193e4a"
+    },
+    "dataList[id=9SV-BAT16-09].desc": {
+      "pl": "Uczennica Serdecznego Palca - na początku tury z założoną 131907",
+      "kr_sha256": "76f916874c9fe6000d6a4709b944ce526474031a8502183394e2d713e350c085",
+      "en_sha256": "76f916874c9fe6000d6a4709b944ce526474031a8502183394e2d713e350c085"
     },
     "dataList[id=9SV-BAT16-09].dlg": {
       "pl": "Chwileczkę… Ręce precz od Fascii. Tylko oglądać.",
       "kr_sha256": "c342352dcd05907cdd4ac9aae3bec0dadc4c23b38579f3ce0d33ea0e83121514",
       "en_sha256": "1605c585e47593912109447b40f0fe919936d09f4a321a86621b15cb93ed1b7f"
     },
+    "dataList[id=9SV-BAT4-03].desc": {
+      "pl": "Uczeń Małego Palca - na początku tury z pierwszym użyciem Umiejętności 3",
+      "kr_sha256": "36e42839775d65ee425d0204d9f2aeea6c5fcdf7738ae9972fd334dcab1edfb7",
+      "en_sha256": "36e42839775d65ee425d0204d9f2aeea6c5fcdf7738ae9972fd334dcab1edfb7"
+    },
     "dataList[id=9SV-BAT4-03].dlg": {
       "pl": "Ten miecz nie dorównuje oryginałowi, lecz bezmiernie go przypomina. Uniżenie zademonstruję.",
       "kr_sha256": "a58a2689ccad0c0a62560b3b9300e7b69a897297823836ba8bc5da3a165db5a4",
       "en_sha256": "f8d26d4f1a9cccac905d98a533956103c93b8b09567e1f877d3ec346f16dfe9b"
+    },
+    "dataList[id=9SV-BAT4-04].desc": {
+      "pl": "Uczeń Małego Palca - odwrót",
+      "kr_sha256": "7e9cf2f6fd29bcfc255a589f7e7f3a02fb154b831dd23c6cb9462210bfa29b74",
+      "en_sha256": "7e9cf2f6fd29bcfc255a589f7e7f3a02fb154b831dd23c6cb9462210bfa29b74"
     },
     "dataList[id=9SV-BAT4-04].dlg": {
       "pl": "Uniżony sługa spełnił swą rolę, przeto pozwolę sobie się oddalić.",
       "kr_sha256": "6064e5079087426906cb74f0234a80b70795a0a08a1e0914acbfcc35a97d449f",
       "en_sha256": "d3423a12a00b7719dcaffbecc51243bfb9b49cdeb2a39a5679c6eb723201310a"
     },
+    "dataList[id=9SV-BAT7-01-1].desc": {
+      "pl": "Uczeń Kciuka - Umiejętność 4 (superatak)",
+      "kr_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776",
+      "en_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776"
+    },
     "dataList[id=9SV-BAT7-01-1].dlg": {
       "pl": "Palermitańska technika rozbioru. Sezionatura di Cervo!",
       "kr_sha256": "bbcc91b0c37a9ffeb6cf46e37f0c15b6cc20ce87698fc5f76f6f0bd815a3f24f",
       "en_sha256": "74aace25fb81816ed97e0f446a53c9044e87a2133f25fcb2ff0feaad8166e5c9"
+    },
+    "dataList[id=9SV-BAT7-01-2].desc": {
+      "pl": "Uczeń Kciuka - Umiejętność 4 (superatak)",
+      "kr_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776",
+      "en_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776"
     },
     "dataList[id=9SV-BAT7-01-2].dlg": {
       "pl": "Pokaz zakończony.",
       "kr_sha256": "78316468ee586ec4c9e684354057ea5f75173a68baaccb7abfca5a20fd420d0e",
       "en_sha256": "8607e18b9e423821600c7cebbad251a9947988b1572b759795e8e9db5b7c792b"
     },
+    "dataList[id=9SV-BAT7-01-3].desc": {
+      "pl": "Uczeń Kciuka - Umiejętność 4 (superatak)",
+      "kr_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776",
+      "en_sha256": "888336769fe733cc6d5042d93f79a7cb64f3bf8c26a923285b4ab11911fdc776"
+    },
     "dataList[id=9SV-BAT7-01-3].dlg": {
       "pl": "Proszę przyjrzeć się temu kątowi, szybkości i precyzyjnemu torowi… i sobie przypomnieć.",
       "kr_sha256": "2d9cb1695c6b27183398326a7879f35911d98264ddd9659a1ab63eab634d8da0",
       "en_sha256": "82a18f62745d427ea8fc421a45ae7715523fd2e206393b3ff5dcc5acd00edb71"
+    },
+    "dataList[id=9SV-BAT7-02].desc": {
+      "pl": "Uczeń Kciuka - po przegranym starciu umiejętnością 130604",
+      "kr_sha256": "70e4633386e8fe6a182f67517028bbd0f565ea2f87324965de2b14151df37ce8",
+      "en_sha256": "70e4633386e8fe6a182f67517028bbd0f565ea2f87324965de2b14151df37ce8"
     },
     "dataList[id=9SV-BAT7-02].dlg": {
       "pl": "Wciąż nie jestem doskonały, niestety.",
       "kr_sha256": "b1da6c907a8cde6dd271adaa8b1dd50ecc6caf5e1dd59600447cfef136a155da",
       "en_sha256": "615abbf7e4fa1718a3f07c9a13aea5b1f8d3d8d7c89e701187de3a916f694a55"
     },
+    "dataList[id=9SV-BAT7-03-01].desc": {
+      "pl": "Uczeń Kciuka - po aktywacji wzorca namierzania celu",
+      "kr_sha256": "4def48b77f7cf5f5637d560f7465470925921da9395d58518d81a88249705633",
+      "en_sha256": "4def48b77f7cf5f5637d560f7465470925921da9395d58518d81a88249705633"
+    },
     "dataList[id=9SV-BAT7-03-01].dlg": {
       "pl": "Po jednym, spokojnie.",
       "kr_sha256": "e3da5f326af8330420d4a79ee544bda92cad2839c1ce7d0fd93e00dea42efa11",
       "en_sha256": "46efe59657547c4259032c41f4b3087e8703cd040a79ab0a449f21839858f9a2"
+    },
+    "dataList[id=9SV-BAT7-03].desc": {
+      "pl": "Uczeń Kciuka - po aktywacji wzorca namierzania celu",
+      "kr_sha256": "4def48b77f7cf5f5637d560f7465470925921da9395d58518d81a88249705633",
+      "en_sha256": "4def48b77f7cf5f5637d560f7465470925921da9395d58518d81a88249705633"
     },
     "dataList[id=9SV-BAT7-03].dlg": {
       "pl": "W pojedynku jeden na jednego przewagę mam ja, adept stylu palermitańskiego.",
       "kr_sha256": "0814eb851baa817c601b01e1b999785c4e0981a596a85c6820f001e0ebd50a3d",
       "en_sha256": "86898a43412d09fd8fb235751c9bd5601ad7e92d801a10df8ecf15b06f7e46dc"
     },
+    "dataList[id=9SV-BAT7-04].desc": {
+      "pl": "Uczeń Kciuka - namierzanie celu: wygrane starcie z wrogiem z największą liczbą ładunków Wzmagający się Pojedynek",
+      "kr_sha256": "5b4d4669f2d6891613fa1f4d3928b3a7ad68ff1256b3e7427bc927df4bfa815a",
+      "en_sha256": "5b4d4669f2d6891613fa1f4d3928b3a7ad68ff1256b3e7427bc927df4bfa815a"
+    },
     "dataList[id=9SV-BAT7-04].dlg": {
       "pl": "Wyborne umiejętności, ale już zaczynam je rozpoznawać.",
       "kr_sha256": "3cdf0e31ac335d091a100b2e49bf2e36cc07ad573e7a9d1a299bcd018ccd29a5",
       "en_sha256": "48d2b87c2ec8095e283bb77b41e388f552ee57dec822b9e76d7d02852c3c86cb"
+    },
+    "dataList[id=9SV-BAT7-05].desc": {
+      "pl": "Uczeń Kciuka - gdy Tożsamość ginie od lalki Serdecznego Palca",
+      "kr_sha256": "f1501d02ce398a844e2fde68df892f27654fa33109443dbf7ea3324c3d15fec7",
+      "en_sha256": "f1501d02ce398a844e2fde68df892f27654fa33109443dbf7ea3324c3d15fec7"
     },
     "dataList[id=9SV-BAT7-05].dlg": {
       "pl": "…To pożyczone narzędzie, ale przydaje się bardziej, niż sądziłem.",
       "kr_sha256": "0a005010d10aa6aec3af58387f736eff1a8cd86b9f447f7adb7326bbb2c6866d",
       "en_sha256": "719303e349b9d5ff7870cc463294edc3e95000ffd71aca0d228390e25e7c8f43"
     },
+    "dataList[id=9SV-BAT7-06].desc": {
+      "pl": "Uczeń Kciuka - po wygranym starciu z Ryōshū",
+      "kr_sha256": "e9c2fb0d5f94648818c3a4c7adf406a7f5b91aadf06cff7e1220f1f85b8d1db1",
+      "en_sha256": "e9c2fb0d5f94648818c3a4c7adf406a7f5b91aadf06cff7e1220f1f85b8d1db1"
+    },
     "dataList[id=9SV-BAT7-06].dlg": {
       "pl": "Nie tak. Proszę spojrzeć na moją postawę i spróbować jeszcze raz.",
       "kr_sha256": "c9a96d6cc5a726dd0af80fe25b13853fea9cdcef29d4ffb6a2bbf79034056d1a",
       "en_sha256": "e86d25ac8f02b832323479d66e195165adf23f7b5bff105ecf4bd2fbdf05ed2e"
+    },
+    "dataList[id=9SV-BAT7-07].desc": {
+      "pl": "Uczeń Kciuka - po przegranym starciu z Ryōshū",
+      "kr_sha256": "a974c450bdf9ec3462fb07c6e8f2ac7a10a84cf29046bc1be08552017e9339fc",
+      "en_sha256": "a974c450bdf9ec3462fb07c6e8f2ac7a10a84cf29046bc1be08552017e9339fc"
     },
     "dataList[id=9SV-BAT7-07].dlg": {
       "pl": "Wybornie. Ale postawę wciąż trzeba poprawić…",

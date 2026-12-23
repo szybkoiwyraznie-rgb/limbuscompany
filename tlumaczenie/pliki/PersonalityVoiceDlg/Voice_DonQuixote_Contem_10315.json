@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10315_1].dlg": {
+      "pl": "…Bluźnierstwo.",
+      "kr_sha256": "d274457b8dd34f0af3007ae528ee42336937b09ed1f4099ec22ae294a159eb2a",
+      "en_sha256": "537ac61e3fc7a2c5b64a542602000c071af961d2399d75bae677d96dd3f41c9f"
+    },
     "dataList[id=battle_clear_10315_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10315_1].dlg": {
+      "pl": "Choć wielu padło na posadzkę, nie trapcie się próżno. Dom Towarowy Sisyphe pamięta każde cierpienie, które znieśliśmy…\nI polegli z Le Noir, jako tkanina i jako filary… przyczynią się do tkania wieczności.",
+      "kr_sha256": "3dc4be5f2387ee7bd7759037f4e9d7083ba71efb16287024e19195050bd0fc50",
+      "en_sha256": "d1ef72a41b5716c5df0d525b697984ad51449e81bf0b740936fbfbc89a865b25"
     },
     "dataList[id=battle_clear_ex_10315_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10315_1].dlg": {
+      "pl": "…Koniec ładu pełen i przeznaczeniem naznaczony. Czyżby Czarny Bóg i to zawczasu urządził?",
+      "kr_sha256": "8330672fa0063d99d88d2ec03ab35cc3b372323a0a86266a1d8bc79354964738",
+      "en_sha256": "8efba25e467a480862b0fe2c0899754ac7f1de9bb77c0c4598457aa8e994cd0f"
+    },
     "dataList[id=battle_dead_10315_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10315_1].dlg": {
+      "pl": "I ja… zostanę zachowana…",
+      "kr_sha256": "fbc1b05b8fe3dc1f4a61d723ce93c7c71b2fdce44acc14c1b30dd6e72efaf41d",
+      "en_sha256": "61a217c0b6b39063818f034a585aad7168c9024939c2a38ba3e4c84715dd6324"
     },
     "dataList[id=battle_defeat_10315_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10315_1].dlg": {
+      "pl": "Ja… szłam za nieomylnym ładem i nie łamałam reguł…\nNawet jeśli strzec ich… miało kosztować… życie…",
+      "kr_sha256": "222581b2e83bfa06168b693102fef9e6fbdee8f6b7dc8d157e833862ab4bb8a3",
+      "en_sha256": "75a3f69ab7db9780bf48b7473076ae55f5de3cec10b239d0286521adf756b78d"
+    },
     "dataList[id=battle_endcommand_10315_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10315_1].dlg": {
+      "pl": "Ja stanę przed wami.",
+      "kr_sha256": "0830d337a1bee3f4c87da134c2544e21c2d308c0b23cae308bd3d250d37b3282",
+      "en_sha256": "15a6aa11efd292c878b06f028f0b225fc576fb49fff43cb29003d057a101da82"
     },
     "dataList[id=battle_enemy_break_10315_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10315_1].dlg": {
+      "pl": "Zamilknij i patrz.",
+      "kr_sha256": "cb2af71f705be527b491388626d52d10abf26fba7a101dc04e24a873edb43595",
+      "en_sha256": "2f93e43a23987f6527a49c3a824b9c0bbc0175199b2648d33537e922e9b3924e"
+    },
     "dataList[id=battle_kill_10315_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10315_1].dlg": {
+      "pl": "Oto kara Boża.",
+      "kr_sha256": "3c8f39515e89fd3561dd9c55504978ef4d60f18acb85e6d69310c82194fdaeec",
+      "en_sha256": "eb0dfdf656c3db99ab4ee90b0521d3ffbb504acaeca15e3e84e2d62232ca2f09"
     },
     "dataList[id=battle_select_10315_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10315_1].dlg": {
+      "pl": "Cicho. Zamilknij i patrz. Oto czas, gdy Czarny Bóg ześle nam swój Głos.",
+      "kr_sha256": "97533bdf92da87a899b54acf1552099d1d439864550d0208a0bdfa12640c71e3",
+      "en_sha256": "25540317c089869d441e68bd084d2f41219bd7b90fcfad83486915f7817debec"
+    },
     "dataList[id=battleentry_10315_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10315_1].dlg": {
+      "pl": "Ustąpcie z drogi. Wówczas nie podam w wątpliwość waszej sprawiedliwości.",
+      "kr_sha256": "b622c60299d67b1fd5dc4bcaddf280554558c9cdaede780f5ad844cdeb0b8b15",
+      "en_sha256": "b1410aed4e5084820cd4fb664e8a5b412e1b86ba10607a0339dd66e76cf262bb"
     },
     "dataList[id=choice_fail_n_10315_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10315_1].dlg": {
+      "pl": "Kto zderzył się z niedolą, temu szczęście już blisko.",
+      "kr_sha256": "c3b599142403bbc692ffb073a5ff0157fceaf95108a6e2ce708b9ef663daa8df",
+      "en_sha256": "22b083986effbd18c186f8bb28c07afd9cd5cf728921f39871ff630d5fc4df86"
+    },
     "dataList[id=choice_success_p_10315_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10315_2].dlg": {
+      "pl": "Gdy Czarny Bóg nas strzeże, nie zaznamy wahania ani porażki.",
+      "kr_sha256": "5a58ace587cbd868efefc020b7ddf0451cfc315288ea68388624d5aaf2153a11",
+      "en_sha256": "798a10143f723687f5cc61f054c212e630dd785695de873466ab05902c631f41"
     },
     "dataList[id=formation_10315_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10315_1].dlg": {
+      "pl": "Kto chwycił młot, temu uderzać przystoi.",
+      "kr_sha256": "42b863a6deaf802338577bb9a1545c207ae95c73d1cfad2cb38f393d0c327c39",
+      "en_sha256": "20cc72cc0f4ad02baf3979654e867bbe74870cadbd9e1011538343db8c1c6781"
+    },
     "dataList[id=gacksung_10315_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10315_1].dlg": {
+      "pl": "Wedle proroctwa sen Le Rouge zbrukany zostanie złem. Na waszym chciwym, wygłodniałym śnie ustawię gwoździe… i uderzę z całej siły.",
+      "kr_sha256": "112086c8bb7ee5a243b46f6eb834cfd8685577c9aef63c4e2a93d77e09aaa3fe",
+      "en_sha256": "3257a63ebda0292385842c617553290c63d432526d2ad64944e879bf0dbebee4"
     },
     "dataList[id=get_10315_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10315_1].dlg": {
+      "pl": "I rzekł Bóg: wygoda niechaj przypadnie Le Noir, a trud i młot mnie, menedżerce marki.\nDzierżąc ów słuszny obowiązek, pytam cię: czy jesteś tym, który przestrzega reguł… czy tym, który je burzy?",
+      "kr_sha256": "34dceebcfa36c28b4754ee0d6d1ea3e555f6fe62d49c98855dd0a3deaf3ab974",
+      "en_sha256": "a68239cc3ac27c5dc9ed8ef6fc236795871768bb95a41764d614803717e8d6f9"
+    },
     "dataList[id=lobby_morning_10315_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10315_1].dlg": {
+      "pl": "Oto nastał nowy sezon. I tym razem kroczmy sprawiedliwie i mężnie, nie ugiąwszy się przed żadną przeciwnością,\nby setki milionów klientów tego domu towarowego wznosiły wzrok ku modzie Le Noir.",
+      "kr_sha256": "6a577d89ec9141fa7fb86b6d61acb8c09d94ec55b8beac70ad326678e26e73b1",
+      "en_sha256": "cd493fe128707d552a95571ec6b25d565f0405e1e44115e2b682b46ac7088435"
     },
     "dataList[id=lobby_night_10315_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10315_1].dlg": {
+      "pl": "…Rychło koniec sezonu? Tyle krążyłam, że zbroja, którą cię przyodziałam, już cała się wytarła.\nKrawcowa zapewne ma pełne ręce roboty… Gdy skończę dzisiejsze obowiązki, udam się na czwarte piętro, przeto nie smuć się zanadto, Rosynancie.",
+      "kr_sha256": "3e56b6768180a55f8d59b87234c2cd318666ec489d43bf111c602d30fa3800f6",
+      "en_sha256": "38a6eace3d3e6142a8a896d487707a8a8940f1dab68cd5eca7d580df4a8aaa5f"
+    },
     "dataList[id=lobby_noon_10315_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10315_1].dlg": {
+      "pl": "Gdy promienie słońca mocnieją, plączą mi się przed oczami ohydni ludzie z Le Néant. Prawdziwy ich cel nie różni się od celu Le Rouge… lecz nie chcę poświęcać zbyt wiele uwagi próżniakom, co jeno wygrzewają się w świetle.",
+      "kr_sha256": "e03d98a659e8cc5c73620fdbd729fe1ffb602113b1220e77e721c206073f1b0c",
+      "en_sha256": "4ddabacec0103c0aaab91f98262fb3bb691bb836d9a71358bbc477b672fe0cd4"
     },
     "dataList[id=neglect_10315_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10315_1].dlg": {
+      "pl": "…Cicho dziś w sklepie. Głosie… dokądże odszedłeś, porzuciwszy Le Noir?",
+      "kr_sha256": "70ecd11a9e20ce1e35933673130dded943b8c1e9c38b3a6aee755b0f034c4abc",
+      "en_sha256": "9167d7e33f01e2d3b39f5cbf4b086ae3acff17391430c3d4982a81027995feb5"
+    },
     "dataList[id=smalltalk_10315_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10315_1].dlg": {
+      "pl": "Odkąd oddałyśmy Dział luksusowy ludziom z Le Rouge, renoma nasza z dnia na dzień podupada… W takie sezony skutkowało podnoszenie prestiżu marki i jej rzadkości.\n…Dla zachowania wartości ogłaszam szeroko zakrojone wycofanie towaru. Najpierw, wedle porządku, odebrać odzienie sprzedane ludziom z Le Kaki.",
+      "kr_sha256": "d7bb93314626f4bf43c77ce064947389db7917c316d7efaf5202a15f1f527601",
+      "en_sha256": "52242a704a2198c396f79b73ee9750bd4c05673aac17553c42fed24457eadeae"
     },
     "dataList[id=smalltalk_10315_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10315_2].dlg": {
+      "pl": "Utraciłyśmy pozycję na drugim piętrze, lecz nie smućcie się zanadto. Czyż chwała Le Noir mieszka jeno w Dziale luksusowym?\nJako menedżerka marki przygarnę i tych z Le Noir, którym brak szlachetności, i pomogę im dążyć do mody godnej Le Noir. Wy zaś czyńcie, co w waszej mocy.",
+      "kr_sha256": "55dc45915c434861081d334cb2f5b238c6f0e99810f6e9428daa4aa04af712e4",
+      "en_sha256": "6a6b4937d6d37f2e8df771a5ff05cc8a288cd85645a61469a9dd15a5046e42eb"
+    },
     "dataList[id=smalltalk_10315_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10315_3].dlg": {
+      "pl": "Mam już Głos, któremu służę. Dziękuję ci za ciepłe pocieszenie, lecz… wierności nie porzucę.\nNawet jeśli Czarny Bóg nie dostrzeże mej pobożności.",
+      "kr_sha256": "65007a59a82f07ecc0611b587fde0b750620b4730e304519980b7f75d3387214",
+      "en_sha256": "1389f9b7e7824f411dad8f8ff5e89c38e0fbabcbf8878f155b547fbdfce5d049"
     },
     "dataList[id=smalltalk_10315_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10315_4].dlg": {
+      "pl": "Że Głos dziwnie zgoła nie zważa na igraszki ‘fałszywego boga’… to chyba nie jest moje urojenie.\nCzyż i ten ład, co wciąż się rozprzęga, jest jeno okruchem przeznaczenia… czy może i to próba mej godności? Ech. Najpierw trzeba uporządkować ten zamęt w głowie.",
+      "kr_sha256": "06dc5f1ee5249106e645de57465165da6efe1bbe29aa6817a1198716955994ae",
+      "en_sha256": "586e1905300973fdb0850fa73b6e840c6a70c438ec7e97189b6a67ec162d10a9"
+    },
     "dataList[id=smalltalk_10315_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10315_5].dlg": {
+      "pl": "Uczyniłam to po cichu, nie powiadamiając nawet menedżerów pięter… a mimo to Złoty Kłębek, który miał trafić do Krawcowej, wpadł w ręce Le Rouge.\nJeśli pogłoska nie wyciekła, czyżby jakiś fałszywy bóg podejrzał proroctwo?",
+      "kr_sha256": "c0dc3c6745b9d128683cf93fd8e935d4d54ccafd5217e3c062f4c9bec2b432f8",
+      "en_sha256": "7c9d161854b4fea4adfc97f60c41a5252896d75fd0338ef9e2010ec04ca9ea55"
     }
   }
 }

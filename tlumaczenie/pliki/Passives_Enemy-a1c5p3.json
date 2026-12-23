@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9009801].desc": {
-      "pl": "Początek tury: zyskuje Poziom Ataku i Poziom Obrony w liczbie równej liczbie żyjących sojuszników (nie licząc tej jednostki)",
+      "pl": "Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)",
       "kr_sha256": "e14906609fa2adff65811906d7bc9949a19825bceac97ee9cdeef4fd0f8eb129",
-      "en_sha256": "e3f8dee5771eeb3fd23873d7756f2f9ef3902f872b71ecb5ca87f1de418a65c2",
-      "origin": "ai"
+      "en_sha256": "e3f8dee5771eeb3fd23873d7756f2f9ef3902f872b71ecb5ca87f1de418a65c2"
     },
     "dataList[id=9009801].name": {
       "pl": "Stłumione zblaknięcie",
@@ -12,10 +11,9 @@
       "en_sha256": "ec269a88e8e20282746414d27aee199a834f1405e11168a76504c062d268f3a2"
     },
     "dataList[id=9009802].desc": {
-      "pl": "Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.",
+      "pl": "Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.",
       "kr_sha256": "a53cfd7db80613aaa75aea2953e1d2e8857b115a0d2fa5d645cf776b25450ac5",
-      "en_sha256": "db31ea590e0fc56a0053b286c9b930d20fbc013f8a86ac8924bf873d2a33e0a5",
-      "origin": "ai"
+      "en_sha256": "db31ea590e0fc56a0053b286c9b930d20fbc013f8a86ac8924bf873d2a33e0a5"
     },
     "dataList[id=9009802].name": {
       "pl": "Rozkazy pani kapitan",
@@ -23,10 +21,9 @@
       "en_sha256": "5ce0a08d3450c334dbec5f830cdf4aac21924c0c1158976442e10ed9ec94d5bf"
     },
     "dataList[id=9009803].desc": {
-      "pl": "Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)",
+      "pl": "Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)",
       "kr_sha256": "e56a467be715f0ee8d6ff8ca4cd6aadf7eae5cdc72ada022185ddb9dcdf53410",
-      "en_sha256": "6d99b6ed3d4dfd0a653c1f98cab7ce2b432152008782df4a88c561619e808fa7",
-      "origin": "ai"
+      "en_sha256": "6d99b6ed3d4dfd0a653c1f98cab7ce2b432152008782df4a88c561619e808fa7"
     },
     "dataList[id=9009803].name": {
       "pl": "Wstrzyknięta nienawiść i wrogość",
@@ -34,10 +31,9 @@
       "en_sha256": "1f00596ee7634f00cf86c70c969bb0c0acaf949da4a7e7d7ab84cdced8f798db"
     },
     "dataList[id=9009804].desc": {
-      "pl": "Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.",
+      "pl": "Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.",
       "kr_sha256": "f7961a1c92bb6648dbdbe2c8cf0e0b5e3b4bed75200771081d1b7180d8cd7c31",
-      "en_sha256": "bdfa67cd825e01a6c8a73b116acb863e1126081b27be9875a930c76fbf420406",
-      "origin": "ai"
+      "en_sha256": "bdfa67cd825e01a6c8a73b116acb863e1126081b27be9875a930c76fbf420406"
     },
     "dataList[id=9009804].name": {
       "pl": "Nadciągające zblaknięcie",

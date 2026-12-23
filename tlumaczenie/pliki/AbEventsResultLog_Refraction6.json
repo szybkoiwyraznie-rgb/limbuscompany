@@ -56,7 +56,7 @@
       "en_sha256": "ea9fdb2eeb7a9f35a3200b8bf5a01e95887d52397b5ea1c979af9ebafdbf4167"
     },
     "dataList[id=956401_1].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Przeszłość’:\n\n“Przy każdym ataku na Motyla Splątanych Żywotów rośnie moc i liczba Oparzenia Grzesznika”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Przeszłość’:\n\n“Przy każdym ataku na Motyla Splątanych Żywotów rośnie moc i licznik Oparzenia Grzesznika”",
       "kr_sha256": "d57cde3e53f8921c1933bb58b00a72945ae0cd50668f94c76447d06e9b9190bf",
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0"
     },
     "dataList[id=956501_1].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Teraźniejszość’:\n\n“Gdy Motyl Splątanych Żywotów zada trafienie krytyczne, liczba Oddechu nie spada; na początku tury moc i liczba Oddechu mocno rosną”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Teraźniejszość’:\n\n“Gdy Motyl Splątanych Żywotów zada trafienie krytyczne, licznik Oddechu nie spada; na początku tury moc i licznik Oddechu mocno rosną”",
       "kr_sha256": "f11558875b954f31eb224ed4f6ec5052afc8849817ee265ffbb9a3b76061a355",
       "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7"
     },
     "dataList[id=956601_1].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Przyszłość’:\n\n“Na początku tury liczba Krwawienia Grzeszników rośnie”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 1. efekt pasywki ‘Przyszłość’:\n\n“Na początku tury licznik Krwawienia Grzeszników rośnie”",
       "kr_sha256": "b5404955108e82f887274c412ac2d058a9ab23414e454f4c7907227cbcfc8298",
       "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c"
     },

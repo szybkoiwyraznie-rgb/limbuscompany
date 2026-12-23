@@ -226,6 +226,13 @@ class StoryToolsTests(unittest.TestCase):
             "Hell’s Chicken": "Hell’s Chicken",
             "S.E.A.": "S.E.A.",                                  # skróty z kropkami nietknięte
             "Kumo no ito · oti on akA": "Kumo No Ito · Oti on AkA",  # „on” to przyimek
+            # interpunkcja wokół słowa zostaje na miejscu (E-135: wcześniej ginął
+            # znak wiodący, a ostatnia litera się dublowała — „Nocne” → „Nocnee”)
+            "„Nocne Zamiatanie”": "„Nocne Zamiatanie”",
+            "(Special Attendance) Event": "(Special Attendance) Event",
+            "\"Hell's Chicken\"": "\"Hell's Chicken\"",
+            "…Zatem, świat": "…Zatem, Świat",
+            "„a tale of two cities”": "„A Tale of Two Cities”",
         }
         for source, expected in cases.items():
             self.assertEqual(build_profiles.title_case(source), expected, source)

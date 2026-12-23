@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8161].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8161].name": {
       "pl": "Peccatulum Irae typu 3",
@@ -12,16 +11,14 @@
       "en_sha256": "48bdfc7873816edfc49f28eef9f39b180e48cac8a71e9e03c688917fdb50e875"
     },
     "dataList[id=8161].storyList[level=1].story": {
-      "pl": "… Hah, jeszcze większa wersja tych łajdaków, co.\n\nTen drań… urósł, jakby przeszedł ulepszanie ciała albo coś.\n\nTeraz zamiast dziobać nas dziobem, dźga nas rękami zmienionymi w rogi.\n\nGdy trafia, to wkurza tak samo jak poprzednio, ale… czerwona woda jest teraz gorąca jak lawa. To kolejny poziom trudności.\n\nGdy wbija w ziemię, z ziemi wybuchają filary ognia. Teraz rozumiem, czemu chłopaki z Zakamarków mówią, że śmierci od ognia unikać należy za wszelką cenę.\n\nCi dranie ciągle… stają mi na drodze. Pałą na mnie krwistoczerwonymi oczami, buchają płomieniami z wierzchu głowy…\n\nCzego on w ogóle ma tak szaleć?\n\nTo ja jestem sfrustrowany. To… to obrzydliwe uczucie, jakbym miał zaraz pęknąć. Jakbym był uwięziony.\n\nPatrz, nie mam nawet czasu trwonić go na pisanie takich chłamów…\n\nMuszę iść. Tuż przede mną jest— (Dalsza część dziennika trwa, lecz cokolwiek tam było, uległo zwęgleniu i jest nieczytelne.)",
+      "pl": "…Ha, już myślałem, że po wszystkim, a tu wyskakuje jeszcze silniejszy.\n\nTen gnój… urósł, jakby przeszedł augmentacje.\n\nTeraz zamiast wbijać dziób, wpycha łapy, które zmieniły mu się w rogi.\n\nJak oberwiesz, wkurza tak samo jak wcześniej, ale czerwona ciecz zrobiła się jak lawa, więc jest o wiele trudniej.\n\nCoś chyba wstrzykuje też w ziemię, bo buchały płomienie; już rozumiem, czemu w Zaułkach mówili, że jak już masz zdechnąć, to byle nie w ogniu.\n\nCiągle zastawia drogę wielkimi łapskami i ogniem, gapi się przekrwionymi ślepiami, a potem zieje ogniem z łba…\n\nNie wiem, czemu to on się tak gorączkuje.\n\nTo ja tu jestem tym, kto się niecierpliwi… kto nie wie, co robić… kogo zaraz rozsadzi.\n\nNie mam nawet czasu na takie notatki…\n\nMam coś do zrobienia, natychmiast. Teraz, tuż przede mną…(Dalej chyba coś było napisane, ale spłonęło i nie da się tego odczytać.)",
       "kr_sha256": "2d8d9b9aecde723d4fd8e1f3b3422301295f48dd9bcc66860a2841a2da625f03",
-      "en_sha256": "e531497a91a61b814e8086262404a6e945c10d70a87796a1f8616596c000b39e",
-      "origin": "ai"
+      "en_sha256": "e531497a91a61b814e8086262404a6e945c10d70a87796a1f8616596c000b39e"
     },
     "dataList[id=8166].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8166].name": {
       "pl": "Heathcliff o Rozdartym Sercu",
@@ -29,10 +26,9 @@
       "en_sha256": "858a393fbc4ff220f3df60d5587efc90782d47520a523eb295047c314bd03aea"
     },
     "dataList[id=8166].storyList[level=1].story": {
-      "pl": "Pozwólcie, że opiszę Sir Heathcliffa!\n\n(Kiedyś istniały tu zapisy subiektywnych opinii Don Quixote o Heathcliffie, lecz zniknęły. Najpewniej wymazane przez Faust.)\n\n… Pozwólcie, że opiszę Sir Heathcliffa, który przemienił się w wilka…\n\nByć może ma to związek z tym, że obaj są wilczymi, lecz widziałam wiele podobieństw między Sir Heathcliffem a Hindleyem! Choćby ten żałobny wyraz twarzy!\n\nHmmmmm, jakkolwiek Sir Heathcliff był o wiele bardziej dziki i gniewny! Wyczuwałam w nim o wiele więcej uporu i zawziętości niż w Hindleyu.\n\nNajwiększa odmienność to fakt, że oczy Sir Heathcliffa lśniły fioletowym światłem, oraz że dźwigał worek przyczepiony do ciała łańcuchem!\n\nZgoda, ten sam worek, którym wymachiwał w walce przedtem! Fiu! Czyni to samo również w swej wilczej formie!\n\nSądziłam, że wymachuje bez opamiętania, lecz w tym szaleństwie była metoda! Często spostaczałam go celującego strategicznie, jakby polował! Zdawało się, że celuje przede wszystkim w tych, którzy zniszczyli łańcuch.\n\nWyzwaliśmy go więc z flanki, mając nadzieję, że to zwiastuje słabe ciało… niestety! Całe jego ciało było opancerzone, od głowy po łapę okryte mocnymi metalowymi płytami!\n\nHm, dość trudno było trafić w jego grzbiet za sprawą licznych kolców na plecach, i… Ah! Zaiste, atakowanie przyjaciela było samo w sobie zadaniem nad wyraz trudnym! Proszę, niech nie będzie nieporozumienia co do mego stanowiska w tej sprawie!\n\nCóż, mimo to wspólnymi siłami przywróciliśmy Sir Heathcliffa do jego zwykłej postaci! Niech się już nigdy nie przemieni!\n\nAha! Zaiste, nie martw się, gdybyś miał się przemienić ponownie! Wybijemy ci bzdury z głowy, aż wrócisz do swej pierwotnej formy!\n\n→ Ch-chciałbym, żeby był inny sposób, by przywracać ludzi. Wyglądał, jakby bardzo cierpiał, ilekroć go biliśmy…\n\n→ W takim razie będę bił go mniej boleśnie!\n\n→ Chodzi mi zupełnie o co innego…\n\n→ Brakuje nam wystarczających informacji o Distortionach, by rozpracować inny plan działania. Nawet gdybyśmy znaleźli inny sposób, nie ma gwarancji, że będzie uniwersalnie stosowalny. Wniosek: musimy na razie przedkładać tłumienie siłą. Jeśli jednak uważacie zadawanie bólu za element nieodpowiedni, użycie słabszych uderzeń może być metodą alternatywną.\n\n→ Wiesz co…? Nieważne.",
+      "pl": "Opiszę mości Heathcliffa!\n\n(Były tu subiektywne wrażenia Don Quixote na temat Heathcliffa, ale chyba wymazała je Faust.)\n\nOpiszę mości Heathcliffa, który przemienił się w wilka…\n\nMoże dlatego, że obaj to wilki, lecz wyglądał podobnie jak Zniekształcenie owego Hindleya, którego widzieliśmy wcześniej! I coś smutnego w nim było… Atmosfera była podobna!\n\n…Hmmm, ale mości Heathcliff był o wiele dzikszy i pełen gniewu. Sprawiał wrażenie bardziej upartego i zawziętego!\n\nNajwiększa różnica polega na tym, że mości Heathcliffowi oczy świecą na fioletowo i że wlókł za sobą worek przykuty łańcuchem!\n\nAch! Czyż mości Heathcliff nie wymachiwał nim w walce? Nawet po przemianie w wilka tak samo nim machał, aż świstało!\n\nI choć myślałam, że straciwszy rozum, naciera na oślep, było w nim coś zawziętego: niczym łowca czyhający na zdobycz, gdy obrał cel, uderzał tylko w niego! Zwykle zdawał się celować w tego, kto rozbił łańcuch.\n\nLiczyłam więc, że obrona będzie wątła, i pchnęłam… a tu całe ciało porastają mu mocne płyty stalowe, nie sposób przebić! Istna stalowa twierdza!\n\nNa grzbiecie też ma mnóstwo ostrych kolców, więc trudno było atakować… Ach! Oczywiście i bez nich atakowanie towarzysza było nader trudne, nie zrozum mnie źle!\n\nTak czy owak, dobrze, że wspólnymi siłami przywróciliśmy mości Heathcliffa do dawnej postaci! Nie przemieniaj się więcej!\n\nAch, ach, oczywiście! Jeśli znów się przemienisz, nic się nie frasuj! Uspokoimy cię, choćby i kijem!\n\n→ G-gdyby był jakiś sposób oprócz bicia, byłoby dobrze. Wyglądało na to, że strasznie go to bolało…\n\n→ Zatem będę bić mniej boleśnie!\n\n→ Nie o to mi chodziło…\n\n→ Informacji o Zniekształceniach jest zbyt mało, by rozważać inne rozwiązania, a nawet gdyby znalazła się inna metoda, nie ma pewności, że zadziała na osobnika, który nie jest identyczny, dlatego na razie należy, jak dotąd, przedkładać obezwładnienie siłą. W tym sensie, jeśli problemem jest to, że wygląda to boleśnie, ciosy o mniejszej sile mogą być niezłą metodą.\n\n→ Już dobrze… Nic więcej nie powiem.",
       "kr_sha256": "917ff8e813e4ae81e2b7f1937fe0ed1520d4043b8840131fc0ad2a02d991257a",
-      "en_sha256": "19ce9d027d102f93f6afce204fc7d87288493765f83cdfd80fddfe966266c14d",
-      "origin": "ai"
+      "en_sha256": "19ce9d027d102f93f6afce204fc7d87288493765f83cdfd80fddfe966266c14d"
     }
   }
 }

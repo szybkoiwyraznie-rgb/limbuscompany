@@ -1,0 +1,264 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<color=#a5ab8e>Moglibyście więc okazać trochę więcej radości, nie? Rzadko komu pozwalam usłyszeć mój głos. Ci, którzy tu są, nierzadko całe życie szukają tylko Głosu, aż w końcu znikają.</color>",
+      "kr_sha256": "ed1bf500e9f87bfce96e3fa5c957c787d605762e9f3182102a9420607736bef3",
+      "en_sha256": "f5d0db6dacc131a1463857d0de07dfc5836e8a717448ade43d94989714c6d8fb"
+    },
+    "dataList[id=10].content": {
+      "pl": "<color=#a5ab8e>Dokładnie to, co mówię. Pragnęliśmy się nawzajem gorąco i nie marnowaliśmy na nic innego ani chwili.</color>",
+      "kr_sha256": "2c40bcc6f6ec7cc1521d1aef7e2350a90129dde49a24fd73382b600d64f35ec5",
+      "en_sha256": "79c8e7f012100826861301d41bc5b5e7916625120208b55fc946e5cafafdb5ed"
+    },
+    "dataList[id=11].content": {
+      "pl": "<color=#a5ab8e>Prawda, ma puce?</color>",
+      "kr_sha256": "7acdc95950d33aa9f037b955009d92e8701dccb7ed164ac60d95f3adf8ceafb1",
+      "en_sha256": "727b9cfa43df7890f95b4cc07754c0d85ca5095a2f857a8b6f1053c29a9cab0d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bzdura. Żeby on miał coś tak wstydliwego…",
+      "kr_sha256": "ca23547d607faa9d4cf7e2e8b1f8e0e1756d0271eb5353a43fd544bba3a71e1f",
+      "en_sha256": "11908b0bd35a74fa12333809c060cd3e57bdd2e94c2f97b0f7a5cd48b2cafe0c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tak.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "74ffd62e8208879d84df3d74547988a13a35caf5ea7720ff10ef951d585a15d7"
+    },
+    "dataList[id=14].content": {
+      "pl": "W przeszłości byliśmy w związku.",
+      "kr_sha256": "13bff4a40e665caff3f67dfdad51e0233dc87dd53264eef45390a89c77bee044",
+      "en_sha256": "ba0c3f11e19f2ea024ba99f27787aa82ac13f0ae3bd19b3946ce1887f4ebadd9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Co takiego?!",
+      "kr_sha256": "56ac29146cc112bb4e7601e1500fc82b0fe9a40e1f55ea3c535f40e5e5f20a28",
+      "en_sha256": "1f824f285c76c150b47fceda3ec44d9325322be7fe7c9d31b5801a6eeecad96a"
+    },
+    "dataList[id=16].content": {
+      "pl": "<color=#a5ab8e>Och, mówisz tak, jakby potem wszystko się skończyło. A ja, jak tylko usłyszałam, że wróciłeś do N Corp., od razu pobiegłam na twój proces.</color>",
+      "kr_sha256": "f5813ab0a6b8da6d89fa91c52c2d6e15c07f533233db5d9b45fb2a2f4e4dd97c",
+      "en_sha256": "873eccf54026ccca06953a21a31f7a8c0034f665f9052427b3c74db906254328"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Ta osoba, którą wtedy widzieliśmy, to może…>",
+      "kr_sha256": "cd659d3958bc01c0dfcd4dbe910b772d5f53ed4734b8d5261b081dcf4194a476",
+      "en_sha256": "54dfeeeb6ce9bc008b48dc23334617e6a0ed88029439f5710c30085f02b3f843"
+    },
+    "dataList[id=18].content": {
+      "pl": "Wśród widzów, którzy wpatrywali się w Meursaulta, wyróżniało się jedno miejsce. Dopiero teraz przypomniało mi się spojrzenie, które w ciszy długo na nas patrzyło.",
+      "kr_sha256": "3956af9feaab0a82ea3468c5d62d144dcf1c1bdbaf22c0ace94210a687a3617d",
+      "en_sha256": "ebac4e232284e20971aca19307655fd76c9723020c290fea317d7d186e2333f2"
+    },
+    "dataList[id=19].content": {
+      "pl": "<color=#a5ab8e>Przecież wiedziałeś, że tak to się skończy.</color>",
+      "kr_sha256": "52c0112812d5e5fe38663d88b537e841ab0df4e1113d85fbfc700edc391c97cd",
+      "en_sha256": "d54463789993c41d8dc5113561c30f43eee13392880fc604e098000d95e680c2"
+    },
+    "dataList[id=1].content": {
+      "pl": "Najwyraźniej nie wiesz, że podstawą dobrych manier jest pokazać się rozmówcy.",
+      "kr_sha256": "f535fd03f143566af0fd7e9f2e4792dc49a616589d232299b4220803858884cc",
+      "en_sha256": "b3a83b5c060420b5b4f650f115195f96ffc61f7564f37aea99996c1481e90087"
+    },
+    "dataList[id=20].content": {
+      "pl": "<color=#a5ab8e>Tylko mi, proszę, nie mów, że nie wiedziałeś, ile się nastarałam, żeby cię tu nie wysłali.</color>",
+      "kr_sha256": "bb365fa1a3f435338b6433574b52ab7eb8b172df1e42bb75f0c276699fea00e8",
+      "en_sha256": "8ffefb0969a2b9038f271614d87462a15168bdc803361db3cf1f92711d96ae56"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak, nie mogę powiedzieć, że się tego nie spodziewałem.",
+      "kr_sha256": "218384243383a0bd99adb1f8f1b6c63c8305085129585842ace4ef82304b78ea",
+      "en_sha256": "92fbcdaed40b868c482397ca76929dc5af748e6823c85d2837dc36ce4e777400"
+    },
+    "dataList[id=22].content": {
+      "pl": "<color=#a5ab8e>To co, czyżbyś przyszedł, bo za mną tęskniłeś?</color>",
+      "kr_sha256": "bbe01632a817128f40ae72b77ab69484849b5832c3bd44fddd84011ac38eb17d",
+      "en_sha256": "ff27211019207070b3722a7f5a8e08b77e62e03317c6a9857493f435704bdb6a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie.",
+      "kr_sha256": "f05525bb2385ed4397718fde4e64cfb5e0cd4a6ecaaf74e5f1f5f23fdf63599f",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Odpowiedział bez cienia wahania. Głos Jeanne na moment wstrzymał oddech, ale zaraz lekko się zaśmiał.",
+      "kr_sha256": "8fbc5247d1382391fe31197cf6ab992ee85ca8bee550cba4596532b9e7e52367",
+      "en_sha256": "4d99e9e83a5fbb14e21d5c39d8506e824394f1df8e7a468c396f215da576ae1d"
+    },
+    "dataList[id=25].content": {
+      "pl": "<color=#a5ab8e>Proszę państwa, on się ani trochę nie zmienił. A myślałam, że przez ten czas wśród innych ludzi choć trochę zmiękł.</color>",
+      "kr_sha256": "514db8372cc97f6cb0202fdc0e699fe934f2498803c8fbedc8f59e7a43ef7d52",
+      "en_sha256": "5caec174b8373e21b27f1d0ed5ae48b021d757015e369c17b438d00e926d70f0"
+    },
+    "dataList[id=26].content": {
+      "pl": "<color=#a5ab8e>Większość mówi przynajmniej, że tęskniła. To chyba podstawowe maniery wobec dawnej ukochanej, nie?</color>",
+      "kr_sha256": "ea78af04718f9d8e2a68d758948bbc7254e415ac74c5fdd5faa9a08c94538474",
+      "en_sha256": "0d5900910b85c3c1e66b86e9b6135c9b9ea87ad6edbe34a3fce6c356bc32fe2a"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Następnym razem tak powiem.",
+      "kr_sha256": "ffb22345fcacfec2088f2f48c2a0de9401238cef22e5c3e93e0d14dce292a871",
+      "en_sha256": "e9e2b74abccd1e1d9715f2ddab70c3cbdfa7bed2bc2bbed9f26ed8892323ec21"
+    },
+    "dataList[id=28].content": {
+      "pl": "I wiedziałem. Że wtedy zrobiłaś dla mnie wszystko, co mogłaś.",
+      "kr_sha256": "7f2875132b8d49755598864b462fa0cba60cfe4e88a2616a560a8f6644b360ad",
+      "en_sha256": "62f345b61798379ff63d78918b9d173528246fb1158cb31687f2c2838393d2ce"
+    },
+    "dataList[id=29].content": {
+      "pl": "<color=#a5ab8e>Pff… No dobrze, wystarczy. Ty przecież nigdy niczego nie zapominasz.</color>",
+      "kr_sha256": "26f33ab6d0d9d837a8191db2f49aabc7a578df8f9fdf22816bf030f8061d2d33",
+      "en_sha256": "c383e79e1d92aec78401ab39241a09fc56bd684666988ea876df3132ce8c8d62"
+    },
+    "dataList[id=2].content": {
+      "pl": "<color=#a5ab8e>Szkoda, prawda? Gdybyście nie weszli do domu towarowego, pokazałabym wam jakąś uroczą kawiarnię.</color>",
+      "kr_sha256": "f4a46cf64d7d0a2395f4c438e0c036c520fe6d83a04bc2aff77478984ca25b3f",
+      "en_sha256": "5c628c8304cff3e2915436af9fa91f76a93f18652d1cd7eae349ee23264ee4f5"
+    },
+    "dataList[id=30].content": {
+      "pl": "Pomijając już to, że nie podzieliłeś się z nami tak ważną informacją, że twoja dawna ukochana zarządza tym domem towarowym…",
+      "kr_sha256": "f2d02357f0582bfb64e238592d660fe06eaaa6aba32219f3ca04951e772cb2bb",
+      "en_sha256": "71d168b2c59f66823937b0e848c99830a7e10906ee37ba03874ddc902cdb8bc2"
+    },
+    "dataList[id=31].content": {
+      "pl": "<color=#a5ab8e>Ani słowem o mnie nie wspomniał? To już lekka przesada.</color>",
+      "kr_sha256": "92c0a94a08301bd82fe03985bb4f19174c8f5708021e6a6b41611319d5991207",
+      "en_sha256": "354f16749fa25d375d253d8608799ec98bab1c8a5c0d3d2241fcc943f56247d7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Sytuacja jest podejrzana, ale nie zamierzamy siedzieć tu bez końca. Skoro tu zarządzasz, sprawa pójdzie szybko. Wiesz, jak nas stąd wypuścić?",
+      "kr_sha256": "59d17fd77826f185d1043006748c5ba4efc4c16a6ac890036d16f14e8d360380",
+      "en_sha256": "cc816b11a92b5ebb32b35f6d0046109360dbd5c208eeecd4f71bde26df70106e"
+    },
+    "dataList[id=33].content": {
+      "pl": "<color=#a5ab8e>Nad taką prośbą zastanawiałabym się długo, nawet gdyby zadał ją sam zainteresowany. Meursault, może poprosisz mnie sam? Gorąco, z całego serca.</color>",
+      "kr_sha256": "6f2e299e1781d8994bdadae4a7d0d3e3757597717674d3e8285850e740b2a707",
+      "en_sha256": "9a06b39bb76a2e2ce2c98a2de3d0803d9d8a259de7aec9e0305da4ae845f32bb"
+    },
+    "dataList[id=34].content": {
+      "pl": "Czy mogę zrobić to, o co prosi, Kierowniku?",
+      "kr_sha256": "91c4b6d8d4ffc4c9c533fe610809c41c388bca3926d6d07db5b83e3d2b9290aa",
+      "en_sha256": "589f7d73ff0c6d68dca12be16b1a48a8880e56ef922ff47a059aa3475451ab77"
+    },
+    "dataList[id=35].content": {
+      "pl": "<…No dobrze, spróbować nie zaszkodzi…>",
+      "kr_sha256": "535c01b0faf5ec4525a03cc832dffdc032208285eb2851f43aa5cbfedf4b9b40",
+      "en_sha256": "289b6420bfda028e2303166f4093e8f8893419ccf735eead0c1240ca418cda00"
+    },
+    "dataList[id=36].content": {
+      "pl": "Proszę.",
+      "kr_sha256": "13f100fe60040ce590f6b98c68c4347dfcb5d56308d6c705722eb286999888c4",
+      "en_sha256": "61c8518013153c3142d0c43fc8f14a5a6d7cc71e50c8667ff4492da5aa5dd935"
+    },
+    "dataList[id=37].content": {
+      "pl": "Czy możesz powiedzieć, jak stąd wyjść, Jeanne?",
+      "kr_sha256": "ab3d88404f7623fa7448a5fb229081bd59abc66a558d43f1d0682acf0121b688",
+      "en_sha256": "6766f09fdc5eb26a9e0e93ccef94c65a821f6653062b0b34938e980b8fa68ceb"
+    },
+    "dataList[id=38].content": {
+      "pl": "Głos znów chichocze, jakby śmieszyły go te słowa, w których nie było ani krzty żarliwości.",
+      "kr_sha256": "bb8ade4cce08dd21c1eb20b8e42d7c1001c98f352ebf8e92498adb9af33462dc",
+      "en_sha256": "2f5f7b1107c1d14b380d1811a5cde10126813fc09b57d3400946e5d1554338db"
+    },
+    "dataList[id=39].content": {
+      "pl": "<color=#a5ab8e>Ha, ha… Ależ zgrabnie się tobą posługują.</color>",
+      "kr_sha256": "9ee4ba406956ce490cb42b030c9e1bb904ea63d0eb4b59ec228925702ffbcf73",
+      "en_sha256": "935ca2e8c62ad266e029c483ae0af1d47380af8d35408021ee0046c47da72df0"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#a5ab8e>Tak dla jasności: nie jestem klientką domu towarowego jak wy. Jestem jednym z Olbrzymów, na których to miejsce się wspiera.</color>",
+      "kr_sha256": "cf802ba54bc53c0ed0fa660873eeee2e4345b73fcafe03f79118e73b3b45ca62",
+      "en_sha256": "5b68b871bdab367223e5a89c7f6de59cd76f5949535e4f27a58be09d010350c5"
+    },
+    "dataList[id=40].content": {
+      "pl": "<color=#a5ab8e>Zabawnie było popatrzeć. Ale niestety nie mogę cię stąd wypuścić.</color>",
+      "kr_sha256": "4f7dd6c3234cd1cff4b1204f149fdd975cafb1f8b230033925e66470af52d8be",
+      "en_sha256": "69ee57edc3c24788a746c55d3ea39c9369cff0d5e2d101d12e30cf66aee5c432"
+    },
+    "dataList[id=41].content": {
+      "pl": "<color=#a5ab8e>To tak, jakby postawić mnie przy hodowli, w której skaczą setki milionów pcheł, i poprosić, żebym wyłowiła jedną jedyną pchłę w złote wzorki. A pchły będą przybywać bez końca i wszystkie będą skakać tak samo.</color>",
+      "kr_sha256": "2a54f952d67d8e0cd12cf1ef3a7bb973365a808844eaed3bcbff5aaaa4db2613",
+      "en_sha256": "7bf70c501520745d265eaa31aa783b95d5cec65941939671749b7e0d45715a60"
+    },
+    "dataList[id=42].content": {
+      "pl": "<color=#a5ab8e>Poza tym jestem jednym z Olbrzymów, którzy mają obowiązek strzec tego domu towarowego. Gdybym cię stąd wyciągnęła, za karę mogłabym sama zostać tu uwięziona.</color>",
+      "kr_sha256": "c90cf1639b07ea12b8b2eb50e01f09fbb67500073620921f6717b49a69fe44d2",
+      "en_sha256": "acaa4be97de67bcb21b8fb06ceccfbf7a05b9a875691c8b09c8192a47d3b7269"
+    },
+    "dataList[id=43].content": {
+      "pl": "<color=#a5ab8e>Wtedy zostalibyśmy tu razem na zawsze. Podoba mi się takie zakończenie.</color>",
+      "kr_sha256": "3e564eb7457ad499b68bb760be19652b6196b301aedcfb1198bc35bd2e57b37f",
+      "en_sha256": "1623d0eb2384a8c54edb8b6463ea99684d93e1bb3fc59e1fab74ada23d180aea"
+    },
+    "dataList[id=44].content": {
+      "pl": "Niezbyt to przyjemne. Czyli i tutaj chodzą za nami czyjeś oczy.",
+      "kr_sha256": "f7ead8d3a51ccd8053795ec987b3c178a192b4d5466198234c4a212c2eda4078",
+      "en_sha256": "43e0fc4cb37d2971593882541770757f083429c1c4065dead47b4646affd35d4"
+    },
+    "dataList[id=45].content": {
+      "pl": "<color=#a5ab8e>To też nie byłoby złe, ale nie mogę patrzeć tylko na was. Zarządzanie Domem Towarowym Sisyphe to wcale nie taka prosta sprawa.</color>",
+      "kr_sha256": "c0a276a499df41d2e96d2278dfe8389eb2a87be93b6f31367205667e12d74d41",
+      "en_sha256": "e5009dace88c1fee0c4e289a5f721fb78b882631fe9c61b019d48b42023e84e5"
+    },
+    "dataList[id=46].content": {
+      "pl": "<color=#a5ab8e>Więc jeśli czasem nie będziecie słyszeć mojego głosu, nie bierzcie tego do siebie. W tym domu towarowym jest mnóstwo spraw, którymi muszę się zajmować bardziej niż tobą.</color>",
+      "kr_sha256": "c3cf57fdc758107b995755ce9f628bb4b32f64d6ed153372878260b58c71171e",
+      "en_sha256": "788474a73e2fce3d2dbd0e88db06474cc776de5673911a1a01ce923b8d92f52b"
+    },
+    "dataList[id=47].content": {
+      "pl": "Skoro nie zamierza pani pomagać ani się pokazać… to dlaczego w ogóle się pani do nas odezwała?",
+      "kr_sha256": "230d389b04fe66d63b6821d62b086fe405f71ca4019a975d205d698f4893f5be",
+      "en_sha256": "f1ca1eca5ef36f5b57c7677f690f436f43de347fad68c9721d1d77432419815f"
+    },
+    "dataList[id=48].content": {
+      "pl": "<color=#a5ab8e>Tutaj pogoda jest w sam raz.</color>",
+      "kr_sha256": "cd6650976b2b0f2f96d8d4365cb7ef6525d5f237f97588aa0b45b4b1975386fc",
+      "en_sha256": "76ef619c7a0551108b6d4ae81f0a4ae50bb14ebf29f34aed2187a35158f9cf5e"
+    },
+    "dataList[id=49].content": {
+      "pl": "<color=#a5ab8e>Pamiętasz Café de Flore? Kiedy piłam tam mocną kawę, czasem nagle przypominałeś mi się ty. A świadomość, że już cię nie zobaczę, tylko to pogłębiała.</color>",
+      "kr_sha256": "c9e07bc3265293aedfe1084d171ad2dd35f24c1b1c0248bf0bbb74a4bf020eab",
+      "en_sha256": "3e9721647f938a9d8c9fbe132cf1c5ec108bf504423ea6718bf66119e2b3e066"
+    },
+    "dataList[id=4].content": {
+      "pl": "Olbrzym… Tę nazwę słyszeliśmy już w sądzie.",
+      "kr_sha256": "e9bce8cf05fbf08406fd9a9f31d48fbc76821e8d48a4d1278407fc1a075ee263",
+      "en_sha256": "352710b8fdd2b90e565d5d87990b1baad845017cdeb8134a7deb0b9adff03dd5"
+    },
+    "dataList[id=50].content": {
+      "pl": "<color=#a5ab8e>A ty wracasz z własnej woli do N Corp. i co robisz? Sam rzucasz się do Domu Towarowego Sisyphe, żeby odbyć karę.</color>",
+      "kr_sha256": "4d0db6c429a5d3b4f30d06725978d88f9772a30c078b47cca96b6ba0a8947426",
+      "en_sha256": "1b5a8ab1a3138c681be53d2a543f730481d951eec9b84e5d0b3c67f58aea9ee0"
+    },
+    "dataList[id=51].content": {
+      "pl": "<color=#a5ab8e>Jak tu nie zawiesić na tym spojrzenia?</color>",
+      "kr_sha256": "e5ed5737076a3e4f66a7dce458084c893f85ea96ba757b326177c48cb9471dd4",
+      "en_sha256": "06f58376b72a19987641c09fbc869b48f59cd88ad3333ef76e0a543243164c2c"
+    },
+    "dataList[id=5].content": {
+      "pl": "<color=#a5ab8e>To my jesteśmy tym, co ludzie w domu towarowym nazywają Głosem. Dom towarowy kręci się i działa dzięki nam, Olbrzymom. Dlatego nie możemy nawet brać urlopu, kiedy chcemy. Ty, Meursault, dobrze o tym wiesz, prawda?</color>",
+      "kr_sha256": "0b1b4b99ce346fb30d03ba4732839c880aa7a2189d0164d5637de8db7c6c9e7d",
+      "en_sha256": "d2a38da4aa60cc8a87de8bb99b1d635871feaebbcda98478d7838a0b8bce4313"
+    },
+    "dataList[id=6].content": {
+      "pl": "A… ale…",
+      "kr_sha256": "2e5f75d366f48ac3018a0807c8d6a81642f3b0e6c19d2e619778b7163d2b162b",
+      "en_sha256": "f3781b4bd4f77bf14363d82d1a89dac5e0addff57333bc4ed80929459b604326"
+    },
+    "dataList[id=7].content": {
+      "pl": "Sinclair wtrącił się ostrożnie.",
+      "kr_sha256": "e5dcba0222f0d9fa20ac41728acb00687f670f9074a411f02eab1a50fc1a988f",
+      "en_sha256": "cef87d489e4b7373ad2f8cf2852b1504e60f1328d8f03fb5ff1a5080ea436a9b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Co to znaczy, że łączył was… strasznie gorący związek?",
+      "kr_sha256": "a1c32ce3948b43b83b3b74fce023d44a571b1925fb484e3857005bd028cbb269",
+      "en_sha256": "7730a356cd915b6057c39ccd9d00ac298d9d594a1d7c0bf98debfcf6b2e80859"
+    },
+    "dataList[id=9].content": {
+      "pl": "<color=#a5ab8e>Dzięki. Już myślałam, że nikt nie zapyta.</color>",
+      "kr_sha256": "f4226e65c8b008f8cdd27c5ab8113c10f12f95fc2c5ee44c88949a1478fa2256",
+      "en_sha256": "260dc138432aa5218ad7f4ed8224e3da53fbc023242aac48403a55ac311b12c5"
+    }
+  }
+}

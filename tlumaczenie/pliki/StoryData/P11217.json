@@ -1,0 +1,394 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…No.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "168ce2e17ce799638e9c2a5c996c7e4c8041e7c07fa31750f4d4bb21b8727749"
+    },
+    "dataList[id=10].content": {
+      "pl": "Słyszałem pogłoskę.",
+      "kr_sha256": "10ea4f501d2ab4fe017d9a35599e8d39e3f6875352e6ee6b1c37012f9c6f3a72",
+      "en_sha256": "458833e06c1beedf862a5c0992a98d3eec73365709ab64a835d8a64cc443d325"
+    },
+    "dataList[id=11].content": {
+      "pl": "Że menedżer poziomu -2 nie bierze osobnej opłaty za przędzenie nici. A jeśli coś w zamian przyjmuje…",
+      "kr_sha256": "3101c10472ef6f019caa759c0593ea8e83d969fa4ceb6c0f9a83cac234bf502e",
+      "en_sha256": "7ed2a260f3512ab819e9b946b365356b1dfa1eecddd0a521967e9f3a35d7da59"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wystarczy, że powiem panu, jak bardzo pragnę tych nici, tak?",
+      "kr_sha256": "a11faebb2c538493904bd4a5345dd286a6a79c8fdac5b8b26715f7572940833a",
+      "en_sha256": "fa8478a88256f81a37d4e49022ce39988e13913e8cab1dd91e1bd77f47a747ea"
+    },
+    "dataList[id=13].content": {
+      "pl": "Fuuh… Pogłoski są świetne. Choćbym nie zrobił kroku poza ten pokój, same krążą po domu towarowym.",
+      "kr_sha256": "a28200417e6aaaddde6b699d4c8caf06ec8dea4a2d9a78cb358bc3900a05b6fa",
+      "en_sha256": "7e0cfd01737045007132db7c5f724e4cc9a267b87c2fd15117f0966c0e03ea00"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jak ktoś musi bez przerwy kręcić kołowrotkiem, to tłumaczenie wszystkiego byłoby straszną mordęgą…",
+      "kr_sha256": "2d820436f34610d84fdcee0927b4595c1c70a89cfb7d582ddb509a6073dd04a9",
+      "en_sha256": "7ebbc609d4c6db5964a99d3d7e690f9cb6aed8067703475605939f483b4b6b26"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Eee, to kiedy mam mówić?",
+      "kr_sha256": "d1561cc33141fd7e54eaee79ca41f2511abac0211c56ca817b1bf4bb1292f72a",
+      "en_sha256": "d7d8f80336aaf7d86b94492ba942a98c282f7d3d3378705cbf867aec6bdb66c6"
+    },
+    "dataList[id=16].content": {
+      "pl": "Hm? Ach! Wybacz, no tak. Za bardzo się rozgadałem?",
+      "kr_sha256": "0fb563f26b653daa7ddb78619a4a259db5cb47211afaf2a7d0ea58dda8e58927",
+      "en_sha256": "d671e6612fd053a3cf33eea5db78b44582069c295e63a7a983a7c207441cd712"
+    },
+    "dataList[id=17].content": {
+      "pl": "Hmm, ale…",
+      "kr_sha256": "7038f67b6f471676991b6426e20e0226471b4308934ddcd84395912420485732",
+      "en_sha256": "50c987c92989c793ae3867404f976fd5892751b1115c6a5ca9d4ea2ed03e6f52"
+    },
+    "dataList[id=18].content": {
+      "pl": "To, czego teraz pragniesz, to prawda o tym całunie, nie? Aż ci gałki oczne błyszczą.",
+      "kr_sha256": "8e0bf5a35ca1292c5199b6c84c2e825a645ac5d8d8a9c2d74736f212eff7ffa6",
+      "en_sha256": "a95203ec1dda3418a3f2b86c8b7f127e582089d51a3919c191b6341c0c006a75"
+    },
+    "dataList[id=19].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=1].content": {
+      "pl": "Czyli widziałeś już ten całun. Zgadza się?",
+      "kr_sha256": "a58e7974c6d815d146b3bb365a3313b82dcb33438945d113cbee6a058cb26d60",
+      "en_sha256": "47488036fc237b0788770d7ffab1d6035d9f710232c99a9b7a4ef40a99d62189"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jak przędę nici, to już się pogłoskami nie rozchodzi, co?",
+      "kr_sha256": "dca3b69ad2dd20c958f808134a31620e8283193f39c586a381d3163d399f68dc",
+      "en_sha256": "1f37bbf540ed300e0aa717a981c555cd83f582ea1c1636e7298f0009944cfd4c"
+    },
+    "dataList[id=21].content": {
+      "pl": "No, to wada pogłosek. Zawędrują wszędzie, ale treści w nich mało… Z pogłosek, które docierają aż tutaj, uprzędę najwyżej marną nić.",
+      "kr_sha256": "143b15f64aa5cbbdf49bebcf8e0079eef28972c9e0c3495303c0685540a692b4",
+      "en_sha256": "6c07b688a6474c1ea6451fa031a9d18d4e53a458c74528eb67748f06a7817899"
+    },
+    "dataList[id=22].content": {
+      "pl": "Dlatego chcę prawdziwej opowieści. Wypełnionej po brzegi pragnieniem… czegoś, czego pragniesz tak bardzo, że gdybyś tego nie dostał, sam byś sobie skręcił kark…!",
+      "kr_sha256": "37a48db4c5755523ba0eeb41fca37cd5960b436ce452deb5e7e026c15c09f613",
+      "en_sha256": "e79a891e3223c8021d9ae344daa4031fa2c3ab45313f30cebd92db550b0033b3"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Dopiero wtedy wychodzi mocna, olśniewająca nić.",
+      "kr_sha256": "5b0fa4680cc5bab73bdc149a5aa2391d0fa8b2d885c85be6e3c7a658a998df60",
+      "en_sha256": "05a9483bc8b9cc76d588e5bd46f067a43bfde4df36b2ccee73df4ac39bf738ad"
+    },
+    "dataList[id=24].content": {
+      "pl": "Pomyślałem, że chyba lepiej odwołać to “spokojne”…",
+      "kr_sha256": "d234965b71363d8591cdb08125e5d6e958108c615530e231c1f0d41e6858f318",
+      "en_sha256": "7b04509973bceebe2b60bd871a7c5acfb7873f44d3c29f919d4adbfded9c9879"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo z każdym słowem, które akcentował, przybliżał się o krok, a jego dziko błyskające oczy za każdym razem mnie dziobały.",
+      "kr_sha256": "60b20a880f79b1c9afe1a8febce39b3dd9ec557c13bedd19209bd17ba937d809",
+      "en_sha256": "1d727fd36614a649e5930aa3f084b2a4a210510b4abd78d407aee2a1dee9c2dc"
+    },
+    "dataList[id=26].content": {
+      "pl": "Parę sezonów temu pewnie odwróciłbym się i uciekł ze strachu, ale…",
+      "kr_sha256": "75b1f7136b3211f0e23977e2a204e30d3df2b6288f3938d3831af889ac279e95",
+      "en_sha256": "52345d320d38fac4fc8c4feb89124c7b25f87accecc79d68595e008f56c278f1"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Ma pan rację. Pragnę czegoś dla mojego dzieła, ale nie tylko.",
+      "kr_sha256": "cfb1c729dc34cce1fd631fb34199054a3b09e38dbc6cdbbd397592ec09a8a4b6",
+      "en_sha256": "29d9379c78ec0eecbb5d5dfb10ddbb54943017ee0eea04064bdf06de2105f9c4"
+    },
+    "dataList[id=28].content": {
+      "pl": "Bo ja po prostu nie umiem powstrzymać ciekawości. …Strasznie chcę wiedzieć, co pana łączy z tym kimś, kto stał się teraz “Szkarłatnym Bogiem”, i dlaczego ktoś, kto tylko przędł nici, uszył… ubranie.",
+      "kr_sha256": "150fe323bfd1e72382c4d4b170c590a1012867adfadc887846a3c7058495181b",
+      "en_sha256": "70c77039cf745e6ac7f394505a59d496657555f462f28176f2913640812334f7"
+    },
+    "dataList[id=29].content": {
+      "pl": "Bo moje dzieło już takie jest: jego cnotą jest to, że powstaje, kiedy dowiaduję się tego, czego byłem ciekaw, i doczepiam jeden po drugim elementy, które to odzwierciedlają.",
+      "kr_sha256": "1aba8220db263e8542e222ae7cf7b578685f7222d7278c99977767b2cc49a0bd",
+      "en_sha256": "08c8bec9ea041fa0a4119f0062e2eaeb9da3d95c2ae8a24d50b286dc841ecb6c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Menedżer piętra, którego spotkałem na poziomie -2, sprawiał spokojne wrażenie… i miał postać człowieka.",
+      "kr_sha256": "45ce715584ecbb5baf9c8267ca586ba1caf2be597e01faa8cae01365c2eab41f",
+      "en_sha256": "e1f38c990dd5b4f4a566a0d494430e1c0cfb85b725e4955e2ec5832fd70ebba8"
+    },
+    "dataList[id=30].content": {
+      "pl": "Więc i tym razem… muszę się dowiedzieć.",
+      "kr_sha256": "a7833ae9fea8d27c6f0dd9f83bd17337b962e7d1351557b44d2ed3fd8b6d299a",
+      "en_sha256": "1c258df85a8a1ee346c136b4121e4e97a4da57d332ed4e989201a5d93dbf2cc6"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Zachichotał, a potem przysunął twarz tuż pod mój nos.",
+      "kr_sha256": "b68efa60aa932370e5587985889e833603077e27aa3fd258e62189cf41f34d5f",
+      "en_sha256": "6354dcbc266a142183d2ee42192b579f559ddc1008207f8dc838c0fbc45a1722"
+    },
+    "dataList[id=32].content": {
+      "pl": "I powiedział:",
+      "kr_sha256": "25be2ed3d8dc3ba52f295751cd2c4a5f5e4c7d65f01cd129facd561917ace090",
+      "en_sha256": "79dce9e7738a9e22c1c08f6f11c9fba49fc256f12d69ea4848ed8c90d361a980"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Dwie nitki.",
+      "kr_sha256": "c169dafd36ea9fc5fc2502b9f90a3427ed20e4f2ec7096349bf8d2d5f53d8cb3",
+      "en_sha256": "4f38398baf1baa69a002706ae1f171842a026a657dce9023f28832de3ba4d465"
+    },
+    "dataList[id=34].content": {
+      "pl": "Z tego twojego pragnienia… nić, którą ci uprzędę, będzie dwunitkowa. Wspaniale…",
+      "kr_sha256": "a151a05074f72c941c9b03dfa2d8a8d18c5fbb4bb66a4baf529acf7d786ee0d2",
+      "en_sha256": "0a7a48d626e5ee5e4b18870abba193de7e5aa34e09515d78645a5ea1cd7d6043"
+    },
+    "dataList[id=35].content": {
+      "pl": "Czyli nić z nicią skręcone podwójnie.",
+      "kr_sha256": "d9d3cc09479b2c6fdd7f79b15d7dcbeace78f06c776584c0d143bb9d2f941ad7",
+      "en_sha256": "d38eed2179c9f932ce1c4a47fc9ecd710f4542bb94e0d3b3fb49111d01579bb1"
+    },
+    "dataList[id=36].content": {
+      "pl": "A co, twojemu dziełu potrzebna by była jednonitkowa? Nie… raczej nie, co?",
+      "kr_sha256": "a9a6df97de8855e0d517c6716c0fad223f6a0515904df879cd24ec4c8c8752fa",
+      "en_sha256": "eb293a4336b0f912ca25493a38acfb49b8e75c1b4986f6e297dd356df9a1069e"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jak dla mnie twoich pragnień jest więcej niż jedno… ale trzon jest tylko jeden. Ukończyć to dzieło, które składasz.",
+      "kr_sha256": "5e58a025ac1ee1858366e3e7516a66e31c3be0517914f22d04edba16e1e3de6c",
+      "en_sha256": "49fa1722823c706fa9347b7682e8ac42d7b4f6be416bc10f58ae6c325474afbb"
+    },
+    "dataList[id=38].content": {
+      "pl": "Twoja ciekawość pewnie też stamtąd się wzięła? To znaczy… że twoje dzieło potrzebuje co najmniej dwunitkowej nici. No i co, mylę się?",
+      "kr_sha256": "d9e13d91a917ff17532a8223eb122bbf0ca1f474a905f999c01f55ea83c112fc",
+      "en_sha256": "529510fc4fd9c97ce778045d2b2859ac22e8b0d49621a3309f3a74f00415a93b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Właściwie chciałem się z panem poradzić także w tej sprawie…",
+      "kr_sha256": "6193e5207ee2584edffd611c8e41a2fcf9b44f0b1e9298e6445204f5f09eedb0",
+      "en_sha256": "72c2c7aef23fe53ecd396ccb78a98c4d2747dad9fd495c052b67461c030ecb4e"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pachniał trochę gryząco, chyba palił, a w miejscu jednej ręki miał przyczepione coś na kształt paskudnej owadziej nogi, co było nieco niepokojące, ale w domu towarowym zdarzają się rzeczy bardziej niepokojące, więc uznałem, że będzie dobrze.",
+      "kr_sha256": "c4402d36ebab0df7f9b70f6370882ee3f1dda97a4f5acf81ae36a4da3e02f0ea",
+      "en_sha256": "8b2ebcf3225ed51d0567924c89fb75929a539163628613547e5d32e14807f9ce"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ale skoro pan tak mówi, to chyba taka nić będzie pasować do mojego dzieła.",
+      "kr_sha256": "b1279e84afc1dd22ccb9e20f716c92d12ba812f6e305682c74428a119d2f43cd",
+      "en_sha256": "5dbcd7dd69af7ffeb87f56c202f74502e1c1974809b9fd5124a0eedacb1773d9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bo to jest to, czego pragnę… coś jak pożądanie.",
+      "kr_sha256": "823ff8ab34ad2cc1a12b36dabd35c262314fe5365160b9a302e50f9cf176cbe7",
+      "en_sha256": "7a816cc2f050d0cdac4b6ecad8cba7a31eff5892adc1313ec669f568353abf5d"
+    },
+    "dataList[id=42].content": {
+      "pl": "…Ja, widzisz.",
+      "kr_sha256": "e35806e425ea23eca4bb8ae237c530aa625b94813998a5a4adf3d80a2ee63af4",
+      "en_sha256": "ac2512ddc7da454159a75254290afced43b49ed141465f988bd465353ffb61de"
+    },
+    "dataList[id=43].content": {
+      "pl": "Kiedyś po prostu przędłem nici i tylko słuchałem opowieści, które docierały do tego gniazda.",
+      "kr_sha256": "2adbc4bc3c321a2183629e3a014b8e06b0165f18bb1fdc6444ebf40bf0bf356c",
+      "en_sha256": "e1239785bcf2ee8ff5e37f4411b87fb406435e2be6bb91b251a0b1a52c62ed65"
+    },
+    "dataList[id=44].content": {
+      "pl": "Bo Głos przeznaczenia zawsze mi mówił. Od czego i jak zacząć, jakiej nici trzeba… i jaką nić mam zrobić następną.",
+      "kr_sha256": "4a8138e1648f5c3be8d9a13e66f9f0c03c81fd04863f2f71c70e6e0e2ecded7b",
+      "en_sha256": "0ed4c7848061644457e042a45aeeaf50dcf96dfcfde0ceae0dfb4cb56a9044d1"
+    },
+    "dataList[id=45].content": {
+      "pl": "To też nie był zły czas.",
+      "kr_sha256": "52dc1b0ac3fc24717434a5c3c338df2f7453bbc13bccc432b94a3b81f85dc60f",
+      "en_sha256": "09578c084478e421fe782e6a6f2bcbd6605f8fef2fd8774fc187981fe195ba14"
+    },
+    "dataList[id=46].content": {
+      "pl": "Tylko ciągle czegoś mi brakowało…",
+      "kr_sha256": "981ecb7bf5d01ee746a9782157666aa1a72e4c4fb9fe7e1d69ab919c1c8c0139",
+      "en_sha256": "1e2320f2b9a3d9756e78bca265be986f0439daf0c663e9a5140b6c3aee48a5e9"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nić jest przecież… no, po to, żeby coś zszyć albo spleść z innymi nićmi tkaninę, nie?",
+      "kr_sha256": "9a69dea755896d632ee1b2aa8751819dfe98fa70cd7e7ecc1874b68ccf5dc4fc",
+      "en_sha256": "7f11e48fcfa0e350635e1ebeb3b4294ef584a44253bfd6519c2d71b926db199e"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ale Głos przeznaczenia nie wymagał ode mnie niczego takiego. Czasem liczyłem, że usłyszę coś w stylu: “Dziś zrób tkaninę”… ale nic takiego się nie zdarzyło.",
+      "kr_sha256": "9103e993af1d0fb2ba59b1c36283b70dcd3c9220f217a8db8ae11e4e78d70ed1",
+      "en_sha256": "2d67ba1a9eeec1bb759a2f741fdb7921751dcd0b3aefe6572e8c33c3a662d3ef"
+    },
+    "dataList[id=49].content": {
+      "pl": "Aż… spotkałem.",
+      "kr_sha256": "c47820a4f6f572f86a4d8108d1af853c81d0dd8d8555839f57da04a24c65baea",
+      "en_sha256": "c2d6b9481deed2cf11752ddaa8a0862204b844f07eedef0f218e735ee9aefad7"
+    },
+    "dataList[id=4].content": {
+      "pl": "Eee, tak… na pewno…",
+      "kr_sha256": "e57f1fa637b314c046ba81513ab9878ca581003ae30b55a3518b08ae96a9309a",
+      "en_sha256": "c8619287f4fa5fa6b57b8681ebf74c8a1ec29324d4fd4ba21d6070958c99baaf"
+    },
+    "dataList[id=50].content": {
+      "pl": "Jego, który zstąpił na dół.",
+      "kr_sha256": "298420f174e61ec74508d6e4d8c2077f3c559df8f1fbb75f929c49963bd3e98c",
+      "en_sha256": "0fb63c4e521ec9873b4cba0454a410a95bf135bba802efb10b20f1282afdbfec"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Szkarłatnego Boga.",
+      "kr_sha256": "d8dba154cfca033db248367cb641868993ba6f8fb2c181704634665eec1efbf8",
+      "en_sha256": "0c1c284604474ef6ae2917b89cd2ae3fc9bb26eb2d4921551b4a74d4f85e8881"
+    },
+    "dataList[id=52].content": {
+      "pl": "Z Jego pragnienia uprzędłem naprawdę wspaniałą nić. Olśniewającą… złotą nić.",
+      "kr_sha256": "aef14c97446ae7c800c3d3ee0b42470ce2662b4cf9ed357fc461a867e40f7797",
+      "en_sha256": "c6461a1169ad51d1d79b9835dc6e4682d5d87ee552ce204f93201790ac27e4a7"
+    },
+    "dataList[id=53].content": {
+      "pl": "W sercu wrzał mi pożar. Silniejszy niż kiedykolwiek. Gdybym z tej nici utkał tkaninę i uszył ubranie… jaką bym poczuł satysfakcję?",
+      "kr_sha256": "7cf6f9c16b50c9f7d979a12bc47615605871a855bbc0786b4c7253107dc0c1a7",
+      "en_sha256": "992ede7acdc60f09422dd6a3d45773fb78bb41a551e248f1112e73f5a8c8d825"
+    },
+    "dataList[id=54].content": {
+      "pl": "I wtedy On przemówił.",
+      "kr_sha256": "2d9c354537198d79f8d624614670cf2cd69a2acc565f58f74bf2b19713751ed5",
+      "en_sha256": "d67796135404728971368d3b8da40d23a2ce9891b2a4f072a9e559aeeeed2d59"
+    },
+    "dataList[id=55].content": {
+      "pl": "Pożądanie, wedle pożądania.",
+      "kr_sha256": "b3723c3eb3c8d0f7c908165dc1b2a818eef9993e25052bf661d862308752b6f5",
+      "en_sha256": "30d105ca2175f71925d9483b6d5d505adf862501b0e9583c08043def8b66f1e7"
+    },
+    "dataList[id=56].content": {
+      "pl": "Żebym spełnił to, czego pragnąłem. Że nie trzeba powstrzymywać tego popędu.",
+      "kr_sha256": "7e0643d47eba91807e284b01c4ff9e4035ae4340f2613fc1675c986193d76a44",
+      "en_sha256": "56cdc52b49c6b93d9891fe9fc650c9943c0d06e6a4b4d2e1af6e4d80432b0d4e"
+    },
+    "dataList[id=57].content": {
+      "pl": "…I że sam bardzo chciałby nosić ubranie, które tak powstanie.",
+      "kr_sha256": "aa8dc9266337e41d7e101a993b46d344bfc8f11790e6714fd448c4dd80c8d0de",
+      "en_sha256": "93858d9ddc3e9c1c4c2b44d0c51da04b33a2a4f2023cbd6fb77d3300cc83fbca"
+    },
+    "dataList[id=58].content": {
+      "pl": "I tak zaczął pan podążać za Le Rouge.",
+      "kr_sha256": "f759bcf6e5ce4d72eeef6c665c73e145920e4bbc15365723535bcd69975623b5",
+      "en_sha256": "2ffc6550bb19edf4943af43cef3744e354df0db96e193ca2f3a4a165df665968"
+    },
+    "dataList[id=59].content": {
+      "pl": "Coś w tym stylu… Ludzie z Le Noir to dawni klienci, ale ich Czarny Bóg… chyba niczego w tym domu towarowym nie pragnie.",
+      "kr_sha256": "4476b166aad5786b40c824e0c5db4ed3b5b2d60d17cec60f4b55872f3b2d8b25",
+      "en_sha256": "7f3b627b6493363e3eaefd49f3acb0e3f44eab1d35b7e1a26db226107ad9c126"
+    },
+    "dataList[id=5].content": {
+      "pl": "No, no. Całe szczęście… To znaczy, że On wciąż nosi całun, który dla Niego uszyłem…",
+      "kr_sha256": "e7afdf0f84c0b61ed72837066f713849076ce11b80fd4a9ebc58299bfe3a66c1",
+      "en_sha256": "0effb5d3256036cd305bf9a1a9ca962993b26510be62ead020161761c9b48637"
+    },
+    "dataList[id=60].content": {
+      "pl": "Cokolwiek bym robił, cokolwiek bym zrobił… on to tylko toleruje. Niby bóg, a zachowuje się jak obcy. Czy nie lepiej iść za kimś, kto chce tego, co ja robię?",
+      "kr_sha256": "6428bbf2195a99ba7b8b23960796b08523e0a13165fddf03ac9d091ea48ace1a",
+      "en_sha256": "ca9a74608fe4d5cb2b1564124f19b41f8ea5f235e38aa19564873b07d602099f"
+    },
+    "dataList[id=61].content": {
+      "pl": "Do dziś czasem… na pamiątkę tamtego dnia znów szyję Złoty Całun, taki jak wtedy. Jego całun pewnie już powoli blaknie, więc chciałbym Mu dać taki nowy, lśniący…",
+      "kr_sha256": "c1e40916226d0e1356f764dee577392e1ffb374c562a04b27583c766c95d1002",
+      "en_sha256": "f1d428fdf4d523de9ea7210566d147f797613c6690cc405b3527fd5d66c3aeaa"
+    },
+    "dataList[id=62].content": {
+      "pl": "Oho, więc takie spojrzenie ma się, kiedy pragnienie się spełnia.",
+      "kr_sha256": "270ec8dc424195cba114798ebf4c7311e2b693f36c174d29bb4349a95e558d89",
+      "en_sha256": "aab2b787666d9cd9e5d1b15d41ca293a7ac660eb59e26886e48424d820502ed4"
+    },
+    "dataList[id=63].content": {
+      "pl": "Dobra, całkiem się nada. Mogę zaczynać kręcić kołowrotkiem…",
+      "kr_sha256": "7063927e1a44430017c060d1ce9a2fa865cb799b99e12b6fb01ca8a4c1d3d375",
+      "en_sha256": "50c1a5161ff36ab7c119ef688b8fcb23bf6b3b64355e78c5e6e082686c976f8f"
+    },
+    "dataList[id=64].content": {
+      "pl": "Nie powiedziałem mu ani słowa o nici, jakiej chcę, a jednak nie zatrzymałem go, gdy ruszył do kołowrotka.",
+      "kr_sha256": "8feab2908f54bffc7ec9ccc0d196af75b29741c12bc614f195d01e209dd020fb",
+      "en_sha256": "a98d7ba16bd46644e2d0bfb2f126e247bf07c203c6d98be9dfbc3b6c0db611c5"
+    },
+    "dataList[id=65].content": {
+      "pl": "Był okropnym dziwakiem, ale zarazem miałem dziwne przeczucie, że wie nawet to, czego ja sam nie wiem.",
+      "kr_sha256": "238e6d7b854f0cc2fb859875012ff11c4aedf47a34110da34ed728e4bcee56a6",
+      "en_sha256": "e801d4c972851f4fa3de32817f3274f1ff6da9bd8b217a33f376507ffcdde52c"
+    },
+    "dataList[id=66].content": {
+      "pl": "No to teraz… opowiedz dokładniej o tym swoim pragnieniu. Od teraz muszę skręcać nić.",
+      "kr_sha256": "1ab789d17308bb6c5535d609dcdc4b9386be75559039e6b54af353c47bb7045e",
+      "en_sha256": "a336332b56bd153bc50985a1aad4d2b03ea42d5be7dbd5341c52f5fc5dac9905"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ach, właśnie. I muszę cię o coś poprosić.",
+      "kr_sha256": "a5832a8031a5057265ccec2c45c73c0fe6d4bb8aa437f41caa4ea1a3d23d7bd8",
+      "en_sha256": "1e5d233bd1dec5abeb3f6e654d81eb7ba7cac8dca259b8b9725631f2fbf06ce4"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Khhh… kchech…",
+      "kr_sha256": "2736b0886aa6de81ba8284dabbb44375fa4aa51860c82730375028661f9c117e",
+      "en_sha256": "c936cd362ab91f96ad46683c2abcbf19191908b3edd0e3193870611d9bab4f46"
+    },
+    "dataList[id=69].content": {
+      "pl": "…Jak tylko usłyszą kołowrotek, dawne rzeczy zawsze przychodzą mi przeszkadzać.",
+      "kr_sha256": "8156d5ca14039281e05e31eea235a566d3046c284f6e85f0fb3dc2f6e2c22dd1",
+      "en_sha256": "e6b5fe1f09496a3f0bfe18dc829e9c17c69ae62c8b308836913f74c74fabdc6f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czyli to pan go zrobił… Ale słyszałem, że w Gnieździe Kłębków przędzie się tylko nici.",
+      "kr_sha256": "194177c54c2c056570187dea29832c2350a7cf99f6231be6a237797bd930c3cd",
+      "en_sha256": "c602b7b36a6d0f261ee0dcc798405b235169f0da4fe6ce79fbc7b2589b9dc833"
+    },
+    "dataList[id=70].content": {
+      "pl": "Rozumiem. W takim razie muszę pomóc.",
+      "kr_sha256": "caf3de870d4043018d7720ac127af47032b087acbc9050375f89c0fe7cdf5a5e",
+      "en_sha256": "cb0f672c7ebdd81706d6a2bf6b4dae882cce567c69e1751070a1d4379a89bb50"
+    },
+    "dataList[id=71].content": {
+      "pl": "I tak… łatwiej mi będzie pokazać panu moje pragnienie.",
+      "kr_sha256": "03c4b32412e8ebbb9ad1443f376feea7ed52d057760c0279d3cfad35a706a742",
+      "en_sha256": "70c9769273eb535d4757f141d682365ae269e488fa78b29a1446e91fe3511aea"
+    },
+    "dataList[id=72].content": {
+      "pl": "Choć to jeszcze nieukończone…",
+      "kr_sha256": "7cf3bd76312c8f3b3fa4b9e410171bc9d34e788be613bde2002ca699de92292d",
+      "en_sha256": "92f1680fbe8181ea89b5da1cdc38752e27a161b9cb9415fa2858a9ff19d470df"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Fiu, fiu! Dobre, no proszę.",
+      "kr_sha256": "a339a779fb343a32117d2b8cbb9090ff7af75da14f99bcbc40a59e054ef0a352",
+      "en_sha256": "cf562785d5d01f6442fb439ba592834cd27fff21c2a7ab0b3cce524aff3c2f71"
+    },
+    "dataList[id=74].content": {
+      "pl": "Dobra, mów, siekąc ich w ten sposób.",
+      "kr_sha256": "66978853037664d67879708b990deda783a8ef88790952a372fd98df19bc7b04",
+      "en_sha256": "072fd81e8af013c0fc00e08a9d017d3010dccf9d23d6ac9a023cef0ecf834553"
+    },
+    "dataList[id=75].content": {
+      "pl": "O żarliwości i pożądaniu w twoim dziele… o pragnieniu.",
+      "kr_sha256": "e55eb255ef86a4ead6bdf2d0b616686b20612180d175a5c6575df53a96eafeea",
+      "en_sha256": "94bf368c16f8ec97800e893a8e9202d1529b90dee9f47aab78933c472e5e27ab"
+    },
+    "dataList[id=76].content": {
+      "pl": "No to, choć trochę się wstydzę, przedstawię je.",
+      "kr_sha256": "1f56411eca808ea7181f4159ecbb8a3340a5c566efe7d89282bbeeee8a87b9f0",
+      "en_sha256": "0d904e1b539f3157cf3e5ee79e270b522e4e36de124532b95ea1bf9429ef0832"
+    },
+    "dataList[id=77].content": {
+      "pl": "Dzieło nazywa się…",
+      "kr_sha256": "93cc02d200d929df0a8a9a824deb8b66662e8b72d6005e0b1775e6fa401047c4",
+      "en_sha256": "eb88522f8c5918b08b87459fffe5c06b1c70b5022f93df104eb7dc7aeb9341f3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Dlatego i ja przyszedłem po nici, żeby zszyć moje dzieło…",
+      "kr_sha256": "58bf2cab897cdc777f3af29b29c061f9041f07d8986efe0ccf17d84fa5ccc089",
+      "en_sha256": "9e3cd81537c81c81fd71e7d29ed5f259e5c8ea8ce60e9d2cc1c1809259c611c3"
+    },
+    "dataList[id=8].content": {
+      "pl": "Zgadza się. Dobrze trafiłeś. I to prawda, że jeszcze parę sezonów temu wszystko tu działało tak, jak słyszałeś.",
+      "kr_sha256": "b162562c01b5e2af117dab8498adff16244ba382aaec96fa11f4d32ed44bd8ea",
+      "en_sha256": "982819dbcb44765987d2d047c75dce8a35befdd6c396fcd9002c443b3e535422"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jak chcesz, mogę przyjąć zamówienie choćby zaraz… Czego pragniesz?",
+      "kr_sha256": "8019f319118b7fac8fb9e5f502620834eba76a90cd000b62d6a9c3bfd25be882",
+      "en_sha256": "871792aa7cd9b65ff4c2d940c081627b6e3d2e8d682a7bf8748ef3982643c47d"
+    }
+  }
+}

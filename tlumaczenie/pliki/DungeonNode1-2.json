@@ -156,10 +156,9 @@
       "en_sha256": "4b1a908eb0f07f6f17286030f54498c0049e7369a16be6656222dea2b7f10a6d"
     },
     "dataList[id=10201].stageList[id=171].title": {
-      "pl": "Składowisko Odpadów",
+      "pl": "Utylizacja odpadów",
       "kr_sha256": "2603d822bc49cb0329117ce2385a7b7086ef4a40eb148da3d65efe548f0e49c0",
-      "en_sha256": "0ca6f93c4b58535694ddb5609c7c645a045ec5a48f13473e8138c38831d21cdb",
-      "origin": "ai"
+      "en_sha256": "0ca6f93c4b58535694ddb5609c7c645a045ec5a48f13473e8138c38831d21cdb"
     },
     "dataList[id=10201].stageList[id=180].desc": {
       "pl": "Trzeba się tu przebić przez wzmocnionych ludzi, którzy śpiewają wesoło, za to atakują zajadle.",

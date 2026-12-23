@@ -1,0 +1,24 @@
+{
+  "entries": {
+    "dataList[id=LeKhaki].content": {
+      "pl": "Le Kaki",
+      "kr_sha256": "172f78386785d32bf1bb9bd66daa8456a80ddb520c2469cabe2b9e3fe1d12e92",
+      "en_sha256": "cad0f7d1298bb51c361521b303749a5c1f79f9011ef75c652950fa5b77aa13f9"
+    },
+    "dataList[id=LeNeant].content": {
+      "pl": "Le Néant",
+      "kr_sha256": "cfb611d656410c2ac6122c360bcc4c441eda41edaf337ac19ab26fc064d6cc5c",
+      "en_sha256": "1ce9931b86f46efa9c961becdefa9cb95420b0ef21e8032c2f123e25ad1cde65"
+    },
+    "dataList[id=LeNoir].content": {
+      "pl": "Le Noir",
+      "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
+      "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
+    },
+    "dataList[id=LeRouge].content": {
+      "pl": "Le Rouge",
+      "kr_sha256": "4d035093a57679e0b3f2ee8ba2c5bc94e1269c6bcc166b6f2c4e16ec48ff9b44",
+      "en_sha256": "68af9a0f01cfb0d20b2c10cbbb506d09abf975995185499e13ef6286ab0302ce"
+    }
+  }
+}

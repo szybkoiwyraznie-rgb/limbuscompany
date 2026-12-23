@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9103901].desc": {
-      "pl": "przy otrzymaniu trafienia: zyskuje 1 [LeakedOutSauce] (6 razy na walkę)",
+      "pl": "Po przyjęciu ciosu zyskuje: [LeakedOutSauce] 1 (6 razy na walkę)",
       "kr_sha256": "cf8a307b75a02bedc24525b53e6ef9b7a59b63e80551df262904e76f33df6a53",
-      "en_sha256": "1f63e6ddd01d0f1a63cd10261a6bfd50bce35cbba2531cb154b2bc00a825f58c",
-      "origin": "ai"
+      "en_sha256": "1f63e6ddd01d0f1a63cd10261a6bfd50bce35cbba2531cb154b2bc00a825f58c"
     },
     "dataList[id=9103901].name": {
       "pl": "Wylewający się kurczak",
@@ -12,10 +11,9 @@
       "en_sha256": "c02600bae25c51dbc4b2f3129180c74d77768f62de2ef02059a27f2322555dda"
     },
     "dataList[id=9103902].desc": {
-      "pl": "jeżeli cała Marynata wyciekła, na początku tury zyskuje 2 [Vulnerable]",
+      "pl": "Gdy cała marynata wycieknie, na początku tury zyskuje: [Vulnerable] 2",
       "kr_sha256": "1b726f3c40b8a6b00ffc2bff60fc85d4267167ae6ecd7cb0bd5e8875d082d5e2",
-      "en_sha256": "a75203110a4f3d2530b85d958eb170487e0d142b84c092a54fbbeea24026036b",
-      "origin": "ai"
+      "en_sha256": "a75203110a4f3d2530b85d958eb170487e0d142b84c092a54fbbeea24026036b"
     },
     "dataList[id=9103902].name": {
       "pl": "Opróżniony kurczak",
@@ -23,10 +21,9 @@
       "en_sha256": "aad16bbc7be1690bbd4f9aac634ea2aac26426a4afd540127ce3d41a989ca6ae"
     },
     "dataList[id=9104101].desc": {
-      "pl": "na początku tury przywraca 15 HP\nprzy poniżej 50% HP przywraca dodatkowe 15 HP",
+      "pl": "Na początku tury odzyskuje 15 pkt HP\nPrzy HP poniżej 50% dodatkowo 15 pkt HP",
       "kr_sha256": "06b322efdb7d6998fce56912001bc7d703c29e2147f7e1d1c9140daca31f8254",
-      "en_sha256": "b9fd592bd543c939958c750b888e44634b3545819843dc62a2dd2e58588d7c8d",
-      "origin": "ai"
+      "en_sha256": "b9fd592bd543c939958c750b888e44634b3545819843dc62a2dd2e58588d7c8d"
     },
     "dataList[id=9104101].name": {
       "pl": "Ampułka HP",

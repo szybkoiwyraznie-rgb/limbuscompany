@@ -699,340 +699,340 @@ Bardziej w moim stylu będzie chyba dorzucać krytyczne uwagi do tego dzieła ty
 
 ## P10414 — Lobotomy E.G.O:: Ulotna Woń i Samotność
 
-It was an unremarkable sort of day—if one could call it that—when even the Agents of the Upper Layer had been mobilized to suppress and return Alriune to its containment unit.
-With the Control Team left hollowed out, the child had been saddled with managing the Abnormalities assigned to the department.
-**Ryōshū** (*Agent Zespołu Socjalnego*): P.M.P.C.
-As soon as she stepped into the Old Lady's containment unit, the child sat reclining in a chair and crossed her legs, unfiltered complaints spilling out of her mouth.
-All day long, she'd been tasked with doing Managerial Work on Alriune to extract its E.G.O gear...
-... and she failed. That's three times already—seven, actually, by the manager's yardstick—that she'd allowed Alriune to escape under her watch today alone.
-**Ryōshū:** I don't see how that pink mongrel breaking containment is my fault.
-**Ryōshū:** It's that dimwit of a manager. Must've bled out every scrap of luck because he couldn't resist rubbernecking at the thing every now and then.
-Alriune. That sorrowful child slips out of containment when the Work Result is "Bad"... and just as readily on a "Good."
-It's never content to remain confined. It would much rather wander outside, suffusing the company's musty corridors with the fresh scent of the forest.
-Haha... Things must look quite unfair, from where it stands.
-And, of course, from where the manager stands too.
-**Stara kobieta** (*Anomalia*): …
-**Ryōshū:** Tsk. No flower-viewing today. Just stuck hearing the old hag droning on all day.
-**Ryōshū:** It's become pitch-black, this room. The curse must've seeped into the walls—been a while since I last did some work here.
-**Stara kobieta:** *Dearie, dearie... would you like to hear a story?*
-**Ryōshū:** *puff* Whatever.
-Tales crooned like lullabies, poems too abstract to grasp, ghost stories that make the hair on the back of the neck stand straight up.
-From stories known to all... to the ones known to none.
-The Old Lady knows every tale ever told—every single story in existence, every nursery rhyme written for children.
-It goes without saying that her troves of tales also include the secret stories of the other Abnormalities.
-Just a coincidence, perhaps. Or is it inevitability?
-For the first time, the Old Lady brought up a tale of an Abnormality—an entity that the child knew all too well.
-**Stara kobieta:** *Oh, Alriune, the lovely one; a doll who yearned to be human.*
+Zwyczajny dzień, w którym do schwytania zbiegłej Anomalii, Alriune, ściągnięto nawet agentów z Górnej Warstwy.
+Ryōshū przejęła opiekę nad Anomaliami opustoszałego Zespołu Kontroli.
+**Ryōshū** (*Agent Zespołu Socjalnego*): C. K. C. Z.
+Ledwie weszła do izolatki Staruszki, rozparła się na krześle, założyła nogę na nogę i od razu dała upust niezadowoleniu.
+Przez cały dzień zajmowała się Alriune, żeby wydobyć z niej sprzęt E.G.O…
+…i tylko dziś już trzy razy, a według rachuby Kierownika aż siedem, pozwoliła Alriune uciec.
+**Ryōshū:** Nie rozumiem, czemu to moja wina, że ta różowa bestia uciekła.
+**Ryōshū:** To ten Kierownik. Nie umie się oduczyć zatrzymywania czasu i ciągle się na nią gapi, to i ściągnął pecha.
+Alriune. To smutne stworzenie… ucieka z izolatki, czy praca pójdzie dobrze, czy źle.
+Nie chce siedzieć zamknięta; wychodzi i napełnia zatęchłą firmę zapachem lasu.
+Hm, hm… Ryōshū pewnie czuje się pokrzywdzona.
+Choć Kierownik oczywiście też.
+**Staruszka** (*Anomalia*): …
+**Ryōshū:** Tsk. Dziś żadnego oglądania kwiatów, tylko cały dzień słuchania starej.
+**Ryōshū:** A ta czarna klątwa… dawno mnie nie było, to wsiąkła we wszystkie ściany.
+**Staruszka:** Kochaniutka, kochaniutka, opowiedzieć ci bajkę?
+**Ryōshū:** Fuu… niech będzie.
+Pieśni jak kołysanki, mgliste wiersze, ponure opowieści o duchach.
+Od historii, które zna każdy, po historie, których nie zna nikt.
+Staruszka zna wszystkie opowieści świata i wszystkie piosenki dla dzieci.
+Rzecz jasna, wśród opowieści, które zna, są też historie innych Anomalii.
+Przypadkiem czy nieuchronnie,
+Staruszka po raz pierwszy zaczęła opowieść o Anomalii, którą Ryōshū znała aż za dobrze.
+**Staruszka:** Śliczna Alriune. Lalka, która chciała zostać człowiekiem.
 **Ryōshū:** …?
-**Ryōshū:** Know something about that rabid thing?
-A flicker of surprise crosses the child's face as she voices her question, but the answer, in all likelihood, won't be hers to hear.
-The Old Lady, you see, doesn't speak *to you*. She merely speaks, spinning her tales and making her loneliness known.
-**Stara kobieta:** *Its eyes were full of soul, and it was adored by people.*
-**Ryōshū:** .......
-**Stara kobieta:** *But every genesis of the spring is to be followed by the passing of the autumn.*
-The Old Lady does no such thing as asking. She doesn't "respond," either. The words that come out of her mouth are not for conversation.
-Which is why, for all the stories she tells, she can never manage to fill the void of her loneliness.
-**Stara kobieta:** *One day, the doll was abandoned in a dark forest.*
-**Stara kobieta:** *Its eyes were stolen by crows lusting for glitter,*
-**Stara kobieta:** *while its mind, life, and heart slowly withered away.*
-**Stara kobieta:** *Part by part, its pretty porcelain body cracked and shattered. Where its eyes once were, only gaping holes were left.*
-**Stara kobieta:** *And yet, the doll remained standing in the forest.*
-**Stara kobieta:** *The cracks and openings on the porcelain were instead filled with a growing bouquet of flowers, and fresh petals fluttered down like tears from the empty holes of its eyes.*
-**Ryōshū:** And then? What happened next?
-**Ryōshū:** Did it hunt down the crow that pecked its eyes out? Did it cut off its wings?
-The child knew that no answer would be returned;
-That she would still get to hear the next part of the story, whether or not she invited the Old Lady to continue.
-Still, ask she did...
-... as though she were used to such exchanges.
-**Stara kobieta:** *Alriune, lacking eyes but all-seeing; a human who yearned to be a doll.*
-**Stara kobieta:** *Born of soil, and to soil shall it return.*
-The Old Lady directed her gaze at the child—a gaze as hollow as that of the Alriune from the story, a black void that seems to meet the child's own eyes.
-It was almost as though she were interested in hearing what the child would make of the tale.
-The child's eyebrows cinched together in a scowl. The tale might have found footing had she cared to listen with interest, but this was not for her. She really should have spared herself the trouble of hearing it out, she thought.
-**Ryōshū:** ... L.O.N.E.
-**Ryōshū:** Your story's literally otiose, needless, empty.
-**Stara kobieta:** *But surely that was not the end of the story for the doll.*
-**Ryōshū:** .......
-Perhaps the story hit a bit too close to home, or maybe it reminded the child of a certain someone she only remembered in the foggy fragments of her memories...
-Either way, a cloying loneliness clung to the child as she stepped out of the containment unit.
-**Ryōshū:** ... And who the hell are you?
-**Vera** (*Pracownica Zespołu Informacji*): Oh! I'm Vera, from Information. You're that Agent who transferred to the Middle Layer from the Safety Team, right? Uh...
+**Ryōshū:** Wiesz coś o tym rozbrykanym stworze?
+Ryōshū drgnęła ze zdziwienia i zapytała, ale odpowiedź pewnie nie nadejdzie.
+Bo Staruszka, zajęta tylko snuciem opowieści i wyśpiewywaniem własnej samotności…
+**Staruszka:** Alriune miała oczy, w których mieszkała dusza, i żyła wśród ludzi, którzy ją kochali.
+**Ryōshū:** …
+**Staruszka:** Lecz po narodzinach wiosny zawsze przychodzi zmierzch jesieni.
+…nie prowadzi rozmów, które można by nazwać porozumieniem, pytań nie wyłączając.
+Dlatego choćby znała nie wiadomo ile opowieści i wciąż je powtarzała, nie może nie być samotna.
+**Staruszka:** Pewnego dnia lalkę porzucono w ciemnym lesie.
+**Staruszka:** Wrony łase na błyskotki ukradły jej oczy,
+**Staruszka:** a umysł, życie i serce powoli gasły.
+**Staruszka:** Piękna porcelana pękała kawałek po kawałku, oczy zupełnie opustoszały…
+**Staruszka:** A jednak lalka wciąż stała w lesie.
+**Staruszka:** W pęknięciach wyrosły kępy kwiatów, a z pustych oczu jak łzy spływały świeże płatki.
+**Ryōshū:** I co? Co było dalej?
+**Ryōshū:** Znalazła tę wronę i obcięła jej oba skrzydła?
+Choć wiedziała, że odpowiedź nie padnie.
+Choć wiedziała, że nawet bez pytania opowieść potoczy się dalej.
+Ryōshū znów zadała pytanie.
+Jakby przywykła do takiego sposobu rozmowy.
+**Staruszka:** Alriune, która mimo wszystko widzi wszystko, człowiek, który chciał zostać lalką.
+**Staruszka:** Z ziemi się narodziła i do ziemi tylko wróci.
+Jak Alriune z baśni, Staruszka o pustych oczach patrzy na Ryōshū, jakby spotkały się spojrzeniem.
+Jakby pytała, jak jej się podobała opowieść.
+Dobrze byłoby, gdyby słuchała z zainteresowaniem, ale Ryōshū marszczy brwi, jakby lepiej było w ogóle tego nie słuchać.
+**Ryōshū:** …B. Z.
+**Ryōshū:** Bezużyteczna i zbędna bajka.
+**Staruszka:** Ale to z pewnością nie był koniec lalki.
+**Ryōshū:** …
+Może dlatego, że opowieść przypominała ją samą, a może kogoś z jej poszatkowanych, zamglonych wspomnień,
+dość że z Ryōshū, kiedy wyszła z izolatki, sączyła się samotność.
+**Ryōshū:** …A ty co za jeden?
+**Vera** (*Agent Zespołu Informacji*): Ach… Jestem Vera z Zespołu Informacji. A pani to ta, co była w Zespole Bezpieczeństwa i zeszła do Środkowej Warstwy…
 **Ryōshū:** Ryōshū.
-**Vera:** Right! Right, Ryōshū. I've heard quite a bit about you.
-**Ryōshū:** *puff* Hmph. What do you want?
-**Vera:** I came down because Mister Yesod gave the order for support. There was no one in the Control Team... anyhow, thought I smelled something burning in the lobby, and...
-**Vera:** Yup. I see that you, uh, Altered your E.G.O Gift into... a cigarette. Ah, not an issue, I guess, as long as it's not a fire...
-The employee extended a hand for a handshake, but the child slapped it away like a high-five and moved toward the hallways....
-... only to be stopped by the flustered employee blocking her path.
-**Vera:** Uh, please... Just a moment. Please wait here until the Control Team arrives.
-**Ryōshū:** And why should I do that?
-**Vera:** You missed the announcement, I take it. The Dusk of Amber will begin shortly.
-**Vera:** And... during the Dusk of Amber, the effectiveness of RED—that is, physical attack—is doubled.
-**Ryōshū:** Doubled? That multiplier nonsense you people like to play with, hmm?
-**Vera:** Correct. Ryōshū, your E.G.O weapons are both WHITE-type. I recommend either switching weapons or leave this to the other Agents...
-**Ryōshū:** You're N.S.F.P.
-**Vera:** Pardon?
-**Ryōshū:** You're not seeing the full picture.
-The child brushed past the employee and walked into the corridor with light steps.
-**Ryōshū:** Look closely, M.B.
-**Ryōshū:** If switching E.G.O gear is what allows double the efficiency, all I need to do is use both of my weapons at once instead.
-**Vera:** Uh... What?
-**Ryōshū:** I'll show you the collaboration of F.A., S.
-A gigantic worm burst into the hallway.
-As the ordeal entity advanced slowly, yet not without momentum, the child raised her crossbow and took aim.
-The employee, who frantically chased after the child, watched the bolt flying from the crossbow,
-and in the same breath, the child's revolver fired six rounds at the ordeal at a speed too fast for the eye to track.
-**Ryōshū:** Hmm. Was that not enough?
-**Vera:** Th-that's why I told you to either switch weapons or wait!
-**Vera:** Look, it's not too late to go back and—
-**Ryōshū:** Well, more shots should do the trick, then.
-One shot. Then two. Then a third.
-Bolts and bullets rained down on the ordeals until they burst like squashed fruit,
-and another bolt loosened at point-blank range punched straight through the largest of them—the Dusk itself.
-**Ryōshū:** *puff*
-**Ryōshū:** Not a dull end to wrap up a day.
-**Vera:** W-wait... Why are you aiming that thing at me?!
-The child, perhaps, had managed to reshape the loneliness that latched onto her into an artistry of her own,
-because she no longer seemed lonely at all as she emptied her gun on the horrified employee.
+**Vera:** A, tak, pani Ryōshū. Wiele o pani słyszałam.
+**Ryōshū:** Fuu… O co chodzi?
+**Vera:** Pan Yesod kazał wesprzeć opuszczony Zespół Kontroli, więc przyszłam, a w holu czuć było spaleniznę.
+**Vera:** Zmodyfikowała pani E.G.O Gift… w papierosa… Byle to nie był pożar.
+Ryōshū klepnęła wyciągniętą dłoń pracownicy jak przy przybijaniu piątki i chciała wyjść na korytarz.
+Nie zdołała jednak, bo pracownica w pośpiechu zastąpiła jej drogę.
+**Vera:** Ach… chwileczkę. Proszę poczekać i wrócić, kiedy przyjdzie Zespół Kontroli.
+**Ryōshū:** Niby czemu?
+**Vera:** Nie słyszała pani komunikatu. Zaraz zacznie się Bursztynowy Zmierzch.
+**Vera:** A w czasie Bursztynowego Zmierzchu RED, czyli ataki fizyczne, są mniej więcej dwa razy skuteczniejsze.
+**Ryōshū:** Dwa razy, powiadasz. Mówisz o tej waszej zabawie w cyferki.
+**Vera:** Tak. Obie E.G.O Weapon, które pani nosi, są chyba typu WHITE. Lepiej zmienić broń albo zostawić to innym pracownikom…
+**Ryōshū:** W. D. N. L.
+**Vera:** Słucham?
+**Ryōshū:** Ty. Widzisz drzewa, a lasu nie widzisz.
+Ryōshū zignorowała bez trudu pracownicę, która zagradzała jej drogę, i weszła na korytarz.
+**Ryōshū:** Patrz uważnie. P. G.
+**Ryōshū:** Skoro skuteczność różni się dwukrotnie, to czy nie wystarczy użyć dwóch E.G.O Weapon naraz?
+**Vera:** Słucham?
+**Ryōshū:** Pokażę ci duet U. W. i S.
+Z korytarza wypadł olbrzymi robal.
+Patrząc na Próbę, która nadciągała powoli, a jednak wcale nie ślamazarnie, Ryōshū wycelowała z kuszy.
+Na oczach pracownicy, która w pośpiechu wybiegła za nią, wystrzeliła z kuszy i zarazem…
+…tak szybko, że trudno było nadążyć wzrokiem, oddała sześć strzałów z rewolweru.
+**Ryōshū:** Hm… za mało?
+**Vera:** P-przecież mówiłam, żeby zmienić broń albo poczekać!
+**Vera:** Jeszcze nie jest za późno, szybko wracajmy i…
+**Ryōshū:** Cóż. To strzelę więcej i po sprawie.
+Jeden strzał, drugi, trzeci.
+Gdy pod gradem bełtów i kul wszystkie małe robale zdążyły już popękać,
+bełt wystrzelony z bliska przeszył na wylot wielkiego robala, sam Zmierzch.
+**Ryōshū:** Fuu.
+**Ryōshū:** Koniec dnia nie był nudny.
+**Vera:** Z-zaraz, czemu we mnie…
+Może dlatego, że samotność, którą okryła się w izolatce, rozładowała na swój sposób w sztuce,
+Ryōshū, która znów zaczyna strzelać do przerażonej pracownicy, nie wygląda już na zbyt samotną.
 
 ## P10415 — Ostrze Domu Pająków
 
-**Yoshihide** (*Ostrze Domu Pająków*): Cut and sever.
-**Yoshihide:** Let all be severed and burned away, until not a single strand of their frayed threads remains.
-**Yoshihide:** The House of Spiders...
-**Yoshihide:** All of you Nursefathers...
-**Yoshihide:** Every last trace will be scraped out.
-I see a thread.
-A thread I failed to sever. A strand I must cut off. It gleams with terrible clarity.
-And along that vision, crashing upon me are waves of sights I wish I'd never have to recall, leaving behind only the futile wish of never returning...
-Like a hollow seashell washed ashore.
-The entangled clew of time devours my consciousness.
-There's no calendar in here, but I know how many days have passed.
-No clock either, yet I can tell whether it's day or night.
-Some things, though, elude all attempts at understanding.
-Why do I have to be locked in the Vault? Why do my moms and dads always try to keep me in here?
-Am I being grounded? Or... am I useless to them now?
-Questions that remain unanswered, all.
-With those doubts lodged deep in my mind, I again endure the day not knowing when it ends—even as I was certain of its eventuality.
-**Yoshihide** (*Dom Pająków*): I... I won't make a sound anymore! Even when I'm scared!
-**Yoshihide:** I'll memorize everything you like, too.
-**Yoshihide:** I'll... I'll learn how to use a sword. I'll learn it real fast.
-**Yoshihide:** I won't run away even if it hurts.
-**Yoshihide:** So please... Please lemme out...
-**Yoshihide:** Dad... Mom...
-Just as I was growing numb to every shade of darkness drowning me,
-the door—which would not budge no matter how many times I banged on and clawed at—opened with such ease that what I'd had to endure seemed absurdly pointless.
-**Yoshihide:** D-Dad... I promise... From now on, I'll...
-I had no expectations.
-Didn't hope to find any kind words or concerned eyes. Those, after all, belonged to a world as distant as one end of a Corridor from the other.
-But I wanted answers, that's all.
-Why did they seal the Vault? Had I done something wrong? Is there something I could do to be better? Questions like that.
-However... even that seemed to be too much to ask...
-**???** (*Ojciec Domu Pająków*): ... You have yet to enter an Entanglement.
-**???:** Let us check again in 2 days.
-... as the Nursefathers returned to their Corridors each, leaving behind nothing but an uninterested comment or two, dry as dust.
-The cycle of beatings that continues without any purpose.
-The ever-changing whim that seeks to force me into the frame of arbitrary tastes.
-The reveling applause, accompanied by observant contemplation.
-The excruciating agony that comes from being treated as mere "material."
-These four threads twine to make a rope that tightens around my neck.
-Each pulling without end from their own direction,
-Each egregiously making their presence known.
-That is why they will never be able to go on living without me.
-They are dregs that have been abandoned. There is no other thread that they can cling to.
-And so, I will cut off the only strand they have left.
-And if I am to sever myself away, I must do it by means of severing other things.
-I swing my blade with reckless abandon, cutting down everything that enters my sight.
-Here is a father so vacuous that he cannot hope to capture hellscape without seeing it with his own eyes.
-The fool that craves for parched inspiration and stone-dead creativity without ever realizing that the tip of his brush has long dried.
-Whenever I open my eyes, I am almost stepping over the threshold of death, standing on the far shore of the hereafter.
-With each carve that sheds the spalls from me, with each brushstroke that paints the drawing paper over with the horrid scenery of hell, my throat tears itself hoarse, and the beating of my heart grows so rapid it feels ready to split my chest open.
-A dramatization meant to stage the cruelest magnificence.
-The pain is unbearable. It convinces me that I will die from it, but the Nursefather knows the limits of my body all too well.
-The material that I am is trimmed and shaped until I am gasping for my last breath, screaming at the top of my lungs in impossible pain—just not close enough to black out.
-And so...
-And so, whenever I feel the black-and-blue bruises on my body smarting and throbbing, I trace back my mutilated memories.
-*When* is this pain from? The present? The past? Or perhaps, some day in the future that has not arrived? If it comes from "the present"—then it should have already ended, because "now" is just too brief. The moment the word touches the tongue, it has already passed and become the past.
-This pain, this wound, this scar, however... They never pass. They would stay where they could be seen, and the next moment, they would take root where they could not. Pain always intends to be a thing of the immediate past or the immediate future, and even in pain I am denied the experience of living in the "now"...
-Like a butterfly that mourns its flower, even as its body is torn apart.
-Like a butterfly that refuses to fly away, no matter how many times it is stomped upon.
-To say that the butterfly stayed would be wrong. Or that it forgot how to fly, for that matter. It is simply that it has never learned how to fly in the first place. From the moment it emerged from its chrysalis, its wings have been caught in the spiderweb. Fluttering is not flying. Wings that have only fluttered are wings in name only.
-This butterfly is but myself, but cannot be myself, but doesn't know how to fly either. It cannot pass like "the present." It simply stays—here in this place.
-The Nursefather knows this better than anyone. That is probably why fists are raised at me without even a moment's hesitation.
-I am beaten to satisfaction. Whatever is within reach is thrown at me in a fit of rage.
-The profanities pouring out become needles stuck embedded in my heart, but the Nursefather knows I can never run away.
-Yet even as I find myself at the receiving end of the fist, day after day, hoping that the Nursefather's anger would subside... I still find myself unsure of where that fuming wrath stems from, or why I must withstand all the thrashing.
-Each bout of blind rage that leaves me scarred...
-... also leaves a lesson.
-The lesson that living in the hereafter is no different from trying to live through the dark of the night with nothing to rely on but a single lamp.
-I could step onto any strand of time, but in none of those strands did I manage to leave this Corridor. So I tried to find a reason to live. The smallest attachment that would somehow make it bearable, the fetter that would keep me bound to life. The lamp that would help me last through the night.
-Sometimes, I would go looking for it in those who came to the House as "tutors." At other times, in the most insignificant things strewn about the floor.
-But whatever I manage to find would be pushed away from me, or smashed broken, even, always just because it's not what one of them wants. The things that pity me and the things I pity are all ruined and destroyed alike at a single whim of the Nursefathers.
-Shaved down—no, hacked apart... no. Sliced off and severed. Sliced off and severed in savage rapture, and yet, even then... remains unsevered. That anxious, unpleasant aftertaste of looking upon loose ends that are not tied.
-Then there's that immature, cowardly mind, unable to bear even the slightest discomfort and would not relent without immediately destroying each and every annoyance. By the mere act of such an existence, the threads around me snarl and knot.
-In those moments, I would remain in the empty room where the Nursefather had left, failing to hold back the tears that streamed down my face.
-**Yoshihide:** .......
-Perhaps the me of tomorrow had snatched all of the reserves of sorrow meant for me and spent them empty,
-because today, no tears come out, as though the wellspring had run dry.
-I hear it—the sound of rusted shackles dragging heavily.
-It doesn't come from beneath my ankles,
-but instead, rustles up from the deepest reaches of my memory.
-Everything that surrounds me—layered around me—is full of lies. Things painted over with anguish, steeped in more anguish, twist and coil through my life, entangled with such complexity that they can no longer be untangled. They're packed so tightly that I can feel myself choking.
-I want to get out. I *need* to get out...
-But desperation alone does not open the door.
-Darkness without a single crack, a silence swollen out of all proportion. That is what this Vault is, and I have grown too big to fit inside its tiny space. I could step outside, but there will be no place for me in that narrow room. And yet, because I live in that narrow room, in the House of Spiders, I have ended up in this tiny, lightless Vault.
-My little world. My cramped room. The birdcage I can never escape from. Perhaps a place that makes me homesick. A place that does not welcome me. Why am I even trying to leave? The door won't open, will it?
-And even if I go outside, who would be there to welcome me?
-As though to bury the fear that follows that question, afterimages painted over with anguish, steeped in more anguish, twist and coil through my life, entangled with such complexity that they can no longer be untangled. And all of them crash over me.
-They're packed so tightly that I can feel myself choking. Layer upon layers of afterimages, lives, selves, all surrounding me...
-I am born from myself. I grow helplessly. I grow relentlessly.
-*You have entered a Temporal Entanglement, Yoshihide.*
-Only then does a thin strand of light make its way into the darkness.
-They are needles that prick my eyes—the beginning and the end I am to meet, the threads that are nothing but pain.
-Some things cannot be lost merely by forgetting. There are things that can only be forgotten by losing them.
-I must sever away every thread wrapped around me.
-I must cut the Nursefathers down...
-... so that not a single strand may surface again, nor look up at the sky. So that no one and nothing at all may call my name.
+**Yoshihide** (*Ostrze Domu Pająków*): Odetnijmy.
+**Yoshihide:** Wszystko wyciąć i wypalić, żeby nie została ani jedna nitka.
+**Yoshihide:** Dom Pająków.
+**Yoshihide:** Was.
+**Yoshihide:** Wszystko wykroić.
+Widzę nić.
+Wyraźnie widzę nić, której nie zdołałam odciąć, a którą muszę odciąć.
+Zarazem napływają na mnie falami obrazy, których nie chcę oglądać.
+Zostawiają po sobie tylko płonne pragnienie, żeby nie wracać, jak muszlę na brzegu,
+a splątany czas pochłania świadomość.
+Nie ma tu kalendarza, a jednak wiem, ile dni minęło.
+Nie ma zegara, a jednak wiem, czy jest dzień, czy noc.
+Ale… dlaczego muszę siedzieć zamknięta w sejfie, dlaczego mamy i tatowie nie pozwalają mi wyjść.
+Tego jednego nie wiem.
+Chcą mnie ukarać? A może… przestałam być im potrzebna?
+Z pytaniami, na które nie będzie odpowiedzi,
+ciągnął się dzień, o którym wiedziałam, że kiedyś się skończy, choć nie wiedziałam kiedy.
+**Yoshihide** (*Dom Pająków*): J-już nigdy nie pisnę, nawet jak będę się bać.
+**Yoshihide:** Nauczę się na pamięć wszystkiego, co lubicie.
+**Yoshihide:** Szermierki też… szybko się nauczę.
+**Yoshihide:** Nie ucieknę, nawet jak będzie bolało.
+**Yoshihide:** Więc… wypuśćcie mnie…
+**Yoshihide:** Tato… mamo…
+I kiedy już niemal zobojętniałam na wszelką ciemność,
+drzwi, które nie drgnęły, choć tyle razy w nie waliłam i drapałam, otworzyły się tak łatwo, że aż śmiesznie.
+**Yoshihide:** T-tato… ja… od teraz…
+Niczego się nie spodziewałam.
+Czułe słowa czy zatroskane spojrzenie były czymś równie odległym jak jeden koniec Korytarza od drugiego.
+Chciałam tylko poznać powód.
+Chciałam wiedzieć, dlaczego zablokowali drzwi sejfu, co zrobiłam źle, co mam robić od teraz.
+Ale… jakby nawet to było pytaniem ponad miarę.
+**???** (*Ojciec Domu Pająków*): Nie splątała się.
+**???:** Spróbujmy znowu za dwa dni.
+Zostawiwszy jedną suchą uwagę, Ojcowie rozeszli się do swoich Korytarzy.
+Okowy przemocy, która trwa bez powodu.
+Kaprys, który chce mnie dopasować do własnego gustu.
+Kontemplacja kogoś, kto patrzy i klaszcze z uciechy.
+Straszliwy ból kogoś, kogo traktuje się jak materiał.
+Te cztery nici to sznur, który zaciska mi się na szyi.
+Bez przerwy szarpią z różnych stron i są tak bardzo…
+…drażniące.
+Właśnie dlatego oni nie przeżyją beze mnie.
+Zostali już porzuceni, nie mają nikogo, przez kogo mogliby trwać dalej.
+Więc tnę.
+Bo żeby odciąć siebie, muszę odciąć coś innego.
+Bez celu tnę wszystko, co widzę, na tyle, na ile zdołam machnąć ostrzem.
+Tępy Ojciec, który nie umie namalować piekła, którego nie widział.
+Nie wie nawet, że koniec jego pędzla dawno stwardniał, a mimo to rozpaczliwie pożąda wyschniętego natchnienia, martwej inwencji.
+Ilekroć otwieram oczy, zawsze stoję na progu śmierci, już na tamtym brzegu.
+Ilekroć Ojciec pieczołowicie wydłubuje ze mnie odpadki kamienia i domalowuje na kartonie kolejne potworności piekła, gardło mi się zdziera, a serce bije tak szybko, jakby miało rozerwać klatkę piersiową.
+Inscenizacja dla okrutnego widowiska.
+Ból jest tak straszny, że myślę, że zaraz umrę, ale Ojciec aż za dobrze zna granice mojego ciała.
+Ociosuje mnie, materiał, tak, żebym nie umarła i nie straciła przytomności, ale wydała z siebie najboleśniejszy krzyk.
+Dlatego.
+Dlatego, kiedy pulsują mi sine siniaki na ciele, przeszukuję posiekane wspomnienia.
+Z kiedy jest ten ból? Z teraz? Sprzed dawna? Z dnia, który jeszcze nie nadszedł? To “teraz” jest tak krótkie, że ledwie je wypowiem, już przemija i staje się przeszłością.
+A jednak ból, rana, blizna nie przemijają. Zostają tam, gdzie widać, a czasem tam, gdzie nie widać. Ból zawsze przychodzi trochę za późno albo za wcześnie, więc żyję, nigdy nie poznając bólu teraz.
+Jak motyl, który traci ciało, a wciąż żal mu kwiatu.
+Jak motyl, który nie odlatuje, choćby nie wiem ile razy go uderzyć.
+Motyl nie został, nie zapomniał też, jak odlecieć; po prostu nigdy się tego nie nauczył. Skrzydła motyla, który wykluł się w pajęczynie i tylko w niej trzepocze, nazywa się skrzydłami, ale skrzydłami nie są.
+Ten motyl, ja, nie umiem być sobą ani latać, więc nie mogę przeminąć i zostaję tutaj.
+Ojciec wie o tym lepiej niż ktokolwiek. Pewnie dlatego bez chwili wahania podnosi na mnie rękę.
+Bije mnie, ile dusza zapragnie, rzuca we mnie, czym popadnie.
+Wylewa na mnie raniące słowa, bo wie, że nigdy nie ucieknę.
+Tylko że choć codziennie biorę cięgi, aż złość Ojca opadnie, wciąż nie wiem, skąd ta złość się bierze i dlaczego właściwie muszę znosić całą tę przemoc.
+Gdy gniew bez powodu wciąż wyrzyna się we mnie razem z bólem jak blizna,
+gdy wyrzyna się razem z bólem, można coś zrozumieć.
+Żyć na tamtym brzegu to tyle co próbować przeżyć ciemną noc przy jednej lampie.
+Mogłam się przenieść w dowolny czas, ale w żadnym nie mogłam opuścić tego Korytarza, więc próbowałam znaleźć powód, by żyć: coś, za czym bym tęskniła, kajdany, lampę.
+Czasem w kimś, kto przyszedł jako przyjezdny nauczyciel, czasem w jakimś przedmiocie leżącym na podłodze.
+Ale to wkrótce oddalało się ode mnie i rozpadało tylko dlatego, że komuś było nie w smak. Wszystko, co mi współczuło, i wszystko, czemu ja współczułam, psuło się od jednego kaprysu Ojca.
+Ociosane, nie, posiekane, nie, ścięte, odcięte w barbarzyńskim uniesieniu… a jednak nie do odcięcia. Niespokojne, nieprzyjemne poczucie, że coś zostało.
+Niedojrzały, tchórzliwy umysł, który nie znosi nawet drobnej niewygody i nie zazna spokoju, dopóki nie rozbije wszystkiego, co mu się nie podoba. Ojciec samym tym, że żył, plątał i skręcał wszystkie nici wokół mnie.
+W takich chwilach zawsze nie mogłam powstrzymać łez w pustym pokoju, z którego wyszedł Ojciec, ale…
 **Yoshihide:** …
-My head feels light.
-I no longer sense the omnipresence of the horrible memories that had taken up residence on the countless strands of time,
-as though swinging the blade—Arayashiki—has severed the binding thread that had been weighing me down.
-I inhale deeply, then exhale. I close my fingers into a fist, then open them again. Even that small gesture feels almost refreshing.
+Może dlatego, że jutrzejsza ja zagarnęła i roztrwoniła już cały smutek,
+tego jednego dnia płacz nie przychodził, jakby źródło wyschło.
+Słyszę. Zardzewiałe, ciężkie kajdany.
+Ich dźwięk nie dochodzi spod kostek.
+Szeleści z najgłębszych wspomnień.
+To, co otacza mnie warstwa po warstwie, jest pełne kłamstw. Jakby chcąc przykryć strach, rzeczy zamalowane cierpieniem zaprawionym cierpieniem plączą się w moim życiu i skręcają tak zawile, że nie da się ich rozplątać. Tak gęsto, że brak tchu.
+Muszę wyjść. Chcę wyjść.
+Samo pragnienie nie otworzy drzwi.
+Ciemność bez jednej szczeliny. Rozdęta cisza. Urosłam i nie zmieszczę się w tym małym sejfie. A gdybym nawet wyszła, w tamtym ciasnym pokoju nie ma dla mnie miejsca. Mimo to żyję w ciasnym pokoju, żyję w Domu Pająków, i weszłam do tego małego, ciemnego sejfu.
+Mój mały świat, mój ciasny pokój, klatka, z której nigdy nie wyjdę. Może miejsce, za którym tęsknię. Miejsce, które mnie nie chce. Dlaczego próbuję wyjść? Przecież drzwi wciąż się nie otwierają.
+A nawet jeśli wyjdę, kto się ucieszy na mój widok?
+Jakby chcąc przykryć strach, który przyjdzie po tym pytaniu, powidoki zamalowane cierpieniem zaprawionym cierpieniem plączą się w moim życiu, skręcają tak zawile, że nie da się ich rozplątać, i spadają na mnie.
+Tak gęsto, że brak tchu. Powidoki otaczające mnie warstwa po warstwie, życia, ja.
+Ja rodzę się z siebie i rosnę, bezradnie.
+*Wpadłaś w splątanie czasu, Yoshihide.*
+Dopiero wtedy sączy się do środka cienka smuga światła.
+Początek i koniec, które mnie czekają, nici, które tylko bolą, kłują w oczy jak igły.
+Samo zapomnienie nie sprawi, że coś się straci. Są rzeczy, które można zapomnieć dopiero wtedy, gdy się je straci.
+Muszę odciąć wszystkie nici, które mnie oplatają.
+Muszę ściąć Ojców.
+Tak, żeby nic nie mogło wypłynąć, żeby nikt nie mógł spojrzeć w niebo, żeby nic nie mogło mnie przywołać.
+**Yoshihide:** …
+W głowie lekko.
+Może dlatego, że tyle machałam mieczem, Arayashiki, okropne wspomnienia, które zajmowały niezliczone chwile, w ogóle nie przychodzą mi na myśl.
+Jakby wykrojono ciężką nić, która mnie oplatała.
+Wdech, wydech, zaciśnięcie i rozprostowanie dłoni: nawet przy tak drobnych ruchach czuję wręcz rześkość.
 Yoshihide. Yoshihide. Yoshihide.
-The Nursefathers cry out, calling my name. What makes them, the heartless men and women who merely watched in silence even as I writhed in pain, scream with such despondence?
-I had been called by that name countless times, yet it carries a disquieting echo today.
-So, I wait for the pain to end.
-... To end? No, not to end. There is an undeniable dissonance in my saying it. Even if it ends, what good would that do? What would I do in the aftermath, anyway?
-A pain that has ended is an unfurnished room. There's nothing after the end, just like in the picture books a Nursefather used to read me. It's a little too late to face the ending now and hope that something would change.
-I floundered in suffering because I was unable to recognize that truth. I would scratch away at the walls, suppress the welling tears, and sometimes sit in expressionless silence as my mind raced in aimless terror.
-The Nursefather read me a story once.
-The story was about a man who weaves a pair of wings for himself, soars up high, and faces the brilliant light in the sky. But the story did not end there. It ended when the man plunged into the lapping waves, screaming as fire consumed his wings. The Nursefather's tale continued stubbornly until it reached its disturbing end.
-I would ask for another tale, hoping to wash away the unsettling aftertaste of the one before, but it all ended the same way:
-In tragedy. My choice of books was limited to what the Nursefather had given me, my will trapped in this narrow world the Nursefathers made. Every choice a meaningless formality.
-Whichever path I walk, I remain in the House of Spiders. No matter where I go, I remain at the very heart of the spiderweb.
-Though sleep was my only refuge from the despair that weighed me down like waterlogged clothes, even there, the terrible moments would come to me uninvited, shackling me to the waking world.
-But no, perhaps it isn't that my sleep is stayed; I slept yesterday, so I am awake today. Yes—that's all this is.
-What comes after today is yesterday, not tomorrow; the sleep will soon claim me, with or without my permission.
-I open my eyes, welcomed by unyielding inevitability and the blue, dimming lights.
-Every story that is told is designed to end.
-Because as twisted and tangled we may have become, we've all gazed at the same, single world...
-So that no entangled thread of time goes lonely...
-So that I won't be lonely.
-I must read the tale to its end and steep myself in the tragedy I already know all too well.
-**Yoshihide:** You people wouldn't know this, but... every single one of myself has held on to one another, refusing to ever let go, no matter which strand of thread I peered into.
-**Yoshihide:** That's how I know the end and the beginning of this House of Spiders that has encased me for so long.
-A tiny world that was mine only because I was born. Because I exist. Because someone remembered me.
-They were here, the Nursefathers, in each scene that I was a part of, in every single one that took place in the House of Spiders.
-Not even a day or an hour of my time has gone by without them being a part of it.
-And the spiders built a house in the corners of my memories, the Nursefathers tainting every hour of my life they inhabit.
-And of course, even that memory I abominated, and there was nothing to stay my sword hand.
-**Yoshihide:** You nurtured my world into a world of you—a world of pain and sorrow where its leaves seek not the sunshine but death.
-**Yoshihide:** Let's put an end to this tragedy. It has long overstayed its welcome.
-**Yoshihide:** Let's cut and sever.
-Because I relish in the silence that always follows every time you are ripped away.
-The Nursefathers' voices grow faint even in the moments that ambush me.
-Everything falls away, severed, burned into empty whiteness, delaminated from the world,
-leaving only scattered instants undulating between the shattered memories.
-The screaming, the struggling... all of it is then reduced to inconsequential instants that lie beyond the edge of perception.
-String severance.
-Severing the memories, severing the Nursefathers, severing myself.
-Everything that comprises a man is cut away, slice by slice; even the things that would've filled the void become hollow themselves.
-Without anything to want.
-Without anything to look back on.
-Here comes ineffable grandeur. Here comes ineffable delight.
-Here comes ineffable emptiness. Here comes ineffable suffering.
-Here the ineffable comes...
-Here they come from the end of the road.
-**???** (*Consigliere Kciuka*): And so the project has finally come to an end. *sigh* Well, it seems to me that it has been completed exactly as the esteemed Capo dei Capi has envisioned.
-**???** (*Maestro Serdecznego Palca*): Gorgeous. I would have loved to have it exhibited at my main gallery, had it been something that could even be transported.
-**???** (*Pewna Gwiazda Małego Palca*): ... The Tiansha Star. The star that sees not a field of variegated existences and moments in the continuum of time, but instead a universe-encompassing landscape, shining the light that enables temporal entanglement...
-**???:** It is as though that selfsame star has risen before me. Its gleaming is as sorrowful as that of a pearl.
-**???:** Speaking of which, I believe it is about time we discussed rewards for those who managed to complete it.
-**???:** I mean, *someone* must have played a central role in seeing Project House of Spiders to its completion, yes? Too bad, though, whoever it was seems to have been consumed by their own creation.
-**???** (*Wielka siostra Środkowego Palca*): Well, probably some useless trash.
-**???:** This thing's a *landfill* after all, ain't it?
-**???:** Whoever got sucked into it was probably some nasty piece of shit that deserved to get discarded.
-**???** (*Posłaniec Wskaziciela*): ... The Prescript dictates that the Index will take over the management of this phenomenon. Effective after 3 days' time.
-**???:** Oh, you Index dickheads—
-**???:** Hnnh...!
-**???:** Under no circumstances should any of the Fingers express the intent to take sole ownership of our shared property. Does the Will of the Prescript care so little for the lives of its Messengers that it would send them to die? Its objectives are as enigmatic as always.
-**???:** What's to say that the Index won't receive a Prescript before 3 days pass, instructing them to share the right of possession equally amongst the Fingers? Let us wait and see how things develop before leaping to action.
-**???:** As for the Messenger... Let's chuck 'em into the "landfill." It's where garbage's supposed to be "buried," right?
-**???:** ... Then the star will glimmer for yet another fleeting moment.
+Ojcowie bez przerwy wołają moje imię. Co takiego stracili, że Ojcowie, którzy nie odezwali się słowem, kiedy wiłam się z bólu, wołają tak rozpaczliwie?
+Ten dźwięk wwiercał mi się w uszy dziesiątki tysięcy razy, a jednak jego echo jest mi tylko nieprzyjemne.
+Więc czekałam, aż ten ból się skończy.
+Nie, w tym sformułowaniu jest oczywista sprzeczność. Co mogłabym zrobić, gdyby ból się skończył?
+Ból, który się skończył, to tylko pusty pokój bez jednego mebla. Jak w baśniach, które czytał mi Ojciec, po zakończeniu nie zostaje nic. Co by się zmieniło, gdybym teraz stanęła przed zakończeniem?
+Nie znalazłszy odpowiedzi, miotałam się uwięziona w bólu. Drapałam ściany, połykałam płacz, czasem bez żadnego wyrazu twarzy, nie wiedząc, co począć, drżałam z niepokoju.
+Baśń, którą pewnego dnia przeczytał mi Ojciec.
+Ktoś zrobił sobie skrzydła i wzleciał wysoko, stanął przed oślepiającym światłem, ale opowieść się na tym nie skończyła: na końcu skrzydła spłonęły, a ten, kto wzleciał, runął w fale, które go pochłonęły. Ojciec nie przerwał opowieści, dopóki nie dotarła do tej nieprzyjemnej, strasznej tragedii.
+Choć podsuwałam inne baśnie, żeby zapomnieć o tym przygnębieniu, nic się nie zmieniało.
+Każda baśń, którą brałam do ręki, jak mi się zdawało, z własnej woli, kończyła się tragicznie. Wybierałam, a jednak niczego nie wybrałam. W tym ciasnym świecie mogłam wybierać tylko spośród tego, co rozłożyli przede mną Ojcowie.
+Tak, którędy bym nie poszła, jestem w Domu Pająków. W samym środku pajęczyny.
+Jedynym sposobem, by otrząsnąć się z tej wilgotnej, ciężkiej rozpaczy, była ucieczka w sen, ale w chwilach, które nadchodziły znienacka, nie mogłam zasnąć i musiałam się męczyć.
+Nie. Może wcale nie chodziło o to, że teraz nie mogę zasnąć. Zasnęłam wczoraj, więc dziś po prostu nie zasnęłam.
+Po dzisiaj nie przychodzi jutro, tylko wczoraj, więc wkrótce, wbrew mojej woli, nadejdzie też chwila zaśnięcia.
+Tak, witając chwilę, której nie da się uniknąć ani powstrzymać, otwieram oczy w niebieskim, tu i ówdzie przygasłym świetle.
+Każda opowieść ma zakończenie.
+Bo choćby wszystko się splątało, świat, który oglądałyśmy, jest ten sam, jeden.
+Żeby żaden splątany czas nie był samotny.
+Żebym ja, żeby żadna ja nie była samotna.
+Muszę przeczytać zakończenie. Muszę przełknąć tragedię, którą znam.
+**Yoshihide:** Wy tego nie wiecie, ale na każdej nici każda ja trzymała się każdej mnie.
+**Yoshihide:** Dlatego wiem już, gdzie kończy się i gdzie zaczyna ten Dom Pająków, który mnie oplata.
+Mały świat, który dostałam, bo się urodziłam, bo istnieję, bo ktoś mnie zapamiętał.
+W każdym obrazie, który tu przeżyłam, zawsze byli Ojcowie.
+Ani jednego dnia, ani jednej godziny nie byłam z dala od nich.
+W tym samym czasie moje wspomnienia całe są poplamione Domem Pająków i Ojcami.
+Oczywiście nawet tych wspomnień nienawidzę, więc nie zawahałam się machnąć mieczem.
+**Yoshihide:** Mój świat był pełen was, więc stał się światem, w którym jest tylko ból rosnący ku śmierci.
+**Yoshihide:** Zakończmy tę uporczywą tragedię.
+**Yoshihide:** Wszystko… odetnijmy.
+Bo za każdym cięciem cieszy mnie cisza, która zostaje, kiedy was wykroję.
+Nawet w chwilach, które nadchodzą znienacka, głosy Ojców słabną.
+Wszystko zostaje odcięte. Spala się do bieli i odkleja od świata.
+W tak pokruszonych wspomnieniach zostają tylko mgnienia.
+Z krzyków i szamotaniny zostają tylko mgnienia, pogrzebane poza granicą poznania.
+Odcinam nici.
+Odcinam wspomnienia, odcinam Ojców, odcinam siebie.
+Wszystko, czym jest człowiek, zostaje pocięte na kawałki i pustoszeje. Pustoszeje nawet wszystko, co mogłoby wszystko wypełnić.
+Niczego nie pragnąc.
+Na nic się nie oglądając.
+Nadchodzi majestat, którego nie wyrażę do końca. Nadchodzi zachwyt, którego nie wyrażę do końca.
+Nadchodzi nicość, której nie wyrażę do końca. Nadchodzi ból, którego nie wyrażę do końca.
+Nie do wyrażenia do końca.
+Do samego końca.
+**???** (*Consigliere Kciuka*): Projekt wreszcie się zakończył. Fuu… Ale wyszło tak, jak życzył sobie Ojciec Chrzestny.
+**???** (*Maestro Serdecznego Palca*): Piękne. Gdyby tylko dało się to przenieść, chciałbym wystawić to w głównej galerii.
+**???** (*Pewna Gwiazda Małego Palca*): …Gwiazda Rzezi Niebios. Gwiazda, która postrzega wszelkie istnienie i wszelki czas jako jedno… i świeci nakładającym się światłem.
+**???:** Jakby ta gwiazda we własnej osobie wzeszła przed moimi oczami. Światło smutne jak perła.
+**???:** Ważniejsze, co zrobić z zasługą za ukończenie.
+**???:** Ktoś przecież musiał ukończyć projekt Dom Pająków, ale najwyraźniej sam już tam wpadł.
+**???** (*Wielka Siostra Środkowego Palca*): E tam, pewnie wyrzucili, co trzeba było wyrzucić.
+**???:** Toż to śmietnik, nie?
+**???:** Na pewno było tam coś paskudnego, co zasłużyło, żeby to wywalić.
+**???** (*Posłaniec Wskaziciela*): …Nadszedł Nakaz. Za trzy dni zarządzanie tym zjawiskiem przejmuje Wskaziciel.
+**???:** Wskaziciel. Te gnoje…
+**???:** Khh…!
+**???:** Żaden Palec nie powinien był w żadnych okolicznościach nawet wspominać, że chce zagarnąć to dobro wspólne dla siebie. Śmierć Posłańca nic dla nich nie znaczy? Nie rozumiem, czego chce Nakaz.
+**???:** I tak może się okazać, że zanim miną trzy dni, przyjdzie Nakaz, by się tym podzielić, więc po co się od razu gorączkować?
+**???:** Tego Posłańca… wyrzućmy do tamtego śmietnika. Śmieci do śmietnika, no nie?
+**???:** …Gwiazda zaświeci jeszcze odrobinę dłużej.
 
 ## P10416 — Haute Couture:: Dział obuwia Le Noir
 
-Though thou canst sate thyself, thou shalt not. Though thou canst indulge, thou shalt refrain.
-**Ryōshū** (*Dział obuwia Le Noir*): .......
-**Ryōshū:** You've got the look of someone fresh out of the crib. A new customer.
-**Dubois** (*Klient*): Are... are you talking to me?
-**Ryōshū:** Who else? A fool with the gall to pair a Le Noir shirt with that revolting Rouge coat—*you*.
-**Ryōshū:** Have you come to buy shoes?
-**Dubois:** Y-yes. I was told this was the place to go for a good pair...
-It's already been two whole seasons since I first set foot in Grand Magasin Sisyphe.
-I still haven't thrown in my lot with either the Rouges or the Noirs. All this time, I've been searching for some way to get word to the world outside...
-... but no one here has the faintest idea how. Everything in this department store travels by word of mouth: conversations, rumors... and nothing beyond that.
-**Ryōshū:** S.W.R.Y.
-**Dubois:** ... Sorry? I mean, pardon?
-**Ryōshū:** It means "Surprised word reached you."
-Is that how this department store works? The higher you climb, the further you leave common sense behind?
-No matter how I look at it, I just can't figure out why she felt the need to chop "surprised word reached you" down to "S.W.R.Y."
-**Dubois:** I'm trying to get somewhere. I've been going back and forth all over the department store, looking for that place... And all that walking's worn my shoes right down.
-**Dubois:** Do you have a pair that'll hold up? Something sturdy enough to take a bit of wear and tear...?
-**Dubois:** The soles of my feet are really starting to feel it...
-**Ryōshū:** Hardly surprising. You insist on trampling the ground with both legs, every chance you get.
-**Ryōshū:** Still... as a Two-legs, I suppose you're walking on few enough legs to merit service.
-**Dubois:** These ones look nice... How much would a pair set me back?
-**Ryōshū:** Oh...? So there is a little taste beneath that appalling ensemble.
-**Ryōshū:** 320 eyeballs. They're woven from fabric that had been left to bask under bright sunshine for a good, long while... until it dried out to the very last thread.
-**Ryōshū:** Four-legs. Go to the storage and fetch the insoles for this pair.
-**Dubois:** "Four-legs"...?
-The table the proprietress of the Footwear Hall was resting her leg on... or what I'd assumed was a table... began to move, walking away on all four legs.
-Sure, this department store is full of people who look as though they've gone overboard with bodily modifications, or have prostheses grafted onto every inch of their bodies...
-But walking around on four legs? That's a first.
-**Ryōshū:** Tch. Crawling on all *four* legs, and the lowly plebeian still can't pick up the pace.
-**Dubois:** Walking on four legs... makes you a lowly plebeian?
-**Ryōshū:** Shoes may be made for walking upon the ground, but there is no dignity in trampling about without a care. It's the height of vulgarity.
-**Ryōshū:** And naturally, the shoes you wear are worth all the less for it.
-**Dubois:** Ah, right... But what does that have to do with—
-Thou shalt not defy the rules. Every moment of thy suffering is etched into and remembered by Sisyphe itself.
-**Ryōshū:** ... Don't question what is self-evident, stranger, or the order upheld by our rules.
-**Czworonóg** (*Dział obuwia Le Noir*): Um... One-leg, ma'am.
-**Ryōshū:** What is it?
-**Czworonóg:** ... I'm afraid we're out of the hide insoles for those shoes.
-**Ryōshū:** And you didn't think to review our stock *before* we opened for business...?
-**Czworonóg:** Gah...!
-The proprietress kicked Four-legs all the way across the hall, then stood up with a disgusted click of her tongue.
-**Ryōshū:** Follow me, stranger.
-**Dubois:** W-where are we going?
-**Ryōshū:** To the Rouge Footwear Hall. We're paying those red wretches a visit.
-**Ryōshū:** For insoles, at least... their hides are second to none.
-**Ryōshū:** Revolting things... Flaying the Golden Resin off the walls as you please, all to plaster it over your lowly bodies...
-**Ryōshū:** Consider yourselves privileged. I'm giving you the chance to become a One-leg's insole.
-**Dubois:** W-wait a minute... I thought we were here to make insoles for my shoes...?
-**Ryōshū:** ... I'll consider it if there's material to spare.
-**Dubois:** What...?!
-No sooner had the words left her mouth than the proprietress launched herself at the Rouges. Her leg was already sweeping through the air before I could even blink.
-Every so often, a shockwave erupted amid her kicks and tore through the store. In the space of a few moments, the Rouges' store was reduced to a shambles, as though a storm had ripped straight through it.
-**Dubois:** Whoa... that thing you just did, with those shockwaves... Was that N Corp.'s Singularity at work? Or some kind of tech that uses it?
-**Ryōshū:** "Singularity"...? What's that supposed to mean?
-**Dubois:** Uh... well, I was going by the fact that you work here at Grand Magasin Sisyphe... You're one of the staff, aren't you?
-**Dubois:** So I figured your equipment would use N Corp.'s Singularity... or at least have some patented tech worked into it. That's why I asked...
-**Ryōshū:** S.O.D.A.
+Choć możesz się nasycić, nie nasycaj się; choć możesz używać, powściągnij się.
+**Ryōshū** (*Dział obuwia Le Noir*): …
+**Ryōshū:** Ledwo zrzuciłeś pieluchy. Nowy klient, co?
+**Dubois** (*Klient*): Pani… do mnie mówi?
+**Ryōshū:** Tak… do ciebie, co śmiesz zestawiać koszulę Le Noir z obrzydliwym płaszczem Le Rouge.
+**Ryōshū:** Przyszedłeś po buty?
+**Dubois:** T-tak. Słyszałem, że tu można kupić dobre buty…
+Od kiedy wszedłem do Domu Towarowego Sisyphe, minęły już dwa sezony.
+Nie przystałem ani do Le Rouge, ani do Le Noir… i wciąż szukam sposobu, żeby skontaktować się ze światem na zewnątrz.
+Rzecz jasna… nikt nic o tym nie wiedział. W tym domu towarowym wszystko krąży wyłącznie od ust do ust, w rozmowach i pogłoskach.
+**Ryōshū:** C. D. P.
+**Dubois:** …Słucham?
+**Ryōshū:** Cud, że Dotarła do ciebie Pogłoska. Tyle znaczy.
+Czyżby w tym domu towarowym im wyżej, tym dalej od zdrowego rozsądku?
+To skrócenie zdania “cud, że dotarła do ciebie pogłoska” do “C.D.P.”, ni stąd, ni zowąd, zbija mnie zupełnie z tropu.
+**Dubois:** Muszę znaleźć pewne miejsce, więc cały czas chodzę po domu towarowym…
+**Dubois:** Przez ten czas buty mi się zdarły i bolą mnie stopy…
+**Dubois:** Ma pani może jakieś mocniejsze buty…?
+**Ryōshū:** Tak to jest, jak się ciągle depcze ziemię dwiema nogami.
+**Ryōshū:** Ale Dwunóg… zasługuje jeszcze na obsługę.
+**Dubois:** Te półbuty… bardzo mi się podobają. Ile kosztują?
+**Ryōshū:** Proszę… Masz lepsze oko, niż by się zdawało.
+**Ryōshū:** 320 gałek ocznych. Utkane z tkaniny, która długo leżała w promieniach słońca, aż wyschła na wiór.
+**Ryōshū:** Czworonóg. Przynieść z magazynu wkładki do tych butów.
+**Dubois:** Czworonóg…?
+Stolik pod stopą właścicielki Działu obuwia… a przynajmniej coś, co wziąłem za stolik, ruszyło na czterech kończynach.
+W domu towarowym nie brakowało ludzi, którzy wyglądali, jakby przesadzili z zabiegami biologicznymi albo obkleili się protezami, gdzie się dało…
+…ale człowieka chodzącego na czterech nogach widziałem pierwszy raz.
+**Ryōshū:** Tsk. Plebs, co łazi na czterech nogach, i jeszcze ślamazarny jak nie wiem.
+**Dubois:** Jak ktoś chodzi na czterech nogach… to jest plebsem?
+**Ryōshū:** Buty to odzienie, które istnieje po to, by stąpać po ziemi. Ale kto depcze ją jak popadnie, ten traci godność.
+**Ryōshū:** A wraz z nim, rzecz jasna, tracą na wartości buty, które nosi.
+**Dubois:** Aha… Ale co to ma do…
+Nie sprzeciwiaj się regułom. Sisyphe pamięta każde cierpienie, które zniosłeś.
+**Ryōshū:** …Nie podawaj w wątpliwość tego, co oczywiste i co stoi prosto dzięki regułom, obcy.
+**Czworonóg** (*Dział obuwia Le Noir*): Eee… pani Jednonóg.
+**Ryōshū:** Co jest?
+**Czworonóg:** …Skończyły się skórzane wkładki do tych półbutów.
+**Ryōshū:** I dopiero teraz, kiedy przyszedł klient, to zauważyłeś…
+**Czworonóg:** Khh…
+Właścicielka Działu obuwia kopnięciem posłała Czworonoga daleko, po czym wstała, cmokając z niesmakiem.
+**Ryōshū:** Za mną, obcy.
+**Dubois:** A-a dokąd pani idzie?
+**Ryōshū:** Do Le Rouge… do sklepu tych czerwonych.
+**Ryōshū:** Na wkładki… nie ma nic lepszego niż skóra tych typów.
+**Ryōshū:** Ohydztwa, które zdzierają szlachetną Złotą Żywicę, jak im się podoba, i przylepiają ją sobie do ciał.
+**Ryōshū:** Daję wam wyjątkową szansę. Zostaniecie wkładkami Jednonoga.
+**Dubois:** P-przepraszam… ale wkładki miały być do moich butów…
+**Ryōshū:** …Rozważę, jeśli zostanie materiału.
+**Dubois:** Że co…?!
+Właścicielka Działu obuwia w mgnieniu oka doskoczyła do ludzi z Le Rouge i wymierzyła cios nogą.
+Raz po raz wybuchały fale uderzeniowe, a sklep Le Rouge w okamgnieniu zmienił się w pobojowisko.
+**Dubois:** Ojej… To przed chwilą to była jakaś technologia z Osobliwości N Corp.?
+**Ryōshū:** Osobliwości…? Co to ma znaczyć?
+**Dubois:** Eee… Przecież pani jest… z personelu Domu Towarowego Sisyphe, prawda?
+**Dubois:** To pomyślałem, że na pewno używa pani sprzętu z Osobliwością N Corp. albo z jakąś opatentowaną technologią…
+**Ryōshū:** C. Z. D. B.
 **Dubois:** …?
-**Ryōshū:** "Such outlandish drivel, astonishing," N.C.
-**Ryōshū:** But enough of that. Stop being a nuisance and move out of the way.
-**Ryōshū:** Need to land a proper kick to take them out—the reds have hides as tough as old boots.
-At first glance, you might've thought there was only one person standing guard over the Rouge store...
-But appearances only tell a part of the story in this place.
-The Alterationist had told me about... "The Shadowed", if I'm not mistaken. A space shared by customers of sufficient rank and the right aptitude... or by those with similar ways of thinking, or similar tastes.
-And that means...
-**Dubois:** ... I suppose that takes care of the insole shortage.
-**Ryōshū:** So it would seem. But... there's a snag, stranger.
-**Ryōshū:** They've layered on more Golden Resin than I expected. The content... is at least twice what I'd allowed for.
-**Dubois:** Hang on... Don't tell me—
-**Ryōshū:** 500... No, make that 600.
-... Guess I'll head back downstairs and scrounge up more eyeballs.
+**Ryōshū:** Co Za Dziwne Brednie. Tyle znaczy. N. K.
+**Ryōshū:** Zamiast tego zejdź mi z drogi i nie plącz się pod nogami.
+**Ryōshū:** Skóra tych czerwonych typów jest dość twarda.
+Na pierwszy rzut oka sklepu Le Rouge pilnowała tylko jedna osoba…
+…ale to był wyłącznie pozór.
+Pani Krawcowa mówiła mi, że klienci o wysokim statusie, odpowiednich predyspozycjach albo podobnych poglądach i gustach… istnieją razem w przestrzeni zwanej Światem Cieni.
+A to znaczy…
+**Dubois:** …że wkładek… nie zabraknie.
+**Ryōshū:** Na to wygląda. Ale… pojawił się pewien problem, obcy.
+**Ryōshū:** Nakleili tego więcej, niż myślałam. Zawartość Złotej Żywicy… jest dwa razy wyższa, niż zakładałam.
+**Dubois:** Chyba nie… chce pani powiedzieć…
+**Ryōshū:** 500… nie, dawaj 600.
+…Muszę zejść piętro niżej i nazbierać gałek ocznych.
 
 
 ---

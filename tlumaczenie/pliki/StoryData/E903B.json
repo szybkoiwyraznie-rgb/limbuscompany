@@ -1,0 +1,1329 @@
+{
+  "entries": {
+    "dataList[#107].content": {
+      "pl": "…Skoro o tym mowa, czegoś mi brakuje. Kogoś, kto zwykle robi takie zamieszanie.",
+      "kr_sha256": "5ae0e1544601d69de5b7893faf2e91dff2b2b52e6456ecdb1cf743f4d63caa3d",
+      "en_sha256": "5413fd3ce9313ad42fa99801d22a73a75bc0fc51ca2fb0546a7f06f06a601ef7"
+    },
+    "dataList[id=0].content": {
+      "pl": "Dom Pająków, do którego wróciliśmy po kilku dniach, wyglądał zupełnie inaczej niż przedtem.",
+      "kr_sha256": "98d5f869e184bc7b36398a8118977f3b6af7d71e4e4b0953522c0af226e25f69",
+      "en_sha256": "f40f717747407f528b9a2ab8cf2c5617da436b158e3aca47128ca14746a1863a"
+    },
+    "dataList[id=100].content": {
+      "pl": "<…Wieloryb z Wielkiego Jeziora. Chociaż chyba nie ten, którego spotkaliśmy.>",
+      "kr_sha256": "dedc1d52440805ca63001777e3d65cd98d74aceb4dbfd15d45577d5cdc45aaf9",
+      "en_sha256": "7e6936896250779aa89ad6114e8ae7b5a0b247690e65b70eba5681d3af760be3"
+    },
+    "dataList[id=101].content": {
+      "pl": "Widać tu wszystko, od organizmów modyfikowanych genetycznie za pomocą Osobliwości po potwory spotykane na Peryferiach.",
+      "kr_sha256": "2fb37e96233710e7465f90c924d09688e315ad384f18647b112073d9cf9607a1",
+      "en_sha256": "07aa145d6a5c958ca164f2f10295929e0f6bc6d3b3d8f7b589bbba6709fd4894"
+    },
+    "dataList[id=102].content": {
+      "pl": "<J-jak żywe… Nie są żywe, prawda?>",
+      "kr_sha256": "d154f7bd6f8015891275503e05ba40e4b295617fe2f6755f87c8ce4994c55986",
+      "en_sha256": "fc06b8a7030af896951a8843fe381e45e2132f57bf91d7ffc15487cb2c056987"
+    },
+    "dataList[id=103].content": {
+      "pl": "Nie, żywe nie…",
+      "kr_sha256": "a96ba176e7cbc7c271e954e6b424e8befb797d45608e338beb8707b015180674",
+      "en_sha256": "15288f5764af22daab12741a45af222264cacce5fca96d141000cbb927463a41"
+    },
+    "dataList[id=104].content": {
+      "pl": "…są, no przecież. Chociaż wujek Proteza mówił, że Serdeczny Palec ma podobno zoo, gdzie trzyma takie żywe…",
+      "kr_sha256": "8726d30651d267c4a658c19291087f0f9cbfe9a1d7364c46f651332926ecbc16",
+      "en_sha256": "b39258397d234842161554595cfec0188a723211ce93f88e91a834dc748fcd71"
+    },
+    "dataList[id=105].content": {
+      "pl": "Ech. To by było ciekawsze. Tu wszystko martwe… mlask. Ale wygląda mega epicko, jest na co popatrzeć.",
+      "kr_sha256": "8ef0cfd9fae44c64b4c456f22ca0a946d9ba91a4f7270ea0864e03d8d33d883c",
+      "en_sha256": "04e0a93f3868d7c118a12471a86336d955f2b2c295bbcc83c56a8bf30c4e2194"
+    },
+    "dataList[id=106].content": {
+      "pl": "Choć tak mówiła, Kira robiła zdumioną minę na widok wystawionego z boku zwierzęcia o olbrzymich rogach.",
+      "kr_sha256": "964be3cd77ef53ac8f5f8804b61b3a8d4ec2af867bf6fa9159b4260e4fbd3b97",
+      "en_sha256": "5e75c2e7cf20ec0373b1319f60639403f8ad618b38adbf2f991f38a329c1a943"
+    },
+    "dataList[id=108].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=109].content": {
+      "pl": "<Don Quixote?>",
+      "kr_sha256": "3dd4b68a18e158239d16695c22ec4c637ab1e09342970f6aca240d99e76e306f",
+      "en_sha256": "1bcc0ddb58c14eedc20eef48da083f097751709e8f211593d58fdb164d757858"
+    },
+    "dataList[id=10].content": {
+      "pl": "To firma związana umową z Limbus Company, która dostarcza nam technologię portali. Nazwa jest nieoficjalna, ale zdarzało mi się wspominać o niej jako o ‘nowej W Corp.’.",
+      "kr_sha256": "6f68263206b2f2000b2a3f89b180d8514c1f9dcc3932f83fa2e992269266036b",
+      "en_sha256": "2ba59a0599f2443430939bd466b6e912fdd22820719d4a220633923d972afe14"
+    },
+    "dataList[id=110].content": {
+      "pl": "Oko Drugiego krewniaka rodu Tepes… czemu tutaj…",
+      "kr_sha256": "ab31a6d56eafda211f679d6d0e4a9525759230744618dd90deb5ff7c5ff0627c",
+      "en_sha256": "399644f9fbac5a97671cd9c32af49267da54d64d08f1ed58802455181f75ba3a"
+    },
+    "dataList[id=111].content": {
+      "pl": "Słysząc od Don Quixote o oku Krwiopijcy, spojrzałem na drugą stronę ogromnego wieloryba.",
+      "kr_sha256": "a7c9c0b78e3931f4eb428a2ea53fb0f173bad9a01fc9c43ea12220c0e3da992e",
+      "en_sha256": "0bc62b2456c84a5917fc9f2858b481978dd27c5a3795b1b9aaec04f5ad639253"
+    },
+    "dataList[id=112].content": {
+      "pl": "Wystawiono tam, poczynając od czerwonego oka, w które wpatrywała się Don Quixote, kilka dłoni i kości, które wyglądały na ludzkie.",
+      "kr_sha256": "82694c52d1f69038383652752d8508e5965b68ab74fe38d29beb96722f28f1b3",
+      "en_sha256": "84a30b984ce0a91cb3658b2b5b1f10383faafed50ebc82b2fcfaf2682b90c6ff"
+    },
+    "dataList[id=113].content": {
+      "pl": "Galeria.",
+      "kr_sha256": "b66c98793e2392cba2e6b254cd5ab5a8395448d82be5451e153b9d5bddcaffd8",
+      "en_sha256": "06e2e1e67d32fa4b64d47b2bada352e55619f33234143ee9e50bd1816359366b"
+    },
+    "dataList[id=114].content": {
+      "pl": "Galeria fowizmu. I to chyba Main Studio, z pracownią Maestra i domem aukcyjnym.",
+      "kr_sha256": "98e51fadfa708f94a866979295dc8e50dbd0c2e07405b48d40f5f2e59e41fe4e",
+      "en_sha256": "9c373b8806856e5ab08aea419a5ccb6ed4fec3d287aadf99555f30602c005a3a"
+    },
+    "dataList[id=115].content": {
+      "pl": "…Szefie zespołu Alanie.",
+      "kr_sha256": "8852776aeda227f0fb6cb47225faca3d1162ec68239774b4463e455122a6efd8",
+      "en_sha256": "db97e6f95e895920448417bd2b6041d0aa749c8d749f102f17077fd95646d8ce"
+    },
+    "dataList[id=116].content": {
+      "pl": "Zaraz wychodzimy, przygotuj procedurę zamknięcia.",
+      "kr_sha256": "71d5c1f9818c852b648bd4d6854b9e25b80a610d3a7be08bd548c161d8e6a188",
+      "en_sha256": "199224ba99dfc51f9594567de848c4d705970bc89cd7a490b35a744e57a9597b"
+    },
+    "dataList[id=117].content": {
+      "pl": "Zanim Hohenheim skończył nadawać przez radio,",
+      "kr_sha256": "3a1781b980356fd65dbc6fdd74da198c97931f2f4f1f1c19452349d6df66f2f0",
+      "en_sha256": "7b395e5942d8ca1c91545382095c1dc5d9378c6e6df8aaec1f2a8643485b6f80"
+    },
+    "dataList[id=118].content": {
+      "pl": "niedaleko rozległ się stukot wielu kroków.",
+      "kr_sha256": "2f2fa478211319e6ff6e2ab5ae8b834ac9829e7c2ed65d66550d3acc6d46efb7",
+      "en_sha256": "45a983f29cbfba4bb9d1b42d30568d8895b9d5eb7c8670a096ddf235f277a53b"
+    },
+    "dataList[id=119].content": {
+      "pl": "Kiedy odwróciłem się w stronę dźwięku, zobaczyłem ludzi w dziwnych zwierzęcych maskach, którzy wpatrywali się w nas.",
+      "kr_sha256": "00c64f7fbe618a8318d3fa5dc178849c1cbf8a2ea3a91ad6836996250cddabd0",
+      "en_sha256": "13337dd4292b6e39a103f4eb3d7b486a534d428457341cb6b623f434ce8472f0"
+    },
+    "dataList[id=11].content": {
+      "pl": "U nas w firmie, kiedy pracownicy rozmawiają między sobą, też często nazywają Limbus Company ‘nową L Corp.’. Skoro patrzymy w podobnym kierunku, nic dziwnego, że mamy coś wspólnego.",
+      "kr_sha256": "8d4f29c5aeb3c6d3b6d9f2f30b5b9fa2c8564ed6592f00155ccbc13792b51dad",
+      "en_sha256": "08c304c82ac65bfc492d7a28c91cc3b6d1ca3431a30fb489106a3ae009aa17d9"
+    },
+    "dataList[id=120].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=121].content": {
+      "pl": "Jakoś tak… jak przy tacie…",
+      "kr_sha256": "497a3cdc4f5b86f04a9709ab3a15d35e04aa9a92401fa3a5317ea135e8cbfb53",
+      "en_sha256": "c3b07f8fefb8d09701993910fdc4f9f957aeefd133230f0629a45f1cfe4e77e6"
+    },
+    "dataList[id=122].content": {
+      "pl": "No chore… Tego bossa na naszym levelu nie przejdziemy! Trzeba wiać!",
+      "kr_sha256": "a6d72482693cd8cc79cc01adde10f317c25a924513f8b78a7a3e58da3d3f2379",
+      "en_sha256": "9602eb6fd6847019dcab0fd2b1a04f0b1e78130fd7f61bc8739168cb863457ec"
+    },
+    "dataList[id=123].content": {
+      "pl": "…Ten problem nie zniknie, jeśli po prostu się wycofamy.",
+      "kr_sha256": "ffb3eab322579938eefa50dd42fadbbfe8e876baca52644b4d78609ebd6d6a9f",
+      "en_sha256": "912093ee56be6994e4b155cb8694eff53f0324436dc9d8038e61bc7be7a0e2b0"
+    },
+    "dataList[id=124].content": {
+      "pl": "Te drzwi łączą się z Domem Pająków. Jeśli wrócimy, nie zakładając na nich systemu zabezpieczeń… mogą je otworzyć i ruszyć za nami.",
+      "kr_sha256": "54c41c1632fe1ecf97d7d23b9a8fd6293318f652f09f9fc9763b52ea573d1464",
+      "en_sha256": "eb0eab252b73626706669e1e0164e27d2777eca8ce622f1ac9611996fd7afbca"
+    },
+    "dataList[id=125].content": {
+      "pl": "Innymi słowy, potrzebujemy czasu, aż na zewnątrz zakończą przygotowania do procedury zamknięcia.",
+      "kr_sha256": "74aedb9893b5d3daff6054374b230544e212246d02f29d13e410f1e0503bb3fd",
+      "en_sha256": "b1680a3b9a7d84ae8e336d0d01a3946b5161663040b5d7b345bd919b823e2e38"
+    },
+    "dataList[id=126].content": {
+      "pl": "Kiedy staliśmy w napięciu, odezwała się do nas postać w osobliwej kościanej masce.",
+      "kr_sha256": "01a231cf9ae31cd6dd3d01d321c8825ef6f984ebdfb5d67307d1891840bef52e",
+      "en_sha256": "eae55f1c659b362426c91aed4b6cb07a3bc025f78c6ec2c8f1fba0771dca56f9"
+    },
+    "dataList[id=127].content": {
+      "pl": "W jej głosie po równo mieszały się zaciekawienie i radość.",
+      "kr_sha256": "67b0f674e62a97235276ad02346b13f96a155b1435aa69a24cd7a4eee35c0fbe",
+      "en_sha256": "f278aecc839fe281615fa3e3aa6e8ba3c4bf691ca0b22bf1cbdfa8051460daef"
+    },
+    "dataList[id=128].content": {
+      "pl": "Skoro przyszłaś przez te drzwi…",
+      "kr_sha256": "c4eea7b23c32d73e6b533ffef50fbc89ede3035ee8ae2a0808bbee5fe916edf7",
+      "en_sha256": "89aa4cbf2a81244c3e649fa3036ea32ea4f987098cd6e468d1628bf71e47a583"
+    },
+    "dataList[id=129].content": {
+      "pl": "to plotki o upadku Domu Pająków nie były kłamstwem.",
+      "kr_sha256": "a0329b8ae00564857d3ad744c7f107c4eb0abae863240d38452fe7e8876b2522",
+      "en_sha256": "60149d9a595f8193924477efab612397dfc3f2a1e46eaf116f5a86da1a8bff07"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Ach…! To ci, którzy celują w miejsce W Corp.>",
+      "kr_sha256": "6e3c9d05595e275764455fc55d05d448499b6d7c0af49ddad27b72eefdf1a275",
+      "en_sha256": "22cfd506dc28eae795b55678ee3f5b466f3927f62986b27406a582f2f2eff4f7"
+    },
+    "dataList[id=130].content": {
+      "pl": "Kto by pomyślał, że w galerii zobaczę małą zbłąkaną pajęczycę. Ile to już lat?",
+      "kr_sha256": "96248c29c4520cf9ffcda9a404312171a23a580e62a881f89ff0e60993f85395",
+      "en_sha256": "2b247e20cc2db9c37687ead78dfcc1ff4f4e19a81bb95484908d8df99cfa1976"
+    },
+    "dataList[id=131].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=132].content": {
+      "pl": "Ty… kim jesteś?",
+      "kr_sha256": "817ce3b273ac3948b03d5bee2129128c29d2084a4c9a6df02efdf474e7717f6f",
+      "en_sha256": "fccc00f89f895c9ef1f14db18d61425cc37a981c82787e5531da54b29fed9754"
+    },
+    "dataList[id=133].content": {
+      "pl": "Ach. Ach, no tak… możesz mnie nie poznawać. Kiedy przychodziłam do Domu Pająków jako przyjezdna nauczycielka, nosiłam maskę innego zwierzęcia… wilka, zdaje się?",
+      "kr_sha256": "163dc1e588fc897dfc4cf885e967bc67706d7efc1fda82f63f9b9542e8005dfb",
+      "en_sha256": "19a150604dfd182053d3b0a451cfd4c9018f0eb70dc40b46a3e76412602cf0d8"
+    },
+    "dataList[id=134].content": {
+      "pl": "Byłam wtedy pochłonięta dziką zaciekłością, z jaką rozszarpuje się żywą zdobycz, i tym zajadłym, głęboko dudniącym wyciem.",
+      "kr_sha256": "e82a61f5b50318025648be444609a1dbde61fa7a888caba274842678df6e5b98",
+      "en_sha256": "e2c93a8dd5ac322ecde6f3abf9108470111ecc650a8c4ac8742cb7185202e137"
+    },
+    "dataList[id=135].content": {
+      "pl": "…Coś mi świta.",
+      "kr_sha256": "b4324d26e7945cb492241895db57d0c2956a10a12c345e87022a595e2902f8b5",
+      "en_sha256": "2ac3210f4fc9efaf21d45090d184d26370b2c5a8850c0f576d88df5c8a5d90fb"
+    },
+    "dataList[id=136].content": {
+      "pl": "Ta Maestro, która przez trzy godziny gadała o sile czystych barw i zaletach żywych stworzeń. Benoît… zdaje się.",
+      "kr_sha256": "443d84a18ad73f6c5ab419c2fbd16cc2c2867f9bbc361f7897dcba3767810ddd",
+      "en_sha256": "cc799a07dd3f107d9e677a7150b9bc6c7fa3efd3474b573bd5c7056a3b316abe"
+    },
+    "dataList[id=137].content": {
+      "pl": "Mówią, że z kurzego jaja feniks się nie wykluje, a jednak nie zawsze.",
+      "kr_sha256": "f3bc66cda3201ff6db7571819e28be82fb0185d7e2ae5a012e30be0899c7cba4",
+      "en_sha256": "a54be1c638dfaf667984198ca32393d91408dbf1b999124bf37a6b357467977b"
+    },
+    "dataList[id=138].content": {
+      "pl": "Widzę, że w przeciwieństwie do twojego Ojca głowę masz bystrą jak kruk.",
+      "kr_sha256": "da12b5fbcf7b924e2a399caa74b73c82ebc646833fe44a6c2722aab24a7d77bc",
+      "en_sha256": "2b604ea22db6a318300a5c6c6d04d4c094ed20393389356ca770701fc83409a9"
+    },
+    "dataList[id=139].content": {
+      "pl": "Tsk. Nie pochlebiaj sobie.",
+      "kr_sha256": "bbd8c3c02d75fa222ee8cda9711f5a7c33a73799fb85c92091c6bade7b2e5eac",
+      "en_sha256": "edac40150cfcd726a165b25db1890650c0db7d02385c48e3bd76f438326e1350"
+    },
+    "dataList[id=13].content": {
+      "pl": "‘Patrzymy w podobnym kierunku’… pewnie chodzi o Skrzydło.",
+      "kr_sha256": "76953ac8ba368e0c7072e775645b428323f1fd4ce8154fd06ffe78e3d9f467cc",
+      "en_sha256": "885b658902c09e3bcc79b9e7912c8567efb0d83c66cb55bf77556aa74d776a05"
+    },
+    "dataList[id=140].content": {
+      "pl": "Pamiętam cię tylko dlatego, że dotyk skóry i wnętrzności, którego mnie uczyłaś… był N. S.",
+      "kr_sha256": "d84f15eda89f5172ae424cc286ed8126fbd0f4a2962cc2060425b7a1d2985ae8",
+      "en_sha256": "cd69dfc0a6b3c82072167518b3244931ade85cf7d3c62054faab017f1bcc2d8a"
+    },
+    "dataList[id=141].content": {
+      "pl": "Na pierwszy rzut oka wyglądało, jakby spokojnie wspominała dawne czasy z Maestro…",
+      "kr_sha256": "74aee6006bad5b1217702edb7beb61d446f167b9720efafe5113ed2dd8de48c3",
+      "en_sha256": "1828517e9453245e0a1c496ebf9016aa3461f347ecf7ecce9cd06367a03f7ee2"
+    },
+    "dataList[id=142].content": {
+      "pl": "ale pomyślałem, że Ryōshū pewnie przeciąga rozmowę, żeby kupić nam czas.",
+      "kr_sha256": "f2a83975dcee95748d69a139eac2988c3f684711c6df9d68af7e36ad083fdd2b",
+      "en_sha256": "2f9e97f593b21debdbb8478d5c00ef8e13e894489aafab9592c59076cdee9781"
+    },
+    "dataList[id=143].content": {
+      "pl": "<Ta procedura zamknięcia jeszcze nie gotowa?>",
+      "kr_sha256": "d4afc8a6c8406db2b6f97d3837d3289b3ed5cf254d8dd93734825ac573f0c2fe",
+      "en_sha256": "55b5d55ae97f612088f8f9c8a354d64f7871e8fe1a8ed938401c8a74c4dae3c8"
+    },
+    "dataList[id=144].content": {
+      "pl": "Mości Hohenheimie. Czy owa procedura zamknięcia wciąż…",
+      "kr_sha256": "78a0a0128f7a81bf87e4ab6f4469901c21dadbc061f2d807690554f1b7050950",
+      "en_sha256": "b810e7e837d7e58347300de811b76736f4cc700603911ca32409f16c44730ca9"
+    },
+    "dataList[id=145].content": {
+      "pl": "Don Quixote, która przez cały czas w milczeniu wbijała wzrok w członków Serdecznego Palca, może dlatego, że zobaczyła oko pobratymca, spokojnie przetłumaczyła moje słowa.",
+      "kr_sha256": "3eb06224bef5ec5dbae87ee9b975037dd92f33a7ad629bebf220c478065ecabf",
+      "en_sha256": "cdb931bdb6173809a9bce57bf2d68c3493af2d52f5f32432cce76812afbb14d1"
+    },
+    "dataList[id=146].content": {
+      "pl": "…Niestety, tempo procedury zamknięcia zależy nie ode mnie, tylko od szefa zespołu Alana. To czasochłonna praca, więc nie skończy się zbyt szybko.",
+      "kr_sha256": "b833ea0b5dcf7619c7e4b998488a070aef93dd4c95f28b09c884e441218cbd7d",
+      "en_sha256": "e16d3de00cfb4cfdc838b0c3d21f02ca05f642ba5fe7f9e29ed616ad336a49a7"
+    },
+    "dataList[id=147].content": {
+      "pl": "Kto wie… może to wymarzona okazja, żeby wreszcie przetestować plan A.",
+      "kr_sha256": "3c03551cf6fb248b06213986edd7f6a49d36893167d4b575273f806c9dfc3171",
+      "en_sha256": "3659388b0827e39e5dfc4b2110845a729b77f23a5d1a74caf5c18eb391dda95d"
+    },
+    "dataList[id=148].content": {
+      "pl": "<Plan A…?>",
+      "kr_sha256": "8acaddd8ec3e2090663774d82811fb361884d901494ecfd97e301f1b39cededb",
+      "en_sha256": "be0154ede208f6f9135a7c4aad8c0b82e8be9f0959b82c2019534c28248a928d"
+    },
+    "dataList[id=149].content": {
+      "pl": "…Jeśli chodzi o propozycję, w której pani Don Quixote zdejmuje buty, nie warto o niej więcej wspominać.",
+      "kr_sha256": "bae63062e5ca80100e9933f623edac705526adc7427e4740657eb684adf6a72f",
+      "en_sha256": "a6caa6e333fe91d07d79203d6ecc7902d733348306ade660f10d72c68e2fa668"
+    },
+    "dataList[id=14].content": {
+      "pl": "Dawna L Corp. już upadła, a W Corp.… podobno właśnie upada.",
+      "kr_sha256": "44832a0b532185af28587e82cd693e76ea31614ab1a4c757fcc4606291fabbe7",
+      "en_sha256": "0a058be92ed6ac436c328481fed43a48cbdcb8ce1d93797686352c127b1ea39c"
+    },
+    "dataList[id=150].content": {
+      "pl": "Raczej…",
+      "kr_sha256": "7a5dff8f43b36f926071d9216e3cf5b74f710dd03ecac34ee317259a4d2238aa",
+      "en_sha256": "310a3bfe6c82af69463f26d8e1dfb5641d195f479d5c1204e344e351360b160d"
+    },
+    "dataList[id=151].content": {
+      "pl": "Najwyraźniej chodziło o zupełnie inny plan, bo Hohenheim chciał coś odpowiedzieć Faust, ale…",
+      "kr_sha256": "34d634f6344d48bda7d1f2f0c066c32f6c1af954dfc14dcf3e677b9e4679b080",
+      "en_sha256": "d8f5e601055b6d6afebaa9f63f774baac78bd1b4302363325425298f04060959"
+    },
+    "dataList[id=152].content": {
+      "pl": "gdy zobaczył, w którą stronę ona patrzy, zamknął usta i nic więcej nie powiedział.",
+      "kr_sha256": "bfe0bbcf15d8d153f799ff351088ccf5b6ba6deba007dd1806da99c5ef29fca9",
+      "en_sha256": "a93e1095ed70c103b7777dc12ee1bba97a3f6b12c8e1e7b1c9eeb234bd979147"
+    },
+    "dataList[id=153].content": {
+      "pl": "Lubię wierzyć w możliwości, ale…",
+      "kr_sha256": "22dedbc6778e332973c0a66ebf21ba80b0391978c980d166501517010c456b0e",
+      "en_sha256": "1a17fcd789cb6ac0496e5c8e5d20abe47eabe2e4bcff9c482adb5c7fb4a91127"
+    },
+    "dataList[id=154].content": {
+      "pl": "Tu sam nie wiem. To dosłownie obszar, gdzie ‘istnieje jakaś możliwość’, i tyle.",
+      "kr_sha256": "5be8bc710b5c9c74833eece9074d0f2a456b5e7587dccf24926bf5b1ad43f728",
+      "en_sha256": "5f733998e57ba5872d7050ecbe010e8ae3c4ce086f0db8e7c273b4ac3a17729f"
+    },
+    "dataList[id=155].content": {
+      "pl": "Na końcu ich spojrzeń znajdował się miecz Ryōshū. Arayashiki.",
+      "kr_sha256": "502fc64ba2e590c0e1f8a9dd3d5efccd0f48a39ad4bdae6306afb6ef54e1556e",
+      "en_sha256": "12c713592d36fe4ba5ec78b52b8908e05c4439fdb91294dda6ed6a719eb99795"
+    },
+    "dataList[id=156].content": {
+      "pl": "Hm. Nie musicie mnie poganiać, i tak miałam zamiar.",
+      "kr_sha256": "f357e61192c494157216718a11633d5fcba9710fecebeeb7cb75407e25176f98",
+      "en_sha256": "b833c2ecf0fb1ddd842a9f52e254370fa4d3fe2f0323caa763f4c0828e08c4f5"
+    },
+    "dataList[id=157].content": {
+      "pl": "Chciałam sama porównać, czym koniec, jaki czeka Maestro, różni się od innych śmierci.",
+      "kr_sha256": "125d0ac14f0f8318ddd5942ff05d36989d1a2318c3669cf68fa3460f79ee5f7d",
+      "en_sha256": "34134385823ab40ba612d725295c3feee47185bf525712fe7aef0630d8005f19"
+    },
+    "dataList[id=158].content": {
+      "pl": "<Nie da się po prostu powiedzieć, że już sobie idziemy?>",
+      "kr_sha256": "e9ae1ca9dc4a6ec2176733fd46b64359a28c590a572d085ac2658da25cc894bc",
+      "en_sha256": "84c2210abcb885fdb96bd176bba3b224131d01b2f1e1eeede06dca11935a8a1f"
+    },
+    "dataList[id=159].content": {
+      "pl": "Nie. Wszyscy tu obecni… byliby dla Serdecznego Palca ciekawymi okazami.",
+      "kr_sha256": "8956d596a94f846073cbd9ca5f03674e9dfc62fdf9ccdec8418b257275136108",
+      "en_sha256": "a977bf5d998419af024b09aff775fbe79636a27b21b20c360145cea967ecbe62"
+    },
+    "dataList[id=15].content": {
+      "pl": "A to… Kierownik i Grzesznicy z działu LCB, który odpowiada za większość pracy w terenie w naszej centrali.",
+      "kr_sha256": "ff714be04f4becb57562639559e64f313ed4b9b773475496a0a215b392a1555f",
+      "en_sha256": "1e318f6f1f239569c1990da157301cce76acb44f25669b7cf4f0ddd5e1c5f0c7"
+    },
+    "dataList[id=160].content": {
+      "pl": "Natchnienia i materiału, które same do nich przyszły, nie wypuszczą przecież wolno.",
+      "kr_sha256": "be0dc2954ba21bf2c5fb7e45d2fa699d2864a5be8eabf52269fd87952dfa57cd",
+      "en_sha256": "b8671d019da9bc5e1475dc19bcbf2e9dc5616bd90d5ffeb75fd9cdfa0476a68a"
+    },
+    "dataList[id=161].content": {
+      "pl": "Faust i Hohenheim, dwoje geniuszy, i Ryōshū, która potrafi władać Arayashiki.",
+      "kr_sha256": "0030758f1b520c7fa10d8aaeb5387833378582d8fcd525f1ea54f583e1acc5b5",
+      "en_sha256": "cab2e7f22eabb2067550badc16afab0a2e0210d89ed028cadcaeceef21aeb101"
+    },
+    "dataList[id=162].content": {
+      "pl": "Don Quixote, Krwiopijca wysokiego rodu, a do tego ja, ze Złotą Gałęzią w głowie.",
+      "kr_sha256": "6cb60c2c6f6383dbb2ab14ae19fe4cdc9c59d0a8c48e297c9b7a34b43748d107",
+      "en_sha256": "a8ea86e3e4638690907fddbe529ab9829c20f0749568c1f319ce5569e27c8757"
+    },
+    "dataList[id=163].content": {
+      "pl": "Nie wiem, ile z tego tamci wiedzą, ale…",
+      "kr_sha256": "19ad5cf1ec844e785cad985f9dac92ce3cfdc798b4a5c593de3b79efb91ede70",
+      "en_sha256": "c53934df0da62f70120c64dfdd95a4a0220afb1e4ca9b1292c6561c69a0fbf74"
+    },
+    "dataList[id=164].content": {
+      "pl": "nawet jeśli nie wiedzą nic, raczej nie wypuszczą nas łatwo.",
+      "kr_sha256": "cdc3bb1cbf1afbda2b9b55560df891593f3fdc3cdba4c2c30c66837c98880456",
+      "en_sha256": "af4966de1435673b2da6fef98ef14c735018ef4d8de228b2b44673069c2c3a80"
+    },
+    "dataList[id=165].content": {
+      "pl": "<…Dasz radę, Ryōshū?>",
+      "kr_sha256": "399df4e9f06bdd55eecf913e01fb87afa7151db6a5a9784019d9603decd30a80",
+      "en_sha256": "6cdbfd16c090a3134c633268afdf30844a3e0ba28d7ba4276cd75e3223e38c20"
+    },
+    "dataList[id=166].content": {
+      "pl": "Czy D., czy N. D., to nieważne, Zegarze.",
+      "kr_sha256": "97bd02018c64a44e61d01449f392f9905ba23dab43ccb99c57dc29788d52393b",
+      "en_sha256": "e7a08e5430ed5cecf7379d94a02a54d68280ac082dbc5cdf9a5e1e91583ee747"
+    },
+    "dataList[id=167].content": {
+      "pl": "…Myśl o niej jak o Lei Hengu i rób to samo, co w rezydencji H. C.",
+      "kr_sha256": "04ac6d4e15e65f2e1a0e4207e5051f9e5fd76e917b61c14bef5c60d9db6425aa",
+      "en_sha256": "1e845c2e24e4d8b779dcc73d5f650d43e876ad382c6974b8e2daa1c97095867d"
+    },
+    "dataList[id=168].content": {
+      "pl": "Resztą zajmę się sama.",
+      "kr_sha256": "dd634781d635c94a5983713ba00431628667ffa50b4ca7d92cf309d675a9250b",
+      "en_sha256": "35f918a520faa40976dcc9860cad362793c14eab001ad8b3fbb27daa66167c2c"
+    },
+    "dataList[id=169].content": {
+      "pl": "<…Dobrze. To chyba najlepsze wyjście.>",
+      "kr_sha256": "a523d22b8b6b080b498d724a349074100ca4a02d4850640523ba711f6623c4d3",
+      "en_sha256": "6d325b34ac16a81e48c4ef572e5da801e1c18ea865cc2125e7694740bee57896"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zwykle jest ich więcej, ale reszta zajmuje się innymi zadaniami, więc w tej sprawie weźmie udział tylko kilkoro.",
+      "kr_sha256": "bf72559de89585cffae6accb2e6c47500f8136ba42f1ddf2f3e8c2f822f861b6",
+      "en_sha256": "47e970d419d85f781219fb4b59b4d9253ee1dda81beb733fd932c3da4840a888"
+    },
+    "dataList[id=170].content": {
+      "pl": "Znaczenie tego, co mi podsunęła Ryōshū, było jasne.",
+      "kr_sha256": "035ab6d5d0b6f1fc640844f76c63b12c36a62f482f5d7b05580c443d1ad76fd3",
+      "en_sha256": "7ac140a3777e4f68bdb17af17ace40ff7adecb9c654ece5ef8f8860443067056"
+    },
+    "dataList[id=171].content": {
+      "pl": "Wyrównać siły rezonansem Złotej Gałęzi, a potem z zaskoczenia jeszcze spowolnić czas.",
+      "kr_sha256": "ff5f2c09b3b84b31da408533ea815c9253d7450035e3b160d740e38b715b1ad9",
+      "en_sha256": "8bd9ba446cf69a2d39b443ffc5ab31768411e043d877b045000366ffb4aaf902"
+    },
+    "dataList[id=172].content": {
+      "pl": "Jeśli tylko uda się ją ciąć Arayashiki, to może nie zwycięstwo, ale czas na ucieczkę… da się wygrać.",
+      "kr_sha256": "91df01a8846bca24b6856dc346e503ce184c0efd4497ee362d2ad35a67d760b1",
+      "en_sha256": "4c5000cd22f2914cec9cf58369c75bc4229307cd765872412d20a0ba8984309a"
+    },
+    "dataList[id=173].content": {
+      "pl": "Prace wystawione na tym piętrze to przeważnie przeciętne dzieła Studentów i Docentów, ale…",
+      "kr_sha256": "ee8751612b1668fa3d1f51817526218dbc2ca46cd3aa26c9da2186a2a8ea2f90",
+      "en_sha256": "073e0f9c9dfdf1e52d7b5afe8d7da87aad715f1d38801595a10493d7e2898be2"
+    },
+    "dataList[id=174].content": {
+      "pl": "trafiają się wśród nich i takie, które można nazwać udanymi.",
+      "kr_sha256": "c7c87991f6b7c42b49ac2c3d854256ae8c8bc960aacc3b8d67105b981404fac1",
+      "en_sha256": "18593766fd3640857bc521697c6bebfa8809934c2b5422228b39ac59fa495a6e"
+    },
+    "dataList[id=175].content": {
+      "pl": "A tym bardziej, że to galeria fowizmu, a zarazem moja…",
+      "kr_sha256": "0beb0f821fd215de55202e574056ee4975d0bf0a6fa52b48c31dbff24f3bf5af",
+      "en_sha256": "d76f8df09e800f0c6fdae52c31f46d5fc253fcccd59d37ce4143168b1c13d0c4"
+    },
+    "dataList[id=176].content": {
+      "pl": "Galeria Émile Benoît.",
+      "kr_sha256": "5d3dffcffb5d0f2409b6f7fbc837738f2977ac129c1b3c628e99a9e575dbd1ff",
+      "en_sha256": "bc342c2697a77d48c3ae0e80574a665bfcbab773b3d0a21bdd0a88436c76babc"
+    },
+    "dataList[id=177].content": {
+      "pl": "…Dlatego wolałabym zabrać was po cichu. Szkoda.",
+      "kr_sha256": "9c45e97b66f9ac2f4de4032488fdae8a9b4d0de8d22f31036febebd019edb29e",
+      "en_sha256": "8e0c3cf2b8d8c196151643b7a311e02b3b4b5b063215ad18e4d5ef564ead2713"
+    },
+    "dataList[id=178].content": {
+      "pl": "Ale jeśli zdobędę Arayashiki, ten unikatowy Relikt, który stracił właściciela… to cena, którą warto zapłacić.",
+      "kr_sha256": "8e284d53e3559396a06637de40837509d2bd8dd32153dda8c3f27f274202e24a",
+      "en_sha256": "f74c8152e4943329d87b4be0827685acb17f2ff70db20a47ae81f9bd6051670d"
+    },
+    "dataList[id=179].content": {
+      "pl": "Fuu… Spróbuj tylko…",
+      "kr_sha256": "8a20e006c6c4f1c3c5febab449a3340f364b9d1570ac2a7ae5789eb3602d7915",
+      "en_sha256": "827981ec077941e7a1f6ef34995d20312e527ca735ab65606c130b648d559254"
+    },
+    "dataList[id=17].content": {
+      "pl": "Rozumiem. Działy terenowe zwykle cierpią na braki kadrowe. To, że przydzielili nam państwo choć tyle osób, w zupełności wystarczy.",
+      "kr_sha256": "e1baeb5843d3faed67862c330350246352870d302e86f17ba52e156a6ae7fe73",
+      "en_sha256": "0d20f2914d757d6b9f31afd815fe9b2e68b921574ccc40c7a8ae730a3fed0c62"
+    },
+    "dataList[id=180].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=181].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=182].content": {
+      "pl": "Na twarzy Ryōshū, która miała właśnie zamaszyście dobyć miecza, pojawiło się zdziwienie i konsternacja.",
+      "kr_sha256": "6583f61cf1cdc3d7813208055cf9b62f57c0098c84247fe4a62c7126d364304d",
+      "en_sha256": "9046d4ab380b5a4700a5a12177b26207f5f1408bf9c0d37966797948a8986d8c"
+    },
+    "dataList[id=183].content": {
+      "pl": "<Co się stało?>",
+      "kr_sha256": "b5ddefed086633db8f2f49e5d4ec3c384625f99a690a850557c4fd13dba0567c",
+      "en_sha256": "58583914e5ca10912e02b0f5a4b6b4143ee6e70cc2774b211a265e49e407fc5e"
+    },
+    "dataList[id=184].content": {
+      "pl": "…Dlaczego?",
+      "kr_sha256": "7cd6d94ee39354903f861b0399b5fca4b90ce2d1d575dd9442cc62c160d63489",
+      "en_sha256": "6d051e0dd430188521dc336879b1bd7b45b8ded7f54338e02e145f09df80234f"
+    },
+    "dataList[id=185].content": {
+      "pl": "Zamka, którym Dom Pająków zablokował Arayashiki, już nie ma. To czemu…",
+      "kr_sha256": "e3619cad9613b3db9b86a7c0757657cfe26c0252546fb47bd308511c16998e81",
+      "en_sha256": "44a513aa8bb0e1a3410112957a0c90167e9f7d799952be86f77cc68883aca6d7"
+    },
+    "dataList[id=186].content": {
+      "pl": "nie mogę dobyć miecza?",
+      "kr_sha256": "7166983e0b7c46494573f36be93ba8879b7a881053fede04ca9cd7a82978f4ec",
+      "en_sha256": "94ceb5a866880548845f3bf72774e2c04ba7cc540a70cacee1761c94d9a35c52"
+    },
+    "dataList[id=187].content": {
+      "pl": "…To nieoczekiwane.",
+      "kr_sha256": "de1aadfa14000d3320d324845f3f6a995572544d5efe896c1b314e1592b7f34d",
+      "en_sha256": "e8f58db879e8af3e4a433dcd4f89cfaaf1c43adf9e024847cf3d2cd528da495d"
+    },
+    "dataList[id=188].content": {
+      "pl": "Czyżby plotki, że w pełni opanowałaś ten Relikt, były kłamstwem?",
+      "kr_sha256": "352a29d14492c327738adb9fb0e8516d586245f58cc92e68e252ffce49236359",
+      "en_sha256": "ef4a7f9700e74a970713bc03f8fc8da11683189f0b8636e2260123d19a080444"
+    },
+    "dataList[id=189].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ten cały Alan odpowiedział uprzejmie, po czym zdjął ciężki z wyglądu hełm i wyciągnął rękę.",
+      "kr_sha256": "469f927d9cd8d30f7a70da28c0685fc07d6a9f6e7ea29e7cd92f5bf8fa3a2204",
+      "en_sha256": "fe4bb0efb5da7037d04976e4b619c6413339f049c900ffb601aa0caac49acd91"
+    },
+    "dataList[id=190].content": {
+      "pl": "Maestro od niechcenia machnęła ręką, a Ryōshū cofnęła się wyraźnie zbita z tropu.",
+      "kr_sha256": "00feddcdeda21daf126994cee61b12d9b831f3e85db349ef6c14c8374e85c314",
+      "en_sha256": "9f88a38f53c9bf5c88ddab04b296a7e014f1fb86f0e46047874354ffbba1b148"
+    },
+    "dataList[id=191].content": {
+      "pl": "Rana wyglądała co najwyżej na zadrapanie, ale… Maestro, jakby przeprowadzała eksperyment, przenosiła wzrok z krwi na ramieniu Ryōshū na krew na własnej ręce i pogrążyła się w zadumie.",
+      "kr_sha256": "a06b60d6a06075c2acb1e673a237c12e1825a42a32ec0e7db5c0e5ec38ddc262",
+      "en_sha256": "a42614193a6c4c0bc15deab742ac6121043671bbe6bcedf5b9864f7d0c886531"
+    },
+    "dataList[id=192].content": {
+      "pl": "…Nietrudno było zgadnąć, co to oznacza.",
+      "kr_sha256": "47b3cdb0edca3afd1eb5290fb0e58d16555b0f4a39673c538da705aae0d4feab",
+      "en_sha256": "5cbf2be762fd1d038e798c6b064488cb70da5593fa26f7277ad4188ad4e4dab3"
+    },
+    "dataList[id=193].content": {
+      "pl": "…Tsk. Zorientowałaś się.",
+      "kr_sha256": "5e8ed9472722882105f9578b1b0a2c912a7daefa04e157ed0104d55bdb1c3b6b",
+      "en_sha256": "5a0483dfbfd9a49ec3795ce27e7a44d8a2dbb7c508d094c2171e480f39126c74"
+    },
+    "dataList[id=194].content": {
+      "pl": "Od chwili, gdy cię dziś zobaczyłam, nie byłam pewna.",
+      "kr_sha256": "aa44badf493ffb95678973491f3f0dd84bc9f466e734e6ac758cfbc21dacb123",
+      "en_sha256": "871cf55ce7e48fafa4614c13d1662b2b583ac9bf648c71a1038e37158707c007"
+    },
+    "dataList[id=195].content": {
+      "pl": "Czy Domowi Pająków się udało, czy nie.",
+      "kr_sha256": "ba85b4e95c895545cde8d9fe1a0abfc541a755184526964a559241830421b99c",
+      "en_sha256": "1aa952e5d63448fe4de6b672f538a375cb0b85ff4efd8a3d08c95cc664d06c80"
+    },
+    "dataList[id=196].content": {
+      "pl": "Yoshihide. Jak myślisz, co jest mocną stroną węża?",
+      "kr_sha256": "3d06c38b6f0ffda6657ce1157c39864bd78098fdec0f9d88936dad319aea72f7",
+      "en_sha256": "d50ae9e1ed679b581c1d56cba88abe8e7cce679f295a7e65b46b5c97ecf2436d"
+    },
+    "dataList[id=197].content": {
+      "pl": "Co ty nagle bredzisz?",
+      "kr_sha256": "6575cf191b6a8145379e0f1b9aab279df2fd57562e3149450e74e2679c326873",
+      "en_sha256": "9632c49be17a7b92fa5f7af5dd2aa6f388f346756c987f01a19b9584594801a7"
+    },
+    "dataList[id=198].content": {
+      "pl": "Kiedy pytam Studentów o mocne strony węża, za każdym razem słyszę oczywistości w rodzaju jadu albo gładkich łusek… To doprawdy przykre.",
+      "kr_sha256": "8cd9eb3d3c139a31791e96251de31524c65e5df9c704b957d76a4bba6ac5912a",
+      "en_sha256": "de64e4d26dbf7e77146cabc5a9f6d4d3e13a94c01250c4faf6d21225990bc8ee"
+    },
+    "dataList[id=199].content": {
+      "pl": "Maestro, jakby była czegoś pewna, ruszyła ku nam wielkimi krokami…",
+      "kr_sha256": "624a5145c8c7449c5a940fe4c633962c5bb6ca7cc03d781fcb6d6ac78f546f62",
+      "en_sha256": "c2bc68e559b83387f8672a8dda16fbda451c466d8a323c00ab6d75395063d761"
+    },
+    "dataList[id=19].content": {
+      "pl": "Miło mi. Alan, szef 4. Zespołu Przecierania Szlaków.",
+      "kr_sha256": "4b8c057bb3e14950727a0aadf3b7ec22007e247d1a835c6047161276511b1dd7",
+      "en_sha256": "bdc6a13f8da65dd99051a07478569e05902ac47cd52a5a3db6253fc4085fd74d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Pusta, lodowata atmosfera i ciągnące się bez końca przestrzenie pozostały takie same, ale…",
+      "kr_sha256": "48f07d29ff9a3dbca4964ee5e7139eea78286e0b91f2fc43e665c8da96e652e9",
+      "en_sha256": "76f8069e1ad8f798141bd7fda063dcb87c984af04ff754cef54dba1f78fce1ac"
+    },
+    "dataList[id=200].content": {
+      "pl": "i pociągnęła za beżową nić zwisającą z sufitu. Nie, jak na nić było w tym coś obrzydliwego.",
+      "kr_sha256": "09e3d6cab1e178440478906e2a03008320fc99e7acd7a6d6e896f513b4cfdfa0",
+      "en_sha256": "0e05dabe7e7b097a73ecf597310f4e6551036d1cfa6183074328fb852a286f01"
+    },
+    "dataList[id=201].content": {
+      "pl": "Ja osobiście lubię u węża szczękę i kręgosłup.",
+      "kr_sha256": "45cd17e43fce7422d5fd2dcc361f06d7dac6be596283efcf4342a07ec34fd902",
+      "en_sha256": "493fe5f31321912fb1356d32c3cc29d51ddb792463e9ba2db5e9190d0989c8a8"
+    },
+    "dataList[id=202].content": {
+      "pl": "A ściślej mówiąc, lubię konstrukcyjną doskonałość giętkiego kręgosłupa, którego człony zazębiają się jak ogniwa łańcucha, i szczęki połączonej nie kośćmi, lecz więzadłami, by połknąć zdobycz w całości.",
+      "kr_sha256": "0bdefc702776895c534396d289357e6c7272f9792b7f0de1fbb13b24aac61e10",
+      "en_sha256": "be0c401af89248d7ecf06ba0af91aaf26ff1ad7dd9845e41ed8ca468e4efced8"
+    },
+    "dataList[id=203].content": {
+      "pl": "Potrójny pierścień owinięty wokół jej serdecznego palca błysnął zimno i w tej samej chwili ze ścian i sufitu rozległy się niezliczone odgłosy, jakby ktoś składał ciało i kości.",
+      "kr_sha256": "3c993a368da74380c8ffd3d6cf2af553ee963682adcea100bc5dd3347f06e6ed",
+      "en_sha256": "be065094614fd647d882c422dafba3c2ad6586d031bde85e8bb8887357eaeb17"
+    },
+    "dataList[id=204].content": {
+      "pl": "<C-co to w ogóle jest?!>",
+      "kr_sha256": "14f237fd0d147a46c57bb2600930f93226d92b76fe6cd84f658d4c6151e044eb",
+      "en_sha256": "d622207f5596cd266e994bbe596034f416c52a8d853fddcc5e1b8804a8ecd06c"
+    },
+    "dataList[id=205].content": {
+      "pl": "Dlatego… czyż nie sądzisz, że do połknięcia porządnych materiałów jednym kęsem nie ma nic lepszego niż dzieło z węża?",
+      "kr_sha256": "d7651d2c60ed28fabcce74821c2d36aa3f235c1b7f2f9036201ead47ad32e5ae",
+      "en_sha256": "56a78c2fb354c78f006087143000b75d87f95379daab999f98dc14800c50793c"
+    },
+    "dataList[id=206].content": {
+      "pl": "Maestro wbiła własne ramię w długi jak u węża tułów potwora.",
+      "kr_sha256": "5b45c370d75fc94077e2fe2ebb0ae1d224a6ccf15d9b484bebed681d51bd0ba7",
+      "en_sha256": "112cd20ead986573cacb21849e9c3a670244eb6354147906e4a8a72ab1a04129"
+    },
+    "dataList[id=207].content": {
+      "pl": "Przytłaczająca obecność, podobna do tej, którą czułem przy Ojcach Domu Pająków, nie, ostrzejsza i nieokiełznana.",
+      "kr_sha256": "e0e57d267aa44b57d60098f42f5b3e1269659a5e0bb0c7486172469cc7b52a08",
+      "en_sha256": "519f70a69a9a07c100ec6941c4af46d27c63e23b86fff06863f44f9ec77d9d74"
+    },
+    "dataList[id=208].content": {
+      "pl": "Możesz być dumna.",
+      "kr_sha256": "faaf427b6d35074bf775464fd9dce4dc6e0539a307af04b10ceaba3a46bc2bb2",
+      "en_sha256": "9db8a49534443b1a1696eef16460887a3919a1fc707cfc6d3dde8138293a77a8"
+    },
+    "dataList[id=209].content": {
+      "pl": "Pierwszy raz pokazuję to dzieło komuś z zewnątrz.",
+      "kr_sha256": "7386d79a46188a1650dfe33b7155cdf234cf7a049305cfa947a5acb5e64eb39b",
+      "en_sha256": "d979cc33a036e58fbfcc5942779dbe3e87cbf59d9fc9aec93c50c84812b392aa"
+    },
+    "dataList[id=20].content": {
+      "pl": "<M-miło mi…>",
+      "kr_sha256": "44131759b6abe2e6727b2170273f46e93db6e8ba98d11557acbeb35e6077fdf1",
+      "en_sha256": "93d14fa0611c692f42f865b0f8f7aa64d9d859ce8bd355fde746b3d38d2da0ff"
+    },
+    "dataList[id=210].content": {
+      "pl": "Hohenheim. Procedura zamknięcia wciąż niegotowa?",
+      "kr_sha256": "998a640404ffbb59c2a63a5b6e4744de4d0580d5c0b938433262ec15f9132c15",
+      "en_sha256": "3645405e56db6aa2bf7e77e4951f72eb6612babb93a05affedd570807e4f4ca0"
+    },
+    "dataList[id=211].content": {
+      "pl": "Jeszcze minuta! Odsuńcie się!",
+      "kr_sha256": "c6686b07cac9824618fad292eb1ab8a1576d36f6f236510d70cbbe274221724e",
+      "en_sha256": "e7f92981a6bc8ea24f4c2bc34d36148a96fd9982c47f7dcb7da7321e1be047bf"
+    },
+    "dataList[id=212].content": {
+      "pl": "Sprzęt E.G.O, którym Hohenheim pośpiesznie zaatakował, nie wytrzymał ani chwili i wyleciał mu z ręki…",
+      "kr_sha256": "a2f6e9f118e8f1db292b111fa206bea9ca62636fa999475a4a8fa81075a93b91",
+      "en_sha256": "f72d611792d9c4a69181d10dd33cb0071351435bb99fd60753311924a6172ed1"
+    },
+    "dataList[id=213].content": {
+      "pl": "W chwili, gdy w pośpiechu chciałem nałożyć Grzesznikom Tożsamości, pędzące z impetem zwierzęce ramię się zatrzymało.",
+      "kr_sha256": "fdcc0022a18240647b4764f8b2f6c97a62b95f064f54bb0b2d8b860f8dd3c61c",
+      "en_sha256": "79e94fba06a7fd0b473eceba08fe7ca22e0d987128b937328ee02b2d4a865a90"
+    },
+    "dataList[id=214].content": {
+      "pl": "Tym, kto zablokował atak, była…",
+      "kr_sha256": "0836b5fa5eac5471395218ec39ab40c0c06361a70eec7c964f6ed26da1e1200d",
+      "en_sha256": "23b24736887521c6837d1b581b54d26b2ddbbc181150bcabc92667aafb78c19c"
+    },
+    "dataList[id=215].content": {
+      "pl": "Ha… kurde.",
+      "kr_sha256": "539609688776679590ad93e5ad89010f36eb8b446a233438a91e9f6e863df5da",
+      "en_sha256": "70358b8034cb75b3db8d85debcaa35d6b485f61a53a6699aaec32804450b1040"
+    },
+    "dataList[id=216].content": {
+      "pl": "Kira, która z wysiłkiem odpierała cios, ściskając w obu dłoniach miecze, których nie dało się nawet wyciągnąć z pochew.",
+      "kr_sha256": "e2f160762711877a83a11bb19bdb015296fc16f3dbad7f41bf45f0f82230ab3e",
+      "en_sha256": "dfc2491228c4baa006f4f8eb88cba026b6f76ce66b02597935455ce28604918f"
+    },
+    "dataList[id=217].content": {
+      "pl": "<K-Kira?!>",
+      "kr_sha256": "361ee03da0a8722eacaf1aa4aa840c20de3860c10b4b69e90a7df19da5ee2040",
+      "en_sha256": "ee6dd9cbb1407d7237b3ae428d842246f1b59e9af0946a24642b9d8bd5f051b1"
+    },
+    "dataList[id=218].content": {
+      "pl": "Czyżby, zanim się obejrzałem, coś się w niej zmieniło?",
+      "kr_sha256": "f249b79b289bbf19ad8f88bf7fa8e5428b99bdd27145141dfa1ce9e3811fbdf8",
+      "en_sha256": "46e42a718d3684036cad927358d234013e7c71bae985c489d6f73923ba5a2fe2"
+    },
+    "dataList[id=219].content": {
+      "pl": "Wkurzające… Nie tak miało być…",
+      "kr_sha256": "6d44e89e0e2386be5faf4142f69bb9061673f06810dae2ceba7d4b95de83110b",
+      "en_sha256": "616097ee58bceedccd453503058482a701a5dbe57cf6025b7c8777fa9a5d432b"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zanim Faust zdążyła otworzyć usta, żeby przekazać moje słowa, on, jakby moje tykanie zupełnie mu nie przeszkadzało, albo jakby recytował wyuczony tekst… zaczął mówić dalej, dziwnie nierównym rytmem.",
+      "kr_sha256": "1e092366d9551e0aafde3faeedb1bde69000464b20609722d96352b0a9e14a82",
+      "en_sha256": "fcb41007f02a8c3fac1a5ccc49ce56813f91362587941bae40f41fe2d5e8a7ee"
+    },
+    "dataList[id=220].content": {
+      "pl": "…Raczej nie.",
+      "kr_sha256": "e4f120e667c379178fc4e3060c49df712baf3494295594ea9cf749e7142cdbf6",
+      "en_sha256": "e2d28e685f36cca222a258bc12bc45d75cadde2ac639893d989cca5fd2115cf1"
+    },
+    "dataList[id=221].content": {
+      "pl": "Bo na twarzy Kiry malowało się przygnębienie kogoś, kto właśnie popełnił błąd.",
+      "kr_sha256": "136366cce3e5581cf06380d471615caba74a35a45344c12a9d2486f3a992f591",
+      "en_sha256": "f60b2575ff2608dc15e98ebe24ba1e1cb153953bb13aab979db1f81c75ccebb5"
+    },
+    "dataList[id=222].content": {
+      "pl": "Środkowy Palec… Choć nie należysz do niego oficjalnie, dorysowałaś sobie tyle tatuaży…",
+      "kr_sha256": "e6551c3ebfd6659b5d39e95215aece6e5069e270b121aa0cbf28fc5ee65d583b",
+      "en_sha256": "5beb01c80775b5160bf1ba9e6cf9f455b93631aeed1567b9a2663041e9236bd3"
+    },
+    "dataList[id=223].content": {
+      "pl": "Ach. To ty jesteś tym liskiem, którego podobno wychowuje Matthias.",
+      "kr_sha256": "70b3505fb373325b144c364031cc74f889f0eca7e6d0e3b3ba63efc1458c4ed4",
+      "en_sha256": "d9ef9754dc0e7ccb83714ff9a2c6b4acb5c6feb90a741b06031047a33cfc72ae"
+    },
+    "dataList[id=224].content": {
+      "pl": "Czemu zastąpiłaś mi drogę?",
+      "kr_sha256": "c192eed0ad175201009464b1e9fcfc48c4114c6f46d113207111e52b7cd4fe85",
+      "en_sha256": "3d0f5935ced76f95f4776a9ba80cb28be6efcbe63d84cdf51cd26e0467833105"
+    },
+    "dataList[id=225].content": {
+      "pl": "Ja też, kurde… już mega żałuję, jasne?",
+      "kr_sha256": "9eb79366ee07d1f6cccc39b4ebb2ebc47ad58ce44a2eefc24824226a27508726",
+      "en_sha256": "de815f9bad61f385e91db5c8c85e3b0d6744da2342972c24456a13e0192eda89"
+    },
+    "dataList[id=226].content": {
+      "pl": "Kurde… na pewno mnie zostawią i zwieją… Po co ja…",
+      "kr_sha256": "12e3fe2eeef7e38914dc6730cdf2b7ea9f23bb7f69f605e61744fff51334e80d",
+      "en_sha256": "bd8f127959a0633895fb0247e5037caf942de91dc76a7a6bde7e1d3b125999d4"
+    },
+    "dataList[id=227].content": {
+      "pl": "Ha. Za słabo stłumiła żądzę mordu, więc rzuciła się instynktownie.",
+      "kr_sha256": "24956a8c17281eec9758ed31f8059edb401c959e3cb8a218c82e3c33d36b0092",
+      "en_sha256": "f6ec8a3f3c7d5658d1670b035dda4be97722b36728a3b9922966ae78280a1b2d"
+    },
+    "dataList[id=228].content": {
+      "pl": "Zdaje się, że wyszkolenie potrafi kontrolować nawet psychologię zachowania. Nieoczekiwane dane.",
+      "kr_sha256": "d6b885e564c7994292587b22eb94ea906dd5034c6802f33f4b1f5171035d64db",
+      "en_sha256": "1b23285099917101f9d383341972b8624cab9963c606099b0a5ce3f3011bbf38"
+    },
+    "dataList[id=229].content": {
+      "pl": "Ugh…! Zamknij się…! Zamiast pieprzyć, zdejmij wreszcie blokadę z broni!",
+      "kr_sha256": "a9eeed401e1113f2e5f77f52713bf6fe087de28b1bb22d8aa1e1f586cf2bdb6d",
+      "en_sha256": "57fa55515b66f09ff23c9c8460bfb601f9e0d441bce018e6c3f6df9fd13d5139"
+    },
+    "dataList[id=22].content": {
+      "pl": "Wiele słyszałem o panu Dantem z Limbus Company i o osiągnięciach Działu Autobusowego.",
+      "kr_sha256": "aeebace63c8e1cd74424767b9c2866fbbe1144862d987516eefe88cdc5f01b99",
+      "en_sha256": "e585ad6e23c0a1aed0db752b9c20b7b176a0f897588be8070d6eeeed350f82cc"
+    },
+    "dataList[id=230].content": {
+      "pl": "Już autoryzowałem, czekam… Teraz!",
+      "kr_sha256": "6302aee23f47d864ee4f4455faac07d1da6a49b72fadfdbb035021c9a97b8e59",
+      "en_sha256": "cd6fe2f0148c73f88424af4c99ed2c4fc797f0ff0cb82d83c1b7cbe49ab39011"
+    },
+    "dataList[id=231].content": {
+      "pl": "Z trzaskiem dwa miecze wyskoczyły z pochew, a Kira, korzystając z odrzutu, w mgnieniu oka odskoczyła do tyłu.",
+      "kr_sha256": "4d778992072a75f709809296d6bb86073fde559498145c986aed8a17875ea962",
+      "en_sha256": "d91ab714d2811496ee0e9c3f11603bc7da3764cf6f276af7620a435ceca8d3d7"
+    },
+    "dataList[id=232].content": {
+      "pl": "Oczywiście Maestro, której ramię uwolniło się od nacisku, znów zamachnęła się zwierzęcą kończyną, ale…",
+      "kr_sha256": "22ebc3a17d4326c251465fab429de961cd9efb245db9f37202ad272ed0949bd6",
+      "en_sha256": "8c5a52dd0be03c5f2b45418112802a43353ed0f656b8199a6e6bf6db3509ce61"
+    },
+    "dataList[id=233].content": {
+      "pl": "Hę…?",
+      "kr_sha256": "2067de73a26d3cbdb9f346e45e7a5de60755bd12528f23b6a624570f0433df89",
+      "en_sha256": "9176f8a3d9eef25fd99d603ca1ee2be389d84cfdd2220633c064f82a25b7d0b3"
+    },
+    "dataList[id=234].content": {
+      "pl": "Atakować kogoś, kto jeszcze nie jest gotów, to niesprawiedliwość.",
+      "kr_sha256": "2f97267a4c5d61126c965fd4ca1640120d9d25879e82bf16a8eee6981b37990e",
+      "en_sha256": "25d1ff75b1917e92a6608aa85871d06111a130edca1475f649af390d3645c712"
+    },
+    "dataList[id=235].content": {
+      "pl": "Patrz uważnie. Oto wspaniała postawa, jaką ukazywali najznamienitsi Fikserzy…",
+      "kr_sha256": "9be0c97f1e4c542d1742a9e77dad45f2e7c32643f4bb0de2f4ec1af803563f36",
+      "en_sha256": "fb0671220d9adbe9fb775699a7033b9e7040a54b8e30dbbf440a73a02a5fca05"
+    },
+    "dataList[id=236].content": {
+      "pl": "Don Quixote wdarła się w tę lukę i z całych sił odbiła zwierzęce ramię w inną stronę.",
+      "kr_sha256": "554968c15979ffd77e0a90f5a740fccc2f345a75577d9dd767b1a6837532bff9",
+      "en_sha256": "45d0a757a75a722790d25a10c6681da6bc8b70c80e04edd38bea8569482ff2e1"
+    },
+    "dataList[id=237].content": {
+      "pl": "Rzecz jasna… nie wytrzymała siły Maestro i w mgnieniu oka zamieniła się w czerwoną maź, która rozbryznęła się na drzwiach.",
+      "kr_sha256": "63087a1797d33f021b2462a35c1851f092fc1dee7d3a4ce26a90072da650621b",
+      "en_sha256": "ea348812ccce18975c40dd46e5416bb2e583078f10b6e1671d1f1c7c4a7afbc8"
+    },
+    "dataList[id=238].content": {
+      "pl": "Gotowe. Zamknę, gdy tylko wszyscy wyjdą.",
+      "kr_sha256": "e843d80bbb92af27d4b2f26db5ae4dd37639df0010b1a1d5af4066b5b74b35b0",
+      "en_sha256": "3706f2a8b8d9e2e5a6797a5149c572641d808c0797ec1ff4fb64c9bcece7e1ad"
+    },
+    "dataList[id=239].content": {
+      "pl": "Wszyscy do drzwi! Faust, zabierz to, co było… Grzesznikiem nr 3!",
+      "kr_sha256": "deedff8d8e8cdb9c1af3fde0ec735c376735962cd7d1f4dc613d325fd9827808",
+      "en_sha256": "316f94272cac2d84d57ebb075212ba195627f6a3962a11739d08b4292a191296"
+    },
+    "dataList[id=23].content": {
+      "pl": "Że pod pretekstem usuwania Zniekształceń sprzedawali państwo produkty własnej firmy i zarobili w T Corp. niebotyczne sumy…",
+      "kr_sha256": "f6f4afcc8f25147063c61bc98bf80f7f7a5f62380b959716c07ec706917b363d",
+      "en_sha256": "2096041ddc5c1af053e05ce9b37043f2c37f2bdd9e75b76598eb4384866fc8cf"
+    },
+    "dataList[id=240].content": {
+      "pl": "Kiedy Faust weszła za drzwi z tym, co zostało z Don Quixote, Kira, którą za kostki złapali nadbiegli Studenci, śmiała się bezsilnie, jakby pogodzona z losem.",
+      "kr_sha256": "c3bdcbdea9be51ab88bbe11c286a686be6134f14eba20dbfb8867d489d1f0ff6",
+      "en_sha256": "f4bceede5348a6f01a7205a24a69be9087e059aee50396a9fb3db26c56279da9"
+    },
+    "dataList[id=241].content": {
+      "pl": "Ha, właśnie dlatego nie chciałam się wychylać…",
+      "kr_sha256": "64b1402b49cb0b6c7416293b03cd1e63ee6acc9212a6eca670b06d979eb581d0",
+      "en_sha256": "f45d064f7cbc5305d076d93e8255adea799875e85f0169bb7bc8362ff102d023"
+    },
+    "dataList[id=242].content": {
+      "pl": "Gdybyśmy teraz zabrali ją ze sobą, musielibyśmy się liczyć z tym, że przez drzwi wedrze się sporo członków Serdecznego Palca.",
+      "kr_sha256": "153f4026bbd38e0c1c8c58597cf5c02a8dd41df3176e919d398d1dd7b9825ec6",
+      "en_sha256": "1c4c604434fba83ad4e59fa6a9eb0086582fb19749cf50b88d4311565c63da3c"
+    },
+    "dataList[id=243].content": {
+      "pl": "Dlatego Kira, najwyraźniej pewna, że w wyniku tej kalkulacji znowu zostanie porzucona, zwiesiła głowę.",
+      "kr_sha256": "9f4301063bb9cfad14eebcd394f4a9bc69b9cabf6118ad6a02153577a46ffb52",
+      "en_sha256": "356864450627333231adb4d5ec9dd427d65c6304e30a5499f8e95520d44dea32"
+    },
+    "dataList[id=244].content": {
+      "pl": "Idiotka… po co ja tam w ogóle wyskakiwałam…",
+      "kr_sha256": "1d82968ad6e3fa4768a64dc0d08ba879bbb8513c3eb9fe4b7643b81eb702caaf",
+      "en_sha256": "7c90954f3122d5a2cca35e8fe34be26f3802817d72850d7ac4a996cc09626fd1"
+    },
+    "dataList[id=245].content": {
+      "pl": "Czemu stoisz jak słup?! Ty też, szybko!",
+      "kr_sha256": "abc1048613f1132470fddea84b70c3949cf0a49f8be5d96db095b1b3955b074b",
+      "en_sha256": "f193cfccbb8b793028b9184a82f61465cafad044708a943b9f28a31b1b305860"
+    },
+    "dataList[id=246].content": {
+      "pl": "Co? J-jak wejdę, to oni też się za mną wpakują…",
+      "kr_sha256": "c1c0b517f2178e55c215bcf308871db9ef92075b3e7d73c7f45a15619636f52b",
+      "en_sha256": "e8fb0c6fc67a76935fb9a96158bf8b1c68f3fad599912bc23e5dea477807f0bd"
+    },
+    "dataList[id=247].content": {
+      "pl": "S. D. G. Chcesz znowu zostać przecięta w poprzek?",
+      "kr_sha256": "b1702b5753475bd83e6fa4608a262c10cc8d4218cebd1f7817f43919a5cc979f",
+      "en_sha256": "b2d15693afba70e9b8299eee19702b924a7c186c55bb2f2add8dd65b01b57b84"
+    },
+    "dataList[id=248].content": {
+      "pl": "…Tylko spróbujcie potem zwalić winę na mnie.",
+      "kr_sha256": "994ba43b369f0c60d559fa8393df79988d94ccef23edb67f06459fc1b5fa823a",
+      "en_sha256": "6a766ad1c1dbc957f9c76107e4de0f60ae0be788e86aa6ec1b7eb6be4b7f6807"
+    },
+    "dataList[id=249].content": {
+      "pl": "Kira z trudem odbiła kolejny zamach ramienia Maestro i z całych sił skoczyła w stronę drzwi.",
+      "kr_sha256": "f2d558baba361492d013f0fdc7a4898e97568397a3c98184f8a095d772e3a2a2",
+      "en_sha256": "91b4ae5e28c1013283d9675e2b991c2fe6782a840f27ea33c3c338fb218ba793"
+    },
+    "dataList[id=24].content": {
+      "pl": "<Oficjalnie mówiliśmy, że usuwamy Zniekształcenia… ale o jakie produkty chodzi?>",
+      "kr_sha256": "14fbc45378c37069331ab7e1f5da294178ad730df14019e6e09f00a0429a13b0",
+      "en_sha256": "7132088194a834257039e236f11f0e96f25d1a8c700a2d3a70391956b8d26bb0"
+    },
+    "dataList[id=250].content": {
+      "pl": "W międzyczasie… za Grzesznikami, którzy weszli pierwsi, wpadło przez drzwi sporo Studentów Serdecznego Palca, ale…",
+      "kr_sha256": "af5cdc6ec982a40d5b38027819ff4b0a8d94ae4a382e4315c4834b77a4d86fb6",
+      "en_sha256": "b29e09ccede15c5621d1843ce274a85d6104a574da06517e5d024a1acdf251f7"
+    },
+    "dataList[id=251].content": {
+      "pl": "Przejście zamknięte. Połączenia wszystkich drzwi przerwane.",
+      "kr_sha256": "584c75285dcb475e778503e707cd87662a8edb3cf43694b20f913ee6da7fbdba",
+      "en_sha256": "425dbb286f27314d58b70ff7035034c31d24135815bd1f85a6f86d41fe305a44"
+    },
+    "dataList[id=252].content": {
+      "pl": "Na szczęście… połączenie między dwojgiem Tylnych Drzwi zostało przerwane, zanim Maestro zdążyła przejść.",
+      "kr_sha256": "36dbb70ee8675df0016c244a2558c2c94cc5f1d2b60f180cfa65c2d2cc8d62cd",
+      "en_sha256": "9e94a2577c150fb31eea9bac7871e1aae64d8cdfbe56a65ded21473343f9b2d3"
+    },
+    "dataList[id=253].content": {
+      "pl": "Fuu… Garnek. Możesz używać rąk?",
+      "kr_sha256": "a6f300ae42b1c7c5a62d6e7493e6026d67bfaf079410d1af5a355e02c9873607",
+      "en_sha256": "3be801a2eed985087ce9f27913d65a703be7cf853c1d08a7b42dc5d2e4383933"
+    },
+    "dataList[id=254].content": {
+      "pl": "…Mogę.",
+      "kr_sha256": "aebf079ac251584c0242e350d9a38055c7c2b1e6b1e9ecc9a4a804e13dce7c63",
+      "en_sha256": "9228967a7f06c4a2e136da82293a5a5ee6d4bb85820ecbb6c9055be1eaa80aea"
+    },
+    "dataList[id=255].content": {
+      "pl": "Tak mówi.",
+      "kr_sha256": "9afd883ffaecc4d0b8aa43f234b24eb9be12c40685dbde84b188c624ce9f4653",
+      "en_sha256": "107961af1895fd0d2b73d89adee928fa0e71e996adde0cc78776d8cacdde9294"
+    },
+    "dataList[id=256].content": {
+      "pl": "Kira będzie wystarczającym wsparciem, ale członków Palca przeszło całkiem sporo.",
+      "kr_sha256": "cebc60e35b13b25485ea5c1d4d359ec9ef1e914a749de8e45af567831b98fcbe",
+      "en_sha256": "70d3b1256efd818c316462ad84eb6e75c4bb877d6e70a20bd2c7f2de7e61b405"
+    },
+    "dataList[id=257].content": {
+      "pl": "Walka tylko z Grzesznikami, którzy są tu teraz… to nie najlepszy pomysł.",
+      "kr_sha256": "11d3738d5527b4d42b008eef69c453fc3d6637475ca34ba563150f143fb0f6d7",
+      "en_sha256": "705c96296f3c6b2b10da8db7b6eee229959f8388967400e4d9f8f9e157ee8b88"
+    },
+    "dataList[id=258].content": {
+      "pl": "W takim razie…",
+      "kr_sha256": "f20d25765edea86c45b39d06475fb28ae58f8cba46aae60857b2972b64864422",
+      "en_sha256": "dfd6ce47d0d3f836d7f965b954108a5b80f60c00953ec1a6c6ef96f1bec118f0"
+    },
+    "dataList[id=259].content": {
+      "pl": "<Hej, wszyscy macie teraz chwilę?>",
+      "kr_sha256": "39ab5e4df6f0739db141347a93fe929e41060745dc4b53393ab913479448b66b",
+      "en_sha256": "f4e78802b300b3b79eccfeab0bbd7ff0f5fec39d8ed8c7f8463c3d5673801b56"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Kierownik mówi, że po prostu mieliśmy szczęście. I dodaje, że liczy na owocną współpracę przy tym zadaniu.",
+      "kr_sha256": "7a5127cfd1c5a9d8b90c597637d2a970b76b7915917ebd84cd1d9b2503861579",
+      "en_sha256": "96bb04395fd1c58db83e48755c50f43735de9b0e3f3446cbd5bcf956856c4ff1"
+    },
+    "dataList[id=260].content": {
+      "pl": "Ledwie się do nich odezwałem, z krótkofalówki Hohenheima zaczęły jeden po drugim dobiegać głosy Grzeszników.",
+      "kr_sha256": "302018ec9a014950f47d40471536e6b5dc1dfb98fcdc2caccd67474309f13f0b",
+      "en_sha256": "a0b39500f187a9232ee18b8c165514bcd3e3811b2d46c25eb8f43a2fba7fe11e"
+    },
+    "dataList[id=261].content": {
+      "pl": "Co? No… mam, w sumie.",
+      "kr_sha256": "623bd21eac494237ede8e5839616b992503d503882b74168a5fe210a004edd5b",
+      "en_sha256": "0c60751b8085f49c1bcdcd5d97c545ee2a264142176753f5ca4381d37040c304"
+    },
+    "dataList[id=262].content": {
+      "pl": "Do usług, Kierowniku! Ja, Outis, na wezwanie Kierownika stawię się w każdej sytuacji…",
+      "kr_sha256": "77c093293d7ba0b7b6fda841da58e3cc11551d506f050c02730302e18ca09659",
+      "en_sha256": "c52549dbffc4096dfca95395f5313afc82e030267ab38b648ff93f5ef7397f82"
+    },
+    "dataList[id=263].content": {
+      "pl": "Co?! Cz-czekaj, tylko to dojem…!",
+      "kr_sha256": "4a837542d5c9202ec9a82f90990e232c2cb7d66aedf3f49f73d6f402cc528636",
+      "en_sha256": "2ebc7de72174b917742365c51e37d56086125981dedd06de0ca4f827813cb666"
+    },
+    "dataList[id=264].content": {
+      "pl": "<Wszyscy tutaj.>",
+      "kr_sha256": "1b877fb9953ddbd8208eb13e88d2124494426fb2b68d5dc250c101709f862f73",
+      "en_sha256": "3189c109dc9f432e40bdabaf426239e9ea91a7fed5e542d2b8cfb9d0c9dd342f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ach, pani jest tłumaczką? W takim razie, jeśli będę potrzebował odpowiedzi, zwrócę się do państwa, kiedy będą państwo razem.",
+      "kr_sha256": "11446b2a32abdbcd93bf1b9f774c62cd94f3843953a33468fb50298e23610293",
+      "en_sha256": "9a87cfac5a9b6495c0f190dbb03732c0b5bba99a13e0f5a47cfff65199bf0b36"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Tak. Proszę bardzo.",
+      "kr_sha256": "80875cca67b302d6da69e999f3e5e2bbb15a4c6f72e9c0667c7e748fb0616387",
+      "en_sha256": "d761a5aade18a3384326d3dc98783a6c84218b33b25009080df83bc64c4efb2e"
+    },
+    "dataList[id=28].content": {
+      "pl": "Faust nie wyglądała na zachwyconą słowem ‘tłumaczka’, ale posłusznie kiwnęła głową.",
+      "kr_sha256": "64705d7faf5568ed827a540f2f49acbaa2b1e69f882d0322a265ce984bb3e4b8",
+      "en_sha256": "537d7071dfff7a3636d01526ee0be8e15a97b10f36ed215e992d5f36890f48f7"
+    },
+    "dataList[id=29].content": {
+      "pl": "Potem, kiedy Alan rozmawiał z Hohenheimem, podeszła do mnie ukradkiem i odpowiedziała na moje wcześniejsze pytanie.",
+      "kr_sha256": "6dd1972087e1d1b0280b1412207c8faf386c864a8b3178a69dbf8ba360a42f51",
+      "en_sha256": "77ccd28239aee57d373c7bbd84b328a3c602e18dc48875f5232469ec93426b68"
+    },
+    "dataList[id=2].content": {
+      "pl": "dzieła, które ustawił Callisto, zakryto białym płótnem, a przy Tylnych Drzwiach tu i ówdzie zamontowano nieznane urządzenia.",
+      "kr_sha256": "e22432ed9a50b5b4c3b028dad9b53e16383dc51e6498fc5b398d160b56451e3b",
+      "en_sha256": "8bac042d7c92b8538c0c2139f125904e8ef3e7302e6a885533f7034b3cea5455"
+    },
+    "dataList[id=30].content": {
+      "pl": "Chodzi o przedsięwzięcie ze sprzedażą Monolitów. Na prośbę pana Herberta, prezesa T Corp., zasługa została przypisana naszemu LCB, więc…",
+      "kr_sha256": "fcc9b929a61dd27f7ee90e2f28610d0ad26e819c263ef9f45f44984101677c66",
+      "en_sha256": "a1094d8732b45fa7bfa27398f7e83f3869531bef9ecb4373906736682791084f"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Ach… stąd ta plotka.>",
+      "kr_sha256": "b4b27021e5742ee7e8e548ac4164a9c1a438d64bc9cc060641e8d36ce51c21b6",
+      "en_sha256": "85432c1b38d3b03cf47106796a189d899d2fd1d657c3ee4bd809046e43726f28"
+    },
+    "dataList[id=32].content": {
+      "pl": "Zapoznałem się ze wszystkimi ustaleniami. O ile wiem, pomogą nam państwo w procedurze sprawdzania, co jest za Tylnymi Drzwiami, ale…",
+      "kr_sha256": "2105a4d9414db6d2bac72c3cb090d4810231ee096284f211bc43795e6a813da9",
+      "en_sha256": "2b948e163c500f8c59bcb548a4a803fdc79e5b35f04f30b47fbb4e5200d6bd14"
+    },
+    "dataList[id=33].content": {
+      "pl": "Proszę o przekazanie wszystkich znanych państwu informacji o tym, dokąd prowadzą Tylne Drzwi.",
+      "kr_sha256": "0b4a85b96ab28173df6f7ff64e45e8e4174e7706b334ca1f53d948e06ea637ec",
+      "en_sha256": "e192fab1a046f6d57a42e858c42b267ec9c6f6c1e7a2aaf7e223837051d34f61"
+    },
+    "dataList[id=34].content": {
+      "pl": "Kiedy Alan skończył, Hohenheim spojrzał wymownie na Kirę.",
+      "kr_sha256": "cf5738fb74f2dd4e1978b5ca4c355736cdabf6e53a4dfdf2e611429a5cf7b430",
+      "en_sha256": "12f7b82ecc0564c80a089717312d08023c93e7094c351cac17dd5374352684bd"
+    },
+    "dataList[id=35].content": {
+      "pl": "Kira przekrzywiła głowę z wyraźnym niezadowoleniem, ale wydusiła z siebie choć trochę tego, co wiedziała.",
+      "kr_sha256": "2547bdfe0977da207ad30fc56822c9738f5bf732aaf2251db68e19a6e87de850",
+      "en_sha256": "2110d00895007e3cbeb6652ec574f13bae00cd306844076f510c880f4f1b5c88"
+    },
+    "dataList[id=36].content": {
+      "pl": "O pokoju wujka Protezy sama za dużo nie wiem.",
+      "kr_sha256": "6c0d0933163f33ba9af3e968a757a5abd1d4ff7f0939903758f3bcf1fe5fd13d",
+      "en_sha256": "d3a397d5ca9941470d03fb1a9395c74bd4d40cdfb8d25aea216628384184cee0"
+    },
+    "dataList[id=37].content": {
+      "pl": "Widziałam tylko, jak Albina szła przez te drzwi i tamte, bo mówiła, że idzie farmić potrzebne materiały…",
+      "kr_sha256": "b5c0f194fb8542c44649573c1f85fc6fd21dbd2c667e7826049d7a50b0ca2f9a",
+      "en_sha256": "33f90cb7fc84383ba4ca3cc73b83a0b63e3f7f2f3f6df329e71b0ed998177301"
+    },
+    "dataList[id=38].content": {
+      "pl": "Farmić…?",
+      "kr_sha256": "19b846e5df8d785d639db50327b2ef8e4b4f6b146d5b1b18b287a67ae2c2aea4",
+      "en_sha256": "e66c8c35c631899c5e1a2d7ae5ddc8708b61cfda432c8de3076424e351331098"
+    },
+    "dataList[id=39].content": {
+      "pl": "No, eee… po materiały poszła, mówię.",
+      "kr_sha256": "ad245b4f9380cafb0fb192475849b868dd1f295c06020fdd93c5b166a0d965e0",
+      "en_sha256": "2b54ef0fb0bb017f430d0c925e9a6623d1e950f9f7034dca5e50bb9f97b8cbfb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ale… cóż to za jedni?",
+      "kr_sha256": "d57b439dec2841fe42401fdaa39593f78ff9644ea5783b4f4631b061bf53a1e9",
+      "en_sha256": "54f2ed493d941febee884d3f05be058967986057d0c9f53ab1a79e31fbd7c9a6"
+    },
+    "dataList[id=40].content": {
+      "pl": "Rozumiem. A jakie to materiały…?",
+      "kr_sha256": "04add8fdcb64428a88865b3ede6eb560f22cd4a7407b57e05623316f1bed9bca",
+      "en_sha256": "573b9a8f9c4bac61f6420eb2a9ed96f928edbf77765efe715f9896c6c5df6386"
+    },
+    "dataList[id=41].content": {
+      "pl": "No, widziałam, jak przynosiła mnóstwo ludzkich narządów i takich tam.",
+      "kr_sha256": "cea8bd5922a687be06e00184e7fb7c3932f8edc0a3f9c15e36649e9ed5b6d394",
+      "en_sha256": "b52c6823f0e8331db62493938c71e4f68ed3e741e5b3305d3fa8723b33076b46"
+    },
+    "dataList[id=42].content": {
+      "pl": "Pewnie te drzwi prowadzą gdzieś do Zaułków.",
+      "kr_sha256": "2916ad733931b583a4e719afa9b38b7f1404059fcc3f8ac287390bdd174dc43d",
+      "en_sha256": "82bed6492b30ea9fdb484f75a1ffd43a203b3f1cacd8ddbd655d1451da742e23"
+    },
+    "dataList[id=43].content": {
+      "pl": "Do Zaułków… Hm. Nie ma bardziej szczegółowych informacji?",
+      "kr_sha256": "e9049a389a976426d68187fb78e4ef7277ec91e4bfddbffca457b53bf3cc7407",
+      "en_sha256": "e8c204a3ab55bb955a7b2ca70280241caf8716cc55d2ba7566c907d919bc7996"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nie wypytuj tyle, bo mnie wkurzasz.",
+      "kr_sha256": "a6973642d27bc495542e9a054a083eb5bdcc5e4b58a36dc1990a9a60ed1baacb",
+      "en_sha256": "1f0c2cbfdf1ab1dd2becef18f7afd8d1703ea33b16ce090d636c1e5f1ec4c1dd"
+    },
+    "dataList[id=45].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=46].content": {
+      "pl": "No co? Serio nic więcej nie wiem.",
+      "kr_sha256": "ecfba5c9c927cf807ceb5ca45ab03d5b8115fee6a68e48c5bc041bf72bed9a4c",
+      "en_sha256": "8249704e58ddc68a3b22cd2825d0428b880f0de0484cf907dcd105c10a428e53"
+    },
+    "dataList[id=47].content": {
+      "pl": "Alan przez chwilę wpatrywał się w Kirę z kamienną twarzą, a potem…",
+      "kr_sha256": "9ce44d726a8772c8158c15f5c4e94209515443cc7ac59349abf8972781466543",
+      "en_sha256": "aa63f0fde9a495c1276ef830e199febb1e26ee059427d6c8f3e36a0d8d3cc72e"
+    },
+    "dataList[id=48].content": {
+      "pl": "nie wiadomo kiedy jego pięść była już wyciągnięta, a trafiona Kira gwałtownie odrzuciła głowę w bok.",
+      "kr_sha256": "6076bea5a57db98edf8bfe65e9f62df31749dfb217f487f48ca644ee77057a09",
+      "en_sha256": "4a5d6bbb641433b69b287f82d4bdbf3969f938a04b8ba6346608e560385b073f"
+    },
+    "dataList[id=49].content": {
+      "pl": "Agh?!",
+      "kr_sha256": "392802a2c16c563380046ebf0fb3e11344c6e9b15fd31b90d7bb00c9306b3edf",
+      "en_sha256": "eb4763574426560bef151eddadc9f5d923542f9ba429cb1463387f3ce96a13f2"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=50].content": {
+      "pl": "Myślałem, że Kira bez trudu się uchyli, ale najwyraźniej niczego się nie spodziewała… mrugała tylko szeroko otwartymi ze zdumienia oczami.",
+      "kr_sha256": "36d0e02c0989fc3907a761be1eb98994f169a98df71889a4d22eb86a7c87f030",
+      "en_sha256": "099cbdeffdcceadef6fe4d9705463d0832b92c5d235d8d7536b38fad693ad441"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie, nie chodziło o to, że się nie spodziewała… Coś było nie tak z tym, jak pięść wyrusza i dosięga celu…",
+      "kr_sha256": "9d9a6821fa171f732315856960947f5b6098a194744530a93fd18f1b824fd88c",
+      "en_sha256": "560d37dd210606b28dbe2161dc904c0343162dcd047f914efeac1bae2477f8c5"
+    },
+    "dataList[id=52].content": {
+      "pl": "T-ty… uderzyłeś mnie…?",
+      "kr_sha256": "92728c11ffc2cc8eaffac041e8a4f8a9cff1f3abea863e96b843f8ae06b57604",
+      "en_sha256": "98dd997e823adfa24280a71f2fd2a794ba6d234d11ecf6024b3b363245b79dcc"
+    },
+    "dataList[id=53].content": {
+      "pl": "Co ci nagle…",
+      "kr_sha256": "1f8e206b0576319337bc2bec365ef844eee9927970cbf06d46027262640b8b62",
+      "en_sha256": "fd468a7220d185e932fe8410ccf3fc68bad6b5b69f5bc2db4020debf91c51432"
+    },
+    "dataList[id=54].content": {
+      "pl": "Kiedy Kira była jeszcze oszołomiona niespodziewanym ciosem Alana,",
+      "kr_sha256": "5b57562e1411e9ae2d6b7a5793339ec7ff7c334ab039e0b31f1f929afbe3ba3f",
+      "en_sha256": "0ec1a46c40ca0ccabbec0e0aa085d434665c8490b9518bbbdd2f4f3f4751f545"
+    },
+    "dataList[id=55].content": {
+      "pl": "Don Quixote odezwała się lodowatym, ostrzegawczym tonem.",
+      "kr_sha256": "272051670c9e2bff98add415a739ffd7f118cf254a83254c5b96ba95821358e1",
+      "en_sha256": "be76099b3ec3e9021016281571066ac84005a4357768cd5f34bf5f141d5e5068"
+    },
+    "dataList[id=56].content": {
+      "pl": "…Waćpanie. Cóż to za grubiaństwo?",
+      "kr_sha256": "07d0ad8a32b6c9c5f42e9496d4782d889cde091cb6cd99dff513ca0afd7331c4",
+      "en_sha256": "24226bfdcee8cfc5b103f4eab3d2ad1a7f27828650933e1df94496edec593fc7"
+    },
+    "dataList[id=57].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ta smarkula marudziła w trakcie wspólnego zadania i nie umiała się zachować.",
+      "kr_sha256": "8cebbdd02c47ce4ec89ea308d3aa1e211a17d8eab0121197e37d6f97e9878232",
+      "en_sha256": "5feaec5e30cc112b32dcd48e520f7cdd4ea8dedb11240c7bc89f02e76061b7dd"
+    },
+    "dataList[id=59].content": {
+      "pl": "Uznałem po prostu, że takie ostrzeżenie mieści się w granicach. Nie zamierzałem uszkadzać aktywów państwa firmy.",
+      "kr_sha256": "960f89e03379d833928285b14edbfedf3a12a207337c58382dfc0c82a9f5dae9",
+      "en_sha256": "8b46712be2d0631b36840c736c82d30ed14977dafe0ac558cbf5b70a74c1d9b3"
+    },
+    "dataList[id=5].content": {
+      "pl": "Przybyło podejrzanych typów.",
+      "kr_sha256": "bf6504c6f59ba8094246c00d5cd08fe4f9be7677249e21288bc5e17b9a404425",
+      "en_sha256": "41999d0bc757287fcf85c42d4447db51e7193facc53f9d16048af52e735acef7"
+    },
+    "dataList[id=60].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=61].content": {
+      "pl": "Szefie zespołu Alanie.",
+      "kr_sha256": "2484fb8860becdc6be84315295e96adde757a1797c86a57a8094a24b5f6d4ea3",
+      "en_sha256": "49982a7a800c5fda484dd86d7e19f2797c8b84a4ca8eba86a41b0fbe65996bbe"
+    },
+    "dataList[id=62].content": {
+      "pl": "W twojej firmie takie zachowanie może nie stanowić problemu, ale tutaj może.",
+      "kr_sha256": "82f78984278c0ccbf07b175cc9333a29f6ad6fafb544896e4dd57beec40f3ba3",
+      "en_sha256": "26dbb273ae359c9d8fd07fcfc09481777eeba6ee930e25b7e3a2fabc9e7bc64c"
+    },
+    "dataList[id=63].content": {
+      "pl": "Dlatego jeśli coś takiego się powtórzy…",
+      "kr_sha256": "4ca7fc05ba62e3f3efaaccef5501477007167a2ef879fc1d1f0d863e0f5e68ea",
+      "en_sha256": "aad767685986c70a3a4ef8216049742c4299b19d565bd99d2dd1ea1d954a6060"
+    },
+    "dataList[id=64].content": {
+      "pl": "miej na uwadze, że zaplanowana na dziś współpraca może się zakończyć w tej samej chwili.",
+      "kr_sha256": "c31de426f75c6f8637a48dce04cf368a95fa691f01e99cca4363affbb0a0932d",
+      "en_sha256": "0218494f3fb28b4c6826c7c797738d655c68bc70c8999f718353b399cbd257bc"
+    },
+    "dataList[id=65].content": {
+      "pl": "Przepraszam. Na przyszłość będę uważał.",
+      "kr_sha256": "9d6ccca7b3cab47963b8ff5758c61408ae10cb6de166cad2c022fe1966a0f73a",
+      "en_sha256": "e09aa53eca779e09a1638675083e192cad15075a44c547683074ed09af2b0704"
+    },
+    "dataList[id=66].content": {
+      "pl": "Alan posłusznie się wycofał, ale Kira najwyraźniej nie była zadowolona z tego, jak Hohenheim to załatwił…",
+      "kr_sha256": "576f4ad7206eeb424e1331407b1ccb67aa72df02e4a92c4d3b42ad947e6584e5",
+      "en_sha256": "29ef4348a9d315640212cf2ee34d075bff1d4eb21434ced49f4bcf861fd7b58f"
+    },
+    "dataList[id=67].content": {
+      "pl": "To on zaczął, a ja mam oberwać i na tym koniec…?",
+      "kr_sha256": "d802770822bd011b309956c817ced1a0ba8c49c28b1874627389dddbb7975242",
+      "en_sha256": "fe0af8fc4d7eaff44b3bf7581d1d87dde04bdc71866f08c98a01239322da10c1"
+    },
+    "dataList[id=68].content": {
+      "pl": "Wkurzające…",
+      "kr_sha256": "862448c1eb0111d37108adf01368ff04207b2fd1579b4505a78182e81a84e4b4",
+      "en_sha256": "c3a4aea8042a835732007a24c24ec34ceb6392ef91e686236dd6b23f47216f68"
+    },
+    "dataList[id=69].content": {
+      "pl": "Na szczęście poprzestała na narzekaniu i nie rzuciła się na Alana.",
+      "kr_sha256": "f41d9a7896e6797dc9a6e1cad8078e16b5db5fedf5637f8720b5d5f95df7e99c",
+      "en_sha256": "7a19b8f6c9f295398b38b23dc627764133a580c35fbbff756db27c6f76595adb"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kiedy daliśmy po sobie poznać czujność, Hohenheim wysunął się naprzód i skinął na jedną z dziwnie ubranych postaci.",
+      "kr_sha256": "1d155504dc7dc8a9b99289574d1d80ae473c525b5484815606cf220cf081bd36",
+      "en_sha256": "47ce466249cf5284263d82dcf0092d446978de58d2a1d22ee712e358526e54cd"
+    },
+    "dataList[id=70].content": {
+      "pl": "<Ten dziwny cios… co to właściwie było?>",
+      "kr_sha256": "db023f9a94c88516b827a12766f0badb699cfbe0457281d1a8d49368b41a0a97",
+      "en_sha256": "d4ced85a7835563ace7022f1030bc45e0a9a92c86a726563380d7f581cbba5f5"
+    },
+    "dataList[id=71].content": {
+      "pl": "…Zjawisko wyglądało, jakby nie podlegało zwykłym prawom fizyki.",
+      "kr_sha256": "a058dc8987f90ae2cd79b9ceacdd459667e961866f39be93e07a2edf8d9c9f4c",
+      "en_sha256": "63d85a2451688b3e503734c13a7d12a59cd4f2fbba7588c60cceb15f469ff50a"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zapewne to jedna z technologii, którymi zajmuje się Wayfarer.",
+      "kr_sha256": "18af1c4c8888b0cf3d889ecb109702dcbeb1400305742cd60ecf289db12da907",
+      "en_sha256": "c36513d5ab7f74dce680b1794d080a3d7e5d4ab470bf7dfb46f90bea3a3793ae"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Wracajmy do pracy.",
+      "kr_sha256": "dd585f1d15ee4fb5a79b8bc0fab4e4a8ba35809202a16b62d667ed64947d0677",
+      "en_sha256": "d836ebc69db8dfc11febea61a456229cbd77edd6853c5aa9966ee4f7ada67f0a"
+    },
+    "dataList[id=74].content": {
+      "pl": "Grzesznico Ryōshū. Przekaż szefowi zespołu Alanowi także to, co wiesz.",
+      "kr_sha256": "9ccabcae81b0dad6f0c5d4b2e91ad5a33f20b58ef39e22e9e6a3bc1ee01b7db2",
+      "en_sha256": "a2dd553040b555ae8aecf61b0e80e1471e33a5e9d3cc679a1c4e900596c15931"
+    },
+    "dataList[id=75].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "56d7494563ddd2bac8ad16e16d0c4d95b188b9440b057d82536ec48a28b3a06c",
+      "en_sha256": "0daa8b10abc44ba1d0308b5f3cee5a4b207d5e8091aeebde571a56e2cad45eb4"
+    },
+    "dataList[id=76].content": {
+      "pl": "Tamte drzwi… powinny prowadzić do strefy chronionej przez Serdeczny Palec.",
+      "kr_sha256": "93c265ddd9e61cee4904c3bc795c46bbe4f6cdd9aa713fc1faf9f740048e15ac",
+      "en_sha256": "e132f920f3268cbca82e8b90dc698e17adc1c44918887bc9424f5454674c9915"
+    },
+    "dataList[id=77].content": {
+      "pl": "Dwoje drzwi po lewej… zdaje się, że miały na sobie krzyżyk namalowany krwią…",
+      "kr_sha256": "cb1aa12d7c41f79962e8e5971a2f30c2d1aded8087a5bf3f87e2036be21c5cdd",
+      "en_sha256": "3266e3f6df516e762864f4391d5c0ca7c04a29fff1b0edb216ba24074a465322"
+    },
+    "dataList[id=78].content": {
+      "pl": "…ale dokąd prowadzą, N. W. Wspomnienie się zaciera. Tsk.",
+      "kr_sha256": "6af70b0297c4d8b55b30e1f0ef76cf8e31471e0c4558051f821ef27a49eddffa",
+      "en_sha256": "2d6ecbf8a11ebd8526691f8a2bd86c5e9d86481373205634093ff8ed6a3fa1d3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Zdaje się, że to wszystkie informacje, jakie możemy przekazać. Czy tyle wystarczy?",
+      "kr_sha256": "634a09d214d84e197b8b9a4ac03135ef6276c8c629a5d71e23d849b92e10e31e",
+      "en_sha256": "f11ca2fd6b5992988bb1b2d5829e8a093e043d94ca30cee63765763db6e343c1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zdaje się, że należy was sobie przedstawić.",
+      "kr_sha256": "141a8111a157a65bf88a1a1ab848babce79234c4f3f36df70ec3d169504b1c87",
+      "en_sha256": "17a57ddf5a0dc804a8aba66600df82d8b73dab91be3376bb0df51a2c92317598"
+    },
+    "dataList[id=80].content": {
+      "pl": "Już sama duża szansa, że drzwi łączą się z rozpoznawalnym światem zewnętrznym, bardzo pomoże Wayfarer w tworzeniu mapy.",
+      "kr_sha256": "afd69842700849f834647adb20e0c0f536b2d1e75e5bb0eff4239952730cea39",
+      "en_sha256": "55b215166e79ad208d42425c521ce1fc3ce93793a58a096b434b3ece12d16394"
+    },
+    "dataList[id=81].content": {
+      "pl": "To znaczy, że po otwarciu raczej nie trafimy do niebezpiecznej przestrzeni poza granicami percepcji.",
+      "kr_sha256": "8c979950626ad37cc6aa69fe2dc12e2eaec06df894fbd4834d2dbadce965452d",
+      "en_sha256": "3ce0703c209d9c6cfffa3fc655699c0e9cc96a31364af6526fe008bf8f9f7a61"
+    },
+    "dataList[id=82].content": {
+      "pl": "W takim razie… rozpoczynam sprawdzanie połączenia. Od których drzwi zaczniemy test?",
+      "kr_sha256": "f36e60f0820b723ad4e9b97211e035b44ad3aff8f2a4c8bee16c5463debc5ade",
+      "en_sha256": "44006e9c016ba44c5ca16a1740be0b33ccfad4b4ed78b8a77e2b1645f061ba1f"
+    },
+    "dataList[id=83].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=84].content": {
+      "pl": "Zaczniemy od drzwi, o których mówiła Grzesznica Ryōshū.",
+      "kr_sha256": "ecaabb624d1d41a92fe240a427493fc911ce8c82655842f5f5e452698e3ed99d",
+      "en_sha256": "3e38125db2f96560e7742ea653d931f194c03f263ed861e12d0ace8aa798f53f"
+    },
+    "dataList[id=85].content": {
+      "pl": "Ha! Co jest, nie wierzycie mi…?",
+      "kr_sha256": "47bbffd3523fb78765bc7a11238ac09b10d5eeee0efb686a3492ee2c60488de0",
+      "en_sha256": "d660acea2a0e40a48f0c6cc78eaee979549c41be42e2de231129de885b0efbe4"
+    },
+    "dataList[id=86].content": {
+      "pl": "To po co mnie w ogóle braliście…",
+      "kr_sha256": "70a3790233ac4bf990f494a10949f43eea2b37c4b153c302630e9de798b0e5c7",
+      "en_sha256": "33bae9bd0aedda3527ff48e363411180ac0feafe5fd0c92e66d82decdbe055d1"
+    },
+    "dataList[id=87].content": {
+      "pl": "Alan, nie zważając na drwiny Kiry, zamontował na drzwiach różne urządzenia i po chwili otworzyły się eleganckie białe drzwi.",
+      "kr_sha256": "cf086fe313a22a0c15a8abf18fc84d96e808df966a61c8fccb192ab7b6556b80",
+      "en_sha256": "f6a6c7e785bc49b6d444d86331368ec8f5d22f2754c45e1a3367cbc97ed5aff0"
+    },
+    "dataList[id=88].content": {
+      "pl": "Wchodzimy zatem.",
+      "kr_sha256": "1e136f2a0efd1b2e7e9ba400f7f1bab5af7a17d9a92593bbc8431c978a7334fd",
+      "en_sha256": "0098db07e35e5e3d492124f564d67c49c5437d4ab661723c7cdfe01c7e058b10"
+    },
+    "dataList[id=89].content": {
+      "pl": "Mości Hohenheim także z nami wejdzie?",
+      "kr_sha256": "631ecedbf5f7e69b012bafc19ce1410600fbccd757b03f2fc64df7b30de624ca",
+      "en_sha256": "3fcfe85751d55c4c105a527b335ef39463eff1dffdf8857b2cf6176a856b70a9"
+    },
+    "dataList[id=8].content": {
+      "pl": "…To szef zespołu Alan z Wayfarer Company, który pomoże nam badać Tylne Drzwi Domu Pająków.",
+      "kr_sha256": "93db461d700911bbc7d34b76ee6df12c2659f39ec84cb50cff16dbcdd1de7b4f",
+      "en_sha256": "c3a214160f1708f9b967315b786b2882be6ee1c780718a4a99ad977e354c48fb"
+    },
+    "dataList[id=90].content": {
+      "pl": "Trzeba przekazać wam sposób pracy, więc tylko tym razem pójdę z wami.",
+      "kr_sha256": "8ec36911f3c5740ce18096264a31ee11259fb2c52fe5632345a6ebd3cb4dff78",
+      "en_sha256": "e16d2a6afb98be34498d9961fd7fc97e91d203bbe4fb16b41793729e736fba8b"
+    },
+    "dataList[id=91].content": {
+      "pl": "<Dobrze. Wchodzimy.>",
+      "kr_sha256": "22644c2c31ed563379143b48628ff4532f0a5662cb638cd97ec07f8bffbd8281",
+      "en_sha256": "3f287b00a3caefdbe5b93a1c0e7de183c5ae5625d3e32824b35e9e2811120e60"
+    },
+    "dataList[id=92].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=93].content": {
+      "pl": "<Wystawa… zwierząt…?>",
+      "kr_sha256": "f7146ba52c57ba7244c27aa5047888b2b3fe35433ae16626e0a8078ee4d72677",
+      "en_sha256": "e697d832b6f9ed17b4f7b33330f25866e3fb539e488bc134301240d2ae723d35"
+    },
+    "dataList[id=94].content": {
+      "pl": "Grzesznicy mrużyli oczy od jasnego światła, a ja pierwszy rozejrzałem się wokół: wszędzie pełno było zwierząt, nie wiadomo, czy makiet, czy wypchanych.",
+      "kr_sha256": "4a486e06c009ab351ead939aa882b5f7eab643953a782605e6419d58c52fd0b0",
+      "en_sha256": "f985a9c6e938b93b705f6c6668cdcfbcc4b08d125301b78e95597a6fbe151013"
+    },
+    "dataList[id=95].content": {
+      "pl": "Wyglądało to na miejsce, w którym się coś wystawia… panowała cisza bez jednego szmeru, aż czuło się w niej coś uroczystego.",
+      "kr_sha256": "0f7618eb501c78db58f2a972d05440a4326417ea144ffd5e241c0c7ab9d99a52",
+      "en_sha256": "9d7ea54292349e597103b930f31889285f06f6030d89565d9d7b312d96b91bc2"
+    },
+    "dataList[id=96].content": {
+      "pl": "Tę ciszę przerwała… o dziwo, nie Don Quixote.",
+      "kr_sha256": "318544810abf42f7dc53a5e456166e01f8de3b0014162e4798490722d61e7928",
+      "en_sha256": "d9fdbe347484f304e0fac94219e5ba1a3a001c44a952ecdf0a200a0075a2b6d1"
+    },
+    "dataList[id=97].content": {
+      "pl": "O kurde. Ale skala! To ten wieloryb z numeru specjalnego Stowarzyszenia Eight o Wielkim Jeziorze!",
+      "kr_sha256": "5072462de30d5742cf813b1c50fcb074e7f7f6afa2d7e4e0457b78fdf3a267b6",
+      "en_sha256": "20d529a1abaeda7db4e23bcb4a88f988fbd8ebcbafb364022c5b1ee8f1591691"
+    },
+    "dataList[id=98].content": {
+      "pl": "Kira, przygaszona od samej sali zabiegowej, wykrzyknęła z zachwytem nieco pogodniejszym głosem.",
+      "kr_sha256": "b6f4defdbbfb3f6ebea71afe33a2123a3863bb32fa38cbc041ce033e76eb8c1b",
+      "en_sha256": "dcb92ffce466c527218b9c3700cd6835542e9c0a1cfa22a5a9d680ac618f6a20"
+    },
+    "dataList[id=99].content": {
+      "pl": "Na żywo to dopiero robi wrażenie… I takie coś Indygowy Starzec kładzie jednym harpunem, tak?",
+      "kr_sha256": "2806f09233d68fa32cfabb2bbd461d06f7a324ba194f50e995481faae5d59fd0",
+      "en_sha256": "5b35c5fbeed5cad80bb16e87fe51265c34fadbffd2366e63927c4d775bd987c2"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Wayfarer Company?>",
+      "kr_sha256": "075988cbd6be0bf6e4c5e82a757efd7f8c37e8424443927ce5270a960afd0e94",
+      "en_sha256": "32ca05b0ec21cc7a955ba39fee24ed67cc822c8f547c495f9f1cb092310eaf6a"
+    }
+  }
+}

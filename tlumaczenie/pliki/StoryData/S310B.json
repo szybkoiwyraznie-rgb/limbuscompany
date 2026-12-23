@@ -1,5 +1,11 @@
 {
   "entries": {
+    "dataList[id=-1].content": {
+      "pl": "SE // Brzdęk!",
+      "kr_sha256": "1a804564a616f15f1193c129dee698ad50e10580113c1dc0bc4a8c57881bb6ae",
+      "en_sha256": "1a804564a616f15f1193c129dee698ad50e10580113c1dc0bc4a8c57881bb6ae",
+      "origin": "ai"
+    },
     "dataList[id=0].content": {
       "pl": "Kiedy zamieszanie wreszcie ucichło, autobus ruszył w drogę.",
       "kr_sha256": "698b047dbb9388744f6ddf988c8e14e13f269f46161fbd86f4ce079db03968bc",

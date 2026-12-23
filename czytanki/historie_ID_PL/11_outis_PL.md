@@ -674,361 +674,361 @@ I chyba już tylko ponura przyszłość organizacji przestępczej, którą wkró
 
 ## P11114 — Dowódca Zespołu 3 Awangardy Udjat LCA
 
-**Outis** (*Zespół 3 Awangardy LCA*): ... I don't understand.
-Stored in this armory are the very same gear my team and I have been using until just a few days ago.
-I remember receiving a report that there were Abnormalities and Distortions that we were to exercise martial force to suppress.
-Upon hearing that, I came in here and packed a few ammo cans full of anti-Abnormality special rounds for the mission. I remember it as clearly as if it happened yesterday.
-So how come they are all so... faulty now?
-**Outis:** Sonar Interference Module... It's got a snapped actuator cable. Impact-distributive Attenuation Unit... It's not even here.
-**Outis:** Default Cognition Filter settings are all jacked up, too...
-These were all functions that, while never used that frequently, were consequential enough that I was pushed to use them all at least once while on an operation.
-Something about this smelled funny; it was too precise and intentional to be disregarded as a mere coincidence.
-Almost as if... someone who possesses a comprehensive technical and tactical knowledge of each gear sabotaged them.
-**Outis:** What the hell is this?
-**Członek oddziału Udjat** (*Zespół 3 Awangardy LCA*): Ma'am?
+**Outis** (*Zespół 3 Awangardy LCA*): …Nie rozumiem, co jest przyczyną.
+Wszystko w tej zbrojowni to sprzęt, którego jeszcze kilka dni temu używałam razem z moim zespołem.
+Wyraźnie pamiętam, że dostaliśmy meldunek o Anomaliach i Zniekształceniach, które trzeba stłumić siłą,
+i że po tym meldunku zabrałam kilka skrzynek amunicji przeciw Anomaliom.
+Więc dlaczego, do licha… żaden sprzęt nie działa jak należy?
+**Outis:** Moduł zakłóceń akustycznych ma odłączony napęd… a rozpraszającego modułu tłumienia uderzeń… w ogóle nie ma.
+**Outis:** Czemu domyślne ustawienia filtra percepcji są w takim stanie…
+Nie działają akurat funkcje, których nie używa się często, ale które w trakcie operacji od czasu do czasu bywały niezbędne. Jakby ktoś wybrał je celowo.
+Jak na przypadek, było to zbyt precyzyjne i złośliwe.
+Jakby… majstrował przy tym ktoś, kto zna na wylot szczegółową specyfikację sprzętu i kontekst taktyczny.
+**Outis:** Jak to w ogóle możliwe?
+**Agent Udjat** (*Zespół 3 Awangardy LCA*): Co takiego, pani dowódco?
 **Outis:** …
-**Outis:** Couldn't you have kno— Hm. I don't suppose there was any reason for you to knock.
-**Członek oddziału Udjat:** No, Ma'am. I did not knock, on account of this being an armory.
-**Outis:** ... So, what is your business?
-**Członek oddziału Udjat:** A document for you, Ma'am.
-**Członek oddziału Udjat:** It is a business letter... *Latest-release Dimensional Container Issuance Logistics Notice*, Ma'am.
-Latest-release Dimensional Container...? Must be referring to the wallet model I saw in the pamphlets some time ago.
-**Outis:** I do wonder if it really is necessary to replace that gear again, especially when the last renewal was but a month ago... But why not, I suppose.
-This company... is disgustingly rich.
-I have no idea how they do it, but they keep picking up these partnerships with corporations and Workshops, even snagging the rights to internally distribute their yet-to-be-announced products as a test run...
-When I see them eagerly issuing us gears loaded with Singularity tech, which must've cost them a fortune in patent fees, it almost makes me wonder if they never even consider the idea of budgeting.
-Even the gears in this armory are all high-quality—no, they're not *just* high-quality, they're *extravagantly* top-notch.
-**Outis:** Very well. Leave it on my desk, and...
-**Outis:** ... Hold on. Do you know who was responsible for running the last gear inspection?
-**Członek oddziału Udjat:** Of this armory? Technicians sent directly by the higher-ups in the LCA, Ma'am. They came in a few days ago to test their functionalities.
-**Outis:** From the HQ?
-**Członek oddziału Udjat:** Yes, Ma'am. Ah, by any chance, would you like us to run an inspection of our own—
-**Outis:** ... No, don't worry about it. They already ran an inspection just a few days ago anyway; no need to concern yourselves with doing it again.
-**Outis:** Anyway... How's the situation down at the research facility?
-**Członek oddziału Udjat:** According to the transmission from the Before Team, it seems to me they're having a hard time getting a clear picture of what's happening within the facility.
-**Członek oddziału Udjat:** Regardless, the word is that the Recon team of the special operations unit might be getting deployed soon.
-**Outis:** The special operations unit? Are the portals working again?
-**Członek oddziału Udjat:** No, Ma'am.
-Strange. The HQ's response is too tepid, considering it's the Research Facility of the LCE under attack.
-Even stranger still, Wayfarer Corp., responsible for the development and service of the Backdoor Portal stabilization technology for the HQ, hasn't reacted in any meaningful way to this rather serious breach of security.
-Perhaps they've already talked this out with the higher-ups, but...
-... Either way, this isn't something a mere Team Leader like myself should rack her head over.
-**Członek oddziału Udjat:** Would you like us to go on standby for deployment, just in case?
-**Outis:** Ha. Say it like you mean it next time.
-**Outis:** Just take it easy for now.
-**Członek oddziału Udjat:** Yes, Ma'am.
-**Outis:** ... I should inspect the rest of the gear in here.
+**Outis:** Pukanie… jak rozumiem, było zbędne.
+**Agent Udjat:** Tak jest. W zbrojowni się nie puka.
+**Outis:** …No więc z czym przychodzisz?
+**Agent Udjat:** Mam dokument do przekazania.
+**Agent Udjat:** To pismo służbowe… “Informacja o procedurze wydawania teczek wymiarowych nowego typu”.
+Teczki wymiarowe nowego typu… Pewnie chodzi o ten model w formie portfela, który niedawno widziałam w broszurze.
+**Outis:** Wymienialiśmy je przecież w zeszłym miesiącu… ale nie ma powodu odmawiać.
+W tej firmie… pieniędzy jest tyle, że aż gniją.
+Nie wiem, skąd ciągle bierze nowych partnerów, ale testowo wydaje nam produkty Warsztatów i korporacji, których jeszcze nie ma na rynku…
+i ochoczo używa sprzętu z technologią Osobliwości innych Skrzydeł, jakby w ogóle nie brała pod uwagę horrendalnych opłat licencyjnych.
+Wystarczy spojrzeć na sprzęt w tej zbrojowni: wszystko najwyższej klasy, a właściwie bez przesady można to nazwać towarem luksusowym.
+**Outis:** Zostaw na biurku…
+**Outis:** Chwileczkę. Wiesz może, kto przeprowadzał ostatnią kontrolę sprzętu?
+**Agent Udjat:** Tutaj? Kilka dni temu technicy przysłani przez kogoś wysoko postawionego w LCA sprawdzali działanie funkcji.
+**Outis:** Z siedziby głównej?
+**Agent Udjat:** Tak jest. Ach, czy może… mamy przeprowadzić osobną kontrolę…
+**Outis:** …Nie. Skoro kilka dni temu była kontrola, nie ma powodu, żebyście i wy robili niepotrzebne zamieszanie.
+**Outis:** A tak przy okazji… jak sytuacja w laboratorium?
+**Agent Udjat:** Według komunikatu radiowego zespołu Before trudno im dokładnie ocenić sytuację.
+**Agent Udjat:** Mówi się jednak, że wkrótce wyślą tam zwiadowców z zespołu operacji specjalnych.
+**Outis:** Zespół operacji specjalnych? Portale znów działają?
+**Agent Udjat:** Nie.
+Mimo ataku na laboratorium LCE reakcja siedziby głównej jest stanowczo zbyt letnia.
+Jeszcze dziwniejsze, że mimo tak poważnego problemu z bezpieczeństwem Wayfarer Company, która opracowała technologię stabilizacji portali Tylnych Drzwi i dostarczyła ją siedzibie głównej, również nie reaguje w żaden szczególny sposób.
+Nie można wykluczyć, że wszystko już uzgodniono z górą, ale…
+…nie jest to problem, nad którym powinien łamać sobie głowę zwykły dowódca zespołu, taki jak ja.
+**Agent Udjat:** Mimo to na wszelki wypadek mamy pozostać w gotowości?
+**Outis:** Ha. Nie mów czegoś, czego nie myślisz.
+**Outis:** Odpoczywajcie, ile trzeba.
+**Agent Udjat:** Tak jest.
+**Outis:** …Dokończę przegląd sprzętu.
 **Outis:** …
-**Outis:** Hmm...
+**Outis:** Hm…
 **Outis:** …
-**Outis:** ... And that's everything.
-**Outis:** So, the HQ employees left these gears in such states of disrepair, huh...
-**Outis:** But they've left these too neatly organized afterward to chalk it up to mere negligence.
-**Outis:** What could this shady company possibly be planning now...?
-After the Smoke War came to a close...
-... I wandered for a while, unable to find a place to settle. Until, one day...
-... I was scouted by a rather peculiar Grade-1 Fixer Office, which has mysteriously maintained its grade despite its rather middling fame and performance, via a mutual acquaintance connection.
-The terms of the contract, which were delivered to me with a heads-up that we would later be a part of a corporation called "Limbus Company," were almost unbelievably lucrative.
-Although the role I was to take was that of a simple team leader at a company I had only just heard of, I was offered with an eye-watering salary...
-... and those assigned under my command were nothing less than what one would call "elite" operatives.
-Despite those incredible perks, there were moments when I could not help but feel a sudden chill running down my spine as I carried out the missions sent to us from the higher-ups.
-**Outis:** Our next mission... Seems to me we'll be sent to obliterate a Finger subsidiary known as "The House of Spiders."
-Yes, now is one such moment.
-There's this sudden chill again, that I might be getting swept up in a current much greater than myself.
-**Outis:** In the zone we're handling... ah. Looks like we'll be responsible for dealing with a... Proxy of the Index, who was once a Star of the City all on his own.
+**Outis:** …Koniec.
+**Outis:** Kontrolę robili ludzie z siedziby głównej… a sprzęt jest w takim stanie.
+**Outis:** Jak na zwykłe niedbalstwo, robota jest zbyt czysta.
+**Outis:** Co znowu knuje ta podejrzana firma…
+Po zakończeniu Wojny Dymnej.
+Tułałam się, nie mogąc nigdzie osiąść, aż…
+…z polecenia znajomego zwerbowało mnie dziwne biuro Fikserów 1. stopnia, które ani sławą, ani dorobkiem nie grzeszyło, a jakimś cudem utrzymywało swój stopień.
+Warunki w umowie, którą dostałam wraz z informacją, że w przyszłości wejdziemy w skład firmy o nazwie Limbus Company, były niewiarygodnie dobre.
+Choć miałam być nie komendantem, tylko zwykłym dowódcą zespołu w firmie, o której pierwszy raz słyszałam, zaproponowano mi zawrotną pensję…
+a ludzie, których przydzielono mi do zespołu, bez wyjątku zasługiwali na miano elity.
+Tylko że czasem, gdy wykonuję misje zlecone przez górę… przechodzi mnie dreszcz.
+**Outis:** Następna misja to… z tego, co wiem, likwidacja organizacji podległej Palcom, zwanej Domem Pająków.
+Tak, jak teraz.
+Ten złowieszczy dreszcz, jakby miał mnie porwać ogromny nurt.
+**Outis:** W naszym sektorze jest… Pełnomocnik Wskaziciela, który był niegdyś Gwiazdą Miasta?
 **Outis:** …
-**Outis:** ... We're going to need a new strategy.
-**Członek oddziału Udjat:** …
-**Outis:** Udjat Talata, cover the gap on our left.
-**Outis:** I'll take the right.
+**Outis:** …Trzeba zmienić plan operacji.
+**Agent Udjat:** …
+**Outis:** Udjat Talata. Zapełnić lukę po lewej.
+**Outis:** Prawą stronę wesprę ja.
 **Outis:** …
-**Outis:** Tsk. We lost the target.
-**Członek oddziału Udjat:** Ma'am, how do you think the Proselytes found out about this place?
-**Outis:** Through the Prescripts. What else could it possibly be?
-Among the Index members who crashed the fight, the ones wearing long capes went after the so-called "Index Nursefather" without engaging us.
-That Nursefather had a rather nasty, almost fatal wound...
-... but assuming that the Index members who went after the Nursefather would provide appropriate medical assistance, survival was still a possibility.
-**Outis:** We suffered some heavy losses, but... this is a rather acceptable outcome.
-**Członek oddziału Udjat:** Numerous rarely-used functions and additional Workshop gear you brought to the mission really came in through the clutch in this operation, Ma'am.
-**Outis:** ... I thought preparing as wide a range of options as possible seemed to be the most apt countermeasure against an enemy that is difficult to predict, that is all.
-**Outis:** As for our deceased, collect their gear...
-**Outis:** ... and either incinerate or crush their faces.
-**Outis:** Well, then... time for the report.
-**Outis:** Come in. This is LCA Vanguard Team, Udjat.
-**Outis:** Position secured, over.
+**Outis:** Cholera. Uciekł.
+**Agent Udjat:** Skąd Prozelici wiedzieli o tym miejscu, że tu wtargnęli?
+**Outis:** Dostali Nakaz. Nic innego nie przychodzi mi do głowy.
+Spośród Wskazicieli, którzy wtargnęli, ci w wyjątkowo długich płaszczach nie podjęli walki, tylko zniknęli, idąc za tak zwanym Ojcem Wskaziciela.
+Rana była poważna, niemal śmiertelna…
+ale jeśli zapewnili mu należytą pomoc, pewnie uszedł z życiem.
+**Outis:** Poległych jest sporo… ale i tak poszło nam nieźle.
+**Agent Udjat:** Sprzęt z Warsztatów, który pani dowódca dodatkowo zabrała, i funkcje, których normalnie nie używamy w operacjach, okazały się bardzo skuteczne.
+**Outis:** …Skoro to wróg nieprzewidywalny, uznałam po prostu, że im więcej środków zaradczych, tym lepiej.
+**Outis:** Sprzęt poległych zabrać co do sztuki…
+**Outis:** a zwłokom spalić albo zmiażdżyć twarze.
+**Outis:** No to… zostaje tylko meldunek.
+**Outis:** Tu Awangarda LCA, Udjat.
+**Outis:** Cel zajęty.
 **???** (*LCA*): …
-I sense it all in that slight exhale coming through the radio.
-The surprise, followed by marvel. And through it all... an undercurrent of annoyance.
-The listener is impressed by the unexpected success...
-... but annoyed by the fact that the said success undermined the *real* intent behind the mission.
-**???:** Is that so?
-... That might as well have been a confirmation of my suspicions.
-Now, I know who sabotaged our gears in the armory.
-**Outis:** Any internal documents and bodies found on-site will be collected by the After Team.
-**Outis:** As for the handover of Relics to the LCA R&D team—
-**???:** We will be giving the Relic-handling task to a different party.
-**Outis:** ... Understood.
+Wystarczy mi krótki oddech po drugiej stronie radiostacji, żeby to wyczuć.
+Zaskoczenie. Podziw. A pośród nich… subtelna irytacja.
+Sam nieoczekiwany sukces zapewne budzi podziw…
+ale to, że wynik rozminął się z pierwotnym zamiarem, jest nieprzyjemne.
+**???:** Ach tak.
+…Teraz mogę już mieć pewność.
+Kto doprowadził sprzęt w zbrojowni do takiego stanu.
+**Outis:** Dokumenty wewnętrzne i zwłoki odzyska zespół After.
+**Outis:** Znalezione relikty przekażemy Zespołowi Badawczo-Rozwojowemu LCA…
+**???:** Po relikty wezwiemy osobno własnych ludzi.
+**Outis:** …Przyjęłam.
 **???:** …
-**???:** Do you have any further questions?
-**Outis:** ... Negative.
-**???:** Listen, Team Leader.
-**???:** Please keep up the good work. Exactly as you are doing now.
-There were many questions to be explored upon my return, but...
-... at this moment, I had only one answer to mutter back into the radio.
-**Outis:** ... Understood.
+**???:** Czy ma pani jeszcze jakieś pytania?
+**Outis:** …Nie mam.
+**???:** Pani dowódco.
+**???:** Proszę i w przyszłości postępować dokładnie tak jak teraz.
+Po powrocie będzie mnóstwo do wyjaśnienia, ale…
+w tej chwili mogę powiedzieć tylko jedno.
+**Outis:** …Tak jest.
 
 ## P11115 — Dom Pająków: Ojciec Środkowego Palca
 
-**Outis** (*Ojciec Środkowego Palca*): Buddy...?
-**Outis:** Buddy, is that you? It's you, right?
-**Hong Lu** (*Ojciec Serdecznego Palca*): Yes, she is. Have you no eyes? Now be silent; your braggadocio is as distracting as ever.
-**Yi Sang** (*Ojciec Wskaziciela*): ... She has reached the end of her homeward journey.
-**Rodion** (*Ojciec Kciuka*): Hah. You've got some fuckin' nerve, coming home after that shit you pulled when you left—
-**Rodion:** ... The hell? You let some fools beat your ass out there? Why're you so bloodied up?
-**Rodion:** And who the fuck is that brat?
-**Outis:** Who dared to hurt our—
-**Kierownik zespołu badawczego** (*LCE*): Has the collaborator been evacuated?
-**Zdenerwowany badacz** (*LCE*): Yes. Moved to a separate location, as planned.
-Researchers of the LCE Department recalled the request relayed by the "collaborator."
-No need to try to kill the intruders—only slow them down as much as possible. Every second helps.
-Engaging the intruders directly, even with E.G.O gear, proved to be mostly ineffective.
-Some managed to take advantage of the uniqueness inherent in certain E.G.O gears to catch the intruders off guard and buy some time, but most did not fare so well.
-**Kierownik zespołu badawczego:** Embers status?
-**Opanowany badacz** (*LCE*): Two intruders have infiltrated the hallway. That makes it five targets.
-So, the LCE Department decided to adopt certain methodologies employed by another department...
-... and release the Abnormalities, the monsters that were born of humanity.
-**Ishmael** (*Uczennica Środkowego Palca*): Dang, it suddenly got hella hot in here... What the heck is that...?
-**Outis:** Ah, and here I was, wondering when she'd grown so fond of playing tag after hating it all her life.
-**Outis:** Looks like she'd prepared a fun little toy for me to play with.
-A great embered moth blocks the Nursefather's way, its sweeping wings fluttering ponderously in the air.
-The room soon fills with heat haze, tongues of flame licking through the hallway corner-to-corner with each beating of its wings.
-**Outis:** Too bad...
-**Outis:** Because this one's not as bad as that monster from back when.
-**Wielka siostra** (*Środkowy Palec*): My lil' sis, you've not been to the Ruins before, have you?
-**Outis** (*Starsza Siostra Środkowego Palca*): I have read of it a few times in the Book, but never have I set foot in it until today.
-**Outis:** ... And that creature... I've not seen anything like it.
-**Wielka siostra:** Hehe, you ain't scared, are ya?
-**Outis:** ... Of course not.
-**Outis:** A giant of lava... I can see now how it could have killed a Great Brother of ages past.
-**Outis:** Indeed, this is a most fitting foe to be given a Labor designation from the Middle...
-**Outis:** Hah! But now that we three siblings are here, not even such a monstrous creature will be spared from the Middle's Vengeance.
-**Wielka siostra:** Daaaaamn, girl! That's what I'm talkin' about!
-**Wielki brat** (*Środkowy Palec*): Like I always say, kid's got a bright future ahead of her.
-**Outis:** Then shall we get right to—
-**Wielki brat:** Junior, we're not in any rush. Let's take a slow look around the place before we get down to business—we're in the Ruins for cryin' out loud!
-**Outis:** Great Brother, Great Sister... You must both understand how much our family suffers when your absence becomes... prolonged.
-**Wielki brat:** Don't worry about 'em, kiddo. That's what *family* is. They can afford to make a little sacrifice if it's for one of us, ain't that right?
+**Outis** (*Ojciec Środkowego Palca*): Córcia…?
+**Outis:** To ty, córcia?
+**Hong Lu** (*Ojciec Serdecznego Palca*): Nie widać? Rozpraszasz mnie, więc bądź łaskawa trochę się uciszyć.
+**Yi Sang** (*Ojciec Wskaziciela*): …Wróciła do domu, zaiste.
+**Rodion** (*Ojciec Kciuka*): Ha. Odeszłaś w taki sposób, a teraz masz czelność…
+**Rodion:** …Co jest? Ktoś cię tam na zewnątrz sprał? Czemu tak wyglądasz?
+**Rodion:** A to co za bachor?
+**Outis:** Kto, do diabła, śmiał…
+**Szef zespołu badaczy** (*LCE*): Współpracownika ewakuowano?
+**Zdenerwowany badacz** (*LCE*): Tak. Przeszedł w uzgodnione wcześniej miejsce.
+Badacze LCE jeszcze raz przypomnieli sobie prośbę współpracownika.
+Nie trzeba zabijać intruzów. Wystarczy choćby na krótko ich zatrzymać.
+Walka z użyciem wyposażenia E.G.O na większość intruzów nie działała.
+Niektórym pracownikom udało się zyskać na czasie dzięki elementowi zaskoczenia, ale więcej było tych, którym się nie udało.
+**Szef zespołu badaczy:** A Żar?
+**Opanowany badacz** (*LCE*): Potwierdzam wejście dwóch intruzów na korytarz. To już pięciu.
+Dlatego LCE postanowiło pożyczyć metodę innego działu.
+Postanowiło wypuścić Anomalie, potwory zrodzone z ludzi.
+**Ishmael** (*Uczeń Środkowego Palca*): Coś się nagle zrobiło mega gorąco… Co to w ogóle…
+**Outis:** Zastanawiałam się, czemu ta, która nie znosiła berka, nagle ucieka.
+**Outis:** Nie sądziłam, że przygotowała taką uroczą zabawkę.
+Ćma pełna żaru trzepocze ogromnymi skrzydłami i zagradza Ojcu drogę.
+Przy każdym poruszeniu ogromnych skrzydeł falujące płomienie szczelnie omiatają korytarz.
+**Outis:** Ale…
+**Outis:** W porównaniu z tamtym potworem to nic wielkiego.
+**Wielka Siostra** (*Środkowy Palec*): Siostrzyczko. W Ruinach jesteś pierwszy raz?
+**Outis** (*Starsza Siostra Środkowego Palca*): Czasem czytałam o nich w księdze, ale wchodzę tu pierwszy raz.
+**Outis:** …I pierwszy raz widzę takiego potwora.
+**Wielka Siostra:** Hi, hi. Chyba się nie boisz?
+**Outis:** …Skądże znowu.
+**Outis:** Olbrzym z lawy… Widać to nie kłamstwo, że dawno temu zabił Wielkiego Brata.
+**Outis:** Bez wątpienia zasługuje, by uczynić go dziełem Środkowego Palca, ale…
+**Outis:** Ha-ha… Skoro przybyło nas troje rodzeństwa, nawet ten potwór nie ujdzie egzekucji Środkowego Palca.
+**Wielka Siostra:** Uuu~ No i to rozumiem.
+**Wielki Brat** (*Środkowy Palec*): A nie mówiłem? Z tej małej wyrośnie ktoś wielki.
+**Outis:** Więc od razu…
+**Wielki Brat:** Młoda. Gdzie ci tak spieszno? Skoro już jesteśmy w Ruinach, nie lepiej trochę się rozejrzeć, a potem walczyć?
+**Outis:** Jeśli Brata i Siostry długo nie będzie… szczerze mówiąc, straty będą niemałe.
+**Wielki Brat:** Spokojnie, mała. Poświęcenie dla rodziny z natury nie boli.
 **Outis:** …
-**Outis:** Great Brother. I, Outis, shall etch your words to my heart.
-**Outis:** Still, I think you deserve a little credit.
-**Outis:** Haven't had a plaything this hot in a... hot minute!!
-The Nursefather's purple tattoos begin to emit light like they've caught on fire,
-and the beastly foot formed by layers upon layers of tattoos crushes the weakened ground that had already partially melted from the heat.
-With a *thoom*, she takes off into the wall of fire, not searching for a passage through the blaze...
-... but the center of it, where fire burns the hottest,
-reaching out for the incandescent, crimson wings.
-**Ishmael:** M-Mama!?
-**Outis:** Remember, Kiddo?
-**Outis:** You see these enemies collecting stacks of something...
-**Outis:** ... that's the first thing you've got to go for!!
-**Rodion:** *sigh* So, what now?
-**Rodion:** We all saw the sorry state my Ticket's in.
-**Hong Lu:** Hm. Does this mean that Project House of Spiders has essentially fallen through?
-**Outis:** Now's hardly the time to worry about that.
-**Outis:** We have to avenge her. Look at what they've done to my buddy. If we don't settle the score—
-**Rodion:** Yeah, and how are ya gonna pull that off, huh?
-**Rodion:** What, gonna make enemies out of all five Fingers at once? Gimme a fuckin' break.
-**Hong Lu:** Stop. Please take this inane contention elsewhere. I have enough distractions as is.
+**Outis:** Ja, Outis, wyryję słowa Brata głęboko w sercu.
+**Outis:** Ale cóż, pochwalę cię.
+**Outis:** Takiej gorącej zabawy… dawno nie miałam!!
+Fioletowe tatuaże jarzą się, jakby płonęły.
+Zwierzęca stopa, utkana z tatuażu na tatuażu, miażdży stopiony grunt.
+Ojciec wzbija się w powietrze, ale nie leci za płomienie.
+Do najgorętszego miejsca. W sam środek ognia.
+Ojciec wyciąga rękę ku skrzydłom rozżarzonym szkarłatnym płomieniem.
+**Ishmael:** M-mamo?!
+**Outis:** Córcia. Mama ci mówiła.
+**Outis:** Jak widzisz, że ktoś zawzięcie coś zbiera…
+**Outis:** …to najpierw to wyrwij!!
+**Rodion:** Fuu… To co zamierzasz?
+**Rodion:** Wszyscy widzieliście. W jakim stanie jest Los.
+**Hong Lu:** Hm. W takim razie projekt Dom Pająków to właściwie porażka, nie?
+**Outis:** Teraz to bez znaczenia.
+**Outis:** Jeśli wszystkim, którzy ośmielili się tak urządzić córcię, nie odpłacimy…
+**Rodion:** Szlag… A jak niby chcesz im odpłacić?
+**Rodion:** W pojedynkę chcesz zadrzeć z Palcami? Odstawiaj cyrk na miarę swoich możliwości.
+**Hong Lu:** Dość. Jeśli chcecie się kłócić, to na zewnątrz. I bez tego mam mętlik w głowie, a wy hałasujecie.
 **Yi Sang:** …
-**Yi Sang:** Nothing but... a delayed ending to a tale.
-**Yi Sang:** The plan remains unchanged.
-**Yi Sang:** Though... perhaps this calls for a reinvention of certain parenting techniques.
-**Ishmael:** I dunno what you cowards are yapping away about behind that monster, but...
-**Ishmael:** Hey, whaddaya think? Mama's badass, isn't she?
-**Zdenerwowany badacz:** ... The intruder has destroyed Entity O-01-20-07's Wings.
-**Kierownik zespołu badawczego:** I thought releasing the Abnormalities from containment could buy enough time for the collaborator, but...
-**Kierownik zespołu badawczego:** ... I'm not so certain now.
-**Outis:** Ah, Kiddo! Don't activate those thermal blades for this one.
-**Outis:** It's a fire monster, huh? It's probably immune to heat.
-**Ishmael:** Huh... Yeah, Burn debuff generally doesn't stick on fire-type enemies, even in those games we played together.
-**Ishmael:** Hmm, then should I give 'em a good kick like Mama?
-**Outis:** Heh, Kiddo, if you want to dish out as much damage as Mama does... you're gonna need some more leg augmentations and tattoos.
-**Ishmael:** Ugh, fine... Then I'll just try out some moves I saw in the mag today.
+**Yi Sang:** Zakończenie… odsunęło się tylko nieco.
+**Yi Sang:** Plan się nie zmienia.
+**Yi Sang:** Jednakże… sposób wychowania być może wymaga zmiany.
+**Ishmael:** Nie wiem, co tam szwargoczecie, chowając się podle za potworem, ale…
+**Ishmael:** I jak? Moja mama to czad, nie?
+**Zdenerwowany badacz:** …Skrzydła obiektu O-01-20-07. Zniszczone.
+**Szef zespołu badaczy:** Liczyliśmy, że z Anomaliami… bez trudu zyskamy czas, o który prosił współpracownik…
+**Szef zespołu badaczy:** Możemy nie wytrzymać długo.
+**Outis:** Ach, córcia. Lepiej nie włączaj rozgrzewania ostrzy.
+**Outis:** Na takie potwory, co płoną jak pochodnie, ogień zwykle nie działa.
+**Ishmael:** No w sumie… w grze, w którą grałam z mamą, na ogniste moby też nie wchodził debuff Oparzenia.
+**Ishmael:** Hm. To może kopnę go jak mama?
+**Outis:** Heh. Żeby córcia mogła tak jak mama… musiałaby mieć więcej zabiegów na nogach i więcej tatuaży, co?
+**Ishmael:** Ugh… To dzisiaj spróbuję tylko paru technik szermierki z magazynu.
 **Outis:** Hmm.
-**Outis:** Appreciate the toy, but it's getting a bit old.
-**Outis:** Well, then...
-**Wielki brat:** Well, then...
-**Wielki brat:** As the eldest brother, I claim this sword as mine!
-**Outis:** .......
-**Wielka siostra:** Uh-huh. Sure. It's not like there's anyone else who can wield that thing.
-**Wielka siostra:** We don't have the aptitude for it, lil' Sis here and I.
-**Wielka siostra:** Anyways, put that back. We can pick up that sword on our way back.
-**Wielka siostra:** Just one look at that monster tells me fire won't do jack.
-**Wielki brat:** ... Ah, yeah. Guess we gotta handle the junior Sister's Labor first.
-**Wielki brat:** So, Sister. Tell me about that monster's crimes.
-**Outis:** It has brought harm to a Great Brother of the Middle. And it goes without reading, but that is a crime punishable by...
-**Outis:** ... complete and immediate execution.
-**Outis:** Ha ha... There it is.
-**Outis:** I'll admit, I had fun. Flaming moth monster, bunch of bookish nerds wearing what appear to be bizarre Workshop gears...
-**Outis:** But that's barely an appetizer. Tell you what, I was just about to be sorely disappointed with this paltry spectacle...
-**Outis:** ... but looks like you've got more up your sleeve. So, that man next to you is supposed to be your ticket out of this, huh?
-**???:** ... As the terms of our contract state, I am to protect you from that individual, correct?
-**???:** Very well. Two officers of a Finger... This should be manageable.
-**Ishmael:** Ooh... Yooooooo!!!
-**Ishmael:** Mama! I recognize that dude! I saw him in the "Fixer of the Year Nominees" section in the *Fixer Insights* mag!
-**Ishmael:** He's a Section 1 Fixer of the Zwei Association... Known to have a squeaky-clean record in single-client bodyguarding missions.
-**Outis:** That so?
-**Outis:** Sounds like... I've finally found someone who'll be worth unboxing for.
-**Wielki brat:** Gah... Over here, Junior!
-**Wielki brat:** Great Bro's got a good grip on this shithead! Now's your chance, guys!
-The Junior's mind raced.
-This is an opening, but striking the monster's lava exterior does next to nothing.
-She has to go for its core, the origin of the flame that burns so hot that it feels just about ready to devour the whole world...
-... But as things are now, she can't get a good angle on it.
-At least not by herself.
-**Outis:** Let us attack in tandem, Sister!
-**Wielka siostra:** Urgh... Sorry, Junior, but I'm all outta gas—can't take so much as a single step right now.
-**Wielka siostra:** Looks like... Looks like it's up to you.
-**Outis:** But how—ah.
-The "Junior" of past saw it then.
-Adjust the arc of her kick by just a hair...
-... and she *could* land a hit on the monster's core. It's just that... it'd also carve a path straight through the Great Brother's heart.
-**Outis:** Hah...
-And in that moment...
-Indeed, in that very moment, a realization—a certitude—struck the Junior like a flash of lightning.
-**Outis:** Haha! I see now! To think our Great Brother himself would go that far for my sake...!
-Yes—what else could it have meant? The Great Brother, moved by boundless fraternal devotion, had chosen to sacrifice himself to become the very stepping stone by which his Junior would shatter the monster's core!
-**Wielki brat:** Hey, Kiddo, I'm, uh, starting to lose my grip here. Mind wrappin' this up quick?
-**Outis:** Of course, Brother! Your directive will be carried out to the T, right this instant.
-**Wielki brat:** Right. Hurry up and—
-Objectively speaking, there was no need to destroy the core *right that instant*.
-After all, exhaustion was beginning to become apparent in the monster after the trio's relentless assault. And the Junior had no doubt that her strong Brother still had more in him to give.
-As for the Great Sister, she had only overdrawn the power of her tattoos in a moment of urgency. Nothing someone of her caliber couldn't manage—given a little time, she'd be back on her feet.
-But the Junior disregarded that line of thinking.
-Envy.
-Jealousy.
-The Junior poured the full force of her tattoos into her leg, which soon began to emit a rippling, shimmering purple glow.
-And in her mind, in her eyes, a singular image burned hotter than lava: the sight of the Great Brother and his triumphant laughter as he claimed the sword as his own.
-**Wielka siostra:** W-wait, Junior... Your kick's goin' straight for—!
-**Wielki brat:** Huh...?
-**Wielki brat:** Kiddo...? Why...?
-**Outis:** Hmm?
-**Outis:** Oh, but Brother, you did say...
-**Outis:** ... that *family* can afford to make a little sacrifice if it's for one of them.
-**Outis:** Haha...
-**Outis:** Hahahaha!
-**Wielka siostra:** Y-you... What have you done...?!
-**Outis:** Heh...
-**Wielka siostra:** Sis... Don't tell me you're gonna— Listen, why don't you just put that down so we can—
-**Wielka siostra:** Gah...!
-The Great Sister, who was desperately scratching something into her Book, slumped to the ground right where she stood.
-Silence fell upon the Ruins. The only sound that could be heard was the soft turning of pages.
-A moment later, the Junior let out a breath of relief.
-Every grudge inscribed in a Book of Vengeance is shared across every other one.
-Put another way, an unrecorded grudge is no grudge at all.
-Although one of the lines the Great Sister had jotted down—*the situation is not dire*—clung to the back of her mind, the Junior decided not to give it too much thought.
-**Outis:** You aided me on my Pilgrimage... and even yielded this super-sick sword of legend.
-**Outis:** I must say, dearest Great Siblings of mine... you're just the best! Hahaha!
-As though proving the Apprentice's magazine trivia true, the Zwei Fixer, who was said to never have failed a single-client bodyguarding mission,
-held firm against the Nursefather, a Great Sister of the Middle.
-Meanwhile, with each passing minute, the Nursefather's unease gnawed deeper.
-Her search for a certain someone had led her to storm this Research Facility in an unknown location, but she could not be stalled here forever,
-because she had to reach the designated Backdoor before the appointed time.
-Perhaps the pressure of time was what spurred her sword,
-as her movements began to show signs of frustration.
-As if on cue, however, the Apprentice of the House of Spiders somehow managed to spot an opening in the Fixer's guard and launched herself to tie the opponent's feet.
-**Wynajęty fikser** (*Sekcja 1 Zwei*): Ngh...!
-**Ishmael:** Teehee. Whatchagonna do about it now, huh?
-**Ishmael:** I read up about that gimmick in a mag. That shield needs refueling every 10 blocks, right?
-**Wynajęty fikser:** How did you—
-**Ishmael:** Mama! Now!
-**Outis:** .......
-**Outis:** ... Good girl.
-**Ishmael:** Mama...?
-**Outis:** Remember, Kiddo?
-Lævateinn.
-In the blink of an eye, the smoldering sword slashed through the Apprentice's flesh and bones, melting and cleaving through everything it touched...
-Until it reached the Fixer's head and cut it off.
-There wasn't a flicker of hesitation in the trajectory of the attack.
-From the start, the Nursefather had never considered half-measures. Taking an arm or a leg, after all, doesn't always eliminate a threat.
-Adjust the arc of the sword by just a hair... to decapitate the opponent with 100% certainty.
-**Outis:** We're *family*. A little sacrifice ain't a thing between us.
-The Nursefather wholeheartedly believed it—that no sacrifice is too great if it's for one's family.
-What were the lives of her Apprentice and her daughter before that truth?
+**Outis:** Ta zabawka też zaczyna mi się nudzić.
+**Outis:** No… to…
+**Wielki Brat:** No… to…
+**Wielki Brat:** Ten miecz biorę ja, najstarszy brat!
 **Outis:** …
-**Outis:** All right. And that leaves just you.
-A once-white ribbon flutters to the ground, fire eating away at its edges until it becomes charred black.
-**Outis:** You. It's your fault that my buddy fell sick. *You* made our own daughter hate us!
-**Outis:** It all began because you were born...
-**Outis:** Because you came to the House of Spiders.
-**Outis:** Isn't that right?
-**Outis:** Yoshihide!!!
-I picked up the charred ribbon and tucked it against my chest.
-These Apprentices had been raised and nurtured to replace me—or perhaps to face me.
-But I had no sympathy left in me to spare for them. I spent it all feeling sorry about my own life wasted as a mere replacement for my mom.
-There was no room left in me for "pity."
-**Yoshihide** (*Dom Pająków*): You... and the other Nursefathers... You still don't understand what Mom truly cherished.
-**Outis:** ... No. You're the one who doesn't know the first thing about my daughter! My buddy and I lived together under this roof for decades longer!
-**Outis:** I don't know about her other Nursefathers, but my parental love for my daughter? It has always been completely earnest.
-**Outis:** All you have to do is submit quietly and be completed. That'll make us truly happy—both us Nursefathers and my precious daughter!
-**Yoshihide:** You... You really think that's what Mom wants?
-**Outis:** What a stupid question.
-**Yoshihide:** .......
-**Yoshihide:** It's all grandstanding, isn't it. You don't even know what you're saying... What you're robbing us of.
-**Yoshihide:** I've heard enough.
-**Yoshihide:** ... And I'll destroy everything.
-**Yoshihide:** That Relic, those chains, the juvenile collection of toys, your life...
-**Yoshihide:** I will find every last one of the things you hold dear and destroy them.
-**Outis:** Hah! Bring it on!
-**Outis:** I'll be damned if I let you take even a single scrap from me!
+**Wielka Siostra:** No jasne. I tak nikt poza tobą nie umiałby nim władać.
+**Wielka Siostra:** Ani siostrzyczka, ani ja nie mamy do tego smykałki.
+**Wielka Siostra:** Na razie odłóż miecz na miejsce.
+**Wielka Siostra:** Od razu widać, że na tego potwora… ogień nie zadziała, nie?
+**Wielki Brat:** …A, no tak. Najpierw trzeba załatwić dzieło młodej.
+**Wielki Brat:** Młoda. A jakie są winy tego potwora?
+**Outis:** Ośmielił się skrzywdzić Wielkiego Brata Środkowego Palca. Nie trzeba nawet zaglądać do przepisów…
+**Outis:** Egzekucja na miejscu.
+**Outis:** Ha-ha… No, nareszcie się przede mną pokazujesz.
+**Outis:** Płonąca ćma-potwór. Kujony z niesłychanym sprzętem z Warsztatów.
+**Outis:** Było zabawnie, ale gdyby to było wszystko… omal bym się rozczarowała…
+**Outis:** No. Ten, którego ze sobą przyprowadziłaś… to twoja lina ratunkowa?
+**???:** …Czyli zgodnie z treścią zlecenia mam panią chronić przed tamtą osobą?
+**???:** Dobrze. Dwoje z kadry Palca… taką ochronę da się wykonać.
+**Ishmael:** O… Oooo!!
+**Ishmael:** Mamo! Widziałam tego gościa w Fixer Magazine, na stronie z kandydatami na Fiksera Stowarzyszeń roku!
+**Ishmael:** To Fikser z Sekcji 1 Zwei… podobno nigdy nie zawalił zlecenia na ochronę w pojedynkę!
+**Outis:** Tak?
+**Outis:** To… wreszcie trzeba będzie zdjąć trochę opakowania.
+**Wielki Brat:** Khhh… Młoda, widziałaś?
+**Wielki Brat:** Wielki Brat… mocno go trzyma!
+Młodsza pomyślała.
+Bijąc w lawę na powierzchni, wielkich szkód się nie zada.
+Miejsce, w którym rodzi się płomień zdolny chyba spalić cały świat.
+Trzeba rozbić rdzeń… ale leży w niewygodnym miejscu.
+W pojedynkę nie da się w niego wycelować.
+**Outis:** Siostro. To teraz razem…!
+**Wielka Siostra:** Fuu… Przepraszam, ale teraz nie zrobię ani kroku.
+**Wielka Siostra:** Siostrzyczka… musi coś wymyślić, co?
+**Outis:** Sposób… Ach.
+Młodszą olśniło.
+Gdyby tylko odrobinę przesunąć trajektorię kopnięcia…
+…to trajektorią biegnącą przez serce Wielkiego Brata dałoby się trafić w rdzeń potwora.
+**Outis:** Ha…
+Właśnie dlatego.
+Właśnie dlatego młodsza nabrała pewności.
+**Outis:** Ha-ha, rozumiem! Brat dla mnie…!
+Że Wielki Brat się poświęcił, by mogła rozbić ten rdzeń.
+**Wielki Brat:** Ale, młoda. Powoli brakuje mi sił, nie załatwisz tego szybko?
+**Outis:** Tak. Zgodnie z życzeniem Brata, zaraz to zakończę.
+**Wielki Brat:** No, szybko…
+Nie było potrzeby od razu rozbijać rdzenia.
+Ruchy potwora z czasem stawały się coraz ociężalsze, a Wielki Brat miał jeszcze zapas sił.
+Wielka Siostra też tylko w pośpiechu dobyła z tatuaży za dużo mocy i wkrótce miała wrócić do formy.
+Ale młodsza postanowiła tak nie myśleć.
+Zazdrość.
+Zawiść.
+Fiolet zafalował, a młodsza skupiła moc tatuaży w nodze.
+Przed oczami młodszej przemknął Wielki Brat, który ze śmiechem wskazywał miecz.
+**Wielka Siostra:** Z-zaraz, młoda, jak tak kopniesz…!
+**Wielki Brat:** Hę?
+**Wielki Brat:** Młoda… czemu…
+**Outis:** Hm?
+**Outis:** Przecież Brat sam przed chwilą powiedział.
+**Outis:** Że poświęcenie dla rodziny to rzecz oczywista.
+**Outis:** Hh…
+**Outis:** Hhha-ha-ha!
+**Wielka Siostra:** Ty… ty co…!
+**Outis:** Fuu…
+**Wielka Siostra:** Młoda… chyba nie? Odłóż najpierw to, co trzymasz…
+**Wielka Siostra:** Khhh…
+Padła nawet Wielka Siostra, która w pośpiechu coś zapisywała w księdze.
+W Ruinach rozlegał się już tylko cichy szelest przewracanych kartek.
+A wkrótce młodsza odetchnęła z ulgą.
+W księgach Środkowego Palca wszystkie zapisane urazy są wspólne.
+Innymi słowy, uraza, której nie zapisano, wspólna nie jest.
+Zdanie, że sytuacja nie jest zła, trochę ją uwierało, ale młodsza postanowiła więcej o tym nie myśleć.
+**Outis:** Pomogliście młodszej siostrze w pielgrzymce, a do tego oddaliście jej legendarny, wspaniały miecz.
+**Outis:** Jak zawsze, wasza młodsza siostra ma tylko was, Bracie i Siostro. Ha-ha-ha!
+Jakby dowodząc, że uczennica nie kłamała, mówiąc, że nigdy nie zawiódł jako ochrona…
+…Fikser Zwei nie ustępował Ojcu, Wielkiej Siostrze.
+Niepokój ogarnął za to Ojca.
+Napadła na laboratorium w nieznanym miejscu, by kogoś znaleźć, ale nie mogła zostać tu na zawsze.
+Do umówionej godziny musiała dotrzeć do pewnego miejsca, gdzie były Tylne Drzwi.
+Może przez tę presję.
+Gdy ruchy Ojca stawały się coraz bardziej nerwowe,
+uczennica Domu Pająków wdarła się w lukę Fiksera, której normalnie nie dałoby się dostrzec.
+**Wynajęty Fikser** (*Sekcja 1 Stowarzyszenia Zwei*): Ugh?!
+**Ishmael:** Hi, hi. Teraz nic pan nie zrobi, co?
+**Ishmael:** Czytałam w magazynie, że tej tarczy… po dziesięciu blokach trzeba uzupełnić paliwo, nie?
+**Wynajęty Fikser:** Skąd ty…
+**Ishmael:** Mamo! Teraz!
+**Outis:** …
+**Outis:** …Dobra robota, córcia!!!
+**Ishmael:** Ma… mo…?
+**Outis:** Córcia, pamiętasz?
+Lævateinn.
+Rozżarzony miecz w mgnieniu oka topi i rozcina ciało uczennicy.
+A zarazem jednym cięciem ścina głowę Fiksera, który stał za nią.
+W trajektorii miecza nie było ani krzty wahania.
+Niepewnych sposobów, jak ucięcie ręki czy nogi, Ojciec od początku nie brał pod uwagę.
+Pewna trajektoria, która pozwala ściąć głowę.
+**Outis:** Że w rodzinie poświęcenie dla siebie nawzajem nie boli.
+Bo Ojciec szczerze wierzył, że w rodzinie poświęcenie dla siebie nawzajem nie boli.
+Istnienie uczennicy, córki, która stała pomiędzy, nie miało znaczenia.
+**Outis:** …
+**Outis:** No. Zostałaś już tylko ty.
+Śnieżnobiała wstążka, zwęglona na czarno, opada na ziemię.
+**Outis:** To, że córcia choruje, to, że córcia nas znienawidziła.
+**Outis:** Wszystko dlatego, że się urodziłaś.
+**Outis:** Wszystko przez to, że trafiłaś do Domu Pająków.
+**Outis:** Czyż nie?
+**Outis:** Yoshihide!!!!!
+Podniosłam zwęgloną wstążkę i schowałam za pazuchę.
+Ci, których wychowano, by mnie zastąpili albo by stawili mi czoło.
+Na współczucie dla nich moje własne życie, życie zastępstwa za mamę, było zbyt pokręcone.
+Nie czułam litości.
+**Yoshihide** (*Dom Pająków*): Ty… wy, Ojcowie… wciąż nie wiecie, co było dla mamy naprawdę cenne.
+**Outis:** …To ty nic nie wiesz. My, Ojcowie, przeżyliśmy z córcią dziesiątki lat więcej niż ty.
+**Outis:** Nie wiem jak inni Ojcowie, ale ja… ani przez chwilę nie byłam wobec córci nieszczera.
+**Outis:** Wystarczy, że grzecznie dasz się ukończyć. Wtedy i my, Ojcowie, i córcia będziemy szczęśliwi.
+**Yoshihide:** Myślisz, że mama… tego chce?
+**Outis:** Co za oczywiste pytanie.
+**Yoshihide:** …
+**Yoshihide:** Nie wiedząc nawet, co chcecie odebrać… wygadujecie te słowa jak na pokaz.
+**Yoshihide:** Nie ma powodu dłużej słuchać.
+**Yoshihide:** …Dobrze. Rozbiję wszystko.
+**Yoshihide:** Relikt, łańcuchy, zabawki. I życie.
+**Yoshihide:** Wszystko, co cenicie… posiekam i zniszczę.
+**Outis:** Ha. No to spróbuj.
+**Outis:** Bo ja nie zamierzam oddać ani jednej rzeczy!
 
 ## P11116 — Szef Biura Klin
 
-[Report No. 5A71-1. Routine Activity Record and Supporting Documentation. Filed by Outis, Representative of Wedge Office.]
-Today, I took custody of the effects left behind by our partner Office.
-The inventory runs to a stack of reports, a substantial number of contracts, several changes of clothes, and weapons kept in reserve...
-Plus one Fixer.
-I see no need to enter his name. There is no question of bringing him into this Office as an asset we could use; his temperament is altogether unsuited to this Office.
-Equally, I cannot picture him making his way if turned out to fend for himself. He scarcely has the grit to fight for his life, let alone make a name for himself.
-Fixer "A" of the Dawn Office. That will suffice.
-Yes, Fixer A. For anyone who eventually cross-checks the Fixer death rolls, that should be identification enough.
-I conducted a brief interview for the purpose of gathering intel.
-I now have the sequence of events that transpired with our sister Office, the course they took... and an account of how they reached this deplorable outcome.
-They had the edge over us in combat. Working alongside them had allowed us to shore up that weakness in our own capabilities...
-Yet all that strength came to nothing for want of sound judgment. Still, I cannot deny some regret that we were unable to join them.
-Their inability to show this... *sentimental weakling* the door without hesitation... may have been another symptom of the same failing.
-Was the tea really worth keeping him on for? The ssanghwa-cha is exceptional, I grant that... but this is an Office, not a tearoom. A gifted tea-maker does not make that decision a sound one.
-Softhearted to a fault. That was always the trouble with that old friend of mine...
-... Returning to the purpose of this report: we were obliged to refuse our sister Office's request for assistance. The grounds for that refusal should also be placed on record.
-The 8 o'clock Circus gave us no shortage of trouble.
-I do not attribute that to the clown called the "ringmaster" of the Circus. His strength was nothing extraordinary. Had the encounter been confined to him and me, I doubt there would have been any great difficulty.
-What complicated matters were the grotesque creatures described as his "friends"—that is, his troupe members.
-A pattern in their strategy or tactics would at least have given us something to work with, but there was none. I could not even detect a common procedure guiding their actions.
-Their next move was anyone's guess... A circus performance whose next show was nothing predictable, yes. It was well named, if nothing else. In every sense of the word.
-One of our own Fixers had his body all but destroyed in the fighting. The attacker resembled a lion. I would provide more identifying details if I had them... but I was engaged elsewhere and didn't get a clear look at the entity.
-For a time, I had considered the worst-case possibility: every Fixer under my command lost, and the Office's very survival in question... Little by little, however, we forced the enemy back and finally brought them to bay. Fortunate, perhaps...
-That was when the ringmaster took several apparently higher-ranking troupe members and retreated. We were in no condition to give pursuit. Our own withdrawal left the contract unfinished.
-We had, at least, taken out that life insurance in advance. It proved sufficient to restore the Fixer via the same body that had been cloned just in case...
-What the policy could not offer, however, was the immediate restoration of physical abilities following the body transfer. That, I submit, is ample explanation for our inability to answer the request assistance.
-Should the Office Credit Assessment Committee under the Hana Association choose to make an issue of this at a later date, I trust it will give these facts their due consideration.
-The following two documents are appended in support:
-One copy of the payment record and expense-reimbursement claim for Non-participating Safe Solution Fixer Indemnity Insurance, Type B.
-One copy of the combat record for the elimination contract against the 8 o'clock Circus, as it is commonly known.
-... Something tells me the 8 o'clock Circus still has a great deal of havoc left to wreak. It may be prudent to bring this to the Association's attention in a separate report.
-I should attend to it once the next contract is concluded.
-Ah, but one point needs putting beyond dispute.
-No vengeance for our partner Office is involved here. Nor any desire to do a favor for that troublesome piece of salvage that had been their rookie member.
-As should be abundantly clear, I am not in the habit of acting selflessly.
-This is a job, plain and simple.
-Of course, it is also a matter of paying my respects to an old friend, now deceased. That consideration, however, remains strictly secondary. Completing the contract always comes first.
-Wedge Office's standing directive is to assess the situation at hand accurately and bring each contract to a swift, decisive conclusion. We are simply acting in accordance with that directive, as we always have.
-... But enough of this. We should be getting underway with the contract.
-I have had my fill of the sorry spectacle fidgeting in that corner: all nerves and impatience, waiting to be told when we will leave for the Library.
-... Hm. That reminds me. One of the effects we collected was rather unusual.
-Using it doesn't sit well with me. Still... perhaps that softhearted friend of mine left it for precisely that purpose.
-As for where its user would land, I cannot say. But... I can hardly be expected to look after every last detail.
-I will conclude my report here.
-... Hm. Once we arrive at the Library, perhaps I will ask how thick that old friend's book turned out to be.
+[Raport nr 5A71-1. Raport dokumentujący działalność i rejestr bieżący. Sporządziła: Outis, szef Biura Klin.]
+Dziś przejęłam rzeczy pozostawione przez biuro partnerskie.
+Sterta raportów, liczne umowy, kilka kompletów odzieży i zapasowe uzbrojenie…
+Oraz jeden Fikser.
+Nie widzę potrzeby odnotowywać jego nazwiska. Jako pozycja, którą można by wcielić do naszego biura, ma zbyt niepasujące usposobienie.
+Z drugiej strony, wyrzucony za drzwi raczej nie przetrwałby o własnych siłach, a tym bardziej nie wyrobiłby sobie nazwiska.
+Fikser A z Biura Jutrzenka. Na tym poprzestanę.
+Jeśli kiedyś przeprowadzi się weryfikację list poległych Fikserów, to wystarczy do ustalenia tożsamości.
+W ramach zbierania informacji przeprowadziłam krótką rozmowę.
+Udało się ustalić ciąg wydarzeń w biurze partnerskim i ich przebieg… a także okoliczności, w jakich doszło do tak marnego wyniku.
+Przewyższali nas zdolnościami bojowymi, a my mogliśmy uzupełnić ten nasz brak, dlatego działaliśmy wspólnie, ale…
+Jak widać, brak rozeznania prowadzi do takich skutków. Nie mogę zaprzeczyć, że żałuję, iż nie mogliśmy do nich dołączyć.
+To, że nie pozbyli się od razu tak miękkiego osobnika… to być może również skutek braku rozeznania.
+Czy naprawdę zatrzymali go dla ziołowej herbaty? Przyznaję, ma do niej zdumiewającą rękę… ale biuro to nie herbaciarnia, więc nie widzę potrzeby zmieniać swojej oceny tej decyzji.
+Ten mój przyjaciel od początku był zbyt miękki…
+…Skoro to dokument dowodowy, należy też opisać, dlaczego nie mogliśmy odpowiedzieć na prośbę biura partnerskiego o pomoc.
+Cyrk o Ósmej okazał się kłopotliwą sprawą.
+Ów klaun, nazywany… dyrektorem, nie był aż tak silny. Oceniam, że w starciu jeden na jednego nie sprawiłby większych trudności.
+Problemem były jednak dziwaczne istoty, które nazywał ‘swoją trupą’.
+Nie wykazywały ani stałego wzorca w strategii i taktyce, ani żadnej uzgodnionej między sobą procedury.
+Nie dało się przewidzieć ich następnego ruchu… tak, można powiedzieć, że było to dosłownie jak w cyrku.
+W trakcie walki i my ponieśliśmy stratę: ciało jednego z Fikserów zostało doszczętnie zniszczone. Sprawcą było coś podobnego do lwa. Gdybym miała więcej informacji, odnotowałabym je… ale sama walczyłam wtedy z czymś innym i nie zdołałam przyjrzeć się szczegółom.
+Brałam pod uwagę, że w najgorszym razie stracimy wszystkich podległych mi Fikserów i trzeba będzie się martwić o samo istnienie biura… lecz, na szczęście, zaczęli stopniowo ustępować, aż w końcu udało się ich zapędzić w kozi róg.
+Dyrektor wycofał się, zabierając kilku członków trupy, którzy wyglądali na wyższych rangą. My również nie byliśmy w stanie ich ścigać, więc nie wykonawszy zlecenia do końca, wycofaliśmy się.
+Na szczęście dzięki przygotowanemu wcześniej ubezpieczeniu zdołaliśmy odtworzyć ciało zniszczonego Fiksera, jednak…
+…to ubezpieczenie nie pozwalało odzyskać sprawności fizycznej zaraz po przeniesieniu, co dowodzi, że nie mogliśmy odpowiedzieć na wezwanie biura partnerskiego.
+Gdyby Komisja Oceny Wiarygodności Biur przy Stowarzyszeniu Hana zamierzała w przyszłości uczepić się tej kwestii, proszę koniecznie wziąć ten fakt pod uwagę.
+W załączeniu dwa dodatkowe dokumenty dowodowe.
+Jeden egzemplarz potwierdzenia wpłat i wniosku o zwrot faktycznie poniesionych kosztów z tytułu ubezpieczenia od szkód ‘Spokojny Fikser’ bez udziału w zyskach, typ B.
+Jeden egzemplarz raportu z przebiegu walki w ramach zlecenia likwidacji (nazwa zwyczajowa) Cyrku o Ósmej.
+…Mam przeczucie, że Cyrk o Ósmej wyrządzi jeszcze wiele szkód. Być może lepiej zgłosić to Stowarzyszeniu osobnym raportem.
+Muszę się tym zająć po zakończeniu kolejnej sprawy.
+Ach, i jedno odnotowuję tu wyraźnie.
+Nie jest to działanie w celu pomszczenia biura partnerskiego ani na rzecz tej kłopotliwej pozostałości po nim.
+Jest to oczywiste, ale nie mam zwyczaju postępować tak altruistycznie.
+To zwykłe zlecenie.
+Owszem, jest to także wyraz szacunku dla dawnego przyjaciela, który już nie żyje, ale i to ustępuje najważniejszemu celowi, jakim jest wykonanie zlecenia.
+Zasadą Biura Klin jest szybkie i pewne wykonywanie zleceń dzięki trafnej ocenie sytuacji, my zaś zawsze postępujemy po prostu zgodnie z tą zasadą.
+…No, pora chyba przystąpić do działania.
+Mam już dość oglądania, jak tamten w kącie wierci się i niecierpliwie czeka, kiedy wreszcie ruszymy do Biblioteki.
+…Hm, skoro o tym mowa, wśród pozostawionych rzeczy było coś osobliwego.
+Nie mam na to ochoty, ale… być może zamiarem tego miękkiego przyjaciela było właśnie, żeby tego użyć.
+Nie wiem, gdzie to go wyrzuci, ale cóż… nie muszę się troszczyć i o to.
+Na tym kończę raport.
+…Hm, po przybyciu mogłabym zapytać, jak gruba okazała się księga mojego przyjaciela.
 
 
 ---
@@ -1051,4 +1051,4 @@ I will conclude my report here.
 | 11113 | P11113 | PL |
 | 11114 | P11114 | PL |
 | 11115 | P11115 | PL |
-| 11116 | P11116 | EN (fallback) |
+| 11116 | P11116 | PL |

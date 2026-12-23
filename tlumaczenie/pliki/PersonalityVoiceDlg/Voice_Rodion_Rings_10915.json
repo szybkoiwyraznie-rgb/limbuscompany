@@ -5,25 +5,50 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10915_1].dlg": {
+      "pl": "Ten materiał jest drapieżniejszy, niż wygląda?",
+      "kr_sha256": "60eb1338b3601c5868cbc39e5180f5796773a77a3fd2ed81e291c8e27c90cb17",
+      "en_sha256": "e9536eb9e85c5db700ef8e607576edac7a2c0021654881c90b6bef873c1d5e0f"
+    },
     "dataList[id=battle_clear_10915_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10915_1].dlg": {
+      "pl": "Co jest, co jest? Naznosiliście więcej, niż myślałam? Ta technika… chyba się przyda, to ją wezmę, a to… jako broń ujdzie, to może na razie zabiorę? Hi, hi, to wystarczy. Resztę przeciętniaków wyrzućcie jakoś i wracamy.",
+      "kr_sha256": "ba70725bbd97178866e13db61a7a2774a49eb81e8f889596e9546b5047e2da77",
+      "en_sha256": "edc51e8c1821b367db1dde32dc2467b1de94b213d7bb6328f55f72095dc0e2fb"
     },
     "dataList[id=battle_clear_ex_10915_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10915_1].dlg": {
+      "pl": "…Ta ostra, toporna trajektoria, te blizny wykrojone byle jak, jak wyrwane nici. Czyżby Domowi Pająków się udało?\nChwila! To nie czas na to… Trzeba wrócić i powiedzieć pani Maestro. Że gdzieś w tym Korytarzu… jest arcydzieło, którego pożądają wszystkie Palce.",
+      "kr_sha256": "36459051ceacb1f396885561bdc16d6e023f25885656d3b0553a9f313a16db39",
+      "en_sha256": "554e7949b7e8f15930c07a4ece38d3ed801edd6b34642240a6ec90ef06f4b6b1"
+    },
     "dataList[id=battle_dead_10915_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
+    "dataList[id=battle_dead_10915_1].dlg": {
+      "pl": "Ha. Nie zamierzałam jeszcze… doliczać do dzieł premii pośmiertnej…",
+      "kr_sha256": "3c19eb577e78381b80184cc73767aff5314dcfa6d245869fbd1730ae1e9b1755",
+      "en_sha256": "da857cbd0214fe92c4d8ab9fb1a1950a445b430a4ea3c0c4420a9c751563f611"
+    },
     "dataList[id=battle_defeat_10915_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_10915_1].dlg": {
+      "pl": "Merde! Niemożliwe! Nawet jak na korporystów, w galerii Maestra wystawiać takie masówki…\nTrochę szkoda wracać z pustymi rękami… Ach…! Może poszukam chociaż przydatnych narzędzi? Takie, do których da się dorobić historię, wezmę, nawet jak są trochę zwyczajne.",
+      "kr_sha256": "36713f7e758eaf88bc5b0779dcea87dd32f62f048f98347ab50d20e4033f812a",
+      "en_sha256": "44190c4ed54431127031891b935f96254e1bcaa9effca70a3c8fcded0c1bbc76"
     },
     "dataList[id=battle_endcommand_10915_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -31,100 +56,189 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10915_1].dlg": {
-      "pl": "Kolorami, jakich nigdzie nie zobaczycie.",
+      "pl": "Barwami, jakich nigdzie nie zobaczysz.",
       "kr_sha256": "49c662d75234a00f6688952ba6987eabfcdfe9b4d0ef5fffc9010a887c5b6ccd",
-      "en_sha256": "d406ec8a2a08fe0eff8b34bcad11e53ea3faf0fd088b757aaa7e7f9a149ccaa8",
-      "origin": "ai"
+      "en_sha256": "d406ec8a2a08fe0eff8b34bcad11e53ea3faf0fd088b757aaa7e7f9a149ccaa8"
     },
     "dataList[id=battle_enemy_break_10915_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10915_1].dlg": {
+      "pl": "Co? Trochę cię podrapało?",
+      "kr_sha256": "9c4aa44bddf85d53967b20b4451c3768e9936e86f64076cae7b1b6edf8674ce2",
+      "en_sha256": "1dc3fb225358baf251c22aa97f132bdfcb9945d3d7ba0a12b33dd8518a73d207"
+    },
     "dataList[id=battle_kill_10915_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10915_1].dlg": {
+      "pl": "Adieu.",
+      "kr_sha256": "61fce7f0c14098e93f45271ced7a83a89174ff381137de76fddd98f84d4236a3",
+      "en_sha256": "f098d2081967cfcf55a2001789a7fa0c184f573477acbcbc120a8e3c21fb11a6"
     },
     "dataList[id=battle_select_10915_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10915_1].dlg": {
+      "pl": "Od patrzenia się zetrze~?",
+      "kr_sha256": "23b9ef9d311c26235a5d5a10e31890548d7c9095a7d69303afc41dc27286a0ab",
+      "en_sha256": "d0eab95c7bf435970b212b6e7ff0b5c1604c1c9d381e2f33ce9dbd15afccb86c"
+    },
     "dataList[id=battleentry_10915_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10915_1].dlg": {
+      "pl": "Jak rozedrę to mięso, będzie jeszcze czerwieniej.",
+      "kr_sha256": "e0f42c7c3c11486213525da986d1c17e2b27b57ad6a76be049df9258864aa2ed",
+      "en_sha256": "23d6da6718484602094d67d8e1e6d471dc3fa7db90861c43ec0485be29d8f333"
     },
     "dataList[id=choice_fail_n_10915_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10915_1].dlg": {
+      "pl": "Tu trochę bardziej drapieżnie… Fuj! Pękło!",
+      "kr_sha256": "f61bca87205aabd0359e669922a03643664c6aed0cff8dd521f98685df396e30",
+      "en_sha256": "e08fc9d698f7056d080824ab832cf33cd648800f251f15bdceb326c895153036"
+    },
     "dataList[id=choice_success_p_10915_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10915_2].dlg": {
+      "pl": "Hi, hi. Widziałeś? Wystarczy odrobina mojego dotyku i od razu wygląda zupełnie inaczej~",
+      "kr_sha256": "481a845ae958e67d61fd94145bfa741067b97cd3e2840332276f51fd541ef07f",
+      "en_sha256": "2f83d9041f500fcfa47927ec267237082d21c323ced7f785d35150670106fd83"
     },
     "dataList[id=formation_10915_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10915_1].dlg": {
+      "pl": "Moje dzieło. Znowu chciałeś je zobaczyć?",
+      "kr_sha256": "6a4ba65834a1565a097b0d54316e1c9a266cf56d1f6954d06738b295a58cede3",
+      "en_sha256": "e830f708b3382c55c95e8236a12070bc39cc0aaeb3f0ccfe2669f3a2b33b284a"
+    },
     "dataList[id=gacksung_10915_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10915_1].dlg": {
+      "pl": "Słyszysz to? Ta zażarta melodia zazębiających się kości różnych stworzeń… Pociągnęłam tylko za parę ścięgien, a wszystko układa się strukturalnie bez jednego wypaczenia, raz-dwa…\nChwila. Uciekacie, nawet nie udając, że słuchacie objaśnienia? Jak nie chcecie słuchać… to nie mam wyjścia, wydrapię wam niezapomniane wrażenie nawet na ciele.",
+      "kr_sha256": "7484c9c83e2b5ecf17a20cb657a4c47596c20158afe44f84dbc16a46b4bfdb41",
+      "en_sha256": "492325eda166a98b35ec1dfb09402f74ede2746259998ebd1d9ea54fb3abc277"
     },
     "dataList[id=get_10915_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10915_1].dlg": {
+      "pl": "A kto mówił, że to toporne i barbarzyńskie? To czemu nie możecie oderwać oczu? Jakbyście się zakochali.",
+      "kr_sha256": "428f7b7ddb46171feefcd89d5acc13c4b104fca97c7a6537548162f4a641d6ac",
+      "en_sha256": "45c9a02209559321324128bd950016f160465bc4392467a1aadbeec2ac64d121"
+    },
     "dataList[id=lobby_morning_10915_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10915_1].dlg": {
+      "pl": "Uuu~ Czytanie książek od rana dalej mi nie służy~ Ale co zrobić. Dzieciaki, które teraz przychodzą do Serdecznego Palca robić sztukę, są trochę straszne, wiesz? Jak się nie będziesz uczyć i będziesz się lenić, Studenci zjedzą cię w mig.",
+      "kr_sha256": "37f7d69d5424ccef3995aa9ab631973d6fc072c382fd59c83f9227b8a6c184a6",
+      "en_sha256": "f865d7203b1fafe7bf746dbe05622a0a5022d124d7f8e9911194d07726eafbe6"
     },
     "dataList[id=lobby_night_10915_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10915_1].dlg": {
+      "pl": "Słyszałeś kiedyś wycie wilka w środku nocy? To drżenie jak mgła, ciężko ścielące się przy ziemi, a jednocześnie szarpiące każdy nerw. Hi, hi. Jak tylko je usłyszałam, od razu wiedziałam, jaka bestia będzie najlepsza do obrabiania i zamalowywania.",
+      "kr_sha256": "f77ede6297b1a894e0856404bf101fdc2037eaf99add6febe9f1681ad28c6e36",
+      "en_sha256": "f94aa018fa2eee5931ab0e2953e5cb60c6d044575e904d38e83b2915b0d9cc5d"
+    },
     "dataList[id=lobby_noon_10915_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10915_1].dlg": {
+      "pl": "Został jeszcze ten rogobyk, od którego oddzieliliśmy na materiał tylko rogi i kopyta? To przyniesiesz mi parę języków z tego, co zostało?\nNiedawno, jak byłam w galerii w Dystrykcie 23, usłyszałam plotkę, że kanapka z języka rogobyka to prawdziwy przysmak. To chcę taką zrobić.",
+      "kr_sha256": "9232ed9280bdfed4e2ef5010f6678a4f82f4f1c2d7729994b6d732f686bbf146",
+      "en_sha256": "e26ca448d3d1dd58f73968d594e7e1895912337296420887dad2b24025d2f924"
     },
     "dataList[id=neglect_10915_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10915_1].dlg": {
+      "pl": "Co jest? To ty się tam gapiłeś? A ja myślałam, że to te niebieskie hełmy, co ostatnio ciągle szwendają się po Korytarzu, wlazły bez zaproszenia~",
+      "kr_sha256": "3e23f3daea289772b5d9cb8cb45087a591c5233425d318e75b0a811ad0758e8a",
+      "en_sha256": "89f2485ed6fce02eed835ab7fa37d51e59f9ff4ab5e40b166b183dc05f310ad7"
+    },
     "dataList[id=smalltalk_10915_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10915_1].dlg": {
+      "pl": "Tadam! I jak? Tytuł dzieła: ‘Martwe Jezioro’. Moja duma: zszyłam skóry różnych wielorybów, które żyją w Wielkim Jeziorze, i zrobiłam z nich fakturę Wielkiego Jeziora!\nHi, hi. Wyszło tak dobrze, że może trafi na aukcję VIP? A może nawet wystawią je na biennale…",
+      "kr_sha256": "a417f6064d6121ce7865b60c7edc83f83fefc4b589f71a7aebf0f7400e204584",
+      "en_sha256": "1b2c4cc49b0c92225e61ea7c62ffc253271553085edc0a406199c88029be47ac"
     },
     "dataList[id=smalltalk_10915_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10915_2].dlg": {
+      "pl": "Od kiedy pierwszy raz zobaczyłam tego strasznego niedźwiedzia, musiałam mieć to ramię. Sprężyste włókna mięśni, sztywna sierść i jeszcze niełamliwe pazury!\nPomyślałam, że jak zszyję je z trochę innym stworzeniem, wyjdzie z tego odważne dzieło. Wynik był oczywiście…? Jackpot.",
+      "kr_sha256": "8aa4d7eab8c02e9a1c8ca026c1c8a7a7bec92a3e438f931849922c8070c4a693",
+      "en_sha256": "19cc4f30728ae61eee0f143ed87142469b6a2b77147f4bf1aaebcff0c7ddfda4"
+    },
     "dataList[id=smalltalk_10915_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10915_3].dlg": {
+      "pl": "Szkoda… Jak to oddasz, dostaniesz ode mnie najwyżej D+.\nNa tyle mocno i drapieżnie, żeby jednym spojrzeniem przykuć wzrok. A jak się nie da, to chociaż złapać widza za kark i zapaść mu w pamięć: na tym polega sztuka fowizmu, nie? Jak chcesz robić taką połowiczną sztukę, to szybko poszukaj sobie innego nurtu.",
+      "kr_sha256": "e183c559e95e02a9f468b52604dcefba111416222149bdc8de4f6b34e21edeec",
+      "en_sha256": "13a415c5b35b53898812567b6a4b35c3dbcbbd22f2f43f0e902333e2fa4fb240"
     },
     "dataList[id=smalltalk_10915_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10915_4].dlg": {
+      "pl": "Nie potrzebuję fałszywych widzów, którzy nie wytrzymują widoku dzieła i płuczą sobie mózg. Skoro już zobaczyliście, wrażenie powinno zostać na całe życie jak blizna… Mocne wrażenie to przecież jedyny dziki dotyk, na jaki stać zwykłych ludzi jak wy, nie?",
+      "kr_sha256": "e821f2af7db42551ecdf83c21ce4d633227221a07591d61c76624265e11b80b4",
+      "en_sha256": "321dca84f98ca6725b57e48970728e42a10f4a57f9220494d2890503b7d26fd3"
+    },
     "dataList[id=smalltalk_10915_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10915_5].dlg": {
+      "pl": "Był czas, kiedy w ogóle mnie nie interesowało, bo nie wierzyłam, że na sztuce, czy czymś takim, da się zarobić. Ale… przypadkiem poczułam, wiesz? Wśród tego duszącego, gęstego zwierzęcego odoru… zapach pieniędzy.",
+      "kr_sha256": "f2be6892778ea08557ff415e2276fc4b203fe67607b95516a1f07238b001ac7c",
+      "en_sha256": "81133947d1cca6087669a8500812e6ccca3b786254f42c6b9e282d46f4a9e84c"
     }
   }
 }

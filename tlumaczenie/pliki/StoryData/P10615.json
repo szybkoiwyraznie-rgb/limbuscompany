@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Uff, uff… Jeszcze trochę wytrwałości, młodzieńcze. Zaraz… będą Zaułki T Corp.…",
+      "kr_sha256": "998bcc62a9845c1f5e11c4626787e5f5834b9c7e02eb2065c78f535898043b00",
+      "en_sha256": "70e70b2d2e6fa4a0cba2a3b50669f49d520dcb988a39ef3478d12c362a58fb1f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Proszę pana!",
+      "kr_sha256": "73b04e384e8eb7bff3d184e06230fac34c52807571296c4c5087115f7487cd0f",
+      "en_sha256": "4dcb71f5bfeb57f690a9df36a6b7872e5d60674acecb042d4719bc602bf9d210"
+    },
+    "dataList[id=11].content": {
+      "pl": "Uciekaj! Szybko!",
+      "kr_sha256": "7c7e611a7b45b5c9b7af01faee82a138607d74eed6eebcaf06dc6f83a50b0aaf",
+      "en_sha256": "6140c9a93285498b852e5ca2ecb7d944cb089c475fdaf51df51eb6f2bcf5d011"
+    },
+    "dataList[id=12].content": {
+      "pl": "Mieszkaniec krzyknął rozpaczliwie, żeby ratować choć chłopca, którego jeszcze nie złapano, ale…",
+      "kr_sha256": "2abe362cf67bc10162e4065b34787b676811e69ced146839b3d940bbee545c92",
+      "en_sha256": "0a02e173a5d369bbd8e68b1f173950ca7b3e2283767e0c75f9abcd7e4f422c5e"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Hong Lu, łowca zbiegów, nie poluje na niewolnych sług w pojedynkę.",
+      "kr_sha256": "9fef452051309dd421801e74df8d2f5d675383ad644064e6d3b724fb7e894313",
+      "en_sha256": "2bf1e8cf548697a264caca5db302382f15c6234d052f298c3c9b706b2f06e257"
+    },
+    "dataList[id=14].content": {
+      "pl": "W odróżnieniu od królewskich inspektorów, którzy działają z rozkazu króla, łowcy zbiegów to Fikserzy, z których każdy zbiera się z innymi dla własnego zysku.",
+      "kr_sha256": "d111d65c19e36e622e9c60bef67fe4ab3517eb983c85c466b5b99b861d4ff3c0",
+      "en_sha256": "006a4c27f09d11e731a3c9e1bd46ec48c8f68e44ca3e4525591fdd57714dfc1f"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nic dziwnego, że ci, którzy dobrze się dogadują, łączą się w grupy i razem ścigają niewolnych sług.",
+      "kr_sha256": "bac313094e39e3c597d5577e4b85e6cabe7f596fade47f9c069d0a4a12635016",
+      "en_sha256": "8a3e089e17dd7b42e6f6b6fd001901e862f5deb02542fc07849fac50b8d84f1d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tamtego mogę panu zostawić?",
+      "kr_sha256": "d4bff7be906ca967a0064fbfdf052399309dc95f93144882018f3696858e0a42",
+      "en_sha256": "3d87bef855cb41b778b4df100525e53e253016992ceb6e41394c8c3169249ef5"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jasne.",
+      "kr_sha256": "ea0b8afe53a2c7bf5a0362e516a8923e26880276cfd4841808d1c9b5c7d416de",
+      "en_sha256": "404cba15a4acdcfea85caa97d009b1042d20f0967c26f9a1abf59aecbeddf9bd"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Myślałem, że zgubiliśmy was w zaułkach. Doprawdy, uparty z pana człowiek.",
+      "kr_sha256": "d01bb8c854c729177621d3fc6872226e238c20f6db4b5246ba72348ea1ce34b4",
+      "en_sha256": "a8d641deead09d9a5d8e967ef5862b4f6ce08cccd380039003714c29635407a7"
+    },
+    "dataList[id=1].content": {
+      "pl": "A gdzie… uff… gdzie się podziała reszta?",
+      "kr_sha256": "d72f8571aa4b7113ac483ef66f220528ff277613092ba3ea6917ed0ca92cfdbd",
+      "en_sha256": "cd9e77574006ad2c0b0df9da9c75a7fbbe815bf20f9ec35d2bd78c64c7adee9e"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ha, ha. Tylu ludzi tędy ucieka~",
+      "kr_sha256": "cdcd95c7d23553a0834996626b05293e8d981f94eeef9fc1def55b38ab48df82",
+      "en_sha256": "6ba8945ca47948f0904a99303aec87502fc17a9a1a2b79fa5959c0d8e8b1d2a9"
+    },
+    "dataList[id=21].content": {
+      "pl": "Dzięki temu znam ten zaułek z zamkniętymi oczami, wie pan?",
+      "kr_sha256": "45465a328807e7a263b610380d2041a14fd25b24c34039e7594d7619a4b9692f",
+      "en_sha256": "110c09f35b4aa57efcadafd6e43b17b754ca7cb91de2b6a1990390390531a9a8"
+    },
+    "dataList[id=22].content": {
+      "pl": "…I pan się tym chwali?",
+      "kr_sha256": "a2fa81288f1ace6d69eff9ef7dddc87de936d1b12eb754c83ed3706df60a82b8",
+      "en_sha256": "747cd52e3e4154f8fd77403c42de29ec2f33164378d27e2b0538a818fe9cd0cd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ależ skąd chwalę. Po prostu jestem tu jak u siebie. Drogę, którą często się chodzi, w końcu zna się na pamięć, prawda?",
+      "kr_sha256": "37b45aa704f57d0f530a85f8dec71cbcfc5c414da11da020e95293c378dbd7f7",
+      "en_sha256": "bbebf81fa39c9e7b4a98ad718e54568d8aa867a20a89e4e7d4e34969c512c46a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dokąd pójdą ci, którzy chcą wyrwać się z S Corp., było aż nadto oczywiste.",
+      "kr_sha256": "fe46a313500fdf54358b515d87bb7c4bfff39c3d7870ebf2e3743f73b68a5c98",
+      "en_sha256": "87b1d1080b9860d56fc9eeb62c87c3ee277f2fdb330b9719e085e494ef26b67b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tam, gdzie choć odrobinę bliżej do innych dystryktów.",
+      "kr_sha256": "449f14af1af7cb32d1252a2d659f41d47f08ec5fde009c6a4a2874e9eec7c7c2",
+      "en_sha256": "cf143876dd0140e9750c079288af61fe99b588f72d4c24aaaea0f8aa90fe4a83"
+    },
+    "dataList[id=26].content": {
+      "pl": "A zwłaszcza w ciemne zaułki, między zawalone mury i do opuszczonych domów, gdzie rzadko kto zagląda.",
+      "kr_sha256": "72413659d3cd27e3a939c0c87896f917f4b3680a008b91b6dadbe2fcebcafef7",
+      "en_sha256": "577d4666b1f1761301c56106bd2b541c30c3b1d166497b715879a306da948c02"
+    },
+    "dataList[id=27].content": {
+      "pl": "Uciekający mieszkańcy pewnie też wiedzą, że łowcy zbiegów przeczesują takie miejsca na wylot.",
+      "kr_sha256": "565642e5b17714c455808091f374347d89c54f6b9553a03c3f2ab862c5902142",
+      "en_sha256": "dd19071e1facae7e030142133fc34225457c28c6b273010e0ba1bd933db6ca40"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ale innego wyjścia raczej nie mieli.",
+      "kr_sha256": "5b06cab721e7919b47684b268327e7bb95b1b621ba479f645eff2c3dea12b9b9",
+      "en_sha256": "548d613787e733e81613e3cadb13f4cdd3a210c9d6d0fcd9acd8cb6ee3eb4bbe"
+    },
+    "dataList[id=29].content": {
+      "pl": "Poza tym nie mieli nawet dokąd uciekać.",
+      "kr_sha256": "11c4389730b8980491ec88e5ad2f83a19627ca3a23058a3c9c79244afdcd0470",
+      "en_sha256": "a83a1bb901c05693bbc389fcb865e637a0aa25c6954ad16b3941b1d98fc3ca33"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fuu… Łowcy zbiegów, te podłe kreatury, wszystkich wyłapali…",
+      "kr_sha256": "c8d7e4909fd3183fcb50cf9371c728cbcbb9ae09140b1fe3839b2ca2d1eaed8c",
+      "en_sha256": "26fce1c337db4304e059292229b80f8f946471433a7c857f8702df7aeb353262"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Nie chcę już nawet, żeby S Corp. się zmieniła.",
+      "kr_sha256": "306e2608dbbe7354a375f882fef69173604aa79a1c783fd9e9660e6db115c0bd",
+      "en_sha256": "1fbdd6ac4c320af382dfac6ff3d93968d278584af6b303723a8b01f92ddd5375"
+    },
+    "dataList[id=31].content": {
+      "pl": "Niechże robi, co robiła, my tylko odchodzimy, bo nie możemy na to patrzeć. Czemu ścigacie nas tak zawzięcie…",
+      "kr_sha256": "f222e6f70e5f923ed392228002ca045dab17aa026af08dadea580f14e431069e",
+      "en_sha256": "db1dac798bfecf508ff72de6c549e384def5e790e9e2aa6b3d0d6faf1bb593e5"
+    },
+    "dataList[id=32].content": {
+      "pl": "Bo za złapanie was płacą. Szanse są marne, ale przy odrobinie szczęścia może i dorobię się awansu.",
+      "kr_sha256": "08ef4c0bb78b6b0e747aa7e754aea884d24438d7bb06734dbee6e3f055a6140a",
+      "en_sha256": "4fb6df3aa3e01a25e130d3d1c0bf1c4d6570de2caec486aa33baada7c039ac01"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=34].content": {
+      "pl": "Od dawna coś mnie ciekawi.",
+      "kr_sha256": "d46fd7a67cc94da311d5812db53af8cf5c0cb0d5365391d3945a4996b5d06bcf",
+      "en_sha256": "c526f20f8b973971f15e77f9f41463a52b2f5b6b17048cebd6cfcec6b509a7c5"
+    },
+    "dataList[id=35].content": {
+      "pl": "Czemu właściwie chcecie uciekać? Nawet jak uciekniecie, nic się nie zmieni.",
+      "kr_sha256": "e8c73491397d2f126887a001611a5a0d23413aea632a8e574b3a803bd4f4f14b",
+      "en_sha256": "6882ccaff7044f2faf5951b6fcddcd4637c09ce3dffdaf78b1c6762af7da2bf3"
+    },
+    "dataList[id=36].content": {
+      "pl": "Myśli pan, że w innym Skrzydle będzie lepiej? Bez pieniędzy i bez władzy wszędzie w końcu jest tak samo.",
+      "kr_sha256": "f25080242c037d7482c4c11731d718dc565a19b5a63e3849a05d2924e33481d9",
+      "en_sha256": "94d778b0b58d28351507e2dabdbe4d98ed8d737ebca41767e0b7c44b0879034a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Czy szamotać się w środku, czy uciec na zewnątrz, nic się przecież nie zmieni.",
+      "kr_sha256": "d63ca04be6862ed213f45a34a8b326fc512a35d37f84d0c46e78b7ed9acd4def",
+      "en_sha256": "7d09e9758de42a8e1b7fad4090e74e2232ba3de61ecfc91a88d9704e8ac42228"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jaki jest powód, jaki motyw, żeby uciekać, ryzykując nawet życiem?",
+      "kr_sha256": "18c2fdbdd5b6965e102294bc6d65a1ab807aa85793b4c908789e34e1b099f72f",
+      "en_sha256": "acedbfddad4071d42fa6fc4fc23efef834058e87548cafc8237a6f15e914d112"
+    },
+    "dataList[id=39].content": {
+      "pl": "Hong Lu nie rozumiał tej desperacji.",
+      "kr_sha256": "d231b2731f300243fcc0f7a89c6ac513a3cad8df4b8270663184c0370a61f975",
+      "en_sha256": "79fabca989bd641662b41ea91b97ef4fa4a23628584f4400790ee083f1d2bdd0"
+    },
+    "dataList[id=3].content": {
+      "pl": "P-proszę pana, za panem! Za panem!",
+      "kr_sha256": "f28d90a05ce74f0f7ed84033f9e4109b1c7c2e2af3a51875f2f948a52f53cba2",
+      "en_sha256": "53a7cbca1e67cb6c2f7b3a7da0887ce286b13c2e14db5db7a61f799cf367f15a"
+    },
+    "dataList[id=40].content": {
+      "pl": "I już nigdy nie zrozumie.",
+      "kr_sha256": "ef4eed7604acdb6f846d63e12ccc27649137985162ad76129217dca9013d8bd7",
+      "en_sha256": "a8da66e13d2aaae4448548b5e7bd183748044ad169eb4dea78393d565a850fa6"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Ciepłe, wygodne miejsce. Bezpieczny kąt. Sądzi pan, że uciekamy, bo tego pragniemy?",
+      "kr_sha256": "9f2223e1a310df0bb8a424e6bbdf26bb5e853cde900bd013afff04bece316d2e",
+      "en_sha256": "9a6ffc426d5df97cd8606b4bbed88123f839e1d63f172060bb61a11a5711ee8a"
+    },
+    "dataList[id=42].content": {
+      "pl": "Mylisz się pan. Jesteśmy zbyt zmęczeni, żeby żyć… z nadzieją i oczekiwaniami.",
+      "kr_sha256": "99983753665cdf3ebd43d0980e9cd770fa36c6615573acfb50b8e5b6f3e0a2d0",
+      "en_sha256": "b5f85740975a50ea3948b73bbe47d919a78d76d09297a40b7a3b4eeef79b7bcd"
+    },
+    "dataList[id=43].content": {
+      "pl": "Chcemy tylko wyrwać się z tego piekła.",
+      "kr_sha256": "7e78537f6aaf613767aa71a349e76eaf695ab07499b26203abfa2fcdf2c6e8de",
+      "en_sha256": "d77b4baf22ba5ac27e54787ec12795383b3102e0ba178b62eb83b994ff604211"
+    },
+    "dataList[id=44].content": {
+      "pl": "Chcemy uciec z tego strasznego piekła, które zabiera nam rodziny, zabiera sąsiadów, a niedługo zabierze i życie.",
+      "kr_sha256": "5a6421224000e9b7d4926717b6dbe828702265bc02151601eef2d6c72fa42d4f",
+      "en_sha256": "b2fe47694e452efcab5dd1886dc5f9b2f0bba22a1ece9634f5d9c944a163b5c9"
+    },
+    "dataList[id=45].content": {
+      "pl": "A jeśli na końcu tego pragnienia czeka jeszcze straszniejsze piekło?",
+      "kr_sha256": "579feb094f9dc384ec15343dc7515d7de072657c034c8f9b42b5c9f2bef553ce",
+      "en_sha256": "3b0a6cf038447f6ebb3ba0283bde284855c5870f537fdc09e43addd7fa4ba25c"
+    },
+    "dataList[id=46].content": {
+      "pl": "Masz pan rację, po drugiej stronie może czekać jeszcze straszniejsze życie.",
+      "kr_sha256": "83330fcf2547fb72024bdca7fb2d5859b30a80b4c8875d593a0926be889b5477",
+      "en_sha256": "727d285adf75c9b820deea1492683e0aabb8ab26664093d342725f422b120d62"
+    },
+    "dataList[id=47].content": {
+      "pl": "A jednak chcemy się wyrwać. Chcemy, żeby choć jeden człowiek więcej stąd uciekł.",
+      "kr_sha256": "48ffdb4e9e14b9068e1959e6c6aeb786a792e7c3533cabcaaab49d2eb3dc33b5",
+      "en_sha256": "5d35ae9bcac2054a303938cf3f25c05a861799ad2da2eeea976ec1038b3f627a"
+    },
+    "dataList[id=48].content": {
+      "pl": "Hong Lu zamilkł, jakby ta niezrozumiała odpowiedź mu się nie spodobała…",
+      "kr_sha256": "86d88c670fa9088b3e51bde4d26059db4a03d287918f2e2e42f0084d88f782fd",
+      "en_sha256": "73b56158148d145e76fc9c509e27d9cd9e3cf3d7786178f37653be2865bb6de1"
+    },
+    "dataList[id=49].content": {
+      "pl": "…a i mieszkaniec nic już nie dodał, tylko w milczeniu patrzył na drogę, którą uciekł drugi niewolny sługa.",
+      "kr_sha256": "f65b341368cd869c08a1a8708a1b7d024ca30f865a01083f1f0cdeb71004db70",
+      "en_sha256": "3e9cb0f1a0d25ac6699abb69841bd2bb781af6d305e652944c9dcdb3e8343907"
+    },
+    "dataList[id=4].content": {
+      "pl": "Khhh…!!!",
+      "kr_sha256": "0fdd2ba73d3572c1c5a0cf89edf5e01c2b795a6caa6320a959c2b0b57afcebc6",
+      "en_sha256": "d55060cf27a79b762d8b3a9f1c49ae3c478005924e0c7018af95e16f4a21380a"
+    },
+    "dataList[id=50].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ile czasu upłynęło w tym milczeniu?",
+      "kr_sha256": "f7c18065029038f51758395becfbc00e480e83ad14bfdfc472b8cfec359d6c25",
+      "en_sha256": "5c8c8b01ebe8f8845e7c27656a9cf4d2dde0285317181bd3465c8f0481526202"
+    },
+    "dataList[id=52].content": {
+      "pl": "Hong Lu zobaczył wracającego towarzysza i krótko cmoknął z niezadowoleniem.",
+      "kr_sha256": "7a021bd9a36e6f7972a47559aa60e55e458f2158304fec4298cbbedac8ad08be",
+      "en_sha256": "0d5e4e1b3132c2a3af1d6c07c1b4968a354fdf60d55086247fc369478b10fa59"
+    },
+    "dataList[id=53].content": {
+      "pl": "Bo towarzysz, drugi łowca zbiegów… wrócił sam, nikogo nie prowadząc.",
+      "kr_sha256": "67e3bfe3af2f66636f7d19c147e268412f2fbcfd1042721973444b1517c19832",
+      "en_sha256": "c88d2005ab8e3307d96ef83f36dab6903b24e0a287f096e62490acd90823f0c5"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Czemu z pustymi rękami?",
+      "kr_sha256": "d58f34e557afac4beb2284bcd73a663e998e9d2bd41de40d30e46f384eb908bc",
+      "en_sha256": "77fa58dea33fb9c887a82c406ff289a2205fa3331c247cae61006e2e80b426fb"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jakaś nieznana organizacja zastąpiła mi drogę i kazała zapłacić myto.",
+      "kr_sha256": "a0a93f08d6176467bbc5686c3ea26341c9d847de657ddd87b0aede5875764196",
+      "en_sha256": "17629847f5158da9503810adfd1ec7d678af1ce1ab3aa5cb31b3a8edee1caabb"
+    },
+    "dataList[id=56].content": {
+      "pl": "I dobrze pan zrobił. To w końcu interes, nie ma powodu gonić kogoś, jeśli się na tym traci.",
+      "kr_sha256": "8f2d8f692fea05a223c9264daf32a50fc49a8a6e6beaa2a21bbf66a08c007a9a",
+      "en_sha256": "27904237d85d9325feb3764bbc68dfe9ee5b4cbd5a656762ad221e77dab432b7"
+    },
+    "dataList[id=57].content": {
+      "pl": "Popędzając niewolnych sług do odwrotu, Hong Lu spojrzał na uśmiechniętego mieszkańca i zmarszczył brwi.",
+      "kr_sha256": "d61686889112f29e6deeae5465865ed076e11039f246168584e5dc9ea5a837ae",
+      "en_sha256": "c261d61e97aa9eff34fec9c7000f163349cf30a9bd8f95c03274c378cb268f6e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Jeśli tak wróci, na pewno potraktują go gorzej niż przed ucieczką. Z czego tu się tak cieszyć?",
+      "kr_sha256": "cc2509e339b72059ca3701b84bff175bcde313ef78f15d868cff5370a138d7f6",
+      "en_sha256": "0cfe74face0a7dec76a17384a8f6f96c8a50f5ece94c39969b212e6351df91fe"
+    },
+    "dataList[id=59].content": {
+      "pl": "Domyśliwszy się powodu, Hong Lu szarpnął za powróz i zadał pytanie.",
+      "kr_sha256": "dc01e7db363a61fc37eab1839ff8654f28917a874677b5c129ea26a82dd8eca5",
+      "en_sha256": "c785ee980aa07b16509c43281faca289e344a8bbe63314b884bae02f56306c35"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mam cię.",
+      "kr_sha256": "429ecdc1ce83a4e3765c03c72119939ced682829540793ef0e7f751d1f918700",
+      "en_sha256": "e7339f3c112ba698a3a784b8a123489922a664a2d04d594c2a0cfdc49de26bdd"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Raptem jeden człowiek. Uciekł ktoś obcy, nawet nie z rodziny.",
+      "kr_sha256": "6ecb225564527611f9d0ba85a500a1a237493d0f3a7522c15a418fce9408692e",
+      "en_sha256": "6ebd95b2dc12d60c7adb255580b12ad77225433bb8a08b2049b57ab3cc1798b8"
+    },
+    "dataList[id=61].content": {
+      "pl": "Po powrocie potraktują pana jeszcze surowiej niż dotąd, a panu chce się śmiać?",
+      "kr_sha256": "5be3e17e2ade844e33d79a12d2a2577580d4f538427f37be00088e9f21ae6c8a",
+      "en_sha256": "499103b87e34155c9200d384a8e829382a869df6c1e75f847aaefcb788302e8e"
+    },
+    "dataList[id=62].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=63].content": {
+      "pl": "Mieszkaniec nic nie odpowiedział, tylko się uśmiechał.",
+      "kr_sha256": "8e0d759e629f93a0c8910f0357a9e20a6fa5831227047b462f051b9d144b7199",
+      "en_sha256": "4b45501f0bb31c0424c050f6684ba3ed480fd468f5d3750e2e892a8a73d67e09"
+    },
+    "dataList[id=64].content": {
+      "pl": "Co oznaczał ten uśmiech…",
+      "kr_sha256": "202ab367f962032bfbec71d75c96bdbae1430b1fe4f18dfff7200ea6c09dd7e4",
+      "en_sha256": "8d21409de55c21a0462696b7b5e797afdefee717aa3b950c04c7444a0ccbb3f9"
+    },
+    "dataList[id=65].content": {
+      "pl": "…tutejszy Hong Lu pewnie nigdy w życiu nie pojmie.",
+      "kr_sha256": "448d503556a6973c6497363aa2c419b23ec8d63bb51e9631c7afc69a3e614779",
+      "en_sha256": "96614f7ce40fb25b6a2960f10d0992b690e072f8e69a7a93c8a25acd068a51b7"
+    },
+    "dataList[id=6].content": {
+      "pl": "Późna pora, Noc w Zaułkach właśnie się skończyła.",
+      "kr_sha256": "b9aeae030012a2e4227cdb9348f0a3282815380a5319bc049eb925b6374d5068",
+      "en_sha256": "18728ce5da1da9b7ca07df085af99835bd897c9eb85f4274ebfcd6198722d57b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hong Lu pędził za mieszkańcami S Corp., którzy skorzystali z tej chwili, żeby uciec, i rzucił mocny sznur.",
+      "kr_sha256": "a7e5025d2220f226de84cfda0c0f1fe9f4bced29fc2088b6b2eece471a57857d",
+      "en_sha256": "b0c72d99123b5d49ae05f872b2b92ee3f4c19f8bce9cee9a3eb124235f7a85e6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Czerwony sznur, zwany powrozem albo pętą.",
+      "kr_sha256": "b31a5c22f7faa6ef841bec50b7419a87076fb2ee291004ef55fa5417e0d6e642",
+      "en_sha256": "793e0b076331c2ac976fb804a60ef9f5f115780ff325655e5d3fe6d1c630fd69"
+    },
+    "dataList[id=9].content": {
+      "pl": "Spętany nim mieszkaniec nie zdołał stawić najmniejszego oporu i bezradnie dał się przywlec przed Hong Lu.",
+      "kr_sha256": "143359bfd412ac9580f5e9addbacb1aedfc92f229ffc0c30b5f61fd13428d7ab",
+      "en_sha256": "06e2e6d63a5d2b67446e49311e4daec4ed3b65f3c3300ae4546f2a74a153bb75"
+    }
+  }
+}

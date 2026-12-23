@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=814702].desc": {
-      "pl": "Przy pokonaniu wroga Umiejętnością ataku zadaje 10 obrażeń Poczytalności wszystkim wrogom.",
+      "pl": "Po zabiciu wroga umiejętnością ataku: 10 pkt obrażeń Poczytalności wszystkim wrogom.",
       "kr_sha256": "0a943e1d181063c3ed19fe541619610912dfdc42831d87224885c9dec5a090da",
-      "en_sha256": "6c68a98c43f017e3e43b36b2fc644180843166bb7e57653085cea1a7d3114796",
-      "origin": "ai"
+      "en_sha256": "6c68a98c43f017e3e43b36b2fc644180843166bb7e57653085cea1a7d3114796"
     },
     "dataList[id=814702].name": {
       "pl": "Wątpliwość",
@@ -12,10 +11,9 @@
       "en_sha256": "df47b2f305e51058831ec93657e4f9a1b8d262f3695175bd14e169485569c908"
     },
     "dataList[id=814801].desc": {
-      "pl": "Przy Przełamaniu albo pokonaniu wroga Umiejętnością ataku odzyskuje 50 HP (odzyskuje Rdzeń i Party)",
+      "pl": "Po przełamaniu lub zabiciu wroga umiejętnością ataku odzyskuje 50 pkt HP (zarówno Korpus, jak i części)",
       "kr_sha256": "507d8ee241e9eecd2f1995e246e7804b6d5dda6fe446c6dd11595aef79e38aef",
-      "en_sha256": "f28902c87753a74c8cec41cc73370d74bdef57ec388eb7ebc369ba5e72416ecf",
-      "origin": "ai"
+      "en_sha256": "f28902c87753a74c8cec41cc73370d74bdef57ec388eb7ebc369ba5e72416ecf"
     },
     "dataList[id=814801].name": {
       "pl": "Życie",
@@ -23,10 +21,9 @@
       "en_sha256": "52d46ffedcf86c4d0859f4b77883cbe66ed1dd3e7162a72a355dc7a318ce01f4"
     },
     "dataList[id=814901].desc": {
-      "pl": "Jeżeli sojusznik ginie w walce, zyskuje w następnej turze 1 Spętanie, 1 Wzrost Mocy Ataku i 3 Wzrost Obrażeń.",
+      "pl": "Jeśli w walce zginął sojusznik, w następnej turze zyskuje Spętanie 1, Wzrost Mocy Ataku 1, Wzrost Obrażeń 3.",
       "kr_sha256": "fa1012f6b187873ebfc8c52606902c016d6182bcb0d66331e20c348a4dca03b1",
-      "en_sha256": "e44a462d7b5309ae3fcb581f30fa65b188b8928cdbdf9c383d1c6a6ac2f78b99",
-      "origin": "ai"
+      "en_sha256": "e44a462d7b5309ae3fcb581f30fa65b188b8928cdbdf9c383d1c6a6ac2f78b99"
     },
     "dataList[id=814901].name": {
       "pl": "Ból",
@@ -34,10 +31,9 @@
       "en_sha256": "b94dac135b0befd5f0ec921c222d0b1214781e0b06c738191587ba72ec3e82e6"
     },
     "dataList[id=814902].desc": {
-      "pl": "Jeżeli ta jednostka ginie, nakłada 5 Wzrost Obrażeń na wszystkich wrogów w nast. turze. Efekt się nie kumuluje.",
+      "pl": "Gdy ta postać ginie, nakłada na wszystkich wrogów na następną turę Wzrost Obrażeń 5. Efekt nie kumuluje się.",
       "kr_sha256": "38de24cad4f118eb36f7188a9e806a553edb8b6d845829c4ca35ff53b1477434",
-      "en_sha256": "3558c4ed38dec0f067b0cfc3043df7cf97e266d183beb511feb96b9656cdd1f4",
-      "origin": "ai"
+      "en_sha256": "3558c4ed38dec0f067b0cfc3043df7cf97e266d183beb511feb96b9656cdd1f4"
     },
     "dataList[id=814902].name": {
       "pl": "Słabość",
@@ -45,10 +41,9 @@
       "en_sha256": "f3e0689e79fd25ed490fac398e253ebbd4828670267a9afbeda60651179cc622"
     },
     "dataList[id=815001].desc": {
-      "pl": "Jeżeli nie ma innych sojuszników poza Zielonym Świtem - Wątpliwość - δ, efekty Wątpliwości i Życia działają 2 razy mocniej.",
+      "pl": "Jeśli nie ma sojuszników poza jednostką Zielony Świt - Zwątpienie - δ, efekty ‘Wątpliwość’ i ‘Życie’ działają podwójnie.",
       "kr_sha256": "e8b35ac847e378cc40acef0659acf5a3a705467ae102410c8ccdb0558bf5f971",
-      "en_sha256": "f2729b2f9a6bc98161a096d1a136de9c9ad350526a3b57bf454ebcf915eeb0d4",
-      "origin": "ai"
+      "en_sha256": "f2729b2f9a6bc98161a096d1a136de9c9ad350526a3b57bf454ebcf915eeb0d4"
     },
     "dataList[id=815001].name": {
       "pl": "Nieodpowiedzialność",
@@ -56,10 +51,9 @@
       "en_sha256": "a016b9909a0547160ca2d311a2df0a7eb5ed397ce4c17f6cbd665f317052a09a"
     },
     "dataList[id=815002].desc": {
-      "pl": "Jeżeli ta jednostka żyje, na koniec tury nie generują się żadni wrogowie.",
+      "pl": "Dopóki ta postać żyje, na koniec tury nie pojawiają się nowi wrogowie.",
       "kr_sha256": "cdc950bd86119ad971ea5a940dfabc5e4672d6a752c36008b19bfe5836f9939a",
-      "en_sha256": "d5927bc1fc5a2cae827533582712ccc4356814a29e284e1e601dbcb898d98d88",
-      "origin": "ai"
+      "en_sha256": "d5927bc1fc5a2cae827533582712ccc4356814a29e284e1e601dbcb898d98d88"
     },
     "dataList[id=815002].name": {
       "pl": "Początek",

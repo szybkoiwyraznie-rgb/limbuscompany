@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=113501].desc": {
-      "pl": "przy trafieniu własnym atakiem we wroga nakłada 1 [GazeReplica] (1 raz na Tożsamość na turę)\ngdy zostaje zaatakowana przez wroga, nakłada 1 [GazeReplica] atakującemu (1 raz na Tożsamość na turę)\nna Początku tury, jeżeli Hong Lu jest na polu bitwy, nakłada 1 [GazeReplica] Hong Lu",
+      "pl": "Gdy własny atak trafia wroga, nakłada: [GazeReplica] 1 (1 raz na turę na Tożsamość)\nGdy wróg atakuje tę jednostkę, nakłada na atakującego: [GazeReplica] 1 (1 raz na turę na Tożsamość)\nJeśli na początku tury Hong Lu bierze udział w walce, nakłada na Hong Lu: [GazeReplica] 1",
       "kr_sha256": "a35aa5e3edf41befe2981ae9f9a0707f301156a27acc1765e1f0a5294033f4ae",
-      "en_sha256": "b052d9e8747dceba6805a76422a54b4eba5511bb7bb0c66a6aedc758ecc206d3",
-      "origin": "ai"
+      "en_sha256": "b052d9e8747dceba6805a76422a54b4eba5511bb7bb0c66a6aedc758ecc206d3"
     },
     "dataList[id=113501].name": {
       "pl": "Ręka młodszego brata, którą wypuściłem",
@@ -12,10 +11,9 @@
       "en_sha256": "7dcaf8cf7d73d03be919797a61d9f34d632e0ba38e48fb13487a9d4f0411f201"
     },
     "dataList[id=113502].desc": {
-      "pl": "priorytet: cele z [GraspReplica]\ngdy istnieją cele z [GraspReplica], przybiera nowy wzorzec; wszystkie Odporności +0.1",
+      "pl": "Atakuje najpierw cele z efektem [GraspReplica]\nJeśli są cele z efektem [GraspReplica], zmienia wzorzec, a wszystkie odporności +0,1",
       "kr_sha256": "91b2dc27b4e6063d6dd00da291d02a69181aa9c834064c2b878fcc7bb6e212bd",
-      "en_sha256": "866e7e00b73e8c2df4c9dd9854c9115ca3a17d9f75ec9678d1fe05c1ee1cbf20",
-      "origin": "ai"
+      "en_sha256": "866e7e00b73e8c2df4c9dd9854c9115ca3a17d9f75ec9678d1fe05c1ee1cbf20"
     },
     "dataList[id=113502].name": {
       "pl": "Uchwyt",
@@ -23,10 +21,9 @@
       "en_sha256": "e2e6278f2626a45a4eed1c6f8a549576757c59ec24bb9057961a07158559790b"
     },
     "dataList[id=113503].desc": {
-      "pl": "po dołączeniu do tej walki zyskuje 1 [EgoErodeReplica] z każdym upływającym końcem tury\n- na koniec tury, jeżeli HP jest niższe niż 50% Maks. HP albo SP wynosi -20 lub mniej, zyskuje dodatkowe 1 [EgoErodeReplica]",
+      "pl": "Na koniec każdej tury od pojawienia się tej jednostki zyskuje: [EgoErodeReplica] 1\n- Jeśli na koniec tury HP jest poniżej 50% maks. HP lub Poczytalność wynosi -20 lub mniej, zyskuje dodatkowo: [EgoErodeReplica] 1",
       "kr_sha256": "16478cef18393d981e83537f77b258a164a5b76f6adb9871c1abf86c4220f763",
-      "en_sha256": "12d183fae4bb0c9ad0f52641dd38507ad8cfb6e1727077e9b45050f964ed867d",
-      "origin": "ai"
+      "en_sha256": "12d183fae4bb0c9ad0f52641dd38507ad8cfb6e1727077e9b45050f964ed867d"
     },
     "dataList[id=113503].name": {
       "pl": "Korozja E.G.O - N Corp.",
@@ -34,10 +31,9 @@
       "en_sha256": "7307a2a02bac1ea80c12cbbb508fbcc29b555433a398c266eea23fe73bb9a3f3"
     },
     "dataList[id=113504].desc": {
-      "pl": "jeżeli jest 4+ Grzeszników z 4+ Licznikami [GazeReplica], używa Umiejętności „Awe[TabExplain], Contempt[TabExplain] 【Unleashed】”",
+      "pl": "Gdy co najmniej 4 Grzeszników ma [GazeReplica] o wartości co najmniej 4, używa umiejętności ‘Bojaźń[TabExplain], Pogarda[TabExplain] [Uwolnienie potencjału]’",
       "kr_sha256": "a16b78be42b7374ef94e85fc5c207716620c7391364fd4b27f8455c699cab2aa",
-      "en_sha256": "57a5ce159dc2cc3cf74345e3dfd788209b41ee313482578ebc3411ca862eaf12",
-      "origin": "ai"
+      "en_sha256": "57a5ce159dc2cc3cf74345e3dfd788209b41ee313482578ebc3411ca862eaf12"
     },
     "dataList[id=113504].name": {
       "pl": "E.G.O: chwilowe maksymalne zestrojenie",
@@ -45,10 +41,9 @@
       "en_sha256": "4d0a800262fea142431724a60b0d14057a921271a88b102ebdf854f82341377b"
     },
     "dataList[id=113505].desc": {
-      "pl": "gdy mają inni żyjący sojusznicy, jeżeli 5+ wrogów wskazuje tę jednostkę jako cel główny, ci wrogowie tracą po 10 HP i SP",
+      "pl": "Gdy żyją sojusznicy, a co najmniej 5 wrogów obiera tę jednostkę za główny cel, HP i Poczytalność tych wrogów -10",
       "kr_sha256": "7f8a15637e22fdf3e8120d43b59ff2c04f6b8cb79d9eef18cdb53704c37c1ec8",
-      "en_sha256": "74f318fd29db407532f8bd7ab6465a2bf8b9825588d836d84d528b26ce2e95c0",
-      "origin": "ai"
+      "en_sha256": "74f318fd29db407532f8bd7ab6465a2bf8b9825588d836d84d528b26ce2e95c0"
     },
     "dataList[id=113505].name": {
       "pl": "Nie patrzcie tylko na mnie",
@@ -56,10 +51,9 @@
       "en_sha256": "c2ed3a787eebd65198faaf03c5d7e404f4b1eed28816a3b2ae3cea7616843d1e"
     },
     "dataList[id=113601].desc": {
-      "pl": "przy trafieniu przywraca 5 SP; po przegranej w Starciu traci 5 SP",
+      "pl": "Przy trafieniu atakiem odzyskuje 5 pkt Poczytalności\nPo przegranym starciu traci 5 pkt Poczytalności",
       "kr_sha256": "ae40ad642a8d7f667c25f2ab75d097f939a9c17679c8a00ac1b03e99be7eef15",
-      "en_sha256": "15fd7aa2d023bed61152a33c9784764175ba1b11d06a09c9dbb4b2a777b3160f",
-      "origin": "ai"
+      "en_sha256": "15fd7aa2d023bed61152a33c9784764175ba1b11d06a09c9dbb4b2a777b3160f"
     },
     "dataList[id=113601].name": {
       "pl": "Cena Złowieszczych Kul",
@@ -67,10 +61,9 @@
       "en_sha256": "0ef297620de2b1d5bf24c4936700a4e9c2ae058408129307b93930a1e99a626a"
     },
     "dataList[id=113602].desc": {
-      "pl": "przy pokonaniu wroga zyskuje 3 Licznika [Breath]",
+      "pl": "Po zabiciu wroga: [Breath] (licznik +3)",
       "kr_sha256": "52ecedb19b2b683c33f2a2b6f95fe99817dc80c42e1e2a93faa05502bd24d01d",
-      "en_sha256": "a0bc7671ec88990005fb68dee2dde13ba5f1f41bfcd4c2b244c5b90da5cd0710",
-      "origin": "ai"
+      "en_sha256": "a0bc7671ec88990005fb68dee2dde13ba5f1f41bfcd4c2b244c5b90da5cd0710"
     },
     "dataList[id=113602].name": {
       "pl": "Natarcie",
@@ -78,10 +71,9 @@
       "en_sha256": "7195caf836b01f4af8b49681eca5924b0806c1766247234bb832000009a82043"
     },
     "dataList[id=113603].desc": {
-      "pl": "przy SP niższym niż -20 używa specjalnego wzorca",
+      "pl": "Przy Poczytalności poniżej -20 używa specjalnego wzorca",
       "kr_sha256": "4f6747094e0f40919475b088a03901f9acee35e7265848e646f7c4f270b0c0c1",
-      "en_sha256": "07832b5c721f67c3586871327f06e6144cc064a6c6586ab96999f72d6643fbf6",
-      "origin": "ai"
+      "en_sha256": "07832b5c721f67c3586871327f06e6144cc064a6c6586ab96999f72d6643fbf6"
     },
     "dataList[id=113603].name": {
       "pl": "Przyjacielu, nadchodzi nowa era.",
@@ -89,10 +81,9 @@
       "en_sha256": "0b9ac6eff414b98666073ddb51e391f234ca25f7fed64843c495d449a6e583d0"
     },
     "dataList[id=113604].desc": {
-      "pl": "jeżeli HP pracownika N Corp. (poza Jia Huan) wynosi mniej niż 50%, używa specjalnego wzorca",
+      "pl": "Gdy HP któregoś pracownika N Corp. poza Jia Huanem jest poniżej 50%, używa specjalnego wzorca",
       "kr_sha256": "5a5b778876758e88f3a8e6adb30227e07242a2c6d4156154809ff1dc7a366dde",
-      "en_sha256": "ee66f0f2638752e964a674c106acc6699f02b8c00cce252a88b80f76bc5b8f8e",
-      "origin": "ai"
+      "en_sha256": "ee66f0f2638752e964a674c106acc6699f02b8c00cce252a88b80f76bc5b8f8e"
     },
     "dataList[id=113604].name": {
       "pl": "Proszę, poświęć się dla nowego ideału.",
@@ -100,10 +91,9 @@
       "en_sha256": "814dcfab86e5e2e212877abd40aaa3a48c728b280e288a2ee6cf19e714fca397"
     },
     "dataList[id=114501].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]\n\ngdy wyrzuca Monetę zużywającą [BulletPropellant]: brak [BulletPropellant] nie anuluje ataków jednostki, ale efekty tej Monety „nakłada [Combustion]” i „nakłada Licznik [Combustion]” nie uruchamiają się przy trafieniu\n\npodczas Starcia zwiększa Licznik [Vibration] celu o (1 + liczba rozegranych Stareć / 3)\n(maks. 3; maks. 3 razy na turę wobec tego samego celu)",
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -30%\n\nPrzy rzucie monetą zużywającą [BulletPropellant] brak efektu [BulletPropellant] nie przerywa ataku, ale przy trafieniu tą monetą nie działa nakładanie [Combustion] ani zwiększanie [Combustion] (licznik)\n\nW starciu [Vibration] celu: licznik +(1 + liczba starć/3)\n(maks. 3, na ten sam cel najwyżej 3 razy na turę)",
       "kr_sha256": "a96eb91495f1b6a8f675a83c9b42ceb1e99c0a6262f522a7ef9f1376e8959186",
-      "en_sha256": "af17123fe885e1f9efc3f658bed6e28fa928d3dec2706064f8fa9bd12414994f",
-      "origin": "ai"
+      "en_sha256": "af17123fe885e1f9efc3f658bed6e28fa928d3dec2706064f8fa9bd12414994f"
     },
     "dataList[id=114501].name": {
       "pl": "Oficer Kciuka, Capo IIII",
@@ -111,10 +101,9 @@
       "en_sha256": "ae7186e775ed74e89917be56301511d23a1acf7f78be8e7ea4ae72cdd4509487"
     },
     "dataList[id=114502].desc": {
-      "pl": "na Początku walki oraz na Początku tury, w której przybiera nowy wzorzec:\n- zyskuje 1 [Bothersome]\n- przywraca 5 SP za każde 10% brakującego HP jednostki (maks. 40)",
+      "pl": "Na początku etapu i na początku tury, w której zmienia się wzorzec:\n- Zyskuje: [Bothersome] 1\n- Odzyskuje 5 pkt Poczytalności za każde 10% brakującego HP (maks. 40)",
       "kr_sha256": "89b4796a517967fc00c3d4ba6c2c203ccc8c439b50d6c9215bebc0d2fc8a34d6",
-      "en_sha256": "0c5634a52a4340a86e08740a179708db338fa1b174e2afb697d2cc6fa0249c62",
-      "origin": "ai"
+      "en_sha256": "0c5634a52a4340a86e08740a179708db338fa1b174e2afb697d2cc6fa0249c62"
     },
     "dataList[id=114502].name": {
       "pl": "Dziesięć Ostrzy Wschodu",
@@ -122,10 +111,9 @@
       "en_sha256": "b3b4638d018967a41144533b0df4d881923af10e02bc0b34002cde80e4217b51"
     },
     "dataList[id=114503].desc": {
-      "pl": "na Początku tury nakłada 1 [Prey] celowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze\n\npo tym, jak Lei Heng zaatakuje cel z [Prey], jeżeli cel:\n- przeszedł w Przełamanie, wszyscy wrogowie tracą 10 SP i zyskują 1 [ParryingResultDown] w tej i następnej turze (1 raz na turę)\n- został pokonany, uruchamia powyższy efekt dodatkowy raz",
+      "pl": "Na początku tury nakłada na tego, kto w poprzedniej turze zadał tej jednostce najwięcej obrażeń: [Prey] 1\n\nGdy Lei Heng atakuje cel z efektem [Prey] i po ataku cel:\n- jest przełamany: Poczytalność wszystkich wrogów -10, a w tej i następnej turze nakłada na nich: [ParryingResultDown] 1 (1 raz na turę)\n- ginie: powyższy efekt działa jeszcze 1 raz",
       "kr_sha256": "aa7004dd7e3a075f004532d959405e37bb55503d01363b71b613fa0427ae0266",
-      "en_sha256": "96248a00103d825c12e8a0f44c08b0202523b50e1a0de552361bb0c1262b4849",
-      "origin": "ai"
+      "en_sha256": "96248a00103d825c12e8a0f44c08b0202523b50e1a0de552361bb0c1262b4849"
     },
     "dataList[id=114503].name": {
       "pl": "Wybór zwierzyny",
@@ -133,10 +121,9 @@
       "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745"
     },
     "dataList[id=114504].desc": {
-      "pl": "Ataki Jednostronne zadają przy trafieniu +30% obrażeń i nakładają 1 [Vulnerable] w następnej turze\n\nMonety Umiejętności, które zużyły [BulletPropellant], zadają przy trafieniu +20% obrażeń i nakładają 2 [DefenseDown] w następnej turze\n\npowyższe efekty nie uruchamiają się, jeżeli cel wyposażył Umiejętność obrony",
+      "pl": "Trafienia atakiem jednostronnym: obrażenia +30% i nakłada na następną turę: [Vulnerable] 1\n\nMonety umiejętności, które trafiają, zużywając [BulletPropellant]: obrażenia +20% i nakłada na następną turę: [DefenseDown] 2\n\nPowyższe efekty nie działają, jeśli cel ma założoną umiejętność obronną",
       "kr_sha256": "be1c6cba6536c9ce5fa44711fafb70a6db0ce22c44bf0af03581cd56a3ea44a7",
-      "en_sha256": "6a9163715cddf9400fb9b741463420233d7ea32e013c123b1b83338cfd4dd9db",
-      "origin": "ai"
+      "en_sha256": "6a9163715cddf9400fb9b741463420233d7ea32e013c123b1b83338cfd4dd9db"
     },
     "dataList[id=114504].name": {
       "pl": "Ostrze Gwiazdy Odwrotu Niebios",
@@ -144,10 +131,9 @@
       "en_sha256": "1eeaf17b4a395e22220bf2d4c0b798f9d6c4ea67f1c9b187c4981dc49bfcdf64"
     },
     "dataList[id=114505].desc": {
-      "pl": "na koniec tury, jeżeli HP spadło do 90% lub mniej, albo na koniec 2. tury, ładuje [BulletPropellant] i przybiera nowy wzorzec w następnej turze\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
+      "pl": "Jeśli na koniec tury HP spadło do 90% lub mniej albo kończy się 2. tura, ładuje [BulletPropellant] i w następnej turze zmienia wzorzec\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "3c0f5fe0620a01a09babe5d2ebe40dec49e4e7a6c9c071f0a98f64bd2460e481",
-      "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817",
-      "origin": "ai"
+      "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817"
     },
     "dataList[id=114505].name": {
       "pl": "Ładowanie tygrysiego pocisku",
@@ -155,10 +141,9 @@
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=114506].desc": {
-      "pl": "na koniec tury, jeżeli HP spadło do 80% lub mniej, albo na koniec 4. tury, przybiera nowy wzorzec w następnej turze\n- używa potężnego ataku („Tanglecleaver”), powtarza go co 3. turę. Min. i Maks. Szybkość +10 w turach, w których używa tej Umiejętności\n- na Początku tej tury zyskuje 25 [BattleSense]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
+      "pl": "Jeśli na koniec tury HP spadło do 80% lub mniej albo kończy się 4. tura, w następnej turze zmienia wzorzec\n- Używa potężnego ataku (‘Przecięcie węzła gordyjskiego’), powtarzając go co 3. turę. W turach z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku takiej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "ddd79355289d2056b53a858cb8a106e8acebca946b07c5caaaecd92ebb795f4a",
-      "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8",
-      "origin": "ai"
+      "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8"
     },
     "dataList[id=114506].name": {
       "pl": "Lei Heng",
@@ -166,10 +151,9 @@
       "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c"
     },
     "dataList[id=114507].desc": {
-      "pl": "jeżeli na koniec tury HP spadło do 60% lub mniej, albo jeżeli w następnej turze ma po raz drugi w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- na Początku tej tury zyskuje 1 [Irritation]\n- na Początku tej tury zyskuje 18 [BulletPropellantSpecial] i natychmiast je ładuje\n· jeżeli zużyje wszystkie [BulletPropellantSpecial], ten efekt zmienia się w [BulletPropellant], a w następnej turze przywołuje 2 jednostki „Surowy Soldato Kciuka”, które dostarczają jej [BulletPropellantSpecial]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
+      "pl": "Jeśli na koniec tury HP spadło do 60% lub mniej albo w następnej turze ma po raz drugi w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Na początku takiej tury zyskuje: [Irritation] 1\n- Na początku takiej tury zyskuje: [BulletPropellantSpecial] 18 i od razu przeładowuje\n· Po zużyciu całego efektu [BulletPropellantSpecial] zmienia się on w: [BulletPropellant], a w następnej turze przyzywa 2 jednostki Surowy Soldato Kciuka, by uzupełniły zapas: [BulletPropellantSpecial]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
-      "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898",
-      "origin": "ai"
+      "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898"
     },
     "dataList[id=114507].name": {
       "pl": "Gwiazda Odwrotu Niebios",
@@ -177,10 +161,9 @@
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=114508].desc": {
-      "pl": "jeżeli na koniec tury HP spadło do 40% lub mniej, albo jeżeli w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku („Tanglecleaver”), przybiera nowy wzorzec w następnej turze\n- potężny atak „Tanglecleaver” zmienia się w „Savage Tigerslayer's Perfected Flurry of Blades”. Min. i Maks. Szybkość +15 w turach, w których używa tej Umiejętności\n- [BattleSense] zmienia się w [RestoredBattleSense]\n- [Irritation] zmienia się w [HugeIrritation]\n- jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania",
+      "pl": "Jeśli na koniec tury HP spadło do 40% lub mniej albo w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Potężny atak ‘Przecięcie węzła gordyjskiego’ zmienia się w ‘Doskonała nawała ostrzy Pogromcy Tygrysów’. W turach z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] zmienia się w: [RestoredBattleSense]\n- [Irritation] zmienia się w: [HugeIrritation]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "440b9b5369d3bda1bd5600c5f9ea9bad182c393017f56621455a01c749e4db55",
-      "en_sha256": "7f4bf3f4530c8949e8f0692bdfac96c30c419b71faa68783a45075e2625f1663",
-      "origin": "ai"
+      "en_sha256": "7f4bf3f4530c8949e8f0692bdfac96c30c419b71faa68783a45075e2625f1663"
     },
     "dataList[id=114508].name": {
       "pl": "Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
@@ -188,21 +171,19 @@
       "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a"
     },
     "dataList[id=114510].desc": {
-      "pl": "na Początku walki, proporcjonalnie do wartości Szybkości tej jednostki:\n- przywraca SP równe wartości Szybkości. przy SP poniżej 0 przywracana wartość jest podwójna\n- zyskuje (wartość Szybkości / 3) [SlashDamageUp] (maks. 5)\n\nna Początku walki, jeżeli ta jednostka ma 3+ [Binding], powyższy efekt nie uruchamia się; zamiast tego zyskuje [DefenseDown] równy posiadanemu [Binding] (maks. 9)",
+      "pl": "Na początku walki, zależnie od własnej szybkości:\n- Odzyskuje Poczytalność równą tej wartości. Poniżej 0 Poczytalności odzyskuje dwa razy więcej\n- Zyskuje efekt [SlashDamageUp] o wartości (szybkość/3) (maks. 5)\n\nJeśli na początku walki [Binding] na sobie wynosi co najmniej 3, zamiast powyższych efektów zyskuje efekt [DefenseDown] o wartości równej efektowi [Binding] (maks. 9)",
       "kr_sha256": "dfa0dd711ee206f49233028e98adb6e4eec17305db1ec3a94e2de391af0b2901",
-      "en_sha256": "7cd2d2672dc0b0f7c3c9ce6daa2fc9ef61b02cd6a164ea22cc85a86578029fce",
-      "origin": "ai"
+      "en_sha256": "7cd2d2672dc0b0f7c3c9ce6daa2fc9ef61b02cd6a164ea22cc85a86578029fce"
     },
     "dataList[id=114510].name": {
-      "pl": "Uskrzydlony Tygrys",
+      "pl": "Chachihu",
       "kr_sha256": "d276285af848c7f62abec5873fcd1311d05fa216a295e525dada88d39183ba75",
       "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b"
     },
     "dataList[id=114512].desc": {
-      "pl": "jeżeli ta jednostka użyła potężnego ataku („Tanglecleaver” albo „Savage Tigerslayer's Perfected Flurry of Blades”), zyskuje [Complacency] w następnej turze równy liczbie użyć tych Umiejętności (maks. 5)",
+      "pl": "Po użyciu potężnego ataku (‘Przecięcie węzła gordyjskiego’, ‘Doskonała nawała ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
       "kr_sha256": "8c88e5c7ad236441372c07b348957b231e2162c96566fa3a17aaf139d84a1f86",
-      "en_sha256": "9eab523fce708b0937a84622e48a1530dec82bcda833bd146a8a64d0c2b4141e",
-      "origin": "ai"
+      "en_sha256": "9eab523fce708b0937a84622e48a1530dec82bcda833bd146a8a64d0c2b4141e"
     },
     "dataList[id=114512].name": {
       "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
@@ -210,10 +191,9 @@
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
     "dataList[id=114513].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka jest w Panice, SP wraca do 0\n\nprzy dochodzeniu do siebie z Paniki: na Początku następnej tury przywraca SP równe brakującemu procentowi HP (maks. 30)",
+      "pl": "Jeśli na koniec tury trwa panika, Poczytalność wynosi 0\n\nGdy panika ustaje, na początku następnej tury odzyskuje Poczytalność równą procentowi brakującego HP (maks. 30)",
       "kr_sha256": "db531684167d1ebe1e48a1d5e48db718cdad29ee01fc8b981d4d1ace8855a698",
-      "en_sha256": "74a9033ccb2eda769b305140c340618d0b8df7148157726f89bb37d170a46671",
-      "origin": "ai"
+      "en_sha256": "74a9033ccb2eda769b305140c340618d0b8df7148157726f89bb37d170a46671"
     },
     "dataList[id=114513].name": {
       "pl": "Wyjście z paniki",
@@ -221,10 +201,9 @@
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14"
     },
     "dataList[id=114601].desc": {
-      "pl": "HP nie spada poniżej 50%",
+      "pl": "HP nie spada poniżej 50% maks. HP",
       "kr_sha256": "d917d5f8c577ff80e9cc4e98624e4222d7e6707df31a5e877f597cc63ad19df9",
-      "en_sha256": "aa8b9dd6a0ddbf030186af6885a32d186052dc941320c7111bb92759a0fc97a5",
-      "origin": "ai"
+      "en_sha256": "aa8b9dd6a0ddbf030186af6885a32d186052dc941320c7111bb92759a0fc97a5"
     },
     "dataList[id=114601].name": {
       "pl": "-",
@@ -232,10 +211,9 @@
       "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
     },
     "dataList[id=114602].desc": {
-      "pl": "porażka w walce, gdy Hong Lu ginie. wszystkie Umiejętności wskazują Hong Lu jako cel priorytetowy",
+      "pl": "Śmierć Hong Lu oznacza przegraną walkę. Wszystkie umiejętności celują najpierw w Hong Lu",
       "kr_sha256": "33f66743a855b10f50caeacca308a52cfcbc7a2c8fd19792ef57a25fd80993ca",
-      "en_sha256": "89c21206c4e2e4fbe394a6b813539fc94b8f1bf476b35fe3fe15a3407ad3536d",
-      "origin": "ai"
+      "en_sha256": "89c21206c4e2e4fbe394a6b813539fc94b8f1bf476b35fe3fe15a3407ad3536d"
     },
     "dataList[id=114602].name": {
       "pl": "Baoyu, linia głów rodu nie może się tu urwać…",
@@ -243,10 +221,9 @@
       "en_sha256": "3e29a961515bc28c883c5c6163145379d4e69d4ecc4594a69c71433e06fed9ce"
     },
     "dataList[id=114603].desc": {
-      "pl": "przy trafieniu po wygranej w Starciu z Hong Lu: nakłada 1 [PileObedient] (1 raz na Umiejętność)",
+      "pl": "Przy trafieniu Hong Lu po wygranym starciu nakłada: [PileObedient] 1 (1 raz na umiejętność)",
       "kr_sha256": "818fb8b4ea1f6e7722d5bc7910bffc7760f680b50c8a8c1d6e899a4e5b718cdf",
-      "en_sha256": "a642317457e2805699956ca6fa7be8793ee50a1e2497be0e67926d121fcf9cdd",
-      "origin": "ai"
+      "en_sha256": "a642317457e2805699956ca6fa7be8793ee50a1e2497be0e67926d121fcf9cdd"
     },
     "dataList[id=114603].name": {
       "pl": "Kto będzie usługiwał Starszym i niósł wolę Nieśmiertelnego Robaka do Hongyuan?!!!",
@@ -254,10 +231,9 @@
       "en_sha256": "f7df33bec620c6e08ba9b3df1ba0d740663b25c3d949c540a85b897f686c12f8"
     },
     "dataList[id=114604].desc": {
-      "pl": "Początek walki: zyskuje [GoldenBoughSync]",
+      "pl": "Na początku walki zyskuje: [GoldenBoughSync]",
       "kr_sha256": "de96024c574bebcc71191f70363a70d353602c7b25bd4ce4faf4de675fe01d68",
-      "en_sha256": "89d23f78000e35bc4e18c3c66535c44cc8dce619dde8409754b2ccaa13b7222d",
-      "origin": "ai"
+      "en_sha256": "89d23f78000e35bc4e18c3c66535c44cc8dce619dde8409754b2ccaa13b7222d"
     },
     "dataList[id=114604].name": {
       "pl": "Asymilacja Złotej Gałęzi - Złe zestrojenie",
@@ -265,10 +241,9 @@
       "en_sha256": "edf661a683ed112d39d2342bfca276a382abf711663c3a8a909ce105016a40cd"
     },
     "dataList[id=114605].desc": {
-      "pl": "za każde użycie Umiejętności innego typu zyskuje 1 [AttackUp] i 1 [DefenseDown] (3 razy na turę)",
+      "pl": "Przy każdym użyciu umiejętności innego rodzaju zyskuje: [AttackUp] 1, [DefenseDown] 1 (3 razy na turę)",
       "kr_sha256": "7efb8db6bba0954a9fe71d89436915ae098e6290328c328b4c86cd9b28d69187",
-      "en_sha256": "707315a1d7085c2583fc24cb2669444e0275d9f8b1c4b8c454e511d6e72d6ff9",
-      "origin": "ai"
+      "en_sha256": "707315a1d7085c2583fc24cb2669444e0275d9f8b1c4b8c454e511d6e72d6ff9"
     },
     "dataList[id=114605].name": {
       "pl": "Zakazana pigułka Hongyuan - Pigułka Czarnego Nieśmiertelnego",
@@ -276,10 +251,9 @@
       "en_sha256": "b25607c5bf1f921b733a145a88d950b140d32dc8c3d55a2e4386c8ef4322067a"
     },
     "dataList[id=114606].desc": {
-      "pl": "Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0\n\nprzy dochodzeniu do siebie z Paniki zyskuje 2 [Enhancement] i 2 [Endurance] w następnej turze; jeżeli Hong Lu ma [Obedient], przywraca 15 SP",
+      "pl": "Jeśli na koniec tury trwa panika, na początku następnej tury panika ustaje, a Poczytalność wraca do 0\n\nGdy panika ustaje, zyskuje na następną turę: [Enhancement] 2, [Endurance] 2, a jeśli Hong Lu ma efekt [Obedient], odzyskuje 15 pkt Poczytalności",
       "kr_sha256": "c50d8de3e9aa5e77e8a5b16e22b1c18c14288b8898a98c0f56e6525d4069ee91",
-      "en_sha256": "6d54a57e84d86cc78cd84d7bbacc1b418b735ee8ccdc2162aca8d8839f748eb2",
-      "origin": "ai"
+      "en_sha256": "6d54a57e84d86cc78cd84d7bbacc1b418b735ee8ccdc2162aca8d8839f748eb2"
     },
     "dataList[id=114606].name": {
       "pl": "Od zawsze Hongyuan rządzi się wolą Niebiańskich Starszych",
@@ -287,10 +261,9 @@
       "en_sha256": "b943cf736467f4e0d6cc02eaae73b5de63c2c3bd4227c7f1af4b4b94ad7fbc44"
     },
     "dataList[id=115201].desc": {
-      "pl": "porażka w walce, gdy Hong Lu ginie. na Początku tury, jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 10 SP",
+      "pl": "Śmierć Hong Lu oznacza przegraną walkę. Jeśli na początku tury są jej przyzwane jednostki, odzyskuje 10 pkt Poczytalności",
       "kr_sha256": "95906a5a8f57f50c009ac7b0fbbd19804e9c11fa365fd4c4eba5aeb3e90907f4",
-      "en_sha256": "d2ca1051227bf84f6c638f08cf66dfc0f7d9b778d7ceaf4517f8136eff3f04ef",
-      "origin": "ai"
+      "en_sha256": "d2ca1051227bf84f6c638f08cf66dfc0f7d9b778d7ceaf4517f8136eff3f04ef"
     },
     "dataList[id=115201].name": {
       "pl": "Patrzcie na tę dziewczynę…!",
@@ -298,10 +271,9 @@
       "en_sha256": "90910eb3a23bc03547c9e67d2e0faebe2276a73293facdfbcd08d905a52f26c2"
     },
     "dataList[id=115202].desc": {
-      "pl": "Początek 2. Fazy: zyskuje [GoldenBoughSyncDistorted]",
+      "pl": "Na początku 2. fazy zyskuje: [GoldenBoughSyncDistorted]",
       "kr_sha256": "fdf4ec94023445b4c81a406de94239433cdb8cd349fee47314732e09e24f387f",
-      "en_sha256": "9f7462a01ab77c6789204548a7578c18c13bac4316ea9e7b0bf0578160af173a",
-      "origin": "ai"
+      "en_sha256": "9f7462a01ab77c6789204548a7578c18c13bac4316ea9e7b0bf0578160af173a"
     },
     "dataList[id=115202].name": {
       "pl": "Asymilacja Złotej Gałęzi - Zniekształcenie",
@@ -309,10 +281,9 @@
       "en_sha256": "87effe840ccdcfa0fba7b48ffd5279a6191806d2e89509f685af8c40cb3627a0"
     },
     "dataList[id=115203].desc": {
-      "pl": "Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0\n\nprzy dochodzeniu do siebie z Paniki:\n- zyskuje 2 [Enhancement], 2 [Endurance] i 1 [Agility] w następnej turze\n- jeżeli istnieją jednostki przywołane przez tę jednostkę, przywraca 15 SP\n- jeżeli Hong Lu ma [Obedient], przywraca 15 SP",
+      "pl": "Jeśli na koniec tury trwa panika, na początku następnej tury panika ustaje, a Poczytalność wraca do 0\n\nGdy panika ustaje:\n- Zyskuje na następną turę: [Enhancement] 2, [Endurance] 2, [Agility] 1\n- Jeśli są przyzwane przez tę jednostkę jednostki, odzyskuje 15 pkt Poczytalności\n- Jeśli Hong Lu ma efekt [Obedient], odzyskuje 15 pkt Poczytalności",
       "kr_sha256": "576408aaae48960caa09bb5285176a1be22e5deb4d1ab0cf2bb60ba35319e6d4",
-      "en_sha256": "e93f647186f876c785997532da92ec2fa780ad75728fa42ae455c5d180a92574",
-      "origin": "ai"
+      "en_sha256": "e93f647186f876c785997532da92ec2fa780ad75728fa42ae455c5d180a92574"
     },
     "dataList[id=115203].name": {
       "pl": "Każda głowa rodu oddawała ciało Nieśmiertelnemu Robakowi i przejmowała jego wolę",
@@ -320,10 +291,9 @@
       "en_sha256": "ca0e32985b4f501c01a1dee286caac089b16d15a111af82d0211a10544b6bd1d"
     },
     "dataList[id=115204].desc": {
-      "pl": "HP nie spada poniżej 85%",
+      "pl": "HP nie spada poniżej 85% maks. HP",
       "kr_sha256": "929dbe04b0641646c7829423d470791374d737b37669ee76032e7069fc0fa1b5",
-      "en_sha256": "d60b1fdfa2c8e93a3979d461c89bfdf44ef745034c2758e77adc87f078db84d6",
-      "origin": "ai"
+      "en_sha256": "d60b1fdfa2c8e93a3979d461c89bfdf44ef745034c2758e77adc87f078db84d6"
     },
     "dataList[id=115204].name": {
       "pl": "-",
@@ -331,10 +301,9 @@
       "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
     },
     "dataList[id=115205].desc": {
-      "pl": "HP nie spada poniżej 65%",
+      "pl": "HP nie spada poniżej 65% maks. HP",
       "kr_sha256": "1b9de7b4a880ad1253f5cf98934c85ba8644c9ef136e69ecf88bf7738ce33583",
-      "en_sha256": "f79c20c1fefcb442efed0b175590b514301ec56ff7c48b063f8b241aa3fb7c0a",
-      "origin": "ai"
+      "en_sha256": "f79c20c1fefcb442efed0b175590b514301ec56ff7c48b063f8b241aa3fb7c0a"
     },
     "dataList[id=115205].name": {
       "pl": "-",
@@ -342,10 +311,9 @@
       "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
     },
     "dataList[id=115206].desc": {
-      "pl": "HP nie spada poniżej 50%",
+      "pl": "HP nie spada poniżej 50% maks. HP",
       "kr_sha256": "d917d5f8c577ff80e9cc4e98624e4222d7e6707df31a5e877f597cc63ad19df9",
-      "en_sha256": "aa8b9dd6a0ddbf030186af6885a32d186052dc941320c7111bb92759a0fc97a5",
-      "origin": "ai"
+      "en_sha256": "aa8b9dd6a0ddbf030186af6885a32d186052dc941320c7111bb92759a0fc97a5"
     },
     "dataList[id=115206].name": {
       "pl": "-",
@@ -353,10 +321,9 @@
       "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
     },
     "dataList[id=115207].desc": {
-      "pl": "przy 10+ nałożonym [Burst], otrzymuje +10% obrażeń\nprzy 5+ typach nałożonych negatywnych efektów, otrzymuje +10% obrażeń",
+      "pl": "Przy [Burst] o wartości co najmniej 10 otrzymywane obrażenia +10%\nPrzy co najmniej 5 negatywnych efektach otrzymywane obrażenia +10%",
       "kr_sha256": "fe887c47c3abf554b734eab9acfb8bdae91771ef6acc8ccdccad9e8fcaf23d3d",
-      "en_sha256": "ccbf6702520d52c82e9abc9fd92d252726b01420faa3e63ca5eefb6420a92b6f",
-      "origin": "ai"
+      "en_sha256": "ccbf6702520d52c82e9abc9fd92d252726b01420faa3e63ca5eefb6420a92b6f"
     },
     "dataList[id=115207].name": {
       "pl": "Złoto i jadeit na zewnątrz, zgniłe pakuły w środku",
@@ -364,10 +331,9 @@
       "en_sha256": "c0f9caebb45c10ff485002a6d375dd3fdb30e5732f1e747f2ecabe7ea80a350e"
     },
     "dataList[id=115208].desc": {
-      "pl": "przy 0 HP, Część Korpusu przechodzi w Przełamanie w następnej turze\nnastępnie zostaje wycięta, a Część Korpusu zyskuje 2 [Vulnerable]",
+      "pl": "Gdy HP spadnie do 0, część Tułów zostaje w następnej turze przełamana\nPotem trafia w stan Wyłuskania, a Tułów zyskuje: [Vulnerable] 2",
       "kr_sha256": "f0e6aea3441e336887b03f3ac3d59b0c7a526fda092c77f81ed004daa1b53048",
-      "en_sha256": "7900c5b850d6df13f237b0152def680a0dcc65292ddb56fe240293d3b05c0fc7",
-      "origin": "ai"
+      "en_sha256": "7900c5b850d6df13f237b0152def680a0dcc65292ddb56fe240293d3b05c0fc7"
     },
     "dataList[id=115208].name": {
       "pl": "Głowa rodu bez Nieśmiertelnego Robaka nie kiwnie palcem dla Hongyuan",
@@ -375,10 +341,9 @@
       "en_sha256": "7275437c9817140050fbd15ea58de294365e2ec8ebd6d156beb9faa1bd595efc"
     },
     "dataList[id=115209].desc": {
-      "pl": "HP nie spada poniżej 20%",
+      "pl": "HP nie spada poniżej 20% maks. HP",
       "kr_sha256": "0832a2d49e07e99f8ac60bc326f0d8393eb07314ab39492113645f862519dbdc",
-      "en_sha256": "6163f466baf68208339570a3823fdacdf0f2720959f749714c9a5c7164a79fa0",
-      "origin": "ai"
+      "en_sha256": "6163f466baf68208339570a3823fdacdf0f2720959f749714c9a5c7164a79fa0"
     },
     "dataList[id=115209].name": {
       "pl": "-",
@@ -386,10 +351,9 @@
       "en_sha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
     },
     "dataList[id=115301].desc": {
-      "pl": "dopóki ta jednostka żyje, Jia Mu zyskuje na Początku tury 200 Tarczy dla Korpusu i każdej Części",
+      "pl": "Dopóki ta jednostka żyje, na początku tury Jia Mu: korpus i wszystkie części zyskują 200 pkt Tarczy",
       "kr_sha256": "a865c9b373b625d3b24d91852944fd66e3beeed8566dbdcad84ac90f72c8eca9",
-      "en_sha256": "5044f74c72e525e449a9c066687a3a886bcf4208f423cdcea3d2ac9a93f3d36d",
-      "origin": "ai"
+      "en_sha256": "5044f74c72e525e449a9c066687a3a886bcf4208f423cdcea3d2ac9a93f3d36d"
     },
     "dataList[id=115301].name": {
       "pl": "Niebiańscy Starsi, spójrzcie na mnie!",
@@ -397,10 +361,9 @@
       "en_sha256": "d328e378a5e4e431db49373d9ab86bbc9ff01a6066c489ba4b41ce2501af4548"
     },
     "dataList[id=115302].desc": {
-      "pl": "dopóki ta jednostka żyje, uwięziona postać podlega następującym efektom:\n- staje się „unieruchomiona”\n- bonusy, HP i SP tej postaci nie mogą się zmieniać",
+      "pl": "Dopóki ta jednostka żyje, na uwięzioną postać działają poniższe efekty:\n- Nie może działać\n- Wzmocnienia, HP i Poczytalność nie są aktualizowane",
       "kr_sha256": "385a618726636bb8b6a01a6456038a9e187928812a38498772fe4801f42dd466",
-      "en_sha256": "f72b3208228df492c4d61f865a31752e0bcc66650418c54093c1e12a04488add",
-      "origin": "ai"
+      "en_sha256": "f72b3208228df492c4d61f865a31752e0bcc66650418c54093c1e12a04488add"
     },
     "dataList[id=115302].name": {
       "pl": "Powinność Drogocennego Jadeitu",
@@ -408,10 +371,9 @@
       "en_sha256": "3d38dc3cdb9b63267cd4f60ed4841ef6c97f50c3bd2260123399410f4ee4fbaa"
     },
     "dataList[id=115303].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, uwięziona postać wraca do walki w następnej turze.",
+      "pl": "Po pokonaniu tej jednostki uwięziona postać wraca do walki w następnej turze.",
       "kr_sha256": "13099a568629b43ee7afc7fa938873d21d3d8467e41826b621779cbda68ce047",
-      "en_sha256": "480557deb09a764062a1cf0784277c62ad43de421898e65d34aeeaae4320255b",
-      "origin": "ai"
+      "en_sha256": "480557deb09a764062a1cf0784277c62ad43de421898e65d34aeeaae4320255b"
     },
     "dataList[id=115303].name": {
       "pl": "Opuszczenie domu",
@@ -419,10 +381,9 @@
       "en_sha256": "8356983b07321db40ed23cfe8c3a3ef0ab12c18b6b873cb5588d8604e1310bdc"
     },
     "dataList[id=115304].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana przez Grzeszników, uruchamiają się następujące efekty:\n- wszyscy sojusznicy przywracają 10 SP; wszyscy sojusznicy zyskują 2 [AttackDmgUp] w następnej turze\n- nakłada 5 [Binding], 3 [AttackDown] i 5 [Vulnerable] na Jia Mu przez następne 2 tury\n- postać uwięziona w tej jednostce przywraca SP do 45. przy powrocie zyskuje 2 [Enhancement]\n- zyskuje po 3 zasobów E.G.O każdej Afinności",
+      "pl": "Gdy tę jednostkę pokonają Grzesznicy:\n- Wszyscy sojusznicy odzyskują 10 pkt Poczytalności; nakłada na następną turę: [AttackDmgUp] 2\n- Nakłada na Jia Mu na 2 następne tury: [Binding] 5, [AttackDown] 3, [Vulnerable] 5\n- Postać uwięziona w tej jednostce odzyskuje Poczytalność do 45. Po powrocie zyskuje: [Enhancement] 2\n- Zyskuje po 3 wszystkie zasoby E.G.O",
       "kr_sha256": "eed14b6aff03285499629115e46f75ad4fe6134ab85ba9efa440f974d136ad14",
-      "en_sha256": "f4879deed5935536def1eb5cd2cbc941c357275f1baddd25ff5c29e777fe0858",
-      "origin": "ai"
+      "en_sha256": "f4879deed5935536def1eb5cd2cbc941c357275f1baddd25ff5c29e777fe0858"
     },
     "dataList[id=115304].name": {
       "pl": "Odeprzeć zło, przywrócić prawość",
@@ -430,10 +391,9 @@
       "en_sha256": "fd8d64949c22dbda2557356d5e740edd49e7ab03761b2de476606e89ae7d4d26"
     },
     "dataList[id=115401].desc": {
-      "pl": "posiada efekt [SupremeEternalLife]",
+      "pl": "Ma efekt [SupremeEternalLife]",
       "kr_sha256": "d3d04cb0bdb6f16b0b81c9bb29ca741366defddccfe9fb2898bdfb96ae9cb00d",
-      "en_sha256": "caae287577c55ae3924f1d4eba70b56296199731227efed3905a161b283f1f71",
-      "origin": "ai"
+      "en_sha256": "caae287577c55ae3924f1d4eba70b56296199731227efed3905a161b283f1f71"
     },
     "dataList[id=115401].name": {
       "pl": "O, Najwyższy Nieśmiertelny Starszy",
@@ -441,10 +401,9 @@
       "en_sha256": "6dfb666aa8451ba74757f32ecb4477300536ecc2bb77941c84d8be3a2a9a4413"
     },
     "dataList[id=115402].desc": {
-      "pl": "HP nie spada poniżej 1\n\nprzy 1 HP, efekt [SupremeEternalLife] zmienia się w [ImperfectEternalLife]",
+      "pl": "HP nie spada poniżej 1\nGdy HP spadnie do 1, efekt [SupremeEternalLife] zmienia się w: [ImperfectEternalLife]",
       "kr_sha256": "241ffcbb29ffd551c846f16d1e0f5ea2e6a76bdba6dd75ae38171fd421710f6b",
-      "en_sha256": "c7dce9319d3f474e3be13ffdbe93d501ed41a7ec4dd575136a99ed6a142d4f3d",
-      "origin": "ai"
+      "en_sha256": "c7dce9319d3f474e3be13ffdbe93d501ed41a7ec4dd575136a99ed6a142d4f3d"
     },
     "dataList[id=115402].name": {
       "pl": "Wolni od starości i śmierci na wieki",
@@ -452,10 +411,9 @@
       "en_sha256": "a390734d331880f8fa0c96e20446334151a85b97f560b76b67e54ea8bb1fb970"
     },
     "dataList[id=115403].desc": {
-      "pl": "jeżeli przy otrzymaniu trafienia HP tej jednostki spadnie do 1, przywraca 10 SP Grzesznikowi, który ją zaatakował; następnie zyskuje 3 losowe zasoby E.G.O najsłabiej posiadanych Afinności Grzechu (uruchamia się 1 raz, dopóki ta jednostka żyje)",
+      "pl": "Gdy po przyjęciu ciosu HP spadnie do 1, atakujący Grzesznik odzyskuje 10 pkt Poczytalności i zyskuje 3 zasoby E.G.O losowego typu spośród tych, których brakuje (1 raz, dopóki ta jednostka żyje)",
       "kr_sha256": "53258cea2e4ac82a74678bcbac26feafd253ace934269e91ed1b8a7af3bfd984",
-      "en_sha256": "47502540c739d22765d4728590084036472be117f11697c9530199223a3966a8",
-      "origin": "ai"
+      "en_sha256": "47502540c739d22765d4728590084036472be117f11697c9530199223a3966a8"
     },
     "dataList[id=115403].name": {
       "pl": "Wiedza o nieśmiertelności",
@@ -463,10 +421,9 @@
       "en_sha256": "a4a9358a021d726c17c8bb431e6e608f25d5d31168dd6a1a105a71bc619b3f6b"
     },
     "dataList[id=117101].desc": {
-      "pl": "na Początku tury zyskuje 5 [Vulnerable]\nna koniec tury dostarcza [BulletPropellantSpecial] Lei Heng.\n\njeżeli ta jednostka zostanie zabita, nie dostarczy [BulletPropellantSpecial] Lei Heng, a Lei Heng zyska 1 [Vulnerable] i 1 [ParryingResultDown] w następnej turze",
+      "pl": "Na początku tury zyskuje: [Vulnerable] 5\nNa koniec tury dostarcza Lei Heng: [BulletPropellantSpecial].\n\nPo śmierci tej jednostki Lei Heng nie dostaje efektu [BulletPropellantSpecial] i w następnej turze zyskuje: [Vulnerable] 1, [ParryingResultDown] 1",
       "kr_sha256": "45d6313c8008e756329e7d015c0a7c637f74d5851d3383a1f0e14f26be41b988",
-      "en_sha256": "8530fe56ebeab00b196c34227b3773658e0c0612340cb870778d09f8b021414b",
-      "origin": "ai"
+      "en_sha256": "8530fe56ebeab00b196c34227b3773658e0c0612340cb870778d09f8b021414b"
     },
     "dataList[id=117101].name": {
       "pl": "Wsparcie dzikim tygrysim pociskiem",

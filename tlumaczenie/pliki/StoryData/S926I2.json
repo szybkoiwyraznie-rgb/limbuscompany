@@ -1,0 +1,139 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "<Ach, czy to nie ten, o którym mówiła Ezra…>",
+      "kr_sha256": "e08ff4514cebfd6e4524a2edd84d17032c719af42ddac78e4faec36d5f63e624",
+      "en_sha256": "d0b7863df6f5f047b388f3cda7620e2b7ef760463682a04783e2a7e6c9447cd9"
+    },
+    "dataList[id=11].content": {
+      "pl": "Vespa, jak się przedstawił, zmarszczył na chwilę brwi, zdziwiony moim tykaniem, po czym odwrócił wzrok i spojrzał na zegarek wyjęty zza pazuchy.",
+      "kr_sha256": "1d4a9dc1efc3ba3aac468f001ee26dc875201890c78442a3c45a8380c0d0ee1f",
+      "en_sha256": "20ea2ed43294be51a23f335343a9893f0156ac2a62674a459e61bb724410c33c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Miałem właściwie iść tam, gdzie jest pani szefowa…",
+      "kr_sha256": "bd5a64192ab3cc881d049942adf0fb89e87d1360b48ba3d84afaeef89dba9598",
+      "en_sha256": "f9183647b8668f0c6a83055b2802ae2e29c877b4b0d3edc1f406dfb7934d341b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale sytuacja wyglądała źle, więc uznałem, że lepiej będzie na chwilę wesprzeć państwa.",
+      "kr_sha256": "7d11a10ba5e0a5639ba7456589e81412c5db52d8afd8d2e440054c788e701504",
+      "en_sha256": "ef6092e04a673ba8c045b36722d9a95cb079af1489b5599f26b036150c54c02e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Radio milczy… U LCD też pewnie kiepsko, na pewno możesz tu zostać?",
+      "kr_sha256": "1fa3ef8d12982ab875bbdfddd4bb55bd31efae84d3e269e2a54e532ab8463dc7",
+      "en_sha256": "54cde8b72d51dd8ca15a096ffad5dd13236eb5e2e54fa75c0b3c90d3cc0631be"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pani szefowa zawsze mi powtarza, żebym myślał i decydował sam.",
+      "kr_sha256": "325751303e543389463fe250023c8841e510d30260fa8bfc201adb2f30883a6d",
+      "en_sha256": "0a8abfc2faa69765c8ab30bc49ac34445eb4629e4efb049776c26999bfb6e6aa"
+    },
+    "dataList[id=16].content": {
+      "pl": "Więc będzie dobrze. Nie jest kimś, kto łatwo da się pokonać oficerowi Palców.",
+      "kr_sha256": "2fb2e675cb751b041413eccc26554e0addf1af2f15a15d3897af988bf8a66f91",
+      "en_sha256": "44388b258da07020655a2f26480ea81ee0b6137067330dabc0b316343d9cdbcc"
+    },
+    "dataList[id=17].content": {
+      "pl": "Są dwie. Którą mam wziąć na siebie?",
+      "kr_sha256": "febda6db69ab6d5c610b3cc96ce50e98709b0a25213aceff8a7adf7dfce6d742",
+      "en_sha256": "d50eae40ae0c4d3b348080a6ad8bc3722548239ba1c4f302cf32d0449e934883"
+    },
+    "dataList[id=18].content": {
+      "pl": "Najpierw tę okularnicę. Używa E.G.O, irytujące.",
+      "kr_sha256": "dd4bf4cce5526e5c84123c1735dea4c8022b5a1c81c412c6ad79d41bfafe54eb",
+      "en_sha256": "5e6d68bb59f48aadb4396192cdd13dda00f022d6e70dd8ffe4a9849e79138649"
+    },
+    "dataList[id=19].content": {
+      "pl": "Eee… M-mogłaby pani mówić do mnie po imieniu, a nie “okularnico”?",
+      "kr_sha256": "51de9c4a51c106fd172ca9eb3fd99c360e5e66a62af1f151b09561f69bfc3a6d",
+      "en_sha256": "c3803d915ef15c5ed00667acdaebdda4a03e0bfa38bde02c9c858b6b35766290"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdybyśmy się kiedyś spotkali, chciałem przywitać się bardziej uprzejmie.",
+      "kr_sha256": "c02b289efc4e388d2e13df68395bb508a8122c0de60b61ca50815d16bb2c0c26",
+      "en_sha256": "3f2d93dfe443646468810232be425f43ea23c56bf0cea29e6613a7783c5bb9bd"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Czy większość intruzów jest na podobnym poziomie?",
+      "kr_sha256": "e45c961eeb13d5e0561228ded52504e3d9ba52a1bcda7a8fc49b794f71763769",
+      "en_sha256": "4967f82e2cc2321187f294344ab205a8e737b444a3919fc651f76f9422564474"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak. Na podobnym albo wyższym.",
+      "kr_sha256": "e75a8f07706b459764f41bc893934ccc05469803e8825c79abbedbe8e3963511",
+      "en_sha256": "fc1f3c6e8c63524dd3f80ddc6b3a4067bcf338037f425d443dd527a708ba9f6f"
+    },
+    "dataList[id=22].content": {
+      "pl": "Niestety muszę cofnąć to, co powiedziałem przed chwilą. Zaczynam podejrzewać, że pani szefowa nie wytrzyma tak długo, jak sądziłem.",
+      "kr_sha256": "aff7b2fd2c1698fca623871275796a575198282edb7411ca2ac50ab5d8d7b573",
+      "en_sha256": "0d5438a6b11b105d9515b4267ff35aee90d9b9a9b93ccd17acc4701ac8ecffcc"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jak zwykle, ale najwyraźniej sytuacja nie jest zwyczajna. Szybko tu uporządkuję… i wrócę do zespołu LCD.",
+      "kr_sha256": "40a6afe64c581a4ae21b891f12bb6c54c0d09e58d6c00a8dbc2768bd0e5628ba",
+      "en_sha256": "f2938757a509d7f763ac7612fcff8df86e06c07ff3357fc7402150e3400fa981"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ha. Już za to będziemy ci wdzięczni.",
+      "kr_sha256": "39bb6526b5d33f0a4a8ce92d9eea79a48a2f8b4c33d42c9ad06110410c35d397",
+      "en_sha256": "255fe098cee1cd7680c171ce24ac2bc85e876396fb32f4bd2fb77730568ef4f1"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ojciec Małego Palca wciąż przyglądała się nam bez ruchu.",
+      "kr_sha256": "715fe5745be5e64601ace2c9791f75557a01dbe4b1b471f295e09313d79bc6d5",
+      "en_sha256": "d39a8ebbb773b8f4ce30d46c74153c918bf75df8bd8dabf41779e2169bb0a20b"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie pomagała Sorze ani nie szukała innej drogi ucieczki.",
+      "kr_sha256": "b9fc26571a6303b16c50b9498ab99ec091a14b69956e1d7ce62d57205df22c2f",
+      "en_sha256": "6692973102ab99a20bbe4ece7383f4c97b1d4a3567916ce7eead2bff86beea46"
+    },
+    "dataList[id=28].content": {
+      "pl": "Po prostu stała z pękiem Złotych Gałęzi w rękach i patrzyła.",
+      "kr_sha256": "0aeba301ab7adc9421cbe9df56d90a5b720094ebba3dd077a77d5d705381acdd",
+      "en_sha256": "60d4cec41e4a95c4e959d29ff74b33f0629a429ab02a381c9f9cfa33497d685f"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pierwsze wrażenie przy poznaniu jest przecież najważniejsze.",
+      "kr_sha256": "79c40d24eb6eb62ea52e8c40503f4a33cab5c255bc9737c247285baa6f8aeef1",
+      "en_sha256": "007ab3960fe4bded1a5a8bbd82db4849274fb2fab39f814572dd98a38b1ed762"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Ojej.",
+      "kr_sha256": "969448db3af410918aca59b5f3478616ec6d30fbb947b2a48039ffa4e25c5aec",
+      "en_sha256": "8b6b8a11878a6b6c021da0555ea8136b65f8688bfd38b95e321de268a9d31bc8"
+    },
+    "dataList[id=5].content": {
+      "pl": "Od strony, z której przyleciała broń, wyłoniła się sylwetka.",
+      "kr_sha256": "ad433d7d55c8cd05638f9dcd0119ef97b7d2c9b98c3faef24674acae3a9491c6",
+      "en_sha256": "5a9746b8207b1c1251b4de6cb7fe691b45b0a84f472af7c13f5e444c6925c8d3"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ów człowiek wszedł, strzepując kurz z płaszcza, z taką swobodą, jakby nic z tego go nie dotyczyło…",
+      "kr_sha256": "cea5426ced7480eced5ca92062d6299df2bfa84576cb1d16aa19301a30ea4c8a",
+      "en_sha256": "29d513063f65e2b58a370a35540e5b504e8a412a4caec7f80c797db342d7dbed"
+    },
+    "dataList[id=7].content": {
+      "pl": "…ale zanim dotarł do nas huk, harpun już wbił Sorę gdzieś poza skraj mojego pola widzenia.",
+      "kr_sha256": "f39ae8621aa3dd26351137f67bb79a0cfdaf780197203281a97c7e21151adcd3",
+      "en_sha256": "57e9fc454840df1596e62969daa5b5d12d77e39f6ac3f1e91eed2bbf89558fc0"
+    },
+    "dataList[id=8].content": {
+      "pl": "Niestety sytuacja nie zostawia miejsca na uprzejmości. Dlatego przedstawię się krótko.",
+      "kr_sha256": "37dacc6f3606fc847e8789558d0406d321c1aae066e8bfb6607258224f35d0f6",
+      "en_sha256": "fa5e999bc9c9bfbc2bce78df42142d9ad7c214121bf817c7676afca366e3df23"
+    },
+    "dataList[id=9].content": {
+      "pl": "Vespa Crabro, LCD.",
+      "kr_sha256": "0318dedfad38fa8f5970701cbca4571599b2eea667b274a5fb6f47ce752726d9",
+      "en_sha256": "63166e15d1a60621e4cad31eb44454b6a344f076b850280423c4fd8b4e86625b"
+    }
+  }
+}

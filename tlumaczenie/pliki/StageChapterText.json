@@ -288,14 +288,12 @@
     "dataList[id=chapter_n_9128].chapter": {
       "pl": "Canto X",
       "kr_sha256": "e6760f2b2d15a9bd35ff755b7caafe34c9fc36f4a76af5d30fc9cb226382f9ff",
-      "en_sha256": "60ad51a3d5f4ec428c18b4fd8d980574dd47d0e1de514cb0ba77ac304f8c8b97",
-      "origin": "ai"
+      "en_sha256": "60ad51a3d5f4ec428c18b4fd8d980574dd47d0e1de514cb0ba77ac304f8c8b97"
     },
     "dataList[id=chapter_n_9128].chaptertitle": {
       "pl": "Obserwowany",
       "kr_sha256": "c0094939f0969989a8a4d4dd8b31c8cd981f8649b6def1fa056c87139008c04a",
-      "en_sha256": "a80f41906f3970e18ed3ee75700112b2ad0ad8d66314d4d137384ab462c014d0",
-      "origin": "ai"
+      "en_sha256": "a80f41906f3970e18ed3ee75700112b2ad0ad8d66314d4d137384ab462c014d0"
     },
     "dataList[id=chapter_n_9128].company": {
       "pl": "N Corp.",
@@ -303,10 +301,9 @@
       "en_sha256": "e732e5e1c63c6107c2c36692a7cc4319f6d9821244bee533d33a41d3c7b9f8bb"
     },
     "dataList[id=chapter_p_9019].area": {
-      "pl": "Dystrykt 16",
+      "pl": "Dzielnica 16",
       "kr_sha256": "935a270155e207f2af0527834ae3d0aa5bc5fe58dae9415d28f26e126ff0afe3",
-      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd",
-      "origin": "ai"
+      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd"
     },
     "dataList[id=chapter_p_9019].chaptertitle": {
       "pl": "Piąta Noc Walpurgii",
@@ -316,8 +313,7 @@
     "dataList[id=chapter_p_9019].company": {
       "pl": "P Corp.",
       "kr_sha256": "0299ef852b9a4aea449e47984064eb01f295cfecc77d6272bc73e36accd98c2d",
-      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7",
-      "origin": "ai"
+      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7"
     },
     "dataList[id=chapter_p_9020].area": {
       "pl": "Dystrykt 8",
@@ -335,10 +331,9 @@
       "en_sha256": "bd76a3abbcb85aef4c47b885f3556d273fbb830b1cf59fe956fdce38765b713d"
     },
     "dataList[id=chapter_p_9111].area": {
-      "pl": "Dystrykt 16",
+      "pl": "Dzielnica 16",
       "kr_sha256": "935a270155e207f2af0527834ae3d0aa5bc5fe58dae9415d28f26e126ff0afe3",
-      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd",
-      "origin": "ai"
+      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd"
     },
     "dataList[id=chapter_p_9111].chaptertitle": {
       "pl": "Czwarta Noc Walpurgii",
@@ -348,14 +343,12 @@
     "dataList[id=chapter_p_9111].company": {
       "pl": "P Corp.",
       "kr_sha256": "0299ef852b9a4aea449e47984064eb01f295cfecc77d6272bc73e36accd98c2d",
-      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7",
-      "origin": "ai"
+      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7"
     },
     "dataList[id=chapter_p_9114].area": {
-      "pl": "Dystrykt 16",
+      "pl": "Dzielnica 16",
       "kr_sha256": "935a270155e207f2af0527834ae3d0aa5bc5fe58dae9415d28f26e126ff0afe3",
-      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd",
-      "origin": "ai"
+      "en_sha256": "e91dfe901cbc6bd24ebf8084ac4d164f062843a6326381e2b3d5dbf1cdcc2afd"
     },
     "dataList[id=chapter_p_9114].chapter": {
       "pl": "Intervallo V",
@@ -370,8 +363,7 @@
     "dataList[id=chapter_p_9114].company": {
       "pl": "P Corp.",
       "kr_sha256": "0299ef852b9a4aea449e47984064eb01f295cfecc77d6272bc73e36accd98c2d",
-      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7",
-      "origin": "ai"
+      "en_sha256": "43d45e7fcdae248db900bdcdd11286d9841108964df69e34575ebcd0af63e8e7"
     },
     "dataList[id=chapter_t_106].area": {
       "pl": "Dystrykt 20",

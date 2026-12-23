@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Jak w kinie, w którym zgasło światło… wszędzie jest ciemno.",
+      "kr_sha256": "e1d173c091aca27f5321e4d522e97d4404d355452bcc3eeda7734d5e5e3e2e55",
+      "en_sha256": "7f119a7b8100d409eb583c938123caab0c8dcc02f1ec1d180a6a2f38057c5b98"
+    },
+    "dataList[id=1].content": {
+      "pl": "I dopiero teraz wyraźnie to czuję. Złota Gałąź jest na zewnątrz, a jednocześnie w środku.",
+      "kr_sha256": "7742ad3abb4017c149f27f0bcbe8336d77f8743737aae8c58fadd84494618270",
+      "en_sha256": "326dec9369c519619866109ba1f9be39a53857ae7d4223690033e07c845efe5f"
+    },
+    "dataList[id=2].content": {
+      "pl": "To miejsce nie istnieje naprawdę, ale z doskonałego lustrzanego odbicia… sączy się to samo światło.",
+      "kr_sha256": "c1a46e3249fe81e02ec68c97bd7ca7f7a649f4f65274b68f726bafae55739f82",
+      "en_sha256": "2244c910f59533a956b68ca0367ce59712b022fe4134e8548f8c6feddfdcf647"
+    },
+    "dataList[id=3].content": {
+      "pl": "I… słońce, światło słoneczne, praży z góry.",
+      "kr_sha256": "d46fa5a275358c1a38e13d135c5acaaa9cba837c6a16853a16472f931d189ea6",
+      "en_sha256": "ffb771ea773c797bfe458c5514c84d1eba3e4caa52620633fb7d871779b33fb5"
+    },
+    "dataList[id=4].content": {
+      "pl": "<color=#bf1a42>…Ciekawe. Jeszcze nie jesteś Olbrzymem… a już odciskasz w tym domu towarowym swoją wolę.</color>",
+      "kr_sha256": "bba0fc62a4189f6d649595cf9bde24aa5478bc038b6aaa0d8cc3c547a05d7947",
+      "en_sha256": "2ef1345df188cdcbdf083556725ea336ebdcced4225368d27cebba23565fa2fc"
+    },
+    "dataList[id=5].content": {
+      "pl": "<color=#bf1a42>Ale, ma puce, nawet jeśli to zrobisz…</color>",
+      "kr_sha256": "35d3eebe7a6c425a6289b9ff96f2ff31b934db84a47a0ca5160f236494c83fca",
+      "en_sha256": "8d81de86c783431a095d3f30f21ffa1094a4d652811d377f0cb824ad02aceb76"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jeanne, teraz nie to, co w twojej głowie…",
+      "kr_sha256": "03c243e67a162d624ea7ceb0817e86c9274687a98090a5bfd5a5065a6f8d3f50",
+      "en_sha256": "ee143d6ace12a84d58f0083bc53f08c9bf2a80a2c2cd08cc8e200e3156cb7e65"
+    },
+    "dataList[id=7].content": {
+      "pl": "tylko to, co czujesz w środku.",
+      "kr_sha256": "57d9e3874e2e10b39cb08b9b01756af953f5bd0033131d680058fda94b28bc2a",
+      "en_sha256": "b15619815828a28deb245992dd585bea66debd1b4b14000b99c44f7d476571a4"
+    },
+    "dataList[id=8].content": {
+      "pl": "To musisz powiedzieć.",
+      "kr_sha256": "b1653d9b5a38b63c28277ab035ea778a1c0124d30ac30ab7dcf7257977ddd824",
+      "en_sha256": "263bf5cf30138ed8b2c7a563daf407c766de7a9fca31e019c2238cfa7274370b"
+    },
+    "dataList[id=9].content": {
+      "pl": "<color=#bf1a42>…</color>",
+      "kr_sha256": "df60ef5509811cdf77a659bb46a06fab26f42cc8d7cd18b5aea47c3e43cec165",
+      "en_sha256": "1edc4c41ba6482faa9e35a175215c85c7eaa4491bfe83b4de3f113727c93df82"
+    }
+  }
+}

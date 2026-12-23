@@ -292,7 +292,7 @@ A może… to, czym jest ta Biblioteka…
 **Dante:** Nie ma wyjścia…
 Rozmyślania trzeba na chwilę odłożyć i zająć się resztą.
 
-### Etap 4 · Nieproszony gość
+### Etap 4 · Nieproszony Gość
 
 *Miejsce: Na pokładzie Mephistophelesa*
 

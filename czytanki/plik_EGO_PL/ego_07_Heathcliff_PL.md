@@ -16,24 +16,24 @@
 
 ## Katalog E.G.O
 
-| Karta                   | Podtytuł                          |
-| ----------------------- | --------------------------------- |
-| Worek na Zwłoki         | Podstawowe E.G.O Heathcliffa      |
-| Słup Telegraficzny      | Wyłączny Sprzęt E.G.O Heathcliffa |
-| AEDD                    | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Pustka jest formą       | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Holiday                 | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Więzy                   | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Złowieszcza Kula        | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Przechylona Bezwładność | Wyłączny Sprzęt E.G.O Heathcliffa |
-| Zameldowanie            | Wyłączny Sprzęt E.G.O Heathcliffa |
+| Karta                   | Podtytuł                 |
+| ----------------------- | ------------------------ |
+| Worek na Zwłoki         | Bazowe E.G.O: Heathcliff |
+| Słup Telegraficzny      | E.G.O: Heathcliff        |
+| AEDD                    | E.G.O: Heathcliff        |
+| Pustka jest formą       | E.G.O: Heathcliff        |
+| Holiday                 | E.G.O: Heathcliff        |
+| Więzy                   | E.G.O: Heathcliff        |
+| Złowieszcza Kula        | E.G.O: Heathcliff        |
+| Przechylona Bezwładność | E.G.O: Heathcliff        |
+| Zameldowanie            | E.G.O: Heathcliff        |
 
 ## Karty
 
 ### Worek na Zwłoki
 ZAYIN · Standard
 
-*Podstawowe E.G.O Heathcliffa*
+*Bazowe E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -51,24 +51,24 @@ ZAYIN · Standard
 |          1 | Zazdrość | Hit |         13 |         +9 |      1 |           +3 |    1 |
 |          3 | Zazdrość | Hit |         15 |         +9 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Trafienie Awersem] Zyskuje 2 Pośpiechu w następnej turze
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Przyspieszenie 2
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Przyspieszenie 3
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu  
-Moneta 1: [Przy Zabiciu] następnej tury zyskuje 2 [Wzrost Mocy Ataku]
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Przyspieszenie 3  
+Moneta 1: [Po zabiciu wroga] Zyskuje na następną turę: Wzrost Mocy Ataku 2
 
 #### Pasywka: Przekora
 
-jeżeli inny sojusznik pokonuje wroga, na początku następnej tury zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] (maks. 3)
+Gdy inny sojusznik zabije wroga, na początku następnej tury zyskuje: Wzrost Mocy Ataku 1, Przyspieszenie 1 (maks. 3)
 
 ### Słup Telegraficzny
 HE · Zaułkowy Pies Stróżujący · Season 1: Orientation
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -81,16 +81,16 @@ HE · Zaułkowy Pies Stróżujący · Season 1: Orientation
 |          1 | Zazdrość | Penetrate |         29 |        −12 |      1 |           +3 |    3 |
 |          3 | Zazdrość | Penetrate |         33 |        −12 |      1 |           +3 |    3 |
 
-*Od ulepszenia 1:* zużywa 5 Licznika [Ładunek], by zyskać +3 Mocy Umiejętności  
-Moneta 1: [Trafienie Rewersem] zyskuje +3 Licznika [Ładunek]
+*Od ulepszenia 1:* Zużywa: Ładunek (licznik 5), by zyskać moc umiejętności +3  
+Moneta 1: [Przy trafieniu reszką] Zyskuje: Ładunek (licznik +3)
 
-*Od ulepszenia 3:* [Przy Użyciu] zyskuje Licznika [Ładunek] równe Rezonansowi Zazdrości  
-zużywa 5 Licznika [Ładunek], by zyskać +3 Mocy Umiejętności  
-Moneta 1: [Trafienie Rewersem] zyskuje +5 Licznika [Ładunek]
+*Od ulepszenia 3:* [Przy użyciu] Licznik Ładunku rośnie o rezonans Zazdrości  
+Zużywa: Ładunek (licznik 5), by zyskać moc umiejętności +3  
+Moneta 1: [Przy trafieniu reszką] Zyskuje: Ładunek (licznik +5)
 
-*Od ulepszenia 4:* [Przy Użyciu] zyskuje Licznik [Ładunek] równy Rezonansowi Zazdrości  
-za każde 5 zużytych Licznika [Ładunek] +3 Mocy Umiejętności (maks. 12)  
-Moneta 1: [Trafienie Rewersem] zyskuje +5 Licznika [Ładunek]
+*Od ulepszenia 4:* [Przy użyciu] Licznik Ładunku rośnie o rezonans Zazdrości  
+Za każde zużyte 5 licznika Ładunku: moc umiejętności +3 (maks. 12)  
+Moneta 1: [Przy trafieniu reszką] Zyskuje: Ładunek (licznik +5)
 
 #### Erozja: Słup Telegraficzny
 
@@ -99,31 +99,31 @@ Moneta 1: [Trafienie Rewersem] zyskuje +5 Licznika [Ładunek]
 |          1 | Zazdrość | Penetrate |         35 |        −21 |      1 |           +3 |    3 |
 |          3 | Zazdrość | Penetrate |         39 |        −21 |      1 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-zużywa wszystkie Liczniki [Ładunek], by zyskać +6 Mocy Umiejętności  
-Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
+Zużywa cały licznik Ładunku, by zyskać moc umiejętności +6  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Podatność 3
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przy Użyciu] zyskuje Licznika [Ładunek] równe Rezonansowi Zazdrości  
-zużywa wszystkie Liczniki [Ładunek], by zyskać +10 Mocy Umiejętności  
-Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
+[Przy użyciu]Licznik Ładunku rośnie o rezonans Zazdrości  
+Zużywa cały licznik Ładunku, by zyskać moc umiejętności +10  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Podatność 3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przy Użyciu] zyskuje Licznika [Ładunek] równe Rezonansowi Zazdrości  
-zużywa wszystkie Liczniki [Ładunek], by zyskać +15 Mocy Umiejętności  
-Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
+[Przy użyciu]Licznik Ładunku rośnie o rezonans Zazdrości  
+Zużywa cały licznik Ładunku, by zyskać moc umiejętności +15  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Podatność 3
 
 #### Pasywka: Ryk
 
-przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zazdrości w tej turze / 2) Licznika [Ładunek]
+Po zabiciu wroga licznik Ładunku +(pełny rezonans Zazdrości w tej turze / 2)
 
 ### AEDD
 TETH · Skolopendra Porażająca · Season 2: Reminiscence
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -138,13 +138,13 @@ TETH · Skolopendra Porażająca · Season 2: Reminiscence
 |          3 | Przygnębienie | Hit |         22 |         +7 |      1 |           +0 |    1 |
 |          4 | Przygnębienie | Hit |         22 |         +7 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje +1 Licznika [Ładunek] za każde 10% brakującego HP (maks. 5)  
-zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Paraliżu
+*Od ulepszenia 1:* [Przed atakiem] Licznik Ładunku +1 za każde 10% utraconego HP (maks. 5)  
+W następnej turze zyskuje Przyspieszenie 2  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 3
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje +1 Licznika [Ładunek] za każde 10% brakującego HP (maks. 7)  
-zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Paraliż] i 1 Kruchości Przygnębienia
+*Od ulepszenia 3:* [Przed atakiem] Licznik Ładunku +1 za każde 10% utraconego HP (maks. 7)  
+W następnej turze zyskuje Przyspieszenie 2  
+Moneta 1: [Przy trafieniu] Nakłada: Paraliż 3, Podatność na Przygnębienie 1
 
 #### Erozja: AEDD
 
@@ -153,37 +153,37 @@ Moneta 1: [Przy Trafieniu] nakłada 3 [Paraliż] i 1 Kruchości Przygnębienia
 |          1 | Przygnębienie | Hit |         26 |         −7 |      1 |           +2 |    1 |
 |          3 | Przygnębienie | Hit |         29 |         −7 |      1 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje +1 Licznika [Ładunek] za każde 10% brakującego HP (maks. 5)  
-zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładunek], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładunek] x 1,5)% zadanych obrażeń (maks. 30%)  
-Moneta 1: [Trafienie Rewersem] na koniec ataku zużywa 10% Maks. HP, zyskując +7 Licznika [Ładunek]
+[Przed atakiem] Licznik Ładunku +1 za każde 10% utraconego HP (maks. 5)  
+W następnej turze zyskuje Przyspieszenie 2  
+Moneta 1: [Przy trafieniu] Zużywa cały licznik Ładunku i zadaje dodatkowe obrażenia od Przygnębienia równe (zużyty licznik Ładunku x 1,5)% zadanych obrażeń (maks. 30%)  
+Moneta 1: [Przy trafieniu reszką] Po ataku traci HP równe 10% maks. HP i zyskuje: Ładunek (licznik +7)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje +1 Licznika [Ładunek] za każde 10% brakującego HP (maks. 7)  
-zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładunek], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładunek] x 2,5)% zadanych obrażeń (maks. 50%)  
-Moneta 1: [Trafienie Rewersem] na koniec ataku zużywa 10% Maks. HP, zyskując +10 Licznika [Ładunek]
+[Przed atakiem] Licznik Ładunku +1 za każde 10% utraconego HP (maks. 7)  
+W następnej turze zyskuje Przyspieszenie 2  
+Moneta 1: [Przy trafieniu] Zużywa cały licznik Ładunku i zadaje dodatkowe obrażenia od Przygnębienia równe (zużyty licznik Ładunku x 2,5)% zadanych obrażeń (maks. 50%)  
+Moneta 1: [Przy trafieniu reszką] Po ataku traci HP równe 10% maks. HP i zyskuje: Ładunek (licznik +10)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje +1 Licznika [Ładunek] za każde 10% brakującego HP (maks. 7)  
-zyskuje 2 [Pośpiech] następnej tury  
-Moneta 1: [Przy Trafieniu] zużywa wszystkie Liczniki [Ładunek], zadając dodatkowe obrażenia Przygnębienia równe (zużyty Licznik [Ładunek] x 2,5)% zadanych obrażeń (maks. 50%)  
-Moneta 1: [Koniec Ataku] zużywa wszystkie Liczniki [Ładunek]  
-Moneta 1: [Koniec Ataku Rewersem] zużywa 10% Maks. HP, zyskując +10 Licznika [Ładunek]
+[Przed atakiem] Licznik Ładunku +1 za każde 10% utraconego HP (maks. 7)  
+W następnej turze zyskuje Przyspieszenie 2  
+Moneta 1: [Przy trafieniu] Zużywa cały licznik Ładunku i zadaje dodatkowe obrażenia od Przygnębienia równe (zużyty licznik Ładunku x 2,5)% zadanych obrażeń (maks. 50%)  
+Moneta 1: [Po ataku] Zużywa cały licznik Ładunku  
+Moneta 1: [Po ataku reszką] Traci HP równe 10% maks. HP i zyskuje: Ładunek (licznik +10)
 
 #### Pasywka: Nerwowe wyładowanie
 
-przy trafieniu zużywa 1 Licznika [Ładunek], by odzyskać 2,5% HP  
-przy trafieniu przy HP niższym niż 40% najpierw zyskuje +1 Licznika [Ładunek], a następnie uruchamia efekt leczenia (Licznik [Ładunek] może wzrosnąć maks. o 10 na turę)
+Po przyjęciu ciosu zużywa 1 licznika Ładunku i odzyskuje HP równe 2,5% maks. HP  
+Jeśli po przyjęciu ciosu HP jest poniżej 40%, najpierw licznik Ładunku rośnie o 1, a potem działa leczenie (w ten sposób licznik może wzrosnąć maks. o 10 na turę)
 
 ### Pustka jest formą
 HE · Moja Postać Się Opróżnia · Standard
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -197,16 +197,16 @@ HE · Moja Postać Się Opróżnia · Standard
 |          1 | Żądza  | Hit |         18 |         +8 |      1 |           −1 |    2 |
 |          3 | Żądza  | Hit |         18 |         +8 |      1 |           −1 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Spadku Mocy Ataku  
-Moneta 1: [Koniec Ataku] odzyskuje 12 SP dla 4 innych sojuszników z najniższym SP
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 1  
+Moneta 1: [Po ataku] 4 innych sojuszników z najniższą Poczytalnością odzyskuje po 12 pkt Poczytalności
 
-*Od ulepszenia 3:* [Przed Atakiem] przy SP 15+ Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury  
-Moneta 1: [Koniec Ataku] odzyskuje 17 SP dla 4 innych sojuszników z najniższym SP
+*Od ulepszenia 3:* [Przed atakiem] Jeśli Poczytalność wynosi co najmniej 15: waga ataku +1  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 2  
+Moneta 1: [Po ataku] 4 innych sojuszników z najniższą Poczytalnością odzyskuje po 17 pkt Poczytalności
 
-*Od ulepszenia 4:* [Przed Atakiem] przy SP 15+ Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury  
-Moneta 1: [Koniec Ataku] odzyskuje 25 SP dla 4 innych sojuszników z najniższym SP
+*Od ulepszenia 4:* [Przed atakiem] Jeśli Poczytalność wynosi co najmniej 15: waga ataku +2  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 2  
+Moneta 1: [Po ataku] 4 innych sojuszników z najniższą Poczytalnością odzyskuje po 25 pkt Poczytalności
 
 #### Erozja: Pustka jest formą
 
@@ -215,39 +215,39 @@ Moneta 1: [Koniec Ataku] odzyskuje 25 SP dla 4 innych sojuszników z najniższym
 |          1 | Żądza  | Hit |         33 |        −15 |      1 |           −1 |    2 |
 |          3 | Żądza  | Hit |         33 |        −15 |      1 |           −1 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Obrony] na 1 losowego innego sojusznika  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 2 zwiększenia Poziomu Obrony.  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 zwiększenia zadawanych obrażeń.
+Moneta 1: [Przy trafieniu] Nakłada na 1 innego sojusznika: Spadek Poziomu Obrony 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 2.  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Obrażeń 1.
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy SP -15 lub niższym Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Obrony] na 1 losowego innego sojusznika  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 2 zwiększenia Poziomu Obrony.  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 zwiększenia zadawanych obrażeń.  
-Moneta 1: [Trafienie Rewersem] odzyskuje 4 SP
+[Przed atakiem] Jeśli Poczytalność wynosi -15 lub mniej: waga ataku +1  
+Moneta 1: [Przy trafieniu] Nakłada na 1 innego sojusznika: Spadek Poziomu Obrony 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 2.  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Obrażeń 1.  
+Moneta 1: [Przy trafieniu reszką] Odzyskuje 4 pkt Poczytalności
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy SP -15 lub niższym Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Obrony] na 1 losowego innego sojusznika  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 2 zwiększenia Poziomu Obrony.  
-Moneta 1: [Przy Trafieniu] następnej tury zyskuje 1 zwiększenia zadawanych obrażeń.  
-Moneta 1: [Trafienie Rewersem] odzyskuje 4 SP  
-Moneta 1: [Trafienie Rewersem] nakłada 1 [Wrażliwość]
+[Przed atakiem] Jeśli Poczytalność wynosi -15 lub mniej: waga ataku +2  
+Moneta 1: [Przy trafieniu] Nakłada na 1 innego sojusznika: Spadek Poziomu Obrony 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Poziomu Obrony 2.  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Obrażeń 1.  
+Moneta 1: [Przy trafieniu reszką] Odzyskuje 4 pkt Poczytalności  
+Moneta 1: [Przy trafieniu reszką] Nakłada: Podatność 1
 
 #### Pasywka: Medytacja zen
 
-przy dochodzeniu do siebie z Przełamania Maks. HP tej jednostki rośnie o 15% bazowych Maks. HP Tożsamości.  
-następnie odzyskuje 15% aktualnych Maks. HP; przy HP niższym niż 30% aktualnych Maks. HP odzyskuje zamiast tego 25%.  
-(uruchamia się maks. 3 razy na walkę. na koniec walki Maks. HP wraca do wartości bazowej, a aktualne HP zostaje dostosowane do procentowego HP z chwili zakończenia walki.)
+Po wyjściu ze stanu przełamania maks. HP rośnie o 15% bazowych maks. HP Tożsamości.  
+Następnie odzyskuje HP równe 15% obecnych maks. HP. Jeśli obecne HP jest poniżej 30% obecnych maks. HP, odzyskuje zamiast tego 25%.  
+(Maks. 3 razy na etap. Po zakończeniu etapu wzrost maks. HP znika, a obecne HP dopasowuje się do procentu HP z tej chwili.)
 
 ### Holiday
 ZAYIN · Sandolph · Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -256,52 +256,50 @@ ZAYIN · Sandolph · Season 3: Bon Voyage [Cud w Dystrykcie 20]
 
 #### Przebudzenie: Holiday
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Hit |         17 |         +8 |      1 |           +0 |    1 |
-|          4 | Obżar. | Hit |         17 |         +8 |      1 |           +0 |    2 |
+| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Hit |         17 |         +8 |      1 |           +0 |    1 |
+|          4 | Obżarstwo | Hit |         17 |         +8 |      1 |           +0 |    2 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 5)
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 5 razy)  
-Moneta 1: [Przy Zabiciu] następnej tury losowo wybrany z efektów: 1 Licznika Równowagi, 1 Licznika [Ładunek], 1 Pośpiechu, 1 zwiększenia Poziomu Ataku lub 1 zwiększenia Poziomu Obrony zostaje nałożony na 2 losowych sojuszników
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu orłem] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 5)  
+Moneta 1: [Po zabiciu wroga] Nakłada na następną turę na 2 losowych sojuszników 1 losowy efekt: licznik Oddechu 1, licznik Ładunku 1, Przyspieszenie 1, Wzrost Poziomu Ataku 1 lub Wzrost Poziomu Obrony 1
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)  
-Moneta 1: [Przy Zabiciu] następnej tury losowo wybrany 1 z efektów: 2 Licznika Równowagi, 2 Licznika [Ładunek], 2 Pośpiechu, 2 zwiększenia Poziomu Ataku lub 2 zwiększenia Poziomu Obrony zostaje nałożony na 2 losowych sojuszników
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 7)  
+Moneta 1: [Po zabiciu wroga] Nakłada na następną turę na 2 losowych sojuszników 1 losowy efekt: licznik Oddechu 2, licznik Ładunku 2, Przyspieszenie 2, Wzrost Poziomu Ataku 2 lub Wzrost Poziomu Obrony 2
 
 #### Erozja: Holiday
 
-| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Hit |         25 |        −10 |      1 |           +0 |    1 |
-|          3 | Obżar. | Hit |         25 |        −10 |      1 |           +0 |    2 |
+| Ulepszenie | Grzech    | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Hit |         25 |        −10 |      1 |           +0 |    1 |
+|          3 | Obżarstwo | Hit |         25 |        −10 |      1 |           +0 |    2 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
-Atakuje cel z najwyższym SP  
-[Przed Atakiem] zadaje celowi 10 obrażeń SP  
-Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
+*Od ulepszenia 1:* [Na oślep]  
+Atakuje cel z najwyższą Poczytalnością  
+[Przed atakiem] Zadaje celowi 10 pkt obrażeń Poczytalności  
+Moneta 1: [Przy trafieniu] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 7)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
-Atakuje cel z najwyższym SP  
-[Przed Atakiem] zadaje celowi 10 obrażeń SP  
-Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
+*Od ulepszenia 3:* [Na oślep]  
+Atakuje cel z najwyższą Poczytalnością  
+[Przed atakiem] Zadaje celowi 10 pkt obrażeń Poczytalności  
+Moneta 1: [Przy trafieniu] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 7)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
-Atakuje cel z najwyższym SP  
-jeżeli SP głównego celu ataku wynosi 15+, Waga Ataku +1  
-[Przed Atakiem] zadaje celowi 10 obrażeń SP  
-Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
+*Od ulepszenia 4:* [Na oślep]  
+Atakuje cel z najwyższą Poczytalnością  
+Jeśli Poczytalność głównego celu wynosi co najmniej 15: waga ataku +1  
+[Przed atakiem] Zadaje celowi 10 pkt obrażeń Poczytalności  
+Moneta 1: [Przy trafieniu] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 7)
 
 #### Pasywka: Nieskończona nienawiść
 
-gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakujący tę jednostkę ma pozytywny efekt:  
-- efekty Umiejętności i Monety nakładają +1 więcej Siły Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia na tę jednostkę i wrogów  
-- efekty Umiejętności i Monety dają +1 więcej Licznika [Oddech] i [Ładunek] tej jednostce
+Jeśli ma na sobie negatywny status lub efekt, a główny cel ataku lub atakujący ma pozytywny efekt: moc Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia nakładana umiejętnościami i monetami na siebie i wrogów +1, a zyskiwany umiejętnościami i monetami licznik Oddechu i Ładunku +1
 
 ### Więzy
 WAW · Spętany Król · Season 4: Clear All Cathy
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -315,25 +313,25 @@ WAW · Spętany Król · Season 4: Clear All Cathy
 |          1 | Przygnębienie | Hit |         18 |        +12 |      1 |           +0 |    5 |
 |          4 | Przygnębienie | Hit |         18 |        +15 |      1 |           +0 |    7 |
 
-*Od ulepszenia 1:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+*Od ulepszenia 1:* [Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Króla] 1, [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
-*Od ulepszenia 3:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+*Od ulepszenia 3:* [Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Króla] 1, [Wzrost Mocy Ataku] 1  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
-*Od ulepszenia 4:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Spętanym Królem] i 2 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+*Od ulepszenia 4:* [Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Spętanego Króla] 1, [Wzrost Mocy Ataku] 2  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
 #### Erozja: Więzy
 
@@ -342,45 +340,45 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
 |          1 | Przygnębienie | Hit |         32 |        −14 |      1 |           +0 |    5 |
 |          4 | Przygnębienie | Hit |         35 |        −15 |      1 |           +0 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 2 [Wzrost Mocy Ataku]  
-[Koniec Ataku] następnej tury nakłada 20 [Spętanie] i 3 [Wzrost Mocy Ataku] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 2 sojuszników)  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Króla] 1, [Wzrost Mocy Ataku] 2  
+[Po ataku] Nakłada na następną turę na 2 innych sojuszników (wg kolejności w składzie): [Spętanie] 20, [Wzrost Mocy Ataku] 3  
+- Liczba tych sojuszników rośnie o (wyższy z rezonansów Przygnębienia i Pychy - 2) (maks. 2)  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 3  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 2 [Wzrost Mocy Ataku]  
-[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń Przygnębienia] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 3 sojuszników)  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Króla] 1, [Wzrost Mocy Ataku] 2  
+[Po ataku] Nakłada na następną turę na 2 innych sojuszników (wg kolejności w składzie): [Spętanie] 20, [Wzrost Mocy Ataku] 3, [Wzrost Obrażeń od Przygnębienia] 1  
+- Liczba tych sojuszników rośnie o (wyższy z rezonansów Przygnębienia i Pychy - 2) (maks. 3)  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 3  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] następnej tury zyskuje 20 [Spętanie], 1 [Przed Królem] i 3 [Wzrost Mocy Ataku]  
-[Koniec Ataku] następnej tury nakłada 20 [Spętanie], 3 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń Przygnębienia] na 2 innych sojuszników według kolejności depozyzu  
-- liczba objętych sojuszników rośnie o (wyższego z Rezonansów Przygnębienia lub Pychy - 2) (maks. 4 sojuszników)  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Zatonięcie]  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
+[Po ataku] Zyskuje na następną turę: [Spętanie] 20, [Przed Oblicze Króla] 1, [Wzrost Mocy Ataku] 3  
+[Po ataku] Nakłada na następną turę na 2 innych sojuszników (wg kolejności w składzie): [Spętanie] 20, [Wzrost Mocy Ataku] 3, [Wzrost Obrażeń od Przygnębienia] 2  
+- Liczba tych sojuszników rośnie o (wyższy z rezonansów Przygnębienia i Pychy - 2) (maks. 4)  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 3  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
 #### Pasywka: Łańcuchy więzów
 
-- Początek walki: przy 4+ najwyższego Rezonansu, w którym uczestniczyły Umiejętności tej jednostki, nakłada 3 [Wzrost Poziomu Ataku] i 3 [Wzrost Poziomu Obrony] na tę jednostkę i wszystkich sojuszników uczestniczących w tym Rezonansie  
-- jeżeli ten Rezonans był Rezonansem Absolutnym, nakłada dodatkowo po 2 [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
+- Na początku walki: jeśli najwyższy rezonans z udziałem umiejętności tej jednostki wynosi co najmniej 4, nakłada na tę jednostkę i wszystkich sojuszników w tym rezonansie: [Wzrost Poziomu Ataku] 3, [Wzrost Poziomu Obrony] 3  
+- Jeśli to pełny rezonans, nakłada dodatkowo po 2
 
 ### Złowieszcza Kula
 TETH · Strzelec Złowieszczej Kuli · Standard
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -393,33 +391,33 @@ TETH · Strzelec Złowieszczej Kuli · Standard
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Penetrate |          7 |         +7 |      2 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 3)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 2: zadaje +5% obrażeń krytycznych za każde [Naderwane Wspomnienie] (maks. 35%)  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Krwawienie]  
-Moneta 2: [Trafienie Krytyczne] nakłada 3 [Zatonięcie]  
-Moneta 2: [Zabójstwo Krytyczne] jeżeli ta jednostka ma efekt [Amunicja], zyskuje 1 [Amunicja] (2 razy na walkę)
+*Od ulepszenia 1:* [Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Zyskuje: [Oddech] 1 za każdy punkt efektu [Rozdarte Wspomnienia] (maks. 3)  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 2: Obrażenia kryt. +5% za punkt efektu [Rozdarte Wspomnienia] (maks. 35%)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Zatonięcie] 3  
+Moneta 2: [Po zabiciu trafieniem krytycznym] Jeśli ma efekt [Amunicja], zyskuje: [Amunicja] 1 (2 razy na walkę)
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 4)  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 2: zadaje +10% obrażeń krytycznych za każde [Naderwane Wspomnienie] (maks. 70%)  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
-Moneta 2: [Trafienie Krytyczne] nakłada 3 [Zatonięcie]  
-Moneta 2: [Zabójstwo Krytyczne] jeżeli ta jednostka ma efekt [Amunicja], zyskuje 1 [Amunicja] (2 razy na walkę)
+*Od ulepszenia 3:* [Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Zyskuje: [Oddech] 1 za każdy punkt efektu [Rozdarte Wspomnienia] (maks. 4)  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 2: Obrażenia kryt. +10% za punkt efektu [Rozdarte Wspomnienia] (maks. 70%)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 4  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Zatonięcie] 3  
+Moneta 2: [Po zabiciu trafieniem krytycznym] Jeśli ma efekt [Amunicja], zyskuje: [Amunicja] 1 (2 razy na walkę)
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zyskuje +1 Licznika [Oddech]  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 2: zadaje +15% obrażeń krytycznych za każde [Naderwane Wspomnienie] (maks. 105%)  
-Moneta 2: [Przy Trafieniu] Nakłada 5 [Krwawienie]  
-Moneta 2: [Trafienie Krytyczne] nakłada 3 [Zatonięcie]  
-Moneta 2: [Zabójstwo Krytyczne] jeżeli ta jednostka ma efekt [Amunicja], zyskuje 1 [Amunicja] (3 razy na walkę)
+*Od ulepszenia 4:* [Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Zyskuje: [Oddech] 1 za każdy punkt efektu [Rozdarte Wspomnienia] (maks. 7)  
+[Przed atakiem] Zyskuje: [Oddech] (licznik +1)  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 2: Obrażenia kryt. +15% za punkt efektu [Rozdarte Wspomnienia] (maks. 105%)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 5  
+Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Zatonięcie] 3  
+Moneta 2: [Po zabiciu trafieniem krytycznym] Jeśli ma efekt [Amunicja], zyskuje: [Amunicja] 1 (3 razy na walkę)
 
 #### Erozja: Złowieszcza Kula
 
@@ -428,49 +426,49 @@ Moneta 2: [Zabójstwo Krytyczne] jeżeli ta jednostka ma efekt [Amunicja], zysku
 |          1 | Pycha  | Penetrate |         28 |        −12 |      1 |           +0 |    2 |
 |          4 | Pycha  | Penetrate |         30 |        −12 |      1 |           +0 |    2 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] zadaje +2% obrażeń za każde [Naderwane Wspomnienie] (maks. 14%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 3)  
-[Przed Atakiem] zadaje +3% obrażeń za każde 5 [Oddech] na tej jednostce (maks. 15%)  
-[Przed Atakiem] zużywa 5 [Oddech] tej jednostki  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Krwawienie] i 2 [Zatonięcie]
+[Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Obrażenia +2% za punkt efektu [Rozdarte Wspomnienia] (maks. 14%)  
+[Przed atakiem] Zyskuje: Oddech 1 za punkt efektu [Rozdarte Wspomnienia] (maks. 3)  
+[Przed atakiem] Obrażenia +3% za 5 efektu [Oddech] (maks. 15%)  
+[Przed atakiem] Zużywa: [Oddech] 5  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2, [Zatonięcie] 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] przy 3+ [Naderwane Wspomnienie] Waga Ataku +1  
-[Przed Atakiem] zadaje +2% obrażeń za każde [Naderwane Wspomnienie] (maks. 14%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 4)  
-[Przed Atakiem] zadaje +4% obrażeń za każde 5 [Oddech] na tej jednostce (maks. 20%)  
-[Przed Atakiem] zużywa 5 [Oddech] tej jednostki  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
+[Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Jeśli [Rozdarte Wspomnienia] wynosi co najmniej 3: waga ataku +1  
+[Przed atakiem] Obrażenia +2% za punkt efektu [Rozdarte Wspomnienia] (maks. 14%)  
+[Przed atakiem] Zyskuje: Oddech 1 za punkt efektu [Rozdarte Wspomnienia] (maks. 4)  
+[Przed atakiem] Obrażenia +4% za 5 efektu [Oddech] (maks. 20%)  
+[Przed atakiem] Zużywa: [Oddech] 5  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 3, [Zatonięcie] 3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 1) [Naderwane Wspomnienie] (maks. 7)  
-- jeżeli to był Rezonans Absolutny, zamiast tego zyskuje (najwyższy Rezonans + 2) [Naderwane Wspomnienie]  
-[Przed Atakiem] zyskuje 1 Wagi Ataku za każde 3 [Naderwane Wspomnienie] (maks. 2)  
-[Przed Atakiem] zadaje +3% obrażeń za każde [Naderwane Wspomnienie] (maks. 21%)  
-[Przed Atakiem] zyskuje 1 [Oddech] za każde [Naderwane Wspomnienie] (maks. 7)  
-[Przed Atakiem] zadaje +5% obrażeń za każde 5 [Oddech] na tej jednostce (maks. 25%)  
-[Przed Atakiem] zużywa 5 [Oddech] tej jednostki  
-[Koniec Ataku] zużywa wszystkie [Naderwane Wspomnienie]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
+[Przed atakiem] Zyskuje: [Rozdarte Wspomnienia] (najwyższy rezonans + 1, maks. 7)  
+- Pełny rezonans: [Rozdarte Wspomnienia] (najwyższy rezonans + 2)  
+[Przed atakiem] Waga ataku +1 za każde 3 punkty efektu [Rozdarte Wspomnienia] (maks. 2)  
+[Przed atakiem] Obrażenia +3% za punkt efektu [Rozdarte Wspomnienia] (maks. 21%)  
+[Przed atakiem] Zyskuje: Oddech 1 za punkt efektu [Rozdarte Wspomnienia] (maks. 7)  
+[Przed atakiem] Obrażenia +5% za 5 efektu [Oddech] (maks. 25%)  
+[Przed atakiem] Zużywa: [Oddech] 5  
+[Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 3, [Zatonięcie] 3
 
 #### Pasywka: Zgnieciony wisiorek
 
-Początek walki: przy najwyższym Rezonansie 3+ zyskuje 3 [Oddech].
+Jeśli na początku walki najwyższy rezonans wynosi co najmniej 3, zyskuje: [Oddech] 3.
 
 ### Przechylona Bezwładność
-HE · Nakręcany Ważek Czasu · Standard
+HE · Nakręcana Wańka-Wstańka Czasu · Standard
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -483,32 +481,32 @@ HE · Nakręcany Ważek Czasu · Standard
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Hit |          8 |         +8 |      2 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans) Licznika [Drżenie] (maks. 6, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] Nakłada 2 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 1 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 1 [Wrażliwość na Lenistwo] także następnej tury
+*Od ulepszenia 1:* [Przed atakiem] [Drżenie] na sobie: licznik +(najwyższy rezonans) (maks. 6, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 2  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 1  
+- Jeśli najwyższy rezonans to pełny rezonans Lenistwa co najmniej 4, nakłada też na następną turę: [Podatność na Lenistwo] 1
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje (2 + najwyższy Rezonans) Licznika [Drżenie] (maks. 8, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 4 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 1 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości, nakłada 1 [Wrażliwość na Lenistwo] także następnej tury
+*Od ulepszenia 3:* [Przed atakiem] [Drżenie] na sobie: licznik +(2 + najwyższy rezonans) (maks. 8, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 1  
+- Jeśli najwyższy rezonans to pełny rezonans Lenistwa, nakłada też na następną turę: [Podatność na Lenistwo] 1
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje (4 + najwyższy Rezonans) Licznika [Drżenie] (maks. 8, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 5 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +3 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 1 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 1 [Wrażliwość na Lenistwo] także następnej tury
+*Od ulepszenia 4:* [Przed atakiem] [Drżenie] na sobie: licznik +(4 + najwyższy rezonans) (maks. 8, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 1  
+- Jeśli najwyższy rezonans to rezonans Lenistwa co najmniej 3, nakłada też na następną turę: [Podatność na Lenistwo] 1
 
 #### Erozja: Przechylona Bezwładność
 
@@ -516,52 +514,51 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżeni
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Lenistwo | Hit |         28 |         −8 |      2 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (2 + najwyższy Rezonans) Licznika [Drżenie] (maks. 8, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 4 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1.  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 2 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości 4+, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
+[Przed atakiem] [Drżenie] na sobie: licznik +(2 + najwyższy rezonans) (maks. 8, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 2  
+- Jeśli najwyższy rezonans to pełny rezonans Lenistwa co najmniej 4, nakłada też na następną turę: [Podatność na Lenistwo] 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (4 + najwyższy Rezonans) Licznika [Drżenie] (maks. 8, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 5 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +3 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1.  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 2 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Absolutnym Nieczułości, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
+[Przed atakiem] [Drżenie] na sobie: licznik +(4 + najwyższy rezonans) (maks. 8, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 5  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 2  
+- Jeśli najwyższy rezonans to pełny rezonans Lenistwa, nakłada też na następną turę: [Podatność na Lenistwo] 2
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (4 + najwyższy Rezonans) Licznika [Drżenie] (maks. 10, maks. 20 na turę)  
-- jeżeli ten Rezonans był Rezonansem Nieczułości, uruchamia [Konwersja Amplitudy] zamieniający [Drżenie] tej jednostki na [Drżenie - Nakręcanie]  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 1: [Trafienie Awersem] nakłada 6 [Drżenie]  
-Moneta 1: [Trafienie Rewersem] nakłada +4 Licznika [Drżenie]  
-Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1.  
-Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżenie] celu o 1.  
-- przy wyzwoleniu Drżenia nakłada 2 [Wrażliwość na Lenistwo] w tej turze  
-- jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
+[Przed atakiem] [Drżenie] na sobie: licznik +(4 + najwyższy rezonans) (maks. 10, 20 na turę)  
+- Rezonans Lenistwa: [Przekształcenie Amplitudy] efektu [Drżenie] na sobie (nowy rodzaj: [Drżenie - Nakręcanie])  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Drżenie] 6  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Drżenie] (licznik +4)  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
+- Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 2  
+- Jeśli najwyższy rezonans to rezonans Lenistwa co najmniej 3, nakłada też na następną turę: [Podatność na Lenistwo] 2
 
 #### Pasywka: Pęknięty dzwon
 
-[Wrażliwość] nakłada się w tej turze na wrogów, na których [Wybuch Drżenia] został wyzwolony przez efekty Umiejętności, Monety lub Pasywu.  
-(1 raz na turę na wroga)  
-- nie kumuluje się z Prezentami E.G.O nakładającymi [Wrażliwość] przy wyzwoleniu [Wybuch Drżenia]. (jeżeli ten Prezent jest w stanie wzmocnionym, jego wartość jest najpierw odejmowana od nakładanej wartości.)
+Wrogom, u których [Wybuch Drżenia] nastąpił wskutek efektu umiejętności, monety lub pasywki, nakłada w tej turze: [Podatność] 1 (1 raz na turę na wroga).  
+- Nie kumuluje się z E.G.O Giftami nakładającymi przy Wybuchu Drżenia efekt [Podatność]. (Jeśli ten Dar jest ulepszony, najpierw odejmuje się wartość tego efektu)
 
 ### Zameldowanie
 TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 
-*Wyłączny Sprzęt E.G.O Heathcliffa*
+*E.G.O: Heathcliff*
 
 *Kwestie bojowe tej karty:*
 
@@ -574,35 +571,35 @@ TETH · Kqe-1j-23 · Season 7: Kumo no ito · oti on akA
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Hit |          4 |         +3 |      3 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +2% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 30%)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładunek]
+*Od ulepszenia 1:* [Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 1) (maks. 7)  
+- Rezonans Zazdrości od 4: zamiast tego +7  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika Ładunku: obrażenia +2% (maks. 30%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-2)
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 45%)  
-- przy zużyciu 5+ Licznika [Ładunek] Moc Bazowa +1  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładunek]
+*Od ulepszenia 3:* [Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 1) (maks. 7)  
+- Rezonans Zazdrości od 4: zamiast tego +7  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika Ładunku: obrażenia +3% (maks. 45%)  
+- Po zużyciu co najmniej 5 punktów licznika [Ładunek]: moc bazowa +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-2)
 
-*Od ulepszenia 4:* Moc Monety +1 za każde 6 [Oparzenie] głównego celu (maks. 3)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 7)  
-- przy Rezonansie Zazdrości 4+ zamiast tego zyskuje +7 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 45%)  
-- przy zużyciu 5+ Licznika [Ładunek] Moc Bazowa +1  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~3 Licznika [Ładunek]
+*Od ulepszenia 4:* Za każde 6 punktów efektu [Oparzenie] głównego celu: moc monety +1 (maks. 3)  
+[Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 1) (maks. 7)  
+- Rezonans Zazdrości od 4: zamiast tego +7  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika Ładunku: obrażenia +3% (maks. 45%)  
+- Po zużyciu co najmniej 5 punktów licznika [Ładunek]: moc bazowa +1  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-3)
 
 #### Erozja: Zameldowanie
 
@@ -610,53 +607,53 @@ Moneta 3: [Przy Trafieniu] zyskuje +1~3 Licznika [Ładunek]
 | ---------: | -------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Hit |          5 |         +3 |      3 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najwyższym HP  
-[Przed Atakiem] przy Liczniku [Ładunek] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładunek]  
-(ten efekt nie powoduje śmierci ani Przełamania)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 1) Licznika [Ładunek] (maks. 8)  
-- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 50%)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: jeżeli cel ma [Mikrochip Rejestracji Mieszkańców], zadaje +20% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładunek]  
-Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
+*Od ulepszenia 1:* [Na oślep]  
+Atakuje najpierw cel z najwyższym HP  
+[Przed atakiem] [Ładunek] z licznikiem poniżej 10: otrzymuje obrażenia równe 10% maks. HP, a [Ładunek]: licznik +10  
+(ten efekt nie zabija i nie powoduje przełamania)  
+[Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 1) (maks. 8)  
+- Rezonans Zazdrości od 5: zamiast tego +8  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika: obrażenia +3% (maks. 50%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: Jeśli cel ma efekt [Mikroczip Meldunkowy]: obrażenia +20%  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-2)  
+Moneta 3: [Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +2)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najwyższym HP  
-[Przed Atakiem] przy Liczniku [Ładunek] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładunek]  
-(ten efekt nie powoduje śmierci ani Przełamania)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 2) Licznika [Ładunek] (maks. 8)  
-- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +8 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 55%)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: jeżeli cel ma [Mikrochip Rejestracji Mieszkańców], zadaje +20% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~2 Licznika [Ładunek]  
-Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
+*Od ulepszenia 3:* [Na oślep]  
+Atakuje najpierw cel z najwyższym HP  
+[Przed atakiem] [Ładunek] z licznikiem poniżej 10: otrzymuje obrażenia równe 10% maks. HP, a [Ładunek]: licznik +10  
+(ten efekt nie zabija i nie powoduje przełamania)  
+[Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 2) (maks. 8)  
+- Rezonans Zazdrości od 5: zamiast tego +8  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika: obrażenia +3% (maks. 55%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: Jeśli cel ma efekt [Mikroczip Meldunkowy]: obrażenia +20%  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-2)  
+Moneta 3: [Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +2)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
-Priorytet ataku: cele z najwyższym HP  
-Moc Monety +1 za każde 6 [Oparzenie] głównego celu (maks. 3)  
-[Przed Atakiem] przy Liczniku [Ładunek] niższym niż 10 otrzymuje obrażenia równe 10% Maks. HP i zyskuje +10 Licznika [Ładunek]  
-(ten efekt nie powoduje śmierci ani Przełamania)  
-[Przed Atakiem] zyskuje (najwyższy Rezonans + 3) Licznika [Ładunek] (maks. 10)  
-- przy Rezonansie Zazdrości 5+ zamiast tego zyskuje +10 Licznika [Ładunek]  
-[Przed Atakiem] zużywa wszystkie Liczniki [Ładunek] tej jednostki. zadaje +3% obrażeń za każde 1 zużyty Licznik [Ładunek] (maks. 60%)  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: jeżeli cel ma [Mikrochip Rejestracji Mieszkańców], zadaje +20% obrażeń  
-Moneta 3: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 3: [Przy Trafieniu] nakłada 2 [Mikrochip Rejestracji Mieszkańców]  
-Moneta 3: [Przy Trafieniu] zyskuje +1~3 Licznika [Ładunek]  
-Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
+*Od ulepszenia 4:* [Na oślep]  
+Atakuje najpierw cel z najwyższym HP  
+Za każde 6 punktów efektu [Oparzenie] głównego celu: moc monety +1 (maks. 3)  
+[Przed atakiem] [Ładunek] z licznikiem poniżej 10: otrzymuje obrażenia równe 10% maks. HP, a [Ładunek]: licznik +10  
+(ten efekt nie zabija i nie powoduje przełamania)  
+[Przed atakiem] [Ładunek]: licznik +(najwyższy rezonans + 3) (maks. 10)  
+- Rezonans Zazdrości od 5: zamiast tego +10  
+[Przed atakiem] Zużywa cały licznik efektu [Ładunek] na sobie. Za punkt zużytego licznika: obrażenia +3% (maks. 60%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: Jeśli cel ma efekt [Mikroczip Meldunkowy]: obrażenia +20%  
+Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2  
+Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-3)  
+Moneta 3: [Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +2)
 
 #### Pasywka: Okablowanie obwodu
 
-przy trafieniu wroga Umiejętnością nakładającą Siłę [Oparzenie] lub Szczególne Oparzenie albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Oparzenie] równą połowie liczby Monet tej Umiejętności na cel  
-(zaokrąglone w górę, 3 razy na turę)
+Po trafieniu wroga umiejętnością nakładającą moc efektu [Oparzenie] lub specjalne Oparzenie albo umiejętnością typu Zazdrość: nakłada na cel dodatkowo moc efektu [Oparzenie] równą połowie liczby monet tej umiejętności  
+(z zaokrągleniem w górę, 3 razy na turę)

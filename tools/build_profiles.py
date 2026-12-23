@@ -93,28 +93,44 @@ TITLE_MINOR = {
 }
 
 
+# token → (interpunkcja na początku, słowo, interpunkcja na końcu); ``„Nocne”`` → ``„`` + ``Nocne`` + ``”``
+TOKEN = re.compile(r"^(\W*)(.*?)(\W*)$", re.S)
+
+
+def split_token(token: str) -> tuple[str, str, str]:
+    """Rozdziela token na interpunkcję wiodącą, słowo i interpunkcję końcową.
+
+    Cudzysłowy, nawiasy i wielokropki zostają nietknięte i na swoim miejscu —
+    bez tego zmiana wielkości litery gubiła znak i dublowała ostatnią literę
+    (``„Nocne`` → ``Nocnee``; E-134, E-135).
+    """
+    match = TOKEN.match(token)
+    return match.groups() if match else ("", token, "")
+
+
 def title_case(text: str) -> str:
     """Zapis tytułowy nazwy: każde słowo z wielkiej litery, spójniki i przyimki małą (E-129).
 
     Only the first letter of a word changes; the rest stays as written, so caps inside
     a name survive (``LCB``, ``WARP``) and dotted abbreviations are untouched (``S.E.A.``).
+    Otaczająca interpunkcja (``„…”, (…), "…"``) zostaje bez zmian (E-135).
     """
     def word(token: str) -> str:
-        head = token.lstrip("„(“\"'")
-        tail = token[len(head):]
-        if not head:
+        lead, core, tail = split_token(token)
+        if not core:
             return token
-        parts = re.split(r"([-–—/])", head)  # ``Check-Up``, ``Miracle/District``
+        parts = re.split(r"([-–—/])", core)  # ``Check-Up``, ``Miracle/District``
         parts = [part if part in "-–—/" else (part[:1].upper() + part[1:] if part else part) for part in parts]
-        return "".join(parts) + tail if token else token
+        return lead + "".join(parts) + tail
 
     tokens = text.split(" ")
     out = []
     for index, token in enumerate(tokens):
         bare = re.sub(r"[^\w]+", "", token).lower()
-        if index and bare in TITLE_MINOR:
-            # keep the punctuation, lower the word itself
-            out.append(re.sub(r"(\w)(.*)", lambda m: m.group(1).lower() + m.group(2), token, count=1))
+        lead, core, tail = split_token(token)
+        if index and bare in TITLE_MINOR and core:
+            # keep the punctuation, lower only the first letter of the word
+            out.append(lead + core[:1].lower() + core[1:] + tail)
         else:
             out.append(word(token))
     return " ".join(out)

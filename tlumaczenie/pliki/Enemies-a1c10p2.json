@@ -28,8 +28,7 @@
     "dataList[id=1501].desc": {
       "pl": "Boss 4. piętra",
       "kr_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
-      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
-      "origin": "ai"
+      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3"
     },
     "dataList[id=1501].name": {
       "pl": "???",
@@ -44,8 +43,7 @@
     "dataList[id=1502].desc": {
       "pl": "Boss 4. piętra",
       "kr_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
-      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3",
-      "origin": "ai"
+      "en_sha256": "6ef5ecbdfecdba833e5fe4a84146c0ebb2ef62cd98dea1757e81fb9fbdd72fb3"
     },
     "dataList[id=1502].name": {
       "pl": "Ten, Który Wyszedł z Ziemi",
@@ -53,10 +51,9 @@
       "en_sha256": "01e4b2d2089294cfafea40b48c1f35993e3bbaca3927061237909d5785060ba7"
     },
     "dataList[id=150301].desc": {
-      "pl": "Część potwora Czarnej Nici",
+      "pl": "Część potwora z czarnej nici",
       "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "origin": "ai"
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff"
     },
     "dataList[id=150301].name": {
       "pl": "Tułów",
@@ -64,10 +61,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=150302].desc": {
-      "pl": "Część potwora Czarnej Nici",
+      "pl": "Część potwora z czarnej nici",
       "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "origin": "ai"
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff"
     },
     "dataList[id=150302].name": {
       "pl": "Lewe ramię",
@@ -75,10 +71,9 @@
       "en_sha256": "d78b75f4f1e8812f57cd420f8850e3a4a586f555a420408329d7ab954e4dcd25"
     },
     "dataList[id=150303].desc": {
-      "pl": "Część potwora Czarnej Nici",
+      "pl": "Część potwora z czarnej nici",
       "kr_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff",
-      "origin": "ai"
+      "en_sha256": "ad76247132476df3712d0f94d3ea1a4a04d1bdf489928fffaffa14defad67cff"
     },
     "dataList[id=150303].name": {
       "pl": "Prawe ramię",
@@ -86,10 +81,9 @@
       "en_sha256": "8cb8d6a5b7c972ad8557416121363052a28150337f83df29b535c11661098520"
     },
     "dataList[id=1503].desc": {
-      "pl": "Boss piętra B3",
+      "pl": "Boss poziomu -3",
       "kr_sha256": "9abd3273c0bb8f28afbf852fbf8fff4a094c9a56ee283a81b34978f349cb2c38",
-      "en_sha256": "9abd3273c0bb8f28afbf852fbf8fff4a094c9a56ee283a81b34978f349cb2c38",
-      "origin": "ai"
+      "en_sha256": "9abd3273c0bb8f28afbf852fbf8fff4a094c9a56ee283a81b34978f349cb2c38"
     },
     "dataList[id=1503].name": {
       "pl": "Czarna Nić Pradawnego Morza",
@@ -102,7 +96,7 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1504].name": {
-      "pl": "Flanela",
+      "pl": "Flannel",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37"
     },
@@ -117,7 +111,7 @@
       "en_sha256": "d24d3609c17bbd66b91ce241d85c27a239ce47b63477a3ee9173f45b852d21e8"
     },
     "dataList[id=1506].name": {
-      "pl": "Kierownik marki Le Noir",
+      "pl": "Menedżer marki Le Noir",
       "kr_sha256": "3a6ec7c3d2411800e4a1ae0460430883e92f6780fd493226411d09ef95fdd5ad",
       "en_sha256": "7aa54e5865ccd0666ee602cf8010d2e1c526d272681b44e3bd4f81964fd15263"
     },
@@ -132,13 +126,12 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1519].desc": {
-      "pl": "Boss piętra B2",
+      "pl": "Boss poziomu -2",
       "kr_sha256": "f423473be5d1e2f297a5522ae774ac546dcbe807e0d59ccbb4ea7a978972f291",
-      "en_sha256": "f423473be5d1e2f297a5522ae774ac546dcbe807e0d59ccbb4ea7a978972f291",
-      "origin": "ai"
+      "en_sha256": "f423473be5d1e2f297a5522ae774ac546dcbe807e0d59ccbb4ea7a978972f291"
     },
     "dataList[id=1519].name": {
-      "pl": "Kit",
+      "pl": "Putty",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76"
     },

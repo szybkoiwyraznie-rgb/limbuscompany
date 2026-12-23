@@ -1,0 +1,209 @@
+{
+  "entries": {
+    "dataList[#26].content": {
+      "pl": "Myślałam, że przy twoim sprycie wymyślisz coś mądrzejszego.",
+      "kr_sha256": "072dc40c63aa342748a444526b3724bc57686bc386cebdc3620a9f487c521451",
+      "en_sha256": "8dbba0ea3befbc783e8018fbcd6907c2d3d766daace63155e0cc9f1fbd8cee58"
+    },
+    "dataList[id=0].content": {
+      "pl": "…Przyparty do krawędzi urwiska, mogę już tylko forsować ruchy ponad siły.",
+      "kr_sha256": "b7bf7144c29041c9d6900df293f4cefb716caf1d809589cd44ae6d85f9a9d487",
+      "en_sha256": "0b3154eeadad9e722907592c58aedec4c061cac89e67bcbd957b1b16b5462347"
+    },
+    "dataList[id=10].content": {
+      "pl": "O kimś, kto wyglądałby jak takie monstrum, nie słyszałam od Przywódcy ani słowa.",
+      "kr_sha256": "487348953f4216f4d0b6147954af83d929955fa4fd255b604de2f32e6a794835",
+      "en_sha256": "a46cfd8b8a435c1c00a74f72c416b4e73da95e4e616bd447d6c712f0fc98fc67"
+    },
+    "dataList[id=11].content": {
+      "pl": "To przecież Zniekształcenie. Odbijają się w nim wspomnienia Przywódcy.",
+      "kr_sha256": "1d476f5b5e15ce7f514017413affe05dc0c59441184a1ec081cce09568a65ffd",
+      "en_sha256": "e9b4620b2ea4ee87d6e4a94124b73554aae5bec9c63a2a5fcfd4e16d362a2713"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czy ta Im Gyeong-eop, której doświadczył Przywódca, tak wyglądała?",
+      "kr_sha256": "f545a47f0a9cab679ea5a3669920087f0e0eccaa1b43bdba85dcdcf1ed09b66c",
+      "en_sha256": "f7fa6b149c9072e23df3ea0afb57b1bd541fb166a8798f5f07fbcfdc438b0d07"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Nie.",
+      "kr_sha256": "52aa51c6d9099bef2561307b8eb56cd837eb8b2949aa1b6fd22056bb690c7447",
+      "en_sha256": "6ab5696281fbb3c372ffe992a648424284e45d4a3b393f3065ce530fffe9294f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie. Gyeong-eop tak nie wyglądała.",
+      "kr_sha256": "3834f8f1b9e18c0cb6776824299a145f2d8c34f0104b01911329a5d8997b933b",
+      "en_sha256": "b31bb28a24f3bdcfe976fd35dc8cf483aa1de69a7cfe675d3d3ef9dd62b38e78"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Gyeong-eop.",
+      "kr_sha256": "a15e95df6c7a7f806b0d475f1c9f978844218b41b3f783c6860d2175f529611f",
+      "en_sha256": "e4746a23ecdd1e3eb6955a9726cbae73e7aadb322fb380b0fe3e50ecd4bd0db3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ja… nadal uważam, że Kombinat Rolny Mięso-Krew-Kość powinien rozpaść się i zniknąć.",
+      "kr_sha256": "724f63be23ddca4b8c447d06804f89530ceaab7f22e07714779e9b0c29c40be9",
+      "en_sha256": "63ba9613517e6a7e1134b95086fc7c8d0cce797b8cb820a7e5f581ed4e95435a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie chodzi o to, żeby rozbić go w drobny mak. Ściągnąć ze stołków wszystkich dygnitarzy przeżartych chciwością…",
+      "kr_sha256": "53581c25a0a9016ef201849958a6656d1eac45712e655dc77fac9b7647c8f22f",
+      "en_sha256": "c7ce57049a0424cf263a35fdff33627c04706ffdaea9604293c1eb2ac71d673a"
+    },
+    "dataList[id=18].content": {
+      "pl": "i niech to będzie Skrzydło, które lepiej zadba o prostych ludzi.",
+      "kr_sha256": "4b18957695a551029eb655a51fa2ecfdd329898e5a1b6a21803bf38f15f7600b",
+      "en_sha256": "3128702399cff599bed392359f6867e895de30122d931433b75752327a4e76d3"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jakbyś zamierzał założyć nowe S Corp.",
+      "kr_sha256": "8ee6e42a753656f51bb4116eee4598b7a3f3cc2983e16acab9e6dd42b9c550f8",
+      "en_sha256": "732c391ec109a6b795407ffa7b8adad26c822a580d7e79886f27d9470602a163"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdy mnożą się myśli, mnożą się i błędy.",
+      "kr_sha256": "580a94c0190f875917c554bf2a7fb8f7be2c292076284a5b821da551570825a5",
+      "en_sha256": "6ce1621866ef5c0316456fa5dbb3fd2ff8e784781d406af18dbdd84d17b48307"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wiesz przecież, że nie o to mi chodzi.",
+      "kr_sha256": "270004a31dddc2cbb19e28c62c0d1cad748d4a0746da1437a4f9a6df2ff20665",
+      "en_sha256": "b4e3b2aa154facdea95dbdf45034845d220cfdd0d02473c385924d178de03c3f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ja… po prostu idę, dokąd niesie mnie nurt.",
+      "kr_sha256": "3f2dce6b9bfd6ae65cfc1aa40e621e59d40e888de1dee3f45dafaa5aef469b7e",
+      "en_sha256": "1bfc413b49ae1b8ebd36d98df5935c36c78855cf8a23f30a44610e42556a79b0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Płynę, zahaczam o jakieś zakole i jeśli ktoś mnie podniesie, staję się jego mieczem; potem znów porzucony płynę dalej, a jak ludzie z nadzieją mnie podejmą, odgrywam przywódcę, choć nie było mi to pisane.",
+      "kr_sha256": "c1aa0971373d798b368c0fcce438c79cc68c652ffc2b237734df5f92f103da0f",
+      "en_sha256": "3e2cea1786c62fdb574013114cd057c733847fd5dfec25d748ea004d9560231a"
+    },
+    "dataList[id=23].content": {
+      "pl": "I znów, płynąc i płynąc… wygląda na to, że zapukałem do bram S Corp., z którego uciekłem, więc może tym razem wyłożę swoje prawdziwe myśli na ostrzu miecza.",
+      "kr_sha256": "c5a14885471527a78e4ee8688ec6d0a5f750febea7117675c18ac1a7064c68c3",
+      "en_sha256": "4aaee5a6802a200345e59f28950393988fa3dad0b6c84b83e1ad7bc7735001a7"
+    },
+    "dataList[id=24].content": {
+      "pl": "Myślisz, że mnie się podoba dzisiejsze S Corp.?",
+      "kr_sha256": "f9a4fd5a2f6bf1089ecfdf49d2d330b2bb4c0a66e31f195001fec974af6a3cf9",
+      "en_sha256": "d6b1c5e09945849b0e67577099561ca3542117f89bcce6fb4c01ccb258d921a0"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale taki sposób… jest sprzeczny z zasadami.",
+      "kr_sha256": "dde7beb7bb5a3d0ce9bc956111ae8df2670af897996049f02aeaa22112054740",
+      "en_sha256": "64d76637b448c2c7f2f10383af7463eb5fd0a7ba26f91ad417898e26ecf94345"
+    },
+    "dataList[id=26].content": {
+      "pl": "…A po co ta miłośniczka zasad rozstawiła mi nową partię, ciekawe.",
+      "kr_sha256": "2417c54145ebba2bb56fb15310d64827ba4b16444b6675cc9878b3afc0e4b73f",
+      "en_sha256": "e67d2bd94e05f70839429d64b459d0ba5323bebc10e8d2326029fef92f4364c2"
+    },
+    "dataList[id=27].content": {
+      "pl": "Bo ktoś musi zostać i próbować zmieniać wszystko zgodnie z zasadami.",
+      "kr_sha256": "614fd88ed46ab981115bc1150329bab7fce34e50d9cff672815d596c569b4430",
+      "en_sha256": "21e5614cb27c3c47c1794ee725a4c9d8310fcb450372ed4909c9fc243c30c3f7"
+    },
+    "dataList[id=28].content": {
+      "pl": "Liczyłam, że zakola twojego nurtu kiedyś… zaprowadzą cię do bram S Corp. gotowego na zmiany.",
+      "kr_sha256": "ccc7c70754f22db2a17193c7aba1af5e738830adcd87f2e17da8b24b0bf465e6",
+      "en_sha256": "9064b88f00c8441eb01e0d49e97b61369149ab6e3e7a7320a849ec19858a19ce"
+    },
+    "dataList[id=29].content": {
+      "pl": "…A teraz już tak nie jest?",
+      "kr_sha256": "20077a9749988eb6a45ad0ec46ad1184db25d6c597408785c04d3fe34d422079",
+      "en_sha256": "f3ff987a68f757b63608467c2e4c7f7ba7149c61057b08d84e02e4dc49ecc039"
+    },
+    "dataList[id=2].content": {
+      "pl": "Został już tylko ten, który stoi tam w głębi.",
+      "kr_sha256": "a7ccd506d4a8051e88a1143577eb6f71aee256051c0694c5e97abca0b6cd0d24",
+      "en_sha256": "f24a8243bbfd3cb9c9fa444b085d513ea9e901509b46c2c24438699c0caba9f7"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kto wie. Może tak, może nie.",
+      "kr_sha256": "feb82b494fd98064376a1a962407e2b1b94f3cb75b0f269e21a202d5e32b7e42",
+      "en_sha256": "dbac3a1bb2914d5660fb3e2741d33b5be9218ea2922e584053d52ec8a799ec44"
+    },
+    "dataList[id=31].content": {
+      "pl": "W każdym razie ty tak nie myślisz, prawda?",
+      "kr_sha256": "65551ac0548cb621d5842dda9bb881c0d319dadced3313be7d4b970ebd15275b",
+      "en_sha256": "2830d737f1856fcb50354bcfa95da9e6221e547e172aaf94b8c7965009ccaa88"
+    },
+    "dataList[id=32].content": {
+      "pl": "Bo jesteś pewien, że na pewno stanę ci na drodze.",
+      "kr_sha256": "9878010cf3d1cec3429557689de99188b4ff2b1408f251461be783ba8f9bd85f",
+      "en_sha256": "587631385ed926a885ad6d1fb82b4775dc28a0473bb2f4eab65806757738a7cf"
+    },
+    "dataList[id=33].content": {
+      "pl": "Że staniesz mi na drodze…",
+      "kr_sha256": "7ed1c24878cd8b4a3f34d060ceccea10acbdd847b9498c17b3788251d44f736b",
+      "en_sha256": "3639bab39ae4a2b670cc79f6e62c09f1cb149ac3aba799c640ea56e4f04f3625"
+    },
+    "dataList[id=34].content": {
+      "pl": "…i że wreszcie sprawię, by ten nurt się skończył. Tego też chcesz.",
+      "kr_sha256": "31ca625693a5d3158f8b42c316810eb1714c6008eb778b3dbabd473d57bc6fc9",
+      "en_sha256": "e64df0d16f04a2a46f3b98d925cd5e5abd629b2bb39e49c28c0274e70043de6d"
+    },
+    "dataList[id=35].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "d70c8f952c43d521fdba4dcba401dcdb25e6925ecfe64352d16d9c58108eb86a",
+      "en_sha256": "f87733a3238bf7c7821ccd577566463a9a349b5426d207822dc3c47b347b621a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Kto ośmiela się sprzeciwić woli dworu, temu zgodnie z prawem należy się ścięcie.",
+      "kr_sha256": "d76ac8028e98f89a3a1ad6b1154ea47de9c4a3b31e280514d2f2d564d7e4ec38",
+      "en_sha256": "e87637ca09015a438397d223c6cf727f2eb6241b4a6767b70d6f494eee80423b"
+    },
+    "dataList[id=38].content": {
+      "pl": "Im Gyeong-eop, oficer drugiej rangi Kombinatu Rolnego Mięso-Krew-Kość, komendant prowincji.",
+      "kr_sha256": "d9783bfbabcddedae6adfde93b6ee0ccbe48b06a16f0da8badaa0e1d10358bd5",
+      "en_sha256": "08a39cc1fdccfa759abfdbfac45a40eaa4a85d42cef894c6059ecab9bc067263"
+    },
+    "dataList[id=39].content": {
+      "pl": "Wykonuję rozkaz ścięcia buntu ludu w zarodku.",
+      "kr_sha256": "7be6d595442d76abbee3d4f908e4a226c0f31b5e549f050707651139ab84ddd4",
+      "en_sha256": "2a3b3a0d7dfcebf9ecbb73fbc16a7702dcfeb8555f2264960cbb43e655ecdfbc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kto tam jest…? To wróg utworzony z projekcji twoich wspomnień, więc ty musisz wiedzieć.",
+      "kr_sha256": "66ecfd45c0819a9c8f76dfad61df9b60dc8c9bda975c12f19360b3d3514e3cb6",
+      "en_sha256": "151f1a0bcba68985d3916dffa97be95cfbfacc15ba1883306405f6b16d4887d5"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nic trudnego.",
+      "kr_sha256": "708b7a85408c2efe4c26ac477b1e5ffe52e40769de8ce18b243e4131500375d9",
+      "en_sha256": "201b0fe196b40b6711712fad3ed5ac79c1b44498cfcf385555693ca6ae16a9f9"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czeka tam na mnie Im Gyeong-eop.",
+      "kr_sha256": "d96853b1dbe61d2a2528fc18fe3a8307fe163ebe355010e53112a5e42e500f90",
+      "en_sha256": "ada6acfbbb02bbc57669b99659a981226787a0147efb59c3e40df2827f850bbe"
+    },
+    "dataList[id=6].content": {
+      "pl": "Gyeong-eop była… wierna. Nawet gdy została komendantem prowincji, nie straciła chęci, by zmienić dwór.",
+      "kr_sha256": "9090f85ff69d4f52c5ee8965228a68fbb84f7403c0415011000adfb4227b4675",
+      "en_sha256": "bc8c64435fdf1d476c9ab83e01250820244e3eb28775bb0b6340bfb750421da2"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale i Gyeong-eop pewnie w końcu się złamała. Kiedy odpoczywałem, przeglądałem gazety, telewizję, wszystko, co się dało, a w S Corp. nic się nie zmieniło.",
+      "kr_sha256": "f1077b052ac656bd1200d849da3d93b6ef40a6077e24c772829cba5b1f079d55",
+      "en_sha256": "740cd1ee81373dd932bbe26a0374731e11b5326cfba5424edcc8b2093a24cbe6"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=9].content": {
+      "pl": "Czy to… nie są aby płonne obawy Przywódcy?",
+      "kr_sha256": "cbd278fd699895dfa0f2283ddd4a76930a4f0ad3423fe958d584b4a35cab4689",
+      "en_sha256": "becd57de208c11c683b01791d5a552620f38b560bd09dcabda4cdfe04ddc5d03"
+    }
+  }
+}

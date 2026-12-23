@@ -1,6 +1,6 @@
 # Limbus Company — 8.5-EX: Pielgrzymka dobrej woli — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-20`
 
@@ -12,16 +12,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×86 w 12 spotkaniach (poz. 50) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                              |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                            |
-| Szybkość          | 2–3                                                                                                                                                             |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                        |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sea Terror                                                                                                                                                                     |
+| Poziom            | 55                                                                                                                                                                             |
+| HP                | 16 (+1,12 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–3                                                                                                                                                                            |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Standardowy Wróg
+*Opis:* Zwykły wróg
 
 ##### Umiejętność: Grzmotnięcie
 
@@ -37,8 +38,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Groza Głębin** — nakłada o 2 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Starcia +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
+- **Groza Głębin** — Przy trafieniu celu bez efektu [Zatonięcie] nakładana moc [Zatonięcie] +2
+- **Raj Znamienia Głębin** — Stojąc na efekcie [Piętno Otchłani]: siła starcia +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] podwaja się
 
 ### Etap 4 · Statek Masas
 
@@ -50,16 +51,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×106 w 10 spotkaniach (poz. 48) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                              |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                                             |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                        |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | Sea Terror                                                                                                                                                                     |
+| Poziom            | 55                                                                                                                                                                             |
+| HP                | 20 (+1,2 za poziom)                                                                                                                                                            |
+| Szybkość          | 3–5                                                                                                                                                                            |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Standardowy Wróg
+*Opis:* Zwykły wróg
 
 ##### Umiejętność: Rozszarpanie zębami
 
@@ -75,7 +77,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Groza Głębin** — nakłada o 1 więcej Siły [Zatonięcie] przy trafieniu celów bez [Zatonięcie]
+- **Groza Głębin** — Przy trafieniu celu bez efektu [Zatonięcie] nakładana moc [Zatonięcie] +1
 
 ### Etap 5 · Mała fala
 
@@ -87,16 +89,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                   |
-| HP                | 40 (+5 za poziom)                                                                                                                                    |
-| Szybkość          | 1–1                                                                                                                                                  |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                             |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                                 |
+| Poziom            | 55                                                                                                                                                         |
+| HP                | 40 (+5 za poziom)                                                                                                                                          |
+| Szybkość          | 1–1                                                                                                                                                        |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Standardowy Wróg
+*Opis:* Zwykły wróg
 
 ##### Umiejętność: Nacięcie życia
 
@@ -118,18 +121,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Oczekiwanie na rozkaz** — w stanie [Oczekiwanie na rozkaz] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na Rozkaz** — W stanie [Oczekiwanie na Rozkaz] nie używa umiejętności ataku, dopóki nie otrzyma obrażeń
 
-gdy jednostka otrzyma obrażenia w stanie [Oczekiwanie na rozkaz], przechodzi w stan [Wejście do walki] i od następnej tury używa Umiejętności ataku
-- **Wejście do walki** — na początku tury w stanie [Wejście do walki]:
-- nakłada 3 [Uszkodzenie nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie nerwów]
-- Minimalna i Maksymalna Szybkość +3
-zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
+Po obrażeniach w stanie [Oczekiwanie na Rozkaz] przechodzi w stan [Wejście do Walki] i od następnej tury używa umiejętności ataku
+- **Wejście do Walki** — Na początku tury w stanie [Wejście do Walki]:
+- Nakłada na wszystkich wrogów z [Uszkodzenie Nerwów] poniżej 15: [Uszkodzenie Nerwów] 3
+- Minimalna i maks. szybkość +3
+- Zyskuje: [Wzrost Poziomu Ataku] 1 za każde 10% utraconego HP (maks. 8)
 
-na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 10% HP
-- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
+Na koniec tury w stanie [Wejście do Walki] otrzymuje stałe obrażenia HP równe 10% maks. HP
+- **Odruch przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
+- Stojąc na efekcie [Piętno Otchłani], nakłada dodatkowo: [Uszkodzenie Nerwów] 1
+- **Raj Znamienia Głębin** — Stojąc na efekcie [Piętno Otchłani]: moc końcowa i moc monety po +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] podwaja się
 
 ### Etap 6 · Sędzia
 
@@ -137,28 +140,31 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Szaleniec z Wybrzeża (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×162 w 22 spotkaniach (poz. 48) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 20 (+1,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 20 (+1,2 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                               |
-| HP                | 20 (+1,2 za poziom)                                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 20 (+1,2 za poziom)                                                                                                                                                            |
+| Szybkość          | 3–5                                                                                                                                                                            |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Przebicie ×1,5; Uderzenie ×1,5; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -176,28 +182,31 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Ślizgacz z Dna Morza (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×116 w 22 spotkaniach (poz. 50) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 16 (+1,12 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 16 (+1,12 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                               |
-| HP                | 16 (+1,12 za poziom)                                                                                                                                            |
-| Szybkość          | 2–3                                                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 16 (+1,12 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–3                                                                                                                                                                            |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -215,28 +224,31 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Fundator z Głębin
 
+ZAYIN
+
 *Wystąpienia w tej części: ×64 w 22 spotkaniach (poz. 52) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 36 (+2,8 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 36 (+2,8 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                               |
-| HP                | 36 (+2,8 za poziom)                                                                                                                                             |
-| Szybkość          | 2–3                                                                                                                                                             |
-| Progi przełamania | 40% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 36 (+2,8 za poziom)                                                                                                                                                            |
+| Szybkość          | 2–3                                                                                                                                                                            |
+| Progi przełamania | 40% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -254,28 +266,31 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Miotacz z Głębin
 
+ZAYIN
+
 *Wystąpienia w tej części: ×42 w 20 spotkaniach (poz. 54) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 18 (+1,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 18 (+1,6 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 18 (+1,6 za poziom)                                                                                                                                  |
-| Szybkość          | 1–2                                                                                                                                                  |
-| Progi przełamania | 40% / 0%                                                                                                                                             |
-| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 18 (+1,6 za poziom)                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                        |
+| Progi przełamania | 40% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×1,2; Przebicie ×1,2; Uderzenie ×1,2; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -297,32 +312,35 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Zwinny wyznawca Głębin
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 67 (+2,29 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                               |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                            |
-| Szybkość          | 1–4                                                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 67 (+2,29 za poziom)                                                                                                                                                           |
+| Szybkość          | 1–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -346,36 +364,39 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
 
 #### Wytrwały wyznawca Głębin
+
+ZAYIN
 
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 67 (+2,29 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Panika                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                               |
-| HP                | 67 (+2,29 za poziom)                                                                                                                                            |
-| Szybkość          | 1–4                                                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                                        |
-| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 67 (+2,29 za poziom)                                                                                                                                                           |
+| Szybkość          | 1–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 0%                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,1; Przebicie ×1,1; Uderzenie ×1,1; Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -399,36 +420,39 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
 
 #### Fabius
+
+ZAYIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Zew Pobratymców                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
-**Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
+**Efekt Niskiego Morale:** Na koniec tury zużywa 3% własnego HP i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Na koniec tury zużywa 5% własnego HP, zyskuje: [Podatność] 1 i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                  |
-| HP                | 247 (+6,81 za poziom)                                                                                              |
-| Szybkość          | 2–5                                                                                                                |
-| Progi przełamania | 50%                                                                                                                |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                 |
+| HP                | 247 (+6,81 za poziom)                                                                                                             |
+| Szybkość          | 2–5                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                               |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -458,12 +482,12 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
+Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
+- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 8 · Trójstronne porozumienie
 
@@ -473,28 +497,31 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 #### Żniwiarz z Zatoki (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 40 (+5 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 40 (+5 za poziom)    |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Standardowy Wróg
+*Opis:* Zwykły wróg
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 40 (+5 za poziom)                                                                                                                                    |
-| Szybkość          | 1–1                                                                                                                                                  |
-| Progi przełamania | 60% / 0%                                                                                                                                             |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 40 (+5 za poziom)                                                                                                                                          |
+| Szybkość          | 1–1                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -534,22 +561,25 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 #### Ostatni Rycerz
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
 | Poziom       | 85                                             |
 | HP           | 157 (+4,32 za poziom)                          |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Świadomość Kolonii                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
-**Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
-Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zyskiwanej z efektów umiejętności
+**Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na Normę
+**Efekt Paniki:** Wszystkie odporności zmieniają się na Normę
+Moc z efektów umiejętności x2: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie]
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -720,13 +750,14 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 157 (+4,32 za poziom)                                                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                                                         |
-| Progi przełamania | 50%                                                                                                                                                                                         |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 157 (+4,32 za poziom)                                                                                                                                                                    |
+| Szybkość          | 1–2                                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -768,20 +799,20 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Ryk wzburzonych fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
-- **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
-- początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
-- początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Wybraniec losu”, uruchamia następujące efekty:
-- na koniec tury, zyskuje 1 [Spętanie] w następnej turze
-- przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Gniew na fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Rosynant w galopie** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **Urojenie rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ryk wzburzonych fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Zmaganie** — Na początku walki zyskuje: [Ochrona] 8
+- Przy niskim morale na początku walki zyskiwany [Ochrona] o połowę mniejszy
+- W przełamaniu lub panice na początku walki nie zyskuje efektu [Ochrona]
+- **Wybraniec losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
+- **Spojrzenie z góry na wszelkie życie** — Gdy aktywuje się pasywka ‘Wybraniec losu’:
+- Na koniec tury zyskuje na następną turę: [Spętanie] 1
+- Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Wróg fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
+- **Gniew na fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
+- **Rosynant w galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
+- **Urojenie rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -792,32 +823,35 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 #### Fabius (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+6,81 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Zew Pobratymców                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
-**Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
+**Efekt Niskiego Morale:** Na koniec tury zużywa 3% własnego HP i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Na koniec tury zużywa 5% własnego HP, zyskuje: [Podatność] 1 i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                  |
-| HP                | 247 (+6,81 za poziom)                                                                                              |
-| Szybkość          | 2–5                                                                                                                |
-| Progi przełamania | 50%                                                                                                                |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                 |
+| HP                | 247 (+6,81 za poziom)                                                                                                             |
+| Szybkość          | 2–5                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                               |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -853,16 +887,16 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
+- **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
+Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
+- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Wezwanie współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
-- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+Jeśli na koniec tury na etapie jest [Piętno Otchłani], nakłada na następną turę na wszystkie Sea Terrory: [Wzrost Mocy Ataku] 2
+- Za każde stadium efektu [Piętno Otchłani] dodatkowo: [Wzrost Poziomu Ataku] 1
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Loch Pielgrzymki dobrej woli
 
@@ -870,25 +904,25 @@ na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakła
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
+**Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
+**Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
+**Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Mayors*
 
 Gwarny plac.
 
@@ -1020,7 +1054,7 @@ Oddawszy nam materiały, ruszył gdzieś przed siebie z wyraźną ulgą na twarz
 
 Przyciskając materiały do piersi, ruszył gdzieś przed siebie z zaciętym wyrazem twarzy.
 
-**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Mayors*
 
 Jaskinia, w której spoczywają szczątki statków i lśniące złotem skarby.
 
@@ -1076,37 +1110,37 @@ ale wkrótce, pogodzona z tym, że to nie prawdziwy zabytek, odwróciła wzrok.
 
 Za radą Grzeszników pospiesznie ruszyliśmy gdzie indziej.
 
-**Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
+**Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
+**Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×2 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Fundator z Głębin, Miotacz z Głębin, Ślizgacz z Dna Morza (wariant 2).*
 
-**Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
+**Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
+**Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz z Zatoki (wariant 2) ×2 (poz. 57); Fundator z Głębin ×1 (poz. 52); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Ślizgacz z Dna Morza (wariant 2), Miotacz z Głębin.*
 
-**Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
+**Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 Na stromym nadmorskim urwisku.
 
@@ -1193,7 +1227,7 @@ Na urwisku nie było już starca.
 Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.  
 Na urwisku nie było już starca.
 
-**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 Przed obskurnym budynkiem mnóstwo ludzi stoi w kolejce i na coś czeka.
 
@@ -1269,7 +1303,7 @@ Ta upiorna atmosfera zmroziła nas tylko na chwilę.
 
 Zakapturzeni dobyli noży i rzucili się na nas, a my czym prędzej czmychnęliśmy.
 
-**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
+**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 Między śnieżnobiałymi budynkami, przez które wieje morski wiatr.
 
@@ -1323,7 +1357,7 @@ Wzięliśmy małą, lecz ciężką lampę i ruszyliśmy dalej.
 
 Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
-**Wydarzenie** (sektor 6) — *Głębia Mayors*
+**Wydarzenie** (sektor 6) — *Wyobrażenia Mayors*
 
 Środek arki, która zdaje się wyobrażać Miasto.
 
@@ -1361,7 +1395,7 @@ Te spojrzenia… wydawały się niemal zatroskane, więc większość Grzesznik�
 
 Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
-**Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
+**Spotkanie 9 · Walka z bossem** (sektor 7) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Mayors, Tęskniący Rozbitek ×1 (poz. 60); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Żniwiarz z Zatoki (wariant 2) ×1 (poz. 57) (wsparcie)
 
@@ -1369,23 +1403,26 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 #### Mayors, Tęskniący Rozbitek
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 385 (+26,55 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Serce Współczucia                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Serce Dobrej Woli                              |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
-- Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]
-**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu)% (maks. 30%)
-- Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
+**Efekt Niskiego Morale:** - Zadawane obrażenia +(wartość efektu [Uszkodzenie Nerwów] celu / 2)% (maks. 15%)
+Na początku tury zyskuje: [Wzrost Obrażeń] 1, [Podatność] 2
+**Efekt Paniki:** - Zadawane obrażenia +(wartość efektu [Uszkodzenie Nerwów] celu)% (maks. 30%)
+- Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Podatność] 3
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1493,13 +1530,13 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                           |
-| HP                | 385 (+26,55 za poziom)                                                                                      |
-| Szybkość          | 1–2                                                                                                         |
-| Progi przełamania | 20% / -20%                                                                                                  |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                    |
+| HP                | 385 (+26,55 za poziom)                                                                                               |
+| Szybkość          | 1–2                                                                                                                  |
+| Progi przełamania | 20% / -20%                                                                                                           |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1511,15 +1548,15 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 ##### Umiejętność: Echa wytchnienia
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    3 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    3 |
 
 ##### Umiejętność: Echa wznoszenia
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ekosystem w obiegu
 
@@ -1559,8 +1596,8 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 **Pasywki:**
 
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Część: Część `91-21`
 
@@ -1586,16 +1623,17 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 57).*
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 55                                                                                                                                                   |
-| HP                | 64 (+8 za poziom)                                                                                                                                    |
-| Szybkość          | 1–1                                                                                                                                                  |
-| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                             |
-| Progi przełamania | 60% / 0%                                                                                                                                             |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Sea Terror                                                                                                                                                 |
+| Poziom            | 55                                                                                                                                                         |
+| HP                | 64 (+8 za poziom)                                                                                                                                          |
+| Szybkość          | 1–1                                                                                                                                                        |
+| Sloty akcji       | start: 1/1/1/1 · maks. 1                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Standardowy Wróg
+*Opis:* Zwykły wróg
 
 ##### Umiejętność: Nacięcie życia
 
@@ -1617,18 +1655,18 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 **Pasywki:**
 
-- **Oczekiwanie na rozkaz** — w stanie [Oczekiwanie na rozkaz] nie używa Umiejętności ataku, dopóki nie otrzyma obrażeń.
+- **Oczekiwanie na Rozkaz** — W stanie [Oczekiwanie na Rozkaz] nie używa umiejętności ataku, dopóki nie otrzyma obrażeń
 
-gdy jednostka otrzyma obrażenia w stanie [Oczekiwanie na rozkaz], przechodzi w stan [Wejście do walki] i od następnej tury używa Umiejętności ataku
-- **Wejście do walki** — na początku tury w stanie [Wejście do walki]:
-- nakłada 3 [Uszkodzenie nerwów] wszystkim wrogom z mniej niż 15 [Uszkodzenie nerwów]
-- Minimalna i Maksymalna Szybkość +3
-zyskuje 1 [Wzrost Poziomu Ataku] za każde 10% brakującego HP (maks. 8)
+Po obrażeniach w stanie [Oczekiwanie na Rozkaz] przechodzi w stan [Wejście do Walki] i od następnej tury używa umiejętności ataku
+- **Wejście do Walki** — Na początku tury w stanie [Wejście do Walki]:
+- Nakłada na wszystkich wrogów z [Uszkodzenie Nerwów] poniżej 15: [Uszkodzenie Nerwów] 3
+- Minimalna i maks. szybkość +3
+- Zyskuje: [Wzrost Poziomu Ataku] 1 za każde 10% utraconego HP (maks. 8)
 
-na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 10% HP
-- **Odruch przetrwania** — podczas Starcia z celem albo przy trafieniu Atakiem Jednostronnym, nakłada 2 [Uszkodzenie nerwów] na cel
-- jeżeli jednostka znajduje się na [Piętno Morza Otchłani], nakłada dodatkowo 1 [Uszkodzenie nerwów]
-- **Raj Znamienia Głębin** — gdy jednostka znajduje się na [Piętno Morza Otchłani]: zyskuje Moc Końcowa +2 i Moc Monety +2, a nakładane przy trafieniu [Uszkodzenie nerwów] są podwojone
+Na koniec tury w stanie [Wejście do Walki] otrzymuje stałe obrażenia HP równe 10% maks. HP
+- **Odruch przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
+- Stojąc na efekcie [Piętno Otchłani], nakłada dodatkowo: [Uszkodzenie Nerwów] 1
+- **Raj Znamienia Głębin** — Stojąc na efekcie [Piętno Otchłani]: moc końcowa i moc monety po +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] podwaja się
 
 ### Etap 6 · Sędzia
 
@@ -1644,32 +1682,35 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 #### Fabius (wariant 3)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Zew Pobratymców                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
-**Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
+**Efekt Niskiego Morale:** Na koniec tury zużywa 3% własnego HP i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Na koniec tury zużywa 5% własnego HP, zyskuje: [Podatność] 1 i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                  |
-| HP                | 247 (+8,51 za poziom)                                                                                              |
-| Szybkość          | 2–5                                                                                                                |
-| Progi przełamania | 50%                                                                                                                |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                 |
+| HP                | 247 (+8,51 za poziom)                                                                                                             |
+| Szybkość          | 2–5                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                               |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1699,12 +1740,12 @@ na koniec tury w stanie [Wejście do walki], otrzymuje stałe obrażenia równe 
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
+Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
+- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 8 · Trójstronne porozumienie
 
@@ -1714,28 +1755,31 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 #### Żniwiarz z Zatoki (wariant 4)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×10 w 7 spotkaniach (poz. 57) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 55                    |
-| HP          | 64 (+8 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | Sea Terror           |
+| Poziom      | 55                   |
+| HP          | 64 (+8 za poziom)    |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 64 (+8 za poziom)                                                                                                                                    |
-| Szybkość          | 1–1                                                                                                                                                  |
-| Progi przełamania | 60% / 0%                                                                                                                                             |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                    |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                          |
+| HP                | 64 (+8 za poziom)                                                                                                                                          |
+| Szybkość          | 1–1                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,8; Żądza ×0,8; Przygnębienie ×1,25; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1775,22 +1819,25 @@ zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja 
 
 #### Ostatni Rycerz (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 90).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Pełnomocnik wyroczni, Seaborn                  |
 | Poziom       | 90                                             |
 | HP           | 203 (+9,12 za poziom)                          |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Świadomość Roju                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Świadomość Kolonii                             |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na „Zwykła”
-**Efekt Paniki:** Wszystkie odporności zmieniają się na „Zwykła”
-Podwaja ilość Siły [Oparzenie], [Krwawienie], [Drżenie] oraz [Rozerwanie] zyskiwanej z efektów umiejętności
+**Efekt Niskiego Morale:** Wszystkie odporności zmieniają się na Normę
+**Efekt Paniki:** Wszystkie odporności zmieniają się na Normę
+Moc z efektów umiejętności x2: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie]
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1961,13 +2008,14 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 203 (+9,12 za poziom)                                                                                                                                                                       |
-| Szybkość          | 1–2                                                                                                                                                                                         |
-| Progi przełamania | 50%                                                                                                                                                                                         |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 203 (+9,12 za poziom)                                                                                                                                                                    |
+| Szybkość          | 1–2                                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×0,8; Przygnębienie ×0,8; Pycha ×0,8; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                            |
 
 *Opis:* Część
 
@@ -2009,20 +2057,20 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Ryk wzburzonych fal** — przy otrzymaniu trafienia, nakłada 1 [Chłód] na atakującego (1 raz na Umiejętność)
-- **Zmaganie** — początek walki: zyskuje 8 [Ochrona]
-- początek walki: jeżeli jednostka ma Niskie Morale, zyskiwane [Ochrona] jest zmniejszone o połowę
-- początek walki: jeżeli jednostka jest Przełamana albo w Panice, nie zyskuje [Ochrona]
-- **Wybraniec losu** — gdy jednostka otrzyma obrażenia sprowadzające HP do 0, niweluje je; następnie jednostka zostaje wyleczona do 100% HP i SP, a wzorzec zostaje zmieniony (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — gdy uruchamia się Pasywka „Wybraniec losu”, uruchamia następujące efekty:
-- na koniec tury, zyskuje 1 [Spętanie] w następnej turze
-- przy otrzymaniu trafienia, nakłada 1 [Chłód] na cel (1 raz na Umiejętność)
-- **Wróg fal** — atakując cele z [Zamarznięcie], zadaje +175% obrażeń
-- **Gniew na fale** — na początku tury, zyskuje 1 [Wzrost Poziomu Ataku] za każdego wroga z [Chłód]
-- **Rosynant w galopie** — na początku tury, jeżeli jest 6+ wrogów z [Chłód], zyskuje 2 [Wzrost Mocy Starcia]
-- **Urojenie rycerza** — przy wejściu na etap, zyskuje [Nędza i Klęska]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ryk wzburzonych fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Zmaganie** — Na początku walki zyskuje: [Ochrona] 8
+- Przy niskim morale na początku walki zyskiwany [Ochrona] o połowę mniejszy
+- W przełamaniu lub panice na początku walki nie zyskuje efektu [Ochrona]
+- **Wybraniec losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
+- **Spojrzenie z góry na wszelkie życie** — Gdy aktywuje się pasywka ‘Wybraniec losu’:
+- Na koniec tury zyskuje na następną turę: [Spętanie] 1
+- Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Wróg fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
+- **Gniew na fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
+- **Rosynant w galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
+- **Urojenie rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -2033,32 +2081,35 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 #### Fabius (wariant 4)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Seaborn                                        |
 | Poziom       | 55                                             |
 | HP           | 247 (+8,51 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zew Krewniaków                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Zew Pobratymców                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Koniec Tury: zużyj 3% PŻ, aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
-**Efekt Paniki:** Koniec Tury: zużyj 5% PŻ i zyskaj 1 [Wrażliwość], aby nałożyć po 1 [Wzrost Mocy Ataku] i [Wrażliwość] na wszystkich sojuszników
+**Efekt Niskiego Morale:** Na koniec tury zużywa 3% własnego HP i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Na koniec tury zużywa 5% własnego HP, zyskuje: [Podatność] 1 i nakłada na wszystkich sojuszników: [Wzrost Mocy Ataku] 1, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                  |
-| HP                | 247 (+8,51 za poziom)                                                                                              |
-| Szybkość          | 2–5                                                                                                                |
-| Progi przełamania | 50%                                                                                                                |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,5 (Słaba); Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                           |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                 |
+| HP                | 247 (+8,51 za poziom)                                                                                                             |
+| Szybkość          | 2–5                                                                                                                               |
+| Progi przełamania | 50%                                                                                                                               |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,5 (Słaby punkt); Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2094,42 +2145,42 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Seaborn** — przy wejściu na etap, zyskuje 5 [Asymilacja Sea Terror]
-zamiast efektów [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] z [Asymilacja Sea Terror], zyskuje [Wzrost Poziomu Ataku] i [Wzrost Poziomu Obrony]
-- **Kult Głębin** — na początku tury, przywraca 3 SP za każdego ocalałego sojusznika
-- **Błona komórkowa** — jeżeli po otrzymaniu trafienia jednostka ma pozostałą Tarczę, nakłada 2 [Zatonięcie] na cel
-- **Wezwanie współbraci** — na koniec tury, jeżeli ocalałych sojuszników jest 2 lub mniej, zużywa 10 SP jednostki, by przywołać 2 jednostki „Szaleniec z Wybrzeża” na pole walki
+- **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
+Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
+- **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
+- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Wezwanie współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
 
-na koniec tury, jeżeli [Piętno Morza Otchłani] istnieje na tym etapie, nakłada 2 [Wzrost Mocy Ataku] w następnej turze wszystkim jednostkom Sea Terrorów
-- dodatkowo nakłada 1 [Wzrost Poziomu Ataku] za każdy Etap [Piętno Morza Otchłani]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+Jeśli na koniec tury na etapie jest [Piętno Otchłani], nakłada na następną turę na wszystkie Sea Terrory: [Wzrost Mocy Ataku] 2
+- Za każde stadium efektu [Piętno Otchłani] dodatkowo: [Wzrost Poziomu Ataku] 1
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
-### Loch Pielgrzymki dobrej woli (Trudny)
+### Loch Pielgrzymki dobrej woli (trudny)
 
-**Loch Pielgrzymki dobrej woli (Trudny) — walki i wydarzenia**
+**Loch Pielgrzymki dobrej woli (trudny) — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Głębia Mayors*
+**Spotkanie 1 · Walka** (sektor 1; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Głębia Mayors*
+**Spotkanie 2 · Walka** (sektor 1; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Głębia Mayors*
+**Spotkanie 3 · Walka** (sektor 1; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża ×4 (poz. 48); Ślizgacz z Dna Morza ×3 (poz. 50); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża, Ślizgacz z Dna Morza.*
 
-**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Głębia Mayors*
+**Wydarzenie · Iberyjczycy i Ægirczycy, część 3** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Mayors*
 
 Gwarny plac.
 
@@ -2261,7 +2312,7 @@ Oddawszy nam materiały, ruszył gdzieś przed siebie z wyraźną ulgą na twarz
 
 Przyciskając materiały do piersi, ruszył gdzieś przed siebie z zaciętym wyrazem twarzy.
 
-**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Głębia Mayors*
+**Wydarzenie · Dawna świetność Iberii** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Mayors*
 
 Jaskinia, w której spoczywają szczątki statków i lśniące złotem skarby.
 
@@ -2317,37 +2368,37 @@ ale wkrótce, pogodzona z tym, że to nie prawdziwy zabytek, odwróciła wzrok.
 
 Za radą Grzeszników pospiesznie ruszyliśmy gdzie indziej.
 
-**Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Głębia Mayors*
+**Spotkanie 4 · Walka z Anomalią** (sektor 3; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Głębia Mayors*
+**Spotkanie 5 · Walka z Anomalią** (sektor 3; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×2 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Fundator z Głębin, Miotacz z Głębin, Ślizgacz z Dna Morza (wariant 2).*
 
-**Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Głębia Mayors*
+**Spotkanie 6 · Walka z Anomalią** (sektor 3; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×3 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Fundator z Głębin, Miotacz z Głębin.*
 
-**Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Głębia Mayors*
+**Spotkanie 7 · Trudna walka z Anomalią** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×4 (poz. 48); Żniwiarz z Zatoki (wariant 4) ×2 (poz. 57); Fundator z Głębin ×1 (poz. 52); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Ślizgacz z Dna Morza (wariant 2), Miotacz z Głębin.*
 
-**Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Głębia Mayors*
+**Spotkanie 8 · Trudna walka z Anomalią** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Szaleniec z Wybrzeża (wariant 2) ×2 (poz. 48); Ślizgacz z Dna Morza (wariant 2) ×2 (poz. 50); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57); Fundator z Głębin ×1 (poz. 52); Miotacz z Głębin ×1 (poz. 54); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Szaleniec z Wybrzeża (wariant 2), Ślizgacz z Dna Morza (wariant 2), Żniwiarz z Zatoki (wariant 4), Fundator z Głębin, Miotacz z Głębin.*
 
-**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Głębia Mayors*
+**Wydarzenie · Opowieść o latarnikach i ciszy (Wielkim Milczeniu), część 3** (sektor 5; ścieżka 1 z 3) — *Wyobrażenia Mayors*
 
 Na stromym nadmorskim urwisku.
 
@@ -2434,7 +2485,7 @@ Na urwisku nie było już starca.
 Kiedy pożegnaliśmy się ze starcem i zeszliśmy z urwiska, za plecami usłyszałem szum fal.  
 Na urwisku nie było już starca.
 
-**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Głębia Mayors*
+**Wydarzenie · Kościół Głębin rozdaje głodnym jedzenie z Sea Terrorów pod pozorem pomocy, by zmienić Iberyjczyków w Sea Terrory** (sektor 5; ścieżka 2 z 3) — *Wyobrażenia Mayors*
 
 Przed obskurnym budynkiem mnóstwo ludzi stoi w kolejce i na coś czeka.
 
@@ -2510,7 +2561,7 @@ Ta upiorna atmosfera zmroziła nas tylko na chwilę.
 
 Zakapturzeni dobyli noży i rzucili się na nas, a my czym prędzej czmychnęliśmy.
 
-**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Głębia Mayors*
+**Wydarzenie** (sektor 5; ścieżka 3 z 3) — *Wyobrażenia Mayors*
 
 Między śnieżnobiałymi budynkami, przez które wieje morski wiatr.
 
@@ -2564,7 +2615,7 @@ Wzięliśmy małą, lecz ciężką lampę i ruszyliśmy dalej.
 
 Po tych słowach sędzia szybko odprowadził nas w bezpieczne miejsce.
 
-**Wydarzenie** (sektor 6) — *Głębia Mayors*
+**Wydarzenie** (sektor 6) — *Wyobrażenia Mayors*
 
 Środek arki, która zdaje się wyobrażać Miasto.
 
@@ -2602,7 +2653,7 @@ Te spojrzenia… wydawały się niemal zatroskane, więc większość Grzesznik�
 
 Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
-**Spotkanie 9 · Walka z bossem** (sektor 7) — *Głębia Mayors*
+**Spotkanie 9 · Walka z bossem** (sektor 7) — *Wyobrażenia Mayors*
 
 - **Fala 1:** Mayors, Tęskniący Rozbitek (wariant 2) ×1 (poz. 60); Szaleniec z Wybrzeża (wariant 2) ×1 (poz. 48) (wsparcie); Ślizgacz z Dna Morza (wariant 2) ×1 (poz. 50) (wsparcie); Fundator z Głębin ×1 (poz. 52) (wsparcie); Miotacz z Głębin ×1 (poz. 54) (wsparcie); Żniwiarz z Zatoki (wariant 4) ×1 (poz. 57) (wsparcie)
 
@@ -2610,23 +2661,62 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 #### Mayors, Tęskniący Rozbitek (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 55                                             |
 | HP           | 616 (+42,48 za poziom)                         |
 | Sloty akcji  | start: 7 · maks. 7                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Serce Współczucia                              |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Serce Dobrej Woli                              |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu / 2)% (maks. 15%)
-- Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 2 [Wrażliwość]
-**Efekt Paniki:** - Zadawane obrażenia +([Uszkodzenie nerwów] na celu)% (maks. 30%)
-- Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Wrażliwość]
+**Efekt Niskiego Morale:** - Zadawane obrażenia +(wartość efektu [Uszkodzenie Nerwów] celu / 2)% (maks. 15%)
+Na początku tury zyskuje: [Wzrost Obrażeń] 1, [Podatność] 2
+**Efekt Paniki:** - Zadawane obrażenia +(wartość efektu [Uszkodzenie Nerwów] celu)% (maks. 30%)
+- Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Podatność] 3
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Mayors, Tęskniący Rozbitek*
+
+**Wpis 1**
+
+Zdaje się, że wszyscy zapomnieli o dzienniku obserwacji owej istoty… przeto ja rozpocznę nagranie.
+Mimo dziwacznie powykręcanej postaci panna Mayors mówiła, zachowawszy rozum.
+Podąża za tym, czym pragnie się stać, więc rzec można, że to rzecz naturalna… wszakże panna Mayors nie postradała rozumu.
+Dlatego bez końca próbuje nas przekonać.
+Używając słów panny Amiyi, panna Mayors zdaje się uważać tę walkę za taką, której można uniknąć.
+Seaborny można uznać za życie, które z natury żyje dla innych i poświęca się trwaniu i rozwojowi wspólnoty.
+W pewnym sensie… można by rzec, że to piękno doprawdy bez skazy.
+Atoli takie zrozumienie możliwe jest zapewne tylko dlatego, że panna Mayors wiele nam wyjaśniła.
+Gdybyśmy jedynie się na nie natknęli… z pewnością lękałbym się nieznanego życia, napływającego niczym fale.
+Rzecz jasna, to mój punkt widzenia.
+Ktoś inny mógłby żywić ciekawość, a jeszcze ktoś inny nabożny podziw, czyż nie?
+Patrząc na to nieprzebrane życie, przypominam sobie nagle słowa przyjaciela, że technika jest tym, czym się ją uczyni.
+Kto mieszka w Mieście, ten wie, że i życie, i ekosystemy stały się częścią techniki.
+(Szum rozbijających się fal)
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest dobra.
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest zła.
+Mówią, że wolno orzec, iż natura tego, co nie jest człowiekiem, jest dobra.
+Lecz czy wolno także, uznawszy naturę tego, co nie jest człowiekiem, za dobrą, doszczepić ją człowiekowi?
+…Zdaje się, że to pytanie, na które trudno odpowiedzieć.
+Gdzie jesteśmy, wciąż nie wiem.
+Czy na dalekich Peryferiach, czy po drugiej stronie lustra, czy może w labiryncie snu.
+Zbyt mało jest okruchów wskazówek, by zgadywać.
+Pewne jest tylko… że to miejsce, Terra, różni się od Miasta.
+Pojąć odmienność rzecz trudna i żmudna…
+przeto trzeba uznać, że Terry jeszcze nie pojęliśmy.
+Z panną Mayors zapewne rzecz ma się tak samo.
+I jej brakuje zapewne okruchów, by pojąć Miasto.
+Nie trzeba zatem od razu szukać odpowiedzi na zawiłe pytanie.
+Do Miasta wystarczy, że powrócimy my, którzy je rozumiemy.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2734,13 +2824,13 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                           |
-| HP                | 616 (+42,48 za poziom)                                                                                      |
-| Szybkość          | 1–2                                                                                                         |
-| Progi przełamania | 0%                                                                                                          |
-| Odporności        | Lenistwo ×1,25; Obżar. ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                    |
+| HP                | 616 (+42,48 za poziom)                                                                                               |
+| Szybkość          | 1–2                                                                                                                  |
+| Progi przełamania | 0%                                                                                                                   |
+| Odporności        | Lenistwo ×1,25; Obżarstwo ×1,25; Przygnębienie ×1,25; Pycha ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2752,15 +2842,15 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 ##### Umiejętność: Echa wytchnienia
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    3 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    3 |
 
 ##### Umiejętność: Echa wznoszenia
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Ekosystem w obiegu
 
@@ -2800,5 +2890,5 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 **Pasywki:**
 
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

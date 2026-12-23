@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9007701].desc": {
-      "pl": "przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.\natakując sojusznika, przywraca HP równe zadanym obrażeniom.\nzabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.",
+      "pl": "Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP\nAtakując sojusznika, odzyskuje HP równe zadanym obrażeniom.\nZabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.",
       "kr_sha256": "32370de3837edd4b00a2ee27d4b876edf673b19936faaeb0d6cd3920ee631313",
-      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782",
-      "origin": "ai"
+      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782"
     },
     "dataList[id=9007701].name": {
       "pl": "Krab krabowi wilkiem",
@@ -12,10 +11,9 @@
       "en_sha256": "9087580569619760ea92561eb07814a53a742cf5e177ada5123acbf07c34dc85"
     },
     "dataList[id=9007801].desc": {
-      "pl": "przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.\natakując sojusznika, przywraca HP równe zadanym obrażeniom.\nzabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.",
+      "pl": "Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP\nAtakując sojusznika, odzyskuje HP równe zadanym obrażeniom.\nZabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.",
       "kr_sha256": "32370de3837edd4b00a2ee27d4b876edf673b19936faaeb0d6cd3920ee631313",
-      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782",
-      "origin": "ai"
+      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782"
     },
     "dataList[id=9007801].name": {
       "pl": "Krab krabowi wilkiem",
@@ -23,10 +21,9 @@
       "en_sha256": "9087580569619760ea92561eb07814a53a742cf5e177ada5123acbf07c34dc85"
     },
     "dataList[id=9007901].desc": {
-      "pl": "przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.\natakując sojusznika, przywraca HP równe zadanym obrażeniom.\nzabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.",
+      "pl": "Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP\nAtakując sojusznika, odzyskuje HP równe zadanym obrażeniom.\nZabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.",
       "kr_sha256": "32370de3837edd4b00a2ee27d4b876edf673b19936faaeb0d6cd3920ee631313",
-      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782",
-      "origin": "ai"
+      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782"
     },
     "dataList[id=9007901].name": {
       "pl": "Krab krabowi wilkiem",
@@ -34,10 +31,9 @@
       "en_sha256": "9087580569619760ea92561eb07814a53a742cf5e177ada5123acbf07c34dc85"
     },
     "dataList[id=9008001].desc": {
-      "pl": "przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.\natakując sojusznika, przywraca HP równe zadanym obrażeniom.\nzabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.",
+      "pl": "Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP\nAtakując sojusznika, odzyskuje HP równe zadanym obrażeniom.\nZabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.",
       "kr_sha256": "32370de3837edd4b00a2ee27d4b876edf673b19936faaeb0d6cd3920ee631313",
-      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782",
-      "origin": "ai"
+      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782"
     },
     "dataList[id=9008001].name": {
       "pl": "Krab krabowi wilkiem",
@@ -45,10 +41,9 @@
       "en_sha256": "9087580569619760ea92561eb07814a53a742cf5e177ada5123acbf07c34dc85"
     },
     "dataList[id=9008101].desc": {
-      "pl": "przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.\natakując sojusznika, przywraca HP równe zadanym obrażeniom.\nzabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.",
+      "pl": "Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP\nAtakując sojusznika, odzyskuje HP równe zadanym obrażeniom.\nZabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.",
       "kr_sha256": "32370de3837edd4b00a2ee27d4b876edf673b19936faaeb0d6cd3920ee631313",
-      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782",
-      "origin": "ai"
+      "en_sha256": "49f8cd9769a74fff06add7efc96458b16bf6045b2d744326bc78cd6745200782"
     },
     "dataList[id=9008101].name": {
       "pl": "Krab krabowi wilkiem",
@@ -56,10 +51,9 @@
       "en_sha256": "9087580569619760ea92561eb07814a53a742cf5e177ada5123acbf07c34dc85"
     },
     "dataList[id=9008102].desc": {
-      "pl": "na początku walki: zyskuje 1 Pocisk ze starej skorupy",
+      "pl": "Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy",
       "kr_sha256": "92902026aa4fac95e39bee3e3799f82af8ad6af7aca9bf0c445c1bdc31d256ed",
-      "en_sha256": "9fd56b3398a39ef0a7859341220486d9b0f5ba812511974e5bc20e80487f7c88",
-      "origin": "ai"
+      "en_sha256": "9fd56b3398a39ef0a7859341220486d9b0f5ba812511974e5bc20e80487f7c88"
     },
     "dataList[id=9008102].name": {
       "pl": "Pocisk ze starej skorupy",

@@ -4,6 +4,56 @@
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "To moi ojcowie wykuli miecz, którym jestem.",
+      "kr_sha256": "afdafc1de7ca018fce0d11dbb9e66406c959948097e032f7295e7ad12160188b",
+      "en_sha256": "b5f8714aca03653669222d7250332dcf30c1f005ea4eda6afcd8ac6dfa709d37"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zostawiliśmy za sobą makabryczny widok za ścianą i jego sprawcę… który pozdrawiał Ryōshū…",
+      "kr_sha256": "7150067ac930bfe250ad081c14fa65cdf3ffea9b5f26fe241bcc914b52dcb102",
+      "en_sha256": "cc88bf47f62023c0833e6e5dde0872e7a80e282898bee4a2e21e5c0046407c6d"
+    },
+    "dataList[id=2].content": {
+      "pl": "…i nie pozostało nam nic innego, jak iść dalej do laboratorium.",
+      "kr_sha256": "20a39a148831ecef4c342f8cdc3c5e63deac62725619d69354d138b54c6905f3",
+      "en_sha256": "bf827b1117d74842c8d26991c577c8815e9e2c45c9105cd3b59dfe939d1d057d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Panno Ryōshū, jeśli to pytanie, na które wolałaby pani nie odpowiadać, proszę je puścić mimo uszu…",
+      "kr_sha256": "105819f1d8c94b35833c3c4d076627458bf0e67bbf28e5434cb545a963ef79cf",
+      "en_sha256": "e92db5107624e2fffed38aeece0cdb1d60e0959d83908bd0a444dc94b756f367"
+    },
+    "dataList[id=4].content": {
+      "pl": "Cóż panią łączyło z tymi, których zwą Ojcami?",
+      "kr_sha256": "5d952d01e1dec41e89af8f6cfd4acfb700870833c4a75650e45d276014f3861e",
+      "en_sha256": "0b7fb962bead428f78da435873de3d0d0567d0dfcddd6ca4bc987f88a2692f54"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak na zwykłą złą znajomość, przesiąkniętą wrogością…",
+      "kr_sha256": "5421e1da70bbf2d523baf22fbfdc0e63dbad45a84a45a655066d7a603eab55c8",
+      "en_sha256": "314a6669a6ed4a857c71196577bfe58ddbbb69fe22eccd98fb2cb6e687c8acef"
+    },
+    "dataList[id=6].content": {
+      "pl": "pani twarz przed chwilą wyrażała coś… niejednoznacznego.",
+      "kr_sha256": "551154139c4bbd42971ff75c36467e4b2db7a255d6e0804e1a2d507c9c143a24",
+      "en_sha256": "2115d9ca14d5bc629ca7cc8275f96c6f554fa986cce73efcf6287f4112c7fb0c"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie wszystkie kawałki jeszcze do siebie pasują, ale…",
+      "kr_sha256": "de0a06efa0fac09af16675faa015b49b62bb5f5de176239a8ac14006401faac1",
+      "en_sha256": "0e6bea6e00a15903021e28a082f3418acda08134bca5804141c57f2d532bfa1c"
+    },
+    "dataList[id=8].content": {
+      "pl": "oni byli, dosłownie,",
+      "kr_sha256": "5ae8e6170f2c0128b39ae55d35bb48c3877cd67e6af3fee34d21469d940f55c2",
+      "en_sha256": "b1e09c3f41e4a6eb20f770ed0db7ab217c1851eea355872119a452561ad54ee2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ojcowie.",
+      "kr_sha256": "1f3618a834434da65a8253e4735d3952add543ba468b6702e2d8b60fb0035a88",
+      "en_sha256": "e89e8be51cbd43ef4bac366a65e9fe558eb27d84f903735fb515017b8ac74899"
     }
   }
 }

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=809901].desc": {
-      "pl": "Początek tury: wszyscy sojusznicy (łącznie z tą jednostką) przywracają 10 SP",
+      "pl": "Na początku tury wszyscy sojusznicy (wliczając siebie) odzyskują 10 pkt Poczytalności",
       "kr_sha256": "f8214c65666dfffe04043904d3d090db6454106b523c33ad23fca2bcee5ebd4e",
-      "en_sha256": "c1b3a9ddda2198af8d8b37ebb8e686c038eb8d77421fd3ba9015de393c188374",
-      "origin": "ai"
+      "en_sha256": "c1b3a9ddda2198af8d8b37ebb8e686c038eb8d77421fd3ba9015de393c188374"
     },
     "dataList[id=809901].name": {
       "pl": "Starszy Brat",
@@ -12,10 +11,9 @@
       "en_sha256": "7de59d22c9a12fa3a9361b572571bccfea142dce72b20a8179b5a37c73ca28a3"
     },
     "dataList[id=809902].desc": {
-      "pl": "gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)",
+      "pl": "Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)",
       "kr_sha256": "efa83a7333eaf8699ca5811c7aae96b21203bcce9070df9eb2863bb2d4ee2647",
-      "en_sha256": "e4862d5995ad02bd775c5cbbe5ba1ee03c45560d9b00b44e0597bad9d79d30aa",
-      "origin": "ai"
+      "en_sha256": "e4862d5995ad02bd775c5cbbe5ba1ee03c45560d9b00b44e0597bad9d79d30aa"
     },
     "dataList[id=809902].name": {
       "pl": "Łańcuch lojalności",
@@ -23,10 +21,9 @@
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd"
     },
     "dataList[id=809903].desc": {
-      "pl": "jeżeli wróg atakujący tę jednostkę nie zada jej ponad 12 obrażeń HP Umiejętnością, traci 10 SP",
+      "pl": "Jeśli atakujący nie zada tej jednostce co najmniej 12 obrażeń HP obrażeniami umiejętności, jego Poczytalność -10",
       "kr_sha256": "374ced0474c4cd8aef06e6d6dfa02b0bbdde69301ecd9ba2258e17ad1a2d77c5",
-      "en_sha256": "86b7d0cb88d5b1b0421b6e5e96b9b9a805f02e288f6a35c6e4f343a45e436b4b",
-      "origin": "ai"
+      "en_sha256": "86b7d0cb88d5b1b0421b6e5e96b9b9a805f02e288f6a35c6e4f343a45e436b4b"
     },
     "dataList[id=809903].name": {
       "pl": "Zastraszenie",
@@ -34,10 +31,9 @@
       "en_sha256": "2e1dce001f2501ca7f3460c1f3566e8506bd1a29522fc7d3d9c0269de5d1aa7b"
     },
     "dataList[id=809904].desc": {
-      "pl": "gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki i jej SP wraca do 0.",
+      "pl": "Gdy wpadnie w panikę, na początku następnej tury panika ustaje, a Poczytalność wraca do 0.",
       "kr_sha256": "c711edc70e40c0f0e0cc32525f4407346d6bdc8ba6fb269a7b7bfe1cdfad1488",
-      "en_sha256": "d5698b3625ac4451ea1b310c1e8e9f66cf37d0ec253262a6106daeed0048f6ee",
-      "origin": "ai"
+      "en_sha256": "d5698b3625ac4451ea1b310c1e8e9f66cf37d0ec253262a6106daeed0048f6ee"
     },
     "dataList[id=809904].name": {
       "pl": "Otrząsnąć się",
@@ -45,10 +41,9 @@
       "en_sha256": "a01864539f7d592f43e9b68cd658beeed8cf22aa790695a3b4398d1274476c44"
     },
     "dataList[id=809905].desc": {
-      "pl": "po 3 przegranych Starciach zyskuje 6 Spadek Poziomu Obrony w następnej turze",
+      "pl": "Po 3 przegranych starciach zyskuje na następną turę: Spadek Poziomu Obrony 6",
       "kr_sha256": "80ac80b0aee680bee5ef209bf8fba331ce8469bcccfa0aa5a061f824f909f225",
-      "en_sha256": "b52578b98961af7f3c6e4cad63329412753a0c4fd85e8c65a8acb07f5404e138",
-      "origin": "ai"
+      "en_sha256": "b52578b98961af7f3c6e4cad63329412753a0c4fd85e8c65a8acb07f5404e138"
     },
     "dataList[id=809905].name": {
       "pl": "Spierzchnięta czupryna",
@@ -56,10 +51,9 @@
       "en_sha256": "46115ae63a054d59f74e64ce9c20a994d7b47f4ebc381094ebc7df6f00f6cfb3"
     },
     "dataList[id=9008801].desc": {
-      "pl": "gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia",
+      "pl": "Po śmierci w walce zadaje 10 pkt obrażeń Poczytalności Tożsamości, która ostatnia zaatakowała tę jednostkę",
       "kr_sha256": "9b0a67c2449bc924b991da68e7274e5d980caa34c5b204ac8aa4f690279df8b7",
-      "en_sha256": "29a9f29fcddc577e3873946474acc5bfc29f9c14856f6cf4b79a7ba82ffc901f",
-      "origin": "ai"
+      "en_sha256": "29a9f29fcddc577e3873946474acc5bfc29f9c14856f6cf4b79a7ba82ffc901f"
     },
     "dataList[id=9008801].name": {
       "pl": "Nieopisany kształt",
@@ -67,10 +61,9 @@
       "en_sha256": "84ab7efc919b4ca1643e51408c0248293a7315fc96bc1890ebe61fc065e04ad0"
     },
     "dataList[id=9008901].desc": {
-      "pl": "za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki) zyskuje 2 Poziomu Ataku i Poziomu Obrony",
+      "pl": "Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.",
       "kr_sha256": "4b0a242609e2544d3dbb87538dc1ccd51ec9d34b5dd08b69049adcb3fe247a73",
-      "en_sha256": "4d7badfe35e7bffb811d5a0a9440ee434525ec4fd545609049433408145829e2",
-      "origin": "ai"
+      "en_sha256": "4d7badfe35e7bffb811d5a0a9440ee434525ec4fd545609049433408145829e2"
     },
     "dataList[id=9008901].name": {
       "pl": "Zblaknięcie",
@@ -78,10 +71,9 @@
       "en_sha256": "87338deebe7410e7ef70c437744445a103cd8491a53619c25feafd22b487e280"
     },
     "dataList[id=9008902].desc": {
-      "pl": "przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.",
+      "pl": "Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.",
       "kr_sha256": "107771d9e3d397412169ea7c7e19ce69ee62a6e46a76616a26c3751e43f2cdb4",
-      "en_sha256": "21c26292fd339927d5a783f6fc81299c72b81805580c5da9c362a25944e772df",
-      "origin": "ai"
+      "en_sha256": "21c26292fd339927d5a783f6fc81299c72b81805580c5da9c362a25944e772df"
     },
     "dataList[id=9008902].name": {
       "pl": "Nadciągająca nieczystość",
@@ -89,10 +81,9 @@
       "en_sha256": "c8293d5bc16e57d8b4b2a4955588c890bd2d53d4209da9c0d186f03e806cdfbf"
     },
     "dataList[id=9008903].desc": {
-      "pl": "Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)",
+      "pl": "Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie",
       "kr_sha256": "eb9040d5c5850539c6d7d9dda5b8e39d7e568dcb2c085c358545091a80c960fb",
-      "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9",
-      "origin": "ai"
+      "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9"
     },
     "dataList[id=9008903].name": {
       "pl": "Szerzący się brud",
@@ -100,16 +91,14 @@
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83"
     },
     "dataList[id=9008904].desc": {
-      "pl": "rozpoczyna tę walkę z -20 SP.",
+      "pl": "Przystępuje do walki z Poczytalnością -20.",
       "kr_sha256": "5985f3b68e72e06137516c170f58c7b8b4c0f3f179bec204d8bc6a6882edc1a5",
-      "en_sha256": "726b8a03c0f925bd09f54ef3635a0d7e324b499a2d89e6ec5ab84dcb8f78b24a",
-      "origin": "ai"
+      "en_sha256": "726b8a03c0f925bd09f54ef3635a0d7e324b499a2d89e6ec5ab84dcb8f78b24a"
     },
     "dataList[id=9009001].desc": {
-      "pl": "Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)",
+      "pl": "Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie",
       "kr_sha256": "eb9040d5c5850539c6d7d9dda5b8e39d7e568dcb2c085c358545091a80c960fb",
-      "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9",
-      "origin": "ai"
+      "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9"
     },
     "dataList[id=9009001].name": {
       "pl": "Szerzący się brud",
@@ -117,10 +106,9 @@
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83"
     },
     "dataList[id=9009101].desc": {
-      "pl": "Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP",
+      "pl": "Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, wszyscy inni sojusznicy z efektem Zblaknięcie odzyskują HP równe (liczba innych sojuszników z efektem Zblaknięcie x 3)",
       "kr_sha256": "c0f2d3bddc85a2cd2f5a6d43e8b8c18390baec99749ba727754d4f770ec812e5",
-      "en_sha256": "ede3dd8f690e63c44aa9faa984b1ea4a41bb137ac1ad3b00d792555135573eca",
-      "origin": "ai"
+      "en_sha256": "ede3dd8f690e63c44aa9faa984b1ea4a41bb137ac1ad3b00d792555135573eca"
     },
     "dataList[id=9009101].name": {
       "pl": "Ukojenie zadry",
@@ -128,10 +116,9 @@
       "en_sha256": "a426e1fb54380ee24449b57bf2b8d78ee245491c15bc0d7809f69b704f89b4a4"
     },
     "dataList[id=9009201].desc": {
-      "pl": "Poziom Obrony +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)",
+      "pl": "Poziom obrony +1 za każdego innego żywego sojusznika",
       "kr_sha256": "ba27a29be14ffe311045bd1994bb4413d867447d6bb1a4e96c72c4c909875411",
-      "en_sha256": "dbbc07cdcd824c247cfb77a068c0d5515e534e70a6f8430fe706cb9bd9507490",
-      "origin": "ai"
+      "en_sha256": "dbbc07cdcd824c247cfb77a068c0d5515e534e70a6f8430fe706cb9bd9507490"
     },
     "dataList[id=9009201].name": {
       "pl": "Nawarstwiająca się materia organiczna",
@@ -139,10 +126,9 @@
       "en_sha256": "86d4fa3d41084434e6031a4aa492f9496e6c742522b158d9f139243eb91a22df"
     },
     "dataList[id=9009202].desc": {
-      "pl": "jeżeli ginie sojusznik, zyskuje 1 Kruchości w następnej turze",
+      "pl": "Gdy zginie sojusznik, zyskuje na następną turę: Podatność 1",
       "kr_sha256": "06817de2ed7fddb56f36efeb2c26c5a584f2a5325bb2a7f70aaac31b74ea3203",
-      "en_sha256": "0efa5ee1c5571a501cd9f5f619f2338425bf12d0a89d5081553c65af93bd6491",
-      "origin": "ai"
+      "en_sha256": "0efa5ee1c5571a501cd9f5f619f2338425bf12d0a89d5081553c65af93bd6491"
     },
     "dataList[id=9009202].name": {
       "pl": "Rozpadająca się materia nieorganiczna",
@@ -150,10 +136,9 @@
       "en_sha256": "d4a9b5323d59e1b4c19bc988f87ababcc63a5d4986a82fcc75e3bba95b3cb0ee"
     },
     "dataList[id=9009301].desc": {
-      "pl": "Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)",
+      "pl": "Poziom ataku +1 za każdego innego żywego sojusznika",
       "kr_sha256": "71e5233016921f0454efe82d5b9653be03442192d5e73713f6c59620459fa5fe",
-      "en_sha256": "7c6c8427caf03854236049e812c10e0ab93f80ee16a16b78d996c66dfb582405",
-      "origin": "ai"
+      "en_sha256": "7c6c8427caf03854236049e812c10e0ab93f80ee16a16b78d996c66dfb582405"
     },
     "dataList[id=9009301].name": {
       "pl": "Splątana materia organiczna",
@@ -161,10 +146,9 @@
       "en_sha256": "0a9af593ab224fe7a7d05605af39d3febcdbc7655b6f0c935b224e2a93f51311"
     },
     "dataList[id=9009302].desc": {
-      "pl": "jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze",
+      "pl": "Gdy zginie sojusznik, zyskuje na następną turę: Spadek Mocy Ataku 1",
       "kr_sha256": "be9edf5b77f79108395bab9865a54d040f322ef0dde099e2b77d1a0a2391677f",
-      "en_sha256": "042fc6e04bffd52ed3b0c52b1afd11239d0771e69d5fe6752cf1ad4acd95c299",
-      "origin": "ai"
+      "en_sha256": "042fc6e04bffd52ed3b0c52b1afd11239d0771e69d5fe6752cf1ad4acd95c299"
     },
     "dataList[id=9009302].name": {
       "pl": "Rozproszona materia nieorganiczna",
@@ -172,10 +156,9 @@
       "en_sha256": "c28b51f9a533b398c6c71a5214610c381b79a7d61bb1789b5110b670ab7ab367"
     },
     "dataList[id=9009401].desc": {
-      "pl": "jeżeli to ta jednostka zadała cios kończący, nakłada 5 Oddechu wszystkim Zbielałym sojusznikom. Nakłada 1 Licznika Oddechu",
+      "pl": "Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników z efektem Zblaknięcie: Oddech 5 (licznik +1)",
       "kr_sha256": "327e07d874c62ac11fe9c5014929268acb08cea19c3a33c5b1187f0b7bf2436e",
-      "en_sha256": "049efba0885e13ddd02d35e1624e642cbbbbb1c955b5ec5513de764109f0c239",
-      "origin": "ai"
+      "en_sha256": "049efba0885e13ddd02d35e1624e642cbbbbb1c955b5ec5513de764109f0c239"
     },
     "dataList[id=9009401].name": {
       "pl": "Organiczny oddech",
@@ -183,10 +166,9 @@
       "en_sha256": "d77bf92c7d31b8075a0a4f1691c4a72134a7d4071b8a2b07749fc6d00989a612"
     },
     "dataList[id=9009501].desc": {
-      "pl": "jeżeli to ta jednostka zadała cios kończący, nakłada 1 Ochrony i 2 Wzrost Poziomu Obrony wszystkim sojusznikom.",
+      "pl": "Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników: Ochrona 1, Wzrost Poziomu Obrony 2",
       "kr_sha256": "b2989b800fdd186c03e3d0f55b9469434ac6709b49a02880122cfed2a010b023",
-      "en_sha256": "f36d837a00416a35d422d30631416acaba410af1b8a4dd2301b6baaacca9fb89",
-      "origin": "ai"
+      "en_sha256": "f36d837a00416a35d422d30631416acaba410af1b8a4dd2301b6baaacca9fb89"
     },
     "dataList[id=9009501].name": {
       "pl": "Organiczne stwardnienie",
@@ -194,21 +176,19 @@
       "en_sha256": "03d8627b2ddd3e41757af0e4d3b380e1423fcecb4e390a060b1f0f63e074be14"
     },
     "dataList[id=9009601].desc": {
-      "pl": "za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)",
+      "pl": "Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)",
       "kr_sha256": "13857ad0f431747d3f63b8ee6f86e58a8bf89897347732e718199207c71362c4",
-      "en_sha256": "d58629a56a1955a1f2c50d0722c41ce6ee7627e529fe83fc0ecdb478bd913b55",
-      "origin": "ai"
+      "en_sha256": "d58629a56a1955a1f2c50d0722c41ce6ee7627e529fe83fc0ecdb478bd913b55"
     },
     "dataList[id=9009601].name": {
-      "pl": "Tatuaż urazy",
+      "pl": "Tatuaż Zemsty",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
       "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e"
     },
     "dataList[id=9009602].desc": {
-      "pl": "po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)",
+      "pl": "Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)",
       "kr_sha256": "7272761111c7aba4545705476f547979cd6d18a089a5ce0fe15b6c94801d7e99",
-      "en_sha256": "84e10223d97ce93e2758e444bae86495a2c228d2316004f608c9b1d8663f901c",
-      "origin": "ai"
+      "en_sha256": "84e10223d97ce93e2758e444bae86495a2c228d2316004f608c9b1d8663f901c"
     },
     "dataList[id=9009602].name": {
       "pl": "Drobna uraza",
@@ -216,10 +196,9 @@
       "en_sha256": "03d93def196c479631b15086dbdad52f2061b50f56efba52c2ff331392b98136"
     },
     "dataList[id=9009603].desc": {
-      "pl": "używa „Oddać z nawiązką” przy HP równym 20% lub mniej. (1 raz na falę)",
+      "pl": "Przy HP 20% lub mniej używa ‘Oddać z nawiązką’. (raz na falę)",
       "kr_sha256": "ae1b9382022c72f2b875bda0ef6e87460457f51128a55e542fcf4c2e223b2e6c",
-      "en_sha256": "bbefb7952f8722ee660cf3551775ccdce2f2bfc9b5672ebbd3d1c37817fb0284",
-      "origin": "ai"
+      "en_sha256": "bbefb7952f8722ee660cf3551775ccdce2f2bfc9b5672ebbd3d1c37817fb0284"
     },
     "dataList[id=9009603].name": {
       "pl": "Oddać z nawiązką",
@@ -227,10 +206,9 @@
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
     "dataList[id=9009604].desc": {
-      "pl": "gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.",
+      "pl": "Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.",
       "kr_sha256": "07898d864980454e908ad7d0319ac897bcc806dce59eb628b700ba4c1501aaca",
-      "en_sha256": "b4197e2b622055cfcb7d23ffa034799fb8eb97b8e3fbb196ab4bc20cd757fd65",
-      "origin": "ai"
+      "en_sha256": "b4197e2b622055cfcb7d23ffa034799fb8eb97b8e3fbb196ab4bc20cd757fd65"
     },
     "dataList[id=9009604].name": {
       "pl": "Łańcuch lojalności",

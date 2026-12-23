@@ -1,74 +1,149 @@
 {
   "entries": {
+    "dataList[id=10SV-051_1].desc": {
+      "pl": "Umiejętność 2 (1/2)",
+      "kr_sha256": "20d536afbcc3ec54629cf7ba04ec2b9c2969ea4d532ec419e13b5709ab69f9bd",
+      "en_sha256": "20d536afbcc3ec54629cf7ba04ec2b9c2969ea4d532ec419e13b5709ab69f9bd"
+    },
     "dataList[id=10SV-051_1].dlg": {
       "pl": "Accord.",
       "kr_sha256": "cee4aa8e3084f6befd11ef35a32633d73fe0eb563c7a399048005ffb54d3b8e1",
       "en_sha256": "110b15b2db9b9770abb27544bce973ac5ad3c5d1c9ba5a2abb4283f42eddc035"
+    },
+    "dataList[id=10SV-051_2].desc": {
+      "pl": "Umiejętność 2 (2/2)",
+      "kr_sha256": "95da0a9bba76d64c08bf7bdfd6af2a87dd87615e191d4b361394a9f4c09f25a0",
+      "en_sha256": "95da0a9bba76d64c08bf7bdfd6af2a87dd87615e191d4b361394a9f4c09f25a0"
     },
     "dataList[id=10SV-051_2].dlg": {
       "pl": "Pique!",
       "kr_sha256": "1c8fc681e505f1e4f3b892887a315cf655fef9d45ca1b5bd119d508de337cdd2",
       "en_sha256": "a75cebf9837aad2b9a900e3217be5e212c66e9cc48ff6d3fd2ea319c3792b590"
     },
+    "dataList[id=10SV-052_1].desc": {
+      "pl": "Umiejętność 3 (1/2)",
+      "kr_sha256": "316d929879d67c2b21f6f26cb2c8e0ee9c061b9292a3a819085499f95a9bd773",
+      "en_sha256": "316d929879d67c2b21f6f26cb2c8e0ee9c061b9292a3a819085499f95a9bd773"
+    },
     "dataList[id=10SV-052_1].dlg": {
       "pl": "Spływajcie.",
       "kr_sha256": "e1cd7488ea5e8a6897b04a755b916ec25ef70c46933a1c9cf11529e222eb47f0",
       "en_sha256": "df9960ab75d4694a140a443644e465a243b8253552f2b6b540d0c71b6e56ccf9"
+    },
+    "dataList[id=10SV-053_1].desc": {
+      "pl": "Umiejętność 4, losowy głos 1",
+      "kr_sha256": "0d82f1005f24030913603008ab61ec67a75d4e0388a5c9d321137fbff84f91c8",
+      "en_sha256": "0d82f1005f24030913603008ab61ec67a75d4e0388a5c9d321137fbff84f91c8"
     },
     "dataList[id=10SV-053_1].dlg": {
       "pl": "Pochłaniajcie. Pożerajcie.",
       "kr_sha256": "5b86b8a618c844a9d804c73c6eef10d65f49f432800cf1283fb453b996bf6cfb",
       "en_sha256": "28bcb623cb61866bb856837bca1aaacff28aa63c9813ad9ac20b348d24fe1483"
     },
+    "dataList[id=10SV-053_2].desc": {
+      "pl": "Umiejętność 4, losowy głos 2",
+      "kr_sha256": "6c2bdc3c0a96dffdddd71db277474c40ef0e7bde51e117ba79f04d5e274ca847",
+      "en_sha256": "6c2bdc3c0a96dffdddd71db277474c40ef0e7bde51e117ba79f04d5e274ca847"
+    },
     "dataList[id=10SV-053_2].dlg": {
       "pl": "Napełniajcie się, raz za razem.",
       "kr_sha256": "37fcdeb8424b75e5e07849888d3e8e0f80dba15ca13b1a32007127aa16413599",
       "en_sha256": "d3784ea9996feb61043e19fae5edab008456c133f13b178828a3d1f7e0781b5a"
+    },
+    "dataList[id=10SV-054].desc": {
+      "pl": "Umiejętność 5",
+      "kr_sha256": "bc138acdca787afab4777b7362bb9fa1f2d57155bf3fc4172c7d06fdcb1b926f",
+      "en_sha256": "bc138acdca787afab4777b7362bb9fa1f2d57155bf3fc4172c7d06fdcb1b926f"
     },
     "dataList[id=10SV-054].dlg": {
       "pl": "Nie kładźcie się spać, póki głód gryzie.",
       "kr_sha256": "a6825974465d3e8580d8e7c78a20560fb59c2aa0b0be269555c7ff50481e5168",
       "en_sha256": "2d9bb6a86e830a590c4a0cd06a9d03859f2daa9d858b6d41cc34275865b3bdf9"
     },
+    "dataList[id=10SV-055_1].desc": {
+      "pl": "Umiejętność 6 (prawie superatak) -> głos po wygranym starciu lub przy ataku jednostronnym (1/2)",
+      "kr_sha256": "908fc7d057f3c0cd7d294b136125b35d696050824ac2a39d742ae0fb6690ec3e",
+      "en_sha256": "908fc7d057f3c0cd7d294b136125b35d696050824ac2a39d742ae0fb6690ec3e"
+    },
     "dataList[id=10SV-055_1].dlg": {
       "pl": "Nieustannie",
       "kr_sha256": "eca2877bdbf23af80f3d549e3689d91098d4889981c1220468fb0495dec161f3",
       "en_sha256": "c14f32b6983ef3655fc147ef625737ca1aa0faf4e923381360ef53f2b43dd7a6"
+    },
+    "dataList[id=10SV-055_2].desc": {
+      "pl": "Umiejętność 6 (prawie superatak) -> głos po wygranym starciu lub przy ataku jednostronnym (2/2)",
+      "kr_sha256": "b4a5cafc211196f08ada53aa0152598a75aea58e0ee644ef9aceb89f98d27c63",
+      "en_sha256": "b4a5cafc211196f08ada53aa0152598a75aea58e0ee644ef9aceb89f98d27c63"
     },
     "dataList[id=10SV-055_2].dlg": {
       "pl": "naprzód!",
       "kr_sha256": "e89aa3e62516bf0bba88dfda3acf5c773e1de48d418745374b3b12e8a9e41f96",
       "en_sha256": "5d93153e4a411fab9a4c3d04fbe4618258fbb29e54c8d2163d3c2531c96d5024"
     },
+    "dataList[id=10SV-056_1].desc": {
+      "pl": "Umiejętność 7 (umiejętność 2. fazy) (1/3)",
+      "kr_sha256": "a85e40bc25d4ea256240159f82b644282709c0b2c814a6fcaeec8074ddc67e79",
+      "en_sha256": "a85e40bc25d4ea256240159f82b644282709c0b2c814a6fcaeec8074ddc67e79"
+    },
     "dataList[id=10SV-056_1].dlg": {
       "pl": "Do ostatniej",
       "kr_sha256": "dd0612e3592ee3a830bf29e5bd3c40f2fb6dff47b86721a6beb66ca872c0056e",
       "en_sha256": "1d67bcf6ee39772c0df2b15274837f9e4acf9fb5188df5fc7e6530c40f0bceaa"
+    },
+    "dataList[id=10SV-056_2].desc": {
+      "pl": "Umiejętność 7 (umiejętność 2. fazy) (2/3)",
+      "kr_sha256": "69bff080c96684c1ed244b25f8254d967ec097be65d4c3efbfd1e71942425a54",
+      "en_sha256": "69bff080c96684c1ed244b25f8254d967ec097be65d4c3efbfd1e71942425a54"
     },
     "dataList[id=10SV-056_2].dlg": {
       "pl": "okruszyny!",
       "kr_sha256": "74050de4e7b2f6f90dafb98ed82d0cbfbc17de5e01448bd47469c16c80b0e589",
       "en_sha256": "72b1a8a913233c09c821faf04a12e55d346d9bb959fd5a13e4799c9e00fd03f3"
     },
+    "dataList[id=10SV-056_3].desc": {
+      "pl": "Umiejętność 7 (umiejętność 2. fazy) (3/3)",
+      "kr_sha256": "8a4a246bce8ebc2e1b6486b366266d91eeb6cb4b5349d9852a968748421a1729",
+      "en_sha256": "8a4a246bce8ebc2e1b6486b366266d91eeb6cb4b5349d9852a968748421a1729"
+    },
     "dataList[id=10SV-056_3].dlg": {
       "pl": "Pożreć wszystko!",
       "kr_sha256": "ffdaf5fe657633a0cc0e7cb07ecd442aa81cc6b6c461c8cfdc722e1a01bfb255",
       "en_sha256": "c53e8b93bf3b5e55ba5d0c3f6f0bc09ddd03bfd3002f176b0a954eab4a514554"
+    },
+    "dataList[id=10SV-057_1].desc": {
+      "pl": "Umiejętność 8 (umiejętność 2. fazy) (1/2)",
+      "kr_sha256": "5844eb2322be5c3ddda1fe1b94a77d01573cc7a236ca28a50a0a718bfec82994",
+      "en_sha256": "5844eb2322be5c3ddda1fe1b94a77d01573cc7a236ca28a50a0a718bfec82994"
     },
     "dataList[id=10SV-057_1].dlg": {
       "pl": "Niedosyt, którego nic nie zaspokoi.",
       "kr_sha256": "070fb317c94e69953475c8aae3545b255adb45e44106cbd42a1b3f412931645b",
       "en_sha256": "b152142578e82bb17d2186e9b786903f86680c9496c85075e20f2b9bd91729ea"
     },
+    "dataList[id=10SV-057_2].desc": {
+      "pl": "Umiejętność 8 (umiejętność 2. fazy) (2/2)",
+      "kr_sha256": "df956518f96ad9ef522b7ed168780ed4efbc6dea603dff78b4a178d14d90fde9",
+      "en_sha256": "df956518f96ad9ef522b7ed168780ed4efbc6dea603dff78b4a178d14d90fde9"
+    },
     "dataList[id=10SV-057_2].dlg": {
       "pl": "Pustka.",
       "kr_sha256": "75d840a36d57e3f8f22901c1eb04e2b2b474849ee58d80ee51f2e7c21f08f61f",
       "en_sha256": "3258f77a7507d6a20a8bccafb284c752cc549090f7a706c41324b214b4187f59"
     },
+    "dataList[id=10SV-058-01].desc": {
+      "pl": "Umiejętność 9 (superatak) (2/2)",
+      "kr_sha256": "e7bc6828349d1f35f9d4c28179c96a12ecf08c22c62df15c71a15dffa558ccd4",
+      "en_sha256": "e7bc6828349d1f35f9d4c28179c96a12ecf08c22c62df15c71a15dffa558ccd4"
+    },
     "dataList[id=10SV-058-01].dlg": {
       "pl": "i napełnię Le Rouge po brzegi!",
       "kr_sha256": "80747c94e90db7db756f21afa1216d696b0ec815aa7b4c772ccae04a8e0c393e",
       "en_sha256": "310c0d9fb8683f32b54b5cbb4acd5b722bbe04078494d54ad539a01ef547c64e"
+    },
+    "dataList[id=10SV-058].desc": {
+      "pl": "Umiejętność 9 (superatak) (1/2)",
+      "kr_sha256": "dc5c2461b933595b561ce2867866c19f6d9f15e4cf6010982fc17d097c3f0c20",
+      "en_sha256": "dc5c2461b933595b561ce2867866c19f6d9f15e4cf6010982fc17d097c3f0c20"
     },
     "dataList[id=10SV-058].dlg": {
       "pl": "Pochłonę nawet wszystkie te wspomnienia…",
@@ -80,50 +155,100 @@
       "kr_sha256": "3218885da65ce861ded7549343a86b4efa9ad6355044dc828ce39aef447d6f05",
       "en_sha256": "9554cbf19e26fc772f068b4911f205c1ea07ba4940b7cfbe0b56c6bafd4c3a58"
     },
+    "dataList[id=10SV-059_1].desc": {
+      "pl": "Umiejętność 9 (superatak po wykonaniu mechaniki) (1/4)",
+      "kr_sha256": "17a9cbd321ca9faef14d49efa211abb402bc591f4789fcedb8345b5b591baff5",
+      "en_sha256": "17a9cbd321ca9faef14d49efa211abb402bc591f4789fcedb8345b5b591baff5"
+    },
     "dataList[id=10SV-059_1].dlg": {
       "pl": "Moje istnienie…",
       "kr_sha256": "73cc23e3c937e485ceea333eb6283f34798c37a6168400f05822eb6373f35c0c",
       "en_sha256": "544b0176aabc819d64d6e707456a0bfbdd710433df03741c421a468e0bede0dc"
+    },
+    "dataList[id=10SV-059_2].desc": {
+      "pl": "Umiejętność 9 (superatak po wykonaniu mechaniki) (2/4)",
+      "kr_sha256": "f5d2530886fa9e06a08fb1031baf6328a6c6adac7d971c55be6526cb432f39aa",
+      "en_sha256": "f5d2530886fa9e06a08fb1031baf6328a6c6adac7d971c55be6526cb432f39aa"
     },
     "dataList[id=10SV-059_2].dlg": {
       "pl": "natura…",
       "kr_sha256": "44368acbc4440037fb4e93faf183d73b914305740b763bb99065cfb615ee8897",
       "en_sha256": "e432eda588597857b317bf1382a1931691105a5859792836ee25ea15ee7325c8"
     },
+    "dataList[id=10SV-059_3].desc": {
+      "pl": "Umiejętność 9 (superatak po wykonaniu mechaniki) (3/4)",
+      "kr_sha256": "8d55e367008e6892f677cada8168acd1582e273088eb0c220d60f476e15bf550",
+      "en_sha256": "8d55e367008e6892f677cada8168acd1582e273088eb0c220d60f476e15bf550"
+    },
     "dataList[id=10SV-059_3].dlg": {
       "pl": "głód.",
       "kr_sha256": "ce6b3a248eb7050ad3b6d9d23be508cbedee3e55417dd60b98ea52fe29190e93",
       "en_sha256": "3b450aee453c67559f8a3606482aa0618832aaf54fd99e7648fcc3b714bdf064"
+    },
+    "dataList[id=10SV-059_4].desc": {
+      "pl": "Umiejętność 9 (superatak po wykonaniu mechaniki) (4/4)",
+      "kr_sha256": "358f627b8a2c025a9d75aa0513b83986791910ac83596b142a2e7c80934a31b3",
+      "en_sha256": "358f627b8a2c025a9d75aa0513b83986791910ac83596b142a2e7c80934a31b3"
     },
     "dataList[id=10SV-059_4].dlg": {
       "pl": "Wciąż tego nie pojmuję.",
       "kr_sha256": "0b8a519fca523165d3350df6013f62686395cb68cd6fb65401507c385d9802e8",
       "en_sha256": "6c38e4734db408172a2d9e28348a3a21939c0472f305a736daf6fec0b6d7f980"
     },
+    "dataList[id=10SV-061].desc": {
+      "pl": "Kwestia przy Niezniszczalnej Monecie po przegranym starciu umiejętnością 6, gdy Senne wspomnienia = 0",
+      "kr_sha256": "b0c15708a47ee85ebb2c59cdf68ad86258cadcd7b574c9150a284f482ed7ebdb",
+      "en_sha256": "b0c15708a47ee85ebb2c59cdf68ad86258cadcd7b574c9150a284f482ed7ebdb"
+    },
     "dataList[id=10SV-061].dlg": {
       "pl": "Wasze kwieciste, błękitne trzewiki długo nosiły mnie po tym domu towarowym.",
       "kr_sha256": "da1940fbcd80362b0351935a2b93c96db15b2edd8cfa7042c16888927b0889b8",
       "en_sha256": "54551d805ce9c1ee9c8ce7e637715721ad4107306dcf16b62d2612e3dc058768"
+    },
+    "dataList[id=10SV-062].desc": {
+      "pl": "Kwestia przy Niezniszczalnej Monecie po przegranym starciu umiejętnością 6, gdy Senne wspomnienia = 1",
+      "kr_sha256": "56bcbe3d48c46c36ac98bc737a644147ec97a36e3dafceb63d1c61c6a9113a4b",
+      "en_sha256": "56bcbe3d48c46c36ac98bc737a644147ec97a36e3dafceb63d1c61c6a9113a4b"
     },
     "dataList[id=10SV-062].dlg": {
       "pl": "Ja… znów sprawiam ból tym, którym go nie życzę.",
       "kr_sha256": "fa054d10b2ab0f92ccbee1686323d51d660679ed68ba30c88c733d599f62fbd9",
       "en_sha256": "e7f5f11c7f93dfb25e8aa9b4c0e4ac95751fb43af5a0b2bd0a81e0da49bc1e3e"
     },
+    "dataList[id=10SV-063].desc": {
+      "pl": "Kwestia przy Niezniszczalnej Monecie po przegranym starciu umiejętnością 6, gdy Senne wspomnienia = 2",
+      "kr_sha256": "9cf0e30d13f623676e1a4acc8170ad6618205753ede5f228434d96cd739e2e8c",
+      "en_sha256": "9cf0e30d13f623676e1a4acc8170ad6618205753ede5f228434d96cd739e2e8c"
+    },
     "dataList[id=10SV-063].dlg": {
       "pl": "Tych, którzy się mną brzydzili, bez wahania pochłonął mój głód.",
       "kr_sha256": "db5416fbb91d05518584b501cb800951059c79d3538ffd43b14cc61f996c7e37",
       "en_sha256": "1cec1deda405bc65d6abc29a40b7e3e3d9a6e797823398edb6769338d2cbd540"
+    },
+    "dataList[id=10SV-064].desc": {
+      "pl": "Kwestia przy Niezniszczalnej Monecie po przegranym starciu umiejętnością 6, gdy Senne wspomnienia = 3",
+      "kr_sha256": "4f62a3560507daa78d99d3b8a0553ebcbb357a74d8bbad981997a1b60afb5ff9",
+      "en_sha256": "4f62a3560507daa78d99d3b8a0553ebcbb357a74d8bbad981997a1b60afb5ff9"
     },
     "dataList[id=10SV-064].dlg": {
       "pl": "Za naturą, za powinnością… przywdziawszy cnotę, stało się ze mnie głos Le Rouge…",
       "kr_sha256": "e7146b0910ab5d8c40811b533dab1f3410932ff1913e4009ec2b894ace027dc7",
       "en_sha256": "f6750257ee581e27b2aadf9e6a9c56063bb113674d0e8b089bf1d32c6ab7c6b7"
     },
+    "dataList[id=10SV-065].desc": {
+      "pl": "Kwestia przy Niezniszczalnej Monecie po przegranym starciu umiejętnością 6, gdy Senne wspomnienia = 4",
+      "kr_sha256": "af8c70ecb8743c0ddf344c2879f3bdbed454289d318762bd636e4c7396710bf3",
+      "en_sha256": "af8c70ecb8743c0ddf344c2879f3bdbed454289d318762bd636e4c7396710bf3"
+    },
     "dataList[id=10SV-065].dlg": {
       "pl": "Już nigdy więcej… nie przejdę się z wami.",
       "kr_sha256": "d6c881f8e410375f3c196139e9c39e5ff8958a46cfa0eb9a9cbe390af9119c01",
       "en_sha256": "8079ae48dc6a402a2ec336938f26a86295f774b28c129fc662bfa16c3cf9b89b"
+    },
+    "dataList[id=10SV-066].desc": {
+      "pl": "Kwestia przy użyciu umiejętności nr 151714",
+      "kr_sha256": "0caa4e381c4d162aaf619cd7cfd6b5ced8bc00c7f8c4889ebee70b7051ed9b0f",
+      "en_sha256": "0caa4e381c4d162aaf619cd7cfd6b5ced8bc00c7f8c4889ebee70b7051ed9b0f"
     },
     "dataList[id=10SV-066].dlg": {
       "pl": "Nie opierajcie się ponagleniom natury.",
@@ -135,30 +260,60 @@
       "kr_sha256": "8580ed3131179c8a8ba44d1ae2821046ff5ba24fb27e8ff5fa2100bfa3f07a47",
       "en_sha256": "f3364e2fdc4d6ceef28d0b4936c42723508e8244f09823e0eef43cf53fc31ef1"
     },
+    "dataList[id=10SV-067].desc": {
+      "pl": "Na początku 2. fazy",
+      "kr_sha256": "753e7fff62e12657535ec9aa71634b3202ce7c0f852601eb7b21c3a6908c67df",
+      "en_sha256": "753e7fff62e12657535ec9aa71634b3202ce7c0f852601eb7b21c3a6908c67df"
+    },
     "dataList[id=10SV-067].dlg": {
       "pl": "Są pytania, które nie dają spokoju. Ale… nie wolno ich nikomu zadawać.",
       "kr_sha256": "72d04202e8652f73529c9ff8971a926a15e122a79e056efaf54f73ce0cb079dd",
       "en_sha256": "f7387080cf6e58117377225ef512789c21cba0680e372642c3984405593c6ea8"
+    },
+    "dataList[id=10SV-069].desc": {
+      "pl": "Jeanne, 1. faza: założenie umiejętności Uchwycenie",
+      "kr_sha256": "276e3291b53dea9e72aec4e6cf2aae9ba0c19a0117ecaff331d6fa5fc666fbd3",
+      "en_sha256": "276e3291b53dea9e72aec4e6cf2aae9ba0c19a0117ecaff331d6fa5fc666fbd3"
     },
     "dataList[id=10SV-069].dlg": {
       "pl": "Ma puce. Czas zamienić życie w los.",
       "kr_sha256": "533a8e54f47b130cb2923bc44d5c6ed49bb809ec5491f13ddfb075290997b43f",
       "en_sha256": "8f9604eecec08e5e8e61e1322cadca97f13c9d350b94b879954020e3b909e2a6"
     },
+    "dataList[id=10SV-070_a].desc": {
+      "pl": "Jeanne, 1. faza: początek następnej tury po udanej mechanice Uchwycenia (ostatni pozostały plan zniszczony)",
+      "kr_sha256": "9433edddbecf3becbf2060e33f9c7e1a5961c46d981a063773500aa76d8ccaaa",
+      "en_sha256": "9433edddbecf3becbf2060e33f9c7e1a5961c46d981a063773500aa76d8ccaaa"
+    },
     "dataList[id=10SV-070_a].dlg": {
       "pl": "Przestańcie. Nie przybijajcie swoim spojrzeniem mojego… naszego świata.",
       "kr_sha256": "b7985063342318e35efaefa8eed4a9392adc715bccfc24180440a19c2b99bc9e",
       "en_sha256": "91c6fda9bd3e09551a179c3900b35cef68bb04f47a6580ce4a5faf0a4c2b8c99"
+    },
+    "dataList[id=10SV-070_b].desc": {
+      "pl": "Jeanne, 1. faza: początek następnej tury po udanej mechanice Uchwycenia (ostatni pozostały plan zniszczony)",
+      "kr_sha256": "9433edddbecf3becbf2060e33f9c7e1a5961c46d981a063773500aa76d8ccaaa",
+      "en_sha256": "9433edddbecf3becbf2060e33f9c7e1a5961c46d981a063773500aa76d8ccaaa"
     },
     "dataList[id=10SV-070_b].dlg": {
       "pl": "Nie patrz tak. Nic nie rozumiesz, więc nie wyobrażaj sobie, co chcesz.",
       "kr_sha256": "5851d4018db66bf10c43996d9ee06ac86f2c3c1f787bd4fec90d462f6f8bb64c",
       "en_sha256": "dd3266ab1021f36910e73f22bb124739c74b3e691bcf207d127bdad64b2041bb"
     },
+    "dataList[id=10SV-071].desc": {
+      "pl": "Jeanne, 1. faza: początek następnej tury po częściowym sukcesie mechaniki Uchwycenia (zniszczone 1-2 plany)",
+      "kr_sha256": "28aa6250a0578bfcf947e23f9150b7a2166388795e34e06ad7d422836a2b5027",
+      "en_sha256": "28aa6250a0578bfcf947e23f9150b7a2166388795e34e06ad7d422836a2b5027"
+    },
     "dataList[id=10SV-071].dlg": {
       "pl": "Jeśli tak będę dryfować bez końca… już nigdy nie będę się bać.",
       "kr_sha256": "fb32988eb3cf0b0e1f34e637084f5452a1e54bd404d1db2ebb30c55cf8aebf0d",
       "en_sha256": "49640b3a682b42890d011e130975e26ae3ee4ca2fe067d52334f032d87b80861"
+    },
+    "dataList[id=10SV-072].desc": {
+      "pl": "Jeanne, 1. faza: początek następnej tury po nieudanej mechanice Uchwycenia (nie zniszczono żadnego planu)",
+      "kr_sha256": "795f12490cc4971daa77d8fc8d97de868216996d0db78c28d3f909314fc6e7a9",
+      "en_sha256": "795f12490cc4971daa77d8fc8d97de868216996d0db78c28d3f909314fc6e7a9"
     },
     "dataList[id=10SV-072].dlg": {
       "pl": "Zabarwię cały świat moim sercem, jaskrawymi kolorami.",
@@ -175,15 +330,30 @@
       "kr_sha256": "a527d535f59226c5c424c8dbd1d631c0e3e702b21948d3c2831a729f41e0a15a",
       "en_sha256": "37d1d1b419a66ffe92031b3e40d0e0c0b0da2ce68864bf13ba89378ef2ce4add"
     },
+    "dataList[id=10SV-073].desc": {
+      "pl": "Jeanne, 1. faza, 152203 (mocna umiejętność 1. fazy z wagą ataku 3)",
+      "kr_sha256": "6d1a06c528cd5267d0b7867c086657285c103b803b638b5e2e262ff21a60dffb",
+      "en_sha256": "6d1a06c528cd5267d0b7867c086657285c103b803b638b5e2e262ff21a60dffb"
+    },
     "dataList[id=10SV-073].dlg": {
       "pl": "Uczucia przybite do mojego serca…",
       "kr_sha256": "ac2d49f360d8045d31cd1e1bc88a686ac2b4fed8056fe8a6e674dadfe2fcfbde",
       "en_sha256": "75ce8e24ac1558dd005766b04402ee33a3870fb16228623aef75e20e12f305ef"
     },
+    "dataList[id=10SV-074].desc": {
+      "pl": "Jeanne, 1. faza, 152204 (po udanym uniku)",
+      "kr_sha256": "f616f8c75f863e83dc4f5fedc1a35e6cb491f6e10d4596575dfa0f69d579ba68",
+      "en_sha256": "f616f8c75f863e83dc4f5fedc1a35e6cb491f6e10d4596575dfa0f69d579ba68"
+    },
     "dataList[id=10SV-074].dlg": {
       "pl": "Nie sięgnęło.",
       "kr_sha256": "9b27c79175b84c53c09058e8da6541cee80e049c2d16fcc849d8df538bc7bb4c",
       "en_sha256": "298dd53ad5e2802b3ea0596eef7771d4d83ef53d968953b1ce2558edb4e2fa72"
+    },
+    "dataList[id=10SV-075].desc": {
+      "pl": "Jeanne: gdy Meursault zostanie przełamany lub ma mniej niż 30% HP (1 raz na walkę)",
+      "kr_sha256": "60014c3a531ff8392f1c340c155e264dce7016b3046e894241aeee739bddaf0b",
+      "en_sha256": "60014c3a531ff8392f1c340c155e264dce7016b3046e894241aeee739bddaf0b"
     },
     "dataList[id=10SV-075].dlg": {
       "pl": "Ty też chcesz być zrozumiany. To czemu wciąż ukrywasz, co czujesz, i dajesz się im przybijać? Ma puce. Dziś naprawdę… nie potrafię cię zrozumieć.",
@@ -200,6 +370,11 @@
       "kr_sha256": "0aacbabd6f3c0bd0cdc3654a981b7a258ec645250381934298001d7064dfd853",
       "en_sha256": "af9ced3b47cb62606d48769850d0d171cee5347530aa3402b39f62cca57591c2"
     },
+    "dataList[id=10SV-076_a].desc": {
+      "pl": "Jeanne, 2. faza: podczas starcia walca (2 warianty)",
+      "kr_sha256": "0cb0bc44bbf92fa3e00f9eaf8471734c7a2cf8963407a90426259d9a16bb6934",
+      "en_sha256": "0cb0bc44bbf92fa3e00f9eaf8471734c7a2cf8963407a90426259d9a16bb6934"
+    },
     "dataList[id=10SV-076_a].dlg": {
       "pl": "Marche!",
       "kr_sha256": "4ab6dff0fbe91e37fc5b324acbab8347793e602ef85439c446bfc8afc0658133",
@@ -215,95 +390,190 @@
       "kr_sha256": "d5c9aca700c8e36fa3b64aefcbda124916aa87fed0e6afcb4768df23fac243f9",
       "en_sha256": "8c27ff66c792188e34d10ebd607aa5603bae678f9ee06a6be6e5d7a92c6cddc5"
     },
+    "dataList[id=10SV-076_b].desc": {
+      "pl": "Jeanne, 2. faza: podczas starcia walca (2 warianty)",
+      "kr_sha256": "0cb0bc44bbf92fa3e00f9eaf8471734c7a2cf8963407a90426259d9a16bb6934",
+      "en_sha256": "0cb0bc44bbf92fa3e00f9eaf8471734c7a2cf8963407a90426259d9a16bb6934"
+    },
     "dataList[id=10SV-076_b].dlg": {
       "pl": "Un!",
       "kr_sha256": "eff0bed5ffc403470e3d2b00c5ad8a0e0ae8bdb5a87db16d3c3902f87c2ecaf6",
       "en_sha256": "459cc2917d9b85e97831357d84d53020ada0e9e656020cb62d8e629e6d58d7d3"
+    },
+    "dataList[id=10SV-077].desc": {
+      "pl": "Jeanne, 2. faza, 152304 (umiejętność po nieudanej mechanice starcia walca)",
+      "kr_sha256": "c96b677c3f3e5d80d774ccd08722c1bbc281d96b9375b41b6b369de7031c4d9c",
+      "en_sha256": "c96b677c3f3e5d80d774ccd08722c1bbc281d96b9375b41b6b369de7031c4d9c"
     },
     "dataList[id=10SV-077].dlg": {
       "pl": "Skoro nie chciałeś przyjąć, nie trzeba było dawać.",
       "kr_sha256": "8ffde815059bc36847d8c4463b2f0ff70abd293ad5ca4c3ecaf21e831b042f99",
       "en_sha256": "73fae9334bef436271f87c2f287f43396f88a008246962cfd5293dc0b83d7d2b"
     },
+    "dataList[id=10SV-078_a].desc": {
+      "pl": "Jeanne, 2. faza, 152305 (umiejętność po udanej mechanice starcia walca) (2 warianty)",
+      "kr_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302",
+      "en_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302"
+    },
     "dataList[id=10SV-078_a].dlg": {
       "pl": "I jak? Czy to nie piękne?",
       "kr_sha256": "6aab4a0df3806b92f0615bc48498ef67e264e476e1fb6f24978cbb9124e7bf25",
       "en_sha256": "84db665d6c70234152247fbb66a5d987d46e48a4ae45a038818cdc116bf895d3"
+    },
+    "dataList[id=10SV-078_b].desc": {
+      "pl": "Jeanne, 2. faza, 152305 (umiejętność po udanej mechanice starcia walca) (2 warianty)",
+      "kr_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302",
+      "en_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302"
     },
     "dataList[id=10SV-078_b].dlg": {
       "pl": "Widzisz? Rozumiemy się nawzajem",
       "kr_sha256": "80fe627228dcb03875d306d187c739e7b032dda5107982668d1f39832efa9f2a",
       "en_sha256": "5903dd55a503afba3fc48f355a774a3746e1de5c98c83319a1935924c8ee6801"
     },
+    "dataList[id=10SV-078_c].desc": {
+      "pl": "Jeanne, 2. faza, 152305 (umiejętność po udanej mechanice starcia walca) (2 warianty)",
+      "kr_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302",
+      "en_sha256": "b3acad6f59583e523f80f370e72a53d7d1b6d985ad3d3f43806e49ee8e7a0302"
+    },
     "dataList[id=10SV-078_c].dlg": {
       "pl": "Ma puce. Mój świat jest pełny tylko z tobą.",
       "kr_sha256": "055f62e3bfac3471c1bd5f550b28a54dc74f700af6dbc18461feff8c249b5375",
       "en_sha256": "5853793941f170ff8783a619bb7143fbbc0d9282c845875ce54498da70aca105"
+    },
+    "dataList[id=10SV-079-01].desc": {
+      "pl": "Jeanne, 2. faza, 152306 (unik po nieudanej mechanice starcia walca) (2 warianty)",
+      "kr_sha256": "f5733a2abcb510353de13707492a298c0dd95b74a6d44236681140fe5bf1341f",
+      "en_sha256": "f5733a2abcb510353de13707492a298c0dd95b74a6d44236681140fe5bf1341f"
     },
     "dataList[id=10SV-079-01].dlg": {
       "pl": "Nie to tempo.",
       "kr_sha256": "a2f8880d199039d1e1edb1edd9d568aeebb121da3bd2c327795569486f986f3e",
       "en_sha256": "d4a8873fb684715937285cbff0a2ed05277a83deab3b5dff4e06136783e50922"
     },
+    "dataList[id=10SV-079].desc": {
+      "pl": "Jeanne, 2. faza, 152306 (unik po nieudanej mechanice starcia walca)",
+      "kr_sha256": "af3eac3fd57762426c2e633ef1ce3ab211e47644093813208462787caffd4845",
+      "en_sha256": "af3eac3fd57762426c2e633ef1ce3ab211e47644093813208462787caffd4845"
+    },
     "dataList[id=10SV-079].dlg": {
       "pl": "Źle. Nie ta noga!",
       "kr_sha256": "7b398a911c7966f88b66dcf24c8accece1afbbca767529b3e412f4de279b257b",
       "en_sha256": "171166d0377b096cbde181051e8e5af8d0a6967a6f9a5299da4e239f7c4753ce"
+    },
+    "dataList[id=10SV-080_a].desc": {
+      "pl": "Jeanne: kwestia z inscenizacji przed początkiem 3. fazy",
+      "kr_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc",
+      "en_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc"
     },
     "dataList[id=10SV-080_a].dlg": {
       "pl": "Ty… przy pierwszym kroku podszedłeś, przy drugim zostałeś, przy trzecim się oddaliłeś.",
       "kr_sha256": "3bc343b746a07d4fdd150be22cc7d9c4e9b3100304037d685f434eee8f4e1f4e",
       "en_sha256": "7d409df91eacf061ab7ce782f9d19d2f6ef4d2df5f4c0ee40fdb65758c1c899d"
     },
+    "dataList[id=10SV-080_b].desc": {
+      "pl": "Jeanne: kwestia z inscenizacji przed początkiem 3. fazy",
+      "kr_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc",
+      "en_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc"
+    },
     "dataList[id=10SV-080_b].dlg": {
       "pl": "To… co dalej? Gdzie postawisz stopę teraz?",
       "kr_sha256": "b02279b98bf1fa5a6df201ffc5aa23f98e2a45ac9fead1e8eb21439cf7a01349",
       "en_sha256": "8d51e7048a9b63731dec3136139751ae0a98967255bc75d71bb0df6d139ef795"
+    },
+    "dataList[id=10SV-080_c].desc": {
+      "pl": "Jeanne: kwestia z inscenizacji przed początkiem 3. fazy",
+      "kr_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc",
+      "en_sha256": "8cc9776ec9880d3cb1b7ac6a433a18f223a4443b6c62e0adfc502cbddeb526cc"
     },
     "dataList[id=10SV-080_c].dlg": {
       "pl": "Jeśli nie wiesz… po prostu wróć do mnie. Tak jak w pierwszym kroku.",
       "kr_sha256": "2691d56135a34b12a60c69a15ca4428f8b506c14c30fac1f8e28d6945f8ac3cc",
       "en_sha256": "5151fc1cdcd88216f154830b43a8ca96f7a6cbe914d5162585b06e9374d6de74"
     },
+    "dataList[id=10SV-081_a].desc": {
+      "pl": "Jeanne, 3. faza: przy założeniu umiejętności blokującej starcie (słychać ją prawie co turę, więc 3 warianty)",
+      "kr_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1",
+      "en_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1"
+    },
     "dataList[id=10SV-081_a].dlg": {
       "pl": "Za późno, żeby rozważać, co rozsądne. Scena, świat, nigdy nie były sprawiedliwe.",
       "kr_sha256": "c6db56ec0cedeb20cb11ae654afb8f292b50b61aebd5ecf5ad538f4c7e80df04",
       "en_sha256": "d44fe5c854d534165096b9eecd6cea10e57180925863ab2ae8b0b1eef5f76058"
+    },
+    "dataList[id=10SV-081_b].desc": {
+      "pl": "Jeanne, 3. faza: przy założeniu umiejętności blokującej starcie (słychać ją prawie co turę, więc 3 warianty)",
+      "kr_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1",
+      "en_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1"
     },
     "dataList[id=10SV-081_b].dlg": {
       "pl": "Osaczeni spojrzeniami… dokąd właściwie możecie pójść?",
       "kr_sha256": "81d430299ca2b7a9750a33ebf7b36d15b82f6f51b0b9358812a86b8904b1812a",
       "en_sha256": "c87116417441afc0d144dde05377c12f91004c1d9a5a81257748139ac11446fa"
     },
+    "dataList[id=10SV-081_c].desc": {
+      "pl": "Jeanne, 3. faza: przy założeniu umiejętności blokującej starcie (słychać ją prawie co turę, więc 3 warianty)",
+      "kr_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1",
+      "en_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1"
+    },
     "dataList[id=10SV-081_c].dlg": {
       "pl": "Piekło to inni. Okropne piekło, w które nie chcę patrzeć.",
       "kr_sha256": "b345a34acd4869e186f1fe64b725f0a1058194b5d60d7b8d36af7d4d06b56ad7",
       "en_sha256": "e1d8a841b9fa75389916826dca0f8cc46d734b939a446136a6c65b3a93e5965e"
+    },
+    "dataList[id=10SV-081_d].desc": {
+      "pl": "Jeanne, 3. faza: przy założeniu umiejętności blokującej starcie (słychać ją prawie co turę, więc 3 warianty)",
+      "kr_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1",
+      "en_sha256": "24c190b597b7ad844da0a190f8f8dd21ae9e73f844b5c836197b41782c7433d1"
     },
     "dataList[id=10SV-081_d].dlg": {
       "pl": "Nie myśl. Nie myśl nawet o tym, żeby nie myśleć.",
       "kr_sha256": "9424a2db3f4951beb1163137906dab84776e9f4e8a40d139315239da4392dfa6",
       "en_sha256": "ea52fd8ba7f89af5dbe93074bd427bf7128d140fc2aee968ca1d2e222206a3b2"
     },
+    "dataList[id=10SV-082].desc": {
+      "pl": "Jeanne, 3. faza: pierwsze pojawienie się mechaniki starcia walca (pierwsza przemiana w pajęczą Jeanne)",
+      "kr_sha256": "b317e771b1fbe66e2f65ee6122440bd2829ed130cacc3375c89057d2930e9c54",
+      "en_sha256": "b317e771b1fbe66e2f65ee6122440bd2829ed130cacc3375c89057d2930e9c54"
+    },
     "dataList[id=10SV-082].dlg": {
       "pl": "Pora znów zatańczyć. W świecie, który widzę. Na znaczeniu, które sama nadam.",
       "kr_sha256": "a5cec10dc5e441e2c1e092a0b3b1f5927bcffd86a3d3f895adbbc3400c6b2096",
       "en_sha256": "569f4b32c0b879a84c79186f8108a3dfd547c1581068816e907661d3ece41135"
+    },
+    "dataList[id=10SV-083].desc": {
+      "pl": "Jeanne, 3. faza: sukces mechaniki starcia walca z udziałem Meursaulta",
+      "kr_sha256": "aca3cbe3ee75bd8f093554621bc560dc98c466dd6ac661d34590d9defefba8a4",
+      "en_sha256": "aca3cbe3ee75bd8f093554621bc560dc98c466dd6ac661d34590d9defefba8a4"
     },
     "dataList[id=10SV-083].dlg": {
       "pl": "W rytm: mocno, a potem znów cicho.",
       "kr_sha256": "f05a4fcf7e5a73b23c98851aca3a965b5b31ad32264848bb9bd478f7835695cf",
       "en_sha256": "d9a737ae1536e2263e260d13d4488cff73366aabc17214fb516dcf5a1ca43b66"
     },
+    "dataList[id=10SV-084].desc": {
+      "pl": "Jeanne, 3. faza: porażka mechaniki starcia walca z udziałem Meursaulta",
+      "kr_sha256": "20e4645d917f5b7e3810460007e8e022b3f11366fb6ade5e693f3a248bb00f8c",
+      "en_sha256": "20e4645d917f5b7e3810460007e8e022b3f11366fb6ade5e693f3a248bb00f8c"
+    },
     "dataList[id=10SV-084].dlg": {
       "pl": "Nie mogłeś zapomnieć… Drażnisz się ze mną?",
       "kr_sha256": "0694454162062290a1f4c882facaa66139a44d25cef379f7cd94d190c37e2cdb",
       "en_sha256": "b81311c33837441995e49a49fdc6a5ef3d56fa31196f94cfa200908eac7b0b10"
     },
+    "dataList[id=10SV-085].desc": {
+      "pl": "Jeanne, 3. faza: porażka mechaniki starcia walca (gdy odpowiada Grzesznik inny niż Meursault)",
+      "kr_sha256": "d2fb72db1e4b1dd3a3062f94a5274ff5308d235fbfe759ea4fae0f8ff3290919",
+      "en_sha256": "d2fb72db1e4b1dd3a3062f94a5274ff5308d235fbfe759ea4fae0f8ff3290919"
+    },
     "dataList[id=10SV-085].dlg": {
       "pl": "Nigdy nie dosięgniecie tej ściany.",
       "kr_sha256": "9dc5423b924407885c7d08baaa8de194eea0d1d2c74b38ddbdd3fc5c46303c2e",
       "en_sha256": "ddfdc84ed239243c603ce5227332f5d22dd6edc1daae7836d60d3c06ef7f01de"
+    },
+    "dataList[id=10SV-086].desc": {
+      "pl": "Jeanne, 3. faza: po śmierci planu",
+      "kr_sha256": "3e8fe87cd9cbea64782749d00bea9957b3e6bcdadc7f539bc29f4b08736345f6",
+      "en_sha256": "3e8fe87cd9cbea64782749d00bea9957b3e6bcdadc7f539bc29f4b08736345f6"
     },
     "dataList[id=10SV-086].dlg": {
       "pl": "Nic nie istnieje tak, jak to widzę… Kręci mi się w głowie.",
@@ -320,195 +590,390 @@
       "kr_sha256": "dc89266f7991cd5804e9b7d4d7bda76ccdea3c59f7d1c36869d4fe3dbe6cb94a",
       "en_sha256": "7f09594e1ff23a0b8d5b68945c484d98ad657e09415b34f2b424852daebe2e7d"
     },
+    "dataList[id=10SV-087].desc": {
+      "pl": "Jeanne, 3. faza: kwestia superataku w olbrzymiej formie",
+      "kr_sha256": "193c252d4634d33f09f89826b4fb47aeb6f891f0f9e33b480a2c00199583cfa0",
+      "en_sha256": "193c252d4634d33f09f89826b4fb47aeb6f891f0f9e33b480a2c00199583cfa0"
+    },
     "dataList[id=10SV-087].dlg": {
       "pl": "Mój niepokój.",
       "kr_sha256": "1541ac55d94257450a516ea9ef48897eb98935b47e32c3df726e405f72a96269",
       "en_sha256": "7e5c7aa42692248c5975ccde999da40608dbc8b0cc0b0feda678badde406d136"
+    },
+    "dataList[id=10SV-089-01].desc": {
+      "pl": "Odpowiedź na kwestię: gdy Meursault zostanie przełamany lub ma mniej niż 30% HP (1 raz na walkę)",
+      "kr_sha256": "3bab9c83e6c9067abfb6950ca7d3b3ca540c763dc87b62d70f6509cf150de7ca",
+      "en_sha256": "3bab9c83e6c9067abfb6950ca7d3b3ca540c763dc87b62d70f6509cf150de7ca"
     },
     "dataList[id=10SV-089-01].dlg": {
       "pl": "Właśnie dlatego, że nie rozumiesz… Jeanne, będziesz próbować mnie zrozumieć. Więc i ja…",
       "kr_sha256": "9e26f199390097d3e115e45341a07080cd01d11f57ecb04595f64ce5f953d647",
       "en_sha256": "cbfc60d6927c3376f77fdc7c98c31096d1db6e08f583e79886c3a90d2a50f507"
     },
+    "dataList[id=10SV-089].desc": {
+      "pl": "Odpowiedź na kwestię: gdy Meursault zostanie przełamany lub ma mniej niż 30% HP (1 raz na walkę)",
+      "kr_sha256": "3bab9c83e6c9067abfb6950ca7d3b3ca540c763dc87b62d70f6509cf150de7ca",
+      "en_sha256": "3bab9c83e6c9067abfb6950ca7d3b3ca540c763dc87b62d70f6509cf150de7ca"
+    },
     "dataList[id=10SV-089].dlg": {
       "pl": "Właśnie dlatego, że nie rozumiesz… Jeanne, będziesz próbować mnie zrozumieć. Więc i ja…",
       "kr_sha256": "9e26f199390097d3e115e45341a07080cd01d11f57ecb04595f64ce5f953d647",
       "en_sha256": "cbfc60d6927c3376f77fdc7c98c31096d1db6e08f583e79886c3a90d2a50f507"
+    },
+    "dataList[id=10SV-119].desc": {
+      "pl": "[1. faza] Faza rozkazów na początku etapu",
+      "kr_sha256": "41fd420ed2802c70f3f2f4521dd1431d7d0e3a24f90696909c96a6ab8332437b",
+      "en_sha256": "41fd420ed2802c70f3f2f4521dd1431d7d0e3a24f90696909c96a6ab8332437b"
     },
     "dataList[id=10SV-119].dlg": {
       "pl": "Nadszedł wiek wieczności… Niechaj grzesznik cierpi…",
       "kr_sha256": "dad733bd5a8af1b20433edd09af677d7232673764f1d7b86e31201ce4ba06e7b",
       "en_sha256": "0539e97f57d0a1fc0a7a5d982ffbc770904e23ecca4ee01d47aebe2ecd47195a"
     },
+    "dataList[id=10SV-120_A].desc": {
+      "pl": "[1. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148504",
+      "kr_sha256": "01fc945e7ab3bc5d4091efc8852d0fca83dabb90657427715024b27d469519ca",
+      "en_sha256": "01fc945e7ab3bc5d4091efc8852d0fca83dabb90657427715024b27d469519ca"
+    },
     "dataList[id=10SV-120_A].dlg": {
       "pl": "Ciężka kara.",
       "kr_sha256": "641de622030d20bbedb72470043ecfab9c15b0223931830219a01154beeeaf4e",
       "en_sha256": "cbc17c0d4cfbcb85ba53f3aa2dd30964a5a50e86e001be4d2e14dcb357c750bd"
+    },
+    "dataList[id=10SV-120_B].desc": {
+      "pl": "[1. faza] Atak umiejętnością 148503",
+      "kr_sha256": "0de9c03fa45ab0942d5300c249763125cf52380c37ccb57af6b4880f4b6ff5d5",
+      "en_sha256": "0de9c03fa45ab0942d5300c249763125cf52380c37ccb57af6b4880f4b6ff5d5"
     },
     "dataList[id=10SV-120_B].dlg": {
       "pl": "Lękajcie się.",
       "kr_sha256": "ab97d82ea80caca818250eb7af4afeabe00ae361aea26a27e6ac620ff1e2932d",
       "en_sha256": "1efa6e7dd825895b06a71581863a080419d991309eaa8bca42a7a90739083ffc"
     },
+    "dataList[id=10SV-121].desc": {
+      "pl": "[1. faza] Atak umiejętnością 148504",
+      "kr_sha256": "4cadab2d2dbb6d2f2357030816bd4980a38d394a25611975c456a4077314ffce",
+      "en_sha256": "4cadab2d2dbb6d2f2357030816bd4980a38d394a25611975c456a4077314ffce"
+    },
     "dataList[id=10SV-121].dlg": {
       "pl": "Potępienie…!",
       "kr_sha256": "0e5639bd932dd27eba94cf1ebf529477f344c5f595fd4eba882c399a466da155",
       "en_sha256": "650173d39c98a984b7eae2fe9b89e311f190b83924c09ed07dbc8536fa7f2b14"
+    },
+    "dataList[id=10SV-122].desc": {
+      "pl": "[1. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148505",
+      "kr_sha256": "880dad28258c83b57cf545fdd0099bcd2c117914bd855519e4035ec506820be0",
+      "en_sha256": "880dad28258c83b57cf545fdd0099bcd2c117914bd855519e4035ec506820be0"
     },
     "dataList[id=10SV-122].dlg": {
       "pl": "Spójrz w oczy swemu grzechowi i przyjmij karę.",
       "kr_sha256": "bda697e93d5468d5e0cd37ddbb8226f1c1e3a8674eb3afd88ad4d0ceec72e4f8",
       "en_sha256": "37997e6a7d6032761cd6d0d6bfe42facd43ee2a1fd1e21c7590c62f88f60117f"
     },
+    "dataList[id=10SV-123].desc": {
+      "pl": "[1. faza] Atak umiejętnością 148505",
+      "kr_sha256": "96b7feabbadaca16270698e812ba2cdab41e5ea1fffe88960e07b9b66dfb6a56",
+      "en_sha256": "96b7feabbadaca16270698e812ba2cdab41e5ea1fffe88960e07b9b66dfb6a56"
+    },
     "dataList[id=10SV-123].dlg": {
       "pl": "Bądź posłuszny.",
       "kr_sha256": "ccf4f2facf27c6594a4bea946a111ebf6cbdd51a8cf1b41e2cb19ef81b8a3fb0",
       "en_sha256": "f806bd128541d648923808f35fe4fac0b4db865d3aa18ef2a3cb429e34ac57e6"
+    },
+    "dataList[id=10SV-124].desc": {
+      "pl": "[2. faza] Faza rozkazów na początku pierwszej tury po zmianie fazy",
+      "kr_sha256": "be6fe776543c51cf8ab133a94fa6508dd433eeb998a054de9acfb17745613bf3",
+      "en_sha256": "be6fe776543c51cf8ab133a94fa6508dd433eeb998a054de9acfb17745613bf3"
     },
     "dataList[id=10SV-124].dlg": {
       "pl": "Pamiętaj, grzeszniku…\nkto nie żałuje…\nw proch się obróci…",
       "kr_sha256": "107f9c3fd504c2428b4a0949376c6900dd903010a0514e5890f15f7c554e8654",
       "en_sha256": "5875f2b8f745b430ae41521c15053dc8c1183e16c9b2e8bec2d92d3deb952c9e"
     },
+    "dataList[id=10SV-125_A].desc": {
+      "pl": "[2. faza] Początek starcia umiejętności 148603 (kwestie na przemian)",
+      "kr_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f",
+      "en_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f"
+    },
     "dataList[id=10SV-125_A].dlg": {
       "pl": "Pamiętaj o grzechu!",
       "kr_sha256": "0444660bfa4367b6a11d4ffb3a86242b6fc80739ee9a25617bb17fbfd8b693fb",
       "en_sha256": "fc24d4ebd44aeed0e961318a23af0afa37fc465af761a5fd919b45c144c4c9b2"
+    },
+    "dataList[id=10SV-125_B].desc": {
+      "pl": "[2. faza] Początek starcia umiejętności 148603 (kwestie na przemian)",
+      "kr_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f",
+      "en_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f"
     },
     "dataList[id=10SV-125_B].dlg": {
       "pl": "Nawróć się!",
       "kr_sha256": "46f6174cb522737bfb1d716ad85e6a467f69b849ab07bbc56c85b2a199d57d3c",
       "en_sha256": "fcd98316a64a30a79ef5d20b2d18fde35fd42a31945961788df91bebb2097a6d"
     },
+    "dataList[id=10SV-125_C].desc": {
+      "pl": "[2. faza] Początek starcia umiejętności 148603 (kwestie na przemian)",
+      "kr_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f",
+      "en_sha256": "269555cf9b6ecb51f882ce55a0f466b913e849a313af37ac25eea292d0b2e78f"
+    },
     "dataList[id=10SV-125_C].dlg": {
       "pl": "Oto dowód sądu.",
       "kr_sha256": "041196e24be0e99d3bcee02e49425bfea5268449a5366b07f3d15185808ac1ad",
       "en_sha256": "b5dc18d03d4e9e9765503376a43042e1d354c44f2c5b73aa017b0d9bbaa33fa6"
+    },
+    "dataList[id=10SV-126].desc": {
+      "pl": "[2. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148607 (1 raz na walkę)",
+      "kr_sha256": "a3efa2d49faa33a3ae645a66e9039e7a105b1c67dd71f93175cdaa35154178c4",
+      "en_sha256": "a3efa2d49faa33a3ae645a66e9039e7a105b1c67dd71f93175cdaa35154178c4"
     },
     "dataList[id=10SV-126].dlg": {
       "pl": "Świat został zamknięty…\nNie zazna spoczynku opór bez wiary ani ucieczka…",
       "kr_sha256": "d7964b6ccc894afddedf81ecebe93a9cf83ec48dbe31d66aa784c8eba177fee0",
       "en_sha256": "7259fccea7a10b4cdd046a6e22f60be1e5b3ae4dbd8c6d7bfc08766660a2c08c"
     },
+    "dataList[id=10SV-127].desc": {
+      "pl": "[2. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148608 (1 raz na walkę)",
+      "kr_sha256": "9a574e9c7733b2dee3c1dc4cafb742f2aba3126786fa93ae9f5b4fea79c3a810",
+      "en_sha256": "9a574e9c7733b2dee3c1dc4cafb742f2aba3126786fa93ae9f5b4fea79c3a810"
+    },
     "dataList[id=10SV-127].dlg": {
       "pl": "Dzień jest jak tysiąc lat… a tysiąc lat jak dzień… Grzeszniku, licz wieczność i żałuj za grzechy…",
       "kr_sha256": "95a0d4ffab4f4f16b05af7202568002657c766010c80073b4612529d02279b60",
       "en_sha256": "3d41c468498abb1a1016263af83b4fe63b05d74b5a73a160b97159ec98362916"
+    },
+    "dataList[id=10SV-128_A].desc": {
+      "pl": "[2. faza] Atak umiejętnością 148608 (Przymusowe usunięcie) (dobierane do scen śmierci A, B, C)",
+      "kr_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150",
+      "en_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150"
     },
     "dataList[id=10SV-128_A].dlg": {
       "pl": "Dusze roztrzaskają się w proch.",
       "kr_sha256": "8afcd44e4085584112552b37478f2e0ef2d05b682b320c65d2ed026e8b1e407c",
       "en_sha256": "729406d9bc37fd4cd45109da4cd08e00d6e56f02f030ba2728bba12e7837e707"
     },
+    "dataList[id=10SV-128_B].desc": {
+      "pl": "[2. faza] Atak umiejętnością 148608 (Przymusowe usunięcie) (dobierane do scen śmierci A, B, C)",
+      "kr_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150",
+      "en_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150"
+    },
     "dataList[id=10SV-128_B].dlg": {
       "pl": "Lękaj się tego, czego nie pojmujesz.",
       "kr_sha256": "19081ef0b1a7d6be40cde71a08c95dd23f74f83a97235758985ad808854ee2c6",
       "en_sha256": "24bde275c5fd4350d9dfddb4ac627d395c70422941aab1f6ea67cfab87c64352"
+    },
+    "dataList[id=10SV-128_C].desc": {
+      "pl": "[2. faza] Atak umiejętnością 148608 (Przymusowe usunięcie) (dobierane do scen śmierci A, B, C)",
+      "kr_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150",
+      "en_sha256": "e8dabf80f5ea6fd1fcd7cd40b719044efddd907d7068caa7cddba1e2b66a7150"
     },
     "dataList[id=10SV-128_C].dlg": {
       "pl": "Zasłonięto oczy głupca,\nniechaj patrzy jeno na swój grzech.",
       "kr_sha256": "0e763185e27ce8525af2b658000700715d6a4570de51e9b304e6bb089420e45b",
       "en_sha256": "98132f6d2426950954005f3d86ed380d2bf0e6ebf3d7fe86d182bb7390cdee57"
     },
+    "dataList[id=10SV-129_A].desc": {
+      "pl": "[2. faza] Atak umiejętnością 148607 (Dzień Sądu) (kwestie na przemian)",
+      "kr_sha256": "8648e04fe8edfc91feb1b25df1778db6fbe2bd2e266c9b182eda1d748ccebd29",
+      "en_sha256": "8648e04fe8edfc91feb1b25df1778db6fbe2bd2e266c9b182eda1d748ccebd29"
+    },
     "dataList[id=10SV-129_A].dlg": {
       "pl": "W serce grzesznika pełne nieprawości i fałszu… niech spadnie młot sądu…!",
       "kr_sha256": "420e4ecb11b879054477799f6f81c4f9c76fbc778a9dca2dd686cb63e087ff63",
       "en_sha256": "d5baf266dfe9d0cfaf81a4817462487b0be40238b405330aba90399855195908"
+    },
+    "dataList[id=10SV-129_B].desc": {
+      "pl": "[2. faza] Atak umiejętnością 148607 (Dzień Sądu) (kwestie na przemian)",
+      "kr_sha256": "8648e04fe8edfc91feb1b25df1778db6fbe2bd2e266c9b182eda1d748ccebd29",
+      "en_sha256": "8648e04fe8edfc91feb1b25df1778db6fbe2bd2e266c9b182eda1d748ccebd29"
     },
     "dataList[id=10SV-129_B].dlg": {
       "pl": "Sąd…! Wyrok…! Potępienie…!",
       "kr_sha256": "b52a3b02aaa7193fd206b728dddc93cca516487a48ad365459ab85333c3e58e0",
       "en_sha256": "3c3ed7c9d9e598461f1189ce9b7193dd471fe66833fc57e8a012ddce2efe4072"
     },
+    "dataList[id=10SV-130].desc": {
+      "pl": "[2. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148607 (po pierwszym odtworzeniu 10SV-126 leci już tylko to)",
+      "kr_sha256": "0d29f498c07dce3e23bff6853ef422f4e46eef3b3261de4dea62977e720defd9",
+      "en_sha256": "0d29f498c07dce3e23bff6853ef422f4e46eef3b3261de4dea62977e720defd9"
+    },
     "dataList[id=10SV-130].dlg": {
       "pl": "Poddaj się porządkowi…!",
       "kr_sha256": "702d6363ef103214b55cf56f6a43c0a151cc02d715020e9c0a32f0401d0d858f",
       "en_sha256": "798d00dc1322abb344e2b91d9976799169765cdb6795f4b28fb42c03cb6e20b4"
+    },
+    "dataList[id=10SV-131].desc": {
+      "pl": "[2. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148608 (po pierwszym odtworzeniu 10SV-127 leci już tylko to)",
+      "kr_sha256": "c9e703973108f972b8ad35f1e9e7bf64d7684f1032730a84cfab91d5fc676426",
+      "en_sha256": "c9e703973108f972b8ad35f1e9e7bf64d7684f1032730a84cfab91d5fc676426"
     },
     "dataList[id=10SV-131].dlg": {
       "pl": "Przestrzegaj reguł…",
       "kr_sha256": "49db020977b7380b30c3cc36bb3275897193808edc00c0e79663bb9a56216bba",
       "en_sha256": "ac9831a489ec47772630a96f3f1710d615d2cc9d0480bf36bbff2d22d2b7e3e1"
     },
+    "dataList[id=10SV-132].desc": {
+      "pl": "[2. faza] Początek starcia umiejętnością 148607, gdy cel ma wzmocnienie Bezruch",
+      "kr_sha256": "b9b1670660dde6273875cf30a4c66e8a072549dd64f2c3e13ecafbb33e98dd4e",
+      "en_sha256": "b9b1670660dde6273875cf30a4c66e8a072549dd64f2c3e13ecafbb33e98dd4e"
+    },
     "dataList[id=10SV-132].dlg": {
       "pl": "Zdajesz się na łaskę…",
       "kr_sha256": "90f009efafc0fa39103b04fbfdfdd61a011c3f8b815f6d2848a911e98d47a731",
       "en_sha256": "d3d2805629ca56fcda8a2eb70f934dd1de892273a7d3454ef7cb0ac8771fde1d"
+    },
+    "dataList[id=10SV-133].desc": {
+      "pl": "[2. faza] Początek starcia umiejętnością 148608, gdy cel ma wzmocnienie Puls",
+      "kr_sha256": "6ee59d016e2cc33b0fe0ce3d7c0e26e62c547da59ee917a2db24cc28dfecad80",
+      "en_sha256": "6ee59d016e2cc33b0fe0ce3d7c0e26e62c547da59ee917a2db24cc28dfecad80"
     },
     "dataList[id=10SV-133].dlg": {
       "pl": "Odłamek fałszywego boga… Grzeszniku, nie porzucaj obowiązku ani odpowiedzialności.",
       "kr_sha256": "0019c7df77c616de7cc317acfa9bdc659537f8fcfac603b41d9d088f49d365a0",
       "en_sha256": "e4f5a2697af2f71b9e26564bddd469e78d99969ea572e6871cc9afc283bb7d93"
     },
+    "dataList[id=10SV-134].desc": {
+      "pl": "[3. faza] Faza rozkazów na początku pierwszej tury po zmianie fazy",
+      "kr_sha256": "1f31156d8294fe16950d3b181476f6afc59dc1df7cba0e45578624157dea3262",
+      "en_sha256": "1f31156d8294fe16950d3b181476f6afc59dc1df7cba0e45578624157dea3262"
+    },
     "dataList[id=10SV-134].dlg": {
       "pl": "W tej sytuacji nie wystarczyłaby nawet pokuta z wielką pompą… a ty się jeszcze stawiasz. Tak nie można.",
       "kr_sha256": "32434d3ff8f1495efc2fa92886576ba29668a3419a0ce5061b3a6cf5d40b67b6",
       "en_sha256": "08a5dde3eec91503c4cc10418c24153c5e73be1e8a5bf67c3518db1291192d60"
+    },
+    "dataList[id=10SV-135].desc": {
+      "pl": "[3. faza] Pierwsze przegrane starcie z Meursaultem",
+      "kr_sha256": "d0b06af29bad5e9ad33bfe85059e41661d43de432a1c663f5389e5273eb5bbb3",
+      "en_sha256": "d0b06af29bad5e9ad33bfe85059e41661d43de432a1c663f5389e5273eb5bbb3"
     },
     "dataList[id=10SV-135].dlg": {
       "pl": "Wiesz, że to podchodzi pod niszczenie mienia?",
       "kr_sha256": "0d43c9d0a6925c4502aa712544cded13a3cb6a064354c362c8d9653837e2a149",
       "en_sha256": "de39fc99c10d618280ba8a08903faa2041286f75e261727e5f73d3181e53cc79"
     },
+    "dataList[id=10SV-136].desc": {
+      "pl": "[3. faza] Pierwszy atak na Meursaulta",
+      "kr_sha256": "cbe6b155cc00741fb41d068494d83780ef9e54e487a3f87a918edd16a1887fd7",
+      "en_sha256": "cbe6b155cc00741fb41d068494d83780ef9e54e487a3f87a918edd16a1887fd7"
+    },
     "dataList[id=10SV-136].dlg": {
       "pl": "Przed bogiem staje się samemu.",
       "kr_sha256": "360e5b3c6f4891d8272abcddde09a8235ac0150b859321e48fd881efa868c6b6",
       "en_sha256": "a7a3d0c9064678fb5105ce6333c582ee040fa615a8098e5299952fb824184da1"
+    },
+    "dataList[id=10SV-137_a].desc": {
+      "pl": "[3. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148708 (po pierwszym odtworzeniu 10SV-139 leci już tylko to)",
+      "kr_sha256": "79dbbdd68de099c2a4b0e7c50acf35a40fbfd28ee8784e8b0297fedf282d8c51",
+      "en_sha256": "79dbbdd68de099c2a4b0e7c50acf35a40fbfd28ee8784e8b0297fedf282d8c51"
     },
     "dataList[id=10SV-137_a].dlg": {
       "pl": "W obliczu boga.",
       "kr_sha256": "08cf69e546dc9c4df1cfd050c36e5a26e76b883fa25559aa6095f8aea465dc7b",
       "en_sha256": "3402a7ed29d0d29941e55874fb1a8c41d851e5985467f61b4237a7023244b539"
     },
+    "dataList[id=10SV-137_b].desc": {
+      "pl": "[3. faza] Początek starcia umiejętności 148703",
+      "kr_sha256": "674edd2ac65d54a325d3a196d10195a814383e78c4aafec5a7c266f5d52c36cf",
+      "en_sha256": "674edd2ac65d54a325d3a196d10195a814383e78c4aafec5a7c266f5d52c36cf"
+    },
     "dataList[id=10SV-137_b].dlg": {
       "pl": "Może byś tak pożałował?",
       "kr_sha256": "3f88b51c24dca47bf687b8113539bd7b08d3be96283c3e61d51de877fd6330ec",
       "en_sha256": "31d77ec0c9454c85d4a50ef5fa2903d9c1777af0c47659d69ec5e4af98bc3ea0"
+    },
+    "dataList[id=10SV-137_c].desc": {
+      "pl": "[3. faza] Atak umiejętnością 148707 (Dzień Sądu)",
+      "kr_sha256": "7295a56f3f1d3786af7aa553d0c3898b154c56eeba4d19be80e4fdce22358037",
+      "en_sha256": "7295a56f3f1d3786af7aa553d0c3898b154c56eeba4d19be80e4fdce22358037"
     },
     "dataList[id=10SV-137_c].dlg": {
       "pl": "Spójrz prawdzie w oczy.",
       "kr_sha256": "347efc717c6d24bcf209a19c3ba0e966762e46264bd8e9619f76cfd3d3b13d83",
       "en_sha256": "91ca8f5439cf901a0fb193de069afa9bf92302ef2099a576ea8c594203722c30"
     },
+    "dataList[id=10SV-138].desc": {
+      "pl": "[3. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148707 (1 raz na walkę)",
+      "kr_sha256": "4da7d3fa48ddf6d574a743579af4a3d254461054545a266acb2efbe3f48feed7",
+      "en_sha256": "4da7d3fa48ddf6d574a743579af4a3d254461054545a266acb2efbe3f48feed7"
+    },
     "dataList[id=10SV-138].dlg": {
       "pl": "“Wieczność w końcu obnaży waszą rozpacz i przybije wasz grzech na wieki”… o to chodzi.",
       "kr_sha256": "539ccf459c92a3631a66508568a6ae9b59d7c176619c08a43b67da0a06d9dd59",
       "en_sha256": "93bd53b3ea6fc0f7f9de69f0cd3fd2c014f900aaf31ebf560d48726cc958e329"
+    },
+    "dataList[id=10SV-139].desc": {
+      "pl": "[3. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148708 (1 raz na walkę)",
+      "kr_sha256": "86145eff63283349be2a88309c646b1c01affe41bd15541a4ecfe0cdd99317fd",
+      "en_sha256": "86145eff63283349be2a88309c646b1c01affe41bd15541a4ecfe0cdd99317fd"
     },
     "dataList[id=10SV-139].dlg": {
       "pl": "Haa… Mam was już dosyć. Wpadać na was za każdym razem, jak przychodzę do roboty, to niezła udręka.",
       "kr_sha256": "26737198d702ea1329f2304d8374474f5d1af3c569d0bc14e0f4da8daafc10fc",
       "en_sha256": "a00cf8504539033523869756ddec0feef341f8ea9ff56c062de190502184e86a"
     },
+    "dataList[id=10SV-140].desc": {
+      "pl": "[3. faza] Atak umiejętnością 148708 (Przymusowe usunięcie)",
+      "kr_sha256": "306ea7e71d0f350348d6d77440de9d61e8f93ca5d9da420e5194850a8212f541",
+      "en_sha256": "306ea7e71d0f350348d6d77440de9d61e8f93ca5d9da420e5194850a8212f541"
+    },
     "dataList[id=10SV-140].dlg": {
       "pl": "No, to wszystko zakończy.",
       "kr_sha256": "a75f5503674eeb37764ff4073046b46891d0015b1c50b319582635e2731688b6",
       "en_sha256": "e18e3386aa52c20f63db3c43e7af80565fa66760efd5af41dc9664f1a0c3a7ea"
+    },
+    "dataList[id=10SV-141].desc": {
+      "pl": "[3. faza] Atak umiejętnością 148709 (wzmocnione Przymusowe usunięcie)",
+      "kr_sha256": "7577b87b3e64012c302a6ebd982bc7c5f1b5345d24d7ee19697d96d2d8ffb0ae",
+      "en_sha256": "7577b87b3e64012c302a6ebd982bc7c5f1b5345d24d7ee19697d96d2d8ffb0ae"
     },
     "dataList[id=10SV-141].dlg": {
       "pl": "Zamiast gonić za zrozumieniem, którego nigdy nie zaznałeś, nie lepiej stanąć tu i się pokajać?",
       "kr_sha256": "4e9e52441cbeeaba97f6f316228959d6296eab893f4dfc7429955e45c1fcb396",
       "en_sha256": "aacb99bc282b6a61ad648a79677fbc4b0ca35c937bf7dfb6e76124f4d4201476"
     },
+    "dataList[id=10SV-142].desc": {
+      "pl": "[3. faza] Gdy po naciśnięciu przycisku szans na wygraną lub obrażeń w losowych Grzeszników wbiją się złote gwoździe (1 raz na turę) [mechanika meta]",
+      "kr_sha256": "0da7d0837ce418729ff0ccd51ec7a62bdc1b2dfdc4e687bca4b037a20c8ab4d7",
+      "en_sha256": "0da7d0837ce418729ff0ccd51ec7a62bdc1b2dfdc4e687bca4b037a20c8ab4d7"
+    },
     "dataList[id=10SV-142].dlg": {
       "pl": "Samodzielny osąd… Tutaj nie używa się takich słów.",
       "kr_sha256": "6c82c0b2a0ca031ba59c4469709b7035b208957f67af9c8782fed6ddf879907c",
       "en_sha256": "84e25f3c9260f03b5564b22c11a7dbdc5c26a6a222d1c2b2961acc4f51744fb1"
+    },
+    "dataList[id=10SV-143_a].desc": {
+      "pl": "[3. faza] Faza rozkazów na początku tury, w której użyta jest umiejętność 148707 (po pierwszym odtworzeniu 10SV-138 leci już tylko to)",
+      "kr_sha256": "0025acc8a89ae0c6c6a36d87be057c76b56c208de23e2db20b938ff2ee49e60b",
+      "en_sha256": "0025acc8a89ae0c6c6a36d87be057c76b56c208de23e2db20b938ff2ee49e60b"
     },
     "dataList[id=10SV-143_a].dlg": {
       "pl": "Taka była wola boża.",
       "kr_sha256": "bff41466a97a4c9d4c17bff6545cddab81a4ace47a6091d4a44bdcd30d16385f",
       "en_sha256": "ab105994480f4bf641ef57398e51330aef7a24aab8666a6460c357c6c4d9d450"
     },
+    "dataList[id=10SV-143_b].desc": {
+      "pl": "[3. faza] Gdy połączy się umiejętność z wbitym złotym gwoździem (1 raz na turę) [mechanika meta]",
+      "kr_sha256": "50e385a4fca3c084a3dd8c54217015b89cccbbb3efad33c79cd6558beba66a15",
+      "en_sha256": "50e385a4fca3c084a3dd8c54217015b89cccbbb3efad33c79cd6558beba66a15"
+    },
     "dataList[id=10SV-143_b].dlg": {
       "pl": "Boskie zrządzenie… coś w tym stylu.",
       "kr_sha256": "dc7a84aa3f45a066fe97625add9ad3e69a610a01f18f2be094f730d99d38cefb",
       "en_sha256": "8346204920c0bcce8c1ce6b9c5db511b4708a37046418fbebb633a4d49494a77"
     },
+    "dataList[id=10SV-144].desc": {
+      "pl": "[3. faza] Gdy po ponad 20 sekundach oglądania okna informacji w okno to wbije się gwóźdź (1 raz na walkę) [mechanika meta]",
+      "kr_sha256": "fac67957c89584004ab5150be3a1915812761e43862d5ccecd24ad04d67ac3ef",
+      "en_sha256": "fac67957c89584004ab5150be3a1915812761e43862d5ccecd24ad04d67ac3ef"
+    },
     "dataList[id=10SV-144].dlg": {
       "pl": "Hej. Pamiętasz chyba, że właśnie odbywasz karę?",
       "kr_sha256": "6d13f7cc99ee4bedad6dc699672d4a536228a78859a73e1b34655c9dba14c663",
       "en_sha256": "86bad319ce564055ce1a41aab264237210d996303d9d0e3c88cd896363f242b8"
+    },
+    "dataList[id=s1003V-416].desc": {
+      "pl": "[3. faza] Gdy cofanie czasu i pełne odzyskiwanie HP na początku tury przestaje już działać",
+      "kr_sha256": "7704e32b5b8a49c65e3b8d55d583cec972e03369a7046b9af34ac08120cff09a",
+      "en_sha256": "7704e32b5b8a49c65e3b8d55d583cec972e03369a7046b9af34ac08120cff09a"
     },
     "dataList[id=s1003V-416].dlg": {
       "pl": "…?",

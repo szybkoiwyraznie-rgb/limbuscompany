@@ -846,540 +846,540 @@ Wsypałam do ust wszystkie tabletki od bólu głowy, które oszczędzałam, żeb
 
 ## P10915 — Docent fowizmu Serdecznego Palca
 
-**Wybredny student** (*Student fowizmu Serdecznego Palca*): You sure this is the Docent's artwork? Hold on—why doesn't it have any fur? Where are the claws?
-**Drobiazgowy student** (*Student fowizmu Serdecznego Palca*): There's no way the Docent would skip using a wolf as the motif of her piece. Maybe you didn't examine it thoroughly enough.
-**Wybredny student:** I did. Right there—see? There's an autograph on this side. That's Miss Rodion's all right.
-Anyone who joins the School of Fauvism carries a beast or two tucked away within their heart.
-Some cuddle up to a cat. Others leash a dog. Or a goat, even—tied real close to the core of who they really are.
-Well... Doesn't mean they can actually handle it. But hey, everyone's got at least one they draw from for their inspiration.
-And in my case... It's a wolf.
-**Drobiazgowy student:** A whale, though... That's rather unexpected. Do you think she's decided to switch styles?
-**Wybredny student:** That can't be right... How many artists do you know who survived these reinventions?
-Sure, changing the beast you're gonna stick with is a hot topic in the School of Fauvism...
-But I say that's the kind of nonsense idiots with no eye for beauty like to chew on.
-Anyone with a halfway decent eye would've clocked it already—I'm still running with a wolf. Yup, still there nestled in my heart and my work. Hasn't gone anywhere.
-**Kolega docent** (*Docent fowizmu Serdecznego Palca*): Hear them?
-**Rodion** (*Docent fowizmu Serdecznego Palca*): Hello? Didn't I tell ya to keep it down during viewing hours? The walls have ears around here. Don't let that little bird going around telling people stuff hear ya, if ya know what I mean.
-**Kolega docent:** Well, the Students *are* making a valid point.
-**Kolega docent:** Chasing trends, flipping identities on a whim... it's an ugly sight, to be frank.
-**Rodion:** I know, I know. It does kinda look like you're not committing to your inspiration. Folks get satisfied with a shallow lil' scratch, and they call it a day. Not my thing at all~
-**Rodion:** Yeah, not lotta people pull that off and make it work, right? Besides the Maestro, anyway.
-**Kolega docent:** Well, the Maestro's... an outlier who has an exceptional understanding and affection for every beast.
-**Kolega docent:** She returns from each excursion with a new fixation, and yet, it seems to deepen the profundity of her work all the more.
-**Rodion:** That's true. And looks like she's back from a little excursion to the Outskirts this time.
-**Kolega docent:** In any case, it would be prudent to address the Students' concerns. They might just walk away with the wrong impression otherwise.
-**Kolega docent:** Will you be walking them through an interpretation of that piece?
-**Rodion:** Hmm... Still on the fence, honestly. Was kinda hoping one of 'em would connect the dots without me having to draw the lines for them, you know?
-They always say what matters is only the things your eyes can see—but if everything has to be so conspicuous, where's the fun in that?
-I guess even a single layer of interpretation's already too subtle for the Students' artistic perception.
-Fangs sunk into the whale hide, sinews stretched tight to keep it unrolled, all of them pulling together like a pack on the hunt...
-That ferocious medium, taken from wolves, makes the real, hidden artwork.
-**Kolega docent:** If they'd just look a little closer at the seams, they'd be blown away by the intent of the maker...
-**Kolega docent:** I know it feels like a waste of educational material to spell it out, but perhaps you could give them some guidance? A proper lecture to toss them a bit of inspiration?
-**Kolega docent:** The Students' grades lately... let's just say they've seen better days. They probably haven't been exposed to the more recent iteration of artworks.
-**Rodion:** Not exactly a promising batch, huh.
-**Kolega docent:** Well, there's that one over there, and maybe the other one too...
-**Rodion:** That one? Ugh, nah. Seeing his artwork is like staring at something that's been declawed before it even learned to scratch.
-**Rodion:** No creativity, no curveballs... just straight lines and monotony.
-**Kolega docent:** Still, his grasp on the theory is flawless. Oh, but I do understand why he doesn't stand out in your eyes, Rodya. You've always been exceptional at encapsulating ferity in artworks since your Student days.
-**Kolega docent:** Your old piece—"Hunger, Thirst"—it's still being exhibited, you know. One of the few Student artworks deemed worthy of a pedestal of its own.
-**Rodion:** Eeep! You've gotta be kidding me. That thing's still up?
-"Hunger, Thirst."
-Subpar junk I slapped together with whatever rotten scraps of meat and hide I could get my hands on, back when I was freezing my bones off, hungry as a wolf. Wasn't about chasing "art"... just needed something to catch the Ring's eye. Figured if I got noticed, I wouldn't have to go to sleep hungry.
-Didn't know a damn thing about fundamentals back then. And yet, people couldn't take their eyes off it.
-What was the critique again? Apparently, it "laid bare the hunger of a beast and the brutality that stems from it." Uh-huh.
-**Kolega docent:** Hm, thought you'd be more flattered.
-**Rodion:** Ahaha... Actually, I'm not a huge fan.
-**Rodion:** It's mine, yeah, but it's just... grubby.
-**Rodion:** Not that I don't get why people are reacting like that. I mean, I couldn't recreate it if I tried. Not in a million years.
-**Kolega docent:** Fair enough. Then let's leave it at that, shall we?
-I got some money in my pocket now, can actually splurge on whatever materials caught my eye without a second thought. I get to put together some solid pieces and even go out on hunts...
-But back when I created that piece, this kind of life wasn't even on the table.
-Yeah, now I understand... what they mean by "ferity" when they talk about that artwork of mine.
-... Still, I would *never* want to go back to those days just to encapsulate that kind of "ferity."
-**Rodion:** All right. Guess I'll schedule a lecture session. Tomorrow.
-**Kolega docent:** Busy today?
-**Rodion:** Mmhmm. Got some business at the House of Spiders.
-**Kolega docent:** So the rumors of its collapse were true after all.
-**Kolega docent:** But is there anything there worth picking up? The last person who went said it remained much the same. Just Corporist works cluttering the place.
-**Rodion:** There's gotta be *something* waiting there if the Maestro's sending me out for anything that needs collecting, right?
-**Rodion:** Who knows... Maybe it's finally come together—the long-held wish the House of Spiders has been weaving for ages.
-Yeah, I talked big game, but figures. Nothing I didn't expect to see.
-You can't ride the same success forever just because it used to pay off. You've gotta be willing to cut it loose when it starts going stale. People get bored fast these days—if your piece can't be branded with the word "groundbreaking," viewers will just walk right past it.
-I mean, just look at this place... The gallery must've been lacking visitors enough for some strays to just walk in and build themselves a cozy little nest right in the open.
-**Rodion:** I can see eeevery bit of ya! No point playing coy behind that pillar. C'mon, get out here before things get awkward.
-**???** (*Zespół Przełamania 5 Wayfarer*): …
-**Rodion:** I've been hearing about this—more and more uninvited guests wandering the Corridors without a guide, without a sense of occasion.
-**Rodion:** So what is it between us? Have we met before, or is this our first meeting?
-**Rodion:** Hard to tell with those tasteless masks you're wearing.
-**Rodion:** Your outfits are a bit different from the last ones I saw. That logo, though... Yup, same crowd.
-So many artworks crammed in here you couldn't even begin to count 'em all, yet somehow the whole space feels hollow.
-Word is, that Corporist Maestro hasn't had a real spark in decades. Lost his edge and faded like a candle that burned out.
-And it really shows, walking through here. It's all the same stuff everywhere I look. Same patterns, same ideas, things I swear I've seen somewhere before. No wonder people say the School of Corporism is way past its prime.
-**Rodion:** Normally, trespassers in the Corridor get torn apart on sight without any questions asked.
-**Rodion:** But hey... Maybe you're the last audience the House of Spider's gallery's ever gonna get. Feels like a waste not to give ya even a simple tour, right?
-Even a dump like this deserves a final hurrah before it disappears.
-There's plenty of detail and intent here to talk about. Not like it's hard to play curator, either.
-**???** (*Lider Zespołu Przełamania 5 Wayfarer*): This is Doorbreach Team 5. We've encountered the Ring.
-**???:** Requesting confirmation of any viable escape routes.
-**Rodion:** Mm~ this one. See how the arteries and veins are stitched together? Each "thread" woven one strand at a time—it's a duet of blood vessels.
-**Rodion:** The artist went out of his way to almost completely drain the blood. Meaning, instead of color, it's all about the elasticity and tension in the vessels. Now this is the kind of art you wouldn't even try if you're not confident with delicate improvisation. I won't lie... This is one of those techniques where I just fall flat.
-**Rodion:** If some Student brought this in, I'd be like, "Darling, you've got some serious talent!" and mentor them myself...
-**Rodion:** But from a Maestro...? Kinda underwhelming, don'tcha think?
-**???:** Enemy has begun commentary on human-based artwork within the Corridor.
-**???:** Likely a... Docent of the Ring, then. How should we proceed?
-**Rodion:** Oh, and this one here preserves the dying scream. See this part? Press that... Hear that shriek?
-**Rodion:** This whole setup, with an emphasis on the scream's sound... Um, how should I put this? It feels kinda dated.
-**Rodion:** For iterations like these, the trend today is something with a more refined style. A little touch to soften the scream into a melody, or instead of screams, slip in something that gives ya a glimpse of that last bit of hope of making it out alive. For all the detail put into this, it's soooo old-fashioned~
-**Rodion:** Still... you'd think this would be a bit much for people who've never known art their whole lives...
-**Rodion:** But hey, you're all holding up surprisingly well. Kinda suspicious, honestly.
-**Rodion:** You've probably been zipping all over the place in these Corridors, seen a few of the Ring's exhibits... Or you've run into the Afflatus that exists between Corridors. Could be both.
-**???:** Continue recording both the commentary and physical characteristics of the enemy.
-**???:** The logical conclusion regarding the identity of the subject points toward her being the Ring's Docent...
-**???:** However, the subject may also be a culmination of an unknown phenomenon, or a Lost mimicking human form.
-**???:** In which case...
-**Rodion:** All right, moving on to the next piece... Excuse me, you guys even listenin'?
-**Rodion:** I mean, sure, points for taking notes and all... But art isn't something you memorize from a note. You're supposed to really *feel* it. Take it in with your whole body.
-**???:** ... Subject has stopped the commentary.
-**???:** The device has been set up. Should we withdraw, sir?
-**???:** Let's do that. Fall back for now.
-... See? This is why quality matters when it comes to the viewers.
-I'm out here narrating, taking the time to walk them through all this, and they're not even pretending to listen. They're just tapping away on some weird gadgets.
-And now they're running off without leaving any proper comment on their impression!
-**Rodion:** Haha... Well. Can't be helped, I suppose. Have it your way.
-... And so, I grab that bright red line, made of braided blood vessels and tendons, and just yank it tight in one go.
-Claws snap into place, clattering out this sharp little rhythm.
-And along those taut strings, the bones of beasts line up all neat and pretty. There's a unique structural beauty when it all falls into place.
-**???:** ...! All units, disperse and relocate via designated routes! Avoid engagement and move to adjacent Corridors!
-**???:** Aaaargh!
-**???:** N-no, she's too fas—Hrk!
-Flattened and crushed, torn and ripped apart... The uninvited guests are sprayed and splashed across the snow-white walls, leaving crude streaks of red lines.
-It's a form of art too intense and overwhelming for the undeserving...
-**Rodion:** But once you've breathed in the sight, there's no helping it.
-**Rodion:** Let it dig a scar in your sensibilities for life.
+**Wybredny Student** (*Student fowizmu Serdecznego Palca*): To na pewno dzieło pani Docent…? Ale nie ma ani sierści, ani pazurów?
+**Skrupulatny Student** (*Student fowizmu Serdecznego Palca*): Może źle widzisz? Pani Docent na pewno nie pominęłaby wilczego materiału.
+**Wybredny Student:** Nie, popatrz tutaj. Tu jest wyraźny podpis pani Rodion.
+Każdy, kto wstąpił do fowistów, nosi w sercu przynajmniej jedną bestię.
+Jeden kota, drugi psa, a jeszcze inny kozę.
+No… nosić to jeszcze nie znaczy umieć nad nią panować… Ale każdy ma przynajmniej jedną bestię, z której czerpie natchnienie.
+U mnie to był wilk.
+**Skrupulatny Student:** Nagle wieloryb… Czyżby zmieniała kierunek?
+**Wybredny Student:** Niemożliwe… Ilu artystów dobrze wyszło na zmianie tożsamości?
+Zmiana bestii to podobno u fowistów spory temat do dyskusji, ale…
+Cóż, tak to zwykle bywa z tymi, którzy nie mają oka do piękna.
+Wystarczy odrobinę lepsze oko, żeby zauważyć, że wciąż noszę w sobie wilka.
+**Kolega Docent** (*Docent fowizmu Serdecznego Palca*): Słyszysz, co mówią?
+**Rodion** (*Docent fowizmu Serdecznego Palca*): No nie. Mówiłam, żeby podczas oglądania zachować ciszę, nie? Ściany mają uszy, a sufit też słucha.
+**Kolega Docent:** Obawy Studentów nie są bezpodstawne.
+**Kolega Docent:** Zmienianie tożsamości jak rękawiczek, za modą albo z byle powodu, szczerze mówiąc, wygląda paskudnie.
+**Rodion:** No widać, kiedy coś cię nie wzięło na całego. A zadowalać się jednym płytkim draśnięciem pazura to też słabo.
+**Rodion:** Faktycznie, poza panią Maestro prawie nie widziałam nikogo, komu by to wyszło. Nie?
+**Kolega Docent:** Ona… ma przecież wyjątkowe zrozumienie i czułość dla każdej bestii.
+**Kolega Docent:** Po każdej wyprawie zakochuje się w innej bestii, a mimo to jej dzieła za każdym razem mają głębię.
+**Rodion:** To prawda. Tym razem chyba była gdzieś na Peryferiach…
+**Kolega Docent:** W każdym razie, jeśli ich tak zostawimy, skończy się na samych nieporozumieniach…
+**Kolega Docent:** Objaśnisz to dzieło także Studentom?
+**Rodion:** Hmm~ Zastanawiam się. Liczyłam, że chociaż jedno z nich samo na to wpadnie.
+Niby liczy się tylko to, co widać, ale jaka to frajda, kiedy wszystko jest jak na dłoni?
+Ukryłam tylko jedną warstwę… Najwyraźniej oko Studentów jej nie dostrzega.
+Niezliczone wilcze zęby i ścięgna, które naciągają skóry wielorybów do granic.
+Ta dzikość, z jaką je osaczają i szarpią, jak wataha na polowaniu.
+**Kolega Docent:** Wystarczy odrobinę uważniej przyjrzeć się szwom, a aż jęknęliby z zachwytu nad zamysłem…
+**Kolega Docent:** Wiem, że szkoda od razu podawać rozwiązanie, ale może w takiej chwili zesłałabyś im trochę inspiration, w formie objaśnienia połączonego z wykładem?
+**Kolega Docent:** Może dlatego, że ostatnio niewiele widzieli nowych dzieł, ale oceny Studentów nie są zbyt zadowalające.
+**Rodion:** Fakt, nie ma tam żadnego Studenta, którego warto by hodować.
+**Kolega Docent:** Może tamten, i jeszcze tamten…
+**Rodion:** Ten? Ojej… W jego dziełach nie ma dzikości. Dzikości.
+**Rodion:** Ani grama kreatywności i zaskoczenia, rozumiesz?
+**Kolega Docent:** Ale teorię ma opanowaną do perfekcji. Ty, Rodia, już jako Studentka świetnie oddawałaś dzikość, więc rozumiem, że do niego nie masz serca.
+**Kolega Docent:** ‘Głód, pragnienie’. To jedno z nielicznych dzieł studenckich, które wciąż jest wystawiane.
+**Rodion:** Fuj… To dalej wisi?
+Głód, pragnienie.
+Chałtura sklecona ze zgniłego, rozłażącego się mięsa i skór, kiedy byłam głodna, zmarznięta i chciałam choć coś przekąsić.
+Zrobiłam to, kiedy nie znałam nawet podstaw… ale wszyscy, dziwnym trafem, nie mogli oderwać od tego oczu.
+Podobno bez ogródek obnażało głód bestii i rodzące się z niego okrucieństwo, czy coś w tym stylu.
+**Kolega Docent:** Nie wyglądasz na zachwyconą?
+**Rodion:** Aha-ha… Jakoś za tym nie przepadam.
+**Rodion:** To moje dzieło, ale strasznie żałosne, no.
+**Rodion:** Ale… rozumiem. Nawet gdyby mi kazali, drugi raz bym tego nie zrobiła.
+**Kolega Docent:** W takim razie nie wracajmy do tego.
+Teraz to sztuka przynosi mi trochę grosza, więc kupuję, jaki chcę materiał, robię niezłe dzieła i nawet chodzę na polowania, ale…
+…kiedy robiłam tamto dzieło, nawet nie wyobrażałam sobie takiego życia.
+Jaką dzikość tam zamknęłam… teraz już rozumiem.
+…Ale nie chcę jej oddawać jeszcze raz. Nigdy.
+**Rodion:** Może zrobię to objaśnienie jutro?
+**Kolega Docent:** Dziś jesteś zajęta?
+**Rodion:** Mhm. Muszę skoczyć do Domu Pająków.
+**Kolega Docent:** Czyli plotki, że upadł, były prawdziwe.
+**Kolega Docent:** Tylko… czy jest tam coś, co warto przynieść? Ktoś, kto był tam ostatnio, mówił, że nic się nie zmieniło…
+**Rodion:** Skoro pani Maestro kazała przynieść, jeśli znajdę coś do odzyskania… to chyba coś tam jednak jest?
+**Rodion:** Może w końcu się udało. To wielkie marzenie Domu Pająków.
+Tak mówiłam, ale cóż, a nie mówiłam.
+Trzeba umieć odważnie porzucić to, co kiedyś przyniosło sukces. Jak dziś do sztuki nie przylgnie słowo ‘przełomowe’, zainteresowanie spada na łeb na szyję.
+Jak mało musiało tu przychodzić ludzi… że nieproszeni goście mogą tak otwarcie wić sobie gniazdko.
+**Rodion:** Chować się teraz za kolumnę nic nie da, wszy~stko widzę, więc może lepiej wyjdźcie?
+**???** (*5. Zespół Przecierania Szlaków Wayfarer*): …
+**Rodion:** Podobno ostatnio po Korytarzach coraz częściej kręcą się nieproszeni goście bez przewodnika.
+**Rodion:** Spotkałyśmy się już, czy widzimy się pierwszy raz?
+**Rodion:** Przez te maski bez krzty wyczucia nie da się tego stwierdzić.
+**Rodion:** Ubrani jesteście trochę inaczej niż ci kochani, których spotkałam ostatnio… ale logo chyba to samo.
+Dzieł tyle, że nie zliczysz ich wzrokiem, a wbrew temu przestrzeń zupełnie pusta.
+Plotka głosi, że Maestro korporystów od dziesiątków lat nie miał żadnego przebłysku i wyblakł, tak?
+Zgodnie z plotkami o przebrzmiałym nurcie, gdzie nie spojrzeć, same rzeczy, które już gdzieś się widziało, ale…
+**Rodion:** Nieproszonych gości w Korytarzu normalnie od razu rozszarpałabym na strzępy i przegoniła, ale…
+**Rodion:** Ale może jesteście ostatnimi zwiedzającymi galerii Domu Pająków, więc może chociaż was krótko oprowadzę?
+Nawet taką żałosną galerię trzeba, zanim zniknie, choć raz porządnie pokazać zwiedzającym.
+Szczegółów i zamysłu widać tu dość, żeby dorzucić objaśnienie. Nic trudnego.
+**???** (*Szef 5. Zespołu Przecierania Szlaków*): Tu 5. Zespół Przecierania Szlaków. Natknęliśmy się na Serdeczny Palec.
+**???:** Proszę o potwierdzenie możliwych dróg ucieczki.
+**Rodion:** Mm~ To dzieło to ten… Kontrastujący duet tętnic i żył, pracowicie zszytych z ciała ścieg po ściegu.
+**Rodion:** Wypuszczono tyle krwi, że aż za dużo, i zamiast na barwie skupiono się wyłącznie na sprężystości obu naczyń. Bez pewności w subtelnym rzemiośle nawet nie da się spróbować tej techniki. Ojej, mnie takie rzeczy jakoś nie wychodzą.
+**Rodion:** Gdyby przynieśli to Studenci, to och… powiedziałabym: masz niesamowity talent, skarbie, i bym ich hodowała, ale…
+**Rodion:** Jak na dzieło Maestra to trochę słabo… nie sądzicie?
+**???:** Rozpoczęła objaśnianie dzieła z ludzkiego ciała wewnątrz Korytarza.
+**???:** Docent Serdecznego Palca… to bardzo prawdopodobne. Co robimy?
+**Rodion:** Ten tutaj zachował krzyk konania. Widzicie, jak się mocno naciśnie, to wychodzi wrzask?
+**Rodion:** Ten mechanizm z krzykiem… jak by to ująć. Czuć w nim ducha epoki.
+**Rodion:** W takim stylu teraz modne jest wstawić zamiast krzyku dźwięk, w którym przebija nadzieja, albo wygładzić krzyk w piękną melodię. Jak na tyle detali, stra~sznie oldschoolowe~
+**Rodion:** Ale… myślałam, że dla was, kochani, którzy całe życie nie wiedzieli, co to sztuka, to będzie trochę za dużo…
+**Rodion:** A tu proszę, trzymacie się zaskakująco dobrze. Aż podejrzanie.
+**Rodion:** Albo kręcąc się tu i tam po Korytarzach, widzieliście sporo dzieł Serdecznego Palca, albo widzieliście Natchnienie, które pojawia się między Korytarzami… A może jedno i drugie?
+**???:** Na razie nie przerywać zapisu objaśnień i wyglądu.
+**???:** Zdrowy rozsądek podpowiada, że to Docent Serdecznego Palca, która krążyła po Korytarzach, ale…
+**???:** Może to też nieznane jeszcze zjawisko albo Lost, który przybrał ludzką postać.
+**???:** W takim razie…
+**Rodion:** Następne dzieło… chwila, słuchacie w ogóle?
+**Rodion:** Pilne notowanie to postawa godna pochwały, ale… sztuki nie wkuwa się na pamięć, tylko przyjmuje się ją całym ciałem.
+**???:** …Objaśnianie ustało.
+**???:** Urządzenie jest zainstalowane, może się wycofamy?
+**???:** Na razie, jak mówisz, schowajmy się.
+Właśnie dlatego poziom zwiedzających też jest ważny.
+Ja się wysilam, objaśniam, a oni nawet nie udają, że słuchają, tylko stukają w jakieś dziwne terminale.
+A do tego nie zostawiają żadnej porządnej opinii i jeszcze uciekają…
+**Rodion:** Ha, ha… Nie mam wyjścia, skoro tak.
+Jednym ruchem pociągam za szkarłatną linię splecioną z żył i ścięgien.
+Brzęcząca melodia wysuwanych pazurów.
+Strukturalne piękno zwierzęcych kości, które ustawiają się wzdłuż napiętej nici.
+**???:** …! Wszyscy, rozproszyć się w wyznaczonych kierunkach, unikać starcia i przejść do innych Korytarzy!
+**???:** Aaaaa!
+**???:** Z-zaraz, za szybko… Khh!
+Aż po toporne linie, które na śnieżnobiałych ścianach zostawili zmiażdżeni, rozerwani nieproszeni goście.
+To pewnie sztuka zbyt wspaniała i zbyt mocna, by pokazywać ją nieproszonym gościom, ale…
+**Rodion:** Skoro już zobaczyliście ją na własne oczy…
+**Rodion:** …nie mam wyjścia, muszę wyryć w was wrażenie, które zostanie na całe życie jak blizna.
 
 ## P10916 — Dom Pająków: Ojciec Kciuka
 
-**???** (*Ojciec Małego Palca*): You have not entered an Entanglement. That's... a relief.
-**Rodion** (*Ojciec Kciuka*): "Relief?" Fuck that, Ticket! Exactly which part of that is a "relief"?
-**Rodion:** We got nothing. No results, no progress, nothing at all! Not even a half-decent excuse for the Central bastards who wouldn't stop crawling up my ass!
-**???:** ... This isn't what I came back for. I said I would do as I was told, that I wouldn't dare think of leaving again. So why... Why must you people do this to Yoshihide...?
-**Yi Sang** (*Ojciec Wskaziciela*): I understand the sorrow that has condensed within you. Yet now that you have sought refuge under our wings, fleeing the shadow of the Fingers... You know, as I do, that no gentler road remains within the arithmetic of these circumstances.
-**Rodion:** Hah. Fine, Ticket. Let's get right down to it. Wanna know why we're doing this, huh? It's your fault. Don't ya know this whole mess is on ya?
-**Rodion:** Wandering out there, chasing some stupid-ass star that wasn't even supposed to be yours... Ya didn't just make a bad call.
-**Rodion:** Ya made the *worst* call, choosing the Dihui Star's Blade over the Tiansha Star's... We wouldn't have had to lock that damn brat up in the Time Vault if you'd just listened!
-**Hong Lu** (*Ojciec Serdecznego Palca*): That would be enough, Rodion.
+**???** (*Ojciec Małego Palca*): Na szczęście… nie splątała się.
+**Rodion** (*Ojciec Kciuka*): Na szczęście? Szlag, ty jeszcze mówisz ‘na szczęście’, Losie?
+**Rodion:** Wyników nie ma, wyników. I tak już szału dostaję, bo ci z centrali ciągle pytają, jakie są postępy…
+**???:** …Nie po to wróciłam z własnej woli. Mówiłam, że nie odejdę, że będę robić, co mi każą. To czemu nawet Yoshihide…
+**Yi Sang** (*Ojciec Wskaziciela*): Rozumiem twój żal. Ale skoro wróciłaś, uciekając przed Palcami… sama wiesz, że to najlepsze wyjście, nieprawdaż?
+**Rodion:** Ha. Udajesz, że nie wiesz, że w gruncie rzeczy to wszystko twoja wina, Losie?
+**Rodion:** Włóczyć się po świecie i wybrać inną gwiazdę… ha, ręce opadają.
+**Rodion:** Ej. Gdybyś wybrała Miecz Gwiazdy Rzezi Niebios, a nie Miecz Gwiazdy Mądrości Ziemi, nie byłoby powodu wpychać tego bachora do sejfu.
+**Hong Lu** (*Ojciec Serdecznego Palca*): Dość już, Rodion.
 **Rodion:** …
-**Hong Lu:** And I do hope you will understand as well, dearest daughter of ours. This will be a far better prospect for that child, too.
-**Hong Lu:** Yoshihide's aptitude to sense the flow of time is impressive indeed. Perhaps even comparable to yours...
-**Hong Lu:** If we'd had enough absolute time, perhaps we could have gradually let the "perspective" settle within her. But we do not—which is why we must press the process forward, even if we must induce a Temporal Entanglement.
+**Hong Lu:** A ty też postaraj się zrozumieć. Tak będzie lepiej również dla niej.
+**Hong Lu:** Yoshihide ma talent do czasu równie wybitny jak ty…
+**Hong Lu:** …ale na to, by perspektywa powoli się w niej utrwaliła, brakuje bezwzględnego czasu. Nie mamy wyjścia, musimy przyspieszyć jej utrwalanie, nawet kosztem splątania czasu.
 **???:** …
-**Hong Lu:** Let us check again in 2 days.
-**???:** You're going to put her through that again? No. No... I'll take her plac—Hrrk!
-**Rodion:** Fucking hell. Couldn't listen to another second of that crap. I've had it with this sob story routine.
-**Outis** (*Ojciec Środkowego Palca*): B-Buddy...!
-**Rodion:** Ugh, can it, will ya? I only knocked her out. Shut your trap and mind your own business.
-**Yi Sang:** ... Rodion. Where are you going?
-**Rodion:** I don't need to tell ya anything. Ya like to wander off without tellin' anyone shit too, don'tcha?
-**Rodion:** Go fuck yourself.
-**Rodion:** Feels like just yesterday you were sobbin' and snivellin' into your mommy's arms...
-**Rodion:** And now, you're all grown up! Stuff a brat in a Time Vault for a while, and it'll shoot right up like a frickin' weed. Hey, does that Vault come with bedtime milk on tap or something?
+**Hong Lu:** …Spróbujmy znowu za dwa dni.
+**???:** Znowu chcecie jej to zrobić? Nie… Już lepiej ja jeszcze raz… Ugh?!
+**Rodion:** Szlag. Nie da się tego słuchać… Pieprzenie też musi mieć jakieś granice.
+**Outis** (*Ojciec Środkowego Palca*): C-córcia?!
+**Rodion:** Ech, nie drzyj się. Tylko ją ogłuszyłam, więc nie skrzecz i rób swoje.
+**Yi Sang:** …Dokąd się udajesz?
+**Rodion:** Sam nigdy nie mówisz, dokąd idziesz, a teraz nagle pytasz?
+**Rodion:** Wypchaj się.
+**Rodion:** Jakby to było wczoraj, jak ryczałaś w ramionach mamusi…
+**Rodion:** Wsadziło się cię na trochę do sejfu, a tu proszę, rośniesz jak na drożdżach. Co, dawali ci tam codziennie mleko?
 **Yoshihide** (*Dom Pająków*): …
-**Yoshihide:** I've been wondering what you were up to. Booze, huh. Figures.
-**Yoshihide:** Those bottles look old as hell... Didn't the stuff inside go bad?
-**Rodion:** Hah, still a brat on the inside, huh? Now this is the kind of stupid that pisses me off.
-**Rodion:** Booze doesn't go bad. Ever heard of aging?
+**Yoshihide:** …Zastanawiałam się, co porabiasz, ale nie sądziłam, że siedzisz tu i chlejesz.
+**Yoshihide:** Te wódki… są stare. Nie zepsuły się?
+**Rodion:** Ha. Bachor zawsze zostanie bachorem… To mnie trochę wkurza.
+**Rodion:** A czemu wódka miałaby się zepsuć? Nie wiesz, co to leżakowanie?
 **Yoshihide:** …
-**Rodion:** *puff* All right, then. Never thought that stuttering retard with her E.G.O and the clankin' tin-girl could stop ya, anyway.
-**Rodion:** But the other Nursefathers... No way in hell ya whacked 'em all and got this far on your own.
-Heathcliff carefully chimed in to explain what he'd witnessed.
-**Heathcliff** (*Uczeń Kciuka*): The Pinky Nursefather and Sinclair... They betrayed and turned on us.
-**Rodion:** ... Is she dead?
+**Rodion:** Fuu… Dobra. Z tą ćwierćinteligentką od E.G.O i z tą puszką w zbroi… niech ci będzie, że wygrałaś.
+**Rodion:** Ale nie ma mowy, żebyś sama poucinała łby wszystkim Ojcom i doszła aż tutaj…
+Na to pytanie Heathcliff ostrożnie opisał, co widział.
+**Heathcliff** (*Uczeń Kciuka*): Ojciec Małego Palca i Sinclair zdradzili razem.
+**Rodion:** …Zdechła?
 **Heathcliff:** …
-**Heathcliff:** Not the last time I saw her, Master. She was still engaged in a battle.
-**Rodion:** Yeah? That's whatever, then. The other Nursefathers are all washed-up morons, but they won't lose to Ticket.
-**Yoshihide:** ... Believe what you want. You'll get to meet the other three in hell soon enough. Ask them what happened then.
-**Yoshihide:** Anyhow... "Pinky Nursefather?" Did another one join your ranks while I was gone?
-**Rodion:** ... What?
-**Rodion:** Wait a minute. That sword... Why the hell do you have that sword?
-**Yoshihide:** ... I realized facing you with Palermitan Style would be a losing bet.
-**Yoshihide:** So I learned a new swordfighting style. This sword was given to me then.
-**Rodion:** ... And *who* gave it to you?
-**Yoshihide:** Oh, don't bother hunting them down. I don't... remember well, but they're already dead.
-**Rodion:** Hah...
-An errant rage swelled within Rodion. She trembled like she was about to burst, but she didn't know why. She couldn't.
-But rather than asking herself what had set fire to this wrath, or why it burned with such inexorable intensity...
-**Rodion:** Haha. Hahaha!
-**Rodion:** Do you even have any idea who you forgot... what you threw away to get this far?
-**Rodion:** From the first day her baby hands held a sword, all the way to the day she brought you here, I... You got any idea how I honed that Ticket of mine, day after day...?
-... Rodion chose to fire that rage at the one who had dared to speak those words.
-**Rodion:** Ungrateful little bitch...
-**Rodion:** How dare you forget my Ticket!!!
-**Beztroski kolega** (*Pracownik pewnego Skrzydła*): And next up for the interview... Our very own War Hero, Rodion Bognatelli takes the...!
-**Beztroski kolega:** Hmm? What are you doing hiding in that corner? That's not like you at all.
+**Heathcliff:** Nie wiem. Zanim tu przyszedłem, wciąż… trwała walka.
+**Rodion:** Tak? No, to dobrze. Ta trójka to może i wysłużone ofermy, ale z Losem nie przegrają.
+**Yoshihide:** …Myśl sobie, co chcesz. Po śmierci możesz ich zapytać w piekle.
+**Yoshihide:** A tak w ogóle… Ojciec Małego Palca? Przybył jakiś Ojciec poza wami?
+**Rodion:** …Co?
+**Rodion:** Nie, chwila. Skoro o tym mowa, co to za miecz?
+**Yoshihide:** …Uznałam, że ze szkołą Palermo nie dam ci rady.
+**Yoshihide:** Więc nauczyłam się nowej szermierki. Ten miecz dostałam wtedy.
+**Rodion:** …Od kogo?
+**Yoshihide:** Jeśli chcesz się mścić, to na nic. Nie… pamiętam dobrze, ale już nie żyje.
+**Rodion:** Ha…
+Na te słowa Rodion poczuła, jak wzbiera w niej gniew, którego sama nie rozumiała.
+Ale zamiast zastanawiać się dalej, czemu jest wściekła i czemu drży jej ciało…
+**Rodion:** Ha, ha-ha-ha!
+**Rodion:** Ty… wiesz w ogóle, co zapomniałaś, co poświęciłaś, żeby tu przyjść?
+**Rodion:** Od dnia, kiedy pierwszy raz chwyciła miecz, aż do dnia, kiedy przyprowadziła cię tutaj… Ja, ja tak ją pielęgnowałam i szlifowałam jak oczko w głowie…
+…cały gniew wystrzeliła w tę, która ośmieliła się wziąć te słowa na język.
+**Rodion:** Ty…
+**Rodion:** Ty niewdzięczna gnido!!!!
+**Beztroski kolega** (*Pracownik pewnego Skrzydła*): A teraz kolejny wywiad… z naszą bohaterką, Rodion Bognatelli…!
+**Beztroski kolega:** Co jest? Co robisz w kącie, to do ciebie niepodobne?
 **Rodion:** …
-**Beztroski kolega:** Wow, is that a picture you're looking at? Don't tell me it's your *family* photo or some shit like that.
-**Beztroski kolega:** You know what we always say, Rodya. Soldiers looking longingly at their family photos are signing themselves up for a 99% chance of getting killed out there.
-**Rodion:** ... Get the fuck outta here, and take that dumbass superstition with you.
-**Rodion:** People of my caliber don't die over stupid crap like that.
-**Beztroski kolega:** Oh, wow. That's hella swagger you've got there. Stacked up like a damn skyscraper.
-**Beztroski kolega:** Well, guess your record speaks for itself. How's your winning streak looking now? Counting formal duels and one-on-one battlefield bouts... 13 *and* consecutive, huh?
-**Rodion:** Get the damn number right if you're keeping score. It's 15.
-**Beztroski kolega:** Dang. That's gotta be the highest winning streak on our front line, isn't it? And the poor bastards you offed weren't nobodies either. Every one of them was a big name with big game.
-**Rodion:** ... *scoff* Like it could've ended any other way.
-**Beztroski kolega:** So, who's the kid in the photo? Your daughter?
-**Rodion:** ... Yeah.
-**Beztroski kolega:** Gotta thank your lucky stars she doesn't look anything like her mama, huh?
-**Rodion:** What was that?
-**Beztroski kolega:** Hey, easy there. That was a compliment. Kid looks like a sweetheart, that's all. Smart and well-behaved, too, I bet. Unlike, well...
-**Rodion:** Been too damn nice to ya 'cause you're a Class 5 Staff member, haven't I?
-**Rodion:** Sonuvabitch. The old me would've ripped an arm off ya for a good lesson, ya know that? Back in my day, I was an—
-**Beztroski kolega:** Underboss, Sottocapo, yeah, we know. But you're not one now, are you?
-**Rodion:** Tsk... Not for long. Once the war is over...
-**Beztroski kolega:** There it is again. That's enough jinxing to lose us the battle...
+**Beztroski kolega:** Oglądasz zdjęcie? Rodzinka czy inne takie?
+**Beztroski kolega:** Rodia. Zawsze ci mówiliśmy. Jak ktoś tak siedzi przed wyjściem na front, to na 99% zginie.
+**Rodion:** …Jak przyszedłeś gadać te durne zabobony, to spadaj.
+**Rodion:** Ktoś mojego kalibru nie umiera od takich bzdur.
+**Beztroski kolega:** Ojej. Pewności siebie to ci nie brakuje.
+**Beztroski kolega:** No, w sumie masz prawo. Ile to już zwycięstw z rzędu, licząc pojedynki i walki jeden na jeden? Trzynaście?
+**Rodion:** Jak liczysz, to licz porządnie. Piętnaście.
+**Beztroski kolega:** Khh… Czy to nie rekord na naszym froncie? I to nie z byle płotkami, wszyscy, których pokonałaś, to były znane, wzięte typy.
+**Rodion:** …Ha. Oczywista sprawa.
+**Beztroski kolega:** To kim jest ten szkrab na zdjęciu? Córka?
+**Rodion:** …No.
+**Beztroski kolega:** Na szczęście zupełnie niepodobna do mamy.
+**Rodion:** Co?!
+**Beztroski kolega:** To komplement, komplement. Wygląda na słodką i grzeczną, i tyle.
+**Rodion:** Ty jeden… Rozpuściłam cię, bo jesteś pracownikiem 5. klasy.
+**Rodion:** Szlag… Dawniej wyrwałabym ci za to rękę. Wiesz? Kiedyś byłam…
+**Beztroski kolega:** Wiemy, że byłaś Underbossem. Ale teraz już nie jesteś.
+**Rodion:** Tsk… Już niedługo. Niech tylko ta wojna się skończy…
+**Beztroski kolega:** To też brzmi strasznie złowróżbnie…
 **Rodion:** …
-**Beztroski kolega:** Still, a winning streak this good? You've practically earned the Sottocapo title back already. Don't worry—we'll all be groveling at your feet when that happens, making damn sure to add a "Miss" before "Rodion."
-**Rodion:** Hah!
-**Rodion:** "Miss Rodion?" Nah, "Miss Rodya" will do.
-**Beztroski kolega:** Uh... What's the difference?
-**Rodion:** It's got a different *echo*, apparently. Yeah... "Miss Rodion" doesn't exactly roll off the tongue.
-**Beztroski kolega:** Echo?
-**Rodion:** Yup. Something Ticket... my daughter says sometimes.
-**Uprzejmy Soldato** (*Kciuk*): Miss Rodion. An enemy was spotted emerging from their camp.
-**Uprzejmy Soldato:** Judging by the broadcast setup, they're probably preparing to air a single combat. Please get ready to—
-**Rodion:** Which motherfucker are ya talkin' about?
-**Uprzejmy Soldato:** An elite employee of L Corp., I hear.
-**Rodion:** *puff* ... Guess that's my cue, then.
-**Beztroski kolega:** All right, you're up! Our fearless War Hero's obviously about to add another glorious victory under her belt, so I'll just be the cameraman and enjoy the show from the sidelines.
-**Rodion:** Haha. Ya do that. Make sure ya keep your eyes open—and don'tcha forget to give me a big hand once I'm done.
-**Rodion:** Rodion Bognatelli is gonna strut back with another flashy victory.
-**Rodion:** *puff* ... Textbook. Ya stay put and keep your eyes open, ya hear me?
-**Heathcliff:** If I may, Master, I also can—
-**Rodion:** I said eyes, not your damn mouth.
-**Rodion:** Don't flap it at me. Don't talk back. Do what I tell ya—*exactly* as you're told.
-**Rodion:** I'll have to haul that lil' bitch back and drill the Palermitan Style into her from baby steps. Here we go again, another lifetime of motherfuckin' work.
-**Rodion:** If you get your ass killed too, then who's left to help me do all that shit, huh? Huh?
-**Heathcliff:** ... I wasn't thinking. My sincerest apologies, Master.
-**Rodion:** How many times do I have to repeat myself? Don't think hard, don't think easy, don'tcha even *think* of thinking and just... just do as you're told. Capisce?
-**Rodion:** Answer. *Capisce?*
-**Heathcliff:** Yes, ma'am.
-**Yoshihide:** It hurts...
-**Rodion:** ... Ugh, not this crap again. It was Textbook I slapped, not you!
-Yoshihide touched her own cheek, as if Rodion's backhand had landed on her instead.
-Her future.
-Her past.
-All the strands of time she might never reach had perhaps flooded into her eyes, leaving their mark in her vision.
-She could no longer tell from which strand that pain had come. Only the stinging sensation remained, vividly and undeniably extant.
-**Yoshihide:** I have to scrape out every last trace... Every last trace.
-Trapped within the Entangled strands of time, Yoshihide could no longer recognize the present—the now—for what it was.
-Only pain and agony remained etched in her. Only hatred and resentment for her Nursefathers.
-**Yoshihide:** I'll cut everything up, sever and burn all of it just because I want to!
-And so, she kept swinging her blade in desperation.
-The Palermitan Style is indeed a masterful school of swordsmanship. But why does the House of Spiders need it?
-It was not a question Rodion had never asked herself before.
-Nor had she ever fully rid herself of her doubt about that vaguely phrased purpose of the House—the creation of "The Blade that Cuts Through All."
-At one point, she had tried to dig down to the root of the matter herself.
-After failure upon failure, however, Rodion chose not to climb back up, but to keep sinking to the endless pit.
-An endless pit where she didn't have to understand the purpose of all things at the House of Spiders.
+**Beztroski kolega:** Zresztą przy takich wyczynach musisz zostać Underbossem. Wtedy będziemy ci mówić ‘pani Rodion~’ i nadskakiwać, więc się nie martw.
+**Rodion:** Ha.
+**Rodion:** Żadna tam ‘pani Rodion’, wystarczy ‘pani Rodia’.
+**Beztroski kolega:** …A to nie wszystko jedno?
+**Rodion:** Podobno inaczej brzmi. No, ‘pani Rodion’ faktycznie brzmi tak sobie.
+**Beztroski kolega:** Brzmi?
+**Rodion:** No. Tak czasem mówi Los… znaczy, moja córka.
+**Uprzejmy Soldato** (*Kciuk*): Pani Rodion. Z obozu wroga wyszedł jeden człowiek.
+**Uprzejmy Soldato:** Sądząc po tym, że szykują sprzęt propagandowy, proszę przygotować się do walki jeden na jeden…
+**Rodion:** Co to za gnida?
+**Uprzejmy Soldato:** Podobno elitarny pracownik L Corp.
+**Rodion:** Fuu… Trzeba iść.
+**Beztroski kolega:** No~ Wojenna bohaterka wróci z wygraną, to ja sobie tylko postoję z kamerą i popatrzę?
+**Rodion:** Ha. No, patrz uważnie i klaszcz głośno.
+**Rodion:** Bo Rodion z rodu Bognatellich wróci ze wspaniałym zwycięstwem.
+**Rodion:** Fuu… Podręczniku. Ty sobie tylko popatrz.
+**Heathcliff:** Ale mistrzyni… ja też…
+**Rodion:** Stul pysk…
+**Rodion:** Nie pyskuj, tylko rób, co każę.
+**Rodion:** Żeby złapać tę gnidę i znowu uczyć ją szkoły Palermo… zejdzie kawał życia…
+**Rodion:** Jak i ty zdechniesz, to będę musiała robić to sama od nowa. Co?
+**Heathcliff:** …To było krótkowzroczne z mojej strony. Przepraszam.
+**Rodion:** Mówiłam już nie raz… krótkowzrocznie czy dalekowzrocznie, masz po prostu nie myśleć. Zrozumiano?
+**Rodion:** Odpowiadaj. Zrozumiano?
+**Heathcliff:** Tak.
+**Yoshihide:** Boli…
+**Rodion:** …Znowu jej odbija. Dałam w pysk Podręcznikowi, nie tobie.
+Yoshihide dotknęła policzka, jakby to ją uderzyła dłoń Rodion.
+Swoją przyszłość.
+Swoją przeszłość.
+Bo wszystkie czasy, do których być może nigdy nie dotrze, wlały się w oczy Yoshihide i wyryły w nich.
+Nie wiedząc nawet, z którego czasu jest ten ból, Yoshihide czuła tylko jego wyrazistość.
+**Yoshihide:** Wszystko… wszystko trzeba wykroić.
+W splątanym czasie Yoshihide nie potrafiła już odróżnić teraźniejszości, tego, co jest teraz.
+Zostały tylko wyryty ból i nienawiść do Ojców.
+**Yoshihide:** Wszystko, jak mi się podoba, trzeba wyciąć i spalić!!
+I tylko rozpaczliwie wymachiwała mieczem.
+Palermo to znakomita szkoła szermierki, ale po co Domowi Pająków?
+Nie żeby to pytanie nie przyszło Rodion do głowy.
+Nigdy też nie wyzbyła się wątpliwości wobec tego mglistego celu, jakim było ostrze, które tnie wszystko…
+Dawniej sama próbowała nawet dociec, o co w tym celu chodzi.
+Ale pośród niezliczonych porażek Rodion zamiast się podnieść, wybrała bezkresny upadek.
+I w końcu porzuciła próby zrozumienia tego wszystkiego.
 **Rodion:** …
-Nevertheless, Rodion never stopped imparting the Palermitan Style to her student.
-It began as an outlet for her frustration—a vague hope that if the girl could at least learn the Palermitan Style to perfection, it might make some damned difference.
-Then it changed. The girl absorbed everything taught to her like sponge. And Rodion found herself liking the way the child stuck with her, pressing close to a woman everyone else avoided like the plague.
-But by the end... teaching the Palermitan Style was no longer a lesson. It was the last thing left for her to do, and she had run out of all other excuses.
+A mimo to szkoły Palermo uczyła dalej, bo…
+Najpierw z czystej frustracji, bo myślała, że jeśli chociaż Palermo opanuje do perfekcji, coś się zmieni.
+Potem dlatego, że uczyła się lepiej, niż Rodion się spodziewała, i podobało jej się, że wciąż trzyma się jej boku, choć nikt inny się do niej nie zbliżał.
+Na koniec… bo nic innego już nie umiała.
 **Rodion:** …
-At least in those days, when Rodion raised her hand against the girl she'd thought of as her daughter, her Ticket, she had still bothered to dress it up with justifications, however thin they were.
-You broke the Thumb's code of conduct. You move too slowly. You are not doing as you're told. You have the nerve to cry when you've done nothing right.
-However, when she finally learned that even the Ticket she'd put her trust in was not a "golden" one she'd dreamed of...
-She could not contain the rage boiling up inside her.
-Justifications—excuses, really—no longer mattered before her anger. She lashed out and struck the new girl without any particular reason.
-Never once did Rodion understand that the one who had set aflame the few scant threads of the spider, the threads that might have led her to the golden chance she'd spent so long craving...
-**Yoshihide:** I'm... sorry...
-**Yoshihide:** Please, tell me why... why you're hitting me... So I can do better...
+Przynajmniej kiedy biła tę, którą uważała za córkę, swój Los, dbała o choćby minimalny pretekst.
+Bo złamała zasady dobrego wychowania Kciuka, bo jest powolna, bo nie robi porządnie, co jej każą, bo płacze, choć niczego nie zrobiła dobrze.
+Ale gdy dowiedziała się, że nawet Los, w który wierzyła, nie był złoty…
+Rodion nie umiała opanować kipiącego gniewu.
+Porzuciła nawet preteksty, które pretekstami nie były, i biła bez powodu.
+Że tą, która spaliła pajęczą nić, być może ukrytą gdzieś pośród niezliczonych szans…
+**Yoshihide:** Przepraszam…
+**Yoshihide:** Proszę, chociaż powód… chociaż powiedz, za co…
 **Rodion:** …
-**Rodion:** Weakling.
-... was none other than herself.
-**Rodion:** ... Weakling.
-**Ranny fikser** (*???*): That's fair. Haha... Just look at me. Can't say I've got much of a comeback...
-**Rodion:** *puff* Still better than the other weaklings who are out cold... or croaked.
-**Rodion:** Tell me what happened while you can still think straight.
-**Rodion:** Well, you did manage to burn off the vermin's wings. At least you'd accomplished *something* before you ended up like this.
-The Lord of Flies.
-Reflexes bordering on precognition, with extraordinary combat capability.
-A monstrosity armed with corrosive fluid that can melt anything, and the ability to swoop in and out of battles with airborne hit-and-run tactics.
-G Corp.'s decisive weapon clearly sat outside the average standards of war weaponry,
-But other Wings also possessed capabilities that more than matched the Lord of Flies's own.
-The Lord of Flies had already been slain a couple of times.
-First, by the endless waves of R Corp.'s mercenaries.
-And once more, by T Corp.'s unthinkable inventions and other prestigious Fixer Offices.
-Before long, however, it would appear on the front lines again.
-And once Command decided that the loss exchange ratio was no longer within the acceptable range, research attempts began for ways to counter G Corp.'s game changer...
-And they discovered that in its moment of death, the Lord of Flies would leave behind a unique entity known as the "Maggot Prince."
-**Ranny fikser:** The higher-ups didn't tell us what it takes for the Maggot Prince to metamorphose into the Lord of Flies...
-**Rodion:** ... But the vermin won't stop spawning back if it's not killed before transforming, is that it?
-**Ranny fikser:** Yeah. To stop that... we had to limit as much of its mobility as possible and remove any chance for the Maggot Prince to hide or escape.
-**Ranny fikser:** Liu Association's flames burned away one pair of wings and the infestation zone, as planned.
-**Ranny fikser:** Our ranks broke halfway through and things got real ugly for a bit...
-**Ranny fikser:** But I managed to deal with the vermin's remaining wings before you got here. Lucky, huh?
-**Ranny fikser:** Well, seems this is as far as luck would take me.
-Half his upper body melted away, the Fixer directed a bitter gaze around him.
-Countless soldiers had fought beyond their limits, but they were nowhere near felling G Corp.'s bioweapon.
-And the only reinforcement that arrived at that hell... was a single fighter.
-Dawn had begun to settle on the battlefield. With eyes full of doubt, the Fixer finally gave voice to the question lodged in his throat.
-**Fikser o brzasku** (*???*): Do you think... you can finish that monster off?
-**Rodion:** ... Hey.
-Rodion stepped forward with a savage smirk.
-She swept her gaze over the battlefield like she already owned it, standing straight with the arrogance of a hero marching at the head of a triumphal procession.
-Each firm step she took spoke of an unshakeable confidence that she would win the fight.
-**Rodion:** Don'tcha know who I am?
-**Fikser o brzasku:** ... 'Course I do. I've seen you fight before.
-**Fikser o brzasku:** Rodion of Famiglia Bognatelli... There isn't anyone on this front who doesn't know your name.
-**Rodion:** Huh. So you *do* know.
-**Rodion:** Then stop fidgeting like some scared puppy and get your ass to the rear.
-Anyone who had seen Rodion fight a duel, even once, knew better than to dismiss her arrogance for mere bluff...
-... because they knew that every duel she fought would end with a head lopped off, followed by a spectacular flourish of the sword.
-Rodion's sword, always.
-**Rodion:** You know, I'm different from the rest of you cannon fodder. I don't lose duels—never have, never will.
-Those on the front lines had no choice but to trust in the confidence exuding from the way Rodion's coattails billowed behind her steps.
-**Rodion:** Haha...
-In battle, knowledge bears a weight no fighter can afford to ignore.
-What kind of opening is the opponent prone to target? Which foot do they withdraw first when dodging a blow?
-What options do they reach for when backed into a corner? Which sword stance comes out when they have to measure each breath in a prolonged duel?
-Know how the opponent aims the edge of their blade, and the duel will lean into one's favor.
-**Rodion:** Ah. Her bad habits rubbed off on you. I suppose you really are cut from her cloth.
-**Rodion:** What's with that stupid look, dumbass? Thought you'd have a shot because you're relying on a swordfighting style I didn't teach ya, hmm?
-Hoping to keep Rodion from predicting her movements, Yoshihide tried sheathing her sword to reassume another stance...
-**Rodion:** I'm the one who taught your mommy dear her swordfighting style, ya know.
-... only for Rodion's rapier to intercept her and cut the attempt short.
-**Rodion:** Tsk. I just can't with greenhorns who haven't had a taste of the War...
-**Rodion:** Put what you learned to use! Don't just blindly swing that sword. Do it right!
-**Yoshihide:** Shut up. I don't want any advices from you.
-**Rodion:** You can't close the distance, and I'm not some thick-skulled idiot like Outis, who prefers eating hits with those augmentation tattoos of hers.
-**Rodion:** What's your damn plan with that long-ass sword draw, hmm? Showin' off? "Look at me, I can even cut through space!" Is that it?
-**Yoshihide:** You're hardly in a position to play calm, are you?
-**Yoshihide:** I know that Eye of yours is close to overheating.
-The primer strikes, and the Acceleration Round fires.
-It's the opening strike that won Rodion victory in countless duels.
-Her rapier shoots forward in a blink, piercing through the erratic movement and straight into the heart of the Lord of Flies.
-A fighter of mediocre skill would have died then and there, unable to defend against the thrust...
-... but the same could not be said for the entity she's facing.
-**Rodion:** For fuck's sake... Your wings are burned off. Can't ya at least act like you're wobbling around, asshole?
+**Rodion:** Słabeusz.
+…była sama Rodion.
+**Rodion:** …Słabeusz.
+**Ranny Fikser** (*???*): Jak tak wyglądam… ha. Nie mam co odpowiedzieć…
+**Rodion:** Fuu… I tak lepiej niż ci, co padli z wycieńczenia albo zdechli.
+**Rodion:** Póki masz jeszcze trochę rozumu, mów, co się stało.
+**Rodion:** Skoro skrzydła spalone do cna, to chyba nie skończyłeś w takim stanie, nic nie robiąc?
+Władca Much.
+Refleks graniczący z jasnowidzeniem i niezwykłe umiejętności walki wręcz.
+Do tego żrący płyn, przed którym nie ma obrony, i taktyka uderz-i-uciekaj dzięki zdolności latania: broń ostateczna G Corp.
+Jego siła z pewnością wykraczała poza wszelkie normy, ale…
+…nie tylko G Corp. miało takie środki.
+Raz zginął z rąk niezliczonych najemników R Corp.
+Raz za sprawą niedorzecznych wynalazków T Corp. i renomowanych biur Fikserów.
+Władca Much dokonał już żywota.
+Ale niedługo potem Władca Much znów pojawił się na froncie.
+Dowództwo uznało, że bilans strat jest nie do przyjęcia, i zaczęło badać Władcę Much…
+Okazało się, że tuż przed śmiercią Władca Much zostawia osobliwego osobnika, ‘Księcia Czerwi’.
+**Ranny Fikser:** Jaki warunek musi spełnić Książę Czerwi, żeby stać się Władcą Much… tego góra nam nie powiedziała, ale…
+**Rodion:** Jak się Księcia Czerwi zostawi w spokoju, może stać się Władcą Much… coś w tym stylu, co?
+**Ranny Fikser:** Tak. A żeby temu zapobiec… trzeba było jak najbardziej odebrać mu ruchliwość i nie dać Księciu Czerwi szans, żeby się ukrył albo uciekł.
+**Ranny Fikser:** Zgodnie z planem ogień Liu spalił jedną parę skrzydeł i całą strefę skażenia.
+**Ranny Fikser:** Po drodze szyk się załamał i zrobiło się groźnie, ale…
+**Ranny Fikser:** Na szczęście zdążyłem załatwić resztę skrzydeł, zanim przyszłaś.
+**Ranny Fikser:** No… na tyle starczyło sił…
+Fikser, któremu stopiła się połowa tułowia, rozejrzał się dookoła jakby z kpiną z samego siebie.
+Choć niezliczeni walczyli ponad własne siły, nie dało się go ubić.
+A posiłki, które przybyły w takiej sytuacji… to była tylko jedna osoba.
+Fikser stojący w brzasku zadał pytanie ze spojrzeniem pełnym niedowierzania.
+**Fikser o brzasku** (*???*): Dasz radę… wykończyć… tego potwora?
+**Rodion:** …Ej.
+Na to Rodion z uśmiechem wystąpiła naprzód.
+Butne spojrzenie, którym omiatała wszystko z góry, i bezczelna postawa, jakby szła na czele pochodu triumfalnego.
+Rodion szła na pole bitwy krokiem pełnym majestatu.
+**Rodion:** Ty. Nie wiesz, kim jestem?
+**Fikser o brzasku:** …Wiem. Nawet widziałem.
+**Fikser o brzasku:** Rodion z rodu Bognatellich… nie ma na tym froncie nikogo, kto by nie znał tego imienia.
+**Rodion:** No proszę. Dobrze wiesz.
+**Rodion:** To nie zamartwiaj się bez sensu, tylko spadaj na tyły.
+Ci, którzy choć raz widzieli pojedynek Rodion albo jej walkę jeden na jeden, nie brali tego butnego kroku za przechwałki.
+Bo tym, kto odrąbywał przeciwnikowi głowę i efektownym gestem ogłaszał zwycięstwo,
+zawsze była Rodion…
+**Rodion:** Wiesz co. W przeciwieństwie do was ja jeszcze nigdy nie przegrałam jeden na jeden.
+Ci, którzy stali na froncie, nie mieli wyjścia: musieli ufać krokom Rodion.
+**Rodion:** Ha-ha.
+W walce wiedza waży wiele.
+Gdzie przeciwnik zwykle celuje, którą nogę pierwszą cofa przy uniku.
+Co wybiera przyparty do muru, jakiej postawy używa, gdy oddech się wydłuża.
+Kto wie, jak przeciwnik mierzy mieczem, ten w pojedynku jeden na jeden zdobywa przewagę.
+**Rodion:** W tym też jesteście podobne, złe nawyki macie takie same.
+**Rodion:** Czego się tak głupio gapisz? Myślałaś, że skoro nie uczyłaś się u mnie, to będzie dobrze?
+Żeby wymknąć się temu przewidywaniu, tym prognozom, Yoshihide schowała miecz do pochwy, ale…
+**Rodion:** Twoją mamę też ja nauczyłam szermierki.
+…i to zatrzymał rapier Rodion, który wystrzelił o krok szybciej.
+**Rodion:** Ha. Dlatego ci, co nie przeżyli wojny…
+**Rodion:** Trzeba umieć wykorzystać, czego się człowiek nauczył. Nie byle jak, tylko dobrze.
+**Yoshihide:** Zamknij się… Takich rad nie chcę słuchać od ciebie.
+**Rodion:** Podejść nie możesz… a ja nie jestem tępo twarda jak ta gnida Outis…
+**Rodion:** Co chcesz zrobić z tym cholernie długim przygotowaniem? Pochwalić się, że ‘umiem ciąć przestrzeń~’?
+**Yoshihide:** …Chyba nie jesteś w położeniu, żeby się tak rozluźniać?
+**Yoshihide:** Twoje… oko długo już nie wytrzyma.
+Iglica uderza i pocisk przyspieszający odpala.
+Otwierający cios, który dał Rodion zwycięstwo w niezliczonych pojedynkach.
+Rapier w mgnieniu oka wdziera się w stronę serca Władcy Much, który porusza się nieregularnie.
+Ci o przeciętnych umiejętnościach nie umieli zatrzymać tego ciosu i ginęli, ale…
+…Władcy Much nie dosięga nawet odrobinę.
+**Rodion:** Szlag, skoro ci spalili skrzydła, to mógłbyś chociaż udawać, że ledwo zipiesz?
 **Władca Much** (*G Corp.*): …
-**Rodion:** Tsk. I'd have to move at least twice as fast before this rapier can so much as graze that bastard...
-**Władca Much:** You talk too much.
-**Rodion:** ...!
-In that instant, her precognition twists and bends.
-The prediction she had seen mere seconds ago is overwritten by something entirely different.
-The Eye darts frantically, from one direction to the other.
-The direction from which the wind blows, the density of the clouding dust, the faint fluttering of her sleeves...
-The Eye braids every last clue together and derives a single possible outcome from it.
-It's a computation that has never once betrayed Rodion's expectations.
-**Władca Much:** ... It dodged.
-The instant Rodion registered the attack, she snapped her head aside. A single black line sliced past her face.
-Cold brushed across her cheek. A few strands of hair were cut off and scattered into the air as Rodion scoffed in disgust.
-**Rodion:** Hah! Disgusting fucking fly.
-**Rodion:** So that's what you're firing? Hocking up half-digested corpses? That's some nasty shit right there.
-Rodion's gaze followed the missed shot to where the corrosive fluid had pooled, hissing as it ate into the ground.
-Several corpses lay half-submerged in it, their forms sloughing apart into shapeless pulp.
-The smoke rising from the revolting mass smelled like rotting human flesh—a stench too foul to put into words.
-A fist came driving straight toward her. Rodion caught its force on the tip of her blade and diverted it aside.
-She read each erratic flurry of attacks motion by motion, driving her rapier into the openings.
-Whenever she realizes the monster has seen through her path, she changes the arc of her attack with the recoil of her bullets.
-The building recoil is all it takes. With each clash, the Palermitan Style accelerates.
-And eventually...
-Rodion's footwork, which had been trailing behind one pace at a time, began to catch and lock into the rhythm of the Lord of Flies's assault.
+**Rodion:** Tsk, musiałabym ruszać się co najmniej dwa razy szybciej, żeby rapier w ogóle go dosięgnął…
+**Władca Much:** Dużo gadasz.
+**Rodion:** …!
+W jednej chwili przewidywanie się odwraca.
+Prognoza zupełnie inna niż ta sprzed kilku sekund.
+Oko Rodion porusza się gorączkowo.
+Kierunek wiatru, gęstość kurzu, drżenie kołnierza.
+Oko przewidywania splata wszystkie te tropy i wyprowadza jeden wynik.
+A ten wynik… nigdy dotąd nie zawiódł oczekiwań Rodion.
+**Władca Much:** …Zareagowała?
+W chwili, gdy to dostrzegła, Rodion szarpnęła głową w bok, a obok przemknęła czarna linia.
+Na widok kilku obciętych włosów i w zetknięciu z chłodem Rodion parsknęła śmiechem.
+**Rodion:** Ha. Obrzydliwa mucha.
+**Rodion:** Zastanawiałam się, czym strzela, a tu szlag… pluje trupami, które przetrawiał?
+Tam, gdzie padł wzrok Rodion, zbierał się chybiony żrący płyn.
+W płynie rozpływało się kilka trupów, tracąc kształt.
+Z ciał, w które wsiąkł dym o ludzkim zapachu, bił nieopisany, okropny smród.
+Pięść wymierzoną prosto w nią zbija w bok czubkiem ostrza.
+Przewiduje jeden po drugim nieregularne ruchy i wbija rapier…
+A gdy jej ścieżka zostaje odczytana, zmienia rytm odrzutem kuli.
+Już samo to sprawia, że Palermo stopniowo przyspiesza.
+W rezultacie…
+W końcu kroki Rodion, które spóźniały się o krok, powoli zaczynają się zazębiać z atakami Władcy Much.
 **Władca Much:** …
-In one swift turn, the Lord of Flies sweeps around to Rodion's back.
-An attack from the dead angle, aimed to break through her advantage.
-However...
-**Rodion:** Gotcha right where I want you, prey.
-The instant a chilling metallic click rang out, doubt flickers in the entity's eyes.
-The Lord of Flies didn't predict wrong.
-It was simply that, for one brief moment, Rodion's Eye had seen farther ahead. The computation predicted the future outcome more perfectly than her opponent's.
-Rodion fires a lone bullet that had been loaded in place of an Acceleration Round—a fragmenting armor-piercer ammunition.
-The bullet tore forward with a deafening shot. For the first time since the duel began, the Lord of Flies lost its balance and crashed hard into the ground.
-**Rodion:** What's wrong, bug? That one got under your shell?
-**Władca Much:** A mere underling of the Thumb... You dare?
-**Rodion:** Bad news for ya. This one's gonna hurt just a little more.
-Jagged metal shrapnel flew in every direction, ripping through everything nearby.
-*My win.*
-Convinced of her victory, Rodion moved in at once to collect the insect's head...
-But in that instant, one of the Lord of Flies's arms ballooned up right in front of her face.
-**Rodion:** Oh, shit...!
-**Władca Much:** ... Your reaction has slowed.
-The more variables there were to predict, and the harder those variables became to read, the faster the Eye of Precognition would overheat.
-Rodion had already survived many close calls in this duel by drawing answers from its foresight...
-But when the overheated Eye failed her for just a heartbeat, corrosive fluid exploded from the Lord of Flies and ate through her leg.
-The acid of the Lord of Flies is no less lethal than the deadliest venoms out there.
-The vicious wound it leaves is the kind no common treatment could mend. The kind that no budget-priced Singularity could patch up.
-Still, not every useful soldier chooses the very center of the battlefield as their stage.
-Even this seemed to have been a development well within Rodion's prediction...
-**Rodion:** Nngh... Shit. This hurts like hell.
-**Rodion:** But ya know...
-**Rodion:** The thing is, I'm actually pretty fucking important. Got a big name and all.
-... as she fished out a single special bullet that a certain useful someone from Command had given her prior to the duel.
-**Rodion:** People of my caliber... we carry one of these... Nngh... just in case.
-A sliver of green light flashes across the cylinder, and the bullet burrows straight into Rodion's heart.
-From the bullet flows tears shed by a being in another being's stead. And now it courses through Rodion's veins.
-Helapoiesis Bullet.
-K Corp.'s Singularity, condensed to its most potent form, mends her melted leg in the blink of an eye.
-And it doesn't stop there. The tears also restore the overheated Eye according to the "original state" Rodion pictures in her mind.
-**Rodion:** Whew. Thought that was the end of me.
-**Rodion:** Surprised? Didn't expect that, did ya? I'm good as new now.
+Władca Much jednym ruchem zawraca za plecy Rodion.
+Atak z martwego pola, by przełamać sytuację.
+Jednak…
+**Rodion:** Zwierzyna sama wlazła w sidła?
+W chwili, gdy rozległ się zimny metaliczny dźwięk, w oczach Władcy Much wezbrało zdziwienie.
+Władca Much ocenił wszystko trafnie.
+Tyle że przez jedną chwilę oko Rodion przewidziało dalszą przyszłość, i to bezbłędnie.
+Jedna kula załadowana zamiast pocisku przyspieszającego.
+Z hukiem nadlatującego pocisku przeciwpancernego odłamkowego ciało Władcy Much po raz pierwszy w tym pojedynku runęło na ziemię.
+**Rodion:** Co? To trochę boli?
+**Władca Much:** Jak śmie jakiś sługus Kciuka…
+**Rodion:** Ale co poradzić. Zaraz zaboli bardziej.
+Ostre odłamki rozpryskują się i siekają wszystko dookoła.
+Pewne zwycięstwo.
+Przekonana o tym Rodion od razu podeszła, żeby odciąć mu głowę, ale…
+W tej samej chwili jedno ramię Władcy Much nabrzmiało tuż przed nosem Rodion.
+**Rodion:** Ty cholerny…!
+**Władca Much:** …Reakcja ci zwolniła.
+Im więcej trzeba przewidzieć i im trudniejsze to przewidywanie, tym szybciej przegrzewa się oko przewidywania.
+W tej walce Rodion przełamała już niezliczone zagrożenia dzięki przewidywaniu, ale…
+…gdy przegrzanie na chwilę przerwało przewidywanie, żrący płyn, który trysnął z Władcy Much, stopił jej nogę.
+Żrący płyn Władcy Much jest jak najsilniejszy jad.
+Zostawia paskudne rany, których nie wyleczą zwykłe leki, a co dopiero tanie Osobliwości.
+Jednak sprawni ludzie nie zawsze błyszczą tylko w samym środku pola bitwy.
+Jakby przewidziała to wszystko…
+**Rodion:** Uuugh… Ale cholernie boli…
+**Rodion:** Ale…
+**Rodion:** Ale widzisz… jestem dosyć ważną osobą…
+Jedna kula, którą ktoś z dowództwa dał Rodion, odmienia sytuację.
+**Rodion:** Więc noszę… przy sobie… coś takiego?
+Po bębenku przemyka zielony błysk i kula wwierca się w serce Rodion.
+Łzy, które ktoś kiedyś przelał za kogoś innego, wypływają z kuli i płyną żyłami Rodion.
+Kula Helapoiesis.
+Esencja Osobliwości K Corp. w mgnieniu oka odtwarza stopioną nogę.
+Przegrzane oko przewidywania także w jednej chwili się stabilizuje, zgodnie z ‘pierwotnym stanem’, jaki wyobraża sobie Rodion.
+**Rodion:** Fuu… Myślałam, że zdechnę.
+**Rodion:** Co? Zdziwiony, że nagle jestem cała?
 **Władca Much:** …
-**Rodion:** Really gets under your skin, huh. Join the winning side if you're jealous.
-Although she threw the line out like a victory cry, Rodion wasn't exactly in a position to brag.
-She had already used every decent high-grade round she had, and without the Soldatos to provide her extra supplies, there was no other crutch she could rely on.
-Her body had been restored to perfect condition, but her chances had not. Using the Helapoiesis Bullet didn't mean she could suddenly come up with a breakthrough plan to defeat her opponent.
-Despite the odds being against her, Rodion's fighting spirit did not so much as waver. She held up her sword again and brandished it in the same spectacular flourish.
-**Rodion:** Fucking dogshit.
+**Rodion:** Jak ci zazdro, przejdź na naszą stronę.
+Wykrzyczała to ostentacyjnie, ale sytuacja Rodion nie wyglądała najlepiej.
+Bez zaopatrzenia od Soldatich zużyła już całą porządną amunicję wysokiej klasy.
+Ciało wróciło do pełni sił, ale nie miała żadnego sensownego sposobu na pokonanie Władcy Much.
+Mimo to Rodion nie straciła ducha walki i efektownie wywinęła mieczem.
+**Rodion:** …Pieskie życie, naprawdę.
 **Yoshihide:** …
-**Rodion:** Keep swinging that thing, and you're gonna become a retard, ya know?
-**Rodion:** There won't be a damn thing left to remember even if ya win!
-**Yoshihide:** I know... That's why... I'm severing it all.
-**Yoshihide:** Nothing... Nothing must be allowed to remain here.
-**Yoshihide:** Not memory, not time, not even the heart to hold them.
-**Yoshihide:** *That* is the ending you, who have made me into who I am, and I, will meet.
-An honest, one-on-one duel.
-The Palermitan Style is known to accelerate the longer a duel lasts.
-A duel of this kind couldn't be more ideal for a practitioner of that style, but...
-**Rodion:** This goddamn bladetrail...
-The chaotic trajectories of the sword and the myriad bladetrails carved into the very air put the brake on Rodion's acceleration.
-The more her movements accelerated, the more the severed space around her closed in, leaving her less and less room to stand.
-Despite the odds being against her, Rodion's fighting spirit did not so much as waver. She held up her sword again and brandished it in the same spectacular flourish.
-*As long as the acceleration could bring me to the future I foresaw...*
-Rodion's mind began to race.
-She had no idea what the Lord of Flies had learned while fighting the employees of the other Wings and Fixer Associations...
-But it was easy to guess that the vermin was blindsided by the fact that a bullet to the heart had actually healed her instead of killing her immediately.
-**Rodion:** Haha... Hahahaha!!
-**Władca Much:** ... You make too much noise. Can you not fight quietly?
-Rodion did not bother putting that thought into words.
-This opponent's killing blows would always come for the head. The brain.
-Putting that trivial fact into account on her own was enough to slow down the overload on the Eye of Precognition.
-A clash. Two. Then three.
-With every clash, the sounds of sword and gunshot began to lag farther behind the motion itself.
-The future her Eye had shown her drew closer and closer.
-The sword movements of the Palermitan Style began to gain speed. The rapier and the blade, and Rodion herself, too.
-At the end of the next instant...
-The duel was wrapped up once and for all,
-with a singular point drilling into the neck of the Lord of Flies.
-**Rodion:** And the hunt comes to a close.
-**Yoshihide:** Ah...
-A singular point drilling through scores of afterimages.
-The lightning-fast attack can neither be severed nor avoided, nor parried.
-Rodion believed in the force that directed the arc of Yoshihide's blade—the force of hatred and hostility toward her and the other Nursefathers.
-The decisive blow would be delivered not by the Dihui Star's Blade, but instead by a weapon that would guarantee the utter annihilation of her enemy:
-The Tiansha Star's Blade.
-The precognition born of that belief pierced the waves of time rushing over Yoshihide and corrected the reversed causality once more.
-**Rodion:** And the hunt comes to a close.
-In that split second before death, a flash of insight finds Rodion.
-Her lips curled with a triumphant smile. Victory was within reach.
-But in that same instant, there was another in the Corridor...
-... who had been waiting for the opening born from that very same precognition.
+**Rodion:** Jak dalej będziesz tym machać, zrobisz z siebie kalekę. Wiesz?
+**Rodion:** Szlag, nawet jak wygrasz, nic ci z tego nie zostanie!
+**Yoshihide:** Wiem… Dlatego… tnę.
+**Yoshihide:** Tu… nie może nic zostać.
+**Yoshihide:** Ani wspomnienia, ani czas, ani serce.
+**Yoshihide:** To jest koniec, przed którym stanęliście wy, którzy mnie wychowaliście, i ja.
+Pojedynek jeden na jeden.
+Ruchy, które z biegiem czasu coraz bardziej przyspieszają.
+Dla kogoś, kto włada szkołą Palermo, to powinna być najlepsza z możliwych sytuacji, ale…
+**Rodion:** Przeklęte ślady ostrza…
+Chaotyczne trajektorie i ślady ostrza wyryte szczelnie w przestrzeni hamują przyspieszenie.
+Im bardziej przyspiesza, tym mniej miejsca zostaje Rodion, by stać.
+Mimo to Rodion nie straciła ducha walki i efektownie wywinęła mieczem.
+Gdyby tylko udało się na końcu tego przyspieszenia dotrzeć do przyszłości, którą zobaczyła…
+Rodion pomyślała.
+Nie wiedziała, czego Władca Much nauczył się w walkach z pracownikami Skrzydeł i Stowarzyszeń, ale…
+…wyglądało na to, że nieraz dostał zdradliwy cios od tych, którzy regenerowali się nawet po przebiciu serca.
+**Rodion:** Ha… Ha-ha-ha-ha!!
+**Władca Much:** …Hałaśliwa. Nie umiesz walczyć trochę ciszej?
+Rodion nie zadała sobie trudu, by wypowiedzieć to na głos.
+Śmiertelny cios przeciwnika zawsze celuje w głowę, w mózg.
+Już ten jeden drobny fakt pozwolił Rodion opóźnić przeciążenie oka przewidywania.
+Jedno starcie. Dwa starcia. Trzy.
+Z każdym zderzeniem dźwięk miecza i huk kul zostają coraz bardziej w tyle.
+Czas, by dotrzeć do przyszłości ujrzanej okiem przewidywania, coraz bardziej się skraca.
+Ku nadchodzącej chwili przyspiesza Palermo, przyspiesza miecz, przyspiesza sama Rodion.
+I na końcu,
+jakby długa walka dobiegła kresu,
+jeden punkt wwierca się w szyję Władcy Much.
+**Rodion:** Koniec polowania.
+**Yoshihide:** Ach…
+Jeden punkt, który przebija się przez niezliczone powidoki.
+Tego błyskawicznego ciosu nie da się ani przeciąć, ani uniknąć, ani zablokować.
+Rodion wierzyła w nienawiść i wrogość Yoshihide wobec niej i wobec Ojców.
+Wierzyła, że ostatni cios Yoshihide wymierzy na pewno nie Mieczem Gwiazdy Mądrości Ziemi, tylko mieczem, który z pewnością ją zetnie:
+Mieczem Gwiazdy Rzezi Niebios.
+Prognoza zbudowana na tej wierze przebija się przez czasy napierające na Yoshihide i znów prostuje odwróconą przyczynowość.
+**Rodion:** Koniec polowania.
+Przebłysk, który przychodzi w ułamku sekundy przed śmiercią.
+Pewna zwycięstwa Rodion uniosła kąciki ust.
+Ale na lukę zrodzoną z tej wiary, właśnie na ten ułamek sekundy, czekała jeszcze jedna osoba.
+Była w tym Korytarzu.
 **Heathcliff:** …
-Only a fellow practitioner of the Palermitan Style could have spotted that opportunity.
-It was an attack from a blind spot that could neither be predicted nor blocked unless the Eye had room to compute the variable of another enemy.
-The arc of the sword, perfected over thousands of repetitions, pierced through Rodion's heart.
-**Rodion:** You...
-The heartbeat of the Thumb Nursefather began to still into a faint echo.
-And only then, the eyes of the boy,
-whose body still bore the bruises of his master's beatings...
-**Rodion:** You... you little...! Heathcliff... You... You dare betray me, after everything...?
+Jedna jedyna luka, którą widać tylko wtedy, gdy szlifowało się wyłącznie Palermo.
+Martwe pole szkoły Palermo, którego nie da się ani przewidzieć, ani zablokować, chyba że oko przewidywania jest w pełni sprawne.
+Jeden miecz, który zakreślił doskonałą trajektorię, przebił serce Rodion.
+**Rodion:** Ty…
+Powoli cichnące bicie serca.
+Dopiero gdy usłyszał to ciche echo,
+w oczach chłopca posiniaczonego na całym ciele po raz pierwszy…
+**Rodion:** Ty…! Heathcliff, ty… jak śmiesz mnie…!
 **Heathcliff:** …
-... finally stirred with a flicker of living light.
+…zapłonęło małe światełko.
 
 ## P10917 — Haute Couture:: Pracownia przeróbek
 
-**Dubois** (*Le Kaki*): I always wanted to get rich.
+**Dubois** (*Le Kaki*): Chciałem być bogaty.
 **Dubois:** …
-**Dubois:** Uh... what would I do once I got rich...?
-**Dubois:** I, uh... haven't really thought that far ahead...
-**Dubois:** Oh, right! My fabric reservation! Thanks for reminding me. I'd better get going!
+**Dubois:** Eee… A co potem, jak już będę bogaty?
+**Dubois:** N-nad tym się nie zastanawiałem…
+**Dubois:** Ach, no tak! Rezerwacja materiału! Dzięki za przypomnienie. To ja już lecę!
 …
-**Dubois:** Hello! I'm here to pick up the fabric I reserved. I was told it would be ready...
-**Rodion** (*Pracownia przeróbek*): Are you sure that shroud of yours doesn't need mending? You're happy leaving it as it is?
+**Dubois:** Dzień dobry! Przyszedłem odebrać zarezerwowany materiał…
+**Rodion** (*Pracownia przeróbek*): Ten całun… na pewno nie trzeba go przerobić?
 **???:** …
-Sunshine is pouring into the Alteration Shop.
-Another customer is there talking to Miss Alterationist. He has a faded golden cloak over his shoulders.
-I thought this was exactly the right season to come by. But seeing the customer ahead of me, I wonder if I've shown up a little early.
-**Rodion:** I don't know what you want to do with those scissors...
-**Rodion:** But you've got that desire in you... enough that I can see you coming back to have me severed someday.
-**Rodion:** When that day comes, you know whose alteration services to go with.
-The customer nods along as Miss Alterationist speaks. Then, with his business apparently concluded, he turns and walks in my direction.
-When he sees me, his mouth falls open in apparent surprise... Then he tilts his head, like he's counting something.
-I try to place him. Did we meet somewhere before? But I can't recall ever seeing that style of clothing anywhere in the department store.
-**Dubois:** Oh... uh, hello. Nice to meet you...
+Pracownia przeróbek zalana promieniami słońca.
+Klient z wyblakłą złotą peleryną na ramionach o czymś rozmawia z panią Krawcową.
+Myślałem, że trafiłem idealnie w sezon, ale chyba przyszedłem trochę za wcześnie.
+**Rodion:** Nie wiem, co chcesz zrobić tymi nożyczkami…
+**Rodion:** …ale widzę w tobie pragnienie. Pewnie kiedyś z nim wrócisz, żeby mnie odciąć.
+**Rodion:** Wtedy koniecznie przyjdź do mnie na przeróbkę.
+Klient, który kiwał głową w odpowiedzi na słowa pani Krawcowej, najwyraźniej skończył, bo idzie w moją stronę.
+Na mój widok otworzył usta, jakby zaskoczony… i przechylił na chwilę głowę, jakby coś liczył.
+Pomyślałem, że może to znajomy klient, i przetrząsnąłem pamięć… ale takiej mody nigdy w domu towarowym nie widziałem.
+**Dubois:** Eee… d-dzień dobry.
 **???:** …
-It was a clumsy attempt at a greeting, but I thought it might help break the ice...
-But he chuckled—scoffed, really—under his breath, as though he'd just worked something out. Whatever it was, he kept it to himself and left without a word.
-**Dubois:** ...?
-**Rodion:** The sunshine feels lovely, I know, but don't go basking in it all day. You don't want to end up like those Mannequins shambling around the shops.
-**Rodion:** Here, come a little closer. The next customers won't know where they are in the queue if you stand over there.
-**Dubois:** Ah, right. Sorry about that.
-**Rodion:** Still thinking about the customer who just left? You've still got that look on your face.
-**Dubois:** Haha... I just wasn't expecting to see a Rouge customer at your shop. I didn't think they'd have dealings with you, Miss Alterationist.
-**Rodion:** Anyone who comes looking for fabric is welcome here.
-**Rodion:** That's why I keep ignoring the Noirs when they ask me to run a shop for them. And believe me, they don't tire of asking.
-**Rodion:** Yours is all ready to go. Give me a moment to put the finishing touches on this other one. Won't be much longer.
-**Rodion:** You have to treat such pure, noble material with care... It's not the sort of work you can just put down to pick up again later.
-The fabric resting in her lap had a radiance I'd never seen before. I'd looked at plenty of fabrics by now, but nothing with a color quite like that.
-Most fabrics I've seen so far had to be scrutinized to get an idea of how much of each material was in them... But this one? I could tell it's high-purity just by looking.
-How many eyeballs would it take to buy fabric like that...? I couldn't even begin to put a price on it.
-Maybe if I spent hundreds of seasons picking up eyeballs on 1F... No, who am I kidding? Even that wouldn't put it within reach.
-**Dubois:** That piece you're working on... is it something the Noirs asked you to make?
-**Rodion:** Mmhmm. Their Brand Manager did.
-**Rodion:** Golden Fabric for their armor... something suitably "righteous" and "exalted". That was the request.
-**Dubois:** All this beautiful fabric... and it's going to end up as armor? Really...?
-**Dubois:** Wouldn't it be lovely as a dress, though...? It'd be so much better that way...
+Przywitałem się, żeby jakoś rozładować niezręczną atmosferę, ale…
+…on parsknął śmiechem, jakby coś zrozumiał, i bez słowa wyszedł.
+**Dubois:** …?
+**Rodion:** Promienie słońca są przyjemnie ciepłe, ale nie wygrzewaj się w nich za długo. Chyba że chcesz skończyć jak manekiny, które snują się po sklepach.
+**Rodion:** Podejdź tu bliżej, żeby następni klienci się nie pogubili.
+**Dubois:** Ach, już!
+**Rodion:** Nie daje ci spokoju ten klient, który wyszedł?
+**Dubois:** Ha, ha… Trochę mnie zaskoczył. Myślałem, że klienci z Le Rouge nie mają z panią nic wspólnego.
+**Rodion:** Jeśli ktoś chce materiału, nie przebieram w klientach.
+**Rodion:** Dlatego ignoruję ludzi z Le Noir, choćby nie wiem jak nalegali, żebym poprowadziła dla nich sklep.
+**Rodion:** To, czego chcesz, już czeka. Skończę tylko to i ci dam, poczekaj chwilkę.
+**Rodion:** Z czystym i szlachetnym surowcem trzeba pracować delikatnie… więc trudno przerwać w połowie.
+Na kolanach pani Krawcowej leży materiał o olśniewającej barwie, jakiej jeszcze nigdy nie widziałem.
+Przy innych materiałach trzeba sprawdzać, ile czego w nich jest… a ten już na pierwszy rzut oka wydaje się niezwykle czysty.
+Ile gałek ocznych trzeba by dać za taki materiał?
+Gdybym przez setki sezonów krążył po pierwszym piętrze… Nie, i tak chyba nie byłoby mnie stać.
+**Dubois:** To, co pani teraz szyje… to zamówienie od Le Noir?
+**Rodion:** Tak, zamówiła to menedżerka marki Le Noir.
+**Rodion:** Chciała sprawiedliwej i szlachetnej Złotej Tkaniny na swoją zbroję.
+**Dubois:** Z takiego pięknego materiału powstanie zbroja…?
+**Dubois:** Gdyby uszyć z niego suknię… byłoby o wiele lepiej…
 **Rodion:** …
-**Rodion:** Overlay each ply of fabric, layer after layer... and you can make a suit of armor with plenty of strength and very little weight.
-**Rodion:** It'll give them an edge in their competition with the Rouges.
-**Dubois:** Competition... Oh, so that's why it's been so hard to get a reservation lately.
-**Rodion:** Well, customers may have to get in line while I work on the Noirs' bulk fabric order... I can't even squeeze in much time to handle odd jobs.
-Her work apparently finished, Miss Alterationist carefully set the Golden Fabric down.
-Now that she's done with the Noirs' order, it's my turn, finally... I've been waiting for this for seasons. I'm actually going to get my fabric...
-**Rodion:** Here you go. The embroidered fabric you asked for. See the threads winding through each other? That's how I made that dense, lush forest pattern.
-**Dubois:** Whoa. If I put this around my cuffs... the whole outfit would look so much more elegant...
-**Dubois:** Thank you! I'll be sure to come to you again next time!
-**Rodion:** So, where are you headed now?
-I'd meant to go back down to a good spot I knew on 1F. Gather some eyeballs there, then head up to 4F.
-I was going to find a bag from the Handbags Hall to go with the dress I'm working on...
-Except my eyes wouldn't stay on anything else. They kept returning to that Golden Fabric, sitting right where she'd put it down.
-If I went down to the basement floors... if I could find materials like that for myself...
-**Dubois:** I think I'll head... down to the basement floors, actually.
-**Dubois:** There's supposed to be a drink on B1F that can taste like anything you want. Or, um... that's what I've heard, at least.
-**Rodion:** Fuhu... I can see where this is going. But getting hold of the materials for this fabric won't be nearly as easy as you're hoping.
-**Rodion:** Still... the porters tell me there's plenty down there that's nothing like what we have above ground. You might find something different, at least.
-**Dubois:** So, how many eyeballs do I owe you? This looks way too good to pay just 200, like last time...
-**Rodion:** That one...? Just take it. You don't have to pay.
-**Dubois:** Wait, really? You're giving it for free?!
-**Rodion:** Just do me a favor if you manage to get to B2F. A little rumor I'd like you to put about among the Noirs.
-**Dubois:** Oh, I can do that! I'm good at getting a rumor around. I've had a bit of practice, actually!
-**Dubois:** You know the rumor about a legendary sword that started going around on 4F? I brought it to 1F and 3F myself! Has it reached you yet?
-**Rodion:** ... Can't say it has. But if you know how to get customers talking, that's good enough for me.
-**Rodion:** Here's what I want them to hear. The balance on 3F won't hold much longer... It's about to come apart altogether.
-**Dubois:** Uh, "balance"...?
-**Rodion:** The Rouges' Boutiques are finding their feet again. You could pretty much say they're the ones setting the trends now.
-**Rodion:** The Noir Brand Manager's running all over the place, trying to keep up... but that won't be enough to turn things around.
-**Rodion:** There's a Voice guiding the Rouges now... and it has an answer for every move. As if it had the whole thing figured out before it even began.
-**Rodion:** Without even noticing the threads coming loose...
-**Rodion:** Anyway, that's all I need you to pass on. I'm counting on you, dear customer.
-**Dubois:** Of course! I'll make sure the message gets through, just as you said.
-I'd said my goodbyes and was about to leave when figures dressed in red began filing into the Alteration Shop, one after another.
-So she really did get plenty of Rouge customers... Maybe I'd simply never been around at the right time to see them.
-That was what I was thinking as I made for the entrance... when a pair of scissors came flying into my path.
-There was a nail, made of bone, embedded in the scissors... and only then did I realize that one of the Rouges had thrown it at me. The scissors blocked it.
+**Rodion:** Nakładasz warstwę na warstwę… i wychodzi z tego lekka, a mocna zbroja.
+**Rodion:** Bardzo im pomoże w rywalizacji z Le Rouge.
+**Dubois:** Rywalizacja… To dlatego ostatnio tak trudno było się zapisać.
+**Rodion:** Le Noir co sezon składa hurtowe zamówienia, więc nie zostaje mi nawet chwilka na drobne zlecenia.
+Pani Krawcowa chyba skończyła, bo ostrożnie odłożyła Złotą Tkaninę.
+Materiał, na który czekałem i czekałem przez kilka sezonów, wreszcie…
+**Rodion:** Proszę, oto haftowany materiał, o który prosiłeś. Ze splecionych nici wyszedł wzór gęstego lasu.
+**Dubois:** Ojej… Jak ozdobię tym mankiety… strój nabierze nawet elegancji…
+**Dubois:** Dziękuję! Jeszcze tu wrócę!
+**Rodion:** Dokąd teraz pójdziesz?
+Plan był taki, żeby nazbierać trochę gałek ocznych w dobrym miejscu na pierwszym piętrze, a potem iść na czwarte.
+Chciałem kupić w Dziale torebek torebkę do sukni, którą teraz szyję…
+…ale wzrok wciąż ucieka mi do odłożonej Złotej Tkaniny.
+Gdybym w podziemiach… też mógł zdobyć taki surowiec…
+**Dubois:** Pójdę… do podziemi.
+**Dubois:** Słyszałem, że… na poziomie -1 jest napój, który smakuje tak, jak się zamarzy.
+**Rodion:** Hm, hm. Wiem, co ci chodzi po głowie, ale… o surowiec na ten materiał będzie trudno.
+**Rodion:** Choć… tragarze mówili, że jest tam mnóstwo rzeczy zupełnie innych niż na górze.
+**Dubois:** Ile gałek ocznych mam dać? Ten materiał wydaje się za dobry na 200 gałek, jak ostatnio…
+**Rodion:** Ten materiał… po prostu weź. Nie chcę zapłaty.
+**Dubois:** Co? Naprawdę?!
+**Rodion:** Ale w zamian, jak zejdziesz na poziom -2, rozpuść wśród ludzi z Le Noir pewną pogłoskę.
+**Dubois:** W-w rozpuszczaniu pogłosek jestem dobry! Już parę razy to robiłem!
+**Dubois:** Pogłoskę o legendarnym mieczu, która krążyła na czwartym piętrze, to ja rozniosłem po pierwszym i trzecim. Może pani słyszała?
+**Rodion:** …Nie słyszałam, ale skoro umiesz, to dobrze.
+**Rodion:** To przekaż im, że niedługo równowaga na trzecim piętrze całkiem się rozpadnie.
+**Dubois:** Równowaga… na trzecim piętrze?
+**Rodion:** Butiki Le Rouge jeden po drugim odzyskują wigor. Śmiało można powiedzieć, że teraz to one dyktują modę.
+**Rodion:** Menedżerka marki uwija się na wszystkie strony i jakoś reaguje… ale to za mało.
+**Rodion:** Głos, który teraz kieruje Le Rouge… odbija każdy cios bezbłędnie, jakby wszystko przewidział.
+**Rodion:** Nawet nie widząc, że nici już się prują.
+**Rodion:** To wszystko, co masz przekazać. Liczę na ciebie, kliencie.
+**Dubois:** Jasne! Na pewno przekażę.
+Kiedy się pożegnałem i już miałem wyjść, do Pracowni przeróbek jeden po drugim weszli ludzie w czerwieni.
+Więc to tylko kwestia złego wyczucia czasu, a klientów z Le Rouge naprawdę sporo tu zagląda…
+Tak sobie myślałem, idąc do wyjścia, kiedy tuż przede mną przemknęły nożyczki.
+W nożyczkach… tkwił kościany gwóźdź, którym ktoś z Le Rouge, nie wiedzieć kiedy, we mnie rzucił.
 **Dubois:** Hę…?
-**Wrogi klient** (*Le Rouge*): A lucky escape, Kaki.
-**Wrogi klient:** A Rouge leather coat, paired with Noir shoes...? One look at that ensemble was enough for me to send you free-falling to rock bottom.
-**Dubois:** B-but look at how well they go together... It's much prettier like this...
-**Rodion:** *sigh* My dear customer... not now.
-**Rodion:** Save the talk and get out through the curtains behind that stack of thread spools. Get yourself out of the shop, unless you'd rather take a fall.
-**Rodion:** As for you... You sure didn't come for fabric. Was it that child who sent you?
-**Wrogi klient:** Our cherished one gave us his guidance. If we're to shut down every last Noir establishment, the Alteration Shops have to be our first targets.
-**Rodion:** ... Look at those eyes. All that greed, all that desire... burning right through.
-**Rodion:** Maybe that's why I never did take to Noir's fashion in the end. I like that look in the eyes of you Rouges, you know.
-**Rodion:** Which means this next part shouldn't come as any surprise to you:
-**Rodion:** If you'd like to cut me away... you'd better have come prepared to be snipped away yourselves.
+**Wrogi klient** (*Le Rouge*): Masz szczęście, człowieku Le Kaki.
+**Wrogi klient:** Za skórzany płaszcz Le Rouge zestawiony z butami Le Noir miałeś polecieć na samo dno.
+**Dubois:** A-ale w takim zestawieniu jest o wiele ładniej…
+**Rodion:** Haa… kliencie.
+**Rodion:** Nie gadaj po próżnicy, tylko uciekaj za zasłonę, tam, za stosem szpulek. Chyba że chcesz sięgnąć dna.
+**Rodion:** Nie przyszliście tu po materiał. To ten dzieciak was przysłał?
+**Wrogi klient:** On nam powiedział: żeby zamknąć wszystkie sklepy Le Noir, najpierw trzeba wziąć na cel pracownie przeróbek.
+**Rodion:** …Oczy lśniące chciwością i pożądaniem.
+**Rodion:** Może dlatego nigdy w końcu nie przyjęłam mody Le Noir, że podobają mi się takie wasze oczy.
+**Rodion:** Więc wy, ludzie z Le Rouge, wiecie to bez zbędnych słów.
+**Rodion:** Kto chce odcinać, musi być gotów, że sam zostanie odcięty.
 **Rodion:** Rassemble.
 
 

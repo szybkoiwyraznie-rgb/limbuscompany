@@ -1,6 +1,6 @@
 # Limbus Company — 8. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp8`
 
@@ -10,30 +10,33 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Bąbąbek [pomarańczowy]
 
+TETH
+
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,01 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 1
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -61,40 +64,43 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,01 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -122,40 +128,43 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 3)
 
+TETH
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,01 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,01 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 3
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,15 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,15 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -183,24 +192,27 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [wyciskarka - pomarańcza]
+
+TETH
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 60                     |
 | HP          | 409 (+28,18 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Odporności  | wszystkie ×1 (Norma)   |
 
 *Opis:* Próba Zmierzchu
 
@@ -208,15 +220,16 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                     |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                           |
-| HP                | 438 (+30,2 za poziom)                                                                                                                                                                       |
-| Szybkość          | 1–3                                                                                                                                                                                         |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×1,25; Uderzenie ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–3                                                                                                                                                                                          |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,75; Przebicie ×1,25; Uderzenie ×0,5; Gniew ×2 (Podatność); Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Pycha ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                |
 
-*Opis:* Korpus Bąbąbek [wyciskarka - pomarańcza]
+*Opis:* Bąbąbek [wyciskarka - pomarańcza] - tułów
 
 ##### Umiejętność: Przeżuwanie
 
@@ -244,18 +257,19 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Kruchy pomarańczowy bąbel** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
-podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Błądząca próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Kruchy pomarańczowy bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
+W starciu z **umiejętnością zużywającą amunicję** siła starcia -3, a wszystkie monety umiejętności ataku stają się zwykłymi monetami.
+- **Błądząca próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Nieustająca próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+Gdy w walce nie ma innych ‘Bąbąbków’ niż ‘przyzwane przez tę jednostkę’,
+efekt ‘Wędrówki stada’ nie działa, a w następnej turze zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Nieustająca próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
 
-jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Produkcja żywności** — przy pokonaniu wroga przywołuje 1 BongBong
-na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
+Gdy przy powrocie brak miejsca w walce, 1 losowy Bąbąbek się wycofuje i wraca tylko ta jednostka
+- **Produkcja żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
+Jeśli na koniec tury [Przygotowanie do Wędrówki Stada] wynosi 0, w następnej turze przyzywa tyle ‘Bąbąbków’, ile się da
 
 ### Etap 5-71
 
@@ -263,30 +277,33 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 #### Bąbąbek [pomarańczowy] (wariant 4)
 
+TETH
+
 *Wystąpienia w tej części: ×16 w 2 spotkaniach (poz. 45, 48, 54, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,43 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 1
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 1
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -314,40 +331,43 @@ na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w nastę
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 5)
 
+TETH
+
 *Wystąpienia w tej części: ×18 w 2 spotkaniach (poz. 45, 48, 51, 54, 57, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,43 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 2
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -375,40 +395,43 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 6)
 
+TETH
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 45, 51, 57, 60) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 60                    |
-| HP          | 42 (+1,43 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 60                   |
+| HP          | 42 (+1,43 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Próba Świtu - Przygotowanie Roju do Ruchu 3
+*Opis:* Próba Świtu - Przygotowanie do Wędrówki Stada 3
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                             |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                   |
-| HP                | 42 (+1,86 za poziom)                                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                                 |
-| Progi przełamania | 60% / 20%                                                                                                                                                           |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Zabójcza); Żądza ×1,2; Obżar. ×0,8; Przygnębienie ×2 (Zabójcza); Pycha ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 42 (+1,86 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                            |
+| Progi przełamania | 60% / 20%                                                                                                                                                                      |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×1,2; Obżarstwo ×0,8; Przygnębienie ×2 (Podatność); Pycha ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Korpus Bąbąbek [pomarańczowy]
+*Opis:* Bąbąbek [pomarańczowy] - tułów
 
 ##### Umiejętność: Doskok (×2)
 
@@ -436,24 +459,27 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Błądząca próba** — przy pojawieniu się zyskuje 1~3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
-- **Strzał w gust** — przy trafieniu atakiem w Typ obrażeń, wobec którego cel jest „Słaba" lub „Zabójcza" (Odporność > 1), nakłada 1 [Spętanie] w następnej turze (1 raz na Umiejętność)
-- **Sekret smaku** — nakłada 1 [Pomarańczowy BongBong] na cel, który pokonał tę jednostkę
+Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
+- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [wyciskarka - pomarańcza] (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 60) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 60                    |
 | HP          | 438 (+30,2 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 *Opis:* Próba Zmierzchu
 
@@ -461,15 +487,16 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                    |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                          |
-| HP                | 438 (+30,2 za poziom)                                                                                                                                                                      |
-| Szybkość          | 1–3                                                                                                                                                                                        |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                             |
-| Odporności        | Cięcie ×0,75; Przebicie ×1,5; Uderzenie ×0,5; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                          |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                                |
+| HP                | 438 (+30,2 za poziom)                                                                                                                                                                            |
+| Szybkość          | 1–3                                                                                                                                                                                              |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                                   |
+| Odporności        | Cięcie ×0,75; Przebicie ×1,5; Uderzenie ×0,5; Gniew ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz |
+|                   |   ×2 (Podatność)                                                                                                                                                                                 |
 
-*Opis:* Korpus Bąbąbek [wyciskarka - pomarańcza]
+*Opis:* Bąbąbek [wyciskarka - pomarańcza] - tułów
 
 ##### Umiejętność: Przeżuwanie
 
@@ -497,18 +524,19 @@ jeżeli na polu bitwy jest „BunBun", ta pasywka nie aktywuje się
 
 **Pasywki:**
 
-- **Błądząca próba** — na początku walki zyskuje 3 [Przygotowanie do Wędrówki Stada]
-na początku tury, przy 0 [Przygotowanie do Wędrówki Stada], używa Umiejętności „Wędrówka Stada"
-(jeżeli jednostka jest Przełamana, dochodzi do siebie z Przełamania przy aktywacji tego efektu)
+- **Błądząca próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
+Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
+(w przełamaniu najpierw je usuwa)
 
-jeżeli na polu bitwy nie pozostał żaden „BongBong" poza „BongBongami przywołanymi przez tę jednostkę", efekty Umiejętności „Wędrówka Stada" nie aktywują się, a jednostka zyskuje 3 [Przygotowanie do Wędrówki Stada] w następnej turze
-- **Nieustająca próba** — gdy po wycofaniu tej jednostki upłyną 4 tury, „ta jednostka" i wszystkie „BongBongi przywołane przez tę jednostkę" wracają na pole bitwy w liczbie dostępnych slotów. Następnie zyskuje 3 [Przygotowanie do Wędrówki Stada]
+Gdy w walce nie ma innych ‘Bąbąbków’ niż ‘przyzwane przez tę jednostkę’,
+efekt ‘Wędrówki stada’ nie działa, a w następnej turze zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Nieustająca próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
 
-jeżeli przy próbie powrotu wszystkie sloty bojowe są zajęte, wycofuje 1 losową jednostkę BongBong i wraca na pole bitwy.
-- **Kruchy pomarańczowy bąbel** — przy otrzymaniu trafienia atakiem bez kontr, otrzymuje +100% obrażeń
-podczas Starcia z **Umiejętnościami zużywającymi amunicję** Moc Starcia -3, a wszystkie monety jej Umiejętności ataku zmieniają się w zwykłe monety.
-- **Produkcja żywności** — przy pokonaniu wroga przywołuje 1 BongBong
-na koniec tury, przy 0 [Przygotowanie do Wędrówki Stada], przywołuje w następnej turze maksymalną liczbę BongBongów
+Gdy przy powrocie brak miejsca w walce, 1 losowy Bąbąbek się wycofuje i wraca tylko ta jednostka
+- **Kruchy pomarańczowy bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
+W starciu z **umiejętnością zużywającą amunicję** siła starcia -3, a wszystkie monety umiejętności ataku stają się zwykłymi monetami.
+- **Produkcja żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
+Jeśli na koniec tury [Przygotowanie do Wędrówki Stada] wynosi 0, w następnej turze przyzywa tyle ‘Bąbąbków’, ile się da
 
 ### Etap 5-72
 

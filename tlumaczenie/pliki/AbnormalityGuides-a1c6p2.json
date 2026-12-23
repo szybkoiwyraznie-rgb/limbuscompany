@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8159].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8159].name": {
       "pl": "Peccatulum Pigritiae?",
@@ -12,16 +11,14 @@
       "en_sha256": "9bd7a4e8d5f4eadd039f084c89096c2123f4cf11a38a8ff683f1ca62c80ec578"
     },
     "dataList[id=8159].storyList[level=0].story": {
-      "pl": "Z tego, co przypominało skałę, sączyły się czerwone rzeczy.\n\nIch natura nie dała się określić; mogą to być żyły, wiązki mięśni lub cokolwiek innego, co niesie krew. Dlatego najidealniejszą nazwą płynu będzie na razie „czerwone rzeczy”.\n\nZ każdym ruchem cztery mniejsze głazy trzymane przez czerwone rzeczy chwiały się chwiejnie.\n\nWciąż obraca gałką oczną, lecz nic zdaje się być w stanie nią poruszyć; nawet ciałem już w nas nie uderza.\n\nZamiast tego jedynie wymachuje tym, co trzyma w uchwycie.\n\nChoć często smaga dwoma lub tak z trzymanych, od czasu do czasu wymachuje wszystkimi czterema głazami naraz.\n\nSkoro owe liczby muszą wynikać z jego własnych świadomych decyzji… uważam to za istotę żywą.\n\nInaczej mówiąc, i ja również nadal jestem żywy.\n\nJedynie żałuję, że skała już nie lewituje.\n\nTo dość cudowne, że tak cienka rzecz może znosić ciężar tak ciężkiego głazu… Lecz skoro przyczepiona jest do ziemi, oczywistą prawdą jest, że nie wolno już mówić o stanie lewitacji.\n\nTo, co lewitowało, choć pozbawione skrzydeł, spadło na ziemię.\n\nA skała kołysze się tam i sam, skuta w kołyszącej się czerwonej rzeczy, bez wolności, którą mogłaby mianować własną.\n\nChoć jej postać się zmieniła, jej natura pozostaje taka: jest leniwą istotą żywą.\n\nA jednak wolno też rzec, że taka stanowcza odporność na zmianę sama może być formą gorliwości.\n\nCo się zmienia — jest leniwe, lecz co się nie zmienia — nie jest leniwe.\n\nJakaż dziwna sofistyka.\n\nTyle mam do podania.\n\n→ N.Z.W.O.T.O.S.O.Z.\n→ No dawaj, stary. Nawet niezrozumiała laska nie pojmie, o ty w ogóle mówisz. Pisz kiedyś normalnie, co?\n→ Sądzę, że zapis ten utkany był w nadzwyczaj jasnej niezaprzeczalności…\n→ Jas— niezaprzecz— Ehh. No dawaj, Yi Sang. W tym momencie robisz to specjalnie, co nie? Ty?\n\n→ … Nie mam więcej do podania.",
+      "pl": "Z owego, co było jak głaz, wypłynęło coś czerwonego.\n\nCzy były to naczynia krwionośne, wiązki mięśni, czy też coś innego, nasiąkniętego krwią, nie sposób było orzec. Przeto najwłaściwiej będzie zwać to czerwienią.\n\nZa każdym poruszeniem cztery bryły skalne, ujęte w czerwień, kołysały się niebezpiecznie.\n\nWciąż toczy gałkami ocznymi, lecz widać nic go już nie porusza, bo nawet nie naciera.\n\nZamiast tego jedynie wymachuje tym, co dzierży.\n\nBywa, że wymachuje dwoma czy trzema, bywa jednak, że wszystkimi czterema kamieniami naraz.\n\nIch liczbę rozważył wszakże sam, toteż nadal mniemam, iż żyje.\n\nInnymi słowy, i ja także żyję.\n\nŻal jedynie, że kamień ów już nie unosi się w powietrzu.\n\nRzecz to wielce zadziwiająca, że coś tak cienkiego dźwiga ciężkie głazy, lecz skoro czerwień i głaz wspierają się o ziemię, rzecz oczywista, nie można już rzec, że się unosi.\n\nTo, co unosiło się bez skrzydeł, spadło na ziemię.\n\nA głaz chwieje się bezwładnie, jak go czerwień kołysze.\n\nPostać się zmieniła, lecz kamień ów jest wciąż życiem leniwym.\n\nSkoro tak, czyż postanowienie, by się nie zmieniać, nie mogłoby być pracowitością?\n\nŻe to, co się zmienia, jest leniwe, a to, co się nie zmienia, może leniwym nie być.\n\nOsobliwy to sofizmat.\n\nTyle mam do zameldowania. Yi Sang.\n→ P. P. L.\n→ Widzisz, nawet ona nie łapie. Pisz tak, żeby dało się zrozumieć.\n→ Sądzę, iż to zapis utkany z przejrzystą klarownością…\n→ Przejrzys… utka… Ha, powiedz szczerze, Yi Sang. Robisz to specjalnie, co? Hm?\n\n→ …Wstrzymam się od komentarza.",
       "kr_sha256": "1c1b967cb928f136b4b3dcd15b7111f34059c11987d6854896a9b3d1076e1b13",
-      "en_sha256": "6c0506755e62312ffed345750aceeaa616dcd70406a202cbc9fae6e89607748f",
-      "origin": "ai"
+      "en_sha256": "6c0506755e62312ffed345750aceeaa616dcd70406a202cbc9fae6e89607748f"
     },
     "dataList[id=8160].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8160].name": {
       "pl": "Peccatulum Gulae?",
@@ -29,16 +26,14 @@
       "en_sha256": "3a85ffe9e50a335ad25b55ad8fa1a9564edbc3eb9bede8c73dc2256911713213"
     },
     "dataList[id=8160].storyList[level=0].story": {
-      "pl": "Wygląda na to, że zakwitł trochę bardziej niż przedtem, nieprawdaż? Jest trochę bardziej zielonkawy.\n\nPamiętam go całkowicie wysuszonym, jakby miał przywiędkać… Nie to, by stał się piękniejszy dla oka.\n\nTeraz ma trzy kwiatowe głowy i łodygi wyciągnięte niczym kończyny. Chyba widziałam też ogon… Patrzenie na niego stało się tylko bardziej niepokojące.\n\nMoże pożarł człowieka albo coś. Ma mnóstwo krwi na ostrych i strasznych zębach, które przypominają mi suma…\n\nWłaściwie, nieważne. Jest w tych rzeczach coś dziwnego.\n\nPotwór chwyciła nas korzeniami… łodygami… czy czymś tam… jak ramionami.\n\nI natychmiast pożarła nas jak głodna bestia.\n\nAle… po tym, jak nas pożarła, natychmiast nas wyplula, jakby posmakowała czegoś odrażającego. Przypuszczam, że nie jadła nas dla składników odżywczych. Nie że mogła, skoro nie widziałam żadnych przewodów pokarmowych ani innych organów do tego celu.\n\nAle wciąż próbowała i próbowała… wcisnąć coś do swoich paszcz.\n\nNie dlatego, że jest głodna, nie dlatego, że potrzebuje składników…\n\nŚwiadoma, że jej żołądek, jeśli w ogóle istnieje, nie da się wypełnić.\n\nMoże ostatecznie temu potworowi wcale nie trzeba jeść.\n\nMoże wszystko sprowadza się do pragnienia pożerania. I to ma wszystko.\n\nJak ja sama, jeszcze niedawno.\n\n→ Nadal pamiętasz to, co ona mówiła?\n→ Cóż… Wątpię, bym kiedykolwiek zapomniał, co ten skurwysyn mówił, ale to wszystko. Mogę czasem rozglądać się za sobą na żeglarską drogę… ale nie zamierzam wracać.",
+      "pl": "Nie wydaje się bardziej zielone i jędrne niż Peccatulum, które widzieliśmy wtedy?\n\nWtedy było wychudzone, jakby miało zaraz umrzeć… Co nie znaczy, że teraz lepiej wygląda.\n\nKwietnych głów przybyło do trzech, a łodygi rozrastają się jak ręce i nogi. Widać też coś jak ogon… Można powiedzieć, że zmieniło się na jeszcze bardziej odrażające.\n\nCóż… sądząc po tym, że ostre, złowrogie zęby, jakie zobaczyć można chyba tylko u suma, były całe we krwi, pewnie zjadło jakiegoś człowieka.\n\n…Nie, poprawię się. Kiedy się zastanowić, to dziwne.\n\nTen potwór chwyta Grzeszników korzeniami czy łodygami, używając ich jak rąk.\n\nI bez wahania wkłada ich do pyska. Jak wygłodniała bestia.\n\nAch… ale choć połykał nas jak zdobycz, zaraz wypluwał, jakby zjadł coś niejadalnego. Pewnie nie potrzebował pożywienia. Zresztą nie wyglądało na to, żeby miał narządy, którymi mógłby strawić to, co połknie.\n\nA mimo to bez przerwy… próbował coś wkładać do pyska.\n\nChyba nie z głodu ani nie po to, żeby przeżyć…\n\nCiągle, choć wiedział, że się nie nasyci.\n\nMoże dla tego potwora jedzenie wcale nie jest ważne?\n\nMoże cały jest tylko żądzą jedzenia.\n\nTak jak ja niedawno.\n\n→ Pamiętasz jeszcze, co ona powiedziała?\n→ Cóż… raczej do końca życia nie zapomnę słów tej jędzy, ale to wszystko. Czasem obejrzę się na przebyty kurs, ale nie zamierzam na niego wracać.",
       "kr_sha256": "6ee622ff5ada94f17fe62543ca96ac2d235a1e35cf02a568b26414d5a72c6034",
-      "en_sha256": "97cf34723c324abd818daae910007295174611b7b814532058822c39e5c51ff7",
-      "origin": "ai"
+      "en_sha256": "97cf34723c324abd818daae910007295174611b7b814532058822c39e5c51ff7"
     },
     "dataList[id=8165].clue": {
-      "pl": "Poszlaka",
+      "pl": "Wskazówka",
       "kr_sha256": "1a7fd9fbfca3998210afea9bdd9177695acffb1d45fa78e72d106818bf1de9a6",
-      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a",
-      "origin": "ai"
+      "en_sha256": "4faf9cda1911b5d77ceeff204bb2f75acc9efeadacc7ec94442673971362686a"
     },
     "dataList[id=8165].name": {
       "pl": "Hindley, Lamentujący Ograbiony",
@@ -46,10 +41,9 @@
       "en_sha256": "02977d433dbf89306282959a2aa0c3a301459ed9636389ce3aea67ba3adb5e35"
     },
     "dataList[id=8165].storyList[level=0].story": {
-      "pl": "Nigdy nie zaznałem tu, w dworku, ani mgnienia zadowolenia, lecz… dopóki pan Earnshaw żył… przynajmniej żyłem jak człowiek.\n\nNawet wtedy Hindley nieustannie szukał sposobności, by mnie katować, lecz… pan Earnshaw zawsze unosił laskę i wlecykł Hindleya do jego pokoju.\n\nNo właśnie. Pan Earnshaw mnie faworyzował. Miałem jego uczucie.\n\nTo samo uczucie, które trafiłoby do Hindleya, gdybym mnie tu nie było.\n\nNadal byłem biednym dzieciakiem bez niczego na imieniu, lecz… dla tego chamstwa to uczucie było najważniejsze.\n\nDrogie procedury ulepszania ciała, odziedziczony majątek, wszyscy Butlerzy, którzy mieli mu służyć… żadna z tych rzeczy nie znaczyła więcej niż ojcowska miłość.\n\nWiedziałem o tym. Już jako chłopiec miałem nosa do takich rzeczy.\n\nDlatego ilekroć Hindley prowokował mnie moją więzią z Catherine, odpowiadałem mu jego tęsknotą za ojcowską miłością.\n\n… To była jedyna droga, bym mógł zaprzeczyć prawdzie, że przynajmniej w tym dworku stoję niżej od niego.\n\nTo musiało być około tamtego czasu, gdy zaczął zrzucać na mnie każdą swoją nieszczęśliwą przygodę.\n\nTo, że nigdy nie dostał tamtego skrzypiec. To, że ojciec przestał przyjmować jego poranne ukłony.\n\nMoże… nawet gdy przegrał dworek w karty, gdy odkrył, że Catherine nie zostawiła mu w testamencie nic… być może winą obarczył wciąż mnie.\n\nNo właśnie. Może tak robił.\n\nCoś było nie tak, gdy zaczął tak śmiało do mnie gadać, nawet nie zdając sobie sprawy, w jaką breję się zmienił.\n\nTeraz… wygląda na to, że ten łobuz sam siebie prowadzi wprost do piekła.\n\nNapina ciało, macha groźnie szponami gdzie popadnie… ale widzę na wylot tę fasadę.\n\nWidzę biednego, porzuconego psa. Porzuconego przez pana Earnshawa, wyrzuconego z Wuthering Heights.\n\nCzęść mnie uważa go za żałosnego… ale czuję też trochę litości…\n\nCóż, wszystkie te rozmyślania na nic. Najpierw wyzwólmy go z jego nędzy.",
+      "pl": "W tej rezydencji ani przez jedną chwilę nie żyło mi się dostatnio, ale dopóki żył pan Earnshaw… mogłem przynajmniej żyć jak człowiek.\n\nJuż wtedy Hindley aż się palił, żeby mnie dręczyć… ale za każdym razem pan Earnshaw unosił laskę i zaciągał Hindleya do pokoju.\n\nTak, byłem ulubieńcem pana Earnshawa.\n\nTo jego łaska, która normalnie przypadłaby Hindleyowi, a nie mnie.\n\nPoza tym dalej byłem obdartusem bez niczego, ale dla tego gnoja to było najważniejsze.\n\nBardziej niż drogich augmentacji, majątku do odziedziczenia czy Butlerów, którzy mieli mu służyć… chciał miłości ojca.\n\nWiedziałem o tym. Od dziecka miałem nosa.\n\nDlatego za każdym razem, kiedy Hindley prowokował mnie tym, co mnie łączyło z Catherine, ja też wbijałem szpilę w słaby punkt gościa, który żebrał o uczucie pana Earnshawa.\n\nTylko tak… mogłem chyba zaprzeczyć temu, że w rezydencji stoję niżej od Hindleya.\n\nPewnie właśnie wtedy ten sukinsyn zaczął zwalać na mnie każde nieszczęście, jakie go spotykało.\n\nTo, że nie dostał w prezencie skrzypiec, to, że ojciec nie odpowiadał na jego ‘dzień dobry’.\n\nMoże… nawet to, że przez hazard stracił rezydencję i że w testamencie Catherine nie było dla niego nic, też zwalił na mnie…\n\nWtedy może tak było.\n\nJuż kiedy wrzeszczał na mnie, nie widząc nawet, jak sam się stoczył i zaniedbał, pomyślałem, że coś jest nie tak…\n\nTeraz mam wrażenie, że ten gnój sam włazi do piekła.\n\nNadyma się, ile może, i groźnie wymachuje pazurami… ale ja to widziałem.\n\nŻałosnego kundla, porzuconego przez pana Earnshawa i wyrzuconego z Wuthering Heights.\n\nNiby żałosne… niby go szkoda…\n\nTss, a na co to komu. Najpierw trzeba go dorwać i zabić, potem się zobaczy.",
       "kr_sha256": "490e82bc4a3ad6998c270255b853d0781e88a71d9a7a07d34e5e28222bea205d",
-      "en_sha256": "76d1eacfacde924e99e059cf21c70b10cbdceb483a514bc4137b8462852ec349",
-      "origin": "ai"
+      "en_sha256": "76d1eacfacde924e99e059cf21c70b10cbdceb483a514bc4137b8462852ec349"
     }
   }
 }

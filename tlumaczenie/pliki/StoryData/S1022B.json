@@ -1,0 +1,279 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ja…",
+      "kr_sha256": "1ea2c934ac734a39bbb30ffe02657d6ccb478dbf595a7ba33eb54c1b4f371316",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Przepraszam.",
+      "kr_sha256": "4f1db53872912bc2982dc04156dd209134d4aa62d2ca82be9f473cda4bff85a8",
+      "en_sha256": "794c44b307291a4fdbc4b7e916e07ab88f7c47f33982b5603e2496ed59a709e0"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Czemu?",
+      "kr_sha256": "45d767cb1bbde396a88d7f4802fadf0648df87b2b0faa7a9578c33519fad25bc",
+      "en_sha256": "2c11f7f25b3ce2677af4ddc6d17e5eb366e4772e57d2aa0f03b741a97615c988"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bo przez nas cierpiałaś.",
+      "kr_sha256": "f06d235994e7a9e6e7ee1b234d09b487df0efd957997ec5b5fad1a73c4fc0bd5",
+      "en_sha256": "eebcedade6d73fd593943d8824cddcf5135b56798a597a87217206efc818d3b2"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Meursault…>",
+      "kr_sha256": "fe91566a8ba7729e9568590c71551ba8fa64262d543f8350e0c266a2cce13f90",
+      "en_sha256": "3e50f05aae0089eaefd80bd633575aab2fb6226665f3d2d25ea45dc2754bbe85"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Ale teraz łzy już nie lecą.",
+      "kr_sha256": "bb4ff9c6851ffd31e17832d22683887e82360afec5c60de85c961d993fbc656e",
+      "en_sha256": "2a75adefcf5be007656f1d3a939d3b6c4b54b127961d7af663b0c3657d95d3e0"
+    },
+    "dataList[id=15].content": {
+      "pl": "Więc… już nie wiem, co to jest płacz.",
+      "kr_sha256": "2ae907c03249b3f9bc3b4c01dd6c4fa7075ef526107b2e01efb89805ec13f25b",
+      "en_sha256": "18064eabc5a9a7043af4c900b167931d88b58a8274e7a2205dec6d553b81e288"
+    },
+    "dataList[id=16].content": {
+      "pl": "Chcę zapomnieć. Ale nie wolno mi zapomnieć…",
+      "kr_sha256": "cff0cdfe84eb124720ae6cd9f8f79ca732f051e8ce7b781a32dbaaee42c28e63",
+      "en_sha256": "0e4da8dfcc6f1a32be3980b057b9d10c2051e5fbd6b3a959c243ebb0d947f26b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ona chyba… jest bardzo zagubiona.",
+      "kr_sha256": "b5d7cd3b2a4914a100580fd00147aaf49ad6f3a9a4b0e77ad5f15ad694c4fd1f",
+      "en_sha256": "76926f060ff4d49644b3ca1de2abe0ae5a50fe5fd96ec2bf3467e8aa96ddb787"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pwie przez chwilę mamrotała coś pod nosem, wpatrzona w ziemię… a potem zrobiła ku nam choćby jeden krok i mówiła dalej.",
+      "kr_sha256": "b63cfb0af40d98b5478840a9ade7cf2a368e9c1891b584be05b5fd5786f6970d",
+      "en_sha256": "0a82a7e8095e3aaed4f455434e21995b062f10d1768db5a50b3f088b0af238e2"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czemu… przyszliście do mnie?",
+      "kr_sha256": "7ab88d44dac077071ec1912c4dac1a93a5b58e1a269642d170cf842c93934368",
+      "en_sha256": "d7fcea4f4143339d061f258fcb13ec47506bf354e4246ceda46c437050006ccc"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wiem…",
+      "kr_sha256": "57d19c2fe958ef90f8ff312d00eea7c14d242309151bba94db67ebd390561a76",
+      "en_sha256": "c08da0153ae3a12bccfb2b95044aea2aa402cc35d87becb3eb968dc9b36b3177"
+    },
+    "dataList[id=20].content": {
+      "pl": "Bo nas wołałaś.",
+      "kr_sha256": "3ce2b0e8fd02563b81ff336d9d5b615ef5c8e4efd5c19de490223015da9d88ba",
+      "en_sha256": "d4e3997dccba401a794f611a9d4e6e105d6436aa82fc21809c094de7972ba229"
+    },
+    "dataList[id=21].content": {
+      "pl": "A czemu… ja na was czekałam?",
+      "kr_sha256": "439f7be0c011709ba6d43982c8addfc5bc8a51ac6c7e560ddb545cc66e268b0c",
+      "en_sha256": "8791f4ccb953283d7459cfc915a6801ec6ee982a44c0585ad6a68c7384411844"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tego… na razie nie da się wiedzieć. Być może coś cię ku nam przyciągnęło.",
+      "kr_sha256": "59d73236ded76b728ad3c6526b3b1d854cacd65b0962ccf697a6b2928d7843a1",
+      "en_sha256": "fdd3112d45e3ec55f4529af621f97e75630ee4e0f655e5244542ceb3c0c13238"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Muszę iść na 5. piętro.",
+      "kr_sha256": "46c94391db3607befa5d58ef645ffcab0923f07dab8a4f27c33e090980379f87",
+      "en_sha256": "6c1469c92d1c8acec8c17bc0a45c8030cd78e0843a9fd37034822e980d818246"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kiedy spałam… byli przy mnie jacyś inni…",
+      "kr_sha256": "42178d93ba2abe97cb98a5bcfeb754aba779f979855c5e53f8c0ca166479357f",
+      "en_sha256": "98fadaeef5e4ba0d120e729ffda709f140c642e8b00f776edcbf2804c4d4c9a3"
+    },
+    "dataList[id=25].content": {
+      "pl": "Szeptali, że jak się obudzę, wszyscy mnie radośnie powitają. Śpiewali mi też… piękną piosenkę.",
+      "kr_sha256": "36ba48065c7df946810b0f45a71d54e1af3e47178a24839c7d9f105a467bceb3",
+      "en_sha256": "31c45392c0d598aae17c1b2640496d63a2e87ffd2faadac27ca0f9486076c7e9"
+    },
+    "dataList[id=26].content": {
+      "pl": "To byliście wy?",
+      "kr_sha256": "519b39a714b9d0619d69b257fc64089f527aa0efd8eb9295facf13a8efd9aa8f",
+      "en_sha256": "0c45a23fe6807d59c5dbc44c0073b54565c3254fc4e7baeb8568e4e2ea60ed72"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie, to nie my ci śpiewaliśmy. Śpiewała ci ta… do której wyciągnęłaś rękę, kiedy się obudziłaś.",
+      "kr_sha256": "85f0d8d771002fcbf1ef0c0327af2452d10acd9a85b31daa5d06764d3ebca0ed",
+      "en_sha256": "64caf9648bc2c6e6b25b17860687bf0bfe4ccf4e58b486a034f360cba9efe5c5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ale… ona się nie rusza. I nic nie mówiła.",
+      "kr_sha256": "60bbf09809dd8a303f56ad80d4d89e84cbfc78f551e8acf862be135ef1501470",
+      "en_sha256": "08e1f8d529dc22253fe7258c2d1f5364485db2e97fd8cd76cc733f15c179103d"
+    },
+    "dataList[id=29].content": {
+      "pl": "Bo… jest martwa.",
+      "kr_sha256": "e442f6a1fffea04ea74f2f145704bab9c2ebd0df8542768f3842aa17c4a17eb5",
+      "en_sha256": "a005d0d868d6f17f1ec01723efed975936f913f621a2f3af2bf3cdb91f8c1bac"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Ona… mówi?!>",
+      "kr_sha256": "bf637290923f752020fdd6e477fab4f7f20190537b2a01c6f99187d30ba525fc",
+      "en_sha256": "55d0faa746c8f3ceeb59eef5670f83569c6a73acc808dd86f19907db7245e8b6"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jak się umrze… to nie można się ruszać?",
+      "kr_sha256": "ab69c90d7ffde5c0470195f207fca2ad888544b0945a358fbc1e5f1cff891d16",
+      "en_sha256": "abd1249867d6cbb01200bf394d5e863a74b26b83f3750ddcbb22bbc068a309c1"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tak.",
+      "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Czemu…?",
+      "kr_sha256": "0dfb09b5c08e889ded264a610e0c10ec17f4448022fdeeee02f6e4355d48a158",
+      "en_sha256": "41573511eea4a80396edea006b0a404c9578c304851ebc16fc83889068d8811c"
+    },
+    "dataList[id=33].content": {
+      "pl": "Bo ciało się psuje, a umysł gaśnie.",
+      "kr_sha256": "e9426caab74d113c8d0a4b08a69ca0a4de224adf007e309c59f42aca91cec6db",
+      "en_sha256": "10dc4c485e09ba091fcdcc2a4f4a46b852d1a1161e1569f496c94cfff41dee10"
+    },
+    "dataList[id=34].content": {
+      "pl": "Gaśnie… umysł… Dziwne słowa.",
+      "kr_sha256": "073596d53024454c6ce50f82915a2b44ddb5727fcdbf321dd027675f70c8894b",
+      "en_sha256": "eb8ab1982fa7e71a4c21b15db6ae0aedc3a28ce5ea257f6d0f477f33ba9cc57c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Nie podobają mi się.",
+      "kr_sha256": "58c1fd708aecb4d5d3496c708afa918207b917d7a317bae0713040d113b71f0f",
+      "en_sha256": "989bee2e0d106b9754a89dcd81a71825a0864270ff8f8d2c6beeec9b400928b8"
+    },
+    "dataList[id=36].content": {
+      "pl": "<Hm… To bardzo trudne i zawiłe pojęcia. A w tym domu towarowym tym bardziej.>",
+      "kr_sha256": "959ff3d310b5cc73b77d2ff7356800131ae3dd2cc444001397b4dce627efdfc0",
+      "en_sha256": "ac83b667fb20712cd6322a3324939f7f701f9b210128fea527ff17640999255f"
+    },
+    "dataList[id=37].content": {
+      "pl": "Leżałam… i zamknęłam oczy…",
+      "kr_sha256": "47b629bc78fd30ebeaa6d4e1cecb8c9b36f213efe6c6bd1d9fb0abdce8134295",
+      "en_sha256": "2dd11edb50d578ee15460e362be2fd4b769eac6f05684490f9d102f0bfc103b4"
+    },
+    "dataList[id=38].content": {
+      "pl": "To była… chyba śmierć. Ale obudziłam się znowu. Nie zgasłam.",
+      "kr_sha256": "3c43eedc1699afbf42d693431b2eb7f58fc9c8e831e8755023d1e57079c7295e",
+      "en_sha256": "691b2ae7c5655313611239a8f663ddcb76f51969182a84755a5403e859d3428f"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Zapewne dlatego, że śmierć w domu towarowym jest pojęciowo czymś innym niż śmierć poza nim.",
+      "kr_sha256": "9f24c7122730dd280978cf443201738b98438e4b4c7e4e24aa0cd8ea749666bb",
+      "en_sha256": "7faba18bf8fdebe86879b1ed9fab1a32cd6d57b3c3602321b971e3a479379859"
+    },
+    "dataList[id=3].content": {
+      "pl": "Cóż to?! Mości Pwie, tyś umiała mówić?!",
+      "kr_sha256": "ff3c29782deffbfd654b283892ccb2af5ecb757af3168728f9b2b187cf3dce4d",
+      "en_sha256": "658283eff9c67a9be31037f2891967f16a6e60bb7d1ba3e7803d632d4207f6a8"
+    },
+    "dataList[id=40].content": {
+      "pl": "…A czemu inna…?",
+      "kr_sha256": "c808afba125faf2fcc31b6311e3a27767bbe989a524df5f2cfd76855c969741b",
+      "en_sha256": "759edc2433dd58195e8d08c0ba478ceef32d375b786a192fb3426be897006a21"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bo…",
+      "kr_sha256": "cef635a32c13a24926971986165c309301257093846a9ec26397a80680611bf9",
+      "en_sha256": "8e087e364d3d92000a6994d2145570a08b32c89ce6c0a67e818c5215e86f0017"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie wiem. Nie wiem nawet, czy naprawdę jest inna.",
+      "kr_sha256": "638e734baf6ae42660cf507fb3e4e37ad983c6a39ebf8e5955f6de8723f51594",
+      "en_sha256": "1e1d8d55204dbddd14fb7a1d08d2090c914901a6987d9cbeba46dab70843e5e3"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Nie podoba mi się to.",
+      "kr_sha256": "9245aec6c9775302f5549066e7faba3e636d345a08d24910ac75e5af9e7e143a",
+      "en_sha256": "5360b4b428d6890d7cf2d653d2cd805548d288c34d87f99c98dffe83e9192f8e"
+    },
+    "dataList[id=44].content": {
+      "pl": "Nie chcę… zgasnąć.",
+      "kr_sha256": "957cc4c7202698139240810aad49594638a8f55f3a7741628afcd6320de9018e",
+      "en_sha256": "32966430329bee281747e01911d661ae795406e9a7b648a791549b0b95d7afde"
+    },
+    "dataList[id=45].content": {
+      "pl": "…I jeszcze…",
+      "kr_sha256": "beb0fb62dd25fb62ec1f7b58d3118c814265ba1ffee61a68e53eb79c51fb80e1",
+      "en_sha256": "70cd7aaaea6e735136a848beb7ff686ba1cc67f1a8a1bb03e3bae74f12122fb0"
+    },
+    "dataList[id=46].content": {
+      "pl": "Jestem głodna.",
+      "kr_sha256": "5b3f13dca93c54248e007f7c0c47d1ef7c01007ef3e37d7bc8ca77d4a99f6989",
+      "en_sha256": "5b26216c7f84305b2a66ff016a4df9355704b53347e6b1ac96d4a0e367fe1358"
+    },
+    "dataList[id=47].content": {
+      "pl": "Chciałam coś zjeść… ale ktoś mi zabrał.",
+      "kr_sha256": "6d6de340532d8fbc5ba5acfe9995672d6f91aa4016776dc6c51602d3ea290469",
+      "en_sha256": "36f4a0696e9ca20d8ef3d59ce9ce4b9848b496cc9d8c2733dc71684118234314"
+    },
+    "dataList[id=48].content": {
+      "pl": "Któż by się dopuścił czynu godnego mości Heathcliffa…!",
+      "kr_sha256": "270c9fb8cff4cfc550a341787e8e9ce8c011a1bba7e68de64e268903b6825d9d",
+      "en_sha256": "80adb9b9ff05a3b44c79c963a2e355e846bba38b4737da117e7b91afdb952241"
+    },
+    "dataList[id=49].content": {
+      "pl": "<Jak gdyby nigdy nic wskazała winowajcę…>",
+      "kr_sha256": "82b7b61e503bbb0054f95a513ceb70633f06695986ad7d1a8aebed4c29e11120",
+      "en_sha256": "a2640b51a18b936354ea3e4b109ece9133712d41c0a95b803c75243de16741d1"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Ja wiem… wy dwaj…",
+      "kr_sha256": "ae32de95c19fede2e180dec63d01aa442577b990ae74ec887d69f072e746e2c1",
+      "en_sha256": "d61efc67873f18fd4f77be85b3307fcf8e88381aa53f52c97f7fa07a6a0a19ac"
+    },
+    "dataList[id=50].content": {
+      "pl": "Nie widziałem tu żadnej restauracji, ale… to dom towarowy, więc gdzieś musi być jakieś miejsce z jedzeniem.",
+      "kr_sha256": "2aca7444a78aa0d9aabf54051e4c0eeeab1b5fc39f5340b9b8b9e921cb0f33fa",
+      "en_sha256": "37aeb9bf9fe07350e51b6412f48d8575e4715d491271630540acf80de8881061"
+    },
+    "dataList[id=51].content": {
+      "pl": "Chodźmy poszukać razem.",
+      "kr_sha256": "41a150fcf4885993a24f46ecc53bfa6640743e5e91c47da3157e22d3e3988c29",
+      "en_sha256": "a4a1e5232180ccf8490d6bc94cf93b9fbb69ca3f2df9238541616a804ac7f7b3"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "118272bcc047f87ef5fd410c01b9d32dde3873a8199a7bf7697797ce90b42f30"
+    },
+    "dataList[id=53].content": {
+      "pl": "Pwie wciąż trzymała się z dala, ale stała, gapiąc się bezmyślnie, bliżej niż przedtem.",
+      "kr_sha256": "9f21625eed5fa3256cbd3043f4a360469a5fe73f4e8c5dc4002eeb80bca6ebfb",
+      "en_sha256": "9f785f599d4b2527a2f9a6db051990ec5dc6d10f2dec0ef213c2d7e174e1d778"
+    },
+    "dataList[id=54].content": {
+      "pl": "Jakby czekała, aż gdzieś ruszymy.",
+      "kr_sha256": "be62a38e0f1fcf65409773c5daf1f436a777cf05a591a4b7ae5d543c501de970",
+      "en_sha256": "f0b0b3dc62e747aba8bd89d72b0a9ceca86d653b06f5fd0caf619c5b9e579f58"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mówiąc to, Pwie spoglądała to na mnie, to na Meursaulta.",
+      "kr_sha256": "93c7caba6cd67a4ab591fd56388b11a68c2345b711406fbcc4c2f672155a7ec2",
+      "en_sha256": "7a55c82c96e5c4f4993d4dc619926bd4f4b0ac7c7a22cc574560c479ccd27508"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dużo… płakałam. Bo bolało i było smutno… Ciągle leżałam na podłodze…",
+      "kr_sha256": "fc2be2bf8f48839ced7f6efd5b8142033f6643fc0a9c648ce4933bcf9d62eae5",
+      "en_sha256": "bb51192a9768ffc61a142f920576ba980d60d694f7e25ea9ea7b77d5f9a210d7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Przez was… ciągle się bałam… Coraz bardziej się bałam.",
+      "kr_sha256": "05706847af4da007a5537361918e9b86217b9b6f6f7007df8bde93cc6bb66c79",
+      "en_sha256": "f9ec5bc58994f7cbe191594a9b55ece3d2fc59d19d9147dac71ab5aa0d33d168"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…Ona pamięta. To, co było przed likwidacją.>",
+      "kr_sha256": "389d79fbf39193c3cbfbcac914b462fd5166d33b601506d7f748c4d9a9fefd91",
+      "en_sha256": "7f09f0abb76a8b255fdef96e92f2340c9101777ed5857ef253de9ca1043959da"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    }
+  }
+}

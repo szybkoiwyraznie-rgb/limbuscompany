@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Chyba nie chcesz powiedzieć, że to, co oni chłepczą z tej fontanny… to jest to, o czym gadały tamte typki…",
+      "kr_sha256": "ad317d735177c5d3497c667390a691d54a8212349a78c5a110ee1bd20212ee3d",
+      "en_sha256": "5d38695147f58dacc00c024289bbe45c4d130cc372e32e46be6b1586c7ca5a73"
+    },
+    "dataList[id=1].content": {
+      "pl": "To mięsna soda.",
+      "kr_sha256": "de94798a3c00b1f649d2e7ec15f5e431b819f503aa06c1fb47e52a6856b6a320",
+      "en_sha256": "45f74ce100a9f448f8d0da0e9659a00326c523154abe6f6d67e3a221f8ed9f89"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Meursault, co to jest mięsna soda?>",
+      "kr_sha256": "9cc9360dfb6ae00176d5b8d36ac6b1ba0b142c87053e724ab40a5bf5266ea89d",
+      "en_sha256": "68d58d97e8749bba0f160c714c272d12d0fb30d838ddc23148745fadeda95eb9"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mięsna soda odtwarza smak zapamiętany w pamięci.",
+      "kr_sha256": "9887bad384fefeb306be9be1c7eff34b2ecfff704c04a0326b6aac27f6d995e1",
+      "en_sha256": "36efb2a3fb5f3212036f658202124155188cd3b894ae95ae3bd45adee5d015ee"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Hm… To coś jak konserwa z doświadczeniem?>",
+      "kr_sha256": "8d0d532f2b5e345097fc44932c0a05a40eb2779941d95083b18d7bb109194917",
+      "en_sha256": "47b5de9e5ece1956bb973689f95273b69de94b16b23b2f3529c2402b01fa2a66"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=6].content": {
+      "pl": "Są tożsame pod tym względem, że nigdy nie osiągną prawdziwego smaku.",
+      "kr_sha256": "70f37ca1b61033d45b014d55a2f3c13a5ca274f8c71337813d066fce5851dc8f",
+      "en_sha256": "3dd565600df9eb98193b320d635f620cd3101e658db39f831555fd4384e91e5e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jeśli chodzi o zasadę działania, gromadzi ona smak i doświadczenie użytych składników, a następnie na tej podstawie konsumentowi…",
+      "kr_sha256": "babe91b85e5218e14cbacaf26a1bad75d3317e11688ae052ed643c7c989adf87",
+      "en_sha256": "5bbba3d5d7071c751ca5d11a8e3c5f5ac357be6cfc7e216532c476eeeee47696"
+    },
+    "dataList[id=8].content": {
+      "pl": "A wy to co za jedni, słyszycie?",
+      "kr_sha256": "fcd32d88f2517737f4734d42c400528d325ab834a4c19fd9e108b62986237110",
+      "en_sha256": "7e26cfc484deb286ed785f3ee6227c24bcdc9fa700e66fb977ae2efca7170e6b"
+    }
+  }
+}

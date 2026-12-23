@@ -656,263 +656,263 @@ Stwórz swoje królestwo.
 
 ## P10514 — Lobotomy E.G.O:: Hornet [Modyfikacja]
 
-**Meursault** (*Szef Zespołu Socjalnego*): Victim #4 already.
-**???** (*Urzędniczka Zespołu Socjalnego*): Hnnngh...
-**Meursault:** I had dispatched a clear warning to all relevant personnel that they must steer clear of the Abnormality's containment unit while Work is in progress, as the biohazardous material the entity secretes could permeate through the barrier.
-**Meursault:** ... Perhaps it could not be helped, as the authority to physically quarantine a section of the facility lies with the manager.
-**???:** Itchy... Captain, I'm so itchy...
-**Meursault:** The subject complained of the pruritus of her nape for the 27th time.
-**???:** I probably shouldn't scratch the itch, right...? Captain...?
-**Meursault:** Scratching your skin to address the itchiness will not be a problem.
-**Meursault:** There is no need for you to worry about the bleeding or excoriation of your skin.
-**???:** Ah... Agh...
-**Meursault:** "Amber" of the Clerical staff. That is you, correct?
-**Amber** (*Urzędniczka Zespołu Socjalnego*): Tha-that's correct... Agh...
-**Meursault:** The subject complained of pruritus for the 28th time since the beginning of this interview. Primary memory retention ability remains in good condition.
-**Meursault:** With that, I record that 10 or more casualties have shown no changes to the brain activity at the 23 hours, 06 minutes, and 21 seconds mark since spore inhalation.
-**Meursault:** Extrapolation: Occipital lobe hypertrophy, observed in the late stages of spore infection—henceforth the "pre-hatch" state—accelerates rapidly at an undetermined time since initial contact. This finding boosts the value of "early egg identification & extermination" protocol research by 7.1409%.
-**Amber:** Sorry, what are you... saying...?
-**Meursault:** Nothing that requires your comprehension.
-**Amber:** No, I mean... I can't seem to... hear you clearly...
-**Amber:** Ngh... Ow... Ow, my belly hurts...!
-**Meursault:** Loss of hearing identified. This is the first recorded instance of such a symptom among the casualties.
-**Meursault:** Hold still. I will use a bioscanner on your abdomen.
-**Amber:** Is that... ngh... Is that gonna... make whatever this is go away?
-**Meursault:** It will not. Remove your hands from your abdomen.
-**Amber:** Agh...
-**Meursault:** Larva activity observed at the 23 hours, 07 minutes, and 01 seconds mark since spore inhalation. This instance has occurred 33% earlier compared to the average extrapolated from the preexisting data's standard normal distribution.
-**Meursault:** Slight palpitations of the occipital lobe area have been observed concurrently. The palpitation is currently traveling to the subject's auditory organ, which leads one to conjecture that it is related to the victim's hearing loss.
-**Amber:** There's... There's something skittering around in there...
-**Meursault:** The interval of its molting process from instar 2 to instar 3 remains the same within the margin of error.
-**Amber:** C-Captain, there's this guy I hang out with all the time... Jacob. He was with me when it happened... Is he... okay?
-**Meursault:** ... "Okay" in what sense?
-**Amber:** Uh...? Sorry, I can't... hear you. Ah, that's better. It doesn't hurt as much...
-**Meursault:** Nullification of pain receptors identified. I will now post any subsequent questions in writing.
-**Amber:** Ah... Is he "okay" as in "HE'S NOT SICK," RIGHT?!
-**Meursault:** ... I drew an "X" on paper to relay to the victim that Jacob was indeed not sick.
-**Amber:** Oh, that's... good... Huh, I feel funny. Like I'm bloated—
-**Amber:** Uh, Captain Meursault, what's up with the E.G.O Weapon—
-**Meursault:** Immediate pre-eclosion symptoms identified. Preparing for battle.
-**Amber:** Oh, that's... right... She's so close by...
-**Amber:** ... My Queen.
-**Meursault:** It's hatching.
-**Amber:** .......
+**Meursault** (*Szef Zespołu Socjalnego*): To już czwarta ofiara.
+**???** (*Personel biurowy Zespołu Socjalnego*): Uuuch…
+**Meursault:** Ostrzegałem, że podczas pracy zagrożenie biologiczne może sięgać poza izolatkę, więc pod żadnym pozorem nie wolno przechodzić w pobliżu.
+**Meursault:** …Fizyczne odcięcie określonej strefy leży jednak wyłącznie w gestii Kierownika, można więc powiedzieć, że nic nie dało się zrobić.
+**???:** Strasznie… swędzi…
+**Meursault:** Świąd naskórka w okolicy szyi, zgłoszony po raz 27.
+**???:** Nie wolno drapać…? Szefie…?
+**Meursault:** Drapanie skóry w celu złagodzenia swędzenia nie stanowi problemu.
+**Meursault:** Uszkodzeniami skóry od tarcia, krwawieniem i tym podobnymi nie musisz się martwić.
+**???:** Ach… aaa…
+**Meursault:** Personel biurowy, Amber. Czy to na pewno ty?
+**Amber** (*Personel biurowy Zespołu Socjalnego*): T-tak… Uuu…
+**Meursault:** Świąd zgłoszony po raz 28. od początku wywiadu. Zdolność pamiętania podstawowych informacji: dobra.
+**Meursault:** Tym samym od ponad dziesięciu ofiar zebrano informację, że aktywność mózgu w chwili, gdy od wdychania zarodników mijają 23 godziny 6 minut i 21 sekund, pozostaje bez zmian.
+**Meursault:** Wniosek: przerost płata potylicznego, widoczny w końcowej fazie po wdychaniu zarodników… w objawach ‘ostatecznego wylęgu’, postępuje gwałtownie w nieokreślonym momencie, co oznacza, że wartość badawcza protokołu wykrywania i usuwania ‘jaj’ we wczesnej fazie wzrosła o 7,1409%.
+**Amber:** Co… pan mówi…?
+**Meursault:** Nie musisz rozumieć.
+**Amber:** Nie… ja… ja słabo słyszę…
+**Amber:** Uuu… boli… brzuch mnie boli…!
+**Meursault:** Stwierdzono utratę słuchu. To pierwsze takie zjawisko odnotowane w dotychczasowych danych ofiar.
+**Meursault:** Chwileczkę. Użyję skanera biologicznego.
+**Amber:** To… kh… ugh… pomoże?
+**Meursault:** Nie pomoże. Zabierz obie ręce z brzucha.
+**Amber:** Uuuch…
+**Meursault:** 23 godziny 7 minut 1 sekunda: stwierdzono aktywność larwy. Odnotowuję rozpoczęcie aktywności o około 33% wcześniej niż w standardowym rozkładzie dotychczasowych danych.
+**Meursault:** Jednocześnie stwierdzono drobne drgania w okolicy płata potylicznego. Ponieważ drgania przesuwają się w stronę uszu, wydają się ściśle powiązane z utratą słuchu.
+**Amber:** Coś… coś tam ciągle chrobocze…
+**Meursault:** Tempo przeobrażenia z 2. do 3. stadium larwalnego zgodne z dotychczasowymi danymi w granicach błędu.
+**Amber:** Ten… Jacob, z którym często chodziłam… on też tam był… Czy z nim wszystko w porządku?
+**Meursault:** …W jakim sensie ‘w porządku’?
+**Amber:** Co…? Nie… słyszę… Och, już tak nie boli…
+**Meursault:** Stwierdzono blokadę nerwów bólowych. Wywiad z ofiarą… będzie kontynuowany na piśmie.
+**Amber:** Ach… no, czy nic go nie boli!
+**Meursault:** …Narysowałem ptaszka, przekazując potwierdzenie.
+**Amber:** Całe… szczęście… Tylko coś mnie tak wzdęło…
+**Amber:** Co, szefie Meursault… czemu broń E.G.O…
+**Meursault:** Stwierdzono objawy bezpośrednio poprzedzające ostateczny wylęg. Gotowość do walki.
+**Amber:** No tak… przecież niedaleko…
+**Amber:** jest nasza królowa.
+**Meursault:** Wylęga się.
+**Amber:** …
 …!
-**Meursault:** … Eclosion of entity T-04-50-2 identified and eliminated.
-**Meursault:** And the subsequent emergence of Amber Ordeal, also identified.
-…! ……. …!
-**Meursault:** ... Eliminated.
-**Meursault:** Reporting test results of conducting an interview near T-04-50's containment unit. While no variance in the interval between contraction and the late stage of infection has been observed, it can be said that the subject perceives the "Queen" at a relatively earlier point.
-**Meursault:** Recording an observation of note: the entity spoke through the victim immediately before eclosion, suggesting that it has the capability to seize the victim's nervous system.
-**Meursault:** And...
-**Ryōshū** (*Agent Zespołu Socjalnego*): Hey, Captain.
+**Meursault:** …Stwierdzono wylęg T-04-50-2, jednocześnie zakończono eliminację.
+**Meursault:** Stwierdzono również pojawienie się Bursztynowej Próby.
+…! … …!
+**Meursault:** …Wyeliminowano.
+**Meursault:** Raport z wyników testu wywiadu przeprowadzanego w pobliżu izolatki T-04-50. Bliskość nie wpływa istotnie na czas dojścia do fazy końcowej w porównaniu ze średnią, ale tempo rozpoznawania ‘królowej’ wydaje się stosunkowo wysokie.
+**Meursault:** Uwaga szczególna: skoro tuż przed wylęgiem przemówiło ustami ofiary, istnieją przesłanki, że choć na bardzo krótko przejmuje układ nerwowy mózgu.
+**Meursault:** Ponadto…
+**Ryōshū** (*Agent Zespołu Socjalnego*): Ej, szefie.
 **Meursault:** Hm.
-**Ryōshū:** You know W.I.H.
-**Meursault:** Another containment breach.
-**Ryōshū:** Don't fault me, Captain.
-**Ryōshū:** No matter what I do, whether I do good or bad, it goes apeshit. It's shit luck, that's what.
-**Meursault:** The difficulty of managing the Abnormality is acknowledged. However, continued shirking and offloading of your suppression responsibility to other employees is inappropriate.
-**Meursault:** I believe former Captains should be held to a higher degree of accountability.
-**Ryōshū:** Take a good look at these weapons the fool of a manager gave me, and say that again.
-**Ryōshū:** Its creepy face didn't change one bit, no matter how many bullets I blasted into it.
-**Meursault:** ... I have shared the absurdity of your weapon assignment with Mister Chesed, but it appears that he has not yet found the time to pay the manager a visit.
-**Ryōshū:** The manager... the B.T.C.... Bunch of slackers, all of them.
-**Ryōshū:** Well... not that I mind. The more they laze about, the more opportunities for art appreciation time I get.
-**Meursault:** ... The Dusk Ordeal is still in progress. Search for other hallways to assist.
-**Ryōshū:** You're B.A.H. as always, Captain.
+**Ryōshū:** B. G.
+**Meursault:** Znowu uciekła.
+**Ryōshū:** To chyba nie moja wina, szefie?
+**Ryōshū:** Czy się ją dobrze traktuje, czy źle, i tak szaleje na wszystkie strony. Pech i tyle.
+**Meursault:** Przyznaję, że opieka nad nią jest wymagająca. Jednak ciągłe zrzucanie tłumienia na innych jest niewłaściwe.
+**Meursault:** Od byłej szefowej zespołu wymaga się, moim zdaniem, większego poczucia odpowiedzialności.
+**Ryōshū:** To przez broń, jaką ten Kierownik wcisnął mi w obie ręce.
+**Ryōshū:** Ile bym nie strzelała, nie cięła i nie robiła rozróby, ta paskudna gęba ani drgnie.
+**Meursault:** …Zgłosiłem panu Chesedowi tę niedorzeczność, ale najwyraźniej nie znalazł czasu, by spotkać się z Kierownikiem.
+**Ryōshū:** Kierownik, N. P., wszyscy to lenie i tyle.
+**Ryōshū:** Cóż… mnie to akurat odpowiada: im bardziej ci dwaj się lenią, tym więcej mam okazji do podziwiania sztuki.
+**Meursault:** …Próba Zmierzchu jeszcze się nie skończyła, więc poszukaj innych korytarzy, które potrzebują wsparcia.
+**Ryōshū:** Wciąż… N. Z. Szefie.
 **Meursault:** Hm.
-**Meursault:** ... Welfare Team hallways are clear.
-**Meursault:** As for the interview subject's corpse— Hm.
-**Meursault:** ... It will be cremated alongside victim Jacob's cadaver.
-**Meursault:** Concluding the interview.
-**Meursault:** .......
-**Meursault:** ... What is the meaning of your gaze?
+**Meursault:** …Wnętrze korytarza Zespołu Socjalnego: stwierdzono brak nieprawidłowości.
+**Meursault:** Pozostałe zwłoki obiektu wywiadu, hm.
+**Meursault:** …zostaną spalone razem z ofiarą, Jacobem.
+**Meursault:** Na tym kończę wywiad.
+**Meursault:** …
+**Meursault:** …Co oznacza to spojrzenie?
 **Meursault:** T-04-50.
-**Meursault:** Is it wrath? Because I killed your worker bee with the very weapon extracted from your essence?
-**Meursault:** Or... does it look like just another "redemption" or "love" from where you stand?
-**Meursault:** I am curious. How does it all appear in your eyes?
-**Meursault:** Does it appear as inscrutable as my gaze is to you?
-**Meursault:** ... Didn't expect to get sentimental. I will have to check my Corrosion rate.
-**Meursault:** However, the first order of business is completing the suppression effort.
-**Meursault:** End of recording.
+**Meursault:** Gniewasz się, że zabiłem twoją robotnicę bronią, którą z ciebie wydobyto?
+**Meursault:** A może… widzisz w tym kolejne zbawienie czy miłość?
+**Meursault:** Ciekawi mnie, jak to wygląda w twoich oczach.
+**Meursault:** Tak samo jak ty nie możesz poznać tego, co widzą moje.
+**Meursault:** …Nie spodziewałem się po sobie sentymentalnej wypowiedzi. Trzeba będzie ponownie sprawdzić poziom Korozji E.G.O.
+**Meursault:** Najpierw dokończę tłumienie.
+**Meursault:** Koniec nagrania.
 
 ## P10515 — Student fowizmu Serdecznego Palca
 
-First, thread the suture through the eye of the needle.
-#27 suturing sinew is a synthetic z-twist fiber assembled by using the ingredient's coracobrachialis muscle and calcaneal tendon. It is to be threaded through the #2 bodkin needle.
-Then, suture and close the fascial incision located on the interior.
-The feedback received at the Critique session was that the animal in focus is to be made "more obvious." Therefore, parts taken from other animals have been removed wholesale, and additional primary material has been procured to compensate for the missing components.
-Now, place a thick patch of reasonably pre-trimmed material over the fascial incision and suture it shut.
-Using only the primary ingredient will fall short of the tensility goal established when my original blueprint was conceived, which was designed with access to a wider variety of ingredients in mind; still, this technique will allow me to achieve a similar effect.
-The current objective remains the same.
-Receive an evaluation higher than a B- and attain a measurable improvement beyond the status quo.
-Because it is customary for individuals who have chosen to join this collective to engage themselves with a consistent output schedule and steady improvement in evaluations, further adjustments to this objective seem unnecessary.
-The Docent has advised that I could perhaps use the desire to coil the ring twice, thrice around my ring finger as fuel to "obsess" myself with completing the work. However, I have no desires of the kind.
-Other points of feedback from the Docent were likewise executed without issue. I have watched 62 videos of dog fighting pits, paid 7 visits to the Fauvist animal conservatory, watched 71 documentaries on predatory animals, and spent 284 hours living alongside the primary material candidate. However, none of these advised activities has led to observable improvements in the evaluations of my work.
-The purpose of this assignment is to "feel" what it is to be Fauve (wild, beastly), to be impulsive in a way that only animals can.
-However, as the instruction manual did not include any references to how the aforementioned "feel" could be applied to artwork, I have been unable to identify a measurable means by which it may be translated to the physical medium.
+Nawinąć nić chirurgiczną na ucho igły.
+Wybór: iglica nr 2; nić: ścięgno szewne nr 27, skręcone w Z z mięśnia kruczo-ramiennego i ścięgna piętowego tylnej kończyny materiału.
+Szycie zaczynam od otwartej wcześniej powięzi wewnętrznej.
+Podczas ‘critique’ przed kilkoma dniami otrzymałem uwagę, że należy wyraźnie zaznaczyć zwierzę, na którym się skupiam. Usunąłem więc cały materiał z innych zwierząt i przygotowałem dodatkowy.
+Odpowiednio przycięty materiał nakładam grubą warstwą na wcześniej wyciętą powięź i zszywam.
+Nadal nie osiąga to napięcia materiału, który pierwotnie zamierzałem dodać, ale można oczekiwać zbliżonego efektu.
+Cel tym razem jest taki sam jak zwykle.
+Wyjść poza ocenę B- i osiągnąć postęp względem stanu dotychczasowego.
+Kto dołącza do tej grupy, powinien stale wykonywać zadania i podnosić oceny prac, więc zmiana celu nie wydaje się konieczna.
+Rozważyłem radę pani Docent, by oprzeć obsesję na punkcie dzieła na pragnieniu nawinięcia pierścienia dwa, trzy razy na palec, ale stwierdzam, że nie mam takiego pragnienia.
+Inne zalecenia wykonałem bez zastrzeżeń: 62 obejrzane nagrania walk psów, 7 wizyt w zwierzyńcu podległym fowistom, 71 obejrzanych filmów dokumentalnych o drapieżnikach, 284 godziny życia razem z kandydatem na materiał. Nie przyniosło to wyraźnej poprawy ocen.
+Intencją tego zadania cząstkowego było poczuć dzikość i impulsywność, ale…
+Instrukcja nie opisywała sposobu przeniesienia tego odczucia na dzieło, a ja nie znalazłem metody, którą dałoby się ująć ilościowo.
 …Hm.
-I have punctured the transfusion bag. Blood prepared for curatorial staging is leaking out.
-Revisiting these memories must have made me somewhat emotional—the touch of my fingertips has become too rough.
-In such a case, temporarily seal the perforation with a large gauze sheet. According to instructions, materials with this level of thinness require #21 ultrafine needles and 6-times-delaminated nerve fiber thread to handle.
-... This fiber is too brittle.
-Experience dictates that employing the #18 bone needle with myofiber thread would be most effective for this task.
-I will continue to attempt the current method nonetheless, as I must work in accordance with the instruction manual.
-This work will require a longer time investment than initially calculated.
-Enough blood has now leaked to drench the material's auburn fur. While this has the potential to partially constitute an expression of "le Fauve," the instruction manual did not state that products of happenstance can be used for this assignment. As such, the blood will be removed.
-... Perhaps the veracity of these instructions is to be doubted and reviewed.
-The concept of "le Fauve," conceived as a product of my experiences, does not seem to agree with what is conveyed by the instruction manual.
-Because what *is* more fauve than the crimson that so insidiously encroaches upon the brownish pelt like that of a wild hound that has just torn open its prey's jugular?
-Yet...
-... how much faith can one put in what their gaze has beheld?
-There is no empirical method by which this perception can be impartially confirmed.
-Then...
-... judgment will be reserved.
-My ability to patch the perforation on the transfusion bag before the complete loss of blood is limited by my insufficient skill.
-Which means that... more of the ingredient must be gathered.
-This artwork's aesthetic qualities have not met the standards, but its functional merits have been field-tested and proven.
-Its claws extend near-instantaneously from their retracted position when the starter cord is pulled—it is highly functional. Each claw on this work has a sharp edge, making it a most suitable tool for harvesting ingredients.
-The artwork's inner lining is a subcutaneous fatty layer that has been rearranged for a comfortable fit when equipped over an arm, and beneath the enveloping fur is an enclosure made from mesentery to minimize damage to its interior.
-My submissions have consistently scored a series of B-, which can evince that there is a degree of objectivity to my aforementioned assessment.
-... However...
-... I have been unable to address the feedback that my work "lacks punch," which is an evaluation that has little to do with the artwork's functionalities.
-Just what am I supposed to—
+Uszkodziłem worek z krwią. Krew przygotowana do aranżacji wycieka.
+Najwyraźniej podczas przywoływania wspomnień popadłem w stan nieco gwałtowny. Ruchy palców stały się szorstkie.
+Zatkać okolicę worka dużym gazikiem… Według instrukcji materiał o tak cienkiej grubości zszywa się igłą ultracienką nr 21 i nicią z włókna nerwowego rozwarstwionego sześciokrotnie.
+…Łatwo się zrywa.
+Z doświadczenia… pamiętam, że w takich przypadkach sprawdzała się igła kostna nr 18 i nić z włókna mięśniowego.
+Należy działać według ustalonej instrukcji, więc trzeba próbować dalej.
+Zszycie całości zajmie więcej czasu.
+Rdzawobrązowa sierść zalana tryskającą krwią wygląda dość dziko, ale… instrukcja nie zawiera ustępu dopuszczającego techniki przypadkowe, więc należy ją zetrzeć.
+…Czy nie należałoby sprawdzić, czy ta instrukcja jest prawidłowa?
+Odnoszę wrażenie, że dzikość, którą odczuwam z własnego doświadczenia, różni się od dzikości, którą można uzyskać z instrukcji.
+Czy ten kolor sierści, rozlany jak krew na całym ciele dzikiego psa, który przed chwilą upolował ofiarę, nie jest dzikością autentyczniejszą?
+Ale…
+Na ile można ufać temu, co widzą oczy?
+Nie ma sposobu, by to potwierdzić.
+W takim razie…
+…ocenę się odracza.
+Przy moich umiejętnościach nie zdołam zszyć worka z krwią nicią nerwową na czas.
+Trzeba więc… uzupełnić materiał.
+Zmysł estetyczny nie wydaje się zaspokojony, ale elementy funkcjonalne tego dzieła zdają się sprawdzone.
+Pazury wysuwają się sprawnie po pociągnięciu linki, ich końce są ostre i nadają się do pozyskiwania materiału.
+Warstwę tłuszczu przemieszczono tak, by wygodnie wsuwało się w dzieło ramię, co amortyzuje także uderzenia; z zewnątrz dzieło otoczono krezką, co maksymalnie ogranicza odsetek uszkodzeń zawartości.
+To, że stale otrzymuję ocenę B-, można uznać za dowód, że ta weryfikacja nie jest wyłącznie moim zdaniem.
+…A jednak.
+Poza funkcjonalnością niezmiennie nie potrafię przekroczyć uwagi, że brakuje mi wyrazistości.
+Co właściwie mam…
 Hm.
-Injection needles inside the helmet have been activated.
-The paint enters my bloodstream, reinforcing the connection between me and my work,
-and myofibers—the material used to carefully construct the artwork's interior—firmly wrap around my hand, allowing me to wield this tool as if it were a part of me.
-The injections ensure an easier time collecting my ingredient, even as dozens of assailants present in the harvesting grounds pursue me.
-However, mm...
-A disadvantage of such a method is that it instills excitability in the user.
-*huff* Emotional excitement begets impulsivity, which makes the prospects of clawing things into unrecognizable red paste...
-... a rather irresistible proposition.
-If only I could paint them over... with my brush...
-Wouldn't that, too... make for a fine piece of art...?
-What a shame.
-**Meursault** (*Student fowizmu Serdecznego Palca*): *Grrr...*
-If only the instruction manual specified that such a moment of passion could be redirected toward my work...
-... it would have enabled the composition of... better art.
+Zadziałały igły iniekcyjne umieszczone w masce.
+Farba, która ma trwale połączyć dzieło ze mną, krąży we krwi…
+…a włókna mięśniowe wbudowane w dzieło zaciskają się mocno w mojej dłoni, tak że mogę władać tym narzędziem, jakbyśmy stanowili jedność.
+Dzięki temu zastrzykowi nawet na tym terenie pozyskiwania, gdzie zbiegają się dziesiątki osobników, mogę swobodniej zbierać materiał.
+Ale, hmm…
+Wadą jest efekt uboczny w postaci pobudzenia…
+Fuuu… Skłania do działania bardziej impulsywnego… Odczucie, że chce się drapać… rozrywać…
+…jest… dość trudne do stłumienia.
+Gdybym tak zamalował ich… tym moim wielkim pędzlem…
+To też byłoby swego rodzaju… dzieło.
+Szkoda.
+**Meursault** (*Student fowizmu Serdecznego Palca*): Grrr…
+Gdyby w instrukcji był punkt, że wolno przelać na dzieło to uczucie, które przelewa się we mnie w tej chwili.
+Wydaje mi się… że powstałoby lepsze dzieło.
 
 ## P10516 — Wataha Heishou - Przodownik Gałęzi Si
 
-Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
-I considered whether I had been made to carry out a mission overnight.
-No, I hadn't.
-There was numerous evidence refuting that supposition: the shoes pointed toward the door, the edge of the shemao toward the ceiling, and there is no dampness in the ear canal.
-**Meursault** (*Wataha Heishou - Przodownik Gałęzi Si*): .......
-**Gregor** (*Wataha Heishou - Gałąź Si*): Here you go, Adept bud. A white-furred hare came by and told me to hand this over to you.
-The snake passed me a jar a little over a handspan in size. He had taken delivery of it from the Adept of Mao.
-**Meursault:** ... A command from our lord.
-It was protected by an expunging talisman, an apparatus that would destroy its content were it to be forced open. One could reasonably assume that the said content is an Anamnaworm.
-When my lord has clandestine orders for me, they come by way of an Anamnaworm,
-for he is aware that my memories are not as easily tarnished as those of other Heishous.
-It is a reasonable use of the tool, for the initial purpose for the development of Anamnaworms was to delete memories, not to engrave them.
-I wrapped a fresh bandage over my hand, peeled off the talisman, then removed the Anamnaworm from the jar.
-**Meursault:** .......
-The memories within this Anamnaworm must have been drained from the old steward of the Shi family, who has—had—served them for many years.
-The steward, too, had a rather prominent wart on the left corner of his mouth.
-**Meursault:** ...!
-I insert the Anamnaworm into my ear canal. The information contained within the worm flows into me.
-**Stary kamerdyner** (*Ród Shi*): ... It's gotten quite chilly outside, Young Master. You needn't see me off; else you'll catch cold.
-**???** (*Ród Shi*): Still... I don't mind. I would much prefer to catch cold than fail to watch my dear old friend depart our home one last time.
-**Stary kamerdyner:** Hmmh...
-**Stary kamerdyner:** I suppose today will be the last day I'll ever get to walk this garden.
-**???:** Oh, don't say such things.
-**???:** Please, do visit me from time to time. Just give us the word, and we'll set a veritable feast to welcome you as our guest. And bring your missus, too.
-**Stary kamerdyner:** ... Thank you. ... Ah, the aroma of peony has already taken on a nostalgic tinge to me.
-**???:** …….
-**Stary kamerdyner:** I remember the night when I first crossed the threshold of the Shi family manor. There was the same chill in the air, and the beam of the full moon illuminated the gardens just as it does tonight.
-Full moon.
-Then the deed must be done tonight.
-I glanced at the full moon gleaming through the bars on my window.
-I took a piece of cloth to wipe off the snake venom that had seeped from my arm, and wrapped a layer of fresh bandages over it.
-**Meursault:** .......
-I test the swing of my Serpent Arm.
-It bends and slithers as smoothly as ever, as though I weren't due for a Bolus bath. I feel no hindrance.
-**???:** Why is it that the Shi family has no private army like the Jialan Guards?
-**Stary kamerdyner:** Young Master, you have a young and robust band of mercenaries, all quite adept with using the charge axe.
-**???:** Hah. Set them beside the Jialan Guards and what do they amount to?
-**Stary kamerdyner:** *cough* The... Shi family too, had a private army once. But we are still reeling from the aftershock of the incident, and have been unable to maintain a force of such size.
-**???:** ... I curse my luck, then. Had I been born a Jia, not a Shi, I would have had a real shot at becoming the Family Hierarch!
-**Stary kamerdyner:** Young Master...! Jest or not, please be aware of the gravity of your words!
-The Jialan Guards?
-It seems some of its remnants are yet to be hunted down.
-A shemao is leaning on the wall adjacent to the bed; I had left it there last night.
-I sharpened it before going to sleep. It will slice without catching.
-There is something else inside the jar. A glyph talisman.
-I enfold the shemao with the talisman, and the inscribed Deathrite responds with a purple glow.
-**Stary kamerdyner:** Oh, Young Master! Young Master! You mustn't wander in there alone!
-**???:** Eh? Why not?
-**Stary kamerdyner:** These woods are where the clouds have sunk to the earth, Young Master. You'll lose your way in the thick fog that persists under daylight and moonlight alike.
-**Stary kamerdyner:** Even grown-ups oft get turned around unless they know their way. And off you went without a word...!
-**Stary kamerdyner:** Mistress would be furious should she learn of this!
-**???:** Sorry... But my string snapped, and the kite flew that-a way.
-**Stary kamerdyner:** Oh dear... Very well, Young Master. Then how would you like to go searching for the kite, right up to that tree there with this old servant of yours? But no farther—if the search yields nothing, then we'll return.
-**Stary kamerdyner:** I will gladly buy you a new kite should it come to that.
-**???:** Whoa, really...? OK!
-**Stary kamerdyner:** *chuckle* Then let us begin our search. Don't let go of my hand, now...
-The woods where the clouds have sunk to the earth... The Shenxiayun forest.
-It lies to the southeast of the Daguanyuan Assembly Hall.
-Shenxiayun's dense foliage and stubborn curtain of fog, which refuses to lift even in daylight, made it infamous even among the vast woods of Daguanyuan for how unnavigable it was.
-**Gregor:** Hm... So? Should I gather the other snakes for a mission?
-**Meursault:** …….
-**Meursault:** There is no need. Not yet.
-Hearing snakes slithering through bush and thicket will only put the target on guard.
-**???:** None other than the venerable Jia Mu herself has bestowed this child with a name.
-**???:** Now, open it.
-**Stary kamerdyner:** The venerable Jia Mu herself?
-**Stary kamerdyner:** ... "Dazhen"—that is a good name.
-**???:** As expected of her wisdom. I must say, I'm already impressed by this child's intuition! He remained silent and stoic throughout the entire naming ceremony without making even a peep.
-**Stary kamerdyner:** What a bright Young Master he is. This old servant of yours is humbled to have been given a task of such importance—I will do all that is within my power and see that he grows up properly.
-**???:** And I am ever grateful for your service. Now...
-**???:** ... about the guest hailing from Q Corp.
-**Stary kamerdyner:** Mistress received the guest about a teatime ago upon his arrival. Let us return inside—we have prepared a meal so that you may discuss business over it.
-Shi Dazhen, and... Q Corp.
-"Under the full moon's light, at the Shenxiayun forest, protected by the Jialan Guards, is Shi Dazhen. Should Q Corp. be mentioned, kill Dazhen."
-The Anamnaworm falls still. I take a moment to contemplate upon my lord's command.
-My lord issued no command to slay the Jialan Guards. I infer they are to live so word of the deed may reach every corner of Hongyuan.
-**Meursault:** ... This should be within the competence of a single snake.
-**Gregor:** .......
-**Gregor:** I'm still of the opinion that, unless you were explicitly ordered to do this alone, you should first visit the... uh, the Xianren first.
-**Gregor:** You, uh... You're not looking so good, chief. Can't say I'm all that eager to become the next Adept yet.
-... He must have noticed that my bed was drenched in snake venom.
-Is this concern? Unlikely.
-The Bolus has been administered to this snake six times. It may reproduce the outward signs of concern from practice, without any genuine emotion those signs would suggest.
-**Gregor:** Just asking, you know, things've been pretty slow lately. I'd like to get some real exercise. Could be a nice opportunity for that snake from the other day to get some field training.
-**Meursault:** I will do this alone. Our lord has not commanded us to move as a pack.
-**Meursault:** At the first light of dawn, take the new snakelets and visit the revered Xianren for their Boluses.
-**Gregor:** Alright... Whatever you say, Adept.
-The snake saunters out of my room, disappointed by my reply.
-I leave my chamber, a bamboo hat on my head and a scarf around my neck. My destination is the Shenxiayun forest.
-**Shi Dazhen** (*Ród Shi*): In Hongyuan, one must do as its tradition dictates.
-**Shi Dazhen:** And tradition dictates that, should a youth still wet behind his ears ascend to the seat of the Hierarch, it falls to the seniors to rise to the occasion.
-**Strażnik Jialan** (*Straż Jialan*): I see no fault in that, in principle. We must, however, bide our time until the forces other than the Jialan Guards are prepared, and that takes time.
-The target is speaking to someone who appears to be the head of the Jialan Guards.
-Already the target lies within reach of the snake. Though I would normally have swung the shemao by now, I remain in hiding, the snake coiled to strike.
-I still await the moment my lord has commanded.
-**Shi Dazhen:** The Jialan Guards can hold their ground against the Heishou Packs, can't they?
-**Shi Dazhen:** Though there are likely to be some losses.
-**Strażnik Jialan:** .......
-**Shi Dazhen:** We have already reached out to both Q Corp. and X Corp. for their hands in this task—we need only take the first action, and that should be sufficient signal for them to breach the walls of Hongyuan, pressuring the new Hierarch inside out.
-I hear the word my lord has indicated,
-and the coiled snake arm springs forth, following my gaze.
-We are but ten steps apart. With the reach of shemao—a polearm by its own right—it shouldn't be too difficult to cut off his head.
-I snap my left shoulder a half-finger joint angle to the right. The musculature surrounding the brachial nerve ripples—
-—and all of the force in the burst of that straight trajectory whips around and draws a swift, wide arc, cutting through the bushes.
-In a flash, the blade of the shemao slices through Shi Dazhen and the surrounding greenery like a snake snatching its prey. The decapitated head tumbles through the air for a moment, then falls to the ground.
-Black rot rapidly devours his head from the cross-section of his neck, the Deathrite venom necrotizing all that it touches.
-**Strażnik Jialan:** A Heishou beast...! Alert the men! Snakes have infiltrated the forest!
-The Jialan Guard's cry echoes helplessly between the branches and leaves.
-And helpless is all that it can be.
-The Jialan Guards had already contended frequently enough with the Heishou to know that they are at a disadvantageous position, and I had no intention of trading deaths with them.
-I slink away through the escape route I had eyed earlier.
-**Meursault:** .......
-Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
-I considered whether I had been made to carry out a mission overnight.
-There was numerous evidence to consider: the shoes pointed toward the bed, the edge of the shemao toward the floor, and there is the dampness of liquefied Anamnaworm in my ear canal.
-Yes, I had.
-Though I have no memory of carrying out a mission, it does not matter.
-Because I have carried out the task as my lord has commanded.
+Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.
+Czy wykonywałem nocą zadanie?
+Nie.
+Buty zwrócone są ku drzwiom, ostrze wężowej włóczni mierzy w sufit, a przewód słuchowy jest suchy.
+**Meursault** (*Wataha Heishou - Przodownik Gałęzi Si*): …
+**Gregor** (*Wataha Heishou - Gałąź Si*): E, Przodowniku. Jakiś zając z białą czupryną to przyniósł.
+Wąż podał mi dzban, niewiele większy od piędzi, który dostał od Przodownika Gałęzi Mao.
+**Meursault:** …Nasz pan wydał rozkaz?
+Na dzbanie przyklejono talizman, który niszczy go przy próbie otwarcia siłą; można się więc było domyślić, że w środku jest Robak.
+Gdy nasz pan chce mi wydać tajny rozkaz, posługuje się Robakiem.
+Wie bowiem, że w przeciwieństwie do innych Heishou moja pamięć nie tępieje łatwo.
+Robaka stworzono pierwotnie nie po to, by wspomnienia wpisywać, lecz by je wymazywać, toteż sposób ten zapewne dobrze służy swemu celowi.
+Owijam dłoń świeżym bandażem, zrywam talizman z wierzchu i wyjmuję Robaka z dzbana.
+**Meursault:** …
+Wydobyto go chyba ze starego zarządcy, który przez długie lata służył rodowi Shi.
+Jego znakiem rozpoznawczym była bowiem wyjątkowo wydatna brodawka w lewym kąciku ust.
+**Meursault:** …!
+Gdy wkładam Robaka do ucha, sączą się we mnie wpisane w niego informacje.
+**Stary zarządca** (*Ród Shi*): …Zimno dziś. Proszę już wracać do środka.
+**???** (*Ród Shi*): Mimo to… należy cię chyba odprowadzić w ostatnią drogę, prawda?
+**Stary zarządca:** Hm…
+**Stary zarządca:** To już ostatni raz w tym ogrodzie.
+**???:** Cóż ty wygadujesz.
+**???:** Odwiedzaj nas czasem. Gdy dasz znać, że przyjdziesz, zastawię stół i będę czekał. I żonę przyprowadź.
+**Stary zarządca:** …Dziękuję. …Już tęsknię za zapachem piwonii.
+**???:** …
+**Stary zarządca:** Gdy pierwszy raz przekroczyłem próg rodu Shi, też było tak chłodno jak dziś, a księżyc w pełni świecił wyjątkowo jasno…
+Pełnia.
+Skoro tak, trzeba będzie to załatwić dziś w nocy.
+Bo w kratach okna wisi księżyc w pełni.
+Ścieram szmatą wężowy jad, który wyciekł mi z ramienia, wyjmuję nowy bandaż i owijam ramię.
+**Meursault:** …
+Wymachuję wężowym ramieniem na próbę.
+Choć przyszła już pora, by zanurzyć ciało w pigułce, wciąż porusza się tak gładko, że lepiej być nie może.
+**???:** Czemu ród Shi nie ma prywatnego wojska jak Indygowa Gwardia Jia?
+**Stary zarządca:** Panicz ma przecież krzepkich ludzi, biegłych w sprawach Robaków.
+**???:** Ha. Czyż nie są niczym w porównaniu z Indygową Gwardią Jia?
+**Stary zarządca:** Khm… Niegdyś i ród Shi miał takie wojsko, ale po tamtej sprawie nie jest już tak potężny jak dawniej i trudno mu utrzymać siły podobnej wielkości.
+**???:** …Przeklinam to, że urodziłem się w rodzie Shi. Gdybym przyszedł na świat w rodzie Jia… mógłbym sięgać po godność głowy rodu.
+**Stary zarządca:** Paniczu…! Proszę tak nie mówić, nawet w żartach!
+Indygowa Gwardia Jia.
+Czyżby zostały jeszcze jej niedobitki?
+Sprawdzam wężową włócznię, opartą przy posłaniu.
+Naostrzyłem ją przed snem, więc z ostrzem nie będzie kłopotu.
+Wyjmuję z dzbana od naszego pana talizman z dziwnymi znakami.
+Gdy owijam nim drzewce wężowej włóczni, wyryty na nim Wyrok rozjarza się purpurą.
+**Stary zarządca:** Ojej, paniczu! Nie wolno tam wchodzić samemu!
+**???:** Hm? Czemu?
+**Stary zarządca:** Od dawien dawna to miejsce zwą lasem, w którym osiadły chmury, i dniem i nocą wisi tu gęsta mgła.
+**Stary zarządca:** Nawet dorosły łatwo tu zabłądzi, jeśli nie zna drogi, a panicz idzie bez słowa…!
+**Stary zarządca:** Gdyby się pani dowiedziała, oberwałbym jak nic.
+**???:** Przepraszam… ale mój latawiec spadł tam do środka.
+**Stary zarządca:** Ojej… W takim razie pójdzie panicz ze starym sługą tylko do tamtego drzewa, a jeśli go nie będzie, wracamy.
+**Stary zarządca:** Jeśli latawca panicza tam nie ma, kupię nowy.
+**???:** Naprawdę…? To super!
+**Stary zarządca:** He, he, to proszę nie puszczać mojej ręki… No, tędy…
+Las, w którym osiadły chmury. Las Osiadłych Chmur.
+Las na południowy wschód od sali obrad Daguanyuan.
+Spośród lasów Daguanyuan ten ma wyjątkowo gęstą mgłę i drzewa tak zbite, że nawet w biały dzień trudno określić kierunek po słońcu.
+**Gregor:** Hm… Przodowniku, może zacznę szykować węże?
+**Meursault:** …
+**Meursault:** Na razie nie ma takiej potrzeby.
+Drzew jest tu wiele, lecz węże poukrywane wszędzie tylko wzbudziłyby czujność.
+**???:** Jia Mu raczyła sama nadać mu imię.
+**???:** No, otwórz.
+**Stary zarządca:** Sama Jia Mu?
+**Stary zarządca:** …Dazhen. Zaiste, piękne imię.
+**???:** A jakże, skoro sama Jia Mu je nadała. Ten maluch jakby wiedział, jak ważna to chwila: nawet nie zapłakał, tylko spał spokojnie.
+**Stary zarządca:** Taki bystry, zanim jeszcze postawił pierwszy krok… Ten stary sługa będzie u boku małego panicza i dołoży wszelkich starań, by mu służyć.
+**???:** Zawsze ci jestem wdzięczny. …Ale.
+**???:** Czy gość, który miał przybyć z Q Corp., już raczył przyjść?
+**Stary zarządca:** Przybył z kwadrans temu, przyjmuje go pani domu. Stół nakryty, proszę więc szybko wejść do środka.
+Shi Dazhen i… Q Corp.
+‘Pełnia, w Lesie Osiadłych Chmur, pod strażą Indygowej Gwardii Jia, ściąć Shi Dazhena, jeśli padnie nazwa Q Corp.’
+Robak milknie, a ja rozważam rozkaz naszego pana.
+Skoro nie kazał ściąć także Indygowej Gwardii Jia, widać chce ich zostawić przy życiu, żeby Hongyuan się o tym dowiedziało.
+**Meursault:** …Wystarczę sam.
+**Gregor:** …
+**Gregor:** Ale jeśli nie przyszedł osobny rozkaz, żebyś szedł osobiście, to może najpierw… odwiedziłbyś Niebiańskiego Starszego…?
+**Gregor:** No… bo wyglądasz kiepsko. Ja jeszcze nie chcę zostać następnym Przodownikiem.
+…Wąż chyba zauważył posłanie przesiąknięte wężowym jadem.
+Troska? To niemożliwe.
+Ten wąż przyjął pigułkę sześć razy; może okazywać wyuczoną troskę, ale prawdziwe uczucia nie mogą się w nią mieszać.
+**Gregor:** Najpierw był młyn, a teraz cisza, aż mnie nosi. No i przy okazji podszkoliłbym tamtego węża.
+**Meursault:** Pójdę sam. Nasz pan nie wspomniał, by puszczać węże.
+**Meursault:** Gdy tylko się rozwidni, weź nowych węży i idź do Niebiańskiego Starszego po pigułki.
+**Gregor:** No… skoro Przodownik tak chce.
+Wąż wychodzi za drzwi, powłócząc nogami, jakby z żalem.
+Kończę wkładać bambusowy kapelusz, owijam szyję szalem i ruszam do Lasu Osiadłych Chmur.
+**Shi Dazhen** (*Ród Shi*): W Hongyuan postępuje się po hongyuańsku.
+**Shi Dazhen:** Od dawien dawna, gdy głową rodu zostaje smarkacz, czyż nie muszą wkroczyć starsi?
+**Członek Indygowej Gwardii Jia** (*Indygowa Gwardia Jia*): Racja, ale żeby oprócz Indygowej Gwardii Jia stawiły się też inne siły, trzeba jeszcze trochę czasu.
+Cel rozmawia o czymś z kimś, kto wygląda na dowódcę Indygowej Gwardii Jia.
+Zwykle o tej odległości, w zasięgu węża, już powinienem był machnąć wężową włócznią… Teraz jednak zwijam się w splot i czekam.
+Bo nie nadeszła jeszcze chwila wyznaczona przez naszego pana.
+**Shi Dazhen:** Indygowa Gwardia Jia zdoła się przecież oprzeć nawet Heishou, nieprawdaż?
+**Shi Dazhen:** Choć pewne straty będą.
+**Członek Indygowej Gwardii Jia:** …
+**Shi Dazhen:** Prośby o współdziałanie do Q Corp. i X Corp. już wysłane; jeśli ruszymy pierwsi i damy sygnał, wejdą do Hongyuan z zewnątrz i od środka, a wtedy przyciśniemy głowę rodu.
+Gdy wreszcie z jego ust padło słowo, które wyznaczył nasz pan…
+wyrzucam zwinięte w splot wężowe ramię na koniec swego spojrzenia.
+Niecałe dziesięć kroków; jeśli doliczyć długość wężowej włóczni, głowa spadnie w okamgnieniu.
+Obracam lewy bark i nadgarstek o pół paliczka w prawo.
+Przez tę drobną różnicę wężowe ramię, które mknęło prosto, zakreśla szeroki łuk i przeciska się między drzewami.
+W mgnieniu oka ostrze wężowej włóczni śmiga jak wąż porywający zdobycz i głowa Shi Dazhena spada na ziemię wraz z okolicznymi drzewami i toczy się po niej.
+Zarazem szyja, w którą wsiąkł jad Wyroku, zaczyna szybko gnić.
+**Członek Indygowej Gwardii Jia:** Heishou…! Szybko, zawiadomić wszystkich! Zakradł się wąż!
+Daremny krzyk błąka się pośród gęstych drzew.
+Nie może nie być daremny.
+Indygowa Gwardia Jia już przedtem mierzyła się z Heishou i dobrze wie, że jest na straconej pozycji, a ja nie zamierzam krzyżować z nimi zabójczych ciosów.
+Po prostu bezszelestnie wyślizguję się przygotowaną drogą odwrotu.
+**Meursault:** …
+Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.
+Czy wykonywałem nocą zadanie?
+Buty zwrócone są ku posłaniu, ostrze wężowej włóczni dotyka podłogi, a przewód słuchowy jest wilgotny od roztopionego Robaka.
+Tak.
+Choćby nie zostało mi żadne wspomnienie, nie ma w tym nic złego.
+Rozkaz naszego pana został wykonany.
 
 
 ---

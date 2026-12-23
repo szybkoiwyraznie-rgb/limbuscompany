@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=122301].desc": {
-      "pl": "otrzymuje -50% obrażeń z [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] (zaokrąglone w dół)\njeżeli trafi zniszczonym [SuperCoin], nie aktywuje efektu [Sinking] celu (nie zużywa też Licznika)",
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -50% (z zaokrągleniem w dół)\nGdy trafia własna zniszczona [SuperCoin], nie wywołuje efektu [Sinking] celu (nie zużywa licznika)",
       "kr_sha256": "7a8e8ef40e7c4d203d3ff09b30fec2ad9407ef964406f98b2086b40849c38750",
-      "en_sha256": "09db60796d58ac7174e5c7f9055eb31e4dd55e2f8dda85034bff05832e5c27f2",
-      "origin": "ai"
+      "en_sha256": "09db60796d58ac7174e5c7f9055eb31e4dd55e2f8dda85034bff05832e5c27f2"
     },
     "dataList[id=122301].name": {
       "pl": "Rycerz Rozpaczy",
@@ -12,10 +11,9 @@
       "en_sha256": "0835de5a7038e9483aaa3a7d5b2c672e1c9a7b035e4479fbb90ba6d86aec5902"
     },
     "dataList[id=122302].desc": {
-      "pl": "na początku tury, jeżeli żaden z mieczy na polu nie ma [HelplessTear], nakłada [HelplessTear] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [HelplessTear])",
+      "pl": "Jeśli na początku tury żaden miecz na polu nie ma efektu [HelplessTear], nakłada na 1 losowy miecz: [HelplessTear] (1 raz na turę; nie działa, gdy któryś miecz już go ma)",
       "kr_sha256": "bf28ce4eeb7e175de1b90b6e96af2d048e3b1967b8f73fcc49bee5444576e992",
-      "en_sha256": "922d29f1e9214316a16e535e651422e10c7981a5faedebd56f9a50997e61b973",
-      "origin": "ai"
+      "en_sha256": "922d29f1e9214316a16e535e651422e10c7981a5faedebd56f9a50997e61b973"
     },
     "dataList[id=122302].name": {
       "pl": "Rzeka bezradnych łez",
@@ -23,10 +21,9 @@
       "en_sha256": "3896ed1bac1af2a28758e44323376c14c775be355dc07fc900bad20d852a7b5f"
     },
     "dataList[id=122303].desc": {
-      "pl": "na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [ColdBlackTear], używa w następnej turze Umiejętności obszarowej\nna koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [ColdBlackTear], zyskuje w następnej turze [SignOfDespair]",
+      "pl": "Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [ColdBlackTear] o wartości co najmniej 5, w następnej turze używa ataku obszarowego\nPo pierwszym przełamaniu: jeśli na koniec tury wszyscy Grzesznicy mają efekt [ColdBlackTear], w następnej turze zyskuje: [SignOfDespair]",
       "kr_sha256": "81ca349741ba2d546f0c1a9523f99ae5f2cba946f7bbaf3d6a81f1a2c57e81c2",
-      "en_sha256": "2dcb32fadafcae055494a080ea17af5334152b5961fa93034c922ce6f87c3d4e",
-      "origin": "ai"
+      "en_sha256": "2dcb32fadafcae055494a080ea17af5334152b5961fa93034c922ce6f87c3d4e"
     },
     "dataList[id=122303].name": {
       "pl": "Marna duma",
@@ -34,10 +31,9 @@
       "en_sha256": "ed791c7805c5d261510f1970340c8d7cd2f9644d626aae0f59ba19d7628e4404"
     },
     "dataList[id=122304].desc": {
-      "pl": "przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Miecz Zapomnianego Rycerza",
+      "pl": "Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Protection] 10 oraz 500 pkt Tarczy\nW następnej turze przyzywa Miecz Zapomnianego Rycerza",
       "kr_sha256": "327d8e7a2eec356bd75ab07995060eb89ac2a7dcabc3f036dbde3dde1bb8d72c",
-      "en_sha256": "fcc5a4324eabbbfc97520100f52b526826788c9289166b6ff019cb0e33cbc4b8",
-      "origin": "ai"
+      "en_sha256": "fcc5a4324eabbbfc97520100f52b526826788c9289166b6ff019cb0e33cbc4b8"
     },
     "dataList[id=122304].name": {
       "pl": "Dzielony smutek",
@@ -45,10 +41,9 @@
       "en_sha256": "8def5e6e79950c66329f895f107a0114f1bf8d7d5f921fab1cdf85070b18881c"
     },
     "dataList[id=122305].desc": {
-      "pl": "za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [CollapsedPride], a zyskiwane co turę [Protection] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100\nprzy 3 [CollapsedPride] jednostka przestaje zyskiwać [Protection] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [WornOutKnight]",
+      "pl": "Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Protection] maleje o 3, a Tarcza o 100; zyskuje: [CollapsedPride] 1\nGdy [CollapsedPride] na sobie wynosi 3, nie przyrastają już efekt [Protection] ani Tarcza, a w następnej turze popada w przełamanie i zyskuje: [WornOutKnight]",
       "kr_sha256": "c1cc7c67a3b37f9317fb5747fe7abfb88b6355aca44cecb3f2790f165e5a8dbc",
-      "en_sha256": "5d2a6a1b8583f35912a0af5dc45c36d7dc88d1a1a02e48b627b1631002fb254b",
-      "origin": "ai"
+      "en_sha256": "5d2a6a1b8583f35912a0af5dc45c36d7dc88d1a1a02e48b627b1631002fb254b"
     },
     "dataList[id=122305].name": {
       "pl": "Wysłużony rycerz",
@@ -56,10 +51,9 @@
       "en_sha256": "dbbf4a55726ba6f38eb19d02ea300a2f788a6bb55d20d27c4492bad16b81bb6b"
     },
     "dataList[id=122306].desc": {
-      "pl": "gdy ta jednostka zostanie trafiona ARCANA[TabExplain] SLAVE mając [WornOutKnight]: nie traci HP poniżej 5%, a na koniec tury unicestwia się",
+      "pl": "Po trafieniu przez Arcana[TabExplain] Slave, gdy ma efekt [WornOutKnight], HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie",
       "kr_sha256": "154cba6cfcfd4a54acac37cd8c3e860c2e681e851f64e2d373add9f1c966151f",
-      "en_sha256": "2e81a0b1d43eb0063b2d37c8e18e4d91e2b4dbd4735f79fafe925713bfa48f27",
-      "origin": "ai"
+      "en_sha256": "2e81a0b1d43eb0063b2d37c8e18e4d91e2b4dbd4735f79fafe925713bfa48f27"
     },
     "dataList[id=122306].name": {
       "pl": "Ostatnia sprawiedliwość",
@@ -67,10 +61,9 @@
       "en_sha256": "457a515eeefdbaf89f236411a177c3489e31ceed1e96ba733dee5d3da3701c69"
     },
     "dataList[id=122307].desc": {
-      "pl": "przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Protection] i 500 Tarczy\nw następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca",
+      "pl": "Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Protection] 10 oraz 500 pkt Tarczy\nW następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca",
       "kr_sha256": "b07a8e7962d029875494f5d535092452b701e1bae9f175362d3340f496cd03a6",
-      "en_sha256": "8d292a3a718efa6af5014a947839eeeb2271e52698678b584461ec5a06be66b0",
-      "origin": "ai"
+      "en_sha256": "8d292a3a718efa6af5014a947839eeeb2271e52698678b584461ec5a06be66b0"
     },
     "dataList[id=122307].name": {
       "pl": "Dzielony smutek",
@@ -78,10 +71,9 @@
       "en_sha256": "8def5e6e79950c66329f895f107a0114f1bf8d7d5f921fab1cdf85070b18881c"
     },
     "dataList[id=122308].desc": {
-      "pl": "gdy ta jednostka zostanie trafiona ARCANA[TabExplain] SLAVE mając [WornOutKnight] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się",
+      "pl": "Po trafieniu przez Arcana[TabExplain] Slave, gdy ma efekt [WornOutKnight] i poniżej 600 HP, HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie",
       "kr_sha256": "390aebdc3b1123b75d2297805184c294b80396900f1f5a9864787b299321446c",
-      "en_sha256": "b02e7f0124389085e617b0ad33721ccc98be8804121e88cb381316603b76b86d",
-      "origin": "ai"
+      "en_sha256": "b02e7f0124389085e617b0ad33721ccc98be8804121e88cb381316603b76b86d"
     },
     "dataList[id=122308].name": {
       "pl": "Ostatnia sprawiedliwość",
@@ -89,10 +81,9 @@
       "en_sha256": "457a515eeefdbaf89f236411a177c3489e31ceed1e96ba733dee5d3da3701c69"
     },
     "dataList[id=122401].desc": {
-      "pl": "jeżeli miecz z [HelplessTear] osiągnie 0 HP, wbija się w Rycerza Rozpaczy[TabExplain]",
+      "pl": "Gdy HP miecza z efektem [HelplessTear] spadnie do 0, wbija się on w Rycerza Rozpaczy",
       "kr_sha256": "4b7dac3739b14535b6dfbe02d3a4fe0d9f7910728e0c8e7d9c0781e4573fd1d6",
-      "en_sha256": "2619a69efbc936ae59a7b51d802c63e87f5aba46f9ac3655dec97ac5c276c663",
-      "origin": "ai"
+      "en_sha256": "2619a69efbc936ae59a7b51d802c63e87f5aba46f9ac3655dec97ac5c276c663"
     },
     "dataList[id=122401].name": {
       "pl": "Miecz przebijający rozpacz",
@@ -100,10 +91,9 @@
       "en_sha256": "d04ba36bda5459d149a43a852610fe2af24e303d5bb6ac7f0a1756e4e61783fe"
     },
     "dataList[id=122402].desc": {
-      "pl": "jeżeli trafi zniszczonym [SuperCoin], nie aktywuje efektu [Sinking] celu",
+      "pl": "Gdy trafia własna zniszczona [SuperCoin], nie wywołuje efektu [Sinking] celu",
       "kr_sha256": "81513b73e1788154cbabf54d638d2c252afbb60f25158daa6de9de4525cd8ddf",
-      "en_sha256": "11c187f203d38e35fc45df1c0e561fc78aaa0a3cf968eb0f942b353e1c5dfb5a",
-      "origin": "ai"
+      "en_sha256": "11c187f203d38e35fc45df1c0e561fc78aaa0a3cf968eb0f942b353e1c5dfb5a"
     },
     "dataList[id=122402].name": {
       "pl": "Miecz Zapomnianego Rycerza",
@@ -111,10 +101,9 @@
       "en_sha256": "fe210e3c2d661812fcf215837e93476e9e39ce726da13ad0489454a37e9c8557"
     },
     "dataList[id=122403].desc": {
-      "pl": "jeżeli jest wróg z [ChasingArcana], priorytet: ta jednostka",
+      "pl": "Jeśli któryś wróg ma efekt [ChasingArcana], obiera go za cel w pierwszej kolejności",
       "kr_sha256": "d37a8a8c5fb60e8ec0246a7fe338110937482c288a9cc648faf9d98999387263",
-      "en_sha256": "dedf4c5a136c58693b9a45495f28093896bc2938f7ed2d456a9a472262ca6598",
-      "origin": "ai"
+      "en_sha256": "dedf4c5a136c58693b9a45495f28093896bc2938f7ed2d456a9a472262ca6598"
     },
     "dataList[id=122403].name": {
       "pl": "Ostrze wskazuje wszystkich, których nie zdołałam ochronić",
@@ -122,10 +111,9 @@
       "en_sha256": "4ca93d3750027e792762329c773d15d0b68b4d72e6a288fd17b748ff5c8da7be"
     },
     "dataList[id=122404].desc": {
-      "pl": "HP tej jednostki nie spada poniżej 1, gdy nie ma [HelplessTear]\nna koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [HelplessTear], przywraca HP do maksimum",
+      "pl": "Bez efektu [HelplessTear] HP nie spada poniżej 1.\nJeśli na koniec tury bez efektu [HelplessTear] HP wynosi 1, odzyskuje pełne HP",
       "kr_sha256": "8864d0ebcff5522b5e5f599190c7bbb8b620393986bdcbab8213247c85eb45c8",
-      "en_sha256": "84fcf989f5a6340bd9398cb9bd0407239765cbdb11d5df05d5b703bb8d4d8b1a",
-      "origin": "ai"
+      "en_sha256": "84fcf989f5a6340bd9398cb9bd0407239765cbdb11d5df05d5b703bb8d4d8b1a"
     },
     "dataList[id=122404].name": {
       "pl": "Odpoczynek",
@@ -133,10 +121,9 @@
       "en_sha256": "1d34a7ba955f926f8fd7245ba5d34adeeb03998da958eec9f15777005fa2aeb6"
     },
     "dataList[id=122405].desc": {
-      "pl": "jeżeli miecz z [HelplessTear] osiągnie 0 HP, wbija się w Rycerza Rozpaczy[TabExplain], po czym w następnej turze przenosi swoją odporność „Zabójcza\" na 1 inny losowy Miecz",
+      "pl": "Gdy HP miecza z efektem [HelplessTear] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz",
       "kr_sha256": "1b3208d3ec99145fabc063206c3dd019c896efaf831e9306591624b639e65236",
-      "en_sha256": "e4fb8b6cb61077a06fc1f74dacf1492acbc7c03e2b95031ed02f3f9406d9649f",
-      "origin": "ai"
+      "en_sha256": "e4fb8b6cb61077a06fc1f74dacf1492acbc7c03e2b95031ed02f3f9406d9649f"
     },
     "dataList[id=122405].name": {
       "pl": "Miecz przebijający rozpacz",

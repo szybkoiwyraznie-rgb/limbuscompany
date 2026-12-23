@@ -16,24 +16,24 @@
 
 ## Katalog E.G.O
 
-| Karta                 | Podtytuł                         |
-| --------------------- | -------------------------------- |
-| Gałąź Drzewa Poznania | Podstawowy Sprzęt E.G.O Sinclair |
-| Nadchodzący Dzień     | Wyłączny Sprzęt E.G.O Sinclair   |
-| Dożywotni Gulasz      | Wyłączny Sprzęt E.G.O Sinclair   |
-| Latarnia              | Wyłączny Sprzęt E.G.O Sinclair   |
-| 9:2                   | Wyłączny Sprzęt E.G.O Sinclair   |
-| Głuche Zawodzenie     | Wyłączny Sprzęt E.G.O Sinclair   |
-| Gwóźdź Klątwy         | Wyłączny Sprzęt E.G.O Sinclair   |
-| Łzy Skażonej Krwi     | Wyłączny Sprzęt E.G.O Sinclair   |
-| Harmony               | Wyłączny Sprzęt E.G.O Sinclair   |
+| Karta                 | Podtytuł               |
+| --------------------- | ---------------------- |
+| Gałąź Drzewa Poznania | Bazowe E.G.O: Sinclair |
+| Nadchodzący Dzień     | E.G.O: Sinclair        |
+| Dożywotni Gulasz      | E.G.O: Sinclair        |
+| Latarnia              | E.G.O: Sinclair        |
+| 9:2                   | E.G.O: Sinclair        |
+| Głuche Zawodzenie     | E.G.O: Sinclair        |
+| Gwóźdź Klątwy         | E.G.O: Sinclair        |
+| Łzy Skażonej Krwi     | E.G.O: Sinclair        |
+| Harmony               | E.G.O: Sinclair        |
 
 ## Karty
 
 ### Gałąź Drzewa Poznania
 ZAYIN · Standard
 
-*Podstawowy Sprzęt E.G.O Sinclair*
+*Bazowe E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -41,30 +41,30 @@ ZAYIN · Standard
 
 #### Przebudzenie: Gałąź Drzewa Poznania
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Slash |         10 |        +15 |      1 |           +3 |    1 |
-|          3 | Obżar. | Slash |         14 |        +15 |      1 |           +3 |    1 |
+| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Slash |         10 |        +15 |      1 |           +3 |    1 |
+|          3 | Obżarstwo | Slash |         14 |        +15 |      1 |           +3 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] nakłada 6 [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] traci 10 SP
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 6  
+Moneta 1: [Przy trafieniu] Traci 10 pkt Poczytalności
 
-*Od ulepszenia 3:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozerwanie]  
-Moneta 1: [Trafienie Awersem] traci 10 SP  
-Moneta 1: [Trafienie Rewersem] odzyskuje 10 SP
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 12  
+Moneta 1: [Przy trafieniu orłem] Traci 10 pkt Poczytalności  
+Moneta 1: [Przy trafieniu reszką] Odzyskuje 10 pkt Poczytalności
 
-*Od ulepszenia 4:* Moneta 1: [Trafienie Awersem] nakłada 12 [Rozerwanie]  
-Moneta 1: [Trafienie Awersem] traci 10 SP. następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona]
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 12  
+Moneta 1: [Przy trafieniu orłem] Traci 10 Poczytalności. Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Przy trafieniu reszką] Odzyskuje 10 pkt Poczytalności. Zyskuje na następną turę: Ochrona 1
 
 #### Pasywka: Niestabilność
 
-przy trafieniu Monetą inną stroną niż poprzednia Moneta tej samej Umiejętności, traci 5 SP i w tej turze zyskuje 1 [Wzrost Obrażeń] (maks. 3 razy na turę)
+Jeśli przy trafieniu moneta pokaże inną stronę niż poprzednia w tej umiejętności: Poczytalność -5, w tej turze zyskuje Wzrost Obrażeń 1 (maks. 3 razy na turę)
 
 ### Nadchodzący Dzień
 TETH · Kalendarz Zagłady · Season 1: Orientation
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -78,16 +78,16 @@ TETH · Kalendarz Zagłady · Season 1: Orientation
 |          1 | Gniew  | Hit |         24 |         −8 |      1 |           +1 |    1 |
 |          3 | Gniew  | Hit |         28 |         −8 |      1 |           +1 |    1 |
 
-*Od ulepszenia 1:* przy HP celu niższym niż 25%, zadaje +10% obrażeń  
-Moneta 1: [Przy Zabiciu] odzyskuje HP równe 10% Maks. HP dla wszystkich sojuszników
+*Od ulepszenia 1:* Obrażenia +10%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Po zabiciu wroga] Każdy sojusznik odzyskuje HP równe 10% swoich maks. HP
 
-*Od ulepszenia 3:* przy HP celu niższym niż 25%, zadaje +20% obrażeń  
-Moneta 1: [Przy Zabiciu] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Zabiciu] odzyskuje HP równe 15% Maks. HP dla wszystkich sojuszników
+*Od ulepszenia 3:* Obrażenia +20%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Po zabiciu wroga] Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Po zabiciu wroga] Każdy sojusznik odzyskuje HP równe 15% swoich maks. HP
 
-*Od ulepszenia 4:* przy HP celu niższym niż 25%, zadaje +40% obrażeń  
-Moneta 1: [Przy Zabiciu] następnej tury zyskuje 1 [Wzrost Mocy Ataku]  
-Moneta 1: [Przy Zabiciu] odzyskuje HP równe 15% Maks. HP dla wszystkich sojuszników
+*Od ulepszenia 4:* Obrażenia +40%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Po zabiciu wroga] Zyskuje na następną turę: Wzrost Mocy Ataku 1  
+Moneta 1: [Po zabiciu wroga] Każdy sojusznik odzyskuje HP równe 15% swoich maks. HP
 
 #### Erozja: Nadchodzący Dzień
 
@@ -96,31 +96,31 @@ Moneta 1: [Przy Zabiciu] odzyskuje HP równe 15% Maks. HP dla wszystkich sojuszn
 |          1 | Gniew  | Hit |         24 |         −8 |      1 |           +1 |    1 |
 |          3 | Gniew  | Hit |         28 |         −8 |      1 |           +1 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-przy HP celu niższym niż 25%, +15% obrażeń  
-Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]
+Obrażenia +15%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Krwawienie 10
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-przy HP celu niższym niż 25%, +25% obrażeń  
-Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]  
-Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
+Obrażenia +25%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Krwawienie 10  
+Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Wzrost Mocy Ataku 3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-przy HP celu niższym niż 25%, +50% obrażeń  
-Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]  
-Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
+Obrażenia +50%, gdy HP celu jest poniżej 25%  
+Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Krwawienie 10  
+Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Wzrost Mocy Ataku 3
 
 #### Pasywka: Żywa ofiara
 
-po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O odpowiadających Grzechowi tej Umiejętności.
+Po zabiciu wroga umiejętnością ataku lub Kontrą zyskuje 5 zasobów E.G.O typu tej umiejętności
 
 ### Dożywotni Gulasz
-TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]
+TETH · Basilisoup · Season 1: Orientation [Hell’s Chicken]
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -136,37 +136,37 @@ TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]
 |          4 | Żądza  | Hit |         18 |         −8 |      1 |           −2 |    7 |
 |          5 | Żądza  | Hit |         24 |         −8 |      1 |           −2 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje cel z najniższym HP  
-jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
-Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 5% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech]
+Obrażenia zadawane sojusznikowi to zawsze 0  
+Moneta 1: [Przy trafieniu orłem] Sojuszniczy cel odzyskuje HP równe 5% maks. HP tej jednostki  
+Moneta 1: [Przy trafieniu reszką] Nakłada: Oparzenie 7. Na sojusznika nakłada na następną turę: Przyspieszenie 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje cel z najniższym HP  
-jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
-Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 10% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
+Obrażenia zadawane sojusznikowi to zawsze 0  
+Moneta 1: [Przy trafieniu orłem] Sojuszniczy cel odzyskuje HP równe 10% maks. HP tej jednostki  
+Moneta 1: [Przy trafieniu reszką] Nakłada: Oparzenie 7. Na sojusznika nakłada na następną turę: Przyrost Zasobów E.G.O + 1, Przyspieszenie 2
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje cel z najniższym HP  
-jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń  
-Moneta 1: [Trafienie Awersem] jeżeli celem jest sojusznik, leczy HP celu o 10% Maks. HP tej jednostki  
-Moneta 1: [Trafienie Rewersem] nakłada 7 Oparzenia; jeżeli celem jest sojusznik, następnej tury nakłada 2 [Pośpiech] i 1 Wzmocnienia Zasobów E.G.O
+Obrażenia zadawane sojusznikowi to zawsze 0  
+Moneta 1: [Przy trafieniu orłem] Sojuszniczy cel odzyskuje HP równe 10% maks. HP tej jednostki  
+Moneta 1: [Przy trafieniu reszką] Nakłada: Oparzenie 7. Na sojusznika nakłada na następną turę: Przyrost Zasobów E.G.O + 1, Przyspieszenie 2
 
-*Od ulepszenia 5:* [Bez Rozróżnienia]  
-Atakuje cel z najniższym aktualnym HP  
-wymagany zasób E.G.O Obżarstwa do użycia tej Umiejętności wynosi 0  
-jeżeli celem jest sojusznik, zadaje zawsze 0 obrażeń i nie uruchamia Umiejętności Obrony (wliczając Umiejętności Obrony zdolne do Starcia)  
-[Przegrane Starcie] Moc Bazowa -8  
-[Koniec Ataku] jeżeli ta Umiejętność trafiła sojusznika, odzyskuje SP równe liczbie sojuszników wskazanych celami tej Umiejętności  
-[Koniec Ataku] odzyskuje HP równe (5 x liczba sojuszników wskazanych celami tej Umiejętności)% Maks. HP tej jednostki (min. 5%, maks. 20%)  
-[Koniec Ataku] następnej tury zyskuje 1 [Zysk Zasobów E.G.O +] i 2 [Pośpiech]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] jeżeli celem jest sojusznik,  
-Moneta 1: - leczy HP celu równe (5 x liczba sojuszników wskazanych celami tej Umiejętności)% Maks. HP tej jednostki (maks. 20%)  
-Moneta 1: - następnej tury nakłada 1 [Zysk Zasobów E.G.O +] i 2 [Pośpiech]  
-Moneta 1: [Trafienie Rewersem] nakłada 7 [Oparzenie]
+*Od ulepszenia 5:* [Na oślep]  
+Atakuje cel z obecnie najniższym HP  
+Koszt zasobów E.G.O Obżarstwa tej umiejętności zmienia się na 0  
+Sojusznik zawsze otrzymuje 0 obrażeń i nie używa umiejętności obronnych (także podejmujących starcie)  
+[Po przegranym starciu] Moc bazowa -8  
+[Po ataku] Po trafieniu sojusznika odzyskuje Poczytalność równą liczbie sojuszników wskazanych jako cel  
+[Po ataku] Odzyskuje HP równe (5 x liczba wskazanych sojuszników)% maks. HP (min. 5%, maks. 20%)  
+[Po ataku] Zyskuje na następną turę: [Przyrost Zasobów E.G.O +] 1, [Przyspieszenie] 2  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Jeśli cel to sojusznik,  
+Moneta 1: - Cel odzyskuje HP: (5 x liczba wskazanych sojuszników)% maks. HP tej jednostki (maks. 20%)  
+Moneta 1: - Nakłada na następną turę: [Przyrost Zasobów E.G.O +] 1, [Przyspieszenie] 2  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Oparzenie] 7
 
 #### Erozja: Dożywotni Gulasz
 
@@ -176,59 +176,59 @@ Moneta 1: [Trafienie Rewersem] nakłada 7 [Oparzenie]
 |          3 | Żądza  | Hit |         24 |        −12 |      1 |           +1 |    3 |
 |          5 | Żądza  | Hit |         28 |        −12 |      1 |           +1 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje cel z najniższym HP  
   
-[Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 10%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
+[Przed atakiem] Zużywa 3 losowe zasoby E.G.O: obrażenia +10%  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie (licznik +2)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje cel z najniższym HP  
   
-[Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 20%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
+[Przed atakiem] Zużywa 3 losowe zasoby E.G.O: obrażenia +20%  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie (licznik +2)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje cel z najniższym HP  
   
-[Przed Atakiem] zużywa 3 losowe zasoby E.G.O, by zwiększyć obrażenia o 30%  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika Oparzenia
+[Przed atakiem] Zużywa 3 losowe zasoby E.G.O: obrażenia +30%  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie (licznik +2)
 
-*Od ulepszenia 5:* [Bez Rozróżnienia]  
-Atakuje cel z najniższym aktualnym HP  
-wymagany zasób E.G.O Obżarstwa do użycia tej Umiejętności wynosi 0  
-[Przegrane Starcie] Moc Bazowa -12  
-[Przed Atakiem] zadaje +15% obrażeń za każde 4 (suma Siły [Oparzenie] wszystkich celów ataku) (maks. 60%)  
-[Przed Atakiem] zużywa maks. 3 najbardziej posiadanych zasobów E.G.O i zadaje +10% obrażeń za każdy 1 zużyty zasób E.G.O (maks. 30%)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] [Oparzenie] 2 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Oparzenie]  
-Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
+*Od ulepszenia 5:* [Na oślep]  
+Atakuje cel z obecnie najniższym HP  
+Koszt zasobów E.G.O Obżarstwa tej umiejętności zmienia się na 0  
+[Po przegranym starciu] Moc bazowa -12  
+[Przed atakiem] Obrażenia +15% za każde 4 pkt sumy mocy [Oparzenie] wszystkich celów ataku (maks. 60%)  
+[Przed atakiem] Zużywa do 3 zasobów E.G.O, których ma najwięcej; obrażenia +10% za każdy zużyty (maks. 30%)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
+Moneta 1: [Przy trafieniu całą monetą] Jeśli umiejętność zużyła zasoby E.G.O: obrażenia typu Żądza równe 50% obrażeń końcowych tej monety
 
 #### Pasywka: Wytrysk gulaszu
 
-przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 Oparzenia
+Po trafieniu reszką, gdy cel to wróg, nakłada: Oparzenie 1
 
 #### Pasywka: Wytrysk gulaszu (wersja rozszerzona)
 
-*Skrót: przy trafieniu Reszką nakłada [Oparzenie] na cel. odzyskuje lub traci SP; albo zadaje więcej obrażeń*
+*Skrót: Po trafieniu reszką nakłada [Oparzenie], zmienia Poczytalność lub zwiększa obrażenia*
 
-przy trafieniu Reszką, jeżeli celem jest wróg, nakłada 1 [Oparzenie]  
+Po trafieniu reszką, gdy cel to wróg, nakłada: [Oparzenie] 1  
   
-przy użyciu Podstawowych Umiejętności Ataku nakładających Siłę lub Licznik [Oparzenie] na wrogów,  
+Przy bazowej umiejętności ataku nakładającej moc lub licznik efektu [Oparzenie]  
   
-- dla Umiejętności z Monetą Plus:  
-· przy SP niższym niż 40 odzyskuje 4 SP  
-· przy SP 40 lub wyższym zadaje +10% obrażeń  
+- Moneta dodatnia  
+· Poczytalność poniżej 40: odzyskuje 4 pkt Poczytalności  
+· Poczytalność 40 lub więcej: obrażenia +10%  
   
-- dla Umiejętności z Monetą Minus:  
-· przy SP wyższym niż -25 traci 4 SP (ten efekt nie obniża SP tej jednostki poniżej -40)  
-· przy SP -25 lub niższym zadaje +10% obrażeń
+- Moneta ujemna  
+· Poczytalność powyżej -25: traci 4 pkt (nie spadnie przez to poniżej -40)  
+· Poczytalność -25 lub mniej: obrażenia +10%
 
 ### Latarnia
 HE · Wróżkowa Latarnia · Standard
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -237,54 +237,54 @@ HE · Wróżkowa Latarnia · Standard
 
 #### Przebudzenie: Latarnia
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Slash |         18 |         +6 |      1 |           −2 |    3 |
+| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Slash |         18 |         +6 |      1 |           −2 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania  
-Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 10% Maks. HP.
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 3  
+Moneta 1: [Przy trafieniu] 2 sojuszników z najniższym procentem HP odzyskuje 10% maks. HP.
 
-*Od ulepszenia 3:* [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +1  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Rozerwania  
-Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 12% Maks. HP.
+*Od ulepszenia 3:* [Przed atakiem] Jeśli własne HP jest poniżej 50%: waga ataku +1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 3  
+Moneta 1: [Przy trafieniu] 2 sojuszników z najniższym procentem HP odzyskuje 12% maks. HP.
 
-*Od ulepszenia 4:* [Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] Nakłada 3 Rozerwania  
-Moneta 1: [Przy Trafieniu] leczy 2 sojuszników z najniższym aktualnym procentem HP o 15% Maks. HP.
+*Od ulepszenia 4:* [Przed atakiem] Jeśli własne HP jest poniżej 50%: waga ataku +2  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 3  
+Moneta 1: [Przy trafieniu] 2 sojuszników z najniższym procentem HP odzyskuje 15% maks. HP.
 
 #### Erozja: Latarnia
 
-| Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Slash |         30 |        −12 |      1 |           +1 |    3 |
+| Ulepszenie | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Slash |         30 |        −12 |      1 |           +1 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje cel z najwyższym HP  
-Moneta 1: [Trafienie Rewersem] nakłada +2 Licznika [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń
+Moneta 1: [Przy trafieniu reszką] Nakłada: Rozerwanie (licznik +2)  
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 30% zadanych obrażeń
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje cel z najwyższym HP  
-[Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +1  
-Moneta 1: [Trafienie Rewersem] nakłada +3 Licznika [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Poziomu Obrony]  
-Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
+[Przed atakiem] Jeśli własne HP jest poniżej 50%: waga ataku +1  
+Moneta 1: [Przy trafieniu reszką] Nakłada: Rozerwanie (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Obrony 3  
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje cel z najwyższym HP  
-[Przed Atakiem] przy własnym HP niższym niż 50%, Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] Zwiększa Licznik Rozerwania o 3  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]  
-Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
+[Przed atakiem] Jeśli własne HP jest poniżej 50%: waga ataku +2  
+Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Obrony 5  
+Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
 #### Pasywka: Wróżkowa przynęta
 
-po pokonaniu wroga atakującego tę jednostkę jako cel główny, na początku walki leczy HP o (3 + (Rezonans Absolutny Obżarstwa))% Maks. HP
+Po zabiciu na początku walki celu, którego główny cel to ta jednostka, odzyskuje HP równe (3 + pełny rezonans Obżarstwa)% maks. HP
 
 ### 9:2
 HE · Prorok ze Skóry · Season 3: Bon Voyage
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -297,18 +297,18 @@ HE · Prorok ze Skóry · Season 3: Bon Voyage
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Hit |         26 |        −10 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 4  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4
 
-*Od ulepszenia 3:* [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
+*Od ulepszenia 3:* [Przed atakiem] Jeśli (rezonans Żądzy) wynosi co najmniej 4: waga ataku +1  
+Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 4  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4
 
-*Od ulepszenia 4:* [Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-[Przed Atakiem] przy 4+ (najwyższym Rezonansie Absolutnym Żądzy) dodatkowo Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 4 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 1 Redukcji Mocy Ataku i 1 Redukcji Mocy Obrony
+*Od ulepszenia 4:* [Przed atakiem] Przy rezonansie Żądzy 4+: waga ataku +1  
+[Przed atakiem] Przy najwyższym pełnym rezonansie Żądzy 4+: jeszcze +1  
+Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 4  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu reszką] Jeśli [Oparzenie] celu to co najmniej 10, nakłada na następną turę: Spadek Mocy Ataku 1, Spadek Mocy Obrony 1
 
 #### Erozja: 9:2
 
@@ -316,36 +316,36 @@ Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury n
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Hit |         33 |        −16 |      1 |           +0 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
+Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 6  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 1 Kruchości Żądzy
+[Przed atakiem] Jeśli (rezonans Żądzy) wynosi co najmniej 4: waga ataku +1  
+Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 6  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu reszką] Jeśli [Oparzenie] celu to co najmniej 10, nakłada na następną turę: Podatność na Żądzę 1
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy 4+ (Rezonansie Żądzy) Waga Ataku +1  
-[Przed Atakiem] przy 4+ (najwyższym Rezonansie Absolutnym Żądzy) dodatkowo Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] jeżeli cel nie ma [Oparzenie], nakłada 6 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 2 Kruchości Żądzy
+[Przed atakiem] Przy rezonansie Żądzy 4+: waga ataku +1  
+[Przed atakiem] Przy najwyższym pełnym rezonansie Żądzy 4+: jeszcze +1  
+Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparzenie 6  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu reszką] Jeśli [Oparzenie] celu to co najmniej 10, nakłada na następną turę: Podatność na Żądzę 2
 
 #### Pasywka: Proroctwo zguby
 
-przy trafieniu Orłem Umiejętnością Żądzy, zadaje 4 obrażeń SP sobie i celowi.  
-(nie działa wobec celów będących jednostkami bez SP)  
-po pokonaniu wroga Umiejętnością Żądzy, zyskuje 5 zasobów E.G.O Żądzy
+Trafienie orłem umiejętnością typu Żądza zadaje 4 pkt obrażeń Poczytalności tej jednostce i celowi.  
+(Cele bez Poczytalności nie otrzymują tych obrażeń)  
+Po zabiciu umiejętnością typu Żądza zyskuje 5 zasobów E.G.O Żądzy
 
 ### Głuche Zawodzenie
 ZAYIN · Zapłakana Ropucha · Standard
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -357,21 +357,21 @@ ZAYIN · Zapłakana Ropucha · Standard
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Hit |         16 |         +8 |      1 |           −2 |    1 |
 
-*Od ulepszenia 1:* [Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
-Moneta 1: [Koniec Ataku] nakłada Tarczę równą 10% Maks. HP tej jednostki na siebie i 1 sojusznika z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka]  
-Moneta 1: - przy najwyższym Rezonansie 4+ nakłada na 1 dodatkowego sojusznika  
-Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+*Od ulepszenia 1:* [Przed atakiem] Jeśli najwyższy rezonans to co najmniej 4: waga ataku +1  
+Moneta 1: [Po ataku] Ta jednostka i 1 sojusznik z najmniejszym HP zyskują Tarczę równą 10% maks. HP tej jednostki i efekt: [Bulgoczący Bąbel] 2  
+Moneta 1: - Przy najwyższym rezonansie 4 lub wyższym: liczba obdarowanych +1  
+Moneta 1: - Jeśli cel ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-Moneta 1: [Koniec Ataku] nakłada Tarczę równą 14% Maks. HP tej jednostki na siebie i 1+(najwyższy Rezonans - 2) sojuszników z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka] (maks. liczba innych sojuszników zyskujących [Pękająca Bańka]: 3)  
-Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+*Od ulepszenia 3:* [Przed atakiem] Waga ataku +(najwyższy rezonans - 2) (maks. 2)  
+Moneta 1: [Po ataku] Ta jednostka i sojusznicy z najmniejszym HP w liczbie 1+(najwyższy rezonans-2) zyskują Tarczę równą 14% maks. HP tej jednostki i efekt: [Bulgoczący Bąbel] 2 (maks. liczba bez tej jednostki: 3)  
+Moneta 1: - Jeśli cel ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-Moneta 1: [Koniec Ataku] nakłada Tarczę równą 20% Maks. HP tej jednostki na siebie i 1+(najwyższy Rezonans - 2) sojuszników z najniższym aktualnym HP oraz nakłada 2 [Pękająca Bańka] (maks. liczba innych sojuszników zyskujących [Pękająca Bańka]: 3)  
-Moneta 1: - jeżeli wskazana jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+*Od ulepszenia 4:* [Przed atakiem] Waga ataku +(najwyższy rezonans - 2) (maks. 2)  
+Moneta 1: [Po ataku] Ta jednostka i sojusznicy z najmniejszym HP w liczbie 1+(najwyższy rezonans-2) zyskują Tarczę równą 20% maks. HP tej jednostki i efekt: [Bulgoczący Bąbel] 2 (maks. liczba bez tej jednostki: 3)  
+Moneta 1: - Jeśli cel ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3
 
 #### Erozja: Głuche Zawodzenie
 
@@ -379,43 +379,43 @@ Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe
 | ---------: | ------------- | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Przygnębienie | Hit |         24 |         −8 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] przy najwyższym Rezonansie 4+ Waga Ataku +1  
-[Przed Atakiem] następnej tury zyskuje 5 [Wartość Prowokacji] na tym Slocie Umiejętności  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]  
-Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (15 + najwyższy Rezonans x 2.5)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 25%)  
-Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „zyskuje 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+[Przed atakiem] Jeśli najwyższy rezonans to co najmniej 4: waga ataku +1  
+[Przed atakiem] W następnej turze [Prowokacja] tego slotu +5  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2  
+Moneta 1: [Po ataku] Zyskuje Tarczę równą (15 + najwyższy rezonans x 2,5)% maks. HP i efekt: [Bulgoczący Bąbel] 2. (maks. 25%)  
+Moneta 1: - Jeśli ta jednostka ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-[Przed Atakiem] następnej tury zyskuje 10 [Wartość Prowokacji] na tym Slocie Umiejętności  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]  
-Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (18 + najwyższy Rezonans x 3)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 30%)  
-Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"
+[Przed atakiem] Waga ataku +(najwyższy rezonans - 2) (maks. 2)  
+[Przed atakiem] W nast. turze [Prowokacja] slotu +10  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2  
+Moneta 1: [Po ataku] Tarcza: (18 + najwyższy rezonans x 3)% maks. HP oraz [Bulgoczący Bąbel] 2. (maks. 30%)  
+Moneta 1: - Jeśli ta jednostka ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje (najwyższy Rezonans - 2) Wagi Ataku (maks. 2)  
-[Przed Atakiem] następnej tury zyskuje 10 [Wartość Prowokacji] na tym Slocie Umiejętności  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie] i 3 Licznika [Zatonięcie]  
-Moneta 1: [Koniec Ataku] nakłada na siebie Tarczę równą (20 + najwyższy Rezonans x 5)% Maks. HP tej jednostki i zyskuje 2 [Pękająca Bańka]. (maks. 40%)  
-Moneta 1: - jeżeli ta jednostka ma już [Pękająca Bańka], zmienia wartość [Pękająca Bańka] na 2  
-Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [Pękająca Bańka]" i „zmienia wartość [Pękająca Bańka] na 3"  
-Moneta 1: - przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
+[Przed atakiem] Waga ataku +(najwyższy rezonans - 2) (maks. 2)  
+[Przed atakiem] W następnej turze [Prowokacja] tego slotu +10  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2, [Zatonięcie] (licznik +3)  
+Moneta 1: [Po ataku] Tarcza: (20 + najwyższy rezonans x 5)% maks. HP oraz [Bulgoczący Bąbel] 2. (maks. 40%)  
+Moneta 1: - Jeśli ta jednostka ma już [Bulgoczący Bąbel]: wartość [Bulgoczący Bąbel] zmienia się na 2  
+Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3  
+Moneta 1: - Przy rezonansie Przygnębienia 4 lub wyższym zyskuje dodatkowo Tarczę równą 10% maks. HP
 
 #### Pasywka: Film łzowy
 
-na początku tury, gdy na tej jednostce działa Tarcza, zyskuje 1 [Ochrona]  
-gdy na tej jednostce działa [Pękająca Bańka], dodatkowo zyskuje 1 [Ochrona]
+Jeśli na początku tury ma Tarczę, zyskuje: [Ochrona] 1  
+Jeśli ma efekt [Bulgoczący Bąbel], zyskuje dodatkowo: [Ochrona] 1
 
 ### Gwóźdź Klątwy
 TETH · Obolały Miś · Season 5: Oblivion
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -429,28 +429,28 @@ TETH · Obolały Miś · Season 5: Oblivion
 |          1 | Zazdrość | Penetrate |          7 |         +6 |      2 |           +0 |    1 |
 |          4 | Zazdrość | Penetrate |          9 |         +6 |      2 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Awersem] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Klątwa]  
-- dodatkowo nakłada 1 [Klątwa] za każde 3 negatywnych efektów na celu innych niż [Klątwa] i [Gwóźdź] (maks. 2)  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Gwóźdź]
+*Od ulepszenia 1:* [Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, po czym [Klątwa] -2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 2  
+- Za każde 3 negatywne efekty celu (poza [Klątwa] i [Gwoździe]) dodatkowo: [Klątwa] 1 (maks. 2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 2
 
-*Od ulepszenia 3:* [Przed Atakiem] przy Rezonansie Zazdrości 4+ (wliczając tę Umiejętność), Waga Ataku +1  
-[Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Awersem] nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Klątwa]  
-- dodatkowo nakłada 1 [Klątwa] za każde 3 negatywnych efektów na celu innych niż [Klątwa] i [Gwóźdź] (maks. 2)  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Gwóźdź]  
-Moneta 2: [Trafienie Awersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)
+*Od ulepszenia 3:* [Przed atakiem] Przy rezonansie Zazdrości 4 lub wyższym (z nią): waga ataku +1  
+[Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, po czym [Klątwa] -2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 2  
+- Za każde 3 negatywne efekty celu (poza [Klątwa] i [Gwoździe]) dodatkowo: [Klątwa] 1 (maks. 2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 3  
+Moneta 2: [Przy trafieniu orłem] Nakłada na następną turę: [Spętanie] 2 (1 raz na turę)
 
-*Od ulepszenia 4:* [Przed Atakiem] za każde 3 Rezonansu Zazdrości (wliczając tę Umiejętność), Waga Ataku +1 (maks. 2)  
-[Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Awersem] nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Klątwa]  
-- dodatkowo nakłada 1 [Klątwa] za każde 2 negatywnych efektów na celu innych niż [Klątwa] i [Gwóźdź] (maks. 2)  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Gwóźdź]  
-Moneta 2: [Przy Trafieniu] jeżeli cel ma 4+ [Klątwa], nakłada 1 [Spadek Mocy Starcia] (1 raz na turę)  
-Moneta 2: [Trafienie Awersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)
+*Od ulepszenia 4:* [Przed atakiem] Waga ataku +1 za każde 3 pkt rezonansu z tą umiejętnością (maks. 2)  
+[Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, po czym [Klątwa] -2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 2  
+- Za każde 2 negatywne efekty celu (poza [Klątwa] i [Gwoździe]) dodatkowo: [Klątwa] 1 (maks. 2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 3  
+Moneta 2: [Przy trafieniu] Przy [Klątwa] celu 4+, nakłada: [Spadek Siły Starcia] 1 (1 raz na turę)  
+Moneta 2: [Przy trafieniu orłem] Nakłada na następną turę: [Spętanie] 2 (1 raz na turę)
 
 #### Erozja: Gwóźdź Klątwy
 
@@ -459,136 +459,136 @@ Moneta 2: [Trafienie Awersem] następnej tury nakłada 2 [Spętanie] (1 raz na t
 |          1 | Zazdrość | Penetrate |         22 |         −6 |      2 |           +2 |    3 |
 |          4 | Zazdrość | Penetrate |         25 |         −6 |      2 |           +2 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Rewersem] nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Klątwa]  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Gwóźdź]
+[Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, po czym [Klątwa] -2  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Rewersem] nakłada 3 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Klątwa]  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Gwóźdź]  
-Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)
+[Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, potem [Klątwa] -2  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 3  
+Moneta 2: [Przy trafieniu reszką] Nakłada na następną turę: [Spętanie] 2 (1 raz na turę)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] jeżeli cel ma [Klątwa], natychmiast uruchamia jego efekt 2 razy i zmniejsza [Klątwa] o 2  
-Moneta 1: [Trafienie Rewersem] nakłada 3 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Klątwa]  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Gwóźdź]  
-Moneta 2: [Przy Trafieniu] przy Rezonansie Zazdrości 4+ (wliczając tę Umiejętność), nakłada 1 [Spadek Mocy Starcia] (1 raz na turę)  
-Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na turę)  
-Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony] (1 raz na turę)
+[Po ataku] Jeśli cel ma efekt [Klątwa]: natychmiast wywołuje go 2 razy, potem [Klątwa] -2  
+Moneta 1: [Przy trafieniu reszką] Nakłada: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Gwoździe] 3  
+Moneta 2: [Przy trafieniu] Przy rezonansie Zazdrości 4+ (z nią) nakłada: [Spadek Siły Starcia] 1 (1 raz na turę)  
+Moneta 2: [Przy trafieniu reszką] Nakłada na następną turę: [Spętanie] 2 (1 raz na turę)  
+Moneta 2: [Przy trafieniu reszką] Nakłada na następną turę: [Spadek Poziomu Obrony] 2 (1 raz na turę)
 
 #### Pasywka: Przywarta skóra
 
-Początek walki: jeżeli ta jednostka ma nałożony negatywny efekt, zyskuje 1 [Wzrost Mocy Starcia] i 1 [Wzrost Mocy Obrony]  
-- zyskuje 1 [Ochrona] za każde 3 negatywnych efektów na sobie (maks. 2)
+Jeśli na początku walki ma negatywny efekt, zyskuje: [Wzrost Siły Starcia] 1, [Wzrost Mocy Obrony] 1  
+- Za każde 3 negatywne efekty na sobie zyskuje: [Ochrona] 1 (maks. 2)
 
 ### Łzy Skażonej Krwi
 WAW · Yinglong · Season 6: Zàng Huā Yín
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
 - **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
 - **Erozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
 
-#### Przebudzenie: Łzy Skażonej Krwi [汚血泣淚]
+#### Przebudzenie: Łzy Skażonej Krwi
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Penetrate |          8 |         +6 |      2 |           +0 |    5 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Penetrate |          8 |         +6 |      2 |           +0 |    5 |
 
-*Od ulepszenia 1:* [Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+*Od ulepszenia 1:* [Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa) (maks. 5)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-*Od ulepszenia 3:* przy 6+ [Igła Pogrzebania Kwiatów [埋花針]] Moc Monety +1  
-[Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+*Od ulepszenia 3:* Jeśli [Szpila Grzebiąca Kwiaty] na sobie to co najmniej 6: moc monety +1  
+[Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa) (maks. 5)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 3  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-*Od ulepszenia 4:* Moc Monety +1 za każde 6 [Igła Pogrzebania Kwiatów [埋花針]] na tej jednostce (maks. 3)  
-[Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje tyle [Igła Pogrzebania Kwiatów [埋花針]], ile wynosi Rezonans Obżarstwa (maks. 5)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
-Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+*Od ulepszenia 4:* Moc monety +1 za każde 6 pkt efektu [Szpila Grzebiąca Kwiaty] na sobie (maks. 3)  
+[Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa) (maks. 5)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 2: Obrażenia +1% za każde 2% utraconego HP (maks. 40%)  
+Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 3  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-#### Erozja: Łzy Skażonej Krwi [汚血泣淚]
+#### Erozja: Łzy Skażonej Krwi
 
-| Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
-| ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
-|          1 | Obżar. | Penetrate |         20 |         −8 |      2 |           +2 |    7 |
+| Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
+| ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
+|          1 | Obżarstwo | Penetrate |         20 |         −8 |      2 |           +2 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+[Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa+4) (maks. 10)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-przy 10+ [Igła Pogrzebania Kwiatów [埋花針]] Moc Bazowa +1  
-[Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+Jeśli [Szpila Grzebiąca Kwiaty] na sobie to co najmniej 10: moc bazowa +1  
+[Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa+4) (maks. 10)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moc Bazowa +1 za każde 10 [Igła Pogrzebania Kwiatów [埋花針]] na tej jednostce (maks. 2)  
-[Początek Walki] zyskuje [Zakaz [不許]]  
-[Przed Atakiem] zyskuje (Rezonans Obżarstwa + 4) [Igła Pogrzebania Kwiatów [埋花針]] (maks. 10)  
-[Przed Atakiem] otrzymuje (posiadane [Igła Pogrzebania Kwiatów [埋花針]] x 2) obrażeń HP  
-- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP  
-Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]  
-Moneta 2: zadaje +1% obrażeń za każde 2% brakującego HP (maks. 40%)  
-Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
-Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
+Moc bazowa +1 za każde 10 pkt efektu [Szpila Grzebiąca Kwiaty] na sobie (maks. 2)  
+[Na początku walki] Zyskuje: [Odmowa]  
+[Przed atakiem] Zyskuje: [Szpila Grzebiąca Kwiaty] (rezonans Obżarstwa+4) (maks. 10)  
+[Przed atakiem] Otrzymuje obrażenia HP równe ([Szpila Grzebiąca Kwiaty] x 2)  
+- Jeśli HP spadnie tak do progu przełamania, przełamanie nie następuje, a progi powyżej obecnego HP znikają  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3  
+Moneta 2: Obrażenia +1% za każde 2% utraconego HP (maks. 40%)  
+Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
+Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-#### Pasywka: Płacz łzami [泣淚]
+#### Pasywka: Ronienie łez
 
-- na koniec tury, jeżeli ta jednostka miała negatywny efekt albo straciła HP lub SP, odzyskuje 5 SP.  
-- jeżeli ta jednostka lub sojusznik został pokonany, następnej tury nakłada 1 [Wrażliwość] na wszystkich wrogów (maks. 1 raz na turę)
+- Jeśli na koniec tury ma w tej turze negatywny efekt lub spadło jej HP albo Poczytalność, odzyskuje 5 pkt Poczytalności.  
+- Po śmierci sojusznika lub własnej nakłada na następną turę na wszystkich wrogów: [Podatność] 1 (1 raz na turę)
 
 ### Harmony
 HE · Śpiewająca Maszyna · Walpurgisnacht - VIII
 
-*Wyłączny Sprzęt E.G.O Sinclair*
+*E.G.O: Sinclair*
 
 *Kwestie bojowe tej karty:*
 
@@ -606,50 +606,50 @@ HE · Śpiewająca Maszyna · Walpurgisnacht - VIII
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Slash |          6 |         +2 |      3 |           +2 |    3 |
 
-*Od ulepszenia 1:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 6)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 10%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
-[Koniec Ataku] odzyskuje 8 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
-[Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
+*Od ulepszenia 1:* Siła starcia +1 za każde 2 pkt sumy efektów [Krwawienie] i [Oparzenie] głównego celu (maks. 6)  
+Obrażenia rosną o procent utraconego HP (maks. 10%)  
+Obrażenia zadawane celom pobocznym -50%  
+[Po zabiciu celu] Wszyscy sojusznicy zyskują na następną turę: [Rytm] 2 (1 raz na umiejętność)  
+[Po ataku] (1 + najwyższy rezonans) innych sojuszników o najniższej Poczytalności odzyskuje 8 pkt (maks. 4)  
+[Po ataku] Przez 2 tury na koniec walki Poczytalność -8  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Przy trafieniu orłem] Jeśli własne HP to co najmniej 10%, otrzymuje 4~8 pkt obrażeń HP (1 raz na monetę)  
+- Potem ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] 1 losowy sojusznik zyskuje na następną turę: [Rytm] 1 (1 raz na monetę)
 
-*Od ulepszenia 3:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 8)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 15%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
-[Koniec Ataku] odzyskuje 10 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
-[Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
+*Od ulepszenia 3:* Siła starcia +1 za 2 pkt sumy [Krwawienie] i [Oparzenie] głównego celu (maks. 8)  
+Obrażenia rosną o % utraconego HP (maks. 15%)  
+Obrażenia dla celów pobocznych -50%  
+[Po zabiciu celu] Sojusznicy na nast. turę zyskują: [Rytm] 2 (1 raz na umiejętność)  
+[Po ataku] (1 + najwyższy rezonans) innych o najniższej Poczytalności: odzyskują 10 (maks. 4)  
+[Po ataku] Przez 2 tury na koniec walki Poczytalność -8  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Przy trafieniu orłem] Jeśli własne HP to co najmniej 10%, otrzymuje 4~8 pkt obrażeń HP (1 raz na monetę)  
+- Potem ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] Losowy sojusznik zyskuje na nast. turę: [Rytm] 1 ~ 2 (raz na monetę)
 
-*Od ulepszenia 4:* Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 10)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 20%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przy Zabiciu Celu] wszyscy sojusznicy następnej tury zyskują 2 [Rytm] (1 raz na Umiejętność)  
-[Koniec Ataku] odzyskuje 12 SP dla (1 + najwyższy Rezonans) sojuszników z najniższym SP innych niż ta jednostka (maks. 4 jednostki)  
-[Koniec Ataku] przez 2 tury traci 8 SP na koniec walki  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Trafienie Awersem] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
+*Od ulepszenia 4:* Siła starcia +1 za 2 pkt sumy [Krwawienie] i [Oparzenie] głównego celu (maks. 10)  
+Obrażenia rosną o % utraconego HP (maks. 20%)  
+Obrażenia dla celów pobocznych -50%  
+[Po zabiciu celu] Sojusznicy na nast. turę zyskują: [Rytm] 2 (1 raz na umiejętność)  
+[Po ataku] (1 + najwyższy rezonans) innych o najniższej Poczytalności: odzyskują 12 (maks. 4)  
+[Po ataku] Przez 2 tury na koniec walki Poczytalność -8  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Przy trafieniu orłem] Jeśli własne HP to co najmniej 10%, otrzymuje 4~8 pkt obrażeń HP (1 raz na monetę)  
+- Potem ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] Losowy sojusznik zyskuje na nast. turę: [Rytm] 1 ~ 3 (raz na monetę)
 
 #### Erozja: Harmony
 
@@ -657,77 +657,77 @@ Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Ryt
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Slash |         14 |         −2 |      3 |           +4 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 6)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 10%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-[Koniec Ataku] odzyskuje 10 SP dla 4 sojuszników z najniższym SP innych niż ta jednostka  
-[Koniec Ataku] wszyscy sojusznicy następnej tury zyskują 2 [Rytm], 1 [Wzrost Obrażeń Gniewu], 1 [Wzrost Obrażeń Żądzy], 1 [Wzrost Obrażeń Zazdrości], 1 [Wrażliwość]  
-- jeżeli cel został pokonany, uruchamia powyższy efekt jeszcze raz  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 [Rytm] (1 raz na Monetę)
+Siła starcia +1 za każde 2 pkt sumy efektów [Krwawienie] i [Oparzenie] głównego celu (maks. 6)  
+Obrażenia rosną o procent utraconego HP (maks. 10%)  
+Obrażenia zadawane celom pobocznym -50%  
+[Przed atakiem] Waga ataku +(najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+[Po ataku] 4 sojuszników o najniższej Poczytalności odzyskuje 10 pkt  
+[Po ataku] Wszyscy sojusznicy zyskują na następną turę: [Rytm] 2, [Wzrost Obrażeń od Gniewu] 1, [Wzrost Obrażeń od Żądzy] 1, [Wzrost Obrażeń od Zazdrości] 1, [Podatność] 1  
+- Po zabiciu celu ten efekt działa jeszcze raz  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Jeśli własne HP to co najmniej 10%, otrzymuje 10~20 pkt obrażeń HP (1 raz na monetę)  
+- Potem, jeśli suma zużytego tak HP jest poniżej 50, ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] 1 losowy sojusznik zyskuje na następną turę: [Rytm] 1 (1 raz na monetę)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 8)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 15%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-[Koniec Ataku] odzyskuje 12 SP dla 4 sojuszników z najniższym SP innych niż ta jednostka  
-[Koniec Ataku] wszyscy sojusznicy następnej tury zyskują 2 [Rytm], 1 [Wzrost Obrażeń Gniewu], 1 [Wzrost Obrażeń Żądzy], 1 [Wzrost Obrażeń Zazdrości], 1 [Wrażliwość]  
-- jeżeli cel został pokonany, uruchamia powyższy efekt jeszcze raz  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 2 [Rytm] (1 raz na Monetę)
+Siła starcia +1 za każde 2 pkt sumy efektów [Krwawienie] i [Oparzenie] głównego celu (maks. 8)  
+Obrażenia rosną o procent utraconego HP (maks. 15%)  
+Obrażenia zadawane celom pobocznym -50%  
+[Przed atakiem] Waga ataku +(najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+[Po ataku] 4 sojuszników o najniższej Poczytalności odzyskuje 12 pkt  
+[Po ataku] Wszyscy sojusznicy zyskują na następną turę: [Rytm] 2, [Wzrost Obrażeń od Gniewu] 1, [Wzrost Obrażeń od Żądzy] 1, [Wzrost Obrażeń od Zazdrości] 1, [Podatność] 1  
+- Po zabiciu celu ten efekt działa jeszcze raz  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Jeśli własne HP to co najmniej 10%, otrzymuje 10~20 pkt obrażeń HP (1 raz na monetę)  
+- Potem, jeśli suma zużytego tak HP jest poniżej 50, ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] Losowy sojusznik zyskuje na nast. turę: [Rytm] 1 ~ 2 (raz na monetę)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walki +1 za każde 2 (suma [Krwawienie] i [Oparzenie]) na celu głównym (maks. 10)  
-zadaje więcej obrażeń w zależności od brakującego HP (maks. 20%)  
-zadaje -50% obrażeń celom pobocznym  
-[Przed Atakiem] zyskuje Wagę Ataku równą (najwyższy Rezonans / 2) (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] -2 do Mocy Bazowej za każdą zniszczoną Monetę (maks. -6)  
-[Koniec Ataku] odzyskuje 15 SP dla 4 sojuszników z najniższym SP innych niż ta jednostka  
-[Koniec Ataku] wszyscy sojusznicy następnej tury zyskują 2 [Rytm], 1 [Wzrost Obrażeń Gniewu], 1 [Wzrost Obrażeń Żądzy], 1 [Wzrost Obrażeń Zazdrości], 1 [Wrażliwość]  
-- jeżeli cel został pokonany, uruchamia powyższy efekt jeszcze raz  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Przy Trafieniu] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)  
-- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)  
-- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Przy Trafieniu] 1 losowy sojusznik następnej tury zyskuje 1 ~ 3 [Rytm] (1 raz na Monetę)
+Siła starcia +1 za każde 2 pkt sumy efektów [Krwawienie] i [Oparzenie] głównego celu (maks. 10)  
+Obrażenia rosną o procent utraconego HP (maks. 20%)  
+Obrażenia zadawane celom pobocznym -50%  
+[Przed atakiem] Waga ataku +(najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -6)  
+[Po ataku] 4 sojuszników o najniższej Poczytalności odzyskuje 15 pkt  
+[Po ataku] Wszyscy sojusznicy zyskują na następną turę: [Rytm] 2, [Wzrost Obrażeń od Gniewu] 1, [Wzrost Obrażeń od Żądzy] 1, [Wzrost Obrażeń od Zazdrości] 1, [Podatność] 1  
+- Po zabiciu celu ten efekt działa jeszcze raz  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu] Jeśli własne HP to co najmniej 10%, otrzymuje 10~20 pkt obrażeń HP (1 raz na monetę)  
+- Potem, jeśli suma zużytego tak HP jest poniżej 50, ponowne użycie monety (maks. 4 razy na umiejętność)  
+- Ten efekt nie przełamuje ani nie obniża HP poniżej 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Przy trafieniu] Losowy sojusznik zyskuje na nast. turę: [Rytm] 1 ~ 3 (raz na monetę)
 
 #### Pasywka: To… był naprawdę rytm
 
-na początku tury zyskuje 2 [Rytm]  
+Na początku tury zyskuje: [Rytm] 2  
   
-po pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)  
-- jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość  
+Po zabiciu celu odzyskuje HP równe 5% maks. HP i 5 pkt Poczytalności (1 raz na turę)  
+- Po zabiciu umiejętnością E.G.O - Harmony ten efekt jest podwojony  
   
-na koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Oparzenie] i [Krwawienie] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)
+Jeśli Poczytalność spadła w tej turze, na koniec tury odzyskuje (4 + suma mocy [Oparzenie] i [Krwawienie] wszystkich wrogów / 10) pkt Poczytalności (maks. 10, w dół)

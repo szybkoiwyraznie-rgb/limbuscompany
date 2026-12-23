@@ -1,5 +1,10 @@
 {
   "entries": {
+    "dataList[id=400001].desc": {
+      "pl": "Nazwa jednostki wsparcia",
+      "kr_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71",
+      "en_sha256": "c955a7ab7b95257ff5f1c916174607e3a7215f1fe78438df77f47a483c98ad71"
+    },
     "dataList[id=400001].name": {
       "pl": "Jia Xichun",
       "kr_sha256": "63aa4b10918084a2b8d516e742d6722fa47f4ac98e67a1eb10dd73a061de9995",

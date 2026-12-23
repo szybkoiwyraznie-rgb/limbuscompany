@@ -1,0 +1,474 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Po zakończeniu walki…",
+      "kr_sha256": "7d32896cda9b9f5144701bc2dc4111b8e27428979b7a96e7937f90b8cc708fdf",
+      "en_sha256": "09a363b50173e4453bea5208c00b83a1a7fffc1150bf767c845d128f0907fdb0"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Hm… Najlepiej będzie sprawdzić to samemu.>",
+      "kr_sha256": "887dfb9c013b22bdac0566e81561f654613c01c72559ae353506c56533431935",
+      "en_sha256": "bc064ef617d088a299c906797f23136dbcd24bcdc134716cdee2efccd03fd0f9"
+    },
+    "dataList[id=11].content": {
+      "pl": "Wiszą wyżej, niż myślałem… Akurat gdy to sobie pomyślałem, Meursault podszedł miarowym krokiem, zerwał kilka zdjęć i przyniósł mi je, a…",
+      "kr_sha256": "aa3520b49dde2ce278bc3935dc2aec4def52d97b9e99a5a58b995041e0050dbe",
+      "en_sha256": "3602d82a418334bddfc98bf10e81310d437faff66ae3e091beee2359744811de"
+    },
+    "dataList[id=12].content": {
+      "pl": "W tej samej chwili znów rozległo się *pyk!*, wszystko przed oczami zrobiło się białe, a potem wróciło.",
+      "kr_sha256": "8b675f93772694fd1b71a444144e1563f43def13d96a1ecf0846c9adb903c7ed",
+      "en_sha256": "b00b7923bbaf96afe42a6469282fc7e98a5e162ddc0cbd0d44d72294897a5d18"
+    },
+    "dataList[id=13].content": {
+      "pl": "No pięknie, skacze sobie, jak mu się podoba, raz do S Corp., raz do N Corp., co?",
+      "kr_sha256": "d00b327e2bce86f492d33cd4e78a783f4acad6240ad7b253a900ef82304fd947",
+      "en_sha256": "8fb296488f85962509e0d49f256ba0e3e62120fff5d8963995ada4e72e1e632a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Jakby człowieka trafił granat hukowo-błyskowy. Całe ciało się spina, a zaraz potem wiotczeje…",
+      "kr_sha256": "0199bf293ecd86f3af4dd44a775d4fbe50ae0c6328d988fa5da543e137645c9d",
+      "en_sha256": "5b23f4888707cfe7b4e27621be36f9b99e066aadf4bbeaa9ef23443bed0154e3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Podczas gdy Grzesznicy rzucali każdy po słowie na temat Zniekształcenia, do którego wciąż nie mogli przywyknąć, Meursault nadal stał przede mną ze zdjęciami w ręku.",
+      "kr_sha256": "7afa2fc94a580acc10eb034a5a2427bdaba2b24b78ac35a8d08d14657010daf0",
+      "en_sha256": "220f2f83d981e9c1d702e74e9e80b1592ef3e686634c1ff972cbb303a14924aa"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Ach, dzięki.>",
+      "kr_sha256": "b91c0fa13abaa84f178ac60575db79a2ec8a632150a89e55ada79ed07281092a",
+      "en_sha256": "a09e3904558a61492d21036937bed964e75efeb66200335c894792daf8ce938e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tak.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Odpowiedziawszy w milczeniu, Meursault wyjął film z cylindra, którym od dłuższej chwili potrząsał, i strząsnął z niego krople.",
+      "kr_sha256": "4ddc16e435851dd97df9ef270fd67429272211d55bcd5c538a2a05d6e5e55270",
+      "en_sha256": "03b676e36d99b986c6a37a0cf7232f4feb93b9eb345e2f8487ac6f9058d3f298"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czyżby wywoływanie dobiegło już końca?",
+      "kr_sha256": "d7370e4142a3b23574bef263cc067d81ff44a9efaba83615d7b93d24484844bf",
+      "en_sha256": "b37e6b572bb8bf38f974aee18aa1d0fcf79cff4ca20d575f1137b4806bcac854"
+    },
+    "dataList[id=1].content": {
+      "pl": "Teraz, gdy się przyglądam… coś tu nie pasuje.",
+      "kr_sha256": "61fa627d8784c3ced9a3af83daf5b83aa0c2007a65360a19d2545dfbb1e3fa0f",
+      "en_sha256": "799ea4a7e069763dd26038012970d834a9d8d17ad1d0d9aea6d90698333e3297"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Ach… Właśnie, wróciliśmy tu przy zapalonym świetle. Można tak wyjmować film?>",
+      "kr_sha256": "e59360a6765d1b542ae8ac744903db19b4f96cb98f27e3fedb4f75f684a32032",
+      "en_sha256": "4df3e593dbe85949c646f92a278e1d5dfbed7b7a59283de9754ae0b80db3c6ce"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak. Jeśli wywoływanie zostało już zakończone, a obraz utrwalony, nie stanowi to problemu.",
+      "kr_sha256": "d3dc97a1a4d3f6b11410f7c3b4ae9ff551dec01ee0208864a86bc734ab0590ee",
+      "en_sha256": "b977afc4b4303f5435f5eb14c5654128482872ab46e11dffa3a741d7fbb47a9a"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Co za ulga…>",
+      "kr_sha256": "742fc56f9264cb476d112d36d599514d347ab79644bf824b99a6b6336a0d1597",
+      "en_sha256": "29bf874de01e603f1d5d8aab582f187fd0c59ac4b89b58ee515a89255c031b59"
+    },
+    "dataList[id=23].content": {
+      "pl": "Połowy z tego nie zrozumiałem, ale skoro nie stanowi to problemu, odetchnąłem z ulgą i rozłożyłem zdjęcia, które mi wręczył.",
+      "kr_sha256": "2409af1aa0f5ad2b1a3abb28dd55b15d310b0e533727c32c7ca93c93cad417a9",
+      "en_sha256": "cd9a8f4672255ae9b55f04b97b3b7c273d30a7c85a0037e9bb68113672d0e73f"
+    },
+    "dataList[id=24].content": {
+      "pl": "No to… jest tam coś niezwykłego, szefie?",
+      "kr_sha256": "eeabcb5fc533999b873328574830016e194f4244e6d0b3676a72b04a586cad87",
+      "en_sha256": "328cab51a7be87efddb9bc332f00b583d07b03a32ea6561414c0e4459ea6209f"
+    },
+    "dataList[id=25].content": {
+      "pl": "<Eee… Są na nich jacyś ludzie…>",
+      "kr_sha256": "a9bd2d43ca6ad77e1f871bc74de27b2f20bdbe61b40c9654f66f496d088714e4",
+      "en_sha256": "9c976fcaa9d6a59f73918f1c3f64130562cee7b6b526a5dff91f210436b4a476"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ludzie na zdjęciach nie mieli ze sobą nic wspólnego.",
+      "kr_sha256": "76047b96c4398dd7a0cbf0d6644e02a51a1805a9591ec832997e33017c5c4ab9",
+      "en_sha256": "01d9c0fb297137cc25b1b3b0421dc0c1cc8907d97ec8a24752a66ef6678ad738"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jeśli już coś wskazywać, to chyba tylko to, że wszyscy sprawiali wrażenie zmęczonych życiem…",
+      "kr_sha256": "9fde9c68ecc16df6394a60a3d5af0ae4f48fb524f32794533d67311d834fa3ca",
+      "en_sha256": "70ba7342561b7970cf3138dfb6965235c1f76705ab5a5f8b628546b288f09016"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wypisz wymaluj Miasto… Tacy ludzie, jakich człowiek spotka wszędzie.",
+      "kr_sha256": "fb779e16ec51e54e051d1f438aea5ff08768f4cf8d6b1d0b3bfaa9ad5f52b5c1",
+      "en_sha256": "40c47f91857f282343cccde3ed518d8315099e71029e864f13b023a511f8670a"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Są inne niż te zdjęcia, które zabraliśmy wcześniej z zakładu fotograficznego.>",
+      "kr_sha256": "91f943383cc2750911d74d3a106c3df940a43e05a7c4abe5b7f721f5d110e7c0",
+      "en_sha256": "e14d988de0aca9a211acd549f9f49c3ae7a377e485782e406da1d79917c540bd"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pośród Zaułków S Corp., które odmieniły się w błysku i wszędzie wykrzywiły się szpetnie, Aeng-du wpatrywała się w coś wysoko w górze.",
+      "kr_sha256": "d466e8a5cdc17f327eb7fa1750c2eb31ef0a0b5c3bf99582de6d40e41c29ae1f",
+      "en_sha256": "7316646ecdaf605da49f5585695e99814841667090588f39b60cdbc78a458a2e"
+    },
+    "dataList[id=30].content": {
+      "pl": "<Czy takie zdjęcia służą za surowiec do konserw z doświadczeniem?>",
+      "kr_sha256": "67f48530fb898844debdb6e0d36ef1ae0bdff14a25434365eaa59c77dc92187b",
+      "en_sha256": "374b50f62acf3bc14add02996d0e03673d9e966df57d11e49985a550364130c8"
+    },
+    "dataList[id=31].content": {
+      "pl": "…? Co jest? Jakby wszystko wokół nagle zafalowało…",
+      "kr_sha256": "6658997bf762d9a773b477d14e6a986f3f8ec9ebf094c45fab7bf617f0dc9972",
+      "en_sha256": "fc2d6b0a283eea045cfab64a5cecb42ddfb7c0e4a52d090cb7b1d812c97327fb"
+    },
+    "dataList[id=32].content": {
+      "pl": "Coś mi się nie podobało, więc chciałem zapytać Faust… ale to dziwne wrażenie szybko przygasło.",
+      "kr_sha256": "07d2208f426290e5c778a2a626f77d26bede2e27051e2887267a56cdd12079a4",
+      "en_sha256": "5819ec58fe70bc300d5a9cf834879c34faf8dc0d63fd6241d22739ef046c393e"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Czy nawet zegarowa głowa może mieć zawroty?",
+      "kr_sha256": "2c95d28e1ccee9bee84950876b00b82753a51b7db6a7022cc06c871f297f66e8",
+      "en_sha256": "7deabd05819312378d76662ee0bc4fa8b07f920f98e52fb7d298c509771174ea"
+    },
+    "dataList[id=34].content": {
+      "pl": "Nie.",
+      "kr_sha256": "69a391caf76443abe86bd0daea79fdea74d1d1539831ce72ba59183e408cc6dd",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=35].content": {
+      "pl": "Może zauważył, że przez chwilę nie było ze mną najlepiej, bo Meursault odczekał moment, zanim odpowiedział na moje pytanie.",
+      "kr_sha256": "e3fb3cf9426cebed8df4b3afbde7a7eda9e0526c0f7ee0fcba50c8a7de108c13",
+      "en_sha256": "f45eabddbc318047363c7f853e08c0140241132c5f193d216358ac198d72b581"
+    },
+    "dataList[id=36].content": {
+      "pl": "<Nie? Mówiłeś przecież, że dokumentaliści fotografują informacje do konserw z doświadczeniem…>",
+      "kr_sha256": "ed465c40f3c3e00b9bfa280d43cdbf1dc675c4136ddc9f940d0dcb281e175f5a",
+      "en_sha256": "a5f0e1525d2754bdc3c3cfadaa78a1d944479de1a9e49da84e7aea19994dd34a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ponieważ surowcem do konserw dysponuje wyłącznie Dom Towarowy Sisyphe i z zewnątrz nie da się do niego dotrzeć w żaden sposób.",
+      "kr_sha256": "8b8bcac4f62fe138991109546468bf9bd629e483982c80ab33d720026cf2f82c",
+      "en_sha256": "cd6c4ffc65b2fbb6cd1f0812d5ed8c9e605dd9da3f6d30272fecc50e5365a4da"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Sisy… phe, co?>",
+      "kr_sha256": "dbb7cffac8332607f23b7028af42c81578664dc039565600fa3461907e9dc0bd",
+      "en_sha256": "3b557e428676f87ef7b6537e476f383491f7c99725904a584995671cf720cd24"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ach, chyba o tym słyszałam. Te całe konserwy z doświadczeniem nieźle się sprzedają też w innych dystryktach, a marka zawsze była ta sama: tylko Dom Towarowy Sisyphe.",
+      "kr_sha256": "fe0765b30676cd599dd211b5d341ab745d5ba909c677916df6d0d7fea2cff6b5",
+      "en_sha256": "93d2bad5e2b3d730b03ebbb36e195521212472dda2675b70f3423b36268b3698"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kiedy spojrzałem w to samo miejsce…",
+      "kr_sha256": "41c1bfc27773877b70558cb75f95b600bddf7a1dfc6ec02753de3c81a442485e",
+      "en_sha256": "2eed520be956f31ae7c8b3b4d0bf84c0a44396dfdadbe27e3eec736b6d693d71"
+    },
+    "dataList[id=40].content": {
+      "pl": "A, no tak, w szkole w sesji zawsze było paru takich, co się chwalili, że jedli. Mnie się to jakoś nie podobało… więc nie jadłem.",
+      "kr_sha256": "4366a0e5a6eb8c5e1978ceeec39800e0f132466bcdeb05aab60345a2e4cb4931",
+      "en_sha256": "6d1c55ef1536ce3ea22286b2cdd823d4f5b3714c563a66d2922000129c463f0c"
+    },
+    "dataList[id=41].content": {
+      "pl": "<Widzę, że to dużo bardziej znana firma, niż myślałem…>",
+      "kr_sha256": "d828944397f204228049630a4130f37cf0ae9c5a8e137db0559b546aedc367b7",
+      "en_sha256": "24a4ce996ed0518d733690dab8a149aa7edd90bd3b5bab489dbe2c1dbfebe466"
+    },
+    "dataList[id=42].content": {
+      "pl": "W zakładach przetwórczych, które dostają bazę do konserw, czyli ciasto z doświadczeniem, szczegóły doświadczenia dopracowuje się między innymi za pomocą dokumentalistów, dlatego zdjęcia trafiają głównie tam.",
+      "kr_sha256": "24f7d32c3f329d5784caf4b3e79d7015ed52cf3c0d941e90aeb5fc3cc8134c1d",
+      "en_sha256": "3a1bcefc6b6d5563df9f5ea3c39e43701b6ba3b84aa0164dc589d9810bc1284a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dopracowuje się doświadczenie…?",
+      "kr_sha256": "390718271bd6d9b4e259fdc1cbb44f66127fd2da304be255bb3c36c4ad9a51f4",
+      "en_sha256": "c0825eafde0e9652b70c34a13c2373e6250de4532826f1a9969680566adf08b2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Łatwiej będzie to zrozumieć, jeśli zastanowić się, dlaczego dokumentaliści fotografują na przykład budynki.",
+      "kr_sha256": "948b1cdbcf1ffb79d0c28c845f47601673fa2a7a7ba90696e5a187100ffeba7f",
+      "en_sha256": "6fac642e7ce915443a6f364fc8f1f007249a0c7cbff1c7f22f26027682b2d622"
+    },
+    "dataList[id=45].content": {
+      "pl": "Gdy ktoś chce przeżyć mieszkanie w luksusowym budynku, w jakim do śmierci nie byłoby go stać zamieszkać, albo gdy chce przeżyć podpalenie ekskluzywnego budynku, by dać upust narosłej agresji…",
+      "kr_sha256": "29e57357611a4b0cd3444f6116c9e47f2b8709ac2e7c5ed2f6e3e19f4b801130",
+      "en_sha256": "3fe3bc9bd8157b2f86dcf62577e32162aa458f64138249d71700accb5ed574f3"
+    },
+    "dataList[id=46].content": {
+      "pl": "Popularność konserw z doświadczeniem w wersji Haute Couture rośnie z dnia na dzień.",
+      "kr_sha256": "6674cf9ff7299aceb47b65b990e416dae95ce92c61b947fac7836c1814e9131f",
+      "en_sha256": "d12c0b1dbbb2f6cafcf4c1fe713b3f732916bdfc9fa798fa50e2b24a5fd187ed"
+    },
+    "dataList[id=47].content": {
+      "pl": "<Dlatego na tamtych zdjęciach były same budynki, które wyglądały luksusowo…>",
+      "kr_sha256": "68a1e9730ffc308d979f8ac904eadbb6b33709c6ace73ebec655029c440f0825",
+      "en_sha256": "9bc1ede258a62580acfbc84f1eb56b86df802cc4caacddd48559bf3c59b2b0ac"
+    },
+    "dataList[id=48].content": {
+      "pl": "Natomiast na informacje o rzeczach, z którymi łatwo zetknąć się w rzeczywistości, jak te tutaj, nie ma popytu.",
+      "kr_sha256": "8231611e9412e813a276baa09053df885a9140644f6b3f1a363044d4b899e744",
+      "en_sha256": "86ac27ac6050094712f8ffd3e0bcb27b5d5e06fdb8f9c395a9f68de9e8dbefcb"
+    },
+    "dataList[id=49].content": {
+      "pl": "Więc po co w ogóle… je fotografować?",
+      "kr_sha256": "a1909305152ebc362d6d1266a55662d6a4bd565610c9983a45496c04103743be",
+      "en_sha256": "5f795ac8584531aa3b481a32fb664297a287b7f359c042887724e79ff3ce6482"
+    },
+    "dataList[id=4].content": {
+      "pl": "<To… to nie są zdjęcia?>",
+      "kr_sha256": "64bf9b6bbf9b275225728aa672f55270146b950d6ee69526c20456a25d3e2700",
+      "en_sha256": "f9bd995e538e1bb9496ab569c4a04ffb8bca6b9888817ea184c14f30e35c1f01"
+    },
+    "dataList[id=50].content": {
+      "pl": "Czyż nie są to zdjęcia w czystym tego słowa znaczeniu?",
+      "kr_sha256": "232af67a5ff3fd368d7912485cffd9139da0ff821ed8ca06c07b0671922737d4",
+      "en_sha256": "3a32b86e5540ceb2287b28340f9f78a7cf75a2e4af16f775705d434e54a83b18"
+    },
+    "dataList[id=51].content": {
+      "pl": "Może ktoś pragnął zachować chwilę.",
+      "kr_sha256": "fd05d19b5e32dd414b266d152876c8fed8b23ae04af804835ba56b401614adf9",
+      "en_sha256": "c92c2eeaf1263ba07480081ef20962e2331f8818fe996c1a58f34aeccbc1ffa9"
+    },
+    "dataList[id=52].content": {
+      "pl": "Widziałem kiedyś ludzi, którzy zdobywali się na zdjęcie na kliszy.",
+      "kr_sha256": "e6a1c028b853f79b1779f8b3634f4e4c5e5c08c1eeb8155bb9cd3269337b288b",
+      "en_sha256": "7396a23acb30f16f3353bedac6a49831e981e7c8e2e1ae629455269cd8154b10"
+    },
+    "dataList[id=53].content": {
+      "pl": "Zdobyć się na odwagę i… zrobić jedno jedyne. Słyszałam, że zapłacili za nie niebotyczną sumę. Na dodatek długo trwało, nim znaleźli kogoś, kto w ogóle zgodził się je zrobić.",
+      "kr_sha256": "6757aa9eacfd2c3db38fb88b1147a86e0c29b073697950eabc4a7f4bfb535ba0",
+      "en_sha256": "290a4e3d21709d32dacae4a81df763d48d1479a441f2d2bdca877e3fa910e157"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nie jestem takim prostakiem, by wyceniać sferę uczuć i wspomnień, ale żeby robić aż tyle zdjęć?",
+      "kr_sha256": "f0195cabc9f7509de52cf4733509b99a667788173bf53129a349e622d15178c6",
+      "en_sha256": "9fed31f752a352a57be94c96f0f8cc4d89b8766e422c1a006e6f5a8adeff9abd"
+    },
+    "dataList[id=55].content": {
+      "pl": "<Może…>",
+      "kr_sha256": "c4d98fcda5920ce199f27175c381938755b4134097ec36ce13455b80052aed16",
+      "en_sha256": "735a836133852aed789ea580ad63c83ca8cb1d0a3255738a8773a3f092042267"
+    },
+    "dataList[id=56].content": {
+      "pl": "<…tu po prostu chodzi o coś, co wykracza poza tę sferę.>",
+      "kr_sha256": "bfa18d6e9010e5c8253c8ff1fe83febff9cb92f45daedd0b91fd0cbeb7ce468f",
+      "en_sha256": "6923af2d16d2b10f5ecd19d2dbe484a5f6234c4125b4a104231c54c9b0c4a41e"
+    },
+    "dataList[id=57].content": {
+      "pl": "Przerzucając zdjęcia, które trzymałem w dłoni, odezwałem się cicho.",
+      "kr_sha256": "00f974c41758e8e4621c1d29e4023f10ac81c6cbd49d93eb74c80f759e8c5103",
+      "en_sha256": "78ee735d4d02b0030a333c840dff1394d3ab97c17cd3667e30767c23c7532518"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wykracza poza… sferę, Kierowniku?",
+      "kr_sha256": "e4640404a9528c569fe278de6d54df3ee2eebedacb4c3552d528115c670d3b91",
+      "en_sha256": "b33fbbe21a94f45231bbfe0c5ac3f0bbf1d37c33e6125525b92e7857a7e1a7c7"
+    },
+    "dataList[id=59].content": {
+      "pl": "<Nie znam się za dobrze na Zniekształceniach, ale Zniekształcenie to przecież jakieś pragnienie albo uczucie, które w dziwny sposób przybrało realną postać, prawda?>",
+      "kr_sha256": "db37a30ca4044988500f2d646fdd06744cfb9aca30974c0d100316b5db4a5fd0",
+      "en_sha256": "c82a71864a2c54636cd694004e7b36d80c3ccbcce1dc61bec25b090788289ef6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pod długim sznurem przeciągniętym w poprzek nieba wisiały na klamerkach, jedna przy drugiej, odbitki zdjęć.",
+      "kr_sha256": "8ffd1e1cc2d9abf80308809a28143503cc10097622c2f9781cfc825273f1f5a3",
+      "en_sha256": "01b5c9738e1a500bd3bcaf5f56a787a72ae5a968e8bf76caf2a7e21a446c64aa"
+    },
+    "dataList[id=60].content": {
+      "pl": "<Tymczasem zniekształcone krajobrazy to miejsca z S Corp., gdzie mogli bywać Kim w Kapeluszu albo Aeng-du… a akurat to tutaj się nie zmieniło. Nie wydaje wam się to trochę dziwne?>",
+      "kr_sha256": "fed40b43b831213b5d1627e83182ea9046f9b64f455149bd6114021ba9c90fa6",
+      "en_sha256": "078671f7d593b63827b6011ced548cfb9248503e8ba5215acfa519f4fe02c8e9"
+    },
+    "dataList[id=61].content": {
+      "pl": "Zawzięcie tak silne, że prześlizguje się obok Zniekształcenia…",
+      "kr_sha256": "9e35b60ce5592341c545c71d9192534156e0b5f2acb1475f708b6e3928f92b32",
+      "en_sha256": "f3e7807c2196e0c8931ba1d8cb3d6c28806b9d8b4dc92701ca8894e9a8e51921"
+    },
+    "dataList[id=62].content": {
+      "pl": "Gdyby działała tu wola, by przynajmniej to wspomnienie nie uległo zepsuciu…",
+      "kr_sha256": "4b45b12d86abc88995d6072f392e6dce4a03e30f4afe73430b1139b8f8153399",
+      "en_sha256": "6aeec7e1c85bc1822f66643f08c4a2ba1cb66a26aa41fe56b24cf2ffd0321b5d"
+    },
+    "dataList[id=63].content": {
+      "pl": "<…Chyba powinniśmy poszukać ludzi z tych zdjęć.>",
+      "kr_sha256": "e37414a4e6c26e5f28209f489f7c7c0234cf3d79b141ea568a8c826766025692",
+      "en_sha256": "8654dd1d15fad5b4075321e76b498534b254ee176163f185a9958ae028820e0c"
+    },
+    "dataList[id=64].content": {
+      "pl": "Bo tylko one nie zostały zniekształcone ani podrobione.",
+      "kr_sha256": "23d3bb01923a77d741df8d366aa5cd53b161e1fe0e0f290eea761ca5981ed407",
+      "en_sha256": "eebe40e9768781c46a1055a68c1d555043208250f5bf542cf0ff9706f4c98064"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dante mówi, że dobrze byłoby ustalić, gdzie przebywają osoby z tych zdjęć.",
+      "kr_sha256": "9c16964c4ca547543e171814049380a46a2e2337e0b17e4f87366c8c978e77d6",
+      "en_sha256": "709b42bf280df635331b1ac30513a1a406f4908a3b8265c6865af15833d95996"
+    },
+    "dataList[id=66].content": {
+      "pl": "Oo~ Dobra, dobra. Szefowa mówiła, że jak LCB podsunie jakiś pomysł, to też mamy z niego śmiało korzystać.",
+      "kr_sha256": "332afd185df23642dab5857a5f2f72ffbb594056b74137e67c489ba68340f2fc",
+      "en_sha256": "ed4e48b6ef15b138d459b9150a51d63b42eaa5b187067b76d1e91f479318cd28"
+    },
+    "dataList[id=67].content": {
+      "pl": "Aeng-du! Przyniesiesz katalog biur? Spośród biur podległych Stowarzyszeniu Seven takie, które może od razu wziąć zlecenie…",
+      "kr_sha256": "721f12ab23cf27603431f75a1e2927df4b224d2e2fadae1182429eaa2c7a7a80",
+      "en_sha256": "4b41da7d2f6b21d488d17775476c5eb736ad5b8eb168ea9a18d5de0822f73c17"
+    },
+    "dataList[id=68].content": {
+      "pl": "<…Może ktoś powie Ezrze, że nie trzeba? Chyba już znalazłem.>",
+      "kr_sha256": "7d14adb0f30569975d7d008768692192ba27ecf21b7eac1609813f2b10e1d883",
+      "en_sha256": "92d48ed7602144cd098a4a9102415f020dea29db86f51abb7d6622d5c5543a8a"
+    },
+    "dataList[id=69].content": {
+      "pl": "Mówi, że już znalazł.",
+      "kr_sha256": "b16905aa95b1a099d049f76a39ab5c33078dd4cfdda4bb2df81c02e6c6acd6fb",
+      "en_sha256": "834291b71cfc2fccf26ba4d04c00d42f16fb383d1e629b24276bd78c81f57788"
+    },
+    "dataList[id=6].content": {
+      "pl": "Z początku wzięłam to za święty sznur, więc nie zwróciłam uwagi…",
+      "kr_sha256": "172a42431176a200bd552376407e97e908c5bb6868095dc08bc995fb4149c80e",
+      "en_sha256": "270a8b692b27b983f8202601b5e3649127e07f2ab9cdc6b5e063660610395e2e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Co, już? Jak?!",
+      "kr_sha256": "ba66ee65730103b0601100c1947f544c4d0d056de63c53220b9674ea6b7a9f0e",
+      "en_sha256": "933d4e6f263d00ec102e905664ff790b4c207c6bb55f5aeef81af05f8eb233db"
+    },
+    "dataList[id=71].content": {
+      "pl": "<…Chyba mam dziś szczęśliwy dzień.>",
+      "kr_sha256": "33bef22b6ea2c737a1f023d8aef961a2f61bfcc6c12bafc67e31e6689eb43bbe",
+      "en_sha256": "90aca47f7db2bb62ff9a8474578451e6b4ec86f1152d5a78d5336c57f2271771"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zamiast odpowiedzieć Ezrze, odpiąłem od pasa krótkofalówkę i ją włączyłem.",
+      "kr_sha256": "8129b79d2df466182918ed78f29acc82b29b3f0615b5d4447fa50aaa86694b41",
+      "en_sha256": "3d4024a54c3f41ce4d11779fca9aa4b1b3d722e6c48bffb19fd00eaa3401be35"
+    },
+    "dataList[id=73].content": {
+      "pl": "Z. Z.?",
+      "kr_sha256": "4d3fb2cc15c2d05c726682932550ce5577ae6471c1dac112e3a244caf7203a10",
+      "en_sha256": "f3a2fd0df4c4638950d10ebc5604d45380b34d952bc2bd889f43263d08ef6fb4"
+    },
+    "dataList[id=74].content": {
+      "pl": "Chyba powiedziała: ‘Zbieramy się, Zegarze?’",
+      "kr_sha256": "8023220bbec42279aa5cd449d4a293c891e44649cbb70f954b7091fda2c13242",
+      "en_sha256": "cb8c32c6433de6c8081bb87be6a454af0fbd9380719e222628829b5789013e6b"
+    },
+    "dataList[id=75].content": {
+      "pl": "<…Tego naprawdę nie dało się zrozumieć, Ryōshū.>",
+      "kr_sha256": "cefb2002e354f7286a52e94686ec3211efc0da7383b27cb56d0366ebea491c5e",
+      "en_sha256": "5723ab7990d9b5d0698eafb949b514718c4e4ae8088db3b67efee163919e4d5b"
+    },
+    "dataList[id=76].content": {
+      "pl": "Hmf.",
+      "kr_sha256": "c2cf6dccd86cae7e4e8bcd9552f2455e3055bae7fe2f5495315467f49cfc55d8",
+      "en_sha256": "708454aa097a65274c30aa638118969e13a1d8037e3307d5d085396eb0f9e150"
+    },
+    "dataList[id=77].content": {
+      "pl": "<Rodia jest obok ciebie? Dasz mi ją?>",
+      "kr_sha256": "6eb2c195927465f560e8f6a660d0cb93c5fd883e72c86bd2bc905565e105721a",
+      "en_sha256": "f1b612b9baa9e05ce9a08a14f4f61eb1ea718d14380ce4ce2aa1325f335f4f99"
+    },
+    "dataList[id=78].content": {
+      "pl": "Niech będzie.",
+      "kr_sha256": "ea0b8afe53a2c7bf5a0362e516a8923e26880276cfd4841808d1c9b5c7d416de",
+      "en_sha256": "03b25bed61dad2fc92bb7ca539a0f5abb89e97a767e3ca68789d47009f9fa5c3"
+    },
+    "dataList[id=79].content": {
+      "pl": "<Rodia, słyszysz mnie?>",
+      "kr_sha256": "2c283b658e8c21aac44dc5d5a06592dd5a68bda3e1712eda1c316f28ee3ae94c",
+      "en_sha256": "8bf18a521a77fce9041a8a9ccc5b6b0c1f9b2ea211bf07a4534370a2d6e1b5ad"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gdy jednak przyjrzeć się bliżej, wiszą tam takie oto rzeczy. Może to, co wisiało w ciemni, zanim objawiło się Zniekształcenie, pozostało tu nietknięte…",
+      "kr_sha256": "78b5ce6863b4a0dfc0d51b64890a5f577c292c976c1d5d827418b7ddb737da3d",
+      "en_sha256": "1a1b7f5838c5c448e33bfda8649257ecdf69ab624870f4e601485b1066f5c4f5"
+    },
+    "dataList[id=80].content": {
+      "pl": "Co, o co chodzi? Hę? Dante?",
+      "kr_sha256": "4f467514c38966291a16bffa1ea3b674f7327ac3f087b5e1770001fcdd880222",
+      "en_sha256": "4f6da836a631e947c862636d02a8abc83425758a0e81356f6716be7482d7bbab"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ach, chwileczkę… Trzymam tyle chleba, że nie mam ręki do krótkofalówki…",
+      "kr_sha256": "3e9b29c6bb5342a5efe040ed82cbff6bde67c029445e1ccbb89f6e9574cd052c",
+      "en_sha256": "715c009c7b7e3e88fcaca9ff5694ebe5ab52b721b80830439e579cf03b186357"
+    },
+    "dataList[id=82].content": {
+      "pl": "Chleba?! Jakiego chleba?",
+      "kr_sha256": "b50f37cfb683a699a2ef8eb11d42bd4a03c39330907b62ed8802e61376e1ce2a",
+      "en_sha256": "a8df2a041a294b8b54139297c2a5aa327b4814d42969496c621913c6586e9716"
+    },
+    "dataList[id=83].content": {
+      "pl": "N-no, po prostu biorę po jednym z każdego rodzaju.",
+      "kr_sha256": "81d1d38673fa180a5b2178e56c952ee8b54b874e11d683c9736d092501fa0a01",
+      "en_sha256": "c2b505f8326bd7d13ebfd156b77486784c7ceccdbd92b31350d902820febbc09"
+    },
+    "dataList[id=84].content": {
+      "pl": "To jak zostały jeszcze brioszki i bagietki, weźmiesz też coś dla mnie? Na tej ulicy te dwa są przepyszne!",
+      "kr_sha256": "4e337d94db275b529f1d9af6ebab961d28456373c0c29b4c723d30498913250a",
+      "en_sha256": "a3e5ed13032d91df2bec1459e92fd57b2f1c080e557380eba851993f4856d9a2"
+    },
+    "dataList[id=85].content": {
+      "pl": "Chwileczkę… Żeby zmieścić więcej…",
+      "kr_sha256": "901a27d769b44a5255313a3902b076cf3ed1c578adadc8a473ddfc0a4ad80e78",
+      "en_sha256": "fe145f1323afaedba6d903b4794eecaf9b60d0fc89bc511ab19a178a1c72a41b"
+    },
+    "dataList[id=86].content": {
+      "pl": "C. Z. R. Po prostu rzuć na ziemię. Przecież są zapakowane, nie?",
+      "kr_sha256": "0c02bdc3c963688f99add4ddbe0211828e9e347691ffbecf6256dd388912d623",
+      "en_sha256": "74f8177ac7ed170c9aeb1f5487911d1beb97f1eb35205807cf9f064aeffae5e6"
+    },
+    "dataList[id=87].content": {
+      "pl": "Ojej, Ryōshū! Jedzenie trzeba szanować! Jak będziesz je tak traktować, piekarzowi zrobi się przykro, wiesz?",
+      "kr_sha256": "5eda900bcc4efe0a1c067f042c793f604f53c3f70104f16c5d089fd3a0044612",
+      "en_sha256": "54b046e8c6e67f98035eee27bf2847e460e071e127083a66fc318023736440c6"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Ta pochwa znowu ni z tego, ni z owego się trzęsie.",
+      "kr_sha256": "ea4eb966da4549254e49cd1b9b3f70d63931853485749bb8ab55def6dec997a5",
+      "en_sha256": "9df946569b60fe81b307b24d8dd1e09d81808275adf26f8a89241022ba88cebe"
+    },
+    "dataList[id=89].content": {
+      "pl": "A-ale, Dante! Jeśli do walki jestem potrzebna i ja, możesz chwilkę poczekać? Z-zaraz wepchnę to do kieszeni!",
+      "kr_sha256": "fe2f71f089ac85bac5173bc7d6d51d826cfbf076c0b4111800aae6cc5a8c3b47",
+      "en_sha256": "18579d34aa4db7091363d67a70124af5c269e55fc7236f2147d01d8cea02285a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Osobliwe. Że w Zniekształceniu przestrzeni istnieją elementy traktowane jako wyjątek.",
+      "kr_sha256": "b5cdc146c5c49fc0e1ef033019838c54edc64337848f33af098ca658feaaeafb",
+      "en_sha256": "a9a9be5ec7eeb26b95dbe2a497c6bffa0749744aa523cfe3be722c3d6d79cf10"
+    },
+    "dataList[id=90].content": {
+      "pl": "<A, nie… Nie o to chodzi.>",
+      "kr_sha256": "dab983e72d6d1c47bacc99e692fb16952f74091a9567904d2860c3eb3fefcff5",
+      "en_sha256": "29b5c665a46d8a336fdba572ee8cb6d6aa80550fe67dbfdb0d9689d40317b932"
+    },
+    "dataList[id=91].content": {
+      "pl": "Hmm…? To o co?",
+      "kr_sha256": "5f40383f5710bae37e498ade1a9e7d0922f2abadcd55f49f08fd489276c8f8ca",
+      "en_sha256": "643fd970f9fc44d3815dd0828d724227f89fa8be924bf7e54ab47fdcc8a689da"
+    },
+    "dataList[id=92].content": {
+      "pl": "Przyglądając się uważnie napisowi na wiklinowym koszyku na pierwszym zdjęciu, które przyniósł mi Meursault, zapytałem Rodię.",
+      "kr_sha256": "1fda9162d9b65b379298d6d738a421b4a514cd7b164bda5e5b045e7d6cfa173d",
+      "en_sha256": "c4fd5d987e195aaa4a35bb653024eb596ffde010be7e0117e6e42d687eecb648"
+    },
+    "dataList[id=93].content": {
+      "pl": "<Ta piekarnia, w której teraz jesteś, gdzie ona jest?>",
+      "kr_sha256": "dd36930d2e6ecdf335a7c4cb9f8cbf05a0c62273df531f6678174973424c2812",
+      "en_sha256": "bfd756b3af0e4730582e492f3b5e162842cac1c3e9827c8500b42d63ae550cf0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Myślę tak samo. Rzeczy, które zabraliśmy z zakładu fotograficznego, już przemieniły się w zdjęcia rozmaitych miejsc S Corp.… czemuż więc tylko te nie?",
+      "kr_sha256": "893e56b7f64addaec0b9f095ff051a2e9b92d1a0ab3b65d9158320f793cf76cc",
+      "en_sha256": "09ca1739e708112aea3411d4d28ebfdeb6c354f5d2984db9a82811bc3abc62b0"
+    }
+  }
+}

@@ -16,7 +16,7 @@
       "en_sha256": "493c54ca89f933fcf41ae292790e989939a39a58767aa50bfe8c646e1cbba5a4"
     },
     "dataList[id=EventTitleText_9013].title": {
-      "pl": "2. Noc Walpurgii",
+      "pl": "Druga Noc Walpurgii",
       "kr_sha256": "5a263c7332e2cb8169cf5055a8e38c2cb5236590d9f2fdc159e393c62382d642",
       "en_sha256": "680bc0e50dd6f16b776c0ea36c10a0e2d3cc47a7af37e4d0ba585cd8dba1e8a5"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "582cb6700a7b61a858655c966f14e54d591566bbafbe857fdcedc77f448dcc04"
     },
     "dataList[id=EventTitleText_9016].title": {
-      "pl": "3. Noc Walpurgii",
+      "pl": "Trzecia Noc Walpurgii",
       "kr_sha256": "34e66607f61a263ee7ded2c957d85628e0b36a3aec0b17c6f27d9c8e37a434e4",
       "en_sha256": "130a807d566d1c689b9b6bc3798c94938a3634b5ceca2e5e89df598448eb741c"
     },
@@ -41,27 +41,27 @@
       "en_sha256": "af94c5cf46605fb81d49a434881153301477c456762b59313f50aef4d7617179"
     },
     "dataList[id=EventTitleText_9018].title": {
-      "pl": "4. Noc Walpurgii",
+      "pl": "Czwarta Noc Walpurgii",
       "kr_sha256": "88a728eab80aeef76ca7af34128cf7ad92bd1a784bd64eb12fc38296d58d61b8",
       "en_sha256": "983d701a0218e49288b44349a52615495a9e76c8d4fbac47b72faabfea8749db"
     },
     "dataList[id=EventTitleText_9019].title": {
-      "pl": "5. Noc Walpurgii",
+      "pl": "Piąta Noc Walpurgii",
       "kr_sha256": "b07f20e993258f969643cd5ea1b727b7b3fb6877a99b98c57c9ddf54de3b62e5",
       "en_sha256": "fc46c8e4fcab9fdd47f2e49569ef946f6ca83ac6e0a46d465ee0f1518600683f"
     },
     "dataList[id=EventTitleText_9020].title": {
-      "pl": "6. Noc Walpurgii",
+      "pl": "Szósta Noc Walpurgii",
       "kr_sha256": "25ee76f48add44b3b52659df636ce7dc86cfc2cb176d366af7a79d23b1ac2855",
       "en_sha256": "4908287ae31f24a4991d08ff86196f1001e302dff34ee310a39dbf49aa010019"
     },
     "dataList[id=EventTitleText_9021].title": {
-      "pl": "8. Noc Walpurgii",
+      "pl": "Ósma Noc Walpurgii",
       "kr_sha256": "325f0c082f4c7e51a13abedddd0a24b814fba622a20bd1161269835ca04f71d2",
       "en_sha256": "79a80d26661516c0df4babcfe2b236227587f0a1911f7f1eb38efb920fc74098"
     },
     "dataList[id=EventTitleText_9022].title": {
-      "pl": "10. Noc Walpurgii",
+      "pl": "Dziesiąta Noc Walpurgii",
       "kr_sha256": "85e528729bdc6b7b222fc9c9bc35453d294f912619efe990f0b38603bc6fde20",
       "en_sha256": "0c541f3f2fa5ca0ec9d43762dfc9f96ec2606d09ac782ab46f48e20a3ffd417e"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "f79a03e25d7cd71209ff9741c960814e96913304b6345571688cf4fdc3ab0128"
     },
     "dataList[id=STORY_901005].title": {
-      "pl": "1. Noc Walpurgii",
+      "pl": "Pierwsza Noc Walpurgii",
       "kr_sha256": "81e13af99eb4d45c38f51e6fcb13abda1d8553338e2ffc298827944dfc4a5dbe",
       "en_sha256": "8fe4689eb1e9f67a02a53a86a64134bb024fdb475f75a2dd2e9c741179db042b"
     },

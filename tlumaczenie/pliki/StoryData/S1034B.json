@@ -1,0 +1,649 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zgarbione plecy Strażnika powoli się prostują…",
+      "kr_sha256": "766021bb0979062adf973eaa144c2f32bc752df6e127a0bb807c86880b2df592",
+      "en_sha256": "903fb56627a2337de439e6521a167abaa98d13217855ddf0d47f7af3ca897e23"
+    },
+    "dataList[id=100].content": {
+      "pl": "Dlaczego? Dlaczego!!!!",
+      "kr_sha256": "9cf5b83a5b68a05fc08fb5cc4d189b6a22708c4643bbe73cf7136d98e32f6ee4",
+      "en_sha256": "feb5d0d149c91cfea7fac789a37da53a587fdc1a423e8b795f75ad2ff87b66e7"
+    },
+    "dataList[id=101].content": {
+      "pl": "Boję się! Tak strasznie się boję!!",
+      "kr_sha256": "c00dae0dff5cc7dbeb07bc1db6bbbc58462adb0b4e9496806979d4b32e026dac",
+      "en_sha256": "eaf063f2c31129df62ee6baee5902405dc98ebb79427886e953bdd0c06ab923d"
+    },
+    "dataList[id=102].content": {
+      "pl": "Po tamtym zdarzeniu starałem się nie patrzeć na Matkę.",
+      "kr_sha256": "fe28a60b36cab5d21281b37c933ca2f1d8ac48411fa7e1b2780c15e0aa88c547",
+      "en_sha256": "105594819d047f4936d89529f38d381b2daab2b4258ada0b3347bb9065f9bac3"
+    },
+    "dataList[id=103].content": {
+      "pl": "Musiałem nadal strzec tego jej samotnego wytchnienia.",
+      "kr_sha256": "7e6dfb26c2a7507b68c17ffaa8c0c622f6154f9b609b8dc0520097feaee2bf31",
+      "en_sha256": "11c9e99b3035b42df8ccd168c3c4676bcb9cafb210910a626119fdc78dcf7a5d"
+    },
+    "dataList[id=104].content": {
+      "pl": "Inaczej stałbym się gwoździem, młotem i łańcuchem, które by ją dusiły,",
+      "kr_sha256": "1863138fa068e96038dc0452b92fb85cf006c615311967795b51d84f57a7256f",
+      "en_sha256": "c5efa5c7e1efaa85732645210b18d31bd4695a7159879cf11c19292e6aa595a8"
+    },
+    "dataList[id=105].content": {
+      "pl": "a to stałoby się, czy bym tego chciał, czy nie.",
+      "kr_sha256": "aa8377d36b4986026a503433716561e9fa1778db763af5aa059e0b7930aeb48b",
+      "en_sha256": "e48b0ff0ae4e4a9ef78624e952a372fdd3d95d79b78a263ecdbc49050c55440a"
+    },
+    "dataList[id=106].content": {
+      "pl": "Zamknij… drzwi… Meursault…",
+      "kr_sha256": "16818cce1c86c86e7b4ee563ed43eb98b0a07acbb1aefca9655ac4f2a7739e78",
+      "en_sha256": "6eb5be25cfca0dd950fe931a7d45fd249516c256c52f5ea322d808305879b514"
+    },
+    "dataList[id=107].content": {
+      "pl": "Jestem związany z Matką.",
+      "kr_sha256": "008ab6d61c4ac8992adf8d6fcbbb7d449ab0d9df11c5fd4f418a52799e902596",
+      "en_sha256": "c53efd0939385f7b91136c4b5ef0d4133f2ca554dde3cb71d414e7d80337be70"
+    },
+    "dataList[id=108].content": {
+      "pl": "Matka urodziła mnie jako to, co nazywa się “matką”, a to oznacza, że nasze ciała mają te same geny.",
+      "kr_sha256": "a1f892a755b1b00128f0f2b0993f9abb6358ea12aefb1573bd3ccab236df59e0",
+      "en_sha256": "cf040d3a5e1d8fc6bd66f35e0969684fc7f5eab07dc28233fba83ec038597edc"
+    },
+    "dataList[id=109].content": {
+      "pl": "Stąd wyobrażenie, że Matka i ja musimy się zachowywać, jakby łączyło nas coś niezłomnego i wzniosłego. Ta etyczna moralność, wedle której rodzic i dziecko po prostu tak muszą, już dawno związała nas ze sobą.",
+      "kr_sha256": "89645d4743cf52d1d20d3f8fadd137f31ba15c36de17af4c5604203a2fd8cb90",
+      "en_sha256": "8d94117db6c0a14c900ad180ba5b49152615cf844d5e21a2ae7b3717576c2963"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ten, który był… Strażnikiem, od niechcenia machnął ręką i przed nami sfrunęła, kołysząc się, wizytówka.",
+      "kr_sha256": "2aaa3d4ad2f7cf2a9b80ed7362e0728f1c38d5467db55838e80a4c79031a14d5",
+      "en_sha256": "727a53b56c005ffd8e791c211b9cf69c2292d62b6a9f9e120fcc728f8cb34584"
+    },
+    "dataList[id=110].content": {
+      "pl": "Urodziliśmy się w świecie, w którym trzeba tak czuć,",
+      "kr_sha256": "6c870c9f1c48678ed83faeb5101da2585ebd1ccfb56d35472caa1814a65bb840",
+      "en_sha256": "389c6944f6680284d97ae5d7ea6425c0f58e72461b189c0a7f2211e8dc15849b"
+    },
+    "dataList[id=111].content": {
+      "pl": "a może ludzka natura została tak zaprojektowana, żeby tak czuć.",
+      "kr_sha256": "d594b13841cda438daefda2c37e1b64aa16aa21f315b8855e90c4088a0836b8b",
+      "en_sha256": "f2c6340b133b7ee28253d8def1ab1d63af9b63707236ef591ef9a0a4594a06f2"
+    },
+    "dataList[id=112].content": {
+      "pl": "Ugh…",
+      "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
+      "en_sha256": "658ffce912f47bf36c4a525e7fdbd9f5e9c5d89a9320eb9b70eda0254d2ef9de"
+    },
+    "dataList[id=113].content": {
+      "pl": "Ale kiedy pewnego dnia nagle przychodzi mi do głowy pytanie, dlaczego tak musi być…",
+      "kr_sha256": "faf4388a6a6afc9af32e7c2cad0ba1fd4cc80f1770e81b166f99e77aa40d6061",
+      "en_sha256": "9c12269ee8708b4b7d162a8ecebc3e6565cdb095356807e0ad47ff6a837be7e2"
+    },
+    "dataList[id=114].content": {
+      "pl": "od tej chwili i na mnie spadają nieodwracalna trwoga i zawrót głowy.",
+      "kr_sha256": "5aa328e7b22ba32b2ad81ae5ab7a172f845a895ff93b7057d87bcd78ade778d5",
+      "en_sha256": "bd7f9671724025994198083babf292445a9085f165be21e93f708623ef013302"
+    },
+    "dataList[id=115].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=116].content": {
+      "pl": "Tak jak przykazała Matka, by się chronić, patrzyłem na łańcuch wiszący w domu i pamiętałem.",
+      "kr_sha256": "e2ed71db50ae8a5666405eac2cf855138a6f26e4ab2e4166fd2839420228588b",
+      "en_sha256": "2bdc1338be4b34b2e67a69567988c479f0aa9b872717b34590a51dc0ed2c150c"
+    },
+    "dataList[id=117].content": {
+      "pl": "I starałem się nie przybić gwoździem Matki, jej, żadnej istoty,",
+      "kr_sha256": "7058092d55b38a01c823a368e7f1cb2e225bdff2e4db2af6453905eb7fdfa19d",
+      "en_sha256": "5c8050733df4bcd1e06386a8c9a3ada1b5b49c2e53b0089462778585b488e65e"
+    },
+    "dataList[id=118].content": {
+      "pl": "bo znałem strach przed byciem przybitym.",
+      "kr_sha256": "83e2323e6eaf3449bdf149d191ce3e68d8d12cfd71ca7942c3e46ad5d784dfba",
+      "en_sha256": "e229cc89c346fa03a1e508739e2621cd23042e249f1bbe69b710e27088c67e1f"
+    },
+    "dataList[id=119].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=11].content": {
+      "pl": "Na zupełnie zwyczajnej wizytówce widniało stanowisko: Olbrzym Domu Towarowego Sisyphe N Corp.… i nazwisko.",
+      "kr_sha256": "4cb4964cb4897f002828b614b9fed69719b88cff0ff975cbc76c6d479878baf2",
+      "en_sha256": "847bd079b75ca3a5fb7650721a4c45dd073c49a82ae6152a8e9b418205ca180f"
+    },
+    "dataList[id=120].content": {
+      "pl": "Grzesznik czuje strach.",
+      "kr_sha256": "e312ef7b78abb4e361ad52113e5c6ce1a5d2524974e50d1bb3ec14af07e5801e",
+      "en_sha256": "d9f400ecfa161f5954ed552d8461cf98a1a20aba9c20ea47e22417d0420b3884"
+    },
+    "dataList[id=121].content": {
+      "pl": "Będzie go bolało, będzie cierpiał.",
+      "kr_sha256": "c83f945012ee44fd87fd90cb09c24c303fee0cb5f4492aa7f035248cc18e4db4",
+      "en_sha256": "77bbd47f74b2e52f15e9eea1d439e2da213056bb816c29457c5905982e207885"
+    },
+    "dataList[id=122].content": {
+      "pl": "Jest tylko jeden sposób, by to ustało. Pokutuj za grzech, póki czas, i poddaj się prawu domu towarowego.",
+      "kr_sha256": "064f95d77b3e7d0b708a36f75c59bb01edeaf06483d0b47966782e0f03e81b19",
+      "en_sha256": "b982d8d1d80c91141bf0ddcded771d5b07e8e43047a49f47512a2e2334a52211"
+    },
+    "dataList[id=123].content": {
+      "pl": "Jak wszyscy tutejsi grzesznicy, przyczyń się do człowieczeństwa, do którego dąży N Corp.",
+      "kr_sha256": "b302d450a1d14beec16175367300e1fa915d769ac1a181557931b0a15874b8af",
+      "en_sha256": "47bdf68f60b905c447604e9571d2c11595ca9a9196ca3e533487a7a8bac463d7"
+    },
+    "dataList[id=124].content": {
+      "pl": "Tak, cierpię.",
+      "kr_sha256": "c36d27bbbfce44a7467e3cd642bd0fb2949989d31c3ca79e1b3f1b238d798405",
+      "en_sha256": "906b42693e0612ddca3c69ce742e1eeb2540ca74a42b334f633fa033b88c9c4d"
+    },
+    "dataList[id=125].content": {
+      "pl": "Chcę, jak mówiła zmarła Matka, owinąć się łańcuchem od stóp do głów.",
+      "kr_sha256": "7ee4a3340020e0af77d983f019b9ceeeaad5902ad83083893c6b939f5ed0d975",
+      "en_sha256": "cee6a5bda87b698dae7061f26ffc848a813f57aa9711d160cff73e2e1d7da31c"
+    },
+    "dataList[id=127].content": {
+      "pl": "Niech twój grzech określa cię w tym domu towarowym.",
+      "kr_sha256": "0e18945a61b782586d371a689b845bf093653a0e9583a5e09f81131b3b742d9f",
+      "en_sha256": "18f9da3da61219df4d869770392052a2a522eb79d2270547285993afbac06abc"
+    },
+    "dataList[id=128].content": {
+      "pl": "Tutaj grzesznik musi jedynie poddać się wymierzanej karze.",
+      "kr_sha256": "75b2705a3c26d4e3e375b83d6b2fea2f00baec8dffde930cdad0d7b1f989d2c9",
+      "en_sha256": "7f9453ab060c9544511ab08b023eaaff4b017f8dc6a30c2366949f57a4f47b5a"
+    },
+    "dataList[id=129].content": {
+      "pl": "Jeśli choć trochę czujesz wyrzuty sumienia i żałujesz, że zabiłeś matkę.",
+      "kr_sha256": "3df46de9454d879a7f62f73e9a5af0446cb56805aba747862c83489f59d457fb",
+      "en_sha256": "29e9c6bc3415fddab1997f869028f7fc1b848ff64a47d3c9ffd415cb1b62048e"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Kapelan Maurice.",
+      "kr_sha256": "719ab53e6fdae7770322f67a09c3d8fdb9455ad11012f64ad99314979d7d087f",
+      "en_sha256": "450db8f06f6d62c904fb5e62e49ead9a92acbfab3250730a391804a21faad62d"
+    },
+    "dataList[id=130].content": {
+      "pl": "Bo to uczucie, które jako syn masz obowiązek czuć, bo to brzemię grzechu, które jako obywatel N Corp. masz obowiązek nieść!",
+      "kr_sha256": "1fb146cbf977abc1785658910a39fcb2a07e01cc276ce3ecdd6a6dff67d69685",
+      "en_sha256": "29b54f08ffc6ddada769cd4123099718a110c63bb01d4605e76978fa2af7c9c0"
+    },
+    "dataList[id=13].content": {
+      "pl": "Mów mi po prostu “kapelanie”. Twoja matka też tak do mnie mówiła.",
+      "kr_sha256": "ad67331d4b00d8140482931c7f88af0280602cae552ddda7a0aa6ddfc69aff47",
+      "en_sha256": "b18cf6051b5822fcc300bb675b69b74b6bf9e1fa9277cbe3993597a81ccb6adc"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nie pokazałbyś prawdziwego oblicza bez powodu… Przyszedłeś nas ostrzec?",
+      "kr_sha256": "75e698dddd5b82b1ba7fdad6d52aea2c5ed2d7c45315c3aedc44e875d882ffbd",
+      "en_sha256": "80a7add302d048a0b6d252853bae4ace7dbc87160dabef0bfd40db8965163d45"
+    },
+    "dataList[id=16].content": {
+      "pl": "Etap ostrzeżeń mamy chyba dawno za sobą, nie sądzisz?",
+      "kr_sha256": "b8c5340d37c3dce81c3e4a734f26769b0ac25248285b3f33f233db28b5e7fd29",
+      "en_sha256": "0aebc78ca56492c02511e1b8e0004c16a5b876897f19a5eeb82296e10b230051"
+    },
+    "dataList[id=17].content": {
+      "pl": "Nie wyglądacie na takich, co by się poddali tylko dlatego, że się ich zabija i odsyła z powrotem…",
+      "kr_sha256": "6367c11deca459a01bb73dfa71cc334c7c2c8ba3d63547462f5aac4356538922",
+      "en_sha256": "9737e2142feb1a5051c953d496c0312bdf9c1e892a073e93c5b56226f030419e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie wiem, o co chodzi, ale może przez to, że System Sisyphe rozkraczył się po Białych Nocach i Ciemnych Dniach… zaczęły się trafiać takie utrapienia jak wy, co wymykają się zasadom.",
+      "kr_sha256": "6d01be0dc3f2bbcbc63896dc7f0f7d602d032c345cbad8bc0c37162a033ea49b",
+      "en_sha256": "dc78bde478ae235685b6d3a73108f813599516f226aea85aaeea6a839dd2ebc7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Więc przyszedłem, żeby gdzieś was zamknąć na zawsze.",
+      "kr_sha256": "b38c74539a64890b53cbe4b2f9197decf807a954b08a612b86eec980f3202549",
+      "en_sha256": "66f0ebf3c0706b7cfb5a8e7bf89bbf64cf7d2acd7aac8dd9cf26087f7e099b27"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chłodne światło z wolna nabiera olśniewającej złotej barwy.",
+      "kr_sha256": "7de6f4b3fce8ae3ead3da56347117bd190968b211947e4efb617ce916c2c42f1",
+      "en_sha256": "c4e35e2341893db205425f1d7a2d4faff46f5b84dc411f990564e9c20dd99cac"
+    },
+    "dataList[id=20].content": {
+      "pl": "Na… zawsze?",
+      "kr_sha256": "7716339abd19fd582992951d65557e84e005dd6ae165bd2ce2aecc25b58e7a75",
+      "en_sha256": "c9e799e8e0863d8cdfad622c2ec1d962db2c8b7e1a389dbd0a87c1375f93ade3"
+    },
+    "dataList[id=21].content": {
+      "pl": "Skoro skazano go na karę Sisyphe, to nawet gdyby przez całe życie sumiennie przestrzegał tutejszego porządku i pokutował za swój grzech, i tak byłoby mało…",
+      "kr_sha256": "783ab9cf2165b7494c1f5eaf7f46c3d02dedb1a7bd5ea7b9aa849ba3493e88a1",
+      "en_sha256": "3051173d18253d6cfb22ece0a777c5f768db6c8bc7da5a432efd6cc767e5d45d"
+    },
+    "dataList[id=22].content": {
+      "pl": "…a jeśli ciągle łamie porządek i robi, co mu się żywnie podoba… czyż nie muszę zwątpić w szczerość grzesznika…! O to mi chodzi.",
+      "kr_sha256": "47422698777a44df69c158ddf9913a8d9f5b95706a1002eb6fc3f7ecdde05722",
+      "en_sha256": "431e19ed257037a91ce1690e6431456e2b8c19729ae2e8987b1e8ff2aad6a56a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Chodzi o to, że złamaliśmy zasady i próbowaliśmy wyjść z domu towarowego razem z panem Meursaultem.",
+      "kr_sha256": "c7bbe0006c174a900297790248f22eae35ad2db842410dd2236f3ae9a097ecd3",
+      "en_sha256": "083f923b50f975d4cbb417733fa16be5607ba2b073e7a9ebdc754d2cf29e87a1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ha. Prawdę mówiąc, nie obchodzi mnie, czy wyjdziecie z domu towarowego razem z grzesznikiem. Nie wiem tylko, czy to w ogóle możliwe.",
+      "kr_sha256": "7269ebd0be0770a44f832a7cf723c76cae5fb39202485a9bfdf5a191b89ab58d",
+      "en_sha256": "8570cfaa714ffce25fd346606397b73ced06f64e08951fffc5300fb67fdcf5c9"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale w chwili, gdy zaczynacie sprzeciwiać się przeznaczeniu… samemu Systemowi Sisyphe… pojawiają się poważne problemy z jakością i wielkością produkcji ciasta z doświadczeniem, które wytwarza Dom Towarowy Sisyphe.",
+      "kr_sha256": "d513c9098dab691bf87cdc492b6b695f3822a8223cadee959006a26e2a3c1b33",
+      "en_sha256": "3cfe11617900920c74d7a6292270bf9878ab8c63b4ffff4457e5fbee9eb4894a"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie boicie się? Że runie porządek i prawdy, które zbudowała N Corp.?",
+      "kr_sha256": "c327d5ae77bd30205576b3db9b4d936cedfa3c1f75c31addfd6202de3e56b99e",
+      "en_sha256": "4760fdd2b3b2322e36e2d18d6beefdfc8c35370edabed37d6c4c3686247029aa"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tam, gdzie upadnie porządek, zostanie barbarzyństwo.",
+      "kr_sha256": "2687d34c490fa15b138d2a60e1da390c63ae920ce9eb3c9b506b0c15e0090a5a",
+      "en_sha256": "59e8262aa71242d8e385a4f27c7b2b788a6b6716b56a745a19d4f7251fc3ef53"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wtedy N Corp. znów, jak dawniej, zacznie wiercić gwoździami w mózgach ludzi ze wszystkich Zaułków i wszystkich Gniazd, żeby wydobywać doświadczenie na własną rękę.",
+      "kr_sha256": "10f826b071a90aee1c5cb59e43c77f386fcd543cb14a5d51b2484d1f6159a517",
+      "en_sha256": "cce3506a92b90ef8fcc4c106c0e43fec942dafb8c5e3cf80657b082b54361afd"
+    },
+    "dataList[id=29].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dlatego… zgodnie z porządkiem Systemu Sisyphe izoluję mordercę Olbrzyma, Meursaulta.",
+      "kr_sha256": "68d20adf6f5442fc3c73b647f512d2229b31ab18e247efdeada2bc0cdbf8f225",
+      "en_sha256": "2ee9840c68c42463f64e348693830bda65424d4a18d4d8c362d42078fb702bbc"
+    },
+    "dataList[id=31].content": {
+      "pl": "…Zobaczymy się, kiedy będziesz gotów pokutować.",
+      "kr_sha256": "e369891048abf33b91f11abbf9082cb7f4671054f62ce3dc9cb443933823bd8b",
+      "en_sha256": "7838b0ada7e020906d721eaeb29ace0c3484d330f330399e8fd31ac2456805b3"
+    },
+    "dataList[id=32].content": {
+      "pl": "<C-chwila…!>",
+      "kr_sha256": "a77538f10b597f5c4c8320ed016555db070ca779193ad539f070b497ef65f77c",
+      "en_sha256": "3273982d6519065810f8ba880adb445e3218be7428e3bc37026acbaa53a646eb"
+    },
+    "dataList[id=33].content": {
+      "pl": "Hej, hej…?",
+      "kr_sha256": "76cb66b95462c92dccf5697b453b27abd82619636b18b84a3dfb4c3cb2a852d5",
+      "en_sha256": "932c90e07ba754fb2ef865c09d1b6aab292f74121d4f892c8e5998e0acb36adf"
+    },
+    "dataList[id=34].content": {
+      "pl": "Zamknij drzwi, Meursault. Żeby nie wpadł ani jeden promień słońca. Ani jedno spojrzenie.",
+      "kr_sha256": "0cd7c5ef9f47e181b4da1b49485b603512f3681b9655dcf0ec3b30b8cfb4db91",
+      "en_sha256": "6214170bd86bee84441f5c4e702f9b0f85bde0620ab038270c949a9392d08672"
+    },
+    "dataList[id=35].content": {
+      "pl": "<color=#7d7d7d>Żebyś przypomniał sobie… jaki grzech popełniłeś tymi rękami.</color>",
+      "kr_sha256": "fea1e5695a1bf41c0d4a0e6101114e4a17b6b32917d02d2f10c3a615e9d710cc",
+      "en_sha256": "0d53f028640afd6cc0c9d47da3e663d968649b15a9372b11c36d6d4714a6f1a9"
+    },
+    "dataList[id=36].content": {
+      "pl": "Khh… khhh…",
+      "kr_sha256": "7d3a3bc0403d7b48fc8991d73fd82f415566c7e8c8359a825b97f6fb759977e1",
+      "en_sha256": "da314efa806f5eb4cab89e107449615a002b6fed5dcfae7ed99dd06b88347eb1"
+    },
+    "dataList[id=37].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=38].content": {
+      "pl": "Zabiłem Matkę.",
+      "kr_sha256": "47c2914bc57f96c51944ffecbaad3bf59c131406ee8f697d0b1f522156381bcf",
+      "en_sha256": "8844a19f9f0e433c0f82432f582546d46bfda8344a686875a7cb2da009d112f5"
+    },
+    "dataList[id=39].content": {
+      "pl": "<color=#7d7d7d>Błąd młodości… Takiego zdarzenia chyba nie da się tak ładnie opakować, co?\nNawet przy najlepszych chęciach. Zdrowy rozsądek mówi, że to nienormalne.</color>",
+      "kr_sha256": "79e48a338ef0350ab9b291745cc93336d6874ed6a429b832c89eeaa97987ccc6",
+      "en_sha256": "c190a785b177e0942a8d3739703feaacd70d30f5ff9161ea800ffb6f7f43b7ba"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Nawet nie pamiętam, kiedy ostatnio w domu towarowym mogłem się wyprostować.",
+      "kr_sha256": "4c7c31d914ac6ed6eb410a7542fb7cf07db261baa9f6cd0eda526f8634b249b7",
+      "en_sha256": "c8381f88f2f41d4c395acbc80d6c52245287d19d7b4aa0dd230824344783d3e7"
+    },
+    "dataList[id=40].content": {
+      "pl": "<color=#7d7d7d>Przez to, co zrobiłeś, N Corp. poniosła doprawdy nieodwracalne skutki.</color>",
+      "kr_sha256": "add08ecc816a8b06652a10414cacb21ccb406fe2e1424d94bded1318e6c3c932",
+      "en_sha256": "1f1fad78ecd11adcf327595a98c1e1e2b3cf46b8252d4a0a89b245fa65ffc58b"
+    },
+    "dataList[id=41].content": {
+      "pl": "<color=#7d7d7d>Wszyscy byli wstrząśnięci. Twoim brakiem człowieczeństwa… tym, że w tak bezlitosny sposób zamordowałeś własną matkę.</color>",
+      "kr_sha256": "2fbffafcd26322fea1dcfb52807d13806ae910ec81107ce2efb299ece6b8e16b",
+      "en_sha256": "6b61aff56dacd65ca5707fcbcbba1a7bb0fae7ccd1c65759eddf027c59d2e8f4"
+    },
+    "dataList[id=42].content": {
+      "pl": "<color=#7d7d7d>Nie uwięzi cię ani więzienie… ani Dom Towarowy Sisyphe.</color>",
+      "kr_sha256": "a85263356aac83a388f229d8fe4d9aff97c889385355e52f37683d76adb5c614",
+      "en_sha256": "ab6010684e667778cecc2f0125831dea840b0abb681eb26e6b697312c8725e34"
+    },
+    "dataList[id=43].content": {
+      "pl": "<color=#7d7d7d>Grzesznika więzi tylko grzech. Czyż nie powinieneś tkwić tu zamknięty, patrzeć każdemu swojemu grzechowi prosto w oczy, żałować i pokutować?</color>",
+      "kr_sha256": "9811d8ef80543456b0a2bc387b5e124b4c4ae9f038a6741edc80f8ecf242ddac",
+      "en_sha256": "830877c4a444dc5401ec222800f6f5c58bfffc92ff1ff6f8c2ae452b36acf0d9"
+    },
+    "dataList[id=44].content": {
+      "pl": "Matka wraca zwykle około 7:10, ja nieco wcześniej, o 18:00.",
+      "kr_sha256": "0a016cbe15ffbe7f122fa6a5b26d33277c2964a3d15301c6996d7e7f856afd46",
+      "en_sha256": "c2b78867a03127198d2eb729ea8ae6fd37e096d7a929f4ccf31b2e576c61ab40"
+    },
+    "dataList[id=45].content": {
+      "pl": "Wracam pierwszy i zamykam wszystkie okna, które zostawiłem otwarte, żeby przewietrzyć.",
+      "kr_sha256": "cdb98c2c647f14dee86b44fca3a0230a5958cf56f97d02a7c7222253e5c2eb9d",
+      "en_sha256": "276f0ee5c58d1ccbc8a8da6754a6931736378db8717463050580730eec319b07"
+    },
+    "dataList[id=46].content": {
+      "pl": "Potem zasłaniam widok na zewnątrz czarnymi zasłonami.",
+      "kr_sha256": "9bd0a5d42b2a4cceadf7de1add807fd9dd9eedc3abf2a0f070b28ce91cacfb58",
+      "en_sha256": "7bc788a1c797b274b546ca616b2afb5ff8a0946ae70a3c25f3525ce4b3cec7c0"
+    },
+    "dataList[id=47].content": {
+      "pl": "Witaj w domu, Matko.",
+      "kr_sha256": "22eae07228ffc3d9dc1dce354957c0b221e362765598a290713322663cfeff71",
+      "en_sha256": "0151e74e4704ea7cee6929826ab1c532b47de9071793709677ab39eaa09711c9"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Okna i zasłony? Zamknąłeś wszystkie?",
+      "kr_sha256": "9b8d25e9c092ca68567df9bfe6f689fd91d0b62375918d353bf92fb1e7d8ef04",
+      "en_sha256": "3da47d078b8f5d6c1f884fde9faf84e3fe165c4925ed4a4c0aea206a0292276a"
+    },
+    "dataList[id=49].content": {
+      "pl": "Tak.",
+      "kr_sha256": "4011389a2cd3c3315b1b1c54bcad9f475093031aab0df8dad804f9e881cf22bb",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Atmosfera się zmieniła.>",
+      "kr_sha256": "7df9af75f68c4b77fa6526d2347885ba45e88b0fbb1699b09b5c0b698cd788a3",
+      "en_sha256": "2c3667a345727efb1cf5ffae71036510d1842cb4bcd47121ced1278196bb97df"
+    },
+    "dataList[id=50].content": {
+      "pl": "Matka bała się świata, spojrzeń innych.",
+      "kr_sha256": "c5cf5cf97d74cf67090f029129bd0a5b0b1bfe579e880c6a4bb80ae99d189c18",
+      "en_sha256": "32d64f6b6605010cdd559d045b31392b865598d6c6086e79de35216b0738752d"
+    },
+    "dataList[id=51].content": {
+      "pl": "Wychodząc, zawsze zakładała okulary przeciwsłoneczne, a idąc ulicą, zawsze nisko spuszczała głowę i patrzyła tylko pod nogi.",
+      "kr_sha256": "cb466eedae243b70e558cd9e5c54d285f2ec58e8280e067f7fb8ee1734fb3088",
+      "en_sha256": "bfc57cb32c9fc077de020a98cc5870abf15d821889b314df774b75f1400b5683"
+    },
+    "dataList[id=52].content": {
+      "pl": "O 19:30 jem z Matką kolację.",
+      "kr_sha256": "7b7781292eb86fc5f7dafd1bb99c67f9d35c46205e047ae0bac1a6ac3495abb3",
+      "en_sha256": "99268d5970b4a9e3161ae1e12229a18610adfdfbc8d19c6881df12def9feebf4"
+    },
+    "dataList[id=53].content": {
+      "pl": "Zapamiętaj te spojrzenia. Pewnie nie patrzą na mnie ze złą wolą, ale…",
+      "kr_sha256": "89de2a0211ccc8fb6e29c6afa49786a4fcbd6c359d0cb283da38d848f21f6f7d",
+      "en_sha256": "a179e92bd396fc7ed42c5d9fb1cb56fccce93d0e4aeb3eb322a6bf50762f9502"
+    },
+    "dataList[id=54].content": {
+      "pl": "Kiedy raz trafię w czyjeś spojrzenie… zostaję przybita gwoździem w jego mózgu i unieruchomiona.",
+      "kr_sha256": "9edaf04e4572b35ff4809f5a25c6d5be4f7c7c78d27c4aa1d7d39bb8a4259245",
+      "en_sha256": "21dcbd32d9d9614d7db770cb2f5812990fcb1ce185576dfae925b9d8d66c41e8"
+    },
+    "dataList[id=55].content": {
+      "pl": "Moje istnienie… zostaje w ten sposób odebrane, unieruchomione i zapamiętane, jak komu się podoba.",
+      "kr_sha256": "616d971430efb501252087b0823e3303f402bb5e3221ed63f2ef7e3788dd5d64",
+      "en_sha256": "a28fba599fb7f56c711ede6d1f3396b2d2b95d95c37a2d957ceb3a411e9354aa"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ach, to straszne… Sama myśl jest tak straszna, że nie mogę jej znieść.",
+      "kr_sha256": "c3755c28575402a49d7c19f57c8146ee4e5f0fc8b53f7fbb2b6cdeef27036273",
+      "en_sha256": "47b97ea091efd15682641c28dbd1e344c3bbec40ec506c6a03c1cac6538c9f60"
+    },
+    "dataList[id=57].content": {
+      "pl": "Matka wyrzuca z siebie wszystko, co dręczyło ją w codzienności, przez cały dzień.",
+      "kr_sha256": "99992ce258994735d5573aa922c119e27e96ec0ac3d422058cc98803fa530ca7",
+      "en_sha256": "40f86ea7227fb5c46823ae6313e68ef47919552789f56505bc135cab235a80de"
+    },
+    "dataList[id=58].content": {
+      "pl": "Kiedy pochwyci nas czyjeś spojrzenie… nie pozostaje nam… nic innego, jak zastygnąć w miejscu.",
+      "kr_sha256": "d648d60df6b5ef9bf832aa79bb56fe0c021ee54d2b86a5614bcc9ec1fa194927",
+      "en_sha256": "869658a56f9c573501448c819cf898ab158d873de7a3d3840fc96e9c23173539"
+    },
+    "dataList[id=59].content": {
+      "pl": "Te wszystkie osoby, które dziś minąłeś… pewnie jedzą w domu kolację z konserwy z doświadczeniem, tak jak my… a kiedy nagle przypomni im się twoje istnienie, wypchane i zakonserwowane w ich pamięci… nie będziesz miał wyboru, będziesz musiał istnieć. W sposób, którego wcale nie chciałeś…",
+      "kr_sha256": "9e9c60697ee2a0706f975ec2c44fe136541ce0276e20118aa96e33c786249b60",
+      "en_sha256": "e32f7053c4eb6d4fddb4e066bf740f4fda874e6624c7d176e4be7b7445385ba6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Haa… grzesznik Meursault… Dante, Kierownik Limbus Company… i jego towarzysze, jeśli się nie mylę.",
+      "kr_sha256": "d31a547855a799381b3e85c7326bcf089439339b0996f165488112edd09366a0",
+      "en_sha256": "f56dedeff4c5f31fe82de91e57a296ca4eaba4324455c9947685aa69b08f0ad5"
+    },
+    "dataList[id=60].content": {
+      "pl": "Boję się… Meursault, chciałabym, żebyś chociaż ty się nie bał… Ach… ale czy to w ogóle możliwe…",
+      "kr_sha256": "d60ec503a0bb202237e8ec6baadca7f359f6ea904d8780f20b0d831c6dc445e4",
+      "en_sha256": "6333b5138a36c28d961cd30ef2208938f18cfc94d356f951b791821adb5cd1d8"
+    },
+    "dataList[id=61].content": {
+      "pl": "Jak zawsze, rozpacz Matki kończy się słowami, które mówi do samej siebie.",
+      "kr_sha256": "305fcb39909895866c7123720e3dc120c89299a3fdac8902555632f9cb79561d",
+      "en_sha256": "73f41f9dad81fabd27cf06047238688882c12419620157fceac8ad401670fc9a"
+    },
+    "dataList[id=62].content": {
+      "pl": "Uważnie wysłuchuję każdego słowa Matki, ale na żadne nie odpowiadam.",
+      "kr_sha256": "c9021a54a8226c43113dc567a07a1450649be2dc9dc98f9e98b58815ffe26d2a",
+      "en_sha256": "e89b266088ed046ed90a1b0bde901018aa2ac5ac7d80ea831287d4dd2236944a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Po prostu, jak przystało na rodzinę, jak przystało na syna… przygotowuję posiłek i razem jemy konserwę z doświadczeniem.",
+      "kr_sha256": "39adb636d7b278c1287a017b06e7c16c437bf854727b8b5f4c2023dd5ab148d8",
+      "en_sha256": "adc563b8b4e0ad28af7f702aa463f39dc67b1b28cc0ad76e054235ef282474b7"
+    },
+    "dataList[id=64].content": {
+      "pl": "W konserwie nie ma ani rozpaczy, ani strachu.",
+      "kr_sha256": "efa6500acfe1c62aaebbfebf2f3e2e57f9c6bec2a78c5a2980284dde5256c41f",
+      "en_sha256": "9106014bcbf2a2bc5a086b2d76f817e079265ce5a134e6add47846ecafe23679"
+    },
+    "dataList[id=65].content": {
+      "pl": "Matka i ja spędzamy spokojny, przytulny, zgodny wieczór.",
+      "kr_sha256": "49d18ad98f4bdefca092b3963871e9b5f5b748a75ae77ffbeb7f34aed89cbad9",
+      "en_sha256": "3373dd0975bef1460641d0a27bed121876dbaa986b8fa2226123df9817ceb86b"
+    },
+    "dataList[id=66].content": {
+      "pl": "Matka zawiesiła w salonie, w najlepiej widocznym miejscu, długi, ciężki łańcuch.",
+      "kr_sha256": "a0f9b2fe8b88bd3af9a67fdb5d7e52b31817e564ae293d14e666022f9fa9bee5",
+      "en_sha256": "ec38b9a6a2d778cfb8176de0e322ca54d3255cf33bbe67ded5292f018fa6643f"
+    },
+    "dataList[id=67].content": {
+      "pl": "Był on dla mnie i dla Matki… symbolem i drogowskazem, który mógł zmniejszyć nasz strach.",
+      "kr_sha256": "8c2b050da917a7ca8f8ec457c87fa9ee6caaa8fc2958c3f2496eccdff14d6dad",
+      "en_sha256": "5d0f79aa8a9f68814b633c2fe40fdef0f066e9efe65e5dc469c6315a519289c6"
+    },
+    "dataList[id=68].content": {
+      "pl": "Meursault, mama patrzy na ten łańcuch w domu i zawsze pamięta, żeby uważać.",
+      "kr_sha256": "5b0be8a3730def4fb45d8de3779bb7236dd50c8d125bba15856af650a9be2e0f",
+      "en_sha256": "9c5fce14a0c7907420a622a1a1bf52860273861620cf04134241bc51c97bc1f0"
+    },
+    "dataList[id=69].content": {
+      "pl": "Czujesz, że tam, na zewnątrz, są ludzie? Ludzie, którzy patrzą, choć sami nie wiedzą, że zaglądają do środka.",
+      "kr_sha256": "bc34fa9c84435f901af376bfaa2fd5e136ee955e86d400c243c33e1540a275bf",
+      "en_sha256": "ed30226a0215d806d4f1540b66db8e6bf9caa683a2c0f8665fabaeb78f50abab"
+    },
+    "dataList[id=6].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=70].content": {
+      "pl": "Mama… całe życie żyła z tym uczuciem, które ściskało jej całe ciało.",
+      "kr_sha256": "8059ba1df51d0033f6e4fe486ac2527edbc945751cc506c71c844b9b3a3a478b",
+      "en_sha256": "fbfbb3f3f6a6e2561955877c11f0d671db283421843f8d6ef99f89dda20fd621"
+    },
+    "dataList[id=71].content": {
+      "pl": "Dlatego boję się wszędzie, gdzie są ludzie.",
+      "kr_sha256": "9868eac09269f53b386598207be11c3f4edffd2c02862085fdb0ef1180f9bf58",
+      "en_sha256": "9bf365757baede4d032fc62c697ae5c2be2f46f4b1ca03bd74371d1a57a8bd5e"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zapamiętują mnie, jak im się podoba, czegoś się po mnie spodziewają, a potem wszystko się rozjeżdża…",
+      "kr_sha256": "41793b599122e07dcae855eae37ec8347807317d340a7c97dfd432106d949867",
+      "en_sha256": "8181aa3da80a423796325fa787c696414f77610f15dd6e935fbbc5dd41bcab12"
+    },
+    "dataList[id=73].content": {
+      "pl": "Przez to wszystko jest mi ciężko i strasznie.",
+      "kr_sha256": "096b92c741e98a21915fa0b5779b5b0943be8e592a9c9105d7a11dbe4253d54d",
+      "en_sha256": "b4da1fd6fff20ca51d87e8c6d51aa7c14e08611386d18420f5002e9f90566830"
+    },
+    "dataList[id=74].content": {
+      "pl": "Czuję się tak, jakby każdy z nich na siłę oplatał mnie łańcuchem, a potem wyrywał mi wszystkie kończyny.",
+      "kr_sha256": "b5a1e1ea61e1f8b00a2253c995ae78504d861ca9406be8cd542379e77635736e",
+      "en_sha256": "c59458be56af024acc13a7c5962311e29d69ae9919128374cb34c909e7f981ae"
+    },
+    "dataList[id=75].content": {
+      "pl": "Matka cierpiała. Czuła ból kończyn wyrywanych co do jednej, choć żadna nie została wyrwana.",
+      "kr_sha256": "b628262399aa4ef17ea95a1305717bedea0bb8c2fddf3dad8af4e019e5f17f83",
+      "en_sha256": "4f99dff196454eba9b6265c54d0accfeecdb4c755e29a6eb28a37b2b2f2678be"
+    },
+    "dataList[id=76].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=77].content": {
+      "pl": "To jak… znosić ból wyrywania, Matko?",
+      "kr_sha256": "4de62c7fa0900d6bc5c1b62290fe1df6463159099f9d1508afd5f665b5d68953",
+      "en_sha256": "f31f90b5a0903e7d766458b5b438e604214e3d0cbdbb8045f7deda07abcab031"
+    },
+    "dataList[id=78].content": {
+      "pl": "Na to pytanie Matka z ulgą na twarzy, jakby patrzyła na coś świętego, co jako jedyne może nas zbawić…",
+      "kr_sha256": "52422e64b26aa83453f1eb35bdba604b15e4f018ca222aa0627469a3ec320a9f",
+      "en_sha256": "6ab425898c41006daaf6415714c023a652bf3c4a8300d59ad6634d5d796656cd"
+    },
+    "dataList[id=79].content": {
+      "pl": "…wskazała łańcuch wiszący w domu.",
+      "kr_sha256": "e3f36cf6e4e638930b20e9f1609dbcb82be879b8433c545ac08af790630e8948",
+      "en_sha256": "bc0ac7407ebe8216c27a146f2461aba7f2efc1c03226d3bd01cbaf7ad3ba2b83"
+    },
+    "dataList[id=7].content": {
+      "pl": "Kim… pan jest?",
+      "kr_sha256": "365d508b4398aecd3791b2637d294fc4cb23e62a52ccfc2138c44be93f8fd410",
+      "en_sha256": "b4351ae7fc4bbdfce87fe2c0451e31963f6528c2c24512469dd0db897eec78bf"
+    },
+    "dataList[id=80].content": {
+      "pl": "Trzeba się zakuć w łańcuch, zanim zwiążą cię łańcuchy innych.",
+      "kr_sha256": "3f10d37adec0f2acf03ca77fd6bde90de11da2eb6c70e5df2296665ef2a8cf51",
+      "en_sha256": "f139a2b48fc1ae1c5094bf0921fb57268a66932a2cf6e5bd87ac3c3d4f8e7d0f"
+    },
+    "dataList[id=81].content": {
+      "pl": "Kiedy oplecie cię łańcuch, nie możesz się ruszać… ale przynajmniej może nie boleć, prawda?",
+      "kr_sha256": "ea5812e0f8b89ad15f0648a29f466bc99a56af401b57d0afef17653b603f9b5c",
+      "en_sha256": "69c0f61fdf3ccccfa7287d69b36261d31fd2c76e0a19418f1f708b741de090d9"
+    },
+    "dataList[id=82].content": {
+      "pl": "Bo stanie się zbroją, która zamiast twojej skóry przyjmie ból…",
+      "kr_sha256": "1df3cdf6e0ccfe6fc51a0b1b4857a2cae9b85532b9bab91951bf40949e0a94a1",
+      "en_sha256": "41700d2353aa9f024ddce6ae1033f389747f084e7a35cd3b144cc04465847fd5"
+    },
+    "dataList[id=83].content": {
+      "pl": "Mówi się, że tylko gwóźdź i młot mogą coś unieruchomić. Ale dla mnie tak nie jest. Łańcuchem też można związać i unieruchomić. Tak wierzę.",
+      "kr_sha256": "5afad01b0a7a2379b52201007072f284e3a6d41cd56b18381d64b163c72f10df",
+      "en_sha256": "0157b8030415c9bccb85b5d6f9c17a16e54d0ac9d83fdae04aac22e6e036b03c"
+    },
+    "dataList[id=84].content": {
+      "pl": "Bliżej było to chyba do “muszę w to wierzyć”. Tak zdesperowana się wydawała.",
+      "kr_sha256": "4a4da16624ad1374964ae610a06a5dbc82ee857eca810672be9ec2138877b2ca",
+      "en_sha256": "92bb5c00519641bc3620b5edb20120494431e2525faf63464ac020c3a42141b1"
+    },
+    "dataList[id=85].content": {
+      "pl": "<color=#7d7d7d>…Patrz dalej, nie odwracając wzroku. Na trwogę grzesznika.</color>",
+      "kr_sha256": "deb5714bac18251f59ec5045b19bec1b2a56924d8d1ed1ee959b96e5ec5a9704",
+      "en_sha256": "b9e6024da13c0d16ab3aaba268d4bdfba0f4a2118fbe7475e363c9f7ddf58e7b"
+    },
+    "dataList[id=86].content": {
+      "pl": "Drzwi…",
+      "kr_sha256": "6c5a3b9f50621d5cac3dd6274e5085d09b7b4e70dd2efb6c2bbb88937a3f7ba4",
+      "en_sha256": "05b6827bb462396dd0578632e37bcc77243fce1fac75e4a64bdbc9c95f6b863f"
+    },
+    "dataList[id=87].content": {
+      "pl": "Zamknij drzwi, Meursault. Żeby nie wpadł ani jeden promień słońca. Ani jedno spojrzenie. Żeby nikt nie wszedł, żebym przez nikogo nie była obserwowana.",
+      "kr_sha256": "007298519686a6654c4e42cca83e6d9c708a1e89ac36f9b77a6f2fcd97fccdc2",
+      "en_sha256": "335a3a1b4c75e8c424959a477655543aea46948e161277da3f9d392f279b6155"
+    },
+    "dataList[id=88].content": {
+      "pl": "Matka zawsze musiała mieć swój czas. Czas, kiedy sama wchodziła do pokoju i zamykała drzwi.",
+      "kr_sha256": "535c793fab2e1e0cc8f7975cea765be9b89bc683172cb87a0adf48f5bdcc79f8",
+      "en_sha256": "5f4d9d17a330e9759cec2b3b4bcb2f19d4efde2c359361aad58bce8044afe67a"
+    },
+    "dataList[id=89].content": {
+      "pl": "Nie wiedziałem, co tam robi. Ale patrzenie na Matkę, która tam przebywała, było dla mnie straszne.",
+      "kr_sha256": "cca53097039c00e8c08d3cbc476a3e550e93b4474872d2d72b47cdbc1987331d",
+      "en_sha256": "c1d2d5d75110a07e0f2e9cdf45493da8d918011a412bacef557649ebfbf810e9"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach… spóźniłem się z prezentacją. Jestem Głosem Czarnego Boga, za którym podąża Le Noir… Strażnikiem, który pilnuje grzeszników skazanych na karę Sisyphe… i jednym z Olbrzymów Domu Towarowego Sisyphe.",
+      "kr_sha256": "4ccb964ce2e4efda4a122dd5b4bb7419a4c7a09d162c23b48a47c5fcffa3c79a",
+      "en_sha256": "1807d89332c7920b0a2912db2b92869919e1c6a2aa0b4b4f3439aae26f7f6788"
+    },
+    "dataList[id=90].content": {
+      "pl": "Odkąd odszedł Ojciec, ten czas jeszcze się wydłużył. Matka mówiła, że tylko wtedy, gdy ma czas, w którym musi być sama w pokoju… jest w stanie znieść życie.",
+      "kr_sha256": "f1bb695443252a285584b7d988c3340f0f33bb16900e70f8ff2a89f28987b40e",
+      "en_sha256": "c4fd42f5cfaf44097a832f669f2f4c9bbf7f50d1754bc72d7f2714c99148cfde"
+    },
+    "dataList[id=91].content": {
+      "pl": "I przez ten czas nie pozwalała, by ktokolwiek, bez wyjątku, wchodził do pokoju.",
+      "kr_sha256": "be2994e6f5b2ac03666b6eb5fd868bf721eed53afa4478f9cbff8d5d24911cb1",
+      "en_sha256": "9d21a7eb41e9ad71d9662d87b238cf6ba6c45c130e3e3c456c3cccd121bf1d12"
+    },
+    "dataList[id=92].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=93].content": {
+      "pl": "<color=#7d7d7d>…Patrz dalej, nie odwracając wzroku. Na strach grzesznika.</color>",
+      "kr_sha256": "7a7036a547c6234f4bd010add2dde34a70c8f4ba42968ea284142c54cdbbf8d0",
+      "en_sha256": "13b971b66e37ba2625e0b09c75b71ca34a3856f4607f3ea80f1510e59a841ac0"
+    },
+    "dataList[id=94].content": {
+      "pl": "Co Matka tam robi? Co pozwala jej wytrzymać w tym udręczeniu?",
+      "kr_sha256": "4dcfcab825ac73adb981aa31c69847fef299c3dd73bde5c3db91233b5f8ffad7",
+      "en_sha256": "6e3a0461cee7b00d274b98bf4099f454d63c6a29a62bfa3d3cf44d3b64e3af14"
+    },
+    "dataList[id=95].content": {
+      "pl": "To nie była ciekawość.",
+      "kr_sha256": "9b546bc20aa8cb8ff0b1491623a3da843acb12a1284214c8b8c8fb7265959984",
+      "en_sha256": "eb186e43c3d2ce549543d790bc9cd60ce7b7bad597ed23d621a2d6df10286083"
+    },
+    "dataList[id=96].content": {
+      "pl": "To była troska,",
+      "kr_sha256": "8c0edb7ba7ce373bff5052ee3bcbf864736ceed84767591f64050653fe07c91e",
+      "en_sha256": "cc8c3f0a485b423d1675d76948b3a6b30c2381333a3bc1222d6872636f9f9633"
+    },
+    "dataList[id=97].content": {
+      "pl": "to była trwoga.",
+      "kr_sha256": "a8cb763d341ba55d73fb71fdb33aa1cdf734e6d515b5102dbebbd7d724f7ce43",
+      "en_sha256": "028e0a858390ef891efcf137d17be843d015c19a59fb965bde4003d13005bc97"
+    },
+    "dataList[id=98].content": {
+      "pl": "Potrzebowałem pewności i spokoju, że Matce nie dzieje się tam nic złego.",
+      "kr_sha256": "435565c4afd26251627c312337a06d01a11a1f2508230fa897457eb727609ea4",
+      "en_sha256": "761711cc71e443bc94ac329b6b056f22597e7197d877645a226e55d0f317a4e7"
+    },
+    "dataList[id=99].content": {
+      "pl": "Dlatego…",
+      "kr_sha256": "7f46cc1a737057750dca6510fee995a7a6c9311ced1cac028bbb32109d8cee1e",
+      "en_sha256": "ac42df133c41e0419f653a2c58420a2fff945a6d92e3bce44f7d7fd5dca4c905"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nie, zamiast tak gadać, lepiej dam wam wizytówkę. Proszę, bierzcie.",
+      "kr_sha256": "ffc693da625290bc5bd4042bb0ce6eef207b55f5c99828ffe7dc94faf357f002",
+      "en_sha256": "78706351e86249eec1b110648774c6c33b38b2fd3449f1e1fa8ecb7a28ec81af"
+    }
+  }
+}

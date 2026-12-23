@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9103601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9103601].levelList[level=1].name": {
       "pl": "Przeszycie",
@@ -12,34 +11,29 @@
       "en_sha256": "712c62949e028a91e3967aa595c3fde29a772118d0e0fa5952f90b9bbf40f9fa"
     },
     "dataList[id=9103602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]\njeżeli cel ma 3+ typy negatywnych efektów, nakłada dodatkowe 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)\nJeśli cel ma co najmniej 3 negatywne efekty: dodatkowo licznik +1",
       "kr_sha256": "1cefb9cae8827c32f7542310aa79234f577caa8fcf96859a13f746d8a222444b",
-      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6",
-      "origin": "ai"
+      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6"
     },
     "dataList[id=9103602].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [DefenseDown] w następnej turze",
+      "pl": "[OnSucceedAttackHead] Nakłada na następną turę: [DefenseDown] 2",
       "kr_sha256": "c62dbd8ecdb3d359f6de3a98b39c8dd1f1f6a68b355f5837b55e513dc2d51486",
-      "en_sha256": "652dce4b45d9a9e1e2b7f5746d1f27aa22d8701d47a286a356de18eb6fe2685b",
-      "origin": "ai"
+      "en_sha256": "652dce4b45d9a9e1e2b7f5746d1f27aa22d8701d47a286a356de18eb6fe2685b"
     },
     "dataList[id=9103602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]\njeżeli cel ma 3+ typy negatywnych efektów, nakłada dodatkowe 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)\nJeśli cel ma co najmniej 3 negatywne efekty: dodatkowo licznik +1",
       "kr_sha256": "1cefb9cae8827c32f7542310aa79234f577caa8fcf96859a13f746d8a222444b",
-      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6",
-      "origin": "ai"
+      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6"
     },
     "dataList[id=9103602].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 2 [DefenseDown] w następnej turze",
+      "pl": "[OnSucceedAttackHead] Nakłada na następną turę: [DefenseDown] 2",
       "kr_sha256": "c62dbd8ecdb3d359f6de3a98b39c8dd1f1f6a68b355f5837b55e513dc2d51486",
-      "en_sha256": "652dce4b45d9a9e1e2b7f5746d1f27aa22d8701d47a286a356de18eb6fe2685b",
-      "origin": "ai"
+      "en_sha256": "652dce4b45d9a9e1e2b7f5746d1f27aa22d8701d47a286a356de18eb6fe2685b"
     },
     "dataList[id=9103602].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 5+ [Laceration], Moc Bazowa +1",
+      "pl": "Jeśli [Laceration] celu wynosi co najmniej 5: moc bazowa +1",
       "kr_sha256": "de056977eb126d5f983b51d5d5293192e0cf7b2afc4b04a88f90645152c2c7de",
-      "en_sha256": "28f7ad679226136d73f07e39a85e550bb6dbfac9bc17080bfaf3a9480a6c860b",
-      "origin": "ai"
+      "en_sha256": "28f7ad679226136d73f07e39a85e550bb6dbfac9bc17080bfaf3a9480a6c860b"
     },
     "dataList[id=9103602].levelList[level=1].name": {
       "pl": "Rozdarcie ciała",
@@ -47,64 +41,54 @@
       "en_sha256": "96b939a6c9794e17185128b0bf464f893b1ded803770b0ef64e408b679e8f18c"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 3",
       "kr_sha256": "d02aae2056cd6d561c84f88560aaf1d4f094a8d4f0dc7bcfc7b8468b24727b2a",
-      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29",
-      "origin": "ai"
+      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 5",
       "kr_sha256": "b59b2da484d428ea24d2d2e56ff0acf6bac249784f7383715079cc5b51bc9f86",
-      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36",
-      "origin": "ai"
+      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] Traci HP równe 30% obecnego HP Korpusu (ten efekt nie przełamuje; z zaokrągleniem w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
-      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
-      "origin": "ai"
+      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 5",
       "kr_sha256": "e08a5b3d579fa3b2e9edbc6d094397e12503cba1d834daa142279223018cb630",
-      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309",
-      "origin": "ai"
+      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 5",
       "kr_sha256": "b59b2da484d428ea24d2d2e56ff0acf6bac249784f7383715079cc5b51bc9f86",
-      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36",
-      "origin": "ai"
+      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#4].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [Switch_Vibration], przekształcając je w [VibrationBleeding]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [Switch_Vibration] (nowy rodzaj: [VibrationBleeding])",
       "kr_sha256": "b91e6fe18d3cfec451c233453975fe60844262e82a022b75057780498a30f136",
-      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1",
-      "origin": "ai"
+      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1"
     },
     "dataList[id=9103603].levelList[level=1].coinlist[#2].coindescs[#5].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [VibrationExplosion]; następnie zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "e3e257b076d994a3ed2bf70c6913c0b172d89e089f8dfb6373bccbb336ca3fd6",
-      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f",
-      "origin": "ai"
+      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f"
     },
     "dataList[id=9103603].levelList[level=1].desc": {
-      "pl": "Moc Bazowa +1 za każde 20% brakującego HP Korpusu jednostki (maks. 4)\nMoc Monety +1 za każde 3 [Laceration] celu (maks. 2)\n[WinDuel] nakłada 2 Licznika [Vibration]\n[DefeatDuel] zyskuje 1 [Paralysis] w następnej turze",
+      "pl": "Moc bazowa +1 za każde 20% utraconego HP Korpusu (maks. 4)\nMoc monety +1 za każde 3 punkty efektu [Laceration] celu (maks. 2)\n[WinDuel] Nakłada: [Vibration] (licznik +2)\n[DefeatDuel] Zyskuje na następną turę: [Paralysis] 1",
       "kr_sha256": "2c2f59487b69d97dc5ce354595b9acc2009138ec55b0aec223eccf68a3c060dc",
-      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607",
-      "origin": "ai"
+      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607"
     },
     "dataList[id=9103603].levelList[level=1].name": {
       "pl": "Tytuł dzieła: Wyzwolenie kości w rytmie bicia serca",
@@ -114,14 +98,12 @@
     "dataList[id=9103605].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103605].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] zyskuje 1 [MuscleContraction] w następnej turze. przy otrzymaniu trafienia zyskuje dodatkowe 1 [MuscleContraction] (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[StartBattle] Zyskuje na następną turę: [MuscleContraction] 1. Po przyjęciu ciosu zyskuje dodatkowo 1. (1 raz na turę)",
       "kr_sha256": "8f05dbbbf7ab9a51765a4f76623e1b34b2d3338d444b839ca41ee77dad3bb91a",
-      "en_sha256": "a5fc5e0d1266c6469b7070f10b64ee62af0d9cc98ae719d10cb58b5bb6e0341c",
-      "origin": "ai"
+      "en_sha256": "a5fc5e0d1266c6469b7070f10b64ee62af0d9cc98ae719d10cb58b5bb6e0341c"
     },
     "dataList[id=9103605].levelList[level=1].name": {
       "pl": "Skurcz mięśni",
@@ -129,10 +111,9 @@
       "en_sha256": "ce47cf62d8e308e2bfff87e3969ac6e20af21ab19423c88128dc380982321b7e"
     },
     "dataList[id=9103701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 4",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",
-      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03",
-      "origin": "ai"
+      "en_sha256": "6e3550474ed25adc8098a219dffe454575a6ef9184d49cc2daf6ce47f4598b03"
     },
     "dataList[id=9103701].levelList[level=1].name": {
       "pl": "Wbicie",
@@ -140,22 +121,19 @@
       "en_sha256": "ba93802c7e3fc81d13932d29412269a134b7711ac208fd51ee7abf978b8e2f9c"
     },
     "dataList[id=9103702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9103702].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=9103702].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 5+ [Laceration], Moc Bazowa +1\njeżeli cel ma 3+ typy negatywnych efektów, zadaje +30% obrażeń",
+      "pl": "Jeśli [Laceration] celu wynosi co najmniej 5: moc bazowa +1\nJeśli cel ma co najmniej 3 negatywne efekty: obrażenia +30%",
       "kr_sha256": "66284bf353312aff9b2f6bcab5e2c7ac72de78dae2353283f98c3f5881638ab1",
-      "en_sha256": "866c07be0075b637cea429d76ef17643c988185332d7a47486d254426c7a8654",
-      "origin": "ai"
+      "en_sha256": "866c07be0075b637cea429d76ef17643c988185332d7a47486d254426c7a8654"
     },
     "dataList[id=9103702].levelList[level=1].name": {
       "pl": "Rozdarcie naczyń",
@@ -163,64 +141,54 @@
       "en_sha256": "11d9a44f761e359cb63b93c1b8acccea58a1cfb423b242e8471f74e1bcaf06b0"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 3",
       "kr_sha256": "d02aae2056cd6d561c84f88560aaf1d4f094a8d4f0dc7bcfc7b8468b24727b2a",
-      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29",
-      "origin": "ai"
+      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 5",
       "kr_sha256": "b59b2da484d428ea24d2d2e56ff0acf6bac249784f7383715079cc5b51bc9f86",
-      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36",
-      "origin": "ai"
+      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] Traci HP równe 30% obecnego HP Korpusu (ten efekt nie przełamuje; z zaokrągleniem w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
-      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
-      "origin": "ai"
+      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 5",
       "kr_sha256": "e08a5b3d579fa3b2e9edbc6d094397e12503cba1d834daa142279223018cb630",
-      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309",
-      "origin": "ai"
+      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 5",
       "kr_sha256": "b59b2da484d428ea24d2d2e56ff0acf6bac249784f7383715079cc5b51bc9f86",
-      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36",
-      "origin": "ai"
+      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#4].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [Switch_Vibration], przekształcając je w [VibrationBleeding]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [Switch_Vibration] (nowy rodzaj: [VibrationBleeding])",
       "kr_sha256": "b91e6fe18d3cfec451c233453975fe60844262e82a022b75057780498a30f136",
-      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1",
-      "origin": "ai"
+      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1"
     },
     "dataList[id=9103703].levelList[level=1].coinlist[#2].coindescs[#5].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [VibrationExplosion]; następnie zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "e3e257b076d994a3ed2bf70c6913c0b172d89e089f8dfb6373bccbb336ca3fd6",
-      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f",
-      "origin": "ai"
+      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f"
     },
     "dataList[id=9103703].levelList[level=1].desc": {
-      "pl": "Moc Bazowa +1 za każde 20% brakującego HP Korpusu jednostki (maks. 4)\nMoc Monety +1 za każde 3 [Laceration] celu (maks. 2)\n[WinDuel] nakłada 2 Licznika [Vibration]\n[DefeatDuel] zyskuje 1 [Paralysis] w następnej turze",
+      "pl": "Moc bazowa +1 za każde 20% utraconego HP Korpusu (maks. 4)\nMoc monety +1 za każde 3 punkty efektu [Laceration] celu (maks. 2)\n[WinDuel] Nakłada: [Vibration] (licznik +2)\n[DefeatDuel] Zyskuje na następną turę: [Paralysis] 1",
       "kr_sha256": "2c2f59487b69d97dc5ce354595b9acc2009138ec55b0aec223eccf68a3c060dc",
-      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607",
-      "origin": "ai"
+      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607"
     },
     "dataList[id=9103703].levelList[level=1].name": {
       "pl": "Tytuł dzieła: Wyzwolenie kości w rytmie bicia serca",
@@ -230,14 +198,12 @@
     "dataList[id=9103705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103705].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] zyskuje 1 [MuscleContraction] w następnej turze. przy otrzymaniu trafienia zyskuje dodatkowe 1 [MuscleContraction] (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[StartBattle] Zyskuje na następną turę: [MuscleContraction] 1. Po przyjęciu ciosu zyskuje dodatkowo 1. (1 raz na turę)",
       "kr_sha256": "8f05dbbbf7ab9a51765a4f76623e1b34b2d3338d444b839ca41ee77dad3bb91a",
-      "en_sha256": "a5fc5e0d1266c6469b7070f10b64ee62af0d9cc98ae719d10cb58b5bb6e0341c",
-      "origin": "ai"
+      "en_sha256": "a5fc5e0d1266c6469b7070f10b64ee62af0d9cc98ae719d10cb58b5bb6e0341c"
     },
     "dataList[id=9103705].levelList[level=1].name": {
       "pl": "Skurcz mięśni",
@@ -245,16 +211,14 @@
       "en_sha256": "ce47cf62d8e308e2bfff87e3969ac6e20af21ab19423c88128dc380982321b7e"
     },
     "dataList[id=9103801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9103801].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 1 [Desire] w następnej turze",
+      "pl": "[OnSucceedAttackHead] Nakłada na następną turę: [Desire] 1",
       "kr_sha256": "01f18d047d42c5dcef7e4cbfadc1f44d4d58d427a98e89ee2c3bb69b4f97c7eb",
-      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5",
-      "origin": "ai"
+      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5"
     },
     "dataList[id=9103801].levelList[level=1].name": {
       "pl": "Związane mięśnie",
@@ -262,34 +226,29 @@
       "en_sha256": "3e261c0d948ba1567c45fbfceeabe46ac4f45c884fb2a0a7521b9331cbec05fc"
     },
     "dataList[id=9103802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]\njeżeli cel ma 3+ typy negatywnych efektów, nakłada dodatkowe 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)\nJeśli cel ma co najmniej 3 negatywne efekty: dodatkowo licznik +1",
       "kr_sha256": "1cefb9cae8827c32f7542310aa79234f577caa8fcf96859a13f746d8a222444b",
-      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6",
-      "origin": "ai"
+      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6"
     },
     "dataList[id=9103802].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 1 [Desire] w następnej turze",
+      "pl": "[OnSucceedAttackHead] Nakłada na następną turę: [Desire] 1",
       "kr_sha256": "01f18d047d42c5dcef7e4cbfadc1f44d4d58d427a98e89ee2c3bb69b4f97c7eb",
-      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5",
-      "origin": "ai"
+      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5"
     },
     "dataList[id=9103802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Laceration]\njeżeli cel ma 3+ typy negatywnych efektów, nakłada dodatkowe 1 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)\nJeśli cel ma co najmniej 3 negatywne efekty: dodatkowo licznik +1",
       "kr_sha256": "1cefb9cae8827c32f7542310aa79234f577caa8fcf96859a13f746d8a222444b",
-      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6",
-      "origin": "ai"
+      "en_sha256": "e5cf921e3e34d44f9678856a5e5fb48cd15590c0b177443e48c93a0069ba31b6"
     },
     "dataList[id=9103802].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackHead] nakłada 1 [Desire] w następnej turze",
+      "pl": "[OnSucceedAttackHead] Nakłada na następną turę: [Desire] 1",
       "kr_sha256": "01f18d047d42c5dcef7e4cbfadc1f44d4d58d427a98e89ee2c3bb69b4f97c7eb",
-      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5",
-      "origin": "ai"
+      "en_sha256": "c2f9c8a2daf16f19e504a6e8cad81dbe18b40f9017944653097094cfa647a4f5"
     },
     "dataList[id=9103802].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 5+ [Laceration], Moc Bazowa +1",
+      "pl": "Jeśli [Laceration] celu wynosi co najmniej 5: moc bazowa +1",
       "kr_sha256": "de056977eb126d5f983b51d5d5293192e0cf7b2afc4b04a88f90645152c2c7de",
-      "en_sha256": "28f7ad679226136d73f07e39a85e550bb6dbfac9bc17080bfaf3a9480a6c860b",
-      "origin": "ai"
+      "en_sha256": "28f7ad679226136d73f07e39a85e550bb6dbfac9bc17080bfaf3a9480a6c860b"
     },
     "dataList[id=9103802].levelList[level=1].name": {
       "pl": "Naciągnięcie i rozdarcie",
@@ -297,64 +256,54 @@
       "en_sha256": "8e1d7d29fef8d6d5f88e7aebd9a8afab5a7e845ede4b7988a8821974719a06ba"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
       "kr_sha256": "b87a9ac961e1a11dea86ed68d2399dabb7a59d421fa2c8a2282604ce9220dd02",
-      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60",
-      "origin": "ai"
+      "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 3",
       "kr_sha256": "d02aae2056cd6d561c84f88560aaf1d4f094a8d4f0dc7bcfc7b8468b24727b2a",
-      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29",
-      "origin": "ai"
+      "en_sha256": "b54a35b72818cf21b67804fa8ae3826b6d001c63c3283e8ba5e4909693b9ab29"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 5",
       "kr_sha256": "b59b2da484d428ea24d2d2e56ff0acf6bac249784f7383715079cc5b51bc9f86",
-      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36",
-      "origin": "ai"
+      "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnStartCoin] traci 30% aktualnego HP Korpusu (nie przechodzi w Przełamanie dzięki temu efektowi; zaokrąglając w dół)",
+      "pl": "[OnStartCoin] Traci HP równe 30% obecnego HP Korpusu (ten efekt nie przełamuje; z zaokrągleniem w dół)",
       "kr_sha256": "3c70ae8ee265b69099f27a647affd6520cd13ba8ef60953a3ed685f1e4ee53bd",
-      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a",
-      "origin": "ai"
+      "en_sha256": "f0b42e5c64d35a63fc0dd05e84e73d01fc3420cfaa30e0321f51f7fa4165195a"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 5 [Laceration]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Laceration] 5",
       "kr_sha256": "e08a5b3d579fa3b2e9edbc6d094397e12503cba1d834daa142279223018cb630",
-      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309",
-      "origin": "ai"
+      "en_sha256": "1ac6d2b597e4f4460cb959485570bf6350763ae43b16c28641b631500d765309"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Desire] w następnej turze",
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Desire] 2",
       "kr_sha256": "d60d006bfa3fe70e24401d78ecc5a37531a370a6adfc76b260003f27dfe9eecb",
-      "en_sha256": "a0b6fba9cca8ecf994eca6664fadbaf440ec3560df46ea8fa294a819b9d341e6",
-      "origin": "ai"
+      "en_sha256": "a0b6fba9cca8ecf994eca6664fadbaf440ec3560df46ea8fa294a819b9d341e6"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#4].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [Switch_Vibration], przekształcając je w [VibrationBleeding]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [Switch_Vibration] (nowy rodzaj: [VibrationBleeding])",
       "kr_sha256": "b91e6fe18d3cfec451c233453975fe60844262e82a022b75057780498a30f136",
-      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1",
-      "origin": "ai"
+      "en_sha256": "d0dcd2499d43de8ce76fb84ace9ba7f732f5afd94cac2a6ca979ffbc05efd1a1"
     },
     "dataList[id=9103803].levelList[level=1].coinlist[#2].coindescs[#5].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] uruchamia [VibrationExplosion]; następnie zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "e3e257b076d994a3ed2bf70c6913c0b172d89e089f8dfb6373bccbb336ca3fd6",
-      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f",
-      "origin": "ai"
+      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f"
     },
     "dataList[id=9103803].levelList[level=1].desc": {
-      "pl": "Moc Bazowa +1 za każde 20% brakującego HP Korpusu jednostki (maks. 4)\nMoc Monety +1 za każde 3 [Laceration] celu (maks. 2)\n[WinDuel] nakłada 2 Licznika [Vibration]\n[DefeatDuel] zyskuje 1 [Paralysis] w następnej turze",
+      "pl": "Moc bazowa +1 za każde 20% utraconego HP Korpusu (maks. 4)\nMoc monety +1 za każde 3 punkty efektu [Laceration] celu (maks. 2)\n[WinDuel] Nakłada: [Vibration] (licznik +2)\n[DefeatDuel] Zyskuje na następną turę: [Paralysis] 1",
       "kr_sha256": "2c2f59487b69d97dc5ce354595b9acc2009138ec55b0aec223eccf68a3c060dc",
-      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607",
-      "origin": "ai"
+      "en_sha256": "8adfdc17957429ce48379af008ede0e09c5e0d8baafaba65bbab5f1c6b120607"
     },
     "dataList[id=9103803].levelList[level=1].name": {
       "pl": "Dzieło przyozdobione pożądaniem",
@@ -364,14 +313,12 @@
     "dataList[id=9103805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103805].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\nprzy otrzymaniu trafienia nakłada 1 [PinkRibbon_Ishmael] atakującemu (1 raz na Umiejętność)\n[StartBattle] zyskuje 1 [MuscleContraction] w następnej turze. przy otrzymaniu trafienia zyskuje dodatkowe 1 [MuscleContraction] (1 raz na turę)",
+      "pl": "[CanDuelGuard]\nPo przyjęciu ciosu nakłada na cel: [PinkRibbon_Ishmael] 1 (1 raz na umiejętność)\n[StartBattle] Zyskuje na następną turę: [MuscleContraction] 1. Po przyjęciu ciosu zyskuje dodatkowo 1. (1 raz na turę)",
       "kr_sha256": "0e86965e2e5293e074faac2a11c7410b55fadac2e16cceb9c6d32a4882acf3de",
-      "en_sha256": "235cba3d6350400971e1ba79b3f7a63913bf3bb9a1ed4ede7ee6700958478457",
-      "origin": "ai"
+      "en_sha256": "235cba3d6350400971e1ba79b3f7a63913bf3bb9a1ed4ede7ee6700958478457"
     },
     "dataList[id=9103805].levelList[level=1].name": {
       "pl": "Zaciskające się wstążki",

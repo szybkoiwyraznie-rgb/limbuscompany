@@ -3,8 +3,7 @@
     "dataList[id=131401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=131401].name": {
       "pl": "Tułów",
@@ -14,8 +13,7 @@
     "dataList[id=1314].desc": {
       "pl": "Ojciec Kciuka",
       "kr_sha256": "708833628b6d3b18796dedf84294243482568b70f2a8a969fd82a590e0a28e2f",
-      "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12",
-      "origin": "ai"
+      "en_sha256": "99c0fe7fa701b0f4c7b314d3e6e373a9b19a527c6d01edf4859353b24310fe12"
     },
     "dataList[id=1314].name": {
       "pl": "Ojciec Kciuka - Valencina",
@@ -25,8 +23,7 @@
     "dataList[id=1323].desc": {
       "pl": "Ojciec Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
-      "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
-      "origin": "ai"
+      "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10"
     },
     "dataList[id=1323].name": {
       "pl": "Ojciec Małego Palca - Shiomi Yoru",
@@ -36,8 +33,7 @@
     "dataList[id=1324].desc": {
       "pl": "Ojciec Małego Palca",
       "kr_sha256": "b1ca1bc0a1d0a26308fff2951d4ebea68f3e238cde9d5a861118b7352595c09c",
-      "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10",
-      "origin": "ai"
+      "en_sha256": "ed182b141891ddbde6cf7f623ed63e181b53b6adf027cc2cdb93768acc6e3e10"
     },
     "dataList[id=1324].name": {
       "pl": "Ojciec Małego Palca - ???",
@@ -47,8 +43,7 @@
     "dataList[id=132701].desc": {
       "pl": "Część Ojca Środkowego Palca",
       "kr_sha256": "874204ccfa6a6ce130c91a0bf384eda3b96934710792da70f2e2f635e6ea1e93",
-      "en_sha256": "b808bc64d34fdc677d3f80a76e5f31be02a679ac8b7de5e0d59675b56def969f",
-      "origin": "ai"
+      "en_sha256": "b808bc64d34fdc677d3f80a76e5f31be02a679ac8b7de5e0d59675b56def969f"
     },
     "dataList[id=132701].name": {
       "pl": "Tułów",
@@ -58,8 +53,7 @@
     "dataList[id=1327].desc": {
       "pl": "Ojciec Środkowego Palca",
       "kr_sha256": "df195f8bb05cea8cf95cdd682d68d9b9689bc96c44c6dcbc4a4c0270e6321726",
-      "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746",
-      "origin": "ai"
+      "en_sha256": "ed41d8d6f5a647e0340080001ea6c9c5a63f84868ee16287c8fcf8c1bebdb746"
     },
     "dataList[id=1327].name": {
       "pl": "Ojciec Środkowego Palca - Matthias",
@@ -69,8 +63,7 @@
     "dataList[id=132801].desc": {
       "pl": "Część Ucznia Środkowego Palca",
       "kr_sha256": "5b8de43aa478c07f7206fd75d824bd01f78a5f52c5b090429c387e7fc14f0724",
-      "en_sha256": "3521991b4dedd41b633c961341f31107bc33f32fd28885c1132bfac725088506",
-      "origin": "ai"
+      "en_sha256": "3521991b4dedd41b633c961341f31107bc33f32fd28885c1132bfac725088506"
     },
     "dataList[id=132801].name": {
       "pl": "Tułów",
@@ -80,19 +73,17 @@
     "dataList[id=1328].desc": {
       "pl": "Uczeń Środkowego Palca",
       "kr_sha256": "304d9b936c2461115aacb792e3d52dbcd43b021584ee987fee4e448b3827401b",
-      "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e",
-      "origin": "ai"
+      "en_sha256": "8f0f4d8636eac0ee926e718adb93214204e3be5fcf3ffd3b2354ba3b45cc628e"
     },
     "dataList[id=1328].name": {
-      "pl": "Uczeń Środkowego Palca - Kira",
+      "pl": "Uczennica Środkowego Palca - Kira",
       "kr_sha256": "e9ead37f8160c0e8507f5ac79142193f2c56ea9d1e046f72d5eeed91d149d980",
       "en_sha256": "14fd4017afc73597986d4de16156e9e9e49b3993109493bff5459d72f1cd6417"
     },
     "dataList[id=133101].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=133101].name": {
       "pl": "Tułów",
@@ -102,8 +93,7 @@
     "dataList[id=1331].desc": {
       "pl": "Ojciec Serdecznego Palca",
       "kr_sha256": "df0667860bcf0ecba40646cfc2d0fc776283268c69bb9a2e51a50d96977538df",
-      "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14",
-      "origin": "ai"
+      "en_sha256": "f758e2489d6f1530a8b6f2aa8b4789dce9cad2f317c7b64fe09658e9e3d92e14"
     },
     "dataList[id=1331].name": {
       "pl": "Ojciec Serdecznego Palca - Callisto",
@@ -113,8 +103,7 @@
     "dataList[id=133201].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=133201].name": {
       "pl": "Tułów",
@@ -122,10 +111,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1332].desc": {
-      "pl": "jednostka tworzona przez Umiejętność Ojca Serdecznego Palca",
+      "pl": "Jednostka tworzona umiejętnością Ojca Serdecznego Palca",
       "kr_sha256": "80000ca842004adc1f051802a2c66f248898c9c22b710662da6194c3a5f1e168",
-      "en_sha256": "782b817124a7dc8438e891e3c9eed6cbd0becc5bacfb5974ef247a987f0a14d4",
-      "origin": "ai"
+      "en_sha256": "782b817124a7dc8438e891e3c9eed6cbd0becc5bacfb5974ef247a987f0a14d4"
     },
     "dataList[id=1332].name": {
       "pl": "Teatr Ciał",
@@ -135,8 +123,7 @@
     "dataList[id=133701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=133701].name": {
       "pl": "Tułów",
@@ -156,8 +143,7 @@
     "dataList[id=133801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=133801].name": {
       "pl": "Tułów",
@@ -177,8 +163,7 @@
     "dataList[id=133901].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=133901].name": {
       "pl": "Tułów",
@@ -186,10 +171,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=1339].desc": {
-      "pl": "broń G Corp.",
+      "pl": "Broń G Corp.",
       "kr_sha256": "57e9cdab67d41607bc697442411f1deb76ab790104b4677c9d3c9f1a23d2f441",
-      "en_sha256": "e0263c3b679887ede57949d300c729e8cc582e4fb50f6f84c5307c645985162a",
-      "origin": "ai"
+      "en_sha256": "e0263c3b679887ede57949d300c729e8cc582e4fb50f6f84c5307c645985162a"
     },
     "dataList[id=1339].name": {
       "pl": "Karaluchowy Cesarz",
@@ -199,8 +183,7 @@
     "dataList[id=134301].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=134301].name": {
       "pl": "Tułów",
@@ -220,8 +203,7 @@
     "dataList[id=134701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=134701].name": {
       "pl": "Tułów",
@@ -231,8 +213,7 @@
     "dataList[id=1347].desc": {
       "pl": "Ojciec Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
-      "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
-      "origin": "ai"
+      "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7"
     },
     "dataList[id=1347].name": {
       "pl": "Ojciec Wskaziciela - Rien",
@@ -242,8 +223,7 @@
     "dataList[id=134801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=134801].name": {
       "pl": "Tułów",
@@ -253,8 +233,7 @@
     "dataList[id=1348].desc": {
       "pl": "Ojciec Wskaziciela",
       "kr_sha256": "ca18108b68d08d265a4550fc575af7cea97b138ee40d99e662ab4b85d556e4df",
-      "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7",
-      "origin": "ai"
+      "en_sha256": "e8e988350b03f03b5bc0ed6db0333a972c2cdce1d3ffe6356877d9dc655264a7"
     },
     "dataList[id=1348].name": {
       "pl": "Ojciec Wskaziciela - Rien",
@@ -264,8 +243,7 @@
     "dataList[id=137801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=137801].name": {
       "pl": "Tułów",
@@ -275,8 +253,7 @@
     "dataList[id=1378].desc": {
       "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=1378].name": {
       "pl": "Zniekształcony Hohenheim",

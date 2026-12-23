@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pan… ma oczy, które widziały wiele rzezi.",
+      "kr_sha256": "a2838d7aa7618ae783f0bee92a58f0d01c91601f8cdec6a2b61ba81b121c9f47",
+      "en_sha256": "50ef66f34b42eedd7d6f7b94c122d326343e0038cbb4985a4797702b293467a9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak, teraz… teraz wystarczy.",
+      "kr_sha256": "67084bcd868e9867c2bf4a394f708b2c03df74984c62c2b2eebadc433216537e",
+      "en_sha256": "1467b365126931d65b24daa30fd3e9488f9c8918977b97e12add88e633154559"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Rozumiem.",
+      "kr_sha256": "8a8ab3e67575afc5e8c806d7c07e67b44489be4a8a95382e5608ceb9292d610b",
+      "en_sha256": "5b936a6b4bcfca41cf1a6fdcc813ac54ad5b51a9c39e5939a70a061780756563"
+    },
+    "dataList[id=1].content": {
+      "pl": "Proszę… proszę mi powiedzieć. Jak w pana oczach…",
+      "kr_sha256": "6369f8d94aedce0137c30afe2e349d0ce9bd5b5c5422eedffde5ea8a588b39d2",
+      "en_sha256": "2475a7edae139b4bff21d1b1e943234f2414ba5d4133ab3a1b8c36f752e651bc"
+    },
+    "dataList[id=2].content": {
+      "pl": "…jawi się moja galeria…",
+      "kr_sha256": "a6e568d433a6f273a7d45f396d911bfe828cf4b570cc454c1131d4d421d58db1",
+      "en_sha256": "abcfb4a603913f3f20e83b4619d630825fe99e1053e483ab3f8fe330ae00b642"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=4].content": {
+      "pl": "Prymitywna.",
+      "kr_sha256": "5128c9e2bd5c9eecc32be9c2775ae930083523ce08952243d186f16c3ec2d116",
+      "en_sha256": "5d9e75d89100f39e9a961e0ca39b715deff6bc1a17ee13b30b38683919793ef2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Jak wszystko, co ostatnio widywałem w swoim życiu.",
+      "kr_sha256": "507b019af7ce6d9eb15a40a78e95312fad782de3d9e33db7425849a41f27dbc3",
+      "en_sha256": "e4d3a8b4a8929fd326b3f985f24c9c6a97cacf3ed65b87f7e7efc24368e551e4"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=7].content": {
+      "pl": "Co pan widział… niech i mnie…",
+      "kr_sha256": "f2d65d60fc007f9bc6429047d809f7c4fa967f249d6bf465763442ebd60e2c10",
+      "en_sha256": "423104c1bb5d081914bebe0a760eb5bee53f7f2fce4dd24c3a3bdec17234d2ef"
+    },
+    "dataList[id=8].content": {
+      "pl": "Słowami nie ma sensu tego opisywać.",
+      "kr_sha256": "85b57df7184c8a23157684b9e2cf617fd881263b9fd9de52702148b5205c6970",
+      "en_sha256": "5c7bc42badba5df2d5f8f85969fabe824b472d16656c61e253af19a1165e6154"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach…",
+      "kr_sha256": "32b7ff51e5d9c4bf95154e3f1a77e4a5520e7322800736dd3513dd1a9f514213",
+      "en_sha256": "3ae9264056715f46b39779346471bc2ea9ddc1343c5ab3c654ac4eac831cac14"
+    }
+  }
+}

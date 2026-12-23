@@ -149,7 +149,7 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 - **Nowe Koło Dziewięciu**
 - **Dom Towarowy Sisyphe**
-- **Samobójczy Automat**
+- **Automat Samobójczy**
 
 ### Hasła — zestaw 15
 

@@ -1,106 +1,124 @@
 {
   "entries": {
+    "dataList[key=Q1000].description": {
+      "pl": "Ukryte zadanie do odtworzenia sceny otwarcia (S1001B) zaraz po wczytaniu",
+      "kr_sha256": "bdcd86d77bb27b6b871b155334873f5536282743b6b2734ae0e0113c6d03566b",
+      "en_sha256": "bdcd86d77bb27b6b871b155334873f5536282743b6b2734ae0e0113c6d03566b"
+    },
+    "dataList[key=Q1000].title": {
+      "pl": "Otwarcie",
+      "kr_sha256": "2401f045440964ed9ebd91d103e9f2480e39bebe5a1a6e32c5845e4d1c248ef3",
+      "en_sha256": "2401f045440964ed9ebd91d103e9f2480e39bebe5a1a6e32c5845e4d1c248ef3"
+    },
+    "dataList[key=Q1001].title": {
+      "pl": "Zadanie 1 - początek",
+      "kr_sha256": "44230100e93a122f3789df4260f2c83e6d0e77e72a0d05f0717b5d2144a3bdee",
+      "en_sha256": "44230100e93a122f3789df4260f2c83e6d0e77e72a0d05f0717b5d2144a3bdee"
+    },
     "dataList[key=Q1011].description": {
-      "pl": "Zakończenie się nie zmieniło. Co teraz? Wyszliśmy z toalety bez zastanowienia. Najpierw pogódźmy się z nieuchronnym i szybko odnajdźmy Meursaulta.",
+      "pl": "Zakończenie się nie zmieniło. Co teraz? Na oślep wyszliśmy z toalety.\nTrzeba pogodzić się z tym, co zaraz się wydarzy, i szybko odnaleźć Meursaulta.",
       "kr_sha256": "d612a0bee02677954af3882f12d858f5fffc82ebc3e3f548a1de34ae318032ef",
-      "en_sha256": "d9dd742563fa4f4a5c8c52cd2436a6edadc3d2556d34d895f9e6ff7d9ffb795b",
-      "origin": "ai"
+      "en_sha256": "d9dd742563fa4f4a5c8c52cd2436a6edadc3d2556d34d895f9e6ff7d9ffb795b"
     },
     "dataList[key=Q1011].title": {
-      "pl": "Zaakceptuj nieuchronność Salonu Urody",
+      "pl": "Pogodzić się z tym, co zaraz wydarzy się w Dziale kosmetycznym",
       "kr_sha256": "52207fdd5141a58081c204e2ed93e01b5d2e38e72afb770fbeb32acd3bfa31dd",
-      "en_sha256": "7221c2a6b88e71f2b13b676db22ebfffc5a6ebab64c6e681d77bf429d20f5483",
-      "origin": "ai"
+      "en_sha256": "7221c2a6b88e71f2b13b676db22ebfffc5a6ebab64c6e681d77bf429d20f5483"
+    },
+    "dataList[key=Q1012].description": {
+      "pl": "Scena fabularna: spotkanie z Kromer",
+      "kr_sha256": "35b7d419bd22997c7cdd34e7566c9ea544ecdcba8ccec28549bc9cb121ea1423",
+      "en_sha256": "35b7d419bd22997c7cdd34e7566c9ea544ecdcba8ccec28549bc9cb121ea1423"
+    },
+    "dataList[key=Q1012].steps[#0].goalDescription1": {
+      "pl": "Spotkanie z Kromer",
+      "kr_sha256": "53da9fe8c6a4b48c116c0528f2eabe55b192a6ad600dc7dd2799d8f041300a70",
+      "en_sha256": "53da9fe8c6a4b48c116c0528f2eabe55b192a6ad600dc7dd2799d8f041300a70"
+    },
+    "dataList[key=Q1012].title": {
+      "pl": "Dołączenie do drużyny",
+      "kr_sha256": "57cc8e288582aef29797d45cef603071d61b2afcdf54395e1d34940e5ba48ed2",
+      "en_sha256": "57cc8e288582aef29797d45cef603071d61b2afcdf54395e1d34940e5ba48ed2"
     },
     "dataList[key=Q1014].description": {
-      "pl": "Wygląda na to, że coś się tu ukrywa.",
+      "pl": "Chyba coś tu ukryto.",
       "kr_sha256": "7d666b7fb28017b6c303aa2b2599c2e81777ab42b240df7254afad5574cfb9b0",
-      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52",
-      "origin": "ai"
+      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52"
     },
     "dataList[key=Q1014].steps[#0].goalDescription1": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1014].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1015].description": {
-      "pl": "Wygląda na to, że coś się tu ukrywa.",
+      "pl": "Chyba coś tu ukryto.",
       "kr_sha256": "7d666b7fb28017b6c303aa2b2599c2e81777ab42b240df7254afad5574cfb9b0",
-      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52",
-      "origin": "ai"
+      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52"
     },
     "dataList[key=Q1015].steps[#0].goalDescription1": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1015].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1016].description": {
-      "pl": "Wygląda na to, że coś się tu ukrywa.",
+      "pl": "Chyba coś tu ukryto.",
       "kr_sha256": "7d666b7fb28017b6c303aa2b2599c2e81777ab42b240df7254afad5574cfb9b0",
-      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52",
-      "origin": "ai"
+      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52"
     },
     "dataList[key=Q1016].steps[#0].goalDescription1": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1016].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1017].description": {
-      "pl": "Wygląda na to, że coś się tu ukrywa.",
+      "pl": "Chyba coś tu ukryto.",
       "kr_sha256": "7d666b7fb28017b6c303aa2b2599c2e81777ab42b240df7254afad5574cfb9b0",
-      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52",
-      "origin": "ai"
+      "en_sha256": "69347ce5a7311de2372260a90a5222dd41785ca667bb5c6223045ba5275bce52"
     },
     "dataList[key=Q1017].steps[#0].goalDescription1": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1017].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
+    },
+    "dataList[key=Q1018].description": {
+      "pl": "(ukryte) Rozmowa w razie niezdobycia gwoździa",
+      "kr_sha256": "4350a62281f787be2f8ab79f7d1a26491d6ad0860902bf87eb9a93a116ef5168",
+      "en_sha256": "4350a62281f787be2f8ab79f7d1a26491d6ad0860902bf87eb9a93a116ef5168"
     },
     "dataList[key=Q1018].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[key=Q1064].steps[#0].goalDescription1": {
-      "pl": "Przybycie na 2. piętro",
+      "pl": "Dotrzeć na 2. piętro",
       "kr_sha256": "efc7aea7923d5146f777a2898bd35cc7368a3436922c77b7b88490baad8363b5",
-      "en_sha256": "3e790421c65c92cc7b184762e9cee97d343fb5f7287767e382a3ae0705f17140",
-      "origin": "ai"
+      "en_sha256": "3e790421c65c92cc7b184762e9cee97d343fb5f7287767e382a3ae0705f17140"
     },
     "dataList[key=Q1064].title": {
       "pl": "Na 2. piętro",
       "kr_sha256": "e3c0d639679decabf273f1483c9cee199246f1295072bac6527bbbe88134265f",
-      "en_sha256": "ddd31726c75ddf56d3ce109e7557df387f48cad80458de793a9d3c1797cd12cb",
-      "origin": "ai"
+      "en_sha256": "ddd31726c75ddf56d3ce109e7557df387f48cad80458de793a9d3c1797cd12cb"
     }
   }
 }

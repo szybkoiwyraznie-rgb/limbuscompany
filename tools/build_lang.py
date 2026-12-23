@@ -150,6 +150,7 @@ class BuildSummary:
     human_leaves: int
     ai_leaves: int
     fallback_leaves: int
+    fallback_addresses: list[str]
     probe_leaves_applied: int
     stale_source_warnings: list[str] = field(default_factory=list)
     build_warnings: list[str] = field(default_factory=list)
@@ -388,6 +389,7 @@ def build_lang_pack(
     human_leaves = 0
     ai_leaves = 0
     fallback_leaves = 0
+    fallback_addresses: list[str] = []
     probe_leaves_applied = 0
     story_translatable = 0
     story_human_leaves = 0
@@ -436,6 +438,23 @@ def build_lang_pack(
                 updates[addr] = entry["pl"]
                 if is_ai_entry(entry):
                     ai_addrs_in_file.add(addr)
+                else:
+                    ai_addrs_in_file.discard(addr)
+
+            def _glossary_wins(addr: str, hit: dict | None) -> bool:
+                """Czy wpis słownika ma zastąpić bieżącą wartość adresu.
+
+                Przekład Tłumacza ma pierwszeństwo przed AI (D-11, E-144):
+                wpis bezpośredni Tłumacza wygrywa ze słownikiem, ale wpis AI
+                ustępuje słownikowi Tłumacza — inaczej nazwy mówców z paczek AI
+                zostawałyby w grze w starszym brzmieniu mimo słownika Tłumacza.
+                """
+                if not _allowed(hit):
+                    return False
+                if addr not in updates:
+                    return True
+                current = file_entries.get(addr)
+                return bool(current) and is_ai_entry(current) and not is_ai_entry(hit)
 
             # 1. Direct address translations from tlumaczenie/pliki/
             for addr, entry in file_entries.items():
@@ -463,13 +482,13 @@ def build_lang_pack(
                     kr_row = kr_row_by_step.get(step, {})
                     for g_field in ("teller", "title", "place"):
                         f_addr = f"dataList{step}.{g_field}"
-                        if f_addr in updates or f_addr not in base_leaves:
+                        if f_addr not in base_leaves:
                             continue
                         en_f = clean(row.get(g_field))
                         kr_f = clean(kr_row.get(g_field))
                         g_key = kr_f or (f"{en_f} (tylko EN)" if en_f else "")
                         g_hit = story_gl.get(g_field, {}).get(g_key)
-                        if _allowed(g_hit):
+                        if _glossary_wins(f_addr, g_hit):
                             _apply_entry(f_addr, g_hit)
 
             # 3. Story model/title glossary fallback on ScenarioModelCodes-AutoCreated.json
@@ -477,7 +496,7 @@ def build_lang_pack(
                 story_gl.get(k) for k in ("model", "teller", "title")
             ):
                 for addr, base_val in base_leaves.items():
-                    if addr in updates or not base_val.strip():
+                    if not base_val.strip():
                         continue
                     fname = field_name(addr)
                     kr_v = clean(kr_leaves.get(addr, ""))
@@ -487,29 +506,29 @@ def build_lang_pack(
                         m_hit = story_gl.get("model", {}).get(g_key)
                         t_hit = story_gl.get("teller", {}).get(g_key)
                         g_hit = m_hit if _allowed(m_hit) else (t_hit if _allowed(t_hit) else None)
-                        if g_hit and g_hit.get("en_sha256") == sha256_text(en_v):
+                        if g_hit and g_hit.get("en_sha256") == sha256_text(en_v) and _glossary_wins(addr, g_hit):
                             _apply_entry(addr, g_hit)
                     elif fname == "nickName" and story_gl.get("title"):
                         g_hit = story_gl["title"].get(g_key)
-                        if _allowed(g_hit) and g_hit.get("en_sha256") == sha256_text(en_v):
+                        if g_hit and g_hit.get("en_sha256") == sha256_text(en_v) and _glossary_wins(addr, g_hit):
                             _apply_entry(addr, g_hit)
 
             # 4. View speaker glossaries (RPGSystem/*.speaker, AbDlg*.teller)
             if logical_file.startswith("RPGSystem/") and view_gl.get("rpg_speaker"):
                 for addr, base_val in base_leaves.items():
-                    if addr in updates or field_name(addr) != "speaker":
+                    if field_name(addr) != "speaker":
                         continue
                     g_key = f"{encode_view_text(kr_leaves.get(addr, ''))}\t{encode_view_text(base_val)}"
                     g_hit = view_gl["rpg_speaker"].get(g_key)
-                    if _allowed(g_hit):
+                    if _glossary_wins(addr, g_hit):
                         _apply_entry(addr, g_hit)
             elif PurePosixPath(logical_file).name.startswith("AbDlg") and view_gl.get("abdlg_teller"):
                 for addr, base_val in base_leaves.items():
-                    if addr in updates or field_name(addr) != "teller":
+                    if field_name(addr) != "teller":
                         continue
                     g_key = f"{encode_view_text(kr_leaves.get(addr, ''))}\t{encode_view_text(base_val)}"
                     g_hit = view_gl["abdlg_teller"].get(g_key)
-                    if _allowed(g_hit):
+                    if _glossary_wins(addr, g_hit):
                         _apply_entry(addr, g_hit)
 
             # Validate translated updates against source tokens before applying probe
@@ -553,6 +572,8 @@ def build_lang_pack(
                         story_human_leaves += is_story
                 else:
                     fallback_leaves += 1
+                    if len(fallback_addresses) < 1000:
+                        fallback_addresses.append(f"{logical_file} :: {addr}")
 
             if updates:
                 out_doc, applied = transform_strings(base_doc, updates)
@@ -657,6 +678,7 @@ def build_lang_pack(
         human_leaves=human_leaves,
         ai_leaves=ai_leaves,
         fallback_leaves=fallback_leaves,
+        fallback_addresses=fallback_addresses,
         probe_leaves_applied=probe_leaves_applied,
         stale_source_warnings=stale_warnings,
         build_warnings=build_warnings,

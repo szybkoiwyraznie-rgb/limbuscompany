@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Nocne zamiatanie — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `night-cleanup-re`
 
@@ -12,20 +12,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 55).*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 76 (+2,62 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×2; Przebicie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                                     |
+| Poziom            | 1                                                                            |
+| HP                | 76 (+2,62 za poziom)                                                         |
+| Szybkość          | 1–3                                                                          |
+| Progi przełamania | 70% / 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                               |
+| Typ paniki        | Rozżalenie                                                                   |
+| Odporności        | Cięcie ×2; Przebicie ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Nieuprzejmy atak
 
@@ -57,20 +58,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 76 (+2,62 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Progi przełamania | 70% / 25%                                                              |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×2; Przebicie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | Fikserzy                                                                     |
+| Poziom            | 1                                                                            |
+| HP                | 76 (+2,62 za poziom)                                                         |
+| Szybkość          | 1–3                                                                          |
+| Progi przełamania | 70% / 25%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                               |
+| Typ paniki        | Rozżalenie                                                                   |
+| Odporności        | Cięcie ×2; Przebicie ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Nagły atak
 
@@ -106,20 +108,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 76 (+2,62 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Progi przełamania | 50% / 10%                                                              |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×2; Uderzenie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | —                                                                            |
+| Poziom            | 1                                                                            |
+| HP                | 76 (+2,62 za poziom)                                                         |
+| Szybkość          | 1–3                                                                          |
+| Progi przełamania | 50% / 10%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                               |
+| Typ paniki        | Rozżalenie                                                                   |
+| Odporności        | Cięcie ×2; Uderzenie ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Rozcięcie
 
@@ -141,28 +144,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          5 |         +3 |      1 |    1 |
+| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: kontra |          5 |         +3 |      1 |    1 |
 
 #### Zamachowiec o ostrym spojrzeniu
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 53) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 1                                                                      |
-| HP                | 76 (+2,62 za poziom)                                                   |
-| Szybkość          | 1–3                                                                    |
-| Progi przełamania | 50% / 10%                                                              |
-| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×2; Uderzenie ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | —                                                                            |
+| Poziom            | 1                                                                            |
+| HP                | 76 (+2,62 za poziom)                                                         |
+| Szybkość          | 1–3                                                                          |
+| Progi przełamania | 50% / 10%                                                                    |
+| Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -20                               |
+| Typ paniki        | Rozżalenie                                                                   |
+| Odporności        | Cięcie ×2; Uderzenie ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Rozpłatanie
 
@@ -202,20 +206,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 1                                                                          |
-| HP                | 75 (+2,59 za poziom)                                                       |
-| Szybkość          | 3–5                                                                        |
-| Progi przełamania | 70% / 25%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Podstęp                                                                    |
-| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Heishou, Wataha Heishou - Gałąź Mao, H Corp.                                     |
+| Poziom            | 1                                                                                |
+| HP                | 75 (+2,59 za poziom)                                                             |
+| Szybkość          | 3–5                                                                              |
+| Progi przełamania | 70% / 25%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Podstęp                                                                          |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
+**Efekt Niskiego Morale:** Jeśli własna szybkość jest wyższa niż szybkość celu lub to atak jednostronny, obrażenia zadawane celowi +10%
+**Efekt Paniki:** Jeśli jest szybsza od celu lub atakuje jednostronnie, obrażenia zadawane celowi +20%; jeśli jest szybsza od celu, otrzymywane obrażenia -20%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Zaskakujący cios
 
@@ -231,9 +236,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Szybki cios
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Przygotowanie
 
@@ -247,20 +252,21 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×5 w 2 spotkaniach (poz. 60).*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 1                                                                          |
-| HP                | 75 (+2,59 za poziom)                                                       |
-| Szybkość          | 3–5                                                                        |
-| Progi przełamania | 70% / 25%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Podstęp                                                                    |
-| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Heishou, Wataha Heishou - Gałąź Mao, H Corp.                                     |
+| Poziom            | 1                                                                                |
+| HP                | 75 (+2,59 za poziom)                                                             |
+| Szybkość          | 3–5                                                                              |
+| Progi przełamania | 70% / 25%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Podstęp                                                                          |
+| Odporności        | Cięcie ×1,25; Uderzenie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
+**Efekt Niskiego Morale:** Jeśli własna szybkość jest wyższa niż szybkość celu lub to atak jednostronny, obrażenia zadawane celowi +10%
+**Efekt Paniki:** Jeśli jest szybsza od celu lub atakuje jednostronnie, obrażenia zadawane celowi +20%; jeśli jest szybsza od celu, otrzymywane obrażenia -20%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Pościg
 
@@ -276,9 +282,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Cios z cienia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      3 |    1 |
 
 ##### Umiejętność: Przygotowanie
 
@@ -302,21 +308,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Zilu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Heishou, Wataha Heishou - Gałąź Mao            |
 | Poziom       | —                                              |
 | HP           | 209 (+26,67 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Podstęp                                        |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +10%
-**Efekt Paniki:** Jeśli Szybkość tej jednostki jest wyższa od celu lub przy Ataku Jednostronnym: obrażenia przeciw celowi +20%; jeśli Szybkość jest wyższa od celu: otrzymywane obrażenia -20%
+**Efekt Niskiego Morale:** Jeśli własna szybkość jest wyższa niż szybkość celu lub to atak jednostronny, obrażenia zadawane celowi +10%
+**Efekt Paniki:** Jeśli jest szybsza od celu lub atakuje jednostronnie, obrażenia zadawane celowi +20%; jeśli jest szybsza od celu, otrzymywane obrażenia -20%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
@@ -364,26 +373,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Powierzona misja** — przy wejściu na etap, zyskuje [Rozgnieciona Krwiożerczość]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Powierzona misja** — Na początku etapu zyskuje: [Zdławiona Żądza Krwi]
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Surowy Młodszy Brat Środkowego Palca
+
+ALEPH
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
@@ -431,26 +443,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
+- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Krzepki Młodszy Brat Środkowego Palca
+
+ALEPH
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 74 (+2,54 za poziom)                           |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
@@ -498,28 +513,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Tatuaż urazy** — za każdego sojusznika Środkowego pokonanego w tej walce zyskuje 1 Wzrost Poziomu Ataku (maks. 5)
-- **Drobna uraza** — po przegranej w Starciu zyskuje 1 Wzmocnienia Monet Minus w następnej turze (2 razy na turę)
-- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze.
+- **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
+- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Ricardo
+
+ALEPH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 732 (+50,51 za poziom)                         |
 | Poczytalność | Niskie Morale przy SP -10 · Panika przy SP -35 |
 | Typ paniki   | Odwet                                          |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Mocy Ataku i 3 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
-(1 Wzrost Obrażeń za każde 3% Maks. PŻ)
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Mocy Ataku i 6 Spadek Poziomu Obrony oraz zyskaj Wzrost Obrażeń zależnie od obrażeń otrzymanych w poprzedniej turze
-(1 Wzrost Obrażeń za każde 3% Maks. PŻ)
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Mocy Ataku 1, Spadek Poziomu Obrony 3 oraz Wzrost Obrażeń proporcjonalnie do sumy obrażeń otrzymanych w poprzedniej turze
+(za każde 3% maks. HP zyskuje: Wzrost Obrażeń 1)
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Mocy Ataku 2, Spadek Poziomu Obrony 6 oraz Wzrost Obrażeń proporcjonalnie do sumy obrażeń otrzymanych w poprzedniej turze
+(za każde 3% maks. HP zyskuje: Wzrost Obrażeń 1)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
@@ -591,33 +609,36 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Starszy Brat** — na Początku tury wszyscy sojusznicy, wliczając tę jednostkę, przywracają 10 SP
-otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie]
-- **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
-- **Otrząsnąć się** — gdy przechodzi w Panikę, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-- **Tatuaż urazy** — za każdym razem, gdy w tej walce ginie sojusznik z The Middle, zyskuje 1 [Wzrost Poziomu Ataku] (maks. 5)
-- **Jeszcze bardziej spierzchnięta czupryna** — po 2 przegranych Starciach zyskuje 6 [Spadek Poziomu Obrony] w następnej turze
-- **Księga zemsty** — gdy ta jednostka lub sojuszniczy członek The Middle otrzymuje trafienie, nakłada 1 [Cel Zemsty Środkowego] atakującemu, a następnie zyskuje 1 [Wzrost Poziomu Ataku] w następnej turze (do 5 razy na turę)
-- gdy sojuszniczy członek The Middle ginie od Umiejętności, nakłada dodatkowe 2 [Cel Zemsty Środkowego] atakującemu
-- **Rany odniesione w walce** — rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Starszy Brat** — Na początku tury sojusznicy (wraz z tą jednostką) odzyskują 10 pkt Poczytalności
+Otrzymywane obrażenia od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -20%
+- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
+- **Otrząsnąć się** — Gdy wpadnie w panikę, na początku następnej tury panika ustaje, a Poczytalność wraca do 0.
+- **Tatuaż Zemsty** — Przy każdej śmierci sojusznika ze Środkowego Palca w tej walce zyskuje: [Wzrost Poziomu Ataku] 1 (maks. 5)
+- **Jeszcze bardziej spierzchnięta czupryna** — Po 2 przegranych starciach zyskuje na następną turę: [Spadek Poziomu Obrony] 6
+- **Księga Zemsty** — Gdy ta jednostka lub sojuszniczy członek Środkowego Palca przyjmuje cios, nakłada na atakującego: [Cel Odwetu Środkowego Palca] 1 i zyskuje na następną turę: [Wzrost Poziomu Ataku] 1 (maks. 5 na turę)
+- Gdy sojuszniczy członek Środkowego Palca ginie od umiejętności, nakłada na atakującego dodatkowo: [Cel Odwetu Środkowego Palca] 2
+- **Rany odniesione w walce** — Zaczyna walkę z HP obniżonym o 10% maks. HP (także części)
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Młodszy Brat Werner
+
+ALEPH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Środkowy Palec                          |
 | Poziom       | —                                              |
 | HP           | 100 (+3,45 za poziom)                          |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
@@ -675,21 +696,22 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 1                                                                         |
-| HP                | 80 (+0,19 za poziom)                                                      |
-| Szybkość          | 2–6                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 25%                                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Noc w Zaułkach                                                            |
-| Odporności        | Przebicie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                  |
+| Poziom            | 1                                                                                  |
+| HP                | 80 (+0,19 za poziom)                                                               |
+| Szybkość          | 2–6                                                                                |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                             |
+| Progi przełamania | 25%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                     |
+| Typ paniki        | Noc w Zaułkach                                                                     |
+| Odporności        | Przebicie ×1,5; Obżarstwo ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Wzmocnienie Leczenia HP] 1, [Podatność] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 2, [Wzmocnienie Leczenia HP] 2, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Wysysanie paliwa (×3)
 
@@ -717,28 +739,29 @@ otrzymuje o 20% mniej obrażeń od [Oparzenie], [Krwawienie], [Drżenie], [Rozer
 
 **Pasywki:**
 
-- **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
-wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
+- **Noc w Zaułkach** — Pojawiając się od 2. fali, wchodzi z 30 pkt Poczytalności
+Żadna jednostka w tej walce nie może się wycofać
 
 #### Zamiatacz Miasta B
 
 *Wystąpienia w tej części: ×20 w 1 spotkaniu (poz. 60) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 1                                                                         |
-| HP                | 100 (+0,21 za poziom)                                                     |
-| Szybkość          | 2–6                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 25%                                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Noc w Zaułkach                                                            |
-| Odporności        | Przebicie ×1,5; Obżar. ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                  |
+| Poziom            | 1                                                                                  |
+| HP                | 100 (+0,21 za poziom)                                                              |
+| Szybkość          | 2–6                                                                                |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                             |
+| Progi przełamania | 25%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                     |
+| Typ paniki        | Noc w Zaułkach                                                                     |
+| Odporności        | Przebicie ×1,5; Obżarstwo ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku], 1 [Wzrost Leczenia HP] i 1 [Wrażliwość]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Mocy Ataku], 2 [Wzrost Leczenia HP] i 1 [Wrażliwość]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Wzmocnienie Leczenia HP] 1, [Podatność] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 2, [Wzmocnienie Leczenia HP] 2, [Podatność] 1
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Wysysanie paliwa (×3)
 
@@ -772,5 +795,5 @@ wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
 
 **Pasywki:**
 
-- **Noc w Zaułkach** — jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP
-wszystkie jednostki biorące udział w tej walce nie mogą się wycofać
+- **Noc w Zaułkach** — Pojawiając się od 2. fali, wchodzi z 30 pkt Poczytalności
+Żadna jednostka w tej walce nie może się wycofać

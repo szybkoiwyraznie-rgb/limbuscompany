@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=90178].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90178].name": {
       "pl": "Groźny wyznawca Zębatki",
@@ -12,10 +11,9 @@
       "en_sha256": "ab13ae4ce782958ece594d1acc98a2b00a95b1cb294809c68e722dbc969a0e40"
     },
     "dataList[id=90179].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90179].name": {
       "pl": "Czujny wyznawca Zębatki",
@@ -23,10 +21,9 @@
       "en_sha256": "ae2027e6bebc1a3eb11584b7d4d3cbe29f401af467b90cfa28974763e095a4a3"
     },
     "dataList[id=90180].desc": {
-      "pl": "Wróg zwykły",
+      "pl": "Wrodzy szeregowcy",
       "kr_sha256": "42024df52304b0df9047f72f390d0c87a98c5d8459578b412455211633193be5",
-      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3",
-      "origin": "ai"
+      "en_sha256": "378e82eca977014e1d1523d4fcfbee7a7f6318c75448bddf7950a2def85aeaf3"
     },
     "dataList[id=90180].name": {
       "pl": "Szarżujący fanatyk Zębatki",

@@ -1,0 +1,259 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tymczasem w domu towarowym upływa mnóstwo czasu.",
+      "kr_sha256": "0eccb85e0c2e9d31b50f0548abc144da7a8ec3b107a51adabb52f75a39b6ee44",
+      "en_sha256": "03c12b0d408e76fc32df3fffa9a411798396b2c75c680e2780f7f1187bbc5c02"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jeśli znów otworzysz te drzwi, grzech się powtórzy.",
+      "kr_sha256": "abc4f5452d9ba7546f9dd313336e76f71b5877cc41d7e57f44a71129aeb2e962",
+      "en_sha256": "460d809383091dc52277a054afa0794025be427b9a6c0d17c4af3e29ac0059e2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeśli żałujesz, nie otwieraj drzwi, zatrzymaj się tam, gdzie jesteś, i pokutuj.",
+      "kr_sha256": "f59f5c6edcc5a838bddeed82ad89f8d5fc822b5d68e9932692cf8c2588d7e0c1",
+      "en_sha256": "674e61a220ee8a7dfec4362df40b3c1012416186457c23d1e2f6e3b3ae3342d8"
+    },
+    "dataList[id=12].content": {
+      "pl": "A jednak.",
+      "kr_sha256": "92272a26b59f69698a04cffed7f35e38b6b5a07b6503742f70c68273c33fe176",
+      "en_sha256": "bf4a5d2cb86c1d217725d37180e97c8047b4e1289a6be5633ac64b17172c9839"
+    },
+    "dataList[id=13].content": {
+      "pl": "Meursault otwiera drzwi.",
+      "kr_sha256": "b307a385c9ee96f0063877107b475f2556ca7fb475cf0329c11ed32b8cbd41a5",
+      "en_sha256": "b3fb99119b72db27029e3160206ae87842d3562bc34876f4277323951e532363"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ze środka zawsze dobiega tylko krzyk.",
+      "kr_sha256": "21f73aaa846a5a63ca2e414087a8279023c24607d78e794b341d717065a8ccb8",
+      "en_sha256": "d5c0688a6c06e6bbc7c0c78a66c7d1805a667d34b48dcfc780994a2e9c1cc6f7"
+    },
+    "dataList[id=15].content": {
+      "pl": "Pełen zmęczenia i trwogi, a przy tym bez żadnego wyrazu twarzy, Meursault…",
+      "kr_sha256": "051a33f4dc6d473c6817c9cbb50c03ed3ddc5d06e62b3c1f9e180e1802917768",
+      "en_sha256": "c55293ac521efc01d2af44b0dd7a041bbf7b07fc1cf4671ffde78a1e18d1c8f5"
+    },
+    "dataList[id=16].content": {
+      "pl": "otwiera drzwi i znów przeżywa udrękę.",
+      "kr_sha256": "15dfc9cc1a626dddcf5fe2a96777705bcb96e3edf0eb22a36fb3d053884b1288",
+      "en_sha256": "dd39ca6386cf6b890d30b234bedfa253988525f6ee825f3e000225007f021a5e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ich… zawsze trudno zrozumieć.",
+      "kr_sha256": "0d92073ac692775a2c0103e56e13a9d417a207cd3db532c2c6408edd9f5ff07b",
+      "en_sha256": "29f3739513110d9925dcfda6a957f5730f2c8762f387b58004964d8f62af2e95"
+    },
+    "dataList[id=18].content": {
+      "pl": "Starają się nadać światu każdy własne znaczenie, każdy inne, w przypadkowy sposób.",
+      "kr_sha256": "4a3bfdb4628b07af946a45148861ddc4a9c581a543a5f305d2aebd403df6ebb9",
+      "en_sha256": "d3734562f905da6176bc4d78842f9b2884ee9c15fe849d7a781965ad83497fa2"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie, tak naprawdę…",
+      "kr_sha256": "d7a4532068c4dbe0b5c01d58b42ae134fb8c962c0087dea881767037568a19f1",
+      "en_sha256": "a7c25bbcae5a6dd462c6465788ab046f8f9343ab8787978a92d2f05731b2fc6d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Kapelan zamierzał trzymać tu Meursaulta, dopóki ten nie podporządkuje się domowi towarowemu.",
+      "kr_sha256": "ef7570393a9145ac8593623367d5d26162091523ad0e671a93c761fa58f8d7e8",
+      "en_sha256": "3b191ea29f6ecac25a96d90536504193da725adb6a43deaf73d00d9fb1852c44"
+    },
+    "dataList[id=20].content": {
+      "pl": "właśnie dlatego, że ich rozumiem… pochłania mnie bezkresny zawrót głowy.",
+      "kr_sha256": "4fced4acf47723c051c69364e28a8837ff71401aadab83f610f24c0af7c9ff98",
+      "en_sha256": "0af17d569ea9b925a94838b596a5f194ff12d0112a0562974d0bd447a533a487"
+    },
+    "dataList[id=21].content": {
+      "pl": "Matka powiedziała mi, że oni, ludzie, są istotami, które mogą wytrzymać, tylko gdy nadają rzeczom znaczenia.",
+      "kr_sha256": "56e87885e09fd73b0c04c25e12322c7ecbd0ed320fa2530d65292f3338ffd339",
+      "en_sha256": "90dba6d8e5b7f662f6a4c30b9b190835d52f1bbe09a99b87d826caebae3566e8"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale świat jest zbyt przytłaczający i ogromny, by wszystkiemu nadać znaczenie.",
+      "kr_sha256": "1cc360c94044373e9a02b0c9d073e0e68c010afd3f6b1131ea5b919661df40f8",
+      "en_sha256": "a2ba3c3dbe0a296add9a47f0dfb3aa14bd43bf413486c4ee8d16f7a1f8bd1a2a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dlatego zawierzają się bezwładności, którą Miasto stworzyło w imię cywilizacji i kultury, albo dryfują jak boje, nie znając kierunku.",
+      "kr_sha256": "4543d2d7ed2a4297b4d55960763493c80f2743be19570b6a9c67b28019b96dd9",
+      "en_sha256": "58e892a2b8230a90b140015577d8484cd29ff8af13602dcb5224bc821a6c098d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ja, samotnie przybity gwoździem, patrzę na nich. Z zawrotem głowy, jak nad przepaścią.",
+      "kr_sha256": "f215acc39fd907b98fd1c14a9049b2dd9260e93fa4c69bd70a6e22036f4a8651",
+      "en_sha256": "f99d3d5787082a4fc2b28603fe0aaba5bd2de2164948cfb84e64bcd2f320179c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wśród tych fal będą się dalej zmieniać i chwiać.",
+      "kr_sha256": "efd4c45127edd77a7fa0b441749488481d026e1e2e78c075287d12fb87d350ad",
+      "en_sha256": "2f9a9dae1221569975deb6b9ad6eeaedae135e80eb869927e41be0e244b70c7b"
+    },
+    "dataList[id=26].content": {
+      "pl": "To, co uważali za objawienie, w jednej chwili się odwraca, a to, co uważali za słuszne, zmienia się z upływem lat.",
+      "kr_sha256": "43fd4fa8cbdecdd24e6d2c3937050edc38e2039275ba50df49669cc75583caf9",
+      "en_sha256": "66e0fef7e64d2b075e27181e1385e752b113e06af817f913a1d6b39a637d4ae9"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Wiem.",
+      "kr_sha256": "6f4460905d1afd10d626e9ae56f64e198857345c51b6b894076bd0311ed8301a",
+      "en_sha256": "1b82575fca6a1f1c57e940c4a8dd2bf5d89236eaa97e6a6fbd6d1cf47ed8cfb5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Myślisz, że już na zawsze zostanę taka jak teraz?",
+      "kr_sha256": "b37bd4cd8633a01ca41483ad99ced3fc447d72d0de2a51b9cdccfb91fadce2a6",
+      "en_sha256": "f28108b123edacff6eb2b7fdb6bb1ea66b067f1c20a0c71241d488f02b57c8a9"
+    },
+    "dataList[id=29].content": {
+      "pl": "Mogę znów oślepnąć z gniewu i wymachiwać mieczem, może mi się to wszystko obrzydzić, mogę znów cierpieć.",
+      "kr_sha256": "cd7f2858a925f937f156f5ce8d07eddee2a3bd8f2019fdde7cfa2e55193c37a1",
+      "en_sha256": "08a54a10bd9a76f2d298b1a572dd4da7f54311c01d9a729da4035df633c2c8b6"
+    },
+    "dataList[id=2].content": {
+      "pl": "W kącie pokoju, do którego nie dociera światło. W tym pokoju, w którym kryje się jego cierpiąca matka.",
+      "kr_sha256": "33be9c9e31329073c1778dff6c1deeed6be1b41db40f6b823e264b5602bc556a",
+      "en_sha256": "7f6a5e1b37e460e8c622a47e5ae4a5ab940058d6f7069dff4f9037f1b21bcb96"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=31].content": {
+      "pl": "Na razie postanowiłam tu zostać.",
+      "kr_sha256": "923896464549b04bb81d7fabf4a4321c128149d9297ba26f77a627cb3ce87a4b",
+      "en_sha256": "422e56448f0e50c7f92b5febd5ffc5455f74da023b9543f9be3aa1c18a3c2c51"
+    },
+    "dataList[id=32].content": {
+      "pl": "Jak zegar będzie terkotał, przetkam sobie uszy, a jak ta natrętna pochwa będzie mi przeszkadzać, to ją ugłaszczę i tyle.",
+      "kr_sha256": "e51bdcec4504cad02e0dda927b18c294a73fe93f7485cc1206259a85e5acb99a",
+      "en_sha256": "cf602fbd0f81dd974dae30bb7cfcd64db809c75e5e9b2dcc0e07faa0c646533e"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie rozumiem.",
+      "kr_sha256": "7ade3c75b32a4a84aa3e3cc22a65b5f8fa8376c7b21f07986ed7725db144e9aa",
+      "en_sha256": "85c50b74c7664a25b79e154bcdbd44e8b79ebe7795e8943a9cf6c2f758e36ffc"
+    },
+    "dataList[id=34].content": {
+      "pl": "Niezliczone spojrzenia, rozpadające się znaczenia, myśl, że mogę się mylić, istnienie tego świata…",
+      "kr_sha256": "8eec1aa17d6370e7ee0d4f2ded817fffc3382a7c3bdf8329f91be656930a3489",
+      "en_sha256": "f418079772507518c41f343e74eb411853ace103b577954ff442056f3456b309"
+    },
+    "dataList[id=35].content": {
+      "pl": "Boję się.",
+      "kr_sha256": "652e8d71cefc1dada5f9ba4b5d57ae2962ac32b37a67a5839a8d8ac186b2cdef",
+      "en_sha256": "899572bcb461ceb2841b6a052f46d5dee06cbecda7c383137c381fd47fca1778"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jak oni w ogóle znoszą ten strach?",
+      "kr_sha256": "fb5aaf38a0fc8b61270e75bbccf0f3a9709da511341111e7bdfd55994f009d54",
+      "en_sha256": "66f6bbe4f721a893c08c4902312c610245d2a6917b503ee79c35dccde3564cf8"
+    },
+    "dataList[id=37].content": {
+      "pl": "<…Nie wiem, co robić. Nie widać żadnej nadziei.>",
+      "kr_sha256": "ce4d394f4941a31c180f7f647422fc7d5bc802e9708119be403a0f35bc64ebb2",
+      "en_sha256": "85fa4554b12ab5790191ebb9a804e6a57508f1f4e3e6d0b831b07cbb5f6379c1"
+    },
+    "dataList[id=38].content": {
+      "pl": "<I… pewnie jeszcze nieraz tak będzie.>",
+      "kr_sha256": "4ff050346a46af2c8f410e373da6944544f356543c8cc6ab7dee1a628d6f7ae9",
+      "en_sha256": "07f29769928edf1c29fbd2a44f862836ec1ee68ffb13f8167aaf620c47d69ee6"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Jeśli zakończenie się nie zmieni… wtedy będziemy myśleć.>",
+      "kr_sha256": "2752a038ed90ce03fdc70b670be9603595adbc67936908daf216e970df650497",
+      "en_sha256": "2ba6112e586229e35eecf423d019424aae0aa6f046c85deb47f2ad7a3df6b1ba"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pewnie chce wyjść z pokoju.",
+      "kr_sha256": "5dc91deba3800c49e73cd20f613871eb7d2d2b951743ca913c92ee07bf9342f5",
+      "en_sha256": "6fcc85fc628ba2111d3fe0de3f44c35a9a2b56eed4407ac4a8f24ce24d2bcf6c"
+    },
+    "dataList[id=40].content": {
+      "pl": "<Wiem. Ale pomyślałem, że tak może być ciekawiej.>",
+      "kr_sha256": "7b110babc3b7ea9782fd38a1bb8b06c97d1ef1745f4080d399fae46800af0cae",
+      "en_sha256": "bb43244a5c500b826b105fc9baa37c323d29bb9542e6e3c7db030ed24229d201"
+    },
+    "dataList[id=41].content": {
+      "pl": "Oni także nie są pewni własnych osądów.",
+      "kr_sha256": "245fececbdfbbc19932924f056b66e97aefab81cbc850ef2f00707d81820ae71",
+      "en_sha256": "2df77d81d1cca3ae66d20934f70a2bf149c91095cbac84d6a4c02918d796be98"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dlaczego więc powtarzają czyny, których sami nie rozumieją?",
+      "kr_sha256": "9c3f312f85a9cf43e1cc174cb86f36523d8dc516ca29b260d56bfd8567c44e11",
+      "en_sha256": "2743729d364658b8f7ca41c707c8ce298353638a08b0faf0a9653fc767499050"
+    },
+    "dataList[id=43].content": {
+      "pl": "Świat, w którym trzeba zrozumieć to, czego zrozumieć się nie da, żeby wytrzymać.",
+      "kr_sha256": "451ae795f1d368b343ab8def46c6278d0361895567d77d26c9dc18264a0499a2",
+      "en_sha256": "15418d3e0862fbecfaae17fedb2037f7d3f29b01a35e77282ae48e741b234894"
+    },
+    "dataList[id=44].content": {
+      "pl": "Świat, przez który Matka musiała cierpieć całe życie.",
+      "kr_sha256": "3eac09314088de09291129adb35b5939d7d5763158f17bb9ab7c90b5211a5772",
+      "en_sha256": "f653373843f3fcb32c6cbec7e4f2420a86d1bb94d3e7198084d8e833cb8ad02a"
+    },
+    "dataList[id=45].content": {
+      "pl": "I udręka, która w całości przeszła na mnie, jak spadek.",
+      "kr_sha256": "7a8069e0b11a2cea62c4837301632076c96d589d1ad520602fb9ac499f1caf8a",
+      "en_sha256": "6fa319603fa6e5cdb0a9aeeba608d2968ec1ac75089be01b670e809811093189"
+    },
+    "dataList[id=46].content": {
+      "pl": "Zostawiwszy to wszystko za sobą,",
+      "kr_sha256": "065255a547a1c6abe4aeafa6400dd5df5d5aa8b6ce49b331975052746273c4c4",
+      "en_sha256": "3e2b32f8bb619abfdffef7fbe5cccaa81b7feb757b2713da9cd4032c438636e1"
+    },
+    "dataList[id=47].content": {
+      "pl": "wciąż do końca nie rozumiejąc własnych czynów…",
+      "kr_sha256": "18eba3a47fdbf782ee5185538073257a05303cb3dde87380208fa56d5b88b0db",
+      "en_sha256": "7a357abfdecb5453dd9a84b80f25367e67dfb243cd46df45136f07eed73d4685"
+    },
+    "dataList[id=48].content": {
+      "pl": "otworzyłem zamknięte drzwi pokoju Matki.",
+      "kr_sha256": "6ba49aa13853e598f3339f90b70c0deb57d2a26b72e82765a2c851d956da3d3d",
+      "en_sha256": "cdd78308345b1f4f65b62f1ffcd876b6ca6ae3b3929a07570f91c14f82236a53"
+    },
+    "dataList[id=49].content": {
+      "pl": "<color=#7d7d7d>…</color>",
+      "kr_sha256": "f976e9ef520280bb2767ec0c1687cbbc7d06842d9a6348ecf9c81f67a6077eed",
+      "en_sha256": "4a3481cb17d8f558c44c6753d8168a203766f4aeebeb11505810808bee825ba6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Pewnie chce, żeby ból ustał.",
+      "kr_sha256": "6ead7d01b01576f99c30106dc150cf79f4aa29c83e83b91b07a89d7cadd305d0",
+      "en_sha256": "cf0d5e91265c46fbd5275faa9998ed1a31e0cdfc06febdac11454005b8a4f462"
+    },
+    "dataList[id=50].content": {
+      "pl": "<color=#7d7d7d>Więc znowu wybierasz to cierpienie, które nigdy się nie skończy.</color>",
+      "kr_sha256": "976e0a0f34af882a1f263766fc45ec0a9a0582fce72fc13596089d0c2c1a87a6",
+      "en_sha256": "143ed82df86bcd4e70818824954c853afda620df5c2fa6dbaf93d43e64ee7dd4"
+    },
+    "dataList[id=5].content": {
+      "pl": "Widziałem Meursaulta, który wydawał się wyczerpany i udręczony.",
+      "kr_sha256": "02575b8dfd4d25122d7adbba5186398ab2d6a511020655aeb4ddebd7003fe18a",
+      "en_sha256": "60154ed530fcea0c0e035a8703daed9af86095c0f326c7e2dbc52b83387e23d6"
+    },
+    "dataList[id=6].content": {
+      "pl": "Grzeszniku Meursault, łatwo sprawić, by ból ustał.",
+      "kr_sha256": "41101be4d7b296c01431c3076927839061a38b652a6fd2f0d38d9c0c6f4ce411",
+      "en_sha256": "898c7630a9c6247e5643f5d6d09f2472f7914ba9fa2227f817fca429f3e2bc38"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wystarczy żałować i okazać skruchę.",
+      "kr_sha256": "7026627a8c01204afe4a3ff609beac958e39a53e5c59101d38150021613c65af",
+      "en_sha256": "acc0f4206110f34cd4625e2753e16b2911a9cc586e4944f7dbb56384541859e8"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=9].content": {
+      "pl": "Twoja matka zaznaje w tym pokoju chwili spokoju.",
+      "kr_sha256": "089fff13a4522ca5645a995e9618ba1fda8d75aa9f9c10587f8d01ebf32c29ae",
+      "en_sha256": "2ed1cf412d034661b818e4e0d5f58a46433876b2e475d964bc1595d74a7f88a9"
+    }
+  }
+}

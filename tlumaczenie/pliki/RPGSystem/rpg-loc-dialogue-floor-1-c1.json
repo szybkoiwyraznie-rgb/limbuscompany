@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[key=D10111].texts[#0].text": {
-      "pl": "Po raz trzeci patrzę, jak tamta kobieta zbliża się do nas tak samo, jak ostatnim razem.",
+      "pl": "Po raz trzeci patrzę, jak ona do nas podchodzi.",
       "kr_sha256": "d418928b0f55f6a34bb8d584eded35d5789ae72e2730893542f54c6afb91aefa",
-      "en_sha256": "002ee56657889a1407c0b2dbdce5d8d33cde23bfafd4809a3a7927c6542de6df",
-      "origin": "ai"
+      "en_sha256": "002ee56657889a1407c0b2dbdce5d8d33cde23bfafd4809a3a7927c6542de6df"
     },
     "dataList[key=D1011].texts[#0].speaker": {
       "pl": "Kromer",
@@ -13,10 +12,9 @@
       "origin": "ai"
     },
     "dataList[key=D1011].texts[#0].text": {
-      "pl": "Och, ale ślicznie!",
+      "pl": "No proszę!",
       "kr_sha256": "91fcb9ada4b1662a57bf91804e7d916a0fffafb651418f2b24265212b79b3af2",
-      "en_sha256": "a009aa9e1b0bafb8dd8688694def76a5e5a54523af7f1c2476c56aeb2fc9fe31",
-      "origin": "ai"
+      "en_sha256": "a009aa9e1b0bafb8dd8688694def76a5e5a54523af7f1c2476c56aeb2fc9fe31"
     },
     "dataList[key=D1013].texts[#0].speaker": {
       "pl": "Kromer",
@@ -25,10 +23,9 @@
       "origin": "ai"
     },
     "dataList[key=D1013].texts[#0].text": {
-      "pl": "Co, w końcu łaskawa zechce mnie odprowadzić do toalety?",
+      "pl": "Co? Postanowiliście zaprowadzić mnie do toalety?",
       "kr_sha256": "438005756818d5c52c4f0de08c5738dcacf2af322ea17aab82a56ded1ace0d77",
-      "en_sha256": "96fcf666ee0da1f590df7883f946d2225e3c991aab47327eb62994184063bc3e",
-      "origin": "ai"
+      "en_sha256": "96fcf666ee0da1f590df7883f946d2225e3c991aab47327eb62994184063bc3e"
     },
     "dataList[key=D1019].texts[#0].speaker": {
       "pl": "Dante",
@@ -37,10 +34,9 @@
       "origin": "ai"
     },
     "dataList[key=D1019].texts[#0].text": {
-      "pl": "<... Wchodzi Kromer.>",
+      "pl": "<Teraz zagada do nas Kromer.>",
       "kr_sha256": "0a74ebf607d2b9d1bbf18fc6184f8313694c7637b0b4a6abbf2ddefb2eddf537",
-      "en_sha256": "976685c065937d23eef8ec92a90ff9a422589bd7ac49129f14d68034a7dca002",
-      "origin": "ai"
+      "en_sha256": "976685c065937d23eef8ec92a90ff9a422589bd7ac49129f14d68034a7dca002"
     },
     "dataList[key=D1090].texts[#0].speaker": {
       "pl": "Ishmael",
@@ -49,10 +45,9 @@
       "origin": "ai"
     },
     "dataList[key=D1090].texts[#0].text": {
-      "pl": "Szukasz czegoś, Dante? Możemy już zacząć szukać Meursaulta. Nie trzeba—",
+      "pl": "Dante? Czegoś pan szuka? Meursaulta możemy teraz spokojnie poszukać…",
       "kr_sha256": "7011660bede5b086f7a209e87fba2b9ec0a3f21d17cca8978f7cad260eb473f1",
-      "en_sha256": "91d1d22a308359ac065048f39b37fd1a326660f00f60d17d3ec3613f837d9510",
-      "origin": "ai"
+      "en_sha256": "91d1d22a308359ac065048f39b37fd1a326660f00f60d17d3ec3613f837d9510"
     },
     "dataList[key=D1090].texts[#1].speaker": {
       "pl": "Dante",
@@ -61,10 +56,9 @@
       "origin": "ai"
     },
     "dataList[key=D1090].texts[#1].text": {
-      "pl": "<Stos zwłok zaraz tu spadnie. Co sekunda się liczy...>",
+      "pl": "<Tutaj zaraz spadną zwłoki…>",
       "kr_sha256": "b8cd27c489c0acb7000b73a0b3b2a1df356edaa5ddcb65bd576502b5130d3050",
-      "en_sha256": "229bc7c6403d4d41729e18f438ddc01971a3d9939b94eb88554523fecc1d7039",
-      "origin": "ai"
+      "en_sha256": "229bc7c6403d4d41729e18f438ddc01971a3d9939b94eb88554523fecc1d7039"
     },
     "dataList[key=D1090].texts[#2].speaker": {
       "pl": "Rodion",
@@ -73,10 +67,9 @@
       "origin": "ai"
     },
     "dataList[key=D1090].texts[#2].text": {
-      "pl": "Co? Co wy—",
+      "pl": "Co jest? Co…",
       "kr_sha256": "3cbc17afcb8d2c6b8da3bc55105559976f43ed8f107b32a7f00703b9bebdbfe6",
-      "en_sha256": "bea1fbc3d117399690f76d735e726718344b166418cca49e4cb23c5172812c66",
-      "origin": "ai"
+      "en_sha256": "bea1fbc3d117399690f76d735e726718344b166418cca49e4cb23c5172812c66"
     },
     "dataList[key=D1091].texts[#0].speaker": {
       "pl": "Rodion",
@@ -85,10 +78,9 @@
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#0].text": {
-      "pl": "Co <i>to</i> w ogóle jest?!",
+      "pl": "Co to właśnie spadło?!",
       "kr_sha256": "feef293a3819634e5899d4c56fd025627bbb3cad1d882df0c6ad76377e25ff60",
-      "en_sha256": "ac4e066713498c916664e5cc18b4db5eeb756472be12b980f394e854d63f9762",
-      "origin": "ai"
+      "en_sha256": "ac4e066713498c916664e5cc18b4db5eeb756472be12b980f394e854d63f9762"
     },
     "dataList[key=D1091].texts[#1].speaker": {
       "pl": "Gregor",
@@ -97,10 +89,9 @@
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#1].text": {
-      "pl": "Nie wiem, ale cokolwiek to jest, coś <i>ogromnego</i>...",
+      "pl": "Z góry spadło coś wielkiego…",
       "kr_sha256": "394af38a4c7140191aae76547968b651fb4e4522356912f844f72b02ad943879",
-      "en_sha256": "72464501d47a3cb8b217b93180d9973cdc3d7f59c0b4adf6040d44afa9c6a130",
-      "origin": "ai"
+      "en_sha256": "72464501d47a3cb8b217b93180d9973cdc3d7f59c0b4adf6040d44afa9c6a130"
     },
     "dataList[key=D1091].texts[#2].speaker": {
       "pl": "Yi Sang",
@@ -109,10 +100,9 @@
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#2].text": {
-      "pl": "... spadło z góry.",
+      "pl": "…Runęło.",
       "kr_sha256": "ba1d65fa37743d20dfc69a9b4bad6274cac3f6cde7eb993db94a283bd1f2424d",
-      "en_sha256": "dedaf46d4288be90553b1309a51a5df5557159773f29aac5fc365c88a237d9aa",
-      "origin": "ai"
+      "en_sha256": "dedaf46d4288be90553b1309a51a5df5557159773f29aac5fc365c88a237d9aa"
     },
     "dataList[key=D1091].texts[#3].speaker": {
       "pl": "Faust",
@@ -123,8 +113,7 @@
     "dataList[key=D1091].texts[#3].text": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
-      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
-      "origin": "ai"
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
     "dataList[key=D1091].texts[#4].speaker": {
       "pl": "Faust",
@@ -133,10 +122,9 @@
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#4].text": {
-      "pl": "Zdaje się to być... ogromna masa ludzkich ciał splecionych ze sobą, choć szczątki są nazbyt okropnie posiekane, by rozeznać jakiekolwiek jednostkowe formy.",
+      "pl": "Wygląda to na zbitą masę czegoś… co prawdopodobnie było ludźmi, ale kształtów nie da się rozpoznać. Są zbyt zmasakrowane.",
       "kr_sha256": "a190e8ed5ea1b508f3bece859a844b9da75d4355a3e4f0be51b72ebfe951d2f7",
-      "en_sha256": "a4f12de57e4a6abcee098f537a07640c1bb330f873f59227b5b69620a8d604cb",
-      "origin": "ai"
+      "en_sha256": "a4f12de57e4a6abcee098f537a07640c1bb330f873f59227b5b69620a8d604cb"
     },
     "dataList[key=D1092].texts[#0].speaker": {
       "pl": "Zdesperowany Klient",
@@ -145,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[key=D1092].texts[#0].text": {
-      "pl": "Spadła duża. Tym razem może być sporo do wybrania. Oby klienci hojnie wydawali gałki oczne.",
+      "pl": "Spadł ktoś gruby. Tym razem da się wyciągnąć sporo przydatnych rzeczy. Oby to byli klienci, którzy wydali dużo gałek ocznych.",
       "kr_sha256": "003cb05dcb4e454727a187cb1aaef6a0ab43d771c5f694fb09d5949e0c1f8597",
-      "en_sha256": "ad627b0127aabb774aac7275826bf5f6bdda61ba48edbec515a6e0e3488277b7",
-      "origin": "ai"
+      "en_sha256": "ad627b0127aabb774aac7275826bf5f6bdda61ba48edbec515a6e0e3488277b7"
     },
     "dataList[key=D1093].texts[#0].speaker": {
       "pl": "Skrajnie Biedny Klient",
@@ -157,10 +144,9 @@
       "origin": "ai"
     },
     "dataList[key=D1093].texts[#0].text": {
-      "pl": "Szlag, nie mam pustych butelek! Hej, ty pożyczyłeś ode mnie trzy w ostatnim sezonie. Kiedy mi je oddasz?!",
+      "pl": "Cholera, nie mam już pustych butelek, a ty w zeszłym sezonie pożyczyłeś ode mnie trzy. Kiedy oddasz?",
       "kr_sha256": "784bc143c05de4aa0ecbd0e7b3c78c0c592f796f11d482041978719226552ed5",
-      "en_sha256": "e9d0ca8dc1b3d671efc956e982072045a1f9422f9e3cac08e0e94d0687cd7987",
-      "origin": "ai"
+      "en_sha256": "e9d0ca8dc1b3d671efc956e982072045a1f9422f9e3cac08e0e94d0687cd7987"
     },
     "dataList[key=D1093].texts[#1].speaker": {
       "pl": "Niecierpliwy Klient",
@@ -169,16 +155,14 @@
       "origin": "ai"
     },
     "dataList[key=D1093].texts[#1].text": {
-      "pl": "Odpierdol się! Nowy spadek tego sezonu jest cały... cały mój. Nikogo innego!",
+      "pl": "Spadaj. Cały ten nowy drop jest mój… mój!",
       "kr_sha256": "0c26b58c74924274e11a095b3568fe7a68bfd9fc30f175c508efa156766f0e75",
-      "en_sha256": "730b2af82678a3235cc33c01f85b2b53777d765a1d9dd012fe2728f61374c105",
-      "origin": "ai"
+      "en_sha256": "730b2af82678a3235cc33c01f85b2b53777d765a1d9dd012fe2728f61374c105"
     },
     "dataList[key=D1101_C1].texts[#0].text": {
-      "pl": "Ja tam nie wracam.",
+      "pl": "Nie muszę tam wracać.",
       "kr_sha256": "7627ff9ef8b1a738897c530ddc6882dc62059a32f19a0984b342a6faf24fb71d",
-      "en_sha256": "76a6a94f25c162e38bdca3680b6510fa254d898f1c148fd70ff5b1633026cb7f",
-      "origin": "ai"
+      "en_sha256": "76a6a94f25c162e38bdca3680b6510fa254d898f1c148fd70ff5b1633026cb7f"
     }
   }
 }

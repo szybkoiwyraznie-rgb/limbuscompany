@@ -1,22 +1,19 @@
 {
   "entries": {
     "dataList[id=9021501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Breath] 4",
       "kr_sha256": "4b891fc06c6b48352b859f63447dec8154f05aae59a2d2700a534d140ab550e4",
-      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942",
-      "origin": "ai"
+      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942"
     },
     "dataList[id=9021501].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9021501].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 10 (suma [Breath] jednostki i [Burst] celu) (maks. 2)\n[WhenUse] nakłada +2 Licznika [Breath]",
+      "pl": "[WhenUse] Moc monety +1 za każde 10 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 2)\n[WhenUse] Zyskuje: [Breath] (licznik +2)",
       "kr_sha256": "6dae268d6d95d5c937bfffaa297e07bebe7d33971ffce718f01bac846bbb6387",
-      "en_sha256": "96e812bad13d08ab6a164ca8096f240ed4a95555d1dc34e512198c7f1c888b3c",
-      "origin": "ai"
+      "en_sha256": "96e812bad13d08ab6a164ca8096f240ed4a95555d1dc34e512198c7f1c888b3c"
     },
     "dataList[id=9021501].levelList[level=1].name": {
       "pl": "Wydłużająca się dłoń",
@@ -24,28 +21,24 @@
       "en_sha256": "368df173e8157902305ed58334fa0926a03593d425a6506781e243c5bc2ccfd1"
     },
     "dataList[id=9021502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Breath] 4",
       "kr_sha256": "4b891fc06c6b48352b859f63447dec8154f05aae59a2d2700a534d140ab550e4",
-      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942",
-      "origin": "ai"
+      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942"
     },
     "dataList[id=9021502].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9021502].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada 2 [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] 2",
       "kr_sha256": "511366ec56ce5caf60adbf69daa866312136f162decc9690473656368723e8b7",
-      "en_sha256": "93a40d0ff0424aee4e6e9e8f6137a4828af2e52197320e307e49dc54d63a3361",
-      "origin": "ai"
+      "en_sha256": "93a40d0ff0424aee4e6e9e8f6137a4828af2e52197320e307e49dc54d63a3361"
     },
     "dataList[id=9021502].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)",
+      "pl": "[WhenUse] Moc monety +1 za każde 8 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 3)",
       "kr_sha256": "e60ea2150c5ebc02f6d41e4a0436455a33b1ab0bdc09a95485cca97aacd23c6f",
-      "en_sha256": "6a06c80b7d05c67cd43837f96b39402d4d4ab8ff997b99531c159b7405d47c0b",
-      "origin": "ai"
+      "en_sha256": "6a06c80b7d05c67cd43837f96b39402d4d4ab8ff997b99531c159b7405d47c0b"
     },
     "dataList[id=9021502].levelList[level=1].name": {
       "pl": "Ramię przebijającego węża",
@@ -53,34 +46,29 @@
       "en_sha256": "10dbfe9e411eb8f92d187cf8bc09ffc51f05c4c18d434c83d48fb59fcdc28796"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "zadaje +25% obrażeń za każde [SnakeStance] jednostki (maks. 50%)",
+      "pl": "Obrażenia +25% za każdy punkt efektu [SnakeStance] na sobie (maks. 50%)",
       "kr_sha256": "cc0823cc3ecf146162c7edcf2ae0daae9a0d30360d26f8f5203480624d5c02ec",
-      "en_sha256": "b50df916fec71408d4f771abb1e474f062df263eb1ad68506bee84f094544db8",
-      "origin": "ai"
+      "en_sha256": "b50df916fec71408d4f771abb1e474f062df263eb1ad68506bee84f094544db8"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zużywa 3 [BurstPoison] za każde [SnakeStance] jednostki (maks. 5 na turę)",
+      "pl": "[OnSucceedAttack] Za każdy punkt efektu [SnakeStance] na sobie zużywa: [BurstPoison] 3 (maks. 5 na turę)",
       "kr_sha256": "845248e0e4e4b5d3d07b2aaa959f46811b479020c8f57fcac60d6c363e83e930",
-      "en_sha256": "6af39b39f33fb2946e4b7ec3e1de8bf059357c5e23318440e541806bf7615acb",
-      "origin": "ai"
+      "en_sha256": "6af39b39f33fb2946e4b7ec3e1de8bf059357c5e23318440e541806bf7615acb"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 8 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 8",
       "kr_sha256": "60fba7f6ebac946df0a2d2b14979b483a487d22d083cf19b83b0fa669603b0f5",
-      "en_sha256": "272484e35708615e70d8f6f54fa38b672e11f12fc812ba0454bd08572036b805",
-      "origin": "ai"
+      "en_sha256": "272484e35708615e70d8f6f54fa38b672e11f12fc812ba0454bd08572036b805"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
       "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
-      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
-      "origin": "ai"
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
     },
     "dataList[id=9021503].levelList[level=1].desc": {
-      "pl": "jeżeli jednostka ma [SnakeStance], a cel [BurstPoison], Umiejętność staje się Umiejętnością bez Starcia\nMoc Monety +1 za każde 4 (suma [Breath] jednostki i [Burst] celu) (maks. 10)\n[WinDuel] nakłada +2 Licznika [Burst] i zyskuje +2 Licznika [Breath]",
+      "pl": "Jeśli ma efekt [SnakeStance], a cel efekt [BurstPoison], staje się umiejętnością, z którą nie można podjąć starcia\nMoc monety +1 za każde 4 punkty sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 10)\n[WinDuel] Nakłada: [Burst] (licznik +2). Zyskuje: [Breath] (licznik +2)",
       "kr_sha256": "08c401134248898cd8fa1aa80dc09619e3c511eef67c6e4514f0b882020f5ec4",
-      "en_sha256": "2d1d32e4d17585319b59774e4fe1a384f69e73ad49b96b588b6be76359bacd74",
-      "origin": "ai"
+      "en_sha256": "2d1d32e4d17585319b59774e4fe1a384f69e73ad49b96b588b6be76359bacd74"
     },
     "dataList[id=9021503].levelList[level=1].name": {
       "pl": "Ukryte pchnięcie węża",
@@ -90,14 +78,12 @@
     "dataList[id=9021504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9021504].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] Moc Monety +1 za każde 4 [Burst] celu (maks. 2)\n[WhenUse] zyskuje 3 [SnakeStance] (1 raz na Umiejętność)",
+      "pl": "[CanDuelGuard]\n[WhenUse] Moc monety +1 za każde 4 punkty efektu [Burst] celu (maks. 2)\n[WhenUse] Zyskuje: [SnakeStance] 3 (1 raz na umiejętność)",
       "kr_sha256": "c560cb69a31508fe87e4da39222b2167eaa242f85d5ee5ef6f1fd8b4d7d07fbf",
-      "en_sha256": "2e9d48131756c17948d56b10798959cfa6945434bb669f91e8018bae9261ddcb",
-      "origin": "ai"
+      "en_sha256": "2e9d48131756c17948d56b10798959cfa6945434bb669f91e8018bae9261ddcb"
     },
     "dataList[id=9021504].levelList[level=1].name": {
       "pl": "Wyczekiwanie okazji",
@@ -105,22 +91,19 @@
       "en_sha256": "765e0430a77be07b7a1ef626b6a234545b00db091f46d8dfee4b50b50084de9d"
     },
     "dataList[id=9021601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Breath] 4",
       "kr_sha256": "4b891fc06c6b48352b859f63447dec8154f05aae59a2d2700a534d140ab550e4",
-      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942",
-      "origin": "ai"
+      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942"
     },
     "dataList[id=9021601].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9021601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 10 (suma [Breath] jednostki i [Burst] celu) (maks. 2)\n[WhenUse] nakłada +2 Licznika [Breath]",
+      "pl": "[WhenUse] Moc monety +1 za każde 10 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 2)\n[WhenUse] Zyskuje: [Breath] (licznik +2)",
       "kr_sha256": "6dae268d6d95d5c937bfffaa297e07bebe7d33971ffce718f01bac846bbb6387",
-      "en_sha256": "96e812bad13d08ab6a164ca8096f240ed4a95555d1dc34e512198c7f1c888b3c",
-      "origin": "ai"
+      "en_sha256": "96e812bad13d08ab6a164ca8096f240ed4a95555d1dc34e512198c7f1c888b3c"
     },
     "dataList[id=9021601].levelList[level=1].name": {
       "pl": "Wydłużające się ramię",
@@ -128,28 +111,24 @@
       "en_sha256": "7d11492e7af574abccd8cc7dfc6ee60729197bf11cb07e9e1ef07e7dacc77f8f"
     },
     "dataList[id=9021602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Breath] 4",
       "kr_sha256": "4b891fc06c6b48352b859f63447dec8154f05aae59a2d2700a534d140ab550e4",
-      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942",
-      "origin": "ai"
+      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942"
     },
     "dataList[id=9021602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9021602].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +1 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +1)",
       "kr_sha256": "95403919558f5bf6b1d59203ed0e6e5a8631899f927587e7c16ec1a8dba33392",
-      "en_sha256": "a20bf999429b5a69a44bd45e10825453c8e0351082fcc1a068f3711f4bd5cb2d",
-      "origin": "ai"
+      "en_sha256": "a20bf999429b5a69a44bd45e10825453c8e0351082fcc1a068f3711f4bd5cb2d"
     },
     "dataList[id=9021602].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)",
+      "pl": "[WhenUse] Moc monety +1 za każde 8 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 3)",
       "kr_sha256": "e60ea2150c5ebc02f6d41e4a0436455a33b1ab0bdc09a95485cca97aacd23c6f",
-      "en_sha256": "6a06c80b7d05c67cd43837f96b39402d4d4ab8ff997b99531c159b7405d47c0b",
-      "origin": "ai"
+      "en_sha256": "6a06c80b7d05c67cd43837f96b39402d4d4ab8ff997b99531c159b7405d47c0b"
     },
     "dataList[id=9021602].levelList[level=1].name": {
       "pl": "Ramię kąsającego węża",
@@ -157,40 +136,34 @@
       "en_sha256": "fbfee0d7e49678d48ef802dd321c58381a5bc9ab9c221f3405cede0e87665344"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +1 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
       "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
-      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
-      "origin": "ai"
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [BurstPoison] (raz na Umiejętność)",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison] (1 raz na umiejętność)",
       "kr_sha256": "91719c9ec61ee00db04c8183dbfb5a1914cbafc34c009d6f91cbfef14680b5a0",
-      "en_sha256": "951aa733b53ca45232b97f45052080e0f8bad1d797a0d249ca85459bed92c126",
-      "origin": "ai"
+      "en_sha256": "951aa733b53ca45232b97f45052080e0f8bad1d797a0d249ca85459bed92c126"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +1 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
       "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
-      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
-      "origin": "ai"
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli jednostka ma [SnakeStance], używa Monety ponownie 1 raz (1 raz na Umiejętność)",
+      "pl": "[OnSucceedAttack] Jeśli ma efekt [SnakeStance], ta moneta jest użyta ponownie 1 raz (1 raz na umiejętność)",
       "kr_sha256": "0acd3f68368d64e9e4cb283cc94e7652efe7909ea776f1e6832fed667f68f58a",
-      "en_sha256": "47168510f029e9972bb34b46f1008c5345eb6a42fa41e679336024243c36dab8",
-      "origin": "ai"
+      "en_sha256": "47168510f029e9972bb34b46f1008c5345eb6a42fa41e679336024243c36dab8"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "- używana ponownie Moneta zadaje o 70% mniej obrażeń",
+      "pl": "- Obrażenia ponownie użytej monety -70%",
       "kr_sha256": "71906cb7cca9d749a484593be241aed92fd6257cfa487c72c6686622f34e7b9a",
-      "en_sha256": "6aa099f08a181f94e224e82b7dd557f1ab68a0827c12e7295ffb1f4499c7b0a0",
-      "origin": "ai"
+      "en_sha256": "6aa099f08a181f94e224e82b7dd557f1ab68a0827c12e7295ffb1f4499c7b0a0"
     },
     "dataList[id=9021603].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 4)\n[WinDuel] nakłada +2 Licznika [Burst]\n[WinDuel] zyskuje +2 Licznika [Breath]",
+      "pl": "[WhenUse] Moc monety +1 za każde 8 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 4)\n[WinDuel] Nakłada: [Burst] (licznik +2)\n[WinDuel] Zyskuje: [Breath] (licznik +2)",
       "kr_sha256": "427cec6aabb35f0d690c0d249621189a27ef53e6290beafbaacf06fe71db1ef3",
-      "en_sha256": "ca743f103b9a4d8d6a78b46fb3055ceae21acb1ae23732195a103f606a18fa64",
-      "origin": "ai"
+      "en_sha256": "ca743f103b9a4d8d6a78b46fb3055ceae21acb1ae23732195a103f606a18fa64"
     },
     "dataList[id=9021603].levelList[level=1].name": {
       "pl": "Cieniste pchnięcie węża",
@@ -200,14 +173,12 @@
     "dataList[id=9021604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9021604].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] Moc Monety +1 za każde 4 [Burst] celu (maks. 2)\n[WhenUse] zyskuje 3 [SnakeStance] (1 raz na Umiejętność)",
+      "pl": "[CanDuelGuard]\n[WhenUse] Moc monety +1 za każde 4 punkty efektu [Burst] celu (maks. 2)\n[WhenUse] Zyskuje: [SnakeStance] 3 (1 raz na umiejętność)",
       "kr_sha256": "c560cb69a31508fe87e4da39222b2167eaa242f85d5ee5ef6f1fd8b4d7d07fbf",
-      "en_sha256": "2e9d48131756c17948d56b10798959cfa6945434bb669f91e8018bae9261ddcb",
-      "origin": "ai"
+      "en_sha256": "2e9d48131756c17948d56b10798959cfa6945434bb669f91e8018bae9261ddcb"
     },
     "dataList[id=9021604].levelList[level=1].name": {
       "pl": "Szukanie okazji",
@@ -215,34 +186,29 @@
       "en_sha256": "8396e411369febb9d7c69342115263605c28fd223028c204b8943ae2c7512da2"
     },
     "dataList[id=9102301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 2",
       "kr_sha256": "979818325d61da69db39fbd68d49ce14bf4fb4f6519d24a93a7c584e9c061781",
-      "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
-      "origin": "ai"
+      "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35"
     },
     "dataList[id=9102301].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
+      "pl": "[OnSucceedAttack] Zyskuje: [Breath] 4",
       "kr_sha256": "4b891fc06c6b48352b859f63447dec8154f05aae59a2d2700a534d140ab550e4",
-      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942",
-      "origin": "ai"
+      "en_sha256": "816e33f388e7a332720b7cd8f755d182063e6fecd7af29e350b475d16993d942"
     },
     "dataList[id=9102301].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9102301].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[CriticalOnSucceedAttack] jeżeli jednostka ma 10+ [Breath], zyskuje 1 [SnakeStance] i używa Monety ponownie 1 raz (1 raz na Umiejętność; maks. 2 zyskanych [SnakeStance] na turę)",
+      "pl": "[CriticalOnSucceedAttack] Jeśli [Breath] na sobie wynosi co najmniej 10, zyskuje: [SnakeStance] 1, a moneta jest użyta ponownie 1 raz (1 raz na umiejętność; maks. zysk efektu [SnakeStance] na turę: 2)",
       "kr_sha256": "56602eb01d69fea4e9cd68a7dbd0ad559131c62a22d38675691df4c346f32300",
-      "en_sha256": "4d8aeac000612d34c729884eb25c9b28b0e0fa51faf73fed05d3bc0eef4fee36",
-      "origin": "ai"
+      "en_sha256": "4d8aeac000612d34c729884eb25c9b28b0e0fa51faf73fed05d3bc0eef4fee36"
     },
     "dataList[id=9102301].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 10 (suma [Breath] jednostki i [Burst] celu) (maks. 2)\n[WinDuel] zyskuje +3 Licznika [Breath]",
+      "pl": "[WhenUse] Moc monety +1 za każde 10 punktów sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 2)\n[WinDuel] Zyskuje: [Breath] (licznik +3)",
       "kr_sha256": "ea1dd9e8ef3fcda2cc87bebfdd2c34a45a2020ff09ee645e81d48ee1677c1cfe",
-      "en_sha256": "81f7866ea3df2699a5f97b369284e3ee5fc798a588a56f6f243472b17519e9d8",
-      "origin": "ai"
+      "en_sha256": "81f7866ea3df2699a5f97b369284e3ee5fc798a588a56f6f243472b17519e9d8"
     },
     "dataList[id=9102301].levelList[level=1].name": {
       "pl": "Zmutowane wydłużające się ramię",
@@ -250,46 +216,39 @@
       "en_sha256": "93294fcea9356421e242e550b017271306fb7944b093437cf99d85ee810efa5e"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9102302].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel ma [BurstPoison], nakłada +2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
       "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
-      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e",
-      "origin": "ai"
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9102302].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)\n[BeforeAttack] jeżeli jednostka ma [SnakeStance], Waga Ataku +2\n- staje się Umiejętnością [WideAreaRampage].\n- przy atakowaniu tego samego celu, jeżeli cel ma 1 lub mniej Licznika [Burst], Licznik [Burst] rośnie o 1 i zużywa 1 [BurstPoison]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1",
+      "pl": "[WhenUse] Moc monety +1 za każde 8 punktów sumy mocy [Breath] na sobie i mocy [Burst] celu (maks. 3)\n[BeforeAttack] Jeśli ma efekt [SnakeStance], waga ataku +2\n- Staje się umiejętnością [WideAreaRampage].\n- Przy ataku na ten sam cel, jeśli [Burst] celu ma licznik 1 lub mniej, [Burst] (licznik +1) i zużywa: [BurstPoison] 1\n[WinDuel] Nakłada na wszystkie cele: [Burst] (licznik +1)",
       "kr_sha256": "c55f52f0355b36bb535a78e9ea6e5fd5656ec32700d6c18662cffd80ad40e90e",
-      "en_sha256": "dc950b5c038a8259396983827aba0ea8c1e4aa58df70251ed23174906540e445",
-      "origin": "ai"
+      "en_sha256": "dc950b5c038a8259396983827aba0ea8c1e4aa58df70251ed23174906540e445"
     },
     "dataList[id=9102302].levelList[level=1].name": {
       "pl": "Wydłużające się wężowe ramię",
@@ -297,34 +256,29 @@
       "en_sha256": "d0ba7139043022585c373365a9b0936f0978d4e4bcf27287ce151e20037847de"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "jeżeli jednostka ma [SnakeStance], zadaje +100% obrażeń",
+      "pl": "Jeśli ma efekt [SnakeStance]: obrażenia +100%",
       "kr_sha256": "0efff952bf9ea4e689f745d08585bd85223f3029b93ade5777ba6ad04d23c257",
-      "en_sha256": "e34ba13d4629512b574797e8e3a9fbf9d100fc1299cd5c9d497e1c132e2e5815",
-      "origin": "ai"
+      "en_sha256": "e34ba13d4629512b574797e8e3a9fbf9d100fc1299cd5c9d497e1c132e2e5815"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli jednostka ma [SnakeStance], zużywa 5 [BurstPoison]",
+      "pl": "[OnSucceedAttack] Jeśli ma efekt [SnakeStance], zużywa: [BurstPoison] 5",
       "kr_sha256": "b4fd1b001be24eb7e2b22f5fc32b8e33b7982edabe289ce6ea3cea3a9a87e967",
-      "en_sha256": "46c584efd5034ce318f886c3405c6b94e8baadcd595b8bd4d98f2b8981adeaf7",
-      "origin": "ai"
+      "en_sha256": "46c584efd5034ce318f886c3405c6b94e8baadcd595b8bd4d98f2b8981adeaf7"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 10",
       "kr_sha256": "19f173261e3a86e85540a40e643e8d56bec11f191e33235de3a128448532a965",
-      "en_sha256": "b816bb429aaca17fb63815c9ab6a6b25020dc0e44743b899e4ff44332e37c8ac",
-      "origin": "ai"
+      "en_sha256": "b816bb429aaca17fb63815c9ab6a6b25020dc0e44743b899e4ff44332e37c8ac"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
       "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
-      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
-      "origin": "ai"
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
     },
     "dataList[id=9102303].levelList[level=1].desc": {
-      "pl": "jeżeli jednostka ma [SnakeStance], a cel [BurstPoison], Umiejętność staje się Umiejętnością bez Starcia\n[WhenUse] Moc Monety +1 za każde 4 (suma [Breath] jednostki i [Burst] celu) (maks. 10)\n[WinDuel] nakłada +2 Licznika [Burst] i zyskuje +3 Licznika [Breath]",
+      "pl": "Jeśli ma efekt [SnakeStance], a cel efekt [BurstPoison], staje się umiejętnością, z którą nie można podjąć starcia\n[WhenUse] Moc monety +1 za każde 4 punkty sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 10)\n[WinDuel] Nakłada: [Burst] (licznik +2). Zyskuje: [Breath] (licznik +3)",
       "kr_sha256": "b97a0c8ae72ce584f7c021296bcb881e19d40923dedf5a6f568bf56a5907bdfe",
-      "en_sha256": "d4081cf312b0503aafed4e0e9fb3231ffc7546c19221ade3b02980909e23d124",
-      "origin": "ai"
+      "en_sha256": "d4081cf312b0503aafed4e0e9fb3231ffc7546c19221ade3b02980909e23d124"
     },
     "dataList[id=9102303].levelList[level=1].name": {
       "pl": "Wężowa włócznia",
@@ -334,14 +288,12 @@
     "dataList[id=9102304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9102304].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] Moc Monety +1 za każde 4 [Burst] celu (maks. 3)\n[WhenUse] zyskuje 3 [SnakeStance] (1 raz na Umiejętność)",
+      "pl": "[CanDuelGuard]\n[WhenUse] Moc monety +1 za każde 4 punkty efektu [Burst] celu (maks. 3)\n[WhenUse] Zyskuje: [SnakeStance] 3 (1 raz na umiejętność)",
       "kr_sha256": "c699ae7cee4c1eac47f5227960032516b129c8225c6ca2e6fd0dd99d0cc91d76",
-      "en_sha256": "eac9871446bb40c01debeeb1996416a587667f0f72e62415bbfe8f9282a9e3eb",
-      "origin": "ai"
+      "en_sha256": "eac9871446bb40c01debeeb1996416a587667f0f72e62415bbfe8f9282a9e3eb"
     },
     "dataList[id=9102304].levelList[level=1].name": {
       "pl": "Czyhanie na okazję",

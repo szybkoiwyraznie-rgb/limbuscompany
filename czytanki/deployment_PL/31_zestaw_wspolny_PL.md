@@ -1,6 +1,6 @@
 # Limbus Company — Zestaw wspólny (`enemy.json`) — jednostki bez przypisanego etapu
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Pula: zestaw wspólny (`enemy.json`)
 
@@ -8,21 +8,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 3                                                                          |
-| HP                | 34 (+1,17 za poziom)                                                       |
-| Szybkość          | 2–5                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 40% / 20%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Skurczenie                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                          |
+| Poziom            | 3                                                                                |
+| HP                | 34 (+1,17 za poziom)                                                             |
+| Szybkość          | 2–5                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 40% / 20%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Struchlenie                                                                      |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Pacyfikacja (×3)
 
@@ -50,52 +51,53 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
-- **Urządzenie grozy** — gdy sojusznik atakuje innego sojusznika, zadaje 3 obrażeń Poczytalności
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
+- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Pracownik ekscyzji 3. klasy K Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 3                                                                                                                                        |
-| HP                | 150 (+5,17 za poziom)                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                      |
-| Sloty akcji       | start: 3/3/3 · maks. 3                                                                                                                   |
-| Progi przełamania | 40% / 20%                                                                                                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                           |
-| Typ paniki        | Skurczenie                                                                                                                               |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Zabójcza); Lenistwo ×1,5 (Słaba); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Cechy             | K Corp.                                                                                                                                                |
+| Poziom            | 3                                                                                                                                                      |
+| HP                | 150 (+5,17 za poziom)                                                                                                                                  |
+| Szybkość          | 2–5                                                                                                                                                    |
+| Sloty akcji       | start: 3/3/3 · maks. 3                                                                                                                                 |
+| Progi przełamania | 40% / 20%                                                                                                                                              |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                         |
+| Typ paniki        | Struchlenie                                                                                                                                            |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Gniew ×2 (Podatność); Lenistwo ×1,5 (Słaby punkt); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wróg
 
 ##### Umiejętność: Wykryto OPZ (×3)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Obezwładnienie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Blokada OPZ
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +3 |      4 |    1 |
 
 **Pasywki:**
 
-- **Przeciążony pocisk HP** — na początku tury, zyskuje 2 Wzrost Obrażeń i 2 Wrażliwości.
-- **Wstrzyknięcie ampułki HP** — na początku tury: jeżeli HP jednostki nie jest pełne, przywraca 25% HP (maks. 3 razy; dochodzi do siebie z Przełamania, jeżeli jest Przełamana)
+- **Przeciążony pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
+- **Wstrzyknięcie ampułki HP** — Jeśli na początku tury brakuje HP, odzyskuje 25% maks. HP (maks. 3 razy; w stanie przełamania wychodzi z niego)
 
 #### Podły weteran
 
@@ -103,19 +105,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 38 (+1,31 za poziom)                           |
 | Szybkość          | 1–2                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamaszysty cios (×3)
 
@@ -125,7 +128,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Pyskaty weteran
 
@@ -133,19 +136,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 25 (+0,86 za poziom)                           |
 | Szybkość          | 3–5                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Pchnięcie (×3)
 
@@ -161,7 +165,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Ostry weteran
 
@@ -169,19 +173,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 30 (+1,03 za poziom)                           |
 | Szybkość          | 2–6                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamach (×2)
 
@@ -197,7 +202,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 1 HP.
+- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Zahartowany weteran
 
@@ -205,19 +210,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 40 (+1,38 za poziom)                           |
 | Szybkość          | 1–2                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamaszysty cios (×3)
 
@@ -233,7 +239,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Posępny weteran
 
@@ -241,19 +247,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 27 (+0,93 za poziom)                           |
 | Szybkość          | 3–5                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Pchnięcie (×3)
 
@@ -269,7 +276,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Zgorzkniały weteran
 
@@ -277,19 +284,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 32 (+1,1 za poziom)                            |
 | Szybkość          | 2–6                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -15 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamach (×2)
 
@@ -305,7 +313,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Wspominany zbłąkany weteran
 
@@ -313,25 +321,26 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 50 (+1,72 za poziom)                           |
 | Szybkość          | 1–2                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 40%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamaszysty cios (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          2 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Seria bloków
 
@@ -341,7 +350,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wspominany zrozpaczony weteran
 
@@ -349,35 +358,36 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 5                                              |
 | HP                | 33 (+1,14 za poziom)                           |
 | Szybkość          | 3–5                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Pchnięcie (×3)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          2 |         +9 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          2 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Szybkie dźgnięcia
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          2 |         +1 |      4 |    1 |
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wspominany skorodowany weteran
 
@@ -385,35 +395,36 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 40 (+1,38 za poziom)                           |
 | Szybkość          | 2–6                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 50%                                            |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zamach (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Rozpłatanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |        +10 |      1 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |        +10 |      1 |    1 |
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Dyrektor z dawnego G Corp.
 
@@ -421,19 +432,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 68 (+2,34 za poziom)                           |
 | Szybkość          | 4–6                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 3                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Wróg-Boss
+*Opis:* Wrogi boss
 
 ##### Umiejętność: Zawodzenie (×3)
 
@@ -461,7 +473,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 2 HP.
+- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Wspominany gnijący dyrektor z dawnego G Corp.
 
@@ -469,19 +481,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | G Corp.                                        |
 | Poziom            | 1                                              |
 | HP                | 84 (+2,9 za poziom)                            |
 | Szybkość          | 4–6                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 3                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Wróg-Boss
+*Opis:* Wrogi boss
 
 ##### Umiejętność: Zawodzenie (×3)
 
@@ -515,7 +528,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — na początku tury, jeżeli ma mniej niż 50% HP, przywraca 4 HP.
+- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wyprężony ochroniarz kasyna
 
@@ -523,6 +536,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -532,10 +546,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
@@ -561,6 +575,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -570,10 +585,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
@@ -599,6 +614,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -608,10 +624,10 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wykryto intruza! (×3)
 
@@ -631,19 +647,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykaty, Zaułki, Los Mariachis               |
 | Poziom            | 5                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 2–5                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
@@ -675,19 +692,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykaty, Zaułki, Los Mariachis               |
 | Poziom            | 5                                              |
 | HP                | 47 (+1,62 za poziom)                           |
 | Szybkość          | 2–5                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
@@ -719,19 +737,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykaty, Zaułki, Ekipa Tieqiu                |
 | Poziom            | 1                                              |
 | HP                | 55 (+1,9 za poziom)                            |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Krwawe powitanie (×2)
 
@@ -763,19 +782,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykaty, Zaułki, Ekipa Tieqiu                |
 | Poziom            | 5                                              |
 | HP                | 55 (+1,9 za poziom)                            |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Grad wyzwisk (×2)
 
@@ -807,19 +827,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 78 (+2,69 za poziom)                           |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Namierzono intruza (×2)
 
@@ -851,19 +872,20 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Syndykaty, Zaułki, Los Mariachis               |
 | Poziom            | 1                                              |
 | HP                | 184 (+6,35 za poziom)                          |
 | Szybkość          | 3–6                                            |
 | Sloty akcji       | start: 1/2/3 · maks. 5                         |
 | Progi przełamania | 70% / 40%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×2; Uderzenie ×0,75    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Wróg-Boss
+*Opis:* Wrogi boss
 
 ##### Umiejętność: Porywający taniec namiętności (×2)
 
@@ -895,7 +917,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Impreza z piniatą~!
+##### Umiejętność: Pañata Party~!
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -903,9 +925,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Czas na imprezę** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
-przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Koniec imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Czas na imprezę** — Co turę wszyscy sojusznicy (z sobą) odzyskują 10 pkt Poczytalności
+Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Mocy Obrony 1
+- **Koniec imprezy** — Po śmierci tej postaci Poczytalność wszystkich sojuszników -45
 
 #### Usłużny Inkwizytor N Corp.
 
@@ -913,6 +935,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -922,10 +945,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wbicie (×3)
 
@@ -947,7 +970,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Posłuszny Inkwizytor N Corp.
 
@@ -955,6 +978,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -964,10 +988,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Stukanie (×3)
 
@@ -989,7 +1013,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Oddany Inkwizytor N Corp.
 
@@ -997,6 +1021,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 44 (+1,52 za poziom)                           |
 | Szybkość          | 3–5                                            |
@@ -1006,10 +1031,10 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 | Typ paniki        | Przytłoczenie                                  |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przybijanie gwoździem (×2)
 
@@ -1031,7 +1056,7 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Inkwizytor-oprawca N Corp.
 
@@ -1039,19 +1064,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. —                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
@@ -1079,8 +1105,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Inkwizytor N Corp. biegły w przesłuchaniach
 
@@ -1088,19 +1114,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zawzięte młotkowanie (×2)
 
@@ -1128,8 +1155,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Inkwizytor-sadysta N Corp.
 
@@ -1137,19 +1164,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 53 (+1,83 za poziom)                           |
 | Szybkość          | 1–4                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Brutalne przybijanie (×2)
 
@@ -1177,8 +1205,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Opętany obsesją Inkwizytor N Corp.
 
@@ -1186,19 +1214,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
@@ -1226,8 +1255,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Rozradowany Inkwizytor N Corp.
 
@@ -1235,19 +1264,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 6                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Młot władzy (×2)
 
@@ -1275,8 +1305,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -1284,19 +1314,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 77 (+2,66 za poziom)                           |
 | Szybkość          | 2–3                                            |
 | Sloty akcji       | start: 1/2/2 · maks. 2                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -25 · Panika przy SP -45 |
-| Typ paniki        | Skurczenie                                     |
+| Typ paniki        | Struchlenie                                    |
 | Odporności        | Cięcie ×0,75; Przebicie ×0,75; Uderzenie ×2    |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Na początku tury zyskuje: Spadek Mocy Ataku 4
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Przebijający gwóźdź (×2)
 
@@ -1324,8 +1355,8 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Guido Wytrwały
 
@@ -1333,19 +1364,20 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | N Corp., Fanatyk N Corp.                       |
 | Poziom            | 1                                              |
 | HP                | 193 (+6,66 za poziom)                          |
 | Szybkość          | 2–5                                            |
 | Sloty akcji       | start: 2/3/3 · maks. 5                         |
 | Progi przełamania | 60% / 30%                                      |
 | Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45 |
-| Typ paniki        | Wzburzenie                                     |
+| Typ paniki        | Rozżalenie                                     |
 | Odporności        | Przebicie ×0,5; Uderzenie ×2                   |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Wbicie kołka (×3)
 
@@ -1397,12 +1429,12 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — gdy sojusznik zostaje pokonany, zyskuje 1 Wzrost Mocy Ataku w następnej turze.
-- **Radość egzekucji** — po pokonaniu wroga zyskuje 2 Wzrost Obrażeń w następnej turze.
-- **Młot Dzierżącego** — gdy ta jednostka żyje, sojusznicy przywracają 10 Poczytalności na początku tury
-gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
-- **Będziesz kuć** — jeżeli ta jednostka ma Fanatyzm, zadaje +50% obrażeń.
-- **Zawziętość** — gdy HP spadnie poniżej 50%, w następnej turze usuwa wszystkie negatywne efekty statusowe, a następnie co turę zyskuje 4 Fanatyzmu, 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony.
+- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Młot Dzierżącego** — Póki żyje, sojusznicy na początku tury odzyskują 10 pkt Poczytalności
+Po jej śmierci Poczytalność sojuszników -45
+- **Będziesz kuć** — Gdy ma Fanatyzm: obrażenia +50%
+- **Zawziętość** — Gdy HP spadnie poniżej 50%, na początku następnej tury usuwa z siebie negatywne efekty i co turę zyskuje: Fanatyzm 4, Wzrost Mocy Ataku 1, Wzrost Mocy Obrony 1.
 
 #### Wygłodniały zbir
 
@@ -1410,6 +1442,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 80 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1418,9 +1451,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Typ paniki        | Ucieczka                                       |
 | Odporności        | Cięcie ×2                                      |
 
-**Efekt Niskiego Morale:** Nie działa. Po otrzymaniu trafienia ginie po zakończeniu umiejętności.
+**Efekt Niskiego Morale:** Nie działa. Po przyjęciu ciosu ginie po zakończeniu tej umiejętności
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -1434,6 +1467,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 65 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1442,9 +1476,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Typ paniki        | Ucieczka                                       |
 | Odporności        | Cięcie ×2                                      |
 
-**Efekt Niskiego Morale:** Nie działa. Po otrzymaniu trafienia ginie po zakończeniu umiejętności.
+**Efekt Niskiego Morale:** Nie działa. Po przyjęciu ciosu ginie po zakończeniu tej umiejętności
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1458,6 +1492,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 70 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1466,9 +1501,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Typ paniki        | Ucieczka                                       |
 | Odporności        | Cięcie ×2                                      |
 
-**Efekt Niskiego Morale:** Nie działa. Po otrzymaniu trafienia ginie po zakończeniu umiejętności.
+**Efekt Niskiego Morale:** Nie działa. Po przyjęciu ciosu ginie po zakończeniu tej umiejętności
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
@@ -1482,6 +1517,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 66 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1490,9 +1526,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Typ paniki        | Ucieczka                                       |
 | Odporności        | Cięcie ×2                                      |
 
-**Efekt Niskiego Morale:** Nie działa. Po otrzymaniu trafienia ginie po zakończeniu umiejętności.
+**Efekt Niskiego Morale:** Nie działa. Po przyjęciu ciosu ginie po zakończeniu tej umiejętności
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1506,6 +1542,7 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 | Parametr          | Wartość                                        |
 | ----------------- | ---------------------------------------------- |
+| Cechy             | Zaułki                                         |
 | Poziom            | 1                                              |
 | HP                | 68 (+0,19 za poziom)                           |
 | Szybkość          | 1–3                                            |
@@ -1514,9 +1551,9 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 | Typ paniki        | Ucieczka                                       |
 | Odporności        | Cięcie ×2                                      |
 
-**Efekt Niskiego Morale:** Nie działa. Po otrzymaniu trafienia ginie po zakończeniu umiejętności.
+**Efekt Niskiego Morale:** Nie działa. Po przyjęciu ciosu ginie po zakończeniu tej umiejętności
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
@@ -1528,20 +1565,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 39 (+0,19 za poziom)                                   |
-| Szybkość          | 1–5                                                    |
-| Progi przełamania | 50% / 30%                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 39 (+0,19 za poziom)                                         |
+| Szybkość          | 1–5                                                          |
+| Progi przełamania | 50% / 30%                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -1553,20 +1591,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 33 (+0,19 za poziom)                                   |
-| Szybkość          | 1–5                                                    |
-| Progi przełamania | 40% / 25%                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 33 (+0,19 za poziom)                                         |
+| Szybkość          | 1–5                                                          |
+| Progi przełamania | 40% / 25%                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1578,20 +1617,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 39 (+0,19 za poziom)                                   |
-| Szybkość          | 1–5                                                    |
-| Progi przełamania | 45% / 20%                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 39 (+0,19 za poziom)                                         |
+| Szybkość          | 1–5                                                          |
+| Progi przełamania | 45% / 20%                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
@@ -1603,20 +1643,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 39 (+0,19 za poziom)                                   |
-| Szybkość          | 1–5                                                    |
-| Progi przełamania | 50% / 30%                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 39 (+0,19 za poziom)                                         |
+| Szybkość          | 1–5                                                          |
+| Progi przełamania | 50% / 30%                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1628,20 +1669,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 33 (+0,19 za poziom)                                   |
-| Szybkość          | 1–5                                                    |
-| Progi przełamania | 40% / 20%                                              |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 33 (+0,19 za poziom)                                         |
+| Szybkość          | 1–5                                                          |
+| Progi przełamania | 40% / 20%                                                    |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -30               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 
@@ -1653,20 +1695,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 59 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 60% / 40%                                              |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 59 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 60% / 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1678,20 +1721,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 59 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 60% / 40%                                              |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 59 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 60% / 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -1703,20 +1747,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 59 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 60% / 40%                                              |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 59 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 60% / 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1728,20 +1773,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 63 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 60% / 40%                                              |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 63 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 60% / 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -1753,20 +1799,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 79 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 80% / 60% / 40%                                        |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 79 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 80% / 60% / 40%                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Okładanie (×3)
 
@@ -1784,20 +1831,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 49 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 80% / 60% / 40%                                        |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 49 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 80% / 60% / 40%                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nieporadne cięcie
 
@@ -1809,20 +1857,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 43 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 80% / 60% / 40%                                        |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 43 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 80% / 60% / 40%                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Słaby cios
 
@@ -1834,20 +1883,21 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                |
-| ----------------- | ------------------------------------------------------ |
-| Poziom            | 1                                                      |
-| HP                | 49 (+0,19 za poziom)                                   |
-| Szybkość          | 1–3                                                    |
-| Progi przełamania | 80% / 60% / 40%                                        |
-| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45         |
-| Typ paniki        | Przytłoczenie                                          |
-| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                      |
+| ----------------- | ------------------------------------------------------------ |
+| Cechy             | Zaułki                                                       |
+| Poziom            | 1                                                            |
+| HP                | 49 (+0,19 za poziom)                                         |
+| Szybkość          | 1–3                                                          |
+| Progi przełamania | 80% / 60% / 40%                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45               |
+| Typ paniki        | Przytłoczenie                                                |
+| Odporności        | Cięcie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Niezgrabne dźgnięcie
 

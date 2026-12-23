@@ -1,0 +1,594 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Cały dzień poza ciałem, a wciąż tak świeże.",
+      "kr_sha256": "7f02e61b5631d536de06b3acaa1e24f88083510a57e45882d2738e545dd3d192",
+      "en_sha256": "e5cade13b1b3c19f405417f80649591f0af5a099843d17b79a8cf5f83334f270"
+    },
+    "dataList[id=100].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=101].content": {
+      "pl": "Nagle wykryto aż 854 sygnały… Chwileczkę, to wszystko tkanka biologiczna?",
+      "kr_sha256": "9f97eaebe7c557487e148ebd520172ec55b982aee88a8d0d311123aae101c2a9",
+      "en_sha256": "769df09ba01eb9299c6260afad399990e419f328383cf4d7c07afd022e233dc1"
+    },
+    "dataList[id=102].content": {
+      "pl": "Nad sufitem, pod podłogą, za kotarami, w kolumnach… wszędzie.",
+      "kr_sha256": "2df8db97c4c457d4857e530e7d1cc29f600507645e11c5f22b27cd93973b059e",
+      "en_sha256": "19fad0d0d379c34b77f9be39762af5972c90fc6390b74b9b130fdf8e03d655e8"
+    },
+    "dataList[id=103].content": {
+      "pl": "A na koniec wspólnie zobaczymy chwilę, w której wszystko się połączy.",
+      "kr_sha256": "8ce01f4e9713c6cc7b64b562a5b2f70b32c753517317ccd78c77ef233e100ffe",
+      "en_sha256": "06a551b3c2bd2629ac1ca07cc7a253dc45f63c549cb6d921118dad99d02829ff"
+    },
+    "dataList[id=104].content": {
+      "pl": "Z drżeniem serca Hong Lu powoli napiął sznurek…",
+      "kr_sha256": "dc6ad05886581ab263698525a5aac979cb61b66542173cf1e55abcc608eb984a",
+      "en_sha256": "f6f37d83bd75b9b1aeeead401c5d9875e847d238495839ec6ccbc298c01b3c03"
+    },
+    "dataList[id=105].content": {
+      "pl": "…a w przestrzeniach dokoła, tych samych, o których mówiło dwoje zabłąkanych widzów, z trzaskiem zaczęło się wyłaniać coś czerwono-białego.",
+      "kr_sha256": "d3168846f8577213de1c337ecde5a027aee27785aeca76c070741657ce62ae4b",
+      "en_sha256": "90e2d8f2a9288ed610c2c7d91a0721456ab91815d20140c40d30918cac320dd6"
+    },
+    "dataList[id=106].content": {
+      "pl": "Badania, które szlifował przez cały czas spędzony w Domu Pająków…",
+      "kr_sha256": "43035bda9fb87b3689a8096d6020b28d59e9524d1fb144c43794dbbc2c3771e6",
+      "en_sha256": "f486d037e74c9fc7de6a7296ed7cf2c5b7230dcd4ccff15b617ab262fddad95c"
+    },
+    "dataList[id=107].content": {
+      "pl": "Ohyda…",
+      "kr_sha256": "c75d694d78da2b60b117b37da8c6e69507a76239b8d954a82551223b4b302f88",
+      "en_sha256": "9c18b0c1b03b125e1d12b364c0dfc0574c9ca95b8ab2f8ebae9131392578e6d5"
+    },
+    "dataList[id=108].content": {
+      "pl": "To… mamy nazywać sztuką…?",
+      "kr_sha256": "51b90c204fb6457d32851d647a81c6b74e12d84f408332a6404d8d399704e798",
+      "en_sha256": "ac6a7a0baa3b0622db20e29b2eab10f12b65de79766a704c4513114697dfb1bd"
+    },
+    "dataList[id=109].content": {
+      "pl": "…Proszę nie poddawać się tak wcześnie.",
+      "kr_sha256": "356f3262cff992cfffb3635ac3fd018348380ad999fa44f521440875506d523d",
+      "en_sha256": "8c576ad63f70462f60a46cf7d8b8fd2201b499a691948795bbbf4a339e48c9db"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wspaniale… Doskonałe od procesu po zakończenie.",
+      "kr_sha256": "8d864a94e0bee5b9c327266bf4adf07844eec3b3a2468397ee80bf6216ccd9a1",
+      "en_sha256": "8ada1975344ed3853a2ffa2d6fd100ef1ef91929dbabd62d40e26605295f50b5"
+    },
+    "dataList[id=110].content": {
+      "pl": "…być może zakończyły się porażką.",
+      "kr_sha256": "28d30d1681ea84b564560cacde18df380213260fe5814a9760c42f4f4c517e83",
+      "en_sha256": "b65ae5ad5c738824b03396f94b6b4189137bb2d58026bdda9f9481abd44a8ba4"
+    },
+    "dataList[id=111].content": {
+      "pl": "Zaczynamy.",
+      "kr_sha256": "38cb5647c3c0023b46120c48d203c57261375a4a840eb93daf9c226801b49e69",
+      "en_sha256": "6dd1df8ceaf16cba1bbc049deebfc8d422c04ea7ed8b893258cce0c890c6b950"
+    },
+    "dataList[id=112].content": {
+      "pl": "Ale dla Hong Lu takie rzeczy może już nie mają znaczenia.",
+      "kr_sha256": "28bdf0c5e3f85a951fd7b0f12ca9227c11a03a1eabb009958ad4eec39c0c58e1",
+      "en_sha256": "1575954ffefce53316bc7ddbb529e9ccdba8918f1eecc31aab249de5a6d564a7"
+    },
+    "dataList[id=113].content": {
+      "pl": "Jest już tylko obłąkanym Maestrem z przeszłości, któremu dawno minęły czasy łaknienia czyjegokolwiek uznania.",
+      "kr_sha256": "836c3193903605eb3878f348cd2978c9e26a6c04d51c359d68f32b9195b145cd",
+      "en_sha256": "e00f2da10d4e9c4629ee641adb70c89a5d916824b03ebc7da9010773f5fb53e3"
+    },
+    "dataList[id=114].content": {
+      "pl": "Jeśli ktoś nie przyznaje mu racji, to tylko dlatego, że ma przytępione zmysły…",
+      "kr_sha256": "8c2ee27d5ce5e4546acec507d649a1925780957615e9a26b6d271434261a1fea",
+      "en_sha256": "f7596a09e3260123340e489675a2a2c10e22987c7c961021dd24bc6b0b9fd427"
+    },
+    "dataList[id=115].content": {
+      "pl": "Bo głęboko wierzył, że kiedyś pojawi się ktoś, kto to dostrzeże.",
+      "kr_sha256": "ad302149577cc51a5b28e0081055f7e9ad924b399a5b9052b97732b023469e11",
+      "en_sha256": "7e8666e9d1336670e44b9215a7aecf1b1f75d21050e8dd0a9d1dde4cecf9feea"
+    },
+    "dataList[id=116].content": {
+      "pl": "Tytuł wystawy: Teatr Ciał.",
+      "kr_sha256": "71903258a1a339e494dcd64a19ac7fb8a3d3ec826c509ed87fca7384234a8734",
+      "en_sha256": "8b11b4c4ae4dc66df35ef59c10df962eb45e41ecdda86af4461d0c3d500712f9"
+    },
+    "dataList[id=117].content": {
+      "pl": "Proszę podziwiać.",
+      "kr_sha256": "b693b1b60c4c09403e73608b2c7bf7cd9281fd1b7d0b125154116bbf87bf454c",
+      "en_sha256": "9e270115924082765e39ffb5cdd38bb6d31da6760686aebdf508f3380543cecd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hong Lu z wolna przymknął oko i uniósł kąciki ust z zadowoleniem.",
+      "kr_sha256": "4677271225ac806b64eaf390696d037ed12b91fd22c587f31aae382c55ca7858",
+      "en_sha256": "666d6f233fe14c1c198cc7760f92b16869fa53b84360bf656c115421b3d035c2"
+    },
+    "dataList[id=12].content": {
+      "pl": "Cieszyło go, że po długiej przerwie znów kształci następców, a tym bardziej że trafiła mu się uczennica o rzadkiej, genialnej chłonności.",
+      "kr_sha256": "455ba742f156da8e73925c1f70bb9750fb31f159ab1c0c8a57d20c79b1042f4e",
+      "en_sha256": "df977a07c74dff0eb981bc7438ad61e6dd0f5689608f4d7e02a9ac10d545a97a"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kiedy, twoim zdaniem, Fascia będzie ukończona?",
+      "kr_sha256": "a8f483718a469e3cf26c164c3e2c391d1467fac6e0dcb518f4de9d8f11e09d32",
+      "en_sha256": "7243b8144660af42e675fad5c9e60b3e6eb43c96063398bda539a7f45aa2deab"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Na razie trudno powiedzieć. Im więcej wkładam w nią pracy, tym bardziej czuję, czego jej brakuje.",
+      "kr_sha256": "a8edbf5ff97864ebfd948ffc839b94f713b4061b112cbba0e71ec302819afbf9",
+      "en_sha256": "647b5d42560d9cb3ca51c617a55200cad16dcc8b893306041073518a6120a051"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ile czasu… Maestro poświęcił na stworzenie Tibii?",
+      "kr_sha256": "e03d837c002506329e2dfbe797bed8de02e52ef2033e0652bc0d7053db69fc10",
+      "en_sha256": "9ecdfee962207915948b097ed797c97b875cb5a683250a21f89624a29712cb0d"
+    },
+    "dataList[id=16].content": {
+      "pl": "Samo ciosanie i szlifowanie zajęło mi dziesięć lat.",
+      "kr_sha256": "11c9b2641b129fd54ec6f90f494ab96740383ba31adcba69936330a09ec4a44a",
+      "en_sha256": "34471a2a56f6a0c6cc5f7eea59cc102b69f889e43246b36797946fcaef3a8ef3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Spojrzenie, którym Hong Lu obrzucił swoją Tibię, mówiło o czymś więcej niż duma czy czułość.",
+      "kr_sha256": "2d2f7a6e1bc9b7d47d9a3795df2bc6e7e01072d1f59dffc243c166cf72e9a029",
+      "en_sha256": "6ae0c92c32b6e359c1095e39cb5fe65b27645a51fd7152beccda98f92c3e3bcf"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tibię nazywano arcydziełem… ze względu na jej zmienność.",
+      "kr_sha256": "a228a20ee444fbd0d856563ee62fb925a07881e9868e08192b673b90ad7853f8",
+      "en_sha256": "6f45893c3f5336fbaf64a0dca08062462468f808c0dcf1db6c0eca9a83dbed34"
+    },
+    "dataList[id=19].content": {
+      "pl": "Instynktownie ocenia sytuację, wydłuża się, zmienia twardość… To dzieło, które zachowało niewyczerpane możliwości właściwe ciału.",
+      "kr_sha256": "623bc83ca30c043aaef231df5d204425664f101d3af9820e64a3b5a7c61ad2dd",
+      "en_sha256": "02464b2b5bc40dbe0000d2ce879663d5c9b7883309d4e24c2196daad04dbb6ea"
+    },
+    "dataList[id=1].content": {
+      "pl": "To wymagało precyzji dotyku graniczącej z obsesją, a opanowałaś ją bezbłędnie w miesiąc.",
+      "kr_sha256": "3d49eb83fbc109e585ffd35b49f273638a754d89410c83484fb983baa65efb1e",
+      "en_sha256": "f780b7774408c16f789a9f6c042bc1c9dce2b247a58fcdaba669f1af4ec4627d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wywołała w Serdecznym Palcu gorące poruszenie, ale… tak. Niestety, włożyłem w nią całe swoje ciało, więc drugiego takiego dzieła nie mogłem już stworzyć.",
+      "kr_sha256": "f75e4e5a961cbe8b468031ac2ab75366af58f7cb02478ab810a83e49e64f8371",
+      "en_sha256": "212a47801ec5402243387044ddb24d21dbbc38988c3e73fce257b2f290268688"
+    },
+    "dataList[id=21].content": {
+      "pl": "Skoro chodzi wyłącznie o zmienność, czy nie można było rozważyć ciała kogoś innego, wartego estetycznego zachwytu?",
+      "kr_sha256": "b5402bdc3923a34b6c4eccd20705c2d03bc8d2c720eafce055fdff23da5996d0",
+      "en_sha256": "bae37447176d651b39dc0df916308ec84db7a8ed6b1d7fc4f3073966675f8a27"
+    },
+    "dataList[id=22].content": {
+      "pl": "Własne ciało każdy zna najlepiej. A także jego możliwości i granice. Choćby rzeźbić w ciałach innych, przybywałoby tylko przeciętnych prac, nie sądzisz?",
+      "kr_sha256": "154767014c207b0047d4437b6d91c8f0e0d14f2e906025ec8f9bf649bc56b948",
+      "en_sha256": "ce00a4808d389d80f53e29afdd987abd4063c9807e751c7f105737398314f732"
+    },
+    "dataList[id=23].content": {
+      "pl": "Maestro ma rację.",
+      "kr_sha256": "d4cbe7df362dc72ded3a022aeee11e02fa59bda4ae0ad1c1b5f764fa3a1d22a1",
+      "en_sha256": "ed80f3c88d0a2b144acf976cb6a2896c8292b4293643cb97e050d333acf5571f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dlatego… nie żałuj tak bardzo czasu, Faust.",
+      "kr_sha256": "c084d1b5b3f1ee4975be2524c2826f807192077d642f0849779c0cc7cfcc2f84",
+      "en_sha256": "47c7ecef05eb0be5a0748e534f6b1ebe9b247e1272d8c5cb633c97ede04f6718"
+    },
+    "dataList[id=25].content": {
+      "pl": "Twoja sztuka wchłonęła nawet twój mózg, więc im więcej czasu jej poświęcisz, tym doskonalsza stanie się Fascia.",
+      "kr_sha256": "06cfb4767162f85dd9c5052e592ce62173ef8f214084f44ea18948e86a197420",
+      "en_sha256": "c6a2bc21d24238c53849bd8b968f56fa288c80dbb58577b7c1a14695a7b09ff5"
+    },
+    "dataList[id=26].content": {
+      "pl": "Zwłaszcza temat, który wymyśliłaś… jest bardzo śmiały, a przy tym filozoficzny. Jestem ciekaw, co sam pomyślę, gdy zobaczę ukończony obiekt.",
+      "kr_sha256": "5ae5a26508c8df2dd1ce7c2716acd09524afa8fee394a74bd1ebc4bf4cf86ddb",
+      "en_sha256": "f53f071c678e119f0907315db259db37d54d7deaabdc6bf3bcf8b4d02c479eb3"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Dziękuję.",
+      "kr_sha256": "25fe53e7a1df8a9a9156f176363da89d13bdc9c90285e9b8be64e41e6fd39845",
+      "en_sha256": "84aba81544088fc673be7aa0a4df1e4895f25af2bdc2f02d0e24d53cdc43d6d5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Uczennica Hong Lu skłoniła lekko głowę w podziękowaniu, ale zaraz odezwała się tonem kogoś, kogo coś zaciekawiło.",
+      "kr_sha256": "907bee1a0c46d70749ee97979dd2cb3ee564c574303c8febd851b54041a1023b",
+      "en_sha256": "d7ea7c01c6dd2eb2e94d3607f2088b0a2dc5872b9835fecaa5de7b84de6582cf"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale, Maestro.",
+      "kr_sha256": "a8771a48f39de0960fe4365d4ee48e4efb5b3cbe670f1795d30c1ea8c5cf8176",
+      "en_sha256": "a4a2792f6492d7cb991d4c16f92581d86198c85bf7cc0d8b1664a7a2c0b810d0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wnętrze białej galerii, zalanej suchym światłem lamp.",
+      "kr_sha256": "f9b5057c3876e64aa4b0f33a4a158a74b69f38c536ad853bcd1fedf8805f4839",
+      "en_sha256": "1df0f8eda71ed70825759aed2af44db2df25da971d3458671b51fb8fa7edfdff"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jeśli to nie nietakt… czy mogę poznać powód, dla którego Maestro zachował oko i włosy?",
+      "kr_sha256": "5c06471614e9e591acba4f68731eda0a3b90581b0db9232962676f2b7ac65981",
+      "en_sha256": "f9c9b4cf534eed3b59caea55e246aed48f33318f330dd73a849d64cedbd4d2ce"
+    },
+    "dataList[id=31].content": {
+      "pl": "Pomyślałam, że to może pomóc w rozważaniach o istnieniu.",
+      "kr_sha256": "7cd898dbff7b1d9b8b7687cc5b9e4301d5bfb20199b87539e8d94a42b175dca4",
+      "en_sha256": "1222717ca3031137e86b0ac7a203f37c4500d84c6f05fa2e1b64ca649910c393"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ach… celne pytanie.",
+      "kr_sha256": "7fb6a800e4aac4e45541bf810aae6bd9fafd292072877602b69d58720f9e9b25",
+      "en_sha256": "07cf1ee47cf9e6d9889b454e9ed644334cb8063369338fb9ad72c9da1d3912a8"
+    },
+    "dataList[id=33].content": {
+      "pl": "Po pierwsze… te włosy nie są moimi włosami. To coś w rodzaju protezy, starannie wykonanej z włókien biologicznych.",
+      "kr_sha256": "8b378e563e4a85bd79dd5310b7d51ff7102e8602ed261fe6cbde4500ce60f9fb",
+      "en_sha256": "6190ab0b1764da253bc4d56bd1a20359ebc8a1d5cbd6f9a72be7a2c190665771"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ich też powinienem nauczyć cię robić. Nie można ich porównać z naczyniami czy ścięgnami, ale… do nauki detalu barwy i głębi budowanej linią nie ma nic lepszego niż włosy.",
+      "kr_sha256": "59960aee5a25a321f2fab8186d066babe9b1b2d6dafb2bcc2552362a322d2dc0",
+      "en_sha256": "19f14435dc91c8137d08c9f8b4626222afa891f2f42de311dd1480639df6921a"
+    },
+    "dataList[id=35].content": {
+      "pl": "A oko…",
+      "kr_sha256": "4563bd00427c75e49e301d534c0f61f9d1033b4242715e73b025f980ad975054",
+      "en_sha256": "53cc7ec72911242b72877746038edb6b17851d9e132a987581a6af12ed4b8a23"
+    },
+    "dataList[id=36].content": {
+      "pl": "Po części nie mogłem się wyrzec natchnień, które w nim się zbierają, ale…",
+      "kr_sha256": "a28cff2cc9c350050146de7612fe506ed29e65f0924170db91ed3db1f5323740",
+      "en_sha256": "085bde9deabbb7c8ceaff377e056c1d2b20ff42546065590ba87fb5dcf19cbb6"
+    },
+    "dataList[id=37].content": {
+      "pl": "są też łaskawi widzowie, którzy przez moje spojrzenie podziwiają moje życie i dzieła.",
+      "kr_sha256": "93d67bdd5a719e0e3e6b2904de244f8e2b32d29ea35c255d62c60b523433616c",
+      "en_sha256": "d58381f6ce09e7e9d8f71844fc079fb8c75ecb85d8454c442390942a880b7ffa"
+    },
+    "dataList[id=38].content": {
+      "pl": "Widzowie… Czyli to proteza… połączona… z czymś?",
+      "kr_sha256": "f1e82e229f6ada70189645e877f8bc227a908f10120ce61e9ced56f9abae7c48",
+      "en_sha256": "90c5b23d1de78b3247eacbccf78cd160a93f172c5fe364a44e814031e4dff894"
+    },
+    "dataList[id=39].content": {
+      "pl": "Niezupełnie. To… dziedzictwo, ale zarazem drogocenny nefryt, który muszę mieć wyłącznie ja.",
+      "kr_sha256": "e9653d3e884271a453377a859ad8a6e3bb45efce6b4d38fec3899d73a02f3b0f",
+      "en_sha256": "2ec49d88a9bd5a806955c768627d6931d31364e3a370c807cd564be0facb3188"
+    },
+    "dataList[id=3].content": {
+      "pl": "W ostrej mechanicznej dłoni drgało jaskrawoczerwone serce. Tak jak powiedział Hong Lu, lśniło nawet, jakby dopiero co wyjęto je z ciała.",
+      "kr_sha256": "1bfc121031eaec72b3822f41fb5a6c1ef7536df037932f095a3efdb93f9b16ed",
+      "en_sha256": "ec34ec4cccde20cca0116e08732bd27bb120eb5b2602a17b741e34a08ff5ef14"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hm, hm. Dawniej myślałem, że wstawili mi je, bo się nudzą i chcą sobie popatrzeć na świat…",
+      "kr_sha256": "9aff511d346b0032923631b3c3e3f4a084abc2e40a9823889cb8ffdaec484518",
+      "en_sha256": "ad534c7fc9b9bd4484ad98d49f45cde38c6898c4c09d4e45639980dbd0e72bc3"
+    },
+    "dataList[id=41].content": {
+      "pl": "Ale kiedy sam je zbadałem i rozłożyłem na części, wiesz, jak się zdziwiłem? Doprawdy, nawet szanowni starsi mieli coś, czego nie potrafili się wyrzec.",
+      "kr_sha256": "a9b03eac8d9cb1883a0b236873512e9362dc60de094bdc94b9a6cbd91b617244",
+      "en_sha256": "f2ad91cf7b30e76955094a67f1b3db4d3f0ea4ada4180eda2a094338d1d1b4cb"
+    },
+    "dataList[id=42].content": {
+      "pl": "Stworzyli coś bardzo zabawnego.",
+      "kr_sha256": "f66218f7f8242d407f990d38ac1bc85f6d9ac6476cb3d3c2326ba0c199afee77",
+      "en_sha256": "344286ae39753813ae44faa9e7f68ea333cac224d9f9f335129aa497360171cd"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dlatego… tego oka nie użyłem jako materiału na Tibię. Żeby kiedyś spełniło swoje przeznaczenie.",
+      "kr_sha256": "d83bf66bf86c7408fcb9252ae0e8dde8562c9f996bc800a72200e7f397909118",
+      "en_sha256": "365eb4c3abb6551bab1c0e3559d0afeb50cd10d05a6d12d5bac94162d53cc3cd"
+    },
+    "dataList[id=44].content": {
+      "pl": "Hm… Rozumiem.",
+      "kr_sha256": "52eee40e85ba4ecc602207cbb41f2576f9ceeb409cbacdd9ae3e93e55cae8d3d",
+      "en_sha256": "c8ade4bca28a8bda08d8c1fdd5ac98a80c027d321d0019bc62a1184a9aff8e9f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czy choć trochę pomogłem?",
+      "kr_sha256": "0d154649cf54c07ff66ca86242324c2d271f62fc5f0c9d81f2ded9876ca247f0",
+      "en_sha256": "a75eba8fa1b85cb03f4d733f91e25faf691e0dbfe7cb316803c6129c16e8e1bd"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ach, tak. Pytałam tylko, bo zastanawiam się nad kwestią połączenia.",
+      "kr_sha256": "6c2dd552c1a60225f3c335a7d7bb4be3699be3f304fb6754d6bc745f56423c33",
+      "en_sha256": "a5072c54ae27d4c7330c6dabfe903250d41ca8df44ee877fc8cc5a43e3afbb07"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ciekawość uczennicy nie została zaspokojona do końca, ale Hong Lu przyjął to ze zrozumieniem i skinął głową.",
+      "kr_sha256": "f68cd6a85b7a5b64714948821f37ce1e913d4c112a93769d711e8899cbcc615b",
+      "en_sha256": "905d3ae71933716217882346f5d4915107e3d2cf472b408641759d794eb353ca"
+    },
+    "dataList[id=48].content": {
+      "pl": "On też wiedział, że jego uczennica już dojrzała i rozwija się w innym kierunku niż on.",
+      "kr_sha256": "93d3eb52e9ca311027c315e1fe2032040870f6655b2d65c034d489dda7297203",
+      "en_sha256": "4d8185306ae30ccc6208f2006a55b3bb6a36cc58771ece76d06d8f5ec9e0b0fb"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nie mogła więc potrzebować niczego ponad pytanie, którym chciała sprawdzić, jak patrzą inni.",
+      "kr_sha256": "f8137bd949ac8936970659afab96b6fa0df2ade1a974a67ba75c080d4ec95093",
+      "en_sha256": "b2ce4457dd6d49ea90b96984fea035853df104f8a5af4563cab149fd0e430cd1"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nauki Maestra Faust zamierza przyswoić, nie marnując z nich ani odrobiny.",
+      "kr_sha256": "e81a6f5a88badebfc344640d5cd235a199c44331dbbca3b40ca179ff35c568af",
+      "en_sha256": "e00d59621b6e0848dc51d7eccec1a1261bcba5d433709eb96980d618f3c29ba5"
+    },
+    "dataList[id=50].content": {
+      "pl": "A zatem…",
+      "kr_sha256": "b466596d2fadc61b6a5cbda74d1c6e555f7f7b3b964c30308b634db322d9e638",
+      "en_sha256": "524d8929701d46fa1e1ee54cd85e74718b3db0581539e0aad397690d5cb633b5"
+    },
+    "dataList[id=51].content": {
+      "pl": "Na dziś wystarczy.",
+      "kr_sha256": "86e3515921cf1ff4353523c82a69157c2d270ab3792c7543513f27d7bc0ca2dd",
+      "en_sha256": "2f6bcb7a199a4aa2e34ae080c9985e609bfcccb08583ec4471408834a4d49861"
+    },
+    "dataList[id=52].content": {
+      "pl": "Powiedział to, patrząc na światełko migające przy nadgarstku.",
+      "kr_sha256": "28360ee074e4189ab01095130b1661691403f1d15be104a09c2566797b71a82f",
+      "en_sha256": "1513c73cb53c547fba8b20ee283a1c948944bb4fe26db3ba9c6a293318ac54fd"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ach, przyszli goście?",
+      "kr_sha256": "d71e2574483350b32bc3830c96ce60e85633ef8d05cf4604c6d95fe39409cc0e",
+      "en_sha256": "c310d75bee8ef6f573d67c1e6f1e29ff8a6b07d95a8b96061e531e6890cb6335"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tak. Ostatnio korytarz… często odwiedzają nieproszeni goście.",
+      "kr_sha256": "fec56bfa0c52936a7dda2f50f938290221e0bbaca186a3d1d949d528948f7f66",
+      "en_sha256": "8906defe7044398591875592a4cf62d53aedbbca03fc4cf74f88c210db43f245"
+    },
+    "dataList[id=55].content": {
+      "pl": "Nieproszeni goście… to znaczy?",
+      "kr_sha256": "c89fe0cb477042029c12ef1f0a5114e81fd86f4c3815866bd728cb6159cc70d5",
+      "en_sha256": "280232b3085914dab507e8f713c62f4105d8c3f7dcc1e2877b047b5ef7116d1b"
+    },
+    "dataList[id=56].content": {
+      "pl": "Nie przychodzą podziwiać zbiorów. Zdarza się, że niszczą eksponaty albo mnie atakują, co bywa dość kłopotliwe.",
+      "kr_sha256": "d7d9dd618bb0c56932abd7c58e5b21809c70314f1b339165771f30395b8b89c3",
+      "en_sha256": "c878f44b5269ba19bfb60b8baeeea28aaa1a1e44f271f197d66e67f6f53137c4"
+    },
+    "dataList[id=57].content": {
+      "pl": "Jeśli tak, może mogłabym pomóc…",
+      "kr_sha256": "067e0dd590c01ea340f801e6d13a7c8fccb0310aca7e4eda7640d6bc8295a68c",
+      "en_sha256": "758412c31f87f840508ffac7f9bcbd6723f7be9a7bec81bd53070f82e800bbf4"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nie. Żadnego wyniku nie da się przewidzieć, dopóki się go nie doświadczy.",
+      "kr_sha256": "d8c5b306aab366e12e30bb79698678300eb84cd0eb8dbeee7d59e5e65acd18a8",
+      "en_sha256": "846837ffd51d8583d2e178533e264636379bfa9147fd21535c6cdb546e0be248"
+    },
+    "dataList[id=59].content": {
+      "pl": "Jeśli nie będą się zachowywać nieuprzejmie… akurat wystawiłem w galerii nowe dzieło, więc lepiej będzie ich oprowadzić jako kurator.",
+      "kr_sha256": "412e6956a51835ea6211c7c174778624df933be0095ca383dfff13d11cf49d23",
+      "en_sha256": "4ffee6276867cff651bddcfe37a2ef9e8cd76b766dc75a81bc8a4892dfe747e1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Bo Faust jest geniuszem.",
+      "kr_sha256": "4a0a93ecc1a2c3392b9cc68eb9db7d6e38ed073e240d13b0858c9f7545b52ae9",
+      "en_sha256": "c745c2422c73b1dd7c44a92bab0327d96ee8ee21b0eff4f6442a77dedfe08b25"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ciekawi mnie też, czy dotarł do nich nowy zamysł, który próbowałem zrealizować, odkąd tu zamieszkałem.",
+      "kr_sha256": "9dda72fa990089ace9ee326c68f0eeb826917fb61656559a6236557fa9a9248c",
+      "en_sha256": "2c30ea381da0168aa844c18d74d73bb065b8f56a76fee0a797ca85796e11a856"
+    },
+    "dataList[id=61].content": {
+      "pl": "Mówiąc to, uśmiechnął się lekko i razem z uczennicą zaczął schodzić stopień po stopniu wielkimi spiralnymi schodami.",
+      "kr_sha256": "31a52c8a3e74db374237084bf57d8d3994e59f9c3fef05915448001117a0ac79",
+      "en_sha256": "0980d4e81b36742b44545ef061a94cef313bf34954611ea0e97ee430c60f2e20"
+    },
+    "dataList[id=62].content": {
+      "pl": "Tak jak powiedział.",
+      "kr_sha256": "e7911fe7eade4e9aa0aeed84455ef22258e177498ed7fff6a8dcc348e5939842",
+      "en_sha256": "97f194096acb44128a7740b3fb4db6e91ce9ada8b10577c8cf6518e346711e6b"
+    },
+    "dataList[id=63].content": {
+      "pl": "Do galerii pełnej eksponatów weszli ludzie spowici od stóp do głów w jaskrawoniebieskie stroje.",
+      "kr_sha256": "4bd07c3ceaaa4a2b406595daf36bc9428e0f39d39f7394191bbcb605d2db4912",
+      "en_sha256": "15728b8332ec6e2d19c6e4d8828013ffcecd4f7fe488c654e629feaa61cf0ae2"
+    },
+    "dataList[id=64].content": {
+      "pl": "Choć wnętrze było przestronne, stąpali bardzo ostrożnie…",
+      "kr_sha256": "a6888aea11618d6c535ca4a96666179d079a298d6ebd1fad8922cd8ae73a6315",
+      "en_sha256": "fcc184c35ab86ba1ac56f3f569573f65072866b383b7f145d417a3c5a786c2bf"
+    },
+    "dataList[id=65].content": {
+      "pl": "Czy to miejsce było kiedyś zgłaszane? Wygląda na salę wystawową Serdecznego Palca.",
+      "kr_sha256": "2b4515d51c9bf11d8fbe6fc9259c9a28ab4d9d0379c06a7fb967f6df7fcbd3be",
+      "en_sha256": "7f539db34c745e6e271e21aab531128e8332d5e517f064e8fbfc38ddd5f73aac"
+    },
+    "dataList[id=66].content": {
+      "pl": "Nie, chyba coś przeoczyliśmy po drodze… Może to pierwsza wizyta…",
+      "kr_sha256": "c7dec182a08b2d1ee69ea99f9d9920ddc28f023384230b55229ee01049b517b3",
+      "en_sha256": "09e2b22922a7014fcddb03bec17bb214543e2b4fda3f43f5d5931b4765d9f861"
+    },
+    "dataList[id=67].content": {
+      "pl": "Sądząc po napiętym tonie, raczej nie trafili do tej galerii z własnej woli.",
+      "kr_sha256": "ff733ced7c7fd2fe0d61baa9db8938fca4b0b316150996ff2731776ad49bfac2",
+      "en_sha256": "e37fae3baab47ffe095719e0668955b3018a0b9aea3ba1287f43da7c46e55559"
+    },
+    "dataList[id=68].content": {
+      "pl": "Kto wie… Może narosło trochę raportów, których nikt nie odzyskał…",
+      "kr_sha256": "298f17064ba1bdd7e7d8e2941e063e0b2df6aed48af903086fae7ada2e61166e",
+      "en_sha256": "22235cdbc69b6f54631da4017badca6e008050ce02477f9cee613f3ac09dad77"
+    },
+    "dataList[id=69].content": {
+      "pl": "Witam państwa.",
+      "kr_sha256": "fa0252aa586b94166dbdea5166e15f2342ca046647d358795f750cc9a8acc921",
+      "en_sha256": "5eb3ac8f810effbb5af481021798bf9c97dc55995622cbf970059efe3c98ae30"
+    },
+    "dataList[id=6].content": {
+      "pl": "Może rzeczywiście. Uczyłem w przeszłości wielu Studentów, ale nikt nie pojmował tak szybko jak ty, Faust. Nikt od czasów tamtego dziecka.",
+      "kr_sha256": "6b6c91c43f18025a2d7bf652b6b7bbe42c06238dc907d1949f4873fea6b277ce",
+      "en_sha256": "a19b59514846a1bf49c0f211610f012e0d47b460fd3bca3c96564669a2b4e644"
+    },
+    "dataList[id=70].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ostatnio odwiedza mnie sporo osób w takich samych strojach.",
+      "kr_sha256": "056eb610b9fe42cc8d27abb17d83a7b5ebe56b47d7c1e5391a0187dc27a5a11d",
+      "en_sha256": "438bec950db5853a7a16f1dd43c0d9f43313e271b55dff7cd40dc951971de6f5"
+    },
+    "dataList[id=72].content": {
+      "pl": "Gdyby państwo zarezerwowali zwiedzanie grupowe, przygotowałbym bardziej uporządkowane oprowadzanie… Nie byli państwo zainteresowani?",
+      "kr_sha256": "b42c35349757693cd622661cbeca39ed9536e9fa0d939e9c70d3ef3a1428cedc",
+      "en_sha256": "d57cf6eec2f5b3e50ba5861cfd100831303c5f655e1850acdfa88810b80ca364"
+    },
+    "dataList[id=73].content": {
+      "pl": "Chyba trafiliśmy na tych, co nie wracają…",
+      "kr_sha256": "cdd3ed877b59f62255d28d8b6504ce0a9f2594725831aa56d3736bccf1afbaf0",
+      "en_sha256": "b363879dbb3eccfeba1827a509c0c69c3a4a44f05b62c04b9b8a7520c7caf385"
+    },
+    "dataList[id=74].content": {
+      "pl": "Natychmiast przygotować się do walki…!",
+      "kr_sha256": "496c2a9da247a690e68fec9bc66ea6c4cb8562d81dcde56e8065da215fde4cbe",
+      "en_sha256": "97d6f619f79eb0939520733feecec96b093f7a2c579b5a63bec90b3a96f0c89c"
+    },
+    "dataList[id=75].content": {
+      "pl": "Non.",
+      "kr_sha256": "b4e8ff02de1fe088a764dfe0d875551c3d5cbecb107141bcc5b40b6a199d22fd",
+      "en_sha256": "bfd0b2bc7f155b17b1aea7aad8053aa09db23339527041996d6dee69aba415d4"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ależ państwo niecierpliwi.",
+      "kr_sha256": "f3866f8c2a5b1de50e83b6aa3e0cedd18f04665b9146e6cc9eec073028cfbed4",
+      "en_sha256": "814ce899c98b3103c3f7bfb06268102d0476aaece2dc763daf02cdb618b4ff85"
+    },
+    "dataList[id=77].content": {
+      "pl": "Obcy w niebieskich strojach na jego widok natychmiast dobyli broni i przyczaili się, lecz Hong Lu, jakby nie miał zamiaru atakować, skłonił się głęboko w staroświeckim ukłonie.",
+      "kr_sha256": "ad9ecadbcf4f6343115dfe185abea143d9acb42dd1208ceabefa47dce7fc52c6",
+      "en_sha256": "4fa240b7845000b91ffd4805f6a0dc82f345afe9b68c87d0e3902635d6bc5da8"
+    },
+    "dataList[id=78].content": {
+      "pl": "Jestem właścicielem tej galerii, Maestro Hong Lu.",
+      "kr_sha256": "c0916b76cb5d4b35114d053d4e40d8170d1df1b85b285307da79b462241239d9",
+      "en_sha256": "cfe8f6c13a4fa54f4ab76e9f2b345d3cf4c2c03ba429702989979c533b17b39f"
+    },
+    "dataList[id=79].content": {
+      "pl": "Rzadko się zdarza, by osoby bez żadnych powiązań przychodziły do tej prywatnej galerii bez zaproszenia czy rezerwacji…",
+      "kr_sha256": "696a0035e8478098025bed624eb9a2bab369170ed66c1e297688232d77c8834c",
+      "en_sha256": "9886b2e108178bdd210b09327030381db810a43c01e1f31ec8e6bc53aa52e5e6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Technika rzeźbienia serca… nie mam cię już czego nauczyć. Od jutra przejdziemy do detali.",
+      "kr_sha256": "47665e81cda9b753a5e9ac233fc3461398de26827be76264211dc4eb4aba67df",
+      "en_sha256": "524aa3174fe257af6e0ed71c179e2c985c577631e75e746e843eaec77c766004"
+    },
+    "dataList[id=80].content": {
+      "pl": "Tak czy inaczej, poszerzanie dróg, którymi sztuka trafia do odbiorców, chcę przyjąć jako zjawisko pozytywne.",
+      "kr_sha256": "067a988543fb3adbadd58b05297a87f6b2ffe37614c6df185dd15fbcd8d0b373",
+      "en_sha256": "c97f3036a67814a5c9e0686c1e705da95987e97c8ce73597d8182b14d7affe9e"
+    },
+    "dataList[id=81].content": {
+      "pl": "Sztuka? Te… kawałki kości…",
+      "kr_sha256": "2151ab54d8626b87edcaa918c6c2f473003442dfd09e0794247d420bca64fdb4",
+      "en_sha256": "282f85ab3c4e825b7627c3fe6c533f2f920f9e57d5e6f114ce6320eae64706bf"
+    },
+    "dataList[id=82].content": {
+      "pl": "Niech go pan nie drażni. To chyba nurt, który w Serdecznym Palcu nazywają korporyzmem.",
+      "kr_sha256": "1286f30213264cbef96e17a288b73588dc04a961d50904dfe1afa347b0ad4470",
+      "en_sha256": "e7319f6bf9603b470f98146e1b2ee67add520dd80ae941ee932cea823ccb54c2"
+    },
+    "dataList[id=83].content": {
+      "pl": "Kto wie, co zrobią, jeśli ktoś źle oceni ich dzieła…",
+      "kr_sha256": "46a2f7a100433d7d6092f3aa5501b846e48e537988954a621ad49e811b1e17ed",
+      "en_sha256": "c6a59ed3f5ac3346b841ddc81bec2fc0557d4a26aa5a2544b6aa8d1f3d92eb44"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ależ nie, wspaniale.",
+      "kr_sha256": "cf3666e00d1a208181b993705c1c6453795c7eaa9c1ef41d7cf673d965c76cb4",
+      "en_sha256": "ef5443f271d22657b9d44e56cc5e489f5f496c3b03e16b52e9da2efa5dab23ca"
+    },
+    "dataList[id=85].content": {
+      "pl": "Zupełni laicy, a znają nazwę nurtu, któremu przewodzę.",
+      "kr_sha256": "9f3a9159f4971bf28c489cd50d0f130451c316f70ae499d8df1722fcb01824bc",
+      "en_sha256": "0cbbd8bcf9d6d100b0e8541bb2a04224ed706ddea89bed11c9fb5a9361ac9bf5"
+    },
+    "dataList[id=86].content": {
+      "pl": "To… w porządku?",
+      "kr_sha256": "b9645c4f33bfb5f5477d1750670fa31a9b1d3dfa6644f2062af61a6dd989e2f9",
+      "en_sha256": "2d437893f2436a703faeca4fed3dfdaa8d84ea139f4a2093ef1f4cf41f460a8e"
+    },
+    "dataList[id=87].content": {
+      "pl": "Prawdą jest, że bez obycia z gatunkiem gore trudno pojąć estetykę korporyzmu.",
+      "kr_sha256": "653e234498fbfa42a1155688975591dc2ba013be181822ac69bd2a528eb31858",
+      "en_sha256": "f8707f371240f1e80fea3b07ebc9954f4cbe85d6d80e44898a24ad10ac79d01b"
+    },
+    "dataList[id=88].content": {
+      "pl": "Chciałbym, żeby wielu ludzi zaciekawiła sztuka, lecz… smutna rzeczywistość jest taka, że niektórzy nie potrafią tego zrozumieć.",
+      "kr_sha256": "09ab7c5f472a08b8c258cf14f2bd3160cbbc9768cdf9e94b85cdee3d9ffa3597",
+      "en_sha256": "bfdcaeff73c25598876de47f8da0ac6d59ec06d691e6cbf61aa6fc2754341d2e"
+    },
+    "dataList[id=89].content": {
+      "pl": "Dlatego od chwili, gdy zostałem Maestrem, podjąłem nowe rozważania.",
+      "kr_sha256": "78242b1fdf0b14b9e4a3defa4eea4ef94b7d664ed5fd431860f90de70a890e82",
+      "en_sha256": "d329d148f1a33cf2308c2ea9468789db933ca16b1e866195505d7ba11619b891"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ach. Znowu zamierzasz odstąpić dzieło Fascii?",
+      "kr_sha256": "68c97542c86ca61c78dd5906443f54167653239e3c754d2c93b6b6d3b827a885",
+      "en_sha256": "b9780fa21add2b0c386c943a78008915b523eb61a3d99ee2e59ec25c23a80814"
+    },
+    "dataList[id=90].content": {
+      "pl": "Dotknięcia rozmaitych nurtów… które muskają państwa w ciągu życia.",
+      "kr_sha256": "9cd1bf56c985390f804b0f0271e73bbe7067246fdd0fcd2b4159882702ed5ecf",
+      "en_sha256": "c35c2b7e55be71563a0165ddd63ca65122d9d050cd42c94484613d797b351a97"
+    },
+    "dataList[id=91].content": {
+      "pl": "Pomyślałem, że gdybym własnoręcznie stworzył arcydzieło splatające wszystkie te dotknięcia, powstałoby dzieło stulecia, które poruszy każdego.",
+      "kr_sha256": "596f02f2a7b244e0dd489d2c5d4a78f80d8450f008faa98e93cf15cc0f920a5b",
+      "en_sha256": "8373e32b013727fe866c45765cd7ba74260f407c1cec07de35c978ab04711c03"
+    },
+    "dataList[id=92].content": {
+      "pl": "Hong Lu naprawdę w to wierzył.",
+      "kr_sha256": "36390f31a641f86bc4a624084b73ea4df4360ea5e8704d46a85a00be62ef674a",
+      "en_sha256": "7be6580587e288f24e889aec6e33285c633eb69d7d0389ee72bf81c554df8e4e"
+    },
+    "dataList[id=93].content": {
+      "pl": "Nawet jeśli przez ten wybór wytykano go palcami, że nie strzeże rdzenia nurtu, a w końcu, zepchnięty na margines, stawał się zapomnianym przeżytkiem, do którego nikt już nie zaglądał.",
+      "kr_sha256": "180c595ec999a8c523b8ff374f3ca801ea2c270b4051747bdd3a951968d42b2f",
+      "en_sha256": "62a646a30becbb10f438653c73a8ea41ff6426fbcca6f43e44ba14ff7269b963"
+    },
+    "dataList[id=94].content": {
+      "pl": "Nawet po przybyciu do Domu Pająków nigdy nie przestał tworzyć, by wytrwać przy tej jednej myśli.",
+      "kr_sha256": "0ad13465d01a033080f761838172561c874c09d5bbf6d3424257257390851cac",
+      "en_sha256": "c63e78acb31cc6e92d1c9f1a588592206c8e3122ee02e2fc80de2b63717c948d"
+    },
+    "dataList[id=95].content": {
+      "pl": "Dla sztuki, którą zrozumie każdy zwykły mieszkaniec Miasta.",
+      "kr_sha256": "960f20d6a8290e880b632d98cdc90c23e6c51818c371d80598f0a71c4d75611f",
+      "en_sha256": "ce2c95a94de8a567dbdbe9dd8c2ee484a508a8ae42042199aca8e1bd124231ee"
+    },
+    "dataList[id=96].content": {
+      "pl": "A wynik… zależał od jednej czerwonej nici, uchwyconej w jego palcach.",
+      "kr_sha256": "89cdecf49a676b9d01354e5d6e27d675d191e6112d12c64328ea78d84263e027",
+      "en_sha256": "e3c80f1177c95000f6a5b218871cf47753908f022b1c8c604bf99bbfb7c0dced"
+    },
+    "dataList[id=97].content": {
+      "pl": "To… sznurek splecony trzykrotnie ze ścięgna prawej pięty pewnego materiału, który dał mi pierwsze natchnienie.",
+      "kr_sha256": "b34ffbd03b590a9414620dd9b7ca92c7520cb83e59c24d7f374c4b7b17192745",
+      "en_sha256": "db6424091da7a87ebe6b05c3a27bf0aa85c3149e83795a3145fa51a73ed7f233"
+    },
+    "dataList[id=98].content": {
+      "pl": "Temat dzieła: rozbiór i… ponowne stworzenie.",
+      "kr_sha256": "cb7497e833f5d6684bc3073cfaf500a253d309f909380be9487d3627cb4e51d2",
+      "en_sha256": "ad0a32c3ca802bd1ff74e198ff5773b295c78ade5537a086f70e6850d5d0d691"
+    },
+    "dataList[id=99].content": {
+      "pl": "Teraz prześledzimy razem wiele dzieł połączonych tym sznurkiem… i stopniowo się z nim oswoimy.",
+      "kr_sha256": "bca13cfcb11ddb7c83f1982320f6e87a3f8f7049f17d49cf6999428f1bc803ab",
+      "en_sha256": "3434bc6c3e187dee447090857e493fcefe7a36245b07427eb3329afd9fb1b30a"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Tak. Chcę, żeby Fascia też poczuła to dzieło wszystkimi narządami.",
+      "kr_sha256": "36554faae561cb53b2577959c70ce592f7dcc98b5f78347816adcc7415c7ad8d",
+      "en_sha256": "a83aee2d973d64f3f99ac2b95f0d49acd1c0d40adb428a533c8e1f1a45a284f5"
+    }
+  }
+}

@@ -1,5 +1,11 @@
 {
   "entries": {
+    "dataList[id=-1#2].content": {
+      "pl": "Łup",
+      "kr_sha256": "e11d4924886600e8638254ddd221614c2a9b20f7a194a3ca9bc9c70ab8a3bf91",
+      "en_sha256": "e11d4924886600e8638254ddd221614c2a9b20f7a194a3ca9bc9c70ab8a3bf91",
+      "origin": "ai"
+    },
     "dataList[id=0].content": {
       "pl": "Filia Lobotomy, do której dotarliśmy, nie zachowała się w całości, jak ta, którą widzieliśmy ostatnio w Dystrykcie 4.",
       "kr_sha256": "1c98350900f171def182f49a100466d71891181bed32f93ec29b605eff659dc0",

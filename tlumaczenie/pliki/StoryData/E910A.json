@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Co… tam jest?",
+      "kr_sha256": "bff0d1560fcd3629738735efbbfb83b8fde9ac7ccadfed07f4217b75ddfaabc3",
+      "en_sha256": "6a78d217bd70f8c53240eb9e4a810091731cf21ed4fb982851f3b6394cd0a543"
+    },
+    "dataList[id=10].content": {
+      "pl": "Kto niczego nie pragnie, nie musi podnosić głowy.",
+      "kr_sha256": "0ab3bf819a024f2f67f2b5ee1adc41001fd8b3ce37abbf053cdaa9d917afda57",
+      "en_sha256": "db3577a694d2218155de56c696bfdb3b765e6ca88aeefdc29e3a5a1c2933c540"
+    },
+    "dataList[id=11].content": {
+      "pl": "<To… wspomnienie Arai…?>",
+      "kr_sha256": "8d59ca41412ca6fe8da42fc0d90e511a583f66b61c296de536e860bc6e4016c8",
+      "en_sha256": "6451f40f3e2e21fbf6170351b6a540a650eaa68ccb40f1c366d36f6f58be2e48"
+    },
+    "dataList[id=12].content": {
+      "pl": "Zegarze. Co widziałeś?",
+      "kr_sha256": "8729eec6b91214680f09af10d5f03b675940ef189c98e3a1d8fea971fb4c4d24",
+      "en_sha256": "74c0f050ec311336f1174d9c71381461c823f69c8e26b07ba90f39894ef7132a"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Sam nie wiem. Ale…>",
+      "kr_sha256": "e3f92f853b73bd0affcee8f855a4898c2e8b4878c37ac2c673453b07c319ffbc",
+      "en_sha256": "d3076b5d5f7f14dff8f6e0c55eca8f8acbb83c03589c188e2d914c0ca6a981bd"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Mamy chyba jeszcze jeden powód, żeby pójść na górę.>",
+      "kr_sha256": "eac0b8b520c7c4daa0c151f4fef1e1d5286a496acb2cc9a8922abe67d3082144",
+      "en_sha256": "e789bc9e8bd74358e6374ef1b2698eb211017d00a9a1ba4d272e28295047cd61"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Mnie możesz tak mówić, Arayo, nie mam nic przeciwko.",
+      "kr_sha256": "fd87a07ce9d3d262457a370e538b3bd62ea9af6623c02190bf99256c3e2c8079",
+      "en_sha256": "56f9db706f30e052f4f48f21364c637de4f359afc674b6a31f3605d0902b5807"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale do innych Uczniów lepiej chyba mów tak, jak przystoi Gwieździe Mądrości Ziemi.",
+      "kr_sha256": "8736c2049bd047267f447d29049b9ad2005b3986ad438d5963ceb012bcf15cb5",
+      "en_sha256": "7204ec87a966713a49bdf6367e686c110d98e49cf3e6cc232d24b034cb4bb50a"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Przecież sama tego nie chciałam, więc chociaż tu daj mi robić, co chcę.",
+      "kr_sha256": "db4106eba937e9c77ed659ca4c831959e35b9f3598c9324ffa1fa40fdf319101",
+      "en_sha256": "19270b02214a183636403d70f730dc139fa3df174693a11fb52dc9946e5072be"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tak, to też prawda.",
+      "kr_sha256": "2ea539cafe8dac290fe12699699878902f8f3f9b59cdc28161ccfd481dd89435",
+      "en_sha256": "cd306b747b8c7356b16756649b04260cfabf8409384a57f49279b5a6755fe72a"
+    },
+    "dataList[id=5].content": {
+      "pl": "No to… co jest na górze, za tymi schodami?",
+      "kr_sha256": "8d27ec7c5a0627517d5ca413a0bb8d7f4a6db84c8d324f6f7e3706ed6378f29c",
+      "en_sha256": "f1c7f03b9033d433ef63253b16c806eef583f6bc5104d65d73fe655dd611fda0"
+    },
+    "dataList[id=6].content": {
+      "pl": "Hm. Tego i ja nie wiem.",
+      "kr_sha256": "80e81bf26f5dd861885763eaa18d76f4f15c7ce9c33db9e2fb6beea7f1ae8b13",
+      "en_sha256": "0d980c11355e63b61cbe05909ea22ca96b6fe908c9ed5f125e508f6d8eea5913"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nigdy tam nie wchodziłem.",
+      "kr_sha256": "be573081cb45fdf35821c49f33f793087228234cac213e3dc82cabd6d73f49d6",
+      "en_sha256": "72bed5033ead3224bd07f727e5cdcb897152dc83727a33e2de8d29938be44035"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie jesteś ciekawy?",
+      "kr_sha256": "a712a73d79d2acccd16087a256f456d0df897b76fa06bf1ed643b8f20e18baeb",
+      "en_sha256": "393f4c03f710aad0bb41d3bbe796f9333b13b594983877a7d74717549a40c769"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Po co zaglądać pod niebo?",
+      "kr_sha256": "24f3ebf27206367b3a0ded6d47fde61d60743121e2ade24f02bc9494ab151d0b",
+      "en_sha256": "305bfb9fbf3395b70cfb5e15d75615d816ac1d58325ffe354e3fa35a8416751f"
+    }
+  }
+}

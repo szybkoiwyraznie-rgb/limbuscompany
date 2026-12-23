@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=90195].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90195].name": {
       "pl": "Potwór z Dzbana z Talizmanem",
@@ -12,10 +11,9 @@
       "en_sha256": "c4aed2e39eb80a10c932b263cfc22938077b86507688fac06d6fbb3d22495624"
     },
     "dataList[id=90196].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90196].name": {
       "pl": "Potwór z Przybitego Dzbana",
@@ -23,10 +21,9 @@
       "en_sha256": "0456da0ac6894304e8f191d208c272a3ee50d1dab3d849a2a4b8b2a76609fe66"
     },
     "dataList[id=90197].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90197].name": {
       "pl": "Potwór ze Spętanego Dzbana",
@@ -34,10 +31,9 @@
       "en_sha256": "22f1153803bf44444177a480f0ee9b30051d0d5b46765b5e10db58db31e0cda9"
     },
     "dataList[id=90198].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90198].name": {
       "pl": "Skryty napastnik z tasakiem",
@@ -45,10 +41,9 @@
       "en_sha256": "905b768c5a164c5627bcf03b2964ba4b839ab726d8c2bb1c7164a4749a975f3d"
     },
     "dataList[id=90199].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90199].name": {
       "pl": "Zwinny napastnik z tasakiem",
@@ -56,10 +51,9 @@
       "en_sha256": "b50568935b264908f93912932e129100f261bf7bc912938c9677887589b4b8f5"
     },
     "dataList[id=90200].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90200].name": {
       "pl": "Rosły napastnik z tasakiem",
@@ -67,10 +61,9 @@
       "en_sha256": "8d745552e78df399b4eb282dd67853255a51a7bdd439c1639244e212a8dc3b53"
     },
     "dataList[id=90201].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90201].name": {
       "pl": "Obandażowany drewniany manekin",
@@ -78,10 +71,9 @@
       "en_sha256": "7e548ce80369727c8c32dc89fb710cb5c24cd6dccd0e97cb866fffd9775250f4"
     },
     "dataList[id=90202].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90202].name": {
       "pl": "Kolczasty drewniany manekin",
@@ -89,10 +81,9 @@
       "en_sha256": "865435aa90276acedc683678c58130ed0d3a5ead87e913f8510e5ec62be4699b"
     },
     "dataList[id=90203].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90203].name": {
       "pl": "Zwinny zamachowiec z zasadzki",
@@ -100,10 +91,9 @@
       "en_sha256": "61d41ee144686f06f8e68866b49c878c29e2f4cd6916d59f0b938341333dd76e"
     },
     "dataList[id=90204].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=90204].name": {
       "pl": "Zwinny zamachowiec w pościgu",
@@ -111,10 +101,9 @@
       "en_sha256": "b417eb0df986f5db59362e49d8aee29c251e27f54cde87f8b06800bdbea5dc8e"
     },
     "dataList[id=91021].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=91021].name": {
       "pl": "Nocny Wędrowiec Pijanej Dłoni",
@@ -122,10 +111,9 @@
       "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
     },
     "dataList[id=91022].desc": {
-      "pl": "jednostka",
+      "pl": "Pachołek",
       "kr_sha256": "2d93b177879b2228947dd547bf0be69c92089491719fa1a07ec4f9a5f512cdab",
-      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b",
-      "origin": "ai"
+      "en_sha256": "4e545960f1bffc134026127ef92963e136ec84b24bb2a6103c0731a64843a40b"
     },
     "dataList[id=91022].name": {
       "pl": "Potwór z Dzbana Samotności, Co Pożerał i Był Pożerany",

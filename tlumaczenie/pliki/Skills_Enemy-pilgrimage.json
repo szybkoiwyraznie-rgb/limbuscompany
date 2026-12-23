@@ -1,16 +1,14 @@
 {
   "entries": {
     "dataList[id=9102701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 1",
       "kr_sha256": "b589ca7607fbc2feb706fdf5a9379ab226c3eb4c293c4f783736b75ca91589bf",
-      "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec",
-      "origin": "ai"
+      "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec"
     },
     "dataList[id=9102701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 1",
       "kr_sha256": "b589ca7607fbc2feb706fdf5a9379ab226c3eb4c293c4f783736b75ca91589bf",
-      "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec",
-      "origin": "ai"
+      "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec"
     },
     "dataList[id=9102701].levelList[level=1].name": {
       "pl": "Rozszarpanie zębami",
@@ -18,16 +16,14 @@
       "en_sha256": "6e5597953e98e07b763c9f7c837239daf41a26a239b0616631539b9a04b559ad"
     },
     "dataList[id=9102702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [Sinking] i zwiększa Licznik [Sinking] o 2",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] 2 (licznik +2)",
       "kr_sha256": "fb0fe020be29c13c474e0046a309391189ba4da5ac20c41f9eceb843eb21131a",
-      "en_sha256": "975a6092f706ef147448bdb55f339f7ea0975e91e9d84ebbf87734574509ad6e",
-      "origin": "ai"
+      "en_sha256": "975a6092f706ef147448bdb55f339f7ea0975e91e9d84ebbf87734574509ad6e"
     },
     "dataList[id=9102702].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 6+ [Sinking], Moc Starcia +1",
+      "pl": "Jeśli [Sinking] celu wynosi co najmniej 6: siła starcia +1",
       "kr_sha256": "0eb71e0030daf2f5eda0962959a7ea074ff5de32629fa1bb2e32a23072b41b03",
-      "en_sha256": "a3649a8e26b5ce2f3fb4d522594f91da93bc8cafcc9dab840cc5e7bcd4bac346",
-      "origin": "ai"
+      "en_sha256": "a3649a8e26b5ce2f3fb4d522594f91da93bc8cafcc9dab840cc5e7bcd4bac346"
     },
     "dataList[id=9102702].levelList[level=1].name": {
       "pl": "Natarcie",
@@ -35,22 +31,19 @@
       "en_sha256": "dc5520573a9f4e46a7c42f1bdacc7a2ac40392969a4c2f244b2bc11807f4b8d1"
     },
     "dataList[id=9102801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "a1496a84e45301bf76a8cb7559a1085dac9125627cc0d7651cf9ad01f2d4f4ea",
-      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad",
-      "origin": "ai"
+      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad"
     },
     "dataList[id=9102801].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9102801].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 6+ [Sinking], Moc Starcia +1\n[StartBattle] przy HP 33% lub mniej, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y",
+      "pl": "Jeśli [Sinking] celu wynosi co najmniej 6: siła starcia +1\n[StartBattle] Przy HP 33% lub mniej monety tej umiejętności zmieniają się w [SuperCoin]",
       "kr_sha256": "46cbf52a7de3aa98002f57205fbaba955dd9b33f25a6968abb3787226bc8c1c0",
-      "en_sha256": "0fd49f3112b7d66db038da6da89e689f41afd66037aa69c84b05cef9f06cf76b",
-      "origin": "ai"
+      "en_sha256": "0fd49f3112b7d66db038da6da89e689f41afd66037aa69c84b05cef9f06cf76b"
     },
     "dataList[id=9102801].levelList[level=1].name": {
       "pl": "Grzmotnięcie",
@@ -58,34 +51,29 @@
       "en_sha256": "0bbbc39a422e402e92a5d8ae48eb7d5fcdd99c2206ddb8fc26ee93c65e19a0db"
     },
     "dataList[id=9102802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=9102802].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9102802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "e85a6ec7183754a9afad268fb9d90af8d2c2cde42dccaaada24be526d9e451e8",
-      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42",
-      "origin": "ai"
+      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42"
     },
     "dataList[id=9102802].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9102802].levelList[level=1].desc": {
-      "pl": "jeżeli cel ma 6+ [Sinking], Moc Starcia +1\n[StartBattle] przy HP 33% lub mniej, ostatnia Moneta tej Umiejętności zmienia się w [SuperCoin]",
+      "pl": "Jeśli [Sinking] celu wynosi co najmniej 6: siła starcia +1\n[StartBattle] Przy HP 33% lub mniej ostatnia moneta zmienia się w [SuperCoin]",
       "kr_sha256": "45bae29284538574deef44c9f40f0bbc6f53939cf7bdf460506c723df1085bb3",
-      "en_sha256": "695ef5a1001de3c459806bf3cbdee1431c50795f0ed1f41fcb44044d586b3e75",
-      "origin": "ai"
+      "en_sha256": "695ef5a1001de3c459806bf3cbdee1431c50795f0ed1f41fcb44044d586b3e75"
     },
     "dataList[id=9102802].levelList[level=1].name": {
       "pl": "Rozszarpanie",
@@ -93,40 +81,34 @@
       "en_sha256": "1257a6ca3d3203a1cd61643cac0f7a0c0b6ff8056079723643f97669e0ecf3fa"
     },
     "dataList[id=9102901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "e85a6ec7183754a9afad268fb9d90af8d2c2cde42dccaaada24be526d9e451e8",
-      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42",
-      "origin": "ai"
+      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42"
     },
     "dataList[id=9102901].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9102901].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9102901].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 4 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 4",
       "kr_sha256": "c6b8273b4358b3abb2adfaa1b152db993b3e0196ce82426ea3d09ecdd599fb73",
-      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704",
-      "origin": "ai"
+      "en_sha256": "21f6cef09a699bfc2d3bf3bae0fdf504d5b397003c24e7206020ddc841840704"
     },
     "dataList[id=9102901].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=9102901].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 3)\n[StartBattle] przy HP 50% lub mniej, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 3)\n[StartBattle] Przy HP 50% lub mniej wszystkie monety zmieniają się w [SuperCoin]",
       "kr_sha256": "3bc9291d6725d5835de851ccbb2c82cb06b93dbfa741f6170e9afbab37426345",
-      "en_sha256": "84f422688f5dca80e98120e0a1d56bf7281bf9d01e96a683c00737a905aef1df",
-      "origin": "ai"
+      "en_sha256": "84f422688f5dca80e98120e0a1d56bf7281bf9d01e96a683c00737a905aef1df"
     },
     "dataList[id=9102901].levelList[level=1].name": {
       "pl": "Nacięcie życia",
@@ -134,52 +116,44 @@
       "en_sha256": "f3347622758e66c8766d6f2f3edf79c8b3b303824b047c4eafbefdee5bb82326"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "e85a6ec7183754a9afad268fb9d90af8d2c2cde42dccaaada24be526d9e451e8",
-      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42",
-      "origin": "ai"
+      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3",
       "kr_sha256": "a1496a84e45301bf76a8cb7559a1085dac9125627cc0d7651cf9ad01f2d4f4ea",
-      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad",
-      "origin": "ai"
+      "en_sha256": "72e6254810b0f722ec53ec3c7941902de81c18758cbe2dcffc846abe47b736ad"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 6 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 6",
       "kr_sha256": "ad10d1db5c144b2b0d8b247f884dde851c6edc488d99992023c3865a02097331",
-      "en_sha256": "8972254752b3d4c285c9ac0cabfd5be6bc951b9660a707291df9f32e2f12f954",
-      "origin": "ai"
+      "en_sha256": "8972254752b3d4c285c9ac0cabfd5be6bc951b9660a707291df9f32e2f12f954"
     },
     "dataList[id=9102902].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=9102902].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 3)\n[StartBattle] przy HP 50% lub mniej, wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 3)\n[StartBattle] Przy HP 50% lub mniej wszystkie monety zmieniają się w [SuperCoin]",
       "kr_sha256": "3bc9291d6725d5835de851ccbb2c82cb06b93dbfa741f6170e9afbab37426345",
-      "en_sha256": "84f422688f5dca80e98120e0a1d56bf7281bf9d01e96a683c00737a905aef1df",
-      "origin": "ai"
+      "en_sha256": "84f422688f5dca80e98120e0a1d56bf7281bf9d01e96a683c00737a905aef1df"
     },
     "dataList[id=9102902].levelList[level=1].name": {
       "pl": "Szał",
@@ -187,16 +161,14 @@
       "en_sha256": "148b8f01ccb30c07d3bd3fb26370f7976cdc4a08a1e1d2c6be996306d8cc274e"
     },
     "dataList[id=9102903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9102903].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9102903].levelList[level=1].name": {
       "pl": "Zbiór pożywienia",
@@ -204,40 +176,34 @@
       "en_sha256": "5d7d8c9a91545b22703c3f66af339665a3de6efeb885d65c2de82e32c8c225f1"
     },
     "dataList[id=9103001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=9103001].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9103001].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103001].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "216a92d7acf9c03f3649e5d571f24773e00fe51280069c6b6cefcad70e147e22",
-      "en_sha256": "a2ae0d7c62119fc83daa3941fabd01380d0499bc683d79f4e53229859349c750",
-      "origin": "ai"
+      "en_sha256": "a2ae0d7c62119fc83daa3941fabd01380d0499bc683d79f4e53229859349c750"
     },
     "dataList[id=9103001].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9103001].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)",
       "kr_sha256": "be50d744f643c56105e3287c737e598326796ee4bb7440ac7c4d77eb482048ea",
-      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283",
-      "origin": "ai"
+      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=9103001].levelList[level=1].name": {
       "pl": "Rozdzierające ugryzienie",
@@ -245,52 +211,44 @@
       "en_sha256": "9deb6e3be03cdcef1591afe553028f6ac7dbbfc8d7bc269d591cee704257d8e9"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[OnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "153f805b96d2a1b4a80f9d5a703b833218862b984be80576a1be04fdfbe138b1",
-      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1",
-      "origin": "ai"
+      "en_sha256": "7403bcfc3fff4da7ea1faf3377f9ec114cb10f47a76191bf234d681cd47f3fb1"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +3 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +3)",
       "kr_sha256": "c05e5364f1094d254f4330f719eafbc3be627729cbf76c2d10571243e831b3f7",
-      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e",
-      "origin": "ai"
+      "en_sha256": "aedce0895226219678dac80a180c4626bdd919a93edab234c89d723317dc867e"
     },
     "dataList[id=9103002].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 3",
       "kr_sha256": "15699930a12087c1dcc9a95cca4bd94d95e2deeb123afdc110a15f3341718d31",
-      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43",
-      "origin": "ai"
+      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43"
     },
     "dataList[id=9103002].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] celu (maks. 2)",
       "kr_sha256": "be50d744f643c56105e3287c737e598326796ee4bb7440ac7c4d77eb482048ea",
-      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283",
-      "origin": "ai"
+      "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=9103002].levelList[level=1].name": {
       "pl": "Nieustanne pożeranie",
@@ -298,46 +256,39 @@
       "en_sha256": "cc33563d938611fbdc392d9410050612fb466ea7fc848f92e19f681890a30ead"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 2",
       "kr_sha256": "e85a6ec7183754a9afad268fb9d90af8d2c2cde42dccaaada24be526d9e451e8",
-      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42",
-      "origin": "ai"
+      "en_sha256": "d9a1ec9ffaef9ba7cd45e0b2530b7825d6e62293ad5c954972425a936ee4cd42"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 1 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 1",
       "kr_sha256": "800b6ad71bdbeef53b90eaa04d548b46400f3925d6263a780981aa08302891ab",
-      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451",
-      "origin": "ai"
+      "en_sha256": "c456ae4b9f3d2094091bbed7a26e59a518d8028687040dd98784101d3be42451"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +2 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +2)",
       "kr_sha256": "216a92d7acf9c03f3649e5d571f24773e00fe51280069c6b6cefcad70e147e22",
-      "en_sha256": "a2ae0d7c62119fc83daa3941fabd01380d0499bc683d79f4e53229859349c750",
-      "origin": "ai"
+      "en_sha256": "a2ae0d7c62119fc83daa3941fabd01380d0499bc683d79f4e53229859349c750"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 [Sinking] i zwiększa Licznik [Sinking] o 2",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 3, [Sinking] (licznik +2)",
       "kr_sha256": "0211029bd1f2e8dfadb3b22f8f2225020f7d665a3eadd26198545990d21f5d87",
-      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7",
-      "origin": "ai"
+      "en_sha256": "47d366ac584c63d259b0e69691fe1d74f8fedf40f25aaebe62c44877b8a0c2c7"
     },
     "dataList[id=9103101].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9103101].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] głównego celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] głównego celu (maks. 2)",
       "kr_sha256": "fb9fce507afa12c5afa1b99ecde59278ed997d173b5f2428aec4f9d98e6459ef",
-      "en_sha256": "e222a68015bd86cc48294cb5b1ae30a6358b174e20936ffc153fc9fb0c4ac43a",
-      "origin": "ai"
+      "en_sha256": "e222a68015bd86cc48294cb5b1ae30a6358b174e20936ffc153fc9fb0c4ac43a"
     },
     "dataList[id=9103101].levelList[level=1].name": {
       "pl": "Przebicie życia",
@@ -345,46 +296,39 @@
       "en_sha256": "dc940019a7159d7f0bee3a364c61ef99b7bade56b9435094d6953be0e17bd301"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +1 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +1)",
       "kr_sha256": "6f92e7a575bdf083df13b07e7f4b73df72ab3b860f3dc4ecf4b162d135e11847",
-      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123",
-      "origin": "ai"
+      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 2",
       "kr_sha256": "f47811310dbffad3fa01f2e1880b1c5e032c1212f78869a4ace0487a04d358f4",
-      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1",
-      "origin": "ai"
+      "en_sha256": "af00715b2e84353817cf4ccbf0772d15e9655201084cbe59d6832ee59954f4a1"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +1 Licznika [Sinking]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] (licznik +1)",
       "kr_sha256": "6f92e7a575bdf083df13b07e7f4b73df72ab3b860f3dc4ecf4b162d135e11847",
-      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123",
-      "origin": "ai"
+      "en_sha256": "f1c9a3408cd8bd0609ec190ce0d5116d24d45ef9ca8abe592eff0673200d1123"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 3",
       "kr_sha256": "15699930a12087c1dcc9a95cca4bd94d95e2deeb123afdc110a15f3341718d31",
-      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43",
-      "origin": "ai"
+      "en_sha256": "a490a3f2c644b04afd40a8b52acd97b58ecf79686116aee0a56c9c445817fe43"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [Sinking] i zwiększa Licznik [Sinking] o 3",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Sinking] 2, [Sinking] (licznik +3)",
       "kr_sha256": "742640e5bc44b661c839ef4a37bda38023044995b3f825a828ee2eba9f1368a6",
-      "en_sha256": "b7ddbd8eca93c8e5137077b0e36fd83754e0a3e47484246aceaadd32f69ae7fd",
-      "origin": "ai"
+      "en_sha256": "b7ddbd8eca93c8e5137077b0e36fd83754e0a3e47484246aceaadd32f69ae7fd"
     },
     "dataList[id=9103102].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [NervousImpairment]",
+      "pl": "[OnSucceedAttack] Nakłada: [NervousImpairment] 4",
       "kr_sha256": "0ac21576226a182a33d3dd5aa7a971ee74980a9df8608eb4379c20bd1acf4470",
-      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6",
-      "origin": "ai"
+      "en_sha256": "592c74cfa0ee1fcb6f75e7dffcd2dc7704a1a899fbce8a39c28d80b199e397b6"
     },
     "dataList[id=9103102].levelList[level=1].desc": {
-      "pl": "Moc Końcowa +1 za każde 6 [Sinking] głównego celu (maks. 2)",
+      "pl": "Moc końcowa +1 za każde 6 punktów efektu [Sinking] głównego celu (maks. 2)",
       "kr_sha256": "fb9fce507afa12c5afa1b99ecde59278ed997d173b5f2428aec4f9d98e6459ef",
-      "en_sha256": "e222a68015bd86cc48294cb5b1ae30a6358b174e20936ffc153fc9fb0c4ac43a",
-      "origin": "ai"
+      "en_sha256": "e222a68015bd86cc48294cb5b1ae30a6358b174e20936ffc153fc9fb0c4ac43a"
     },
     "dataList[id=9103102].levelList[level=1].name": {
       "pl": "Wytrysk",

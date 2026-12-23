@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo I: Hell’s Chicken — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-3`
 
@@ -12,21 +12,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 25, 28).*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 48 (+1,66 za poziom)                                                    |
-| Szybkość          | 2–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 45%                                                                     |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                       |
+| Poziom            | 2                                                                             |
+| HP                | 48 (+1,66 za poziom)                                                          |
+| Szybkość          | 2–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 45%                                                                           |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kii (×4)
 
@@ -48,8 +49,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 ### Etap 2 · Chicken Attack 2
 
@@ -61,21 +62,22 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 *Wystąpienia w tej części: ×14 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 45 (+1,55 za poziom)                                                    |
-| Szybkość          | 2–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 45%                                                                     |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                       |
+| Poziom            | 2                                                                             |
+| HP                | 45 (+1,55 za poziom)                                                          |
+| Szybkość          | 2–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 45%                                                                           |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kiiik (×4)
 
@@ -97,28 +99,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 #### Oszołomiony ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×13 w 7 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 42 (+1,45 za poziom)                                                    |
-| Szybkość          | 3–4                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 50%                                                                     |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                       |
+| Poziom            | 2                                                                             |
+| HP                | 42 (+1,45 za poziom)                                                          |
+| Szybkość          | 3–4                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 50%                                                                           |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kigik! (×4)
 
@@ -140,28 +143,29 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 #### Osłupiały ochroniarz punktu kontrolnego K Corp.
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 70 (+2,41 za poziom)                                                    |
-| Szybkość          | 1–3                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60%                                                                     |
-| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
-| Typ paniki        | Przytłoczenie                                                           |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | K Corp.                                                                       |
+| Poziom            | 2                                                                             |
+| HP                | 70 (+2,41 za poziom)                                                          |
+| Szybkość          | 1–3                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60%                                                                           |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                                |
+| Typ paniki        | Przytłoczenie                                                                 |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
+**Efekt Paniki:** Nie działa przez 1 turę
 
-*Opis:* Zwykły Wróg
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Kigigiik (×4)
 
@@ -189,8 +193,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Pociski HP** — na początku tury przywraca 15 HP
-przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
+- **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
+Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 ### Etap 3 · Hell’s Chicken
 
@@ -198,28 +202,52 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Rosołek a.k.a. Bongi
 
+ZAYIN · O`-01-11-28-a
+
 *Wystąpienia w tej części: ×29 w 16 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 35 (+0,84 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 35 (+0,84 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-a · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Opiszę owe urocze, a zarazem dziwaczne stworzenia!
+Zazwyczaj paradują nago!
+Nazywać je… stworzeniami to może i niezręcznie, lecz mniejsza z tym! Najprościej wyobrazić je sobie jako surowe kurczaki, oprawione, że tylko jeść, z parą wielkich, okrągłych ślepi!
+Spójrzcie tylko na kuprki tych uroczych kurcząt!
+Ach, gdy szarżują, roztaczają woń słodko-słoną!
+Raz smakują pikantną marynatą, raz sosem sojowym, istny przysmak!
+Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to mężnie!
+→ Zaraz, to dlatego czasem coś przeżuwałaś…? Kiedy na ciebie skakały… jadłaś je…?
+→ Jadła pani… surowego kurczaka?
+→ Spożywanie nieprzyrządzonego drobiu grozi zakażeniem. Proszę uważać, by poza walką nie obciążać niepotrzebnie Kierownika.
+→ Ej! Don Quixote! Czemu nic nie piszesz?
+→ Najwyraźniej sądzi, że jak się nie odezwie, nikt się nie domyśli, że to ona.
+→ No chyba nie jest jak struś, który myśli, że wystarczy schować głowę, żeby się ukryć… Prawda?
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 31 (+0,75 za poziom)                                                                                                                                                           |
-| Szybkość          | 1–4                                                                                                                                                                            |
-| Progi przełamania | 60%                                                                                                                                                                            |
-| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                                      |
+| Szybkość          | 1–4                                                                                                                                                                                       |
+| Progi przełamania | 60%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                             |
 
 *Opis:* Część
 
@@ -243,32 +271,57 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 #### Rosołek a.k.a. Bongi (wariant 2)
 
+ZAYIN · O`-01-11-28-b
+
 *Wystąpienia w tej części: ×33 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 37 (+0,89 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 37 (+0,89 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-b · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Opiszę owe urocze, a zarazem dziwaczne stworzenia!
+Zazwyczaj paradują nago!
+Nazywać je… stworzeniami to może i niezręcznie, lecz mniejsza z tym! Najprościej wyobrazić je sobie jako surowe kurczaki, oprawione, że tylko jeść, z parą wielkich, okrągłych ślepi!
+Spójrzcie tylko na kuprki tych uroczych kurcząt!
+Ach, gdy szarżują, roztaczają woń słodko-słoną!
+Raz smakują pikantną marynatą, raz sosem sojowym, istny przysmak!
+Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to mężnie!
+Słodkawa pikantna marynata smakuje doprawdy wybornie!
+→ Zaraz, to dlatego czasem coś przeżuwałaś…? Kiedy na ciebie skakały… jadłaś je…?
+→ Jadła pani… surowego kurczaka?
+→ Spożywanie nieprzyrządzonego drobiu grozi zakażeniem. Proszę uważać, by poza walką nie obciążać niepotrzebnie Kierownika.
+→ Ej! Don Quixote! Czemu nic nie piszesz?
+→ Najwyraźniej sądzi, że jak się nie odezwie, nikt się nie domyśli, że to ona.
+→ No chyba nie jest jak struś, który myśli, że wystarczy schować głowę, żeby się ukryć… Prawda?
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 31 (+0,75 za poziom)                                                                                                                                                           |
-| Szybkość          | 1–2                                                                                                                                                                            |
-| Progi przełamania | 40%                                                                                                                                                                            |
-| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 31 (+0,75 za poziom)                                                                                                                                                                      |
+| Szybkość          | 1–2                                                                                                                                                                                       |
+| Progi przełamania | 40%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                             |
 
 *Opis:* Część
 
@@ -292,7 +345,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 ### Etap 4 · Hell’s Chicken 2
 
@@ -302,28 +355,53 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Rosołek a.k.a. Bongi (wariant 3)
 
+ZAYIN · O`-01-11-28-c
+
 *Wystąpienia w tej części: ×34 w 15 spotkaniach (poz. 25, 28) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 38 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 38 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-c · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Opiszę owe urocze, a zarazem dziwaczne stworzenia!
+Zazwyczaj paradują nago!
+Nazywać je… stworzeniami to może i niezręcznie, lecz mniejsza z tym! Najprościej wyobrazić je sobie jako surowe kurczaki, oprawione, że tylko jeść, z parą wielkich, okrągłych ślepi!
+Spójrzcie tylko na kuprki tych uroczych kurcząt!
+Ach, gdy szarżują, roztaczają woń słodko-słoną!
+Raz smakują pikantną marynatą, raz sosem sojowym, istny przysmak!
+Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to mężnie!
+Głęboki, słony smak sosu sojowego jeszcze bardziej pobudza apetyt!
+→ Zaraz, to dlatego czasem coś przeżuwałaś…? Kiedy na ciebie skakały… jadłaś je…?
+→ Jadła pani… surowego kurczaka?
+→ Spożywanie nieprzyrządzonego drobiu grozi zakażeniem. Proszę uważać, by poza walką nie obciążać niepotrzebnie Kierownika.
+→ Ej! Don Quixote! Czemu nic nie piszesz?
+→ Najwyraźniej sądzi, że jak się nie odezwie, nikt się nie domyśli, że to ona.
+→ No chyba nie jest jak struś, który myśli, że wystarczy schować głowę, żeby się ukryć… Prawda?
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 31 (+0,64 za poziom)                                                                                                                                                           |
-| Szybkość          | 3–5                                                                                                                                                                            |
-| Progi przełamania | 70%                                                                                                                                                                            |
-| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 31 (+0,64 za poziom)                                                                                                                                                                      |
+| Szybkość          | 3–5                                                                                                                                                                                       |
+| Progi przełamania | 70%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                             |
 
 *Opis:* Część
 
@@ -347,7 +425,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
+- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 ### Etap 5 · Danie z kurczaka, poproszę
 
@@ -358,40 +436,73 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Tata Bongi
 
+ZAYIN · O`-01-11-28
+
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 25, 28).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 10                    |
 | HP          | 230 (+7,93 za poziom) |
 | Sloty akcji | start: 1 · maks. 4    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28 · Tata Bongi*
+
+**Wpis 1**
+
+Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.
+Dziś około godziny 17:20 po raz pierwszy zetknęliśmy się z obiektem. Sądząc z meldunku Faust, nie jest to Anomalia, z jakimi mieliśmy dotąd do czynienia, lecz coś, co nazywa się ‘Zniekształceniem’.
+Zakazałam zatem wdawania się w walkę i zamierzałam obserwować rozwój sytuacji, jednak obiekt uporczywie przejawiał wrogie zachowanie, więc musieliśmy wbrew zamiarom podjąć walkę.
+W trakcie starcia dało się wyczuć, że obiekt pełni coś w rodzaju funkcji dowódcy.
+Raz po raz posyłał do ataku coś… przypominającego kurczaki.
+Przypuszczalnie wytwarza je w czymś w rodzaju kosza, który dźwiga na grzbiecie.
+W logistyce mówi się, że przecięcie linii zaopatrzenia to podstawowa zasada zwycięstwa.
+Uprzejmie proszę o rozważenie w dalszych walkach rozkazów w tym kierunku.
+Dziękuję.
+→ Istna adiutantka, mówię wam, adiutantka…
+→ Dokument wydaje się efektywny. Faust jest zadowolona.
+
+**Wpis 2**
+
+Dziś około godziny 03:10 stoczyliśmy z obiektem znaczącą walkę. W związku z tym melduję, co następuje.
+Zaproponowane wcześniej rozkazy bojowe zadziałały zgodnie z przewidywaniami. Szczerze dziękuję za ich rozpatrzenie i uwzględnienie.
+Po rozerwaniu kosza obiekt utracił zdolność wytwarzania podobnych do kurczaków pachołków i nie mógł już uzupełniać sił.
+Być może to oczywiste (nie twierdzę bynajmniej, że jest to oczywiste dla Kierownika), lecz po utracie pachołków sprawność bojowa obiektu wyraźnie spadła.
+Zazwyczaj uderzenie w dowództwo przeciwnika siłami asymetrycznymi uchodzi za skuteczne w większości sytuacji, tym razem jednak rozsądniej będzie, jak sądzę, zastosować wojnę błyskawiczną i walczyć metodycznie, zgodnie z regułami sztuki.
+Na tym kończę raport.
+Dziękuję.
+→ Wypisuje same wojskowe słówka, myślisz, że Zegarowy Łeb coś z tego zrozumie?
+→ Kierownikowi już ustnie wszystko wyjaśniłam. I powstrzymaj się od obraźliwych przezwisk wobec Kierownika.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                  |
-| HP                | 146 (+5,05 za poziom)                                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                                                |
-| Progi przełamania | 40%                                                                                                                                                                |
-| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 146 (+5,05 za poziom)                                                                                                                                                      |
+| Szybkość          | 2–5                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Zazdrość ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaków
 
-| Parametr          | Wartość                                                                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                         |
-| HP                | 63 (+2,16 za poziom)                                                                                                                                      |
-| Szybkość          | 2–5                                                                                                                                                       |
-| Progi przełamania | 40%                                                                                                                                                       |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 63 (+2,16 za poziom)                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                     |
+| Progi przełamania | 40%                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -421,9 +532,9 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szczęśliwy kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Kruchy kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Silny kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Szczęśliwy kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
+- **Kruchy kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
+- **Silny kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
 
 ### Etap 6 · Danie z kurczaka, poproszę 2
 
@@ -433,28 +544,53 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Rosołek a.k.a. Bongi (wariant 4)
 
+ZAYIN · O`-01-11-28-d
+
 *Wystąpienia w tej części: ×18 w 9 spotkaniach (poz. 25) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 64 (+1,76 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 64 (+1,76 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28-d · Rosołek a.k.a. Bongi*
+
+**Wpis 1**
+
+Opiszę owe urocze, a zarazem dziwaczne stworzenia!
+Zazwyczaj paradują nago!
+Nazywać je… stworzeniami to może i niezręcznie, lecz mniejsza z tym! Najprościej wyobrazić je sobie jako surowe kurczaki, oprawione, że tylko jeść, z parą wielkich, okrągłych ślepi!
+Spójrzcie tylko na kuprki tych uroczych kurcząt!
+Ach, gdy szarżują, roztaczają woń słodko-słoną!
+Raz smakują pikantną marynatą, raz sosem sojowym, istny przysmak!
+Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to mężnie!
+Ten zaś jest o wiele tłustszy i delikatniejszy w smaku od pozostałych, istny przysmak!
+→ Zaraz, to dlatego czasem coś przeżuwałaś…? Kiedy na ciebie skakały… jadłaś je…?
+→ Jadła pani… surowego kurczaka?
+→ Spożywanie nieprzyrządzonego drobiu grozi zakażeniem. Proszę uważać, by poza walką nie obciążać niepotrzebnie Kierownika.
+→ Ej! Don Quixote! Czemu nic nie piszesz?
+→ Najwyraźniej sądzi, że jak się nie odezwie, nikt się nie domyśli, że to ona.
+→ No chyba nie jest jak struś, który myśli, że wystarczy schować głowę, żeby się ukryć… Prawda?
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 52 (+1,43 za poziom)                                                                                                                                                           |
-| Szybkość          | 2–5                                                                                                                                                                            |
-| Progi przełamania | 70%                                                                                                                                                                            |
-| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                         |
+| HP                | 52 (+1,43 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–5                                                                                                                                                                                       |
+| Progi przełamania | 70%                                                                                                                                                                                       |
+| Odporności        | Cięcie ×1,5; Uderzenie ×0,75; Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                             |
 
 *Opis:* Część
 
@@ -478,8 +614,8 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — na koniec tury, zadaje 3 obrażeń Poczytalności losowemu wrogowi.
-- **Kurczak Bongi nabiera sił** — na koniec tury, nakłada 2 Wzrost Obrażeń i 2 Ochrony wszystkim sojusznikom w następnej turze.
+- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
+- **Kurczak Bongi nabiera sił** — Na koniec tury nakłada na następną turę na wszystkich sojuszników (z sobą) Wzrost Obrażeń 2 i Ochronę 2.
 
 ### Etap 7 · Master Chicken Chef
 
@@ -507,40 +643,73 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 #### Ostry Tata Bongi
 
+ZAYIN · O`-01-11-28
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 25).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 10                     |
 | HP          | 338 (+17,51 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Odporności  | wszystkie ×1 (Norma)   |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*O`-01-11-28 · Ostry Tata Bongi*
+
+**Wpis 1**
+
+Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.
+Dziś około godziny 22:40 zetknęliśmy się z obiektem. Przypuszczam, że rozpoznany wcześniej obiekt z jakiegoś powodu stał się silniejszy.
+W trakcie walki rzuciło się w oczy, że zmienia wygląd, gdy wpada we wściekłość. Już wcześniej obserwowano parę jak przy gotowaniu rosołu, tym razem jednak dało się zaobserwować o wiele więcej dymu.
+Zakazałam zatem i tym razem wdawania się w walkę i zamierzałam obserwować rozwój sytuacji, jednak obiekt uporczywie przejawiał wrogie zachowanie, więc musieliśmy wbrew zamiarom podjąć walkę. Uprzejmie proszę o wyrozumiałość w tej kwestii.
+W przebiegu starcia nie odnotowano niczego szczególnego. Obiekt działał tak samo jak poprzednio.
+Obiekt nadal pełni coś w rodzaju funkcji dowódcy.
+Raz po raz posyła do ataku coś… przypominającego kurczaki, które wytwarza w czymś w rodzaju kosza dźwiganego na grzbiecie.
+W logistyce mówi się, że przecięcie linii zaopatrzenia to podstawowa zasada zwycięstwa.
+I tym razem uprzejmie proszę o rozważenie rozkazów bojowych w tym kierunku.
+Dziękuję.
+
+**Wpis 2**
+
+I to starcie przebiegło tak samo jak rozpoznane wcześniej. Poniżej załączam informacje odnotowane podczas poprzedniego starcia z uprzejmą prośbą o zapoznanie się z nimi.
+Dziś około godziny 03:10 stoczyliśmy z obiektem znaczącą walkę. W związku z tym melduję, co następuje.
+Zaproponowane wcześniej rozkazy bojowe zadziałały zgodnie z przewidywaniami. Szczerze dziękuję za ich rozpatrzenie i uwzględnienie.
+Po rozerwaniu kosza obiekt utracił zdolność wytwarzania podobnych do kurczaków pachołków i nie mógł już uzupełniać sił.
+Być może to oczywiste (nie twierdzę bynajmniej, że jest to oczywiste dla Kierownika), lecz po utracie pachołków sprawność bojowa obiektu wyraźnie spadła.
+Zazwyczaj uderzenie w dowództwo przeciwnika siłami asymetrycznymi uchodzi za skuteczne w większości sytuacji, tym razem jednak rozsądniej będzie, jak sądzę, zastosować wojnę błyskawiczną i walczyć metodycznie, zgodnie z regułami sztuki.
+Na tym kończę raport.
+Dziękuję.
+→ Wypisuje same wojskowe słówka, myślisz, że Zegarowy Łeb coś z tego zrozumie?
+→ Kierownikowi już ustnie wszystko wyjaśniłam. I powstrzymaj się od obraźliwych przezwisk wobec Kierownika.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                  |
-| HP                | 197 (+10,21 za poziom)                                                                                                                                             |
-| Szybkość          | 3–5                                                                                                                                                                |
-| Progi przełamania | 40%                                                                                                                                                                |
-| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,25; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 197 (+10,21 za poziom)                                                                                                                                                     |
+| Szybkość          | 3–5                                                                                                                                                                        |
+| Progi przełamania | 40%                                                                                                                                                                        |
+| Odporności        | Przebicie ×0,75; Uderzenie ×0,5; Żądza ×1,25; Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Zazdrość ×1,25; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Kubeł Kurczaków
 
-| Parametr          | Wartość                                                                                                                                                   |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                         |
-| HP                | 85 (+4,38 za poziom)                                                                                                                                      |
-| Szybkość          | 3–5                                                                                                                                                       |
-| Progi przełamania | 40%                                                                                                                                                       |
-| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 85 (+4,38 za poziom)                                                                                                                                                    |
+| Szybkość          | 3–5                                                                                                                                                                     |
+| Progi przełamania | 40%                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,5; Uderzenie ×0,75; Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -570,14 +739,14 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 **Pasywki:**
 
-- **Szczęśliwy kurczak** — na koniec tury, przywraca 5 HP za każdą Raw Chicken w walce.
-- **Przygnębiony kurczak** — na koniec tury, zadaje 5 obrażeń Poczytalności wszystkim wrogom za każdą Raw Chicken w walce.
-- **Kruchy kurczak** — gdy Część zostaje zniszczona, co turę zyskuje 1 Wrażliwości za każdą Raw Chicken, która padła przed zniszczeniem tej Części.
-- **Silny kurczak** — jeżeli Część nie jest zniszczona, co turę zyskuje 1 Wzrost Obrażeń za każdą żywą Raw Chicken.
+- **Szczęśliwy kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
+- **Przygnębiony kurczak** — Na koniec tury zadaje wszystkim wrogom obrażenia Poczytalności równe (surowe kurczaki w walce x 5).
+- **Kruchy kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
+- **Silny kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
 
-### Rozdz. 3.5 — Loch Hell’s Chicken
+### Intervallo I - loch Hell’s Chicken
 
-**Rozdz. 3.5 — Loch Hell’s Chicken — walki i wydarzenia**
+**Intervallo I - loch Hell’s Chicken — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
@@ -784,9 +953,9 @@ Grzesznikowi pozostało tylko zakłopotanie.
 
 *Opis przy wcześniejszym spotkaniu: Tata Bongi, Rosołek a.k.a. Bongi (wariant 2), Rosołek a.k.a. Bongi (wariant 3), Rosołek a.k.a. Bongi (wariant 4), Rosołek a.k.a. Bongi.*
 
-### Rozdz. 3.5 — Loch Hell’s Chicken (Trudny)
+### Intervallo I - loch Hell’s Chicken (trudny)
 
-**Rozdz. 3.5 — Loch Hell’s Chicken (Trudny) — walki i wydarzenia**
+**Intervallo I - loch Hell’s Chicken (trudny) — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 

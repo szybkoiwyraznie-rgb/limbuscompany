@@ -720,6 +720,17 @@ def _narration(text: str) -> str:
     return "\n\n".join("  \n".join(ln.rstrip() for ln in p.split("\n")) for p in paragraphs if p.strip())
 
 
+def _diary(text: str) -> str:
+    """Wiersze dziennika obserwacji: jedno ``\n`` na wiersz, bez wolnych wierszy (E-141).
+
+    Teksty przewodników w grze używają wymiennie pojedynczego ``\n`` i pustej
+    linii między zdaniami; w Czytance każdy wiersz stoi w nowej linii bez
+    wolnego wiersza — tak jak w fabule (polecenie właściciela).
+    """
+    lines = (ln.strip() for ln in text.replace("\r\n", "\n").replace("\r", "\n").split("\n"))
+    return "\n".join(ln for ln in lines if ln)
+
+
 UNUSED_NOTE = re.compile(r"^\s*(unused text|nieużywany tekst|tekst nieużywany|nieużywany wybór)\s*$", re.IGNORECASE)
 
 
@@ -972,6 +983,120 @@ def _enemy_text_maps(texts: Texts) -> tuple[dict[int, dict], dict[int, list], di
     return enemies, skills, passives
 
 
+def _unit_keywords(texts: Texts) -> dict[str, str]:
+    """``UnitKeyword_<KOD>`` → nazwa kodu w języku czytanki (E-117, E-136)."""
+    out: dict[str, str] = {}
+    for key, row in texts.by_id("UnitKeyword").items():
+        name = one_line(to_markdown(row.get("content")))
+        if name:
+            out[key] = name
+    return out
+
+
+def unit_tags(row: dict, keywords: dict[str, str]) -> list[str]:
+    """„Cechy” jednostki jak w grze: ``unitKeywordList`` + ``associationList`` (E-136).
+
+    Nazwy z ``UnitKeyword_<KOD>`` (przynależność, frakcja, typ: „Zaułki”, „Palce”,
+    „Sprzęt E.G.O”). Kody bez nazwy w plikach gry (``SMALL``, ``SALSOO``,
+    ``REGULAR``, ``MERMAID``…) są techniczne i gra ich nie pokazuje — pomijane.
+    Przynależność bez wpisu: ``X_CORP`` → „X Corp.” (forma Tłumacza, E-101).
+    """
+    names: list[str] = []
+    for code in (row.get("unitKeywordList") or []) + (row.get("associationList") or []):
+        name = keywords.get(f"UnitKeyword_{code}")
+        if not name:
+            match = re.fullmatch(r"([A-Z])_CORP", str(code))
+            name = f"{match[1]} Corp." if match else ""
+        if name and name not in names:
+            names.append(name)
+    return names
+
+
+# etykieta zamiast treści: pole ``clue`` ma w grze samą nazwę pola („Clue”/„Poszlaka”)
+CLUE_PLACEHOLDER = {"clue", "hint", "poszlaka", "wskazówka"}
+
+
+def _ab_guides(texts: Texts) -> dict[int, dict]:
+    """id jednostki → dziennik obserwacji Anomalii z ``AbnormalityGuides*`` (E-136).
+
+    Wiersz przewodnika ma ``id`` jednostki, ``codeName`` (klasa i numer, np.
+    ``F-04-03-04``), ``name``, ``clue`` (poszlaka) i ``storyList`` (wpisy
+    odblokowywane po kolejnych walkach). Wiersze części Anomalii mają tylko
+    ``desc`` (nazwa części) — nie są dziennikiem, więc ich nie zbieramy.
+    """
+    out: dict[int, dict] = {}
+    for row in texts.family("AbnormalityGuides"):
+        try:
+            gid = int(row["id"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        stories: dict[int, str] = {}
+        for entry in row.get("storyList") or []:
+            story = entry.get("story")
+            if story and story.strip():
+                stories.setdefault(int(entry.get("level") or 0), story)
+        clue = (row.get("clue") or "").strip()
+        real_clue = bool(clue) and clue.lower() not in CLUE_PLACEHOLDER
+        if not stories and not real_clue:
+            continue
+        rec = out.setdefault(gid, {"code": "", "name": "", "clue": "", "stories": {}})
+        if row.get("codeName") and not rec["code"]:
+            rec["code"] = str(row["codeName"])
+        if row.get("name") and not rec["name"]:
+            rec["name"] = row["name"]
+        if real_clue and not rec["clue"]:
+            rec["clue"] = clue
+        for level, story in stories.items():
+            rec["stories"].setdefault(level, story)
+    return out
+
+
+def threat_caption(row: dict, guide: dict | None) -> str:
+    """Wiersz pod nazwą Anomalii: klasa zagrożenia · kod Kompendium (E-139).
+
+    Format jak w kartach E.G.O („ZAYIN · Standard”): ``WAW · F-04-03-04``.
+    Klasa z ``classType`` (dosłownie, także ``ZYAIN``), kod z ``codeName``
+    wpisu ``AbnormalityGuides*`` — bez cyfr (``??-??-??-??``, ``-``) pomijany,
+    tak samo jak w tytule dziennika (E-136). Bez klasy i kodu — pusty wiersz.
+    """
+    threat = str((row or {}).get("classType") or "").strip()
+    code = str((guide or {}).get("code") or "").strip()
+    if not any(char.isdigit() for char in code):
+        code = ""
+    return " · ".join(part for part in (threat, code) if part)
+
+
+def _guide_title(rec: dict, renderer: "Renderer") -> str:
+    """``codeName · nazwa`` dziennika; klasa nieznana w grze (``??-??-??-??``)
+    i nazwa-zaślepka (``???``) pomijane — karta nad dziennikiem ma nazwę (E-136)."""
+    code = str(rec.get("code") or "")
+    if not any(char.isdigit() for char in code):
+        code = ""
+    name = one_line(renderer.kw(rec.get("name")))
+    if not name.strip("? "):
+        name = ""
+    return " · ".join(part for part in (code, name) if part)
+
+
+def _render_guide(out: list[str], renderer: "Renderer", lang: str, heading: str, rec: dict) -> None:
+    """Dziennik obserwacji Anomalii pod jej kartą: kod i nazwa, wpisy po kolei, poszlaka."""
+    if not rec or not (rec.get("stories") or rec.get("clue")):
+        return
+    label = "Dziennik obserwacji" if lang == "pl" else "Observation diary"
+    out += [f"{heading} {label}", ""]
+    title = _guide_title(rec, renderer)
+    if title:
+        out += [f"*{title}*", ""]
+    entry = "Wpis" if lang == "pl" else "Entry"
+    for index, level in enumerate(sorted(rec.get("stories") or {}), 1):
+        story = _diary(_clean(renderer.kw((rec["stories"] or {})[level])))
+        if story:
+            out += [f"**{entry} {index}**", "", story, ""]
+    clue = one_line(renderer.kw(rec.get("clue")))
+    if clue:
+        out += [f"*{'Poszlaka' if lang == 'pl' else 'Clue'}:* {clue}", ""]
+
+
 # ----------------------------------------------------------------- renderery
 class Renderer:
     """Etykiety grzechów/ataków z Localize + renderery statystyk."""
@@ -1009,9 +1134,13 @@ class Renderer:
                 parts.append(f"{label} ×{number(value)}" + (f" ({note})" if note else ""))
         return "; ".join(parts) or f"wszystkie ×1 ({self.resist_names.get('resist_normal') or 'Normal'})"
 
-    def stats_table(self, row: dict, panic_name: str | None = None) -> list[str]:
+    def stats_table(self, row: dict, panic_name: str | None = None,
+                    tags: list[str] | None = None) -> list[str]:
         hp = row.get("hp", {}) or {}
         out = ["| Parametr | Wartość |", "|---|---|"]
+        if tags is not None:
+            # „Cechy” jak w grze (E-136): tagi jednostki, pierwszy wiersz tabeli
+            out.append(f"| Cechy | {', '.join(tags) or '—'} |")
         out.append(f"| Poziom | {number(row.get('level', '—'))} |")
         out.append(f"| HP | {number(hp.get('defaultStat', '—'))} (+{number(hp.get('incrementByLevel', '—'))} za poziom) |")
         speeds = " / ".join(f"{a}–{b}" for a, b in zip(row.get("minSpeedList", []) or [],
@@ -1155,6 +1284,8 @@ class Context:
         self.static = StaticData(ROOT / "index" / "static-data")
         self.renderer = Renderer(texts, lang)
         self.enemies_loc, self.skills_loc, self.passives_loc = _enemy_text_maps(texts)
+        self.keywords = _unit_keywords(texts)
+        self.guides = _ab_guides(texts)
         self.skills_static = _skill_static(self.static)
         self.unit2nameid = _unit2nameid(self.static)
         self.uid2static = _uid2static(self.static)
@@ -1306,6 +1437,10 @@ class Context:
         kind, row = self.uid2static.get(uid, ("", {}))
         name = self.name(uid)
         out += [f"{heading} {name}", ""]
+        if kind == "anomalia":
+            caption = threat_caption(row, self.guides.get(uid))
+            if caption:
+                out += [caption, ""]
         if occ is None:
             out += [OCC_MARK.format(uid), ""]
         else:
@@ -1317,12 +1452,15 @@ class Context:
             out += ["*Brak danych statystyk w StaticData.*", ""]
             return
         panic_rec = self.panic_map.get(row.get("panicType")) or None
-        out += self.renderer.stats_table(row, (panic_rec or {}).get("panicName"))
+        out += self.renderer.stats_table(row, (panic_rec or {}).get("panicName"),
+                                         unit_tags(row, self.keywords))
         out.append("")
         out += self.renderer.sp_effects(row, panic_rec)
         desc = self.renderer.kw(_loc_row(self.enemies_loc, self.unit2nameid, uid).get("desc"))
         if desc:
             out += [f"*Opis:* {desc}", ""]
+        # dziennik obserwacji Anomalii (E-136): fabularne wpisy o tej jednostce
+        _render_guide(out, self.renderer, self.lang, f"{heading}#", self.guides.get(uid) or {})
         _render_events(out, self.renderer, self.unit_events.get(uid, []), self.events_loc,
                        self.event_logs, self.lang, f"{heading}#", name, self.action_loc, self.choice_events)
         raw_parts = row.get("abnormalityPartList", []) or []
@@ -1335,6 +1473,7 @@ class Context:
                 pname = one_line(to_markdown(ploc.get("name"))) or "(bez nazwy)"
                 out += [f"{heading}# {pname}", ""]
                 if prow:
+                    # części to anatomia, nie osobne jednostki — gra nie pokazuje im „Cech”
                     p_panic = self.panic_map.get(prow.get("panicType")) or None
                     out += self.renderer.stats_table(prow, (p_panic or {}).get("panicName"))
                     out.append("")
@@ -1500,7 +1639,11 @@ INTRO = ("Chronologicznie: każde spotkanie (etap, walka lochu, walka po"
          " częściami i punktami wyboru) tylko tych jednostek, które w tej"
          " części pojawiają się po raz pierwszy; przy kolejnych spotkaniach —"
          " odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka"
-         " towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy:"
+         " towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData."
+         " Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność,"
+         " frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji"
+         " (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką)."
+         " Etapy-lochy:"
          " wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami,"
          " bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów"
          " → sekcja „Spotkania z Anomalią”.")

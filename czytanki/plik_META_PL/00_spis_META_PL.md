@@ -28,7 +28,7 @@ Chronologicznie: każde spotkanie z falami przeciwników, pod nim pełne karty j
 | `08_canto_v_PL.md`                                  | Canto V: Uznana za zło                                           |    24 |              74 |
 | `09_intervallo_iii_miracle_in_district_20_PL.md`    | Intervallo III: Cud w Dystrykcie 20                              |    10 |              10 |
 | `10_intervallo_iii_yield_my_flesh_PL.md`            | Intervallo III: Poświęcić ciało, by zmiażdżyć kości              |    11 |              12 |
-| `11_canto_vi_PL.md`                                 | Canto VI: Rozdarty                                               |    34 |              79 |
+| `11_canto_vi_PL.md`                                 | Canto VI: Rozdarty                                               |    34 |              80 |
 | `12_walpurgis_3rd_night_PL.md`                      | 3. Noc Walpurgii                                                 |     3 |               4 |
 | `13_intervallo_iv_timekilling_time_PL.md`           | Intervallo IV: Czas zabijania czasu                              |    17 |              19 |
 | `14_intervallo_iv_murder_on_the_warp_express_PL.md` | Intervallo IV: Morderstwo w Warp Expressie                       |    18 |              35 |

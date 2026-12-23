@@ -16,25 +16,25 @@
 
 ## Katalog E.G.O
 
-| Karta                  | Podtytuł                         |
-| ---------------------- | -------------------------------- |
-| Cudze Łańcuchy         | Podstawowe E.G.O Meursaulta      |
-| Cios bez Piątej Klepki | Wyłączny Sprzęt E.G.O Meursaulta |
-| Egzekucja              | Wyłączny Sprzęt E.G.O Meursaulta |
-| Capote                 | Wyłączny Sprzęt E.G.O Meursaulta |
-| Żal                    | Wyłączny Sprzęt E.G.O Meursaulta |
-| Elektryczny Wrzask     | Wyłączny Sprzęt E.G.O Meursaulta |
-| Pragnienie-Mircalla    | Wyłączny Sprzęt E.G.O Meursaulta |
-| Przeszłość na Przemiał | Wyłączny Sprzęt E.G.O Meursaulta |
-| Ostrze Spowite Cieniem | Wyłączny Sprzęt E.G.O Meursaulta |
-| Dziura                 | Wyłączny Sprzęt E.G.O Meursaulta |
+| Karta                  | Podtytuł                |
+| ---------------------- | ----------------------- |
+| Cudze Łańcuchy         | Bazowe E.G.O: Meursault |
+| Cios bez Piątej Klepki | E.G.O: Meursault        |
+| Egzekucja              | E.G.O: Meursault        |
+| Capote                 | E.G.O: Meursault        |
+| Żal                    | E.G.O: Meursault        |
+| Elektryczny Wrzask     | E.G.O: Meursault        |
+| Pragnienie-Mircalla    | E.G.O: Meursault        |
+| Przeszłość na Przemiał | E.G.O: Meursault        |
+| Ostrze Spowite Cieniem | E.G.O: Meursault        |
+| Dziura                 | E.G.O: Meursault        |
 
 ## Karty
 
 ### Cudze Łańcuchy
 ZAYIN · Standard
 
-*Podstawowe E.G.O Meursaulta*
+*Bazowe E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -49,22 +49,22 @@ ZAYIN · Standard
 |          1 | Pycha  | Hit |         15 |         +3 |      1 |           −3 |    1 |
 |          3 | Pycha  | Hit |         19 |         +3 |      1 |           −3 |    1 |
 
-*Od ulepszenia 1:* Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania  
-Moneta 1: [Przy Trafieniu] zyskuje 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 2 Redukcji Mocy Ataku następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 2 Redukcji Mocy Ataku następnej tury
+*Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Nakłada na następną turę Spętanie 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spętanie 3  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 2  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spadek Mocy Ataku 2
 
-*Od ulepszenia 3:* Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 5 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 4 Redukcji Mocy Ataku następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 4 Redukcji Mocy Ataku następnej tury  
-Moneta 1: [Trafienie Awersem] zyskuje 2 Ochrony następnej tury
+*Od ulepszenia 3:* Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 5  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spętanie 5  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 4  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spadek Mocy Ataku 4  
+Moneta 1: [Przy trafieniu orłem] Zyskuje na następną turę: Ochrona 2
 
-*Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 4 Redukcji Mocy Ataku następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 3 Redukcji Mocy Ataku następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 2 Ochrony następnej tury
+*Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 5  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spętanie 3  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 4  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Spadek Mocy Ataku 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Ochrona 2
 
 #### Wariant inscenizacyjny: Cudze Łańcuchy
 
@@ -75,20 +75,20 @@ Moneta 1: [Przy Trafieniu] zyskuje 2 Ochrony następnej tury
 |          1 | Pycha  | Hit |         15 |         +3 |      1 |           −3 |    1 |
 |          3 | Pycha  | Hit |         19 |         +3 |      1 |           −3 |    1 |
 
-Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 3 [Spętanie] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 4 [Spadek Mocy Ataku] następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Mocy Ataku] następnej tury  
-Moneta 1: [Przy Trafieniu] zyskuje 2 [Ochrona] następnej tury
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 5  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Spętanie] 3  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spadek Mocy Ataku] 4  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Spadek Mocy Ataku] 3  
+Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Ochrona] 2
 
 #### Pasywka: Odmowa osądu
 
-Początek walki: przy 3+ Umiejętnościach skierowanych na tę jednostkę zyskuje 3 Ochrony
+Jeśli na początku walki jednostkę obrały za cel co najmniej 3 umiejętności, zyskuje Ochronę 3
 
 ### Cios bez Piątej Klepki
 TETH · Chcesz oberwać? Boleśnie? · Season 1: Orientation
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -103,12 +103,12 @@ TETH · Chcesz oberwać? Boleśnie? · Season 1: Orientation
 |          3 | Zazdrość | Hit |         23 |         +4 |      1 |           +5 |    1 |
 |          4 | Zazdrość | Hit |         23 |         +4 |      1 |           +5 |    2 |
 
-*Od ulepszenia 1:* [Koniec Ataku] zyskuje 3 Ochrony  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
+*Od ulepszenia 1:* [Po ataku] Zyskuje: Ochrona 3  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3
 
-*Od ulepszenia 3:* [Koniec Ataku] zyskuje 3 Ochrony  
-[Koniec Ataku] zyskuje 1 Zabiegu następnej tury  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
+*Od ulepszenia 3:* [Po ataku] Zyskuje: Ochrona 3  
+[Po ataku] Zyskuje na następną turę: Zabieg 1  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3
 
 #### Erozja: Cios bez Piątej Klepki
 
@@ -118,21 +118,21 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 |          3 | Zazdrość | Hit |         21 |         +8 |      1 |           +5 |    1 |
 |          4 | Zazdrość | Hit |         21 |         +8 |      1 |           +5 |    2 |
 
-*Od ulepszenia 1:* [Koniec Ataku] zyskuje 2 Zabiegu następnej tury  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
+*Od ulepszenia 1:* [Po ataku] Zyskuje na następną turę: Zabieg 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3
 
-*Od ulepszenia 3:* [Koniec Ataku] zyskuje 2 Zabiegu następnej tury  
-Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu  
-Moneta 1: podnosi Próg Przełamania o wartość 30% zadanych obrażeń
+*Od ulepszenia 3:* [Po ataku] Zyskuje na następną turę: Zabieg 2  
+Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3  
+Moneta 1: Zadaje obrażenia przełamania równe 30% zadanych obrażeń
 
 #### Pasywka: Ostatnia modyfikacja
 
-przy HP niższym niż 25% użycie Umiejętności E.G.O \<Cios bez Piątej Klepki> daje tej jednostce co turę 3 zwiększenia Mocy Umiejętności, Wytrzymałości i Szybkości, ale umiera ona po 3 turach
+Po użyciu umiejętności E.G.O \<Cios bez Piątej Klepki> przy HP poniżej 25% co turę zyskuje Wzrost Mocy Ataku, Wzrost Mocy Obrony i Przyspieszenie 3, a po 3 turach umiera.
 
 ### Egzekucja
-HE · Skribe Niebiańskiego Wykonawcy · Standard
+HE · Pomocnik Niebiańskiego Egzekutora · Standard
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -147,11 +147,11 @@ HE · Skribe Niebiańskiego Wykonawcy · Standard
 |          3 | Lenistwo | Hit |         26 |         +8 |      1 |           −1 |    1 |
 |          4 | Lenistwo | Hit |         26 |         +8 |      1 |           −1 |    3 |
 
-*Od ulepszenia 1:* [Koniec Ataku] leczy 2 innych sojuszników z najniższym HP o 15% Maks. HP  
-Moneta 1: [Trafienie Awersem] Wybuch Drżenia
+*Od ulepszenia 1:* [Po ataku] 2 sojuszników z najniższym obecnym HP (bez tej jednostki) odzyskuje HP równe 15% maks. HP  
+Moneta 1: [Przy trafieniu orłem] Wywołuje: Wybuch Drżenia
 
-*Od ulepszenia 3:* [Koniec Ataku] leczy 2 innych sojuszników z najniższym HP o 30% Maks. HP; nakłada 2 Ochrony następnej tury  
-Moneta 1: [Przy Trafieniu] Wybuch Drżenia
+*Od ulepszenia 3:* [Po ataku] 2 sojuszników z najniższym HP (bez tej jednostki) odzyskuje 30% maks. HP; nakłada na następną turę: Ochrona 2  
+Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 
 #### Erozja: Egzekucja
 
@@ -160,24 +160,24 @@ Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 |          1 | Lenistwo | Hit |         28 |         −8 |      1 |           −1 |    3 |
 |          3 | Lenistwo | Hit |         34 |         −8 |      1 |           −1 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] nakłada 1 [Wrażliwość] i 2 zwiększenia zadawanych obrażeń następnej tury na 2 innych sojuszników z najniższym HP  
-Moneta 1: [Trafienie Awersem] Wybuch Drżenia
+[Po ataku] Na 2 sojuszników z najniższym obecnym HP (bez tej jednostki) nakłada na następną turę: Podatność 1, Wzrost Obrażeń 2  
+Moneta 1: [Przy trafieniu orłem] Wywołuje: Wybuch Drżenia
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] nakłada 2 [Wrażliwość] i 3 zwiększenia zadawanych obrażeń następnej tury na 2 innych sojuszników z najniższym HP  
-Moneta 1: [Przy Trafieniu] Wybuch Drżenia
+[Po ataku] Na 2 sojuszników z najniższym obecnym HP (bez tej jednostki) nakłada na następną turę: Podatność 2, Wzrost Obrażeń 3  
+Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 
 #### Pasywka: Objawienie z niebios
 
-po wygranej Walce lewym Umiejętnością Panelu Sterowania nakłada 1 [Wzrost Mocy Ataku] lub [Wzrost Mocy Obrony] na losowego sojusznika następnej tury
+Po wygranym starciu umiejętnością skrajnie z lewej na panelu sterowania nakłada na następną turę na losowego sojusznika: Wzrost Mocy Ataku lub Wzrost Mocy Obrony 1
 
 ### Capote
 HE · Spiżowy Byk · Season 2: Reminiscence
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -192,22 +192,22 @@ HE · Spiżowy Byk · Season 2: Reminiscence
 |          3 | Gniew  | Hit |         20 |        +15 |      1 |           +0 |    1 |
 |          4 | Gniew  | Hit |         20 |        +25 |      1 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Koniec Ataku] zyskuje 1 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 3; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +1 Licznika [Oparzenie] na 5 losowych wrogów
+*Od ulepszenia 1:* [Po ataku] Zyskuje na następną turę: Przyspieszenie 1, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -3. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych wrogów +1
 
-*Od ulepszenia 3:* [Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 7 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] nakłada 2 Oparzenia na 5 losowych wrogów  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +2 Licznika [Oparzenie] na 5 losowych wrogów
+*Od ulepszenia 3:* [Po ataku] Zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 7  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Nakłada na 5 losowych wrogów: Oparzenie 2  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych wrogów +2
 
-*Od ulepszenia 4:* [Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 10 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] nakłada 3 Oparzenia na 5 losowych wrogów  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +3 Licznika [Oparzenie] na 5 losowych wrogów
+*Od ulepszenia 4:* [Po ataku] Zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 10  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Nakłada na 5 losowych wrogów: Oparzenie 3  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych wrogów +3
 
 #### Erozja: Capote
 
@@ -217,37 +217,37 @@ Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Liczni
 |          3 | Gniew  | Hit |         37 |        −15 |      1 |           +3 |    1 |
 |          4 | Gniew  | Hit |         37 |        −15 |      1 |           +3 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] zyskuje 1 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 6 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 3; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +2 Licznika [Oparzenie] na 5 losowych jednostek
+[Po ataku] Zyskuje na następną turę: Przyspieszenie 1, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 6  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -3. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych postaci +2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 10 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] nakłada 2 Oparzenia na 5 losowych jednostek  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +3 Licznika [Oparzenie] na 5 losowych jednostek
+[Po ataku] Zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 10  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Nakłada na 5 losowych postaci: Oparzenie 2  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych postaci +3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Koniec Ataku] zyskuje 2 [Pośpiech], 1 zwiększenia Mocy Gniewu i 1 zwiększenia Mocy Uderzenia następnej tury  
-Moneta 1: [Przy Trafieniu] nakłada 12 Oparzenia  
-Moneta 1: [Przy Trafieniu] nakłada [Drżenie] w ilości równej [Oparzenie] celu  
-Moneta 1: [Przy Trafieniu] nakłada 3 Oparzenia na 5 losowych jednostek  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +4 Licznika [Oparzenie] na 5 losowych jednostek
+[Po ataku] Zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Gniewu 1, Wzrost Mocy Uderzenia 1  
+Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 12  
+Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu  
+Moneta 1: [Przy trafieniu] Nakłada na 5 losowych postaci: Oparzenie 3  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych postaci +4
 
 #### Pasywka: Nieokiełznane wzburzenie
 
-Początek walki: przy 2+ Umiejętnościach skierowanych na tę jednostkę Moc Bazowa Umiejętności tej jednostki +1; przy trafieniu nakłada 1 [Oparzenie] na atakującego (5 razy na turę)
+Jeśli na początku walki jednostkę obrały za cel co najmniej 2 umiejętności: moc bazowa umiejętności +1, a po przyjęciu ciosu nakłada na atakującego: Oparzenie 1 (maks. 5 razy na turę)
 
 ### Żal
 TETH · Porzucony Morderca · Walpurgisnacht - I
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -260,21 +260,21 @@ TETH · Porzucony Morderca · Walpurgisnacht - I
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Hit |         20 |        +10 |      1 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przed Atakiem] usuwa 1 losowy usuwalny negatywny efekt nałożony na tę jednostkę  
-Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Drżenie]; nakłada dodatkowo (Absolutnego Rezonansu Gniewu / 3) Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] Wybuch Drżenia
+*Od ulepszenia 1:* [Przed atakiem] Usuwa z siebie 1 losowy usuwalny negatywny efekt  
+Moneta 1: [Przy trafieniu] Licznik Drżenia +2, dodatkowo +(pełny rezonans Gniewu)/3  
+Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 
-*Od ulepszenia 3:* [Przed Atakiem] usuwa 1 losowy usuwalny negatywny efekt nałożony na tę jednostkę  
-Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Drżenie]; nakłada dodatkowo (Absolutnego Rezonansu Gniewu / 3) Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia]  
-jeżeli cel nie ma Progu Przełamania podczas [Wybuch Drżenia],  
-zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania
+*Od ulepszenia 3:* [Przed atakiem] Usuwa z siebie 1 losowy usuwalny negatywny efekt  
+Moneta 1: [Przy trafieniu] Licznik Drżenia +2, dodatkowo +(pełny rezonans Gniewu)/3  
+Moneta 1: [Przy trafieniu] Wybuch Drżenia  
+Jeśli przy nim cel nie ma progów przełamania,  
+zadaje obrażenia od Gniewu równe (6 + 2x(pełny rezonans Gniewu))% końcowych obrażeń przełamania
 
-*Od ulepszenia 4:* [Przed Atakiem] usuwa 2 losowe usuwalne negatywne efekty nałożone na tę jednostkę  
-Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Drżenie]; nakłada dodatkowo (Absolutnego Rezonansu Gniewu / 3) Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia]  
-jeżeli cel nie ma Progu Przełamania podczas [Wybuch Drżenia],  
-zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania.
+*Od ulepszenia 4:* [Przed atakiem] Usuwa z siebie 2 losowe usuwalne negatywne efekty  
+Moneta 1: [Przy trafieniu] Licznik Drżenia +3, dodatkowo +(pełny rezonans Gniewu)/3  
+Moneta 1: [Przy trafieniu] Wybuch Drżenia  
+Jeśli przy nim cel nie ma progów przełamania,  
+zadaje obrażenia od Gniewu równe (12 + 3x(pełny rezonans Gniewu))% końcowych obrażeń przełamania.
 
 #### Erozja: Żal
 
@@ -282,43 +282,43 @@ zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podnies
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Gniew  | Hit |         30 |        −10 |      1 |           +5 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia].  
-podniesienie Progu Przełamania przez [Wybuch Drżenia] zwiększa się o 30% [Drżenie] celu.  
-zmniejsza Licznik [Drżenie] o 1  
-Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
+[Przed atakiem] Jeśli ma na sobie negatywny efekt: waga ataku +1  
+Moneta 1: [Przy trafieniu] Wybuch Drżenia.  
+Przy nim obrażenia przełamania rosną o 30% wartości Drżenia.  
+Licznik Drżenia -1  
+Moneta 1: [Po ataku] Zyskuje na następną turę: Spętanie 3, Wzrost Mocy Uderzenia 1.
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +1  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia]  
-podniesienie Progu Przełamania przez [Wybuch Drżenia] zwiększa się o 40% [Drżenie] celu.  
-jeżeli cel nie ma Progu Przełamania podczas [Wybuch Drżenia],  
-zadaje obrażenia Gniewu równe (6 + 2x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania  
-zmniejsza Licznik [Drżenie] o 1  
-Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
+[Przed atakiem] Jeśli ma na sobie negatywny efekt: waga ataku +1  
+Moneta 1: [Przy trafieniu] Wybuch Drżenia.  
+Przy nim obrażenia przełamania rosną o 40% wartości Drżenia.  
+Jeśli przy nim cel nie ma progów przełamania,  
+zadaje obrażenia od Gniewu równe (6 + 2x(pełny rezonans Gniewu))% końcowych obrażeń przełamania.  
+Licznik Drżenia -1  
+Moneta 1: [Po ataku] Zyskuje na następną turę: Spętanie 3, Wzrost Mocy Uderzenia 1.
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] jeżeli ta jednostka ma negatywny efekt, Waga Ataku +2  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia]  
-podniesienie Progu Przełamania przez [Wybuch Drżenia] zwiększa się o 50% [Drżenie] celu.  
-jeżeli cel nie ma Progu Przełamania podczas [Wybuch Drżenia],  
-zadaje obrażenia Gniewu równe (12 + 3x(Absolutnego Rezonansu Gniewu))% podniesionego Progu Przełamania  
-zmniejsza Licznik [Drżenie] o 1  
-Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
+[Przed atakiem] Jeśli ma na sobie negatywny efekt: waga ataku +2  
+Moneta 1: [Przy trafieniu] Wybuch Drżenia.  
+Przy nim obrażenia przełamania rosną o 50% wartości Drżenia.  
+Jeśli przy nim cel nie ma progów przełamania,  
+zadaje obrażenia od Gniewu równe (12 + 3x(pełny rezonans Gniewu))% końcowych obrażeń przełamania.  
+Licznik Drżenia -1  
+Moneta 1: [Po ataku] Zyskuje na następną turę: Spętanie 3, Wzrost Mocy Uderzenia 1.
 
 #### Pasywka: Spętany gniew
 
-Moc Bazowa lewej Umiejętności Panelu Sterowania tej jednostki -1, Moc Monety +2  
-Początek tury: przy Szybkości 4- zyskuje 1 zwiększenia Mocy Uderzenia
+Umiejętność skrajnie z lewej na panelu: moc bazowa -1, moc monety +2  
+Na początku tury przy szybkości 4 lub mniej zyskuje: Wzrost Mocy Uderzenia 1.
 
 ### Elektryczny Wrzask
 TETH · Śniąca Elektryczna Owca · Season 4: Clear All Cathy
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -330,23 +330,23 @@ TETH · Śniąca Elektryczna Owca · Season 4: Clear All Cathy
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Penetrate |         22 |         +4 |      1 |           +0 |    2 |
 
-*Od ulepszenia 1:* [Przed Atakiem] zyskuje +8 Licznika [Ładunek]  
-[Koniec Ataku] nakłada +8 Licznika [Ładunek] na 1 innego sojusznika z najniższym Licznikiem [Ładunek]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+*Od ulepszenia 1:* [Przed atakiem] Licznik [Ładunek] na sobie +8  
+[Po ataku] 1 sojusznik z najniższym licznikiem [Ładunek] (bez tej jednostki): licznik [Ładunek] +8  
+- Liczba celów rośnie o (najwyższy rezonans Zazdrości - 2) (maks. 3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
-*Od ulepszenia 3:* [Przed Atakiem] zyskuje +8 Licznika [Ładunek]  
-[Koniec Ataku] nakłada +8 Licznika [Ładunek] na 1 innego sojusznika z najniższym Licznikiem [Ładunek]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 4)  
-- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+*Od ulepszenia 3:* [Przed atakiem] Licznik [Ładunek] na sobie +8  
+[Po ataku] 1 sojusznik z najniższym licznikiem [Ładunek] (bez tej jednostki): licznik [Ładunek] +8  
+- Liczba celów rośnie o (najwyższy rezonans Zazdrości - 2) (maks. 4)  
+- Przy najwyższym rezonansie Zazdrości 4+ ta jednostka i te cele otrzymują: [Wzrost Obrażeń od Zazdrości] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
-*Od ulepszenia 4:* [Przed Atakiem] zyskuje +12 Licznika [Ładunek]  
-[Koniec Ataku] nakłada +8 Licznika [Ładunek] na 1 innego sojusznika z najniższym Licznikiem [Ładunek]  
-- liczba objętych sojuszników rośnie o (Absolutnego Rezonansu Zazdrości - 2) (maks. 5)  
-- przy Absolutnym Rezonansie Zazdrości 4+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
-- przy Absolutnym Rezonansie Zazdrości 6+ nakłada 1 [Wzrost Obrażeń Zazdrości] na tę jednostkę i objętych sojuszników  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+*Od ulepszenia 4:* [Przed atakiem] Licznik [Ładunek] na sobie +12  
+[Po ataku] 1 sojusznik z najniższym licznikiem [Ładunek] (bez tej jednostki): licznik [Ładunek] +8  
+- Liczba celów rośnie o (najwyższy rezonans Zazdrości - 2) (maks. 5)  
+- Przy najwyższym rezonansie Zazdrości 4+ ta jednostka i te cele otrzymują: [Wzrost Obrażeń od Zazdrości] 1  
+- Przy najwyższym rezonansie Zazdrości 6+ ta jednostka i te cele otrzymują: [Wzrost Obrażeń od Zazdrości] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
 #### Erozja: Elektryczny Wrzask
 
@@ -354,37 +354,37 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | Penetrate |         28 |        −12 |      1 |           +3 |    2 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 2)  
-[Przed Atakiem] przy 10+ Licznika [Ładunek] zużywa do 20 Licznika [Ładunek], zadając +2% obrażeń za każdy 1 zużyty Licznik [Ładunek] (maks. 40%)  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans Zazdrości - 2) (maks. 2)  
+[Przed atakiem] Jeśli licznik [Ładunek] na sobie wynosi co najmniej 10, zużywa do 20 pkt licznika [Ładunek]; za każdy zużyty punkt [Ładunek] obrażenia +2% (maks. 40%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Paraliż] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
-[Przed Atakiem] przy 10+ Licznika [Ładunek] zużywa do 20 Licznika [Ładunek], zadając +2,5% obrażeń za każdy 1 zużyty Licznik [Ładunek] (maks. 50%)  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+[Przed atakiem] Waga ataku + (najwyższy rezonans Zazdrości - 2) (maks. 3)  
+[Przed atakiem] Przy liczniku [Ładunek] 10+ zużywa do 20 [Ładunek] (licznik); za każdy zużyty pkt [Ładunek] obrażenia +2,5% (maks. 50%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Paraliż] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-[Przed Atakiem] zyskuje Wagi Ataku równą (Absolutnego Rezonansu Zazdrości - 2) (maks. 3)  
-[Przed Atakiem] przy 10+ Licznika [Ładunek] efekty nakładane przy trafieniu są nakładane dwukrotnie  
-[Przed Atakiem] przy 10+ Licznika [Ładunek] zużywa do 20 Licznika [Ładunek], zadając +3% obrażeń za każdy 1 zużyty Licznik [Ładunek] (maks. 60%)  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]  
-Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
+[Przed atakiem] Waga ataku + (najwyższy rezonans Zazdrości - 2) (maks. 3)  
+[Przed atakiem] Przy liczniku Ładunku 10+ efekty z trafień nakładają się 2 razy  
+[Przed atakiem] Przy liczniku [Ładunek] 10+ zużywa do 20 [Ładunek] (licznik); za każdy zużyty punkt [Ładunek] obrażenia +3% (maks. 60%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Paraliż] 1  
+Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
 #### Pasywka: Przeciążone kable
 
-Początek walki: przy Rezonansie 4+ zyskuje 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony].  
-jeżeli ten Rezonans był Rezonansem Zazdrości, nakłada powyższe efekty także na 2 sojuszników sąsiadujących z tą jednostką przy Panelu Sterowania
+Jeśli na początku walki aktywował się rezonans 4 lub wyższy, zyskuje: [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2.  
+Jeśli był to rezonans Zazdrości, efekt otrzymują też sojusznicy sąsiadujący na panelu sterowania
 
 ### Pragnienie-Mircalla
 WAW · Czterysta Róż · Season 5: Oblivion
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -398,39 +398,39 @@ WAW · Czterysta Róż · Season 5: Oblivion
 |          1 | Żądza  | Penetrate |          5 |         +3 |      4 |           +0 |    1 |
 |          3 | Żądza  | Penetrate |          5 |         +4 |      4 |           +0 |    1 |
 
-*Od ulepszenia 1:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +1 Licznika [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])
+*Od ulepszenia 1:* [Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)
 
-*Od ulepszenia 3:* przy 6+ [Krwawienie] celu Moc Monety +1  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] przy Absolutnym Rezonansie 4+ uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] przy Absolutnym Rezonansie 4+ uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +1 Licznika [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)
+*Od ulepszenia 3:* [Krwawienie] celu 6+: moc monety +1  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 1: [Przy trafieniu] Przy maks. rezonansie 4+ wywołuje [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Przy maks. rezonansie 4+ wywołuje [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +1)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu 1 + (najwyższy rezonans / 2) razy (maks. 3 razy; [Krwawienie] celu: licznik -1 za każde wywołanie)
 
-*Od ulepszenia 4:* Moc Monety +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 1: [Przy Trafieniu] przy Absolutnym Rezonansie 4+ uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] przy Absolutnym Rezonansie 4+ uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +2 Licznika [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)  
-Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
+*Od ulepszenia 4:* Moc monety +1 za każde 6 [Krwawienie] celu (maks. 2)  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 1: [Przy trafieniu] Przy maks. rezonansie 4+ wywołuje [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Przy maks. rezonansie 4+ wywołuje [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu 1 + (najwyższy rezonans / 2) razy (maks. 3 razy; [Krwawienie] celu: licznik -1 za każde wywołanie)  
+Moneta 4: [Po zabiciu wroga] Obrażenia przekraczające pozostałe HP wroga rozkładają się na wszystkich wrogów jako stałe obrażenia (min. 1)
 
 #### Erozja: Pragnienie - Mircalla
 
@@ -439,59 +439,59 @@ Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP w
 |          1 | Żądza  | Penetrate |          6 |         +3 |      4 |           +3 |    1 |
 |          3 | Żądza  | Penetrate |          6 |         +4 |      4 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-[Przy Użyciu] zużywa 10% Maks. HP tej jednostki, zadając wszystkim wrogom i sojusznikom obrażenia równe (zużyte HP / 2)  
-- przy HP niższym niż 50% Maks. HP zamiast tego nakłada na wszystkich sojuszników 5 [Krwawienie] i uruchamia je 1 raz (cel traci 1 Licznik [Krwawienie]); leczy HP równe obrażeniom [Krwawienie] zadanym sojusznikom  
-Moneta 1: [Przy Trafieniu] nakłada 2 [Krwawienie] na tę jednostkę i cel  
-Moneta 2: [Przy Trafieniu] nakłada 2 [Krwawienie] na tę jednostkę i cel  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +1 Licznika [Klin Róży]  
-Moneta 3: - jeżeli cel nie miał [Klin Róży], nakłada dodatkowo 4 Mocy [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia 1x [Krwawienie] celu (cel traci 1 Licznik [Krwawienie])
+[Przy użyciu] Zużywa 10% maks. HP; wszyscy wrogowie i sojusznicy otrzymują obrażenia równe (zużyte HP / 2)  
+- Jeśli obecne HP na sobie wynosi mniej niż 50% maks. HP, zamiast tego nakłada na wszystkich sojuszników: [Krwawienie] 5 i wywołuje ten efekt 1 raz ([Krwawienie] celu: licznik -1). Odzyskuje HP równe obrażeniom od efektu [Krwawienie] otrzymanym przez sojuszników  
+Moneta 1: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 2  
+Moneta 2: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 2  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +1)  
+Moneta 3: - Jeśli cel nie miał efektu [Różany Klin]: [Różany Klin] (moc dodatkowo +4)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu (1 raz) ([Krwawienie] celu: licznik -1)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-przy sumie 6+ ([Krwawienie] na tej jednostce + [Krwawienie] na celu) Moc Monety +1  
-[Przy Użyciu] zużywa 10% Maks. HP tej jednostki, zadając wszystkim wrogom i sojusznikom obrażenia równe (zużyte HP / 2)  
-- przy HP niższym niż 50% Maks. HP zamiast tego nakłada na wszystkich sojuszników 5 [Krwawienie] i uruchamia je 1 raz (cel traci 1 Licznik [Krwawienie]); leczy HP równe obrażeniom [Krwawienie] zadanym sojusznikom  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] na tę jednostkę i cel  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Krwawienie] na tę jednostkę i cel  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +1 Licznika [Klin Róży]  
-Moneta 3: - jeżeli cel nie miał [Klin Róży], nakłada dodatkowo 4 Mocy [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)
+Jeśli suma efektów [Krwawienie] na sobie i celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zużywa 10% maks. HP; wszyscy wrogowie i sojusznicy otrzymują obrażenia równe (zużyte HP / 2)  
+- Jeśli obecne HP na sobie wynosi mniej niż 50% maks. HP, zamiast tego nakłada na wszystkich sojuszników: [Krwawienie] 5 i wywołuje ten efekt 1 raz ([Krwawienie] celu: licznik -1). Odzyskuje HP równe obrażeniom od efektu [Krwawienie] otrzymanym przez sojuszników  
+Moneta 1: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 3  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +1)  
+Moneta 3: - Jeśli cel nie miał efektu [Różany Klin]: [Różany Klin] (moc dodatkowo +4)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu 1 + (najwyższy rezonans / 2) razy (maks. 3 razy, [Krwawienie] celu: licznik -1 za każde wywołanie)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moc Monety +1 za każde 6 ([Krwawienie] na tej jednostce + [Krwawienie] na celu) (maks. 3)  
-[Przy Użyciu] zużywa 10% Maks. HP tej jednostki, zadając wszystkim wrogom i sojusznikom obrażenia równe (zużyte HP / 2)  
-- przy HP niższym niż 50% Maks. HP zamiast tego nakłada na wszystkich sojuszników 5 [Krwawienie] i uruchamia je 1 raz (cel traci 1 Licznik [Krwawienie]); leczy HP równe obrażeniom [Krwawienie] zadanym sojusznikom  
-Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] na tę jednostkę i cel  
-Moneta 1: [Przy Trafieniu] uruchamia 1x [Krwawienie] na tej jednostce i celu (obaj tracą 1 Licznik [Krwawienie])  
-Moneta 2: [Przy Trafieniu] nakłada 3 [Krwawienie] na tę jednostkę i cel  
-Moneta 2: [Przy Trafieniu] uruchamia 1x [Krwawienie] na tej jednostce i celu (obaj tracą 1 Licznik [Krwawienie])  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie po Wygranym Starciu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: [Przy Trafieniu] nakłada +2 Licznika [Klin Róży]  
-Moneta 3: - jeżeli cel nie miał [Klin Róży], nakłada dodatkowo 4 Mocy [Klin Róży]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absolutny Rezonans / 2) razy. (maks. 3 razy, cel traci Liczniki [Krwawienie] równe liczbie uruchomień)  
-Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
+Moc monety +1 za każde 6 pkt sumy efektów [Krwawienie] na sobie i celu (maks. 3)  
+[Przy użyciu] Zużywa 10% maks. HP; wszyscy wrogowie i sojusznicy otrzymują obrażenia równe (zużyte HP / 2)  
+- Jeśli obecne HP na sobie wynosi mniej niż 50% maks. HP, zamiast tego nakłada na wszystkich sojuszników: [Krwawienie] 5 i wywołuje ten efekt 1 raz ([Krwawienie] celu: licznik -1). Odzyskuje HP równe obrażeniom od efektu [Krwawienie] otrzymanym przez sojuszników  
+Moneta 1: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 3  
+Moneta 1: [Przy trafieniu] Wywołuje efekt [Krwawienie] na sobie i celu (1 raz) ([Krwawienie]: licznik -1)  
+Moneta 2: [Przy trafieniu] Nakłada na siebie i cel: [Krwawienie] 3  
+Moneta 2: [Przy trafieniu] Wywołuje efekt [Krwawienie] na sobie i celu (1 raz) ([Krwawienie]: licznik -1)  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Trafienie po wygranym starciu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Różany Klin] (licznik +2)  
+Moneta 3: - Jeśli cel nie miał efektu [Różany Klin]: [Różany Klin] (moc dodatkowo +4)  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu 1 + (najwyższy rezonans / 2) razy (maks. 3 razy, [Krwawienie] celu: licznik -1 za każde wywołanie)  
+Moneta 4: [Po zabiciu wroga] Obrażenia przekraczające pozostałe HP wroga rozkładają się na wszystkich wrogów jako stałe obrażenia (min. 1)
 
 #### Pasywka: Okrutna uczta
 
-przy zadawaniu lub otrzymywaniu obrażeń [Krwawienie] leczy HP równe obrażeniom [Krwawienie] (maks. 10 na turę)  
-- przy uruchomieniu efektu Umiejętności/Monety nakładającej [Krwawienie], jeżeli cel ma [Klin Róży], nakłada na cel 1 [Krwawienie] (2 razy na turę)
+Po zadaniu lub otrzymaniu obrażeń od efektu [Krwawienie] odzyskuje HP równe obrażeniom od efektu [Krwawienie] (maks. 10 na turę)  
+- Gdy aktywuje się umiejętność lub efekt monety nakładający [Krwawienie], a cel ma efekt [Różany Klin], nakłada na cel: [Krwawienie] 1. (2 razy na turę)
 
 ### Przeszłość na Przemiał
 WAW · Parowa Maszyna Transportowa · Season 6: Zàng Huā Yín [Czas Zabijania Czasu]
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -506,44 +506,44 @@ WAW · Parowa Maszyna Transportowa · Season 6: Zàng Huā Yín [Czas Zabijania 
 |          3 | Lenistwo | Hit |          4 |         +3 |      4 |           +2 |    6 |
 |          4 | Lenistwo | Hit |          4 |         +4 |      4 |           +2 |    6 |
 
-*Od ulepszenia 1:* [Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] przy Rezonansie Nieczułości o nieparzystej wartości w nieparzystych turach albo o parzystej wartości w parzystych turach odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości / 2) Licznika [Drżenie] (maks. 3)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 2: [Przy Trafieniu] Nakłada 4 [Drżenie]  
-Moneta 3: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 [Drżenie] głównego celu (maks. 50%)  
-Moneta 4: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+*Od ulepszenia 1:* [Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Jeśli w nieparzystej turze (rezonans Lenistwa) jest nieparzysty lub w parzystej parzysty, odzyskuje 10 pkt Poczytalności  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa / 2)) (maks. 3)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 3: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy punkt efektu [Drżenie] głównego celu (maks. 50%)  
+Moneta 4: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy punkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-*Od ulepszenia 3:* [Przed Atakiem] przy 30+ ([Drżenie] + Licznik [Drżenie]) głównego celu Waga Ataku +1  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] przy Rezonansie Nieczułości o nieparzystej wartości w nieparzystych turach albo o parzystej wartości w parzystych turach odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości / 2) Licznika [Drżenie] (maks. 3)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Drżenie]  
-Moneta 3: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 [Drżenie] głównego celu (maks. 50%)  
-Moneta 4: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+*Od ulepszenia 3:* [Przed atakiem] Jeśli (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu wynosi co najmniej 30: waga ataku +1  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Jeśli w nieparzystej turze (rezonans Lenistwa) jest nieparzysty lub w parzystej parzysty, odzyskuje 10 pkt Poczytalności  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa / 2)) (maks. 3)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 3: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy pkt [Drżenie] głównego celu (maks. 50%)  
+Moneta 4: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy pkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-*Od ulepszenia 4:* [Przed Atakiem] przy 30+ ([Drżenie] + Licznik [Drżenie]) głównego celu Waga Ataku +1  
-- przy 100+ zamiast tego Waga Ataku +3  
-[Przed Atakiem] za każde 2 Absolutnego Rezonansu nakłada 1 [Drżenie] na wszystkie cele ataku tej jednostki (maks. 3)  
-[Koniec Ataku] przez 3 tury traci 10 SP na koniec tury  
-[Koniec Ataku] leczy HP równe ([Zakumulowana Przeszłość] x 2)% Maks. HP tej jednostki  
-[Koniec Ataku] przy Rezonansie Nieczułości o nieparzystej wartości w nieparzystych turach albo o parzystej wartości w parzystych turach odzyskuje 10 SP  
-Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości / 2) Licznika [Drżenie] (maks. 3)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 2: [Przy Trafieniu] nakłada 4 [Drżenie]  
-Moneta 3: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 [Drżenie] głównego celu (maks. 50%)  
-Moneta 4: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 50%+, uruchamia [Wybuch Drżenia] 1 raz.  
-Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+*Od ulepszenia 4:* [Przed atakiem] Jeśli (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu wynosi co najmniej 30: waga ataku +1  
+- Przy co najmniej 100: zamiast tego waga ataku +3  
+[Przed atakiem] Za każde 2 pkt najwyższego rezonansu nakłada na wszystkie atakowane cele Drżenie 1 (maks. 3)  
+[Po ataku] Przez 3 tury na koniec tury Poczytalność -10  
+[Po ataku] Odzyskuje HP równe ([Nagromadzona Przeszłość] x 2)% maks. HP  
+[Po ataku] Jeśli w nieparzystej turze (rezonans Lenistwa) jest nieparzysty lub w parzystej parzysty, odzyskuje 10 pkt Poczytalności  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa / 2)) (maks. 3)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 3: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy pkt [Drżenie] głównego celu (maks. 50%)  
+Moneta 4: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy pkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 4: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 50%, wywołuje: [Wybuch Drżenia] (1 raz).  
+Moneta 4: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
 #### Erozja: Przeszłość na Przemiał
 
@@ -553,58 +553,58 @@ Moneta 4: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obra�
 |          3 | Lenistwo | Hit |         30 |        −12 |      1 |           +4 |    7 |
 |          4 | Lenistwo | Hit |         30 |        −10 |      1 |           +4 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-zadaje +10% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-- jeżeli Absolutny Rezonans był Rezonansem Nieczułości, zamiast tego zadaje +20% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-[Przed Atakiem] przy Rezonansie Nieczułości o parzystej wartości w nieparzystych turach albo o nieparzystej wartości w parzystych turach zadaje +12% obrażeń  
-Moneta 1: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Drżenie] i +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości) Licznika [Drżenie] (maks. 6)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2  
-Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+Obrażenia +10% za każdy punkt najwyższego rezonansu (maks. 100%)  
+- Jeśli to rezonans Lenistwa: zamiast tego obrażenia +20% (maks. 100%)  
+[Przed atakiem] Jeśli w nieparzystej turze (rezonans Lenistwa) jest parzysty lub w parzystej nieparzysty: obrażenia +12%  
+Moneta 1: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy punkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5, [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa)) (maks. 6)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2  
+Moneta 1: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-zadaje +10% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-- jeżeli Absolutny Rezonans był Rezonansem Nieczułości, zamiast tego zadaje +20% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-[Przed Atakiem] przy 30+ ([Drżenie] + Licznik [Drżenie]) głównego celu Waga Ataku +2  
-[Przed Atakiem] przy Rezonansie Nieczułości o parzystej wartości w nieparzystych turach albo o nieparzystej wartości w parzystych turach zadaje +12% obrażeń  
-Moneta 1: [Początek Monety] ta Moneta zadaje +1% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Drżenie] i +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości) Licznika [Drżenie] (maks. 6)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2  
-Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+Obrażenia +10% za każdy punkt najwyższego rezonansu (maks. 100%)  
+- Jeśli to rezonans Lenistwa: zamiast tego obrażenia +20% (maks. 100%)  
+[Przed atakiem] Jeśli (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu wynosi co najmniej 30: waga ataku +2  
+[Przed atakiem] Jeśli w nieparzystej turze (rezonans Lenistwa) jest parzysty lub w parzystej nieparzysty: obrażenia +12%  
+Moneta 1: [Przy rzucie monetą] Obrażenia tej monety +1% za każdy pkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5, [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa)) (maks. 6)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2  
+Moneta 1: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-zadaje +10% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-- jeżeli Absolutny Rezonans był Rezonansem Nieczułości, zamiast tego zadaje +20% obrażeń za każde Absolutnego Rezonansu (maks. 100%)  
-[Przed Atakiem] przy 30+ ([Drżenie] + Licznik [Drżenie]) głównego celu Waga Ataku +2  
-[Przed Atakiem] przy Rezonansie Nieczułości o parzystej wartości w nieparzystych turach albo o nieparzystej wartości w parzystych turach zadaje +12% obrażeń  
-[Koniec Ataku] leczy HP równe ([Zakumulowana Przeszłość] x 3)% Maks. HP tej jednostki  
-Moneta 1: [Początek Monety] ta Moneta zadaje +2% obrażeń za każde 1 ([Drżenie] + Licznik [Drżenie]) głównego celu (maks. 100%)  
-Moneta 1: [Przy Trafieniu] nakłada 5 [Drżenie] i +2 Licznika [Drżenie]  
-Moneta 1: [Przy Trafieniu] nakłada +(Rezonans Nieczułości) Licznika [Drżenie] (maks. 6)  
-Moneta 1: [Przy Trafieniu] na głównym celu uruchamia [Splątanie Amplitudy] odpowiadający aktualnemu typowi [Drżenie] celu  
-Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2  
-Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
+Obrażenia +10% za każdy punkt najwyższego rezonansu (maks. 100%)  
+- Jeśli to rezonans Lenistwa: zamiast tego obrażenia +20% (maks. 100%)  
+[Przed atakiem] Jeśli (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu wynosi co najmniej 30: waga ataku +2  
+[Przed atakiem] Jeśli w nieparzystej turze (rezonans Lenistwa) jest parzysty lub w parzystej nieparzysty: obrażenia +12%  
+[Po ataku] Odzyskuje HP równe ([Nagromadzona Przeszłość] x 3)% maks. HP  
+Moneta 1: [Przy rzucie monetą] Obrażenia tej monety +2% za każdy punkt (moc efektu [Drżenie] + licznik efektu [Drżenie]) głównego celu (maks. 100%)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 5, [Drżenie] (licznik +2)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +(rezonans Lenistwa)) (maks. 6)  
+Moneta 1: [Przy trafieniu] Wobec głównego celu wywołuje: [Splątanie Amplitud] (z jego obecnym efektem [Drżenie])  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2  
+Moneta 1: [Przy trafieniu] Jeśli efekty tej monety zwiększyły obrażenia o co najmniej 100%, wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
 #### Pasywka: Metronom
 
-Początek tury: w nieparzystych turach zyskuje 1 [Wzrost Obrażeń], w parzystych turach 1 [Ochrona]  
-- nie kumuluje się z Prezentem E.G.O Metronom. (jeżeli ten Prezent jest w stanie wzmocnionym, najpierw odejmowane są jego wartości)  
-- nie wpływa na instancje tego efektu nakładane na innych sojuszników  
+Na początku tury zyskuje: w nieparzystej turze [Wzrost Obrażeń] 1, w parzystej [Ochrona] 1  
+- Nie kumuluje się z E.G.O Giftem Metronom. (Jeśli ten Dar jest ulepszony, najpierw odejmuje się wartość tego efektu)  
+- Nie wpływa na efekty nadawane innym sojusznikom  
   
-przy użyciu Umiejętności E.G.O zyskuje 1 [Zakumulowana Przeszłość] następnej tury (1 raz na Encounter)  
-- po tym zyskuje 1 [Zakumulowana Przeszłość] przy każdym kolejnym zakończeniu tury
+Po użyciu umiejętności E.G.O zyskuje na następną turę: [Nagromadzona Przeszłość] 1 (1 raz na walkę)  
+- Potem na koniec każdej tury zyskuje: [Nagromadzona Przeszłość] 1
 
 ### Ostrze Spowite Cieniem
 HE · Geseundae · Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -619,41 +619,41 @@ HE · Geseundae · Season 7: Kumo no ito · oti on akA [Pamięć Doświadczeń]
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Slash |         12 |         +4 |      2 |           +3 |    1 |
 
-*Od ulepszenia 1:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
-Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 4, maks. 12%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +60% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +120% obrażeń głównemu celowi  
-[Przed Atakiem] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Oddech]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+*Od ulepszenia 1:* Przy pierwszym użyciu w walce zużycie Poczytalności -15  
+- U Przywódcy Rodu Ostrza Meursaulta potrzebne zasoby E.G.O: Gniew -1, Pycha -1, Zazdrość -1  
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +1, obrażenia +6% (maks. odpowiednio 4 i 12%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +60%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +120%  
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] (3 + najwyższy rezonans) sojuszników pierwszych w kolejności składu: licznik [Oddech] +4  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-*Od ulepszenia 3:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
-Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 6, maks. 24%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +80% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +160% obrażeń głównemu celowi  
-[Przed Atakiem] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Oddech]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+*Od ulepszenia 3:* Przy pierwszym użyciu w walce zużycie Poczytalności -15  
+- U Przywódcy Rodu Ostrza Meursaulta potrzebne zasoby E.G.O: Gniew -1, Pycha -1, Zazdrość -1  
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +1, obrażenia +6% (maks. odpowiednio 6 i 24%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +80%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +160%  
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] (3 + najwyższy rezonans) sojuszników pierwszych w kolejności składu: licznik [Oddech] +4  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-*Od ulepszenia 4:* pierwsze użycie w walce zużywa 15 mniej SP  
-- jeżeli to Przywódca Rodu Ostrza Meursault, wymaga odpowiednio o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości  
-Moc Walce +1 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 8, maks. 30%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +100% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje zamiast tego +200% obrażeń głównemu celowi  
-[Przed Atakiem] zyskuje (Absolutny Rezonans / 2) Wagi Ataku (maks. 2, zaokrąglone w dół)  
-[Przed Atakiem] (3 + Absolutny Rezonans) sojuszników z najwcześniejszą kolejnością depozyzu zyskuje +4 Licznika [Oddech]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Przy Trafieniu] Nakłada 4 [Krwawienie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+*Od ulepszenia 4:* Przy pierwszym użyciu w walce zużycie Poczytalności -15  
+- U Przywódcy Rodu Ostrza Meursaulta potrzebne zasoby E.G.O: Gniew -1, Pycha -1, Zazdrość -1  
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +1, obrażenia +6% (maks. odpowiednio 8 i 30%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +100%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +200%  
+[Przed atakiem] Waga ataku rośnie o (najwyższy rezonans / 2) (maks. 2, z zaokrągleniem w dół)  
+[Przed atakiem] (3 + najwyższy rezonans) sojuszników pierwszych w kolejności składu: licznik [Oddech] +4  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 4  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
 #### Erozja: Ostrze Spowite Cieniem
 
@@ -661,95 +661,95 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Pycha  | Slash |         13 |         −2 |      4 |           +4 |    3 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walce +2 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 8, maks. 12%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +60% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje 120% obrażeń głównemu celowi  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)  
-[Przed Atakiem] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Oddech], 1 [Wzrost Obrażeń Cięcia] i 1 [Wrażliwość na Cięcie]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +2, obrażenia +6% (maks. odpowiednio 8 i 12%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +60%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +120%  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -8)  
+[Przed atakiem] Wszyscy wrogowie i sojusznicy zyskują: [Oddech] (licznik +4), [Wzrost Obrażeń od Cięcia] 1, [Podatność na Cięcie] 1  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walce +2 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 12, maks. 24%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +80% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje +160% obrażeń głównemu celowi  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)  
-[Przed Atakiem] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Oddech], 1 [Wzrost Obrażeń Cięcia] i 1 [Wrażliwość na Cięcie]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +2, obrażenia +6% (maks. odpowiednio 12 i 24%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +80%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +160%  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -8)  
+[Przed atakiem] Wszyscy wrogowie i sojusznicy zyskują: [Oddech] (licznik +4), [Wzrost Obrażeń od Cięcia] 1, [Podatność na Cięcie] 1  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-Moc Walce +2 i zadaje +6% obrażeń za każde 4 [Oddech] na tej jednostce (odpowiednio maks. 16, maks. 30%)  
-jeżeli ta jednostka zyskała [Trunek Pamięci] w tej walce, zadaje +100% obrażeń głównemu celowi  
-- Przywódca Rodu Ostrza Meursault zadaje +200% obrażeń głównemu celowi  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -8)  
-[Przed Atakiem] wszyscy wrogowie i sojusznicy zyskują +4 Licznika [Oddech], 1 [Wzrost Obrażeń Cięcia] i 1 [Wrażliwość na Cięcie]  
-[Koniec Ataku] 4 innych sojuszników Tożsamości Rodu Ostrza z najniższym SP odzyskuje 10 SP  
-[Koniec Ataku] zyskuje 4 [Trunek Pamięci] następnej tury  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 3: [Moneta Niezniszczalna]  
-Moneta 3: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Końcowa +2 (1 raz na Monetę)  
-Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 4: [Moneta Niezniszczalna]  
-Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
+Za każde 4 pkt efektu [Oddech] na sobie: siła starcia +2, obrażenia +6% (maks. odpowiednio 16 i 30%)  
+Jeśli w tej walce zyskano [Toast za Poległych]: obrażenia zadawane głównemu celowi +100%  
+- U Przywódcy Rodu Ostrza Meursaulta zamiast tego obrażenia +200%  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -8)  
+[Przed atakiem] Wszyscy wrogowie i sojusznicy zyskują: [Oddech] (licznik +4), [Wzrost Obrażeń od Cięcia] 1, [Podatność na Cięcie] 1  
+[Po ataku] 4 sojusznicze Tożsamości Rodu Ostrza z najniższą Poczytalnością (bez tej jednostki) odzyskują po 10 pkt Poczytalności  
+[Po ataku] Zyskuje na następną turę: [Toast za Poległych] 4  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 3: [Niezniszczalna Moneta]  
+Moneta 3: [Przy trafieniu krytycznym] Moc końcowa ostatniej monety +2 (1 raz na monetę)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 4: [Niezniszczalna Moneta]  
+Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
 #### Pasywka: Krople trunku na sztychu
 
-[Efekt Stały - Wyłącznie dla Przywódcy Rodu Ostrza Meursaulta]  
+[Efekt stały: tylko Przywódca Rodu Ostrza Meursault]  
   
-przy trafieniu Podstawową Umiejętnością Ataku nakłada 2 [Krwawienie] na cel (1 raz na Umiejętność)  
+Przy trafieniu bazową umiejętnością nakłada na cel: [Krwawienie] 2 (1 raz na umiejętność)  
   
-ta Tożsamość liczy się jako Tożsamość nakładająca [Krwawienie] i [Oddech]  
-- przez ten efekt Podstawowe Umiejętności tej jednostki liczą się jako Umiejętności nakładające [Krwawienie] i [Oddech]  
+Ta Tożsamość liczy się jako nakładająca [Krwawienie], [Oddech]  
+- Przez to bazowe umiejętności liczą się jako nakładające [Krwawienie] i [Oddech]  
   
-[Efekt Użycia]  
+[Efekt użycia]  
   
-przy pokonaniu sojusznika zyskuje 1 [Trunek Pamięci] następnej tury  
-- jeżeli pokonany sojusznik należy do Rodu Ostrza, zamiast tego zyskuje 2 [Trunek Pamięci]  
+Gdy zginie sojusznik, zyskuje na następną turę: [Toast za Poległych] 1  
+- Jeśli należał do Rodu Ostrza, zamiast tego zyskuje: [Toast za Poległych] 2  
   
-Początek tury: jeżeli ta jednostka ma [Trunek Pamięci], wchodzi w stan [Uraza]  
-- Przywódca Rodu Ostrza Meursault zyskuje przy tym dodatkowo [Pochwa przesiąknięta żalem]  
+Jeśli na początku tury ma efekt [Toast za Poległych], zyskuje stan: [Uraza]  
+- Przywódca Rodu Ostrza Meursault zyskuje dodatkowo: [Pochwa Pełna Żalu]  
   
-Początek tury: jeżeli ta jednostka nie ma [Trunek Pamięci], wygasają następujące efekty: [Uraza], [Narastająca uraza] i [Pochwa przesiąknięta żalem]  
+Jeśli na początku tury nie ma efektu [Toast za Poległych], znikają: [Uraza], [Narastająca Uraza], [Pochwa Pełna Żalu]  
   
-jeżeli ta jednostka ma [Trunek Pamięci] i otrzymuje obrażenia sprowadzające jej HP do 0, leczy HP równe (Licznik [Trunek Pamięci] x 25)% Maks. HP, po czym [Trunek Pamięci] wygasa (1 raz na walkę; ten efekt uruchamia się po Pasywach Tożsamości o podobnym działaniu)  
-- w stanie Przełamania dochodzi do siebie (poza wymuszonym Przełamaniem)
+Po otrzymaniu obrażeń zbijających HP do 0, gdy ma efekt [Toast za Poległych], odzyskuje HP równe (wartość [Toast za Poległych] x 25)% maks. HP, a [Toast za Poległych] znika (1 raz na walkę; pasywka Tożsamości ma pierwszeństwo)  
+- W stanie przełamania wychodzi z niego (nie dotyczy wymuszonego przełamania)
 
 ### Dziura
-WAW · Wydrążony Człowiek · Season 8: Punctum
+WAW · Przedziurawiony Człowiek · Season 8: Punctum
 
-*Wyłączny Sprzęt E.G.O Meursaulta*
+*E.G.O: Meursault*
 
 *Kwestie bojowe tej karty:*
 
@@ -768,80 +768,80 @@ WAW · Wydrążony Człowiek · Season 8: Punctum
 |          3 | Pycha  | Penetrate |         12 |         +1 |      2 |           +3 |    7 |
 |          4 | Pycha  | Penetrate |         12 |         +2 |      2 |           +3 |    7 |
 
-*Od ulepszenia 1:* jeżeli cel ginie podczas trwania Umiejętności, wybiera jako cel jednostkę ataku z najniższym HP (w walkach skupionych rozpatrywane per Część)  
+*Od ulepszenia 1:* Jeśli cel ataku zginie w trakcie umiejętności, na nowy cel wybiera się ten z najniższym HP (w skupionej walce liczy się część)  
   
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 5)  
-Moc Walce +2 za każde [Popielaty Pocisk] na tej jednostce  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 5)  
+Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie  
   
-[Przed Atakiem] zyskuje +3 Licznika [Oddech] i +5 Licznika [Ładunek]  
-[Przed Atakiem] zużywa (5 - posiadane [Popielaty Pocisk]) x 3 SP, zyskując [Popielaty Pocisk] do maksimum  
+[Przed atakiem] Licznik [Oddech] +3, licznik [Ładunek] +5  
+[Przed atakiem] Zużywa (5 - posiadany [Popielaty Nabój]) x 3 pkt Poczytalności i zyskuje [Popielaty Nabój] do maksimum  
   
-[Koniec Ataku] zyskuje 2 [Czarne Skrzydła]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ta Moneta trafia tylko główny cel  
-Moneta 1: zużywa 1 [Popielaty Pocisk]  
-Moneta 1: Zadaje +10% obrażeń przy trafieniu krytycznym  
-Moneta 1: jeżeli to pierwsza Moneta,  
-- zadaje +((Licznik [Ładunek] x 5)% obrażeń (maks. 100%)  
-- przy trafieniu krytycznym +(Siła [Oddech] x Licznik [Oddech])% obrażeń (maks. 100%)  
-- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Koniec Ataku Tej Monety] przy 1+ [Popielaty Pocisk] używa tej Monety ponownie (4 razy na Umiejętność)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: Zadaje +30% obrażeń przy trafieniu krytycznym  
-Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
+[Po ataku] Zyskuje: [Czarne Skrzydło] 2  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Zużywa: [Popielaty Nabój] 1  
+Moneta 1: Obrażenia krytyczne +10%  
+Moneta 1: Jeśli to pierwsza użyta moneta:  
+- Obrażenia +(licznik [Ładunek] na sobie x 5)% (maks. 100%)  
+- Obrażenia krytyczne +(moc x licznik [Oddech] na sobie)% (maks. 100%)  
+- Ta moneta: odporność celu na Przebicie = Podatność  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 1: [Po ataku tą monetą] Jeśli [Popielaty Nabój] wynosi co najmniej 1: ponów monetę (4 razy na umiejętność)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Obrażenia krytyczne +30%  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 3:* jeżeli cel ginie podczas trwania Umiejętności, wybiera jako cel jednostkę ataku z najniższym HP (w walkach skupionych rozpatrywane per Część)  
+*Od ulepszenia 3:* Jeśli cel ataku zginie w trakcie umiejętności, na nowy cel wybiera się ten z najniższym HP (w skupionej walce liczy się część)  
   
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 7)  
-Moc Walce +2 za każde [Popielaty Pocisk] na tej jednostce  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 7)  
+Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie  
   
-[Przed Atakiem] zyskuje +3 Licznika [Oddech] i +5 Licznika [Ładunek]  
-[Przed Atakiem] zużywa (5 - posiadane [Popielaty Pocisk]) x 3 SP, zyskując [Popielaty Pocisk] do maksimum  
+[Przed atakiem] Licznik [Oddech] +3, licznik [Ładunek] +5  
+[Przed atakiem] Zużywa (5 - posiadany [Popielaty Nabój]) x 3 pkt Poczytalności i zyskuje [Popielaty Nabój] do maksimum  
   
-[Koniec Ataku] zyskuje 2 [Czarne Skrzydła]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ta Moneta trafia tylko główny cel  
-Moneta 1: zużywa 1 [Popielaty Pocisk]  
-Moneta 1: zadaje +15% obrażeń krytycznych  
-Moneta 1: jeżeli to pierwsza Moneta,  
-- zadaje +((Licznik [Ładunek] x 5)% obrażeń (maks. 100%)  
-- przy trafieniu krytycznym +(Siła [Oddech] x Licznik [Oddech])% obrażeń (maks. 100%)  
-- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Monety +1  
-Moneta 1: [Koniec Ataku Tej Monety] przy 1+ [Popielaty Pocisk] używa tej Monety ponownie (4 razy na Umiejętność)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: Zadaje +50% obrażeń przy trafieniu krytycznym  
-Moneta 2: [Początek Monety] przy ataku na 1 cel zadaje +50% obrażeń (w walkach skupionych rozpatrywane na Rdzeniu)  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
+[Po ataku] Zyskuje: [Czarne Skrzydło] 2  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Zużywa: [Popielaty Nabój] 1  
+Moneta 1: Obrażenia krytyczne +15%  
+Moneta 1: Jeśli to pierwsza użyta moneta:  
+- Obrażenia +(licznik [Ładunek] na sobie x 5)% (maks. 100%)  
+- Obrażenia krytyczne +(moc x licznik [Oddech] na sobie)% (maks. 100%)  
+- Ta moneta: odporność celu na Przebicie = Podatność  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 1: [Przy trafieniu krytycznym] Moc ostatniej monety +1  
+Moneta 1: [Po ataku tą monetą] Jeśli [Popielaty Nabój] wynosi co najmniej 1: ponów monetę (4 razy na umiejętność)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Obrażenia krytyczne +50%  
+Moneta 2: [Przy rzucie monetą] Jeśli cel ataku jest tylko 1: obrażenia +50% (w skupionej walce: Korpus)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 4:* jeżeli cel ginie podczas trwania Umiejętności, wybiera jako cel jednostkę ataku z najniższym HP (w walkach skupionych rozpatrywane per Część)  
+*Od ulepszenia 4:* Jeśli cel ataku zginie w trakcie umiejętności, na nowy cel wybiera się ten z najniższym HP (w skupionej walce liczy się część)  
   
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 10)  
-Moc Walce +2 za każde [Popielaty Pocisk] na tej jednostce  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 10)  
+Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie  
   
-[Przed Atakiem] zyskuje +3 Licznika [Oddech] i +5 Licznika [Ładunek]  
-[Przed Atakiem] zużywa (5 - posiadane [Popielaty Pocisk]) x 3 SP, zyskując [Popielaty Pocisk] do maksimum  
+[Przed atakiem] Licznik [Oddech] +3, licznik [Ładunek] +5  
+[Przed atakiem] Zużywa (5 - posiadany [Popielaty Nabój]) x 3 pkt Poczytalności i zyskuje [Popielaty Nabój] do maksimum  
   
-[Koniec Ataku] zyskuje 2 [Czarne Skrzydła]  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: ta Moneta trafia tylko główny cel  
-Moneta 1: zużywa 1 [Popielaty Pocisk]  
-Moneta 1: zadaje +20% obrażeń krytycznych  
-Moneta 1: jeżeli to pierwsza Moneta,  
-- zadaje +((Licznik [Ładunek] x 5)% obrażeń (maks. 100%)  
-- przy trafieniu krytycznym +(Siła [Oddech] x Licznik [Oddech])% obrażeń (maks. 100%)  
-- tylko dla tej Monety zmienia Odporność celu na Przebicie na Kruchość  
-Moneta 1: [Przy Trafieniu] nakłada 1 [Wrażliwość na Przebicie] (1 raz na Umiejętność)  
-Moneta 1: [Przy Trafieniu] Nakłada 1 [Zatonięcie]  
-Moneta 1: [Trafienie Krytyczne] ostatnia Moneta zyskuje Moc Monety +1  
-Moneta 1: [Koniec Ataku Tej Monety] przy 1+ [Popielaty Pocisk] używa tej Monety ponownie (4 razy na Umiejętność)  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: zadaje +50% obrażeń krytycznych  
-Moneta 2: [Początek Monety] przy ataku na 1 cel zadaje +100% obrażeń (w walkach skupionych rozpatrywane na Rdzeniu)  
-Moneta 2: [Początek Monety] Moc Monety +1 za każde 4 Licznika [Ładunek] (maks. 5)  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
+[Po ataku] Zyskuje: [Czarne Skrzydło] 2  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Zużywa: [Popielaty Nabój] 1  
+Moneta 1: Obrażenia krytyczne +20%  
+Moneta 1: Jeśli to pierwsza użyta moneta:  
+- Obrażenia +(licznik [Ładunek] na sobie x 5)% (maks. 100%)  
+- Obrażenia krytyczne +(moc x licznik [Oddech] na sobie)% (maks. 100%)  
+- Ta moneta: odporność celu na Przebicie = Podatność  
+Moneta 1: [Przy trafieniu] Nakłada: [Podatność na Przebicie] 1 (1 raz na umiejętność)  
+Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
+Moneta 1: [Przy trafieniu krytycznym] Moc ostatniej monety +1  
+Moneta 1: [Po ataku tą monetą] Jeśli [Popielaty Nabój] wynosi co najmniej 1: ponów monetę (4 razy na umiejętność)  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Obrażenia krytyczne +50%  
+Moneta 2: [Przy rzucie monetą] Jeśli cel ataku jest tylko 1: obrażenia +100% (w skupionej walce liczy się Korpus)  
+Moneta 2: [Przy rzucie monetą] Moc monety +1 za każde 4 licznika efektu [Ładunek] na sobie (maks. 5)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
 #### Erozja: Dziura
 
@@ -850,103 +850,103 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
 |          1 | Pycha  | Penetrate |         14 |         −3 |      2 |           +5 |    7 |
 |          3 | Pycha  | Penetrate |         16 |         −2 |      2 |           +5 |    7 |
 
-*Od ulepszenia 1:* [Bez Rozróżnienia]  
+*Od ulepszenia 1:* [Na oślep]  
 Atakuje losowy cel  
-ta Umiejętność nie uruchamia Umiejętności Obrony (w tym Obron nadających się do Walec)  
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 5)  
-[Przed Atakiem] jeżeli ta jednostka nie ma [Popielaty Pocisk], zyskuje 1 [Popielaty Pocisk]  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -4)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Początek Monety] zyskuje 5 [Czarne Skrzydła]  
-Moneta 1: [Początek Monety] zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Początek Monety] zyskuje 5 [Oddech]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: rewers tej Monety wypada z prawdopodobieństwem (posiadane [Popielaty Pocisk] x 20)% niezależnie od SP tej jednostki  
-Moneta 2: [Awers]  
-- ta Moneta nie trafia  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 5 [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje +3 Licznika [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 2 [Popielaty Pocisk]  
-Moneta 2: - [Koniec Ataku Tej Monety] odzyskuje połowę zasobów E.G.O zużytych przez tę Umiejętność (zaokrąglone w dół)  
-Moneta 2: [Rewers]  
-- zadaje +((Licznik [Ładunek] tej jednostki) x 3)% obrażeń (maks. 60%)  
-Moneta 2: - zadaje +70% obrażeń krytycznych  
-Moneta 2: - [Przy Trafieniu] zadaje obrażenia Przebicia równe 10% końcowych obrażeń tej Monety  
-Moneta 2: - [Koniec Ataku Tej Monety] zużywa wszystkie [Popielaty Pocisk] tej jednostki  
-Moneta 2: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
+Nie aktywuje umiejętności obronnych (także tych zdolnych do starcia)  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 5)  
+[Przed atakiem] Jeśli nie ma na sobie efektu [Popielaty Nabój], zyskuje: [Popielaty Nabój] 1  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -4)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Czarne Skrzydło] 5  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Oddech] 5  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Szansa na reszkę tej monety wynosi, niezależnie od Poczytalności, (posiadany [Popielaty Nabój] x 20)%  
+Moneta 2: [Orzeł]  
+- Ta moneta nie trafia  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] 5  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] (licznik +3)  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Popielaty Nabój] 2  
+Moneta 2: - [Po ataku tą monetą] Odzyskuje połowę zasobów E.G.O zużytych na tę umiejętność (z zaokrągleniem w dół)  
+Moneta 2: [Reszka]  
+- Obrażenia +(licznik Ładunku na sobie x 3)% (maks. 60%)  
+Moneta 2: - Obrażenia krytyczne +70%  
+Moneta 2: - [Przy trafieniu] Obrażenia od Przebicia równe 10% końcowych obrażeń tej monety  
+Moneta 2: - [Po ataku tą monetą] Zużywa: [Popielaty Nabój] (całość)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 3:* [Bez Rozróżnienia]  
+*Od ulepszenia 3:* [Na oślep]  
 Atakuje losowy cel  
-ta Umiejętność nie uruchamia Umiejętności Obrony (w tym Obron nadających się do Walec)  
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 7)  
-[Przed Atakiem] jeżeli ta jednostka nie ma [Popielaty Pocisk], zyskuje 1 [Popielaty Pocisk]  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -4)  
+Nie aktywuje umiejętności obronnych (także tych zdolnych do starcia)  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 7)  
   
-[Przed Atakiem] przy ataku na 1 cel zadaje +100% obrażeń (w walkach skupionych rozpatrywane na Rdzeniu)  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Początek Monety] zyskuje 5 [Czarne Skrzydła]  
-Moneta 1: [Początek Monety] zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Początek Monety] zyskuje 5 [Oddech]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: rewers tej Monety wypada z prawdopodobieństwem (posiadane [Popielaty Pocisk] x 20)% niezależnie od SP tej jednostki  
-Moneta 2: [Awers]  
-- ta Moneta nie trafia  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 5 [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje +3 Licznika [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 2 [Popielaty Pocisk]  
-Moneta 2: - [Koniec Ataku Tej Monety] odzyskuje połowę zasobów E.G.O zużytych przez tę Umiejętność (zaokrąglone w dół)  
-Moneta 2: [Rewers]  
-- zadaje +((Licznik [Ładunek] tej jednostki) x 4)% obrażeń (maks. 80%)  
-Moneta 2: zadaje +100% obrażeń krytycznych  
-Moneta 2: - [Przy Trafieniu] zadaje obrażenia Przebicia równe 15% końcowych obrażeń tej Monety  
-Moneta 2: - [Koniec Ataku Tej Monety] zużywa wszystkie [Popielaty Pocisk] tej jednostki  
-Moneta 2: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
+[Przed atakiem] Jeśli cel ataku jest tylko 1: obrażenia +100% (w skupionej walce liczy się Korpus)  
+[Przed atakiem] Jeśli nie ma na sobie efektu [Popielaty Nabój], zyskuje: [Popielaty Nabój] 1  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -4)  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Czarne Skrzydło] 5  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Oddech] 5  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Szansa na reszkę tej monety wynosi, niezależnie od Poczytalności, (posiadany [Popielaty Nabój] x 20)%  
+Moneta 2: [Orzeł]  
+- Ta moneta nie trafia  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] 5  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] (licznik +3)  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Popielaty Nabój] 2  
+Moneta 2: - [Po ataku tą monetą] Odzyskuje połowę zasobów E.G.O zużytych na tę umiejętność (z zaokrągleniem w dół)  
+Moneta 2: [Reszka]  
+- Obrażenia +(licznik Ładunku na sobie x 4)% (maks. 80%)  
+Moneta 2: - Obrażenia krytyczne +100%  
+Moneta 2: - [Przy trafieniu] Obrażenia od Przebicia równe 15% końcowych obrażeń tej monety  
+Moneta 2: - [Po ataku tą monetą] Zużywa: [Popielaty Nabój] (całość)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-*Od ulepszenia 4:* [Bez Rozróżnienia]  
+*Od ulepszenia 4:* [Na oślep]  
 Atakuje losowy cel  
-ta Umiejętność nie uruchamia Umiejętności Obrony (w tym Obron nadających się do Walec)  
-Moc Walce +1 za każde 4 (Siła [Oddech] + Licznik [Ładunek]) na tej jednostce (maks. 10)  
-[Przed Atakiem] jeżeli ta jednostka nie ma [Popielaty Pocisk], zyskuje 1 [Popielaty Pocisk]  
-[Przed Atakiem] Moc Bazowa -2 za każdą zniszczoną Monetę (maks. -4)  
+Nie aktywuje umiejętności obronnych (także tych zdolnych do starcia)  
+Siła starcia +1 za każde 4 pkt (moc [Oddech] + licznik [Ładunek] na sobie) (maks. 10)  
   
-[Przed Atakiem] przy ataku na 1 cel zadaje +200% (w walkach skupionych rozpatrywane na Rdzeniu)  
-[Przed Atakiem] Moc Końcowa +(posiadane [Popielaty Pocisk])  
-[Przy Zabiciu] odzyskuje 5 SP  
-Moneta 1: [Moneta Niezniszczalna]  
-Moneta 1: [Początek Monety] zyskuje 5 [Czarne Skrzydła]  
-Moneta 1: [Początek Monety] zyskuje +5 Licznika [Ładunek]  
-Moneta 1: [Początek Monety] zyskuje 5 [Oddech]  
-Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
-Moneta 2: [Moneta Niezniszczalna]  
-Moneta 2: rewers tej Monety wypada z prawdopodobieństwem (posiadane [Popielaty Pocisk] x 20)% niezależnie od SP tej jednostki  
-Moneta 2: [Awers]  
-- ta Moneta nie trafia  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 5 [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje +3 Licznika [Oddech]  
-Moneta 2: - [Koniec Ataku Tej Monety] usuwa 1 losowy usuwalny negatywny efekt nałożony na tę jednostkę  
-Moneta 2: - [Koniec Ataku Tej Monety] zyskuje 2 [Popielaty Pocisk]  
-Moneta 2: - [Koniec Ataku Tej Monety] odzyskuje połowę zasobów E.G.O zużytych przez tę Umiejętność (zaokrąglone w dół)  
-Moneta 2: [Rewers]  
-- zadaje +((Licznik [Ładunek] tej jednostki) x 5)% obrażeń (maks. 100%)  
-Moneta 2: - zadaje +130% obrażeń krytycznych  
-Moneta 2: - [Przy Trafieniu] zadaje obrażenia Przebicia równe 20% końcowych obrażeń tej Monety  
-Moneta 2: - [Przy Zabiciu] leczy HP równe 5% Maks. HP tej jednostki  
-Moneta 2: - [Koniec Ataku Tej Monety] zużywa wszystkie [Popielaty Pocisk] tej jednostki  
-Moneta 2: [Przy Trafieniu] nakłada 5 [Zatonięcie]  
-Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] o 3
+[Przed atakiem] Jeśli cel ataku jest tylko 1: obrażenia +200% (w skupionej walce liczy się Korpus)  
+[Przed atakiem] Moc końcowa +(wartość [Popielaty Nabój] na sobie)  
+[Przed atakiem] Jeśli nie ma na sobie efektu [Popielaty Nabój], zyskuje: [Popielaty Nabój] 1  
+[Przed atakiem] Moc bazowa -2 za każdą zniszczoną monetę (maks. -4)  
+[Po zabiciu wroga] Odzyskuje 5 pkt Poczytalności  
+Moneta 1: [Niezniszczalna Moneta]  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Czarne Skrzydło] 5  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Ładunek] (licznik +5)  
+Moneta 1: [Przy rzucie monetą] Zyskuje: [Oddech] 5  
+Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1  
+Moneta 2: [Niezniszczalna Moneta]  
+Moneta 2: Szansa na reszkę tej monety wynosi, niezależnie od Poczytalności, (posiadany [Popielaty Nabój] x 20)%  
+Moneta 2: [Orzeł]  
+- Ta moneta nie trafia  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] 5  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Oddech] (licznik +3)  
+Moneta 2: - [Po ataku tą monetą] Usuwa 1 losowy, możliwy do usunięcia negatywny efekt nałożony na siebie  
+Moneta 2: - [Po ataku tą monetą] Zyskuje: [Popielaty Nabój] 2  
+Moneta 2: - [Po ataku tą monetą] Odzyskuje połowę zasobów E.G.O zużytych na tę umiejętność (z zaokrągleniem w dół)  
+Moneta 2: [Reszka]  
+- Obrażenia +(licznik Ładunku na sobie x 5)% (maks. 100%)  
+Moneta 2: - Obrażenia krytyczne +130%  
+Moneta 2: - [Przy trafieniu] Obrażenia od Przebicia równe 20% końcowych obrażeń tej monety  
+Moneta 2: - [Po zabiciu wroga] Odzyskuje HP równe 5% własnych maks. HP  
+Moneta 2: - [Po ataku tą monetą] Zużywa: [Popielaty Nabój] (całość)  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
+Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
 #### Pasywka: L'Hémorragie interne
 
-[Efekt Stały]  
-jeżeli ta jednostka ma 5 [Popielaty Pocisk], użycie Umiejętności E.G.O „Hollow” (zarówno Przebudzenia, jak i Erozji) nie zużywa zasobów E.G.O  
+[Efekt stały]  
+Jeśli [Popielaty Nabój] na sobie wynosi 5, umiejętności E.G.O ‘Dziura’ (przebudzenie, korozja) nie zużywają zasobów E.G.O  
   
-Początek tury: zyskuje 1 [Popielaty Pocisk]  
+Na początku tury zyskuje: [Popielaty Nabój] 1  
   
-[Efekt Użycia]  
-Początek tury: zyskuje 1 [Czarne Skrzydła]  
+[Efekt użycia]  
+Na początku tury zyskuje: [Czarne Skrzydło] 1  
   
-za każde skumulowane zużycie lub utratę 3 [Amunicja] odzyskuje 5 SP i zyskuje 1 [Wzrost Mocy] następnej tury (w tym unikalne [Amunicja]; rozpatrywane do maks. 9 [Amunicja] na turę)
+Za każde łącznie 3 zużyte lub utracone [Amunicja] odzyskuje 5 pkt Poczytalności i zyskuje na następną turę: [Wzrost Mocy] 1 (w tym specjalny [Amunicja]; liczy się maks. 9 [Amunicja] na turę)
 
-*Spojrzenie innego wbija się we mnie, wydrążając otwór, z którego wysypuje się mnóstwo. To wyładowanie zostaje obite w pocisk, który znów wierci w tobie otwór.*
+*Cudze spojrzenie wbija się we mnie, wybija dziurę i wylewa przez nią wszystko. To, co się wylało, staje się kulą, która leci z powrotem w ciebie i przebija cię na wylot.*

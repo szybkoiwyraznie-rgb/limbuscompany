@@ -1,14 +1,274 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nawinąć nić chirurgiczną na ucho igły.",
+      "kr_sha256": "0b2c29435bdd8509ffa1c7f189f26a9841aac3a7636ddcda2270ce072682208c",
+      "en_sha256": "c1b4d8e235cf32c62027f1c3fb97491199c7fe07312ebea7caa11c5828d66a56"
+    },
+    "dataList[id=10].content": {
+      "pl": "Inne zalecenia wykonałem bez zastrzeżeń: 62 obejrzane nagrania walk psów, 7 wizyt w zwierzyńcu podległym fowistom, 71 obejrzanych filmów dokumentalnych o drapieżnikach, 284 godziny życia razem z kandydatem na materiał. Nie przyniosło to wyraźnej poprawy ocen.",
+      "kr_sha256": "be124ac360c30cd1e84da0162025b430cc3e3850b9a5f105e4bbb10871fb10e2",
+      "en_sha256": "82e0d75b8878b4895e0deb891ca146ea84625165b6c56a754a50c1738d670f30"
+    },
+    "dataList[id=11].content": {
+      "pl": "Intencją tego zadania cząstkowego było poczuć dzikość i impulsywność, ale…",
+      "kr_sha256": "61e0d42488edb0940f419c31184ed9323b70eaee15f5f48ea8597e2301a216e5",
+      "en_sha256": "10c655c0909efe5cc749fb822344942267a7f42b7382bcea4d842e4a1e149970"
+    },
+    "dataList[id=12].content": {
+      "pl": "Instrukcja nie opisywała sposobu przeniesienia tego odczucia na dzieło, a ja nie znalazłem metody, którą dałoby się ująć ilościowo.",
+      "kr_sha256": "c7825b5e9de30a778a8ae9a33b7e9adbd731c6e347ae9d4613059d298a12aea3",
+      "en_sha256": "c55e62370c5ac67c954d6f9758f3f8a65d7b5ecc34714201279399654f90bfa0"
+    },
     "dataList[id=13].content": {
       "pl": "…Hm.",
       "kr_sha256": "b5b89112c81759fac65af960b3e347d9a7f449c6f1250c37291f666dda8da4ff",
       "en_sha256": "15629bffe719d71654e5edd29ff80b14205833f85bfd953a1ee2bebadda14f80"
     },
+    "dataList[id=14].content": {
+      "pl": "Uszkodziłem worek z krwią. Krew przygotowana do aranżacji wycieka.",
+      "kr_sha256": "5554389d900d1069c512659a5deacf47df620f5ca957553d1adacdf8170b969e",
+      "en_sha256": "ba49edeab72844871fa6796cafa2624ef1289999d5e2dcfc79da5a53d7c8f027"
+    },
+    "dataList[id=15].content": {
+      "pl": "Najwyraźniej podczas przywoływania wspomnień popadłem w stan nieco gwałtowny. Ruchy palców stały się szorstkie.",
+      "kr_sha256": "79ba34e0f7d0c64871ad2e98a9bc4e0c7180b6e7cf3b86294e71073028f43cad",
+      "en_sha256": "74cea61c55d7150b14689df6b752f4eb0a5ac66b896362252384901de411b3fb"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zatkać okolicę worka dużym gazikiem… Według instrukcji materiał o tak cienkiej grubości zszywa się igłą ultracienką nr 21 i nicią z włókna nerwowego rozwarstwionego sześciokrotnie.",
+      "kr_sha256": "6659be06e4326bb805255d90c2a4fef795c347e018bc6f14bbd4fd8eee17eecb",
+      "en_sha256": "8fb3dd4da942956e2d9e1fbbbca0a1c7a17616aa61b79296ca2e4e1f80412f05"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Łatwo się zrywa.",
+      "kr_sha256": "161f838e63f4fbbf40e84bd897f23489f9cd93ba7cb5616c68abe2a3ff559b16",
+      "en_sha256": "382d298176611da18e59438c79eb59595bfaebca8ab7bfd9c0aac8431d3ad098"
+    },
+    "dataList[id=18].content": {
+      "pl": "Z doświadczenia… pamiętam, że w takich przypadkach sprawdzała się igła kostna nr 18 i nić z włókna mięśniowego.",
+      "kr_sha256": "3f9899058ae5df31b0d88562d79756a0aabe66dbc391823ad404b18a9d9b930b",
+      "en_sha256": "7813ce01f66825ed35937341cc0439ae32cedba183788763e6f78865496e91ce"
+    },
+    "dataList[id=19].content": {
+      "pl": "Należy działać według ustalonej instrukcji, więc trzeba próbować dalej.",
+      "kr_sha256": "55c0c956a26563cfbd67ea3cc2b14b84ec9162914e617856049b691deb1d23f1",
+      "en_sha256": "34c2f0c626e223d8e0739093541aa895b1e0061b7b7da912edc7fed78ea58d72"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wybór: iglica nr 2; nić: ścięgno szewne nr 27, skręcone w Z z mięśnia kruczo-ramiennego i ścięgna piętowego tylnej kończyny materiału.",
+      "kr_sha256": "4204183dd5f122bef117dbc5285564244eed97d5cc98dcb58682396c39b27188",
+      "en_sha256": "ecf5c5488aceecf6091e7ffd2621f9e10a77ffe312fd01f5c40277b530405a79"
+    },
+    "dataList[id=20].content": {
+      "pl": "Zszycie całości zajmie więcej czasu.",
+      "kr_sha256": "5e7b67040d11e778563511e552d2a0deca5ab9b4d251d2581cdb87c120e4676d",
+      "en_sha256": "b3f7eb1b90a9013fdf1fdb9e1cfdaea66762b20a20e26792287704697d13aae2"
+    },
+    "dataList[id=21].content": {
+      "pl": "Rdzawobrązowa sierść zalana tryskającą krwią wygląda dość dziko, ale… instrukcja nie zawiera ustępu dopuszczającego techniki przypadkowe, więc należy ją zetrzeć.",
+      "kr_sha256": "d41521b4a68f5749d951a438b0c1ddcfe3d1afff67decc027c4c11242eee1c95",
+      "en_sha256": "fc7f34e0f67b76d7421465e0b1c854209bcb9160c9daf50b0efc1d95fdc9b039"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Czy nie należałoby sprawdzić, czy ta instrukcja jest prawidłowa?",
+      "kr_sha256": "e10274051b2321b91024e1863ce76491a5b6971f3d817228291f9b6e19d4db9d",
+      "en_sha256": "1bc8f9dc3e79b32fc067f6874d70c0877440c779a30b1a8d115d4c59395f7796"
+    },
+    "dataList[id=23].content": {
+      "pl": "Odnoszę wrażenie, że dzikość, którą odczuwam z własnego doświadczenia, różni się od dzikości, którą można uzyskać z instrukcji.",
+      "kr_sha256": "43967ce2eca277c2df22120d92cc40a52df013a26436ce6cb3ff66c1485ed167",
+      "en_sha256": "18f0f196a3506365555d253049fadc243d4fd03804c08d98a799862ceccf172d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czy ten kolor sierści, rozlany jak krew na całym ciele dzikiego psa, który przed chwilą upolował ofiarę, nie jest dzikością autentyczniejszą?",
+      "kr_sha256": "689f7c214b13c892dbdd11725cd73b95abb3c22f2b9a9b54070ecb347b08990a",
+      "en_sha256": "8ef4aeedb2337234f7b9523dfa26afa17bad0c6abcfb14d5159829e01a982d73"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "92a0dbb280941b71f5a39919b5ee0ed30e54849e08077e735535b7ff41c31534"
+    },
+    "dataList[id=26].content": {
+      "pl": "Na ile można ufać temu, co widzą oczy?",
+      "kr_sha256": "445d482625bc0a2e45cba8e3096a3025ee56171ff82868747bc55708fb32d2e4",
+      "en_sha256": "8cf1a2cbd4df10ee19e45a315405c8f36ec4d32ae8963607baa1af98261efbfa"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie ma sposobu, by to potwierdzić.",
+      "kr_sha256": "52be8dd1b56126729b89ec8c23472a613a04e0926498e2b7983d7c4aff6b1999",
+      "en_sha256": "a6b8d3d57794f3507ec2dd6a69fcf227047e4ae91b743248b70fdec82da3b6e1"
+    },
+    "dataList[id=28].content": {
+      "pl": "W takim razie…",
+      "kr_sha256": "f20d25765edea86c45b39d06475fb28ae58f8cba46aae60857b2972b64864422",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=29].content": {
+      "pl": "…ocenę się odracza.",
+      "kr_sha256": "c9cecf277b39a1aa1abebf76b8fd9d619da7bc6dcf4e8605d56655e9c416fd4f",
+      "en_sha256": "af4282f8130e72c3fcdd26fc6cb35d8952bea9e37423ea9986141d6022d9491e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Szycie zaczynam od otwartej wcześniej powięzi wewnętrznej.",
+      "kr_sha256": "cecc67998b13997c05454a2b5293d5730dc3500be1487e4dd837e969e19fdbb4",
+      "en_sha256": "eb9a6612c157a56860b25d2943dc71052990f0bb24bbe57fa957fae3ad253961"
+    },
+    "dataList[id=30].content": {
+      "pl": "Przy moich umiejętnościach nie zdołam zszyć worka z krwią nicią nerwową na czas.",
+      "kr_sha256": "3038e793c900b667e82e31f27524cf96aa42cf4527fff35f3cc3c3d785a65e3a",
+      "en_sha256": "a42fd93d14f5c96fa6061754e0b88ccb88bfdd2e6cdc8cd845690f92e61e7aac"
+    },
+    "dataList[id=31].content": {
+      "pl": "Trzeba więc… uzupełnić materiał.",
+      "kr_sha256": "663b3ea1db09eba95d0bd75f0a596e93dc2c77bff07b706427795f63e9795007",
+      "en_sha256": "5b4f63323ec8f51441c82d69c28f77669a5be59e2bfc459e89c9faa580c4abff"
+    },
+    "dataList[id=32].content": {
+      "pl": "Zmysł estetyczny nie wydaje się zaspokojony, ale elementy funkcjonalne tego dzieła zdają się sprawdzone.",
+      "kr_sha256": "a153990cf7f69363df5252bf7ca68ca9dbccce6a47b7e04158a755782de18bf3",
+      "en_sha256": "c1d4fa65220f5248b388badd10d02da9e92d1e02e7c2d8dd451e3ea8a3bbf592"
+    },
+    "dataList[id=33].content": {
+      "pl": "Pazury wysuwają się sprawnie po pociągnięciu linki, ich końce są ostre i nadają się do pozyskiwania materiału.",
+      "kr_sha256": "52833fb4495154ac773ce40f56a85e8527f468f5f93dd18d1c63c64297ffe723",
+      "en_sha256": "625eb54e40ee9eb8c51f0df639c85d09285885cb8221540e15936f37bed6ab42"
+    },
+    "dataList[id=34].content": {
+      "pl": "Warstwę tłuszczu przemieszczono tak, by wygodnie wsuwało się w dzieło ramię, co amortyzuje także uderzenia; z zewnątrz dzieło otoczono krezką, co maksymalnie ogranicza odsetek uszkodzeń zawartości.",
+      "kr_sha256": "45799db48a5542daa6eb2b30ce82082971433e96776dd315f0c5e58b85a11f36",
+      "en_sha256": "94003a0a267f9bd8f5efbfc236fb9476ee77a37bbb19923c2414bb316258819f"
+    },
+    "dataList[id=35].content": {
+      "pl": "To, że stale otrzymuję ocenę B-, można uznać za dowód, że ta weryfikacja nie jest wyłącznie moim zdaniem.",
+      "kr_sha256": "a45a08cffa312f705830482f20ca55616a3dcedd1809ae531947a03b68befd99",
+      "en_sha256": "f4849f500eb24f30da6089d4f7e17155110b5d7b0b5a236d81a94f0f52081a97"
+    },
+    "dataList[id=36].content": {
+      "pl": "…A jednak.",
+      "kr_sha256": "ca2b0b632c271d6eb9cda95d17f52571dec555cc7629f6e0203cea17c35aa6ec",
+      "en_sha256": "8da6f95f380deea3e376c2ef8a24c0d324e4fbe334bea92e0f042aee5ffc35bd"
+    },
+    "dataList[id=37].content": {
+      "pl": "Poza funkcjonalnością niezmiennie nie potrafię przekroczyć uwagi, że brakuje mi wyrazistości.",
+      "kr_sha256": "a71658f91024f3eb5560c88d5a301dc1fcb2d138c23291ba74f291f9d8411658",
+      "en_sha256": "130d3b0286f5549f64ed76ffcaebed1861366f125b2b7e3def9a2e4913f81b85"
+    },
+    "dataList[id=38].content": {
+      "pl": "Co właściwie mam…",
+      "kr_sha256": "22e9bbc53ac05b9d8032003aa16f86d262806b2f393e8b17a362730c9e98a75f",
+      "en_sha256": "95db05c44782edcccaaee98bc6281b04a52215f035ad2b64042cffd0d6624419"
+    },
     "dataList[id=39].content": {
       "pl": "Hm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=3].content": {
+      "pl": "Podczas ‘critique’ przed kilkoma dniami otrzymałem uwagę, że należy wyraźnie zaznaczyć zwierzę, na którym się skupiam. Usunąłem więc cały materiał z innych zwierząt i przygotowałem dodatkowy.",
+      "kr_sha256": "9c43afe8a4f6837f05aafc2195165bf62982cf6a34ca0998e38d822a7ce5a2dd",
+      "en_sha256": "8682f425d826d232636150be13283477e749e0216ef44055260c3ff8f968bb43"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zadziałały igły iniekcyjne umieszczone w masce.",
+      "kr_sha256": "b4c4de5225af5a742460532284577286abf207f16e33f481125c1697e8c88270",
+      "en_sha256": "aaa07c239f762e0be0e74fd991a7b097d20fb5dfdf3ed6ff31b0a4913501f71f"
+    },
+    "dataList[id=41].content": {
+      "pl": "Farba, która ma trwale połączyć dzieło ze mną, krąży we krwi…",
+      "kr_sha256": "f290437614cc19e3e938a96beeee13f42262fdb9d358c8a129764f88b96673a5",
+      "en_sha256": "c2ec694785de014a6199e7eefa4ebc2ead42e04fd26c5479414cc39c2dd89930"
+    },
+    "dataList[id=42].content": {
+      "pl": "…a włókna mięśniowe wbudowane w dzieło zaciskają się mocno w mojej dłoni, tak że mogę władać tym narzędziem, jakbyśmy stanowili jedność.",
+      "kr_sha256": "c277c4ff8815749da4fe98b322c343fc749e1c40e16599c5b3590a39c39e91de",
+      "en_sha256": "cc96f87dcbca2cb80e693a63fe87a9aa0399bc25d66cf4b7a3ccdc0e51a90dc8"
+    },
+    "dataList[id=43].content": {
+      "pl": "Dzięki temu zastrzykowi nawet na tym terenie pozyskiwania, gdzie zbiegają się dziesiątki osobników, mogę swobodniej zbierać materiał.",
+      "kr_sha256": "7d80118eea4e43bd8af45f3ea38fc6537289f1acec9892ccdb263a6456d08774",
+      "en_sha256": "b65ea3141bc73f3620417b239d27677969bdcb2a8ae95b584a8fd3e32605395b"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ale, hmm…",
+      "kr_sha256": "f5647835be4e1281adc7962b00269ea24938bf5c30b391f49058726f182215a6",
+      "en_sha256": "19318b904fae619917f57eb145634a4baf0d089be48351651b966d05022f4948"
+    },
+    "dataList[id=45].content": {
+      "pl": "Wadą jest efekt uboczny w postaci pobudzenia…",
+      "kr_sha256": "a14ac5266d27cadd059af729e4459ec7824e2617e16a4470c5561bea280a9104",
+      "en_sha256": "78a42440d90068abe8ffa3efd342fba3eb6a08453602183e9e43e427ed8b9d5b"
+    },
+    "dataList[id=46].content": {
+      "pl": "Fuuu… Skłania do działania bardziej impulsywnego… Odczucie, że chce się drapać… rozrywać…",
+      "kr_sha256": "a9982b98b8fa0afa4f4b5a05603a918c7cb043e7f29d1be102aecf8ba0055b2d",
+      "en_sha256": "2eb0977d5893431cf344379b147fc3517407bb8d1af3a4cdb7c6fe2e6748a0a3"
+    },
+    "dataList[id=47].content": {
+      "pl": "…jest… dość trudne do stłumienia.",
+      "kr_sha256": "301a1bcd87fef4de889dbff15d568a7a43fb957049faa0485b3c894e9c623704",
+      "en_sha256": "37ec7751a86d2f80205b6c548b49224b521a49b6ec15af609dcb822c0a921289"
+    },
+    "dataList[id=48].content": {
+      "pl": "Gdybym tak zamalował ich… tym moim wielkim pędzlem…",
+      "kr_sha256": "5d920d9ea8c4e787c1dea138f16f7fb0badc7581b41edc7bfea09f7c0794b522",
+      "en_sha256": "4fcd51a8e16e5f60f4669d3c46bcfa7c3ca1a068038a32f9d0c6434ad3750bd7"
+    },
+    "dataList[id=49].content": {
+      "pl": "To też byłoby swego rodzaju… dzieło.",
+      "kr_sha256": "54356e4bc9ff83fc429232288ea92697a9747f62c7bb80fea791e432d094a360",
+      "en_sha256": "0c5f71bb896495bcbc62a1ffbb005184b5f6dfe8446434f309aa3c9e19538ab3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Odpowiednio przycięty materiał nakładam grubą warstwą na wcześniej wyciętą powięź i zszywam.",
+      "kr_sha256": "77efcd5a95ed0b1edfa4b69fc428fbc5955f94999196fc9c50dbbede96e98a36",
+      "en_sha256": "b5d585b1bc03f03dd507964dcc29cad471f917f273dbf1674623ae7e8039d5c8"
+    },
+    "dataList[id=50].content": {
+      "pl": "Szkoda.",
+      "kr_sha256": "af0669cde2d60bfbf3d6a2d6c34ce3a8886c9b29c66ba4bcd152dfc027d8f257",
+      "en_sha256": "e6c1daf51f27f8de350ebbe80c643c8463531659229dd83ab42bf43e465b3d96"
+    },
+    "dataList[id=51].content": {
+      "pl": "Grrr…",
+      "kr_sha256": "147c16653e90c898e7b2cd0621c2866ef8145bc00723661eb6ed508714d5c9ed",
+      "en_sha256": "a21dded0d67885a0a7f21d534ac4a6ac9ab5a0d3e613e23dae9c047b7dcc4772"
+    },
+    "dataList[id=52].content": {
+      "pl": "Gdyby w instrukcji był punkt, że wolno przelać na dzieło to uczucie, które przelewa się we mnie w tej chwili.",
+      "kr_sha256": "f86c251cd6797a05978e2dd7ce6c217ed3a5619ab950ba3331d12b6666e483ec",
+      "en_sha256": "3d646197ef57e519b49f2fcd6e5f7c19319741a545ff84bab064800cbecb85d1"
+    },
+    "dataList[id=53].content": {
+      "pl": "Wydaje mi się… że powstałoby lepsze dzieło.",
+      "kr_sha256": "73d6d458e21a6184b0653f08c6a04cf249338feb4c32716267c02e6bd246c5f6",
+      "en_sha256": "7a656c1ea3f1155f69f9f68b5972217e020252fef8ad9249054af00cf2c28d2b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nadal nie osiąga to napięcia materiału, który pierwotnie zamierzałem dodać, ale można oczekiwać zbliżonego efektu.",
+      "kr_sha256": "4244a7913516fe3f7ab69f0fd4335d35ba70559d8e50837be8a7c9b552ad654e",
+      "en_sha256": "088c11ecbab92fb67147830a95eb703ba5fdb76bc02b5359e0426bfc139e756a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Cel tym razem jest taki sam jak zwykle.",
+      "kr_sha256": "ac11d114badb7d00b964840f2dd34e431f6ec56de4843b07f2100ba4663ec76a",
+      "en_sha256": "eb45732d1f61c88ca332acf912ec1784b12ca468f25128e62c7e986a17251530"
+    },
+    "dataList[id=7].content": {
+      "pl": "Wyjść poza ocenę B- i osiągnąć postęp względem stanu dotychczasowego.",
+      "kr_sha256": "66a796402d5c37d4a2f6c9de107346d0f6556dd16a1ff7cd1cddf96bc323caf8",
+      "en_sha256": "4e54c0b0e9cfd950a034544f667102ee25e97e7f673d5893ffc29113393f37c6"
+    },
+    "dataList[id=8].content": {
+      "pl": "Kto dołącza do tej grupy, powinien stale wykonywać zadania i podnosić oceny prac, więc zmiana celu nie wydaje się konieczna.",
+      "kr_sha256": "956e8b36cfa92f01e17ead717bfa03634063e617c8266d38e82bd7d0f30f4f62",
+      "en_sha256": "aa534bd1004ca06e61107327b04ffb02dc69d7551826bfd8375b9b5a5fe009c2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Rozważyłem radę pani Docent, by oprzeć obsesję na punkcie dzieła na pragnieniu nawinięcia pierścienia dwa, trzy razy na palec, ale stwierdzam, że nie mam takiego pragnienia.",
+      "kr_sha256": "b410ae734a4c09f4aac77f52f4309e639e55b757d21e6c9e1f0052f32c6df796",
+      "en_sha256": "ccb460332a1474cacee9e1206b0bc7eea2f0be7386bdfcaf2f617ef578f36e83"
     }
   }
 }

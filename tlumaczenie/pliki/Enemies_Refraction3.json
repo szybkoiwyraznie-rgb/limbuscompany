@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=8571].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8571].name": {
       "pl": "Załamany Prorok ze Skóry",
@@ -12,10 +11,9 @@
       "en_sha256": "9a3dd76c442173e298c0966cd10ea32ef605c715cd6abc15ca2b9484d2a86590"
     },
     "dataList[id=8572].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8572].name": {
       "pl": "Załamana Świeca",
@@ -23,10 +21,9 @@
       "en_sha256": "dcf28153ac3c167cf052f36df495cdbcee63aafaab65100d95d7d494acec6217"
     },
     "dataList[id=8573].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8573].name": {
       "pl": "Załamana Wędrowna Perła",
@@ -34,10 +31,9 @@
       "en_sha256": "13fc0724d41b89d06218219ef11e7f774d2e7bea54ff106883bbc77d6f1444e4"
     },
     "dataList[id=8574].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8574].name": {
       "pl": "Załamany Zielony Śluz",
@@ -45,10 +41,9 @@
       "en_sha256": "ec1db92a14b9acb65ba2908ce866622a5747a1db8ca8c0278a05179669874480"
     },
     "dataList[id=8575].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8575].name": {
       "pl": "Załamany Mętny Nurt Pożerający Sny",
@@ -56,10 +51,9 @@
       "en_sha256": "3b0aead63137dfc7a2a7aa1346f5688f853301b9f5a28d297c60bf4785226fa1"
     },
     "dataList[id=8576].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8576].name": {
       "pl": "Załamany Rozbitek",
@@ -69,8 +63,7 @@
     "dataList[id=857701].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=857701].name": {
       "pl": "Tułów",
@@ -80,8 +73,7 @@
     "dataList[id=857702].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=857702].name": {
       "pl": "Skrzydła",
@@ -89,10 +81,9 @@
       "en_sha256": "d80f7da094e11c894ecd51a891e975e3916eb836276a2b4599c7f33be51f250d"
     },
     "dataList[id=8577].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8577].name": {
       "pl": "Załamana Ćma Płomiennego Kwiatu",
@@ -102,8 +93,7 @@
     "dataList[id=857801].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=857801].name": {
       "pl": "Tułów",
@@ -111,10 +101,9 @@
       "en_sha256": "6ccaa6415b5ee449e3c5c716f57b4608ebe3b780f5aa6b077bc5d8eee5d961f9"
     },
     "dataList[id=8578].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8578].name": {
       "pl": "Załamana Nasiąknięta Bawełna",
@@ -122,10 +111,9 @@
       "en_sha256": "291f025dc4a4612d3048908b2985f002c74c6db4915a05cb5818a2387f55a0d4"
     },
     "dataList[id=8579].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8579].name": {
       "pl": "Załamany Ahab",
@@ -133,10 +121,9 @@
       "en_sha256": "fbfe3c4a055ed863c41f06ebccf49270eb6947192416d5c884bde94b8e2f74f0"
     },
     "dataList[id=8580].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8580].name": {
       "pl": "Załamany Queequeg",
@@ -144,10 +131,9 @@
       "en_sha256": "835f0ef9a1efb7827787d471909e2274b15a606a04bf576e01ec44e351b2409e"
     },
     "dataList[id=8581].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8581].name": {
       "pl": "Załamany Starbuck",
@@ -155,10 +141,9 @@
       "en_sha256": "c3d3e82e8924048afc4c6aac84cc934675c56c5bf67f35d2b4bd48a85b884c8e"
     },
     "dataList[id=85822].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=85822].name": {
       "pl": "Załamane Rozkwitłe E.G.O::Harpun Gazowy",
@@ -166,10 +151,9 @@
       "en_sha256": "18daad2b4a0e0dfb69bb2eac20dce6dfffafbb7fd5aefb0de48af9e335f9239a"
     },
     "dataList[id=85823].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=85823].name": {
       "pl": "Załamane Rozkwitłe E.G.O::Harpun Gazowy",
@@ -177,10 +161,9 @@
       "en_sha256": "18daad2b4a0e0dfb69bb2eac20dce6dfffafbb7fd5aefb0de48af9e335f9239a"
     },
     "dataList[id=8582].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8582].name": {
       "pl": "Załamane Rozkwitłe E.G.O::Harpun Gazowy",
@@ -188,10 +171,9 @@
       "en_sha256": "18daad2b4a0e0dfb69bb2eac20dce6dfffafbb7fd5aefb0de48af9e335f9239a"
     },
     "dataList[id=8583].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8583].name": {
       "pl": "Załamany Oślepiony mieszkaniec Pequod Town",
@@ -199,10 +181,9 @@
       "en_sha256": "d3aade1e61ded08f92b28787fb2f82010f3c4aaadb7db97976b9306d437961b7"
     },
     "dataList[id=8584].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8584].name": {
       "pl": "Załamany Zakneblowany mieszkaniec Pequod Town",
@@ -212,8 +193,7 @@
     "dataList[id=858501].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=858501].name": {
       "pl": "Tułów",
@@ -223,8 +203,7 @@
     "dataList[id=858502].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=858502].name": {
       "pl": "Dłonie",
@@ -232,10 +211,9 @@
       "en_sha256": "6b7204778686145fbdd0951b9815c72adce7e8e6bd67adfd299e23088622fe54"
     },
     "dataList[id=8585].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8585].name": {
       "pl": "Załamana Spirala Pogardy",
@@ -243,10 +221,9 @@
       "en_sha256": "68e6cf24a8925508b6ff308aac22202129f030fabeea3d4b901c71394042761e"
     },
     "dataList[id=8586].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8586].name": {
       "pl": "Załamana Syrena Wieloryba Dziurawej Dłoni",
@@ -254,10 +231,9 @@
       "en_sha256": "8516522ac3229b90ff3c5deb755438670afcf5f8acedfe5288c717975652e347"
     },
     "dataList[id=8587].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8587].name": {
       "pl": "Załamana Syrena-Żołnierz Wieloryba Dziurawej Dłoni",
@@ -265,10 +241,9 @@
       "en_sha256": "b044ff9d99ed015bc91acab545de8ac3360b139070af42562a9f0939bbc66b8e"
     },
     "dataList[id=8588].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8588].name": {
       "pl": "Załamany Oślepiony mieszkaniec Pequod Town",
@@ -276,10 +251,9 @@
       "en_sha256": "d3aade1e61ded08f92b28787fb2f82010f3c4aaadb7db97976b9306d437961b7"
     },
     "dataList[id=8589].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8589].name": {
       "pl": "Załamany Zakneblowany mieszkaniec Pequod Town",
@@ -287,10 +261,9 @@
       "en_sha256": "7bc6e4b1e22dce89beaee5830d60f83d362ec0c71dc979aa5b58cd32f93e2fca"
     },
     "dataList[id=8590].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8590].name": {
       "pl": "Załamany Wąsaty Pirat Dwóch Haków",
@@ -298,10 +271,9 @@
       "en_sha256": "0e5982648fff40e9882afc977a353df56537a4d5edee72d6acf8d2320d63470c"
     },
     "dataList[id=8591].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8591].name": {
       "pl": "Załamany Pirat Dwóch Haków w Bandanie",
@@ -309,10 +281,9 @@
       "en_sha256": "2931239480231d343870814d962c758fe4f97de696951ba0731b301967957c4e"
     },
     "dataList[id=8592].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8592].name": {
       "pl": "Załamany Zwinny Pirat Dwóch Haków",
@@ -320,10 +291,9 @@
       "en_sha256": "6458b752d5f3e73c9f1f69591b9aac0ae784d6e74ccfd173514f73be595cebde"
     },
     "dataList[id=8593].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8593].name": {
       "pl": "Załamany Krzepki Pirat Dwóch Haków",
@@ -331,10 +301,9 @@
       "en_sha256": "d4382235d6ec3d9f8d4911df91ddfbcf3533190de527a70d16041df38abb4898"
     },
     "dataList[id=8594].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8594].name": {
       "pl": "Załamany Zastępca kapitana Piratów Dwóch Haków Smee",
@@ -342,10 +311,9 @@
       "en_sha256": "d4c26a1dae01dab56f1611d54db488502fff89111e4273be5556c13f5e99a724"
     },
     "dataList[id=8595].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8595].name": {
       "pl": "Załamany Zblakły Stwór-Tarcza",
@@ -353,10 +321,9 @@
       "en_sha256": "e0db0afa610d04ee8d844d6fec878dcf5e38ae54b091ea95e263020915a419df"
     },
     "dataList[id=8596].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8596].name": {
       "pl": "Załamany Zblakły Stwór-Pałka",
@@ -364,10 +331,9 @@
       "en_sha256": "62c9518c9df373efdfd63312e00cce919ed700951226cc5292b9e163c6d714ce"
     },
     "dataList[id=8597].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8597].name": {
       "pl": "Załamany Zblakły Stwór-Pirat",
@@ -375,10 +341,9 @@
       "en_sha256": "9eb21f996cc208d486d2fe27539df28338037aeb0257a74d8dd58e3c3b80793b"
     },
     "dataList[id=8598].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8598].name": {
       "pl": "Załamany Zblakły Stwór-Hak",
@@ -386,10 +351,9 @@
       "en_sha256": "119418150baa4797243703cb64addaf3e36a7eeb5e9c8fcb72418cafd42d3c75"
     },
     "dataList[id=8599].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8599].name": {
       "pl": "Załamana Blada Biała Syrena",
@@ -397,10 +361,9 @@
       "en_sha256": "19ffcb9706b243e459df8f89e2df565fd3f0825b0124699d1445b90fa92f0357"
     },
     "dataList[id=8600].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8600].name": {
       "pl": "Załamana Blada Niebieska Syrena",
@@ -408,10 +371,9 @@
       "en_sha256": "7d2ca4a37297ff4de3b61b15b7b88d604f011a6933b7b837294edea2a268f511"
     },
     "dataList[id=8601].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8601].name": {
       "pl": "Załamana Blada Splątana Syrena",
@@ -419,10 +381,9 @@
       "en_sha256": "625084fb0a5e72001987c657edd60b7e27acafbc04e31fdc4f27f19a10a316bb"
     },
     "dataList[id=8602].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8602].name": {
       "pl": "Załamana Blada i Niebieska Syrena",
@@ -430,10 +391,9 @@
       "en_sha256": "bef15703aa8c765306fe8a3c4f6fa0715ebf7fb588f462c45d1a67930e64d00c"
     },
     "dataList[id=8603].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8603].name": {
       "pl": "Załamana Syrena Wieloryba Tysiąca Pasm",
@@ -443,8 +403,7 @@
     "dataList[id=860401].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=860401].name": {
       "pl": "Uchwyt",
@@ -452,10 +411,9 @@
       "en_sha256": "e2e6278f2626a45a4eed1c6f8a549576757c59ec24bb9057961a07158559790b"
     },
     "dataList[id=8604].desc": {
-      "pl": "Główne Ciało",
+      "pl": "Korpus",
       "kr_sha256": "29e5e9ea58bb791c42a61ff7a6da04024189e023da9e6daaad2650eb6116fec3",
-      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2",
-      "origin": "ai"
+      "en_sha256": "70ea1983c983deacc1b61805aea3d43648afd932f346fb2e5d9b15facd4035c2"
     },
     "dataList[id=8604].name": {
       "pl": "Załamany Uchwyt",
@@ -465,8 +423,7 @@
     "dataList[id=999999].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=999999].name": {
       "pl": "Tułów",

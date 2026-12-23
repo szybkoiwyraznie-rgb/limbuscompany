@@ -68,8 +68,7 @@
     "dataList[id=971122].options[#1].messageDesc": {
       "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "ac53ba7935d996bef892747395c6aac4c8dcc3b7b893d7b869aa4abb399e065b",
-      "en_sha256": "abc30393f342fbd86017d1bae341014b7b79521f15142588a493337f62eaf23c",
-      "origin": "ai"
+      "en_sha256": "abc30393f342fbd86017d1bae341014b7b79521f15142588a493337f62eaf23c"
     },
     "dataList[id=97112302].desc": {
       "pl": "Na końcu ciemnego korytarza samotnie trwa na posterunku rycerka z mieczem bijącym błękitnym blaskiem.\nGdy podeszliśmy, rycerka w milczeniu popatrzyła na nasze rany i wyciągnęła dłoń.\n\n“Więc… jeszcze zostało coś do obrony.”\n\nW wyciągniętej dłoni rycerki krył się bezdenny smutek, a na czubku miecza unoszącego się obok zawisła bezkresna rozpacz.",
@@ -174,8 +173,7 @@
     "dataList[id=971124].options[#0].messageDesc": {
       "pl": "Po wyborze otrzymujesz E.G.O Gift (Przebicie)",
       "kr_sha256": "a4ad25d84ba2d88a04b949bc37e37aaae34d20dee439cd80f021692f512d0486",
-      "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616",
-      "origin": "ai"
+      "en_sha256": "3120106eea1bfac7ee85a22f620c9728b83078c38d3f0ceb168d409a6bc38616"
     },
     "dataList[id=971124].options[#0].result[#0]": {
       "pl": "“Chcecie z nami pracować…”\n\nPrzyglądał nam się przez chwilę, po czym powoli pokręcił głową.\n\n“Z wyglądu… wyczucie walki macie chyba niezłe… ale nie wiem, jak z waszym osądem.”\n\n“Wątpię, żebyście już teraz zgrali się z nami.”\n\n“Ale w naszym bratnim biurze może być inaczej.”\n\nWyjął z szuflady biurka białą krawatkę i nam ją podał.\n\n“Weźcie to i idźcie do Biura Jutrzenka. Oni bardziej cenią ludzi z dobrym wyczuciem walki.”\n\nWstał i razem z dwojgiem Fikserów odprowadził nas do drzwi.\n\n“Mam nadzieję, że jeszcze się kiedyś spotkamy.”",

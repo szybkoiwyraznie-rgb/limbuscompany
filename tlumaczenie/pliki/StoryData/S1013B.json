@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy to ty jesteś menedżerem piętra na poziomie -2?",
+      "kr_sha256": "8d71d68f4ed1c7df471faee93429583965738180743c1b008995087304fa4d0e",
+      "en_sha256": "20090eee671186036083a98154d67128af8fda18da40a060b7c7f175a8fa63f2"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Czego trzeba? Choćby Z.G.?",
+      "kr_sha256": "8f85e38dbb794f8200c6cb1052ebebdff7465d58e400e3eb6d7fc131b3c578b5",
+      "en_sha256": "babd98b090e878d27a62b87019213b07a96f690a2892b8032396d09f36ef0904"
+    },
+    "dataList[id=11].content": {
+      "pl": "Pyta, czy potrzebna jest choćby Złota Gałąź, Kierowniku.",
+      "kr_sha256": "880481811d3d387d9e57db1b00f0bb39766739d8e8d092953031788fc1880370",
+      "en_sha256": "8f275b163c323392009fc439b5348983d9cd24a6f40cdf4227ab3b0a3a883ce0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Cmok… Z.G. to nie Złota Gałąź, tylko Złota… Garbowana Skóra.",
+      "kr_sha256": "d515972954b1ae9fb7d5582deb2066696a46eb2ed33c5bf262dd38c237b966d4",
+      "en_sha256": "49df9c4b3d68fece659403ceeb08a0869c1acee136b91ef9f7b4c3d3fb544aab"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Rozumiem.",
+      "kr_sha256": "b557a5f2bc967b8c14cf5a8e8b41767d710d3040264401de718b3d24410fc422",
+      "en_sha256": "168ce2e17ce799638e9c2a5c996c7e4c8041e7c07fa31750f4d4bb21b8727749"
+    },
+    "dataList[id=14].content": {
+      "pl": "Skóra to nieodpowiednia postać, by barwić nić.",
+      "kr_sha256": "1682d5b74013e9e09c20672356a180aa5968a7c471eeafd6130aee0d42487c9e",
+      "en_sha256": "133a1402a010f63b2fb441e4485a02196c4a9e744360b9b487b62c2b71363e78"
+    },
+    "dataList[id=15].content": {
+      "pl": "Idźcie do Farbiarni i przynieście Złoty Barwnik.",
+      "kr_sha256": "14b6631ad0821db871f86baa13adfe84765213509e5fa638b850fe8f0e7c59b6",
+      "en_sha256": "4be0a5823df41480b04ce050d7ed9ccc3023f1293c3596519ad5c179d7774672"
+    },
+    "dataList[id=16].content": {
+      "pl": "Palette zbiera go z wielką troską, kropla po kropli.",
+      "kr_sha256": "0760ca1807a00b85fef013050fd91abc58de25152f9e73baaa8d1030207d8497",
+      "en_sha256": "9c940b9faddcd836e2153615b8f24138eb93f18e2b89fe4f2a3c15e32bc74ea9"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Skoro to coś tak cennego, znów będzie potrzeba mnóstwa gałek ocznych.",
+      "kr_sha256": "6bcdedd0899ddde93172db4e6d464c430de3ad1a1fa44e8677f17d07882f1f9d",
+      "en_sha256": "665ba876b6ecb88bff464998e58d9ba94208552c81d737528aa62cab496b0c37"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Ale im więcej wydamy, tym wyższy status klienta w domu towarowym.>",
+      "kr_sha256": "37bb2e51a561587bb6daf22af6e4f0a547c19651df22e687bdb102404bea2d5e",
+      "en_sha256": "a96e820fbeb6b6a5320588a6710dfa6380cb92126a63abbc474b540ea4ab75f6"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Jak będziemy tak wydawać, w końcu dostaniemy się na wyższe piętra…>",
+      "kr_sha256": "6d45fa4379ef7e211bbd2df8a44b05eb2f963b9cb13f6ea7468b8f3f23278297",
+      "en_sha256": "8754a6f78f9e96e58de3c820ece85a450d4afe10968a7f2fae362a14f7f7dfd3"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak. Zarządzam tym piętrem i przędę nici.",
+      "kr_sha256": "15e169afdfa1760394e34b272990b7e2df03ef426b7148447aa58f146cb2da7e",
+      "en_sha256": "4f4069e454aa3dabcc8de8389833cdc3a11ed2deb73b282c98dba46678df5408"
+    },
+    "dataList[id=20].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Chodźmy do Farbiarni.>",
+      "kr_sha256": "86de0b3072d4373913e3c3b260cf69120635654225ae0fbe1e2c496364d2548b",
+      "en_sha256": "947c109c66eb1ecf226f805cee5a55931ecd48862276f99d39a06768b19ad501"
+    },
+    "dataList[id=2].content": {
+      "pl": "Powiedz, czego pragniesz.",
+      "kr_sha256": "4c8f8210b22f85750867a3c46886093b16594eee923629122916ec23e46d89ca",
+      "en_sha256": "7d2eb391d660049c804010d312002afbb9935977b037c81d64d412d39d9ed890"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dam ci, jeśli twe życzenie nie rozmija się z głosem przeznaczenia.",
+      "kr_sha256": "c12da87f2ebf98ec74290024dff05620ce893ebc53ce91b883f6c4e160594683",
+      "en_sha256": "e66df1de4aeb111df345cb69cae9933f625e27160d553e0cdb28223c834e838f"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przyjęliśmy zlecenie od Le Noir i przyszliśmy, żeby zrobić Złoty Kłębek.",
+      "kr_sha256": "d89bed21bb76cb8215e27c2a4c741b79ce0ab3b5691542fa75509612d4038fdd",
+      "en_sha256": "51b60358e7ceb1e22efe8aa9a9dcdcd54008f081e1d51c72ee96e462ec0aa9ba"
+    },
+    "dataList[id=5].content": {
+      "pl": "Spojrzenie menedżera piętra obojętnie prześlizgnęło się po certyfikacie wyceny i przepisie, które wyjął Meursault, lecz na widok kokonu w kącikach ust menedżera pojawił się uśmiech.",
+      "kr_sha256": "779b154f4652b3849d996bcf8558ad2b978d451e15831c483c6fa4a22577c9db",
+      "en_sha256": "7c98c8cc864dcc2abfa4703b1252a45ba2f0f2319eb0397beb5b30fd82d062c1"
+    },
+    "dataList[id=6].content": {
+      "pl": "Złoty Kokon… Przynieśliście cenny materiał z istoty pradawnej.",
+      "kr_sha256": "4646012918273c39897af0c4ddb9b0ed1a17c8838b1574e6ba00106850822fea",
+      "en_sha256": "98ec443e3d466613a8dbbe12ee0dc129be6ba4c48b3086eb906657c60b4735c7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale… jednego brakuje.",
+      "kr_sha256": "a5e408051d176942158935dc71814ce8034d5bf090ec17eb09714845f19dc335",
+      "en_sha256": "28bd764f8d20939181a635db11004513fd4946d2d15cb998202b6afdbef84c93"
+    },
+    "dataList[id=8].content": {
+      "pl": "Można by z niego uprząść dobrą nić… ale z samego kokonu Złotego Kłębka się nie zrobi.",
+      "kr_sha256": "f68c4724367395dc4f9a1ae437b3fea5fce79287c62fb503856a99e8f0a63f9d",
+      "en_sha256": "5db5eb981ef175a32ec8f3ec787a7ddf66600946164681dc9b7cc39fe3ba76c2"
+    },
+    "dataList[id=9].content": {
+      "pl": "<W przepisie nie było innych składników… Potrzeba czegoś jeszcze?>",
+      "kr_sha256": "bb446d0d85a74ffd150e5993d6469c8ea6fa502e3da81a2ea3fd8e048a01f7c1",
+      "en_sha256": "d2ff529c38f4bb94670ce42f90b1deb227950c978507cb238de105aec05d88cd"
+    }
+  }
+}

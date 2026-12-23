@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo IV: Czas zabijania czasu — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-9`
 
@@ -12,21 +12,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×37 w 11 spotkaniach (poz. 40, 45, 55).*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 3                                                                        |
-| HP                | 78 (+2,69 za poziom)                                                     |
-| Szybkość          | 2–4                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                   |
-| Progi przełamania | 40% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Wzburzenie                                                               |
-| Odporności        | Cięcie ×0,6; Przebicie ×1,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | T Corp.                                                                        |
+| Poziom            | 3                                                                              |
+| HP                | 78 (+2,69 za poziom)                                                           |
+| Szybkość          | 2–4                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                         |
+| Progi przełamania | 40% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozżalenie                                                                     |
+| Odporności        | Cięcie ×0,6; Przebicie ×1,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Kontrola poborowa
 
@@ -48,30 +49,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złota godzina I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut czasu I** — po uaktywnieniu Złotej godziny, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Gotowość do pożyczki czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony czas T Corp.], zyskuje +5 Licznika Drżenia
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
+- **Gotowość do pożyczki czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Poborca 3. klasy T Corp. - Likwidacja
 
 *Wystąpienia w tej części: ×18 w 8 spotkaniach (poz. 40, 45, 55).*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 81 (+2,79 za poziom)                                                   |
-| Szybkość          | 1–5                                                                    |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                 |
-| Progi przełamania | 70% / 0%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Wzburzenie                                                             |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | T Corp.                                                                      |
+| Poziom            | 3                                                                            |
+| HP                | 81 (+2,79 za poziom)                                                         |
+| Szybkość          | 1–5                                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                       |
+| Progi przełamania | 70% / 0%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                               |
+| Typ paniki        | Rozżalenie                                                                   |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Przygotowanie do poboru
 
@@ -99,10 +101,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut czasu II** — po uaktywnieniu Złotej godziny, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony czas T Corp.]
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 6 · Liga białych szalików
 
@@ -112,23 +114,24 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×69 w 18 spotkaniach (poz. 41, 42, 43, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 66 (+2,28 za poziom)                                                   |
-| Szybkość          | 1–2                                                                    |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                               |
-| Progi przełamania | 70% / 35% / 0%                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Złamana Jedność                                                        |
-| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Jurodiwi                                                          |
+| Poziom            | 3                                                                            |
+| HP                | 66 (+2,28 za poziom)                                                         |
+| Szybkość          | 1–2                                                                          |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                     |
+| Progi przełamania | 70% / 35% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                               |
+| Typ paniki        | Wykoślawiona Jedność                                                         |
+| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
-##### Umiejętność: Nie przeszkadzaj
+##### Umiejętność: Nie Przeszkadzaj
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -154,27 +157,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry jurodiwy
 
 *Wystąpienia w tej części: ×53 w 18 spotkaniach (poz. 41, 42, 43, 45, 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | 3                                                                      |
-| HP                | 57 (+1,97 za poziom)                                                   |
-| Szybkość          | 2–3                                                                    |
-| Sloty akcji       | start: 1/2/2/3 · maks. 3                                               |
-| Progi przełamania | 65% / 40% / 0%                                                         |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                         |
-| Typ paniki        | Złamana Jedność                                                        |
-| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Jurodiwi                                                          |
+| Poziom            | 3                                                                            |
+| HP                | 57 (+1,97 za poziom)                                                         |
+| Szybkość          | 2–3                                                                          |
+| Sloty akcji       | start: 1/2/2/3 · maks. 3                                                     |
+| Progi przełamania | 65% / 40% / 0%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                               |
+| Typ paniki        | Wykoślawiona Jedność                                                         |
+| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Z drogi, z drogi
 
@@ -202,7 +206,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7 · Cofający zegar
 
@@ -229,37 +233,40 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Gwałtowny jurodiwy (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Jurodiwi                            |
 | Poziom       | 3                                              |
 | HP           | 45 (+2,34 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wykoślawiona Jedność                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | —                                                                        |
-| HP                | 45 (+2,34 za poziom)                                                     |
-| Szybkość          | 1–2                                                                      |
-| Progi przełamania | 70% / 35% / 0%                                                           |
-| Odporności        | Cięcie ×0,6; Przebicie ×1,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Poziom            | —                                                                              |
+| HP                | 45 (+2,34 za poziom)                                                           |
+| Szybkość          | 1–2                                                                            |
+| Progi przełamania | 70% / 35% / 0%                                                                 |
+| Odporności        | Cięcie ×0,6; Przebicie ×1,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
-##### Umiejętność: Nie przeszkadzaj
+##### Umiejętność: Nie Przeszkadzaj
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -285,37 +292,40 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry jurodiwy (wariant 2)
+
+ZAYIN
 
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 44, 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Jurodiwi                            |
 | Poziom       | 3                                              |
 | HP           | 43 (+2,23 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wykoślawiona Jedność                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 43 (+2,23 za poziom)                                                   |
-| Szybkość          | 2–3                                                                    |
-| Progi przełamania | 65% / 40% / 0%                                                         |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Poziom            | —                                                                            |
+| HP                | 43 (+2,23 za poziom)                                                         |
+| Szybkość          | 2–3                                                                          |
+| Progi przełamania | 65% / 40% / 0%                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -345,37 +355,40 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Przywódca Jurodiwych z Dystryktu 20
+
+ZAYIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Jurodiwi                            |
 | Poziom       | 3                                              |
 | HP           | 156 (+9,69 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wykoślawiona Jedność                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 156 (+9,69 za poziom)                                                  |
-| Szybkość          | 3–4                                                                    |
-| Progi przełamania | 75% / 0%                                                               |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Poziom            | —                                                                            |
+| HP                | 156 (+9,69 za poziom)                                                        |
+| Szybkość          | 3–4                                                                          |
+| Progi przełamania | 75% / 0%                                                                     |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -387,9 +400,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Widzę, że nie masz wstydu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zdołasz ich obronić?
 
@@ -423,7 +436,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rozpruwacz Czasu
 
@@ -431,33 +444,62 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Rozpruwacz Czasu
 
+ZAYIN
+
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 501 (+17,28 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Rozpruwacz Czasu*
+
+**Wpis 1**
+
+Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
+Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
+Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
+Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
+Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
+Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
+Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
+I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
+Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
+A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
+To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
+Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
+No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
+Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
+→ Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
+→ Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
+→ Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
+→ No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 501 (+17,28 za poziom)                                                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 60% / 30% / 0% / -10%                                                                                                                                                          |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 501 (+17,28 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 60% / 30% / 0% / -10%                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
@@ -493,9 +535,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          2 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          2 |         +6 |      1 |    1 |
 
 ##### Umiejętność: No proszę…
 
@@ -511,37 +553,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Ocalony czas** — na początku walki posiada 1000 [Skradziony Czas]
-- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Ocalony czas** — Na początku walki ma: [Odebrany Czas] 1000
+- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
 
 #### Rozwinięci Rozpruwacze Czasu
 
+TETH
+
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 45).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 72 (+2,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 72 (+2,2 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                    |
-| HP                | 72 (+2,2 za poziom)                                                                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                                                                  |
-| Progi przełamania | 60% / 0%                                                                                                                                                                             |
-| Odporności        | Cięcie ×0,7; Przebicie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 72 (+2,2 za poziom)                                                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                                              |
+| Odporności        | Cięcie ×0,7; Przebicie ×2; Gniew ×1,5 (Słaby punkt); Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                 |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Tik (×2)
 
@@ -563,87 +609,120 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Tak
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          2 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          2 |         +8 |      1 |    1 |
 
 #### Rozpruwacz Czasu (wariant 2)
+
+ZAYIN
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 1038 (+21,5 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Rozpruwacz Czasu*
+
+**Wpis 1**
+
+Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
+Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
+Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
+Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
+Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
+Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
+Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
+I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
+Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
+A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
+To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
+Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
+No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
+Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
+→ Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
+→ Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
+→ Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
+→ No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
@@ -679,9 +758,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Czas zabijania czasu
 
@@ -697,13 +776,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Czas wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Sprawiedliwy wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **Dla wspólnoty czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Najpierw jego czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Czas wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
+- **Sprawiedliwy wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
+- **Dla wspólnoty czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
+- **Najpierw jego czas!** — Gdy HP spada poniżej 60%, [Wspólne Wydatkowanie Czasu] zmienia się w [Wewnętrzny Rozłam].
 
 ### Etap 14 · Wieża zegarowa strachu
 
@@ -713,11 +792,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ### Etap 15 · Ostatnia sprawa
 
-**Rozdz. 6.5 — Loch Czasu zabijania czasu — walki i wydarzenia**
+**Intervallo IV - loch Czasu zabijania czasu — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Wyobrażenia Rozpruwacza Czasu*
 
 Weszliśmy do lochu wyobrażeń przypominającego zaułek T Corp.
 
@@ -765,19 +844,19 @@ Nie wiemy jeszcze, jak skończy się ta sprawa,
 
 ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×2 (poz. 45); Bystry jurodiwy ×3 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Pewna fabryka zegarów pracuje pełną parą.
 
@@ -871,13 +950,13 @@ Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właścic
 
 Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
-**Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×5 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
-**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Na ulicy T Corp. poborca czasu zatrzymał pewnego człowieka i ściąga od niego podatek.
 
@@ -935,25 +1014,25 @@ Na ulicy robi się gwarno od szeptów.
 
 “Skoro w dodatku zakłóca się porządek na ulicy, przystępuję do poboru.”
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 5 · Walka** (sektor 4; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 6 · Walka** (sektor 4; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Wydarzenie · Miejsce zabójstwa czasu** (sektor 5) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Miejsce zabójstwa czasu** (sektor 5) — *Wyobrażenia Rozpruwacza Czasu*
 
 Jest tu ofiara, która zastygła w bezruchu po ataku Rozpruwacza Czasu.
 
@@ -987,39 +1066,42 @@ To może być trop.
 
 Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 7 · Walka z Anomalią** (sektor 6; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45)
 
 #### Poborca 2. klasy T Corp. (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 50 (+2,56 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 50 (+2,56 za poziom)                                                   |
-| Szybkość          | 1–5                                                                    |
-| Progi przełamania | 70% / 0%                                                               |
-| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Poziom            | —                                                                            |
+| HP                | 50 (+2,56 za poziom)                                                         |
+| Szybkość          | 1–5                                                                          |
+| Progi przełamania | 70% / 0%                                                                     |
+| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1043,40 +1125,43 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 **Pasywki:**
 
-- **Złota godzina I** — na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut czasu I** — po uaktywnieniu Złotej godziny, zyskuje 2 [Wrażliwość] na początku następnej tury
-- **Gotowość do pożyczki czasu** — na początku tury, jeżeli ta jednostka nie ma [Pożyczony czas T Corp.], zyskuje +5 Licznika Drżenia
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
+- **Gotowość do pożyczki czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Poborca 3. klasy T Corp. - Likwidacja (wariant 2)
+
+ZAYIN
 
 *Wystąpienia w tej części: ×12 w 6 spotkaniach (poz. 45, 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 50 (+2,56 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 50 (+2,56 za poziom)                                                   |
-| Szybkość          | 2–4                                                                    |
-| Progi przełamania | 70% / 15%                                                              |
-| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Poziom            | —                                                                            |
+| HP                | 50 (+2,56 za poziom)                                                         |
+| Szybkość          | 2–4                                                                          |
+| Progi przełamania | 70% / 15%                                                                    |
+| Odporności        | Cięcie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1106,18 +1191,18 @@ Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
 **Pasywki:**
 
-- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut czasu II** — po uaktywnieniu Złotej godziny, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony czas T Corp.]
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
-**Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-**Wydarzenie · Kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Kryjówka Jurodiwych** (sektor 7; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Tajna kryjówka Jurodiwych. Jeden z aktywistów żarliwie odczytuje tam tekst przekazany przez świętego.
 
@@ -1163,7 +1248,7 @@ Trunek przelewa się z górnego kielicha, spływa niżej i napełnia kielichy po
 
 Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryjówki.
 
-**Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 9 · Walka z Anomalią** (sektor 7; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×2 (poz. 45); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 45); Poborca 3. klasy T Corp. - Obezwładnienie ×1 (poz. 45)
 
@@ -1171,33 +1256,36 @@ Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryj
 
 #### Poborca 3. klasy T Corp. - Obezwładnienie
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45, 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | T Corp.                                        |
 | Poziom       | 3                                              |
 | HP           | 45 (+2,65 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | —                                                                        |
-| HP                | 45 (+2,65 za poziom)                                                     |
-| Szybkość          | 1–3                                                                      |
-| Progi przełamania | 57% / 0%                                                                 |
-| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Poziom            | —                                                                              |
+| HP                | 45 (+2,65 za poziom)                                                           |
+| Szybkość          | 1–3                                                                            |
+| Progi przełamania | 57% / 0%                                                                       |
+| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1227,12 +1315,12 @@ Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryj
 
 **Pasywki:**
 
-- **Złota godzina II** — na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)
-- **Odrzut czasu II** — po uaktywnieniu Złotej godziny, zyskuje 3 [Wrażliwość] na początku następnej tury
-- **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony czas T Corp.]
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
-**Wydarzenie · Ulica T Corp.** (sektor 7; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Ulica T Corp.** (sektor 7; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Ludzie, z których każdy ma inny czas, mówią i poruszają się to wolno, to szybko.
 
@@ -1318,7 +1406,7 @@ Nie mamy na to czasu.
 
 Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
-**Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 10 · Trudna walka** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Bystry jurodiwy ×1 (poz. 45) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
 
@@ -1328,21 +1416,22 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 3                                                                        |
-| HP                | 248 (+8,55 za poziom)                                                    |
-| Szybkość          | 3–4                                                                      |
-| Sloty akcji       | start: 3/3/3 · maks. 3                                                   |
-| Progi przełamania | 75% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Złamana Jedność                                                          |
-| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Syndykaty, Jurodiwi                                                            |
+| Poziom            | 3                                                                              |
+| HP                | 248 (+8,55 za poziom)                                                          |
+| Szybkość          | 3–4                                                                            |
+| Sloty akcji       | start: 3/3/3 · maks. 3                                                         |
+| Progi przełamania | 75% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Wykoślawiona Jedność                                                           |
+| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Wstydu nie masz?
 
@@ -1352,9 +1441,9 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 ##### Umiejętność: Widzę, że nie masz wstydu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zdołasz ich obronić?
 
@@ -1388,16 +1477,16 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wspólne osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Drżenia], wszyscy sojusznicy przywracają 10 Poczytalności
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wspólne osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
-**Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 45); Bystry jurodiwy ×2 (poz. 45); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 45) (wsparcie); Bystry jurodiwy ×1 (poz. 45) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 2) ×1 (poz. 45) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 2).*
 
-**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 9) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 9) — *Wyobrażenia Rozpruwacza Czasu*
 
 Znajomo wyglądające miejsce odpoczynku.
 
@@ -1431,7 +1520,7 @@ Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
 Z żalem ruszyliśmy dalej.
 
-**Spotkanie 12 · Walka z bossem** (sektor 10) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 12 · Walka z bossem** (sektor 10) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45); Rozwinięci Rozpruwacze Czasu ×3 (poz. 45); Rozpruwacz Czasu (wariant 2) ×1 (poz. 45) (wsparcie)
 
@@ -1478,33 +1567,36 @@ Z żalem ruszyliśmy dalej.
 
 #### Przywódca Jurodiwych z Dystryktu 20 (wariant 3)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Jurodiwi                            |
 | Poziom       | 3                                              |
 | HP           | 156 (+9,69 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Złamana Jedność                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Wykoślawiona Jedność                           |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                |
-| ----------------- | ---------------------------------------------------------------------- |
-| Poziom            | —                                                                      |
-| HP                | 156 (+9,69 za poziom)                                                  |
-| Szybkość          | 3–4                                                                    |
-| Progi przełamania | 75% / 0%                                                               |
-| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                      |
+| ----------------- | ---------------------------------------------------------------------------- |
+| Poziom            | —                                                                            |
+| HP                | 156 (+9,69 za poziom)                                                        |
+| Szybkość          | 3–4                                                                          |
+| Progi przełamania | 75% / 0%                                                                     |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1516,9 +1608,9 @@ Z żalem ruszyliśmy dalej.
 
 ##### Umiejętność: Widzę, że nie masz wstydu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Zdołasz ich obronić?
 
@@ -1552,7 +1644,7 @@ Z żalem ruszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 14
 
@@ -1560,33 +1652,37 @@ Z żalem ruszyliśmy dalej.
 
 #### Rozpruwacz Czasu (wariant 3)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 501 (+17,28 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 501 (+17,28 za poziom)                                                                                                                                                         |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 60% / 30% / 0% / -10%                                                                                                                                                          |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 501 (+17,28 za poziom)                                                                                                                                                                        |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 60% / 30% / 0% / -10%                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
@@ -1622,9 +1718,9 @@ Z żalem ruszyliśmy dalej.
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          3 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          3 |         +8 |      1 |    1 |
 
 ##### Umiejętność: No proszę…
 
@@ -1640,19 +1736,19 @@ Z żalem ruszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Ocalony czas** — na początku walki posiada 1000 [Skradziony Czas]
-- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Pełna godzina** — na koniec tury, jeżeli [Skradziony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Ocalony czas** — Na początku walki ma: [Odebrany Czas] 1000
+- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Pełna godzina** — Na koniec tury, jeśli [Odebrany Czas] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2
 
-### Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny)
+### Intervallo IV - loch Czasu zabijania czasu (trudny)
 
-**Rozdz. 6.5 — Loch Czasu zabijania czasu (Trudny) — walki i wydarzenia**
+**Intervallo IV - loch Czasu zabijania czasu (trudny) — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, punkt startowy** (sektor 1) — *Wyobrażenia Rozpruwacza Czasu*
 
 Weszliśmy do lochu wyobrażeń przypominającego zaułek T Corp.
 
@@ -1700,19 +1796,19 @@ Nie wiemy jeszcze, jak skończy się ta sprawa,
 
 ale postanowiliśmy iść naprzód, kierując się tym pełnym światłem jak drogowskazem.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 55); Bystry jurodiwy ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×2 (poz. 55); Bystry jurodiwy ×3 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Robotnik fabryczny** (sektor 3; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Pewna fabryka zegarów pracuje pełną parą.
 
@@ -1806,13 +1902,13 @@ Pracownik ze łzami w oczach powoli osunął się nawet na kolana, ale właścic
 
 Zostaliśmy tylko my i przeciągły lament powolnego pracownika.
 
-**Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 3 · Walka** (sektor 3; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×5 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp..*
 
-**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Pobór podatków T Corp.** (sektor 3; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Na ulicy T Corp. poborca czasu zatrzymał pewnego człowieka i ściąga od niego podatek.
 
@@ -1870,7 +1966,7 @@ Na ulicy robi się gwarno od szeptów.
 
 “Skoro w dodatku zakłóca się porządek na ulicy, przystępuję do poboru.”
 
-**Wydarzenie · Życie codzienne** (sektor 4; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Życie codzienne** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 “Ej, tam…”
 
@@ -1956,7 +2052,7 @@ Ciężar się rozłożył, a mała poduszka podparła mu plecy, więc wylądowa�
 
 Grzesznicy mieli chyba połamane ręce albo popękane kręgosłupy.
 
-**Wydarzenie · Poborca T Corp.** (sektor 4; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Poborca T Corp.** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 “Stać! To strefa zamknięta dla osób z zewnątrz.”
 
@@ -2036,25 +2132,25 @@ Na szczęście dostaliśmy przepustkę, nie wydając ani jednego ahn.
 
 Przed recepcją wisiała tylko ta niedbale nabazgrana tabliczka.
 
-**Spotkanie 4 · Walka** (sektor 5; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 4 · Walka** (sektor 5; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Spotkanie 5 · Walka** (sektor 5; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 5 · Walka** (sektor 5; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Spotkanie 6 · Walka** (sektor 5; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 6 · Walka** (sektor 5; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp., Poborca 3. klasy T Corp. - Likwidacja.*
 
-**Wydarzenie · Miejsce zabójstwa czasu** (sektor 6) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Miejsce zabójstwa czasu** (sektor 6) — *Wyobrażenia Rozpruwacza Czasu*
 
 Jest tu ofiara, która zastygła w bezruchu po ataku Rozpruwacza Czasu.
 
@@ -2088,19 +2184,19 @@ To może być trop.
 
 Nie ruszają się, a fizyczna ingerencja nic nie daje.
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-**Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 8 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×3 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2).*
 
-**Wydarzenie · Kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Kryjówka Jurodiwych** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 Tajna kryjówka Jurodiwych. Jeden z aktywistów żarliwie odczytuje tam tekst przekazany przez świętego.
 
@@ -2146,7 +2242,7 @@ Trunek przelewa się z górnego kielicha, spływa niżej i napełnia kielichy po
 
 Wymawiając się marnie jakąś pilną sprawą, szybko wymknęliśmy się z kryjówki.
 
-**Wydarzenie · Jurodiwi** (sektor 8; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Jurodiwi** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 Z oddali dobiega żarliwy głos.
 
@@ -2216,7 +2312,7 @@ Grzesznik z żalem dorzuca jeszcze kilka słów, ale…
 
 Najwyraźniej nie zamierzał zmieniać zdania; minął nas i poszedł dalej.
 
-**Wydarzenie · Jurodiwi** (sektor 9; ścieżka 1 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Jurodiwi** (sektor 9; ścieżka 1 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 W pewnym zaułku wisi plakat, jakby naszkicowany niedbałą ręką.
 
@@ -2282,13 +2378,13 @@ Zamiast tego to do nas, w kryjówce, przyszli ludzie w dziwnych szalikach.
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-**Spotkanie 9 · Walka z Anomalią** (sektor 9; ścieżka 2 z 3) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 9 · Walka z Anomalią** (sektor 9; ścieżka 2 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Poborca 2. klasy T Corp. (wariant 2) ×2 (poz. 55); Poborca 3. klasy T Corp. - Likwidacja (wariant 2) ×2 (poz. 55); Poborca 3. klasy T Corp. - Obezwładnienie ×1 (poz. 55)
 
 *Opis przy wcześniejszym spotkaniu: Poborca 2. klasy T Corp. (wariant 2), Poborca 3. klasy T Corp. - Likwidacja (wariant 2), Poborca 3. klasy T Corp. - Obezwładnienie.*
 
-**Wydarzenie · Ulica T Corp.** (sektor 9; ścieżka 3 z 3) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Ulica T Corp.** (sektor 9; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
 Ludzie, z których każdy ma inny czas, mówią i poruszają się to wolno, to szybko.
 
@@ -2374,7 +2470,7 @@ Nie mamy na to czasu.
 
 Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
-**Spotkanie 10 · Trudna walka** (sektor 10; ścieżka 1 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 10 · Trudna walka** (sektor 10; ścieżka 1 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
 
@@ -2384,21 +2480,22 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 3                                                                        |
-| HP                | 248 (+8,55 za poziom)                                                    |
-| Szybkość          | 3–4                                                                      |
-| Sloty akcji       | start: 3/3/3 · maks. 3                                                   |
-| Progi przełamania | 75% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Złamana Jedność                                                          |
-| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Syndykaty, Jurodiwi                                                            |
+| Poziom            | 3                                                                              |
+| HP                | 248 (+8,55 za poziom)                                                          |
+| Szybkość          | 3–4                                                                            |
+| Sloty akcji       | start: 3/3/3 · maks. 3                                                         |
+| Progi przełamania | 75% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Wykoślawiona Jedność                                                           |
+| Odporności        | Cięcie ×0,6; Przebicie ×1,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +1 Licznika [Drżenie] (maks. 3 razy)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy otrzymaniu trafienia zyskaj +2 Licznika [Drżenie] (maks. 3 razy)
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1. Po przyjęciu ciosu [Drżenie] na sobie: licznik +1 (maks. 3 razy)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu [Drżenie] na sobie: licznik +2 (maks. 3 razy)
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Wstydu nie masz?
 
@@ -2408,9 +2505,9 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 ##### Umiejętność: Widzę, że nie masz wstydu
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Zdołasz ich obronić?
 
@@ -2444,18 +2541,18 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wspólne osiągnięcie** — jeżeli cel staje się Przełamany od ataku tej jednostki lub [Wybuch Drżenia], wszyscy sojusznicy przywracają 10 Poczytalności
-- **Dla wszystkich** — przy zdobywaniu [Drżenie - Dystrybucja], nawet gdy nie ma żyjących sojuszników, traktuje tak, jakby był 1 inny żyjący sojusznik
-jeżeli ta jednostka zyskuje [Drżenie - Dystrybucja], gdy nie ma żyjących sojuszników, zyskuje 1 [Wrażliwość] w następnej turze
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wspólne osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
+- **Dla wszystkich** — Przy zyskaniu efektu [Drżenie - Rozdział] zawsze liczy 1 sojusznika, nawet gdy żaden nie żyje
+Jeśli efekt [Drżenie - Rozdział] pojawia się, gdy żaden sojusznik nie żyje, zyskuje na następną turę: [Podatność] 1
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
-**Spotkanie 11 · Trudna walka** (sektor 10; ścieżka 2 z 2) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 11 · Trudna walka** (sektor 10; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Bystry jurodiwy ×1 (poz. 55); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 55) (wsparcie); Bystry jurodiwy ×1 (poz. 55) (wsparcie); Przywódca Jurodiwych z Dystryktu 20 (wariant 4) ×1 (poz. 55) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy, Przywódca Jurodiwych z Dystryktu 20 (wariant 4).*
 
-**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 11) — *Głębia Rozpruwacza Czasu*
+**Wydarzenie · Czas zabijania czasu: odnowiony loch, fuzja** (sektor 11) — *Wyobrażenia Rozpruwacza Czasu*
 
 Znajomo wyglądające miejsce odpoczynku.
 
@@ -2489,7 +2586,7 @@ Chyba nie mamy żadnego E.G.O Gift, który warto by włożyć.
 
 Z żalem ruszyliśmy dalej.
 
-**Spotkanie 12 · Walka z bossem** (sektor 12) — *Głębia Rozpruwacza Czasu*
+**Spotkanie 12 · Walka z bossem** (sektor 12) — *Wyobrażenia Rozpruwacza Czasu*
 
 - **Fala 1:** Rozpruwacz Czasu (wariant 3) ×1 (poz. 55); Rozwinięci Rozpruwacze Czasu (wariant 2) ×3 (poz. 55); Rozpruwacz Czasu (wariant 4) ×1 (poz. 55) (wsparcie)
 
@@ -2497,30 +2594,34 @@ Z żalem ruszyliśmy dalej.
 
 #### Rozwinięci Rozpruwacze Czasu (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 55).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 72 (+2,2 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 72 (+2,2 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                    |
-| HP                | 72 (+2,2 za poziom)                                                                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                                                                  |
-| Progi przełamania | 60% / 0%                                                                                                                                                                             |
-| Odporności        | Cięcie ×0,7; Przebicie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 72 (+2,2 za poziom)                                                                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                                                                   |
+| Progi przełamania | 60% / 0%                                                                                                                                                                              |
+| Odporności        | Cięcie ×0,7; Przebicie ×2; Gniew ×1,5 (Słaby punkt); Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                 |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 ##### Umiejętność: Tik (×2)
 
@@ -2542,91 +2643,99 @@ Z żalem ruszyliśmy dalej.
 
 ##### Umiejętność: Tak
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          2 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          2 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Hiperprzyspieszenie czasu** — na koniec tury, jeżeli ta jednostka żyje, nakłada 1 [Ochrona] w następnej turze na losową Część Rozpruwacza Czasu.
+- **Hiperprzyspieszenie czasu** — Na koniec tury, jeśli żyje, nakłada na nast. turę na losową część Rozpruwacza Czasu: [Ochrona] 1
 
 #### Rozpruwacz Czasu (wariant 4)
+
+ZAYIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 55) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 1038 (+21,5 za poziom)                         |
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zadrza                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Uraza                                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 3 [Spadek Poziomu Obrony]
-**Efekt Paniki:** Początek Tury: zyskaj 1 [Wzrost Mocy Ataku] i 5 [Spadek Poziomu Obrony]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Spadek Poziomu Obrony] 3
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Mocy Ataku] 1, [Spadek Poziomu Obrony] 5
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
 ##### Mózg
 
-| Parametr          | Wartość                                                                                                                                                                        |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                              |
-| HP                | 150 (+2,25 za poziom)                                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                                            |
-| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                |
-| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Obżar. ×1,5 (Słaba); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 150 (+2,25 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                           |
+| Progi przełamania | 40% / 0% / -10%                                                                                                                                                                               |
+| Odporności        | Cięcie ×0,5; Przebicie ×1,2; Gniew ×1,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Obżarstwo ×1,5 (Słaby punkt); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
 *Opis:* Część
 
@@ -2662,9 +2771,9 @@ Z żalem ruszyliśmy dalej.
 
 ##### Umiejętność: Unik
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: Czas zabijania czasu
 
@@ -2680,11 +2789,11 @@ Z żalem ruszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Przyspieszona regeneracja** — na koniec tury, jeżeli Część jest zniszczona, zużywa 100 Czasu z tej Części, by w następnej turze wyjść ze stanu zniszczonej Części.
-- **Czas wszystkich** — przy 75% HP przechodzi do drugiej fazy. przy zmianie fazy przywraca Poczytalność do 30, a [Skradziony Czas] zostaje podzielone między wszystkie Części jako [Współdzielony Czas].
-- **Sprawiedliwy wydatek** — na koniec tury: zyskuje [Wspólny Wydatek Czasu].
-- **Dla wspólnoty czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
-- **Najpierw jego czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
-- **Pełna godzina** — na koniec tury, jeżeli suma [Skradziony Czas] lub [Współdzielony Czas] tej jednostki dzieli się bez reszty przez 60, zyskuje w następnej turze 2 [Wzrost Obrażeń Cięcia] i 2 [Wzrost Obrażeń Przebicia]
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Czas wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
+- **Sprawiedliwy wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
+- **Dla wspólnoty czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
+- **Najpierw jego czas!** — Gdy HP spada poniżej 60%, [Wspólne Wydatkowanie Czasu] zmienia się w [Wewnętrzny Rozłam].
+- **Pełna godzina** — Na koniec tury, jeśli [Odebrany Czas] lub suma [Czas do Podziału] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2

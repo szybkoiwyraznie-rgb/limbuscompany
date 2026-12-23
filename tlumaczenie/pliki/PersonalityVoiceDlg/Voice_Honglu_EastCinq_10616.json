@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10616_1].dlg": {
+      "pl": "Aha.",
+      "kr_sha256": "18afb429689dedc88cad93810d98f685247af119125b575443ccd4b0f5e0bdc1",
+      "en_sha256": "700b5c06d021239cc572528c4c4936b74e5f1cb734d95eb8cddf5a4a13bc0a0c"
+    },
     "dataList[id=battle_clear_10616_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10616_1].dlg": {
+      "pl": "Następnym razem lepiej zlecić mi zastępstwo zgodnie z oficjalną procedurą. Wolę wiedzieć z góry, z kim przyjdzie mi się pojedynkować…\nŹle odmierzyłem siłę i wszyscy wyzionęli ducha, zanim zdążyłem przyjąć ich kapitulację…",
+      "kr_sha256": "437d5a206b81d2bc25294d31dbc389a30b4b0ade1079bf6b7861bc9403554f28",
+      "en_sha256": "c4454595862a02f840f51faea09c421ddba4ea709831f36ef70baa6d686904cd"
     },
     "dataList[id=battle_clear_ex_10616_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10616_1].dlg": {
+      "pl": "Tak! Wszystko załatwione zgodnie ze zleceniem, prawda? Oto rachunek… O, czemu pan taki markotny?\nDopłata za tryb ekspresowy, dopłata za włączenie się w trakcie pojedynku, dopłata za zlecenie w czasie przerwy… Wszystko naliczone jak należy, prawda?",
+      "kr_sha256": "e2d7efd26568ec9a347f9eb41cce49ba4b81ff8016b8f5a2a17005c0c0657938",
+      "en_sha256": "4ff411f12af22610d95712c4a7c87edb750c2d3b6b9fa0ff0d4b1155e264decd"
+    },
     "dataList[id=battle_dead_10616_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10616_1].dlg": {
+      "pl": "Mówią, że mistrz pojawia się wtedy, gdy najmniej się go spodziewasz… I rzeczywiście.",
+      "kr_sha256": "59ac35b9b8662b34eda8d38a4daf4b0061304307fb0a240435ce1b3abcd3e56e",
+      "en_sha256": "dcc3edfece19579653018f16ecd910e9886e7d8f3824dc426c8150a3ecb3e602"
     },
     "dataList[id=battle_defeat_10616_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10616_1].dlg": {
+      "pl": "Przepraszam, nie sądziłem, że zawiodę… Tak, oczywiście pokryję koszty nieudanego zlecenia. Tylko… czemu ktoś takiego kalibru jest akurat tutaj… Ach, proszę nie zwracać uwagi na te słowa!",
+      "kr_sha256": "59a618fef707baf4288040b75f6f5db2b0eda515774727d9583abcd146879e04",
+      "en_sha256": "334fc078e65eb79501f1a453d89fecdd0b8d658671a7f465b718be86d1e30f6e"
+    },
     "dataList[id=battle_endcommand_10616_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10616_1].dlg": {
+      "pl": "Proszę o jedną wymianę ciosów.",
+      "kr_sha256": "8ccb202e28f369a0ebca74fe2c3e7e9d4fcb52c36a28f0c9279f0e71cedccd94",
+      "en_sha256": "f12402fc59681fc7ddc3e3c3675a08fc0a37e2c2989d3a081ac8bcb83a10503c"
     },
     "dataList[id=battle_enemy_break_10616_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10616_1].dlg": {
+      "pl": "I jak? Może by się pan poddał…",
+      "kr_sha256": "a7aada7a9b442bfc269722f2f9dce7ff18e26dea0b1166f8d978b2f408325dfd",
+      "en_sha256": "f37974899de8debdaa684d89b7b27a0b562d7530682f967a3ee0e97cd7e46b40"
+    },
     "dataList[id=battle_kill_10616_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10616_1].dlg": {
+      "pl": "Ach… a przecież ostrzegałem.",
+      "kr_sha256": "6b6f293c3d9e24b313bdef4f1ee44d4a919aa299f4efc0f9eda192b8093e97f3",
+      "en_sha256": "7fb6b0e66c3109a856ef36c3dd94d1f8619f3ea2c005ddd6d90fb2db259aaa24"
     },
     "dataList[id=battle_select_10616_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10616_1].dlg": {
+      "pl": "Przyjmowanie zleceń ponad limit jest zabronione~",
+      "kr_sha256": "1d0aaa49873f424a3e65138f4ac6c781e09e186a9c994e4138efae359d96263e",
+      "en_sha256": "4cdd4bfaa7d9de9f220d671a0f3ba4501cffa677f57f2773d89b62f024c34483"
+    },
     "dataList[id=battleentry_10616_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10616_1].dlg": {
+      "pl": "Wschodnie Cinq, Sekcja 3. Hong Lu.",
+      "kr_sha256": "55352223ba53124d22941ea5e62cb0860b19103f1fc11eda098e4f17ea3efd65",
+      "en_sha256": "8d3b359a1a6f683f712fd0b2b5df58a59b5f2e26adc4e6c08283307b5dae154a"
     },
     "dataList[id=choice_fail_n_10616_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10616_1].dlg": {
+      "pl": "Ojej, stopione stwardniało…?",
+      "kr_sha256": "a9d047ca52154050dd57ba15f22873a7047c16544b6a7dface94bb4ca08562e4",
+      "en_sha256": "cd88763c4dc796e2fc5c795006fbbb908022db3c067f9a1edaf09916056c7124"
+    },
     "dataList[id=choice_success_p_10616_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10616_2].dlg": {
+      "pl": "Widzi pan? Otwarte.",
+      "kr_sha256": "4fc94827248f109c1eb077674d45fc32f816516c0ff7432eaced4a140e84b138",
+      "en_sha256": "c54d40d7f2c24260decb19fd69f579b0b0af9018e112365b698877a973bda98b"
     },
     "dataList[id=formation_10616_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10616_1].dlg": {
+      "pl": "Tak, oczywiście. Proszę to zostawić mnie~",
+      "kr_sha256": "252fd0d4b2a6b712bf3cf07ded4b73bd97ccb5a3ec5c5e21f2053079d1086ab3",
+      "en_sha256": "2040c3ad43bf59abf309aa210b342e3de4f9c1bcc577aa9827a5c9f094cd5ce2"
+    },
     "dataList[id=gacksung_10616_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10616_1].dlg": {
+      "pl": "No. Od teraz ten pojedynek prowadzi Cinq. Hm… Jeśli tak dalej pójdzie, najpierw stopi się panu kołnierz, a z nim gardło, więc może się pan podda?",
+      "kr_sha256": "0ba0960808a4625952beca088dee37a5906477023cfcfca72cf451f6a3d7a6fb",
+      "en_sha256": "d8300abcc6f3943294c07ad578112489ae3fba7daca39eb0edf4cc5f2a037d33"
     },
     "dataList[id=get_10616_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10616_1].dlg": {
+      "pl": "Hop, przepraszam, przecisnę się~ Ach, nie przyszedłem nikogo zastąpić w pojedynku, więc proszę sobie nie przerywać. Poproszę miskę makaronu youpo!",
+      "kr_sha256": "b811b4ac2e6f9f63e4d86113fa4b89cc48609aeb7b9034fc8ba51cd3e8048811",
+      "en_sha256": "dd37de21edd8e94c703dc0a344446689fd4e102c8b0553901be24eed5b2a2c1e"
+    },
     "dataList[id=lobby_morning_10616_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10616_1].dlg": {
+      "pl": "Lubię tutejsze poranki, takie gwarne i żywe. No~ przeważnie słychać, jak coś się tłucze albo fruwa w powietrzu. Ale jeśli się w to nie wsłuchiwać… różne dźwięki mieszają się i mają swój urok, nie sądzi pan?",
+      "kr_sha256": "6260bc687543f473d68b12e6774560b9851f0c012844a4de061509b5e863e618",
+      "en_sha256": "6f8feececd7abf24d33951af8a37d3fc57107cdf4f6de469c75dcc77e9f265f9"
     },
     "dataList[id=lobby_night_10616_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10616_1].dlg": {
+      "pl": "Zielonopłomienny nefryt nie służy tylko do topienia. Proszę… Gdy się ściemnia, robi się chłodnawo, prawda? Proszę podejść bliżej. Zrobi się cieplej.",
+      "kr_sha256": "513bc633ff11a1d5357a24e2c5291942560400ffb0f7e9bb497612dca1e5f18b",
+      "en_sha256": "f6b74ff25712f6d08d8001cdcc66d74474a6f6bb01219e421134c81db72c32fd"
+    },
     "dataList[id=lobby_noon_10616_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10616_1].dlg": {
+      "pl": "Hm, to właśnie to? Kolega ze Stowarzyszenia tak się nachwalił, że aż mu język odpadał~ Grozi, że jak jeszcze raz odpowiem ‘jeszcze nie próbowałem’, to wyzwie mnie na pojedynek… Ciekawe, jakie to właściwie jest?",
+      "kr_sha256": "1ef374e456cc28e50b8b346fe90db94eaba642c5ab2281cf4075497620a98d50",
+      "en_sha256": "2ffb9767d8fdc24a84c3c1cbe01bf9be1ce974535ed0413dcb853a780c5e39fe"
     },
     "dataList[id=neglect_10616_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10616_1].dlg": {
+      "pl": "Ojej, jak pan będzie rzucał w tę stronę… mogę to uznać za wyzwanie na pojedynek? Ha, ha, żartuję.",
+      "kr_sha256": "53770a92706e8c124c81a8b5ce60539b0878459a6326745a281dc1424e88fe1f",
+      "en_sha256": "f87b8bc73d206342dc20970a408ae515bddb7f2fb3444de49370073481f1a73e"
+    },
     "dataList[id=smalltalk_10616_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10616_1].dlg": {
+      "pl": "Hm… Tak, właśnie tak to wygląda, prawda? Nie wiem, czy to dlatego, że nasz oddział jest w pobliżu, czy też oddział postawiono tu, bo to od zawsze takie miejsce… W okolicznych gospodach co chwila ktoś się bije.\nNam, oczywiście~ to na rękę, bo przybywa zleceń.",
+      "kr_sha256": "ace1ddbbf8c5d2802ea4df231d7685a22ebe52940c1c357924b5bd0d12fc61f2",
+      "en_sha256": "1faac39b49ab331940c6ab45dd132b3ab925d946f1efa21be85cb834f4867bd9"
     },
     "dataList[id=smalltalk_10616_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10616_2].dlg": {
+      "pl": "Czemu pan tak unika mojego wzroku… Ach, to pan był moim przeciwnikiem w ostatnim pojedynku! Jak rany?\nNie musi pan tak mnie unikać. To była tylko praca, nic osobistego, prawda? Może postawię panu xiaolongbao na rozgrzewkę? Dzięki panu tamtego dnia całkiem nieźle zarobiłem!",
+      "kr_sha256": "5555b23e12f05ea27e899ce8c414436bba3626fafc7ea12414844afaec7ce0bf",
+      "en_sha256": "8585857d56133dccc86c9b7d261982cd24f450ae5f4d98f020a08fbaa456d340"
+    },
     "dataList[id=smalltalk_10616_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10616_3].dlg": {
+      "pl": "Pojedynki są wspaniałe, nie uważa pan? Sztuka walki, która bez zasad tylko by kogoś raniła… a tu kłaniamy się z należytym szacunkiem, a gdy wszystko się skończy, podajemy sobie ręce i wracamy do codzienności bez żadnej urazy.\nE tam, pojedynki 3. stopnia nie zdarzają się przecież często, prawda?",
+      "kr_sha256": "a8fb4f85651f108359382d8e3b7afd45c3f2b29e30481a372792dcc23fa20f47",
+      "en_sha256": "fc38ecacc404cc2e4652a21ad3c0a8af6dd32209899880218a7e4adabaaf2bc9"
     },
     "dataList[id=smalltalk_10616_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10616_4].dlg": {
+      "pl": "Proszę wybrać broń, jaką pan zechce. Najlepiej możliwie znajomą. Ach, nawet jeśli czegoś tu nie ma, wystarczy powiedzieć, a z oddziału zaraz to przyniosą.\nNiestety nie uda się wycofać z pojedynku, zażądawszy jakiejś niedorzecznej broni. Przyniesiemy każdą.",
+      "kr_sha256": "37b01a020eb06398c0b034f00dd69594ff5827d112938dab96fa271b1ca11269",
+      "en_sha256": "8c50b14dca8b954863db73be1fbafaed8f960fe88235789623f629a347d3cbd7"
+    },
     "dataList[id=smalltalk_10616_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10616_5].dlg": {
+      "pl": "Hi, hi, to tylko pojedynek 2. stopnia, lepiej się tak nie zapalać. Te zasady wcale nie każą ryzykować życia, prawda? Wystarczy grzecznie się poddać…\nA jeśli od razu wyznaczy mnie pan na zastępcę w pojedynku rewanżowym, pomogę za połowę ceny, hm, hm.",
+      "kr_sha256": "d6dad779fe4afb27bc2a0bf38b3a23ce2cc78e229cc354708c24bc82902c0ed0",
+      "en_sha256": "8ea75e9d1a92441e3ea34eab5a0a9404879bacf687bd0618da64ae4c4eaf051f"
     }
   }
 }

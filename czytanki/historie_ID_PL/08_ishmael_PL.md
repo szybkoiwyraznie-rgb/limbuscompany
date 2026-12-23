@@ -663,243 +663,243 @@ i ostrzeżenie: jeśli nie nauczę się przejrzeć takich technik, nie przetrwam
 Wygląda na to, że największą wygraną w tym domu gry zgarnęła dziś…
 chyba ja.
 
-## P10814 — Dom Pająków: Uczeń ze Środkowego Palca
+## P10814 — Dom Pająków: Uczeń Środkowego Palca
 
-**Ishmael** (*Uczennica Środkowego Palca*): You're working late tonight? Why?
-**Outis** (*Ojciec Środkowego Palca*): There's this tricky Vengeance they're having some trouble avenging.
-**Outis:** So, as a Great Sister, I decided to avenge it in their stead.
-**Outis:** Is there something you need my help with? I thought you've already finished your homework for the week, Kiddo.
-**Ishmael:** I mean, it's... Staying home all day can get a bit boring, y'know...?
-**Outis:** Play some videogames, read some comic books, and I'll be home before you even know it.
-**Outis:** Mama's gotta do her homework, too.
-The Nursefathers of the House of Spiders.
-It is true that they had been made to step back from the front lines of their respective Finger's businesses—that they no longer played a vital part in the day-to-day conflicts of the Backstreets.
-Yet from any practical point of view, letting them idle away their time would have been an outright waste for the Fingers.
-Just because they were now regarded as "has-beens" does not suddenly invalidate the battle-proven competence that naturally came with years of experience.
-Which is why, although the Nursefathers were not freed from this proverbial "hell," the Fingers still continued to assign them various tasks that lay beyond the scope of their duties in the House of Spiders.
-The missions, also known as "homeworks," "assignments," or "Labors," as called by the inhabitants of the House of Spiders, have been a constant since the emergence of the organization.
-**Ishmael:** It's just that— I get the vibes that they're always swamping you with work, Mama.
-**Outis:** Ha ha... Mama's workload is smack dab in the middle, Kiddo.
-Of course, the workload of said homework varies by Finger.
-One of them, under the command of the Capo dei Capi, had been sent to fight in the front lines of war, while another was always absent due to the Prescripts...
-Other Nursefathers would write replies to messages requesting their input on research and gallery management, while some simply did not receive any homework for relatively long stretches of time.
-**Outis:** But I can get something on my way home if you'd like, Kiddo.
-**Ishmael:** Forreal?
-**Ishmael:** Then can you get me Issue 35 and 36 of *Fixer Insights*?
-**Outis:** Ha ha, of course.
-**Outis:** Kiddo, you can go out and play if you're bored. I'll let the other Nursefathers know.
-**Ishmael:** Alright.
-Silence descends upon the great empty House as soon as the child's mother leaves, her absence leaving a substantial void behind.
-The child, who could not for her life grow accustomed to the quiet, turned on the TV, played her favorite video games, and flipped through the pages of her treasured comic books.
-Perhaps it was because she had already gone through them all, or perhaps she had simply grown tired of them, but...
-**Ishmael:** Bruh, this is mad boring...
-**Ishmael:** Maybe I do need some fresh air...
-... all the games, comic books, and the Fixer videos that would normally have captured the child's attention...
-... failed to give her even the slightest bit of enjoyment today.
-**Ishmael:** ... Welp, mama *did* say that I can go out and play today.
-The child turned the TV off with a dissatisfied pout before raking her eyes through the pages of her Book. Her hands searched for her weapon, and once her grip found the blade, she smoothly jumped to her feet.
-She then rushed out of her room as though the sheer size of it had become an oppressive weight she could no longer bear alone.
-**Młodszy Brat** (*Środkowy Palec*): Hmm? That chain...
-The Vengeances listed in the Book are shared among the members of The Middle, so sometimes, the child would encounter the so-called "Brothers" and "Sisters" of the Finger.
-For better or worse, most members of The Middle were completely unaware of who the child was or the organization she belonged to,
-but the Chain of Loyalty around her arms told them that she was, perhaps, one of them.
-**Młodszy Brat:** Haven't seen you around before... You a newbie?
-**Młodszy Brat:** This ain't the kind of Vengeance you can cross out without backup... Why'd they send a new Sister out here all on her own?
-**Ishmael:** Uh, um... I... uh...
-By the time you'd become a Big Brother or a Sister of The Middle, however, there were certain things that you could pick up without meaning to.
-They may come in the form of a warning written in fine print in the corner of the page, or rumors regarding a Great Sister who had forsworn the absolute loyalty to which every member of The Middle is expected to adhere.
-**Starszy Brat** (*Środkowy Palec*): Wait a minute. You... Are you Great Sister Outis's daughter?
-**Ishmael:** Oh! You know my mama?
-**Starszy Brat:** ... Yeah, I know *of* her.
-**Starszy Brat:** But first, let's hear who you're here for. What Vengeance are you here to avenge?
-**Ishmael:** Sol Office. Not only are they behind on protection fees, but they also killed The Middle Sibling who went there to collect, so...
-**Starszy Brat:** Tsk. Guess we share the same target.
-**Starszy Brat:** Man, I thought I asked Sis to make sure that our targets won't overlap.
-**Ishmael:** Um... Do you think... I can join you?
-**Starszy Brat:** Well, it's true you're part of The Middle, but you're not exactly family, so...
-It was just as the Big Brother said. The child was, indeed, part of The Middle, but she wasn't a full member of the Syndicate.
-She was wearing the Chains of Loyalty, but was not granted the Vengeance Tattoos the Brothers and Sisters shared—which meant she had no choice but to use The Middle *Styled* Augmentation Tattoos.
-On top of that, she never received a title. She was Sister to no one in The Middle.
-In any serious discussion of the child's affiliation, it would be more accurate to say she belonged to the House of Spiders rather than The Middle.
+**Ishmael** (*Uczeń Środkowego Palca*): Wrócisz dziś późno? Czemu?
+**Outis** (*Ojciec Środkowego Palca*): Jest jedna paskudna zemsta, z którą nie mogą sobie poradzić.
+**Outis:** Więc ja, Wielka Siostra, postanowiłam to za nich załatwić.
+**Outis:** A co… potrzebujesz w czymś pomocy? Myślałam, że córcia odrobiła już wszystkie lekcje na ten tydzień.
+**Ishmael:** Nieee… Po prostu nudno mi samej w domu…
+**Outis:** Pograsz w coś, poczytasz komiksy i ani się obejrzysz, jak wrócę.
+**Outis:** Mama też musi odrobić lekcje.
+Ojcowie Domu Pająków.
+Prawdą jest, że odsunięto ich od pierwszej linii i że teraz trzymają się nieco z boku od porachunków w Zaułkach.
+Ale zostawić ich w zupełnym spokoju byłoby dla Palców czystym marnotrawstwem.
+Bez względu na to, z jakiego powodu Ojców zaczęto nazywać wysłużonymi, ich siła i doświadczenie nie zniknęły przecież bez śladu.
+Dlatego… Palce trzymały ich na uwięzi w tej otchłani, ale wedle własnej woli zlecały im sprawy do załatwienia na zewnątrz.
+Lekcje, zadania, a czasem nawet misje nazywane dziełami… Te zlecenia ciągną się od chwili, w której narodził się Dom Pająków, aż po dziś dzień.
+**Ishmael:** Bo tylko ty masz mega dużo roboty, mamo…
+**Outis:** Ha, ha… Mama ma tej roboty akurat tak w sam raz, pośrodku.
+Oczywiście ilość lekcji zależy od Palca, do którego kto należy, i bywa przeróżna.
+Jeden Ojciec na rozkaz Ojca Chrzestnego wyrusza na pierwszą linię wojny, inny na polecenie Nakazów co dzień znika z domu…
+A inni odpowiadają listownie, wyrażając zdanie o badaniach i prowadzeniu galerii, albo przez dość długi czas nie dostają żadnych lekcji.
+**Outis:** Za to w drodze powrotnej kupić ci coś, co córcia lubi?
+**Ishmael:** Serio?
+**Ishmael:** To kupisz mi trzydziesty piąty i trzydziesty szósty numer tego magazynu o Fikserach?
+**Outis:** Ha, ha, jasne, że tak.
+**Outis:** Ach, córcia. Jak ci się będzie nudzić, możesz wyjść na dwór. Powiem innym Ojcom.
+**Ishmael:** Mhm.
+Kiedy jej mama wychodzi z domu, ogromna pusta przestrzeń w jednej chwili cichnie.
+Ishmael nie znosiła tej ciszy, więc włączyła telewizor, grała w ulubione gry i czytała komiksy.
+Może dlatego, że wszystko to już znała? A może po prostu jej się przejadło.
+**Ishmael:** Ech, mega nuda…
+**Ishmael:** Może wyjdę…
+Ulubione gry, komiksy, filmiki z Fikserami…
+Dziś jakoś żadna z tych rzeczy jej nie bawiła.
+**Ishmael:** …Przecież mama mówiła, że mogę wyjść.
+Z nadąsaną miną wyłączyła telewizor, jak urzeczona otworzyła i przeczytała księgę, po czym wstała z bronią w ręku.
+Jakby uciekała z pokoju zbyt dużego, by siedzieć w nim samej.
+**Młodszy Brat** (*Środkowy Palec*): Hm? Ten łańcuch…
+Zemsty zapisane w księdze są wspólne, więc czasem trafia na innych członków Środkowego Palca.
+Na szczęście albo na nieszczęście, większość z nich nie wie, kim ona jest ani dokąd należy.
+Widzą tylko Łańcuch lojalności owinięty ciasno wokół ręki i z góry zakładają, że należy do Środkowego Palca.
+**Młodszy Brat:** Nie widziałem cię tu wcześniej. Nowa jesteś?
+**Młodszy Brat:** Tej zemsty nie da się załatwić w pojedynkę… Kto wysłał nowicjuszkę samą?
+**Ishmael:** J-ja? Ach… no bo…
+Ale ktoś na poziomie Starszego Brata czy Starszej Siostry wie pewne rzeczy, nawet jeśli wcale nie chce o nich wiedzieć.
+Na przykład o małym ostrzeżeniu zapisanym w rogu księgi albo o plotkach na temat pewnej Wielkiej Siostry, która sprzeniewierzyła się lojalności.
+**Starszy Brat** (*Środkowy Palec*): Chwila, ty… jesteś córką Wielkiej Siostry Outis?
+**Ishmael:** Zna pan mamę?
+**Starszy Brat:** …Tak, znam.
+**Starszy Brat:** Na wszelki wypadek sprawdzę. Jaką zemstę przyszłaś wyrównać?
+**Ishmael:** Przyszłam się odegrać na Biurze Sol. No bo zalegają z haraczem, a jeszcze zabili człowieka ze Środkowego Palca, który do nich poszedł…
+**Starszy Brat:** Tsk. To samo.
+**Starszy Brat:** Ech, siostra. Prosiłem, żeby uważała, by nam się rewiry nie nakładały.
+**Ishmael:** Eee… A nie mogłabym walczyć z wami?
+**Starszy Brat:** Bo ja wiem. Formalnie jesteś ze Środkowego Palca, ale rodziną to znowu nie jesteś.
+Tak jak powiedział, trudno uznać, że w pełni należy do Środkowego Palca.
+Nosi Łańcuch lojalności, ale nie mogła wytatuować sobie tatuażu zemsty, więc ma inne tatuaże wzmacniające w stylu Środkowego Palca…
+Nigdy też nie dostała miana siostry czy młodszej siostry.
+Jeśli już rozstrzygać, dokąd należy, to bardziej pasuje do Domu Pająków niż do Środkowego Palca.
 **Starszy Brat:** …
-Still, the Big Brother needed to ensure the survival of his younger Siblings and carry out the Vengeance.
-And for that purpose, there were clear benefits to having someone of her strength join the fight.
-The Middle's Big Brother decided to make an exception just for today.
-**Starszy Brat:** We'll let you come with us... until we take care of this Vengeance.
-**Starszy Brat:** But under one condition: you will not talk to, let alone discuss the matters of your organization with, my younger Siblings.
-**Ishmael:** ... Okay.
-**Starszy Brat:** Here comes the Fixers... Right on time.
-**Starszy Brat:** Don't even bother checking the Book for their punishment, boys and girls. They killed one of us, and that's a crime that deserves nothing but the complete and total obliteration of their being. Get 'em!
-**Młodszy Brat:** On it, Big Bro!
-With the child on their side, it wasn't long before the battle ended in The Middle's decisive victory.
-Each flourish of the child's blade cut cleanly through the mayhem of the brawl, quickly turning the tide of the battle...
-... and the child's intimate knowledge of the Fixers' techniques made quick work of their Office Rep., ending the battle with one of her blades slashing through the enemy leader's jugular.
-**Ishmael:** Hah, we totally owned them. Let's face it! I totally carried the team—
-**Ishmael:** Uh... guys...?
-**Starszy Brat:** Well, that's a job well done. Let's head back.
-But the Siblings do not utter a word of acknowledgement for the child, whose placement among them was quite awkward.
-Led by their Big Brother, The Middle crew hurried away, turning their backs on the child without giving her so much as a chance to bid them farewell.
-**Ishmael:** And they're gone...
-**Ishmael:** Aw, man... I should've asked for an autograph before killing 'em.
-**Ishmael:** Mama's not gonna be back for a few more hours... Hmm, what else is there to do?
-**Ishmael:** I mean, it's not like there's anyone to hang with even if I go home... but there's literally nothing to do out here either.
-**Ishmael:** Eh, screw it. Guess I'll head home...
-A few hours after arriving home...
-**Outis:** Princess, what are you doing out here on the couch?
-The child leaped up from the sofa at the sound of her Nursefather's distinctive footsteps.
+Przeżycie młodszych braci i pewny odwet.
+By osiągnąć ten cel, jej siła na pewno bardzo się przyda.
+Dlatego Starszy Brat ze Środkowego Palca postanowił przymknąć oko na to, że będzie walczyć razem z nimi.
+**Starszy Brat:** Dopóki nie załatwimy zemsty zapisanej w Księdze zemsty… możesz iść z nami.
+**Starszy Brat:** Ale pod warunkiem, że nie będziesz rozmawiać z moimi młodszymi braćmi ani opowiadać im o miejscu, z którego jesteś.
+**Ishmael:** …Dobrze. Obiecuję.
+**Starszy Brat:** O, akurat wyłażą Fikserzy.
+**Starszy Brat:** Zabili kogoś z rodziny, więc i tak egzekucja na miejscu. Nie ma się nad czym zastanawiać, bić!
+**Młodszy Brat:** Tak jest, bracie!
+Walka, w którą się wmieszała, skończyła się szybko.
+Jej ostrze, które znienacka spadało w środku zamętu, w jednej chwili przechyliło szalę bitwy…
+A ponieważ znała techniki Fikserów na wylot, w mgnieniu oka ścięła głowę przedstawiciela biura.
+**Ishmael:** Ha. Ale czad. Serio, to ja tu ciągnęłam ca…
+**Ishmael:** Eee… Eee…?
+**Starszy Brat:** To by było na tyle. Wracamy.
+Ale ponieważ jej położenie było kłopotliwe, nie usłyszała ani słowa pochwały.
+Nim zdążyła się pożegnać, członkowie Środkowego Palca poszli za Starszym Bratem i zniknęli jej z oczu.
+**Ishmael:** Poszli sobie…
+**Ishmael:** Ach… Trzeba było wziąć autograf na plakacie, zanim ich zabiłam.
+**Ishmael:** Mama wróci jeszcze nieprędko… Co tu robić…
+**Ishmael:** I tak nie mam z kim się bawić, jak wrócę… No ale na dworze też nie ma nic do roboty…
+**Ishmael:** E, kurczę… Wracam do domu…
+Kilka godzin po powrocie do domu.
+**Outis:** Córcia. Co ty tu robisz?
+Na dźwięk znajomych kroków Ishmael wstała z sofy i podniosła głowę.
 **Ishmael:** Mama!
-**Outis:** I hope you've been behaving yourself while I was gone, Kiddo. Here you go—the Fixer magazine you wanted.
-**Ishmael:** Woohoo—eh?
-**Ishmael:** *Fixers Monthly*...?
-**Outis:** Heh. Got the whole damn shelf for you on my way home. There should be some comic books in there, too.
-These magazines and comic books weren't exactly the kind that the child wanted.
-Some of them were even quite far from her tastes, but...
-**Ishmael:** You're the best mom ever, mama!
-... the child nonetheless smiled happily,
-because Mama had purchased them just for her sake. That's what she believed, anyway.
+**Outis:** Grzeczna byłaś, jak mamy nie było? Proszę, magazyn o Fikserach, który moja córcia tak chciała.
+**Ishmael:** Łaaa… Hm?
+**Ishmael:** “Miesięcznik Fikserów”…?
+**Outis:** Heh. Po drodze wykupiłam wszystko, co było. W środku powinny być jeszcze komiksy.
+Magazyny i komiksy trochę inne niż te, których chciała.
+Niektóre były dość dalekie od jej gustu, ale…
+**Ishmael:** Jednak mama jest najlepsza.
+Mimo to śmiała się radośnie.
+Bo były inne, niż chciała, ale wierzyła, że mama kupiła je specjalnie dla niej.
 
 ## P10815 — Zespół Dedukcji Terenowej LCD
 
-The other team in the LCD, the Phenomena Deciphering Team... gave me a set of prosthetic arms today.
-These "Dokkaebi-arms"—that's what they called them, I believe—feel just like my real arms, like I was born with them.
-It must've cost them a fortune to get me something this fine... I suppose this is one more I am in their debt, which I intend to pay them back in gratitude.
-They've been telling me things to make me feel better. "This is the bare minimum you'll need to work on the On-site Investigation Team," or "hey, Distortions are not gonna go easy on you just 'cuz you're missing an arm."
-I know they mean well. They're just trying to make sure I don't feel like I owe them anything. But if I'm being honest... I still feel like I haven't done nearly enough to repay their kindness.
-Mentor... For all the years I devoted myself to the Blade Lineage, I lived prepared to let a blade bite into my flesh if it meant seizing an opening to cleave through the bones of my enemies. Because that is how a Salsu must carry herself, as the saying goes.
-When tremors ran through my sword hand, I would not still them before raising the blade. When my arms grew heavy as lead from exhaustion, I would swing through that weight. I knew no other way how to make use of myself—that was who I was.
-And now, somehow... that same person now spends her days drowning in paperwork.
-I am doing all I can to learn more about everything that happened. About that accursed artifact they call "Monolith..."
-... and that wretched form you had been reduced to—what they call a "Distortion phenomenon."
-My whole life, I've never had so much as a passing interest in anything that wasn't the blade, so taking in all this knowledge to learn about things beyond the steel feels quite unfamiliar to me.
-It's not so easy to learn new things when you don't even understand half the words you're reading in a paper. Or what strange contraption the jargon is referring to, for that matter.
-The same document that other people seemed to understand after just a quick skim, I've had to re-read over and over before its content finally sank in.
-Then there were times I'd had to ask for the same explanation twice—three times, even—while others had already understood the material and moved on.
-But I don't think I hate this feeling.
-Learning something new every day, feeling my eyes slowly opening to a world I never knew... is more exciting than I thought.
-I only wish I had learned sooner that there are ways to view the world through a wider lens, not just through what was reflected on my narrow blade.
-How does one's heart fall apart?
-How does that fractured heart surface and take physical form?
-And once we've learned that, how do we prevent it from happening, or, if it has already happened, how do we  bring the subjects back from that? What records do we want to keep? What are the signs and things we must watch out for...?
-These are all things I never would've learned if I had never unclasped my hand from the handle of my blade.
-Maybe that's why I feel like I can't relate to the maxim "As how a Salsu must carry herself" as much as I used to.
-Of course, I don't mean to say I've grown ashamed of it,
-because I am still fond of wielding my blade, and will not hesitate to cut down what must be cut down.
-It's just that... I am learning, little by little, that not every answer has to begin with unsheathing my sword.
-And I've learned to face what remains when a blade has been wielded.
-Ah, and another thing...
-As you must be well aware yourself, most fellows here at the LCD are kind folk.
-I suppose I should admit—their kindness made me uncomfortable at first.
-I'd never been shown goodwill that asked for nothing in return, so every thoughtful word and gesture of kindness felt like one more debt settling on my shoulders.
-But with time, I came to understand something:
-That there are people who will gladly give me the time of day, offer their seats without making anything of it, and explain things I don't understand without irritation. People who tell me to rest when I look exhausted.
-The nights I'd fallen asleep in the elements, with the starry night sky as my roof and dirt beneath me as my bedding, are starting to fade beyond the veil of memories.
-The days when I'd crawl under a stranger's eaves when it rained, the days when we'd be mired in an endless strife against the black clouds... They seem so distant now.
-For months now, I've been waking up in a cushy bed that sinks softly when I lie on it.
-I haven't gone a single day these past few months uncertain of where my next meal would come from, or if I'd even have enough water to wash the day's grime off.
-If I have any worries these days, they're "concerns" I would've once called a luxury back in the day—now frivolous questions like "what drink do I want to get today?" as I make my way to the office.
-I still can't decide if this is the kind of lifestyle that suits me.
-But if the team can tolerate my presence here for a bit longer, I intend to remain until I can find my own direction in life.
-The day might come when I decide this path isn't for me and choose to leave.
-But by then... I hope I'll have become someone who has learned to grasp a better sense of the road ahead.
-But I don't suppose you'll be changing anytime soon, Mentor. You'll still wander off on your own without telling anyone, or retreat to your room and shut yourself away for days.
-Yes, I know well enough that the path to recovery is an arduous one.
-Wounds of the heart are unlike wounds of the flesh, after all. You can't simply stitch them shut, salve them with ointment, and expect everything to be all right.
-But... at the very least, I'd like you to remember this:
-The Blade Lineage is no more. But you and I, Mentor... *We* survived.
-And the living have their own responsibilities they must see to.
-Whichever journey you embark on—whether you choose to take up the blade again, abandon it forever, fulfill your responsibilities to the Blade Lineage, or return to S Corp....
-... never lose sight of what you must do... No. Never lose sight of where you heart *really* wishes to go.
-**???** (*Zespół Dedukcji Terenowej LCD*): *yawn* Junior, ya still writing? It's for the hat guy, right?
-**Ishmael** (*Zespół Dedukcji Terenowej LCD*): ... Well, it is, but I guess I just had a lot on my mind that I wanted to tell him.
-**???:** So, how are ya feelin' about today? Got the butterflies? No anxiety attacks? It's your first real mission with those spankin' new arms.
-**Ishmael:** A bit anxious, yeah. But I'm not afraid. I feel...
-**Ishmael:** ... I couldn't feel any better.
-**???:** Gotcha, Junior! I'll trust ya to have my back, then! Team Leader's already pinpointed the inflection point, so all ya gotta do is cut right through that part.
-**Ishmael:** *exhale* Understood. Then...
-**Ishmael:** Limbus Company OSIR Team,
-**Ishmael:** Distortion Specialist, Ishmael...
-**Ishmael:** Commencing mission.
+Dziś dostałam ręce-protezy od innego zespołu LCD… od Zespołu Rozszyfrowywania Zjawisk.
+Nazywają je chyba Biesimi Ramionami i, o dziwo, nie czuję w nich nic obcego, jakby od początku były moje.
+Słyszałam, że takie protezy kosztują krocie… Znów zaciągnęłam dług.
+Że w Zespole Dedukcji Terenowej bez takiej protezy ani rusz, że Zniekształcenia nie będą mnie oszczędzać tylko dlatego, że brak mi ręki.
+Nieraz słyszałam słowa, które miały zdjąć ze mnie ten ciężar, ale wciąż tyle mi brakuje, że lekko na sercu jakoś mi się nie robi.
+Przywódco… Żyłam w przekonaniu, że gotowość, by ciąć ciało i przecinać kości, to powinność Rodu Ostrza i sedno zasady zabójczyni.
+Gdy ręka drżała, cięłam drżącą ręką, gdy ramię ciążyło, wywijałam ciężkim ramieniem; nic innego nie umiałam.
+A teraz ja… żyję zakopana w stosach dokumentów.
+Uczę się z całą sumiennością o tym przeklętym przedmiocie zwanym Monolithem, który zmącił umysł Przywódcy.
+I o tym, w co Przywódca się wtedy przemienił, o tym, co nazywają Zniekształceniem…
+Może dlatego, że całe życie znałam tylko miecz, ta nowa nauka wciąż jest mi obca.
+Tyle tu słów, które słyszę pierwszy raz, i rzeczy, które widzę pierwszy raz.
+Dokumenty, które inni przeglądają raz i odkładają, ja musiałam czytać po kilka razy.
+Wyjaśnienia, które inni chwytają od razu, przyjmowałam dopiero wtedy, gdy dopytałam dwa, trzy razy.
+A mimo to nie mogę powiedzieć, że tego nie lubię.
+Uczenie się nowych rzeczy okazało się radośniejsze i bardziej ekscytujące, niż sądziłam.
+Aż żal, że tak późno pojęłam, iż świat, który mierzyłam tylko sztychem, da się czytać i inaczej.
+Dlaczego czyjeś serce się kruszy.
+W jakim kształcie objawia się skruszone serce.
+Co trzeba zapisywać i w co powątpiewać, by do tego nie dopuścić albo to odwrócić…
+Uczę się wielu rzeczy, których nie poznałabym, trzymając w dłoni jedynie miecz.
+Może dlatego… zasada zabójczyni, którą powtarzałam jak przyśpiewkę, nie jest już dla mnie tak wyraźna jak dawniej.
+Ach, nie znaczy to oczywiście, że zaczęłam się jej wstydzić.
+Wciąż kocham miecz i nie zawaham się ściąć tego, co ściąć należy.
+Po prostu… nauczyłam się trochę myśleć, zanim zetnę.
+I uczę się patrzeć na to, co zostaje, kiedy już zetnę.
+Ach, i jeszcze…
+Przywódca pewnie już wie, ale ludzie tutaj, w LCD, są na ogół bardzo życzliwi.
+Cóż, mnie też ta życzliwość z początku krępowała.
+Nigdy nie doznałam przychylności, za którą nie trzeba płacić, więc i ciepłe słowa, i dobre uczynki odczuwałam jak długi.
+Ale z czasem zrozumiałam.
+Że są ludzie, którzy naprawdę bez żadnych ukrytych myśli ustępują miejsca, cierpliwie tłumaczą, gdy się czegoś nie wie, a gdy wyglądasz na zmęczoną, każą ci odpocząć.
+Dni, gdy kładłam się na ziemi, a niebo było mi kołdrą, chyba powoli ulatują mi z pamięci.
+Blednie wrażenie z tamtych czasów, gdy w deszcz szukałam dachu, by się pod nim skulić, i co dzień toczyłam bój z czarnymi chmurami.
+Od kilku miesięcy co rano budzę się w miękkim łóżku.
+Nie martwię się każdego ranka o posiłek ani nie wydzieram sobie włosów z głowy, że nie ma wody, by się umyć.
+Cóż, jeśli już coś mnie trapi… to chyba tylko zbytkowne rozważania, jaki napój kupić sobie w drodze do pracy.
+Nie wiem jeszcze, czy takie życie do mnie pasuje.
+Jeśli wolno mi będzie dłużej zostać na tym miejscu, zamierzam zostać, póki nie odnajdę własnego kierunku.
+A nawet jeśli kiedyś wszystko mi się przeje i odejdę bez żalu,
+będę wtedy kimś, kto umie patrzeć trochę dalej przed siebie.
+Przywódca zapewne nadal będzie znikał bez słowa albo zamykał się w swoim pokoju i nie wychodził.
+Cóż, wiem. Tak łatwo nie może się poprawić.
+Teraz już dobrze wiem, że rany serca to nie ślady po ostrzu: nie zrosną się, gdy je zszyć, ani nie zagoją, gdy posmarować je maścią.
+Ale… chciałabym, żeby Przywódca chociaż o tym pamiętał.
+Choć Ród Ostrza upadł, Przywódca i ja wciąż żyjemy.
+A ci, którzy przeżyli, mają zapewne własne powinności ocalałych.
+Czy Przywódca znów chwyci miecz, czy złoży go na zawsze, czy dopełni powinności wobec Rodu Ostrza, czy wróci do S Corp.…
+Proszę nie zgubić tego, co Przywódca musi zrobić, nie, tego, dokąd zmierza serce Przywódcy.
+**???** (*Zespół Dedukcji Terenowej LCD*): Haaa… Młoda, co tak pilnie skrobiesz? Przecież i tak to dla tego gościa w kapeluszu, nie?
+**Ishmael** (*Zespół Dedukcji Terenowej LCD*): …No, tak, ale tym razem mam mu sporo do powiedzenia.
+**???:** Jak się czujesz? To chyba twoja pierwsza prawdziwa akcja z tymi protezami. Nie trzęsiesz się?
+**Ishmael:** Trochę się denerwuję… ale się nie boję. A czuję się…
+**Ishmael:** …lepiej być nie może.
+**???:** To tym razem liczę tylko na ciebie, co? Punkt przegięcia znalazła już szefowa, więc wystarczy ciąć dokładnie tam.
+**Ishmael:** Fuu… Zrozumiałam. A więc…
+**Ishmael:** Limbus Company, dział do spraw zjawisk Zniekształcenia.
+**Ishmael:** Ishmael z Zespołu Dedukcji Terenowej.
+**Ishmael:** Wyruszam.
 
 ## P10816 — Haute Couture:: Boutique du Rouge
 
-Desire. And to the measure of your desire...
-**Ishmael** (*Boutique du Rouge*): Welcome, dear customer.
-Grand Magasin Sisyphe. The place I've found myself in after being sentenced to the Sisyphe Penalty.
-And for the last two whole damn weeks...
-... I've purchased and hawked clothes, dug through filth to scrounge for what eyeballs I could get my hands on... and only managed to make it two floors up, from the first floor to the third.
-**Ishmael:** Might this be your first time in Boutique du Rouge?
-**Dubois** (*???*): Yeah, but I wanted to ask—
-Throughout that ordeal, I've had but one purpose in mind: to get in touch with my friends on the outside.
-So I've made my way upstairs, hoping to see if this "prison" does visits or, at the very least, allows its inmates to make calls...
-... but look around as I might, all I see on this floor is *more* apparel shops.
-**Ishmael:** Hmmm...
-**Ishmael:** You look too lost to be a Kaki... yet too eloquent to be a Mannequin...
-**Ishmael:** Huh. It's been quite a while since I've seen a stranger on the third floor.
-**Dubois** (*Obcy*): I-is it that obvious?
-**Ishmael:** You've been looking all around the shop since you came in, but hardly giving the clothes a second glance. Thought you seemed surprisingly unconcerned about your incredibly disheveled fashion.
-**Dubois:** Aha...
-**Dubois:** A-anyways, I wanted to ask if I could borrow your phone? I need to get in touch with my friends outside, but no one on the first floor seems to know where I can make a call.
-**Ishmael:** "Phone"...?
-**Ishmael:** Can't say I've heard of that style before.
-**Ishmael:** Look, you've clearly been wearing nothing but no-name, bargain-bin rags from the Casualwear Hall.
-Devour... without restraint...
-I can't get through to any of these people. Whatever subject I bring up, they all devolve into gossip or discourse about clothes and fashion.
-That isn't to say that all my efforts have been for nothing—I did manage to pick up a rumor about this "Customer Service Center" somewhere higher up in this department store.
-Trying my luck there seems like my best bet, but how many eyeballs would I have to scrape and spend just to get there? Just thinking about it makes my heart sink.
-**Ishmael:** You've made it to the third floor anyway. Why don't you do yourself a favor and get a nice style makeover?
-**Ishmael:** You could consider switching over to a full kit of Rouge-branded apparel while you're at it...
-**Ishmael:** How about this leather coat, hm?
-**Dubois** (*Klient*): I think it'll look a bit big on me...
-**Ishmael:** I promise you, an oversized fit is exactly what customers with a frame as slim as yours need. Here, let me help you put it on...
-**Ishmael:** Aha, how's that? Positively dashing, wouldn't you agree?
-**Dubois:** I-it's pretty cool, I guess, but...
-Deplete... all...
-I try to give myself a once-over in the mirror, but the only thing that catches my eye is the number on the price tag. 360... Even by quick math, this one coat would swallow up half of all the eyeballs I've saved up since arriving here.
-Granted, I don't get hungry or thirsty in here, and I don't have to worry about constantly bleeding money just to keep a roof over my head...
-... but I wasn't keen on spending so much of my savings here.
-**Dubois:** ... It's a bit too pricey for me. Do you offer discounts?
-**Ishmael:** ... Are you being serious?
-The designer's customer-service smile, which was already walking the line between smug and polite, instantly scrunched up into a scowl.
-I'd seen a coat that looked pretty similar to this back downstairs in one of the Casualwear Hall stores, and that one cost just 120 eyeballs...
-It's entirely possible that she's ripping me off with marked-up prices because she's clocked me as a stranger—which seems to be the lingo referring to people who are new to the Grand Magasin.
-**Ishmael:** *sigh* Fine, I'll admit, it could've used a finer finish.
-**Ishmael:** But just look at it. See how the Golden Hide cross-stitched into the material achieves a unique sense of three-dimensionality on a plane? Look at the color, too—you can't undersell the amount of grind that went into attaining it.
-**Ishmael:** Honestly, if our boutique cared even one bit for the trends, we would've been justified in charging you three times the asking price. It's the Herringbone season now, you know.
-**Ishmael:** Well, if you don't want it, you don't want it. Your loss—but we'll soon be getting a slew of customers chomping at the bit to buy from my fashion line. Don't come back crawling later and tell me I didn't try to convince you otherwise.
-**Dubois:** Actually... there's something else I've been meaning to ask. What exactly is that broadcast I've been hearing this whole time?
-**Dubois:** Kinda creepy if you ask me... With how it stutters and stretches...
-**Ishmael:** Oh, that? It's... the Voice I used to worship.
-**Dubois:** "Used to"...?
-**Ishmael:** Oh yes. I serve a different Voice now.
-**Ishmael:** The Voice of the one who freed me from the nails that were driven into me... and mended my blinded eye.
-**Ishmael:** Ever since my conversion... and my dutiful service to this new faith began... I've stopped lending my ear to this broadcast.
-As the designer spoke, I thought I saw a trace of sadness flicker over her expression. Yet at the same time, she seemed caught up in the memory of something wonderful, something that filled her with exhilaration.
-I occasionally heard the PA system—a "Voice" as they call it here—speak on the first floor too, but that one never cut in and out like this one, or sounded so unnaturally drawn out...
-Something wrong with the broadcast, I wonder...?
-I had scarcely begun to amble away from the store when the designer suddenly stopped me in my tracks as though something had occurred in her mind.
-**Ishmael:** Before you go, dear customer... Have you visited the Maison du Noir? The store just across.
-**Dubois:** Maison du... what?
-**Ishmael:** Maison du Noir. It's one of the shops where those... Noir "designers" sell their label.
-**Dubois:** Ah, no. Don't think I've been there...
+Pożądaj… Na miarę pożądania…
+**Ishmael** (*Boutique du Rouge*): Witam, szanowny kliencie.
+Dom Towarowy Sisyphe. Dziwne miejsce, do którego spadłem, kiedy skazano mnie na karę Sisyphe.
+Z pierwszego piętra na trzecie.
+Kupowałem i sprzedawałem ubrania, zgarniałem gałki oczne, a na pokonanie ledwie dwóch pięter zeszły mi okrągłe dwa tygodnie.
+**Ishmael:** Pan pierwszy raz w Boutique du Rouge?
+**Dubois** (*???*): Tak. Ale czy tutaj może…
+Nie chcę ani więcej, ani mniej… Chcę tylko dać znać znajomym na zewnątrz.
+Skoro to coś w rodzaju więzienia, pomyślałem, że może da się dostać widzenie albo zadzwonić, więc wspiąłem się tutaj, ale…
+…tak jak na pierwszym piętrze, wszędzie są tylko sklepy z ubraniami.
+**Ishmael:** Hmm…
+**Ishmael:** Jak na człowieka Le Kaki… zbyt nieobyty. Jak na manekina, zbyt wygadany.
+**Ishmael:** Ha. Dawno nie widziałam obcego na trzecim piętrze.
+**Dubois** (*Obcy*): A-aż tak to widać?
+**Ishmael:** Od dłuższej chwili rozgląda się pan po sklepie, a jak na kogoś tak niechlujnie ubranego, ubrania w ogóle pana nie obchodzą.
+**Dubois:** Ach…
+**Dubois:** Czy… mógłbym może pożyczyć telefon…? Chciałbym skontaktować się z kimś na zewnątrz, a na pierwszym piętrze nikt nic nie wiedział.
+**Ishmael:** Telefon…?
+**Ishmael:** Nie ma stylu o takiej nazwie.
+**Ishmael:** Widać nosił pan dotąd jakąś tandetę nie wiadomo skąd, z Działu SPA czy innego takiego miejsca…
+Bez umiaru… pochłaniaj…
+O czym bym nie zaczął, wszystko w końcu sprowadza się do ubrań i mody.
+To tylko pogłoska, ale podobno w Domu Towarowym Sisyphe jest też Biuro Obsługi Klienta.
+Może jak tam dotrę, coś się zmieni… Tylko ile gałek ocznych będę musiał do tego uzbierać i wydać? Na samą myśl opadają mi ręce.
+**Ishmael:** Skoro już dotarł pan na trzecie piętro, może zmienimy cały strój?
+**Ishmael:** A przy okazji przebierze się pan od stóp do głów w markę Le Rouge…
+**Ishmael:** Co pan powie na ten skórzany płaszcz?
+**Dubois** (*Klient*): Trochę za duży…
+**Ishmael:** Przy tak drobnej sylwetce jak pańska krój oversize to podstawa. Proszę tylko narzucić…
+**Ishmael:** I jak? Prawda, że świetnie?
+**Dubois:** N-no, świetnie, ale…
+Wyczerp do cna…
+Pierwsze, co rzuca mi się w oczy, to metka. 360… To połowa gałek ocznych, jakie do tej pory zarobiłem.
+Tutaj nie bywam ani głodny, ani spragniony… i nie muszę płacić horrendalnych kosztów mieszkania, ale…
+…nie miałem ochoty wydawać tutaj wszystkich gałek ocznych, jakie mam.
+**Dubois:** To za drogo. Nie mogłaby pani trochę opuścić?
+**Ishmael:** Słucham… Pan tak na serio?
+Swobodny uśmiech projektantki z Boutique w jednej chwili zamienił się w grymas.
+Ale… w jednym ze sklepów Działu SPA widziałem podobny płaszcz za 120 gałek ocznych…
+Może zdziera ze mnie, bo jestem obcy, czyli dlatego, że dopiero co trafiłem do domu towarowego.
+**Ishmael:** Haa… No dobrze, przyznaję, wykończenie mogłoby być odrobinę staranniejsze.
+**Ishmael:** Ale ta trójwymiarowość, którą daje Złota Skóra zszyta na krzyż… ten kolor, uzyskany przez zmielenie jej na śnieżną biel…
+**Ishmael:** Prawdę mówiąc, nasz Boutique po prostu nie przejmuje się zbytnio trendami… ale skoro trwa sezon Herringbone, mogłabym spokojnie wziąć i trzy razy tyle.
+**Ishmael:** Cóż, jak pan nie chce, to nie. Tylko że zaraz zjawi się mnóstwo klientów, więc proszę potem nie wracać i o niego nie pytać.
+**Dubois:** A tak w ogóle… co to za komunikat, który słychać od dłuższego czasu?
+**Dubois:** Ciągle się rwie i rozwleka… trochę to straszne…
+**Ishmael:** Ach, to… Głos, któremu kiedyś służyłam.
+**Dubois:** Kiedyś…?
+**Ishmael:** Tak. Teraz służę innemu Głosowi.
+**Ishmael:** On wyjął ze mnie wbite gwoździe, dał mi wolność, a i oślepłe oko mi zacerował.
+**Ishmael:** Dlatego teraz, kiedy wiernie… Mu służę… nie słucham już komunikatów.
+Gdy projektantka to mówiła, jej twarz wydawała się smutna, a zarazem rozmarzona, jakby wspominała coś zachwycającego.
+Na pierwszym piętrze też czasem słyszałem komunikaty… Głos, ale nie rwał się ani nie rozwlekał w ten sposób…
+Czyżby coś się stało?
+Kiedy się nad tym zastanawiałem i już odchodziłem, projektantka zatrzymała mnie, jakby coś jej się przypomniało.
+**Ishmael:** Chwileczkę. Czy był pan może w Maison po drugiej stronie?
+**Dubois:** W Maison…?
+**Ishmael:** Tak, w sklepie, w którym tamci… z Le Noir sprzedają ubrania.
+**Dubois:** N-nie. Nie byłem…
 **Ishmael:** Hm.
-**Ishmael:** Say, does 200 eyeballs seem like a more... affordable price for your budget?
-**Dubois:** Uh... Yeah, actually! 200 sounds a lot more within reach!
-**Ishmael:** Good to hear. Lucky us—I was actually looking to hire someone for a gig.
-**Ishmael:** I'll save that coat for you, so why don't you help me out for a discount?
-I watch as a nail made out of bone stabs a Noir sales associate clean through.
-A mass of hands erupts from the boutique designer's body, creaking and shuffling as it pins down the employees of the Noir shop beneath its weight, before wrenching away ragged pieces of flesh.
-She managed to charge into the shop while I drew the guards—"Two-piece," as they say in here—far away from the entrance.
-**Ishmael:** Oh, I'm already so excited to give this dark, dreary room a new paint job in beautiful Rouge...
-**Ishmael:** ... Huh, you've got quick hands, dear customer.
-**Ishmael:** That's quite a pile of eyeballs you managed to scavenge in that mess.
-**Dubois:** Gotta seize the opportunity, right...?
-Maybe all that gut-harvesting I've tried my hand at in the Backstreets paid off. I didn't have any trouble snatching up the tidy haul of eyeballs the Noirs dropped in all that chaos.
-I've probably found enough eyeballs here to afford that coat without a discount...
-**Dubois:** W-well, I hope that doesn't stop you from giving me that discount!
-**Ishmael:** I'll honor it. Job's a job, you know?
-**Ishmael:** And you've done fine work, too... Thanks to you, I've had no problems tearing down this shop. These stuck-up Noirs have zero appreciation for how much the Golden Hide is worth.
-**Ishmael:** Let's return to my boutique, shall we? Our new Voice will be happy to hear of this news.
-**Ishmael:** And as for you, dear customer... I promise, once you are wearing your new coat... you'll be every bit as pleased with your purchase.
+**Ishmael:** Ten płaszcz… Kupiłby go pan za 200 gałek ocznych?
+**Dubois:** Eee… Tak, za tyle chyba dam radę!
+**Ishmael:** Akurat… potrzebowałam kogoś do dorywczej pracy. Świetnie się składa.
+**Ishmael:** Odłożę go dla pana na chwilę, a pan zrobi dla mnie jedną rzecz, dobrze?
+Gwóźdź z kości przebija człowieka z Le Noir.
+Niezliczone dłonie, które wyrosły z ciała projektantki, przygniatają pracowników sklepu Le Noir i rozrywają ich na strzępy.
+Udało się, bo zwabiłem daleko strażników pilnujących sklepu… tych, których nazywają Two-piece.
+**Ishmael:** Już na samą myśl, że zabarwię te czarne wnętrza na rouge, robi mi się przyjemnie.
+**Ishmael:** Ha. Ale, proszę pana…
+**Ishmael:** Sporo pan zdążył nazgarniać.
+**Dubois:** Pomyślałem, że to okazja…
+Może to dlatego, że na zewnątrz parę razy pracowałem przy pakowaniu wnętrzności… Bez trudu zebrałem pokaźną garść gałek ocznych, które pogubili ludzie z Le Noir.
+Za same gałki zebrane tutaj chyba kupiłbym tamten płaszcz.
+**Dubois:** A-ale zniżka i tak mi się należy, prawda?
+**Ishmael:** Cóż, umowa to umowa.
+**Ishmael:** Dzięki panu… mogłam rozbić sklep tych z Le Noir, którzy nawet nie znają wartości Złotej Skóry.
+**Ishmael:** Wracajmy powoli do Boutique. Nowy Głos na pewno się ucieszy.
+**Ishmael:** A pan, kiedy włoży nowy płaszcz… z pewnością też będzie zadowolony.
 
 
 ---

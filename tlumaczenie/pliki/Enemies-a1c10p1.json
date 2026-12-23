@@ -3,8 +3,7 @@
     "dataList[id=1465].desc": {
       "pl": "Boss 1. piętra",
       "kr_sha256": "e145dd1602f6f90cc92e0483f13bfe5e4ff75d844b692f1bbb97177dd9ec7d8a",
-      "en_sha256": "52463efde6bf2246ceb154880fa413cd633a9db2dec563d2bcbf0b757a2e7c6c",
-      "origin": "ai"
+      "en_sha256": "52463efde6bf2246ceb154880fa413cd633a9db2dec563d2bcbf0b757a2e7c6c"
     },
     "dataList[id=1465].name": {
       "pl": "Sprzedawca Le Noir Gustave",
@@ -32,7 +31,7 @@
       "en_sha256": "c10f8e59e0fb3fe894481713b7542a2bc80c18b71fab17c2f071fc865e3889a2"
     },
     "dataList[id=1481].name": {
-      "pl": "Kierownik piętra 3",
+      "pl": "Menedżer 3. piętra",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4"
     },
@@ -47,10 +46,9 @@
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc"
     },
     "dataList[id=148401].desc": {
-      "pl": "Część Karmazynowego Boga",
+      "pl": "Część Szkarłatnego Boga",
       "kr_sha256": "43e3c764256da8922856d94a0d3f214802a960b9fa01fcd2c8ba5371f9ed9f59",
-      "en_sha256": "4ec64dffe91d845c915f909be280db148b529e8fae7da8160f7d5001c05eee19",
-      "origin": "ai"
+      "en_sha256": "4ec64dffe91d845c915f909be280db148b529e8fae7da8160f7d5001c05eee19"
     },
     "dataList[id=148401].name": {
       "pl": "Pępowina",
@@ -65,8 +63,7 @@
     "dataList[id=1494].desc": {
       "pl": "NPC 1. piętra",
       "kr_sha256": "1840f88500247fb4a0b23a557c4f4f04a063c9fe7ee5a670d14cc2ea1d6aefd9",
-      "en_sha256": "2180beeca57ef81c1cdd3bce2193ea4722732272faf3179d220f5919f07ecb43",
-      "origin": "ai"
+      "en_sha256": "2180beeca57ef81c1cdd3bce2193ea4722732272faf3179d220f5919f07ecb43"
     },
     "dataList[id=1494].name": {
       "pl": "Sprzedawczyni Le Rouge Mimosa",
@@ -79,10 +76,9 @@
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211"
     },
     "dataList[id=1497].desc": {
-      "pl": "pół-zwłoki stworzone z jednostek zabitych przez Czerwonego Boga w stanie szału",
+      "pl": "Półzwłoki, które Szkarłatny Bóg w szale tworzy z zabitych celów",
       "kr_sha256": "3c26d436ecc85bda9410212c5d7d6a987a96e4fd95a47386053e913cf396fac6",
-      "en_sha256": "d592e56808d34aebf27d59adfc701ed097a6df16428a566dd5c4dd6cf585874a",
-      "origin": "ai"
+      "en_sha256": "d592e56808d34aebf27d59adfc701ed097a6df16428a566dd5c4dd6cf585874a"
     },
     "dataList[id=1497].name": {
       "pl": "Wyrwane Ciało Szkarłatnego Boga",
@@ -117,8 +113,7 @@
     "dataList[id=91060].desc": {
       "pl": "Część",
       "kr_sha256": "e3604ccf3e0264077dda5823b570af6923b9ae4454535b1c39fa70936019eebf",
-      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65",
-      "origin": "ai"
+      "en_sha256": "8570a2e1669ff057c9f9f64098c35346c82a82b5492982c6a347a36b1eb39f65"
     },
     "dataList[id=91060].name": {
       "pl": "Głodny Kaki",

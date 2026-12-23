@@ -1,6 +1,6 @@
 # Limbus Company — Canto VII: Przebudzona
 
-*rok 984-12 · P Corp. · Dystrykt 16*
+*rok 984-12 · P Corp. · Dzielnica 16*
 
 > Z ciężkim sercem
 > wysiedliśmy z pociągu.

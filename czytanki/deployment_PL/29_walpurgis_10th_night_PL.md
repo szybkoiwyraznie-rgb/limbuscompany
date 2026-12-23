@@ -1,6 +1,6 @@
 # Limbus Company — 10. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp10`
 
@@ -12,43 +12,46 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Philip
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
 | Poziom       | —                                              |
 | HP           | 80 (+4,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Jutrzenka                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+**Efekt Niskiego Morale:** Obrażenia zadawane wrogom z efektem [Oparzenie] -5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
+**Efekt Paniki:** Obrażenia zadawane wrogom z efektem [Oparzenie] -10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                             |
-| HP                | 80 (+4,2 za poziom)                                                                                           |
-| Szybkość          | 2–5                                                                                                           |
-| Progi przełamania | 70% / 45%                                                                                                     |
-| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 80 (+4,2 za poziom)                                                                                                          |
+| Szybkość          | 2–5                                                                                                                          |
+| Progi przełamania | 70% / 45%                                                                                                                    |
+| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Załatwienie zlecenia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Ostrze barwy zachodu
 
@@ -72,43 +75,46 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Salvador
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 82).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
 | Poziom       | —                                              |
 | HP           | 80 (+6,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Jutrzenka                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+**Efekt Niskiego Morale:** Obrażenia zadawane wrogom z efektem [Oparzenie] -5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
+**Efekt Paniki:** Obrażenia zadawane wrogom z efektem [Oparzenie] -10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                          |
-| HP                | 80 (+6,2 za poziom)                                                                                        |
-| Szybkość          | 2–6                                                                                                        |
-| Progi przełamania | 60% / 40%                                                                                                  |
-| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                         |
+| HP                | 80 (+6,2 za poziom)                                                                                                       |
+| Szybkość          | 2–6                                                                                                                       |
+| Progi przełamania | 60% / 40%                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Załatwienie zlecenia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Błysk świtu
 
@@ -150,43 +156,46 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Yuna
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 75).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
 | Poziom       | —                                              |
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Jutrzenka                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+**Efekt Niskiego Morale:** Obrażenia zadawane wrogom z efektem [Oparzenie] -5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
+**Efekt Paniki:** Obrażenia zadawane wrogom z efektem [Oparzenie] -10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 80 (+5,5 za poziom)                                                                                                        |
-| Szybkość          | 2–5                                                                                                                        |
-| Progi przełamania | 65% / 40%                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                         |
+| HP                | 80 (+5,5 za poziom)                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                       |
+| Progi przełamania | 65% / 40%                                                                                                                                 |
+| Odporności        | Cięcie ×0,8; Przebicie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Załatwienie zlecenia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Cięcie motyla
 
@@ -214,43 +223,46 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 ##### Umiejętność: Wspólne natarcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +2 |      2 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
 #### Oscar
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 80).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
 | Poziom       | —                                              |
 | HP           | 80 (+6,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klin                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                             |
-| HP                | 80 (+6,2 za poziom)                                                                                           |
-| Szybkość          | 2–6                                                                                                           |
-| Progi przełamania | 60% / 40%                                                                                                     |
-| Odporności        | Przebicie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 80 (+6,2 za poziom)                                                                                                          |
+| Szybkość          | 2–6                                                                                                                          |
+| Progi przełamania | 60% / 40%                                                                                                                    |
+| Odporności        | Przebicie ×0,8; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -294,43 +306,46 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Pameli
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 70).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
 | Poziom       | —                                              |
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klin                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 80 (+5,5 za poziom)                                                                                                        |
-| Szybkość          | 2–5                                                                                                                        |
-| Progi przełamania | 65% / 40%                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                         |
+| HP                | 80 (+5,5 za poziom)                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                       |
+| Progi przełamania | 65% / 40%                                                                                                                                 |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zderzenie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Na fali natarcia
 
@@ -360,35 +375,38 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Pamela
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 70).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Klin                           |
 | Poziom       | —                                              |
 | HP           | 80 (+5,5 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Klin                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
 **Efekt Niskiego Morale:** Obrażenia krytyczne -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
 **Efekt Paniki:** Obrażenia krytyczne -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                          |
-| HP                | 80 (+5,5 za poziom)                                                                                                        |
-| Szybkość          | 2–5                                                                                                                        |
-| Progi przełamania | 65% / 40%                                                                                                                  |
-| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                         |
+| HP                | 80 (+5,5 za poziom)                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                       |
+| Progi przełamania | 65% / 40%                                                                                                                                 |
+| Odporności        | Cięcie ×1,2; Uderzenie ×0,8; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -400,9 +418,9 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 ##### Umiejętność: Cios w lukę
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          4 |         +5 |      2 |    1 |
 
 ##### Umiejętność: Zamach włócznią
 
@@ -418,51 +436,54 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 ##### Umiejętność: Złapanie oddechu
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: unik |          8 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: unik |          8 |         +6 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
 #### Philip (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
 | Poziom       | —                                              |
 | HP           | 80 (+4,2 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Biuro Jutrzenka                                |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zadawane obrażenia wrogom z [Oparzenie] -5%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +5%
-**Efekt Paniki:** Zadawane obrażenia wrogom z [Oparzenie] -10%
-Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
+**Efekt Niskiego Morale:** Obrażenia zadawane wrogom z efektem [Oparzenie] -5%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +5%
+**Efekt Paniki:** Obrażenia zadawane wrogom z efektem [Oparzenie] -10%
+Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                             |
-| HP                | 80 (+4,2 za poziom)                                                                                           |
-| Szybkość          | 2–5                                                                                                           |
-| Progi przełamania | 70% / 45%                                                                                                     |
-| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                            |
+| HP                | 80 (+4,2 za poziom)                                                                                                          |
+| Szybkość          | 2–5                                                                                                                          |
+| Progi przełamania | 70% / 45%                                                                                                                    |
+| Odporności        | Uderzenie ×1,2; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Załatwienie zlecenia
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Ostrze barwy zachodu
 
@@ -492,35 +513,38 @@ Obrażenia Przełamania przeciw wrogom z [Drżenie] +10%
 
 #### Niestabilne Rozkwitłe E.G.O::Woskowe Skrzydło
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 65).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Biuro Jutrzenka                      |
 | Poziom       | —                                              |
 | HP           | 1160 (+31 za poziom)                           |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Woskowe Skrzydło                               |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Woskowe Skrzydła                               |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wrażliwość]
-Zadawane obrażenia wrogom z [Oparzenie] +10%
-**Efekt Paniki:** Zyskaj 1 [Wrażliwość]
-Zadawane obrażenia wrogom z [Oparzenie] +25%
+**Efekt Niskiego Morale:** Zyskuje: [Podatność] 1
+Obrażenia zadawane wrogom z efektem [Oparzenie] +10%
+**Efekt Paniki:** Zyskuje: [Podatność] 1
+Obrażenia zadawane wrogom z efektem [Oparzenie] +25%
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                    |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                          |
-| HP                | 1160 (+31 za poziom)                                                                                                                       |
-| Szybkość          | 1–5                                                                                                                                        |
-| Progi przełamania | 45%                                                                                                                                        |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Lenistwo ×1,25; Obżar. ×1,25; Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                   |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                         |
+| HP                | 1160 (+31 za poziom)                                                                                                                                      |
+| Szybkość          | 1–5                                                                                                                                                       |
+| Progi przełamania | 45%                                                                                                                                                       |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Lenistwo ×1,25; Obżarstwo ×1,25; Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 

@@ -1,22 +1,19 @@
 {
   "entries": {
     "dataList[id=9018101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9018101].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje 2 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 2 pkt obrażeń Poczytalności",
       "kr_sha256": "644829f6ec801a4127521fcd12698f936f852da134d46983311c3973d0a34bdf",
-      "en_sha256": "4e00daf4f0d6c42049a6e6cbf09780141d701840cd13c4977860e51390e69064",
-      "origin": "ai"
+      "en_sha256": "4e00daf4f0d6c42049a6e6cbf09780141d701840cd13c4977860e51390e69064"
     },
     "dataList[id=9018101].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [Burst], Moc Starcia +1",
+      "pl": "[WhenUse] Jeśli cel nie ma efektu [Burst]: siła starcia +1",
       "kr_sha256": "4242e2eb6375f76ac3d451dbcf2fa30fcc9d198372ea28d31d86035557e856fd",
-      "en_sha256": "90774ee0a67b013778b1e148d83dd3c67bdef3d842cedeff5b74de36426c88ed",
-      "origin": "ai"
+      "en_sha256": "90774ee0a67b013778b1e148d83dd3c67bdef3d842cedeff5b74de36426c88ed"
     },
     "dataList[id=9018101].levelList[level=1].name": {
       "pl": "Daw■■cie",
@@ -24,40 +21,34 @@
       "en_sha256": "061ce0c578d40a4d96c868cc785d3c5ad8e6e7235a36ec454ebc3685031c92c5"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje 3 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 3 pkt obrażeń Poczytalności",
       "kr_sha256": "3db8d84b08fdbb874f70d654c2781b82af59c649e605bf468650112252d4b8d2",
-      "en_sha256": "337dd6729a60a2649d59e9d83b16deff83d9db4f1cd89b22b8e10bd878c60d5a",
-      "origin": "ai"
+      "en_sha256": "337dd6729a60a2649d59e9d83b16deff83d9db4f1cd89b22b8e10bd878c60d5a"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom HP (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom HP (maks. 20)",
       "kr_sha256": "f29b43e45686799a4bdf7cb5f67823dda42c821e725c0f84527027cd8105e0a5",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018102].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje 5 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje celowi 5 pkt obrażeń Poczytalności",
       "kr_sha256": "0a9b81112ca2b7a7dec97f8838607d4ff6144f3961bb0ae7aec0db13af3c3f56",
-      "en_sha256": "6a892a7f8e997b2acec405eed0b7f452028f8fc4826dbbe79afdc9a3ba538733",
-      "origin": "ai"
+      "en_sha256": "6a892a7f8e997b2acec405eed0b7f452028f8fc4826dbbe79afdc9a3ba538733"
     },
     "dataList[id=9018102].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Burst], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [Burst] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "7db65665aa5890135397bdf94b1cc43b6afb80e6c71d53e7c390bbc93d4afa41",
-      "en_sha256": "a755fc02fad3d5f4d22a39100426193cf789d8c72f27ec7aa0b58e4f5f1a8759",
-      "origin": "ai"
+      "en_sha256": "a755fc02fad3d5f4d22a39100426193cf789d8c72f27ec7aa0b58e4f5f1a8759"
     },
     "dataList[id=9018102].levelList[level=1].name": {
       "pl": "Na■■e■■my",
@@ -65,52 +56,44 @@
       "en_sha256": "bc93518cab680ca6b534f085e8d64e7340eb9bc430b455dd7f21ef7bf67d5418"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +3)",
       "kr_sha256": "b5a7880a26d2a849c0af4d42f2f3bed99f365ba68bee852e0933bbd3b775faee",
-      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28",
-      "origin": "ai"
+      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom (maks. 20)",
       "kr_sha256": "5ffe6e231fec5ec9af10b7420d9fce683c5f86b90af60e1a49474614d0bf1453",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przy HP niższym niż 50% Maks. HP, używa Monety ponownie raz",
+      "pl": "[OnSucceedAttack] Jeśli własne HP jest poniżej 50% maks. HP, ponownie używa monety (1 raz)",
       "kr_sha256": "823493fbffcfceaa31c62539ef703ae20644e2a0ac10c275dfb34032a61f8d44",
-      "en_sha256": "056451b2c6942ff6c19c2a9cd64e8ed66770272eecfe8512b621651b46ae5b57",
-      "origin": "ai"
+      "en_sha256": "056451b2c6942ff6c19c2a9cd64e8ed66770272eecfe8512b621651b46ae5b57"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje 10 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 10 pkt obrażeń Poczytalności",
       "kr_sha256": "bb6a46e020d75e2fcf0905406787dc6bb8ff1d861ebc36708a9cacf36e686e52",
-      "en_sha256": "53bcd03f418d6c4e8b0947d7130c4923de50bfb2f1c89f30a93418d586b861d2",
-      "origin": "ai"
+      "en_sha256": "53bcd03f418d6c4e8b0947d7130c4923de50bfb2f1c89f30a93418d586b861d2"
     },
     "dataList[id=9018103].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom (maks. 20)",
       "kr_sha256": "5ffe6e231fec5ec9af10b7420d9fce683c5f86b90af60e1a49474614d0bf1453",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018103].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 3 [Burst] celu (maks. 2)",
+      "pl": "[WhenUse] Za każde 3 pkt efektu [Burst] celu: moc monety +1 (maks. 2)",
       "kr_sha256": "6480789b7e39ce6775587e2136567e65fe1cca941d4a022b12791918c16707c4",
-      "en_sha256": "eecad0a14d555ed6ea985737ab802fabe662ecf9ccc02e2e5d893f6826401590",
-      "origin": "ai"
+      "en_sha256": "eecad0a14d555ed6ea985737ab802fabe662ecf9ccc02e2e5d893f6826401590"
     },
     "dataList[id=9018103].levelList[level=1].name": {
       "pl": "Teraz tw■■ ■■lej!!",
@@ -118,10 +101,9 @@
       "en_sha256": "c7b8f2eb2f22c345686287f48ec1916e721166cd791d08e3df67890c704a69d3"
     },
     "dataList[id=9018104].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje HP Tarczy za każde 5 [Burst] celu\n[EndBattle] przywraca HP równe pozostałej Tarczy",
+      "pl": "[WhenUse] Zyskuje 5 HP Tarczy za każdy punkt efektu [Burst] celu\n[EndBattle] Odzyskuje HP równe pozostałej wartości Tarczy",
       "kr_sha256": "26d2507ca35e07a5f6d79b97a1c9a646ee65269d2e311967db4b3afe2450f3e4",
-      "en_sha256": "583c090df1fbfd7b4bdeb56e87d8692fbf900abaa0327c5d68d7da848e071a24",
-      "origin": "ai"
+      "en_sha256": "583c090df1fbfd7b4bdeb56e87d8692fbf900abaa0327c5d68d7da848e071a24"
     },
     "dataList[id=9018104].levelList[level=1].name": {
       "pl": "Ga■■a",
@@ -129,22 +111,19 @@
       "en_sha256": "6903073d799a89087dbc62ba99872afb7e199bd614aa67af5066a19e7ba2d56a"
     },
     "dataList[id=9018201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=9018201].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje 2 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 2 pkt obrażeń Poczytalności",
       "kr_sha256": "644829f6ec801a4127521fcd12698f936f852da134d46983311c3973d0a34bdf",
-      "en_sha256": "4e00daf4f0d6c42049a6e6cbf09780141d701840cd13c4977860e51390e69064",
-      "origin": "ai"
+      "en_sha256": "4e00daf4f0d6c42049a6e6cbf09780141d701840cd13c4977860e51390e69064"
     },
     "dataList[id=9018201].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel nie ma [Burst], Moc Starcia +1",
+      "pl": "[WhenUse] Jeśli cel nie ma efektu [Burst]: siła starcia +1",
       "kr_sha256": "4242e2eb6375f76ac3d451dbcf2fa30fcc9d198372ea28d31d86035557e856fd",
-      "en_sha256": "90774ee0a67b013778b1e148d83dd3c67bdef3d842cedeff5b74de36426c88ed",
-      "origin": "ai"
+      "en_sha256": "90774ee0a67b013778b1e148d83dd3c67bdef3d842cedeff5b74de36426c88ed"
     },
     "dataList[id=9018201].levelList[level=1].name": {
       "pl": "Za■■■■ch",
@@ -152,40 +131,34 @@
       "en_sha256": "dc49898d2fd321cfad64f2bd3451c9c57878b7e1ff4f789891e5c0650e7cec7e"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje 3 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 3 pkt obrażeń Poczytalności",
       "kr_sha256": "3db8d84b08fdbb874f70d654c2781b82af59c649e605bf468650112252d4b8d2",
-      "en_sha256": "337dd6729a60a2649d59e9d83b16deff83d9db4f1cd89b22b8e10bd878c60d5a",
-      "origin": "ai"
+      "en_sha256": "337dd6729a60a2649d59e9d83b16deff83d9db4f1cd89b22b8e10bd878c60d5a"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 4",
       "kr_sha256": "5aa7402f26c3d0ee14a6ed8f34541115abcff47bb62e1b8368aeb3b99f18f7ee",
-      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
-      "origin": "ai"
+      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom HP (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom HP (maks. 20)",
       "kr_sha256": "f29b43e45686799a4bdf7cb5f67823dda42c821e725c0f84527027cd8105e0a5",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018202].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje 5 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje celowi 5 pkt obrażeń Poczytalności",
       "kr_sha256": "0a9b81112ca2b7a7dec97f8838607d4ff6144f3961bb0ae7aec0db13af3c3f56",
-      "en_sha256": "6a892a7f8e997b2acec405eed0b7f452028f8fc4826dbbe79afdc9a3ba538733",
-      "origin": "ai"
+      "en_sha256": "6a892a7f8e997b2acec405eed0b7f452028f8fc4826dbbe79afdc9a3ba538733"
     },
     "dataList[id=9018202].levelList[level=1].desc": {
-      "pl": "[WhenUse] jeżeli cel ma 5+ [Burst], Moc Monety +1",
+      "pl": "[WhenUse] Jeśli [Burst] celu wynosi co najmniej 5: moc monety +1",
       "kr_sha256": "7db65665aa5890135397bdf94b1cc43b6afb80e6c71d53e7c390bbc93d4afa41",
-      "en_sha256": "a755fc02fad3d5f4d22a39100426193cf789d8c72f27ec7aa0b58e4f5f1a8759",
-      "origin": "ai"
+      "en_sha256": "a755fc02fad3d5f4d22a39100426193cf789d8c72f27ec7aa0b58e4f5f1a8759"
     },
     "dataList[id=9018202].levelList[level=1].name": {
       "pl": "Sp■■■■j",
@@ -193,52 +166,44 @@
       "en_sha256": "c729707f2965b63dfcb295683012c2217516ed5f41b6b29bb4f9e3a7dba30143"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 4",
       "kr_sha256": "5aa7402f26c3d0ee14a6ed8f34541115abcff47bb62e1b8368aeb3b99f18f7ee",
-      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
-      "origin": "ai"
+      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom (maks. 20)",
       "kr_sha256": "5ffe6e231fec5ec9af10b7420d9fce683c5f86b90af60e1a49474614d0bf1453",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] przy HP niższym niż 50% Maks. HP, używa Monety ponownie raz",
+      "pl": "[OnSucceedAttack] Jeśli własne HP jest poniżej 50% maks. HP, ponownie używa monety (1 raz)",
       "kr_sha256": "823493fbffcfceaa31c62539ef703ae20644e2a0ac10c275dfb34032a61f8d44",
-      "en_sha256": "056451b2c6942ff6c19c2a9cd64e8ed66770272eecfe8512b621651b46ae5b57",
-      "origin": "ai"
+      "en_sha256": "056451b2c6942ff6c19c2a9cd64e8ed66770272eecfe8512b621651b46ae5b57"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 3",
       "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
-      "origin": "ai"
+      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] zadaje 10 obrażeń SP",
+      "pl": "[OnSucceedAttack] Zadaje 10 pkt obrażeń Poczytalności",
       "kr_sha256": "bb6a46e020d75e2fcf0905406787dc6bb8ff1d861ebc36708a9cacf36e686e52",
-      "en_sha256": "53bcd03f418d6c4e8b0947d7130c4923de50bfb2f1c89f30a93418d586b861d2",
-      "origin": "ai"
+      "en_sha256": "53bcd03f418d6c4e8b0947d7130c4923de50bfb2f1c89f30a93418d586b861d2"
     },
     "dataList[id=9018203].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] przywraca HP równe zadanym obrażeniom (maks. 20)",
+      "pl": "[OnSucceedAttack] Odzyskuje HP równe zadanym obrażeniom (maks. 20)",
       "kr_sha256": "5ffe6e231fec5ec9af10b7420d9fce683c5f86b90af60e1a49474614d0bf1453",
-      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44",
-      "origin": "ai"
+      "en_sha256": "37d22a689475149577f167b40fd86a4abeffcecc1de6b824820fdec38a9c7c44"
     },
     "dataList[id=9018203].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 3 [Burst] celu (maks. 2)",
+      "pl": "[WhenUse] Za każde 3 pkt efektu [Burst] celu: moc monety +1 (maks. 2)",
       "kr_sha256": "6480789b7e39ce6775587e2136567e65fe1cca941d4a022b12791918c16707c4",
-      "en_sha256": "eecad0a14d555ed6ea985737ab802fabe662ecf9ccc02e2e5d893f6826401590",
-      "origin": "ai"
+      "en_sha256": "eecad0a14d555ed6ea985737ab802fabe662ecf9ccc02e2e5d893f6826401590"
     },
     "dataList[id=9018203].levelList[level=1].name": {
       "pl": "Cz■s ■a po■■■ek!",
@@ -246,10 +211,9 @@
       "en_sha256": "f6026e18e755751a94833737f2a313b6db218b7b381b375cc132c74efd09c48b"
     },
     "dataList[id=9018204].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje HP Tarczy za każde 5 [Burst] celu\n[EndBattle] przywraca HP równe pozostałej Tarczy",
+      "pl": "[WhenUse] Zyskuje 5 HP Tarczy za każdy punkt efektu [Burst] celu\n[EndBattle] Odzyskuje HP równe pozostałej wartości Tarczy",
       "kr_sha256": "26d2507ca35e07a5f6d79b97a1c9a646ee65269d2e311967db4b3afe2450f3e4",
-      "en_sha256": "583c090df1fbfd7b4bdeb56e87d8692fbf900abaa0327c5d68d7da848e071a24",
-      "origin": "ai"
+      "en_sha256": "583c090df1fbfd7b4bdeb56e87d8692fbf900abaa0327c5d68d7da848e071a24"
     },
     "dataList[id=9018204].levelList[level=1].name": {
       "pl": "■■■da",

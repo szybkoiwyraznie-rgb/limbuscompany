@@ -1,0 +1,424 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Słabsza niż w moich wspomnieniach, ale że i ja mam piętno, to wychodzi na jedno.",
+      "kr_sha256": "60faf941e761f53c66dec44a9204cb3ae946158338036fa9ba5cafc560fa535a",
+      "en_sha256": "397e4cae909cc042639913b26d631d12220f6655d51dc2e7ff01190ce941e3ec"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Zrobię, czego chcesz.",
+      "kr_sha256": "c12c24f677adfe83faea8bbbda03861d425b06c53e45a7aa30c91a0c5692c63f",
+      "en_sha256": "4ec26acf67cc0902b704ba6b27a51ae248440296f5889928c96d15e2a5f1d229"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Tak. Niech to się tak skończy…",
+      "kr_sha256": "d1581ee335045bc1bd243d9a3e1bcf05badd6b0dc5b54de3bd56996b1e81a90e",
+      "en_sha256": "3348a85a851b5e325b44c00187000971a727f27f39e754a822497d0de128ae3f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Haa…",
+      "kr_sha256": "33d4c4b997d92b28e5bafa94d16aa51cc08d4e0028b5e39753d1d3cf11a2b6a0",
+      "en_sha256": "76d829f91a9f7c781153af999425894c05589e9caf05660e2feee02c5fc8b6fb"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ugh…! Aeng-du?",
+      "kr_sha256": "6b04855f0089eb350c5719db7b117160d3d5c230e712dbdda70e9ee5022067cb",
+      "en_sha256": "01b0b5da1a629e63230e64ba259b11e57aeb4b0cb545d1b3dad461f1ed1d2578"
+    },
+    "dataList[id=14].content": {
+      "pl": "W tej chwili, gdy Kim w Kapeluszu i Im Gyeong-eop mieli już pchnąć mieczami, by rozstrzygnąć pojedynek, między nich wkroczyła Aeng-du.",
+      "kr_sha256": "4637f24fa3cf97b0903c6397680357b3c62f36548e41ec56d4328042fe78661c",
+      "en_sha256": "1d073e97e0b020d3cca1fc3ac23185efa94ddcd44bb47cc1bf81dcba8a1d82e8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Czego się Przywódca tak wstydzi, że woli umrzeć?",
+      "kr_sha256": "b7adb9585a8a11abf4e22b8ef93a845b17f0f0ba35cf7a66d430adab029c25a3",
+      "en_sha256": "fe0b629d4399d6f0d2c715207fa7984c6f544e0a1b7269db914ff2d1da66a865"
+    },
+    "dataList[id=16].content": {
+      "pl": "Aż tak się Przywódca boi dalej żyć?",
+      "kr_sha256": "d9b0990439ad7da1611d6a59d29ac67e7b4c024b90661bab9fee3d161ce6a10d",
+      "en_sha256": "11db3e74510e9d2d1656d5cf03f868e65e75234d132b1550eabcca6d1ead7534"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Tak, boję się. Straciłem zadanie, honor, druhów… a mimo to tułam się dalej, bez wstydu przed niebem, i właśnie tego się boję.",
+      "kr_sha256": "1dbfcd1732b1f22264c919fab9b75eee60ba4a5c0fcfe330da4e9138b31aeae8",
+      "en_sha256": "7cf1088bbeb3e76966fff8f5c4ab352ec829a5c682f5c520fb4be63ffd332cda"
+    },
+    "dataList[id=19].content": {
+      "pl": "Co ja właściwie zrobiłem jak należy? Wciągnięty w polityczne rozgrywki, zostałem porzucony przez tego, komu wiernie służyłem, a potem wyciąłem mieczem druhów, którzy postanowili mi zaufać.",
+      "kr_sha256": "59c0a692bad1df5f1f290a831f164ef2016468f4fe9dc137996e331511db4a29",
+      "en_sha256": "f79fb9175a07924d4e37d7796088b18c8512dd5a1d625913d6229ed06f41037e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chyba… całkiem nieźle mu idzie?",
+      "kr_sha256": "366207451fadd76d8423ff0483db50458de483a4039a91646b0036c7a29e6691",
+      "en_sha256": "018e7d16617dd913f03b1a51061cfa99f7d138c272402b148f19386e2f1323ba"
+    },
+    "dataList[id=20].content": {
+      "pl": "Szedłem, dokąd niósł nurt, a każdy mój ślad jest śladem krwi. Lepiej już przyjąć, że partia przechyliła się na moją niekorzyść, i…",
+      "kr_sha256": "a9895f39d67d22ec0d51f4a72577d333580137fa7555e3c751551bea26d77863",
+      "en_sha256": "204d59646f865aa1fdf80d3555fe4771d153fc77e11526613f6ef1262fd3d5cd"
+    },
+    "dataList[id=21].content": {
+      "pl": "Przywódca zawiódł w zadaniu, bo był za słaby.",
+      "kr_sha256": "a26c37c86701f68e8f68f1469f01b459b5e9a9fb9e88f1ddc4611b4cdfa50a6c",
+      "en_sha256": "651c63f9fbf914f04f64245b01c53e8a15a02fe6c5ab1ba13f01b2f2dfa0f74b"
+    },
+    "dataList[id=22].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=23].content": {
+      "pl": "Stracił honor, bo miał za słabą pozycję, a wyciął druhów, bo miał za słabe serce.",
+      "kr_sha256": "5fc13df8579226d4c353c2d2d417eb0d42e4720670072531756920db49a0904a",
+      "en_sha256": "a4b5bf51694bd4b71edd203871018c265d3e96b12252d509fb133411ad2df3c1"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Aeng-du. Czy ty nie stanęłaś mi na drodze po to, żebym żył? Strasznie bolą te słowa.",
+      "kr_sha256": "bd655d45097c97bbd1b9462d75e8fbc0b0672da96d569c6829276252343cea83",
+      "en_sha256": "fa1c3ec43422bea807f85fe5f006cb73e419d1924cc98cae20c6ede55d222815"
+    },
+    "dataList[id=25].content": {
+      "pl": "Co tym razem jest u Przywódcy za słabe, że chce porzucić i przekonania, i życie?",
+      "kr_sha256": "04864e81d4858b81da7e0feefb3bd23ba37bca6a08b4bf9162cb7e1e6c8ffb01",
+      "en_sha256": "d66822c187f984d8fa3e32c9f80b928d39fe3a9b78a5258c3d311be1130a81a1"
+    },
+    "dataList[id=26].content": {
+      "pl": "Cóż jeszcze mogłoby być słabe.",
+      "kr_sha256": "87e4740e322caa0ef672895342a5a925967bf7a120d201434fa4a292ac3a5e2c",
+      "en_sha256": "7b144ae79c5cb55cecea162e645bd03cffb2cd190e37434c1f4829196d7b5b82"
+    },
+    "dataList[id=27].content": {
+      "pl": "Proszę nie brać wszystkiego na siebie. Od kiedy to Ród Ostrza za siebie odpowiadał? Od kiedy to była grupa, która tyle oczekiwała od jednego Przywódcy, żeby Przywódca mógł się tak wynosić?",
+      "kr_sha256": "0a3266f3eca1f7d1297f86bc0016b382307e721c276779c29bdbecdb92c3a080",
+      "en_sha256": "8b88b3f5f9341ee67f7908c3d790848e942e6c611809dcb3927d92162cf0296c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Czy ktoś błagał, żeby Przywódca obwieszczał jakieś “na jednej łodzi ratujmy się nawzajem”?",
+      "kr_sha256": "0d938299b200548ed539daa4b8a2bde839d7b615cb59149c8f43361b0ba47a1e",
+      "en_sha256": "aeba804eb632583e9515bf6ba4c4395f250b67efad93791c8af56b8d9cb56589"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ach, przecież mówię, że boli…",
+      "kr_sha256": "2fe61939cc733d9e5c1cc1c9ada4957436aa4dafdbb242853754f58a05d60089",
+      "en_sha256": "7e672b8d59da99a4723311d63b23d1dea99327b0f0b1c41daef4a7460d11983a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wygląda na równą walkę… lecz…",
+      "kr_sha256": "33d6e0fb84df2fb10d98f00ef866808d84736d7248bb22b708dc4a1e9db379d0",
+      "en_sha256": "b853fc0e6b6088749c157dcea8b1b9673401cc0d602b5f1de3d86227daa94bab"
+    },
+    "dataList[id=30].content": {
+      "pl": "I proszę wreszcie skończyć z tym lekkim gadaniem! Myśli Przywódca, że podwładni nie wiedzieli, że trajkocze jak sroka tylko po to, żeby ulżyć sobie w ciężarze odpowiedzialności, którą sam chce dźwigać?",
+      "kr_sha256": "6419552a70e5a8b722b2f35a05e77bfabef970417ec783d591187511f3083782",
+      "en_sha256": "e1f254526ba948c084f28d2b3d1959ab47c22b7e537dac05f3e957d5e3eb07c8"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nikt nie kazał niczego dokonać. Przecież Przywódca zawsze to powtarzał.",
+      "kr_sha256": "d2eaf000fd6ecb5a5a9ed60055ebf243bcae0452bcb31d5d6eef962de1d26d76",
+      "en_sha256": "d6ce8d5e44adb3bcb5d44ae22d70ce081f07817ec2964467f212bf3924d5bfb8"
+    },
+    "dataList[id=32].content": {
+      "pl": "“Jestem mieczem, który nigdy sam siebie nie dzierżył. Ktoś mnie tylko podniósł i użył.”",
+      "kr_sha256": "17438b1e6af487df1113caa96157bbb763ed6d375ccb3da0e5c5d07457385844",
+      "en_sha256": "8ed0ba1458a3d124765ff0c644c63c5d90aeea4920c42d9d675dbf80ddb4ef97"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czy rzecz znaleziona zna wstyd i odpowiedzialność? Nic mi o tym nie wiadomo.",
+      "kr_sha256": "80aa1a649a7640ce818a69a97b8f78cffd3b5d13edef9aeb08f62f954ca8441f",
+      "en_sha256": "4d7699ff6f6acf2dc4a9b13882c85dc99f66bd4cf162bd95483c3bc42a197612"
+    },
+    "dataList[id=34].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=35].content": {
+      "pl": "A jeśli mimo to tak bardzo się Przywódca wstydzi…",
+      "kr_sha256": "0bb2470746f66c40c795979102d52922b5faeee2ac33489250287ac6acd0bd57",
+      "en_sha256": "5f049103032986cb515a1b5013051a3035dc373804dee42869b8996c583c9405"
+    },
+    "dataList[id=36].content": {
+      "pl": "Choćby z kapeluszem naciągniętym na oczy, ale proszę żyć.",
+      "kr_sha256": "94215b51102fa5fa4bf5732591daf0d7dec4836dd97bf2ebf7aa2a145acf8818",
+      "en_sha256": "edc9c3f172e568c2e42ad964471a707679e22c37341274001d170619a08c48c9"
+    },
+    "dataList[id=37].content": {
+      "pl": "Proszę żyć i spłacić dług.",
+      "kr_sha256": "71df6a3513b4d037b09170959a12ec93a064e7592bb8842fb5e21d4e16975be4",
+      "en_sha256": "031cf849be73444b743b90a59971a288863df81bfa1a8c0954b458bb50cfdfa2"
+    },
+    "dataList[id=38].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Miecz złamany, strzały wyczerpane.",
+      "kr_sha256": "f962d19807f8e5786b062f776ed691dee8a031832707fe8b7df36c423149cb1a",
+      "en_sha256": "31f2114be68f62e084c097a76bb3e12e042c95c26fb569aa7f16aab87fff15a0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Fuu… Ten tutaj. Wywija mieczem, jakby nie mógł się doczekać śmierci.",
+      "kr_sha256": "c17ee4ac77ae5122c26d934c94b9cea71aca15d4d638eedce55f9061ed4a7ec5",
+      "en_sha256": "7aec008de942ee8d309737ba77cdb458e1318a775de2247cd7443ba538a0767e"
+    },
+    "dataList[id=40].content": {
+      "pl": "Skoro nawet wola śmierci przegrała z tobą, nie znajdę już następnego ruchu.",
+      "kr_sha256": "89f40d34ccbbed8777b94b2e1ba138256858a4b5d13c85f98ea75a0a6d112808",
+      "en_sha256": "df60bee6cf36f52169fa3b41557d77c3a7a003170ece462dd8f68c4e7f7f2fad"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nic już… nie poradzę.",
+      "kr_sha256": "a903b03781f5113c4fce796504c8484607c2d7711dbd19d7eba933c4fb576456",
+      "en_sha256": "fee4d7c9251ac5ea3f4f7de7231a8766bf8fe04281704a70d6266b72943c7332"
+    },
+    "dataList[id=42].content": {
+      "pl": "Fuu…",
+      "kr_sha256": "771f35799c1662e8aebbdcad72eb8dae76afd87996d06c21c02752532f06871a",
+      "en_sha256": "82d0c32e41cc29013007aa5ded4a5233093a17c071b1eb963a6fed612b91e88d"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tak. Może i był w tym jakiś sens: żebym przy tej okazji zebrał kamienie z planszy i żył jako upiór ostrza.",
+      "kr_sha256": "a687cda322eab4983b4c082e16aa3aca61a8c65eed161371483871ae888e3b7e",
+      "en_sha256": "0830633ea321c3322a407f1161abac9cf0475c4eaf5c0cd58639a35afb9657c4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Przywódco…? Ja nic takiego nie mówiłam…",
+      "kr_sha256": "4f265584e0b06327b080495dff7609bfcbcef0924d0ee12d6e346744451c9283",
+      "en_sha256": "98c0a4160e1b8c9f9bf0e7c350408d6f746343413d2a835804d3609ef3ec5052"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Ciekawe. A ten wiersz skąd znowu znasz?",
+      "kr_sha256": "9a53c9dd98a9022d17d5fc3435708080824e5a53754095847b8a76ea974f36c3",
+      "en_sha256": "336479949984d6053399959e9eae1031dc241db253bc12446abeb11587010f7b"
+    },
+    "dataList[id=46].content": {
+      "pl": "Tak. Ten kapelusz jest jak pusta łódź. Odwrócony do góry dnem wygląda zupełnie tak samo.",
+      "kr_sha256": "fc01197076d5fe7cf6abff45eae2a5e1cea940ce58a81baf60baeccd088483f7",
+      "en_sha256": "439d074a9827e29791fc88f414d0004a08a4cecaeb32761256fb3257510ce73e"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jakby odepchnięte jakimś naciskiem, Aeng-du i Im Gyeong-eop odskakują od Kima w Kapeluszu.",
+      "kr_sha256": "e4236c24b8923cf183fe25081afa0b9404f5e6f0fa49d8b6f7f847722a5b05be",
+      "en_sha256": "bf24a475089fffe343cb90539bf52552d2d57128ef4151f1c938c05262aa023f"
+    },
+    "dataList[id=48].content": {
+      "pl": "Kim w Kapeluszu patrzy w pustkę, uśmiecha się swobodnie i coś mówi.",
+      "kr_sha256": "6c89d8ea741644c9b413e8384fc15b188bdb4f786f08e8d8a9e0a4628d20e03b",
+      "en_sha256": "42eda9a9375975a6153693025b50146b6b3d693663f4809ade807a5caa4aa8b9"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wiemy, z kim rozmawia.",
+      "kr_sha256": "37a7b6114a7ca94cdc2f4b858f5b5cc45b9151d9a5b82b23ea706f7ab60818a5",
+      "en_sha256": "6f3d2d18ef23cee90b3ed459b6912b67d8335cdcfba6d39bf17ac00a832bdd1e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Tnie tępiej, niż go stać… Chce, żeby tak się to skończyło, co?",
+      "kr_sha256": "d3d15d694efcc69428470f480f360a70b61f6c22fde45e060b460706af4c97d5",
+      "en_sha256": "b64d9fb607818ef232a493d573bb1b2b610e37f11df29120b34d4de5a5ccfd14"
+    },
+    "dataList[id=50].content": {
+      "pl": "<Ten głos…>",
+      "kr_sha256": "a95627459294bd82fdf2c9ed229fbef54f7acba2e332e7bd21806c975e9d44f5",
+      "en_sha256": "dd6fcd7edb923f8e0acffede514c478c5595489b8a5c120ea21f9480fe591689"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ale twój ruch był zły. Nawet jeśli chciałem ciąć, to żeby od razu kazać mi wyciąć wszystkich… Spośród złych ruchów to wręcz ruch samobójczy.",
+      "kr_sha256": "3e649aa3677c814568366e03cd12d7591b3af55438abb4fd14167850bbe9dbff",
+      "en_sha256": "3fe52fe3ac145c349b385d6a3514936a7eae32c704461bfb4daff9cc24aacb4f"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tak. Skoro już cofnąłem kilka ruchów, tym razem zagram inaczej.",
+      "kr_sha256": "76b4b920a4ac5619659fa94a471abe0adb37ff58e979e9f5be3aafc62bceb16c",
+      "en_sha256": "1ffc1ce798f5a7904741fd82f692000022e8907d6b37451f670f6511e363dab0"
+    },
+    "dataList[id=53].content": {
+      "pl": "Nie musisz się obrażać. Jak sam mówisz, nie wiadomo, jak się zagra następną partię.",
+      "kr_sha256": "404a3ffc45860a4ea951fe2332823f7e42e68e1632f44b69f527cff25087068d",
+      "en_sha256": "f334dc8ed136b9ea29c57f34397b7a9bb3957072531139e3dce9c21d9fc44c71"
+    },
+    "dataList[id=54].content": {
+      "pl": "Twoich podpowiedzi zza pleców też uważnie wysłucham.",
+      "kr_sha256": "261afa7ccfc3f3b3981fc71894c4fe288c8d1471214f17db1212aeefcebb485b",
+      "en_sha256": "33957d31011fa4d1347f8ea33ff57456a4f5aaa8b950fc23e35ac2fe3594ca19"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ale dzisiejszy ruch… zagram po swojemu.",
+      "kr_sha256": "e740873ed954ac047344f3dc5e634e4462c0ddbc4ddffbd9e97cb60d61ca5dc1",
+      "en_sha256": "64d34e3210440c4fb9fe1bf71ebc7b6eac137719f5da9a519de1bf1a758fbf4a"
+    },
+    "dataList[id=56].content": {
+      "pl": "…Ej, a to nie wygląda jakoś inaczej?",
+      "kr_sha256": "b2cfb395b43cd975058306707db50fd59a08351b0cc117ce29a0f21b0446b652",
+      "en_sha256": "073db2c5a3a1270f11f399eaf718175f6f3263493af0c8b37e631865db66c181"
+    },
+    "dataList[id=57].content": {
+      "pl": "To nie tyle zniekształcenie, co…",
+      "kr_sha256": "3e5c4253e190da9f4043fdf2a2257f186f11f46ff5df9cb3a62174fa09d500bf",
+      "en_sha256": "dec5762e4e2ed530e40838bb3392421c235cd9b2fc89cbb82503388dbd614a35"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Być może rozkwitnie.",
+      "kr_sha256": "45725ce96dac19416d6fbd05b25125bb2ebde745c9991ad2db0de89a38d9bb40",
+      "en_sha256": "4582f1c22c596b1cfd6f1f54b412cb787966d1830638a85db609a98821271809"
+    },
+    "dataList[id=59].content": {
+      "pl": "Pewności… nie mam. Ale i do ciebie dotarły słowa mojej ostatniej podwładnej.",
+      "kr_sha256": "1d85315a32df3ee2d027b2b65dea94e3e9545f88a8ed6df0c5a7775ba45df1a0",
+      "en_sha256": "1ba5c46cdaa3caf17b85d30e6cc96f86d51a1259a796015b6d4352593165583b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Gdzie ty patrzysz?!",
+      "kr_sha256": "deeddb9a7ccc2d463ccaae9718f4982c8ad842fff09864ecf658b973bc6e8c98",
+      "en_sha256": "26ffce563e7f73717d5ba45cd558ba45768a7b4ae0bdce84dc8d26212efc187d"
+    },
+    "dataList[id=60].content": {
+      "pl": "Od początku byłem mieczem, który ktoś podnosił i używał. Skąd w moim życiu miałaby się wziąć pewność.",
+      "kr_sha256": "2264777dfa368967e7f6fb7e122c22b42abff40708157afd359c61d327b9d3bd",
+      "en_sha256": "ae50caae5c9b4803ae0887b4a0a1db0ed98211d4f4eb659987945c856a88d39a"
+    },
+    "dataList[id=61].content": {
+      "pl": "Może to ruch przegrywający, ale mam nadzieję, że ten mój ruch okaże się genialny.",
+      "kr_sha256": "7f094697290fb6ee85396e87b8f2b76bd5ba8946f8b154b6e14ad78eec9e5a52",
+      "en_sha256": "06f02dedab351dc24aef5a19d3b464c154d9efeb2ca973822177025ffc7b3990"
+    },
+    "dataList[id=62].content": {
+      "pl": "…Za doping dziękuję.",
+      "kr_sha256": "9b61b0af53784d2fcebcc4d4f5672c6e7cff9d453bf60227e433704af00e2e10",
+      "en_sha256": "44d9bf52a33a3e40b3a87686dc8c12e2ae0e7ac024e32edd3200c1bc6842c254"
+    },
+    "dataList[id=63].content": {
+      "pl": "Gdy znika dziwny nacisk, przez który nie dało się podejść, ta, którą zwą Im Gyeong-eop, natychmiast poprawia chwyt na mieczu.",
+      "kr_sha256": "54878626fc5dd8a888b2fbf4a276ad363b522bfec8c7d8ddcf42c7be30f9b410",
+      "en_sha256": "8df1f01d2a0e2579e33dd030ee00c7ff6716a3d911b5270a0991f67bf95d2792"
+    },
+    "dataList[id=64].content": {
+      "pl": "Kim w Kapeluszu staje naprzeciw Im Gyeong-eop z twarzą inną niż dotąd: lekką, a zarazem pełną determinacji.",
+      "kr_sha256": "9275e8efd89dcd2c59a543c56130993fe5ea1ae02610d86e4b17bcb6698d45b8",
+      "en_sha256": "0202a0df127ce53bb4705507144754ce207c85dbe2e2424ff0eea4d720b129f2"
+    },
+    "dataList[id=65].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Wstyd mi, że zmieniam zdanie.",
+      "kr_sha256": "918338a6bdc0df5f12c1098877309869e6dab95a152fa28026c1ac751dc70880",
+      "en_sha256": "ddeaba35748967b8dff3f9f54a85b281db966d4568c5a9a0c15009deefd28014"
+    },
+    "dataList[id=67].content": {
+      "pl": "Tym razem stanę do walki, żeby żyć.",
+      "kr_sha256": "1549f5f3dd76663649bd52c7a7e2645699f7128468a62f7d356f9d0fcf399405",
+      "en_sha256": "2a3b44cd98c3370683a1809bc751b7a69260675ff379533dc80b22e5b8686847"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ty pewnie znów powiesz, że nic nie szkodzi?",
+      "kr_sha256": "deff0292fbac4b3c2cd07a9ce28d2b402b7185476a6ee2d258a43e888178a9e2",
+      "en_sha256": "067631a756d9dd813335aa9fb0e02da0f073127e39284fd5c2f5d0e843557dd3"
+    },
+    "dataList[id=69].content": {
+      "pl": "…Ile tylko zechcesz.",
+      "kr_sha256": "1d6389c6f512a0e0339f9aaf69e516a98d02cdeb2c25554c711b58a50f47c5ec",
+      "en_sha256": "d92d43b1b4fe4431055404f7a8a2f3cd89433292fb3f9857351cf49f83e9147e"
+    },
+    "dataList[id=6].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=71].content": {
+      "pl": "Kapelusz, com włożył, bo bałem się nieba,",
+      "kr_sha256": "21b39556b803d05d624eebd77e725107c2c46335fdf16074c70646596015b0f7",
+      "en_sha256": "18cd47329fe7e405d3b51901f8d9811ef3e1897df662bc98d7f72ee675009da8"
+    },
+    "dataList[id=72].content": {
+      "pl": "jak pusta łódź bez przystani wielu już przewiózł,",
+      "kr_sha256": "65e204a6e36665bdbdb5f517e822b54df1f29b0309b11c938f674a49f38ac4a5",
+      "en_sha256": "3913c40dc22d2c4a5031653f68c5cd681cfeaa01b3d1e797d9235236410ad37f"
+    },
+    "dataList[id=73].content": {
+      "pl": "nosiłem go, tułając się przez całe życie.",
+      "kr_sha256": "91b545d6082392aec2dc1f67d74816ed36c6ce491b8663393aa072356dbf8407",
+      "en_sha256": "e19fb5fee98155031572d9a97dabb7ed23eec27dca7c4aded8d5af96abb93f17"
+    },
+    "dataList[id=74].content": {
+      "pl": "Gdy pijany - wieszam go i patrzę na kwiaty,",
+      "kr_sha256": "bcb9872b4afd088391d1c057a91339f0b98f2e97c9fbe9d7e1df8a7d1c33c876",
+      "en_sha256": "f25e2bb144687aa09377fcb9ae79f2f01c1e03672d2cc9f0b3eab9b080bf1098"
+    },
+    "dataList[id=75].content": {
+      "pl": "gdy wesoły - zdejmuję i patrzę na księżyc.",
+      "kr_sha256": "30da3d510455300b5490004fec3bb3c256145e2b0bfda021a0abef6dcb092074",
+      "en_sha256": "b7c826601076ddf504451d41d1a4d1ba7b5925317310c8a5c4fa99ab3ad35a11"
+    },
+    "dataList[id=77].content": {
+      "pl": "Tak, gdy ten kapelusz włożę,",
+      "kr_sha256": "c919cbc82a6ae2446f2c563332d9d2a4f2c1b72e9b9aadbb9a45a826ff510c44",
+      "en_sha256": "820dedea671488029bb34ab5775fa6259f01f7d09c96c0b61dca8d7327af1d0d"
+    },
+    "dataList[id=78].content": {
+      "pl": "niech pada, niech wieje - mnie nic nie zatroska.",
+      "kr_sha256": "7e67d8eb98e29820f8c5c2a9d2b2c7c6b8f13ebd617533bf5f7a055951152e73",
+      "en_sha256": "2e5bc62ec6800768883b7fb83c23e91c40e60b7b572d54b6def2d54f8ee463c0"
+    },
+    "dataList[id=79].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Skrzyżowaliśmy jelce, a ty zamiast odbić cios w bok, siłujesz się ze mną.",
+      "kr_sha256": "28572c03de82df302d4f10c52b66b9e07e071097f9b63c403ed2735ac3bef468",
+      "en_sha256": "54e1c473caf6249206e486b5829f771e348d8143d9fb9c47bfa595b1cd117688"
+    },
+    "dataList[id=80].content": {
+      "pl": "Hej, jegomościu w kapeluszu. Wyglądasz podejrzanie, podaj swoje imię.",
+      "kr_sha256": "84765cbbc5876aa7a30b0c79ea1726382d23e98fe54da3d0660cca295c65433f",
+      "en_sha256": "802cb0b87619f0287aec52718ceb31b9b3dfaf6a1cd63a1617a83fab57fcb451"
+    },
+    "dataList[id=81].content": {
+      "pl": "Prowadziłem Ród Ostrza, lecz nie sprostałem tej odpowiedzialności.",
+      "kr_sha256": "7e7d8ef367602f7bc17b9f4bef389007c1fe9edf0d5c0312d100a289e652b632",
+      "en_sha256": "af2199754c095d851cef4e469bd5e74a078e20b95c09c971640d737c09e95460"
+    },
+    "dataList[id=82].content": {
+      "pl": "Chciałem ocalić prostych ludzi, lecz nie znalazłem sposobu.",
+      "kr_sha256": "13f86ac0cd8c01887fcc3c49089915c78462178bf714a5cd9e7114f71639e901",
+      "en_sha256": "88574438dbcb692b7e75c71d48c68200fefa8de46e879c573112ceb586010ec9"
+    },
+    "dataList[id=83].content": {
+      "pl": "Na kogoś, kto nie umiał ani wszystkiego porzucić, ani wszystkiego udźwignąć, innego miana nie ma.",
+      "kr_sha256": "93befa8cf0c2a4d2eff082582d33acfcfcb10b91c230676fe9c5756bb6e854d0",
+      "en_sha256": "65802aa88fdb768204d91af27cbba2db449f34fb45f6064ceb84186ff61eb570"
+    },
+    "dataList[id=85].content": {
+      "pl": "Moje imię… Kim w Kapeluszu.",
+      "kr_sha256": "10c5182783689c18fff5976cad84e4e23fde0856ecb25abc3f7215d8157e04ab",
+      "en_sha256": "438bc44e08db9500de719599f0a6fd4ba16694f7828cf8c861daa4ddc6728a3d"
+    },
+    "dataList[id=86].content": {
+      "pl": "Zdrajca, Kim w Kapeluszu.",
+      "kr_sha256": "79295cf2a2a1a02a092a96fcb7d0e846abad65aee9c9fdb1173c06f187209c03",
+      "en_sha256": "2ea6fe68db94e531675dd8312caa3dae3b0d935146371349b5a1211449bcc174"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przecież to efektowne.",
+      "kr_sha256": "899513a5878130686085c44c9a40383cbe31eedf1c1b90779b7d340718f617ba",
+      "en_sha256": "406cdd80a35c61d5b35708a337e44a706d374e04b97f64d73798ade6d4ecb7a4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Po ostatnim starciu przywódca pewnej organizacji pada od miecza komendanta prowincji.",
+      "kr_sha256": "3da3016368fb2180ee6d0d8ac1b61d61ef9b2d11323a3955d55f4ca301908c5b",
+      "en_sha256": "019bc1630a0cffc51f54a4608b4ec67ef27a83e9e4d2bb69c57b547ac591bed3"
+    }
+  }
+}

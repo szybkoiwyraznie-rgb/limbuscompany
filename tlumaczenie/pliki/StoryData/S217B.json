@@ -1,5 +1,11 @@
 {
   "entries": {
+    "dataList[id=-1].content": {
+      "pl": "[KOMENTARZ DEWELOPERA — NIE WYŚWIETLAĆ]",
+      "kr_sha256": "31b726034686fa01948ac50bbebe04f4690907f10cf79aacb1ee0c4201f000ff",
+      "en_sha256": "31cfc82000a8838ff400d3c2151d12913b24e8ab7404142c7a881cc2c4ac75d3",
+      "origin": "ai"
+    },
     "dataList[id=0].content": {
       "pl": "No i ostatnia partia. Wszyscy pilnują, ile mają żetonów przed sobą?",
       "kr_sha256": "8ad17010650789eaca53429193f5f3f9138526c14dffd0603ebe60446a1c3175",

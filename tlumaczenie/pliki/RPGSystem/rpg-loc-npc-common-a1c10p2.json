@@ -1,10 +1,24 @@
 {
   "entries": {
+    "dataList[key=N1020230].displayName": {
+      "pl": "Buffet - toaleta",
+      "kr_sha256": "918898ac99faa63a1d2cb9ad2d6b60bf0483dd765c3976210d9f9213ae4a801a",
+      "en_sha256": "918898ac99faa63a1d2cb9ad2d6b60bf0483dd765c3976210d9f9213ae4a801a"
+    },
+    "dataList[key=N1020231].displayName": {
+      "pl": "Buffet w butach - toaleta",
+      "kr_sha256": "a9c73c8d69a5548002a5f0937f7786d3981fa3f054750f0576e9ca826cbcad71",
+      "en_sha256": "a9c73c8d69a5548002a5f0937f7786d3981fa3f054750f0576e9ca826cbcad71"
+    },
+    "dataList[key=N1020232].displayName": {
+      "pl": "Złoty Buffet - toaleta",
+      "kr_sha256": "3d73d49eda2c59fcd343ca4b98adf7a2cc0cbcda29ebd8818f1d6443bca83a7b",
+      "en_sha256": "3d73d49eda2c59fcd343ca4b98adf7a2cc0cbcda29ebd8818f1d6443bca83a7b"
+    },
     "dataList[key=N990899].displayName": {
-      "pl": "Czarna Larwa",
+      "pl": "Czarna larwa",
       "kr_sha256": "21fafa35b71d5e5f88472e08c0bf72d932a623eac4c5c008be4d38417c98e1cd",
-      "en_sha256": "8efff2ad6f3cd4bc4ec05617e1bb1b85b15dcc8c7e7a58b996451dc45c45f263",
-      "origin": "ai"
+      "en_sha256": "8efff2ad6f3cd4bc4ec05617e1bb1b85b15dcc8c7e7a58b996451dc45c45f263"
     }
   }
 }

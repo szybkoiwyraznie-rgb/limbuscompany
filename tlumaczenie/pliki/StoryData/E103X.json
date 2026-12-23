@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gniew i żal oddalającego się człowieka niepostrzeżenie rozwiały się bez dźwięku, a przed oczami miałem korytarz autobusu i ciągnący się szereg drzwi.",
+      "kr_sha256": "3a67825b0af09f60bbf1a9807493b061eee5febed43c8fcf1b31f5a40d79f663",
+      "en_sha256": "7a429eaed129c0d5dfe15233d6dd1bb32cb17bfce6197f54e9cad68c70119dad"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Czy scenariusz był tak skrajnie posklejany… żeby pokazać nam cały proces rozkwitu?>",
+      "kr_sha256": "eff0c9212b75ef3296fd2dffd2374ab76fb25bee20f9694f648486b6c740defa",
+      "en_sha256": "bf0efc426cb24f75cf366c29794141cce6b82024961279809b8676b208cd74f1"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Być może.",
+      "kr_sha256": "78c5ca13f8d8c85d6d7db03d0366ae44fbb5697a1a1fa4a6e9dcd173f6e7c04e",
+      "en_sha256": "454acf827a92731d5eef3df04e4b436f5fb9a46bf8e4a7135c8773a57c267987"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może… sam przebieg przyjęcia jest równie ważny jak zapełnianie półek.",
+      "kr_sha256": "8d57f0019b79eef6652c60930bbd74bd18e339679d212bab24130aede9192285",
+      "en_sha256": "f0ea3be920518c69826cde6f892d0284468a1483be49962a0e1571df37a02d99"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Chciałem jeszcze zapytać Yi Sanga, dlaczego tak miałoby być, ale dałem spokój, bo raczej nie miałoby to większego sensu.",
+      "kr_sha256": "502e9130ddb5f517f82377b6bc0e9fbc8f8eed3ccb610f2df58909e1c8bf4189",
+      "en_sha256": "ca9a39df6b6347fe344ca27011cdd731b5da89654b9f62ca1be5eecbd26b5e2a"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przyszło mi bowiem do głowy, że skoro scenariusz przekazał informacje tak mgliście, musiał mieć ku temu powód.",
+      "kr_sha256": "f7ceef4411b68e66ff610f0c155531249b4ec4800cee599fe9ef905a3d8f1e0e",
+      "en_sha256": "d30e9a3ce86179cdc2bef15e0f878225714305718aeccf4716ea476a5392c30e"
+    },
+    "dataList[id=16].content": {
+      "pl": "W takim razie najlepsze, co możemy teraz zrobić, to przejść wszystko jeszcze raz i sprawdzić, czy czegoś nie zabrakło.",
+      "kr_sha256": "205bea72dd07afc97de805eebc5d32e593bc9812f2b3ca06b326e3f10eb3db2e",
+      "en_sha256": "74a6c733c3937c634920bd9890f85f16c6ae06d00fc4358f7393a8e6a217407d"
+    },
+    "dataList[id=17].content": {
+      "pl": "<…Dobra. Przejdźmy to jeszcze raz i sprawdźmy, czy niczego nie przeoczyliśmy.>",
+      "kr_sha256": "3a5c4fad181a834cbabf55f42dcd888c630cf8a10f32f6159018fc959e576887",
+      "en_sha256": "9f68121ee12631d1c9a428ed7f8de20b20098ae36fa347a8b6614eb3352610c7"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Wygląda na to, że ten scenariusz kończy się tutaj.",
+      "kr_sha256": "7e574a667ab81b514330d42fa78d247d04498df182c1384c73e097ae5ad35219",
+      "en_sha256": "12374a669d017fbac5e737da6fd33dccc70823442e24892ec404b5936354cc77"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Ten był jakiś wyjątkowo dłuższy niż zwykle…>",
+      "kr_sha256": "439c3cf1c396d500e7893f87eec47dfd84d49407cf01b70b9d37e58dc3f69be8",
+      "en_sha256": "0868333e4fc74051fdd62c4cd7ece6926507041e6df7aad6f2c5159cbf984cc0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak. Przez to obliczenie zmiennych będzie zapewne bardziej skomplikowane.",
+      "kr_sha256": "8d1d37965b046b8d34ef6ecc7232eb22a53492be8a1a513556999a5c4f69e2d8",
+      "en_sha256": "7c4caff51d8479baf74e25b2a1d09ce67a84314025f98ad3c96805d89af0beb2"
+    },
+    "dataList[id=4].content": {
+      "pl": "A tam, gdzie scenariusz zdawał się kończyć, nagle doczepiał ciąg dalszy, jakby go doklejał…",
+      "kr_sha256": "7a700b9a2a526e178ac89f11ae504d2cefeb94b180cf67eacf713a104c87385c",
+      "en_sha256": "3080189f3afeec227cbbd6f658cf73a186a73740a9a817f84d8836118798ce41"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Faust, zastanawia mnie jedna rzecz…>",
+      "kr_sha256": "661e5df5516b4603f9aa4668eecd49bca34e6c9e854df788d6266f820cc73037",
+      "en_sha256": "ae21184e0d54ef99193ae4f002cf5c6a2e241dfcdfde6a4dde57f98561810341"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tak?",
+      "kr_sha256": "8445741d7d6a831276e8794b874cebee94940ba0e963d4f109bf72f437426789",
+      "en_sha256": "a3978906e7e4d15372e5b53d1d6f5c8ab5b6659b436510f6b5e2d0d7374e260b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gdyby scenariusz miał pokazać tylko E.G.O, nie musielibyśmy śledzić drogi tego Philipa krok po kroku. Wystarczyłoby nam obejrzeć sam koniec.",
+      "kr_sha256": "833bdc8c7c1d27449c6dc313c3edd35a7e7057076d13230d04bd8fc67f2ed0c9",
+      "en_sha256": "a41037658e0f8c8f62ade528dd51736b207164379bd41894317f2cd3e2a888e8"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tymczasem to przypominało raczej podążanie za historią człowieka o imieniu Philip.",
+      "kr_sha256": "6fe59b07e7073a96f240dce361077ba88d5afd5e914d88452d79e8a813fae005",
+      "en_sha256": "30a4105d05ba2131c68db8c03592ec3a0cd1d2a1a04f803a74237ea350e06afe"
+    },
+    "dataList[id=9].content": {
+      "pl": "A powód, dla którego scenariusz musiał zostać tak skrojony…",
+      "kr_sha256": "eb37765bc91ac5342df41198560c97b73ddb3650d12a6d0c1a5a3e50d5729e92",
+      "en_sha256": "2d52c87fbd56371ff0f67abffa769b0a521f2b095b821fc5e7fe11340f04a8cd"
+    }
+  }
+}

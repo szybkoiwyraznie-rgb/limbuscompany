@@ -1,50 +1,44 @@
 {
   "entries": {
     "dataList[id=131401].desc": {
-      "pl": "przy pojawieniu się w walce zyskuje 30 [FutureEyeOn]\ngdy Licznik [FutureEyeOn] spadnie do 0, [FutureEyeOn] zmienia się w [FutureEyeOff]",
+      "pl": "Przy pojawieniu się na etapie zyskuje: [FutureEyeOn] 30\nGdy wartość efektu [FutureEyeOn] spadnie do 0, [FutureEyeOn] zmienia się w: [FutureEyeOff]",
       "kr_sha256": "c9d526682b1ec5d6348cc46d6db204f7bf0030b5881704e102a27680c29a53f5",
-      "en_sha256": "ab9ea239ee8c6d9ad5e690b2299f6d7177e83bf131a3cef8744f9d79f7e557f9",
-      "origin": "ai"
+      "en_sha256": "ab9ea239ee8c6d9ad5e690b2299f6d7177e83bf131a3cef8744f9d79f7e557f9"
     },
     "dataList[id=131401].flavor": {
-      "pl": "Ta Relikwia, znana jako Oko Odyna, to zaledwie jedna trzecia całej Relikwii, która została rozbita na trzy części.",
+      "pl": "Ten relikt, zwany Okiem Odyna, to w istocie jeden z trzech odłamków pewnego rozbitego artefaktu.",
       "kr_sha256": "19940e71f7038496fa7f541bdee3ee8270ba49ee3f8f7ddad3d2c22af6c7e494",
-      "en_sha256": "59f320107cdca3e5832458aa0a61dc4d3b69dfc3771e22bac957901bf25d9313",
-      "origin": "ai"
+      "en_sha256": "59f320107cdca3e5832458aa0a61dc4d3b69dfc3771e22bac957901bf25d9313"
     },
     "dataList[id=131401].name": {
-      "pl": "Oko przewidywania",
+      "pl": "Oko Przewidywania",
       "kr_sha256": "d12dd170addfc19bb7d7c5a860d16054c495e1c67b16439c51da54ada7a4ae71",
       "en_sha256": "18c2897cd5a6ae22c92ca06f2413da2a2ba4c6bb88d4a513ef0a793ffa40fe3a"
     },
     "dataList[id=131402].desc": {
-      "pl": "podczas Starcia <color=#ff6000><mark=#ff000040><b><u>zyskuje 1 [LookingFuture] przy każdym Starciu</u></b></mark></color>\nmoże zyskać do ([FutureEyeOn] na Początku tury / 3) [LookingFuture] na turę\ndopóki ta jednostka ma [FutureEyeOn], <color=#ff6000><mark=#ff000040><b><u>otrzymanie nieprzeciwstawianego ataku albo przegrana w Starciu uruchamia Umiejętność „Precognition”</u></b></mark></color>",
+      "pl": "W starciu <color=#ff6000><mark=#ff000040><b><u>przy każdym starciu nakłada na siebie: [LookingFuture] 1</u></b></mark></color>\nLimit na turę: [LookingFuture] (wartość [FutureEyeOn] na początku tury / 3)\nDopóki ma efekt [FutureEyeOn], <color=#ff6000><mark=#ff000040><b><u>po przyjęciu ataku jednostronnego lub przegranym starciu aktywuje umiejętność ‘Przewidywanie’</u></b></mark></color>",
       "kr_sha256": "01e25f6492a1214e3a0b9f799f1b103514b02d2c3916dd6172a342552e068067",
-      "en_sha256": "d6d6f7a9f5cde16df8b8a4569392237c2ef3510e50bd789b1cd9663870842221",
-      "origin": "ai"
+      "en_sha256": "d6d6f7a9f5cde16df8b8a4569392237c2ef3510e50bd789b1cd9663870842221"
     },
     "dataList[id=131402].flavor": {
-      "pl": "\"Im więcej starć, tym bardziej rozgrzewa się ten miecz... i przyspiesza, by zawieść nas w przyszłość, którą ujrzałem.\"",
+      "pl": "“Im częściej ten miecz ściera się z twoim, tym bardziej się rozgrzewa i będzie przyspieszał, aż dosięgnie przyszłości, którą widzę.”",
       "kr_sha256": "1e07701b0b3548c1c697f3e3af75aaa322620452e93dfe9fa7fcc3dd7fac19db",
-      "en_sha256": "b3a5b0dfd4a35fde8fa363d9691e064bbb51d5ab4b6ecd90f7b2ecd103344b8d",
-      "origin": "ai"
+      "en_sha256": "b3a5b0dfd4a35fde8fa363d9691e064bbb51d5ab4b6ecd90f7b2ecd103344b8d"
     },
     "dataList[id=131402].name": {
-      "pl": "Przyspieszająca przyszłość",
+      "pl": "Przyspieszająca Przyszłość",
       "kr_sha256": "e9e1aefe3c5c0eb6ecf389f849004dc58b324d3ebdef9fe80132573f352ca4db",
       "en_sha256": "4631a3a8bab65cdc8ee21e01c4a40ea90b46cd486611d8ce2bae2f0864544952"
     },
     "dataList[id=131404].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\nprzy 1+ [AccelBullet], Umiejętności zużywające [AccelBullet] zadają +30% obrażeń i zadają +150% obrażeń Tarczom\nzyskuje 4 [Breath] za każdy zużyty [AccelBullet]\nprzy rzucie Monety zużywającej [AccelBullet] nie przerywa ataku, nawet jeżeli jednostka nie ma Acceleration Round",
+      "pl": "Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -30%\nJeśli [AccelBullet] wynosi co najmniej 1: obrażenia umiejętności zużywających efekt [AccelBullet] +30%, obrażenia zadawane Tarczy +150%\nZa każdy zużyty punkt efektu [AccelBullet] zyskuje: [Breath] 4\nRzucając monetę zużywającą [AccelBullet], nie przerywa ataku nawet bez Naboju Przyspieszającego",
       "kr_sha256": "e4426ef3ce73bedb5420c62bb5bfa4ebb725de76284df3b3fd07151bf2412bee",
-      "en_sha256": "52575a8794530b9238429fb19ea9b6d7b0b8ec620269b5ea298443f0ae983b5b",
-      "origin": "ai"
+      "en_sha256": "52575a8794530b9238429fb19ea9b6d7b0b8ec620269b5ea298443f0ae983b5b"
     },
     "dataList[id=131404].flavor": {
-      "pl": "\"Byłeś dziedzicem stylu Palermo i posiadaczem pamiątki rodzinnego domu — miałeś wszystko, o czym można marzyć. Jak śmiesz tak sprofanować się?\"\n\"Pozwolimy ci zatrzymać Relikwię i miecz, bo nasiąkły twoją plugawą wonią hańby.\"\n\"Awansować na Sottocapo, podbossa... i oblać się po zaledwie 3 dniach. Nikt oprócz ciebie, Valencina, nie poniósł tak żałosnej hańby.\"\n\"Jesteś hańbą naszej rodziny. La Famiglia Bognatelli odbiera tobie swoją miłość.\"",
+      "pl": "“Poznałaś styl palermitański, odziedziczyłaś nawet rodową pamiątkę, a mimo to taka żałosna kompromitacja.”\n“Reliktu i miecza, które ci przekazano, nie odbierzemy: przesiąkły już wonią twojej hańby.”\n“Wyrzucona trzy dni po awansie na Underbossa… Chyba tylko tobie mogło się to udać, Valencina.”\n“Jesteś hańbą rodu. Ród Bognatelli odbiera ci swoją miłość.”",
       "kr_sha256": "8ea1aab1c46d19b913321b10cdf7c777218e275cf105647ae8ae759cc7c22796",
-      "en_sha256": "e9459ade9c255ec64c8e9aee6fc8087d617c04edbdb4627acf6435c51b26c009",
-      "origin": "ai"
+      "en_sha256": "e9459ade9c255ec64c8e9aee6fc8087d617c04edbdb4627acf6435c51b26c009"
     },
     "dataList[id=131404].name": {
       "pl": "Hańba Rodu Bognatelli",
@@ -52,10 +46,9 @@
       "en_sha256": "09e80c8ece902cea3e6d0f5fc889855dba2824aeb2754927aa29cb1932b6ab71"
     },
     "dataList[id=131405].desc": {
-      "pl": "zadaje o 15% więcej obrażeń Tarczom za każdy punkt Oparzenia głównego celu (maks. 300%)\nprzy użyciu Umiejętności, jeżeli Umiejętność ataku celu jest Umiejętnością Cięcia albo Przebicia, Moc Starcia +1\njeżeli efekty Umiejętności tej jednostki uruchomiły [VibrationExplosion], zyskuje 2 [AttackDmgUp] w następnej turze (3 razy na turę)\njeżeli efekty Umiejętności tej jednostki zadały trafienie krytyczne, przywraca 5 SP",
+      "pl": "Za każdy punkt Oparzenia głównego celu obrażenia zadawane Tarczy +15% (maks. 300%)\nPrzy użyciu umiejętności, jeśli umiejętność ataku celu jest typu Cięcie lub Przebicie: siła starcia +1\nJeśli efekt własnej umiejętności wywołał [VibrationExplosion], zyskuje na następną turę: [AttackDmgUp] 2 (3 razy na turę)\nJeśli efekt własnej umiejętności wywołał trafienie krytyczne, odzyskuje 5 pkt Poczytalności",
       "kr_sha256": "5ffb7201a9f1c0c3d20239b811d65ad887f86a8a1adf890da7001f954d4337d8",
-      "en_sha256": "0f6563cc92b9d8d23054795d52f0875f3ede5d4d340dd2c02b48e6ec89b0c837",
-      "origin": "ai"
+      "en_sha256": "0f6563cc92b9d8d23054795d52f0875f3ede5d4d340dd2c02b48e6ec89b0c837"
     },
     "dataList[id=131405].name": {
       "pl": "La Spada di Palermo",
@@ -63,10 +56,9 @@
       "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a"
     },
     "dataList[id=131406].desc": {
-      "pl": "gdy „Uczeń Kciuka - Lucio” zostaje pokonany, uruchamia się Pasyw „Godzina łowów”",
+      "pl": "Gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, aktywuje się pasywka ‘Godzina łowów’",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
-      "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655",
-      "origin": "ai"
+      "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655"
     },
     "dataList[id=131406].name": {
       "pl": "Lucio, ty bezużyteczny śmieciu",
@@ -74,16 +66,14 @@
       "en_sha256": "cd6f629a49472347e8e3bbb1232591259a5c2e5ed46f60f97aa98c8b6f2152d7"
     },
     "dataList[id=131408].desc": {
-      "pl": "następujące okoliczności powodują utratę Licznika [FutureEyeOn]:\n- jeżeli jednostka nie zyska [LookingFuture], traci 1 [FutureEyeOn] przy każdym Starciu\n- przy otrzymaniu nieprzeciwstawianego ataku traci 1 [FutureEyeOn]\npo przegranej w Starciu traci 3 [FutureEyeOn]",
+      "pl": "[FutureEyeOn] maleje zgodnie z poniższymi warunkami\n- Bez zyskania efektu [LookingFuture]: przy każdym starciu [FutureEyeOn] -1\n- Po przyjęciu ataku jednostronnego: [FutureEyeOn] -1\n- Po przegranym starciu: [FutureEyeOn] -3",
       "kr_sha256": "ab9dabee57f7b1cf2369a05a3ba12917f750c782edd09d3c2659961f1b73ebdd",
-      "en_sha256": "0fc91bf2cd67e6dc3d8f70e39b2af706c73a953be14c7ca30d9be59601023f3e",
-      "origin": "ai"
+      "en_sha256": "0fc91bf2cd67e6dc3d8f70e39b2af706c73a953be14c7ca30d9be59601023f3e"
     },
     "dataList[id=131408].flavor": {
-      "pl": "'Oko się nagrzewa, oczodół zaczyna boleć, a pole widzenia robi się czerwone.'",
+      "pl": "‘Oko pulsuje i płonie, a pole widzenia zalewa czerwień.’",
       "kr_sha256": "b260e513314d09a0f6118a55910b79c12bbc4a5bbd23317d1c12fac1621053ec",
-      "en_sha256": "7485584bb96063c9c7d95a0ef86750e8f3ddc2236d8bdc41ed586340d1e33350",
-      "origin": "ai"
+      "en_sha256": "7485584bb96063c9c7d95a0ef86750e8f3ddc2236d8bdc41ed586340d1e33350"
     },
     "dataList[id=131408].name": {
       "pl": "Przeciążenie",
@@ -91,16 +81,14 @@
       "en_sha256": "b991604729c6632e280a4f147710b6a28fce1bc56f60181b6ed69c2dfbb588e2"
     },
     "dataList[id=131409].desc": {
-      "pl": "przy otrzymaniu trafienia albo gdy „Uczeń Kciuka - Lucio” zostaje pokonany, zyskuje [ObsessionAndGreed] w następnej turze",
+      "pl": "Po przyjęciu ciosu albo gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, zyskuje na następną turę: [ObsessionAndGreed]",
       "kr_sha256": "c294808c0ab08db3931dbe5695abfe1e7485a4269100c63d3d877e3cc2c502f3",
-      "en_sha256": "83bde8d4b4fb00373c2fe1bf96ccb99f6c379b848f42e56ddc3f58e3139eac92",
-      "origin": "ai"
+      "en_sha256": "83bde8d4b4fb00373c2fe1bf96ccb99f6c379b848f42e56ddc3f58e3139eac92"
     },
     "dataList[id=131409].flavor": {
-      "pl": "\"*wzdycha* Dobrze. Czyli mówisz, że możemy odzyskać Ticket, wchodząc i robiąc dewastację według planu tego fanatyka... Czy to naprawdę przywróci nam Ticket?\"",
+      "pl": "“Uff… Czyli koniec końców mam wejść tak, jak to uknuł ten fanatyczny gnojek, i narobić bajzlu… Ale czy od tego ten bilet naprawdę do mnie wróci?”",
       "kr_sha256": "f4d684edbb680621a14b4f4f2400a95e0c2f0a94f3bdc5c4469ec8e3c2a7e003",
-      "en_sha256": "bd2cafed527c4ff37497e1c3b4c20014c5ca13aa9c4df327adab273a49c8ec48",
-      "origin": "ai"
+      "en_sha256": "bd2cafed527c4ff37497e1c3b4c20014c5ca13aa9c4df327adab273a49c8ec48"
     },
     "dataList[id=131409].name": {
       "pl": "Shin - Valencina",
@@ -108,16 +96,14 @@
       "en_sha256": "dfb51ba97442b5203ef6e5fca94d9250176c8d3e2359db308f9169b2fa95c5d1"
     },
     "dataList[id=131410].desc": {
-      "pl": "na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania\n\nwskazuje losowego Grzesznika i nakłada [TeachersPrey]\n- uruchamia się co 4 tury po pierwszym uruchomieniu\n- jeżeli zabije cel Umiejętnością „Disposal”, uruchamia się ponownie w następnej turze",
+      "pl": "Na początku tury, w stanie przełamania, wychodzi z niego\n\nWyznacza 1 losowego Grzesznika i nakłada na niego: [TeachersPrey]\n- Później aktywuje się co 4 tury\n- Jeśli umiejętność ‘Usunięcie’ zabije cel, w następnej turze aktywuje się ponownie",
       "kr_sha256": "3ea62061b1655b30ba06b997ac2d3de4650a4f3ac316b6a854b7c2b76e4f4c49",
-      "en_sha256": "6bbf98f5c0def15ddda8ec4f16ddf33cac9b56bdb60a50d374cb459d7d0db820",
-      "origin": "ai"
+      "en_sha256": "6bbf98f5c0def15ddda8ec4f16ddf33cac9b56bdb60a50d374cb459d7d0db820"
     },
     "dataList[id=131410].flavor": {
-      "pl": "Styl Palermo ma wiele wspólnego z jego źródłem — La Famiglia Bognatelli.\nZarówno Famiglia, jak i ten styl szermierki słyną z bezlitosnego skupienia na pojedynczej zdobyczy podczas polowania, które kończy Coup de Grâce — można by rzec: sekcja. Te egzekucje nie odbywają się w cieniu, lecz dumnie, na oczach wszystkich.\nTa wspaniała i potężna sztuka miecza przyniosła Famiglii wiele honorów, zapewniając jej miejsce wśród Sette Famiglie Zaułków.\nValencina, mistrzyni Stylu Palermo, używała go, by polować i tracić wielu oficerów i tzw. zahartowanych w boju żołnierzy podczas Wojny Dymnej, stając się prawdziwą „Bohaterką Wojny”.\nIroncznie — nikt nie przypuszczał, że jej upadek będzie tak głęboki, jak wysoko wzniósła się jej sława.",
+      "pl": "Styl palermitański to szermierka, która jak w lustrze odbija charakter rodu Bognatelli.\nUparcie bierze na cel jedną zdobycz, poluje na nią i rozbiera ją na części. Skrytość jest wykluczona. Przeciwnika zabija się z honorem i z podniesionym czołem, na oczach wszystkich.\nTa widowiskowa sztuka miecza zrodziła niezliczone zaszczyty i uczyniła Bognatellich jednym z siedmiu wielkich rodów Zaułków.\nValencina, która opanowała styl palermitański do perfekcji, w Wojnie Dymnej ścięła głowy wielu oficerom i weteranom i stała się jednym z jej bohaterów.\nLecz kto mógł przewidzieć, że ta właśnie sława podetnie jej nogi.",
       "kr_sha256": "8db45bc20587dff153da3b34dcd06d30e1f86bd8b4812b26aef5a6c1f52066a8",
-      "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857",
-      "origin": "ai"
+      "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857"
     },
     "dataList[id=131410].name": {
       "pl": "Godzina łowów",
@@ -125,20 +111,29 @@
       "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318"
     },
     "dataList[id=132214].desc": {
-      "pl": "co kilka tur używa Umiejętności „Przesądzony przeciwnik”\n<color=#ff6000><mark=#ff000040><b><u>tylko cel wskazany atakiem może stoczyć Starcie z tym slocie Umiejętności</u></b></mark></color>\n\njeżeli Umiejętność „Przesądzony przeciwnik” tej jednostki przegra Starcie, otrzymuje 36~60 stałych obrażeń\n\nna koniec walki: <color=#ff6000><mark=#ff000040><b><u>jeżeli wszystkie Umiejętności „Przesądzony przeciwnik” użyte przez tę jednostkę w tej turze przegrały Starcie</u></b></mark></color>, zyskuje 1 [Vulnerable] w następnej turze",
+      "pl": "W określonych turach używa umiejętności ‘Przesądzony przeciwnik’\n<color=#ff6000><mark=#ff000040><b><u>Starcie z tą umiejętnością może podjąć tylko cel wskazany do ataku</u></b></mark></color>\n\nJeśli własna umiejętność ‘Przesądzony przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń\n\nJeśli na koniec walki <color=#ff6000><mark=#ff000040><b><u>wszystkie umiejętności ‘Przesądzony przeciwnik’ przegrały starcia</u></b></mark></color> spośród użytych w tej turze, zyskuje na następną turę: [Vulnerable] 1",
       "kr_sha256": "ee55629ed317cb30a6875ad0a0b216da23299cfaf98a91b821d249b359e6ef2c",
-      "en_sha256": "2965b4ba248841c37a85cef7d9458e268bf5d9b4a0201deb8a8f0d23eada0a8f",
-      "origin": "ai"
+      "en_sha256": "2965b4ba248841c37a85cef7d9458e268bf5d9b4a0201deb8a8f0d23eada0a8f"
     },
     "dataList[id=132214].name": {
       "pl": "Powidok przyszłości",
       "kr_sha256": "c2f3b8a3f132809e7be6353e0f7c90e634980ccdf765de0bb19d35efdc481a80",
       "en_sha256": "8c9d736b11b7fd0c3f4514f01d52d11f26f141b16c3aa719b35581cca3d30abb"
     },
+    "dataList[id=132217].desc": {
+      "pl": "(Nieużywana pasywka)",
+      "kr_sha256": "3216cfba16bc55fd65ff2fd5eb2987edba35ff4065e27005f6e0a02c507507d1",
+      "en_sha256": "3216cfba16bc55fd65ff2fd5eb2987edba35ff4065e27005f6e0a02c507507d1"
+    },
     "dataList[id=132217].name": {
       "pl": "132217",
       "kr_sha256": "0ee2339e425ae6c6197d45ef1e916899fddb7953b7138727fc296513ae8bebd4",
       "en_sha256": "0ee2339e425ae6c6197d45ef1e916899fddb7953b7138727fc296513ae8bebd4"
+    },
+    "dataList[id=132218].desc": {
+      "pl": "(Nieużywana pasywka)",
+      "kr_sha256": "3216cfba16bc55fd65ff2fd5eb2987edba35ff4065e27005f6e0a02c507507d1",
+      "en_sha256": "3216cfba16bc55fd65ff2fd5eb2987edba35ff4065e27005f6e0a02c507507d1"
     },
     "dataList[id=132218].name": {
       "pl": "132218",
@@ -146,27 +141,24 @@
       "en_sha256": "777795b28fc036a91bbbd91b66f3b528787467493916f69502a41f95b6bbda19"
     },
     "dataList[id=132219].desc": {
-      "pl": "Początek walki: zyskuje [LvDownLittleFingerBossTwo] i 4 [TimeEntangleUnstable]",
+      "pl": "Na początku etapu zyskuje: [LvDownLittleFingerBossTwo], [TimeEntangleUnstable] 4",
       "kr_sha256": "320f18d6468df21a1be28f26af12b7be155f0e314b52b4ff312bed2007395e78",
-      "en_sha256": "465f544ca8da3b83b909677369b28f42b847db8c496da9554a9ae38c60138683",
-      "origin": "ai"
+      "en_sha256": "465f544ca8da3b83b909677369b28f42b847db8c496da9554a9ae38c60138683"
     },
     "dataList[id=132219].name": {
-      "pl": "Rana gwiazdy niebobójczej",
+      "pl": "Rana Gwiazdy Niebobójczej",
       "kr_sha256": "c0e65f504277092120ddfb387a92696d42d32f309819ed24400c982b5ce0c69c",
       "en_sha256": "ed15ed3ec4c7bff25fb2413aeb2f59c0837ea2c6d16446568ab58978dbb4169b"
     },
     "dataList[id=132222].desc": {
-      "pl": "na Początku tury, przy SP równym 0 lub więcej, zyskuje 1 [SojiAbiAgeFuture]\nzyskuje 1 [SojiAbiAgeFuture] za każde 2 SP powyżej 0\n\nna Początku tury, przy SP niższym niż 0, zyskuje 1 [SojiAbiAgePast]\nzyskuje 1 [SojiAbiAgePast] za każde 2 SP poniżej 0",
+      "pl": "Jeśli na początku tury Poczytalność wynosi co najmniej 0, zyskuje: [SojiAbiAgeFuture] 1\nZa każde 2 pkt Poczytalności powyżej 0 zyskuje: [SojiAbiAgeFuture] 1\n\nJeśli na początku tury Poczytalność jest poniżej 0, zyskuje: [SojiAbiAgePast] 1\nZa każde 2 pkt Poczytalności poniżej 0 zyskuje: [SojiAbiAgePast] 1",
       "kr_sha256": "aa2bcda2eaf09f8a8f77910fbd7f563b58141f5975aaa84eefc170bc12ce7a34",
-      "en_sha256": "1442f4c5a1be308ae8748d1942850a52dc590edea112daef284a0db884e53bcd",
-      "origin": "ai"
+      "en_sha256": "1442f4c5a1be308ae8748d1942850a52dc590edea112daef284a0db884e53bcd"
     },
     "dataList[id=132222].flavor": {
-      "pl": "Przeszłość, teraźniejszość i przyszłość — niezliczone momenty zlewają się w jedno, odbierając podziałowi czasu znaczenie. Młode i stare „ja” w jednakowym stopniu są ściągnięte w tu i teraz z każdego punktu kontinuum czasu.",
+      "pl": "Przeszłość, teraźniejszość i przyszłość nakładają się w jedno, podziały czasu tracą sens, a dzieciństwo i każda chwila przeżytych lat zostają przywołane w jedno miejsce.",
       "kr_sha256": "edc8258477a99fd81bbec3df8ed4b5978987fd4daecd039a1c7743ab67e3f937",
-      "en_sha256": "6ae986f6141d6bf3c4813082516cf37bca80f2f94ebb4dd396b795e681add99a",
-      "origin": "ai"
+      "en_sha256": "6ae986f6141d6bf3c4813082516cf37bca80f2f94ebb4dd396b795e681add99a"
     },
     "dataList[id=132222].name": {
       "pl": "Od świtu do zmierzchu",
@@ -174,16 +166,14 @@
       "en_sha256": "9611ee3730335ad7c1eef3b3a4d677d5aa01c7197fa92883d51b2b89bacc7eb9"
     },
     "dataList[id=132223].desc": {
-      "pl": "na koniec tury zyskuje 1 [TimeEntangleUnstable] za każde 5 różnicy między aktualnym SP tej jednostki a SP na Początku tury (maks. 5 na turę)\ntraci 1 [TimeEntangleUnstable] za każde 100 obrażeń otrzymanych łącznie (w tym obrażenia Tarczy)",
+      "pl": "Na koniec tury za każde 5 pkt różnicy Poczytalności względem początku tury: [TimeEntangleUnstable] +1 (maks. +5 na turę)\nZa każde 100 łącznie otrzymanych obrażeń: [TimeEntangleUnstable] -1 (wliczając obrażenia Tarczy)",
       "kr_sha256": "e91ef2370ce0ff1b697c341cc9a230af717aa6ff907a4b4df21f9b235708b158",
-      "en_sha256": "6beff799983a53db20e2f3346d8535d2f9001131fd895f10ceda08b0180c6893",
-      "origin": "ai"
+      "en_sha256": "6beff799983a53db20e2f3346d8535d2f9001131fd895f10ceda08b0180c6893"
     },
     "dataList[id=132223].flavor": {
-      "pl": "'Pozostające, które od dawna owijały mnie w swoje fałdy, są zdejmowane warstwa po warstwie... a ja pozostaję stojąca i w stratzie, i w wyzwoleniu.'",
+      "pl": "‘Gdy oblepiające mnie powidoki opadają warstwa po warstwie, poczucie straty i ulga przychodzą naraz.’",
       "kr_sha256": "69147525e2c41161f0d0f045782ed8def7a38688e512a92d49451f858fae3cb6",
-      "en_sha256": "eb68cb2bae58ba68955b9462b4df44596ad72c1ed00fdc2213cb35805ba68575",
-      "origin": "ai"
+      "en_sha256": "eb68cb2bae58ba68955b9462b4df44596ad72c1ed00fdc2213cb35805ba68575"
     },
     "dataList[id=132223].name": {
       "pl": "Rozpad czasoprzestrzennego powidoku",
@@ -191,16 +181,14 @@
       "en_sha256": "e6e38e122b997a0c1350f4075165f05d465d9aa28535058e6da733c19d26bf5f"
     },
     "dataList[id=132224].desc": {
-      "pl": "w tej walce, gdy ta jednostka otrzyma obrażenia sprowadzające jej HP do 0, niweluje te obrażenia i nakłada następujące efekty (1 raz na walkę):\n- przywraca Maks. HP i usuwa wszystkie usuwalne negatywne efekty tej jednostki\n- w tej walce zyskuje 1 [Vulnerable], a Licznik [TimeEntangleUnstable] zostaje ustalony na 1. otrzymuje (aktualna liczba tur x 10) stałych obrażeń na koniec każdej tury\n- następnie kończy turę, a wzorzec ataku zostaje wzmocniony",
+      "pl": "Gdy w tej walce obrażenia miałyby sprowadzić HP do 0, nie otrzymuje ich i działają poniższe efekty (1 raz na walkę)\n- Odzyskuje całe HP i usuwa z siebie wszystkie usuwalne negatywne efekty\n- Do końca tej walki zyskuje: [Vulnerable] 1, a wartość efektu [TimeEntangleUnstable] zostaje zablokowana na 1.\n- Na koniec każdej tury otrzymuje (numer obecnej tury x 10) stałych obrażeń\n- Potem tura się kończy, a wzorzec zostaje wzmocniony",
       "kr_sha256": "97c11c4bc6ab7d1906f990ce4151f969533b8389cfc7c77a08ed4e09f02433a0",
-      "en_sha256": "a727ef8f46b23ff341dc6d22e4236584919b8a016027ba1e032546701ac10f43",
-      "origin": "ai"
+      "en_sha256": "a727ef8f46b23ff341dc6d22e4236584919b8a016027ba1e032546701ac10f43"
     },
     "dataList[id=132224].flavor": {
-      "pl": "\"Ciebie zmuszono do zapomnienia wszystkiego, a mnie — do zapamiętania wszystkiego.\"",
+      "pl": "“Twoja pamięć przepadła, a ja pamiętam już wszystko.”",
       "kr_sha256": "63561958c442ef7ad1cc6dfcb643042e886ac997c590a335e2af4fb3d65edb42",
-      "en_sha256": "24aa40339d7967d81f6dbff08836e4e5b03a1eb8cb417f1010480787ddcc503f",
-      "origin": "ai"
+      "en_sha256": "24aa40339d7967d81f6dbff08836e4e5b03a1eb8cb417f1010480787ddcc503f"
     },
     "dataList[id=132224].name": {
       "pl": "Ostatnia walka",
@@ -208,16 +196,14 @@
       "en_sha256": "70a5a4ea616d60b8d6a97327da4bfae343b84771413b3d862747e5791876aefa"
     },
     "dataList[id=132601].desc": {
-      "pl": "rozpoczyna walkę z 20% brakującego HP\nprzez pierwsze 3 tury walki zyskuje 2 [ResultReduction]",
+      "pl": "Rozpoczyna walkę z HP pomniejszonym o 20% maks. HP\nNa początku etapu zyskuje na 3 tury: [ResultReduction] 2",
       "kr_sha256": "fcfdb0868c6299c3c8bed9826358036d4dc9975f527e1b1256b3a70b0b93aa24",
-      "en_sha256": "b4b526102c39aeb9afa747568b523d2fc4002515a3afd20deb8ddc892718afb6",
-      "origin": "ai"
+      "en_sha256": "b4b526102c39aeb9afa747568b523d2fc4002515a3afd20deb8ddc892718afb6"
     },
     "dataList[id=132601].flavor": {
-      "pl": "Spotkanie z Barwnym Fikserem w walce to niewątpliwie doświadczenie, które podniesie jego umiejętności na wyższy poziom.\no ile przeżyje tę walkę.",
+      "pl": "Walka z Barwnym Fikserem z pewnością uczyniła go silniejszym.\nOby tylko przeżył i zdołał się tym doświadczeniem nakarmić.",
       "kr_sha256": "cffe482449b3f564507066802294e869bdd62f65a52d4758173522f9ba353820",
-      "en_sha256": "977784b6b4148011b908cbd08fee066337590faf554c5b4cd0b8a0aeddf8f153",
-      "origin": "ai"
+      "en_sha256": "977784b6b4148011b908cbd08fee066337590faf554c5b4cd0b8a0aeddf8f153"
     },
     "dataList[id=132601].name": {
       "pl": "Wyczerpująca walka",
@@ -225,10 +211,9 @@
       "en_sha256": "d3e92d5e6c0141435c894129b79cf20a6c7bffc185517efa8ad0269c6d5adfb1"
     },
     "dataList[id=132602].desc": {
-      "pl": "zyskuje następujące efekty w zależności od Licznika [DuelEdge] celu\n- za każdy Licznik zadaje +10% obrażeń i otrzymuje o 10% mniej obrażeń od celu z [DuelEdge]\n- przy 3+ Licznikach, podczas Starcia z celami posiadającymi [DuelEdge], zyskuje Moc Starcia +1\n- przy 5+ Licznikach, podczas Starcia z celami posiadającymi [DuelEdge], zyskuje Moc Bazowa +1\n- przy 7+ Licznikach, podczas Starcia z celami posiadającymi [DuelEdge], zyskuje Moc Monety +1\n- przy 10+ Licznikach, podczas Starcia z celami posiadającymi [DuelEdge], zyskuje Moc Końcowa +1",
+      "pl": "Zależnie od wartości efektu [DuelEdge] zyskuje następujące efekty (kumulują się)\n- Za każdy punkt: obrażenia zadawane celowi z tym efektem +10%, otrzymywane od niego +10%\n- Od 3: w starciu z celem z tym efektem siła starcia +1\n- Od 5: w starciu z celem z tym efektem moc bazowa +1\n- Od 7: w starciu z celem z tym efektem moc monety +1\n- Od 10: w starciu z celem z tym efektem moc końcowa +1",
       "kr_sha256": "cbf090e3aa8888c2615de0f2e369aa2056d846175762bcf6fc8c84fa4f9a895d",
-      "en_sha256": "0fcbcc288af63200cc5e8dc0aa01181aece2cd7a7308df3aef052f035c10a5ae",
-      "origin": "ai"
+      "en_sha256": "0fcbcc288af63200cc5e8dc0aa01181aece2cd7a7308df3aef052f035c10a5ae"
     },
     "dataList[id=132602].name": {
       "pl": "Rozpadająca się postawa",
@@ -236,16 +221,14 @@
       "en_sha256": "7ac10e204419f0e813ab78a3e686cfdfac008df49b16499a81ab2868d8d1b9f6"
     },
     "dataList[id=132603].desc": {
-      "pl": "od momentu, gdy Ojciec Kciuka wejdzie na pole bitwy, nie używa Pasywu „Znak łowcy”, a zamiast tego zyskuje następujące efekty:\n- przy mniej niż 30 SP przywraca SP do 30\n- na Początku tury zyskuje 3 [SupportProtect]\n<color=#ff6000><mark=#ff000040><b><u>- może stoczyć Starcie niezależnie od Szybkości\n- priorytet: Starcie z Vergiliusem</u></b></mark></color>\n- gdy Ojciec Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako nieprzeciwstawiany atak na tego samego celu (2 razy na turę)",
+      "pl": "Po dołączeniu Ojca Kciuka do walki przestaje używać pasywki ‘Znak łowcy’ i zyskuje poniższe efekty\n- Jeśli Poczytalność jest poniżej 30, rośnie do 30\n- Na początku tury zyskuje: [SupportProtect] 3\n<color=#ff6000><mark=#ff000040><b><u>- Może podjąć starcie niezależnie od szybkości\n- W pierwszej kolejności toczy starcie z Vergiliusem</u></b></mark></color>\n- Gdy Ojciec Kciuka wygra starcie, po tym ataku atak jednostronny umiejętnością ‘Colpi Sottani’ (2 razy na turę)",
       "kr_sha256": "b57ced488f4101f95961f6b6b4a6837eacebaf1a33fa5f1c6ebed5acc42cfb07",
-      "en_sha256": "6944b279c98ac1006cafc65f47373513a22d584d960dcfa32855645b2b528adf",
-      "origin": "ai"
+      "en_sha256": "6944b279c98ac1006cafc65f47373513a22d584d960dcfa32855645b2b528adf"
     },
     "dataList[id=132603].flavor": {
-      "pl": "'Może właśnie teraz mógłbym ją zabić. Może to jest moja szansa.'\n\nTen sam gnuśny nurt myśli ogarnia Lucio za każdym razem, gdy nachyla się nad śpiącą mistrzynią.\nPozostaje on jednak jedynie myślą — bo chłopaka trzyma strach wyuczony ze doświadczenia i wdzięczność za wyciągnięcie go z Zaułków.\nA jednak jego uraza jest zbyt głęboka. Lucio ślubuje sam sobie — nawet gdy bez śladu fałszu przysięga wierność rozkazom:\n„Kiedy ta walka się skończy, zabiję ją. Wyłupię jej pozostałe oko i będę ją kłuć i ciąć raz za razem, aż przestanie się ruszać.”\nPo raz pierwszy w oczach chłopca pokrytego siniakami zapłonął ogień.",
+      "pl": "‘Czy teraz nie dałoby się jej zabić?’\n\nPatrząc na śpiącego mistrza, Lucio zawsze grzązł w tej samej myśli.\nNie wcielał jej w czyn z powodu wyuczonego już strachu i długu za to, że zabrano go z Zaułków.\nLecz nagromadzona uraza była zbyt głęboka. Mówiąc, że z całego serca wypełni rozkaz, Lucio przysiągł sobie:\ngdy ta walka się skończy, zabije na pewno. Potnie i przekłuje nawet to jedno pozostałe oko, aż do śmierci.\nW oczach posiniaczonego od stóp do głów chłopca po raz pierwszy zapłonęło życie.",
       "kr_sha256": "b3c41f9ae252fb4869528f06c0ad793bd2a72a2a2e97eedfe3db5638afd1ff46",
-      "en_sha256": "a736cc979c7478f5bbef3badd2ed3bd17d5508fadf1b2f45400ae46b6567e38f",
-      "origin": "ai"
+      "en_sha256": "a736cc979c7478f5bbef3badd2ed3bd17d5508fadf1b2f45400ae46b6567e38f"
     },
     "dataList[id=132603].name": {
       "pl": "Rozpaczliwa walka",
@@ -253,10 +236,9 @@
       "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10"
     },
     "dataList[id=132604].desc": {
-      "pl": "wskazuje losowego wroga, ustala jego Szybkość na 1 i wskazuje go celom wszystkich Umiejętności\nuruchamia się co 4 tury po pierwszym uruchomieniu",
+      "pl": "Wyznacza 1 losowego wroga, ustawia mu szybkość na 1 i obiera go za cel wszystkich umiejętności\nPóźniej aktywuje się co 4 tury",
       "kr_sha256": "9df7ab9023e93a9ce81742cdb892279bc837a9545c537dd9ef90d89685392d66",
-      "en_sha256": "993b8a1a3e18fcf5e6b6fc8decc12388fb9b777d8fb855ab3235d16224dff259",
-      "origin": "ai"
+      "en_sha256": "993b8a1a3e18fcf5e6b6fc8decc12388fb9b777d8fb855ab3235d16224dff259"
     },
     "dataList[id=132604].name": {
       "pl": "Znak łowcy",
@@ -264,10 +246,9 @@
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678"
     },
     "dataList[id=132606].desc": {
-      "pl": "po rozegraniu Starcia nakłada 1 [DuelEdge] celowi, z którym stoczyło Starcie\npodczas Starcia z celami posiadającymi [DuelEdge], przywraca 2 SP za każdy Licznik [DuelEdge] celu (maks. 10)",
+      "pl": "Po zakończeniu starcia nakłada na przeciwnika w starciu: [DuelEdge] 1\nW starciu z celem z efektem [DuelEdge] Poczytalność +2 za każdy punkt efektu [DuelEdge] celu (maks. 10)",
       "kr_sha256": "86854b0b95f1da3f4fce2536a390db6f918bd0d1e98d9776ac38e19317ede3dc",
-      "en_sha256": "5ac6c65fb7b135c642167e744e2f3fb78ab1f62da535352576d4b447df16d61e",
-      "origin": "ai"
+      "en_sha256": "5ac6c65fb7b135c642167e744e2f3fb78ab1f62da535352576d4b447df16d61e"
     },
     "dataList[id=132606].name": {
       "pl": "Duello Disperato",
@@ -275,32 +256,29 @@
       "en_sha256": "74740571d38025c13f1cad4eaeaa63c1a5fc32cd20804a40edebff46ccb1a5ff"
     },
     "dataList[id=132701].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń od [Combustion], [Laceration], [Vibration] i [Burst] (zaokrąglając w dół)\notrzymuje o 50% mniej wzrostu Próg Przełamania (zaokrąglając w dół)",
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst] -30% (z zaokrągleniem w dół)\nOtrzymywane obrażenia przełamania -50% (z zaokrągleniem w dół)",
       "kr_sha256": "1b167c6dc0fda92b34e993cec653d2799815a965c208400bb8d8e8621718255e",
-      "en_sha256": "71d396f01b2feb77afb46b1f17ef5bccdf6f4efdd4ed94883d56b704cd371336",
-      "origin": "ai"
+      "en_sha256": "71d396f01b2feb77afb46b1f17ef5bccdf6f4efdd4ed94883d56b704cd371336"
     },
     "dataList[id=132701].name": {
-      "pl": "Tatuaż urazy [<s>Wielki brat</s>]",
+      "pl": "Tatuaż Zemsty [<s>Wielki brat</s>]",
       "kr_sha256": "5106c0cf81118d0de88a4c529da83a4649452c0a5a5da5dfe1833fc596aece0e",
       "en_sha256": "8d45280f24c610c0a79b0b26b1337ca05c80e5c8398c4e140ed66b9ba24206e5"
     },
     "dataList[id=132702].desc": {
-      "pl": "Początek walki: nakłada [VengeanceBookSpider] wszystkim Grzesznikom i jednostkom LCD\n\njeżeli w tej turze trafiono więcej niż 3 Umiejętnościami, zyskuje 1 [ReinforcedTattooSpider] w następnej turze za każdą nadwyżkową Umiejętność, która trafiła",
+      "pl": "Na początku etapu nakłada na wszystkich Grzeszników i postacie LCD: [VengeanceBookSpider]\n\nJeśli w tej turze trafiły więcej niż 3 umiejętności, w następnej turze zyskuje efekt [ReinforcedTattooSpider] równy nadwyżce",
       "kr_sha256": "bb0b3e7ea8d59d564391f5712d4abb8664b3ed60e3df3bb7069d67de1e510fdc",
-      "en_sha256": "c30658f2059e9b5f31e0eeaefd715c461eaffa7cf9f80c95abba3952e8877163",
-      "origin": "ai"
+      "en_sha256": "c30658f2059e9b5f31e0eeaefd715c461eaffa7cf9f80c95abba3952e8877163"
     },
     "dataList[id=132702].name": {
-      "pl": "Księga zemsty",
+      "pl": "Księga Zemsty",
       "kr_sha256": "e7992abe5dcb6f1972ff5ef5c3a809bb80f5be5e9e445fd0130077ab10de9fd3",
       "en_sha256": "3bc6ced95ec279399009a374664f756f043eaade1d64d5215463c8121d7717f8"
     },
     "dataList[id=132703].desc": {
-      "pl": "po wygranej w Starciu zyskuje 1 [DaughterEducationSpider]\n\nprzy trafieniu Umiejętnością zyskuje 1 [DaughterEducationSpider] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)\n\npo wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [DaughterEducationSpider], a ta Umiejętność zyskuje Moc Monety +1",
+      "pl": "Po wygranym starciu zyskuje: [DaughterEducationSpider] 1\n\nPrzy trafieniu umiejętnością zyskuje: [DaughterEducationSpider] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)\n\nPo wygranym starciu pierwszą umiejętnością użytą w turze zyskuje dodatkowo: [DaughterEducationSpider] 1, a moc monety tej umiejętności +1",
       "kr_sha256": "9a5d784f3cd33157c5091f046399fdb289cc852dd504d7e2727c7cf2e219bf55",
-      "en_sha256": "f163eee27a33e9acfde43486c8f2a729436fd2b620f0f4b9a35167145308e31e",
-      "origin": "ai"
+      "en_sha256": "f163eee27a33e9acfde43486c8f2a729436fd2b620f0f4b9a35167145308e31e"
     },
     "dataList[id=132703].name": {
       "pl": "Wychowanie córeczki",
@@ -308,10 +286,9 @@
       "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7"
     },
     "dataList[id=132704].desc": {
-      "pl": "przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [ResentmentSpider] i traci 1 [DaughterEducationSpider] (liczba otrzymanych trafień jest zawsze śledzona)\n\nprzy Maks. Liczniku [ResentmentSpider] używa potężnego ataku\n\nna koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [ResentmentSpider] do Maksimum",
+      "pl": "Po 2 ciosach umiejętnościami zyskuje: [ResentmentSpider] 1, [DaughterEducationSpider] -1 (liczba przyjętych ciosów się kumuluje)\n\nGdy [ResentmentSpider] osiągnie maksimum, używa potężnego ataku\n\nJeśli na koniec tury HP jest poniżej 80%, 60%, 40%, zyskuje [ResentmentSpider] do wartości maksymalnej",
       "kr_sha256": "30fb29728e11581f6452c07bd25bcfb672a44aa63df502c7b48f804f736ac86b",
-      "en_sha256": "80b5d1bd527128b920c250f9044c037f569add0ac49ab4f60649275d8ea7a76f",
-      "origin": "ai"
+      "en_sha256": "80b5d1bd527128b920c250f9044c037f569add0ac49ab4f60649275d8ea7a76f"
     },
     "dataList[id=132704].name": {
       "pl": "Uraza",
@@ -329,16 +306,14 @@
       "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=132801].desc": {
-      "pl": "rozpoczyna walkę z [HeatingWireOffSpider]\n\nna Początku tury, przy 3+ [GotACompliment], na czas tej tury zyskuje [HeatingWireOnSpider], a Umiejętności nakładające [Laceration] nakładają dodatkowo [Combustion]\n\nna koniec tury, przy mniej niż 3 [GotACompliment], [HeatingWireOnSpider] jednostki zmienia się w [HeatingWireOffSpider]",
+      "pl": "Rozpoczyna etap z efektem [HeatingWireOffSpider]\n\nJeśli na początku tury [GotACompliment] wynosi co najmniej 3, na tę turę efekt zmienia się w: [HeatingWireOnSpider], a umiejętności z nakładaniem: [Laceration] nakładają też: [Combustion]\n\nJeśli na koniec tury [GotACompliment] jest poniżej 3, [HeatingWireOnSpider] zmienia się w: [HeatingWireOffSpider]",
       "kr_sha256": "dbecfa16e24b58613b9ad38b4e80e93985300e3266951558980b2e80e5ab221e",
-      "en_sha256": "cc378284cec06eef37c6bbc953a2d553322cb2d99d5b195ffb40a0ee40995c9f",
-      "origin": "ai"
+      "en_sha256": "cc378284cec06eef37c6bbc953a2d553322cb2d99d5b195ffb40a0ee40995c9f"
     },
     "dataList[id=132801].flavor": {
-      "pl": "'Lubię tatę, bo zawsze mnie chwali i kupuje mi komiksy.'",
+      "pl": "‘Tata zawsze mnie chwali i kupuje mi komiksy, więc go lubię.’",
       "kr_sha256": "e96dc84ac8644ee87a65d1dee584f0e4eafa8b9eadb93d87225160a6d83fc350",
-      "en_sha256": "587b895a29893440d6a86b91572c683e44af5326a1360a46b517622d10e9df47",
-      "origin": "ai"
+      "en_sha256": "587b895a29893440d6a86b91572c683e44af5326a1360a46b517622d10e9df47"
     },
     "dataList[id=132801].name": {
       "pl": "Tak się to robi, tato?!",
@@ -346,16 +321,14 @@
       "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb"
     },
     "dataList[id=132802].desc": {
-      "pl": "jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [ReinforcedTattooSpiderDaughter] w następnej turze za każdą nadwyżkową trafioną Umiejętność",
+      "pl": "Jeśli w tej turze trafiły więcej niż 2 umiejętności, w następnej turze zyskuje efekt [ReinforcedTattooSpiderDaughter] równy nadwyżce",
       "kr_sha256": "8b4f492841f84d91d8ed81e28c0c907c329dd75ab5889483e5e78efd93e788fc",
-      "en_sha256": "b60a20c256b78b1e8243f28714b9c405a477fc231d652b107dc6f819b79e920a",
-      "origin": "ai"
+      "en_sha256": "b60a20c256b78b1e8243f28714b9c405a477fc231d652b107dc6f819b79e920a"
     },
     "dataList[id=132802].flavor": {
-      "pl": "'Czy duże Siostry i Bracia z The Middle uznają mnie kiedyś za rodzinę, żebym mogła dalej żyć razem z nimi?'",
+      "pl": "“Czy ja też kiedyś zostanę w Środkowym Palcu uznana za rodzinę i będę mogła dalej mieszkać ze starszymi siostrami i braćmi?”",
       "kr_sha256": "66bf6e1ffcad7ce093f67d994b477a21bb8fa16ccd15f33ff07b3823625f194b",
-      "en_sha256": "50a3a836c4cc29b2521281ef89be840dd051eb2d63bf07cc020a591ca235c04e",
-      "origin": "ai"
+      "en_sha256": "50a3a836c4cc29b2521281ef89be840dd051eb2d63bf07cc020a591ca235c04e"
     },
     "dataList[id=132802].name": {
       "pl": "Tatuaże w stylu Środkowego Palca",
@@ -363,10 +336,9 @@
       "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08"
     },
     "dataList[id=132803].desc": {
-      "pl": "po wygranej w Starciu zyskuje 1 [GotACompliment]\n\nprzy trafieniu Umiejętnością zyskuje 1 [GotACompliment] (1 raz na Umiejętność; ten efekt nie uruchamia się dla Rozbitych Monet)\n\npo wygranej w Starciu pierwszą używaną w turze Umiejętnością zyskuje dodatkowe 1 [GotACompliment], a ta Umiejętność zyskuje Moc Monety +1",
+      "pl": "Po wygranym starciu zyskuje: [GotACompliment] 1\n\nPrzy trafieniu umiejętnością zyskuje: [GotACompliment] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)\n\nPo wygranym starciu pierwszą umiejętnością użytą w turze zyskuje dodatkowo: [GotACompliment] 1, a moc monety tej umiejętności +1",
       "kr_sha256": "2b041412ca6c7bd6a733cd94f14fe17e5b1e5f34435c7dd5dadde9f06d5c4afb",
-      "en_sha256": "f063650e830aa5b4713405717ca69061c023031ba4084a3af9ca287a7cca107c",
-      "origin": "ai"
+      "en_sha256": "f063650e830aa5b4713405717ca69061c023031ba4084a3af9ca287a7cca107c"
     },
     "dataList[id=132803].name": {
       "pl": "Pochwała i Kirę porwie do tańca",
@@ -374,10 +346,9 @@
       "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9"
     },
     "dataList[id=132804].desc": {
-      "pl": "przy otrzymaniu trafień 2 Umiejętnościami zyskuje 1 [ResentmentSpiderDaughter] i traci 1 [GotACompliment] (liczba otrzymanych trafień jest zawsze śledzona)\n\nprzy Maks. Liczniku [ResentmentSpiderDaughter] używa potężnego ataku\n\nna koniec tury przy HP niższym niż 80% / 60% / 40% zyskuje [ResentmentSpiderDaughter] do Maksimum",
+      "pl": "Po 2 ciosach umiejętnościami zyskuje: [ResentmentSpiderDaughter] 1, [GotACompliment] -1 (liczba przyjętych ciosów się kumuluje)\n\nGdy [ResentmentSpiderDaughter] osiągnie maksimum, używa potężnego ataku\n\nJeśli na koniec tury HP jest poniżej 80%, 60%, 40%, zyskuje [ResentmentSpiderDaughter] do wartości maksymalnej",
       "kr_sha256": "11f1812edf468068faecd12a56354196dc2524e5e68ebe8015b8f8a63d160ad5",
-      "en_sha256": "926c5191e22c0e36ecf40df1d9c770669100b209d1cdd99c4dc5f78ce28052bd",
-      "origin": "ai"
+      "en_sha256": "926c5191e22c0e36ecf40df1d9c770669100b209d1cdd99c4dc5f78ce28052bd"
     },
     "dataList[id=132804].name": {
       "pl": "Środkowy Palec zawsze się odpłaca, tak mówili",
@@ -385,10 +356,9 @@
       "en_sha256": "50ddbfe104d9b99464f68fa3ac1a167b8b8082640387115264a9854a0002af5a"
     },
     "dataList[id=133101].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] i do następnej tury nie może użyć „Instalacja nr 3: “Prowizoryczna klatka żeber”” (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "Obrażenia HP i Poczytalności otrzymywane od efektów [Combustion], [Vibration], [Burst], [Sinking] -30%\nObrażenia otrzymywane od efektu [Laceration] -50%\n\nNa początku tury, w stanie przełamania, wychodzi z niego. Następnie zyskuje: [CrimsonTakeDamageUp] 2 i do następnej tury nie może używać umiejętności ‘Instalacja nr 3: “Prowizoryczna klatka żeber”’ (1 raz na walkę)\n\nNa koniec tury za każde 4 punkty efektu [Combustion] na sobie zyskuje na następną turę: [DefenseDown] 1 (maks. 15)",
       "kr_sha256": "ed739ce6741563df623f3d9408754e4e2bbc5f3dd87c769c5177ba70d5f3edba",
-      "en_sha256": "ca02d193128186979473d9aab7e62019c42a2c73c3b8f34c627ecdf8c2b3158b",
-      "origin": "ai"
+      "en_sha256": "ca02d193128186979473d9aab7e62019c42a2c73c3b8f34c627ecdf8c2b3158b"
     },
     "dataList[id=133101].name": {
       "pl": "Całe moje ciało należy już do Tibii",
@@ -396,16 +366,14 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=133102].desc": {
-      "pl": "Przy pojawieniu się przywraca 30 SP\n\nPrzy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (2 razy na turę)",
+      "pl": "Przy pojawieniu się odzyskuje 30 pkt Poczytalności\n\nGdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności\n- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [ResultEnhancement] 1 (2 razy na turę)",
       "kr_sha256": "583f3df4f1b0437d06e659ab76febcceaa45f325f33d0e04b799001e9805eed6",
-      "en_sha256": "4ab5d70817d874bdf3f171e5ec2cf00e57c89cc97629c8f1b986045624246386",
-      "origin": "ai"
+      "en_sha256": "4ab5d70817d874bdf3f171e5ec2cf00e57c89cc97629c8f1b986045624246386"
     },
     "dataList[id=133102].flavor": {
-      "pl": "Sztuka, która rzeźbi i eksponuje dzieła, używając kości i mięśni jako materiału. Każdy akt tworzenia włącza nawet najdrobniejsze odłamki kości w misternie rzeźbioną broń artysty.",
+      "pl": "Sztuka, która na polu walki rzeźbi starcie z kości i mięśni przeciwnika; im dłużej to trwa, tym bardziej nawet drobny odłamek kości staje się misterną bronią.",
       "kr_sha256": "b3bff229d12517285d89df5c9ea9806af15f4dbb53d549f1cc447c584ff8cc82",
-      "en_sha256": "e30d91baa12f225034892a8a58356425e40efd4bcf60f46f8fa69a15f8be29c9",
-      "origin": "ai"
+      "en_sha256": "e30d91baa12f225034892a8a58356425e40efd4bcf60f46f8fa69a15f8be29c9"
     },
     "dataList[id=133102].name": {
       "pl": "Sztuka skupiona na ciele",
@@ -413,10 +381,9 @@
       "en_sha256": "43867108a0d03c7095d27107915645ea3c6dbd3145c253eb69ff7b1fa82737f9"
     },
     "dataList[id=133103].desc": {
-      "pl": "Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [HumanBoneTheRings] i 1 [HumanBloodTheRings] za każdy trafiony cel\n- Jeżeli atakowany cel zginie, zyskuje tylko 30 [HumanBoneTheRings] i 1 [HumanBloodTheRings], niezależnie od liczby celów",
+      "pl": "Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [HumanBoneTheRings] 30, [HumanBloodTheRings] 1\n- Gdy cel ataku ginie, bez względu na liczbę celów zyskuje tylko: [HumanBoneTheRings] 30, [HumanBloodTheRings] 1",
       "kr_sha256": "6bbee78bfdfa52e871eeda49d937e97b4f997384fb56138c9c8fb7f76ea52d03",
-      "en_sha256": "fdb27dfe355035e80ab62fd8a8eb588b25adfaff9888d9544e8eb9edc76e6dfb",
-      "origin": "ai"
+      "en_sha256": "fdb27dfe355035e80ab62fd8a8eb588b25adfaff9888d9544e8eb9edc76e6dfb"
     },
     "dataList[id=133103].name": {
       "pl": "Estetyka pozyskiwania i obróbki materiału na miejscu",
@@ -424,16 +391,14 @@
       "en_sha256": "5e5ca9efd9dd1393543eac3d9f0774a78c29914f2aedefa657c04d31796d22ea"
     },
     "dataList[id=133104].desc": {
-      "pl": "na koniec tury przy 206 [HumanBoneTheRings] i 5 [HumanBloodTheRings] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [MineTheRings]\n\nna Początku tury, jeżeli ta jednostka ma [MineTheRings], używa w tej turze potężnego ataku\n\n<color=#ff6000><mark=#ff000040><b><u>przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction]</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)",
+      "pl": "Jeśli na koniec tury [HumanBoneTheRings] wynosi 206, a [HumanBloodTheRings] 5: obie wartości maleją o te liczby i zyskuje: [MineTheRings] 1\n\nJeśli na początku tury ma efekt [MineTheRings], w tej turze używa potężnego ataku\n\nPrzed użyciem potężnego ataku <color=#ff6000><mark=#ff000040><b><u>po przyjęciu ciosu umiejętnością ataku zyskuje: [PlusCoinValueDown] 1, [ResultReduction] 1</u></b></mark></color> (1 raz na umiejętność, maks. 3 razy na turę)",
       "kr_sha256": "4817ccef0e8b09a606b429a2aa41255b67d4d9375bb59d3fab65b615e4d5ca52",
-      "en_sha256": "93d32a0569f93aad9956a45498b77538d85c5edb6fcb1e57f82b9f19054b57e4",
-      "origin": "ai"
+      "en_sha256": "93d32a0569f93aad9956a45498b77538d85c5edb6fcb1e57f82b9f19054b57e4"
     },
     "dataList[id=133104].flavor": {
-      "pl": "Tibia — dzieło życia artysty, ukończone przez połamanie własnego ciała i przelanie krwi do ostatniej kropli — w najbardziej dosłownym tego słowa znaczeniu.",
+      "pl": "Arcydzieło, na które poszło całe własne ciało, wyrzeźbione i dokończone: Tibia.",
       "kr_sha256": "02d92688fd27df9d811a5e1b89db4dfd0d712abc541a82fdd20b85881b4edf9e",
-      "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a",
-      "origin": "ai"
+      "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a"
     },
     "dataList[id=133104].name": {
       "pl": "Dzieło życia: Tibia",
@@ -441,10 +406,9 @@
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d"
     },
     "dataList[id=133105].desc": {
-      "pl": "gdy [MineTheRings] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [AttackUp] i 2 [DefenseUp] w następnej turze:\n- Ojciec Serdecznego Palca - Callisto\n- Uczennica Serdecznego Palca - Albina\n- Teatr Ciał[TabExplain]",
+      "pl": "Gdy [MineTheRings] znika, poniższe cele odzyskują 30 pkt Poczytalności i w następnej turze zyskują: [AttackUp] 2, [DefenseUp] 2\n- Ojciec Serdecznego Palca - Callisto\n- Uczennica Serdecznego Palca - Albina\n- Teatr Ciał[TabExplain]",
       "kr_sha256": "3657aed8a320ff7957d118cb175b0e947fd523423c6437f8c1def12c1e377d78",
-      "en_sha256": "a862bb7600de9b3ffa53c15389ec0cf53722b3190865b6601c52321d5a8a555d",
-      "origin": "ai"
+      "en_sha256": "a862bb7600de9b3ffa53c15389ec0cf53722b3190865b6601c52321d5a8a555d"
     },
     "dataList[id=133105].name": {
       "pl": "Sztuka, która cieszy zmysły",
@@ -452,10 +416,9 @@
       "en_sha256": "ea376db2c918ee7c9899e9b17774d6050ae4126f11261e3da39396e5196a3918"
     },
     "dataList[id=133106].desc": {
-      "pl": "jeżeli ta jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
+      "pl": "Jeśli ma efekt [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku starcia [SupportProtect] -1</u></b></mark></color> (1 raz na umiejętność)",
       "kr_sha256": "35f3311c83296ed6f53ad2af82d32071a26a0e628c67ffabf33d3165e91568d2",
-      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066",
-      "origin": "ai"
+      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=133106].name": {
       "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
@@ -463,10 +426,9 @@
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
     "dataList[id=133107].desc": {
-      "pl": "przy HP niższym niż 50% dochodzi do siebie z Przełamania i kończy tę turę\n- po uruchomieniu tego efektu wyposaża „Zamknięcie - Instalacja nr 1 „Wasze Ciało i Kości jako Siedziska Galerii”” na ostatnim slocie Umiejętności tej jednostki na początku następnej tury",
+      "pl": "Jeśli HP jest poniżej 50%, wychodzi z przełamania i kończy tę turę\n- Na początku tury po aktywacji tego efektu ostatni slot umiejętności otrzymuje ‘Zamknięcie - Instalacja nr 1: “Widownia z waszych rozsianych ciał i kości”’",
       "kr_sha256": "80e89202f601c6ea9d677cb2726ecfe3723c24afd927b1dbf03605eb5d34ef34",
-      "en_sha256": "a63129b84cf1389bf7cf16bd7a2dc5ad5a4f511d756d8d20144a567198bae831",
-      "origin": "ai"
+      "en_sha256": "a63129b84cf1389bf7cf16bd7a2dc5ad5a4f511d756d8d20144a567198bae831"
     },
     "dataList[id=133107].name": {
       "pl": "Przekroczyć ciało",
@@ -474,10 +436,9 @@
       "en_sha256": "d8fc778b3b7a114faeb19f85957c3b6e61eedc922fabba7f83b091c796aa846b"
     },
     "dataList[id=133109].desc": {
-      "pl": "na koniec tury nakłada [RedemptionTheRings] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością",
+      "pl": "Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [RedemptionTheRings]",
       "kr_sha256": "26129751aacf7169a729c22ae54e9fd2381a1b0e0704e710c5806cf346e349f6",
-      "en_sha256": "98addcc26ad9f789c6d635a066b5c01cd460e1e86d872e0e15ccc0636bd9f803",
-      "origin": "ai"
+      "en_sha256": "98addcc26ad9f789c6d635a066b5c01cd460e1e86d872e0e15ccc0636bd9f803"
     },
     "dataList[id=133109].name": {
       "pl": "Biegających widzów prosimy o zajęcie miejsc",
@@ -485,10 +446,9 @@
       "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e"
     },
     "dataList[id=133201].desc": {
-      "pl": "nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciał:\n- przechodzi w stan „unieruchomienia”\n- bonusy, HP i SP tej jednostki nie mogą się zmieniać",
+      "pl": "Na postać połączoną z Teatrem Ciał działają poniższe efekty:\n- Nie może działać\n- Wzmocnienia, HP i Poczytalność nie są aktualizowane",
       "kr_sha256": "f26cbee6c6b58e515f65a0c9e577aec808a2e630a9685ce70d2cccdac8de4329",
-      "en_sha256": "c0199d17ec846afb95c38dd324de86d7f6630f2c684d108d2d66c337fcc73075",
-      "origin": "ai"
+      "en_sha256": "c0199d17ec846afb95c38dd324de86d7f6630f2c684d108d2d66c337fcc73075"
     },
     "dataList[id=133201].name": {
       "pl": "Więzy",
@@ -496,10 +456,9 @@
       "en_sha256": "e4ef69957068f1d7e4592b1df07700fc7f2033d2e2f80bf1f1a1303040eb6f7f"
     },
     "dataList[id=133202].desc": {
-      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez Ojca Serdecznego Palca, powiązana jednostka staje się niedostępna w tej walce",
+      "pl": "Jeśli Teatr Ciał zniszczy Ojciec Serdecznego Palca, połączona postać staje się niezdolna do walki",
       "kr_sha256": "fd728a6807bdebfbfc11d4f5a17f70d9323bc286c93cd47ee333824cf6d03aef",
-      "en_sha256": "52116575efe989c450d23fa6cbd01413918bf78212e69a2efc7b8db618174f29",
-      "origin": "ai"
+      "en_sha256": "52116575efe989c450d23fa6cbd01413918bf78212e69a2efc7b8db618174f29"
     },
     "dataList[id=133202].name": {
       "pl": "Zbiór materiału",
@@ -507,10 +466,9 @@
       "en_sha256": "ed0b1687fbb937531e3bfffdc76bd27c4658fc55115a6715909207a285f3a559"
     },
     "dataList[id=133203].desc": {
-      "pl": "Jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, jej SP wynosi 10\n- zyskuje po 2 zasoby E.G.O każdej Afinności",
+      "pl": "Jeśli Teatr Ciał zniszczy ktoś inny niż Ojciec Serdecznego Palca, działają poniższe efekty:\n- W następnej turze połączona postać wraca do walki; jeśli jej Poczytalność jest poniżej 10, rośnie do 10\n- Zyskuje po 2 wszystkie zasoby E.G.O",
       "kr_sha256": "91345ff9aa69dbcdffa9245b2ed3ff4ee3697baa43db9c4a4d16b6ac647ab29b",
-      "en_sha256": "a4d61c46505f10878b7fc4ca67531f3eb25ded0324aed045a4b41c8f2d207a8b",
-      "origin": "ai"
+      "en_sha256": "a4d61c46505f10878b7fc4ca67531f3eb25ded0324aed045a4b41c8f2d207a8b"
     },
     "dataList[id=133203].name": {
       "pl": "Ocalenie przed sztuką",
@@ -518,10 +476,9 @@
       "en_sha256": "8a2ba296b273b8dd3f64f63e0a9f6f9f285ef33ae0f07d410775187707b72615"
     },
     "dataList[id=133204].desc": {
-      "pl": "Otrzymuje 3x obrażeń od [Combustion]",
+      "pl": "Obrażenia otrzymywane od efektu [Combustion] są potrojone",
       "kr_sha256": "da1742447a1ac5481384d09185a765c014c8e3fb340fed39bdb51a8090ba81a8",
-      "en_sha256": "de8b056c8398ae14a051d0d5e81f04d4b5c00baecf2c021104c89f4ce3b33f8d",
-      "origin": "ai"
+      "en_sha256": "de8b056c8398ae14a051d0d5e81f04d4b5c00baecf2c021104c89f4ce3b33f8d"
     },
     "dataList[id=133204].name": {
       "pl": "Materiał łatwopalny",
@@ -529,10 +486,9 @@
       "en_sha256": "3db93356689f0bb2b08985c70f0762362793ca85d0313efa56f7aae9c8f5abc0"
     },
     "dataList[id=133303].desc": {
-      "pl": "gdy przejdzie w Przełamanie, dochodzi do siebie z Przełamania i kończy tę turę (1 raz na walkę)",
+      "pl": "W stanie przełamania wychodzi z niego i kończy tę turę (1 raz na walkę)",
       "kr_sha256": "1e38244c289e72ddd355e9a4a6bd0fb48406fe6e2af2dba3368f2fb9bb37a324",
-      "en_sha256": "f7c2d2f5b04c50bc7720247e14def2b062564d81d536b3fe24d1ead0e92c076d",
-      "origin": "ai"
+      "en_sha256": "f7c2d2f5b04c50bc7720247e14def2b062564d81d536b3fe24d1ead0e92c076d"
     },
     "dataList[id=133303].name": {
       "pl": "Iron Maiden - Defibrylacja",
@@ -540,16 +496,14 @@
       "en_sha256": "c65b35971269a2f2be3e8333def8736ea1c8785d334d2a7b3694893ac45dac5a"
     },
     "dataList[id=133601].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Combustion], [Vibration], [Burst], [Sinking] -30%\nObrażenia otrzymywane od efektu [Laceration] -50%\n\nNa koniec tury za każde 4 punkty efektu [Combustion] na sobie zyskuje na następną turę: [DefenseDown] 1 (maks. 15)",
       "kr_sha256": "3c728e4fb667c005447ba7ef92493de6bb2475d0047c2c0b8c6297ebc6109d03",
-      "en_sha256": "0a14b4c2586607b4729b5f581302fb8dfccee1ff966035bf4dd97175236a6e8c",
-      "origin": "ai"
+      "en_sha256": "0a14b4c2586607b4729b5f581302fb8dfccee1ff966035bf4dd97175236a6e8c"
     },
     "dataList[id=133601].flavor": {
-      "pl": "Fascia została stworzona z ciała i krwi Albiny.\nAlbina ma teraz tylko mózg, a Fascia brakuje tylko mózgu.\nPytanie do przemyślenia: która z nich posiada prawdziwe ciało?",
+      "pl": "Fascia, stworzona z krwi i ciała Albiny.\nAlbina, z której został tylko mózg, i Fascia, której brak tylko mózgu.\nKtóra z nich posiada prawdziwe ciało?",
       "kr_sha256": "4473fdedf663d5cd4b35dec5c3512a26e5684ea26f423339c9c1e52b3883c615",
-      "en_sha256": "00f963c958e742e3f3ef535d74375973d658e339cbc24a8ec9907abdca31a935",
-      "origin": "ai"
+      "en_sha256": "00f963c958e742e3f3ef535d74375973d658e339cbc24a8ec9907abdca31a935"
     },
     "dataList[id=133601].name": {
       "pl": "Puls ciała, które stało się materiałem",
@@ -557,10 +511,9 @@
       "en_sha256": "cacc2ccf4acc30c8ca78902e8d62d450514a7172f1fb13f168b37cece16beb85"
     },
     "dataList[id=133602].desc": {
-      "pl": "Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Agility] w następnej turze (2 razy na turę)",
+      "pl": "Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności\n- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Agility] 1 (2 razy na turę)",
       "kr_sha256": "180c3ffbd1eb2ca98f24f2cb47251204cf763cbf052ce54d12a16b1c5b31504e",
-      "en_sha256": "87eb8b157554c8accd2ec1d1deb8fac26501aad417e1fc17b8f4ead4f1f41884",
-      "origin": "ai"
+      "en_sha256": "87eb8b157554c8accd2ec1d1deb8fac26501aad417e1fc17b8f4ead4f1f41884"
     },
     "dataList[id=133602].name": {
       "pl": "Korporyzm",
@@ -568,10 +521,9 @@
       "en_sha256": "4e998fd7731d14e8cc0f6768d19f2c24dc77912621322c9516e084949071f3c4"
     },
     "dataList[id=133603].desc": {
-      "pl": "na koniec tury przy 2 [HumanFleshTheRings], w następnej turze usuwa [HumanFleshTheRings] i zyskuje [BoneBladeTheRings]\n\nna Początku tury, jeżeli ta jednostka ma [BoneBladeTheRings], używa w tej turze potężnego ataku\n\n<color=#ff6000><mark=#ff000040><b><u>przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction]</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)",
+      "pl": "Jeśli na koniec tury [HumanFleshTheRings] wynosi 2, w następnej turze [HumanFleshTheRings] znika i zyskuje: [BoneBladeTheRings]\n\nJeśli na początku tury ma efekt [BoneBladeTheRings], w tej turze używa potężnego ataku\n\nPrzed użyciem potężnego ataku <color=#ff6000><mark=#ff000040><b><u>po przyjęciu ciosu umiejętnością ataku zyskuje: [PlusCoinValueDown] 1, [ResultReduction] 1</u></b></mark></color> (1 raz na umiejętność, maks. 3 razy na turę)",
       "kr_sha256": "114072962183c53f559d8b176c87c18c2926dfcc244ce0593e744e3c795a45bb",
-      "en_sha256": "d3927aef0c752a299e0717e89461c4916a97b21a0ff47340f7267ce5ebb8ef44",
-      "origin": "ai"
+      "en_sha256": "d3927aef0c752a299e0717e89461c4916a97b21a0ff47340f7267ce5ebb8ef44"
     },
     "dataList[id=133603].name": {
       "pl": "Fascia, moje cenne dzieło",
@@ -579,10 +531,9 @@
       "en_sha256": "faf2a9ba8b95a4b5cd50d8fe89b7d8b0909421b65d1f0efa646b0daedbd6522e"
     },
     "dataList[id=133604].desc": {
-      "pl": "jeżeli ta jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
+      "pl": "Jeśli ma efekt [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku starcia [SupportProtect] -1</u></b></mark></color> (1 raz na umiejętność)",
       "kr_sha256": "35f3311c83296ed6f53ad2af82d32071a26a0e628c67ffabf33d3165e91568d2",
-      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066",
-      "origin": "ai"
+      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=133604].name": {
       "pl": "Galeria ma własne zasady zwiedzania",
@@ -590,10 +541,9 @@
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
     "dataList[id=133606].desc": {
-      "pl": "jeżeli przy pojawieniu się Ojca Serdecznego Palca jednostka ma mniej niż 20 SP, przywraca SP do 20",
+      "pl": "Gdy pojawia się Ojciec Serdecznego Palca, a Poczytalność jest poniżej 20, rośnie do 20",
       "kr_sha256": "9d87a0ad1513e37e7c6cfdf5e76d5ea29cd7ea5cb882e48f47ab67bb70ab97ad",
-      "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c",
-      "origin": "ai"
+      "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c"
     },
     "dataList[id=133606].name": {
       "pl": "Dziełem dowiodę swej wartości przed Maestro",
@@ -601,10 +551,9 @@
       "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c"
     },
     "dataList[id=133701].desc": {
-      "pl": "Początek walki: zyskuje Tarczę równą 20% Maks. HP (utrzymuje się przez tę walkę)\n\nna Początku tury:\n- zyskuje [IndexPrescript_Base_2nd] zależnie od Etapu [UnlockBuff_Base] jednostki\n- nakłada [IndexPrescriptTargetToPersonality] losowemu wrogowi i priorytet: atakowanie tego wroga (poza określonym wzorcem)\n\nzadaje +2.5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 20%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +30% obrażeń wszystkim celom",
+      "pl": "Na początku etapu zyskuje Tarczę równą 20% maks. HP (trwa do końca tej walki)\n\nNa początku tury\n- Zależnie od etapu efektu [UnlockBuff_Base] zyskuje: [IndexPrescript_Base_2nd]\n- Nakłada na losowego wroga [IndexPrescriptTargetToPersonality] i atakuje go w pierwszej kolejności (poza częścią wzorców)\n\nZa każdy punkt efektu [BlessingOfIndexPrescriptEnemy] obrażenia zadawane celowi z efektem [IndexPrescriptTargetToPersonality] +2,5% (maks. 20%)\n- Jeśli [BlessingOfIndexPrescriptEnemy] wynosi 9, zamiast tego obrażenia zadawane wszystkim celom +30%",
       "kr_sha256": "74b688b801666341c2148b490b746a0bd293b2324d4e84fe72e895264062a438",
-      "en_sha256": "85e0d8b17b33387a822688b595ed0336e0a73a98b691c1fb6024801d70141fe2",
-      "origin": "ai"
+      "en_sha256": "85e0d8b17b33387a822688b595ed0336e0a73a98b691c1fb6024801d70141fe2"
     },
     "dataList[id=133701].name": {
       "pl": "Wola Nakazu",
@@ -612,10 +561,9 @@
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=133702].desc": {
-      "pl": "na koniec tury: jeżeli w tej turze wykonano [IndexPrescript_Base_2nd], przywraca 15 SP i zyskuje (Etap [UnlockBuff_Base] + 1) [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\nna koniec tury: jeżeli w tej turze nie wykonano [IndexPrescript_Base_2nd], zyskuje 1 [PressureOfPrescript] i 10 [KarmaOfIndexStudent]\n- jeżeli Etap [UnlockBuff_Base] tej jednostki jest niższy niż 2, na koniec tury zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n- przy 9 [BlessingOfIndexPrescriptEnemy] nie zyskuje [KarmaOfIndexStudent]\n\n- zyskuje [EsteemNeeds] równe zyskanym [PressureOfPrescript], za każdym razem, gdy ta jednostka zyskuje [PressureOfPrescript]",
+      "pl": "Jeśli w tej turze wykonano efekt [IndexPrescript_Base_2nd],\nna koniec tury odzyskuje 15 pkt Poczytalności i zyskuje efekt [BlessingOfIndexPrescriptEnemy] równy (etap efektu [UnlockBuff_Base] + 1) (1 raz na turę)\n\nJeśli w tej turze nie wykonano efektu [IndexPrescript_Base_2nd],\nna koniec tury zyskuje: [PressureOfPrescript] 1, [KarmaOfIndexStudent] 10\n- Jeśli etap efektu [UnlockBuff_Base] jest niższy niż 2, na koniec tury zyskuje: [BlessingOfIndexPrescriptEnemy] 1\n- Jeśli [BlessingOfIndexPrescriptEnemy] wynosi 9, nie zyskuje efektu [KarmaOfIndexStudent]\n\n- Przy każdym zdobyciu efektu [PressureOfPrescript] zyskuje efekt [EsteemNeeds] o tej samej wartości",
       "kr_sha256": "a6c6736923d027b653824a5c07ed6ba8464a5fcb20b31ae3ae0179743edccefe",
-      "en_sha256": "696b9eeb48031d3f61d9f4699c51ebe1051a5e215659cda74f2ede91feead237",
-      "origin": "ai"
+      "en_sha256": "696b9eeb48031d3f61d9f4699c51ebe1051a5e215659cda74f2ede91feead237"
     },
     "dataList[id=133702].name": {
       "pl": "Wykonanie Nakazu",
@@ -623,10 +571,9 @@
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=133703].desc": {
-      "pl": "na koniec tury, przy 6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 80%/60% lub mniej:\n- zyskuje [UnlockBuff_2]/[UnlockBuff_3]\n- przywraca SP do 45\n- zużywa wszystkie [PressureOfPrescript] i dochodzi do siebie z Przełamania\n\njeżeli [UnlockBuff_Base] zostało uzyskane dzięki warunkowi HP opisanemu powyżej:\n- zyskuje (przywrócone SP / 15) [KarmaOfIndexStudent]\n- jeżeli jednostka miała mniej niż 6/9 [BlessingOfIndexPrescriptEnemy], zwiększa [BlessingOfIndexPrescriptEnemy] do 6/9; za każdy zyskany [BlessingOfIndexPrescriptEnemy] zyskuje 1 [DefenseDown] i 2 [KarmaOfIndexStudent] w następnej turze\n\nMin. i Maks. Szybkość +10 w turze użycia potężnego ataku",
+      "pl": "Jeśli na koniec tury [BlessingOfIndexPrescriptEnemy] wynosi 6/9 lub HP spadło do 80%/60% lub mniej:\n- Zyskuje: [UnlockBuff_2]/[UnlockBuff_3]\n- Poczytalność rośnie do 45\n- Zużywa cały posiadany [PressureOfPrescript] i wychodzi z przełamania\n\nPrzy zdobyciu efektu [UnlockBuff_Base] przez warunek HP\n- Zyskuje efekt [KarmaOfIndexStudent] równy (przyrost Poczytalności/15)\n- Jeśli [BlessingOfIndexPrescriptEnemy] jest poniżej 6/9, zmienia się na 6/9\nZa każdy punkt przyrostu na początku następnej tury zyskuje: [DefenseDown] 1, [KarmaOfIndexStudent] 2\n\nW turach z potężnym atakiem minimalna i maksymalna szybkość +10",
       "kr_sha256": "7a6cafc2dab418ee07680fa096c0f45d4555b628f538f56b9dfeacbda38afc5b",
-      "en_sha256": "f7235ecd7b53d56735e63e739b492d25edcd66f762b46ce2c07f43439d78e1a0",
-      "origin": "ai"
+      "en_sha256": "f7235ecd7b53d56735e63e739b492d25edcd66f762b46ce2c07f43439d78e1a0"
     },
     "dataList[id=133703].name": {
       "pl": "Odblokowanie",
@@ -634,10 +581,9 @@
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c"
     },
     "dataList[id=133704].desc": {
-      "pl": "w tej walce utrzymuje stan Effloresced[TabExplain] E.G.O::Procuration\n- Początek walki: zyskuje [UnlockBuff_1] i 3 [BlessingOfIndexPrescriptEnemy]\n- w tym stanie zyskuje [Blandishment_Enemy] i inny zestaw wartości Odporności\n- SP nie spada poniżej 0",
+      "pl": "Przez tę walkę działa w stanie Rozkwitłe[TabExplain] E.G.O::Pełnomocnictwo\n- Na początku etapu zyskuje: [UnlockBuff_1], [BlessingOfIndexPrescriptEnemy] 3\n- W tym stanie zmieniają się odporności i zyskuje: [Blandishment_Enemy]\n- Poczytalność nie spada poniżej 0",
       "kr_sha256": "39f51b099aad6b5b63f07277d592529f1b1f2f7aa1e6e2114c62a70a46b55f5d",
-      "en_sha256": "7bdd1300f9fc5230a5879f2bd049419a1ac846fbdd1ee45d0aa7e21c4521c8c4",
-      "origin": "ai"
+      "en_sha256": "7bdd1300f9fc5230a5879f2bd049419a1ac846fbdd1ee45d0aa7e21c4521c8c4"
     },
     "dataList[id=133704].name": {
       "pl": "Rozkwitłe E.G.O::Pełnomocnictwo",
@@ -645,10 +591,9 @@
       "en_sha256": "1c0d9195b9d96e30fdf9e46383d9e7efd2e4fae75a75c151885bd8af509a8e3e"
     },
     "dataList[id=133705].desc": {
-      "pl": "przy uzyskaniu [UnlockBuff_3] obowiązują następujące efekty:\n- zyskuje [Blandishment_Shin_Enemy] i Tarczę równą 50% Maks. HP (utrzymuje się przez resztę tej walki)\n- [PressureOfPrescript] zmienia się w [PressureOfPrescript_2nd] i osiąga maksimum\n- na Początku tury zyskuje 1 [PressureOfPrescript_2nd]",
+      "pl": "Po zyskaniu efektu [UnlockBuff_3] działają poniższe efekty\n- Zyskuje: [Blandishment_Shin_Enemy] i Tarczę równą 50% maks. HP (trwa do końca tej walki)\n- Następuje zmiana efektu [PressureOfPrescript]; nowy efekt: [PressureOfPrescript_2nd] (maksymalna wartość)\n- Na początku tury zyskuje: [PressureOfPrescript_2nd] 1",
       "kr_sha256": "fbfb8609ccbcaf3fa0018240b7fc32667649c041819aa75b8a18056e8091ec37",
-      "en_sha256": "5be59ab8a3bd966c85206d3b49656fd0574e3c1c0a71ad5619efac96d7387adf",
-      "origin": "ai"
+      "en_sha256": "5be59ab8a3bd966c85206d3b49656fd0574e3c1c0a71ad5619efac96d7387adf"
     },
     "dataList[id=133705].name": {
       "pl": "Zatopienie",
@@ -656,10 +601,9 @@
       "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623"
     },
     "dataList[id=133801].desc": {
-      "pl": "Początek walki: zyskuje 50 [DicipleLittleFinger]",
+      "pl": "Na początku etapu zyskuje: [DicipleLittleFinger] 50",
       "kr_sha256": "a9e25ad0564cf3c4db79c9f99998c1c4be890e407f142e7ce486fe5d2e6ec238",
-      "en_sha256": "3a25b6abf713b0e0fc4bfe895219bd15bba27316bf7e49addce444a0e439173f",
-      "origin": "ai"
+      "en_sha256": "3a25b6abf713b0e0fc4bfe895219bd15bba27316bf7e49addce444a0e439173f"
     },
     "dataList[id=133801].name": {
       "pl": "Ortodoksyjne ostrze",
@@ -667,10 +611,9 @@
       "en_sha256": "be814813775c0ee7423d52acadfa5e8e50c096018dee202f68cafccd6da1e796"
     },
     "dataList[id=133802].desc": {
-      "pl": "koniec Umiejętności ataku: zadaje każdemu celowi obrażenia Cięcia równe (liczba Monet Cięcia trafiających krytycznie x 10) (te obrażenia nie powodują Przełamania)",
+      "pl": "Po zakończeniu umiejętności ataku zadaje każdemu celowi obrażenia od Cięcia równe (liczba monet Cięcia z trafieniem krytycznym x 10) (te obrażenia nie przełamują)",
       "kr_sha256": "3330fad8e2f9b16f23af6ceac6292ad565c96aa3e6ed886b7ebb5eb743f24143",
-      "en_sha256": "9a203fee2f6d82b53bf42088919daa8294085925f6229c0c9fcc48a9920b19ea",
-      "origin": "ai"
+      "en_sha256": "9a203fee2f6d82b53bf42088919daa8294085925f6229c0c9fcc48a9920b19ea"
     },
     "dataList[id=133802].name": {
       "pl": "Trening, by odziedziczyć imię gwiazdy",
@@ -678,10 +621,9 @@
       "en_sha256": "a6ede742c55af86ccf77a267b92cb79893fe75b9675ac59eb3b82a0f1f82b7ee"
     },
     "dataList[id=133803].desc": {
-      "pl": "Siła [Breath] tej jednostki jest ograniczona do 25\nnadmierna Siła [Breath] uzyskana ponad 25 jest przekształcana w [DicipleLittleFinger]\n\nzyskuje tyle [Fugacious], ile utraconych [DicipleLittleFinger], za każdym razem, gdy ta jednostka traci Licznik [DicipleLittleFinger]",
+      "pl": "Moc efektu [Breath] ograniczona do 25\nNadwyżka mocy efektu [Breath] ponad 25 zamienia się w efekt [DicipleLittleFinger]\n\nPrzy każdym spadku efektu [DicipleLittleFinger] zyskuje efekt [Fugacious] o tej samej wartości",
       "kr_sha256": "25fe6e66b9aba2c790307d0baa25fe111e1647837addc0445893c65ff9e0e755",
-      "en_sha256": "080229563a5828b35b2cada7ec398eaf84734a7707df3cdce231d321b2baffe3",
-      "origin": "ai"
+      "en_sha256": "080229563a5828b35b2cada7ec398eaf84734a7707df3cdce231d321b2baffe3"
     },
     "dataList[id=133803].name": {
       "pl": "Umysł skupiony w jednym",
@@ -689,10 +631,9 @@
       "en_sha256": "f83f0045167f7c96175fb90d1eafd3632cef487d639ae15d6768b08effd1c854"
     },
     "dataList[id=133804].desc": {
-      "pl": "jeżeli ta jednostka ma [DicipleLittleFinger], obowiązują następujące efekty:\n- SP nie spada poniżej 0; jeżeli było niższe niż 0, wraca do 0\n- otrzymywane obrażenia SP są przekształcane w obrażenia Zauły (poza zmianami SP wynikającymi z „bazowych warunków zmiany Poczucia”)",
+      "pl": "Jeśli ma efekt [DicipleLittleFinger], działają poniższe efekty\n- Poczytalność nie spada poniżej 0. Jeśli była poniżej 0, wynosi 0\n- Otrzymywane obrażenia Poczytalności zamieniają się w obrażenia od Przygnębienia (z wyjątkiem bazowych warunków zmiany Poczytalności)",
       "kr_sha256": "584ac1c00c40e8dfc7ff9dde38e291f521a927e56ba1785e8ad2b61624515f84",
-      "en_sha256": "3a93cbc59563408e2e9792aead796be0ce511b64def6f5045896fe0e6d26eeb2",
-      "origin": "ai"
+      "en_sha256": "3a93cbc59563408e2e9792aead796be0ce511b64def6f5045896fe0e6d26eeb2"
     },
     "dataList[id=133804].name": {
       "pl": "Spokój ducha",
@@ -700,10 +641,9 @@
       "en_sha256": "8a95087b99633367957cd386355394dd660fb824e46749aedeaba1e3a8c73967"
     },
     "dataList[id=133805].desc": {
-      "pl": "podczas Starcia z celami innymi niż Ryōshū Moc Starcia -2\notrzymuje o 20% mniej obrażeń od celów innych niż Ryōshū",
+      "pl": "W starciu z celem innym niż Ryōshū siła starcia -2\nObrażenia otrzymywane od celów innych niż Ryōshū -20%",
       "kr_sha256": "8665b3960e270552ae3f6264dc84c4a8377c238d83ddf7cd26218ffa19c0f831",
-      "en_sha256": "6a0cc7c3558f48f2c6b0638ceef84fd95e67b8cc889da9658ae6478f072f2f0e",
-      "origin": "ai"
+      "en_sha256": "6a0cc7c3558f48f2c6b0638ceef84fd95e67b8cc889da9658ae6478f072f2f0e"
     },
     "dataList[id=133805].name": {
       "pl": "Łaska",
@@ -711,16 +651,14 @@
       "en_sha256": "f2465f78e06e9352f9f851e5268a84a24fcb51ffef792fca1196e5d9c2c9559b"
     },
     "dataList[id=133901].desc": {
-      "pl": "na Początku tury zyskuje 50 [DefenseBug] (każda kolejna tura daje o 3 mniej [DefenseBug]; maks. zmniejszenie 20)\n- jeżeli ta jednostka ma [Combustion], [Laceration], [Vibration], [Burst] albo [Sinking],\n<color=#ff6000><mark=#ff000040><b><u>zmniejsza ich Siłę o losową wartość; następnie traci tyle Liczników [DefenseBug], ile wynosiła ta losowa wartość</u></b></mark></color>\n- jeżeli powyższe efekty mają Siłę 1, a Licznik 2 lub więcej, zamiast tego zmniejsza ich Licznik\n\n<color=#ff6000><mark=#ff000040><b><u>jeżeli w fazie walki wszystkie [DefenseBug] zostały utracone</u></b></mark></color>, w następnej turze obowiązują następujące efekty:\n- zamiast zyskiwać [DefenseBug], zyskuje 10 [DefenseDown]\n- generuje po 2 zasobów E.G.O dla każdej z 3 Afinności, których jednostka ma najmniej\n- na koniec tury usuwa wszystkie negatywne efekty tej jednostki i od nowa zaczyna zyskiwać [DefenseBug]",
+      "pl": "Na początku tury zyskuje: [DefenseBug] 50 (zysk z każdą turą mniejszy o 3, maks. o 20)\n- Jeśli ma efekt [Combustion], [Laceration], [Vibration], [Burst], [Sinking],\n<color=#ff6000><mark=#ff000040><b><u>losowo zmniejsza ich moc i traci tyle samo efektu [DefenseBug]</u></b></mark></color>\n- Jeśli moc takiego efektu wynosi 1, a licznik co najmniej 2, zamiast tego zmniejsza licznik\n\nJeśli w walce <color=#ff6000><mark=#ff000040><b><u>cały efekt [DefenseBug] zostanie utracony,</u></b></mark></color> w następnej turze działają poniższe efekty\n- Zamiast efektu [DefenseBug] zyskuje: [DefenseDown] 10\n- Wytwarza dla wrogów po 2 zasoby E.G.O z 3 typów, których brakuje im najbardziej\n- Na koniec tury usuwa z siebie wszystkie negatywne efekty. Zyskuje: [DefenseBug]",
       "kr_sha256": "473c7490c53da164cf997f06906d128c4a8ffef498ff8307cf418e5aa18af6bf",
-      "en_sha256": "e61f9bfe89fd6e5fc2dce3336f819e5883a039ab9729085ea12e2ca18bc3ae14",
-      "origin": "ai"
+      "en_sha256": "e61f9bfe89fd6e5fc2dce3336f819e5883a039ab9729085ea12e2ca18bc3ae14"
     },
     "dataList[id=133901].flavor": {
-      "pl": "Pełzną niepostrzeżenie spod wszystkich linii, które powstają tam, gdzie spotykają się ściany.",
+      "pl": "Wszędzie i w każdej chwili wypełzają z linii, w których płaszczyzna styka się z płaszczyzną.",
       "kr_sha256": "6cddb382c8b912c7d39e179205dd1c3b878cb419bb0f7ba6451f50c5461ed8f0",
-      "en_sha256": "83f07f5321d4a8ec6981c394e935820fcd2abf92c4e80065dc6a568cd4f5ebf9",
-      "origin": "ai"
+      "en_sha256": "83f07f5321d4a8ec6981c394e935820fcd2abf92c4e80065dc6a568cd4f5ebf9"
     },
     "dataList[id=133901].name": {
       "pl": "Cesarscy poddani",
@@ -728,16 +666,14 @@
       "en_sha256": "2f82c7833d382df9c0db5c9ac91e2baa56a2af1bf9ada90bad9a9b3cfec7fbd4"
     },
     "dataList[id=133902].desc": {
-      "pl": "na Początku tury zyskuje Tarczę równą ([DefenseBug] x 40)",
+      "pl": "Na początku tury zyskuje Tarczę równą ([DefenseBug] x 40)",
       "kr_sha256": "9b9da901aa2f836dc0e3780e9ebb08023296bb7189ff1959bcb4137a7807748e",
-      "en_sha256": "3d285a77b986a43090f644a7892163af3d8857399e8d79f348001521ce53e4dd",
-      "origin": "ai"
+      "en_sha256": "3d285a77b986a43090f644a7892163af3d8857399e8d79f348001521ce53e4dd"
     },
     "dataList[id=133902].flavor": {
-      "pl": "Legion Karaluchów porusza się tylko dla jednego — swojego Cesarza.",
+      "pl": "Rój karaluchów porusza się tylko dla jednego: dla cesarza.",
       "kr_sha256": "ea5f4148f24bcbd2adc241d7e3ecfcd5c222dd66f66a518fdb676fdf89a9ae52",
-      "en_sha256": "cb1657800a6417e1f1b9493dad08b3675e32d0040d1c77328f9b0e364d1c23e7",
-      "origin": "ai"
+      "en_sha256": "cb1657800a6417e1f1b9493dad08b3675e32d0040d1c77328f9b0e364d1c23e7"
     },
     "dataList[id=133902].name": {
       "pl": "Cesarski płaszcz",
@@ -745,16 +681,14 @@
       "en_sha256": "d7e5b32b02551912f53bd2814041ca9f07a5c362c35f9fe2446c5a551ea6cd5f"
     },
     "dataList[id=133903].desc": {
-      "pl": "- po wygranej w Starciu nakłada 3 [OffenseBug] celowi\n- przy trafieniu Umiejętnością nakłada 1 [OffenseBug] celowi",
+      "pl": "- Po wygranym starciu nakłada na cel: [OffenseBug] 3\n- Przy trafieniu umiejętnością nakłada na cel: [OffenseBug] 1",
       "kr_sha256": "5c7971359b80977d0d6f9cf83b225d466c85908db3d630fe1c90b48f0ece9dbb",
-      "en_sha256": "59270ee8ba6fa72ff46377570b7809a95ac5e6ea4495ffa399fe7583bbd493d0",
-      "origin": "ai"
+      "en_sha256": "59270ee8ba6fa72ff46377570b7809a95ac5e6ea4495ffa399fe7583bbd493d0"
     },
     "dataList[id=133903].flavor": {
-      "pl": "Podgryzać, wsiąkać, przesiąkać, wyżłabiać, drzeć, pożerać.",
+      "pl": "Drążą, wsiąkają, przenikają; wygryzają, wyszarpują, pożerają.",
       "kr_sha256": "898b7ef7feec194d421d8f326bea66df04b2d7a9c97372c0b8569323fbf6dca6",
-      "en_sha256": "10d6ee301b065035caa371777654b3d96879a488e08d31ef18190157e13ec0e9",
-      "origin": "ai"
+      "en_sha256": "10d6ee301b065035caa371777654b3d96879a488e08d31ef18190157e13ec0e9"
     },
     "dataList[id=133903].name": {
       "pl": "Cesarskie zastępy",
@@ -762,16 +696,14 @@
       "en_sha256": "173f9e4143a26a7672e51a7f6af484102b775c4c284e3c8b1d84707ffb59b300"
     },
     "dataList[id=133904].desc": {
-      "pl": "otrzymuje o 50% mniej obrażeń HP i SP od [Combustion], [Laceration], [Burst] i [Sinking]; otrzymuje o 50% mniej wzrostu Próg Przełamania od [Vibration]\nte obrażenia nie powodują Przełamania\nna Początku tury zyskuje 2 [ResultReduction] za każde 25% brakującego HP Korpusu",
+      "pl": "Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -50%\nTe obrażenia nie przełamują\nZa każde 25% utraconego HP Korpusu na początku tury zyskuje: [ResultReduction] 2",
       "kr_sha256": "0afaf3c768ed22e265c865abfb03bf89b79eafa1bcddd97d79f5b6b463bd50cf",
-      "en_sha256": "9bd62e6e284281e0c9082158e03458ad08f2579f0ece1a31e40e4e664266f306",
-      "origin": "ai"
+      "en_sha256": "9bd62e6e284281e0c9082158e03458ad08f2579f0ece1a31e40e4e664266f306"
     },
     "dataList[id=133904].flavor": {
-      "pl": "'Tępieje i przyzwyczaja się do wszystkiego.'",
+      "pl": "‘Do wszystkiego przywyka i na wszystko tępieje’",
       "kr_sha256": "36b3abb65ce7a0c9f16208f672c3170bd2c34a00500923736219e0c6bed69056",
-      "en_sha256": "ef636456d836e62403ea7e18bc89024c25a79b5398d014ed51c38f9c1cd8fb7f",
-      "origin": "ai"
+      "en_sha256": "ef636456d836e62403ea7e18bc89024c25a79b5398d014ed51c38f9c1cd8fb7f"
     },
     "dataList[id=133904].name": {
       "pl": "Cesarska krew",
@@ -779,16 +711,14 @@
       "en_sha256": "bed7aae1930d79f0c3e007bbaa993f1c3550481722ef94569875a2650b012f21"
     },
     "dataList[id=133905].desc": {
-      "pl": "wartość SP tej jednostki nie wpływa na wynik rzutów Monet, które są z góry ustalone na 50-50\n\n<color=#ff6000><mark=#ff000040><b><u>po wygranej w Starciu z Grzesznikami</u></b></mark></color> traci 5 SP i zadaje o 40% mniej obrażeń Grzesznikom\n\n<color=#ff6000><mark=#ff000040><b><u>gdy jest w stanie Niskiego Morale albo Paniki</u></b></mark></color>, zyskuje [ParryingResultDown] i [ResultReduction]\ngdy wychodzi z Paniki, zyskuje 2 [ResultReduction]",
+      "pl": "Szansa monet zawsze wynosi 50%, niezależnie od Poczytalności\n\n<color=#ff6000><mark=#ff000040><b><u>Po wygraniu starcia z Grzesznikiem</u></b></mark></color> traci 5 pkt Poczytalności, a obrażenia zadawane Grzesznikom -40%\n\n<color=#ff6000><mark=#ff000040><b><u>W stanie niskiego morale lub paniki</u></b></mark></color> zyskuje: [ParryingResultDown], [ResultReduction]\nPo wyjściu z paniki zyskuje: [ResultReduction] 2",
       "kr_sha256": "afaa2c1378b97e1d37c0e3245882fa81bde1bbb8f6d63cbd4ba86baad7b270c7",
-      "en_sha256": "072912037c425704301ee85c7bd449859a877b21a3adf35f4df113e64ec64f1f",
-      "origin": "ai"
+      "en_sha256": "072912037c425704301ee85c7bd449859a877b21a3adf35f4df113e64ec64f1f"
     },
     "dataList[id=133905].flavor": {
-      "pl": "'Czy naprawdę nic już nie zostało pod spodem?'",
+      "pl": "‘Tylko czy to naprawdę już całe opakowanie zostało zdarte?’",
       "kr_sha256": "0a4604f0bb0cb1c50588154ac601fcd2f3d463a6630481fb0527e52d2d58dc2a",
-      "en_sha256": "f4cd61cf58300f8114fc6a2dff5c742d03a9eef306e7e5da88bb5bde54f7657e",
-      "origin": "ai"
+      "en_sha256": "f4cd61cf58300f8114fc6a2dff5c742d03a9eef306e7e5da88bb5bde54f7657e"
     },
     "dataList[id=133905].name": {
       "pl": "Zerwane opakowanie",
@@ -796,10 +726,9 @@
       "en_sha256": "a40ecf1b78f8f8663e8eb3bdbca9b106405fcfc349a65e077038e0406b1c8619"
     },
     "dataList[id=133906].desc": {
-      "pl": "przy 50% HP albo przy przejściu w Przełamanie dochodzi do siebie z Przełamania, usuwa wszystkie negatywne efekty i przybiera nowy wzorzec\nnastępnie obowiązują następujące efekty:\n- SP wraca do 0\n- zyskuje 50 [DefenseBug]\n- ilość nakładanych przez Pasyw „Cesarskie zastępy” [OffenseBug] rośnie dwukrotnie",
+      "pl": "Gdy HP spada do 50% lub następuje przełamanie, usuwa z siebie negatywne efekty i stan przełamania, a wzorzec się zmienia\nPotem działają poniższe efekty\n- Poczytalność wynosi 0\n- Zyskuje: [DefenseBug] 50\n- Wartość efektu [OffenseBug] nakładana przez pasywkę ‘Cesarskie zastępy’ rośnie dwukrotnie",
       "kr_sha256": "10d7a8fd8dd8b872df5f2c1cbcbf2d42420464026d909eb54713fd4554d5a8ba",
-      "en_sha256": "4832ffa64f2d3ccaac5faf6f38ffe329baced8abd256e4461e7fac49e8e1bae8",
-      "origin": "ai"
+      "en_sha256": "4832ffa64f2d3ccaac5faf6f38ffe329baced8abd256e4461e7fac49e8e1bae8"
     },
     "dataList[id=133906].name": {
       "pl": "Cesarski gniew",
@@ -807,21 +736,19 @@
       "en_sha256": "5308b57ebc70a635a174003e18f14520ae4bd39aa9a20c4ca46dac88c2c91722"
     },
     "dataList[id=134101].desc": {
-      "pl": "gdy [MiddleFatherSwordFour] zostaje uwolniona, ta jednostka zyskuje [MiddleFatherGuts]\n\nwskazuje jednostkę posiadającą [MosesRedBreathCharge]",
+      "pl": "Po uwolnieniu efektu [MiddleFatherSwordFour] zyskuje: [MiddleFatherGuts]\n\nObiera za cel postać z efektem [MosesRedBreathCharge]",
       "kr_sha256": "d3c30b06bf243eeb819e601a2ac0032dfa184a60d8742483e20cb9bb0514f7b4",
-      "en_sha256": "11f66938aac1b8a4e37941f799ac1266a50184775789af0b3ef4e3caaef89167",
-      "origin": "ai"
+      "en_sha256": "11f66938aac1b8a4e37941f799ac1266a50184775789af0b3ef4e3caaef89167"
     },
     "dataList[id=134101].name": {
-      "pl": "Tatuaże urazy na pełną moc… Odpieczętować Lævateinn!",
+      "pl": "Tatuaże Zemsty na pełną moc… Odpieczętować Lævateinn!",
       "kr_sha256": "92cfc7e0c4bc32256589819d8c17c7e406121d1d0ad8d9f53eef64a7a1cad508",
       "en_sha256": "c85b5f574c13dcdb10b260970ba9b1ceeb97b991bbd8571eda1df9436cf6bb6a"
     },
     "dataList[id=134201].desc": {
-      "pl": "rozpoczyna walkę z [HeatingWireOffSpider]\n\nna Początku tury, przy 3+ [GotACompliment], na czas tej tury zyskuje [HeatingWireOnSpider], a Umiejętności nakładające [Laceration] nakładają dodatkowo [Combustion]\n\nna koniec tury, przy mniej niż 3 [GotACompliment], [HeatingWireOnSpider] jednostki zmienia się w [HeatingWireOffSpider]",
+      "pl": "Rozpoczyna etap z efektem [HeatingWireOffSpider]\n\nJeśli na początku tury [GotACompliment] wynosi co najmniej 3, na tę turę efekt zmienia się w: [HeatingWireOnSpider], a umiejętności z nakładaniem: [Laceration] nakładają też: [Combustion]\n\nJeśli na koniec tury [GotACompliment] jest poniżej 3, [HeatingWireOnSpider] zmienia się w: [HeatingWireOffSpider]",
       "kr_sha256": "dbecfa16e24b58613b9ad38b4e80e93985300e3266951558980b2e80e5ab221e",
-      "en_sha256": "cc378284cec06eef37c6bbc953a2d553322cb2d99d5b195ffb40a0ee40995c9f",
-      "origin": "ai"
+      "en_sha256": "cc378284cec06eef37c6bbc953a2d553322cb2d99d5b195ffb40a0ee40995c9f"
     },
     "dataList[id=134201].name": {
       "pl": "Tak się to robi, tato?!",
@@ -829,16 +756,14 @@
       "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb"
     },
     "dataList[id=134202].desc": {
-      "pl": "jeżeli Ojciec Środkowego Palca ma [MiddleFatherSwordFour], nie wchodzi w stan [HeatingWireOffSpider]\n\nwskazuje jednostkę posiadającą [MosesRedBreathCharge]",
+      "pl": "Jeśli Ojciec Środkowego Palca ma efekt [MiddleFatherSwordFour], [HeatingWireOffSpider] się nie włącza\n\nObiera za cel postać z efektem [MosesRedBreathCharge]",
       "kr_sha256": "8afec253e47a3854eab6eb71a837da9467ab875a91e47369d7928738255c643f",
-      "en_sha256": "098ecdc603ebc1e672d96c71c637d60a000ed79dc2f2b6fa70016ecc41c6361b",
-      "origin": "ai"
+      "en_sha256": "098ecdc603ebc1e672d96c71c637d60a000ed79dc2f2b6fa70016ecc41c6361b"
     },
     "dataList[id=134202].flavor": {
-      "pl": "Połączenie jej zwierzęcej intuicji i wrodzonego wyczucia walki krzyczy w niej jednym głosem:\ncokolwiek to czerwone jest, jeżeli nie powstrzyma tego ataku, on na pewno zabije.",
+      "pl": "Mówi jej to zwierzęca intuicja i wrodzony zmysł walki: nie wiadomo, co to jest, ale kto tym oberwie, zginie na pewno.",
       "kr_sha256": "3b7c66eb18e18bccd4a17e281e2335bd55aea702168cf36cc4d62ce11e4cef14",
-      "en_sha256": "f8aa0681a4ca111c672d5fd1e8470a83b01893e21e5e6e76ed3843bba6f33c17",
-      "origin": "ai"
+      "en_sha256": "f8aa0681a4ca111c672d5fd1e8470a83b01893e21e5e6e76ed3843bba6f33c17"
     },
     "dataList[id=134202].name": {
       "pl": "To… wygląda mega groźnie?",
@@ -846,16 +771,14 @@
       "en_sha256": "d022d153e4138eec57535d67aea8063f2d93d5257e7d12c24abdca4a2a0caac2"
     },
     "dataList[id=134501].desc": {
-      "pl": "otrzymuje o 30% mniej obrażeń HP i SP od [Combustion], [Burst] i [Sinking]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Vibration]\notrzymuje o 50% mniej obrażeń od [Laceration]\n\nna Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [CrimsonTakeDamageUp] (1 raz na walkę)\n\nna koniec tury zyskuje 1 [DefenseDown] w następnej turze za każde 4 [Combustion] jednostki (maks. 15)",
+      "pl": "Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Combustion], [Vibration], [Burst], [Sinking] -30%\nObrażenia otrzymywane od efektu [Laceration] -50%\n\nNa początku tury, w stanie przełamania, wychodzi z niego. Następnie zyskuje: [CrimsonTakeDamageUp] 2 (1 raz na walkę)\n\nNa koniec tury za każde 4 punkty efektu [Combustion] na sobie zyskuje na następną turę: [DefenseDown] 1 (maks. 15)",
       "kr_sha256": "a53777cb9063280a07307d242b35cca4d66959a2c04e6128d0b8fb1f77e12d21",
-      "en_sha256": "6e3ac95eac5cd14b49b22904b8734ccf5eae198068d431cd831a6a3a8361c40b",
-      "origin": "ai"
+      "en_sha256": "6e3ac95eac5cd14b49b22904b8734ccf5eae198068d431cd831a6a3a8361c40b"
     },
     "dataList[id=134501].flavor": {
-      "pl": "Wkrótce arcydzieło zostanie ukończone — raison d'être Domu Pająków.\nZłote Gałęzie to... ciekawe obiekty, nie zaprzeczam, lecz fakt pozostaje faktem: nie są one niezbędne do doskonałości arcydzieła.\nWątpię, czy naprawdę trzeba było je przejąć, ryzykując, że Limbus Company stanie się naszym wrogiem... choć przyznaję, że te chaotyczne kroki taneczne ułożyły się w końcu w całkiem znośne zakończenie.\nTak czy inaczej, ta seria okoliczności, w której się znaleźliśmy, była pragnieniem Riena — a ściślej, przyjemnością tzw. boga, w którego on wierzy.\nTrzeba się jednak zastanowić... Czy to błogosławieństwo, czy przekleństwo — być tak namownie kochanym przez coś, co zwie się „bogiem”? Fuhuhu...",
+      "pl": "Wygląda na to, że racja istnienia Domu Pająków, arcydzieło, którego Palce tak długo wyczekiwały, wkrótce będzie gotowe.\nZłota Gałąź to ciekawy przedmiot, choć prawdę mówiąc, wcale nie była materiałem potrzebnym do ukończenia dzieła.\nWciąż nie pojmuję, po co ją sprowadzono, nawet za cenę zrobienia sobie wroga z firmy Limbus Company… \nAle skoro wynik jest pewny, trudno nie przystać i na ten chaotyczny proces.\nTego wszystkiego chciał Rien… a nie, bóg, którego ten człowiek wyznaje.\nCzy być skąpanym w całej miłości istoty zwanej bogiem to błogosławieństwo, czy może klątwa? Hu, hu.",
       "kr_sha256": "768b52827f7c052275182075b7e1e28c43775913afa1153202ffa36a3332223d",
-      "en_sha256": "f566edc4e82f582801d408b25388d4d22e6457297bdc9c6e4aeaace56693ad4a",
-      "origin": "ai"
+      "en_sha256": "f566edc4e82f582801d408b25388d4d22e6457297bdc9c6e4aeaace56693ad4a"
     },
     "dataList[id=134501].name": {
       "pl": "Całe moje ciało należy już do Tibii",
@@ -863,10 +786,9 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=134502].desc": {
-      "pl": "Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (2 razy na turę)",
+      "pl": "Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności\n- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [ResultEnhancement] 1 (2 razy na turę)",
       "kr_sha256": "b91787400afd453b4a4c7e14f811a1ea1d3be781e9d07aed5a38d9bd89ebe2f2",
-      "en_sha256": "2aa4e77b493cc2a17535e6bf5c44cc746f5b78467a90bae55941f9ee4dd2d43a",
-      "origin": "ai"
+      "en_sha256": "2aa4e77b493cc2a17535e6bf5c44cc746f5b78467a90bae55941f9ee4dd2d43a"
     },
     "dataList[id=134502].name": {
       "pl": "Korporyzm",
@@ -874,10 +796,9 @@
       "en_sha256": "4e998fd7731d14e8cc0f6768d19f2c24dc77912621322c9516e084949071f3c4"
     },
     "dataList[id=134506].desc": {
-      "pl": "jeżeli ta jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
+      "pl": "Jeśli ma efekt [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku starcia [SupportProtect] -1</u></b></mark></color> (1 raz na umiejętność)",
       "kr_sha256": "35f3311c83296ed6f53ad2af82d32071a26a0e628c67ffabf33d3165e91568d2",
-      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066",
-      "origin": "ai"
+      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=134506].name": {
       "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
@@ -885,16 +806,14 @@
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
     "dataList[id=134509].desc": {
-      "pl": "ta jednostka zadaje +150% obrażeń Grzesznikowi i jednostce wsparcia o najwyższym poziomie i priorytet: atakowanie ich",
+      "pl": "Obrażenia zadawane Grzesznikowi i jednostce wsparcia o najwyższym poziomie +150%; atakuje ich w pierwszej kolejności",
       "kr_sha256": "30d98e3a51138e36fe18bf2fb3494241e690bea1bb3db99826cbe684d5564208",
-      "en_sha256": "a9cbc4596960829df3bf0472c44c11a5228b5c8299d1e399c898952f1d8f918c",
-      "origin": "ai"
+      "en_sha256": "a9cbc4596960829df3bf0472c44c11a5228b5c8299d1e399c898952f1d8f918c"
     },
     "dataList[id=134509].flavor": {
-      "pl": "\"Ale kiedy twój zmysł artystyczny dojrzeje do pewnego poziomu, najlepiej celować najpierw w najbardziej wytrzymałe ciało spośród materiałów.\"\n\"Zdrowe ciało daje przecież obfite kawałki mięśni i kości, na których można rozciągnąć zakres i skalę dzieła.\"\n\"Podniecające perspektywy, prawda, droga Albina?\"",
+      "pl": "“Ale gdy artystyczne wyczucie już trochę dojrzeje, najlepiej w pierwszej kolejności celować w najwspanialsze ciało.”\n“Skrawki mięsa i odłamki kości z dobrego ciała dają bazę, na której można rozbudować skalę dzieła.”\n“Czyż nie budzi to w tobie niecierpliwości, Albina?”",
       "kr_sha256": "0ba808f1ac26c3984b7c2d1aacb06db99ac8228b73e42ce52938006bac0d0d50",
-      "en_sha256": "f84278ffd00adeb20abea566c43df109cee0094b0bcd996bc4da0682c40bc77a",
-      "origin": "ai"
+      "en_sha256": "f84278ffd00adeb20abea566c43df109cee0094b0bcd996bc4da0682c40bc77a"
     },
     "dataList[id=134509].name": {
       "pl": "Dobry materiał bierze się z dobrego ciała",
@@ -902,16 +821,14 @@
       "en_sha256": "502eadd1d41091d2a7f8b300d11d3620c22470f119bb3e62c545dfcdc375bf18"
     },
     "dataList[id=134510].desc": {
-      "pl": "na koniec tury przy 206 [HumanBoneTheRings] i 5 [HumanBloodTheRings] zmniejsza Licznik każdego z tych efektów o odpowiednią wartość i zyskuje 1 [MineTheRings]\n\nna Początku tury, jeżeli ta jednostka ma [MineTheRings], używa w tej turze potężnego ataku\n\n<color=#ff6000><mark=#ff000040><b><u>przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [PlusCoinValueDown] i 1 [ResultReduction]</u></b></mark></color> (1 raz na Umiejętność; maks. 3 razy na turę)",
+      "pl": "Jeśli na koniec tury [HumanBoneTheRings] wynosi 206, a [HumanBloodTheRings] 5: obie wartości maleją o te liczby i zyskuje: [MineTheRings] 1\n\nJeśli na początku tury ma efekt [MineTheRings], w tej turze używa potężnego ataku\n\nPrzed użyciem potężnego ataku <color=#ff6000><mark=#ff000040><b><u>po przyjęciu ciosu umiejętnością ataku zyskuje: [PlusCoinValueDown] 1, [ResultReduction] 1</u></b></mark></color> (1 raz na umiejętność, maks. 3 razy na turę)",
       "kr_sha256": "4817ccef0e8b09a606b429a2aa41255b67d4d9375bb59d3fab65b615e4d5ca52",
-      "en_sha256": "691ec8033b7194c04ad278ef99f59233bc37163ac7d10f8fb6734bfb611ea298",
-      "origin": "ai"
+      "en_sha256": "691ec8033b7194c04ad278ef99f59233bc37163ac7d10f8fb6734bfb611ea298"
     },
     "dataList[id=134510].flavor": {
-      "pl": "Tibia — dzieło życia artysty, ukończone przez połamanie własnego ciała i przelanie krwi do ostatniej kropli — w najbardziej dosłownym tego słowa znaczeniu.",
+      "pl": "Arcydzieło, na które poszło całe własne ciało, wyrzeźbione i dokończone: Tibia.",
       "kr_sha256": "02d92688fd27df9d811a5e1b89db4dfd0d712abc541a82fdd20b85881b4edf9e",
-      "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a",
-      "origin": "ai"
+      "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a"
     },
     "dataList[id=134510].name": {
       "pl": "Dzieło życia: Tibia",
@@ -919,10 +836,9 @@
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d"
     },
     "dataList[id=134604].desc": {
-      "pl": "jeżeli ta jednostka ma [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku Starcia traci 1 [SupportProtect]</u></b></mark></color> (1 raz na Umiejętność)",
+      "pl": "Jeśli ma efekt [SupportProtect], <color=#ff6000><mark=#ff000040><b><u>na początku starcia [SupportProtect] -1</u></b></mark></color> (1 raz na umiejętność)",
       "kr_sha256": "35f3311c83296ed6f53ad2af82d32071a26a0e628c67ffabf33d3165e91568d2",
-      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066",
-      "origin": "ai"
+      "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=134604].name": {
       "pl": "Galeria ma własne zasady zwiedzania",
@@ -930,16 +846,14 @@
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
     "dataList[id=134605].desc": {
-      "pl": "ta jednostka priorytet: atakowanie Grzesznika i jednostki wsparcia o najniższym poziomie",
+      "pl": "Ta postać w pierwszej kolejności atakuje Grzesznika i jednostkę wsparcia o najniższym poziomie",
       "kr_sha256": "beaddd7c4c7a71b449b4d6ed63f6dc74499e20099fc580552146efb3006a60db",
-      "en_sha256": "d273280f06a8e6c68267047ff921e1a2e16c2e1e7d3c7b3632b9b260361c90b4",
-      "origin": "ai"
+      "en_sha256": "d273280f06a8e6c68267047ff921e1a2e16c2e1e7d3c7b3632b9b260361c90b4"
     },
     "dataList[id=134605].flavor": {
-      "pl": "\"Zacznę od wyjęcia mięśni i kości najsłabszego.\"\n\"Materiał może być niewielki, ale tworząc i eksponując dzieła jedno po drugim, zdobędę lepsze.\"\n\"Podniecające perspektywy, prawda, droga Fascia?\"",
+      "pl": "“Zacznę od wyjęcia mięśni i kości najsłabszego.”\n“Pewnie będzie z tego marny materiał, ale jak tak krok po kroku będziemy tworzyć i wystawiać dzieła, zdobędziemy też lepszy.”\n“Nie możesz się doczekać, co, Fascia?”",
       "kr_sha256": "c45214cc095278e004f38d729bc4e77791325c3cdba8da9eadf4f14f38e9d402",
-      "en_sha256": "94c48d6296778bf77e95f1f14476640477d79a6e536bda90e717c3d475f3627f",
-      "origin": "ai"
+      "en_sha256": "94c48d6296778bf77e95f1f14476640477d79a6e536bda90e717c3d475f3627f"
     },
     "dataList[id=134605].name": {
       "pl": "Dobór materiału",
@@ -947,16 +861,14 @@
       "en_sha256": "040b5f94d70ccc6fd90ca234e5133d2a2aa11695e71859df19edc646c3a1bd3c"
     },
     "dataList[id=134701].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>otrzymuje o 50% mniej obrażeń od Ataków Jednostronnych</u></b></mark></color>\notrzymuje o 50% mniej obrażeń od [Vibration], [Burst] i [Sinking]\ngdy przywraca SP dzięki [UnlockBuff_Base], jeżeli SP jednostki jest niższe niż 0, przywraca SP do 0\n\nPoczątek walki: zyskuje [BurningWoundRien_Mask]\n\nprzy 55% HP przybiera nowy wzorzec\n- usuwa wszystkie efekty inne niż własne tej jednostki\n- zeruje Licznik [StackRienSpecialSkill] do 0",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od ataków jednostronnych -50%</u></b></mark></color>\nObrażenia otrzymywane od efektów [Vibration], [Burst], [Sinking] -50%\nPrzy odzyskiwaniu Poczytalności dzięki efektowi [UnlockBuff_Base], jeśli Poczytalność jest poniżej 0, odzyskuje ją do 0\n\nNa początku etapu zyskuje: [BurningWoundRien_Mask]\n\nGdy HP spada do 55% lub mniej, zmienia się faza\n- Znikają wszystkie efekty poza własnymi unikalnymi\n- [StackRienSpecialSkill]: zerowanie",
       "kr_sha256": "bef2f3cf2fdbb58719dc6c9aced5e34f924afd353d15e93814369ab46ac8ab06",
-      "en_sha256": "15d2efda0751c7d69ce10acd3c24ebe216adf39dd1f1b74429db8cb4b91e043a",
-      "origin": "ai"
+      "en_sha256": "15d2efda0751c7d69ce10acd3c24ebe216adf39dd1f1b74429db8cb4b91e043a"
     },
     "dataList[id=134701].flavor": {
-      "pl": "Czekałem na „ten moment”, jak nakazywał Prescript.\nCzekałem i czekałem, nawet gdy moja córeczka wyszła.\n\nPóźniej odezwało się Limbus Company, a tylne wejście było otwarte.\nI wtedy urządzenie zameldowało, że nadszedł czas, by zabrać córkę do domu.",
+      "pl": "Czekałem na tę chwilę, jak kazał Nakaz.\nCórka odeszła, a ja czekałem i czekałem.\n\nAż przyszła wiadomość z Limbus Company i zastałem tylne drzwi otwarte.\nWtedy zadzwoniło urządzenie i pojąłem, że czas iść po córkę.",
       "kr_sha256": "53b4ba2b1e3d6d39d974b82f36929f5db9e8f1f54dd2a6ce9059d16ddbc8d84d",
-      "en_sha256": "cf0556845df39e4b85e1db1e87ffbf67ab680be71713a827d1a82b35a5dd8b2c",
-      "origin": "ai"
+      "en_sha256": "cf0556845df39e4b85e1db1e87ffbf67ab680be71713a827d1a82b35a5dd8b2c"
     },
     "dataList[id=134701].name": {
       "pl": "Rien, Ojciec Wskaziciela",
@@ -964,16 +876,14 @@
       "en_sha256": "155c82aff6e074ab38ce23b4150f77ced3e6ca9ad7d3f6833e9bce8bb6361498"
     },
     "dataList[id=134702].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>każdej Monecie przypisywana jest losowa broń, z unikalnym efektem</u></b></mark></color>\n- [RienWeapon01Hatchet]\n- [RienWeapon02Stiletto]\n- [RienWeapon03Greatsword]\n- [RienWeapon04Rapier]\n- [RienWeapon05Sledgehammer]\n- [RienWeapon06Ultragreatsword]\n- [RienWeapon07Lance]\n- [RienWeapon08Chain]\n- [RienWeapon09Scythe]\n\nprzy użyciu Umiejętności ataku zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zyskać 1 raz na Umiejętność (nie można zyskać 2 razy tą samą Umiejętnością)\n\n<color=#ff6000><mark=#ff000040><b><u>na Początku tury przy 9 Licznikach [StackRienSpecialSkill] używa potężnej Umiejętności</u></b></mark></color>\n- na koniec Ataku, po pierwszym użyciu potężnej Umiejętności, zyskuje [Shin_Rien]\n- zeruje limit zyskiwania [StackRienSpecialSkill] per Umiejętność\n- Min. i Maks. Szybkość +25\n- na koniec tury zyskuje 1 [Vulnerable] i 2 [ResultReduction] w następnej turze\n\nna Początku 5. tury, jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, podnosi go do 9 i zyskuje (zyskane Liczniki x 5) [KarmaOfIndexRien]\n- potem uruchamia ten efekt co 4 tury",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Każdej monecie losowo przypada broń ze specjalnym efektem</u></b></mark></color>\n- [RienWeapon01Hatchet]\n- [RienWeapon02Stiletto]\n- [RienWeapon03Greatsword]\n- [RienWeapon04Rapier]\n- [RienWeapon05Sledgehammer]\n- [RienWeapon06Ultragreatsword]\n- [RienWeapon07Lance]\n- [RienWeapon08Chain]\n- [RienWeapon09Scythe]\n\nPrzy użyciu umiejętności ataku zyskuje: [StackRienSpecialSkill] 1 (maks. 9)\n- 1 raz na umiejętność (tą samą umiejętnością nie można zyskać więcej niż 2)\n\n<color=#ff6000><mark=#ff000040><b><u>Jeśli na początku tury [StackRienSpecialSkill] wynosi 9, używa potężnej umiejętności</u></b></mark></color>\n- Po ataku przy pierwszym użyciu zyskuje: [Shin_Rien]\n- Zeruje się to, które rodzaje umiejętności dały już efekt [StackRienSpecialSkill]\n- Minimalna i maksymalna szybkość +25\n- Na koniec tury zyskuje na następną turę: [Vulnerable] 1, [ResultReduction] 2\n\nJeśli na początku piątej tury [StackRienSpecialSkill] jest poniżej 9, rośnie do 9 i zyskuje efekt [KarmaOfIndexRien] równy (przyrost x 5)\n- Potem efekt aktywuje się co cztery tury",
       "kr_sha256": "c60cc43f354e1ad5aea6391f1c0953697a7c2e640016b99dbfa6574c4099ff00",
-      "en_sha256": "f38abcf7d6e41a450b2d2ee6cf9b517bf2bd934884525c107232f62910d03dca",
-      "origin": "ai"
+      "en_sha256": "f38abcf7d6e41a450b2d2ee6cf9b517bf2bd934884525c107232f62910d03dca"
     },
     "dataList[id=134702].flavor": {
-      "pl": "Wewnątrz urządzenia chlupocze ciecz jak płynny metal, zdolna zmieniać kształt i masę, niemal jak Osobliwości.\nForma, jaką przyjmuje ciecz, zależy od Prescriptu, który urządzenie otrzyma. Broń, którą produkuje, zależy od informacji o celu i limitu czasu na zabójstwo.\nPewnego dnia, gdy dostał sztylet zbyt mały do tego zadania, postanowił poczekać, aż urządzenie wyprodukuje inną broń. Mimo zbliżającego się terminu ta jednak nie dała mu porządnej broni — musiał więc zabić cel widelcem.",
+      "pl": "W urządzeniu znajduje się ciecz przypominająca metal, która dzięki technologii pokrewnej Osobliwościom potrafi zmieniać kształt i masę.\nPłyn przybiera postać zależną od Nakazu, który otrzymało urządzenie, i zmienia się w broń stosownie do danych o celu i wyznaczonego terminu.\nPewnego dnia przypadł mu stanowczo za mały sztylet, więc czekał, aż zamieni się w inną broń, lecz termin zabójstwa się zbliżał, a nic użytecznego się nie pojawiało. Czekał do ostatniej chwili, aż wyłonił się widelec, i tym widelcem musiał zabić cel.",
       "kr_sha256": "6cb6d00065b522760095a60bf67f73ea9e251168a42f0288e81b23953b096f81",
-      "en_sha256": "61c4fde0a53536d011301a657d8ed8217d793eb494cabb2872bec3f3a2b2ffa6",
-      "origin": "ai"
+      "en_sha256": "61c4fde0a53536d011301a657d8ed8217d793eb494cabb2872bec3f3a2b2ffa6"
     },
     "dataList[id=134702].name": {
       "pl": "Urządzenie wyroczni [Kaduceusz]",
@@ -981,16 +891,14 @@
       "en_sha256": "13bc6847a3249489b81dbd93047ce7e2df361651d075dc6907e7d57bdabf8903"
     },
     "dataList[id=134703].desc": {
-      "pl": "na Początku tury:\n- zyskuje [IndexPrescript_Base_2nd] zależnie od Etapu [UnlockBuff_Base] jednostki\n- nakłada [IndexPrescriptTargetToPersonality] losowemu Grzesznikowi (innemu niż Ryōshū) i priorytet: atakowanie go\n<color=#ff6000><mark=#ff000040><b><u>- przy użyciu Umiejętności na [IndexPrescriptTargetToPersonality] wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y</u></b></mark></color>\n· jeżeli [IndexPrescriptTargetToPersonality] zginie albo jednostka nie może już zaatakować tego celu, <color=#ff6000><mark=#ff000040><b><u>używa pozostałych Umiejętności na losowym Grzeszniku (innym niż Ryōshū) (priorytet: cele z najmniejszym aktualnym HP)</u></b></mark></color>\n· gdy wszyscy pozostali Grzesznicy zginą, nakłada go Ryōshū\n\nzadaje +2.5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 20%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +30% obrażeń wszystkim celom",
+      "pl": "Na początku tury\n- Zależnie od etapu efektu [UnlockBuff_Base] zyskuje: [IndexPrescript_Base_2nd]\n- Nakłada na losowego Grzesznika poza Ryōshū [IndexPrescriptTargetToPersonality] i atakuje go w pierwszej kolejności\n<color=#ff6000><mark=#ff000040><b><u>- Wszystkie monety umiejętności używanych na celu z efektem [IndexPrescriptTargetToPersonality] to monety typu: [SuperCoin]</u></b></mark></color>\n· Jeśli cel z efektem [IndexPrescriptTargetToPersonality] zginie lub nie da się go zaatakować,\n<color=#ff6000><mark=#ff000040><b><u>pozostałych niewykorzystanych umiejętności używa na 1 losowym Grzeszniku poza Ryōshū\n(najpierw cel z najniższym obecnym HP)</u></b></mark></color>\n· Gdy zginą wszyscy pozostali Grzesznicy, nakłada ten efekt na Ryōshū\n\nZa każdy punkt efektu [BlessingOfIndexPrescriptEnemy] obrażenia zadawane celowi z efektem [IndexPrescriptTargetToPersonality] +2,5% (maks. 20%)\n- Jeśli [BlessingOfIndexPrescriptEnemy] wynosi 9, zamiast tego obrażenia zadawane wszystkim celom +30%",
       "kr_sha256": "c4baa4bd566175e73428534f83bae55fc21a26270400c755e31a520ac58e69a7",
-      "en_sha256": "b573f89f2113fbec1fdf20dc8df7f8aaa70d0a11656f933a1d5f5e1f65c6a447",
-      "origin": "ai"
+      "en_sha256": "b573f89f2113fbec1fdf20dc8df7f8aaa70d0a11656f933a1d5f5e1f65c6a447"
     },
     "dataList[id=134703].flavor": {
-      "pl": "Czy pragniesz, bym założył rodzinę?\n\n\"To musiał być los, który nas połączył. Kto by pomyślał, że poznam męża takiego jak ty...\"",
+      "pl": "Czy pragniesz, abym założył rodzinę? \n\n“Jak to możliwe, że los postawił na mojej drodze takiego męża jak ty?”",
       "kr_sha256": "146c5ebd9780505de6e197fbc2a4fea724f6a26790db67e5ca296aebe227fdb2",
-      "en_sha256": "57f22f93dc9732517cfbf823b3967f5819e1c3324a4155fad0b92b5ff589cb5a",
-      "origin": "ai"
+      "en_sha256": "57f22f93dc9732517cfbf823b3967f5819e1c3324a4155fad0b92b5ff589cb5a"
     },
     "dataList[id=134703].name": {
       "pl": "Wola Nakazu",
@@ -998,16 +906,14 @@
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=134704].desc": {
-      "pl": "na koniec tury: jeżeli w tej turze wykonano [IndexPrescript_Base_2nd], przywraca 10 SP i zyskuje 3 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff6000><mark=#ff000040><b><u>na koniec tury: jeżeli w tej turze nie wykonano [IndexPrescript_Base_2nd], zyskuje 8 [KarmaOfIndexRien], a Grzesznik, który miał [IndexPrescriptTargetToPersonality], zyskuje 1 [ParryingResultUp] w następnej turze</u></b></mark></color>\n- jeżeli jednostka nie ma [UnlockBuff_Base], na koniec tury zyskuje 1 [BlessingOfIndexPrescriptEnemy]\n- przy 9 [BlessingOfIndexPrescriptEnemy] nie zyskuje [KarmaOfIndexRien]",
+      "pl": "Jeśli w tej turze wykonano efekt [IndexPrescript_Base_2nd],\nna koniec tury odzyskuje 10 pkt Poczytalności i zyskuje: [BlessingOfIndexPrescriptEnemy] 3 (1 raz na turę)\n\nJeśli w tej turze <color=#ff6000><mark=#ff000040><b><u>nie wykonano efektu [IndexPrescript_Base_2nd],\nna koniec tury zyskuje: [KarmaOfIndexRien] 8,\na Grzesznik, który miał efekt [IndexPrescriptTargetToPersonality], zyskuje na następną turę: [ParryingResultUp] 1</u></b></mark></color>\n- Bez efektu [UnlockBuff_Base] na koniec tury zyskuje: [BlessingOfIndexPrescriptEnemy] 1\n- Jeśli [BlessingOfIndexPrescriptEnemy] wynosi 9, nie zyskuje efektu [KarmaOfIndexRien]",
       "kr_sha256": "b03c5ce455ac91632814c4e405e3216ad2a4ffe30084eed3302354c6da99745c",
-      "en_sha256": "8df5ed470cc4571ebf875800a11be3a9e3dea41c77f187c4266686607fbbf46b",
-      "origin": "ai"
+      "en_sha256": "8df5ed470cc4571ebf875800a11be3a9e3dea41c77f187c4266686607fbbf46b"
     },
     "dataList[id=134704].flavor": {
-      "pl": "Czy pragniesz, bym stracił rodzinę?\n\n\"Kochanie, wybieram się dziś na chwilę na północ.\"\n\"A, tak — hej, kolego. Oczekuję dziś po południu przesyłki, więc byłbyś wspaniały i odebrałbyś ją za mnie, kochanie?\"",
+      "pl": "Czy pragniesz, abym stracił rodzinę?\n\n“Kochanie. Skoczę na chwilę na północ.”\n“A, po południu ma przyjść paczka. Odbierzesz za mnie, córciu?”",
       "kr_sha256": "a4b38bf0155bb60b42521773fb1f22ac2cd5ebba7c80354ecacf98b528120eb2",
-      "en_sha256": "da889e81644794c3e34e4a6448e074c8e45dc882847bcf5c3cce4d0afe897423",
-      "origin": "ai"
+      "en_sha256": "da889e81644794c3e34e4a6448e074c8e45dc882847bcf5c3cce4d0afe897423"
     },
     "dataList[id=134704].name": {
       "pl": "Wykonanie Nakazu",
@@ -1015,16 +921,14 @@
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=134705].desc": {
-      "pl": "na koniec tury, przy 3/6/9 [BlessingOfIndexPrescriptEnemy] albo przy HP równym 95%/85%/75% lub mniej:\n- zyskuje [UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\nna koniec 1. tury, jeżeli Etap [UnlockBuff_Base] jest niższy niż 1, zyskuje [UnlockBuff_Rien1]\nna koniec 4. tury, jeżeli Etap [UnlockBuff_Base] jest niższy niż 2, zyskuje [UnlockBuff_Rien2]\n\ngdy [UnlockBuff_Base] zostaje uzyskane dzięki warunkowi HP lub tury:\n- jeżeli jednostka ma mniej niż 3/6/9 Liczników [BlessingOfIndexPrescriptEnemy], podnosi je do 3/6/9\nzyskuje 10 [KarmaOfIndexRien] na następnym Początku tury za każdy zyskany Licznik",
+      "pl": "Jeśli na koniec tury [BlessingOfIndexPrescriptEnemy] wynosi 3/6/9 lub HP spadło do 95%/85%/75% lub mniej:\n- Zyskuje: [UnlockBuff_Rien1]/[UnlockBuff_Rien2]/[UnlockBuff_Rien3]\n\nJeśli na koniec pierwszej tury etap efektu [UnlockBuff_Base] jest niższy niż 1, zyskuje: [UnlockBuff_Rien1]\nJeśli na koniec czwartej tury etap efektu [UnlockBuff_Base] jest niższy niż 2, zyskuje: [UnlockBuff_Rien2]\n\nPrzy zdobyciu efektu [UnlockBuff_Base] przez warunek HP lub tury\n- Jeśli [BlessingOfIndexPrescriptEnemy] jest poniżej 3/6/9, zmienia się na 3/6/9,\nza każdy punkt przyrostu na początku następnej tury zyskuje: [KarmaOfIndexRien] 10",
       "kr_sha256": "f15f6af6d0236d8289f196351d7128644bea2890ef673aad503043a3be6b58bb",
-      "en_sha256": "1b51c9cd2ab275fab5655da4271a5a71f5b630a54b40978b9ec75e4b08aba08c",
-      "origin": "ai"
+      "en_sha256": "1b51c9cd2ab275fab5655da4271a5a71f5b630a54b40978b9ec75e4b08aba08c"
     },
     "dataList[id=134705].flavor": {
-      "pl": "\"Idąc za Prescriptem, otwiera się to, co zamknięte.\"",
+      "pl": "“Kto idzie za Nakazami, temu w końcu otwiera się to, co zamknięte.”",
       "kr_sha256": "654d9079fea97fe579b2f0dc2ce4b5ab43bd6644397dab4eddc4bb9ec6a95a8e",
-      "en_sha256": "82404271bfdd78306d578624c4dbea7fe5ecad625a08d6092af610a380d398a9",
-      "origin": "ai"
+      "en_sha256": "82404271bfdd78306d578624c4dbea7fe5ecad625a08d6092af610a380d398a9"
     },
     "dataList[id=134705].name": {
       "pl": "Odblokowanie",
@@ -1032,16 +936,14 @@
       "en_sha256": "4ac709aa58bcfe5dca223072cd22986a2ad4e15f577c344466851b65322e416c"
     },
     "dataList[id=134801].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>otrzymuje o 75% mniej obrażeń od Ataków Jednostronnych</u></b></mark></color>\notrzymuje o 75% mniej obrażeń od [Vibration], [Burst] i [Sinking]\ngdy przywraca SP dzięki [UnlockBuff_Base], jeżeli SP jednostki jest niższe niż 15, przywraca SP do 15\n\ngdy ta jednostka wchodzi w nową fazę przy 55% HP, zyskuje następujące efekty:\n- usuwa wszystkie efekty inne niż własne tej jednostki\n- zeruje Licznik [StackRienSpecialSkill] do 0\n- zyskuje [IndexPrescript_RienSecondPhase]\n- [BurningWoundRien_Mask] zmienia się w [BurningWoundRien]\n- [KarmaOfIndexRien] zmienia się w [KarmaOfIndexRien_2Phase]; następnie zyskuje 10 Liczników tego efektu\n- jeżeli jednostka nie ma [Shin_Rien], natychmiast go zyskuje\n\nprzy HP równym 25% lub mniej przybiera nowy wzorzec i znacznie wzmacnia określoną Umiejętność",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od ataków jednostronnych -75%</u></b></mark></color>\nObrażenia otrzymywane od efektów [Vibration], [Burst], [Sinking] -75%\nPrzy odzyskiwaniu Poczytalności dzięki efektowi [UnlockBuff_Base], jeśli Poczytalność jest poniżej 15, odzyskuje ją do 15\n\nGdy HP spada do 55% lub mniej i zmienia się faza, działają poniższe efekty\n- Znikają wszystkie efekty poza własnymi unikalnymi\n- [StackRienSpecialSkill]: zerowanie\n- Zyskuje: [IndexPrescript_RienSecondPhase]\n- Następuje zmiana efektu [BurningWoundRien_Mask]; nowy efekt: [BurningWoundRien]\n- Następuje zmiana efektu [KarmaOfIndexRien]; nowy efekt: [KarmaOfIndexRien_2Phase] (zyskuje 10)\n- Jeśli nie ma efektu [Shin_Rien], natychmiast go zyskuje\n\nGdy HP spada do 25% lub mniej, wzorzec się zmienia i określona umiejętność staje się jeszcze potężniejsza",
       "kr_sha256": "e6231e0d97f4514c75b30c014eaeebe56c8082d71d1cdae46fddf4a488669354",
-      "en_sha256": "bc1321d3a3f22bc79475abcccef2d929ce1cb8f66ba7788cf26e559ec6d80d6a",
-      "origin": "ai"
+      "en_sha256": "bc1321d3a3f22bc79475abcccef2d929ce1cb8f66ba7788cf26e559ec6d80d6a"
     },
     "dataList[id=134801].flavor": {
-      "pl": "Kiedyś trawiło go podejrzenie, że jest formowany na kogoś naśladowcę; wątpił w Wolę i prawie jej się sprzeciwił, bo nie wiedział, kogo ma naśladować. Dopiero, gdy było już za późno, zrozumiał jej zamiar i przyjął wolę Prescriptu.\nDopiero wtedy ukończono fałszywego ojca.",
+      "pl": "Zdawało mu się, że musi kogoś naśladować, a nie wiedząc kogo, zwątpił w Nakaz i o mało mu się nie sprzeciwił. Lecz po czasie pojął, do kogo się upodobnił, przyjął wolę Nakazu i tak dopełnił się fałszywy Ojciec.",
       "kr_sha256": "6e0eaeb9c2dccae227e03f1318fd850951272472fee30e981f121ce01e9feb9d",
-      "en_sha256": "581b65f880712133b87e7d774ee48ce8bde80ff7b018599f71931a1612d19ffd",
-      "origin": "ai"
+      "en_sha256": "581b65f880712133b87e7d774ee48ce8bde80ff7b018599f71931a1612d19ffd"
     },
     "dataList[id=134801].name": {
       "pl": "Ojciec Rien [Imitacja]",
@@ -1049,16 +951,14 @@
       "en_sha256": "0b9efc5d331d2a87c56bb22961296ac9011af7159fa16950cccea5076aedfcfd"
     },
     "dataList[id=134802].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>każdej Monecie przypisywana jest losowa broń, z unikalnym efektem</u></b></mark></color>\n- [RienWeapon01Hatchet2phase]\n- [RienWeapon02Stiletto2phase]\n- [RienWeapon03Greatsword2phase]\n- [RienWeapon04Rapier2phase]\n- [RienWeapon05Sledgehammer2phase]\n- [RienWeapon06Ultragreatsword2phase]\n- [RienWeapon07Lance2phase]\n- [RienWeapon08Chain2phase]\n- [RienWeapon09Scythe2phase]\n\nprzy użyciu Umiejętności ataku zyskuje 1 [StackRienSpecialSkill] (maks. 9)\n- można zyskać 1 raz na Umiejętność (nie można zyskać 2 razy tą samą Umiejętnością)\n- nie zyskuje za Umiejętności używane wyłącznie w specjalnym wzorcu\n\nna Początku tury przy 9 Licznikach [StackRienSpecialSkill] używa potężnej Umiejętności\n- zeruje limit zyskiwania [StackRienSpecialSkill] per Umiejętność\n- Min. i Maks. Szybkość +25\n- na koniec tury zyskuje 2 [Vulnerable] i 3 [ResultReduction] w następnej turze\n\nuruchamia następujący efekt od tury, w której zmieniła się faza\n- co 4 tury, jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, podnosi go do 9 i zyskuje (zyskane Liczniki x 5) [KarmaOfIndexRien_2Phase]",
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Każdej monecie losowo przypada broń ze specjalnym efektem</u></b></mark></color>\n- [RienWeapon01Hatchet2phase]\n- [RienWeapon02Stiletto2phase]\n- [RienWeapon03Greatsword2phase]\n- [RienWeapon04Rapier2phase]\n- [RienWeapon05Sledgehammer2phase]\n- [RienWeapon06Ultragreatsword2phase]\n- [RienWeapon07Lance2phase]\n- [RienWeapon08Chain2phase]\n- [RienWeapon09Scythe2phase]\n\nPrzy użyciu umiejętności ataku zyskuje: [StackRienSpecialSkill] 1 (maks. 9)\n- 1 raz na umiejętność (tą samą umiejętnością nie można zyskać 2 lub więcej)\n- Umiejętności używane tylko w specjalnych wzorcach nie dają tego efektu\n\nJeśli na początku tury [StackRienSpecialSkill] wynosi 9, używa potężnej umiejętności\n- Zeruje się to, które rodzaje umiejętności dały już efekt [StackRienSpecialSkill]\n- Minimalna i maksymalna szybkość +25\n- Na koniec tury zyskuje na następną turę: [Vulnerable] 2, [ResultReduction] 3\n\nEfekt działa od tury, w której zmieniła się faza\n- Co cztery tury, jeśli [StackRienSpecialSkill] jest poniżej 9,\nrośnie do 9 i zyskuje efekt [KarmaOfIndexRien_2Phase] równy (przyrost x 5)",
       "kr_sha256": "616cdf3bf1f5ad14c14d65db2fe533c51f35b2edb731ddcf5cb5584b509714ad",
-      "en_sha256": "8ce9560cab6d50e755777dc2d4acf64d7f0c6b21c62cd924a8335ec71a8b35b0",
-      "origin": "ai"
+      "en_sha256": "8ce9560cab6d50e755777dc2d4acf64d7f0c6b21c62cd924a8335ec71a8b35b0"
     },
     "dataList[id=134802].flavor": {
-      "pl": "Najlepsza broń i przekleństwo podarowane przez Hermesa, boga Miasta, którego Prescripty rozsyłane są falami radiowymi.",
+      "pl": "Najdoskonalsza broń i zarazem klątwa od Hermesa, boga Miasta, który rozsyła Nakazy falami radiowymi.",
       "kr_sha256": "6a709bea0ff09d8e8fae434ca9e0eba764b10f815699d04fc685d4276ecd5c9f",
-      "en_sha256": "7353332288542a0a9fe4ffc1ac6686210cb724d3c24df14b8bb15190b1e35226",
-      "origin": "ai"
+      "en_sha256": "7353332288542a0a9fe4ffc1ac6686210cb724d3c24df14b8bb15190b1e35226"
     },
     "dataList[id=134802].name": {
       "pl": "Urządzenie wyroczni [Kaduceusz] - Pełne odblokowanie",
@@ -1066,16 +966,14 @@
       "en_sha256": "058703ce078dc9d88f511dc9934c089a51f303b3720244031d163cd210d5bf5e"
     },
     "dataList[id=134803].desc": {
-      "pl": "na Początku tury:\n- nakłada [IndexPrescriptTargetToPersonality] losowemu Grzesznikowi (innemu niż Ryōshū) i priorytet: atakowanie go\n<color=#ff6000><mark=#ff000040><b><u>- przy użyciu Umiejętności na [IndexPrescriptTargetToPersonality] wszystkie Monety tej Umiejętności zmieniają się w [SuperCoin]y</u></b></mark></color>\n· jeżeli [IndexPrescriptTargetToPersonality] zginie albo jednostka nie może już zaatakować tego celu, <color=#ff6000><mark=#ff000040><b><u>używa pozostałych Umiejętności na losowym Grzeszniku (innym niż Ryōshū) (priorytet: cele z najmniejszym aktualnym HP, z wyjątkiem celów z 1 HP)</u></b></mark></color>\n· gdy wszyscy pozostali Grzesznicy zginą, nakłada go Ryōshū\n- zyskuje [Protection] równy [BlessingOfIndexPrescriptEnemy] (maks. 9)\n<color=#ff6000><mark=#ff000040><b><u>· traci 1 Licznika za każde 20 [KarmaOfIndexRien_2Phase]</u></b></mark></color>\n\nzadaje +5% obrażeń [IndexPrescriptTargetToPersonality] za każdy [BlessingOfIndexPrescriptEnemy] (maks. 40%)\n- przy 9 [BlessingOfIndexPrescriptEnemy], zamiast tego zadaje +50% obrażeń wszystkim celom\n\nuruchamia następujące efekty od pierwszej tury po zmianie fazy:\n- zyskuje [BlackNightmare] co 2 tury.\n- przy zyskiwaniu [BlackNightmare], jeżeli Licznik [StackRienSpecialSkill] jest niższy niż 9, uruchamia specjalny wzorzec",
+      "pl": "Na początku tury\n- Nakłada na losowego Grzesznika poza Ryōshū [IndexPrescriptTargetToPersonality] i atakuje go w pierwszej kolejności\n<color=#ff6000><mark=#ff000040><b><u>- Wszystkie monety umiejętności używanych na celu z efektem [IndexPrescriptTargetToPersonality] to monety typu: [SuperCoin]</u></b></mark></color>\n· Jeśli cel z efektem [IndexPrescriptTargetToPersonality] zginie lub nie da się go zaatakować,<color=#ff6000><mark=#ff000040><b><u>pozostałych niewykorzystanych umiejętności używa na 1 losowym Grzeszniku poza Ryōshū (najpierw cel z najniższym obecnym HP, z pominięciem tych z 1 pkt HP)</u></b></mark></color>\n· Gdy zginą wszyscy pozostali Grzesznicy, nakłada ten efekt na Ryōshū\n- Zyskuje efekt [Protection] równy efektowi [BlessingOfIndexPrescriptEnemy] (maks. 9)\n<color=#ff6000><mark=#ff000040><b><u>· Za każde 20 punktów efektu [KarmaOfIndexRien_2Phase] mniej o 1</u></b></mark></color>\n\nZa każdy punkt efektu [BlessingOfIndexPrescriptEnemy] obrażenia zadawane celowi z efektem [IndexPrescriptTargetToPersonality] +5% (maks. 40%)\n- Jeśli [BlessingOfIndexPrescriptEnemy] wynosi 9, zamiast tego obrażenia zadawane wszystkim celom +50%\n\nEfekt działa od tury, w której zmieniła się faza\n- Co dwie tury zyskuje: [BlackNightmare].\n- Jeśli przy zdobyciu efektu [BlackNightmare] [StackRienSpecialSkill] jest poniżej 9, aktywuje się specjalny wzorzec",
       "kr_sha256": "e291a47070f270ca846e5cd5ab45fec9c64b03152c6bc832af18fe3423d39635",
-      "en_sha256": "5d62d85dba85506a1a4ef338ecdccef73a0f9ceb93e04bb288b7c714b7d5bd59",
-      "origin": "ai"
+      "en_sha256": "5d62d85dba85506a1a4ef338ecdccef73a0f9ceb93e04bb288b7c714b7d5bd59"
     },
     "dataList[id=134803].flavor": {
-      "pl": "Założyłem rodzinę.\n\n\"Nie powinnaś tu teraz być.\"\n\"Moja praca wciąż trwa, a chciałbym w spokoju rzeźbić je, by osiągnęły najdoskonalszą piękność, jaką potrafię wyrzeźbić.\"\n\"... Nie mów, że przyszedłeś sprzeciwiać się Prescriptowi.\"",
+      "pl": "Założyłem rodzinę.\n\n“Nie powinno cię tu teraz być.”\n“Praca wciąż wre. A przede wszystkim ozdabiam ich z niezwykłą finezją i pięknem.”\n“…Czyżbyś zamierzał sprzeciwić się Nakazowi, draniu?”",
       "kr_sha256": "f72c5c6bdb43c5441c9930beeeb3e9842f3be2fde73636ca2ddc63de4fba12f5",
-      "en_sha256": "fc7c3a5769538860817779ce8924fe463fac604a02165d56693793a9c17da1af",
-      "origin": "ai"
+      "en_sha256": "fc7c3a5769538860817779ce8924fe463fac604a02165d56693793a9c17da1af"
     },
     "dataList[id=134803].name": {
       "pl": "Wola Nakazu",
@@ -1083,16 +981,14 @@
       "en_sha256": "ad0cc32ff55317bd14b8197758b565a04a576c7f633e4a969bb8a8c633a3a8e7"
     },
     "dataList[id=134804].desc": {
-      "pl": "na koniec tury: jeżeli w tej turze wykonano [IndexPrescript_Base_2nd], przywraca 15 SP i zyskuje 1 [BlessingOfIndexPrescriptEnemy] (1 raz na turę)\n\n<color=#ff6000><mark=#ff000040><b><u>na koniec tury: jeżeli w tej turze nie wykonano [IndexPrescript_Base_2nd], zyskuje 10 [KarmaOfIndexRien_2Phase], traci 1 [BlessingOfIndexPrescriptEnemy], a Grzesznik, który miał [IndexPrescriptTargetToPersonality], zyskuje 2 [ParryingResultUp] w następnej turze</u></b></mark></color>\n- jeżeli w tej turze użyto potężnej Umiejętności, zamiast tego zyskuje 15 [KarmaOfIndexRien_2Phase] i traci 3 [BlessingOfIndexPrescriptEnemy]",
+      "pl": "Jeśli w tej turze wykonano efekt [IndexPrescript_Base_2nd],\nna koniec tury odzyskuje 15 pkt Poczytalności i zyskuje: [BlessingOfIndexPrescriptEnemy] 1 (1 raz na turę)\n\nJeśli w tej turze <color=#ff6000><mark=#ff000040><b><u>nie wykonano efektu [IndexPrescript_Base_2nd],\nna koniec tury zyskuje: [KarmaOfIndexRien_2Phase] 10 i traci 1 pkt efektu [BlessingOfIndexPrescriptEnemy],\na Grzesznik, który miał efekt [IndexPrescriptTargetToPersonality], zyskuje na następną turę: [ParryingResultUp] 2</u></b></mark></color>\n- Jeśli w tej turze użyto potężnej umiejętności, zamiast tego zyskuje: [KarmaOfIndexRien_2Phase] 15 i traci 3 pkt efektu [BlessingOfIndexPrescriptEnemy]",
       "kr_sha256": "68ad268c977ad12a66546a79841a1c1d1df05da4995c47dc62788712c4f6ee77",
-      "en_sha256": "f44c33089fa012a0b6bfb9bbaad7ca839437ace55dd66e330fc362a719d0b289",
-      "origin": "ai"
+      "en_sha256": "f44c33089fa012a0b6bfb9bbaad7ca839437ace55dd66e330fc362a719d0b289"
     },
     "dataList[id=134804].flavor": {
-      "pl": "Straciłem... rodzinę.\n \n\"Nie odchodź...\"\n\"Nie odchodź... Nie... tak... Tato... Proszę... ratuj nas...\"",
+      "pl": "Straciłem… rodzinę.\n \n“Nie idź…”\n“Nie idź tak… tato…  ratuj… nas…”",
       "kr_sha256": "4a63ecc351968e48e21310d2f2b2c01c271b509c095375c8bda903f6bdf7b443",
-      "en_sha256": "fedb446ff2639e2e02eed03bdfc75a0be6377316226e1544755635aff95f9e68",
-      "origin": "ai"
+      "en_sha256": "fedb446ff2639e2e02eed03bdfc75a0be6377316226e1544755635aff95f9e68"
     },
     "dataList[id=134804].name": {
       "pl": "Wykonanie Nakazu",
@@ -1100,10 +996,9 @@
       "en_sha256": "60dd326db9fa452a5450e4c34c2fea9c3ca09a1d7a1a6faae7263e4d23114eb4"
     },
     "dataList[id=137801].desc": {
-      "pl": "Początek walki: nakłada 1 [ObservedPerson] wszystkim wrogom; następnie zyskuje Siłę i Liczniki [Breath] równe liczbie jednostek z [ObservedPerson]\n\nna Początku tury nakłada 1 [ObservedPerson] celom, które nie mają [ObservedPerson]\n\nza każde 10 [ObservedPerson] celu nakłada o 1 więcej Siły i Liczników [Vibration] Umiejętnościami tej jednostki (maks. 3)",
+      "pl": "Na początku etapu nakłada na wszystkich wrogów: [ObservedPerson] 1,\nzyskuje moc efektu [Breath] równą liczbie osób z efektem [ObservedPerson] i zwiększa licznik efektu [Breath]\n\nNa początku tury nakłada na cele bez efektu [ObservedPerson]: [ObservedPerson] 1\n\nZa każde 10 punktów efektu [ObservedPerson] celu umiejętności nakładają o 1 więcej mocy i licznika efektu [Vibration] (maks. 3)",
       "kr_sha256": "a821a8148f4133f36adef9b6883021c3462d83abb9165a8a84bda181498f8320",
-      "en_sha256": "20c1adba43b6cfe70a92ed25937b4940627278a6ff1865340637957101274ab7",
-      "origin": "ai"
+      "en_sha256": "20c1adba43b6cfe70a92ed25937b4940627278a6ff1865340637957101274ab7"
     },
     "dataList[id=137801].name": {
       "pl": "Obserwacja",
@@ -1111,10 +1006,9 @@
       "en_sha256": "d239e9cf6a51335bf996fc5db77623d8be287e8b4d8e1cd1be3a0e00c8bbfe57"
     },
     "dataList[id=137802].desc": {
-      "pl": "zyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff6000><mark=#ff000040><b><u>na Początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] Grzesznikowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
+      "pl": "Za każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Breath] (moc 1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, zyskuje dodatkowo: [Breath] (moc 1)\n\nZa każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Breath] (licznik +1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, zyskuje dodatkowo: [Breath] (licznik +1)\n\n<color=#ff6000><mark=#ff000040><b><u>Na początku tury nakłada na Grzesznika zadającego tej jednostce najwięcej obrażeń w poprzedniej turze: [ResultReduction] 3, [ObservedPerson] 5\n- Jeśli [ObservedPerson] celu wynosi 30, zamiast tego nakłada: [ResultReduction] 5</u></b></mark></color>",
       "kr_sha256": "3b535753282875d168fc7cdfd78fb9025b46cbe621c2eb21fea438c4c188e481",
-      "en_sha256": "f38acc81fe4e332c4ea2e7624c62194b3c5c849336108ee4e437be92dc5ef74c",
-      "origin": "ai"
+      "en_sha256": "f38acc81fe4e332c4ea2e7624c62194b3c5c849336108ee4e437be92dc5ef74c"
     },
     "dataList[id=137802].name": {
       "pl": "Adaptacja",
@@ -1122,10 +1016,9 @@
       "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348"
     },
     "dataList[id=137803].desc": {
-      "pl": "na Początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli jednostka ma [Combustion], traci ([Combustion] Licznik x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń od efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 1 [DefenseDown] za każde jej zniszczenie (maks. 5)",
+      "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% utraconego HP (nie więcej niż 25% maks. HP)</u></b></mark></color>\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 1,5)%\n- Tarcza otrzymuje dodatkowe 100% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 1, proporcjonalnie do liczby zniszczeń (maks. 5)",
       "kr_sha256": "b3f7f3dacfd36bddabe7cd77cad902d0570196ea99d05c9576b33b68c3acb576",
-      "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c",
-      "origin": "ai"
+      "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c"
     },
     "dataList[id=137803].name": {
       "pl": "Mechanizm obronny",
@@ -1133,10 +1026,9 @@
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
     "dataList[id=137804].desc": {
-      "pl": "na koniec tury <color=#ff6000><mark=#ff000040><b><u> wysysa 10 SP od Grzeszników</u></b></mark></color> (maks. 3 Grzeszników, w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)\n(nie uruchamia się, gdy Hohenheim jest w Panice)\n\n<color=#ff6000><mark=#ff000040><b><u>SP tej jednostki nie spada poniżej 15</u></b></mark></color>",
+      "pl": "Na koniec tury <color=#ff6000><mark=#ff000040><b><u>odbiera Grzesznikom po 10 pkt Poczytalności</u></b></mark></color> (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)\n(nie aktywuje się, gdy Hohenheim jest w panice)\n\n<color=#ff6000><mark=#ff000040><b><u>Własna Poczytalność nie spada poniżej 15</u></b></mark></color>",
       "kr_sha256": "bbdb96c30a44472f39ee048057a85411fe352c6da18257229a9a2ccd7567a9fe",
-      "en_sha256": "55dd050561480dbdf29904e8a115198e8ebf0a3fc8b780a645723706414846b5",
-      "origin": "ai"
+      "en_sha256": "55dd050561480dbdf29904e8a115198e8ebf0a3fc8b780a645723706414846b5"
     },
     "dataList[id=137804].name": {
       "pl": "Efekt potwierdzenia",
@@ -1144,10 +1036,9 @@
       "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114"
     },
     "dataList[id=137805].desc": {
-      "pl": "w 3. turze przybiera nowy wzorzec i zaczyna przygotowywać potężną Umiejętność.\nod tury po 3. turze: powyższy efekt uruchamia się na koniec tury, gdy Licznik [Breath] tej jednostki wynosi 30 lub więcej\n\njeżeli podczas przygotowywania potężnej Umiejętności jednostka nie otrzyma obrażeń HP, mocno wzmacnia tę Umiejętność (nie liczy obrażeń otrzymanych przez HP Tarczy)",
+      "pl": "W trzeciej turze wzorzec się zmienia i zaczynają się przygotowania do potężnej umiejętności.\nPotem powyższy efekt aktywuje się, gdy na koniec tury [Breath] ma licznik co najmniej 30\n\nJeśli w fazie przygotowań do potężnej umiejętności nie otrzyma obrażeń HP, niszczycielska siła tej umiejętności mocno rośnie (obrażenia Tarczy się nie liczą)",
       "kr_sha256": "8a745b6eee99e67f84560e795e018c4f67f1c29d973a5533afaafc4adf240663",
-      "en_sha256": "e4590acb8f351e9167fdef24890d3c66585ac2e94feac5dfbdfbcf98ef9670bd",
-      "origin": "ai"
+      "en_sha256": "e4590acb8f351e9167fdef24890d3c66585ac2e94feac5dfbdfbcf98ef9670bd"
     },
     "dataList[id=137805].name": {
       "pl": "Postawienie hipotezy",
@@ -1155,10 +1046,9 @@
       "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3"
     },
     "dataList[id=137806].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Adaptacja’ działa w zmienionej postaci:\n\nZa każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Breath] (moc 1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, kosztem 3 punktów efektu [ObservedPerson] celu zyskuje dodatkowo: [Breath] (moc 1)\n\nZa każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Breath] (licznik +1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, kosztem 3 punktów efektu [ObservedPerson] celu zyskuje dodatkowo: [Breath] (licznik +1)\n\nObrażenia krytyczne nie rosną ani nie maleją",
       "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
-      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
-      "origin": "ai"
+      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa"
     },
     "dataList[id=137806].name": {
       "pl": "Nieprzystosowanie",
@@ -1166,10 +1056,9 @@
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=137807].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Mechanizm obronny”\n\nna Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)\n- jeżeli jednostka ma [Combustion], traci ([Combustion] Licznik x 2)% HP Tarczy\n- Tarcza otrzymuje +150% obrażeń od efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 2 [DefenseDown] za każde jej zniszczenie (maks. 10)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
       "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
-      "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6",
-      "origin": "ai"
+      "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6"
     },
     "dataList[id=137807].name": {
       "pl": "Nieudolny mechanizm obronny",
@@ -1177,10 +1066,9 @@
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6"
     },
     "dataList[id=137808].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Efekt potwierdzenia”\n\nna Początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje 3 [Vulnerable]</u></b></mark></color> i traci 15 SP\nna koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)\n(nie uruchamia się, gdy Hohenheim jest w Panice)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa w zmienionej postaci:\n\nNa początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a Poczytalność spada o 15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o wyższej Poczytalności niż własna (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)\n(nie aktywuje się, gdy Hohenheim jest w panice)",
       "kr_sha256": "b5577bd1eae77580e82c65374adcd2694ead71c6af800e858fb94e156b0f5637",
-      "en_sha256": "2b5d5679676da909767bce4b5888a85e29b04ade5b21f51ef1bc6b38a761c91c",
-      "origin": "ai"
+      "en_sha256": "2b5d5679676da909767bce4b5888a85e29b04ade5b21f51ef1bc6b38a761c91c"
     },
     "dataList[id=137808].name": {
       "pl": "Zwątpienie w siebie",
@@ -1188,10 +1076,9 @@
       "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1"
     },
     "dataList[id=137809].desc": {
-      "pl": "zyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu\n\n<color=#ff6000><mark=#ff000040><b><u>na Początku tury nakłada 3 [ResultReduction] i 5 [ObservedPerson] Grzesznikowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze\n- jeżeli cel ma 30 [ObservedPerson], zamiast tego nakłada 5 [ResultReduction]</u></b></mark></color>",
+      "pl": "Za każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Breath] (moc 1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, zyskuje dodatkowo: [Breath] (moc 1)\n\nZa każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Breath] (licznik +1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, zyskuje dodatkowo: [Breath] (licznik +1)\n\n<color=#ff6000><mark=#ff000040><b><u>Na początku tury nakłada na Grzesznika zadającego tej jednostce najwięcej obrażeń w poprzedniej turze: [ResultReduction] 3, [ObservedPerson] 5\n- Jeśli [ObservedPerson] celu wynosi 30, zamiast tego nakłada: [ResultReduction] 5</u></b></mark></color>",
       "kr_sha256": "3b535753282875d168fc7cdfd78fb9025b46cbe621c2eb21fea438c4c188e481",
-      "en_sha256": "f38acc81fe4e332c4ea2e7624c62194b3c5c849336108ee4e437be92dc5ef74c",
-      "origin": "ai"
+      "en_sha256": "f38acc81fe4e332c4ea2e7624c62194b3c5c849336108ee4e437be92dc5ef74c"
     },
     "dataList[id=137809].name": {
       "pl": "Adaptacja",
@@ -1199,10 +1086,9 @@
       "en_sha256": "760fad859f80f60af0215ca2e277e2246783defb11824a8766a0918e9ddbf348"
     },
     "dataList[id=137810].desc": {
-      "pl": "na Początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)</u></b></mark></color>\n- jeżeli jednostka ma [Combustion], traci ([Combustion] Licznik x 1.5)% HP Tarczy\n- Tarcza otrzymuje +100% obrażeń od efektów [Burst]\n\nna koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 1 [DefenseDown] za każde jej zniszczenie (maks. 5)",
+      "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą 30% utraconego HP (nie więcej niż 25% maks. HP)</u></b></mark></color>\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 1,5)%\n- Tarcza otrzymuje dodatkowe 100% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 1, proporcjonalnie do liczby zniszczeń (maks. 5)",
       "kr_sha256": "b3f7f3dacfd36bddabe7cd77cad902d0570196ea99d05c9576b33b68c3acb576",
-      "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c",
-      "origin": "ai"
+      "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c"
     },
     "dataList[id=137810].name": {
       "pl": "Mechanizm obronny",
@@ -1210,10 +1096,9 @@
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
     "dataList[id=137811].desc": {
-      "pl": "gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”\n\nzyskuje 1 Siły [Breath] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Siły [Breath] przy każdym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nzyskuje 1 Licznika [Breath] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)\n- jeżeli cel ma 15+ [ObservedPerson], zyskuje dodatkowe 1 Licznika [Breath] przy każdym otrzymanym trafieniu, ale zmniejsza [ObservedPerson] celu o 3\n\nobrażenia krytyczne nie rosną ani nie maleją",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Adaptacja’ działa w zmienionej postaci:\n\nZa każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Breath] (moc 1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, kosztem 3 punktów efektu [ObservedPerson] celu zyskuje dodatkowo: [Breath] (moc 1)\n\nZa każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Breath] (licznik +1) (maks. 15 na turę)\n- Jeśli [ObservedPerson] celu wynosi co najmniej 15, kosztem 3 punktów efektu [ObservedPerson] celu zyskuje dodatkowo: [Breath] (licznik +1)\n\nObrażenia krytyczne nie rosną ani nie maleją",
       "kr_sha256": "d311824a8a4b40a1df14bcc8b154534b8d25c97eea1f6034406a004c0dbc1952",
-      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa",
-      "origin": "ai"
+      "en_sha256": "51788faa5d4b9067c060f7b215d95de5c10785abf5d603f5bb87ecb262471baa"
     },
     "dataList[id=137811].name": {
       "pl": "Nieprzystosowanie",

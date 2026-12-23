@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=142001].desc": {
-      "pl": "przy wejściu na etap, zyskuje [WeighedMurderousIntendHard]",
+      "pl": "Na początku etapu zyskuje: [WeighedMurderousIntendHard]",
       "kr_sha256": "ea1d85b4a15c80441a451bcf2895f66e305854c490a348238cb4cb1569eb382a",
-      "en_sha256": "5bb16fc90f4ae771f4f32e14afc7c62c80f6c9808e87341123c0eb34970f2fd0",
-      "origin": "ai"
+      "en_sha256": "5bb16fc90f4ae771f4f32e14afc7c62c80f6c9808e87341123c0eb34970f2fd0"
     },
     "dataList[id=142001].name": {
       "pl": "Powierzona misja",
@@ -12,10 +11,9 @@
       "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8"
     },
     "dataList[id=142101].desc": {
-      "pl": "rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)",
+      "pl": "Zaczyna walkę z HP obniżonym o 10% maks. HP (także części)",
       "kr_sha256": "18f2d4b482a8095b30391c088fbbf42f3d46bfa1e854b1234f006924b43d5661",
-      "en_sha256": "23a98039b0885a805190bfdb73371320ee03fe511c260df89e466b2174dc51da",
-      "origin": "ai"
+      "en_sha256": "23a98039b0885a805190bfdb73371320ee03fe511c260df89e466b2174dc51da"
     },
     "dataList[id=142101].name": {
       "pl": "Rany odniesione w walce",
@@ -23,10 +21,9 @@
       "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7"
     },
     "dataList[id=9018601].desc": {
-      "pl": "przy wejściu na etap, zyskuje [RepressedMurderousIntendHard]",
+      "pl": "Na początku etapu zyskuje: [RepressedMurderousIntendHard]",
       "kr_sha256": "69f82b20cec85ca4677f70b38f409c97f040916177f3a262c50c84115606e1df",
-      "en_sha256": "eb8a90accc5ea540ea4902724c8db8696db9873370b53da481405f8201478043",
-      "origin": "ai"
+      "en_sha256": "eb8a90accc5ea540ea4902724c8db8696db9873370b53da481405f8201478043"
     },
     "dataList[id=9018601].name": {
       "pl": "Otrzymany rozkaz",
@@ -34,10 +31,9 @@
       "en_sha256": "df488b634bc03a50eb3a4ed2c0e0aba2ce3c821a6fa28b4a2a57cc90e34ab08f"
     },
     "dataList[id=9018705].desc": {
-      "pl": "jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP\nwszystkie jednostki biorące udział w tej walce nie mogą się wycofać",
+      "pl": "Pojawiając się od 2. fali, wchodzi z 30 pkt Poczytalności\nŻadna jednostka w tej walce nie może się wycofać",
       "kr_sha256": "c39892cf5d363790b64eacaf6fa170328a2ed1ecc33ecf51dd948e8f1aee3a81",
-      "en_sha256": "7eead707773aa45c2153e0220d711173dea841b27dca07eb6566718ea1bb478f",
-      "origin": "ai"
+      "en_sha256": "7eead707773aa45c2153e0220d711173dea841b27dca07eb6566718ea1bb478f"
     },
     "dataList[id=9018705].name": {
       "pl": "Noc w Zaułkach",

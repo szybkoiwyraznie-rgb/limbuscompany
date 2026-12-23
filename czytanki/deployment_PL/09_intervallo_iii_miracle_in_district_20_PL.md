@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo III: Cud w Dystrykcie 20 — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-5`
 
@@ -15,27 +15,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×28 w 7 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                           |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
-| Progi przełamania | 60% / 0%                                                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                                                                    |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                            |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–4                                                                                                                                                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                               |
+| Typ paniki        | Rozżalenie                                                                                                                                                                                   |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Człowieki są-um! (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Łapać-um
 
@@ -51,34 +52,35 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Czerwony Gnom
 
 *Wystąpienia w tej części: ×31 w 8 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 45 (+1,55 za poziom)                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                           |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
-| Progi przełamania | 70% / 0%                                                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                                                                    |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                            |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 45 (+1,55 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                                       |
+| Progi przełamania | 70% / 0%                                                                                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                               |
+| Typ paniki        | Rozżalenie                                                                                                                                                                                   |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Świeżutkie-um (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Żwawe-um!
 
@@ -94,34 +96,35 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Czarny Gnom
 
 *Wystąpienia w tej części: ×16 w 7 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 48 (+1,66 za poziom)                                                                                                                                          |
-| Szybkość          | 1–2                                                                                                                                                           |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                        |
-| Progi przełamania | 50% / 0%                                                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                                                                    |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                            |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 48 (+1,66 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                                       |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                               |
+| Typ paniki        | Rozżalenie                                                                                                                                                                                   |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Zrobim z was meble-um! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          5 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Szybko przeniesim-um
 
@@ -137,34 +140,35 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Dodoru
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 40).*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 89 (+3,07 za poziom)                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                           |
-| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                        |
-| Progi przełamania | 45% / 0%                                                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                                                                    |
-| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                            |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 89 (+3,07 za poziom)                                                                                                                                                                         |
+| Szybkość          | 2–5                                                                                                                                                                                          |
+| Sloty akcji       | start: 1/2/3 · maks. 3                                                                                                                                                                       |
+| Progi przełamania | 45% / 0%                                                                                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                               |
+| Typ paniki        | Rozżalenie                                                                                                                                                                                   |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nie wypuścim-um (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Żyła złota-um!
 
@@ -186,8 +190,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 ### Etap 4 · Prezenty potworów
 
@@ -217,27 +221,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×7 w 4 spotkaniach (poz. 40) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 79 (+2,72 za poziom)                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                           |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                        |
-| Progi przełamania | 45% / 0%                                                                                                                                                      |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                |
-| Typ paniki        | Wzburzenie                                                                                                                                                    |
-| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | —                                                                                                                                                                                            |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 79 (+2,72 za poziom)                                                                                                                                                                         |
+| Szybkość          | 2–5                                                                                                                                                                                          |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                                       |
+| Progi przełamania | 45% / 0%                                                                                                                                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                               |
+| Typ paniki        | Rozżalenie                                                                                                                                                                                   |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Nie wypuścim-um (×2)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Żyła złota-um!
 
@@ -259,8 +264,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
-- **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
+- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 ### Etap 8 · Komu gnomy pakują prezenty
 
@@ -288,41 +293,44 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Zielony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                                                                                      |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–4                                                                                                                                                                                          |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Człowieki są-um! (×3)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: Łapać-um (×2)
 
@@ -338,41 +346,44 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Czerwony Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
-| Szybkość          | 1–3                                                                                                                                                           |
-| Progi przełamania | 70% / 0%                                                                                                                                                      |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–3                                                                                                                                                                                          |
+| Progi przełamania | 70% / 0%                                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Świeżutkie-um (×3)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Żwawe-um! (×2)
 
@@ -388,41 +399,44 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Czarny Gnom (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 52 (+1,61 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 52 (+1,61 za poziom)                                                                                                                                          |
-| Szybkość          | 1–2                                                                                                                                                           |
-| Progi przełamania | 50% / 0%                                                                                                                                                      |
-| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 52 (+1,61 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–2                                                                                                                                                                                          |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrobim z was meble-um! (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          5 |         +1 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          5 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Szybko przeniesim-um (×2)
 
@@ -438,41 +452,44 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Gnom-Zarządca (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 78 (+2,67 za poziom)                           |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 78 (+2,67 za poziom)                                                                                                                                          |
-| Szybkość          | 1–4                                                                                                                                                           |
-| Progi przełamania | 45% / 0%                                                                                                                                                      |
-| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 78 (+2,67 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–4                                                                                                                                                                                          |
+| Progi przełamania | 45% / 0%                                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Nie wypuścim-um (×3)
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          6 |         +4 |      1 |    1 |
 
 ##### Umiejętność: Żyła złota-um! (×2)
 
@@ -494,59 +511,62 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Santata
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 40).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 264 (+10 za poziom)                            |
 | Sloty akcji  | start: 5 · maks. 5                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Wzburzenie                                     |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozżalenie                                     |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
-*Opis:* wroga jednostka
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                     |
-| HP                | 211 (+8 za poziom)                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                   |
-| Progi przełamania | 30% / 0% / -10%                                                                                                                                       |
-| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 211 (+8 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 30% / 0% / -10%                                                                                                                                                        |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×1,2; Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Worek z Prezentami
 
-| Parametr          | Wartość                                                                                                                                               |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                     |
-| HP                | 51 (+1,94 za poziom)                                                                                                                                  |
-| Szybkość          | 2–5                                                                                                                                                   |
-| Progi przełamania | 20% / 0% / -10%                                                                                                                                       |
-| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 51 (+1,94 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 20% / 0% / -10%                                                                                                                                                        |
+| Odporności        | Przebicie ×1,2; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×1,2; Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Bądźcie radością
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +3 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +3 |      1 |    1 |
 
 ##### Umiejętność: Bądźcie pociechą
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: To prezent
 
@@ -568,11 +588,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Rechot Santaty** — przy 10+ Licznika [Ładunek], zyskuje [HO! HO! HO!] w następnej turze.
-przy HP Korpusu 30% lub mniej, zyskuje [HO! HO! HO!] co turę.
-- **Zgaszone lampki** — traci wszystkie Liczniki [Ładunek], gdy przechodzi w Przełamanie.
-- **Rozproszony oddech** — traci 1 [Oddech], gdy otrzymuje trafienie od Umiejętności ataku
-- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Moc Bazowa „Zapakuję was” -2, jeżeli Część „Worek z Prezentami” została zniszczona.
+- **Rechot Santaty** — Przy liczniku [Ładunek] min. 10, w następnej turze zyskuje: [Ho! Ho! Ho!].
+Przy HP korpusu do 30% co turę zyskuje: [Ho! Ho! Ho!].
+- **Zgaszone lampki** — W stanie przełamania traci cały licznik efektu [Ładunek].
+- **Rozproszony oddech** — Po przyjęciu ciosu umiejętnością ataku: [Oddech] (licznik -1)
+- **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Jeśli część Worek z Prezentami została zniszczona, moc bazowa umiejętności Zapakuję was -2
 
 ### Etap 13 · Santata
 

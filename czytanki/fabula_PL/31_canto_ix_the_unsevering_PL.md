@@ -713,26 +713,26 @@ A droga przed nami wciąż tonęła w mroku.
 
 #### Pawilon laboratoryjny zespołu badawczego LCE
 
-Ishmael, who had been following the route Alyssa had mapped out, stopped in her tracks.
-**Sinclair:** Uh... Ishmael? What's the matter?
-**Ishmael:** ... Something about this seems off.
-**Rodion:** I don't suppose Ishy would ever read a map wrong... What's the matter?
-**Ishmael:** Yeah, we're heading the right way. But the thing is...
-**Ishmael:** This just seems too easy.
-**Dante:** What's wrong with that?
-**Ishmael:** Think back to the path we took to get here. Every other route was crammed with all kinds of obstacles to discourage us from taking a detour.
-**Meursault:** The corridor to the left leading to the Welfare Department was closed off, and the one to the right, leading to the Facility Management Room, was blocked with debris.
-**Outis:** It's as if they're corralling us down this route.
-**Ishmael:** ... Mmhmm. I can't shake off the feeling... that we're chasing after bait hooked on a fishing line.
-**Heathcliff:** Well, can't say we've much of an alternative, eh?
-**Heathcliff:** A bit dodgy, yeah, but nothin' we can do about it.
-**Yi Sang:** ... It would be wise to stand wary.
-**Rodion:** Hang on, Fau. Check this out.
-**Faust:** These are the traces of an escaped Abnormality.
-**Faust:** ... Also known as the Faelantern. We have encountered this Abnormality more than once in the Mirror Dungeons.
-**Heathcliff:** Oh, that tree thing... So this one's the original?
-**Dante:** ... I don't think Faelantern's the only Abnormality that's broken free.
-**Dante:** Let's take them down and reduce them back to eggs. If they prey on any survivors who stumble in here... that'll be real trouble.
+Ishmael, która szła korytarzem z mapą od Alyssy w ręku, nagle przystanęła.
+**Sinclair:** Eee, pani Ishmael, co się stało?
+**Ishmael:** …Coś mi tu nie pasuje.
+**Rodion:** Isia patrzy w mapę, więc zgubić się nie mogliśmy… To o co chodzi?
+**Ishmael:** Idziemy dobrze, tylko że…
+**Ishmael:** Idzie nam za łatwo. I to jest problem.
+**Dante:** A co w tym złego?
+**Ishmael:** Proszę sobie przypomnieć, którędy szliśmy. Wszystkie inne drogi były czymś zablokowane, każda na inny sposób.
+**Meursault:** Przejście w lewo, do działu socjalnego, było zamknięte, a drogę w prawo, w stronę sterowni, zasypały gruzy.
+**Outis:** Jakby ktoś chciał, żebyśmy szli tylko jedną drogą…
+**Ishmael:** …Właśnie. Jakbyśmy szli za przynętą… którą ktoś nam podrzucił.
+**Heathcliff:** No, ale i tak nie mamy innego wyjścia, jak iść tędy.
+**Heathcliff:** Paskudne uczucie, ale co zrobisz.
+**Yi Sang:** …Trzeba się mieć na baczności.
+**Rodion:** Chwila, Fau. Zobacz no.
+**Faust:** Widać ślady po ucieczce Anomalii.
+**Faust:** …To Wróżkowa Latarnia. Anomalia, którą kilka razy spotkaliśmy w Lochach Lustra.
+**Heathcliff:** A, to drzewo… To jest oryginał?
+**Dante:** …Zdaje się, że oprócz Wróżkowej Latarni uciekło tu więcej Anomalii.
+**Dante:** Pokonajmy je i zamieńmy z powrotem w jaja. Gdyby napadły na kogoś, kto przeżył i tu trafi… byłoby źle.
 
 ### Etap 9-11 · Splątane więzi
 
@@ -740,124 +740,124 @@ Ishmael, who had been following the route Alyssa had mapped out, stopped in her 
 
 #### Wejście do sektora nadawczego zespołu badawczego LCE
 
-**Sinclair:** I think it's this way.
-**Ishmael:** Hmm. This is the only area with lights on... It says "Broadcast Sector."
-**Rodion:** Can someone tell me... coming here was the right decision?
-**Meursault:** All the other routes were blocked off save for the one leading to this sector.
-**Gregor:** Looks like we'd have ended up here... one way or the other.
-**Dante:** It's hard to see anything when it's this dark...
-**Ishmael:** With most of the power down, the door shouldn't be locked.
-**Głośnik** (*Sektor nadawczy*): Stop.
-**Głośnik:** Take another step closer... and you'll be forcing our hand!
-A familiar voice boomed from a loudspeaker, delivering a sharp warning.
-**Głośnik:** This entire area is laden with security landmines. Even if you somehow manage to get past the minefield, you'll have to face the rest of us. I'm warning you—every one of us in here's combat-ready!
-**Głośnik:** And if you think you're stronger than us, we have self-destruct devices. Bombs filled with... super-mini sawteeth... shrapnel...
-**Głośnik:** Hold on a sec—what's this supposed to say? "Th... bo..."? The heck? And I thought my handwriting was bad!
-**Głośnik:** Oh. Here... "Throwing this bomb will result in an explosion that covers a 100-meter radius zone from the detonation point..."
-**Głośnik:** Hey! That's a Taboo violation, you know? At least try to come up with something actually convincing!
-**Głośnik:** A-anyways! Turn around and walk away right now or we're gonna bury all of you with us under this facility!
-**Sinclair:** We can hear everything, you know...
-**Faust:** It is highly probable that the bomb is a bluff. Any bomb that falls under the category of explosives... must be "planted" on an object or surface per the rules set by the Head.
-**Yi Sang:** Mm. And that boast of the blast beggars belief. Such a wide radius... is sure to break a bounty of bans and bounds.
-**Głośnik:** .... Sure, but I wasn't bluffing about the landmines. Take one more step forward... and bolts of overcharged electricity will make barbecue out of you.
-As the voice behind the microphone began to grow increasingly irritated, it also became even more familiar. I was pretty sure I'd heard it somewhere before...
-**Gregor:** According to Alyssa, Hohenheim should be around here somewhere.
-**Głośnik:** Wait. Did you just say "Alyssa?"
-**Faust:** That voice... It seems we are not mistaken.
-Now, I certainly recognized *this* voice.
-**Niemile widziany głos** (*???*): That voice I would rather not welcome tells me...
-**Niemile widziany głos:** That these individuals are good to be let through.
-**Faust:** That voice Faust would rather not welcome tells Faust that these individuals are good to be approached.
-A heavy thunk, and then...
-The doors of the Broadcast Sector inched open, but before we could even take a proper look at the people holed up within...
+**Sinclair:** Chyba tędy.
+**Ishmael:** Hm, tylko tutaj pali się światło… Napisane jest “Sektor nadawczy”.
+**Rodion:** Dobrze zrobiliśmy… że tu przyszliśmy, prawda?
+**Meursault:** Można przyjąć, że wszystkie drogi poza tą do sektora nadawczego były zablokowane.
+**Gregor:** Tak czy siak… nie mieliśmy dokąd indziej iść.
+**Dante:** Tak ciemno, że nic nie widać…
+**Ishmael:** Większość zasilania jest odcięta, więc drzwi raczej nie będą zamknięte.
+**Głośnik** (*Sektor nadawczy*): Stać.
+**Głośnik:** Jeszcze jeden krok… a od razu użyjemy siły.
+Wtedy z głośnika rozległ się ostry głos, który skądś znałem. Ostrzegał nas.
+**Głośnik:** Przed wami jest pełno min ochronnych. A nawet jak się przez nie przebijecie, będziecie musieli zmierzyć się z tymi, którzy tu siedzą. Każdy z nas jest w stanie walczyć!
+**Głośnik:** A~ i nawet jeśli jesteście tacy pewni siebie, mamy jeszcze ładunki samobójcze. Bomby… nafaszerowane… mikroskopijnymi… ząbkami…
+**Głośnik:** Czekaj, co tu jest napisane? To… bo… co? Pierwszy raz widzę kogoś, kto bazgrze gorzej ode mnie.
+**Głośnik:** A, tu jest… po rzuceniu tej bomby wybuch obejmie promień stu metrów…
+**Głośnik:** Ej! Taka bomba to naruszenie Tabu, kto w to uwierzy… Napisz coś bardziej wiarygodnego…
+**Głośnik:** No, w każdym razie. Jeśli nie chcecie zostać przysypani razem z nami w zawalonym budynku, zawracajcie natychmiast!
+**Sinclair:** Wszystko słychać…
+**Faust:** Bomba to najpewniej blef. Każda bomba zaliczana do materiałów wybuchowych… zgodnie z tym, co ustaliła Głowa, musi zostać na czymś zamontowana.
+**Yi Sang:** Hm… i zasięg jest niedorzeczny. Wysadzenie w mgnieniu oka takiego promienia… pogwałciłoby mnóstwo przepisów i umów.
+**Głośnik:** …Ale miny ochronne są prawdziwe. Jeszcze krok… a przeciążony prąd usmaży was w sekundę.
+Głos, coraz bardziej zirytowany, wydawał się coraz bardziej znajomy. Na pewno gdzieś już…
+**Gregor:** Alyssa mówiła, że gdzieś tu ma być ten cały Hohenheim…
+**Głośnik:** Chwila, czy ktoś powiedział “Alyssa”?
+**Faust:** Ten głos… Wygląda na to, że to nie pomyłka.
+Teraz już na pewno usłyszałem znajomy głos.
+**Niemile widziany głos** (*???*): Sądząc po tym niezbyt miłym głosie…
+**Niemile widziany głos:** tych tu można spokojnie wpuścić.
+**Faust:** Sądząc po tym niezbyt miłym głosie, możemy spokojnie podejść.
+Wreszcie z ciężkim łoskotem…
+drzwi sektora nadawczego powoli się otworzyły i zanim zdążyliśmy dobrze się przyjrzeć, kto jest w środku…
 
 #### Sektor nadawczy zespołu badawczego LCE
 
-**???:** Wha...?! You guys! You should've told us sooner!
-**Ezra:** Remember me?
-**Sinclair:** Oh! It's Miss Ezra!
-We came face-to-face with Ezra, who'd video-called us with a plethora of information on Bloodfiends prior to our mission in La Manchaland.
-**Ezra:** Heard you saved the day in La Manchaland!
-**Ezra:** And all thanks to yours truly, I bet. So, care to tell me which one's the Bloodfiend Extraordinaire on your team?
-**Sinclair:** Huh? What? Oh... Well, that's...
-**Moses:** Why don't we skip the pleasantries for now, Ezra.
-The next person to show up was Moses.
-I saw her in the video call, too... Team Leader at LCD, if memory serves right.
-**Ishmael:** ... Were you the one who threatened us with that nonsense about bombs, Ezra?
-**Ezra:** I mean, what other choice did I have? We were starting to believe that we were the only survivors out here, and then... bam! A dozen or so footsteps rushing into this sector outta nowhere... We couldn't even check who you guys were because the screens are all busted.
-Ezra gestured toward the blank surveillance screens in the Broadcast Sector with her chin.
-**Ezra:** For your information, Mister Genius over there is trying to fix the security cameras. He said it's gonna take a while with the power outage, though...
-**Hohenheim:** I didn't expect our paths to cross again for anything good, but I certainly never pictured it happening like this.
-Underneath the array of monitors Ezra pointed at, we found Hohenheim—looking even more haggard than we remembered—who gave us a faint, unwelcoming nod as he fiddled with a tangle of power circuits.
-**Marton:** Hello. I'm relieved to see that there aren't any injured among you.
-Marton stepped forth and offered us the greeting Hohenheim chose to skip.
-**Hohenheim:** In any case, you say it was Alyssa who let you know of our location? Hmm. If she's not with you, she must be either gravely wounded or already dead.
-**Ishmael:** Uh... She's badly hurt, yeah. But we're searching for ways to help her.
-Ishmael gave Hohenheim a blanched look as though she was taken aback by his cold certainty regarding his own subordinate's fate.
-**Hohenheim:** "Searching," hmm? You talk as if you're playing a game of scavenger hunt.
-**Hohenheim:** It might have been better to end her misery then and there.
-**Heathcliff:** Wha...? Haven't you seen how we handle things? She's still got a shot. Don't be so quick to throw in the towel.
-**Marton:** Please don't misunderstand. Some of these assailants... They seem to enjoy torturing their victims. That's what's keeping our boss on edge...
-**Marton:** Boss and I were near the laboratory when the attack started. There weren't many employees around, and the Broadcast Sector happened to be close by.
-**Marton:** Probably the only reason we were able to find cover here in one piece.
-**Don Quixote:** ... Verily, young Alyssa shall persevere steadfastly.
-**Don Quixote:** We have vowed to return and deliver her from death.
-**Marton:** ... Thank you. I'm sure Alyssa is... hanging onto your promise.
-**Ezra:** Um, sorry to break up this touching moment... but if you're here, that Color Fixer should be on his way too, right?!
-**Ezra:** Where the heck is he now? I wonder if he's already off to find the attackers...
-**Moses:** ... Ezra.
-Moses, who had been staring at Outis since we came in, turned her gaze toward Ezra.
-**Ezra:** Team Leader! If we can regroup with the Red Gaze, I think we'll have more than enough fighting chance even without our baby bee!
-**Moses:** Yes. But... it would seem that the Red Gaze is not here with them.
-**Moses:** Just the look on their faces is enough to confirm that.
-**Ezra:** Whaaat?! What the heck are you peeps doing here without him?!
-Ezra's face immediately soured the moment she realized that Vergilius wasn't with us; her voice crashed over us like that of a host shrieking at uninvited guests barging into her home.
-**Ishmael:** It's not like... It's not like we came here on our own because we wanted to...
-**Gregor:** Guide bud's held up by an assailant... Ryōshū says she's called the "Thumb Nursefather"... from the House of Spiders...
-**Moses:** And probably a tough adversary too... just like those who are assaulting the facility.
-**Outis:** ... Her combat prowess is not to be underestimated.
-**Moses:** How is she compared to Euryalos of the Argos Unit?
-**Outis:** Hmm... Around the same level, I would say...
-**Outis:** Wait. You... If you know those names, that means...
-Moses didn't grace Outis with a reply. Instead, she closed her eyes, seemingly lost in a brief reverie...
-... and soon, returned to the subject at hand as if she were done sorting out her thoughts.
-**Moses:** ... Charon—is she taken hostage?
-**Sinclair:** Huh? How did you know that...?
-**Moses:** You mentioned the attacker in the singular. Perhaps just a slip of the tongue, but I suspect it was a single enemy if not a small number.
-**Moses:** Furthermore... Despite coming here without the bus driver, none of you seem particularly convinced that the Red Gaze would be able to quickly dispatch the assailant and join you.
+**???:** Ej, no co jest! To wy? Trzeba było od razu mówić!
+**Ezra:** Pamiętacie mnie?
+**Sinclair:** Ach, pani Ezra!
+To była Ezra, która przed wyprawą do La Manchalandu przekazała nam przez wideo całkiem sporo wiedzy o Krwiopijcach.
+**Ezra:** Podobno daliście czadu w La Manchalandzie?
+**Ezra:** To pewnie dzięki naszej pomocy, co? A, i który z was to ten mega silny Krwiopijca, o którym słyszałam?
+**Sinclair:** Hm? Słucham? Eee… to…
+**Moses:** Uprzejmości zostawmy na później, Ezra.
+Po chwili pokazała się osoba o imieniu Moses.
+Też widziałem ją na wideo… Chyba mówiono, że jest szefową zespołu w LCD.
+**Ishmael:** …To pani nam przed chwilą groziła tymi bombami i nie wiadomo czym jeszcze?
+**Ezra:** No a co miałam zrobić~ Myślałam, że w okolicy oprócz nas nikt już nie został, a tu nagle słyszę, jak wali tu chmara, kilkanaście osób… Patrzcie, tamte ekrany nawet nic nie pokazują, chyba wszystko porozwalali…
+Ezra wskazała brodą wyłączone monitory w sektorze nadawczym.
+**Ezra:** A tak w ogóle, tamten podobno strasznie mądry jegomość właśnie naprawia kamery. Mówi, że to potrwa, bo odcięli prąd.
+**Hohenheim:** Nie spodziewałem się, że nasze drogi skrzyżują się w dobrej sprawie, ale nie sądziłem też, że spotkamy się w takich okolicznościach.
+Pod monitorami, które wskazała Ezra, Hohenheim, jakby jeszcze bardziej wymizerowany, majstrował przy plątaninie obwodów i skinął nam głową bez śladu radości.
+**Marton:** Dzień dobry. Dobrze, że nikt z państwa nie jest ranny.
+Pan Marton przywitał się z nami za siebie i za niego.
+**Hohenheim:** Swoją drogą, mówicie, że to Alyssa podała wam, gdzie jesteśmy? Hm. Skoro nie przyprowadziliście jej ze sobą, to albo jest śmiertelnie ranna, albo już nie żyje.
+**Ishmael:** Eee… Jest śmiertelnie ranna. Ale szukamy sposobu, żeby ją uratować.
+Ishmael odpowiedziała zniesmaczona tym, z jakim chłodem przesądził o życiu swojej podwładnej.
+**Hohenheim:** Szukacie, powiadasz. Mówisz, jakbyście bawili się w poszukiwanie skarbów.
+**Hohenheim:** Może lepiej by jej przysłużyliście, gdybyście ją dobili, zanim tu przyszliście.
+**Heathcliff:** Co… Nie widziałeś, co do tej pory robiliśmy? Nie jest jeszcze stracona, więc nie skreślaj jej tak łatwo.
+**Marton:** Proszę to zrozumieć. Niektórzy z napastników… chyba lubią zadawać ludziom ból, dlatego szef jest bardziej czujny…
+**Marton:** Kiedy zaczął się atak, byliśmy z szefem w pobliżu laboratorium. Kręciło się tam niewielu pracowników, a sektor nadawczy był blisko.
+**Marton:** Tylko… dlatego udało nam się uciec tu w jednym kawałku.
+**Don Quixote:** Waćpanna Alyssa z pewnością trzyma się dzielnie.
+**Don Quixote:** Przyrzekliśmy jej. Że wrócimy i ją ocalimy.
+**Marton:** …Dziękuję. Alyssa też… na pewno w to wierzy.
+**Ezra:** Chwileczkę. Przepraszam, że przerywam takie wzruszające chwile… ale skoro wy tu jesteście, to ten Barwny Fikser też tu idzie, prawda?
+**Ezra:** Gdzie on teraz jest? Może już poszedł szukać tych, co nas napadli…
+**Moses:** …Ezra.
+Moses, która odkąd weszliśmy, nie wiedzieć czemu przyglądała się Outis, przeniosła wzrok na Ezrę.
+**Ezra:** Szefowo! Jak dołączy do nas Szkarłatny Barwny Fikser, to chyba damy radę nawet bez młodego?
+**Moses:** Owszem. Ale… zdaje się, że Szkarłatne Spojrzenie nie przyszło tu razem z nimi.
+**Moses:** Nie trzeba innych powodów. Wystarczy spojrzeć na ich miny.
+**Ezra:** Coo?! Jak to, czemu przyszliście sami?!
+Ezra krzyknęła z miną, jakby w jednej chwili zobaczyła nieproszonych gości.
+**Ishmael:** My też… nie przyszliśmy sami, bo nam się tak zachciało…
+**Gregor:** Naszego jegomościa przewodnika ktoś zatrzymał… Ryōshū mówi, że to ktoś, kogo nazywają Ojcem Kciuka z Domu Pająków…
+**Moses:** Pewnie, tak jak ci, którzy napadli na ośrodek… dysponuje sporą siłą.
+**Outis:** …Jej umiejętności są zbyt wybitne, by je lekceważyć.
+**Moses:** Jak wypada w porównaniu z Euryalosem z oddziału Argos?
+**Outis:** Hm… Różnica nie byłaby duża…
+**Outis:** Chwila. Ty… Skoro znasz ten oddział i to imię…
+Moses najwyraźniej nie zamierzała odpowiadać Outis. Zamknęła oczy i na krótko pogrążyła się w myślach,
+a potem, jakby poukładała sobie wszystko w głowie, wróciła do tematu.
+**Moses:** …Charon. Wzięto ją jako zakładniczkę?
+**Sinclair:** Słucham? Skąd pani…
+**Moses:** Mówiliście o napastniku w liczbie pojedynczej. Może to skrót myślowy, ale nawet jeśli, napastników było niewielu.
+**Moses:** A poza tym… choć nie przywieźliście kierowczyni, nie mówiliście ani nie okazywaliście wiary, że Szkarłatne Spojrzenie pokona napastnika i zaraz tu dotrze.
 **Outis:** …
-**Ezra:** Give it to our Team Leader! Just one look is enough for her to figure it all out.
-**Ezra:** Anyhoo, did you happen to encounter anyone on your way here?
-**Ishmael:** Just some peccatula and manikins... Wait a minute. Why don't *we* get to ask the questions?
-Ishmael barely managed to wrest control of the conversation amid the barrage of questions.
-**Ishmael:** You're both from LCD. What are you doing here in the HQ where the LCE is?
-**Ezra:** Well, about that...
-**Ezra:** The LCE was supposed to make an important progress report today.
-**Ezra:** Apparently, it's a *reeeally* important presentation too! We've been receiving bazillions of reminders about how it's a mandatory attendance event and everything... Right, Team Leader? Feels like everyone's overlooking just how *reeeally* busy our department is!
-**Hohenheim:** Sorry to borrow your wording, but it *is* indeed a *reeeally* important presentation.
-**Ezra:** Yeah, for you maybe. But my department is also *reeeally reeeally*...
-**Dante:** Hang on... I don't think that's the crux of the matter right now...
-**Moses:** The presentation did not happen. As such, we are unable to assess its importance at the moment.
-**Moses:** Whatever is the case, the event was what required us LCD members to be present here at the LCE Department.
-**Moses:** And there's one more thing... Allow me to introduce the newest addition to the LCD.
-**Ezra:** Yeah, our team has grown in size! Take that!
-**Moses:** I was told you'd met before.
-A familiar silhouette stepped forward from the opposite side—someone we did not expect to encounter here of all places.
-**Aeng-du:** I regret that we must always meet in the midst of plights such as this. I trust you have been well?
-**Hong Lu:** Miss Aeng-du! It's been too long.
-**Hong Lu:** Is Mister Bamboo-hatted Kim... still in recovery?
-**Aeng-du:** Mm. My mentor's flesh... has long since healed, but it will take some time until his mind regains its former tranquility. However long the wait, endure it I must.
-**Aeng-du:** I have faith that he will recover in due time. Until then, in silence shall I atone for the transgression I have committed...
-... Aeng-du appeared to be referring to how she ran Bamboo-hatted Kim through with her sword under the Monolith's Distorting influence.
-**Sinclair:** Still, I'm glad you seem to be adjusting well to life at LCD.
-Sinclair caught the shadow flickering across Aeng-du's face and swiftly stepped up to lighten the mood.
-**Aeng-du:** I would say I was taken in, but I am deeply grateful regardless. My mentor and I have nowhere left to call home...
-**Aeng-du:** But someday... we will...
-**Aeng-du:** ... return to S Corp. together.
-**Ishmael:** Looks like she's trying her best to fit in too.
-**Gregor:** It's always hard to get settled in no matter where you start from.
-**Moses:** Now that we've all grown acquainted with one another...
-**Moses:** Let us move on to the issue at hand.
+**Ezra:** Szefowa jednym rzutem oka prawie wszystko rozgryza.
+**Ezra:** A po drodze nikogo nie spotkaliście?
+**Ishmael:** Na szczęście nikogo poza Peccatula i lalkami… Chwila, my też mamy parę pytań!
+W zalewie pytań Ishmael z trudem przejęła inicjatywę.
+**Ishmael:** Przecież obie panie są z działu LCD. Co panie robią w siedzibie głównej, gdzie jest dział LCE?
+**Ezra:** A, bo widzisz…
+**Ezra:** Dziś dział LCE miał mieć ważną prezentację wyników.
+**Ezra:** Taka stra~sznie ważna prezentacja, że dziennie przychodziło po kilka komunikatów, że obecność obowiązkowa… Nie, szefowo? Chyba wszyscy zapomnieli, że nasz dział też jest stra~sznie zajęty.
+**Hohenheim:** Wybacz, że się czepiam, ale to była stra~sznie ważna prezentacja.
+**Ezra:** No, wiem, że wasze wyniki są ważne, ale nasz dział też jest stra~sznie, stra~sznie…
+**Dante:** Chwila… teraz nie chodzi o to, czy ta prezentacja była ważna, czy nie…
+**Moses:** Prezentacja w końcu się nie zaczęła, więc nie zdołamy ocenić jej wagi.
+**Moses:** Koniec końców właśnie z powodu tego wydarzenia członkowie mojego zespołu zebrali się tu, w dziale LCE.
+**Moses:** Jest jeszcze ktoś, kogo chcę przedstawić. Nowa członkini LCD.
+**Ezra:** Nasz dział też się rozrósł, ot co!
+**Moses:** Podobno już się znacie.
+Z przeciwnej strony podeszła znajoma postać, której nie spodziewałem się tu spotkać.
+**Aeng-du:** Wstyd mi, że spotykamy się zawsze w takim zamęcie. Dobrze się waszmościom wiodło?
+**Hong Lu:** Pani Aeng-du! Kopę lat.
+**Hong Lu:** A pan Kim w Kapeluszu… wciąż dochodzi do siebie?
+**Aeng-du:** Hm. Ciało Przywódcy… dawno się zagoiło, lecz umysł potrzebuje czasu, by się rozjaśnić. Nie pozostaje mi nic, jak czekać.
+**Aeng-du:** Rychło mu się polepszy. A do tego czasu w milczeniu odpokutuję winę, którą wtedy popełniłam…
+…Aeng-du zdawała się wspominać, jak pod wpływem przenoszącego się Zniekształcenia przebiła Kima w Kapeluszu.
+**Sinclair:** Hm, ale dobrze, że dołączyła pani do zespołu LCD i chyba dobrze się pani odnajduje.
+Sinclair zauważył, że jej twarz zaczyna ciemnieć, i szybko zmienił temat.
+**Aeng-du:** Zdani jesteśmy na łaskę. Wszak nie mamy już dokąd wrócić…
+**Aeng-du:** Ale kiedyś… z Przywódcą na pewno…
+**Aeng-du:** wrócimy do S Corp.
+**Ishmael:** Ona też walczy, żeby się wpasować.
+**Gregor:** Wszędzie na początku trudno się zaaklimatyzować.
+**Moses:** Skoro wszyscy tutaj z grubsza już się poznali…
+**Moses:** przejdźmy szybko dalej.
 
 ### Etap 9-12 · Dedukcja celu
 
@@ -865,225 +865,225 @@ Sinclair caught the shadow flickering across Aeng-du's face and swiftly stepped 
 
 #### Sektor nadawczy zespołu badawczego LCE
 
-**Moses:** The first order of business is intelligence sharing, and... deductive reasoning based on the available information.
-**Moses:** My team and I were attacked in the hallway connected to the conference hall.
-**Ezra:** That guy was... hah, I'll be straight with you guys. Super, super duper strong.
-**Ezra:** I would've stood my ground if only Hornet, that dumbass, were here...
-**Yi Sang:** By "Hornet," you are referring to...?
-**Ezra:** *The* junior of our team, but he's really, really strong. He's so strong that... uh...
-**Ezra:** Ah, I've got it. There was this time when I, uh... what was it again? Some kinda pastry, I think? Anyhoo, I got me some bread to snack on later, and in that split second my back was turned, Hornet, that asshole, swiped it right off of my plate!
-**Ezra:** I got so pissed off that I punched him right in his solar plexus to get him to cough it up, and, and... he just went "oof," and... swallowed my bread anyway! Like, does that make any sense to you guys?
-**Sinclair:** Uh... yeah, okay... I guess that makes him strong...
-Although Ezra's anecdote wasn't very illuminating, none of us bothered to ask for further clarification, as it seemed that the only way to get an objective measure of the Hornet's strength was to let her punch us in the solar plexus as well.
-**Ishmael:** So... what's this "Hornet" up to now?
-Ishmael peeked around as though she was expecting him to pop out from a hiding spot in the Broadcast Sector.
-**Ezra:** Oh, you are going to lose your mind when you hear this! Listen up, what he's—
-**Moses:** ... Not yet, Ezra.
-**Ezra:** —up to is a s-secret. It's uh... classified stuff.
-Ezra trailed off awkwardly.
-**Moses:** I tend to analyze my enemies with observation and deduction.
-**Moses:** I try to identify their unique colors—the kinds of weapons they use, their methodologies, whether they enjoy the slaughter or avoid it, their attitudes toward battle... all of it.
-**Moses:** Once I have that, I can get an idea of when to begin my counterattack, or what kind of weaknesses of theirs I can exploit; and that's how I've usually opened my path forward.
-**Moses:** But he...
-Moses inhaled sharply as though she missed her smoking pipe, which was nowhere to be seen at this moment.
-**Moses:** ... was chaotic. I could not identify a single pattern in his behavior.
-**Ryōshū:** He is an empty shell.
-**Ryōshū:** His act of killing lacks any emotional touch.
-**Ryōshū:** And that... is why you couldn't get a read on him.
-**Moses:** ... On the other hand, you... You appear so clearly to me.
-**Moses:** You seem so anxious to cut something down, is that correct?
-**Moses:** You are broken, shattered; but every shard is keen and transparent... like a hail of small blades.
-**Moses:** A glass-like sword of many edges, so fragile with its futile wish to sever away what cannot be severed.
-**Moses:** What is it that you grasp so tightly in that scarred hand of yours?
-**Ryōshū:** ... Little shit. What are you peeking into?
-**Ezra:** Hey, don't talk to our Team Leader like—
-Just as Ezra was about to give her a stern warning, Hohenheim stepped in and changed the subject.
-**Hohenheim:** To add to that, Marton here and I were in front of the laboratory when it occurred.
-**Hohenheim:** At first, it began with the sound of rushing wind. Something large and heavy, cleaving through the air—the kind of sound one should never come to expect from a department like ours, so full of delicate machinery and containment units.
-**Marton:** It happened right before my eyes. Something snapped the employee who was walking only a step ahead of me... in half.
-**Marton:** And the first thing that came to my mind was this—did an Abnormality breach containment?
-**Marton:** But if such were the case, the alarm should've gone off.
-**Sinclair:** ... So far, this tracks with what Miss Alyssa told us.
-**Sinclair:** She said there wasn't any warning at all before the attack...
-**Marton:** Once I got a better look of what that was, I realized that it was neither Abnormality, Peccatulum, nor a Distortion... it was a massive scabbard.
-**Marton:** When I looked toward where the scabbard came from, there stood a man who presumably threw the weapon...
-**Marton:** ... reading a book like he was out on a stroll.
-**Moses:** And the book was...
-**Ryōshū:** Matthias... He must've been reading his Book of Vengeance.
-**Moses:** First the Thumb, and now the Middle...
-**Marton:** I stared at him, still processing what had just happened... when boss grabbed my arm and started running.
-**Marton:** I couldn't look back. I heard screaming—from dozens of people, but...
-**Hohenheim:** ... You seem to be fond of recounting unnecessary details.
-**Marton:** Only after arriving here, at the Broadcast Sector, did I remember that Alyssa was still out there.
-**Hohenheim:** When one's life is at risk, the brain instinctively reduces the processing of information to the bare minimum required for survival. It is only natural.
-**Marton:** But I was the last person who handled that research proposal, boss.
+**Moses:** Teraz potrzebna jest wymiana informacji. A na jej podstawie… dedukcja.
+**Moses:** Na mnie i mój zespół napadnięto w przejściu do sali prezentacyjnej.
+**Ezra:** Ten typ był… ha, powiem wprost: stra~sznie silny.
+**Ezra:** Gdyby ten gamoń Szerszeń nie zniknął, to może byśmy się z nim zmierzyli…
+**Yi Sang:** Szerszeń, powiadasz…?
+**Ezra:** To nasz najmłodszy, ale naprawdę jest silny. Jak silny? No… hm…
+**Ezra:** Kiedyś, wiecie, miałam… co to było? Chyba bułka. W każdym razie odłożyłam ją sobie na talerz, żeby zjeść, a ten gamoń Szerszeń… nie, czekajcie, odwróciłam się na chwilę, a on ją po prostu zżarł!
+**Ezra:** Tak mnie wkurzył, że od razu walnęłam go pięścią prosto w splot słoneczny. Żeby wypluł. A on, a on… tylko “ugh”. I spokojnie przełknął tę bułkę, wyobrażacie sobie? Kto normalny tyle wytrzymuje?
+**Sinclair:** Eee… nie bardzo wiem, ale chyba jest silny…
+Przykład Ezry niewiele nam powiedział, ale żeby go zrozumieć, trzeba by samemu oberwać, więc nikt nie zgłosił zastrzeżeń.
+**Ishmael:** To gdzie on… teraz jest?
+Ishmael rozejrzała się po sektorze nadawczym, jakby szukała kogoś, kto się tu ukrył.
+**Ezra:** No właśnie, właśnie! Padniecie z wra~żenia. Bo on…
+**Moses:** …Jeszcze nie, Ezra.
+**Ezra:** Bo on~ to t-tajemnica. Na razie… to informacja poufna.
+Ezra niezgrabnie zakończyła.
+**Moses:** Rozpoznaję wroga przez obserwację i dedukcję.
+**Moses:** Jakiej broni używa, jakie metody woli, czy zabijanie sprawia mu przyjemność, czy go unika, z jakim nastawieniem staje do walki. Wszystkie jego barwy.
+**Moses:** Jeśli się w to wgłębić, wiadomo, kiedy jest dobry moment na kontratak, i można odgadnąć słabe punkty. W ten sposób zwykle da się utorować drogę.
+**Moses:** Ale ten…
+Moses wzięła krótki oddech. Jakby z przyzwyczajenia szukała fajki, której teraz nie miała.
+**Moses:** Wszystko było chaotyczne. Nie dało się odczytać żadnego wzorca.
+**Ryōshū:** Ten typ to skorupa.
+**Ryōshū:** Kiedy zabija, nie ma w tym żadnych uczuć.
+**Ryōshū:** Więc… nie dało się z niego nic wyczytać.
+**Moses:** …Za to ty… jesteś aż nazbyt wyraźna.
+**Moses:** Aż tak chcesz coś przeciąć?
+**Moses:** Roztrzaskana w drobny mak, ale każdy odłamek jest ostry… i przejrzysty… jakbyś zmieniła się w mnóstwo ostrzy.
+**Moses:** Szklany miecz, który chce przeciąć, a nie może, i przez to wydaje się jeszcze żałośniejszy…
+**Moses:** Co tak mocno ściskasz w tej poznaczonej bliznami dłoni?
+**Ryōshū:** …Ty gnido. Co sobie bezczelnie oglądasz?
+**Ezra:** Jak ty się zwracasz do szefowej…
+Zanim Ezra zdążyła ją upomnieć, Hohenheim zmienił temat.
+**Hohenheim:** Dodam od siebie… że ja i obecny tu Marton byliśmy przed laboratorium.
+**Hohenheim:** Zaczęło się od świstu wiatru. Usłyszałem, jak coś ogromnego leci w powietrzu. Ten dźwięk nie powinien rozlegać się w dziale pełnym precyzyjnych maszyn i izolatek.
+**Marton:** To było tuż przede mną. Pracownika, który szedł krok przede mną, przecięło w pasie na pół…
+**Marton:** Przez chwilę pomyślałem: czyżby uciekła Anomalia?
+**Marton:** Ale gdyby naprawdę doszło do ucieczki z izolatki, powinien był zawyć alarm.
+**Sinclair:** …To samo mówiła pani Alyssa.
+**Sinclair:** Że atak przyszedł bez żadnych zapowiedzi…
+**Marton:** Kiedy przyjrzałem się dokładniej, to nie była ani Anomalia, ani Peccatulum, ani Zniekształcenie… tylko ogromna pochwa miecza.
+**Marton:** A tam, skąd przyleciała, stał ktoś, kto zapewne nią rzucił, i ze spokojną miną…
+**Marton:** czytał książkę.
+**Moses:** Ta książka…
+**Ryōshū:** Matthias… To pewnie jego Księga zemsty.
+**Moses:** Kciuk… a teraz Środkowy Palec…
+**Marton:** Przez kilka sekund gapiłem się bezmyślnie, aż szef mnie odciągnął.
+**Marton:** Nie obejrzałem się już. Słyszałem, jak krzyczą dziesiątki ludzi, ale…
+**Hohenheim:** …Opowiadasz dłużej, niż trzeba.
+**Marton:** Dopiero kiedy weszliśmy tu, do sektora nadawczego, przypomniałem sobie o Alyssie.
+**Hohenheim:** Gdy życie jest zagrożone, mózg przekazuje tylko tyle informacji, ile trzeba, by przeżyć. To naturalny objaw.
+**Marton:** Ale to ja jako ostatni zajmowałem się tym planem badań, szefie.
 **Hohenheim:** …
-**Marton:** Alyssa should've been at the conference hall, too. With us.
-**Rodion:** Hey, listen. If you wanna look back and nitpick at literally every little thing you did in the past, we're gonna be here forever.
-**Rodion:** I know it might sound like a bit of an empty platitude, but... focus on what we can do right now, what we're going to do going forward, okay? You'll have time for regrets later.
-**Marton:** ... I suppose so.
-**Marton:** You did save my boss once, so... I guess it's only right that I should have more faith in you people than anyone else.
-**Hohenheim:** I would like to clarify that the "saving" was but a part of the experiment, but given the urgency, I will forgo a more detailed explanation.
-**Moses:** Looks like we're all caught up, then? Good. Now, let's share what we know.
-Moses began laying out the situation with the expertise befitting a leader of the LCD.
-**Moses:** Today, intruders attacked the LCE department situated in the basement of the HQ.
-**Moses:** We lost control of the entire LCE facility, and save for our current location, every sector has been neutralized by a single or a pair of intruders.
-**Moses:** Any survivor who's conscious enough to communicate properly is already here.
-**Moses:** After the attack, every containment unit was also forcibly unlocked, adding even more fuel to the fire.
-**Aeng-du:** We are beset by foes on every side; a search for a foothold is a difficult one indeed.
-**Ezra:** Darn, if only these surveillance cameras weren't busted... I'd love to be able to keep track of their whereabouts.
-**Hohenheim:** As I have repeated many times today, we are attempting to bring it back to operational status. You speak of restoring a sabotaged power grid like it's a task as simple as wiping one's glasses.
-**Moses:** More than anything, we need these two pieces of information at the present.
-**Moses:** One: Who are the attackers? Two: What objective brought them to the LCE?
-**Moses:** The man we encountered seemed to have a one-track mind, squarely set on killing as ordered.
-**Moses:** But there are far too many threads that point toward a motivation more complex than "infiltrate the facility and slaughter its employees with abandon."
-Moses's deduction aligned with Outis's—if the assailants' goal was truly nothing more than slaughter, their first order of action should've been to unlock the containment units.
-**Moses:** The intruders are... hm, yes. I have enough evidence to at least get a general idea of whom they might be.
-**Hohenheim:** Do elaborate.
-**Moses:** There's the "Thumb Nursefather" who's stalling the Red Gaze. Then, there's the member of the Middle who attacked the researchers. And we've seen evidence of the Ring's involvement too, given the presence of corpse manikins.
-**Moses:** At least two or more Fingers are involved in this attack.
-**Aeng-du:** The Thumb...! The vile cur the Kurokumo Clan serves are here...?
-**Aeng-du:** Hm, yet this is quite odd. Lady Moses, are the Fingers not hostile against one another?
-**Aeng-du:** Those ilk have no business coming within even a sleeve's breadth of each other, save when compelled to attend assemblies such as the Finger Bow-bell, where they oft quarrel to no end.
-**Moses:** Correct. But consider this from the opposite perspective—there must be something of enough importance for the officers of each Finger to put aside their differences and work hand-in-hand.
+**Marton:** Alyssa też powinna była być w sali prezentacyjnej. Razem z nami.
+**Rodion:** Słuchaj, jak będziesz tak rozliczać każdą rzecz po kolei, to naprawdę nic ci nie zostanie, wiesz?
+**Rodion:** Wiem, że to oklepane pocieszenie… ale nie jest za późno, żeby najpierw pomyśleć, co możesz zrobić dalej.
+**Marton:** …Ma pani rację.
+**Marton:** Uratowali państwo już raz mojego szefa… Kto jak kto, ale ja nie powinienem państwu nie ufać.
+**Hohenheim:** Chciałbym zaprotestować, że i to było częścią eksperymentu, ale brak czasu, więc pominę.
+**Moses:** Skoro każdy już opowiedział, jak u niego wyglądała sytuacja, zbierzmy to, co do tej pory ustalono.
+Jak na przywódczynię LCD przystało, pani Moses szybko zaczęła porządkować sytuację.
+**Moses:** Dziś Dział LCE w podziemiach siedziby głównej. Atak intruzów.
+**Moses:** Całe LCE wymknęło się spod kontroli, a wszystkie sektory poza tym zostały unieszkodliwione przez jednego lub dwóch napastników.
+**Moses:** Wszyscy, którzy przeżyli w stanie pozwalającym na normalną rozmowę, są zebrani tutaj.
+**Moses:** Potem siłą otwarto jeszcze izolatki, więc na zewnątrz panuje jeszcze większy chaos.
+**Aeng-du:** Zewsząd osaczeni. Gdziekolwiek pójść, niełatwo znaleźć grunt pod nogami…
+**Ezra:** Ech, gdybym tylko widziała obraz ze wszystkich kamer, to przynajmniej wiedziałabym, gdzie teraz są te typy.
+**Hohenheim:** Powtarzam to nie pierwszy raz: próbuję je naprawić. Mówisz o przywróceniu celowo odciętego zasilania, jakby to było przetarcie szkieł w okularach.
+**Moses:** Najbardziej potrzebujemy teraz dwóch informacji.
+**Moses:** Kim są intruzi. I po co wtargnęli do LCE.
+**Moses:** Ten, z którym się zetknęliśmy… myślał tylko o tym, żeby zabijać ludzi, tak jak mu kazano.
+**Moses:** Ale zbyt wiele budzi wątpliwości, by uznać, że celem był po prostu atak i mordowanie.
+Dedukcja Moses była zbieżna z tym, co mówiła wcześniej Outis. Gdyby naprawdę chodziło im tylko o rzeź, najpierw otworzyliby izolatki.
+**Moses:** Tożsamość intruzów… hm, tak. Zebrało się dość poszlak, by choć z grubsza ją ustalić.
+**Hohenheim:** Wyjaśnij.
+**Moses:** Ten, którego nazywają Ojcem Kciuka i który podobno zatrzymał Szkarłatne Spojrzenie, potem Środkowy Palec, który napadł na badaczy… a sądząc po lalkach z trupów, ta robota to zapewne Serdeczny Palec.
+**Moses:** Można więc uznać, że mamy tu do czynienia z co najmniej dwoma Palcami naraz.
+**Aeng-du:** Kciuk…! Ci, przed którymi płaszczą się psy z Kurokumo, też tu są…
+**Aeng-du:** Hm, wszak to dziwne, pani Moses. Czyż te tak zwane Palce nie żyją ze sobą na noże?
+**Aeng-du:** Chyba że na Splataniu Palców biją się i szarpią… Żeby zaś działały we wspólnym celu…
+**Moses:** Właśnie. A zatem, rozumując odwrotnie, oficerowie poszczególnych Palców musieli zebrać się w wyjątkowy sposób dla jakiegoś bardzo ważnego celu.
 **Ryōshū:** …
-**Ryōshū:** Spiders. Or... the Nursefathers of the House of Spiders.
-**Ryōshū:** That's what they're called.
-**Ryōshū:** And we've just snared ourselves into the web they spun.
-**Moses:** The Fingers... rarely ever cross the line they've drawn between each other. This strange entanglement certainly is a deviation.
-**Moses:** "Nursefathers," was it? Seems like a terribly meaningful title to me.
-**Moses:** Then it can be presumed that the House of Spiders is a place to... *raise* something, or someone. To have such high-ranking officers of each Finger gather at one place to *nurture* someone...
-**Moses:** One might think that it hardly makes any sense, and indeed, it doesn't—but what if their purpose itself is just as outrageous? That would, paradoxically, explain how they've come to gather.
-**Moses:** Ryōshū, is it? You seem to be inextricably tied to that place.
-**Ryōshū:** I.K.W.Y.W.
-**Sinclair:** Ah, she just said "I know what you wan—"
-**Moses:** Mm, no need. I can understand her abbreviations.
-**Ryōshū:** But I can't tell you what I know. Because—
-**Moses:** Because it's all broken. The place, the memories attached to it... I can see how they've shattered.
+**Ryōshū:** Pająki. Albo Ojcowie Domu Pająków.
+**Ryōshū:** Tak się ich nazywa.
+**Ryōshū:** A my już wpadliśmy w pajęczynę, którą rozsnuli.
+**Moses:** Palce… wytyczają granice, żeby nie wchodzić sobie na terytorium. Takie splątanie jak teraz zdarza się rzadko.
+**Moses:** Ojcowie, powiadasz. Taki tytuł nie wziął się znikąd.
+**Moses:** Dom Pająków coś wychowuje… I to oficerowie poszczególnych Palców schodzą się razem, żeby się tym zajmować.
+**Moses:** Brzmi to niedorzecznie, ale… im bardziej niezwykły cel, tym, paradoksalnie, bardziej uzasadnia, że się zebrali.
+**Moses:** Ryōshū… tak? Wygląda na to, że jesteś z tym miejscem powiązana.
+**Ryōshū:** W. C. C.
+**Sinclair:** Ach, to znaczy: wiem, czego…
+**Moses:** Hm, nie trzeba. Rozumiem skróty.
+**Ryōshū:** Ale nawet ja nie umiem wyrzucić z siebie tego, co wiem. Bo…
+**Moses:** Informacje i wspomnienia… wszystko jest rozbite. Tak jak to widzę.
 **Ryōshū:** …
-**Moses:** You don't have to recall everything. All I need to know is what that "outrageous purpose" is. What is it?
-**Ryōshū:** Me.
-**Ryōshū:** To forge me into a blade that cuts through all.
-**Ryōshū:** But I left that place behind.
-**Dante:** Ryōshū, can you tell us anything more?
-**Ryōshū:** ... Shame, but that's all I have, Clock.
-**Ryōshū:** I don't remember much more than that. Even if I did, it's not an easy thing to speak of.
-Ryōshū let out a protracted sigh just as Moses did earlier, the long exhalation of someone who clearly craved a puff of smoke. It betrayed the aloofness she projected.
-Come to think of it, Ryōshū hasn't been smoking at all since we got here. Or... maybe since the truck.
-**Ryōshū:** ... Clock, like she said, and... like what you've seen, my mind is a mess.
-**Ryōshū:** I have questions of my own, but the answers elude me.
-**Ryōshū:** But maybe the pieces can be put together using your hints, like the one you gave me earlier.
-**Ryōshū:** So we have to solve this together, this puzzle... or this game of escape room.
-Ryōshū muttered placidly.
+**Moses:** Nie musisz pamiętać wszystkiego. Najbardziej ciekawi mnie ten niezwykły cel. Możesz powiedzieć, co to jest?
+**Ryōshū:** Ja.
+**Ryōshū:** Wykuć ze mnie ostrze, które tnie wszystko.
+**Ryōshū:** A ja się stamtąd wydostałam.
+**Dante:** Ryōshū. Możesz powiedzieć coś więcej?
+**Ryōshū:** …Szkoda, ale na tym koniec. Zegarze.
+**Ryōshū:** Trudno o tym mówić. Nawet gdybym mogła, nie byłoby łatwo.
+Ryōshū nadal była obojętna, ale przez chwilę oddychała głęboko, jak ktoś, kto - tak jak Moses - tęskni za dymem.
+Teraz sobie uświadomiłem, że odkąd tu dotarliśmy, Ryōshū nie paliła. Może już od ciężarówki.
+**Ryōshū:** …Zegarze, jak mówiła tamta… i jak sam widziałeś, w mojej głowie panuje chaos.
+**Ryōshū:** Sama też chciałabym coś wiedzieć, ale nie mogę się tego dowiedzieć.
+**Ryōshū:** Ale pomyślałam, że z twoimi wskazówkami, jak przedtem, coś może się złożyć w całość.
+**Ryōshū:** Więc musimy rozwiązać to razem. Tę łamigłówkę… albo pokój zagadek.
+Ryōshū powiedziała to obojętnym tonem.
 **Moses:** …
-**Moses:** If it is you the House of Spiders wants, then I must ask you to entertain this question: why did they bother attacking the HQ?
-**Ryōshū:** Oh?
-As Moses began her explanation, Ryōshū looked in her direction with mild amusement.
-**Moses:** When you said you "left" the House of Spiders, I presume you meant you "escaped" it.
-**Moses:** Members of different Fingers are hardly the kind of people to fraternize even on a good day, but this alliance of sorts they call the House of Spiders has persisted even after your departure. At a glance, it may only appear that they were simply waiting for your return.
-**Moses:** But given their... behaviors today, they don't strike me as a particularly patient group as a whole.
-**Moses:** In other words, I find it suspicious that they decided to act *now*. If they were desperate, they would've made the move long ago.
-**Moses:** This leads me to believe that... they were waiting for the right time.
-**Moses:** Whichever is their motive, Ryōshū—whether it is getting you back, or doing something else—the fact remains that they have chosen this particular moment to act.
-**Hong Lu:** The Nursefather of the House of Spiders we encountered, she... made way for us so that Ryōshū could come to the HQ Research Facility.
-**Hong Lu:** She harbored such intense and complicated feelings for Ryōshū, but...
-**Hong Lu:** ... I don't think I got any sense that she was trying to kill or take Ryōshū with her.
-**Ryōshū:** But she said that the Nursefathers were waiting for me here.
-**Ryōshū:** Clearly, they're here to see me, Weirdo Detective.
-**Ezra:** Alright you— Hey, what the hell's your problem?
-**Hohenheim:** Be calm, please. It is best that we do not interrupt their conversation.
-**Aeng-du:** In intense dialogue shall they find and draw out the answer... let us not dare stem this course.
-**Moses:** It is a fair assumption that the Nursefathers of the House of Spiders have attacked this place to provoke you. However...
-**Moses:** ... I can't seem to shake the thought that they must have a distinct objective.
-**Moses:** If they were indeed after Ryōshū and only Ryōshū, then... choosing this specific time and place hardly seems to serve that purpose.
-**Dante:** The intervals between each of the Sinners are different, but...
-**Dante:** ... once a Sinner's "turn" ends, another's begins. Every single time, without failure.
-**Dante:** This case has everything to do with Ryōshū. I believe, without a shred of doubt, that it's her turn.
+**Moses:** Gdyby Domowi Pająków chodziło o ciebie, nie mieliby powodu napadać na siedzibę główną.
+**Ryōshū:** Hoho.
+Kiedy Moses zaczęła coś wyjaśniać, Ryōshū spojrzała na nią z rozbawieniem.
+**Moses:** Skoro mówisz, że się wydostałaś z Domu Pająków, to pewnie znaczy, że uciekłaś.
+**Moses:** Biorąc pod uwagę stosunki między Palcami, nie są to ludzie, którzy zgodnie trzymaliby się razem, a jednak Ojcowie utrzymali Dom Pająków, choć cię stracili. Patrząc wycinkowo, mogli czekać na twój powrót.
+**Moses:** Ale po dzisiejszych poczynaniach nie wyglądają na takich, którzy mają anielską cierpliwość.
+**Moses:** Podejrzane jest właśnie to, że pokazali się dopiero teraz. Gdyby byli zdesperowani, ruszyliby już dawno.
+**Moses:** To… nasuwa myśl, że czekali na odpowiedni moment.
+**Moses:** Ryōshū. Czy chcą cię odzyskać, czy zrobić coś innego… właśnie teraz nadszedł ich czas, by ruszyć.
+**Hong Lu:** Ojciec z Domu Pająków, którego spotkaliśmy… zszedł z drogi, żeby Ryōshū mogła przyjść tutaj, do ośrodka badawczego siedziby głównej.
+**Hong Lu:** Uczucia, które okazywała Ryōshū, były złożone i wszystkie bardzo silne, ale…
+**Hong Lu:** a mimo to nie wyglądało, żeby chciała zabić Ryōshū albo ją zabrać.
+**Ryōshū:** Skoro powiedziała, że Ojcowie czekają tu na mnie.
+**Ryōshū:** To przyszli się ze mną zobaczyć, dziwaczna detektywko.
+**Ezra:** Ty, ciągle się tak… Ej! Co jest?
+**Hohenheim:** Spokojnie. Lepiej im nie przerywać.
+**Aeng-du:** Z pewnością w tym sporze wpadną na odpowiedź… Nie przerywajmy im toku myśli.
+**Moses:** Przypuszczenie, że Ojcowie Domu Pająków napadli, żeby cię sprowokować, jest zasadne, ale…
+**Moses:** nie mogę pozbyć się myśli, że ich doraźny cel jest inny.
+**Moses:** Gdyby chodziło im wyłącznie o Ryōshū, to tu i teraz nie jest odpowiednie miejsce ani czas, nieprawdaż?
+**Dante:** Każdemu trwa to inaczej…
+**Dante:** ale kiedy kończy się kolej jednego Grzesznika, zawsze zaczyna się kolej następnego.
+**Dante:** Ta sprawa jest splątana z Ryōshū. Nie ma wątpliwości… teraz jest jej kolej.
 **Moses:** Hm.
-Once the Sinners relayed my words, Moses fell into a brief contemplation and began to mutter a sequence of words.
-**Moses:** Limbus Company. The Mirror. The Glass Window. The former L Corp. Extracted E.G.O. Enkephalin. Psychoments. Abnormalities. Monolith. Sinner Ryōshū.
-**Moses:** I can't think of too many things in the LCE Research Facility that could be what the House of Spiders is after.
-**Moses:** By process of elimination, the only reasonable answer that can be deduced is as follows:
-**Moses:** They're here for the Golden Boughs.
-**Hohenheim:** ... So that's how it is.
+Kiedy Grzesznicy przekazali moje słowa, Moses jakby coś sobie uświadomiła, pogrążyła się w myślach i zaczęła po kolei wyliczać słowa.
+**Moses:** Limbus Company. Lustro. Szyba. Dawna L Corp. Wydobyte E.G.O. Enkefalina. Mistyka. Anomalie. Monolith. Grzesznica Ryōshū.
+**Moses:** Tu, w ośrodku badawczym LCE, nie ma zbyt wielu rzeczy, które mogłyby być ‘celem’ Domu Pająków.
+**Moses:** Po odrzuceniu wszystkich informacji, których nie da się teraz wykorzystać… z wszystkich możliwych celów od początku tylko jeden jest najbardziej zasadny.
+**Moses:** Złote Gałęzie.
+**Hohenheim:** …Więc jednak do takiego wniosku dochodzimy.
 **Dante:** …
-**Dante:** Moses is right. It's become very important for *us* to look into Ryōshū's past, to reach in and see what lies there, but...
-**Dante:** ... LCB's goal, its journeys, and its stories have always been bound to the same terminus. Obtaining the Golden Boughs.
-**Dante:** Hohenheim... where are the Golden Boughs in this facility located?
-**Faust:** The manager would like to know the location of the Golden Boughs.
-**Hohenheim:** It's at a laboratory in this facility.
-Hohenheim's gaze turned to me.
-Perhaps he was looking at the clock hands on my head.
-**Hohenheim:** ... Very well. I suppose there's no way around sharing the contents of our presentation.
-Hohenheim's answer sounded more like a prolonged sigh.
-**Hohenheim:** It was... a presentation regarding our progress in the Golden Bough experimentation.
+**Dante:** Moses ma rację. Rozwikłać przeszłość Ryōshū i dotrzeć do jej końca… to stało się dla nas ważne, ale…
+**Dante:** celem LCB, ostatnim przystankiem wszystkich podróży i opowieści, zawsze były Złote Gałęzie.
+**Dante:** Hohenheim… gdzie tutaj przechowuje się Złote Gałęzie?
+**Faust:** Kierownik pyta, gdzie są Złote Gałęzie.
+**Hohenheim:** W tutejszym laboratorium.
+Hohenheim spojrzał w moją stronę.
+Może patrzył na moją wskazówkę godzinową i minutową.
+**Hohenheim:** …Cóż. Wygląda na to, że nie da się nie powiedzieć, czego dotyczyła prezentacja.
+Hohenheim odpowiedział, jakby wzdychał.
+**Hohenheim:** Była to… prezentacja wyników eksperymentów ze Złotymi Gałęziami.
 **Faust:** …
-**Hohenheim:** And the limited group of individuals with the clearance to access the contents of that presentation... does not include members of the LCB.
-**Heathcliff:** ... Oi, aren't we the ones riskin' our necks out there to collect those boughs? How come we're not allowed to—
-**Hohenheim:** I am not the one who decides the scope of our security.
-**Faust:** Hohenheim, your concern is understandable.
-**Faust:** The company maintains tight control over any information regarding the Golden Boughs.
-**Faust:** There is no way to know, at this moment, what the consequences of leaking this information without the company's explicit consent might be. If the worse comes to worst, we may even be subject to... a memory wipe procedure.
-**Outis:** Unbelievable. We're stalled by some red tape at an exigent circumstance like this?
-**Hohenheim:** What do you expect from a company practically built on secrecy and suspicion?
-**Hohenheim:** Anyway, assuming the risks of divulging this information are understood and accepted by all parties present, let me get straight to the point. The Golden Boughs, we were... hm. We were experimenting with grafting the retrieved boughs onto one another.
-**Yi Sang:** Grafting the boughs...
-**Yi Sang:** Then, was the purpose to combine the boughs to form a singular tree?
+**Hohenheim:** A krąg osób, którym można było ją ujawnić… jest ograniczony. Wy, LCB, do niego nie należycie.
+**Heathcliff:** …To my się zarzynamy, żeby zdobyć te Złote Gałęzie, a akurat przed nami ukrywacie informacje? Co to ma…
+**Hohenheim:** To nie ja decyduję o zakresie tajności.
+**Faust:** Wiem, czego obawia się pan Hohenheim.
+**Faust:** Firma ściśle ogranicza ujawnianie informacji o Złotych Gałęziach.
+**Faust:** Gdyby te informacje wyciekły bez zgody firmy, nie wiadomo, jakie zostaną podjęte kroki. W najgorszym razie trzeba będzie się liczyć nawet… z procedurą wymazywania pamięci.
+**Outis:** W takiej sytuacji awaryjnej mamy się martwić takimi rzeczami…
+**Hohenheim:** Czego się spodziewać po tajemniczej i podejrzanej firmie?
+**Hohenheim:** Uznajmy zatem, że liczycie się z ryzykiem, i przejdę do rzeczy: prowadziliśmy na Złotych Gałęziach… hm. Eksperymenty polegające na szczepieniu jednych odzyskanych gałęzi na drugich.
+**Yi Sang:** Szczepienie gałęzi… Czyżby…
+**Yi Sang:** chodziło o to, by uczynić z nich jedno drzewo?
 **Hohenheim:** …
-**Hohenheim:** Nothing slips by a fellow researcher, I suppose.
-**Hohenheim:** Correct.
-**Hohenheim:** We are incubating the Golden Boughs under a very special environment... to create a sapling. We haven't yet managed to graft them together into a proper tree, no—but that horizon is in sight.
-**Hohenheim:** Today was the day that we were to share the successes of the experiment with certain major characters and teams within the company... until this happened.
-**Outis:** The Golden Boughs are at the laboratory, hm...
-**Ishmael:** Then, we have to get to the laboratory before they do and secure the Golden Boughs.
-**Rodion:** But... we can't just waltz out on our own when this whole place might be crawling with enemies, right? Is there any way we can get in touch with the HQ right now?
-**Outis:** Did HQ even receive your support request?
-**Hohenheim:** We did send a rescue signal to HQ an hour ago, but we have no way of knowing whether it was received. The attackers destroyed all of our outgoing transmitters earlier.
-**Outis:** As long as they received a signal, any signal, it shouldn't take long until they recognize that the LCE is under attack by an overwhelming force.
-**Outis:** Assuming that the LCA has sent us support units, do we have an estimate of how long it might take for them to arrive?
-**Faust:** ... Even if they have to navigate around inaccessible passages currently present in the facility...
-**Faust:** ... it should be no more than 10 minutes.
-**Outis:** 10 minutes? Then they should've been here already.
-**Faust:** They have either failed to receive the transmission, or the power outage has trapped the reinforcements in the elevators.
-**Gregor:** Hm, yeah... If it weren't for Miss Saude bringing us up to speed, we wouldn't have thought of using the Backdoor to come straight to this facility.
-**Hohenheim:** If such is the case, then we need only reboot the power divider in the Facility Management Room.
-**Ezra:** Heya, Mister Big Brain. If we wanna restore this department from a shutdown state, we gotta take out all the Distortions and Abnormalities sauntering about, right?
-**Hohenheim:** ... In order to perfectly restore the facility, yes. This place has been designed to be quarantined from every other Department if even a single Abnormality has escaped to its hallways.
-**Ezra:** Eh, no use sitting around putting our heads together then, right? Hey, if you guys are scared of some Abnormality or Distortion, leave it to us! We'll kick their butts.
-**Ishmael:** Nobody said they're scared. I'm just saying, we could benefit from practicing a bit of caution.
-**Hohenheim:** It would be wisest to prioritize restoring power to the facility. It seems that these attackers are making effective use of the dark.
-**Outis:** ... I see.
-**Outis:** Executive Manager. I am of the opinion that we must split our forces in order to facilitate our operation, given the urgency of the situation.
-**Outis:** The situation looks rather pressing for us to sit here and waste time debating what to tackle first.
-Once I nodded in agreement, Outis quickly took control of the situation.
-**Outis:** Listen up, men. We prepare for two things: reconnaissance and extraction.
-**Rodion:** Huhh...? Extraction? You mean escape?
-**Outis:** Assuming that the LCA's support will arrive, it would serve us best to move in tandem with them to improve our chances of launching a joint attack with numerical advantage over our enemies.
-**Outis:** Also, we have to stay mobile—we've held this position for too long. Our enemies will methodically kill and comb through the entire facility until they find what they're looking for. The more we remain stationary, the more likely we are to encounter them, and that will only elevate the risk of total obliteration.
-**Heathcliff:** Makes sense. Besides, the others here ain't like us. Once they get killed, it's over for them.
-**Outis:** Another thing—don't forget that we have to reach the Golden Boughs before our enemies do. Whichever we end up prioritizing, we won't get anything done by staying holed up in here.
-**Hohenheim:** Very well... Then, if we were all to leave this place at the same time, where should we prioritize? We have many pressing tasks, as you have explained. Golden Bough retrieval, facility power restoration...
-**Marton:** But the Facility Management Room to restore power to the facility, the laboratory, and the area with the damaged circuitry are all located far from each other...
-**Outis:** ... We divide and conquer.
-**Outis:** Securing the Golden Bough, restoring power, and suppressing Abnormalities to clear a path for the reinforcements... they're all equally important, and must be resolved concomitantly. And to do so, we must split up into squads based on our expertise.
-**Ezra:** Yeah, alrighty. We work better as a separate unit anyway.
-**Outis:** The LCB will be in charge of securing the Golden Bough, as our Executive Manager here has the ability to detect it whenever they are in proximity to one of them.
-**Ezra:** Ooh, kinda like a metal detector?
-**Outis:** How dare you compare the Executive Manager to a—hmph... I'll let that one slide, given the urgency.
-**Outis:** Anyway, we would like to leave Abnormality, Distortion, and Peccatula suppression to the LCD.
-**Ezra:** Gotcha~ That's totally our bread and butter!
-**Moses:** How many... difficult Abnormalities or Distortions did you have contained in this facility?
-**Hohenheim:** Combatants of your prowess should have no trouble suppressing most of them—save for 2, however, that might pose some trouble.
-**Hohenheim:** Take these microcommunicators with you; we use these to communicate between laboratories. While it has limited range, it should be useful enough for relaying the suppression tactic for each entity you come across.
-**Outis:** Perfect, we've secured a means of communication.
-**Outis:** As for restoring power to the facility, I would like to designate that task to the LCE personnel here. I presume you are best acquainted with the layout of this facility out of all of us?
-**Hohenheim:** A reasonable choice. The layout of this facility is more complicated than it might have first appeared to you.
-**Faust:** That is indeed one way to describe abysmal cable management.
-**Hohenheim:** ... Please, consider it but a representation of the entropic escalation phenomenon. Despite the way it looks, the setup is quite stable.
-Marton gave a handful of tiny radios to Outis, who distributed them to each of us.
-**Outis:** Very well. Don't forget to keep each other updated.
+**Hohenheim:** Przed badaczem nie da się niczego zbyć ogólnikami.
+**Hohenheim:** Zgadza się.
+**Hohenheim:** Hodujemy Złote Gałęzie w szczególnym środowisku… by uzyskać sadzonkę. Na razie nie udało się w pełni zespolić ich w jedno drzewo, ale… to już niedaleka przyszłość.
+**Hohenheim:** Wyniki tego eksperymentu mieliśmy przedstawić kluczowym osobom w firmie i kilku zespołom… a tu taki wypadek.
+**Outis:** Złote Gałęzie są w laboratorium…
+**Ishmael:** W takim razie najpilniejsze jest znaleźć je w laboratorium jako pierwsi i zabezpieczyć.
+**Rodion:** Ale… czy nie czai się tu za dużo wrogów, żeby się pochopnie ruszać? Nie da się jeszcze jakoś skontaktować z siedzibą główną?
+**Outis:** Czy prośba o wsparcie dotarła do siedziby głównej?
+**Hohenheim:** Godzinę temu… wysłaliśmy sygnał ratunkowy, ale nie wiem, czy na pewno dotarł. Wszystkie nadajniki zniszczyli.
+**Outis:** Jeśli sygnał dotarł, szybko zrozumieją, że w LCE doszło do sytuacji wykraczającej poza wszelkie normy.
+**Outis:** Zakładając, że LCA wysłało wsparcie, da się oszacować, ile czasu zajmie im dotarcie tutaj?
+**Faust:** …Nawet licząc czas na ominięcie wszystkich zamkniętych przejść rozsianych po ośrodku…
+**Faust:** nie więcej niż dziesięć minut.
+**Outis:** Hmm? Dziesięć minut? To już dawno powinni tu być.
+**Faust:** Albo nie odebrali sygnału, albo winda stanęła w połowie i utknęli.
+**Gregor:** Fakt… my mogliśmy wejść Tylnymi Drzwiami, bo pani Saude nam wytłumaczyła.
+**Hohenheim:** Jeśli tak, wystarczy zrestartować rozdzielnię zasilania w sterowni.
+**Ezra:** Ej, panie Mądralo. Żeby wyprowadzić ten dział ze stanu wyłączenia, trzeba załatwić wszystkie Zniekształcenia i Anomalie, które się tu włóczą, tak?
+**Hohenheim:** …Żeby przywrócić wszystko w pełni, owszem. Ten ośrodek zbudowano tak, że jeśli na korytarz ucieknie choćby jedna Anomalia, wszystkie przejścia do innych działów zostają odcięte.
+**Ezra:** Co tu długo myśleć? Jak się boicie Anomalii albo Zniekształceń, to my się nimi zajmiemy.
+**Ishmael:** Nikt słowem nie powiedział, że się boi. Mówię tylko, że może warto działać ostrożniej.
+**Hohenheim:** Najrozsądniej będzie chyba zacząć od naprawy zasilania. Napastnicy w ciemności czują się jak ryby w wodzie.
+**Outis:** …Na to wygląda.
+**Outis:** Dla skutecznego przeprowadzenia operacji lepiej podzielić siły, Kierowniku.
+**Outis:** Sytuacja nie wygląda na tyle dobrze, byśmy mogli tracić czas na spory o priorytety.
+Gdy skinąłem głową na znak zgody, Outis szybko przejęła dowodzenie.
+**Outis:** Od tej chwili przygotowujemy rozpoznanie i ewakuację.
+**Rodion:** Coo…? Mamy się wynosić?
+**Outis:** Zakładając, że wsparcie LCA dotrze, korzystniej będzie zgrać nasze działania z ich przybyciem. Rośnie wtedy szansa na atak z dwóch stron.
+**Outis:** Poza tym… sądząc po okolicznościach, za długo się tu ukrywamy. Wróg dalej przetrząsa ośrodek i zabija, kogo popadnie, dopóki nie osiągnie celu, a trzymanie się jednej pozycji tylko zwiększa szansę, że zginiemy.
+**Heathcliff:** To ma sens. No i… oni jak raz zginą, to koniec.
+**Outis:** Do tego musimy odzyskać Złote Gałęzie przed wrogiem. Cokolwiek chcemy zrobić, tu w środku tego nie załatwimy.
+**Hohenheim:** Dobrze… Zatem jeśli wyjdziemy wszyscy razem, dokąd udamy się najpierw? Jak sama mówisz, trzeba przygotować wiele rzeczy naraz, choćby odzyskanie Złotych Gałęzi czy przywrócenie zasilania.
+**Marton:** Sterownia, z której można przywrócić zasilanie, laboratorium i korytarz z uszkodzonymi obwodami leżą daleko od siebie, ale…
+**Outis:** …Dzielimy się.
+**Outis:** Ochrona Złotych Gałęzi. Przywrócenie zasilania ośrodka. Utorowanie drogi dla wsparcia przez obezwładnienie Anomalii. Żeby rozwiązać te poważne problemy naraz, do każdego najlepiej przydzielić odpowiedni zespół.
+**Ezra:** Jasne, ja jestem za. Nam i tak lepiej się działa osobno.
+**Outis:** Złotych Gałęzi poszuka nasz dział, LCB. Obecny tu Kierownik ma zdolność natychmiastowego wyczuwania Złotych Gałęzi w pobliżu.
+**Ezra:** O, coś jak wykrywacz metali?
+**Outis:** Co za tandetne porównanie… Hm… Czas nagli, więc tym razem puszczę to płazem.
+**Outis:** Obezwładnienie Anomalii, Zniekształceń i Peccatula chciałabym zaś powierzyć wam, działowi LCD.
+**Ezra:** Dobra~ To nasza specjalność!
+**Moses:** Ile z Anomalii i Zniekształceń trzymanych tu w izolacji jest kłopotliwych?
+**Hohenheim:** Przy waszych umiejętnościach większość obezwładnicie bez trudu. Ale dwie z nich są bardzo kłopotliwe.
+**Hohenheim:** Dam wam mikrokrótkofalówki, których używaliśmy do łączności między laboratoriami. Przy dużej odległości sygnał nie dociera, ale do wyjaśnienia wam, jak je obezwładnić, wystarczą.
+**Outis:** Dobrze, będziemy mieć łączność.
+**Outis:** Na koniec przywrócenie zasilania powierzmy działowi LCE. Ze wszystkich tu obecnych najlepiej zna wewnętrzną budowę ośrodka.
+**Hohenheim:** Rozsądnie. Ten dział zaprojektowano w sposób bardziej zawiły, niż mogliście zauważyć.
+**Faust:** W ten sposób określa się też chaos, w którym kabli nikt porządnie nie poukładał.
+**Hohenheim:** …Wolałbym, żebyś uznała to za odwzorowanie procesu wzrostu entropii. Mimo pozorów to stan stabilny.
+Outis wzięła od Martona małe krótkofalówki i rozdała je wszystkim.
+**Outis:** Dobrze. Za ich pomocą będziemy się na bieżąco informować.
 **Moses:** …
-**Moses:** The acrid stench of smoke I'd much rather leave buried in the past... keeps coming back.
+**Moses:** Ten zapach dymu, który chciałam zapomnieć, wciąż powoli wraca.
 
 ### Etap 9-13 · Pobojowisko asurów
 
@@ -1091,125 +1091,125 @@ Marton gave a handful of tiny radios to Outis, who distributed them to each of u
 
 #### Korytarz zespołu badawczego LCE
 
-**Hohenheim:** Don't forget. The Golden Boughs are kept within a preservation container. Take extra care when you handle it...
-**Gregor:** Okay, okay. We've been working our butts off to retrieve those shiny twigs, too. We know enough about their worth not to throw them around willy-nilly.
-Gregor's comment did nothing to deter Hohenheim, who kept voicing his warning again and again.
-**Ezra:** Alright... Lab's that way... and the Facility Management Room is...
-Ezra was tracing the available routes to guide the LCD team members who arrived with Moses...
-... while others crept down the corridor, alert for any dangers lurking in the shadows.
-**Rodion:** W-what was that?
-**Ezra:** There's a wall dropping down... Huh...? Hey! Watch out, you guys!
-The corridor was thrown into complete chaos.
-**Ishmael:** Sinclair! This way!
-**Sinclair:** Huh...? I can't... It's too far...!
-**Dante:** Is everyone alright?
-**Meursault:** It would seem that a quarantine system designed for Abnormality containment breaches has just been activated.
-Meursault, who had been standing close by, replied in a monotonous voice.
-And just as he said, when I looked around...
-**Gregor:** That was close... That wall nearly flattened us into pancakes.
-**Yi Sang:** We were but a breadth away from disaster.
-**Ryōshū:** ... Shabby thing.
-**Dante:** Uh...
-**Ryōshū:** What a W.O.T.
-Just when I didn't think it could get any worse, it did.
-**Sinclair:** Waste... Of... Time... Where's Ryōshū, by the way?!
-**Don Quixote:** Manager Esquire!! Where art thou?!
-Sinclair and Don Quixote were desperately calling out from the other side of the wall...
-**Hong Lu:** Hey, I think this is the first time we've ever been so completely separated from Dante.
-**Rodion:** Ugh. Then we can't even afford to get hurt.
-**Ishmael:** I don't see any Abnormalities around...
-**Marton:** Now they've taken over the security wall controls, too... They've effectively forced us to split up.
-**Outis:** ... Not to worry, Executive Manager. This is only a minor setback. Allow me to assume command of this unit for the time being.
-**Ishmael:** Hello? *That's* the first thing you're worried about? Shouldn't you be more concerned about Dante...?
-**Hohenheim:** ... This has grown to be quite the predicament.
-Hohenheim let out a heavy sigh.
-**Ezra:** Are you alright, Team Leader?
-**Moses:** I am. At least we have no injured among us.
-After all that planning, we ended up getting separated into completely random teams.
-**Moses:** ... Let's first check who we have on each side.
-**Dante:** Okay... It's me, Meursault, Gregor, and Yi Sang here. Also Ryōshū.
-**Ezra:** We've got... the Detective, Miss Aeng-du, and me over here. And, uh...
-**Hong Lu:** ... Ishmael, Rodya, and me. Outis, too.
-**Hohenheim:** As for us... Marton, the Assistant, LCE team members... and the rest.
-**Don Quixote:** "The rest?" Of whom speakest thou?
-**Faust:** It is a phrase used by individuals who find it especially difficult to acknowledge their betters.
-**Sinclair:** ... Me, Don Quixote, and Faust.
-There was no chance we could get the security wall out of our way even with our combined effort.
-**Marton:** Hmm... the master keycard doesn't work, either. It should be able to override the lockdown, but...
-Even the LCE wasn't having any luck on their side...
-**Outis:** There has been a minor deviation... But it can't be helped. Advance according to plan.
-**Outis:** This unit, the LCD included, will neutralize any hostiles within the facility—one threat at a time.
-**Marton:** We'll assist you with finding the trail as soon as we're done repairing the security cameras.
-**Outis:** Acknowledged. The LCE and Hohenheim's team will secure the Facility Management Room and prioritize restoring power...
-**Outis:** As for the Executive Manager's team, proceed to the laboratory for Golden Bough retrieval.
-**Rodion:** Ugh... Figures I'd end up in the team doing the fighting... What a pain... *sigh*
-**Ezra:** Alrighty, off we go~!
-**Outis:** I will take the lead. The rest of you, follow me.
-And with that, Outis and the LCD team's footsteps faded into the distance on the opposite side...
-**Hohenheim:** We should get moving, too. Although I think just Marton and my Assistant here will be enough to restore power to the Facility Management Room.
-**Faust:** There seems to be a lack of proper structure in the generation and distribution of electricity here. It is regrettable that the facility lacks a backup mechanism to handle unforeseen emergencies of this sort.
-**Hohenheim:** With the breadth of my responsibilities, it is only natural that I would have been too busy to be responsible for the facility's design... However, when viewed independently, the structure of the laboratory itself is—
-**Heathcliff:** *sigh*
-**Don Quixote:** Fret thyself not over so trifling a matter, young Heathcliff!
-**Sinclair:** She's right. With the three of us together, we'll be able to overcome whatever obstacle that gets in our way... Probably...
-The voices of Hohenheim and the other Sinners also slipped further away into the background.
-**Dante:** Should we... get a move on too?
-**Gregor:** Let us know if you sense the Golden Bough, Manager Bud.
-**Dante:** Okay.
-**Gregor:** Heh, the two smokers of the group ended up in the same team... What are the odds?
+**Hohenheim:** Pamiętajcie, Złote Gałęzie są w pojemniku konserwującym, więc obchodźcie się z nimi ostrożnie…
+**Gregor:** Tak, tak. Tyle się namęczyliśmy, żeby zdobyć te Złote Gałęzie, to chyba nie będziemy ich poniewierać?
+Hohenheim kilka razy powtórzył nam swoje przestrogi.
+**Ezra:** To… laboratorium jest tam… a sterownia…
+Ezra i osoba o imieniu Moses wiedziały, dokąd mają zaprowadzić przybyłych z nimi ludzi z LCD…
+a niektórzy, rozglądając się czujnie, powoli szli już korytarzem, kiedy nagle…
+**Rodion:** C… co to?
+**Ezra:** Z góry zjeżdża ściana… Eee… Wy tam! Uważajcie!
+W okamgnieniu korytarz zamienił się w pobojowisko asurów.
+**Ishmael:** Panie Sinclairze, proszę tutaj!
+**Sinclair:** Eee… nie… to za daleko…!
+**Dante:** Wszyscy cali?
+**Meursault:** Wygląda na to, że uruchomił się system izolacji zainstalowany na wypadek ucieczki Anomalii.
+Odpowiedział Meursault, który akurat stał tuż obok.
+I… kiedy, tak jak powiedział, rozejrzałem się wokół…
+**Gregor:** O rany… Mało brakowało, a by nas ściana przygniotła.
+**Yi Sang:** Włos nas dzielił.
+**Ryōshū:** …Prymitywne.
+**Dante:** Eee…
+**Ryōshū:** Z. S. C., ot co.
+Sytuacja zrobiła się naprawdę poważna.
+**Sinclair:** Zbędna… strata czasu… Eee, ale gdzie jest pani Ryōshū?
+**Don Quixote:** Mości Kierowniku!!!! Gdzieżeś?!
+Zaczynając od głosów Sinclaira i Don Quixote, które rozpaczliwie wołały zza ściany…
+**Hong Lu:** Pierwszy raz zostaliśmy aż tak całkowicie odcięci od pana Dantego.
+**Rodion:** Fuj, to teraz nawet zranić się nie można, jak popadnie.
+**Ishmael:** W pobliżu chyba nie pojawiła się żadna Anomalia…
+**Marton:** Zdaje się, że przejęli też sterowanie ścianami bezpieczeństwa… Rozdzielili nas, jakby na pokaz.
+**Outis:** …Proszę się nie martwić, Kierowniku. To drobna przeszkoda. Dowodzenie tymi ludźmi proszę po prostu powierzyć mnie.
+**Ishmael:** Słucham? Od tego pani zaczyna? Najpierw trzeba się martwić o Dantego…
+**Hohenheim:** …Zrobiło się kłopotliwie.
+Rozległo się długie westchnienie Hohenheima.
+**Ezra:** Szefowo, wszystko w porządku?
+**Moses:** Tak. Na szczęście chyba nikt nie jest ranny.
+Rozdzieliło nas w zupełnie nieoczekiwany sposób.
+**Moses:** …Najpierw ustalmy, kto jest w której grupie.
+**Dante:** Na razie… tutaj jestem ja, Meursault, Gregor i Yi Sang. I Ryōshū.
+**Ezra:** Tutaj… jest pani detektyw, ja, pani Aeng-du… e, i jeszcze…
+**Hong Lu:** Hm… Jestem ja, Ishmael, Rodion i Outis.
+**Hohenheim:** Tutaj… jestem ja, Marton, Pomocnik, członkowie zespołu LCE… i inni.
+**Don Quixote:** Cóż to znaczy “i inni”?
+**Faust:** Tak mówią ci, którym trudno przyznać, że ktoś jest od nich zdolniejszy.
+**Sinclair:** …Jestem ja, pani Don Quixote i pani Faust.
+Raz opuszczonej ściany nie mogliśmy ruszyć własnymi siłami.
+**Marton:** Hm… Tak myślałem, nie działa. Karta główna powinna otworzyć ją awaryjnie…
+Oczywiście po stronie LCE też nie dało się jej otworzyć…
+**Outis:** Nastąpiła drobna zmiana… ale nic na to nie poradzimy. Działamy zgodnie z planem.
+**Outis:** Ta grupa, łącznie z LCD, będzie po kolei obezwładniać wszystko, co włóczy się po ośrodku.
+**Marton:** Gdy tylko przywrócimy monitoring, pomożemy wam w nawigacji.
+**Outis:** Hm. Jak ustalono, zespół LCE z Hohenheimem idzie do sterowni i skupia się na przywróceniu zasilania…
+**Outis:** a zespół Kierownika i pozostali idą do laboratorium zabezpieczyć Złote Gałęzie.
+**Rodion:** Ech… czemu mnie przypadło obezwładnianie… najcięższa robota… fuu.
+**Ezra:** To my ruszamy pierwsi~!
+**Outis:** Pójdę przodem. Za mną.
+Z tymi słowami Outis i dział LCD powoli odeszli w przeciwną stronę…
+**Hohenheim:** My też powoli ruszajmy. Właściwie do naprawy sterowni w zupełności wystarczyłoby, gdybym wziął samego Martona i Pomocnika.
+**Faust:** Najwyraźniej instalacja zasilania nie jest zbyt przemyślanie zbudowana. Nie mogę nie wyrazić ubolewania, że nie zaprojektowano urządzeń zapasowych na wypadek takiej utraty kontroli.
+**Hohenheim:** Nie miałem tyle wolnego czasu, by zajmować się jeszcze projektem budynku… Ale jeśli rozpatrywać samą konstrukcję laboratorium…
+**Heathcliff:** Haa…
+**Don Quixote:** Nie rób takiej żałosnej miny z tak błahego powodu, mości Heathcliffie.
+**Sinclair:** Właśnie, jeśli my troje się zjednoczymy, to cokolwiek… chyba…
+Potem głosy Hohenheima i pozostałych Grzeszników również ucichły.
+**Dante:** To my też… ruszamy?
+**Gregor:** Jak tylko poczujesz, że Złota Gałąź jest blisko, od razu mów, szefie.
+**Dante:** Dobra.
+**Gregor:** No proszę, akurat dwoje palaczy trafiło do jednej grupy.
 **Ryōshū:** …
-**Gregor:** I'll never know how the others manage to pull through these working conditions without taking a puff...
-**Meursault:** Mm.
-**Meursault:** There was a time when I partook. But I could not find any reason to maintain the habit.
-**Gregor:** Oh? There was? What did you smoke?
-**Meursault:** Most things that fall under the category of "cigarette."
-**Gregor:** Huh... After a whole year of watching you never walk out of line, I pegged you as one helluva straight-laced fella.
-**Meursault:** I partook in both categories of activities—those generally accepted as right, and those accepted as wrong.
-**Yi Sang:** During my time among the old League of Nine Littérateurs, I once had an opportunity to engage in a few "hits" of the substance at the behest of my fellows.
-**Yi Sang:** That was the one and only time. Everyone burst into laughter, though I found no enjoyment in smoking itself.
-**Gregor:** Hah... That's always the case for first-timers. Must've been pretty intense, huh?
-**Yi Sang:** What about you, Miss Ryōshū? When did you first start smoking cigarettes?
-Every pair of eyes searched Ryōshū's face,
-but she didn't bother telling us her story, nor did she reveal any signs of unease or anxiety.
-What we saw on her face was inexplicable exhilaration, thrill, and as strange as it may seem, a fury chilling to the marrows.
-**Ryōshū:** ... Beats me.
-**Ryōshū:** I've always been surrounded by cigarette smoke, ever since I was a brat.
-**Gregor:** ... *inhale* Wouldn't have guessed it any other way.
-**Gregor:** It's your turn this time, isn't it?
-**Ryōshū:** Yeah. So damn obvious that it makes me scoff.
+**Gregor:** Jak wszyscy dają radę w takich warunkach pracy bez dymka… fuu, nie pojmuję.
+**Meursault:** Hm.
+**Meursault:** Był czas, gdy paliłem. Po prostu nie znalazłem powodu, by kontynuować.
+**Gregor:** Ooo? Serio? A co paliłeś?
+**Meursault:** Większość tego, co można nazwać papierosem.
+**Gregor:** Hehe… A ja przez cały rok myślałem, że z ciebie taki porządniś?
+**Meursault:** Gdy było trzeba, robiłem rzeczy zwykle uznawane zarówno za właściwe, jak i niewłaściwe.
+**Yi Sang:** Ja w czasach Koła Dziewięciu, namówiony przez towarzyszy, zaciągnąłem się kilka razy.
+**Yi Sang:** Był to pierwszy i ostatni raz. Wszyscy wybuchnęliśmy śmiechem, lecz sam tytoń nie był przyjemny.
+**Gregor:** Hah… Na początku zawsze tak jest. Pewnie gryzło w gardło, co?
+**Yi Sang:** A panna Ryōshū… od kiedy upodobała sobie papierosy?
+Wszyscy zapytali, jakby badali wyraz twarzy Ryōshū.
+Ryōshū nie opowiada nam o sobie, ba, nie okazuje nawet śladu niepokoju czy troski.
+Było w niej dziwne uniesienie, żar i chłodny gniew.
+**Ryōshū:** …Kto wie.
+**Ryōshū:** Od dziecka nic innego nie widziałam.
+**Gregor:** …Sss. W sumie dziwniej by było, gdyby było inaczej.
+**Gregor:** Tym razem twoja kolej, co, Ryōshū?
+**Ryōshū:** Tak. Tak bezczelnie oczywiste, że aż śmiech bierze.
 **Yi Sang:** …
-**Yi Sang:** How do you feel, Miss Ryōshū?
-**Yi Sang:** To be faced with the past that stands before you?
-**Ryōshū:** Simple...
-**Ryōshū:** It's exciting.
-**Ryōshū:** *scoff* All that waiting finally paid off.
-**Gregor:** I noticed you haven't smoked one since... this whole thing began, Ryōshū.
-**Ryōshū:** Right.
-**Ryōshū:** Trying to get used to... staying off it.
-Meanwhile, back at the transporter truck...
+**Yi Sang:** Jak się czujesz, panno Ryōshū?
+**Yi Sang:** Gdy trzeba stanąć twarzą w twarz z przeszłością…
+**Ryōshū:** Oczywiście…
+**Ryōshū:** dobrze się bawię.
+**Ryōshū:** Fuu… Warto było czekać.
+**Gregor:** Teraz widzę, że od dłuższego czasu nie masz… w ustach papierosa, Ryōshū.
+**Ryōshū:** Tak.
+**Ryōshū:** Ćwiczę… zawczasu.
+Tymczasem w ciężarówce.
 
 #### Wnętrze ciężarówki transportowej LCCB
 
-**Valencina:** Red Gaze. Never thought *you* of all people would have one.
+**Valencina:** Szkarłatne Spojrzenie, myślałam, że akurat ty czegoś takiego nie masz.
 **Vergilius:** …
-**Valencina:** Funny, isn't it? The mighty and powerful Red Gaze loses this... this tiny little bundle of liability from his clutch, and he's suddenly too scared to even swing his sword right.
-**Valencina:** Not that I don't understand. To have an unwanted burden you can't even push aside or kill off shoved into your care... I know what it's like all too well.
-**Valencina:** Well... I suppose I did want the little thing back then... but I never expected her to be such a nuisance.
-**Valencina:** Lucio's been digging around... and looks like you don't have any connection whatsoever to this half-pint here... Could it be you've got a specific use for her?
-**Valencina:** It's plain that you need her for something... Explains why you're letting that dead weight tag along.
-**Valencina:** Perhaps she's like my Ticket... or Textbook over there? A pain in the ass you'd much rather kill off, but can't because you need it to make the future you long for come true.
-**Valencina:** Haha. We sure have a lot in common, don't we?
+**Valencina:** Śmieszne, nie? Zabrali mu jeden… marny tobołek i wielkie Szkarłatne Spojrzenie nie może porządnie machnąć mieczem. Ale widok.
+**Valencina:** Nie żebym nie rozumiała. Też kiedyś wbrew woli zwaliło mi się na głowę coś, czego nie mogłam ani wyrzucić, ani zabić.
+**Valencina:** Nie… chciałam tego, owszem… tylko nie wiedziałam, że to będzie taki ciężar.
+**Valencina:** Z tego, co wywęszył Lucio… nic cię z tym czymś nie łączy, jesteście sobie obcy… Masz jakiś powód, żeby tego potrzebować?
+**Valencina:** Skoro przez jakiś cel nie możesz z tym nic zrobić i taszczysz to ze sobą na siłę…
+**Valencina:** To jak mój Los… albo tamten Podręcznik? Tak działa na nerwy, że najchętniej byś zabił, ale musiałeś to przygarnąć dla przyszłości, której chcesz?
+**Valencina:** Ha, ha. Chyba sporo nas łączy. Co?
 **Lucio:** …
 **Vergilius:** …
-**Vergilius:** ... You.
-**Vergilius:** I know why you're provoking me with that pointless rambling.
-**Vergilius:** Your friends are out on a mission, and you're making sure I don't get in their way till you get the all-clear.
-**Vergilius:** However... just because my sword isn't cleaving across your throat...
-**Lucio:** Khh...!
-**Vergilius:** Doesn't mean I won't collect your little lackey's head.
-**Vergilius:** Keep that in mind.
-**Valencina:** ... This should be interesting. Do your worst.
-**Valencina:** I'm curious to see how long the Textbook I so painstakingly crafted for my Ticket... would last against a Color Fixer. Aren't you?
+**Vergilius:** …Ty.
+**Vergilius:** Wiem, po co tak bez przerwy mielesz ozorem i mnie prowokujesz.
+**Vergilius:** Chcesz mnie tu uwiązać, dopóki nie dostaniesz sygnału, że twoi ludzie wykonali zadanie w siedzibie głównej.
+**Vergilius:** Ale… to, że mój miecz nie dosięga twojej szyi…
+**Lucio:** Khh…
+**Vergilius:** nie znaczy, że szyja tego smarkacza, którego za sobą ciągasz, jest bezpieczna.
+**Vergilius:** Dobrze by było, żebyś o tym nie zapominała.
+**Valencina:** …Ciekawie się zapowiada. Proszę bardzo.
+**Valencina:** Sama jestem ciekawa, ile Podręcznik, który zrobiłam dla mojego Losu, wytrzyma przeciw Barwnemu Fikserowi. Co?
 
 ### Etap 9-14 · Różowe pożądanie
 
@@ -1217,31 +1217,31 @@ Meanwhile, back at the transporter truck...
 
 #### Korytarz zespołu badawczego LCE
 
-**Dante:** We keep running into these... manikins...
-**Dante:** Are they made by those "Nursefathers?"
-**Ryōshū:** Yes. To be more specific, it's just the Ring Nursefather.
-**Ryōshū:** Corporism—an art movement that utilizes the interaction between human bones and muscles, the contraction and the elongation thereof. ... With a splash of Cubist technique, it seems.
-**Gregor:** ... Nasty.
-**Yi Sang:** Observe closer—do you see them?
-**Yi Sang:** Writings, carved into their... bodies.
-These corpses were engraved with a wild scrawl of a message, carved with a blade.
-They began shuffling at us in that uncanny rhythm entirely devoid of any semblance of will.
-**Yi Sang:** "Dearest..."
-**???:** Dearest daughter of ours,
-**???:** please pay close attention to the way the line curves.
-**???:** From ribs, we can make blades keener than any sword; from femurs, we can make bludgeons sturdier than any mace.
-**???:** The thoracic cage has taken this prepossessing yet hardy shape of an arch to keep the heart and the lungs from harm.
-**???:** Preserve this natural beauty of the human corpus and do not infringe upon its primeval, precise value...
-**???:** That is the reverence with which the act of creation must be handled—just as musicians handle a priceless instrument.
-**???:** Touch it, if you will. Do your fingertips feel the contour of a blade along the grains of musculature, its tendons and sinews?
+**Dante:** Te lalki… od jakiegoś czasu ciągle je widzę…
+**Dante:** Zrobili je ci, których nazywasz Ojcami?
+**Ryōshū:** Tak. Dokładniej sam Ojciec Serdecznego Palca.
+**Ryōshū:** Korporyzm. Sztuka, która wykorzystuje kurczenie się i rozkurczanie ludzkich mięśni i kości. …Z odrobiną kubizmu, zdaje się.
+**Gregor:** …Paskudztwo.
+**Yi Sang:** Widzicie?
+**Yi Sang:** Na ich… ciałach… zdaje się, coś jest napisane.
+Na ciałach trupów wyryto litery, jakby ktoś bez ładu kreślił je nożem.
+Zbliżają się do nas ruchem, w którym nie ma ani krzty woli.
+**Yi Sang:** Najdroższa…
+**???:** Najdroższa córko nasza.
+**???:** Przypatrz się uważnie tej krzywiźnie.
+**???:** Żebro, dobrze obrobione, staje się ostrzem ostrzejszym niż cokolwiek, a kość udowa staje się pałką twardszą niż cokolwiek.
+**???:** Klatka piersiowa, by chronić serce i płuca, przybrała kształt tak solidnego i pięknego łuku.
+**???:** Zachowując piękną formę tego ciała, nie niszcząc pierwotnej, precyzyjnej wartości, którą ciało w sobie nosi…
+**???:** trzeba tworzyć tak, jak obchodzi się z cennym instrumentem.
+**???:** Dotknij. Czy wzdłuż włókien mięśni i ścięgien nie wyczuwasz ostrza?
 **Yoshihide:** …
-**Yoshihide:** The bones of the one most desperate for life... have become a blade best fit to reap it.
-**???:** Indeed it has, hasn't it? I knew from the fathoms of my heart that you could appreciate the true value of this piece, Yoshihide.
-**???:** The care put into this piece I have so painstakingly birthed into the world is greater than that of any other work of mine. The smallest fracture or imbalance could instantly render it useless.
-**???:** Once this piece is complete, dearest Yoshihide, I would like for you to wield it.
-**Yoshihide:** I will.
-**Ryōshū:** Never got to finish that precious piece he'd always ramble about... did he?
-Ryōshū muttered to herself.
+**Yoshihide:** Kości tego, kto najbardziej chciał żyć… stały się najlepszym ostrzem do zabijania.
+**???:** Prawda? Było wiadomo, że ty, Yoshihide, docenisz prawdziwą wartość tego dzieła.
+**???:** Tworzę to dziecię z większą troską niż cokolwiek innego. Wystarczy jedna nadkruszona albo niewyważona kość i wszystko na nic.
+**???:** Kiedy wreszcie będzie gotowe, proszę, Yoshihide, władaj nim ty.
+**Yoshihide:** Niech będzie.
+**Ryōshū:** To dzieło, o którym ciągle tyle trąbił… w końcu go nie skończył?
+Ryōshū mruczała do siebie.
 
 ### Etap 9-16 · Palce
 
@@ -1249,147 +1249,147 @@ Ryōshū muttered to herself.
 
 #### Korytarz zespołu badawczego LCE
 
-**Meursault:** The elevator up ahead is operational.
-I could see the light of the elevator beyond the lockdown door.
+**Meursault:** Na wprost. Winda działa.
+Za zamkniętymi drzwiami widać było światło w windzie.
 **Dante:** …
-**Dante:** If power has returned to the elevators...
-**Yi Sang:** It can only mean that Hohenheim has arrived at the Facility Management Room.
-**Dante:** Ah! Then—
-Once the elevator doors opened, LCA agents began pouring into the facility in perfect order.
-They immediately began hacking and shooting down anything that got in their way. There wasn't the slightest hesitation in their movements, as though drilled into them over countless rehearsals.
-From the way they never failed to deliver a killing blow to any target that so much as twitched, even when it was already mangled beyond recognition, I could tell they were seasoned veterans with years of combat experience.
-I began to grow certain that these fighters could brush aside any obstacle we faced with ease.
-**Gregor:** LCA special operations unit, was it? They sure know how to clear a room.
-**Krótkofalówka:** Testing... come in.
-**Krótkofalówka:** Oi, gimme that. Oi! OI! YOU ALRIGHT, MATE?
-**Gregor:** Agh, the heck— No need to shout into the mic, Heathcliff. We can hear you just fine.
-**Krótkofalówka:** Ah, apologies. My assistant's temperament leans on the more impatient side.
-**Krótkofalówka:** Sinner Outis's conjecture was correct. After arriving at the Facility Management Room, we have been observing the hallways through the device here. The video feed's quality... well, it leaves much to be desired, but...
-**Krótkofalówka:** ... the LCA has arrived at this sector.
-**Gregor:** Can confirm that on this end as well. We have visual on the LCA units past the lockdown shutters.
-**Krótkofalówka:** But... all I've managed so far is to remove one security wall in your path. It has nothing to do with restoring the internal elevators leading to other departments.
-**Yi Sang:** Whichever may be the case... does this mean that the wounded can now be transported to safety?
-**Krótkofalówka:** ... Not quite. While they managed to send the LCA down here via unknown means, the entire facility has to be restored in order to return upstairs.
-**Krótkofalówka:** It is indeed a relief, however. It seems that the agents have been deployed to each sector... they should be able to secure the rest of the survivors.
-**Krótkofalówka:** Though I've never been one to be interested in the art of killing and battling, particularly those without even a tangential relation to research... I have heard that they are a rather formidable combat force even by the standards of the City as a whole.
+**Dante:** Jeśli przywrócono zasilanie windy…
+**Yi Sang:** Zdaje się, że pan Hohenheim szczęśliwie dotarł do sterowni.
+**Dante:** Ach! W takim razie…
+Drzwi windy się otworzyły i do środka zaczęli sprawnie wchodzić członkowie LCA.
+Nie widać po nich ani cienia wahania. Jakby robili to tysiące razy, każde Peccatulum czy Zniekształcenie, które stanie im na drodze, miażdżą ciosem broni albo przeszywają kulą.
+Patrząc, jak dobijają to, co jeszcze drga, zmiażdżone na miazgę… od razu było wiadomo, przez ile walk przeszli ci weterani.
+Wydawało się, że tak po prostu, bez trudu, miną wszystkie przeszkody.
+**Gregor:** Oddział specjalny LCA, tak? Jak nikt potrafią obezwładniać.
+**Krótkofalówka:** Halo… słychać?
+**Krótkofalówka:** Ech, dawaj to. Ej! Ej! Słyszycie?!
+**Gregor:** O rany, ale mnie wystraszyłeś… Słychać dobrze, nawet jak się mówi cicho, więc nie wrzeszczmy, Heathcliff.
+**Krótkofalówka:** A, przepraszam. Mój Pomocnik jest wyjątkowo porywczy.
+**Krótkofalówka:** Przypuszczenie Grzesznicy Outis było trafne. Jesteśmy teraz w sterowni i przez tutejszy terminal widzimy, co się dzieje na korytarzach… hm, obraz jest marnej jakości, ale… w waszym sektorze…
+**Krótkofalówka:** przybyło LCA.
+**Gregor:** Tak, widzimy ich na własne oczy. Za tą zamkniętą żaluzją.
+**Krótkofalówka:** Tyle że… zrobiłem jedynie tyle, że otworzyłem jedną ścianę bezpieczeństwa, która zagradzała wam drogę. Z przywróceniem wewnętrznych wind do innych działów nie ma to nic wspólnego.
+**Yi Sang:** Jeśli tak… czy można już wysłać rannych na górę, w bezpieczne miejsce?
+**Krótkofalówka:** …Okazuje się, że nie. Ich sprowadzono tu jakąś metodą, ale żeby wrócić na górę, trzeba przywrócić działanie ośrodka.
+**Krótkofalówka:** Mimo to dobrze się składa. Zdaje się, że rozmieszczono ich w poszczególnych strefach… więc i inni dostaną pomoc.
+**Krótkofalówka:** Technikami zabijania i walką niezwiązanymi z badaniami… niespecjalnie się interesowałem… ale z tego, co słyszałem, to grupa bojowa, o której głośno nawet w Mieście.
 **Ryōshū:** …
-**Ryōshū:** ... Eyes forward.
-The lights flickered, and...
-... 3 LCA agents who were advancing while covering the front of their squad simultaneously fell to the floor without so much as a scream.
+**Ryōshū:** Na wprost.
+Światło zamigotało… i w tej jednej chwili…
+bez dźwięku i bez krzyku trzech członków LCA, którzy szli naprzód, osłaniając trzy kierunki, naraz upadło.
 **Agent LCA** (*???*): …!
-Like a broken lamp, the light past the security wall continues to flicker.
-Between each flicker of the malfunctioning light, the outline of the intruder's weapon seemed to shift into a different shape.
-At first, the shadow stretched into the sharp tip of a pick...
-... then after several more flickers, it took on the familiar outline of an axe, very much resembling Rodya's own.
-**Krótkofalówka:** Judging by their appearance and gear, it is likely that they are the LCA's reconnaissance-specialized unit.
-**Krótkofalówka:** Most likely in the same vein as the team that arrived at the Monolith retrieval mission.
-**Gregor:** Recon team or not, how did the intruder manage to wipe out such a well-trained team... all on his own...?
-**Yi Sang:** Hohenheim, do you hear us?
-**Krótkofalówka:** Mm, indeed. Has the LCA taken care of the situation already on your end?
-**Yi Sang:** ... You mustn't step foot out into the hallway.
-**Krótkofalówka:** ... Why might that be? Ah, I've just watched the LCA agents take down an Abnormality with quite impressive precision. To suppress such a tricky entity in mere minutes... fascinating. This calls for an additional comment on its observation log.
-**Gregor:** The LCA reinforcement sent to our sector... They're all dead.
-**Krótkofalówka:** ... What?
-**Krótkofalówka:** Were this battle fought in an open field... even the LCA's reconnaissance team alone would have sufficed to avoid defeat.
-**Krótkofalówka:** However...
-**Ryōshū:** This is what happens to prey who forget that they've been snared in a spider's web.
-**Ryōshū:** ... They'll never fight on even ground, always drawing their prey to locations where they have the absolute advantage. They wouldn't have lost in an open field, you say...?
-**Ryōshū:** ... It's meaningless to speculate over what'll never happen.
-**Ryōshū:** Look. His prey ensured their demise by walking into his hunting ground.
+Jakby coś się zepsuło, światło za ścianą bezpieczeństwa nie wraca, tylko wciąż migocze.
+Za każdym mignięciem zmieniała się sylwetka broni w ręku intruza.
+Raz wyglądała jak cień ostrego szpikulca…
+po trzech, czterech mignięciach przypominała topór Rodion.
+**Krótkofalówka:** Sądząc po wyglądzie i uzbrojeniu, to zespół LCA wyspecjalizowany w rozpoznaniu.
+**Krótkofalówka:** Wygląda na ten sam typ co zespół, który pojawił się przy odzyskiwaniu Monolithu.
+**Gregor:** Nie, ale nawet jeśli, taki wyszkolony oddział… w pojedynkę…
+**Yi Sang:** Panie Hohenheim. Słyszy pan?
+**Krótkofalówka:** Hm. Słyszę. U nas jeszcze nie, ale u was już po wszystkim?
+**Yi Sang:** …Pod żadnym pozorem nie wychodźcie na korytarz.
+**Krótkofalówka:** …Dlaczego? A, widzę na terminalu, że członkowie LCA właśnie bezbłędnie obezwładnili jedną Anomalię. Obezwładnić tak kłopotliwą Anomalię w kilka minut… Trzeba to dopisać do dziennika obserwacji.
+**Gregor:** Wsparcie LCA wysłane do nas… wybito do nogi.
+**Krótkofalówka:** …Co powiedziałeś?
+**Krótkofalówka:** Na otwartym polu walki… LCA nie przegrałoby, nawet gdyby był tam sam zwiad.
+**Krótkofalówka:** Ale…
+**Ryōshū:** Tak kończą ci, którzy zapominają, że wpadli w pajęczynę.
+**Ryōshū:** …Oni zawsze wciągają zdobycz tam, gdzie mają ogromną przewagę. Otwarta, rozległa przestrzeń…
+**Ryōshū:** Nawet gdybanie nie ma sensu. Coś takiego od początku się nie wydarzy.
+**Ryōshū:** Patrz. Zdobycz sama wchodzi na scenę, na której on najlepiej poluje.
 **Gregor:** …
-What Alyssa had described earlier was becoming more and more apparent to us.
-**Dante:** A relaxed but disciplined gait...
-The man, after having slaughtered dozens of LCA agents... slowly turned around to face us, his sharp dress shoes lazily clopping against the floor.
-He seemed to have been aware of our presence from the get-go.
-Light dances across the glossy surface of his white mask.
+Teraz rozumiałem, co znaczyły słowa Alyssy.
+**Dante:** Spokojny… ale zdyscyplinowany chód.
+Ten, który zabił dziesiątki członków LCA… przy wtórze powolnego stukotu butów odwrócił się do nas.
+Jakby od początku wiedział, że go obserwujemy.
+Biała maska lśni gładko.
 **Ryōshū:** …
-He returns a smile in response to Ryōshū's furious wrath.
-Then, his lips part, soundlessly mouthing a sentence, word by word.
-"Hi. Sweetheart. How did. Your reviews. Go?"
-**???:** Hey, sweetheart. How did your training go?
-**Yoshihide:** ... Same old. Dull and boring.
-**Yoshihide:** Dad, that wound on your arm... Did you do that to yourself?
-**???:** Ah, yes. I had to stab my opponent with a knife 38 times through my own arm.
-**???:** The 20th stab was where it really began to hurt.
+Jakby wyczuł mordercze wzburzenie Ryōshū, uśmiecha się w odpowiedzi.
+I otwiera usta, i bezgłośnie, wyraźnie, sylaba po sylabie, wypowiada zdanie.
+“Córeczko, jak po szły po wtór ki?”
+**???:** Córeczko, jak tam trening?
+**Yoshihide:** …Jak zwykle. Nudy.
+**Yoshihide:** Tato, masz ranę na ręce. Sam to sobie zrobiłeś?
+**???:** A. Tak, musiałem trzydzieści osiem razy dźgnąć przeciwnika nożem, przebijając nim własną rękę.
+**???:** Od dwudziestego razu naprawdę bolało.
 **Yoshihide:** …
-**???:** They say that the pain of burning hurts at least 100 times worse than the pain of getting stabbed. Did you know that?
-**???:** So, when you have to *take care* of someone, I hope you won't use fire...
-**???:** ... lest their death be slow, and their dying breath curses your name on their long descent into hell...
-**???:** Don't they deserve to watch their lives flash before their eyes in relative peace?
-**Yoshihide:** ... Okay.
-**???:** Come closer. You've got a scratch on your cheek.
-**???:** It happened during Valencina's class, didn't it? Her methods are simply too violent—she's the kind of teacher who uses the number of scars as a measure of training intensity and effectiveness.
-**???:** Let's take good care of that wound so it doesn't scar, okay?
-**Yoshihide:** Whatever.
+**???:** Wiesz, córeczko? Mówią, że ból od oparzenia jest sto razy gorszy niż od pchnięcia nożem.
+**???:** Dlatego kiedy będziesz musiała kogoś załatwić, nie używaj ognia.
+**???:** Będą wić się z bólu i spadać do piekła, przeklinając tylko ciebie…
+**???:** Przynajmniej na koniec… należy im się chyba ładniejszy obraz życia przed oczami, nie sądzisz?
+**Yoshihide:** …Dobra.
+**???:** Podejdź tu. Masz zadrapanie na twarzy.
+**???:** To z lekcji u Valenciny, prawda? Ona jest zbyt brutalna. Uważa, że liczba ran świadczy o tym, ile wart jest trening.
+**???:** Trzeba to dobrze opatrzyć, żeby nie została blizna.
+**Yoshihide:** Jak chcesz.
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Outis:** If what LCE has told us through the transmission is true, then the Executive Manager's in danger—!
-**Ishmael:** I'm just as concerned as you are, Outis, but...
-**Ishmael:** ... we're not exactly out of the woods yet, either.
-**Outis:** ... The security camera feed's working again?
-**Ishmael:** Yeah. Look, it's pointed right in front of our door. But...
-**Aeng-du:** Come see. If my memory fails me not, then this man's attire suggests he is...
-**Outis:** The Middle...?
-**Ezra:** I guess we now know what happened to the LCA in the other sector. Yeesh, this guy's practically tearing people apart.
-**Rodion:** Is he shouting something...? I can't quite hear what he's saying through the feed...
+**Outis:** Ale przecież… z tego, co LCE mówiło przez radio, Kierownik jest w niebezpieczeń…!
+**Ishmael:** Outis, ja też się martwię, ale…
+**Ishmael:** u nas sytuacja też chyba nie jest łatwa.
+**Outis:** To… obraz z przywróconego monitoringu?
+**Ishmael:** Tak, pokazuje to, co jest przed nami. Tylko…
+**Aeng-du:** Podejdź, spójrz… Jeśli pamięć mnie nie myli, ktoś w takim stroju…
+**Outis:** Środkowy Palec…?
+**Ezra:** Tych, których wybito tam, chyba też tak załatwiono… To już nawet nie zabijanie, on wręcz łamie ludzi na kawałki…?
+**Rodion:** Chyba coś tam bez przerwy głośno krzyczy…? Słabo słychać…
 **Moses:** Yoshihide.
-**Moses:** He is shouting... "Yoshihide." Repeatedly so.
-**Aeng-du:** ... As he fills the silence between them with... a boisterous guffaw.
-**Aeng-du:** Face split into a wide grin, body convulsing with laughter... What joy does this madman find in this carnage...?
-**Ezra:** Gah...! That's an insanely powerful kick! Flung that guy all the way to the other side of the hallway!
-**Rodion:** The footage is pretty blurry, but... do you think he's got a prosthetic leg?
-**Rodion:** Hm, maybe not... I guess a leg covered completely in augmentation tattoos could look something like that...
-**???:** Ooh~ Are ya looking at papa's mighty bear paw?
+**Moses:** Ciągle wykrzykuje… “Yoshihide”.
+**Aeng-du:** I… śmieje się przy tym.
+**Aeng-du:** Z szeroko otwartymi ustami… aż się trzęsie. Cóż go tak raduje… Istny szaleniec.
+**Ezra:** Uaa…! Ten człowiek tak daleko poleciał?! Przecież tylko go kopnął!
+**Rodion:** Obraz nie jest wyraźny, ale… ta noga… to proteza?
+**Rodion:** A może nie… Jakby ktoś dał sobie wytatuować tatuaże wzmacniające po całym ciele, to też mogłoby tak wyglądać…
+**???:** A~ gapicie się na niedźwiedzią łapę mojego tatusia?
 **Rodion:** …
 **???:** …?
-**Rodion:** W-who the heck are you?!
-**Kira** (*???*): Who am I? Hi, I'm Kira!
-**Outis:** A covert approach...? Men, battle positions!
-**Kira:** Ohh~ You guys got it all wrong! You're watching my papa work, aren'tcha?
-**Kira:** Don't mind me, 'kay? I'm not gonna pick a fight with you guys.
+**Rodion:** K-kto to?!
+**Kira** (*???*): Ja? Jestem Kira!
+**Outis:** Bez najmniejszego szmeru… Wszyscy, do walki!
+**Kira:** A~ nie, nie! Przecież patrzycie na mojego tatusia, nie?
+**Kira:** Nie będę przeszkadzać~ I bić się też nie będę.
 **Aeng-du:** …?
-**Kira:** I'll just hang around here while you guys get the important stuff done! Mmhm, carry on and watch him work!
-**Rodion:** Your papa...? That guy's your dad?
-**Kira:** Uh-huh! Isn't he, like, super badass?
-**Kira:** Yooo, did you guys see that? Gosh, that tech's straight-up fire! So dope.
-**Kira:** Hah~ I've been tryna recreate that myself, but it's not the same, ya know?
-**Kira:** How's he doing that? Totally folded that guy up and tossed him like a baseball all the way to the other end of the hallway!
-**Aeng-du:** ... To treat a massacre as no different from a game or sport...
-**Aeng-du:** What a contemptible scoundrel you make.
+**Kira:** Skoro robi coś tak ważnego, to ja tu poczekam! No, oglądajcie dalej!
+**Rodion:** Tatusia… mówisz? Ten tam?
+**Kira:** No pewnie! Mega z niego kozak, nie?
+**Kira:** Ej, ej, widzieliście? Ta technika, no, totalny sztos, co nie? Co?
+**Kira:** Ha~ Ja też próbuję robić tak samo, ale coś mi nie wychodzi.
+**Kira:** Jak on to robi, że takim rzutem wbija gościa aż na koniec korytarza?
+**Aeng-du:** …Rzeź traktujesz jak zabawę czy jakie zawody?
+**Aeng-du:** Odrażający z ciebie łotr.
 **Kira:** …
-**Kira:** Oh~ So you're into that kinda character, huh? Sick!
-**Kira:** I'm a huge fan of 'em, too. Didya read the latest issue of "The Cloudburst Blade?" There's this new character who talks just like ya do, like, lifting his bamboo hat, he goes—
+**Kira:** A~! To ty z tych? Fajowo!
+**Kira:** Ja też takich lubię. W najnowszym odcinku “Szermierza w ulewie”, co wyszedł tydzień temu, jest postać, która tak gada! Leje jak z cebra, a on tak unosi kapelusz z bambusa~
 **Aeng-du:** …
-**Kira:** ... Wait, you don't know "The Cloudburst Blade?"
-**Kira:** Aw man... I've been tryna sell it to everyone I know, but no one's interested. One of 'em's obsessed with training all day, one of 'em talks with her sword all day, one of 'em just wanders all over the place all day, and the other one... y'know what she said? "I think the story indulges in far too many logical fallacies." What the heck kinda book review is that? Like, bro, who wastes time nitpicking about what makes sense and what doesn't when reading a comic book? Gosh, I don't think I'd ever vibe with that girl!
-**Kira:** Anyhoo, has anyone here actually read "The Cloudburst Blade?" If ya did, well... if I may have but 3—no, 4 hours of your time, good sir...
-**Outis:** Enough.
-**Outis:** If you thought you could distract us with your nonsensical prattling, think again.
-**Ishmael:** Outis, I don't see the Middle Nursefather on the feed anymore. If she's his, uh... apprentice, then...
-**???:** Hey, Kiddo! What are you doing all the way out here? Haven't I asked you not to wander too far?
-**Outis:** ... Drat.
+**Kira:** Co, ty też nie znasz tego komiksu?
+**Kira:** Ech… ciągle wszystkim polecam, a nikt nie podłapuje. Jeden w kółko tylko trenuje, druga gada wyłącznie ze swoim mieczem… ktoś tam ciągle szwenda się sam, a ostatnia… wiecie, co mówi? Że za dużo tam rzeczy bez sensu logicznego. To jest niby porządna recenzja?! Po co w komiksie czepiać się takich rzeczy? Z nią to od początku do końca nie da się dogadać.
+**Kira:** W każdym razie, jak ktoś to czytał, to łapka w górę? Pogadajcie ze mną trzy godzinki, nie, cztery.
+**Outis:** Dość.
+**Outis:** Nie jesteśmy tak miękcy, by dać się omamić żałosną paplaniną.
+**Ishmael:** …Od jakiegoś czasu na ekranie nic nie widać. Outis. Jeśli ona, jak sama mówi, jest uczennicą Ojca Środkowego Palca…
+**???:** Ej~, córcia! Mówiłem, żebyś się bawiła w pobliżu, a ty gdzie tak daleko polazłaś?
+**Outis:** …Szlag.
 
 #### Korytarz zespołu badawczego LCE
 
-**Hohenheim:** ... No more transmissions. They've all gone quiet.
-**Don Quixote:** Hark! Young Ishmael! Young Outis!!! Wherefore doth none respond...?
-**Sinclair:** This is bad... We don't even have the manager with us. We're all in the dark...
-**Hohenheim:** We must make haste and restore the facility to its operational capacity. The sooner we obtain access to the security wall controls, the sooner we can coordinate with each other.
-**Hohenheim:** As luck would have it, we should be able to locate one of the lost pieces of circuitry in this room—
+**Hohenheim:** …Radio już się nie odzywa.
+**Don Quixote:** Hej! Waćpanno Ishmael! Waćpanno Outis!!! Czemuż nikt… nie odpowiada…?
+**Sinclair:** Złe przeczucia… W-w sytuacji, gdy Kierownik też jest daleko, a nie wiemy nawet, co się dzieje u innych…
+**Hohenheim:** Najwyraźniej trzeba się pospieszyć z przywróceniem działania ośrodka. Gdy tylko przejmiemy sterowanie ścianami bezpieczeństwa, łatwiej będzie współpracować.
+**Hohenheim:** Akurat w pobliżu jest jeden z brakujących obwodów… właśnie w tym pomieszczeniu…
 **Faust:** …
-**Faust:** These remains... The Ring has made its mark here.
-**Heathcliff:** Oi. Don't force yourself... to look so hard at them.
-**Hohenheim:** No, disgust as an emotion holds very little sway over me.
-**Hohenheim:** It's just that—
-**Marton:** Boss.
-**Marton:** Don't. Don't look at their faces and try to tell who's who.
-**Hohenheim:** ... Right. I lost my focus for a moment there.
-**Hohenheim:** Let us carry on.
-**Hohenheim:** ... What, is there anything you wish to say to me?
-**Faust:** This is highly irregular, but it seems that Faust also expresses agreement with Hohenheim.
-**Heathcliff:** Agree with what?
-**Faust:** ... That we must restore the facility with as much haste as we can employ.
+**Faust:** Tutaj… widać ślady, że przechodził ktoś z Serdecznego Palca.
+**Heathcliff:** Ej, nie musisz się… tak gapić.
+**Hohenheim:** Nie. Uczucie wstrętu niewiele na mnie działa.
+**Hohenheim:** Tylko…
+**Marton:** Szefie.
+**Marton:** Proszę nie rozpoznawać, czyje to twarze.
+**Hohenheim:** …Racja, mimowolnie się zagapiłem.
+**Hohenheim:** Idźmy dalej.
+**Hohenheim:** …Co, masz coś do powiedzenia?
+**Faust:** Rzadki przypadek, ale zdaje się, że Faust również zgadza się z Hohenheimem.
+**Heathcliff:** Z czym?
+**Faust:** …Z tym, że w takiej sytuacji trzeba czym prędzej przywrócić działanie ośrodka.
 
 ### Etap 9-17 · Ojcowie
 
@@ -1398,16 +1398,16 @@ Then, his lips part, soundlessly mouthing a sentence, word by word.
 #### Wejście do laboratorium zespołu badawczego LCE
 
 **Ryōshū:** …
-Leaving behind the perpetrator of the carnage greeting Ryōshū on the other side of the security wall...
-... we had no other choice but to make our way toward the lab.
-**Yi Sang:** Miss Ryōshū, perhaps this question of mine is one you might not wish to grace with an answer—and if it indeed is, do feel free to let it float past...
-**Yi Sang:** But what is your connection to these so-called "Nursefathers?"
-**Yi Sang:** Your relationship with them does not seem to have been brewed in mere bad blood...
-**Yi Sang:** And in the change in your countenance I sensed... a flash of something almost imperceptible.
-**Ryōshū:** I haven't put all the pieces together just yet, but...
-**Ryōshū:** They were...
-**Ryōshū:** "Nursefathers."
-**Ryōshū:** My fathers who forged the sword that I am.
+Zostawiliśmy za sobą makabryczny widok za ścianą i jego sprawcę… który pozdrawiał Ryōshū…
+…i nie pozostało nam nic innego, jak iść dalej do laboratorium.
+**Yi Sang:** Panno Ryōshū, jeśli to pytanie, na które wolałaby pani nie odpowiadać, proszę je puścić mimo uszu…
+**Yi Sang:** Cóż panią łączyło z tymi, których zwą Ojcami?
+**Yi Sang:** Jak na zwykłą złą znajomość, przesiąkniętą wrogością…
+**Yi Sang:** pani twarz przed chwilą wyrażała coś… niejednoznacznego.
+**Ryōshū:** Nie wszystkie kawałki jeszcze do siebie pasują, ale…
+**Ryōshū:** oni byli, dosłownie,
+**Ryōshū:** Ojcowie.
+**Ryōshū:** To moi ojcowie wykuli miecz, którym jestem.
 
 ### Etap 9-18 · Papierosy i Ojciec
 
@@ -1415,260 +1415,260 @@ Leaving behind the perpetrator of the carnage greeting Ryōshū on the other sid
 
 #### Wejście do laboratorium zespołu badawczego LCE
 
-**Gregor:** ... Looks like we're here. It's the lab.
-**Gregor:** The LCD and LCE haven't reached out again since that last transmission.
-**Yi Sang:** I can only hope that no misfortune befell them...
-**Gregor:** Hey, Manager Bud, you picking up on anything? I mean the Golden Bough... If those people got to it before us...
-**Dante:** Not yet, I don't think they did...
-**Dante:** It's still in there.
-**Gregor:** *sigh* Is that right? I guess I should be glad we still have a chance.
-Gregor mumbled on in a gloomy tone.
-**Gregor:** Hohenheim will be relieved to hear this.
-We stepped into the lab. The lights were off—it was completely dark inside.
+**Gregor:** …Chyba jesteśmy. Laboratorium.
+**Gregor:** Od tamtego meldunku ani LCD, ani LCE już się nie odezwali.
+**Yi Sang:** Oby tylko nie wplątali się w nic złego…
+**Gregor:** Szefie, czujesz coś? Złotą Gałąź, znaczy… Jeśli tamci zabrali ją pierwsi…
+**Dante:** Nie, jeszcze nie…
+**Dante:** Jest tam, w środku.
+**Gregor:** Ech… tak? To chyba trzeba uznać za szczęście w nieszczęściu.
+Gregor ciągnął posępnym tonem.
+**Gregor:** Hohenheim, jak się o tym dowie, to chociaż trochę odetchnie, no.
+Weszliśmy do laboratorium, w którym nie paliło się światło.
 
 #### Laboratorium zespołu badawczego LCE
 
-If the assailants were indeed after the Golden Bough... what could they possibly want with it?
+Jeśli intruzom naprawdę chodziło o Złote Gałęzie… to co zamierzali z nimi zrobić?
 **Ryōshū:** …
-I was deeply engrossed in my thoughts when I noticed that Ryōshū had stopped in her tracks.
+Rozmyślałem nad tym, gdy zauważyłem, że Ryōshū przystanęła.
 **Dante:** Ryōshū?
-**Ryōshū:** There's a stench coming from up ahead... A sickeningly familiar one.
-Even in the cloying darkness of the unlit lab, Ryōshū seemed to notice something out of place.
-**Gregor:** You smell something...? I don't smell anything other than your cig—
+**Ryōshū:** Tam dalej… czuć zapach. Znajomy aż do obrzydzenia.
+W laboratorium wypełnionym gęstą ciemnością Ryōshū wpatruje się w pustkę, jakby wypatrywała czegoś obcego, co wsiąkło w mrok.
+**Gregor:** Zapach? Przecież oprócz twoich papierosów nic tu…
 **Ryōshū:** …
-**Gregor:** ... Oh, yeah. You've not been smoking for a... hot minute.
-Only silence welcomed us in the lab.
-We couldn't hear any breathing, but there it was without a doubt—the stink of cigarettes and a chilling, disembodied sense of dread we couldn't exactly put our finger on.
+**Gregor:** …No tak, ty… przecież nie palisz.
+Przed nami panowała cisza.
+Nie było słychać niczyjego oddechu, a mimo to napływał ku nam ów ironiczny zapach papierosów i niepojęty chłód.
 **Ryōshū:** …
-**Ryōshū:** When I left that place...
-**Ryōshū:** I remember feeling a strong contempt for someone.
-**Ryōshū:** It had to have been...
-Ryōshū started muttering as though she was gripped by the chill.
-I noticed she wasn't speaking to me, though. It seemed as though she was wading through a bog of mutilated memories to cling to her emotions at that moment.
-**Yoshihide:** Dihui Star(地慧星), you...
-**Yoshihide:** All along, you've wanted to make me suffer to the bitter end, haven't you?
-**Gwiazda Mądrości Ziemi** (*???*): What audacity. You think I'm the one making you suffer, Yoshihide?
-**Gwiazda Mądrości Ziemi:** You do realize that you've always been the one obstacle in my life, don't you?
-**Gwiazda Mądrości Ziemi:** This is the only way for us to get even.
-**Gwiazda Mądrości Ziemi:** Yoshihide, it...
-**Gwiazda Mądrości Ziemi:** It never stops.
-**Gwiazda Mądrości Ziemi:** The sound of the fetter around my feet, rusted and heavy... How it clinks and rattles...
-In that vision of the past, Ryōshū raises her sword in an agonizingly slow motion, unsheathing the blade that we have never seen revealed before—
-—A white blade of such unfeeling purity, devoid of even a trace of mercy beneath its pale edge.
-In the split second I was blinded by the glint of the blade...
-... Ryōshū clutched the hooded figure's jaw in her crushing grip.
-Then, without a moment's hesitation, she drove the blindingly bright sword into the figure's mouth.
-**Gwiazda Mądrości Ziemi:** Gah... *hack*
-**Gwiazda Mądrości Ziemi:** *huff* Hrrk...
-Ryōshū pulled the sword out in a single swift motion.
-**Gwiazda Mądrości Ziemi:** *splat*
-The figure coughed out a thick glob of blood and a piece of her sliced tongue.
-**Gwiazda Mądrości Ziemi:** Hah...
-**Gwiazda Mądrości Ziemi:** Hah! Ha... haha... Haha!
-But she spat out more than just the bloody chunk of flesh. A guffaw hacked its way out of her mouth...
-The triumphant laughter of one who had just seized the victory of one's life.
-With a deep, ragged breath, Ryōshū let the sword fall from her grip.
-She stood rooted in her spot, staring at the flailing figure with a look of pure confusion.
-**Ryōshū:** ... I.S.O.T.P.I.T.A.
-**Ryōshū:** Insidious Stench Of The Past... In The Air.
-And right now, right before Ryōshū's eyes...
-The vivid presence from the memories of the past came to life in the form of a white silhouette,
-her hand slowly brushing the lips beyond which no tongue laid, as if to remember the absence of the organ that Ryōshū had so mercilessly cut off...
-Like a lone watchman who had been keeping vigil, awaiting our arrival.
+**Ryōshū:** Kiedy stamtąd wychodziłam…
+**Ryōshū:** …kimś gardziłam.
+**Ryōshū:** Na pewno…
+Ryōshū mruknęła, jakby owładnął nią ten chłód.
+Miałem wrażenie, że nie mówi do mnie, tylko do siebie samej. Jakby powtarzała to sobie, żeby nie zapomnieć tamtego uczucia.
+**Yoshihide:** Gwiazdo Mądrości Ziemi, do samego końca ty…
+**Yoshihide:** …myślałaś tylko o tym, żeby mnie dręczyć. Prawda?
+**Gwiazda Mądrości Ziemi** (*???*): Przeze mnie? To ja powinnam tak mówić, Yoshihide.
+**Gwiazda Mądrości Ziemi:** Wiesz chyba, że to twoje istnienie od zawsze zagradza mi każdą drogę?
+**Gwiazda Mądrości Ziemi:** Więc tak przynajmniej będzie sprawiedliwie.
+**Gwiazda Mądrości Ziemi:** Yoshihide… ja…
+**Gwiazda Mądrości Ziemi:** wciąż to słyszę.
+**Gwiazda Mądrości Ziemi:** Szczęk zardzewiałych, ciężkich kajdan… brzęk, brzęk…
+W tej scenie Ryōshū bardzo powoli unosi miecz i obnaża ostrze, którego przy nas nigdy nie dobyła.
+Miecz tak śnieżnobiały, że przez to aż okrutny.
+Ledwie mignął mi błysk na końcu ostrza…
+…a Ryōshū w okamgnieniu unosi rękę i chwyta tamtą za szczękę.
+Lodowato lśniący miecz bez wahania wdziera się w jej usta.
+**Gwiazda Mądrości Ziemi:** Kh… khhh…
+**Gwiazda Mądrości Ziemi:** Khh… kh…
+Ryōshū wyciąga miecz.
+**Gwiazda Mądrości Ziemi:** Tfu…
+Tym, co tamta z trudem wypluła razem z krwią, był język.
+**Gwiazda Mądrości Ziemi:** Ha…
+**Gwiazda Mądrości Ziemi:** Ha! Ha… ha, ha! Ha!
+Patrząc na ochłap, który przed chwilą był jej językiem, wyrzuca z siebie coś na kształt śmiechu.
+I to śmiechu zwycięzcy, który nie mógłby być bardziej zadowolony.
+Ryōshū, dysząc ciężko, wypuszcza miecz z ręki.
+Zmieszana… jak ktoś, kto zabłądził, Ryōshū długo patrzy, jak tamta się dusi.
+**Ryōshū:** … W.S.P.
+**Ryōshū:** Wszędzie… smród przeszłości.
+A teraz przed Ryōshū…
+…ta sama obecność, tak wyrazista we wspomnieniu, nadchodziła jako biała sylwetka.
+Powoli gładziła dłonią usta, jakby sprawdzała brak języka, który Ryōshū kiedyś bez litości odcięła…
+…jakby od bardzo, bardzo dawna czekała tam na nas.
 **Gwiazda Mądrości Ziemi:** …
-**Gwiazda Mądrości Ziemi:** ... Ha.
-The mouth that lost its tongue faced Ryōshū without opening even once.
-But I think I heard a whisper of a hollow sigh escaping between her lips.
-**Ryōshū:** Because of my five "fathers"... I had to leave behind the single most important thing in this world.
-**Ryōshū:** And that is why...
-**Ryōshū:** I must take it back.
-**???:** So happy to see you again, Ryōshū. I mean it.
-**???:** ... Such were the words my master bade me to relay.
-**Ryōshū:** ... The Pinky Nursefather.
-**???:** As my master... expects naught from my insignificant self...
-**???:** I am but a blade rusting amid the quiet turn of nature, doomed to ever endure the dullness of todays and the emptiness of morrows.
-**???:** And therein, owing to your pursuit of the spider's thread...
-**???:** I am once again granted a chance to carry out my master's will.
-**Ryōshū:** ... Another talker. Piss off.
-As her apprentice approached us, Ryōshū's "Nursefather" slowly stepped away...
-... toward where the container of Golden Boughs lay nestled, emanating a soft glow.
-**???:** ... The preparations are complete. I trust you have not forgotten the plan?
+**Gwiazda Mądrości Ziemi:** …Ha.
+Nie otwierając ust, które straciły język, patrzyła na Ryōshū.
+Zarazem miałem wrażenie, że spomiędzy jej warg wymknęło się westchnienie, jakby lekko zawiedzione.
+**Ryōshū:** Przez moich pięciu ojców… zostawiłam za sobą to, co najcenniejsze na świecie.
+**Ryōshū:** Dlatego…
+**Ryōshū:** …muszę to odzyskać.
+**???:** Szczerze się cieszę, że znów się widzimy, Ryōshū.
+**???:** …tak oto moja pani poleciła mi przekazać.
+**Ryōshū:** …Ojciec Małego Palca.
+**???:** Moja pani… od tej nędznej istoty niczego szczególnego nie żąda…
+**???:** Toteż ja, nędzny, niczym miecz rdzewiejący w ciszy, dzień miałem nużący, a jutro czcze.
+**???:** Aż oto ty, idąc za pajęczą nicią, łaskawie tu przybyłaś…
+**???:** i tak dana mi została sposobność, by raz jeszcze pełnić wolę mojej pani.
+**Ryōshū:** …Długi masz jęzor. Z drogi.
+Za plecami tej zbliżającej się postaci… ta, którą Ryōshū zwała Ojcem, powoli ruszyła z miejsca.
+Tam, gdzie stał pojemnik… z którego sączył się blask Złotych Gałęzi.
+**???:** …Przygotowania ukończone. Ufam, że moja pani nie zapomniała o planie.
 **???:** …
-Where the "Nursefather" had left, a figure clad in steel armor entered.
-**Dante:** What the...
-**Yi Sang:** The armament looks a little too crude... to be a piece of gear imbued with advanced technology.
-**Yi Sang:** ... It looks akin to the torture device we had previously seen in the basement of Sinclair's home.
-**Ryōshū:** No flesh, no blood, no bones to show... in a fight?
-**Ryōshū:** For an artwork meant for my eyes... its aesthetics are lacking in class.
+Na jej miejsce… wkroczyła postać zakuta od stóp do głów w stalową zbroję.
+**Dante:** Co to, do licha…
+**Yi Sang:** Jak na oręż wsparty techniką… wygląda nader toporny.
+**Yi Sang:** …Przypomina narzędzie tortur, które widzieliśmy w piwnicy domu pana Sinclaira.
+**Ryōshū:** Bez ciała, bez krwi, bez kości… niczego nie odsłaniając… chcesz walczyć, tak?
+**Ryōshū:** Jak na dzieło przeznaczone dla moich oczu… estetyka marnych lotów.
 **???:** …
-**Ryōshū:** Keeping your mouth shut even in a moment like this... Did he not teach you there's no beauty to be found in it?
-**Ryōshū:** I want him here. Where is the Ring Nursefather?
-The armored figure answered Ryōshū's question...
-... with a swing of their huge sword.
-**Dante:** We need to take care of this quick... and track down the Golden Bough.
-**Dante:** Let's fend them all off.
-**Ryōshū:** You're starting to pick up the rudiments of aesthetics, Clock.
-**Ryōshū:** Watch as I demonstrate the meaning of A.O.S.
+**Ryōshū:** Nie nauczył cię, że milczenie w takiej chwili… nie jest piękne?
+**Ryōshū:** On. Gdzie jest Ojciec Serdecznego Palca?
+Na słowa Ryōshū zakuta w zbroję postać nie odpowiedziała ani słowem…
+…tylko zamachnęła się potężnym mieczem.
+**Dante:** Trzeba to szybko załatwić… i zabezpieczyć Złotą Gałąź.
+**Dante:** Przegońmy ich wszystkich.
+**Ryōshū:** Zaczynasz pojmować estetykę, Zegarze.
+**Ryōshū:** Pokażę ci, co to jest S. C.
 
 *— Po walce —*
 
-**???:** Refrain from any deviations from the plan... Has my humble self neglected to impress upon this matter many times?
-**???:** See? Fascia has begun to pulsate.
-**???:** I haven't seen Fascia tremble like so in a long while. Why don't you give her some time to chat?
-**???:** This plan involves no outward expression of such selfish desires.
-**???:** The "plan" that involves only the observation of the warming, reddening flesh while our own heartbeats slow...
-**???:** That plan isn't to Fascia's liking. Her tendons have tightened.
-**???:** Yet, we must learn to remain tranquil before these common beats if we are to adhere to the wills of those who are our masters.
-**???:** I've always been so curious of the Maestro's child, forever-lost...
-**???:** Why not let us at least prepare a maquette?
-**???:** ... It has become apparent that this glorified executioner does not know her place; clearly, it is about time her branches are pruned.
-With that, the man who stood in our way leaped toward the pulsating greatsword of flesh and delivered a powerful strike.
-**Yi Sang:** This may be our stroke of fortune... It seems that, in the chaos, our presence has slipped their minds.
-**Dante:** ... Ah! The Golden Bough!
-Feeling a dull pain squeezing through the grooves of my mind, I turned toward the spot from which the sensation surged forth...
+**???:** Ileż razy ja, nędzny, mam powtarzać, by powstrzymać się od czynów, których nie ma w planie?
+**???:** Widzisz? Fascia też zaczęła pulsować z podniecenia.
+**???:** Dawno nie widziałam, żeby tak drżała. Nie dasz jej chociaż trochę porozmawiać?
+**???:** Takie folgowanie prywatnym żądzom nie zostało przewidziane w tym planie.
+**???:** Plan, w którym tylko się patrzy, jak skóra się rozgrzewa, a puls zwalnia…
+**???:** Fascia chyba się złości. Ścięgna jej się napięły.
+**???:** Kto ma pełnić wolę tych, co są naszymi panami, winien wznieść się ponad tak pospolite przygrywki.
+**???:** Zawsze byłam ciekawa tego dziecka Maestra, którego nie da się już odzyskać…
+**???:** Chociaż model rzeźby moglibyśmy przygotować, nie?
+**???:** …Zda się, że trzeba przyciąć gałązki temu rozpuszczonemu katu, co nie umie pojąć cudzej woli.
+Ledwie padły te słowa, postać, która przed chwilą zastępowała nam drogę, skoczyła ku wielkiemu mieczowi pulsującemu czerwonym mięsem i zadała potężny cios.
+**Yi Sang:** Nie wiem, czy nazwać to szczęściem… lecz zda się, że zajęci walką między sobą, nie mają dla nas głowy.
+**Dante:** …Ach! Złota Gałąź!
+Poczułem nagłe mrowienie w głowie i odwróciłem wzrok tam, skąd przyszło to wrażenie.
 **Ryōshū:** …
-... and saw Ryōshū standing there.
-In her eyes burned hatred and fury, a glare that would easily have had me believe that she would unsheathe the sword from her back at any minute.
-At the receiving end of that glare...
+Stała tam Ryōshū.
+Ryōshū, która patrzyła na kogoś z nienawiścią i wrogością, jakich nie umiała ukryć, z miną, jakby lada chwila miała dobyć miecza z pleców i rzucić się naprzód.
+A tam, dokąd sięgało to spojrzenie…
 **Gwiazda Mądrości Ziemi:** …
-... was the veiled figure, who'd been watching our battle without a word.
-The Pinky's Nursefather... simply stood there, meeting Ryōshū's wrathful gaze as she did in the fragmented memories.
-Then, she withdrew into the shadows, the darkness slowly eating away at her shape...
-... before disappearing from our sights.
-**Yi Sang:** Dante, have you found the Golden Boughs? We must—
+…stała postać w welonie, która przez całą walkę przyglądała się nam bez słowa.
+Ojciec Małego Palca stała tam dokładnie taka, jaką widzieliśmy w pociętych wspomnieniach Ryōshū.
+A potem jej sylwetka zaczęła się powoli zapadać w mrok, jakby ciemność ją pochłaniała…
+…i po chwili zniknęła zupełnie.
+**Yi Sang:** Dante, znalazł pan Złotą Gałąź? Korzystając z tej chwili…
 **Dante:** Nie…
-**Dante:** We were too late.
-I felt the dull pain in my head lift as I pointed at where the veiled person stood.
-The Golden Boughs that should've been there... were gone.
-What remained in their place...
-... were dozens of cigarette butts, the same kind that Ryōshū smoked, piled up like a thick layer of dust.
+**Dante:** Chyba już za późno.
+Mrowienie w głowie ustało. Wskazałem miejsce, gdzie stała osoba spowita welonem.
+Złotych Gałęzi, które powinny tam być… już nie było.
+Zamiast nich…
+…leżały tylko dziesiątki niedopałków, takich samych, jakie paliła Ryōshū, nagromadzone jak stary kurz.
 
 ### Etap 9-19 · Dzieci
 
 *— Przed walką —*
 
-**???:** That's not it.
-**???:** That's not how you shorten it!
-**???:** Nooo...
-**???:** You're doing it wrong, Mommy!
-**???:** Just follow after me.
-**???:** You get it now? Don't forget!
-**???:** Such a shame.
-**???:** That a blade tempered to such ruthless sharpness was used...
-**???:** ... to cut away her own mind.
-**Lei Heng:** Your baby's still at that house, ain't that right?
-*So the lines I learned to draw were connections, not boundaries.*
-*Now, I watch from outside the clew the moments that have slipped past you.*
-*When the End brushes past the Beginning, I will take you in my arms and bear you home.*
+**???:** No mówię przecież, że nie tak.
+**???:** Nie tak się skraca!
+**???:** Nieee…
+**???:** Nie tak, mamo.
+**???:** Patrz, jak ja to robię, i powtarzaj.
+**???:** Teraz to już serio wiesz, nie? I nie wolno ci zapomnieć.
+**???:** Wielka szkoda.
+**???:** Ostrzem wykutym tak ostro, tak bezlitośnie ostro, przeciąć zaledwie…
+**???:** …wnętrze własnej głowy.
+**Lei Heng:** Twój dzieciak dalej siedzi w tamtym domu, nie? Hę?
+*Dlatego zamiast kreślić granice, nauczyłam się łączyć linie.*
+*Teraz spoza kłębka patrzę na chwile, które ci umknęły.*
+*Kiedy koniec otrze się o początek, wezmę cię w ramiona i zaniosę do domu.*
 
 #### Laboratorium zespołu badawczego LCE
 
-**Dante:** ... shū.
-**Dante:** Ryōshū, are you all right?
+**Dante:** …shū.
+**Dante:** Ryōshū, wszystko w porządku?
 **Ryōshū:** …
-**Ryōshū:** ... Ah.
-**Ryōshū:** Am fine.
-Ryoshu closed her eyes shut, then opened them again.
-Some time ago, at the Laboratory...
+**Ryōshū:** …Ach.
+**Ryōshū:** W porządku.
+Ryōshū na chwilę zamknęła oczy, po czym znów je otworzyła.
+Chwilę wcześniej, w laboratorium…
 
 #### Laboratorium zespołu badawczego LCE: chwilę wcześniej
 
-**Ryōshū:** Why did the Nursefathers create things like you?
-**Ryōshū:** The same people who used to complain day and night about what a pain it was to look after me... are keeping underlings now?
-**???:** *"Children."*
-**???:** We are their children.
+**Ryōshū:** Po co Ojcowie narobili takich jak wy?
+**Ryōshū:** Ci, co narzekali, że ledwo dają radę nawet ze mną jedną, czemu teraz trzymają pachołków…
+**???:** Dzieci.
+**???:** Zwą nas dziećmi.
 **Ryōshū:** …Ha.
-**Ryōshū:** So, what role are you "children" playing?
-**???:** Yoshihide, the day you return to the House of Spiders...
-**???:** We, the five children, shall bind together the thread you have slashed to pieces...
-**???:** ... and complete the clew.
+**Ryōshū:** A jaką rolę mają te całe ‘dzieci’?
+**???:** Yoshihide, w dniu, w którym znów powrócisz do Domu Pająków…
+**???:** my, pięcioro dzieci, nici, które posiekałaś…
+**???:** …splecie w jedno i dopełni kłębka.
 **Ryōshū:** …
-**???:** The Nursefathers of the House were beside themselves with concern, Yoshihide.
-**???:** Were you to return home having forgotten even the time you had spent at their side...
-**???:** ... it would feel as though all the years poured into nurturing and honing you had gone to waste, they said.
-**Ryōshū:** Hah. Didn't know they called their errand boys their "children."
-**???:** What they call us is immaterial to the relationship we share with them.
-**Ryōshū:** No. It's got a different *echo*.
-**Ryōshū:** The bond between a child and the parent is thicker, firmer. So much so that, even after I have mutilated my own mind with this sword... a thread of something remains still.
-**???:** Yet my master tells me...
-**???:** ... that she has tended to you enough through all the time that has passed.
-**Ryōshū:** ... *Tended* to me?
+**???:** Ojcowie Domu Pająków się niepokoili, Yoshihide.
+**???:** Gdybyś, powróciwszy do Domu Pająków, nie pamiętała nawet czasu spędzonego z Ojcami…
+**???:** …żal byłoby lat, przez które cię wychowywali i hartowali. Tak mówili.
+**Ryōshū:** Ha, każą wam biegać na posyłki i nazywają to dziećmi?
+**???:** Jakkolwiek by nas zwano, więź pozostaje ta sama.
+**Ryōshū:** Nie. To ma inny wydźwięk.
+**Ryōshū:** Dziecko to więź mocniejsza, lepka, nie puszcza. Tak jak mimo że pocięłam sobie tym mieczem głowę na miazgę… jedna nić i tak została.
+**???:** Wszelako moja pani poleciła mi przekazać…
+**???:** …że przez minione lata dość się już tobą nadopieszczała. Tak rzekła.
+**Ryōshū:** …Ona? Mnie?
 
 #### Gdzieś w Domu Pająków: przeszłość
 
 **Gwiazda Mądrości Ziemi:** Yoshihide.
-**Gwiazda Mądrości Ziemi:** How does it feel to be a living fetter?
-**Yoshihide:** ... Fet... ter?
-**Gwiazda Mądrości Ziemi:** I am... barred from enjoying the fresh air of the world outside,
-**Gwiazda Mądrości Ziemi:** no longer free to travel the mountains and cliffs as my feet would carry me... as the other members of the Pinky are.
-**Gwiazda Mądrości Ziemi:** I wish to no avail that I should be allowed to weave the delineations of Wings and Backstreets.
-**Yoshihide:** I don't understand... what you mean.
-**Gwiazda Mądrości Ziemi:** You don't? I'm saying I did not endure my grueling life only to be trapped here as your *Nursefather*.
-**Gwiazda Mądrości Ziemi:** Well? What do you make of it, Yoshihide?
-**Yoshihide:** *sniffle*
-**Gwiazda Mądrości Ziemi:** Stifle your crying. What makes you think you have the right to shed tears?
-**Gwiazda Mądrości Ziemi:** If anyone has a reason to cry, it is me.
-**Gwiazda Mądrości Ziemi:** Ever since you were pushed into my care, not a day has passed without me wanting to cry.
-**Yoshihide:** My knees...
-**Yoshihide:** Momm—Mother, I scraped... my knees...
-**Gwiazda Mądrości Ziemi:** Keep your bawling out of my sight.
-**Gwiazda Mądrości Ziemi:** Snotty, sniveling little brat... Disgusting. You wouldn't have gotten hurt if you weren't such a slow dullard.
-**Gwiazda Mądrości Ziemi:** Next time, keep your eyes open and dodge before it hits.
-**Gwiazda Mądrości Ziemi:** Maybe... maybe if you had a leg ripped away from you...
+**Gwiazda Mądrości Ziemi:** I jak to jest, być żywymi kajdanami?
+**Yoshihide:** …Kaj… dany?
+**Gwiazda Mądrości Ziemi:** Ja… nie mogę nawet do woli odetchnąć chłodnym powietrzem z zewnątrz.
+**Gwiazda Mądrości Ziemi:** Nie mogę jak inni z Małego Palca chodzić swobodnie po górach i skałach, dokąd mnie nogi poniosą…
+**Gwiazda Mądrości Ziemi:** …ani krążyć, jak mi się podoba, między Skrzydłami a Zaułkami.
+**Yoshihide:** Nie rozumiem… o co chodzi, przepraszam.
+**Gwiazda Mądrości Ziemi:** Nie rozumiesz. Znaczy to, że nie po to tak zawzięcie walczyłam o życie, żeby tu tkwić jako twój Ojciec.
+**Gwiazda Mądrości Ziemi:** Hm? Yoshihide, co o tym myślisz?
+**Yoshihide:** …Chlip…
+**Gwiazda Mądrości Ziemi:** Przestań w tej chwili. Jakbyś miała o co płakać.
+**Gwiazda Mądrości Ziemi:** To mnie zawsze chciało się płakać.
+**Gwiazda Mądrości Ziemi:** Odkąd cię na mnie zrzucono, nie było dnia, żebym nie chciała płakać.
+**Yoshihide:** Kolano…
+**Yoshihide:** Mamo, ja… zdarłam sobie… kolano, proszę mamy…
+**Gwiazda Mądrości Ziemi:** Nie mazgaj mi się tu.
+**Gwiazda Mądrości Ziemi:** Pochlipuje, ohyda… Odrażające. To przecież przez to, że jesteś powolna i tępa.
+**Gwiazda Mądrości Ziemi:** Następnym razem patrzże uważnie i zrób unik.
+**Gwiazda Mądrości Ziemi:** Lepiej. Lepiej już… żeby ci tę nogę urwało.
 **Yoshihide:** …
-**Gwiazda Mądrości Ziemi:** Then you'd also taste a drop of this crippling agony of imprisonment.
+**Gwiazda Mądrości Ziemi:** Może wtedy choć na włos zrozumiałabyś, co czuję.
 
 #### Laboratorium zespołu badawczego LCE: chwilę wcześniej
 
-**Ryōshū:** That woman... was the one who hated me the most.
-**Ryōshū:** She blamed me for her fate.
-**???:** Yet in the end, Yoshihide... It is thanks to her...
-**???:** That your mastery of the blade has been cultivated to such a degree—enough to parry both this humble blade of mine and that brute's sword.
-The man blocked the Ring Apprentice's blow as though it were a performance meant for Ryōshū.
+**Ryōshū:** To ona… nienawidziła mnie najbardziej.
+**Ryōshū:** Za swój los obwiniała mnie.
+**???:** Wszelako, Yoshihide… właśnie dzięki temu…
+**???:** …posiadłaś biegłość, która pozwala ci odeprzeć zarówno ostrze tej nędznej istoty, jak i tamtej.
+Postać odparła cios uczennicy Serdecznego Palca, jakby chciała to pokazać Ryōshū.
 **Ryōshū:** …!
-**Gregor:** Uh, Ryōshū? I know there's some bad blood involved here... but this is our chance.
-**Gregor:** Let's pull out while they're busy fighting each other. We need to go after the one who swiped the Golden Bough, yeah?
-**Yi Sang:** Her whereabouts are unknown. However... this is indeed our chance to hie away from here.
-**Ryōshū:** *sigh*
-We made our escape through another route while the Ring and the Pinky Apprentices were busy fighting each other.
+**Gregor:** Ee, Ryōshū? Wiem, że to jakieś stare porachunki… ale to okazja.
+**Gregor:** Wynośmy się stąd, póki tamci się okładają. Trzeba gonić tę, co zabrała Złotą Gałąź. Co?
+**Yi Sang:** Dokąd się udała, nie wiadomo. Lecz… to bez wątpienia sposobność, by stąd czmychnąć.
+**Ryōshū:** …Tss.
+Zostawiliśmy uczennicę Serdecznego Palca i ucznia Małego Palca, którzy rzucili się na siebie, i wymknęliśmy się inną drogą.
 
 #### Korytarz zespołu badawczego LCE
 
-**Gregor:** That technique he used... was that hers? The Pinky Nursefather?
-**Ryōshū:** ... Yeah.
-**Ryōshū:** It was one of my gouged-out memories, but clashing blades with him reawakened it.
-**Ryōshū:** The "Nursefathers" wanted me to learn every single one of their techniques.
-**Ryōshū:** That Pinky woman, too... she sure hated me all right, but that didn't stop her from teaching me what she knew.
-**Ryōshū:** ... Probably to make me a more prolific, more efficient killer.
-**Ryōshū:** And that's why losing me was such a harrowing failure for them. All the work they poured into me slipped right through their fingers when I left the spiderweb.
-**Gregor:** Hmm... Well, love-hate can play out in all sorts of ways, I guess.
-**Yi Sang:** Your memories... did you hew them away yourself?
-**Ryōshū:** Yeah. With my own hands.
-I was reminded of the expression I saw on Ryōshū's face in one of her memory fragments.
-When she sliced off the Pinky Nursefather's tongue...
-When she drove the blade she never unsheathed before us into that woman's mouth...
-What I saw on Ryōshū was the expression of suffering.
-**Ryōshū:** Every time I draw this blade and cut something...
-**Ryōshū:** I'm also slicing away a piece of my mind.
-**Ryōshū:** That's the reason I didn't want to use this blade.
-**Ryōshū:** But had I not done so, they'd have taken her away from me for good.
-The one last thing Ryōshū didn't want to let go.
-The word that came out of Lei Heng's mouth the moment he saw her.
-**Dante:** Your baby...
-It was for her that Ryōshū sliced off both her own memories and the Pinky Nursefather's tongue.
-**Ryōshū:** ... My blood, my ward... my daughter.
-**Dante:** Lei Heng said she's still there... in the House of Spiders.
-**Ryōshū:** Yeah. In a place only I know. In a safe... that nobody else can find.
-**Dante:** What was your daughter to you?
-**Ryōshū:** ... Don't see why I should play coy at this point.
-**Ryōshū:** The one and only... precious thing.
-**Ryōshū:** She's all I have.
-Even without her memories, Ryōshū spoke without any doubt.
-I caught myself thinking how nice it must be to have such certainty.
-**Dante:** ... I see. As long as we can stick to this path, we'll all eventually find the things we lost.
-**Ryōshū:** Right. I know that.
-**Dante:** C'mon, let's go after them. With the elevator still busted, they can't have escaped to a different floor just yet.
-**Dante:** The Golden Bough... It's faint, but I can still sense its presence.
+**Gregor:** To była… technika tak zwanego Ojca Małego Palca?
+**Ryōshū:** …Tak.
+**Ryōshū:** To jedno z wyciętych wspomnień, ale w starciu sobie przypomniałam.
+**Ryōshū:** Ojcowie chcieli, żebym wchłonęła wszystkie ich techniki, co do jednej.
+**Ryōshū:** Ta z Małego Palca… też, choć mnie nienawidziła, wpoiła mi swoją technikę.
+**Ryōshū:** …Żebym mogła załatwiać więcej ludzi, szybciej. Pewnie tak.
+**Ryōshū:** Dla nich to musiał być bolesny błąd. Kiedy wyszłam z pajęczyny, cały ich trud poszedł na marne.
+**Gregor:** Hm… Cóż, widać miłość z nienawiścią splatają się na więcej sposobów, niż się człowiekowi zdaje.
+**Yi Sang:** Wspomnienia… wycięła pani sama?
+**Ryōshū:** Tak, własnymi rękami.
+Przypomniała mi się twarz Ryōshū, którą widziałem w odłamkach wspomnień.
+Kiedy odcinała język tej, którą zwano Ojcem Małego Palca…
+Kiedy miecz, którego przy nas nigdy nie dobyła, wepchnęła w końcu w jej usta…
+Ryōshū miała na twarzy cierpienie.
+**Ryōshū:** Za każdym razem, gdy dobywam tego miecza i coś nim tnę…
+**Ryōshū:** …tnie się też coś jeszcze. Moja głowa.
+**Ryōshū:** Dlatego nie chciałam go używać.
+**Ryōshū:** Ale gdybym go nie dobyła, odebraliby mi ją na zawsze.
+To, czego Ryōshū za nic nie chciała wypuścić z rąk.
+Słowa, które Lei Heng rzucił, ledwie ją zobaczył.
+**Dante:** Twój dzieciak…
+Dla dziecka odcięła tamten język i własne wspomnienia.
+**Ryōshū:** …Ma w sobie moją krew. Wychowałam ją. To moja córka.
+**Dante:** Mówił, że ona… jest w Domu Pająków.
+**Ryōshū:** Tak. W sejfie, o którym wiem tylko ja i którego nikt nie znajdzie.
+**Dante:** Kim dla ciebie była?
+**Ryōshū:** …Teraz już nie ma po co tego ukrywać.
+**Ryōshū:** Jedyną… najcenniejszą istotą.
+**Ryōshū:** Tylko ją mam.
+Nawet bez wspomnień Ryōshū mówi z pewnością.
+Nagle poczułem, że jej zazdroszczę.
+**Dante:** …Tak. Idąc tą drogą, każdy z nas w końcu odzyska to, co stracił.
+**Ryōshū:** Pewnie tak. Wiem.
+**Dante:** Na razie ruszajmy szybko w pościg. Winda i tak nie jest jeszcze w pełni naprawiona, więc musi być na tym piętrze.
+**Dante:** Złota Gałąź… słabo, ale ją wyczuwam.
 
 ### Etap 9-21 · Nowi pracownicy
 
@@ -1676,71 +1676,71 @@ I caught myself thinking how nice it must be to have such certainty.
 
 #### Korytarz zespołu badawczego LCE
 
-We continued toward the corridor full of corpses and debris.
-**Gregor:** Here's hoping we come across someone else still conscious, like Miss Alyssa...
-**???:** Oww! Y-you just stepped on my hand, Mister!
-**Gregor:** Oops, my bad...
-**Gregor:** ... Wait, was that... a survivor speaking just now?
-Everyone turned around, hearing the alarm in Gregor's voice.
-A lone survivor, the only one who seemed conscious among the bodies crushed under the debris, was looking up at us with her face scrunched up in pain.
-**Yi Sang:** Are you... all right?
-**???:** I... I'm not. It hurts so much. I've been waiting here so long, but nobody showed up...
-**???:** I was chatting with this person next to me just to stay conscious... B-but then he suddenly stopped speaking—it's been 10 minutes already. We'd even exchanged names!
-**Meursault:** You must be referring to this man. He's pretending to be dead, but his pulse hasn't stopped.
-**???:** W-whaaat?
-The man in a suit stopped playing dead and slowly opened his eyes.
-**???:** Ah, you got me.
-**???:** Chitchatting about the food we'll eat once we get out while slowly being crushed by the debris on top of us....
-**???:** I mean, you know what happens to characters who say "once we survive this"...
-**???:** I... I want me some vanilla ice-cream with almond sprinkles once we survive this... And a sandwich too, with lots and lots of cheese! What about you, Ravi?
+Ruszyliśmy dalej korytarzem pełnym trupów i gruzu.
+**Gregor:** Dobrze by było znaleźć chociaż kogoś przytomnego, jak pani Alyssa…
+**???:** Aua! P-proszę pana, przecież pan mi właśnie nadepnął na rękę…!
+**Gregor:** Ojej, przepraszam, no…
+**Gregor:** …Chwila, to był ktoś żywy… czy co?
+Na okrzyk Gregora wszyscy zaczęli przeszukiwać miejsce, skąd dobiegł głos.
+Spośród trupów przygniecionych ogromnymi fragmentami konstrukcji patrzył na nas z grymasem bólu ktoś, kto jako jedyny wyglądał na przytomnego.
+**Yi Sang:** Czy… nic pani nie jest?
+**???:** J-jest… boli. Leżę tak od dawna, a nikt tędy nie przechodził…
+**???:** Rozmawialiśmy sobie z panem, którego przygniotło obok, żeby jakoś wytrzymać… a t-tu nagle od dziesięciu minut nic nie mówi. A przecież powiedzieliśmy sobie nawzajem, jak mamy na imię!
+**Meursault:** Chodzi ci o niego. Celowo udaje martwego, ale puls wciąż ma.
+**???:** C-co takiego?
+Na słowa Meursaulta mężczyzna w garniturze, który wyglądał jak trup, ostrożnie otworzył oczy.
+**???:** Zorientowali się państwo.
+**???:** Bo w takiej sytuacji… miła pogawędka o tym, co się zje najpierw po wyjściu…
+**???:** …to strasznie brzmi jak ktoś, kto zaraz zginie…
+**???:** A ja i tak, j-jak wyjdę, chcę zjeść lody waniliowe z migdałami… i kanapkę z serem. A pan, panie Ravi?
 **Ravi** (*???*): …
-**Gregor:** ... Need a hand?
-**Ravi:** Yes, please.
-**Dante:** ... Let's just get them out.
-With the Sinners' help, the two employees who'd been trapped under the rubble managed to break themselves free.
-**Ravi:** Hn. Just my left leg. I'm good besides that.
-**???:** Ouchie! I... I think I b-broke my right arm, um, but give it a few days with lots of almonds and fish, a-and it should be good as new.
-**Muszla:** Oh. Th-thank you for getting us out of there. I'm Sora.
-**Ravi:** We got to live another day thanks to you. You can call me Ravi.
-**Ravi:** By the way... May I ask which department you're from?
-**Gregor:** Uh... haven't you seen us before? We were here for a check-up last time.
-**Ravi:** Oh. We're new hires. This is our first day of work.
-**Gregor:** N-new hires...?
-**Ravi:** Yes. There were new job postings for LCE's Enkephalin Refining Department. Today's Day 1 for us new hires.
-**Ravi:** We were on our way to see the researcher who was supposed to handle our onboarding... and then *this* happened.
-**Muszla:** Th-this gear... It's my first time wearing it. The more I look at it, the more it intrigues me.
-**Dante:** ... How did you get trapped under the debris?
-**Yi Sang:** Pray tell, how did you get trapped under the debris?
-**Muszla:** W-well... I was just walking through the corridor and stopped for a bit...
-**Muszla:** I... I'm always a total klutz. Once I have s-something on my mind, I can't multitask... at all.
-**Yi Sang:** I can relate. Researchers oft sink into the fathoms of their mind when the spark of inspiration strikes.
-**Muszla:** I had this idea f-for an E.G.O gear experiment... a-and I couldn't move on without first getting it sorted out in my head.
-**Yi Sang:** E.G.O gear, you say... Might you be referring to that shackle around your wrists?
-**Muszla:** Th-that's right. It's not the wieldiest... but it's my one and only E.G.O.
+**Gregor:** …Wyciągnąć was?
+**Ravi:** Mógłbym prosić o pomoc?
+**Dante:** …Pomóżmy im szybko.
+Z pomocą Grzeszników dwoje przygniecionych gruzem wydostało się bez większego szwanku.
+**Ravi:** Hm. Poza lewą nogą wszystko w porządku.
+**???:** Aua, p-prawa ręka chyba złamana, ale, hm, jak się zje dużo migdałów i ryb, to w k-kilka dni się zrośnie.
+**Muszla:** Ach. D-dziękuję, że nas państwo wyciągnęli. Mam na imię Sora.
+**Ravi:** Zawdzięczamy państwu życie. Proszę mówić mi Ravi.
+**Ravi:** A… z którego działu państwo są, jeśli wolno spytać…
+**Gregor:** E… nie widziałeś nas tu kiedyś? No, przecież byliśmy tu całą grupą na badaniach.
+**Ravi:** Ach, my jesteśmy nowymi pracownikami, przyjętymi od dzisiaj.
+**Gregor:** N-nowymi…?
+**Ravi:** Tak. Niedawno była rekrutacja do działu rafinacji Enkefaliny. Dziś przyjęci mieli pierwszy dzień w pracy.
+**Ravi:** Szliśmy akurat do badacza LCE, który miał nas wdrożyć… i skończyło się tak, jak państwo widzą.
+**Muszla:** T-ten sprzęt… założyłam go dziś pierwszy raz, ale im dłużej mu się przyglądam, tym bardziej mnie ciekawi.
+**Dante:** …Jak to się stało, że was przygniotło?
+**Yi Sang:** Jakże to się stało, że przygniótł was gruz?
+**Muszla:** N-no bo… szłam korytarzem i na chwilę się zatrzymałam.
+**Muszla:** J-ja już tak mam. Jak mnie coś z-zaciekawi, nie mogę robić nic innego, tylko ciągle… nad tym myślę.
+**Yi Sang:** Rozumiem. Badacz zwykle pogrąża się w przebłysku, który go nawiedził.
+**Muszla:** Wpadłam na pomysł, co by tu z-zbadać w sprzęcie E.G.O… i jak takiej inspiracji od razu nie rozładuję, to n-nie mogę się zabrać do niczego innego.
+**Yi Sang:** Sprzęt E.G.O… ma pani na myśli te kajdany na nadgarstku?
+**Muszla:** T-tak, trochę niewygodne, ale… to moje jedyne, własne E.G.O.
 **Gregor:** …
-**Ryōshū:** Cut the fluff and get to what happened next.
-**Muszla:** S-sorry. It happened... o-out of nowhere... We heard a loud noise coming from the other end of the corridor and people started running... That's when... th-the ceilings collapsed.
-**Muszla:** *sigh* I-if only I hadn't zoned out... I wouldn't have gotten caught under the rubble.
-**Gregor:** ... I wouldn't go so far as to call you lucky, but getting trapped under the rubble might've been exactly what saved you from the intruders who are attacking the facility. They've already killed a lot of people.
-**Muszla:** What? W-while we were trapped...?
-**Yi Sang:** ... My condolences. I regret I have no further words to give.
-**Ravi:** Were you able to find... any other survivors?
-**Yi Sang:** An approximation of 20 remains. As fortune should have it, the team leader and the rest managed to regroup.
-**Ravi:** That's a relief....
-**Yi Sang:** And you... Are you certain you are well? It is quite remarkable that a newcomer to a corporation remains so composed in the face of such crises.
-**Ravi:** We get trained for situations like this, so I wasn't entirely unprepared... Just never thought something like this would happen on Day 1...
-**Gregor:** ... Still, that's pretty impressive for a new guy.
-**Ravi:** In any case, where were you headed?
-**Gregor:** Oh, right. We're looking for the elevator. I think it's somewhere in this direction... but I'm not sure.
-**Muszla:** Oh, th-the elevator...! I... I know where it is. Could I come with you?
-**Ryōshū:** ... Lead the way.
-**Krótkofalówka:** *bzzt*... these components... *bzzt*...
-**Muszla:** I... I hear voices from the other end of the radio... Is it your team?
-**Dante:** The call's breaking up...
-**Gregor:** Hmm, it seems we've gone past the transmission radius... I wonder how the others are faring.
-**Muszla:** I... I hope I can get an update about my colleagues as well...
-**Ravi:** I'm with you on that...
-The two LCE researchers sighed anxiously as we hurried in the elevator's direction.
+**Ryōshū:** Długo się żalisz. Mów, co było dalej.
+**Muszla:** P-przepraszam. No bo… n-nagle… z końca korytarza dobiegł głośny huk i ludzie zaczęli uciekać… i wtedy… s-sufit się zawalił.
+**Muszla:** Ech… g-gdybym nie odpłynęła myślami, nie przygniotłoby mnie.
+**Gregor:** …Nie wiem, czy to szczęście, ale gdyby was nie przygniotło, mogłabyś nie przeżyć. Napadli tu intruzi i sporo ludzi zginęło.
+**Muszla:** Co? W-w tym czasie takie rzeczy…
+**Yi Sang:** …Nie pozostaje mi nic, jak wyrazić żal.
+**Ravi:** A czy… znaleziono innych ocalałych?
+**Yi Sang:** Dwudziestu z okładem. Na szczęście pozostali zebrali się razem, łącznie z szefem zespołu.
+**Ravi:** To dobrze…
+**Yi Sang:** A pan… dobrze się czuje? Taka rzecz w firmie, do której dopiero co pan wstąpił, a trzyma się pan nader dzielnie.
+**Ravi:** Przeszliśmy szkolenie na wypadek takich sytuacji, więc byłem przygotowany. Choć nie spodziewałem się, że coś takiego stanie się zaraz po przyjęciu…
+**Gregor:** …No, no. Jak na nowego…
+**Ravi:** A dokąd państwo zmierzali?
+**Gregor:** Ach, szukamy windy. Chyba gdzieś w tę stronę… ale pewności nie mam.
+**Muszla:** Ach, w-winda…! J-ja wiem, gdzie jest. Mogę iść z państwem?
+**Ryōshū:** …Prowadź.
+**Krótkofalówka:** …części, to będzie…
+**Muszla:** K-krótkofalówka coś mówi… to głosy państwa współpracowników?
+**Dante:** Głos prawie się urywa…
+**Gregor:** Hm, chyba wyszliśmy poza zasięg. …Ciekawe, jak sobie radzą pozostali.
+**Muszla:** J-ja też chciałabym usłyszeć coś o swoich…
+**Ravi:** Ja również…
+Przy bezradnych westchnieniach badaczy LCE przyspieszyliśmy kroku w stronę windy.
 
 ### Etap 9-23 · Widzowie
 
@@ -1748,114 +1748,114 @@ The two LCE researchers sighed anxiously as we hurried in the elevator's directi
 
 #### Magazyn części zespołu badawczego LCE
 
-**Krótkofalówka:** *tzzzt*... how... *bzzt* the others...
-**Hohenheim:** ... These components should cover what we need for the repair.
-**Don Quixote:** ... The transmissions are getting harder to make out...
-**Hohenheim:** Not surprising, considering how far the distance between the teams have grown.
-**Don Quixote:** And the survivors... I see nary a one in this sector, regrettably.
-**Hohenheim:** Again... hardly a surprise. The state of the bodies is there for all to see.
-**Faust:** ... Faust believes there is no feasible way to aid them under the present conditions.
+**Krótkofalówka:** …pozostali… jak…
+**Hohenheim:** No, tych części powinno wystarczyć.
+**Don Quixote:** …Głos z krótkofalówki coraz słabszy…
+**Hohenheim:** Nic dziwnego, coraz bardziej oddalamy się od siebie.
+**Don Quixote:** A ocalałych w tym sektorze… niestety nie widać.
+**Hohenheim:** To również… nic dziwnego. Wystarczy spojrzeć, w jakim stanie są ciała.
+**Faust:** …Faust również uważa, że w obecnej sytuacji nie da się im pomóc.
 **Hohenheim:** …
-**Heathcliff:** Tsk...
-**Don Quixote:** So it... doth appear. Verily, 'tis thee who must be most saddened by this tragedy. I beg thy pardon for raising the matter.
-**Sinclair:** ... There! N-now we just have to get back to the Facility Management Room.
-**Hohenheim:** Right... It should be right past this corridor.
-**Hohenheim:** Assistant, pacing about distractedly and scratching one's head out of cluelessness are all behaviors prohibited in our Research Facility.
-**Marton:** Oh, also—frowning and cocking your head like that, and blurting a "huh?" at the screen are all likewise forbidden.
-**Heathcliff:** ... No, I've got a bad feeling about this. Something's off...
+**Heathcliff:** Tss…
+**Don Quixote:** Tak… zapewne. Ciebie musi to boleć najbardziej. Wybacz.
+**Sinclair:** …T-teraz wystarczy wrócić do sterowni.
+**Hohenheim:** Tak… wystarczy przejść tym korytarzem.
+**Hohenheim:** Pomocniku. Kręcenie się bez celu i drapanie się w głowę ze zdziwioną miną to w laboratorium zachowania zabronione.
+**Marton:** Dodam, że krzywienie się, przechylanie głowy i mówienie do ekranu “Hę?” również jest zabronione.
+**Heathcliff:** …Nie, coś mi tu nie gra. Atmosfera jakaś podła…
 **Heathcliff:** …!
-**Heathcliff:** Oi, stop! Don't go out yet.
-**Heathcliff:** There's somethin' outside.
+**Heathcliff:** Ej, stać, nie wychodźcie.
+**Heathcliff:** Coś tam jest.
 
 #### Korytarz zespołu badawczego LCE
 
-**???:** Hn~ Hnhnhn~ Hn~
-**???:** Or... perhaps I can let the blood vessels relax and expand... Yes, that's much better.
+**???:** Hm~ hm-hm-hm~ hm~
+**???:** Nie… jeszcze trochę rozszerzyć naczynia… tak, tak będzie lepiej.
 
 #### Magazyn części zespołu badawczego LCE
 
-**Sinclair:** Y-you're right... We'd have run straight into him had we left the room.
-**Faust:** Based on the circumstances we have faced thus far, it's reasonable to conclude that this individual's affiliation lies with the Ring.
-**Heathcliff:** ... A "Nursefather." Has to be dead strong like that lass who nicked off with Charon.
-**Hohenheim:** ... You people, where's all that confidence you had when you beat the daylights out of me during the Monolith experiment?
-**Heathcliff:** Oi, mind not puttin' it like that? You'll give people the wrong idea... 'Sides, we were beatin' the daylights out of your *Distortion*. Well, not exactly beating the— Bloody hell, you get what I mean, yeah?
-**Faust:** The extent of the physical trauma sustained by the corpses on display indicates... that the odds of prevailing in combat against him are minimal.
-**Faust:** Faust does not advise initiating a battle that cannot be won when we are completely cut off from Dante.
-**Faust:** As usage of Identities is not among our options, engaging the enemy now will only serve to deplete our numbers...
-**Faust:** ... and with so little information on the enemy, sustaining a lethal injury we have no means to treat will...
-**Don Quixote:** Will maketh the Manager Esquire behold the cold, lifeless form of Young Sinclair upon their return?!
-**Sinclair:** And the cold, lifeless form of Don Quixote too...!
-**Marton:** ... Boss, if he keeps lingering out in the corridor...
-**Hohenheim:** That's quite a problem. We'll probably run into him on our way to the Facility Management Room...
-**Heathcliff:** ... Oi. How long d'you reckon you're gonna take to fix that knackered device or whatever it is?
-**Hohenheim:** Given that the attack resembles a facility sabotage... I'll need to inspect each component separately instead of treating this like a regular malfunction.
-**Hohenheim:** I cannot be sure of anything before I see the extent of the damage... Yet even in the best case scenario, I don't expect the repairs to be done in short order.
-**Hohenheim:** ... Dammit, Marton. Didn't I tell you plenty of times that non-standard energy redistributors are a nightmare for maintenance?
-**Marton:** Oh, you're the one who designed this sector of the Research Facility, Boss.
-**Hohenheim:** ... That must've been during the week leading up to my report deadline. I'm confident I made the most of the limited time I had back then.
-**Sinclair:** Any chance we can buy ourselves a bit of time... or lure him away?
-**Hohenheim:** I'm considering five or six possible options. Though if I were to recommend one...
-**Hohenheim:** We have her take off those shoes.
+**Sinclair:** N-naprawdę… Gdybyśmy od razu wyszli… wpadlibyśmy prosto na niego.
+**Faust:** Biorąc pod uwagę dotychczasowe okoliczności, słuszniej będzie uznać, że to ktoś odpowiedzialny za Serdeczny Palec.
+**Heathcliff:** …Ojciec. Czyli strasznie mocny, jak ta, co porwała Charon.
+**Hohenheim:** …Gdzie się podział zapał, z jakim spuściliście mi łomot przy ostatnim eksperymencie z Monolithem?
+**Heathcliff:** Ej, nie gadaj tak, bo ktoś źle zrozumie… Wtedy żeśmy tłukli Zniekształcenie. Znaczy… nie tłukli, tylko, cholera. W każdym razie!
+**Faust:** Sądząc po śladach na wystawionych ciałach… szanse na wygraną w starciu z nim są niewielkie.
+**Faust:** Faust nie zaleca podejmowania walki bez szans na zwycięstwo, gdy jesteśmy całkowicie odcięci od Kierownika Dantego.
+**Faust:** Nie możemy używać Tożsamości, więc walka w tym momencie byłaby jedynie bezsensownym wyniszczaniem sił…
+**Faust:** Wiemy o wrogu bardzo niewiele, a gdyby któreś z nas odniosło śmiertelną ranę, na którą nic nie da się poradzić…
+**Don Quixote:** Chcesz rzec, że gdy Mości Kierownik powróci, może ujrzeć stygnące ciało mości Sinclaira?!
+**Sinclair:** Albo i stygnącą panią Don Quixote…!
+**Marton:** …Szefie. Jeśli on będzie dalej krążył po tym korytarzu…
+**Hohenheim:** Kłopot. W drodze do sterowni najpewniej się na niego natkniemy…
+**Heathcliff:** …Ty. Ile ci zejdzie naprawianie tego zepsutego urządzenia czy czego tam?
+**Hohenheim:** Ten atak to niemal sabotaż… To nie zwykła naprawa awarii, trzeba będzie rozbierać wszystko element po elemencie.
+**Hohenheim:** Nie dam pewnej odpowiedzi, póki nie zobaczę uszkodzeń na własne oczy… ale nawet jeśli są niewielkie, szybko się nie uwiniemy.
+**Hohenheim:** …Do licha, Marton. Ileż razy mówiłem, że rozdzielacze energii niezgodne z modelem standardowym trudno konserwować?
+**Marton:** Ach, ten sektor laboratorium projektował pan, szefie.
+**Hohenheim:** …To musiało być jakiś tydzień przed terminem raportu. Zapewne było to najlepsze, co dało się zrobić w danym czasie.
+**Sinclair:** Nie da się… zyskać na czasie albo go gdzieś zwabić?
+**Hohenheim:** Przychodzi mi do głowy pięć, sześć sposobów. Jeśli mam zaproponować jeden…
+**Hohenheim:** Niech ona zdejmie buty.
 **Don Quixote:** …
-**Heathcliff:** Wh-wha?! After all that mess you went through?!
-**Hohenheim:** Without your access to the Identities, the only viable combat option is my E.G.O gear. And its chance of defeating or killing that man—who is most likely a Maestro of the Ring—is hardly promising.
-**Don Quixote:** If need be... I shall step fo— I'll do it.
-**Sinclair:** D-Don Quixote...!
-**Heathcliff:** I... I ain't havin' it.
-**Heathcliff:** We've been in worse trouble than this, haven't we? And sure, I've thought about yankin' off those stinkin' shoes a fair few times... but we can't do that to her, can we...?
-**Don Quixote:** I have said this time and again—Rocinante's self-cleaning function is always active... But let us put such matters aside.
-**Don Quixote:** ... I would rather eschew... relying on my Bloodfiend powers, yet we are left with no recourse.
-**Don Quixote:** And I have faith in you. Faith that my companions shall bring me back again.
-**Heathcliff:** Tch...
-**Faust:** Faust seconds Heathcliff's opinion. The plan to have Don Quixote remove her shoes is rejected.
-**Faust:** While there are several reasons to discourage that idea, the chief among them is that... Don Quixote must not dismount from Rocinante.
-**Hohenheim:** Do you believe her unbound power to be insufficient to overcome this obstacle? According to the test results... she demonstrated combat abilities that were—
-**Faust:** No, having Don Quixote remove her shoes to resolve this predicament is not an unrealistic scenario. However...
-**Faust:** That flow... would be a choice that distances Dante from their journey to retrieve the Golden Boughs, and even if we are to entertain Hohenheim's suggestion, the removal of Don Quixote's shoes must take place as a result of the manager's decision.
-**Sinclair:** H-hold on, please. This is all happening too fast... You've really got to start elaborating on stuff...
-**Faust:** An illustrative example: in the event Don Quixote fails to control her impulses and proceeds to create Kindreds and Bloodbags with abandon...
-**Faust:** There is a possibility that she will be unable to return to her current self no matter how many times Dante's clock is rewound.
-**Faust:** If a Sinner cannot be restored by the manager's power, it is effectively tantamount to failing to retrieve the Golden Boughs in this world. Such an outcome would prove a decisive failure on my part in proving that—
-**Hohenheim:** I understand. Rejected it is. Let us move on to the next agenda.
-**Don Quixote:** ... Art thou sure of this? We possess no fitting means to strike that villain down.
-**Hohenheim:** It was simply a proposed Plan A to tackle the situation. Frankly, I wasn't too eager myself to risk gambling on odds in an environment with so many variables beyond our control.
-**Heathcliff:** Whatever plan you lot've got in mind, do it quick. I don't see that pointy-shoes wanker right now, but...
-**Hohenheim:** ... As for Plan B—I buy us some time while you people help Marton with repairing the device.
-**Hohenheim:** If I raise the Attunement level of this Shock Centipede E.G.O gear, I should be able to move for a while even after my heart has ceased to function.
-**Hohenheim:** I'm not exactly in top shape after all these fights... But with luck on our side, I might even be able to knock him unconscious with high enough voltage.
-**Heathcliff:** Hah! Says the bloke who probably hasn't even been in a proper brawl ever...
-**Hohenheim:** You've fought adversaries wearing E.G.O gears before, haven't you? These gears can make up for a lack of combat experience...
-**Heathcliff:** Hah... This ain't an argument. We stall 'im, you work on repairs.
-**Heathcliff:** Even if we pop our clogs... Clockhead'll come back here sooner or later. They can bring us back.
-**Sinclair:** Uh... Even if we end up becoming one of those horrific exhibits... Right...?
-**Faust:** Correct. The degree of pain accompanying that process, however, will far exceed the usual range for both the individual concerned and Dante. It is preferable we avoid such a development.
-**Hohenheim:** Clearly, you are all underestimating the amount of firepower I can unleash were I to be fully equipped—
-**Hohenheim:** Still, perhaps it's for the best that you remain uninformed.
-**Heathcliff:** ... You're comin' along too? Not stayin' back to fix that thing?
-**Faust:** Whoever designed this did a remarkably subpar job. Having a genius like myself repair such a second-rate piece of equipment would be a waste of talent.
-**Hohenheim:** So she says. But to clarify—this isn't "second-rate." It was the best design attainable given the time constraints. In other words, it was *the* optimal design we could manage at that moment.
+**Heathcliff:** C-co?! Po tej jatce, przez którą przeszedłeś, jeszcze ci to przychodzi do głowy?
+**Hohenheim:** Nie możecie używać Tożsamości, a nawet ze sprzętem E.G.O, który mam na sobie, nie mam innego sposobu, by obezwładnić czy zabić tamtego, zapewne Maestra Serdecznego Palca.
+**Don Quixote:** Jeśli trzeba… jam… ja to zrobię.
+**Sinclair:** P-pani Don Quixote?!
+**Heathcliff:** Ja… jestem przeciw.
+**Heathcliff:** Bywało gorzej niż teraz. Nie powiem, za każdym razem myślałem, żeby zdjąć jej te śmierdzące buty… ale tak nie wolno, no…
+**Don Quixote:** Powtarzałam po stokroć, że Rosynant ma funkcję samooczyszczania, która działa bez ustanku… Ale mniejsza z tym.
+**Don Quixote:** …Polegać na mocy Krwiopijcy… nie uśmiecha mi się, lecz cóż innego nam pozostaje?
+**Don Quixote:** I wierzę. Wierzę, że znów mnie przywrócicie.
+**Heathcliff:** Tss…
+**Faust:** Faust również zgadza się z panem Heathcliffem. Plan, w którym pani Don Quixote zdejmuje buty, zostaje odrzucony.
+**Faust:** Powodów jest kilka, ale przede wszystkim… pani Don Quixote nie wolno zsiadać z Rosynanta.
+**Hohenheim:** Uważasz, że to by nie wystarczyło? Wyniki badań… biorąc pod uwagę zdolności bojowe, które wykazała…
+**Faust:** Nie. To, że pani Don Quixote zdejmie buty i rozwiąże obecną sytuację, nie jest mrzonką. Jednak…
+**Faust:** Taki bieg wydarzeń… oddalałby pana Dantego od podróży po Złote Gałęzie, a nawet jeśli miałaby zdjąć buty, decyzję musi podjąć Kierownik.
+**Sinclair:** Z-zaraz, chwileczkę. Za szybko… Trzeba to wyjaśnić dokładniej…
+**Faust:** Najprostszy przykład: jeśli pani Don Quixote straci kontrolę, nie zdoła opanować popędu i zacznie na oślep tworzyć krewniaków i mnożyć Bukłaki Krwi…
+**Faust:** …to choćby Kierownik cofał zegar raz za razem, może już nie wrócić do tego, kim jest teraz.
+**Faust:** Jeśli Grzesznika nie da się przywrócić nawet mocą Kierownika, nie różni się to od porażki w zbieraniu Złotych Gałęzi w tym świecie. A wtedy nie zdołam dowieść tego, czego dowieść mam, i w rezultacie…
+**Hohenheim:** Rozumiem. Odrzucone. Przyjąłem. Przejdźmy do następnego wniosku.
+**Don Quixote:** …Czy aby na pewno? Nie mamy przecie godnego sposobu, by go pokonać.
+**Hohenheim:** To był tylko plan A na wyjście z sytuacji. Zresztą grać w prawdopodobieństwa w niekontrolowanych warunkach i tak mi się nie uśmiechało.
+**Heathcliff:** Cokolwiek robicie, róbcie to szybko. Ten w szpiczastych bucikach… niby na chwilę zniknął, ale…
+**Hohenheim:** …Plan B: ja go na chwilę zatrzymam, a wy pomożecie Martonowi dokończyć naprawę.
+**Hohenheim:** Jeśli podkręcę dostrojenie sprzętu E.G.O Skolopendry Porażającej, będę mógł się ruszać przez pewien czas nawet po zatrzymaniu serca.
+**Hohenheim:** Po kilku walkach nie jest w najlepszym stanie, ale przy odrobinie szczęścia może zdołam go ogłuszyć prądem o wysokim napięciu, nie sądzicie?
+**Heathcliff:** Ha! Taki, co chyba w życiu się porządnie nie bił…
+**Hohenheim:** Walczyłeś już z kimś w sprzęcie E.G.O, prawda? Nawet przy małym doświadczeniu bojowym ten sprzęt…
+**Heathcliff:** Ech… Starczy. To my go zatrzymamy.
+**Heathcliff:** Nawet jak zginiemy… Zegarowy Łeb tu zajrzy. To nas wskrzesi.
+**Sinclair:** A jeśli… skończymy jak te tak zwane dzieła… też da się wrócić…?
+**Faust:** Tak. Choć ból, który przy tym odczują zarówno sam zainteresowany, jak i pan Dante, daleko przekroczy zwykły poziom, więc lepiej, żeby do tego nie doszło.
+**Hohenheim:** Zdaje się, że nie wiecie, jaką siłę ognia mam, kiedy porządnie założę sprzęt…
+**Hohenheim:** Może i lepiej, żebyście się nie dowiedzieli.
+**Heathcliff:** …Ty też idziesz? Nie zostajesz naprawiać tego czegoś?
+**Faust:** Nie wiem, kto to projektował, ale angażowanie geniuszu takiego jak ja w naprawę tak niechlujnej instalacji elektrycznej byłoby marnotrawstwem.
+**Hohenheim:** Tak powiada. Dodam, że to nie niechlujstwo, tylko najlepszy projekt, jaki dało się zrobić w danym czasie. Czyli wówczas był to projekt najlepszy z możliwych.
 **Hohenheim:** …
-**Hohenheim:** I leave this matter to you, then. Let us all meet again in sound form, as we did in our last misadventure.
+**Hohenheim:** Liczę na was. Mam nadzieję, że wyjdziecie z tego cało, jak ostatnio.
 **Sinclair:** …
-**Don Quixote:** Young Sinclair, art thou well?
-**Heathcliff:** We'll go hold him off first, so if you need a moment to get your head sorted...
-**Sinclair:** ... No.
-**Sinclair:** I can't just... keep wandering around aimlessly...
-**Sinclair:** Wandering... aimlessly—
+**Don Quixote:** Mości Sinclairze, dobrze się czujesz?
+**Heathcliff:** Jak całkiem nie dajesz rady, to my najpierw pójdziemy go zatrzymać…
+**Sinclair:** …Nie.
+**Sinclair:** Jak długo jeszcze… mam się tylko błąkać, nie wiedząc nawet, dokąd iść…
+**Sinclair:** Tylko… błąkać…
 **Hohenheim:** …
 
 #### Korytarz zespołu badawczego LCE
 
-**???:** Ah, of course...!
+**???:** A jednak…
 **Sinclair:** …!
-**Heathcliff:** Bloody hell...
-**???:** A gallery that has achieved the magna opera of aesthetics need not bother sending out invitations. Visitors will naturally come pouring in on their own.
-**Heathcliff:** ... Oi, you reckon... you reckon we came all this way just t'look at this lot of useless rubbish?
-**Heathcliff:** Dunno much 'bout this whole "art" thing... But even I can tell this is the worst bloody exhibition I've ever clapped my eyes on.
-**???:** In that case, it seems I must play the curator myself for our young and foolish guests.
-**???:** Just as I taught Yoshihide... From kitsch to avant-garde,
-**???:** with each trend of art movement engraved into every chunk of meat.
-**???:** A gallery tour narrated by a Maestro himself... You ought to feel honored, really.
+**Heathcliff:** O, w mordę…
+**???:** Galeria, w której zgromadzono szczyt estetyki, nie musi rozsyłać zaproszeń: widzowie schodzą się sami.
+**Heathcliff:** …Ej, myślisz, że przyszliśmy tu… oglądać takie badziewie?
+**Heathcliff:** Nie znam się na tym, ale… to najgorsza wystawa, jaką w życiu widziałem.
+**???:** W takim razie osobiście zostanę kuratorem dla naszych niemądrych i niedojrzałych gości.
+**???:** Tak jak uczyłem Yoshihide… od kiczu po awangardę.
+**???:** Na każdym kawale mięsa własnoręcznie wyryty kierunek w sztuce.
+**???:** Wystawa z komentarzem samego Maestra… Mogą to państwo uznać za zaszczyt, nieprawdaż?
 
 ### Etap 9-24 · Zabawa w chowanego
 
@@ -1865,95 +1865,95 @@ The two LCE researchers sighed anxiously as we hurried in the elevator's directi
 
 **Kira:** …
 **Kira:** …
-**Kira:** Ugh, seriously! Ya really gonna play dirty like this?!
-**Kira:** I was trying to wrap this up so I'd be done right when papa finished his executions!
-**Kira:** And y'know, it *was* a lot of fun playing hide-and-seek for the first time in ages... but I'm getting bored now.
+**Kira:** No weź, serio, tak nieuczciwie?
+**Kira:** Chciałam skończyć akurat wtedy, jak tatuś wróci z egzekucji!
+**Kira:** I w ogóle, dawno się nie bawiłam w chowanego, fajnie było, ale już mi się nudzi.
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Ishmael:** We somehow managed to shake off that "Nursefather" too...
-**Ishmael:** But this one chased us here all on her own.
-**Ishmael:** ... That smoking pipe you mentioned during the briefing... Your E.G.O, right? Is it not ready yet?
-**Moses:** It needs some time.
-**Ezra:** Which is why we gotta buy that time she needs. What'd you think of my Workshop weapon collection earlier? I'll be generous this time and let you put 'em to use, how about that?
-**Outis:** You mean that collection of too-tricky-to-be-useful weapons? You've certainly a *talent* for impracticality.
-**Outis:** Perhaps it's an impressive assortment from a collector's point of view... But in terms of efficiency and effectiveness, you'd be better off fighting with bare hands.
-**Ezra:** Tch... Look, I had zero idea things would blow up into this bad of a mess, alright? Just wanted to show off a bit since we were finally meeting the LCA team... That's why I only brought the unique, hard-to-get babies...
-**Aeng-du:** Hmm...
-**Aeng-du:** That one there—what sort of sword is it?
-**Ezra:** Hnnn... Hmm? That? That's a Meztil Workshop broadsword... ever used one before?
-**Aeng-du:** Nay. I was not in a position to obtain and use Workshop-made gears... I am merely asking, for I am in need of aught to replace my broken hwando.
-**Ezra:** Uh... I mean, I don't mind lending you one, but that stuff's not easy to handle. See, compared to Allas Workshop, Meztil is...
-**Aeng-du:** I am aware. Oft did you speak of how their weapons dart around as though they have grown wings, dragging the wielder about.
-**Ezra:** Yeah...
-**Aeng-du:** Worry not—I am quite confident in the art of swiftblade.
-**Aeng-du:** A Salsu must never loosen her grip on the blade, though her very arms be torn away.
-**Ezra:** O-okay, okay, jeez...
-**Ishmael:** Reinforcement... might be a bit of an overstatement, at this rate...
-**Hong Lu:** Hmm... I know Dante isn't here with us, but how about we step up ourselves?
-**Outis:** My physical strength has gradually recovered throughout our journey with the Executive Manager... but my skills and prowess have yet to reach their original potential.
-**Ezra:** By the way, any word from the Golden Bough team yet?
-**Outis:** ... No response to the transmission, damn it. Even with the Executive Manager leading them, those unreliable troops have finally proved my fears right...
-**Rodion:** Hey, might just be a bad radio signal. Take it easy.
+**Ishmael:** Tego całego Ojca, co za nami lazł, chyba jakoś zgubiliśmy…
+**Ishmael:** Ale ta tutaj najwyraźniej sama nas dogoniła.
+**Ishmael:** …Ta fajka, o której pani mówiła na odprawie… To E.G.O jeszcze nie gotowe?
+**Moses:** Potrzeba czasu.
+**Ezra:** No i dlatego musimy go trochę zyskać. Jak wam się podobała moja kolekcja broni z Warsztatów, co ją pokazałam? Wspaniałomyślnie pożyczę, to może nią powalczycie?
+**Outis:** Zgromadzić wyłącznie tak nieporęczne sztuki, to też jakiś talent.
+**Outis:** Z kolekcjonerskiego punktu widzenia może i imponujące… ale zamiast liczyć, że ktoś porządnie opanuje tę warsztatową broń, wydajniej byłoby bić się na pięści.
+**Ezra:** Ssss… A skąd miałam wiedzieć, że dziś będzie taka jatka? Mieliśmy się spotkać z zespołem LCA, to chciałam się trochę pochwalić… i nabrałam samych dziwnych, trudnych do zdobycia cacuszek…
+**Aeng-du:** Hm…
+**Aeng-du:** Cóż to za miecz?
+**Ezra:** Yyy… Hm? Ten? To pałasz z Warsztatu Meztil… używałaś kiedyś?
+**Aeng-du:** Nie, niełatwo mi było sięgać po rzeczy z Warsztatów… Pytam jeno, bo w ostatnim starciu pękła mi szabla i trza mi czegoś na zastępstwo.
+**Ezra:** Ee… pożyczyć mogę, ale niełatwo nim władać. Warsztat Meztil, wiesz? W porównaniu z Warsztatem Allas…
+**Aeng-du:** Wiem. Czyż waćpani sama nieraz nie mówiła? Broń śmiga, jakby jej skrzydła wyrosły, i często ciągnie władającego, dokąd chce.
+**Ezra:** Nooo…
+**Aeng-du:** Nie szkodzi. W sztuce szybkiego miecza jestem dość biegła.
+**Aeng-du:** Choćby miano mi urwać obie ręce… zabójczyni musi dzierżyć ostrze.
+**Ezra:** D-dobra, dobra…
+**Ishmael:** Wzmocnienie sił… to trochę za dużo powiedziane, jak tak patrzę…
+**Hong Lu:** Hm… Pana Dantego nie ma, ale może sami weźmiemy się do rzeczy?
+**Outis:** Dzięki podróży z Kierownikiem sprawność fizyczna stopniowo wraca… ale umiejętności, niestety, nie wróciły w pełni.
+**Ezra:** A, właśnie. Od tych od Złotej Gałęzi dalej nic?
+**Outis:** …Brak odpowiedzi, psiakrew. Powierzyłam Kierownika tak mało godnym zaufania ludziom i proszę, stało się to, czego się obawiałam…
+**Rodion:** E tam, może po prostu radio słabo łapie. Nie przesadzaj.
 
 #### Korytarz zespołu badawczego LCE
 
-**Kira:** Ugh~ I'm gettin' sick of playing along with this kiddie nonsense. Dragging me into this hide-and-seek crap... You guys are the real bullies here, you know that?
-**Kira:** *sigh* I'll count to 10 and not a second more. Got it?
-**Kira:** ... Eightnineten! Here I go!
+**Kira:** Ech~ nudzi mi się już bawić w te dziecinady. Jeszcze kazaliście mi szukać. To wy mi dokuczacie, wiecie?
+**Kira:** Ech… policzę tylko do dziesięciu. Jasne?
+**Kira:** …Uff, osiem-dziewięć-dziesięć! Szukam!
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Rodion:** Wh-what do we do now?!
-**Ishmael:** Luring her to another Distortion or Abnormality would be the best bet. It was effective enough to stall the Nursefather, too...
-A few hours ago...
+**Rodion:** C-co teraz?!
+**Ishmael:** Najlepiej chyba zwabić ją jak wcześniej do jakiegoś Zniekształcenia albo Anomalii, nie? Przecież tak udało się zatrzymać nawet Ojca…
+Kilka godzin wcześniej.
 
 #### Strefa izolacji zespołu badawczego LCE
 
 **Zespół zwiadowczy LCA?** (*???*): …
-**Matthias:** Huh. Would you look at that...
-**Kira:** Oh! Papa, Papa! I thought you'd finished 'em all off! Or did you leave these for me?
-**Kira:** Huh... Aren't these the guys you wrecked earlier? Oh! Is this, like, some kinda 11th-hour superpower awakening? I saw this on TV—"Impossible Comeback 3: Epic Return from Death"!
-**Kira:** So what? It'll only take a single blow to...
-**Kira:** Whoa... Eeeep!!
-**Moses:** Neurosis, hysteria. Distorted pain tends to manifest in the form of electricity.
-**Moses:** The Human Thunderbolt. I thought it'd be sufficient to buy us some time...
-**Matthias:** Oh...? These corpses, they're not moving on their own. Yo, Kiddo! You see that?
-**Kira:** Huh? S-see what? I don't see anything!
-**Matthias:** Bwahaha! You don't? You really don't see it? Shucks, Kiddo~ Ya gotta work harder if you wanna be as sharp as Yoshihide!
-**Matthias:** Now open your eyes and take a closer look. See that purple flash? It's that thing there... bouncing around and pouring electric currents into the bodies.
-**Moses:** ... His instincts are just as animalistic as his appearance.
-**Ishmael:** Moses! We've secured the escape route!
-**Moses:** ... Yes, in that case...
-**Ezra:** Whoa...?! Team Leader!!
-**Aeng-du:** Ngh!!
-**Matthias:** Heh. Got good reflexes, for someone who dresses that shabby. She actually blocked that.
-**Aeng-du:** It was wise... of me to take the time to observe his form. That aftershock had quite the force. Lady Team Leader... are you unharmed?
-**Moses:** ... Thanks to you, yes. Let me help you walk. Keep the pressure on the wound to staunch the bleeding.
-**Aeng-du:** Mm...! Let us fall back posthaste.
-**Kira:** Hey!! Where d'you think you're going?!!!
+**Matthias:** Hę, a to co…
+**Kira:** O! Tato, tato! Jeszcze nie skończyłeś? Zostawiłeś ich dla mnie?
+**Kira:** E… przecież tatuś ich przed chwilą rozwalił? A! To jakieś przebudzenie? Widziałam w telewizji, w “Wojownikach zza grobu 3”!
+**Kira:** Jak tak, to jednym ciosem…
+**Kira:** Ło, aaa?!
+**Moses:** Nerwica, histeria. Zniekształcony ból często objawia się pod postacią elektryczności.
+**Moses:** Człowiek-Piorun. Sądziłam, że to wystarczająca karta, by zyskać na czasie…
+**Matthias:** Ho, ho… Te trupy same się nie ruszają. Córcia! Widzisz to?
+**Kira:** E…? C-co, które?! Nic nie widzę!
+**Matthias:** Bwahahaha! Tak? Nie widzisz? Ojojoj~ musisz się bardziej postarać, jak chcesz dorównać naszej Yoshihide!
+**Matthias:** Otwórz szeroko oczy i patrz. To, co tak błyska na fioletowo. Ten tam… skacze i wpuszcza prąd w trupy.
+**Moses:** …Zmysły zwierzęce, jak i wygląd.
+**Ishmael:** Pani Moses! Droga odwrotu zabezpieczona!
+**Moses:** …Dobrze, w takim razie…
+**Ezra:** Hę?! Szefowo!!!
+**Aeng-du:** Ngh!!!
+**Matthias:** Ha, jak na kogoś, kto łazi w takich łachach, niezły refleks, co? Zablokowała to?
+**Aeng-du:** Dobrze żem… wcześniej przyjrzała się jego postawie. Impet był potężny… czy panienka… cała?
+**Moses:** …Dzięki tobie, tak. Podtrzymam cię, a ty nie przestawaj tamować krwi.
+**Aeng-du:** Mm…! Wycofajmy się czym prędzej.
+**Kira:** Ej!! Dokąd idziecie!!!
 **Człowiek-Piorun** (*Zniekształcenie*): …
-**Matthias:** Ugh... clingy bastards... Looks like they'll keep comin' till I kill that sparkly bastard.
-**Matthias:** Tch... Princess! Go on ahead and chase 'em down!
-**Kira:** Rad! For real? Can I really finish them off?
-**Matthias:** You bet! Papa's got some tidying up to do here.
-**Matthias:** Let's see... my little girl's hands are hurt. Rules of the Book... Special Clause on the House of Spiders, Article 1, Paragraph 12 applied in entirety...
-**Matthias:** ... Wait a minute... Are these clowns with that jackass who snagged Ricardo's hair coupon? Man, just thinking about my bro running around rockin' some bristly-ass hairstyle cracked my heart in half...
-**Matthias:** Between what they did to my bro Ricardo, and the wound they inflicted upon my daughter's hand...
-**Matthias:** That's complete and total extermination!
-Back to the present...
+**Matthias:** Eee… te dalej się czepiają… Chyba trzeba najpierw ubić tego trzeszczącego, żeby był koniec?
+**Matthias:** Eh… Córcia! Możesz gonić pierwsza!
+**Kira:** Ekstra, serio? Mogę ich załatwić pierwsza?
+**Matthias:** No pewnie~ Tata musi tu jeszcze posprzątać.
+**Matthias:** Zobaczmy… córcia ma skaleczoną rękę, więc według przepisów księgi… stosuję w całości przepisy szczególne o Domu Pająków, paragraf 1, ustęp 12…
+**Matthias:** …A co to, wy… z bandy tego, co wtedy ukradł kupony do fryzjera? Na samą myśl, z jakim łbem musiał potem przez to chodzić Ricardo, serce mi się krajało…
+**Matthias:** Żeby i za rodzinę się odpłacić, i ukarać was za skaleczoną rączkę córci…
+**Matthias:** …egzekucja na miejscu!
+Z powrotem w teraźniejszości.
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Moses:** Judging from the ones freed from containment and the traces of escaped entities I saw on my way here... We're in no position to be picky about our options.
-**Outis:** What other options do we have?
+**Moses:** Biorąc pod uwagę uwolnione istoty, które widziałam, wycofując się tutaj, i ślady tych, które zbiegły… Nie, teraz nie czas przebierać w środkach…
+**Outis:** Mamy jeszcze jakiś sposób?
 **Moses:** …
-**Moses:** I would much rather have formulated a plan around the Distortions delivered to the LCE with our own hands than use these Abnormalities, but that is not an option for us at this moment.
-**Moses:** With that in mind, we are essentially down to one option: the current plan.
-**Moses:** A hollow beckoning, nostalgia and constriction... and then, absorption.
-**Ezra:** Wait... you don't mean...
-**Moses:** Yes. The Abnormality whose vines never release their hold until its pure-white body of cotton is stained blood-red.
-**Moses:** We'll make them face the Drenched Gossypium.
+**Moses:** Wolałabym oprzeć się nie na wiedzy o Anomaliach, tylko na Zniekształceniach, które sami rozwiązaliśmy… i sami dostarczyliśmy do LCE. Ale tu ich nie ma.
+**Moses:** A skoro tak, z jedynej pozostałej możliwości da się ułożyć tylko taki plan.
+**Moses:** Pusty gest przywołania, nostalgia i oplatanie, a potem wchłonięcie.
+**Ezra:** Eee… chyba nie…?
+**Moses:** Tak. Ta Anomalia, która nie puści swoich pnączy, dopóki jej śnieżnobiałe ciało nie zabarwi się na krwistoczerwono.
+**Moses:** Doprowadzimy do spotkania z ‘Nasiąkniętą Bawełną’.
 
 ### Etap 9-25 · Skolopendra Porażająca
 
@@ -1961,13 +1961,13 @@ Back to the present...
 
 #### Korytarz zespołu badawczego LCE
 
-**Muszla:** Huh? That's...!
-**Dante:** An Abnormality... "Shock Centipede," was it?
-**Meursault:** It is the same entity we repeatedly encountered during our passages through Dungeons and Refraction Railways, Manager.
-**Dante:** Which means we already know how to defeat it.
-**Yi Sang:** Though our means of dealing with it may mirror what has come prior, Dante, complacency would ill serve us.
-**Yi Sang:** With the current disorder permeating this place, Qliphoth Deterrence may fail to function reliably...
-**Gregor:** So we gotta stay sharp during the fight... I get it. Sora, Ravi—get behind me, okay?
+**Muszla:** O, to…!
+**Dante:** Anomalia… nazywała się chyba Skolopendra Porażająca?
+**Meursault:** Osobnik często obserwowany wcześniej w lochach i na kolei refrakcyjnej, Kierowniku.
+**Dante:** Czyli… walczy się z nią tak jak dawniej.
+**Yi Sang:** Sposób postępowania może i będzie podobny, lecz nie wolno popadać w beztroskę, Dante.
+**Yi Sang:** Skoro ten dział nie jest w normalnym stanie, Tłumienie Qliphoth może nie działać, jak należy…
+**Gregor:** Trzeba walczyć ostrożnie… wiem, wiem. Sora, Ravi, za mną. Jasne?
 
 ### Etap 9-27 · Kontrakt
 
@@ -1975,103 +1975,103 @@ Back to the present...
 
 #### Korytarz zespołu badawczego LCE
 
-**Dante:** Still no signal?
-**Gregor:** ... None. We've got no way to tell how everyone else is faring...
-**Gregor:** Well, I won't assume the worst... No news is good news, right?
-**Yi Sang:** Miss Alyssa... weighs on my mind. Would that we could find a solution before that spiral burrows any deeper...
-**Muszla:** Spiral...?
-**Muszla:** Oh, that Workshop-made weapon, right? The one that needs a password to unlock!
-**Yi Sang:** Indeed... A troublesome thing.
-**Muszla:** Uhm... I... I know the basic principles behind it, but the only person who would know the password is the one who used it to stab the victim in the first place... B-but I'll do my best to look into it!
-**Yi Sang:** …….
-**Ryōshū:** …….
-**Gregor:** Oh, that'd be a big help. So, Sora... you're into Workshop gears, huh?
-**Muszla:** Yes! It's been my thing for ages. Probably the only reason I was hired.
-**Ravi:** Hmm...? Then what are you doing in the LCE? Shouldn't you be in L—
-**Ryōshū:** Hey. Rookie.
-**Ravi:** Yes?
-**Ryōshū:** You're blocking my view. Back of the line, scoot.
-**Ravi:** Ah—sorry about that.
+**Dante:** Dalej głucho?
+**Gregor:** …Tak. Nie ma jak się dowiedzieć, co się dzieje u reszty…
+**Gregor:** Cóż, nic im nie będzie… Brak wiadomości to dobra wiadomość.
+**Yi Sang:** Panna Alyssa… także nie daje mi spokoju. Obyśmy znaleźli sposób, nim ta spirala wwierci się głębiej…
+**Muszla:** Spirala… mówią państwo?
+**Muszla:** Ach, chodzi o tę broń z Warsztatu? Tę, którą da się zdjąć tylko z hasłem!
+**Yi Sang:** Owszem… właśnie z tym mamy kłopot.
+**Muszla:** Hmm… z-zasadę działania znam, ale hasło zna chyba tylko ten, kto ją wbił, ch-choć i tak postaram się z całych sił to rozgryźć!
+**Yi Sang:** …
+**Ryōshū:** …
+**Gregor:** O, to miło z twojej strony. A ty, Sora, widzę, bardzo interesujesz się sprzętem z Warsztatów?
+**Muszla:** Tak! Od bardzo dawna. Pewnie dlatego mogłam tu trafić.
+**Ravi:** Hm…? To w takim razie nie LCE, tylko L…
+**Ryōshū:** Ej, nowy.
+**Ravi:** Tak?
+**Ryōshū:** Zawadzasz mi w polu widzenia. Do tyłu.
+**Ravi:** Ach… przepraszam.
 **Dante:** …?
-At Ryōshū's brusque order, Ravi shrank back awkwardly, his expression turning a little abashed.
-Normally, Gregor and Yi Sang would've given Ryōshū a verbal nudge or two for being so rude to someone we'd just met, but as things were...
-They simply watched on as Ravi stepped back and casually moved forward to fill his spot.
-**Gregor:** Alright, Sora, why don't you come walk with me and talk shop? We're not nearly as well-versed in Workshop gear as you'd think.
-**Muszla:** R-really? Sure, I like talking to people.
-**Ravi:** *I* do as well...
-**Yi Sang:** Ravi, was it? You, too, seem most eager to acquaint yourself with novel technologies, as befits a researcher of scholarly disposition.
-**Yi Sang:** You and I, together with Dante, ought to exchange views regarding this.
-**Dante:** But why...?
-**Ravi:** But why...?
-**Yi Sang:** Ahh, I am pleased that you share our enthusiasm, Dante! Come—between the three of us, I am quite hopeful that we should be able to engage in an academic discussion of unfathomable depths.
-I found myself suddenly swept into Yi Sang's somewhat awkward and hastily improvised academic symposium, trailing a pace behind Gregor and Sora.
-**Muszla:** You're all so kind... Th-thank you for being so nice to me.
-**Muszla:** I like n-nice people. My coworkers aren't like that, s-so I tend to feel left out a lot. I'm p-pretty sure they'll chew me out again for spacing out and falling behind.
-**Gregor:** C'mon. There's no way they'd treat a surviving researcher that badly after what you went through. It's not like you botched an important mission or anything, right? I'd say you're in the clear.
-**Dante:** That's true enough...
-Gregor's words brought me back to all the plans we'd messed up—*Saude's* plans, more precisely—and left a tinge of regret in my mind.
-**Muszla:** Ah, th-they must be your leader.
-**Ryōshū:** You're bad at reading people.
-**Dante:** ... Are you saying I'm not leader material?
-**Ryōshū:** Heh. I'm saying you're more than just a "leader."
-... I couldn't really imagine Ryōshū meant what she said, but I nodded anyway.
-**Yi Sang:** Mm. I concur.
-**Muszla:** I thought so. Th-they really are your leader.
-**Muszla:** A-a leader... should be someone you can't quite read, yes...
-**Muszla:** It's cooler when a leader's got that m-mysterious aura.
-**Dante:** I-is it?
-**Gregor:** What are you getting all shy for?
-**Muszla:** Th-that's actually why I decided to join up here. I was previously in a F-Fixer Office, but I guess you could say I got scouted.
-**Yi Sang:** Scouted? Come to think of it, the 12 of us were also "scouted" by Miss Faust.
-**Yi Sang:** Miss Ryōshū, did you also receive... a promise from Miss Faust?
-**Ryōshū:** Yeah.
-**Yi Sang:** I am rather ashamed to admit... but I will say it nonetheless, as the scabs of time have grown over it.
-**Yi Sang:** I don't think I truly believed what Miss Faust had promised me would come to pass... at least not wholeheartedly.
-**Yi Sang:** At the time, I thought it nothing but a far-fetched dream.
-**Yi Sang:** Had I possessed a little more conviction... perhaps I would not have spent so long having surrendered myself to the sinking descent...
-**Yi Sang:** You, on the other hand.... never seemed to doubt Miss Faust's words since the very first moment you boarded the bus.
-**Ryōshū:** ... Hmph.
-**Gregor:** Yeah... Ryōshū came off as the team's loose cannon at first, but turns out she's the one person who really had her act together.
-Looking back, Ryōshū never once turned down a job, even though she always looked reluctant as if she were only going through the motions.
-Contract or not... I doubt she'd come this far with Vergilius and me if she'd only half-bought into that promise of having her wish granted.
-**Ryōshū:** It's not like I believed it from the start.
-**Ryōshū:** It was simply that I couldn't not believe it.
-**Ryōshū:** White Hair...
-**Ryōshū:** This was how she started off:
-**Ryōshū:** "It's remarkable..."
-**Faust:** It's remarkable...
-**Faust:** ... that the thread didn't snap. That you're still holding onto that single strand.
-**Yoshihide:** ... What did you see that makes you say that?
-**Faust:** The blood from the wounds you have made, and the wounds that were inflicted upon you... form a clear, crimson line.
-**Faust:** That place... is a space only you can open. It may stand at the very heart of the spiderweb, but *they* will have no way to unlock it.
-**Faust:** Allow me to tell you that you have made the most prudent choice, given your circumstances.
-**Yoshihide:** …….
-**Yoshihide:** Who sent you?
-**Yoshihide:** I slashed my way out past the bastards who called themselves "Nursefathers." You think I can't slice off that tongue of yours after all that?
-**Faust:** I am well aware—you even carved into your own mind to get here. You would not hesitate to kill me were you to decide that I posed even the slightest hindrance to your goal.
-**Faust:** But now that you've hidden the child in a place no one else can open, all that's left for you is to wait for the day you can take her back out.
-**Faust:** The wait will cover a span of time that isn't too short, nor too long. I imagine you leaned on the safer side when you set the dial—within 5 years.
-**Yoshihide:** …….
-**Faust:** Come with me, and I will help you obliterate that House... and be reunited with your daughter within 2 years.
-**Yoshihide:** A contract, then? Who do you want me to kill in return?
-**Faust:** …….
-**Faust:** Not kill. Save.
-**Yoshihide:** Save?
-**Faust:** Face the sin...
-**Faust:** Save the E.G.O.
-**Faust:** That is the first line you must remember here in Limbus Company.
-**Yoshihide:** ... Dizzying.
-**Faust:** Was that too difficult for you?
-**Yoshihide:** ... It's just that this is my first cig in a long while.
-**Dante:** …….
-**Dante:** Is the place where you hid your daughter... really safe?
-**Ryōshū:** Yeah.
-**Ryōshū:** That place... is almost completely cut off from the flow of time outside.
-**Dante:** Cut off from the flow of time? Is it made from T Corp.'s Singularity?
-**Ryōshū:** Yeah. I tested it myself many times.
-**Ryōshū:** The countless experiments I've done and the vows I've made should still be up here, somewhere between my shattered memories.
-**Ryōshū:** That's why I was sure that when the time came, either the House of Spiders would follow the thread wrapped around my body to get to me, or that I'd follow it back to them. As long as this one strand of memory isn't lost... as long as the contract holds...
-**Dante:** Yeah. The contract... will be fulfilled.
+Na cyniczne polecenie Ryōshū Ravi z zakłopotaną miną cofnął się na tył.
+Normalnie… i Gregor, i Yi Sang pewnie by ją zbesztali, że tak się nie mówi do kogoś poznanego przed chwilą, ale może to przez sytuację.
+Obaj spokojnie popatrzyli, jak Ravi się cofa, po czym niepostrzeżenie wysunęli się naprzód.
+**Gregor:** To może, Sora, pogadamy sobie po drodze o sprzęcie z Warsztatów? Wbrew pozorom mało się na tym znamy.
+**Muszla:** N-naprawdę? Jasne, lubię rozmawiać.
+**Ravi:** Ja też lubię rozmawiać, ale…
+**Yi Sang:** Ach, pan Ravi, jeśli się nie mylę. Pan również, jak przystało na badacza z natury, zdaje się żywo interesować nowymi technologiami.
+**Yi Sang:** Proszę zatem uciąć sobie krótką pogawędkę ze mną i naszym Kierownikiem.
+**Dante:** Czemu…?
+**Ravi:** Czemu…?
+**Yi Sang:** Och, cieszy mnie, że i Dante się zgadza. Cóż, we trzech zdołamy przeprowadzić dysputę naukową wielkiej głębi.
+Wciągnięty w niezręczne, naprędce zwołane zebranie naukowe Yi Sanga, szedłem krok za Gregorem i tą całą Sorą.
+**Muszla:** Dziękuję, że wszyscy są dla mnie tacy m-mili.
+**Muszla:** Lubię m-miłych ludzi. Moi koledzy tacy nie są. Dlatego często t-trzymam się z boku. Teraz też na pewno mi się dostanie, że z-zamyśliłam się i zostałam w tyle.
+**Gregor:** E tam, chyba nie będą ostro traktować badaczki, która wróciła cała i zdrowa…? Przecież nie zawaliłaś całej akcji, więc jest nieźle.
+**Dante:** No, niby tak…
+Przypomniały mi się plany, które zawaliliśmy, a ściślej plany Saude, które zawaliliśmy, i zrobiło mi się markotno.
+**Muszla:** Ach, t-to pewnie jest państwa lider.
+**Ryōshū:** Słabe masz oko.
+**Dante:** …Chcesz powiedzieć, że nie da się na mnie polegać?
+**Ryōshū:** Hm. Chcę powiedzieć, że jesteś kimś więcej niż zwykłym liderem.
+…Nie bardzo wierzyłem, że Ryōshū naprawdę tak uważa, ale niechętnie kiwnąłem głową.
+**Yi Sang:** Hm. Zgadzam się.
+**Muszla:** Tak myślałam, że to p-pan Dante jest liderem.
+**Muszla:** Uważam, że l-liderem powinien być ktoś, o kim nie wiadomo, co myśli.
+**Muszla:** Taki nieprzenikniony jest f-fajny, prawda?
+**Dante:** T-tak uważasz?
+**Gregor:** No czego się wstydzisz.
+**Muszla:** J-ja też dlatego postanowiłam tu dołączyć, bo mi się to spodobało. Wcześniej byłam w i-innym biurze, a potem, można powiedzieć, zwerbowano mnie.
+**Yi Sang:** Zwerbowano… Skoro już o tym mowa, nas dwunastu też zwerbowała panna Faust.
+**Yi Sang:** Panno Ryōshū, czy pani także otrzymała od panny Faust… obietnicę?
+**Ryōshū:** Tak.
+**Yi Sang:** Może to wstyd się przyznać, lecz… skoro już minęło, powiem.
+**Yi Sang:** Zda się, że nie wierzyłem całym sercem… że to, co powiedziała panna Faust, w końcu się spełni.
+**Yi Sang:** Wtedy uznałem to za mrzonkę.
+**Yi Sang:** Gdybym miał w sobie odrobinę więcej pewności, może nie spędziłbym minionych lat, tonąc tak bezwolnie…
+**Yi Sang:** Pani natomiast, od chwili, gdy po raz pierwszy wsiadła pani do autobusu… zda się, że przynajmniej w słowa panny Faust nie wątpiła.
+**Ryōshū:** …Hmf.
+**Gregor:** W sumie… ta, po której najbardziej można się było spodziewać, że się wyłamie, jak tak pomyśleć, najlepiej z nas wszystkich odwala robotę, nie?
+Kiedy się nad tym zastanowić, Ryōshū zawsze zachowywała się tak, jakby robiła coś z łaski, ale ani razu się nie zaparła, że jej nie pasuje.
+Kontrakt kontraktem… ale gdyby choć w połowie wątpiła, że jej życzenie zostanie spełnione, chyba nie szłaby za mną i Vergiliusem aż tak daleko…
+**Ryōshū:** Nie żebym od początku wierzyła.
+**Ryōshū:** Po prostu nie mogłam nie uwierzyć.
+**Ryōshū:** Siwa…
+**Ryōshū:** zaczęła tak:
+**Ryōshū:** Jakimś cudem…
+**Faust:** Jakimś cudem…
+**Faust:** nie zerwała się. Ta jedna nić.
+**Yoshihide:** …Co takiego zobaczyłaś, że tak mówisz?
+**Faust:** Krew z ran, które pani zadano, i z ran, które pani zadała… zabarwiła ją w wyraźną czerwoną linię.
+**Faust:** To miejsce… może otworzyć tylko pani. Choćby leżało w samym środku pajęczyny, oni nie znajdą sposobu, by je otworzyć.
+**Faust:** Pozwolę sobie powiedzieć, że w tej sytuacji dokonała pani mądrego wyboru.
+**Yoshihide:** …
+**Yoshihide:** Kto cię przysłał?
+**Yoshihide:** Własnymi rękami wycięłam sobie drogę nawet przez tych, co się zwą Ojcami. Myślisz, że nie utnę takiego marnego jęzora jak twój?
+**Faust:** Wiem. Przyszła tu pani, tnąc nawet własną głowę, więc gdyby pani uznała, że choć trochę wchodzę jej w drogę, zabiłaby mnie pani bez wahania.
+**Faust:** Ukryła pani dziecko tam, gdzie nikt nie zdoła otworzyć, więc teraz musi pani czekać na dzień, w którym je stamtąd wyjmie.
+**Faust:** Nie będzie to czas ani krótki, ani długi. Pokrętło ustawiła pani zapewne bezpiecznie, na niecałe pięć lat.
+**Yoshihide:** …
+**Faust:** Jeśli pójdzie pani ze mną, zanim miną dwa lata, pomogę pani zniszczyć Dom Pająków i odzyskać córkę.
+**Yoshihide:** Chcesz zawrzeć kontrakt? A w zamian kogo mam zabić?
+**Faust:** …
+**Faust:** Nie zabić. Ocalić.
+**Yoshihide:** Ocalić?
+**Faust:** Stań twarzą w twarz z grzechem…
+**Faust:** Ocal swoje ja.
+**Faust:** To pierwsze zdanie, które musi pani zapamiętać tu, w Limbus Company.
+**Yoshihide:** …Kręci mi się w głowie.
+**Faust:** Za trudne?
+**Yoshihide:** …Dawno nie paliłam.
+**Dante:** …
+**Dante:** To miejsce, w którym ukryłaś córkę… jest bezpieczne?
+**Ryōshū:** Tak.
+**Ryōshū:** W środku… czas z zewnątrz prawie nie ma wpływu.
+**Dante:** Czas nie ma wpływu… To zrobione z Osobliwości T Corp.?
+**Ryōshū:** Tak. Sama sprawdzałam to wiele razy.
+**Ryōshū:** Nawet wśród pociętych wspomnień na pewno gdzieś są. Setki prób, które powtarzałam, i postanowienia.
+**Ryōshū:** Dlatego nie wątpiłam, że kiedy przyjdzie czas, Dom Pająków znajdzie mnie po tym kłębku nici, który wciąż się na mnie owija, albo że to ja wrócę do Domu Pająków. Póki ta jedna nić wspomnień się nie wymknie, a jej kontrakt pozostaje ważny…
+**Dante:** Tak, kontrakt… na pewno zostanie dotrzymany.
 
 ### Etap 9-30 · Wola Nakazu
 
@@ -2079,227 +2079,228 @@ Contract or not... I doubt she'd come this far with Vergilius and me if she'd on
 
 #### Korytarz zespołu badawczego LCE
 
-**Muszla:** Oh! Th-the elevator's just around that corner.
-**Dante:** Right, I can feel the Golden Bough's presence getting closer...
-**Dante:** Huh...?
-Unlike before, however, the energy from the Golden Bough wasn't coming through clearly.
-As though layers of thin walls were blocking it...
+**Muszla:** Ach, z-za tym rogiem jest winda.
+**Dante:** Fakt, coraz bliżej czuję obecność Złotej Gałęzi…
+**Dante:** Co…?
+Ale inaczej niż przedtem obecność Złotej Gałęzi nie dociera do mnie w pełni.
+Jakby coś przesłaniało ją wieloma warstwami cienkich ścian…
 
 #### Winda zespołu badawczego LCE
 
-**Ryōshū:** .......
-**Ryōshū:** You...
-**Gwiazda Mądrości Ziemi:** .......
-The Pinky Nursefather stood in front of the elevator, holding the container full of Golden Boughs.
-And just like before, she stood there without so much as a twitch, almost like she'd been expecting us.
-**Krótkofalówka:** *tzzt* Ah—can you hear me? I would rather this not serve as my eleventh monologue broadcast. I've even activated the signal amplifier for this.
-**Gregor:** ... Yeah, we read you.
-**Krótkofalówka:** ... Good. Power will be fully restored on our side soon.
-**Krótkofalówka:** The Golden Boughs... have you found them?
-**Gregor:** ... Yeah. They're right in front of us.
-**Gregor:** Problem is, they're not in our hands... We just found the woman who swiped the container, waiting in front of the elevator.
-**Krótkofalówka:** ... I see.
-**Krótkofalówka:** Can you keep her from taking the elevator? Once the power's back on... she might escape to another floor.
-Hohenheim's voice sounded off...
-Trembling just a bit—like he was holding something back.
-**Yi Sang:** Hohenheim.
-**Yi Sang:** Your voice... Are you all right?
-**Krótkofalówka:** I doubt things are any more pleasant on your side than they are here.
-**Gregor:** Sure, but still... How's the situation there?
-**Krótkofalówka:** ... Best focus on your own situation than mine.
-**Gregor:** Right... At least it's just a single enemy here—we'll manage.
-**Ryōshū:** Don't drop your guard. She's a Nursefather...
-**Ryōshū:** Which means she's on a whole different level from her lackey.
-**Dante:** .......
-Given our current numbers... even the sort of enemy we could normally beat would push us to our limits.
-If only I had all 12 Sinners here with me... we might've had a better chance.
-But that doesn't mean we're just going to be twiddling our thumbs while the enemy gets away with the Golden Boughs right in front of our eyes.
-**Dante:** Be ready... to die more than a few times.
-**Ravi:** This... doesn't look good. Are you going to fight her?
-**Yi Sang:** ... It seems unavoidable.
-**Ravi:** I could've assisted you had I been supplied with a suitable E.G.O gear...
-**Ravi:** ... but it doesn't look like there's anything I can do here. I'm sorry.
-**Gregor:** Right. Smart call.
-**Ravi:** Sora...? You have that shackle-shaped E.G.O. You'll be helping them, I assume?
-**Muszla:** H-huh...? I... I thought we were all going to take the elevator and escape together...
-**Gregor:** Well, as you can see, one of the assailants got the Golden Boughs.
-**Muszla:** B-but she's got to be really, really strong... A-all my colleagues together wouldn't stand a chance against her. She'd snuff us out like candles in the wind.
-**Ravi:** How do you know that...?
-**Gregor:** We get it. You and Ravi just stay as far back as you can. You'll want to stay behind cover unless you wanna get caught in the middle of it.
-**Muszla:** N-no, I'll probably get scolded if I did that...
-**Muszla:** I don't want that. I've been doing a g-good job so far... I just want to be told I did okay...
-**Ravi:** Sora...?
-**Ravi:** Kergh...
-**Muszla:** I'm-I'm so sorry. Mister Rien said... if I ever met the f-family... I should help them.
-Just as Sora turned and rushed toward me, Yi Sang and Meursault moved to block her...
-... and Ryōshū shoved me out of the way.
-**Gregor:** Yeah, figured that's how this'd go down.
+**Ryōshū:** …
+**Ryōshū:** Ty…
+**Gwiazda Mądrości Ziemi:** …
+Przed windą stała Ojciec Małego Palca z pojemnikiem pełnym pęków Złotych Gałęzi.
+Tak jak wcześniej, jakby wiedziała, że przyjdziemy… obserwuje nas bez ruchu.
+**Krótkofalówka:** Trzzz… Halo, słychać mnie? Oby to nie był… mój jedenasty monolog. A uruchomiłem nawet wzmacniacz sygnału.
+**Gregor:** …Ach, słychać.
+**Krótkofalówka:** …No, całe szczęście. U nas zaraz skończy się przywracanie zasilania.
+**Krótkofalówka:** Złote Gałęzie… znaleźliście?
+**Gregor:** Tak, mamy je przed nosem.
+**Gregor:** Kłopot w tym, że nie w rękach… Stoimy naprzeciw tej, co zwinęła Złote Gałęzie, przed windą.
+**Krótkofalówka:** …Rozumiem.
+**Krótkofalówka:** Zdołacie ją powstrzymać, żeby nie wsiadła do windy? Kiedy wróci zasilanie… może uciec na inne piętro.
+Głos Hohenheima, kiedy to mówił, brzmiał trochę dziwnie.
+Jakby lekko drżał albo jakby z trudem coś w sobie dusił.
+**Yi Sang:** Panie Hohenheim.
+**Yi Sang:** Pański głos… wszystko w porządku?
+**Krótkofalówka:** Cóż, ani tu, ani tam sytuacja nie jest chyba szczególnie przyjemna.
+**Gregor:** To prawda, ale u was… jak to wygląda?
+**Krótkofalówka:** …Lepiej skupcie się na swojej sytuacji niż na naszej.
+**Gregor:** No… przeciwnik jest jeden, to jakoś damy radę.
+**Ryōshū:** Nie, miejcie się na baczności. Ojciec…
+**Ryōshū:** to nie to samo co płotka, którą ze sobą prowadzała.
+**Dante:** …
+Rzeczywiście, przy obecnych siłach… nawet z wrogiem, którego normalnie byśmy pokonali, ledwo dalibyśmy radę.
+Gdyby chociaż byli tu wszyscy Grzesznicy, byłoby lepiej…
+…Ale nie mogę też pozwolić, żeby Złote Gałęzie wymknęły się nam sprzed nosa.
+**Dante:** Chyba trzeba się przygotować… na to, że umrzecie kilka razy.
+**Ravi:** Atmosfera… nie wygląda dobrze. Zamierzają państwo walczyć?
+**Yi Sang:** …Zda się, że tego nie unikniemy.
+**Ravi:** Gdybym dostał odpowiedni sprzęt E.G.O, mógłbym państwu pomóc, ale…
+**Ravi:** Chyba nic nie mogę zrobić. Przepraszam.
+**Gregor:** No, to rozsądna decyzja.
+**Ravi:** Sora… koleżanka z naboru ma już przecież to E.G.O podobne do kajdan, więc pewnie zamierza pomóc?
+**Muszla:** E-ee…? Ja… myślałam, że wszyscy razem uciekniemy windą?
+**Gregor:** Jak widzisz, ktoś, kto tu napadł, zabrał Złote Gałęzie.
+**Muszla:** A-ale ta pani… musi być strasznie silna… N-nawet wszyscy moi koledzy razem byliby przy niej jak świeczka na wietrze.
+**Ravi:** Skąd pani to wie…?
+**Gregor:** Dobra. Ty i Ravi schowajcie się jak najdalej z tyłu, kryjcie się jakoś…
+**Muszla:** N-nie. Wtedy może mi się potem dostać.
+**Muszla:** Nie chcę, żeby mi się dostało. Do tej pory dobrze s-sobie radziłam… i chcę, żeby mnie tylko chwalili…
+**Ravi:** Pani Soro…?
+**Ravi:** Khhh…
+**Muszla:** Przepraszam, pan Rien powiedział… że jak spotkam r-rodzinę… to mam koniecznie pomóc…
+Kiedy Sora odwróciła się i rzuciła w moją stronę, Yi Sang i Meursault zastąpili jej drogę…
+…a Ryōshū odepchnęła mnie na bok.
+**Gregor:** Tak, czyli jednak tak się to kończy…
 **Yi Sang:** Dante!
-**Dante:** ...!
-Ryōshū's sheathed blade came swinging down with enough force to cut Sora down where she stood...
-But no sooner had I heard the metallic rattle of chains behind me than a sharp pain tore through my shoulder.
-**Dante:** Gah...!
-**Ryōshū:** That movement... You must be the Index Nursefather's N.C.
-Losing my balance, I crumpled to the floor. When I looked up... Sora was already braced for combat, slipping into a battle stance.
-**Muszla:** I-I didn't want to hurt any of you, really. I just wanted to take the elevator and leave with all of you...
-**Muszla:** B-but the Prescript told me otherwise. B-besides, I do prefer to d-do what Mister Rien wants...
-**Yi Sang:** ... As expected. You are of the House of Spiders.
-**Muszla:** I-I wish Ravi and I could've had that vanilla ice cream together...
-**Muszla:** Th-the other children... they were never that nice to me.
-**Gregor:** ... Ravi was nice to you because he believed you were a colleague.
-**Muszla:** Oh, r-right. That gear I had on, I'd borrowed it from a corpse... Then I guess Ravi... wouldn't have wanted to share vanilla ice cream with me after all...
-**Yi Sang:** And Ravi...
-**Ryōshū:** O.O.F. He's gone.
-**Meursault:** Our mutual, tacit recognition of the threat allowed us to quickly distance the manager and the new hire away from the assailant. However, the circumstances of the attack forced us to choose one over the other.
-... Ravi lay in the corner of the corridor, half his body torn apart.
-**Ryōshū:** Clock. Can you stand?
-**Dante:** Hrrk... Don't think so.
-**Muszla:** Y-you're the leader, so I thought I should take you out first... S-sorry.
-**Muszla:** I-I really liked listening... to the tick-tock. What a shame... It sounded a bit like Mister Rien's p-pager.
-Sora gazed down at me, face drawn into a tearful pout as though she were genuinely apologetic.
-**Muszla:** T-too bad, no one here can fix your wounds...
-... It was hard to deny that.
-If only I'd had more power... maybe Ravi could've been saved. At the very least, I wouldn't be this badly hurt.
-I probably should've done something too while Sinclair was going through his training.
-**Ryōshū:** You can still keep ticking, can't you?
-**Dante:** ... Yeah.
-But this isn't the time to dwell on what I could've done.
-First... I have to do what I must. What I can do now.
+**Dante:** …!
+Ryōshū machnęła pochwą tak, jakby chciała od razu przeciąć Sorę na pół, ale…
+Za moimi plecami zabrzęczały łańcuchy, a zaraz potem w ramię wbił mi się przeszywający ból.
+**Dante:** Ugh…!
+**Ryōshū:** Ten ruch… Ty musisz być N. D. Wskaziciela.
+Straciłem równowagę i upadłem, a wtedy zobaczyłem… Sorę wyraźnie gotową do ataku.
+**Muszla:** J-ja nie chciałam państwa skrzywdzić. Jakby się dało, chciałam razem z państwem wyjechać windą…
+**Muszla:** A-ale wola Nakazu mówi, że nie wolno. A j-ja… wolę też słuchać pana Riena…
+**Yi Sang:** …A zatem należy pani do Domu Pająków.
+**Muszla:** Szkoda, że nie zdążyłam p-pokazać panu Raviemu lodów waniliowych…
+**Muszla:** Inne d-dzieci… nie były dla mnie takie miłe.
+**Gregor:** …On cię tak traktował, bo myślał, że jesteś koleżanką z naboru.
+**Muszla:** Ach, t-to dlatego. A ja tylko na chwilę pożyczyłam sprzęt od kogoś martwego… W takim razie pan Ravi i tak nie zjadłby ze mną lodów…
+**Yi Sang:** Pan Ravi…
+**Ryōshū:** R.Ł. Nie ma szans, żeby przeżył.
+**Meursault:** Dzięki milczącemu porozumieniu udało się odciągnąć Kierownika i nowego badacza od napastniczki, ale atak nie był na tyle prosty, by obronić obu.
+…Ravi leżał w kącie korytarza z ciałem rozerwanym w pół.
+**Ryōshū:** Zegarze. Wstaniesz?
+**Dante:** Ugh… chyba nie dam rady.
+**Muszla:** P-pan jest liderem, więc pomyślałam, że trzeba pana załatwić pierwszego. P-przepraszam.
+**Muszla:** T-tykanie pana zegara… ładnie brzmiało. Szkoda… Przypominało pi-pi-pi pagera pana Riena.
+Sora patrzyła na mnie z góry z płaczliwą miną, jakby naprawdę było jej przykro.
+**Muszla:** N-niestety ran, które pan odniósł, nikt tu nie wyleczy.
+…Trudno temu zaprzeczyć.
+Gdybym miał więcej siły… może uratowałbym i Raviego, a jeśli nie, to przynajmniej sam nie zostałbym ranny.
+Może kiedy Sinclair trenował, ja też powinienem był coś robić.
+**Ryōshū:** Ale tykać chyba dasz radę.
+**Dante:** …Tak.
+Ale to nie pora, żeby się teraz nad tym zastanawiać.
+Najpierw… zróbmy to, co trzeba. To, co możemy.
 
 *— W trakcie etapu —*
 
-**Dante:** That's... E.G.O!
-**Yi Sang:** Are you certain?
-**Dante:** Yeah... I can feel it.
-**Yi Sang:** She has Effloresced an E.G.O of her own afore our paths crossed...
-**Muszla:** M-Mister Rien said manifesting E.G.O isn't something just anyone can do.
-**Muszla:** He said h-he's jealous of me. H-having such an unshakable conviction about what's good and evil is nothing short of amazing, he said...
-**Muszla:** H-hearing that, I couldn't help thinking—e-even if the day the whole family's been waiting for comes, even when my big sis Y-Yoshihide finally comes home...
-**Muszla:** M-maybe, just maybe... they'll make an exception and let me stay.
-**Muszla:** So p-put in a good word for me with Mister Rien, please? T-tell him I've always done my best.
+**Dante:** To… E.G.O?!
+**Yi Sang:** Jest pan pewien?
+**Dante:** Tak. …Wyraźnie to czuję.
+**Yi Sang:** Zda się, że już wcześniej rozkwitło w niej własne E.G.O…
+**Muszla:** P-pan Rien mówi, że nie każdy tak łatwo przejawia E.G.O.
+**Muszla:** I że dlatego mi z-zazdrości. Że mieć niezłomną p-pewność, co jest dobre, a co złe, to wielka rzecz.
+**Muszla:** J-jak to usłyszałam, pomyślałam sobie: o, może nawet jak kiedyś wróci tu s-siostra Yoshihide, na którą czeka cała rodzina…
+**Muszla:** m-mnie jednej nie wyrzucą.
+**Muszla:** Więc może szepnie pan za mną dobre s-słówko panu Rienowi? Że zawsze się starałam, jak mogłam.
 
 *— W trakcie etapu —*
 
-**???:** I'd hoped to offer you a more proper greeting, should we ever meet.
-**???:** First impressions matter a great deal, after all.
-**Muszla:** Nngh...! Aah...
-A figure appeared from the direction the weapon had flown in.
-The man brushed the dust from his coat as he walked in with unbothered ease, looking for all the world like this situation had nothing to do with him whatsoever...
-Yet his harpoon had already blasted Sora a good distance out of my sight even before the explosive sound could reach me.
-**???:** The situation, however, doesn't seem inclined to give me any room for proper courtesy. Allow me to keep this brief.
-**Vespa:** Vespa Crabro. LCD.
-**Dante:** Ah, this is the guy Ezra mentioned...
-Hearing my ticking, Vespa briefly furrowed his brow in puzzlement before checking the watch he pulled from his pocket.
-**Vespa:** I was originally headed for the Team Leader's location...
-**Vespa:** But things looked bad enough here that I judged it best to provide a little backup.
-**Gregor:** The comms are down... The LCD probably isn't in a good spot either. You sure you're fine staying here?
-**Vespa:** The Team Leader always tells me it's high time I started thinking and deciding for myself.
-**Vespa:** It'll be fine. She's not the sort to go down easily against someone on the level of an officer of the Fingers.
-**Vespa:** There are two of them... Which one should I take on?
-**Ryōshū:** Go for Glasses. Her E.G.O's a nuisance.
-**Muszla:** Uh... C-could you please call me by my name, not "Glasses?"
-**Vespa:** ... Are most of the assailants at about their level?
-**Ryōshū:** Yeah. That, or stronger.
-**Vespa:** In that case, I must regrettably go back on what I said earlier. I'm starting to suspect our Team Leader might not be able to last as long as I thought.
-**Vespa:** This is clearly an extraordinary circumstance, though that isn't anything new. I will wrap things up here ASAP... and return to the LCD team.
-**Gregor:** Heh. We'll owe you big time if you can do that.
-**Gwiazda Mądrości Ziemi:** …….
-The Pinky Nursefather remained perfectly still as she continued to fixate on us with her stare.
-She made no attempt to help Sora, nor did she look for another way out.
-She simply stood there, watching in silence... with the bundle of Golden Boughs in her grasp.
+**???:** Gdybyśmy się kiedyś spotkali, chciałem przywitać się bardziej uprzejmie.
+**???:** Pierwsze wrażenie przy poznaniu jest przecież najważniejsze.
+**Muszla:** …Ojej.
+Od strony, z której przyleciała broń, wyłoniła się sylwetka.
+Ów człowiek wszedł, strzepując kurz z płaszcza, z taką swobodą, jakby nic z tego go nie dotyczyło…
+…ale zanim dotarł do nas huk, harpun już wbił Sorę gdzieś poza skraj mojego pola widzenia.
+**???:** Niestety sytuacja nie zostawia miejsca na uprzejmości. Dlatego przedstawię się krótko.
+**Vespa:** Vespa Crabro, LCD.
+**Dante:** Ach, czy to nie ten, o którym mówiła Ezra…
+Vespa, jak się przedstawił, zmarszczył na chwilę brwi, zdziwiony moim tykaniem, po czym odwrócił wzrok i spojrzał na zegarek wyjęty zza pazuchy.
+**Vespa:** Miałem właściwie iść tam, gdzie jest pani szefowa…
+**Vespa:** Ale sytuacja wyglądała źle, więc uznałem, że lepiej będzie na chwilę wesprzeć państwa.
+**Gregor:** Radio milczy… U LCD też pewnie kiepsko, na pewno możesz tu zostać?
+**Vespa:** Pani szefowa zawsze mi powtarza, żebym myślał i decydował sam.
+**Vespa:** Więc będzie dobrze. Nie jest kimś, kto łatwo da się pokonać oficerowi Palców.
+**Vespa:** Są dwie. Którą mam wziąć na siebie?
+**Ryōshū:** Najpierw tę okularnicę. Używa E.G.O, irytujące.
+**Muszla:** Eee… M-mogłaby pani mówić do mnie po imieniu, a nie “okularnico”?
+**Vespa:** …Czy większość intruzów jest na podobnym poziomie?
+**Ryōshū:** Tak. Na podobnym albo wyższym.
+**Vespa:** Niestety muszę cofnąć to, co powiedziałem przed chwilą. Zaczynam podejrzewać, że pani szefowa nie wytrzyma tak długo, jak sądziłem.
+**Vespa:** Jak zwykle, ale najwyraźniej sytuacja nie jest zwyczajna. Szybko tu uporządkuję… i wrócę do zespołu LCD.
+**Gregor:** Ha. Już za to będziemy ci wdzięczni.
+**Gwiazda Mądrości Ziemi:** …
+Ojciec Małego Palca wciąż przyglądała się nam bez ruchu.
+Nie pomagała Sorze ani nie szukała innej drogi ucieczki.
+Po prostu stała z pękiem Złotych Gałęzi w rękach i patrzyła.
 
 *— Po walce —*
 
-Vespa moved with absolute efficiency. One moment his harpoon would deflect his opponent's blow; the next, it was carving out an opening for the Sinners to land their attack.
-After a brief but fierce joint battle... the Index Apprentice fell to the ground, then could not bring herself back up.
-**Rien:** Darling.
-**Rien:** You just put them together. Like this...
-**Yoshihide:** Fpoon? How many times are you gonna use that lame simile?
-**Rien:** Spork. Just like spork.
-**Yoshihide:** Fpoon.
-**Rien:** Correct. Spork. The world isn't just divided into forks and spoons...
-**Rien:** Putting the two together can be an answer, too.
-**Rien:** Remember that whatever situation you're in. Even two techniques that look like total opposites...
-**Rien:** ... can coexist just fine.
-**Ryōshū:** .......
-**Ryōshū:** The quickest, deadliest form of attack may come in the form of a straight line...
-**Ryōshū:** But it can be redirected by a curve.
-**Muszla:** Whoa... Did Mister Rien... tell you that...?
-**Muszla:** That's so cool...
-**Muszla:** Um... C-could you... tell me some more? Anything that he used... to say...
-**Ryōshū:** .......
-**Ryōshū:** You'd rather waste the last moments of your life... on his ramblings?
-**Gregor:** Hey, the fight's not over yet. We can't waste time chatting with an enemy we already put down.
-**Gregor:** Just look at the other one... she seems way stronger.
-That's right. The fight's not over yet.
-... The Pinky Nursefather merely watches on from the sidelines with a quiet composure that tells us she could step into the fight at any moment if she wanted.
-Off to the side, I can see Vespa stealing glances at the watch on his wrist, looking anxious.
-... And I know that the people he wants to protect—the people he has to protect—aren't us.
-**Dante:** Meursault, tell Vespa...
-**Dante:** We'll be handling things from here on out.
-**Meursault:** Understood, Manager.
-**Meursault:** Your colleagues are located to the southeast of this corridor.
-**Meursault:** Considering the time of their departure, they should be approximately 2 kilometers away.
-**Vespa:** ... You. Have we met somewhere before?
-**Meursault:** We have.
-**Vespa:** ... I see.
-**Vespa:** Thank you for letting me know. I will take my leave.
-Vespa seemed to grasp something from that brief exchange and gave a curt nod.
-**Vespa:** I hope we'll meet again soon for proper introductions.
-**Dante:** ... Well, there he goes.
-Once Vespa left us, the Pinky Nursefather's oppressive presence again seems to suffocate the air out of the hallway.
-It appeared for some reason that her purpose here wasn't to kill us by any means; I'd sent Vespa away for that precise reason, and by some fortune, I seemed to have been correct in doing so. However...
-**Dante:** In hindsight, maybe letting Vespa go was a bad idea considering what we're up against...
-**Meursault:** He would not have cooperated further, Manager.
-**Meursault:** That man has an uncompromising sense of punctuality.
-**Dante:** Eh? You know that guy, Meursault?
-**Meursault:** It is true that I am acquainted with him, but not in the scope of familiarity that society typically attributes to the word.
-**Dante:** Where'd you even meet someone that strong... w-wait, you weren't enemies, were you?
-**Meursault:** No. He used to be a Taboo Hunter at N Corp.
-**Yi Sang:** N Corp.... Indeed, you once mentioned being an employee there.
-**Meursault:** I did.
-**Gregor:** So... were you a Taboo Hunter too?
-**Meursault:** I was not.
-**Meursault:** I had merely come upon an opportunity to examine his file,
-**Meursault:** and frequented the places the examination suggested a high chance of encountering him until our paths crossed.
-**Dante:** So you ran into him on purpose? Why?
-**Meursault:** ... Mm. There was no reason not to, Manager.
-**Gregor:** What does that even...
-**Ryōshū:** .......
-Ryōshū never once turned an ear toward us throughout the entire conversation.
-Or perhaps it's more accurate to say that she couldn't.
-**Gwiazda Mądrości Ziemi:** .......
-She was, after all, glowering at the Pinky Nursefather with an unblinking gaze that seemed ready to bore a hole into her.
-**Ryōshū:** ... How nauseatingly self-assured.
-Just as Ryōshū said, the woman showed no signs of hostility, either—she was simply watching us, waiting for our next move.
-... But that wasn't much consolation. I still couldn't think of any way that'd allow us to come out on top in this situation.
-If only the Sinners were all here with me... we might've had a chance, but...
-**Dante:** Here with me, huh...
-Come to think of it, this wasn't the first time the Sinners were separated from me.
-We'd previously been separated when we were ambushed back in Hongyuan, at that fake kezhan... and also when Don Quixote had briefly departed us in La Manchaland...
-But despite the distance, these invisible chains that bound me and the Sinners had never once been severed.
-Even when they were killed, departing to a place I couldn't follow, I always managed to reach past the searing gates of hellfire and bring them back through the impossible.
-So... as long as these chains bind us together... maybe I can pull them to me, wherever they are?
-**Dante:** Return to me, stand with me here...
-Return to me, stand with me here... stand tall...
+Nie wykonywał zbędnych ruchów. Jego harpun to blokował ataki przeciwnika, to otwierał drogę ciosom Grzeszników.
+Po krótkim, zażartym wspólnym natarciu… uczennica Wskaziciela już nie zdołała się podnieść.
+**Rien:** Córeczko.
+**Rien:** Wystarczy je połączyć. Tak jak…
+**Yoshihide:** Łyżkowidelec. Który to już raz wyciągasz to kulawe porównanie?
+**Rien:** Tak, jak widelcołyżka.
+**Yoshihide:** Łyżkowidelec.
+**Rien:** Właśnie. Widelcołyżka. Świat nie dzieli się tylko na widelce i łyżki…
+**Rien:** Połączenie ich też mogło być dobrą odpowiedzią.
+**Rien:** Pamiętaj o tym, w jakiejkolwiek znajdziesz się sytuacji. Nawet techniki, które wydają się sobie zupełnie przeciwne…
+**Rien:** mogą świetnie współistnieć.
+**Ryōshū:** …
+**Ryōshū:** Najkrótszy i najbardziej zabójczy atak to może i linia prosta…
+**Ryōshū:** …ale prostą odbija się łukiem.
+**Muszla:** Och… to… mówił pan Rien?
+**Muszla:** Ale fajnie…
+**Muszla:** Eee… a m-mogłaby mi pani… powiedzieć coś jeszcze? Co pan Rien kiedyś… mówił…
+**Ryōshū:** …
+**Ryōshū:** Kiedy zaraz wyzioniesz ducha, na koniec chcesz usłyszeć tylko… jego słowa?
+**Gregor:** Ej, nie mamy czasu gadać z przeciwnikiem, którego już położyliśmy, jakby było po wszystkim.
+**Gregor:** Na pierwszy rzut oka… skoro tamta była silna, ta jest pewnie jeszcze silniejsza.
+Walka jeszcze się nie skończyła.
+…Ta, którą zwą Ojcem Małego Palca, tylko się przygląda, roztaczając taki spokój, że w każdej chwili mogłaby włączyć się do walki.
+A Vespa od jakiegoś czasu nerwowo zerka na zegarek na nadgarstku.
+…Ludzie, których chce i musi chronić, to nie my.
+**Dante:** Meursault, przekaż Vespie.
+**Dante:** Że od tej chwili przejmujemy to my.
+**Meursault:** Tak jest, Kierowniku.
+**Meursault:** Twoi towarzysze znajdują się na południowy wschód od tego korytarza.
+**Meursault:** Biorąc pod uwagę czas wyruszenia, są jakieś 2 km stąd.
+**Vespa:** …Czy my się już gdzieś nie spotkaliśmy?
+**Meursault:** Tak.
+**Vespa:** …Rozumiem.
+**Vespa:** Dziękuję za informację. W takim razie już pójdę.
+Skinął głową, jakby od razu pojął sens tych słów.
+**Vespa:** Mam nadzieję, że niebawem spotkamy się i przywitamy jak należy.
+**Dante:** …No, odesłałem go.
+Gdy odszedł, powietrze w korytarzu znów ciężko opadło pod naporem obecności Ojca Małego Palca.
+Nie wiem czemu, ale nie wyglądało na to, żeby zamierzała zabić nas za wszelką cenę. Dlatego odesłałem Vespę i na szczęście chyba się nie pomyliłem, ale…
+**Dante:** Jednak różnica sił jest spora, może niepotrzebnie odesłałem kogoś tak silnego…
+**Meursault:** On i tak nie współpracowałby dłużej, Kierowniku.
+**Meursault:** Ten człowiek jest bardzo surowy, jeśli chodzi o czas.
+**Dante:** Co, znałeś go, Meursault?
+**Meursault:** Znam go, to prawda, ale nie w takim stopniu znajomości, jaki ludzie zwykle mają na myśli.
+**Dante:** Skąd znasz kogoś tak silnego… c-chyba nie byliście wrogami?
+**Meursault:** Nie. Był łowcą Tabu w N Corp.
+**Yi Sang:** N Corp… W samej rzeczy, wspominał pan, że kiedyś tam pracował.
+**Meursault:** Tak.
+**Gregor:** To ty też… byłeś łowcą Tabu?
+**Meursault:** Nie.
+**Meursault:** Miałem po prostu sposobność przejrzeć jego akta.
+**Meursault:** I chodziłem tam, gdzie według akt mogłem go spotkać, aż go spotkałem.
+**Dante:** Spotkałeś go celowo? Po co?
+**Meursault:** …Hm. Nie było powodu, żeby tego nie robić, Kierowniku.
+**Gregor:** Co to w ogóle…
+**Ryōshū:** …
+Ryōshū przez całą tę rozmowę ani razu nas nie słuchała.
+A może słuszniej byłoby powiedzieć, że nie mogła słuchać.
+**Gwiazda Mądrości Ziemi:** …
+Bo wpatrywała się w Ojca Małego Palca bez mrugnięcia, jakby samym spojrzeniem chciała ją przebić.
+**Ryōshū:** …Obrzydliwie się popisuje tym spokojem.
+Tak jak powiedziała, tamta tylko spokojnie czeka na nasz następny ruch i wciąż nie okazuje żadnej wrogości.
+…A jednak nie widzę szans na wygraną. A może dokładniej: nie potrafię wymyślić, jak wygrać.
+Gdyby chociaż wszyscy Grzesznicy byli tu przy mnie… dałoby się coś zrobić…
+**Dante:** Przy mnie…
+Tak. Jeśli się nad tym zastanowić, to nie pierwszy raz Grzesznicy są z dala ode mnie.
+Kiedy napadnięto nas w fałszywej gospodzie w Hongyuan, kiedy Don Quixote na chwilę nas opuściła w La Manchalandzie…
+Choć czasem dzieliła nas odległość, ten niewidzialny łańcuch, który łączy mnie z Grzesznikami, nigdy dotąd się nie zerwał.
+Nawet kiedy ich życie się urywało i byli dalej ode mnie niż kiedykolwiek, zawsze przeciskałem się przez rozżarzone, twarde wrota piekła i wyciągałem ich z powrotem.
+Skoro więc ten łańcuch wciąż trwa… czy nie mogę pociągnąć za niego zawsze i wszędzie?
+**Dante:** Wróćcie i bądźcie tu razem ze mną…
+Wróćcie i bądźcie tu razem ze mną… prosto…
 %*)(!&****(#%***#@(#***.
-**Dante:** Agh?!
-Intense pain ravages through me, and my vision darkens as if my nonexistent eyelids were closing.
-As if... I'd just perceived something I wasn't ready to face.
-**Gregor:** ... Manager Bud?
-**Dante:** Earth be my head, the sky be at my feet.
-**Dante:** The ladder is laid skyward, and the final Kingdom's heart lies penetrated.
-**Ryōshū:** C.H. is on fire again.
-**Yi Sang:** This is much akin to the incident at the Yong-jin building...! The flame atop their head burns hot like true fire, as though a detonation is nigh!
-**Dante:** 32 paths are revealed. The rises and falls of breaths are exiled and returned at the hour of inequivalence.
-**Gregor:** They did eventually snap out of it last time...
-**Dante:** In the new Millennial Kingdom shall the thirteen stand by my side.
-**Ryōshū:** ... Oho.
-**Ryōshū:** Not 12?
-**Yi Sang:** Miss Rodya? Sinclair...?
-**Gregor:** ... Huh? W-what the heck? When'd you fellas get here? What happened to the LCE and the LCD?
-**Meursault:** No response. This is...
-The heat dissipates, and my head cools once again...
+**Dante:** Khh?!
+Razem z przeszywającym bólem pole widzenia powoli się zamyka, jakbym zaciskał powieki.
+Jakbym… dostrzegł coś, z czym jeszcze nie mogę się zmierzyć.
+**Gregor:** …Szefie?
+**Dante:** Ziemia jest mi głową, a niebo leży u mych stóp.
+**Dante:** Drabinę wsparto ku górze i przebito serce ostatniego Królestwa.
+**Ryōshū:** Z. P. Znowu płomień.
+**Yi Sang:** Jak w budynku Yong-jin…! Ogień na głowie płonie, jakby był prawdziwy, i zda się, że lada chwila wybuchnie!
+**Dante:** Odsłoniętych ścieżek trzydzieści i dwie, a oddech, wznosząc się i opadając, raz po raz idzie na wygnanie i wraca w godzinie nierówności.
+**Gregor:** Ostatnio też tak było, a potem mu przeszło…
+**Dante:** Przeze mnie otworzy się i zamknie niewzruszona brama. Dzwon, który wybił na końcu, wybija początek.
+**Dante:** W nowym Królestwie Tysiącletnim stanie przy mym boku trzynastu.
+**Ryōshū:** …Oho.
+**Ryōshū:** Nie dwunastu?
+**Yi Sang:** Panno Rodion? Panie Sinclairze…?
+**Gregor:** …Hę?! C-co jest? Kiedy wyście tu przyszli? A co z LCE i LCD?
+**Meursault:** Brak odpowiedzi. To jest…
+Rozgrzana głowa znów stygnie…
 
 ### Etap 9-31 · Nasiąknięta Bawełna
 
@@ -2307,206 +2308,206 @@ The heat dissipates, and my head cools once again...
 
 #### Korytarz zespołu badawczego LCE
 
-**Kira:** Uh, hi, my playmates! Looks like I'm one room away from finding you guys!
-**Kira:** Kinda like that hide-and-seek song papa used to sing me when we'd play!
+**Kira:** Hej, szukający! Został mi już tylko jeden pokój do sprawdzenia!
+**Kira:** A właśnie, tatuś miał kiedyś taką piosenkę, którą mi śpiewał, jak się ze mną bawił!
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Rodion:** ... Okay! Donezo. She should be coming into this containment unit any minute.
+**Rodion:** …No! Gotowe. Jeszcze chwilka i tu wejdzie.
 
 #### Korytarz zespołu badawczego LCE
 
-**Ezra:** *huff* *huff* Detective! We drew the escaped Peccatula this way! Apparently they've got Stage 3 Peccas, too!
-**Outis:** Do we have everything we need for our stratagem?
-**Rodion:** Sooo~ Are ya sure about this? I mean, we did explain everything we know to you, but... the whole plan came from your head.
-**Moses:** If you're talking about cross-validation, you'll be pleased to hear that our review of the Observation Logs has already verified the efficacy of this plan. I see no reason to make any last-minute changes.
-**Rodion:** Okay, but what if it doesn't go according to plan? What if something goes wrong, or... Y'know, didya prepare a Plan B in case that happens?
-**Moses:** I did not.
-**Rodion:** ... Eh?
-**Outis:** That's some impressive confidence. Don't most people prepare a Plan B when they have even the slightest misgivings about their Plan A?
-**Moses:** Why would there be a Plan B when this isn't even my Plan A? There is no Plan B.
-**Moses:** We are outnumbered and outgunned; this just happened to be the only way we could buy time.
-**Moses:** Was the War any different? You should know perfect planning seldom leads to perfect execution.
-**Outis:** ... Hm.
-**Rodion:** Well~ I guess Moses doesn't have lives to burn through like we do. She wouldn't dare wing it in this life-and-death situation.
-**Moses:** ... Voila.
+**Ezra:** Uff, uff… Pani detektyw! Wszystkie uwolnione Peccatula też zwabiliśmy w tę stronę! Były nawet trójki!
+**Outis:** Mamy wszystko, czego trzeba?
+**Rodion:** Słuchaj~ serio to wystarczy? No bo my ci wszystko opowiedzieliśmy, co przeszliśmy, ale… cały plan to przecież twoja robota.
+**Moses:** Jeśli chodzi o weryfikację krzyżową, przeprowadziłam ją dokładnie na podstawie dziennika obserwacji… Nie widzę potrzeby zmieniania planu.
+**Rodion:** A jak coś pójdzie nie tak, jak myślisz? Masz jakiś plan B…?
+**Moses:** Nie przewidziałam.
+**Rodion:** …Hę?
+**Outis:** Imponująca pewność siebie. Gdybyś choć brała w rachubę, że prognoza może zawieść, z pewnością przygotowałabyś coś na zapas.
+**Moses:** To nie jest plan najlepszy. Więc i zapasowego, rzecz jasna, nie ma.
+**Moses:** Przy braku ludzi i środków do ataku znalazłam po prostu sposób, żeby zyskać na czasie.
+**Moses:** Na wojnie było inaczej? Zaplanować i przeprowadzić idealną operację to rzadkość, jak sądzę.
+**Outis:** …Hm.
+**Rodion:** No~ ona przecież nie wstaje z martwych jak my, to raczej nie mówiła tego tak na luzie.
+**Moses:** …Połknęła haczyk.
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Kira:** What's this thing supposed to be? Ooh, it looks super weird...
-**Kira:** Is this a flower...? I don't remember chopping up anything that looked like this earlier...
-**Kira:** Doesn't look like it can talk either, so... Oh, are ya like, waving at me to come over?
-**Kira:** Ooh~ I know what's going on here! You're trying to buy time—
-**Kira:** Huh?
+**Kira:** To co to w ogóle jest? Ale dziwnie wygląda…?
+**Kira:** Wygląda jak kwiatek… Wcześniej nic takiego nie siekałam…
+**Kira:** Gadać to chyba… nie umie~ To mi tak macha, żebym podeszła?
+**Kira:** Aaa~ Już wiem! Chcesz tak przeciągać czas…
+**Kira:** Hę?
 **Nasiąknięta Bawełna:** …!
-**Kira:** Nngh... What the hell are you doing? Tryna jab me and suck my blood dry, huh?!
-**Kira:** In your dreams, dumbass! Hah, piece of cake!
+**Kira:** Ugh… co ty wyprawiasz, fuj?! Kurczę, chcesz we mnie słomkę wbić czy co?
+**Kira:** Akurat~ Ha, też mi coś.
 
 #### Korytarz zespołu badawczego LCE
 
-**Ishmael:** She just... cut it off?
-**Rodion:** Wait, you can just cut it off?
-**Outis:** We must quickly make adjustments to this plan to—
-**Moses:** No, that development is a part of the plan.
-**Moses:** Every time the crushing loneliness set in, she must've endured it by burying herself in comic books and videogames.
-**Moses:** And that is her only connection to her so-called "father"... She obsessed over games not as mere "entertainment"—for her, it was survival, it was what kept her going. Then...
-**Ishmael:** Hmm... if that's true, then she'll fight the Abnormality like she's playing a videogame.
-**Ishmael:** As a rule of thumb, when running blind into a "boss fight," the go-to strat is usually...
-**Moses:** ... Dealing with the mooks that get in the way.
-**Moses:** But that rule doesn't apply to this "boss." She can cut down the mooks all she wants, but that'll only get her covered in more gossypium.
-**Moses:** You've fought it before, haven't you? Once you're covered in its gossypium...
-**Ishmael:** ... It becomes nearly impossible even to parry the Drenched Gossypium's attacks.
+**Ishmael:** …Odcięła to?
+**Rodion:** To się w ogóle da odciąć?!
+**Outis:** Trzeba poprawić plan…
+**Moses:** Nie, to też jest w planie.
+**Moses:** Samotne chwile, jedną po drugiej, przetrwała pewnie przy komiksach i grach.
+**Moses:** To jej jedyny punkt styczności z tym tak zwanym ojcem… Jeśli nie bawiła się w gry dla rozrywki, tylko trzymała się ich kurczowo, żeby przetrwać…
+**Ishmael:** Hm… Jeśli to prawda, to będzie walczyć z Anomalią dosłownie jak w grze.
+**Ishmael:** A najczęstszy sposób na ‘bossa’, na którego trafia się bez żadnych informacji, to…
+**Moses:** Najpierw wybić płotki, które się pętają pod nogami.
+**Moses:** Ale im dłużej tak robi… tym więcej kwiatów bawełny do niej przywiera.
+**Moses:** Sami to przeżyliście. Kogo bawełna oblepi grubą warstwą…
+**Ishmael:** …ten nie zdoła nawet odbić ataku Nasiąkniętej Bawełny.
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Ishmael:** It'll have built up too much power.
+**Ishmael:** Bo ona robi się za silna.
 **Nasiąknięta Bawełna:** …!
-**Kira:** Is this like an invincibility phase? You're jabbing stalks into the adds to give yourself some kinda HoT buff, aren'tcha?
-**Kira:** Then I gotta take out the adds first—!
-**Kira:** Agh, dangit...!
+**Kira:** Na mnie nie działa, to wbijasz słomki w tamte i włączasz sobie kod na nieśmiertelność?
+**Kira:** To najpierw tamte…!
+**Kira:** Ała, kh…!
 **Nasiąknięta Bawełna:** …!
-**Kira:** W-what's going on?! My sword's not— When'd that monster turn red...!?
+**Kira:** C-co jest?! Mój miecz… A ten czemu nagle taki czerwony…
 
 #### Korytarz zespołu badawczego LCE
 
-**Moses:** This plan would not have worked had her Nursefather joined her earlier than expected. We got lucky.
-**Outis:** ... This Abnormality presents the kind of challenge that is difficult to overcome alone. We could deploy the same strategy against the Middle Nursefather later.
-**Outis:** We're not out of the woods yet, but this was quite the clever—
-**Matthias:** There you are! Been cooped up in here all along like a bunch of scared chickens, eh?
+**Moses:** Gdyby jej Ojciec dołączył choć trochę wcześniej, plan by się posypał. Można powiedzieć, że mieliśmy szczęście.
+**Outis:** …To Anomalia, z którą trudno sobie poradzić w pojedynkę, więc ten sam sposób można by spróbować i na Ojcu Środkowego Palca, kiedy tu dotrze.
+**Outis:** Robota jeszcze nieskończona, ale niezła strategia…
+**Matthias:** Oho, a tu się pochowaliście, wszyscy razem, jak słodko?
 **Outis:** …?
-**Matthias:** Aw, didn't ya watch papa put together his plamo kits? When the model kit's got way too many pointy sprues like these...
-**Ishmael:** ... Get down!
+**Matthias:** Nie widziałaś, jak tata skleja modele? Jak tak wszędzie sterczą nadlewki…
+**Ishmael:** …Padnij!
 
 #### Pawilon ochrony zespołu badawczego LCE
 
 #### Korytarz zespołu badawczego LCE
 
-**Matthias:** …….
-**Matthias:** ... you gotta chop 'em off before you get building.
-**Outis:** ... He destroyed every Peccatulum and vine in the vicinity with a single swing...!
-**Rodion:** And totally wrecked the ceiling, too...
+**Matthias:** …
+**Matthias:** …to trzeba je wszystkie obciąć, zanim się zacznie.
+**Outis:** …Peccatula i wszystkie pnącza, jednym ciosem…?
+**Rodion:** Nawet sufit przeciął…?
 
 #### Pawilon ochrony zespołu badawczego LCE
 
-**Matthias:** Yo~! Papa's back~
-**Matthias:** Gonna sit on your butt all day, princess?
+**Matthias:** Córcia~ Tata wrócił~
+**Matthias:** Długo jeszcze będziesz się tak wylegiwać?
 
 #### Korytarz zespołu badawczego LCE
 
-**Aeng-du:** ... To cleave through the Gossypium before any of its blossoms could even land...
-**Matthias:** Why work with your brains when you've got the brawn?
-**Matthias:** Thanks for letting my kid play with you folks. It's hide-'n-seek, right? Mind if I take over for her for a sec?
-**Moses:** *exhale*
-**Moses:** Looks like... we've managed to buy ourselves some time.
-**Ezra:** Nngh... This is it! We're gonna have to fight this guy!
-**Ezra:** Bus team, you guys ready?
-**Ishmael:** Of c—
-**Rodion:** Huh...? Ishy—
-**Outis:** They both fell unconscious. What—
-**Outis:** …….
-**Ezra:** Huh...?
-**Ezra:** Huuuuh?
-**Ezra:** Hey... hey! What's wrong? Guys?
-**Moses:** …….
-**Ezra:** You asshole, what the hell did you do to them? Why'd they all suddenly—
-**Matthias:** What? I didn't even lift a finger. Alright, you're getting written up in the book for trying to frame me for this.
-**Aeng-du:** ... This has naught to do with that man, nor with the Distortion...
-**Ezra:** Well, what else can we— What— I'm frickin' losing my mind here, guys! Get up! C'mon!
-**Moses:** Ezra, shaking them hardly seems to be the solution to bring them back to consciousness.
-**Ezra:** ... Got it. Then I'll try to draw that bastard's attention, while—
-**Moses:** Calm down. I think we can... I think we can all survive this.
-**Moses:** *exhale*
-**Moses:** The standard method of defeating this Abnormality... is to chip away at the pearl gradually. But if one destroys the "pearl," and only the pearl, in a single strike...
-**Moses:** Aeng-du. How are your arms?
-**Aeng-du:** I shan't rest until they are physically torn from my body.
-**Moses:** Ezra. Remember that room packed full of Peccatula?
-**Ezra:** Yep!
-**Moses:** Very well. Then...
-…….
-**Matthias:** Phew! Wasn't that fun? Looks like my little girl's learned a lot, too.
-**Matthias:** Glad to see you nerds are not all talk. That first stunt you pulled on me sure had some bite—those galvanized corpses were, well... electrifying.
-**Matthias:** Got any more toys to throw at me, or are ya all outta stock?
-**Moses:** Gonna have to close up shop soon, but... let me get you an extra something on the house.
-**Matthias:** Oh?
-**Moses:** We'll be back with the stock, so... enjoy this in the meantime.
-**Moses:** Ezra, open it!
-**Ezra:** Got it...!
-**Ezra:** What an absolute monster... Just how many augmentations has he gotten? This is overkill, especially for the Middle...
-**Moses:** The Abnormality covered him in paralytic, corrosive venom... and dumped a bucketful of crawling larvae to eat into his skin...
-**Moses:** ... and yet, none of them managed to hurt him.
-**Matthias:** Venom? Was that really supposed to be your cherry on top? You're terrible at choosing toys.
-**Moses:** *sigh*
-**Moses:** What a troublesome brat you are. Were you this much of a menace with your toys as a kid, too?
-**Matthias:** Sorry, I get tired of things rather easily.
-**Matthias:** And when I get tired of something, I smash it. And now that I'm tired of everything... I've no reason to hesitate.
-**Moses:** …….
-**Moses:** What about... Model Kit Iron Host Mk4?
-**Aeng-du:** ... Lady Team Leader? This is hardly the time to be going off on a tangent...
-**Ezra:** Shh, just let the magic happen...!
-**Matthias:** ... How do you know that legendary series?
-**Moses:** The Mk4 series was the last product ever released before that toy factory closed shop. Naturally, its stock was extremely limited.
-**Moses:** And the only person who understood the true significance of that was... tragically, none other than a certain little boy.
-**Matthias:** …….
-**Moses:** No one, *no one* cared how much this mattered to you, did they? The world would never see such a toy again—it was a singular release, leagues apart from what you already had at home, and yet...
-**Aeng-du:** ... He has assumed an odd expression. Perhaps a certain recollection consumes him.
-**Ezra:** The Detective saw right through him... and found the Distortion lurking in his heart.
-**Moses:** ... Ezra, now!
-**Ezra:** Gotcha! Another round with the powered gauntlets, right?
-**Moses:** Charge at him, frontal assault! I'll chain him up with my pipe!
-**Moses:** *exhale*
-**Matthias:** What in the... What's this purple thing?
-**Matthias:** You did all that brain screw just to put me in these... toy cuffs?
-**Moses:** Nothing so fancy—I simply verbalized what I saw within you... in a convincing manner.
-**Matthias:** Hah!
-**Matthias:** Tsk... trying to break free only tightens it, eh?
-**Ezra:** We gotta capitalize on this chance as much as we can... Aeng-du!
-**Aeng-du:** Sword of the Homeland... Valorbound Acupunture Dive (勇躍一刺).
-**Aeng-du:** If this blade be so swift that it overwhelms any effort to steer its path...
-**Aeng-du:** ... then an unbending trajectory like that of a loosened arrow shall strike true—!
-**Matthias:** …….
-**Ezra:** Graah...!
-**Aeng-du:** Miss Ezra!
-**Matthias:** The gauntlet distracts... while the swift sword goes for my head. That your game?
-**Aeng-du:** ... How... did he unbind himself...?
-**Moses:** Ngh... That leg of his...
-**Matthias:** Weren't expecting to see Moonlight Stones, were ya?
-**Matthias:** I just needed to free this one leg. It's too bad my hand isn't free to open the book, though...
-**Moses:** Agh... dammit...
-**Matthias:** But forcing me to live through that day again is a crime that... doesn't even need to be written down in the book.
-**Matthias:** Your death ain't gonna be pretty, lady!
-**Moses:** Even deep purple didn't work... Dammit, that Moonlight...!
-**Matthias:** Was that trick... supposed to mess with my head, too?
-**Matthias:** Impressive, really. You turned one of the finest Moonlight Stones M Corp. had to offer... totally opaque.
-**Aeng-du:** Agh... *cough*
-**Aeng-du:** ... The blade snapped... I failed to even make a scratch.
-**Matthias:** As for you... You lunged at me knowing that both of your arms would be ripped off at that speed?
-**Aeng-du:** As that is... how a Salsu must carry herself...
-**Matthias:** ... Y'see, while I'm easily distracted, I often find myself earnestly captivated by shiny new releases.
-**Matthias:** So, I think some commendations are due.
-**Matthias:** You are, truly... the image of valor. Look at how your torn arms are still clutching the hilt of that sword!
-**Matthias:** Man, you guys actually got me kinda winded... I'm a big fan of these gimmicky fights.
-**Moses:** And thanks to that, we managed to buy ourselves enough time...
-**Matthias:** Hah, that so? I can hear something coming this way. Got me some more monsters, eh...?
-**Aeng-du:** Were... were there more... Abnormalities or Distortions... *cough* remaining?
-**Ezra:** ... Heh. We've got something even worse.
+**Aeng-du:** …Rozszarpał bawełnę, nim zdążyła przylgnąć.
+**Matthias:** No właśnie! Kto nie ma w łapach, ten musi mieć w głowie.
+**Matthias:** Moja córcia trochę wam się naprzykrzała. Teraz ja szukam, co? Może być?
+**Moses:** Uff…
+**Moses:** Tyle… powinno wystarczyć, żeby zyskać na czasie.
+**Ezra:** Ugh… teraz to chyba już tylko walka nam została?
+**Ezra:** Ekipa z autobusu, jesteście gotowi?
+**Ishmael:** No pewnie…
+**Rodion:** Hm…? Isia?
+**Outis:** Tak nagle upadły? Co…
+**Outis:** …
+**Ezra:** Co…?
+**Ezra:** Coo?
+**Ezra:** Ej… Ej! Co wam się nagle stało?
+**Moses:** …
+**Ezra:** Ty gnoju, coś im zrobił? Czemu nagle stracili przytomność…
+**Matthias:** A tknąłem ich choćby palcem? Ha, no proszę. Wrabiacie mnie? To jeszcze jeden wpis do księgi.
+**Aeng-du:** …To nie wygląda na jego sprawkę. I ze Zniekształceniem… zda się, nie ma nic wspólnego…
+**Ezra:** To co my teraz… Ach, oszaleję. Ej, wstawajcie no!
+**Moses:** Ezra, nie wydaje ci się, że to nie jest zjawisko, które minie, jak nimi potrząśniesz?
+**Ezra:** …No to. To ja się najpierw rzucę na tego gnoja i…
+**Moses:** Najpierw się uspokój. Może jakoś… uda nam się wytrzymać.
+**Moses:** Uff…
+**Moses:** Rozbijanie perły w kilku podejściach… to standardowa metoda obezwładnienia, ale gdyby rozbić samą ‘perłę’ jednym uderzeniem…
+**Moses:** Aeng-du, możesz używać rąk?
+**Aeng-du:** Póki nie odpadną, mogę się nimi posłużyć.
+**Moses:** Ezra. Pamiętasz miejsce, gdzie było pełno Peccatula?
+**Ezra:** Tak!
+**Moses:** Dobrze. W takim razie…
+…
+**Matthias:** Uff~ Ale była zabawa. Moja córcia też się dzięki wam czegoś nauczyła.
+**Matthias:** Dobrze, że nie jesteście tylko gadatliwymi mądralami. Zwłaszcza ten pierwszy pochód trupów, co tak strzelał prądem… był gorący.
+**Matthias:** To co, koniec z przygotowanymi zabawkami?
+**Moses:** Zbliża się pora zamknięcia, ale… jedną rzecz jeszcze możemy dorzucić do koszyka.
+**Matthias:** Oho.
+**Moses:** Akurat przyniosłyśmy towar z zaplecza… Może sam obejrzysz?
+**Moses:** Ezra, otwieraj!
+**Ezra:** Otworzyłam…!
+**Ezra:** Co za potwór… Ile razy musiał się dawać przerabiać… Jak na Środkowy Palec to jest za dużo…
+**Moses:** Toksyna, która jednocześnie paraliżuje i wyżera… do tego roje larw, które musiały mu się wgryźć w ciało.
+**Moses:** …Nawet jad Anomalii na nic?
+**Matthias:** Na koniec trucizna? Kiepsko wybierasz zabawki.
+**Moses:** Uff…
+**Moses:** Niezły z ciebie urwis. W dzieciństwie też psułeś wszystkie zabawki?
+**Matthias:** A, bo widzisz, mnie się wszystko szybko nudzi.
+**Matthias:** Jak mi się coś nie podoba, to rozwalam. Wszystko mi się już znudziło, więc niczego nie żal.
+**Moses:** …
+**Moses:** A co powiesz na Żelazne Zastępy do składania, seria czwarta?
+**Aeng-du:** …Panienko? Cóż to za niedorzeczności w takiej chwili…
+**Ezra:** Ciii, ona wie, co robi…!
+**Matthias:** …Skąd ty znasz to arcydzieło?
+**Moses:** Czwarta seria to ostatnie zabawki, jakie ta fabryka wypuściła przed zamknięciem. Nic dziwnego, że w sklepach było ich niewiele.
+**Moses:** A w tamtym miejscu wiedziało o tym… niestety, chyba tylko pewne małe dziecko.
+**Matthias:** …
+**Moses:** Nikt, nikt nie traktował tego poważnie. Ani tego, że już nigdy nie da się ich zdobyć, ani tego, że to nie to samo, co te, które są w domu.
+**Aeng-du:** …Twarz mu się zmieniła. Pogrążył się w myślach?
+**Ezra:** Pani detektyw to zobaczyła… Zniekształcenie w jego sercu.
+**Moses:** …Ezra!
+**Ezra:** Jasne! Rękawice wspomagane, jeszcze raz, tak?
+**Moses:** Szarżuj prosto na niego! Owinę go łańcuchem z fajki!
+**Moses:** Uff…
+**Matthias:** A to co znowu… Fiolet?
+**Matthias:** Tyle zachodu, żeby mi namieszać w głowie, a potem założyć jakieś kajdanki-zabawki?
+**Moses:** Odczytałam tylko… to, co w tobie widać, i przekonująco to opowiedziałam.
+**Matthias:** Hmf!
+**Matthias:** Tsk… im mocniej się szarpię, tym mocniej się zaciska?
+**Ezra:** Trzeba to zrobić od razu, póki się da… Aeng-du!
+**Aeng-du:** Ojczysta szermierka… Śmiały Skok, Jedno Pchnięcie.
+**Aeng-du:** Jeśli ostrze leci tak prędko, że nie sposób nim kierować…
+**Aeng-du:** …trza pchnąć prosto, niczym wypuszczoną strzałą…!
+**Matthias:** …
+**Ezra:** Aaagh…!
+**Aeng-du:** Waćpanno Ezra?!
+**Matthias:** Rękawicą ściągnąć mój wzrok… a szybszym mieczem celować w głowę, tak?
+**Aeng-du:** Jak… się uwolnił?
+**Moses:** Kh… Jednak ta noga…
+**Matthias:** Na Kamienie Księżycowe zupełnie nie byliście przygotowani, co?
+**Matthias:** Wystarczy, że jedna noga jest wolna. Szkoda tylko, że ręce, którymi otwieram księgę, mam związane…
+**Moses:** Ugh, kh…
+**Matthias:** Kazać mi wspominać tamten dzień… Ciebie nawet nie trzeba wpisywać do księgi.
+**Matthias:** Bo ładnej śmierci to ty mieć nie będziesz!
+**Moses:** To był głęboki fiolet… Psiakrew, ten księżycowy blask…
+**Matthias:** Nie wiem, co to było… ale miesza też w głowie?
+**Matthias:** Imponujące. Żeby najlepszy Kamień Księżycowy z M Corp. aż zmętniał.
+**Aeng-du:** Khe, khe…
+**Aeng-du:** …Nie wbiło się, tylko złamało.
+**Matthias:** Ty… wiedziałaś, że stracisz obie ręce, a i tak z taką prędkością rzuciłaś się z pchnięciem?
+**Aeng-du:** Bo… taka jest zasada zabójczyni…
+**Matthias:** …Widzisz, mnie większość rzeczy szybko się nudzi, ale za to nowościami cieszę się całkiem szczerze.
+**Matthias:** Więc pochwalę.
+**Matthias:** Te dwie oderwane ręce… dalej kurczowo ściskają rękojeść. Odważniejszego widoku nie można sobie wyobrazić.
+**Matthias:** Dzięki wam pierwszy raz od dawna zabrakło mi tchu… Fajny bajer z tą walką.
+**Moses:** A dzięki temu… zyskaliśmy na czasie aż do teraz.
+**Matthias:** Ha, słyszę. Idzie jakiś potwór…
+**Aeng-du:** Zostały jeszcze… jakieś Anomalie albo Zniekształcenia? Khe.
+**Ezra:** …Heh. Coś groźniejszego?
 **Matthias:** …!
-**Vespa:** Apologies for the delay, Team Leader.
-**Vespa:** They took their sweet time with the paperwork.
-**Moses:** …….
-**Moses:** Of course they did. Business as usual for the Hana Association, especially for something like this.
-**Moses:** I assume you passed the evaluation?
-**Vespa:** I have. And was designated a Color.
-**Ezra:** Baby bee! ... Don't—*cough*—tell me.... You weren't stalling behind that wall for a dramatic entrance, were ya?
-**Vespa:** *sigh* Why would I do that? I beelined here as fast as I could, cutting through every wall between me and your position.
-**Matthias:** ... No one's ever bested my strength, even when I was active in the biz.
-**Matthias:** This is fun. What's your name, my man? I don't think I've heard of anyone like you in my prime.
-**Vespa:** Aren't you a talkative piece of Finger trash? A rancid one, at that...
-**Matthias:** Hngh...!
-**Vespa:** I won't give you the honor of learning my name, Middle scum.
-**Ezra:** Hey, Junior~ *cough* Didya... did my uber-recommended name get pushed through...?
-**Vespa:** ... It did. There were... other options, but... *sigh* Yes, that's the name.
-**Ezra:** Heh heh... That's rad~ Then—*cough*—monster dude, prepare to go on the record as *the Yellow Harpoon*'s first kill!
-**Ezra:** I'm sure you can tell from the way it sounds, but I'm the one who came up with that name!
+**Vespa:** Przepraszam za spóźnienie, pani szefowo.
+**Vespa:** Wydanie dokumentów trwało dłużej, niż sądziłem.
+**Moses:** …
+**Moses:** Nic dziwnego, Stowarzyszenie Hana tak już ma. A w takiej sprawie tym bardziej.
+**Moses:** Ocenę przeszedłeś, jak rozumiem?
+**Vespa:** Tak. Nadano mi barwę.
+**Ezra:** Młody! …Tylko mi nie mów, khe, że tak się guzdrałeś, żeby wejść efektowniej?
+**Vespa:** Ech. Skądże znowu. Szedłem najkrótszą drogą, nawet ściany po drodze przecinałem.
+**Matthias:** …Nawet kiedy byłem w czynnej służbie, nikt mnie nie przepchnął siłą.
+**Matthias:** Ciekawe. Jak się nazywasz? Za moich czasów chyba nikt o tobie nie słyszał.
+**Vespa:** Zgniły, ropiejący śmieć z Palców, a tak hałasuje…
+**Matthias:** Hmf…!
+**Vespa:** Nie mam imienia, które podawałbym takiemu Środkowemu Palcowi.
+**Ezra:** Młody~ khe. A to imię, które ci tak gorąco polecałam, przeszło…?
+**Vespa:** …Tak. Było różnie, ech… ale ostatecznie na to wyszło.
+**Ezra:** He, he… Super~ To, khe, oddawaj łeb na pierwszą zdobycz Żółtego Harpuna, ty potworze!
+**Ezra:** Tak przy okazji, sami słyszycie, jakie to imię… Ja je wymyśliłam!
 
 ### Etap 9-32 · Piękny turkusowy blask
 
@@ -2514,75 +2515,75 @@ The heat dissipates, and my head cools once again...
 
 #### Korytarz zespołu badawczego LCD
 
-**???:** Oh, please don't use your right arm to parry my strikes. It hurts me to see a good ingredient marred.
-**Don Quixote:** Nngh... Silence!
-**Don Quixote:** I would much rather remove my own arm than have it be a part of thine iniquitous art.
-**???:** In the absence of aesthetics, self-harm for the sole purpose of survival is a rather hideous thing, but...
-**???:** ... perhaps your arm, removed in a moment of great passion... has the potential to be a decent piece of art.
-**Heathcliff:** Oi... don't you bother answerin' his drivel, lass. Let 'im tire himself out talking.
-**Sinclair:** ... We're gonna have to attack him all at once. All four of us.
-**Heathcliff:** You're gettin' it, lad! You're a right proper brawler now!
-**Faust:** ...!
-**Faust:** No, you must wait. This is—
-**Heathcliff:** Whassit? If we don't deal with that git right this instant, he'll—
-**Krótkofalówka:** Assistant...?
-**Faust:** This is...
-**Faust:** Hohenheim...!
+**???:** Ach, proszę, niech pani nie odbija moich ciosów prawą ręką. Serce mnie boli, gdy widzę rysy na materiale.
+**Don Quixote:** Kh… Zamilknij waść!
+**Don Quixote:** Wolę własnoręcznie ją sobie wyrwać, niźli pozwolić, by zdobiła twą nikczemną sztukę.
+**???:** Okaleczanie własnego ciała dla przetrwania, bez żadnej estetyki, to rzecz niedobra, ale…
+**???:** …ręka wyrwana w takim wzburzeniu… może okazać się całkiem udanym dziełem.
+**Heathcliff:** Ej… nie odpowiadaj na każde jego pieprzenie. Niech się wygada i opadnie z sił.
+**Sinclair:** …Chyba najlepiej będzie rzucić się na niego we czwórkę naraz.
+**Heathcliff:** No proszę, zrobił się z ciebie prawdziwy zabijaka, co?
+**Faust:** …!
+**Faust:** Nie, proszę chwilę zaczekać. To…
+**Heathcliff:** Co jest? I tak trzeba to załatwić szybko, zanim…
+**Krótkofalówka:** Pomocniku…?
+**Faust:** To…
+**Faust:** …Hohenheim.
 
 #### Sterownia zespołu badawczego LCE
 
-**Krótkofalówka** (*???*): .......
-**Krótkofalówka:** .......
-**Marton:** W-what is going on?!
-**Hohenheim:** ... I think she was about to ask for forgiveness.
-**Hohenheim:** This situation is certainly... an outlier, isn't it?
-**???:** Could the threads have unraveled...? Oh, or perhaps they have been dragged away by their threads.
-**???:** The City boasts many a work of art, yet Yoshihide found the marionette dolls particularly distasteful.
-**???:** That child believed those puppets to be... how should I put this? Mere simulacra. Simulacra may be infinitely similar to what is "real," but to her, no matter how meticulously their details were recreated... they were worthless next to the living, breathing "reality."
-**???:** But please, one should not be in such haste to dismiss their qualities as mere simulacra. Do try to assume a flexible perspective; from a certain point of view, they may be what constitute a utopia.
-**???:** Perhaps, despite our disparities... if we were to together ascend the strings that bind us, inch by inch...
-**???:** ... we may find, at their end, a single hand that puppeteers us all.
-**Hohenheim:** It is indeed fascinating that a card-carrying member of the Ring would spout a baseless Backstreets rumor that the Five Fingers are, in truth, one hand. However, such unverified conspiracy theories are useless to researchers like ourselves.
-**Hohenheim:** Regardless, it seems that the assistant's bold plan has fallen through already.
-**Marton:** .......
-**Hohenheim:** This is yet another demonstration of why we can never have too many backup plans. Hm. When was our last battle test? 3 days ago?
-**Marton:** ... 4 days ago.
-**Marton:** You grumbled about how disappointing the results were, given the budget that went into the project... and bought us coffee. From a vending machine.
-**Hohenheim:** You've got... quite a sharp memory, too. But going by the exact number of hours that have passed since then, it is closer to 3 days.
-**Hohenheim:** Anyway, you have nothing to worry about. While I cannot deny that I still have some misgivings about your expertise in electrical engineering, I am not exactly at liberty to choose. Let us elect Plan B as our—
-**Marton:** Boss.
-**Hohenheim:** .......
-**Marton:** I've just come up with a more surefire plan.
-**Marton:** Your Plan B's full of holes, and I don't like its odds. I know you agree.
-**Hohenheim:** ... Do not entertain that foolish thought.
-**Hohenheim:** I know what you're thinking. I suppose... that could be the most one can expect from an ordinary mind such as yours. But—
-**Marton:** Hohenheim. Boss.
-**Hohenheim:** Stop—not another word. You... you have to give me some time to think of another plan.
-**Marton:** Remember our last test with my Lantern E.G.O Gear? It had a pretty respectable energy output at 70% Attunement. Not to mention how it activates its "charm" effect at that rate.
-**Marton:** If I were to raise that output to 120%... I should be able to draw his attention for a maximum of 5 minutes. For you, Boss, that's more than enough time to conduct the remaining repairs.
-**Hohenheim:** The E.G.O gear cannot handle the energy output at 120% Attunement. It will explode, and you will end up taking the full brunt of—
-**Hohenheim:** ... Will my words... my objection... do anything to change your mind?
-**Marton:** ... No, it won't. I'm sorry.
-**Hohenheim:** .......
-**Marton:** As for Alyssa... Well, I'm sure they'll keep their word, no matter what. If they manage to rescue her, then... please look after her, okay?
-**Hohenheim:** Marton...
-**???:** Such composure. You don't seem to care much that your pupil has abandoned you.
-**Hohenheim:** If only that were true.
-**Hohenheim:** ... If only that were true... I wouldn't be in this pit of devastation.
-**???:** Have you any last words to impart to the world? Most ingredients I use for my work like to let out a dying cry as though its volume is the determinant of life and death... Usually, around this point in my creative process.
-**Hohenheim:** ... No, I do not.
-**Hohenheim:** The accomplishments I have achieved in this life are far too extensive and significant to be condensed into a mere few words.
-**???:** ... A rather grandiose statement to be carved into such a frail, unremarkable body.
-**???:** But I like it. Rest assured, I will carve them with utmost care.
-**Hohenheim:** .......
-**???:** This may not be the end you had in mind, but please don't let yourself be so crestfallen.
-**???:** You... and your fleeing friend... were no more than spalls to be chipped away to sculpt the core into a most beauteous form.
-**Hohenheim:** Every being exists in mutual similitude, yet each of them leads a life of their own.
-**???:** ... What is that light?
-**Hohenheim:** "Spalls to be chipped away"... I might be compelled to agree, had you referred to only me. But your assessment failed when you thought of me as highly as you did him.
-**Hohenheim:** For who in the world would be so blind as to see such brilliance as a mere spall?
-**???:** Ohh...
-**???:** Indeed... what a beautiful, incandescent hue of teal...
+**Krótkofalówka** (*???*): …
+**Krótkofalówka:** …
+**Marton:** C-czy wszystko w porządku?!
+**Hohenheim:** …Chyba chciała przeprosić.
+**Hohenheim:** Taki obrót spraw… wykracza raczej poza przewidywania, nie sądzisz?
+**???:** Czyżby nici się rozplątały… Nie, raczej wygląda na to, że nici je pociągnęły.
+**???:** Spośród wszystkich dzieł Miasta Yoshihide nie lubiła jednego: marionetek.
+**???:** To dziecko uważało lalki za coś w rodzaju podróbek. Choćby wykonano je najzręczniej i najwierniej, nie warto ich nawet porównywać z prawdziwym, żywym, oddychającym oryginałem.
+**???:** Ale nie należy widzieć w nich tylko podróbek. Zależnie od punktu widzenia mogą stać się wręcz ideałem.
+**???:** My również… gdybyśmy wspięli się po wszystkich niciach, którymi jesteśmy związani… wspinali się i wspinali…
+**???:** …może się okazać, że choć każdy z nas działa inaczej… na samej górze jest chyba ręka jednej i tej samej osoby.
+**Hohenheim:** Ciekawie usłyszeć od Serdecznego Palca plotkę z Zaułków, jakoby Palce były w istocie jedną ręką. Takie niesprawdzone, tanie teorie spiskowe nie mają dla badacza większej wartości.
+**Hohenheim:** Mniejsza z tym… ambitny plan Pomocnika spełzł na niczym.
+**Marton:** …
+**Hohenheim:** Właśnie dlatego im więcej planów, tym lepiej. Hm. Kiedy był ostatni test bojowy? Trzy dni temu?
+**Marton:** …Cztery dni temu.
+**Marton:** Narzekał pan, że wyniki są marne jak na włożony budżet… i postawił mi i Alyssie kawę. Z automatu.
+**Hohenheim:** Ty też… masz niezłą pamięć. Ale licząc upływ czasu, bliżej było do trzech dni.
+**Hohenheim:** Tak czy owak, nie martw się. Szczerze mówiąc, wciąż mam pewne uprzedzenia co do twoich umiejętności naprawiania instalacji, ale w tej sytuacji cóż począć. Odrzucony wcześniej plan B…
+**Marton:** Szefie.
+**Hohenheim:** …
+**Marton:** Właśnie wpadł mi do głowy pewniejszy plan.
+**Marton:** Sam pan wie, plan B ma za dużo wad. I małe szanse powodzenia.
+**Hohenheim:** …Nie myśl o głupstwach.
+**Hohenheim:** Wiem, co zamierzasz. Przeciętny umysł… może uznać, że to najlepsze wyjście. Ale…
+**Marton:** Szefie. Panie Hohenheim.
+**Hohenheim:** Nie, nic nie mów. Ja… ja się właśnie zastanawiam.
+**Marton:** Pamięta pan ostatni test mojego sprzętu E.G.O, Latarni? Przy dostrojeniu 70% dawała całkiem wysoką energię. Do tego efekt oczarowania.
+**Marton:** Gdybym podkręcił do 120%… zatrzymałbym go najwyżej na pięć minut. Dla pana to aż nadto czasu, żeby naprawić resztę instalacji.
+**Hohenheim:** Przy 120% sprzęt wybuchnie. A ty przyjmiesz na siebie całą tę energię…
+**Hohenheim:** …Czy moja odpowiedź w ogóle może cię powstrzymać?
+**Marton:** …Nie może. Przepraszam.
+**Hohenheim:** …
+**Marton:** Alyssa… Oni na pewno dotrzymają obietnicy… Jeśli uda się ją uratować… niech pan się nią dobrze zaopiekuje.
+**Hohenheim:** Marton…
+**???:** Jaki pan spokojny. A przecież uczeń porzucił pana i uciekł.
+**Hohenheim:** Wolałbym, żeby tak było.
+**Hohenheim:** Wtedy… nie czułbym się tak podle.
+**???:** Czy ma pan coś do powiedzenia na koniec? Większość materiału o tej porze zawsze wydaje z siebie ostatni krzyk, jakby od niego zależało życie.
+**Hohenheim:** …Nie mam ostatnich słów.
+**Hohenheim:** Moje dokonania są zbyt rozległe, by zbyć całe życie paroma krótkimi zdaniami.
+**???:** …Zbyt wspaniałe słowa jak na to, by ryć je w tak nędznym ciele.
+**???:** Ale podobają mi się. Wyryję je ze szczególną starannością.
+**Hohenheim:** …
+**???:** Proszę nie żałować aż tak takiego końca.
+**???:** I pan, i ten, który uciekł… byliście tylko odłupkami, które i tak muszą odpaść, by powstał piękny posąg.
+**Hohenheim:** Wszelkie byty są zbudowane na wzajemne podobieństwo, a jednak każdy z nich ma własne, odrębne życie.
+**???:** …Światło?
+**Hohenheim:** Odłupki… Może i słusznie. Ale skoro nazwałeś tak nas obu, to się mylisz.
+**Hohenheim:** Gdzież na świecie… widziano odłupek, który świeci tak jasno.
+**???:** Ach…
+**???:** Prawda… Jaki piękny… turkusowy blask…
 
 ### Etap 9-33 · Jedna wyraźna nić
 
@@ -2590,119 +2591,120 @@ The heat dissipates, and my head cools once again...
 
 #### Winda zespołu badawczego LCE
 
-My blurred vision slowly comes into focus, as does my dazed mind.
-It feels like... something just wreaked havoc through my head...
-**Dante:** Faust... Know anything about what just happened...?
-**Faust:** .......
+Zamglony obraz znów się wyostrza, otępiały umysł z wolna odzyskuje jasność.
+Jakby ktoś mi porządnie przekopał wnętrze głowy…
+**Dante:** Faust… wiesz coś o tym zjawisku?
+**Faust:** …
 **Dante:** Faust?
-Wait... Why is everyone here?
-**Dante:** Uh... did you guys finish restoring the facility...? Why's... Why's everyone here?
-**Meursault:** I will explain the sequence of events, as it is clear that the manager once again remembers none of it.
-**Meursault:** Approximately 7 minutes prior, the flame on your head began to conflagrate as it did in the previously observed instance, before the absent Sinners were, for lack of a better descriptor, "summoned" or "materialized" here.
-**Dante:** I... did that?
-I remember thinking really hard that I needed the Sinners to be here, but... Ah, did I unlock a new power the way I did in our times of need—like when we fought Don Quixote or when we were helping Hong Lu?
-**Dante:** But this feels... different. Maybe it's a power to summon the Sinners to me when things get dicey?
-**Yi Sang:** ... Nay, that does not seem to be the case, Dante.
-**Yi Sang:** What you have summoned are not the Sinners...
-**Yi Sang:** ... but Identities, their forms mirror-reflected and opaquely shaped, yet inarguably overwritten.
-Like Yi Sang said... the summoned Sinners all stood in eerie silence.
-It was like I was staring at their empty husks standing at the ready for my command.
-**Dante:** Their Identities... Then what about the actual Sinners who are still separated from us?
-**Gregor:** No way for us to know at this point.
-**Gregor:** ... Let's just appreciate this opportunity while we have it. What matters is that we do not lose the Golden Boughs, right?
-... He's not wrong.
-The 12 Sinners, now together, approached the sole enemy.
+Chwila… Właściwie czemu wszyscy tu są?
+**Dante:** Eee… Instalację… już naprawiono? Czemu… ci, którzy byli gdzie indziej, są tutaj?
+**Meursault:** Wygląda na to, że i tym razem Kierownik nic nie pamięta, więc wyjaśnię, Kierowniku.
+**Meursault:** Około 7 minut temu głowa Kierownika zapłonęła tak jak poprzednio, po czym pojawili się Grzesznicy, których tu nie było, jak gdyby przywołani lub wytworzeni.
+**Dante:** Ja… to zrobiłem?
+Owszem, pomyślałem, że potrzebuję tu Grzeszników… Ach, może jak wtedy z Don Quixote albo z Hong Lu zyskałem jakąś nową moc?
+**Dante:** Wtedy to chyba było inne uczucie… Może to zdolność zwoływania Grzeszników, kiedy robi się groźnie.
+**Yi Sang:** …Nie, nie sądzę, by tak było, Dante.
+**Yi Sang:** To, co pan przywołał, to nie Grzesznicy…
+**Yi Sang:** …tylko Tożsamości odbite w lustrze, ulepione mgliście, a jednak bez wątpienia nałożone.
+Tak jak powiedział Yi Sang… przywołani Grzesznicy nie odezwali się do mnie ani słowem.
+Po prostu… jakbym mówił do ściany… czekali tylko na moje rozkazy.
+**Dante:** Tożsamości… To co z Grzesznikami, którzy naprawdę tam byli?
+**Gregor:** Na razie nie da się tego wiedzieć.
+**Gregor:** …Na początek uznajmy, że to szczęście w nieszczęściu. Najważniejsze, żeby nie dać sobie odebrać tych Złotych Gałęzi, nie?
+…Trudno się nie zgodzić.
+**Dante:** Nie podoba mi się to… ale trzeba użyć wszystkiego, co się da.
+Dwunastu Grzeszników, w końcu zebranych razem, ruszyło na jedynego wroga.
 
 *— Po walce —*
 
-The Identities were incomplete, perhaps due to the abruptness with which they were summoned...
-... and were nowhere strong enough to stand against the Pinky Nursefather.
-**Dante:** ... Am I not even a threat to her?
-She did not cast even a sideways glance toward me, as though to say that so long as I didn't stand in her way, she wouldn't bother attacking me.
-**Ryōshū:** *sigh* Let's go again, C.H....
-**Gwiazda Mądrości Ziemi:** ...
-Her quiet gaze was fixed intently on Ryōshū's wounded form.
-**Spiker** (*Zespół badawczy LCD*): Facility power restoration complete.
-The PA system buzzes, and the whirring sounds I assume to be coming from the reactivated elevators begin filling the hallways.
-**Gwiazda Mądrości Ziemi:** .......
-**Ryōshū:** ... Crawling back to the House of Spiders... with that, huh?
-**Gwiazda Mądrości Ziemi:** .......
-**Ryōshū:** *sigh*... You're much more tolerable mute. Glad I S.Y.T.C.
-That was when the woman began to speak from behind the veil...
-... even though I was certain her tongue had been cut off, as I'd seen in that memory.
-**Gwiazda Mądrości Ziemi:** ... What an unbearable sight it is...
-**Gwiazda Mądrości Ziemi:** ... to see you still holding on...
-**Gwiazda Mądrości Ziemi:** Holding onto that single, frayed thread of memory.
-**Ryōshū:** ...!
-**Ryōshū:** ... How... how are you speaking...?
-**Ryōshū:** I remember chopping off your foul tongue... with this sword.
-**Gwiazda Mądrości Ziemi:** There should be nothing left of your mind but shattered bits of memory...
-**Gwiazda Mądrości Ziemi:** Why even go through all this trouble to save that *thing*?
-**Ryōshū:** ... I'm still holding on to that single thread.
-**Ryōshū:** And it led me here. I'm going through all this trouble because I can still see that single thread, still connected through where everything has been severed and sheared.
-**Gwiazda Mądrości Ziemi:** Wrong. You've got it backwards.
-**Gwiazda Mądrości Ziemi:** It is precisely because everything else has been severed and sheared that your feelings are mere illusions.
-**Gwiazda Mądrości Ziemi:** Do you even remember her face? Her voice? Her height? Do you even remember how you used to spend time with her?
-**Ryōshū:** .......
-**???:** Mommy.
-**???:** ... Can I call you mommy?
-**Yoshihide:** You can call me whatever. It doesn't matter.
-**???:** But it does.
-**???:** There's a biiiiig difference, mommy.
-**???:** It's got a different *echo*, don'tcha think?
-**Gwiazda Mądrości Ziemi:** Admit it already.
-**Gwiazda Mądrości Ziemi:** You're holding onto that thread because without it, you'd have nothing left.
-**Gwiazda Mądrości Ziemi:** That's why you're hugging so tightly onto that illusion... like it's your everything.
-**Ryōshū:** .......
-**Ryōshū:** ... Hilarious.
-**Ryōshū:** Had it been all those years ago... Your words would've cut through my heart like a knife.
-**Yoshihide:** Why do you... why do you always talk to me like that, Mother?
-**Yoshihide:** Whenever you do that, it hurts... it hurts right here even though I don't bleed. Like you're stabbing me.
-**Gwiazda Mądrości Ziemi:** So...
-**Gwiazda Mądrości Ziemi:** ... does that make you feel miserable?
-**Yoshihide:** ... Huh?
-**Gwiazda Mądrości Ziemi:** My life has been nothing but an unending stream of misery ever since you happened. Did you know that?
-**Yoshihide:** .......
-**Gwiazda Mądrości Ziemi:** Go ahead, answer me.
-**Yoshihide:** I kno— I know.
-**Gwiazda Mądrości Ziemi:** Good. Don't you ever forget that.
-**Gwiazda Mądrości Ziemi:** Don't forget that you're the weight tied to my ankle. *You* dragged me down here.
-**Gwiazda Mądrości Ziemi:** And you have the nerve to whine about some... mean *words*?
-**Yoshihide:** Ah...
-**Gwiazda Mądrości Ziemi:** ... When did I permit you to look at my face? Look away!
-**Yoshihide:** Sorry.
-**Yoshihide:** I won't look at your face without your permission, Mother. I won't complain about hurting, either. I'm sorry...
-**Yoshihide:** I'm sorry...
-**Ryōshū:** None of you has changed one bit since the last time I saw you. And that is so... satisfying to watch.
-**Ryōshū:** All you ever know to do is blame everyone else for your miseries while never trying to change yourselves.
-**Ryōshū:** No wonder none of you ever managed to leave the House of Spiders, that quagmire of a place.
-**Gwiazda Mądrości Ziemi:** Quagmire...
-**Gwiazda Mądrości Ziemi:** I don't disagree.
-**Gwiazda Mądrości Ziemi:** The only way to be free... is never to have been caught in it to begin with.
-**Gwiazda Mądrości Ziemi:** For you and me both.
-The Pinky Nursefather let out a wry laughter as she muttered.
-**Gwiazda Mądrości Ziemi:** Besides, we are no strangers, you and I. We've lived under the same roof for years, haven't we?
-**Gwiazda Mądrości Ziemi:** I don't know about the other Nursefathers, but... I can see right through your mind.
-**Gwiazda Mądrości Ziemi:** Perhaps... for you, hiding that child inside that safe may have seemed like the best plan at the time.
-**Ryōshū:** ...!
-**Gwiazda Mądrości Ziemi:** What a tight space you've squeezed her into. A hole so small that only a child could have ever hoped to fit inside.
-**Ryōshū:** .......
-**Ryōshū:** What... did you say?
-The Pinky Nursefather smote down upon Ryōshū's sword, holding it in place.
-**Gwiazda Mądrości Ziemi:** You dare swing that thing at me, presumptuous fool?
-**Gwiazda Mądrości Ziemi:** If you're serious about this, do unsheathe the sword as you did then.
-**Gwiazda Mądrości Ziemi:** You're nothing if you've no heart to do even that.
-**Ryōshū:** Aagh...
-**Gwiazda Mądrości Ziemi:** You always make that same face whenever I hurt you.
-**Ryōshū:** Why do you... Why do you always...
-**Ryōshū:** ... lk to... me like...
-**Gwiazda Mądrości Ziemi:** On the day you swung that sword with such abandon...
-**Gwiazda Mądrości Ziemi:** ... you left a rather nasty wound on me.
-**Ryōshū:** "Whatever this blade cut once... will become cut again in its presence."
-**Ryōshū:** "A wound that once healed shall reopen... and the prosthetics that replaced the limbs shall fall away and reveal the old amputations as their mechanical joints come apart."
-**Gwiazda Mądrości Ziemi:** ......
-**Ryōshū:** That was supposed to be the absolute rule of this blade. A rule without exceptions. You told me that this power demands the sacrifice of memories—the truest proof that it is real.
-**Gwiazda Mądrości Ziemi:** Well... when has the discussion of truths and lies ever meant anything?
+Tożsamości przywołane w mgnieniu oka… były niepełne.
+Zbyt słabe, by zatrzymać Ojca Małego Palca.
+**Dante:** …Czyli nawet nie jestem dla niej zagrożeniem?
+Jakby dawała do zrozumienia, że nie zaatakuje, póki jej nie przeszkadzam, nawet na mnie nie spojrzała.
+**Ryōshū:** Uff… Z.Ł. Jeszcze… raz…
+**Gwiazda Mądrości Ziemi:** …
+Tylko w milczeniu patrzyła na ranną Ryōshū.
+**Spiker** (*Zespół badawczy LCD*): Całkowite przywrócenie zasilania zakończone.
+Wraz z komunikatem rozbrzmiewającym w korytarzu dobiegł dźwięk, jakby ruszyły windy.
+**Gwiazda Mądrości Ziemi:** …
+**Ryōshū:** …Z tym w rękach… wpełzniesz z powrotem do Domu Pająków?
+**Gwiazda Mądrości Ziemi:** …
+**Ryōshū:** Uff… Jednak te usta… U. J. Miły widok.
+Wtedy jej usta za welonem powoli się rozchyliły.
+Usta, w których język powinien być przecież odcięty, jak widziałem we wspomnieniu Ryōshū.
+**Gwiazda Mądrości Ziemi:** …Nie mogę na to patrzeć.
+**Gwiazda Mądrości Ziemi:** Jak tę jedną nitkę wspomnienia, cienką jak włos…
+**Gwiazda Mądrości Ziemi:** …wciąż ściskasz w garści.
+**Ryōshū:** …!
+**Ryōshū:** …Ty… jak to możliwe, że mówisz…
+**Ryōshū:** Ten obrzydliwy jęzor przecież ucięłam tym mieczem.
+**Gwiazda Mądrości Ziemi:** W twojej głowie i tak wszystko jest posiekane na kawałki.
+**Gwiazda Mądrości Ziemi:** Po co tak się wysilasz, żeby to ratować?
+**Ryōshū:** …Tę jedną, której nie wypuściłam.
+**Ryōshū:** Za nią tu przyszłam. Wszystko inne zostało rozprute, ale ta jedna została wyraźna.
+**Gwiazda Mądrości Ziemi:** Źle. Odwróciłaś kolejność.
+**Gwiazda Mądrości Ziemi:** Skoro wszystko inne zostało rozprute, to uczucie musi być złudzeniem.
+**Gwiazda Mądrości Ziemi:** Pamiętasz chociaż jej twarz? Głos? Wzrost? Jak spędzałyście czas?
+**Ryōshū:** …
+**???:** Mamo.
+**???:** …Mogę mówić ci mamo?
+**Yoshihide:** Mów, jak chcesz, i tak nic to nie zmienia.
+**???:** Nieprawda.
+**???:** Zmienia, i to stra~sznie, mamo.
+**???:** To ma inny wydźwięk.
+**Gwiazda Mądrości Ziemi:** Przyznaj się wreszcie.
+**Gwiazda Mądrości Ziemi:** Że jeśli wypuścisz i to, nic ci nie zostanie.
+**Gwiazda Mądrości Ziemi:** Dlatego tulisz się do zwykłego złudzenia… jakby to było całe twoje życie.
+**Ryōshū:** …
+**Ryōshū:** …Zabawne.
+**Ryōshū:** Dawniej… od tych słów poczułabym się podle. Jakby ktoś siekał mi serce.
+**Yoshihide:** Mamo, czemu mama zawsze… tak do mnie mówi?
+**Yoshihide:** Jak to słyszę… tu mnie kłuje i boli. Krwi nie ma, ale jakby kłuło głęboko.
+**Gwiazda Mądrości Ziemi:** Czyli…
+**Gwiazda Mądrości Ziemi:** Jesteś nieszczęśliwa?
+**Yoshihide:** …Słucham?
+**Gwiazda Mądrości Ziemi:** Odkąd się pojawiłaś, moje życie było jednym pasmem nieszczęść. Wiesz o tym?
+**Yoshihide:** …
+**Gwiazda Mądrości Ziemi:** Odpowiedzże.
+**Yoshihide:** Wiem… wiem, proszę mamy.
+**Gwiazda Mądrości Ziemi:** Tak. Nie wolno ci o tym zapomnieć.
+**Gwiazda Mądrości Ziemi:** Że to ty jesteś kajdanami u mojej nogi… że przez ciebie moje życie runęło na dno.
+**Gwiazda Mądrości Ziemi:** A ty mi tu mówisz, że cię boli… od paru słówek.
+**Yoshihide:** Ach…
+**Gwiazda Mądrości Ziemi:** …Kiedy pozwoliłam ci patrzeć mi w twarz? Odwróć głowę, ale już!
+**Yoshihide:** Przepraszam.
+**Yoshihide:** Nie będę patrzeć mamie w twarz bez pozwolenia, nie będę mówić, że boli, przepraszam…
+**Yoshihide:** Przepraszam…
+**Ryōshū:** Wy wszyscy ani trochę się nie zmieniliście. I to… bardzo mnie cieszy.
+**Ryōshū:** Umiecie tylko zwalać winę za swój los na innych i się wściekać, ale nikt z was nawet nie próbuje nic zmienić.
+**Ryōshū:** Nic dziwnego, że to istne bagno… ten cały Dom Pająków.
+**Gwiazda Mądrości Ziemi:** Bagno…
+**Gwiazda Mądrości Ziemi:** Słusznie mówisz.
+**Gwiazda Mądrości Ziemi:** Dlatego lepiej było w ogóle nie stawiać tam stopy.
+**Gwiazda Mądrości Ziemi:** I tobie, i mnie.
+Mówiąc to, ta, którą nazywano Ojcem Małego Palca, zaśmiała się gorzko, jakby z samej siebie.
+**Gwiazda Mądrości Ziemi:** Zresztą czy to rok albo dwa żyłyśmy pod jednym dachem?
+**Gwiazda Mądrości Ziemi:** Nie wiem jak inni Ojcowie, ale ja twoje myśli widzę jak na dłoni.
+**Gwiazda Mądrości Ziemi:** Ukrycie… dziecka w tym sejfie… było może najlepszym, co mogłaś wtedy wymyślić.
+**Ryōshū:** …!
+**Gwiazda Mądrości Ziemi:** To miejsce jest przecież… tak ciasne, że zmieści się w nim tylko małe dziecko.
+**Ryōshū:** …
+**Ryōshū:** Coś ty przed chwilą powiedziała.
+Ojciec Małego Palca jednym potężnym ciosem przygniotła miecz Ryōshū.
+**Gwiazda Mądrości Ziemi:** Zuchwale machasz przede mną tym swoim mieczem.
+**Gwiazda Mądrości Ziemi:** Jeśli mówisz poważnie, dobądź tego miecza i tnij jak wtedy.
+**Gwiazda Mądrości Ziemi:** A jeśli nawet na to nie masz ochoty, to teraz jesteś niczym.
+**Ryōshū:** Kh…
+**Gwiazda Mądrości Ziemi:** Zawsze robisz taką minę, kiedy cię ranię.
+**Ryōshū:** Ty… czemu ty zawsze…
+**Ryōshū:** Mnie…
+**Gwiazda Mądrości Ziemi:** Tego dnia, gdy machnęłaś tym mieczem i odeszłaś…
+**Gwiazda Mądrości Ziemi:** …rana, którą mi zostawiłaś, bardzo bolała.
+**Ryōshū:** Gdy miecz jest blisko, co raz przeciął, przetnie znowu.
+**Ryōshū:** Zagojone rany się otwierają… a protezy kończyn znów rozchodzą się w spojeniach i odpadają.
+**Gwiazda Mądrości Ziemi:** …
+**Ryōshū:** Prawo tego miecza było absolutne. Skoro płacę za nie własnymi wspomnieniami… ta moc jest prawdziwa i nie zna wyjątków. Sama mi to powiedziałaś.
+**Gwiazda Mądrości Ziemi:** Cóż… czy w ogóle jest sens rozprawiać o tym, co prawdziwe, a co fałszywe.
 
 ### Etap 9-34 · Do domu
 
@@ -2710,104 +2712,104 @@ The Pinky Nursefather smote down upon Ryōshū's sword, holding it in place.
 
 #### Wnętrze ciężarówki transportowej LCCB
 
-**Valencina:** …….
-**Valencina:** Once I'm reinstated... I'm gonna get that central Consigliere bitch to give me something for the trouble.
-**Valencina:** Hah... that fucker has no idea what kind of shit I'm going through out here.
-**Vergilius:** The House of Spiders.
-**Vergilius:** ... How is it that it's still operational?
-**Valencina:** Hah, you really know how to fuck with my ego.
-**Valencina:** A bit rude, don't you think? I'm standing right here... you could at least do me the courtesy of pretending to be winded. This isn't a goddamn Q&A session.
-**Vergilius:** I know you and the rest have infiltrated the HQ Research Facility because you couldn't let Sinner #4 go.
-**Valencina:** "Sinner"...? You've got some awful manners, calling my kid something like that. Gave her a number like she's some prisoner, too.
-**Valencina:** You overestimate your connection to my Ticket, Red Gaze. Your journey has lasted barely more than a year, and you're lording over her like you're in charge, calling her Sinner this, Sinner that?
-**Valencina:** I've been teaching Ticket ever since her tiny little baby hands held a knife for the first time.
-**Vergilius:** There's got to be more than your twisted, possessive sense of attachment that kept the House of Spiders alive for all those years.
-**Vergilius:** It seems that all of you are bound there by something that only Sinner #4 can provide... Something you're all still holding onto.
-**Valencina:** You have no idea what I had to endure to get my Ticket... I'm not letting her go to waste like some shitty scrap paper.
-**Valencina:** Oh yes, over a decade's worth of preparation went into it—she's the culmination of our collective wish.
-**Valencina:** Thanks for looking after our runaway pup, but she's got some pedigree, you know? It's about time you sent her back to her loving parents.
-**Vergilius:** ... This is what you've been stalling for, I see.
-**Valencina:** *sigh* Yeah. This shit gig's coming to an end, too.
-**Valencina:** And don't you even think about activating that E.G.O of yours.
-**Valencina:** My neighbor's good-for-nothing burden uses that too... And it's always so obvious when she's about to use it.
-**Vergilius:** ... You think you can get away from me if I don't activate my E.G.O?
-**Valencina:** Ooh, sooo scary.
-**Valencina:** ... I know what you're good at, and I know what got you that "Red" color.
-**Valencina:** The Smoke War, Syndicate Strifes, Finger Bow-bell... I've already seen and done too much. Once I'd tumbled through all those big events... I'd made so many connections, that things that I shouldn't know... shouldn't be able to know... follow the thread right back to my eyes and ears.
-**Vergilius:** Intriguing. To think that there are idlers who've got enough time on their hands to... feed a stray dog forsaken by her Famiglia. Wouldn't you agree, Valencina?
-**Valencina:** Shut. Up. Stop trying to get a rise outta me.
-**Valencina:** If it weren't for Rien's "plan," I would've long made mincemeat out of your cake... before killing you too, Red Gaze.
-**Vergilius:** ... Huh.
-**Valencina:** It's about time I headed home, but you're not about to let me leave without a fight, huh?
-**Valencina:** Tsk... I can't have the Textbook bleed out while I fight. Looks like I'll need some insurance.
-**Vergilius:** ...!
-**Valencina:** Glad I kept my rapier nice and sharp. See, the slightest brush with its edge can cleave right through flesh.
-**Valencina:** Unless you wanna see me draw a thin red line along your precious kid's throat, put that weapon down on the ground.
-**Valencina:** Then kick it away, out of your reach.
-**Vergilius:** …….
-**Valencina:** Very good. Now...
-**Valencina:** I'll put the kid down...
-**Vergilius:** ......
-**Valencina:** ... and count to 3. Slowly, mind you. We've come this far—you don't wanna watch my hand slip and drop this kid on the ground all wrong, do you?
+**Valencina:** …
+**Valencina:** Jak wrócę, muszę coś wydusić od tego Consigliere z centrali… od tego gnoja.
+**Valencina:** Ha… Ten gnój pewnie nawet nie wie, że tak tu zasuwam jak głupia.
+**Vergilius:** Dom Pająków.
+**Vergilius:** Jakim cudem przetrwał aż do dziś?
+**Valencina:** Ha, ale mi umiesz urazić dumę.
+**Valencina:** Nie uważasz, że to trochę przesada? Stoję tuż przed tobą, a ty nawet nie zasapiesz, tylko spokojniutko zadajesz pytania.
+**Vergilius:** Wiem, że wdarliście się do laboratorium siedziby głównej… bo wciąż nie potraficie odpuścić Grzesznicy nr 4.
+**Valencina:** Grzesznicy…? Bezczelnie nazywasz moje dziecko. I to jeszcze z numerkiem.
+**Valencina:** Ile to lat spędziłeś z moim Losem, co? A gadasz, jakbyś był jakimś wielkim nadzorcą, co drugie słowo ta twoja Grzesznica, Grzesznica…
+**Valencina:** A ja ją uczyłam od chwili, kiedy pierwszy raz złapała nóż tą małą rączką.
+**Vergilius:** Samo to wypaczone przywiązanie nie utrzymałoby Domu Pająków przez tyle lat.
+**Vergilius:** Coś, co może dać tylko Grzesznica nr 4… trzyma was wszystkich do dziś.
+**Valencina:** …Tyle wycierpiałam, żeby wyhodować ten Los… Nie dam mu przepaść jak pustemu losowi.
+**Valencina:** Tak, to nasze marzenie, na które szykowaliśmy się z kilkanaście lat.
+**Valencina:** Dzięki, że zaopiekowałeś się psem, który uciekł z domu, ale pies, który ma właścicieli, powinien wrócić do domu, nie?
+**Vergilius:** …Na to czekałaś.
+**Valencina:** Ech… Tak. Ta cholerna rola też się zaraz skończy.
+**Valencina:** A, i nawet nie myśl o używaniu E.G.O.
+**Valencina:** Tamten tobołek z sąsiedztwa też go używał… a przecież zawsze widać, kiedy ktoś zaraz go użyje.
+**Vergilius:** …Wygląda na to, że myślisz, że jeśli nie użyję E.G.O, zdołasz mi uciec.
+**Valencina:** Ojej, ale się boję.
+**Valencina:** …Wiem, w czym jesteś dobry. I za co dostałeś czerwień.
+**Valencina:** Wojna Dymna, wojny Syndykatów, Splatanie Palców… Chyba też się nieźle naobijałam po świecie. Ani się obejrzałam, a to, czego nie powinnam wiedzieć, czego w ogóle nie da się wiedzieć… samo spływa mi po nici do oczu i uszu.
+**Vergilius:** Ciekawe. Że znalazł się ktoś na tyle bezczynny… żeby karmić psa wyrzuconego z rodu. Nie sądzisz, Valencino?
+**Valencina:** Przestań. Mnie. Drażnić.
+**Valencina:** Gdyby nie ten cały plan czy co tam Riena… już dawno rozgniotłabym to ciastko, a i ciebie, Szkarłatne Spojrzenie, dorwała i stłukła na kwaśne jabłko…
+**Vergilius:** …Ha.
+**Valencina:** Robi się późno, muszę już wracać do domu. Ale… ty chyba nie zamierzasz mnie grzecznie puścić?
+**Valencina:** Tsk… muszę jeszcze zabrać Podręcznik, więc trzeba się trochę ubezpieczyć.
+**Vergilius:** …!
+**Valencina:** Dobrze, że wcześniej naostrzyłam miecz. Ten rapier rozcina skórę od samego muśnięcia.
+**Valencina:** Jeśli nie chcesz zobaczyć, jak na szyi tej małej zostaje czerwona nić, której już nic nie zmyje, połóż broń, którą trzymasz, na ziemi.
+**Valencina:** I odkop ją daleko.
+**Vergilius:** …
+**Valencina:** Dobrze. A teraz…
+**Valencina:** Położę ją na ziemi…
+**Vergilius:** …
+**Valencina:** …i spokojniutko policzę do trzech. Chyba nie chcesz, żeby na sam koniec zdarzył się jakiś nieszczęśliwy wypadek i żebym ją upuściła?
 **Valencina:** 3…
-**Vergilius:** …….
-**Valencina:** C'mon. Don't give me that look. 2...
-**Valencina:** …….
+**Vergilius:** …
+**Valencina:** Nie patrz tak na mnie. 2…
+**Valencina:** …
 **Vergilius:** …!
 **Valencina:** Nice catch.
-**Valencina:** Looks like you've made a mess of my Textbook, but eh. It's nothing I can't piece back together.
-**Valencina:** Gonna take this one home now, ciao.
+**Valencina:** Podręcznik trochę się chyba podarł, ale to się zszyje i po sprawie, nie?
+**Valencina:** Ten zabieram.
 
 #### Korytarz zespołu badawczego LCE
 
-**Matthias:** ... Oh boy, would you look at the time.
-**Matthias:** ... Yo, bowl cut.
-**Vespa:** Bowl cut...? Are you talking to me?
-**Matthias:** I get it, you've got 'nuff strength to back up all that swagger. But... Don't get too cocky.
-**Matthias:** I'm running a bit busy, so I'll just write you up in the book for now. Next time, it's brawn versus brawn.
-**Kira:** ... Nngh... Papa...
-**Matthias:** Looks to me you've got your own people to take care of, and I've got mine. Why don't we go our separate ways for now?
-**Vespa:** …….
-**Matthias:** Smart choice.
-**Matthias:** Now go ahead and fix up my toys in the meantime! You're gonna priority ship 'em to my front door soon anyway, aren't ya? Hahahaha!
-**Matthias:** Oh, by the way—I appreciate a good bowl cut.
-**???:** Ah, I must've lost track of time, lured by that light.
-**???:** What a pity. It's already closing time for this gallery—one must wonder, why does every instance of immersion carry the promise of its breaking?
-**Hohenheim:** Such was the steadfastness of Marton's will. On the other hand, it seems you were far too ignorant to have understood the concept of self-sacrifice.
-**???:** I see. It is often said that to pursue art is to embark on an endless journey of learning. And I certainly enjoyed this learning opportunity... down to how he burst... and the following firework of flesh and bone from that explosive performance.
-**???:** I hope our reunion will come sooner than later.
-**???:** Come visit my gallery, won't you? I must say, I'm starting to look forward to hearing your critique of it.
-**Hohenheim:** …….
-**Rien:** What a heartless person she is.
-**Rien:** To leave you behind in such a state... Even if you aren't her child, this is rather uncharitable behavior.
-**Rien:** Let's head home, Sora.
-**Ryōshū:** ... Stop. Stop... Don't go.
-**Rien:** I saw your report card on my way here, sweetie.
-**Rien:** I understand why they might have placed you in third place, but I hope you won't lose heart over it.
-**Rien:** Because when it comes to killing, Yoshihide... you're in a class beyond the first and second ranks.
-**Ryōshū:** I don't... give a shit...
-**Muszla:** Mister... Rien...
-**Muszla:** Can you share the code... to Zenon's Tortoise Spiral with them...? They're... they're good, kind people. They saved me... when the ceiling caved in on... me...
-**Rien:** Is that so? All right.
-**Rien:** The Spirals all share the same password. Which is...
-**Rien:** ... obviously, your birthday, sweetheart. Even on that day, I'd bought a cake as the Prescript ordered me to, because I couldn't think of any gift that'd make you happy...
-**Rien:** ... and it always weighed heavily on my heart that you never even got to have a single bite of it.
-**Ryōshū:** …….
-**Rien:** Be sure to dress your wounds so they won't scar, okay?
-**Ryōshū:** Tell... me.
-**Ryōshū:** Have you... all of you... always known where I'd... hidden her?
-**Rien:** Well, here's a very simple answer to your very simple question. Why don't you come home and find out?
-**Ryōshū:** …….
-**Ryōshū:** Don't go...
-**Rien:** …….
-**Ryōshū:** Don't go... Not... like this.
-**Rien:** Honey.
-**Rien:** What you just said was... pretty effective.
-**Rien:** It hit me right in my heart—and for a moment, it stung.
-The moment we became certain that the Index Nursefather was gone, the Sinners all collapsed to the ground with a collective, exhausted sigh.
-Whenever we'd encountered him, he had never once averted his eyes from Ryōshū as though the rest of us posed no threat against him.
-Replaying his words in our minds, the nonchalance with which he invited Ryōshū to come back home...
-We let the silence he left behind wash over us, overwhelmed by the sheer monumentality of the task before us.
+**Matthias:** …Ech, już czas.
+**Matthias:** …Ty, z fryzurką na garnek.
+**Vespa:** Na garnek…? Mówi pan o mnie?
+**Matthias:** Wiem, że jesteś silny i dlatego taki wyluzowany… ale nie podskakuj za bardzo.
+**Matthias:** Spieszę się, więc tylko dopiszę cię do księgi. Następnym razem wyrównamy siłą.
+**Kira:** …Ugh, tato…
+**Matthias:** Ty też masz chyba sporo ludzi do pilnowania, to może każdy zajmie się swoimi, co?
+**Vespa:** …
+**Matthias:** Mądra decyzja.
+**Matthias:** Ponaprawiaj mi ładnie zabawki~ I tak zaraz mi je dostarczycie. Hahaha!
+**Matthias:** A, i lubię fryzury na garnek.
+**???:** Ach, światło tak mnie wciągnęło, że czas umknął niepostrzeżenie.
+**???:** Szkoda, że nadeszła już pora zamknięcia wystawy. Czemu zachwyt zawsze musi mieć jakiś koniec?
+**Hohenheim:** To dzięki temu, że wola Martona była tak silna. A ty byłeś zbyt ciemny, by pojąć, czym jest poświęcenie.
+**???:** Rozumiem. Artysta zawsze musi się uczyć. Ten wybuch na koniec… aż po niezliczone odłamki w eksplozji… oglądało się to z prawdziwą przyjemnością.
+**???:** Oby było nam dane jeszcze się spotkać.
+**???:** Proszę odwiedzić moją galerię. Zaczynam się już cieszyć na pańską recenzję.
+**Hohenheim:** …
+**Rien:** Nieładnie z jej strony.
+**Rien:** Zostawić cię w takim stanie tylko dlatego, że nie jesteś jej dzieckiem.
+**Rien:** Wracajmy do domu, Soro.
+**Ryōshū:** …Stój. Tam… stój.
+**Rien:** Córeczko, po drodze widziałem twoje świadectwo.
+**Rien:** Rozumiem, czemu dali ci trzecie miejsce, ale nie przejmuj się za bardzo.
+**Rien:** Bo w zabijaniu ludzi… Yoshihide, jesteś lepsza od pierwszego i drugiego miejsca.
+**Ryōshū:** Daruj… sobie.
+**Muszla:** Panie… Rienie…
+**Muszla:** Mógłby pan… podać tym państwu numer… do pańskiej Żółwiej Spirali Zenona? To dobrzy ludzie… Wyciągnęli mnie… spod gruzów…
+**Rien:** Ach tak. Dobrze.
+**Rien:** Hasło do wszystkich spiral to…
+**Rien:** Przecież to oczywiste: twoje urodziny, córeczko. Tamtego dnia też nie wiedziałem, co by cię ucieszyło, więc kupiłem tort, jak kazał Nakaz…
+**Rien:** …i ciągle pamiętam, że nie zjadłaś ani kęsa.
+**Ryōshū:** …
+**Rien:** Na rany koniecznie… plaster, żeby nie zostały blizny.
+**Ryōshū:** Mów…
+**Ryōshū:** Wy… wiedzieliście… gdzie ją schowałam?
+**Rien:** Proste pytanie. Wystarczy wrócić do domu i samej sprawdzić, nie sądzisz?
+**Ryōshū:** …
+**Ryōshū:** Nie odchodź…
+**Rien:** …
+**Ryōshū:** Nie odchodź tak.
+**Rien:** …Córeczko.
+**Rien:** To, co właśnie powiedziałaś, zadziałało.
+**Rien:** Tu, w sercu, aż na chwilę zakłuło.
+Gdy tylko upewniliśmy się, że jego obecność całkiem zniknęła, Grzesznicy osunęli się na ziemię, ciężko łapiąc oddech.
+Jakby w ogóle nie widział w nas zagrożenia, patrzył wyłącznie na Ryōshū.
+Przypominając sobie, jak od niechcenia kazał jej wracać do ich domu…
+…wszyscy przez chwilę w milczeniu łapaliśmy oddech, bezradni.
 
 ### Etap 9-35 · Sejf
 
@@ -2815,109 +2817,109 @@ We let the silence he left behind wash over us, overwhelmed by the sheer monumen
 
 #### Winda zespołu badawczego LCE
 
-**Dante:** ... What is that?
-**Yi Sang:** He has left something behind.
-**Yi Sang:** It appears to be a... safe.
-**Ryōshū:** ...!
-Ryōshū hurried toward the safe left behind by the Index Nursefather.
-She kneeled before the locked safe, and placed her trembling hands over it...
-... before reaching out to its door with such tenderness that she seemed completely different from the person who'd just made a mad dash toward it a few seconds ago.
-Her hand was bumpy with old, rough, but distinct scars.
-And some of those scars that never fully healed were...
-... were numbers—numbers that made her eyes flit desperately between the skin where they were etched and the safe. Trembling, Ryōshū opens the rusty door.
-The tiny space inside, where a child was supposed to be waiting for her mother's return...
-... was empty, as though someone had carved out a piece of reality from the world.
-Strength seemed to drain out of Ryōshū's hand as the fingers that tightly gripped around the door's handle fell limp.
-As though the sheer weight of the emptiness spread from the tip of her fingers into every part of her body.
+**Dante:** …Co to?
+**Yi Sang:** Coś tu zostawił. To…
+**Yi Sang:** …zda się… sejf.
+**Ryōshū:** …!
+Ryōshū pobiegła co sił do sejfu, który zostawił Ojciec Wskaziciela.
+Chwyciła drżącymi dłońmi zamknięty sejf…
+…i wbrew temu, jak przed chwilą do niego pędziła, powoli wyciągnęła ku niemu rękę.
+Dłoń znaczyły szorstkie, lecz wyraźnie wyryte stare blizny.
+Blizny, które się nie zagoiły…
+Ryōshū z błaganiem w oczach spogląda to na cyfry wyryte na dłoni, to na sejf, i drżącą ręką ciągnie za drzwiczki.
+Miejsce, w którym kiedyś… skuliło się małe dziecko, czekając na mamę…
+…było puste, jakby ktoś je wyciął.
+Dłoń Ryōshū, która ściskała drzwiczki sejfu tak, jakby chciała je zgnieść, powoli się otwiera.
+Jakby przez szpary między palcami poczucie straty wypełniło każdy zakamarek i rozlało się po całym ciele.
 **Ryōshū:** Araya.
-**Dante:** ... Ryōshū!
-We...
-We all heard the name that slipped between Ryōshū's lips like a dying whisper.
-It was the name of the child whom she was supposed to find in there.
-But before we could ask her more about Araya...
-... Ryōshū fell to the ground, unconscious.
-**Araya** (*Córka*): Is this my name?
-**Yoshihide:** Yeah. A-ra-ya. That's how you read it.
-**Araya:** It's too hard to read...
-**Araya:** Hope it's not something as random as Saru!
-**Araya:** How do you write your name, Mommy?
-**Yoshihide:** …….
-**Yoshihide:** Go on, read it.
-**Araya:** Uh... Ryō... shū...?
-**Yoshihide:** No... That's not how you read those letters...
-**Yoshihide:** "Yoshihide." That's how you say it.
-**Araya:** "Ryō-shū!"
-**Araya:** It's prettier and easier!
+**Dante:** …Ryōshū!
+Usłyszeliśmy…
+…imię, które wyrwało się z ust Ryōshū jak ostatni krzyk.
+Imię dziecka, które miało tu być, które powinno tu być.
+Ale… nim zdążyliśmy zapytać o tę, która je nosiła…
+…Ryōshū straciła przytomność i upadła.
+**Araya** (*Córka*): To moje imię?
+**Yoshihide:** Tak. Czyta się: A-ra-ya.
+**Araya:** Strasznie trudne te znaczki…
+**Araya:** …Chyba nie wymyśliłaś go byle jak, jak Saru?!
+**Araya:** A jak się pisze twoje imię, mamo?
+**Yoshihide:** …
+**Yoshihide:** No, przeczytaj.
+**Araya:** Eee… Ryō… shū…?
+**Yoshihide:** Nie. Tego nie czyta się tak…
+**Yoshihide:** Te znaki czyta się “Yoshihide”.
+**Araya:** Ryō-shū!
+**Araya:** Tak jest ładniej i prościej!
 
 #### Sterownia portali Limbus Company
 
-**Hohenheim:** The facility has been restored. Of course, ... would take time, but the LCC...
-**Vergilius:** ... and Pilot have...
-**Vergilius:** ... immediately been put under recovery procedures... Ampules... not enough.
-**Gregor:** ... Year, month, and date... 9570404. Yeah, 7 digits. It worked.
-**Gregor:** ... aust told us, so we managed to disable those stakes. Is Ryōshū still...?
-**Vergilius:** It's only been 4 days since the meeting where they laid down all those warnings to keep me from intervening...
-**Vergilius:** ... and now, it may as well never have happened.
-**Vergilius:** The preparations are complete.
-**Vergilius:** Manager, how is Sinner #4?
-**Dante:** ... Still a bit dazed, but she's recovered.
-**Faust:** ... Dante says it shouldn't be a problem.
-**Vergilius:** The clock is not a cure-all, Dante.
-**Faust:** The LCB is prepared to take part in this mission.
-**Aeng-du:** Lady team leader has expressed that the LCD sees no reason not to participate.
-**Jamila:** All ready for deployment... on our end, too.
-**Jamila:** LCA Vanguard Team 1, Udjat. Radio check.
-**Jamila:** ... Reading you loud and clear. LCA Team 1 ready for assault.
-**Jamila:** Our objective remains the same. The LCA's primary purpose will be to remove any and all post-infiltration obstacles.
-**Jamila:** ... One question remains, however... are we absolutely certain about this formation?
-**Outis:** Is there a problem? Direct any of your misgivings regarding the plan to me, and I, Outis, shall answer them.
-**Dante:** ... We landed on this after much discussion with everyone. But the problem—
-**Faust:** —is nonexistent. In consideration of Limbus Company's current roster, this is as optimal as our current division of power can be.
-**Outis:** Recalling your pathetic performance back at the HQ, you really are—
-**Jamila:** The special operations unit wasn't built for that kind of mission. Don't blame them.
-**Jamila:** Besides, that incident's left a nasty bruise on our pride—and we're not letting it slide.
-**Moses:** …….
-**Vergilius:** Are we going to sip tea and chat all day, or are we going to get a move on?
-**Saude:** We're just about ready. Backdoor connection... established.
-**Gregor:** Are you sure you should be out and about so soon...? You best sit back and focus on recovery until they get a prosthetic arm attached...
-**Saude:** ... I'm okay. Bleeding's stopped.
-**Saude:** I'll open the door after counting down from five.
-**Komunikat** (*Siedziba główna Limbus Company*): 5...
-**Alyssa:** Boss. Are you... sure about taking that gear?
-**Hohenheim:** No need to worry on my account. The tests, limited as they were, have proven that I am more than capable of using it.
-**Hohenheim:** ... Are *you* certain about taking that gear to battle?
-**Alyssa:** There's no other—agh. No other E.G.O gear I'm more familiar with than this one.
-**Hohenheim:** Keep an eye on your Attunement levels. And do watch out for the Abnormality's voices.
-**Hohenheim:** This is my *request* to you. Don't take it lightly.
-**Komunikat:** 4...
-**Moses:** *sigh* I still don't like this. Even with backup plans upon backup plans prepared, walking straight into the enemy's stronghold is...
-**Ezra:** At least we won't be the ones getting taken unawares this time, Team Leader!
-**Ezra:** This is our chance to get back at 'em for what they've done. Right, Junior?
-**Aeng-du:** ... Ah, t-truly so. Though I cannot be a part of this endeavor...
-**Ezra:** Eh? Not you, Miss Aeng-du. I'm talking about *the* team junior right there, our very own baby bee. You just sit tight and think about what style ya want for your new arms~
-**Vespa:** I... don't see any reason why I should be called the "junior" around here...
-**Vespa:** ... when Miss Aeng-du and Bamboo Hatted Kim have joined us.
-**Ezra:** Didn't ya know the unspoken rule? Once a junior, always a junior!
-**Vespa:** …….
-**Moses:** ... Ezra, Vespa. Save your strength for our actual enemies.
-**Komunikat:** 3...
-**Outis:** I hope you've all drilled the plan into your heads, men.
-**Don Quixote:** Verily, I have taken the plan to heart! We shall strike down the wicked with furious justice!
-**Sinclair:** .......
-**Ishmael:** Guys, check your pockets again for ampules. Make sure you have all of them, okay?
-**Ishmael:** Most people can't even dream of getting their hands on these top-of-the-line ampules. Keep them close and tight 'cause we're gonna need them if we're separated from the manager.
-**Komunikat:** 2...
-**Jamila:** Reporting. LCA, LCB, LCD, LCE assault team mission preparations complete.
-**Jamila:** ... Final authorization from the HQ received and confirmed.
-**Dante:** Let's finish this.
-**Dante:** And it goes without saying, but... we'll make sure they get theirs.
-**Heathcliff:** You can say that again.
+**Hohenheim:** Naprawa instalacji zakończona. Oczywiście… …potrzeba czasu… tym zajmie się LCC…
+**Vergilius:** …i pani pilot…
+**Vergilius:** …natychmiast procedura leczenia… ampułek… …za mało…
+**Gregor:** …rok, miesiąc, dzień, 4 kwietnia… 9570404. Siedem cyfr, zgadzało się.
+**Gregor:** …ust nam powiedziała, to na razie wyłączyliśmy wszystkie te pale. Ryōshū… dalej nic?
+**Vergilius:** Narada sprzed czterech dni, na której grożono mi, żebym się nie wtrącał…
+**Vergilius:** …nie sądziłem, że okaże się zupełnie bezużyteczna.
+**Vergilius:** Przygotowania zakończone.
+**Vergilius:** Kierowniku. Co z Grzesznicą nr 4?
+**Dante:** …Chyba jeszcze trochę oszołomiona, ale nic jej nie jest.
+**Faust:** …Dante mówi, że to bez znaczenia.
+**Vergilius:** Zegar nie zawsze wszystko naprawi, Dante.
+**Dante:** Chyba przeżyła wielki wstrząs. A tego… nie cofnę zegarem.
+**Faust:** LCB gotowe do działania.
+**Aeng-du:** Pani szefowa zespołu rzekła, że LCD również gotowe.
+**Jamila:** U nas też… wszystko sprawdzone.
+**Jamila:** Uff. Awangarda Udjat LCA, zespół 1. Sprawdzenie łączności.
+**Jamila:** …Słyszę dobrze. Od tej chwili zespół 1 gotowy do szturmu.
+**Jamila:** Cel operacji bez zmian. LCA zaraz po przybyciu skupia się na eliminacji przeszkód.
+**Jamila:** …Ale czy naprawdę wchodzimy w takim składzie?
+**Outis:** Jakiś problem? Jeśli masz zastrzeżenia, zgłoś je mnie, Outis.
+**Dante:** Tak, ten szyk ustaliliśmy po długich naradach… problem w tym…
+**Faust:** …że żadnego problemu nie ma. Przy obecnych siłach Limbus Company trudno o podział ludzi z wyższymi szansami powodzenia.
+**Outis:** Zresztą, zważywszy, jak sromotnie wybito was w kwaterze głównej…
+**Jamila:** Oddział specjalny nie jest od takich zadań. Nie mieli wyjścia.
+**Jamila:** A i nam trochę przez to ucierpiała duma…
+**Moses:** …
+**Vergilius:** Jak długo jeszcze będziemy tak stać w kółeczku i plotkować?
+**Saude:** Właśnie skończyłam. Połączenie z Tylnymi Drzwiami… nawiązane.
+**Gregor:** Na pewno pani da radę…? Powinna pani odpocząć, zanim podłączą protezę…
+**Saude:** …Nic mi nie jest. Krwawienie porządnie zatamowane.
+**Saude:** Teraz odliczę od pięciu i otworzę drzwi.
+**Komunikat** (*Siedziba główna Limbus Company*): 5…
+**Alyssa:** Szefie. Ten sprzęt… na pewno pan sobie z nim poradzi?
+**Hohenheim:** Nie musisz się o mnie martwić. Prób było niewiele, ale testy dowiodły, że w pełni nad nim panuję, czyż nie?
+**Hohenheim:** …Raczej to ty chyba włożyłaś nie ten sprzęt.
+**Alyssa:** Żadnym innym… ugh… sprzętem E.G.O nie władam tak sprawnie jak tym.
+**Hohenheim:** Szczególnie uważaj na dostrojenie. I na to, co będzie do ciebie mówić Anomalia.
+**Hohenheim:** Nie traktuj mojej prośby lekko.
+**Komunikat:** 4…
+**Moses:** Uff… Jednak mi się to nie uśmiecha. Choćby przygotowano i kilka planów, iść tam osobiście…
+**Ezra:** Ale tym razem i my jesteśmy przygotowani na wszystko, szefowo!
+**Ezra:** Trzeba im oddać z nawiązką. Młody też tak myśli, nie?
+**Aeng-du:** …A, t-tak jest. Choć nie mogę iść z wami…
+**Ezra:** Hm? A~ nie ty, Aeng-du, mówiłam o nim~ Ty się lepiej zastanów, jakie ręce sobie przyczepisz~
+**Vespa:** …Skoro doszli pani Aeng-du i pan Kim w Kapeluszu…
+**Vespa:** …nie widzę już powodu, by nazywano mnie młodym.
+**Ezra:** Raz młody, zawsze młody!
+**Vespa:** …
+**Moses:** …Ezra, Vespa. Nie traćcie sił już teraz.
+**Komunikat:** 3…
+**Outis:** Wszyscy dobrze przyswoili plan operacji?
+**Don Quixote:** Wszak to plan osądzenia owych niegodziwców! Wszystkom wyuczyła się na pamięć!
+**Sinclair:** …
+**Ishmael:** Wszyscy mają ampułki? Na wszelki wypadek policzcie.
+**Ishmael:** To najdroższe ampułki, normalnie prawie nie do zdobycia… Znowu możemy zostać odcięci od Kierownika, więc dobrze ich pilnujcie.
+**Komunikat:** 2…
+**Jamila:** Meldunek. LCA, LCB, LCD, LCE. Potwierdzam gotowość wszystkich zespołów do szturmu.
+**Jamila:** …Ostateczna zgoda kwatery głównej potwierdzona.
+**Dante:** Chodźmy domknąć tę sprawę.
+**Heathcliff:** No ba…
 **Komunikat:** 1…
-**Dante:** We'll be there soon, Ryōshū.
-**Dante:** The place where those people raised you...
-**Dante:** The House of Spiders.
-**Araya:** Mhm! I'll be fine. I'll be waiting for you here, Mommy!
-**Komunikat:** Operation Spider Pyre. Commence Mission.
+**Dante:** Ryōshū. Zaraz tam będziemy.
+**Dante:** W miejscu, w którym, jak mówili, dorastałaś…
+**Dante:** W Domu Pająków.
+**Araya:** Mhm, nic mi nie będzie. Poczekam tu na ciebie, mamo!
+**Komunikat:** Kryptonim operacji: Spalenie Domu Pająków. Rozpoczynamy.
 **Ryōshū:** …!
 
 ### Etap 9-36 · Spalenie Domu Pająków
@@ -2926,49 +2928,49 @@ But before we could ask her more about Araya...
 
 #### Korytarz Serdecznego Palca
 
-**Sinclair:** I don't see...
-**Sinclair:** ... anyone in here.
-**Krótkofalówka:** All teams have entered the House of Spiders according to plan. All stations, remain on alert for any movements.
-**Sinclair:** Is everyone... okay?
-**Alyssa:** .......
-**Alyssa:** Not really. Doc said I'll be facing some challenges in my daily life for the next few months.
-**Hohenheim:** And here I was, looking forward to this rare chance of witnessing the mythical "paid sick leave." I still find it baffling that you've denied yourself that opportunity.
-**Hohenheim:** To be entirely honest, I am starting to think that you may have gone completely mad.
-**Alyssa:** What I'm doing may seem completely crazy, but I assure you my sanity's still intact.
-**Alyssa:** I would've gone truly insane if I weren't allowed to be a part of this mission, though.
-**Sinclair:** ... What did they do with Mister Marton?
-**Krótkofalówka:** ... His remains have been retrieved.
-**Hohenheim:** Retrieved? Since when did we become part of District 14?
-**Hohenheim:** Or has Limbus Company suddenly found the scintilla of conscience to give him a proper funeral?
-**Krótkofalówka:** ... Maybe they will, should the two of you return safely.
-Some time ago, prior to entering the Backdoor
+**Sinclair:** Tutaj…
+**Sinclair:** …nikogo nie widać.
+**Krótkofalówka:** Zgodnie z planem wszystkie zespoły bezpiecznie weszły do Domu Pająków. Od tej chwili proszę uważnie obserwować otoczenie.
+**Sinclair:** Czy wszyscy… są cali?
+**Alyssa:** …
+**Alyssa:** Cała to ja nie jestem. Lekarz mówi, że przez kilka miesięcy nawet zwykłe życie będzie dla mnie trudne.
+**Hohenheim:** Już myślałem, że ujrzę na własne oczy rzadki cud zwany płatnym zwolnieniem lekarskim, a ty go odtrącasz.
+**Hohenheim:** Szczerze mówiąc… zaczynam podejrzewać, że naprawdę oszalałaś.
+**Alyssa:** Zrobiłam coś szalonego, to prawda, ale jeszcze nie oszalałam.
+**Alyssa:** Prędzej bym oszalała, gdybym tu nie przyszła.
+**Sinclair:** …Co z panem Martonem?
+**Krótkofalówka:** …Ciało zabrano.
+**Hohenheim:** Siedziba główna chyba nie przeniosła się tymczasem do Dystryktu 14…
+**Hohenheim:** Zamierzacie mu wyprawić pogrzeb, zupełnie nie w stylu Limbus Company?
+**Krótkofalówka:** …Może, jeśli oboje wrócą państwo żywi.
+Chwilę wcześniej, tuż przed wejściem w Tylne Drzwi.
 
 #### Sterownia portali Limbus Company: chwilę wcześniej
 
-**Faust:** The assignments are final. Ensure that your line-ups are in order.
-**Outis:** ... I don't like this at all. You can't possibly believe that the current composition of the Executive Manager's squad is equipped to ensure their safety.
-**Faust:** There won't be any issues. Not with Dante's newly awakened power.
-**Rodion:** Yeah, don'tcha worry! Dante's been training that remote sight ability really hard while the bigwigs were busy holding meetings and dealing with the fallout~ With that and the teleport power to zap us in and out, we'll be a-ok!
-**Faust:** "Teleportation"... Hm... Indeed.
-The way Faust replied seemed to indicate that it was anything but "teleportation," but the tone in her voice declared, in no uncertain terms, that she could not be bothered to elaborate.
-**Outis:** .......
-**Yi Sang:** Strange this feels, to be imparting such farewells afore the operation...
-**Hong Lu:** I hope we'll be able to meet one another again, safe and sound, once this is over.
-**Gregor:** Listen, Hong Lu. Bud. You don't say that kinda stuff before going into battle, alright? It usually ends up causing the opposite of the intended effect.
-**Gregor:** How about... "What could possibly go wrong?"
-**Gregor:** Yeah, that's more like it.
-**Ishmael:** ... Was that supposed to be any better?
-**Sinclair:** .......
-**Sinclair:** Well, it's time. I'll go on ahead.
-**Dante:** Uhh—
-**Dante:** Hey, Sinclair...!
-**Sinclair:** Yeah?
-**Dante:** About... about everything that happened... You just...
-**Dante:** You just gotta accept... what's done is done.
-Sinclair paused for a moment, then...
-... gave a quiet smile.
-**Sinclair:** Okay, I will.
-**Ryōshū:** .......
+**Faust:** Taki jest ostateczny przydział. Proszę uważać, by nie pomylić kolejności.
+**Outis:** …Wcale mi się to nie podoba. Czy przy Kierowniku nie zostaje zbyt mało ludzi?
+**Faust:** Nic się nie stanie. Pan Dante ma przecież nową, przebudzoną moc.
+**Rodion:** No właśnie. Kiedy mądrale sprzątały i się naradzały, Dante strasznie dużo ćwiczył~ Tę swoją tajną broń i to, jak nas szast-prast teleportuje.
+**Faust:** Teleportuje… hm… Tak.
+Faust odpowiedziała tonem, z którego wynikało, że to coś zupełnie innego niż teleportacja, ale nie zamierza się w to dalej zagłębiać.
+**Outis:** …
+**Yi Sang:** Dziwnie się czuję, żegnając się przed rozpoczęciem operacji…
+**Hong Lu:** Mam nadzieję, że wszyscy spotkamy się znowu cali i zdrowi.
+**Gregor:** Ej, Hong Lu, takie teksty tuż przed bitwą przynoszą odwrotny skutek.
+**Gregor:** Już lepiej coś w stylu: ‘Co się może stać~’.
+**Gregor:** Takie gadanie pomaga.
+**Ishmael:** …Czy to nie na jedno wychodzi?
+**Sinclair:** …
+**Sinclair:** A, już czas. Pójdę przodem.
+**Dante:** Eee…
+**Dante:** Sinclair…!
+**Sinclair:** Tak?
+**Dante:** To, co się stało… po prostu…
+**Dante:** Po prostu… przyjmij to…
+Sinclair na chwilę zastygł w miejscu…
+…i cicho się uśmiechnął.
+**Sinclair:** A, dobrze.
+**Ryōshū:** …
 
 ### Etap 9-37 · Serdeczny Palec
 
@@ -2976,239 +2978,239 @@ Sinclair paused for a moment, then...
 
 #### Korytarz Serdecznego Palca
 
-**Hohenheim:** If I might just add one more thing—you needn't try to comfort us over our conversation, Manager Saude. Consider this nothing more than harmless, humorous banter among us researchers.
-**Hohenheim:** It appears to me that if anyone needs comfort, it'd be him.
-**Sinclair:** .......
-**Sinclair:** ... All those Golden Boughs we've gone through so much to collect... gone. We've lost people, too. Even worse, we're separated from our manager... so we can't even immediately know how the others are doing.
-**Sinclair:** This isn't the first time we've been in this much danger, but... every time it happens, I can't help but—
-**Krótkofalówka:** —get nervous, right? Anxious, even.
-**Sinclair:** ... Yeah.
-**Sinclair:** Do you guys... ever get this nervous, too...? Like I do?
-**Ishmael:** Well...
-**Ishmael:** I like to talk big and try to project confidence, but honestly... I still get anxious like everyone else.
-**Ishmael:** We've still got a lot of people in the LCB who don't know where they're going in life, don't we? Like how I used to be.
-**Ishmael:** You know, with how Dante seems to feel a lot of pressure over their responsibilities, I guess you could say that I've sorta committed myself to sharing a bit of their load and helping the team navigate through the trials of our journey and... you know, all that stuff...
-**Ishmael:** So, I'm just trying to put on a brave face, at the end of the day. Someone needs to, right? To reassure everyone that it's all going to be okay.
-**Sinclair:** ... I... see.
-**Ishmael:** Ha... Outis'd give me a really harsh dressing-down if she heard me say all that. Just thinking about it hurts my ears...
-**Faust:** While there is no doubt that Faust does indeed know it all...
-**Faust:** ... there were times when I also found myself grasping at straws,
-**Faust:** unable to make even the simplest decisions—whether I should move forward, whether I should stop, or whether I should go back the way I came.
-**Faust:** And that made me realize anew...
-**Faust:** ... Faust is but a name that may leave at any time.
-**Sinclair:** .......
-**Hohenheim:** ... Well, I suppose it is my turn in this heart-to-heart roundtable. I'm not quite fond of these last-minute barings of one's soul as though we're walking to our collective death, but... if this should help raise the chance of our success by alleviating some of your concerns, then I see no reason not to participate.
-**Hohenheim:** My superiors have... repeatedly refused to authorize the plan that includes me as a combatant for this mission.
-**Hohenheim:** I understand their logic.
-**Hohenheim:** Sending a research-specialized employee to near-certain death would indeed be an inefficient management of human resources, from the corporate perspective.
-**Hohenheim:** Instead of accepting my request, they suggested that I take some time off. 3 months, give or take.
-**Hohenheim:** They said everything will have returned to normal by the time I sauntered back into the office; that the LCE's job was to find normalcy again while LCA or LCB dealt with the consequences.
-**Hohenheim:** It was a tempting offer, I must admit. Research was indeed an endeavor in which l could lose myself while the rest of the world slipped by.
-**Hohenheim:** I would take the 3-month vacation, return to the lab and bury myself in research after research, and... eventually, it'd really have been like nothing had happened.
-**Hohenheim:** New employees would be hired to fill the vacancies with remarkable immediacy as though there had never been any loss of personnel in the first place.
-**Hohenheim:** So yesterday, as I was arranging the office for my absence, I opened one of my desk drawers, and—
-**Alyssa:** Oh. You really were gonna go on a vacation...
-**Hohenheim:** ... And I saw our next year's research proposal peeking out from the middle of the paper pile.
-**Hohenheim:** It's a funny thing, the way that corporate planning works.
-**Hohenheim:** No one knows what the future holds, but they expect us to plan months ahead in our proposals.
-**Hohenheim:** When I'd written that research proposal, I'd planned it to be a collaborative research between me, Marton, and Alyssa.
-**Hohenheim:** And now, I'll have to erase Marton's name, one by one, from dozens of its pages.
-**Ishmael:** So... How did you manage to convince the higher-ups?
-**Hohenheim:** My third request to have me included in this mission was accompanied by a resignation letter. A binary option, if you will—they had to choose one over the other.
-**Ishmael:** Uh... you can do that?
-**Hohenheim:** Who's to say that I can't?
-**Krótkofalówka:** That last subject wasn't much about anxiety at all, but... has that helped calm your nerves at least, Sinclair?
-**Sinclair:** ... I'm a bit better, I think.
-**Krótkofalówka:** That's good. Then let's all take a deep breath, and... commence operation.
-**Krótkofalówka:** Enemy incoming.
-**Albina:** Sorry I'm late. Fascia was enjoying a nice nap, so I had to wake her up first.
-**Albina:** She was heartbroken by how far behind schedule we were in her completion.
-**Albina:** It's because of Zenon's Tortoise Spiral.
-**Albina:** People struck with that weapon often end up with, quite literally, broken hearts... depriving us of the core ingredient.
-**Albina:** So, I'm glad we're able to meet here. None of you have replaced yourself with a prosthetic body... and I won't be using the Spiral.
-**Sinclair:** ... You knew we'd be coming?
-**Albina:** Mmhm. The Maestro asked me to go out and receive our guests.
-**Albina:** Do you know of the Maestro's shattered child? She would've been a wonderful big sister for Fascia. I'm yet to reach that level of creation, unfortunately. You see, collecting ingredients without damaging them is still a bit tough for me.
-**Albina:** So, I hoped to get some practice and started by cutting off my own arm. After all, whose body do we know better than our very own?
-**Albina:** But the corpus of others is still so challenging to work with. Which finger do they put the most pressure on when using their arms? Do they let their wrists handle much of the pressure, or their entire arm? Do they have any preexisting defects that may change how I interact with the medium? So, so many things to take into account before getting to the actual work.
-**Albina:** ... Speaking of which, would you be so kind as to hear my request?
-**Albina:** How about we spend some time to get to know each other... and become friends?
-**Sinclair:** *Friends?*
+**Hohenheim:** Dodam jeszcze jedno: nie musi nas pani pocieszać, pani kierownik Saude. Choć może tak nie wygląda, między badaczami taka rozmowa uchodzi niemal za żart.
+**Hohenheim:** Pocieszenia potrzebuje tu chyba ktoś inny.
+**Sinclair:** …
+**Sinclair:** …Wszystkie Złote Gałęzie, które dotąd zebraliśmy, nam odebrano… i straciliśmy towarzyszy. Z Kierownikiem też… jesteśmy rozdzieleni… i nawet nie wiadomo od razu, co się dzieje z pozostałymi.
+**Sinclair:** Nie pierwszy raz jesteśmy w takim niebezpieczeństwie, ale… i tak za każdym razem…
+**Krótkofalówka:** Ogarnia pana niepokój? Pewnie i zdenerwowanie.
+**Sinclair:** …Tak.
+**Sinclair:** Czy państwo… też czasem czują… taki niepokój?
+**Ishmael:** No…
+**Ishmael:** Zwykle mówię tak, jakbym była pewna swego, ale… jasne, że się niepokoję.
+**Ishmael:** W naszym dziale pełno jest ludzi, którzy tak jak kiedyś ja nie wiedzą, dokąd iść.
+**Ishmael:** Dante dźwiga chyba trochę za ciężkie brzemię, więc… sama nie wiem kiedy, poczułam, że muszę mu pomóc i bezpiecznie nas wszystkich prowadzić…
+**Ishmael:** Ja tylko staram się udawać pewną siebie. Ktoś musi uspokajać tych, którzy się boją.
+**Sinclair:** …Rozu… miem.
+**Ishmael:** Ha… Gdyby Outis to usłyszała, ale by mi nagadała. Na samą myśl uszy mi…
+**Faust:** Nie ma wątpliwości, że Faust wie wszystko, lecz…
+**Faust:** …ja również miewałam chwile, gdy nie wiedziałam, co począć.
+**Faust:** Nawet przy najprostszym wyborze: iść naprzód, stanąć czy może zawrócić…
+**Faust:** Wtedy na nowo zrozumiałam.
+**Faust:** Że Faust to tylko imię, które w każdej chwili może odejść.
+**Sinclair:** …
+**Hohenheim:** …Cóż, moja kolej? Takie rozmowy, jakbyśmy zaraz mieli zginąć, zupełnie mi nie leżą… ale jeśli rozwianie twojego niepokoju zwiększy szanse powodzenia operacji, czemu nie.
+**Hohenheim:** Zarząd… kilkakrotnie odrzucał plan operacji, w którym miałem tu zostać wysłany.
+**Hohenheim:** Nie powiem, żebym tego nie rozumiał.
+**Hohenheim:** Z punktu widzenia firmy posyłanie wyspecjalizowanego badacza na pewną śmierć to zbędne gospodarowanie kadrami.
+**Hohenheim:** Kazali mi za to iść na urlop. Jakieś trzy miesiące.
+**Hohenheim:** Że jak odpocznę, wszystko się ułoży. Że resztą może się zająć LCA albo LCB, a dla LCE pora wrócić na swoje miejsce.
+**Hohenheim:** Cóż, przez chwilę mnie to kusiło. Badania były dziedziną, w której mogłem się zatracić i o wszystkim zapomnieć.
+**Hohenheim:** Po urlopie znów pogrążyłbym się w niezliczonych zajęciach, a potem… mógłbym żyć, jakby nic się nie stało.
+**Hohenheim:** Na zwolnione miejsca przyszliby pewnie nowi pracownicy. Zapełniliby je w mig. Jakby nigdy nie były puste.
+**Hohenheim:** Więc wczoraj otworzyłem szufladę biurka, żeby uporządkować rzeczy…
+**Alyssa:** …Czyli naprawdę zamierzał pan iść na ten urlop…
+**Hohenheim:** …a tam, między stertami papierów, raport z planem badań na przyszły rok.
+**Hohenheim:** Takie już są te firmowe plany.
+**Hohenheim:** Nikt nie wie, co przyniesie przyszłość, a trzeba wszystko przewidzieć i złożyć nawet na kilka miesięcy naprzód.
+**Hohenheim:** Śmieszne, ale cały mój plan badań na najbliższe trzy miesiące oparłem na współpracy z Martonem i Alyssą.
+**Hohenheim:** A teraz będę musiał wykreślać nazwisko Martona z kilkudziesięciu stron tego planu.
+**Ishmael:** To… jak pan tu dotarł mimo sprzeciwu zarządu?
+**Hohenheim:** Trzeci wniosek złożyłem razem z wypowiedzeniem. Poprosiłem, żeby zatwierdzili jedno z dwojga.
+**Ishmael:** Eee… tak można?
+**Hohenheim:** A czemu nie?
+**Krótkofalówka:** Ostatnia historia chyba nie była o niepokoju… ale napięcie chyba trochę zeszło. Jak tam, panie Sinclairze?
+**Sinclair:** …Chyba trochę lepiej.
+**Krótkofalówka:** Dobrze. W takim razie głęboki wdech i zaczynamy operację.
+**Krótkofalówka:** Wróg nadchodzi.
+**Albina:** Przepraszam za spóźnienie. Fascia tak słodko spała, że musiałam ją obudzić.
+**Albina:** Bardzo się smuciła, że jest dużo mniej ukończona, niż planowałyśmy.
+**Albina:** To pewnie przez Żółwią Spiralę Zenona.
+**Albina:** Ta broń złośliwie miażdży serca na miazgę. A to przecież najważniejszy składnik.
+**Albina:** Więc dobrze się składa: wy nie macie protez, a ja nie użyję spirali.
+**Sinclair:** …Wiedziała pani, że przyjdziemy?
+**Albina:** Mhm, Maestro kazał mi wyjść pierwszej i zająć się gośćmi.
+**Albina:** Słyszeliście o tym roztrzaskanym dziecku Maestra? Byłaby wspaniałą starszą siostrą dla Fascii. Dla mnie to jeszcze za trudne. Włożyć materiał do środka tak, żeby go nie uszkodzić.
+**Albina:** Dlatego na początek ucięłam własną rękę. Swoje ciało znam przecież najlepiej.
+**Albina:** Ale cudze ciała wciąż są trudne. Na który palec najmocniej się naciska, używając ręki, czy pracuje głównie nadgarstek, czy cała ręka, czy nie ma jakichś innych chorób… tyle trzeba wiedzieć.
+**Albina:** …Więc może spełnicie moją prośbę?
+**Albina:** Może najpierw spróbujemy się zaprzyjaźnić?
+**Sinclair:** Zaprzyjaźnić?
 **Albina:** Mhm.
-**Albina:** It's not so hard to become friends.
-**Albina:** Sora told me that becoming friends is as simple as sharing the things we love, our hobbies, our dreams... Though I didn't become friends with her, as I wasn't planning on using Sora as an ingredient for Fascia.
-**Albina:** So... Ah, I know where to begin. Would you share something you love with me, everyone?
-**Sinclair:** .......
-**Albina:** Don't hesitate to ask me anything you'd like to know about me, either. Ever since I fed a few slices of my brain to Fascia, I've become a very, very bad liar.
-**Sinclair:** ... What makes you think... we're going to tell you any of that?
-**Albina:** Okay, then me first. My name is Albina. I'm learning Corporism art under Maestro Callisto's tutelage with my beloved Fascia.
+**Albina:** Przyjaźń to nic trudnego.
+**Albina:** Sora mówiła, że wystarczy sobie powiedzieć, co się lubi, jakie ma się hobby, o czym się marzy… Ja się z nią nie zaprzyjaźniłam, bo nie chciałam wkładać Sory do Fascii.
+**Albina:** To… zacznijmy od tego. Co lubicie?
+**Sinclair:** …
+**Albina:** Jak chcecie coś o mnie wiedzieć, to powiem. Ostatnio nakarmiłam Fascię paroma kawałkami mózgu i przez to nie umiem już dobrze kłamać.
+**Sinclair:** …Myśli pani, że… cokolwiek powiemy?
+**Albina:** To ja pierwsza. Nazywam się Albina. Razem z ukochaną Fascią uczę się u Maestra Callista sztuki korporyzmu.
 
 *— W trakcie walki —*
 
-**Krótkofalówka:** Miss Alyssa! Now's not—!
-**Callisto:** .......
+**Krótkofalówka:** Pani Alysso! Jeśli pani teraz pójdzie naprzód…!
+**Callisto:** …
 
 *— W trakcie etapu —*
 
-**Callisto:** Ah! Welcome, welcome. I've been so absorbed with trimming my ingredients that I was delayed. I hope my Albina has been a most wonderful host to you all in my absence?
-**Sinclair:** ...!
-**Ishmael:** You...
-**Albina:** Yes, Maestro. They've denied my offer of friendship, but I've been trying nonetheless.
-**Callisto:** I see. Oh, it's such a pleasure to meet you all again. This gallery hardly ever sees visitors... so I was at once its only audience and Maestro.
-**Sinclair:** .......
-**Callisto:** So, tragically, this humble gallery is yet to taste the piquancy of an unbiased critique.
-**Callisto:** Perhaps you could be my first?
-**Sinclair:** ... *gag*
-**Callisto:** Ah, I see that this piece here has captured your interest.
-**Callisto:** They were all people who have left me with such striking inspirations.
-**Callisto:** Loneliness, anxiety, weakness... Observe these raw facets of suffering—the inevitable state of existence that is most fittingly human.
-**Callisto:** Please direct your attention to this frontmost figure. You would be impressed to hear how those hands refused to let go of the partner's, even as I placed them atop this pedestal.
-**Callisto:** An unbreakable bond that remains unsevered, even as death comes to bear the subject away in its gentle embrace... I find such values utterly noble.
-**Callisto:** It would indeed have been a waste to let that precious little moment slip away, so I endeavored to preserve every second of it... down to the smallest capillaries, muscle tissues, and the quivering thereout.
-**Alyssa:** Ah... aah...
-**Sinclair:** Miss Alyssa...?
-**Callisto:** Perspective... has a way of transforming art, as the state of one's heart alters the evocative qualities of a piece.
-**Callisto:** So please, please do take your time as you tour through my gallery. Tell me how it all appears in your eyes—
-**Alyssa:** My eyes...?
-**Alyssa:** I'd rather gouge out my own eyeballs, you murdering fuck...!
+**Callisto:** Ach, witam, witam. Oporządzanie świeżego materiału trochę potrwało, stąd spóźnione powitanie. Czy moja Albina dobrze zajęła się państwem pod moją nieobecność?
+**Sinclair:** …!
+**Ishmael:** Ty…
+**Albina:** Tak, Maestro. Przyjaźni odmówili, ale wciąż się staram.
+**Callisto:** Rozumiem. Ach, jak miło znów państwa widzieć. Goście rzadko tu zaglądają… więc jestem jedynym widzem i zarazem Maestrem tej wystawy.
+**Sinclair:** …
+**Callisto:** Toteż, niestety, w tej skromnej galerii nigdy jeszcze nie padła obiektywna recenzja.
+**Callisto:** Mogliby więc państwo zostać moimi pierwszymi widzami.
+**Sinclair:** …Ughh.
+**Callisto:** Ach, widzę, że to dzieło przykuło państwa uwagę.
+**Callisto:** To byli ludzie, którzy obdarzyli mnie potężnym natchnieniem.
+**Callisto:** Samotność, niepokój, kruchość. Hojnie ukazują cierpienie, które każdy człowiek ma wszelkie prawo odczuwać.
+**Callisto:** Ta osoba na samym przodzie aż do ostatniej chwili, gdy kładziono ją na postumencie, nie puściła ręki tej obok.
+**Callisto:** Więź, która nie rozerwała się aż do progu śmierci. Takie rzeczy uważam za wzniosłe.
+**Callisto:** Szkoda byłoby uronić choćby ułamek tej chwili, dlatego ocalone zostało każde drżenie naczynek włosowatych i mięśni.
+**Alyssa:** A… aaa…
+**Sinclair:** Pani Alysso…?
+**Callisto:** Każda sztuka… przemawia inaczej, zależnie od stanu ducha tego, kto na nią patrzy.
+**Callisto:** Proszę więc spokojnie obejrzeć ekspozycję, a potem powiedzieć mi wszystko, bez reszty. Jak teraz państwo widzą moje dzieła…
+**Alyssa:** Oczy…
+**Alyssa:** Wolałabym wyłupić sobie oczy, ty pieprzony morderco…!
 
 ### Etap 9-38 · Środkowy Palec
 
 *— Przed walką —*
 
-**Don Quixote:** Mine experience hath taught me that this... this Workshop here, featured in none other than *Fixers Monthly*, would be best for thy merchandising opportunities! Quite the clean, flawless finish did they boast! And about this Workshop on the side—while it doth produce figurines of passing quality, thou must practice caution! For they merely run mass-production lines of generic products with nary a spark of creativity!
-**Vespa:** ... Thank you for the advice.
-**Don Quixote:** Aw, thou needst not thank me! ... Ahem. As for Fixer "merch," I must recommend thou beginnest with button badges, for there is aaaaabsolutely zero concern that a Color Fixer's button badge meeteth the fate of becoming deceased stock, plunging thy revenues to the negatives—
-**Krótkofalówka:** The excitement of accompanying such a... distinguished figure is quite well understood, but perhaps such discussions could be tabled for later in a mission such as this...
-**Don Quixote:** Ah... Ahaha... quite. 'Tis an unimaginable glory, to partake in an epochal moment such as the new Color Fixer's very first mission...
-**Hong Lu:** Don Quixote, breathe.
-**Ezra:** So, junior... how's Color Fixer life? Ya got a fan and everything already.
-**Vespa:** .......
-**Ezra:** *sigh* Not even gonna pretend ya heard me? Ah, well. He gets like that when he's nervous, so ya guys better get used to it now. You have no idea how many times we bickered until I finally got used to him sulking...
-**Ezra:** Anyhow... is this really the "House of Spiders?" It's a lot different from... what I'd expected.
-**Krótkofalówka:** Fret not, for this is indeed the correct destination. A swift observation did I make with this gear labeled "multi-angle camera," and saw all paths in your surroundings lead to infinity in all directions. Indeed, there is no doubt that you have entered the assailants' den.
-**Yi Sang:** This place is...
+**Don Quixote:** Z mego doświadczenia wynika, że ten… ten oto Warsztat z ‘Miesięcznika Fikserów’ jest najlepszy! Gadżety wykańcza nadzwyczaj starannie! Ach… a ten tuż obok ma figurki niezłej jakości, lecz to Warsztat bez polotu, co jeno tłucze gotowce, przeto miej się na baczności!
+**Vespa:** …Dziękuję za radę.
+**Don Quixote:** Ależ, nie ma za co… Ehem. Gadżety Fiksera najlepiej zaczynać od przypinek. O to, że przypinki Barwnego Fiksera nie zejdą i przyniosą straty, nie trzeba się martwić ani troooszeczkę…
+**Krótkofalówka:** Szanowna pani… rozumiem radość ze spotkania z kimś, kogo się podziwia, lecz podczas operacji należałoby nieco powściągnąć prywatne pogawędki…
+**Don Quixote:** Ach, ha, ha… Zaiste. Wszak dane mi jest uczestniczyć w pierwszej, chwalebnej misji nowego Barwnego…
+**Hong Lu:** Don Quixote, proszę złapać oddech.
+**Ezra:** Ledwo został Barwnym Fikserem, a już ma fanów. Fajnie ci, młody?
+**Vespa:** …
+**Ezra:** Ech… nawet nie udaje, że słucha. Tak ma, jak się denerwuje, więc nie bierzcie tego do siebie, lepiej się przyzwyczajcie. Ja, zanim przywykłam, parę razy się z nim pokłóciłam…
+**Ezra:** Ale to tu serio jest ten Dom Pająków? Wyobrażałam go sobie trochę… no, całkiem inaczej.
+**Krótkofalówka:** Dobrze trafiliście. Rozejrzałem się urządzeniem podpisanym “kamera wielokątowa” i ciągnącym się korytarzom nie widać końca. Bez wątpienia to legowisko intruzów.
+**Yi Sang:** To miejsce…
 
 #### Korytarz Środkowego Palca
 
-**Moses:** *puff* A "Corridor." So this is where they've spun their web.
-**Yi Sang:** The disquietude immanent in a name such as "The House of Spiders" seems to hardly convey the sense emanating from this place, which is more akin to a supermarket... or a warehouse at a Nest.
-**Moses:** Yes, though it is more like a warehouse of toy boxes and nothing else.
-**Hong Lu:** I recognize some of these toys as the ones my parents had bought me in my childhood.
-**Yi Sang:** Toys are imbued with meaning only when they are played with.
-**Yi Sang:** Thus, one must come to wonder—why have they kept these untouched in their packaging, in a way that seems to hamper even the purpose of detached admiration?
-**Moses:** ... An object's purpose is often determined by its owner. As it stands now, it seems that the "purpose" is to display the goods, nothing more.
-**Stary telewizor** (*Dom Pająków*): ♬Leaping across rooftops of the City♬
-**Stary telewizor:** ♬To protect its peace and safety♬
-**Vespa:** Do you hear that?
-**Ezra:** Eh? What, the song?
-**Don Quixote:** Th-this song...!
-**Ezra:** Huh? Is this some kind of twisted song that breaks your mind when you hear it?
-**Don Quixote:** The OP of "Let's go, Poludnitsa!", a biographical show of the eminent Federico, a Grade 1 Fixer of the Devyat' Association...
-**Krótkofalówka:** ... Allow me to investigate the veracity of her claim.
-**Moses:** ... No, there is no need to concern yourself with that kind of research.
-**Moses:** The song alone shouldn't cause us any concern. Let us head toward the source of the sound.
-**Kira:** Ooooh... Ohhhhhh...!!
-**Stary telewizor:** Take this! Breaking~ Slam!
-**Kira:** Badass... Seriously, that's like, the sickest move of all time...
-**Kira:** Slam a weapon on the ground, use the rebound to leap into the air for the finisher... Lightning~ Kick!!
-**Kira:** Papa, ya gotta teach me how to do that!
-**Matthias:** Hmm~ If you wanna try that move, you're gonna need some more leg augmentations and a few more Vengeance Tattoos!
-**Kira:** Then... Can I head out for a sec so I can cross just two more vengeances off the book?
-**Matthias:** No. No need, Kiddo.
-**Matthias:** I was hoping to avoid running into these clowns again...
-**Matthias:** What a baffling coincidence.
-**Yi Sang:** .......
-Some time prior to the group's entry into the Backdoor portal...
+**Moses:** *puff* ‘Korytarz’. Rozsnuli pajęczynę w samym korytarzu.
+**Yi Sang:** Po złowrogości, którą tchnie nazwa ‘Dom Pająków’, nie został ślad… Wygląda to raczej jak supermarket albo magazyn w Gnieździe.
+**Moses:** Jak na magazyn, same tu pudła z zabawkami.
+**Hong Lu:** Widzę też zabawki, które kupowali mi rodzice, kiedy byłem mały.
+**Yi Sang:** Zabawka nabiera sensu dopiero wtedy, gdy ktoś się nią bawi.
+**Yi Sang:** Czemuż jednak… stoją tu tłumnie, nawet nie wyjęte z opakowań? Przy takim ustawieniu nawet podziwianie traci, zda się, swój cel.
+**Moses:** …Cel ustala właściciel. Na razie wygląda na to, że celem jest wystawa.
+**Stary telewizor** (*Dom Pająków*): ♬By bronić pokoju w Mieście♬
+**Stary telewizor:** ♬Po dachach skacze, gna♬
+**Vespa:** Słyszeli państwo?
+**Ezra:** Hę? Piosenkę?
+**Don Quixote:** T-ta piosenka…
+**Ezra:** Co jest? Jakaś pokręcona piosenka, której nie wolno słuchać, czy co?
+**Don Quixote:** To czołówka ‘Let’s go, Południca’… opowieści o życiu Fiksera 1. stopnia ze Stowarzyszenia Devyat’, szlachetnego Federica…
+**Krótkofalówka:** …Sprawdzę, czy to prawda.
+**Moses:** …Nie, nie trzeba sprawdzać takich rzeczy.
+**Moses:** Ryzyka chyba nie ma. Idźmy w stronę dźwięku.
+**Kira:** Ooo… Ooooo…!!
+**Stary telewizor:** Masz! Break Slam!
+**Kira:** Ale czad… Za każdym razem, jak widzę ten cios, to mi szczena opada…
+**Kira:** Wbija broń w ziemię… odbija się i jak błyskawica: z kopa!
+**Kira:** Tato! Naucz mnie tego!
+**Matthias:** Hmm~ Żeby córcia porządnie to opanowała, trzeba by jeszcze wzmocnić nogi i dorobić parę tatuaży zemsty, co?
+**Kira:** To skreślę tylko dwie zemsty z księgi i wrócę, mogę na chwilkę wyskoczyć?
+**Matthias:** Nie. Nie trzeba, córcia.
+**Matthias:** Spadli tu ci, których wolałem już nigdy nie oglądać.
+**Matthias:** Niedorzeczny zbieg okoliczności.
+**Yi Sang:** …
+Chwilę wcześniej, tuż przed wejściem do Tylnych Drzwi.
 
 #### Chwilę wcześniej, tuż przed wejściem do Tylnych Drzwi.
 
-**Faust:** When Ryōshū signed the onboarding contract, we also received intel on the internal structure of the House of Spiders.
-**Faust:** The issue was that... the order in which individuals entered the Backdoor determined their destination within the House of Spiders with no discernible pattern.
-**Faust:** The LCC concluded that this unpredictability is outside the realm of analysis...
-**Faust:** ... however, such a variable is still within Faust's control.
-**Faust:** To demonstrate, assuming that no one other than us comes in or out of the House of Spiders, Faust knows that the third person to enter the House of Spiders will emerge to the Ring Nursefather's gallery.
-**Vergilius:** Then we must discuss with the LCA to determine who's to go where.
-**Vergilius:** The sooner that meeting takes place, the better. Everyone should begin their preparations to infiltrate the House of Spiders, save for the Team Leaders, Miss Faust, and... Manager Dante.
-**Vergilius:** As for the roster... we will share them once they've been finalized.
+**Faust:** Wewnętrzny układ Domu Pająków dostaliśmy, kiedy Ryōshū podpisywała umowę o pracę.
+**Faust:** Problem w tym, że Tylne Drzwi… prowadzą w losowe miejsca w Domu Pająków, zależnie od kolejności wchodzenia.
+**Faust:** Zespół LCC uznał, że nie da się tego przeanalizować, ale…
+**Faust:** Faust potrafi zapanować nad tą zmienną.
+**Faust:** Na przykład, zakładając, że od teraz nikt poza nami nie wejdzie do Domu Pająków ani z niego nie wyjdzie, Faust wie, że trzecia osoba trafi do ‘galerii Ojca Serdecznego Palca’.
+**Vergilius:** W takim razie musimy uzgodnić z LCA, jak rozdzielić ludzi.
+**Vergilius:** Im prędzej, tym lepiej… Szefowie zespołów, pani Faust… i Kierownik Dante. Wszyscy pozostali niech szykują się do wejścia do Domu Pająków.
+**Vergilius:** Przydział… ogłosimy, gdy zostanie ustalony.
 
 #### Korytarz Środkowego Palca
 
-**Yi Sang:** Coincidence played no hand in our presence here.
-**Vespa:** .......
-**Matthias:** Still sucks on our end. Looks like... looks like I'll be fighting with my life on the line today. 'Specially with that bumblebee punk on their side.
-**Kira:** Holy crap, you're gonna use the sword, too? Sick!
-**Kira:** Then I think I'm gonna... try papa's moves he showed off at the lab.
-**Kira:** You guys saw that too, right? When papa kicked up the combo counter on those gun-totin' guys in black armor and pulled off a super, blasting them to smithereens?
-**Kira:** Ah, there's this Fixer who uses a skill similar to papa... Ugh, who was it again? The same guy who worked at that legendary Fixer Office before moving to another one...
-**Don Quixote:** ... Sir Rinaldo of Charles Office.
-**Kira:** Oh shit, right! Right! Didn't he have this move where he'd line up, like, 10 dudes in a row and cut 'em all down at once? So cool... but I'm a bit too weak to replicate that move myself...
-**Don Quixote:** ... Hast thou not been... watching a biography of a Fixer of justice until mere moments ago?
-**Kira:** Eh? Ohh, "Let's Go, Poludnitsa!"? 'Course, bro. I watch every Fixer-related clip and animation.
-**Kira:** You a fan, too? I recognize all of those badges on your coat. Hey, can ya gimme one of 'em?
-**Don Quixote:** Nay, I shan't...
-**Don Quixote:** ... For I cannot well hand over symbols of Fixers to one who spectates a massacre as though she is observing a mere game.
-**Kira:** ...?
-**Kira:** Ohhh! So you're playing that kinda character, huh? Neato!
-**Kira:** Doesn't that character in the newest episode of *FixAtar* talk kinda like that? The guy who crawls out of that hole in the desert...
-**Don Quixote:** ... El Bombín.
-**Kira:** Yeah! El Bombín con Botas Naranjas! "Let this ammunition of justice strike thee down~!"
-**Don Quixote:** ... Silence. I wish... I wish for thy silence.
-**Don Quixote:** How doth one grapple with the contradiction that is to admire the justice of Fixers through their videos and comic books... yet to behave as thou dost...?
-**Kira:** ...?
-**Kira:** Whaddayamean? I just think they're badass, that's all.
-**Kira:** Though of course, nobody's beatin' my papa in the badass game!
-**Moses:** Ezra. Do you recognize anything about that Nursefather's sword?
-**Ezra:** Mm... just one thing. It's clearly not a Workshop weapon, going by the finish.
-**Vespa:** Is it possible that the weapon is from a Workshop you do not have access to, Miss Ezra?
-**Ezra:** It's possible, but that glowy thing inside the scabbard... That thing's gotta be a Relic. Aw~ YuRia probably could've told us more about it if she were here, but... either way, I'm pretty sure it's rare as heck.
-**Matthias:** Hah. You've an eye for weapons.
-**Hong Lu:** ... That's interesting.
-**Kira:** Eh? What's so interesting?
-**Hong Lu:** The amount of trash in this room makes me wonder how such a thing came to be in your possession. As far as I know, Relics are so rare and expensive that even the Four Families of Hongyuan don't have that many of them, let alone rare ones.
-**Don Quixote:** Trash...?
-**Moses:** ... The floor is littered with empty cup noodle containers and toaster pastry wraps... They must've been eating nothing but junk food for at least a few days.
-**Kira:** Papa bought me a whole boxful of 'em.
-**Kira:** Out there, it always pissed me off how Big Brothers and Big Sisters would chide me about snacking on nothing but this kinda junk... But ever since I came here, papa's been letting me eat whatever I wanna eat, however much I wanna eat 'em! What about it?
-**Yi Sang:** ... I cannot help but assume they would have adverse effects to one's health.
-**Matthias:** Worried she'd get sick? It ain't a big deal in the City.
-**Matthias:** Can't let something trivial like that stop me from feeding tasty treats to my family.
-**Moses:** What a shining example of fatherhood.
-**Moses:** Which is interesting, because Ryōshū seems to have nothing but hatred for all of you Nursefathers.
-**Matthias:** ... You're walking a mighty thin line by running your mouth about my kid when you don't even know her that well.
-**Matthias:** ... I don't know about her other fathers, but my parental love for Yoshihide, my *daughter*, has always been completely earnest.
+**Yi Sang:** Nie ma ani krzty przypadku w tym, że tu dotarliśmy.
+**Vespa:** …
+**Matthias:** Dla nas to pech. Bić się znowu z tym… z tym jaskrawożółtym, co tak niebezpiecznie pachnie… Trzeba będzie postawić życie na szali.
+**Kira:** Serio? Użyjesz też tego miecza? Czad!
+**Kira:** To ja… spróbuję podrobić ciosy, których tata używał w laboratorium.
+**Kira:** Widzieliście, nie? Jak tata kopniakami rozbijał tych czarnych gości z giwerami, jednego po drugim, aż im brzuchy pękały, combo za combo.
+**Kira:** Był taki Fikser, który walczył podobnie! Aaa~ jak mu było. Był w tym legendarnym biurze Fikserów, a teraz przeszedł do innego…
+**Don Quixote:** …Pan Rinaldo z Biura Charlesa.
+**Kira:** Aaa~ No właśnie, właśnie! Jak ustawiał z dziesięciu gości i ciach, kładł wszystkich jednym cięciem, to też było super… ale na to mam jeszcze za mało siły…
+**Don Quixote:** …Czyż nie oglądałaś… przed chwilą… opowieści o życiu sprawiedliwego Fiksera?
+**Kira:** Hę? Aaa~ ‘Let’s go, Południca’? No jasne. Oglądam prawie wszystkie filmiki i kreskówki z Fikserami.
+**Kira:** Ty też lubisz, co? Wszystkie te przypinki już widziałam. Dasz mi jedną?
+**Don Quixote:** Nie, nie dam…
+**Don Quixote:** Jakże mam oddać symbol Fikserów komuś, kto o rzezi mówi jak o meczu oglądanym z trybun.
+**Kira:** …?
+**Kira:** Aaa~! Grasz taką postać? Fajne!
+**Kira:** Ten z najnowszego odcinka ‘Fiksera Zachodu’, który wyszedł tydzień temu, też tak gada, nie? Ten, co wylazł z dziury na pustyni…
+**Don Quixote:** …Bombín.
+**Kira:** No! Bombín w Cynobrowych Butach! Wyskoczył i darł się: “Przyjmij kulę sprawiedliwości, waść~”.
+**Don Quixote:** …Dość. Ja… nie chcę już słuchać twoich słów.
+**Don Quixote:** Jak możesz rozprawiać o filmach i komiksach, w których jaśnieje sprawiedliwość Fikserów, a jednocześnie…
+**Kira:** …?
+**Kira:** Co? Oglądam, bo są fajni, i tyle.
+**Kira:** Jasne, że najfajniejszy jest mój tata!
+**Moses:** Ezra. Wiesz coś o mieczu, który trzyma ten Ojciec?
+**Ezra:** Hmm… Po całym wykończeniu widać, że nie zrobił go żaden Warsztat.
+**Vespa:** Czy to nie może być wyrób nieznanego Warsztatu, do którego pani Ezra nie ma dostępu?
+**Ezra:** Może i tak, ale moim zdaniem… to coś, co świeci w pochwie. Jak nic wygląda na Relikwię. Sss… Ech~ Gdyby była tu YuRia, lepiej by to oceniła. W każdym razie czuję, że to rzadki okaz.
+**Matthias:** Ha. Masz oko.
+**Hong Lu:** …Ciekawe.
+**Kira:** Hę? Co?
+**Hong Lu:** Patrząc na śmieci, które tu wszędzie leżą, zastanawiam się, skąd państwo mają coś takiego. Relikwie są tak rzadkie i drogie, że podobno nawet cztery wielkie rody Hongyuan nie mają wielu dobrych.
+**Don Quixote:** Śmieci…?
+**Moses:** …Na podłodze w większości puste kubki po zupkach błyskawicznych i papierki po ciastkach do tostera… Jedli tylko to przez kilka dni?
+**Kira:** Tata mi kupił całą górę.
+**Kira:** Kiedyś Starszy Brat albo Starsza Siostra wiecznie mnie ochrzaniali, żebym nie jadła tylko tego, aż mnie szlag trafiał… Ale odkąd tu jestem, mogę to jeść codziennie, mega! A co?
+**Yi Sang:** …Dla zdrowia nie będzie to, zda się, najlepsze.
+**Matthias:** Też mi coś, choroba w Mieście.
+**Matthias:** Przez taką błahostkę mam nie dać rodzinie jeść, czego chce?
+**Moses:** Ależ troskliwy z ciebie ojciec.
+**Moses:** Jak na to… Ryōshū zdaje się nienawidzić was wszystkich, swoich Ojców.
+**Matthias:** …Nie znasz mojego dziecka, więc nie mel ozorem.
+**Matthias:** …Nie wiem jak inni, ale ja wobec Yoshihide, mojej córci, ani przez chwilę nie byłem nieszczery.
 
 #### Gdzieś w centrum handlowym: przeszłość
 
-**Matthias:** Havin' a good time, Buddy? Enjoyin' a nice drive with your Papa?
-**Yoshihide:** It's alright, I guess.
-**Yoshihide:** You sure you're not overspending?
-**Matthias:** It's been forever since my very own daughter asked me to buy something for her. Money ain't a thing!
-**Yoshihide:** I just wanted some tracksuits to wear around home.
-**Yoshihide:** Don't remember asking for that... massive bear plush.
-**Matthias:** Eh? A younger sibling I'm close with told me every kid these days carries around something like this.
-**Yoshihide:** *Kid* being the keyword there.
-**Yoshihide:** Besides, isn't this bear plush supposed to be red?
-**Matthias:** Want me to do a U-turn?
-**Yoshihide:** ... No. Purple's fine by me.
-**Matthias:** Buddy, you ever find anything you don't like, you can talk to me about it. I'll always make sure to avenge the wrongs... no matter what I gotta do to get there.
+**Matthias:** No i jak? Fajnie się jedzie z tatą po tak długim czasie, co?
+**Yoshihide:** E, może być.
+**Yoshihide:** Ale chyba za dużo wydałeś?
+**Matthias:** Ile to już czasu, odkąd moja córcia poprosiła mnie, żebym coś jej kupił, to co tam pieniądze.
+**Yoshihide:** Prosiłam tylko o parę dresów do chodzenia po domu.
+**Yoshihide:** Nie potrzebuję takiego wielkiego misia.
+**Matthias:** Hę? Pytałem młodszego kumpla, mówił, że teraz każdy dzieciak takiego nosi.
+**Yoshihide:** No to dzieciak.
+**Yoshihide:** I ten miś. Nie powinien być czerwony?
+**Matthias:** Zawrócić?
+**Yoshihide:** …Daj spokój. Fioletowy też, no, może być.
+**Matthias:** Córcia. Jak ci coś nie pasuje, to zawsze mów. Tak czy inaczej… na pewno się odpłacę.
 
 #### Korytarz Środkowego Palca
 
-**Matthias:** If she wanted something, I'd empty my pockets to get it for her, even if that meant I had to borrow money from my younger Brothers and Sisters and risk losing face.
-**Matthias:** And if she wanted to do something... I let her go wild, as long as it didn't violate the rules of the House of Spiders.
-**Matthias:** 'Cuz that's *family*. A little sacrifice ain't a thing if it's for one of us.
-**Hong Lu:** But... Ryōshū left the House of Spiders, despite everything.
-**Hong Lu:** Have you ever questioned yourself... why?
-**Matthias:** ... Must've been for that pipsqueak, obviously. I would've snapped that little twerp's neck had I known she'd get in the way of my Yoshihide's bright future.
-**Yi Sang:** I need not hear more to know...
-**Yi Sang:** ... that you were no good father of hers.
-**Vespa:** Team Leader. How much longer are we going to indulge that piece of trash?
-**Don Quixote:** I am in agreement with the distinguished Color Fixer. 'Tis high time we demonstrated to them the meaning of justice.
-**Moses:** *puff* Don't rush. I was about to get started anyway.
-**Moses:** This is LCD. Engaging the Middle Nursefather.
-**Moses:** Well, I'm sure you've been monitoring the situation here, Manager Dante. So...
-**Moses:** ... please proceed according to plan.
+**Matthias:** Jak mówiła, że chce coś kupić, kupowałem jej wszystko, nawet jeśli musiałem się prosić młodszych Braci i Sióstr…
+**Matthias:** Jeśli nie łamało to zasad Domu Pająków… pozwalałem jej na wszystko, na co miała ochotę.
+**Matthias:** Bo tak już jest z rodziną. Kiedy człowiek coś poświęca dla innego członka rodziny, to nie boli.
+**Hong Lu:** A jednak… Ryōshū uciekła z Domu Pająków.
+**Hong Lu:** Czy wie pan… dlaczego?
+**Matthias:** …Pewnie przez tego bachora. Gdybym wiedział, że tak zastąpi drogę naszej Yoshihide… dawno bym jej łeb ukręcił.
+**Yi Sang:** Te słowa chyba mówią wszystko.
+**Yi Sang:** Nie był pan dobrym rodzicem.
+**Vespa:** Pani szefowo. Jak długo jeszcze mamy w milczeniu słuchać tego śmiecia?
+**Don Quixote:** Jam tego samego zdania co szanowny Barwny Fikser. Czyż nie pora dobitnie im pokazać, czym jest sprawiedliwość?
+**Moses:** *puff* Nie poganiaj. Właśnie miałam zacząć.
+**Moses:** Tu LCD. Rozpoczynam walkę z Ojcem Środkowego Palca.
+**Moses:** Sytuację już pewnie znasz…
+**Moses:** Kierowniku Dante, proszę działać według planu.
 
 ### Etap 9-39 · Wskaziciel
 
@@ -3216,128 +3218,128 @@ Some time prior to the group's entry into the Backdoor portal...
 
 #### Gdzieś na korytarzu
 
-**Outis:** Four of us, in total. We arrived as Faust said we would.
-**Outis:** This is our assigned destination... we made it without any complications.
-**Outis:** Executive Manager, the Golden Bough's location is...?
-**Dante:** It's not here. But it's not far, either.
-**Meursault:** The plan dictates that we are to hold this position until the LCA arrives, then mobilize to secure the Golden Bough.
-**Dante:** Yeah, that's the plan.
-**Dante:** Though... I'm not sure we should just sit here and wait...
-**Meursault:** You must withdraw further to the back, Manager. This individual's mask and outfit suggest that he is the Nursefather of the Index mentioned during the briefing.
-The room we arrived through the Backdoor was...
+**Outis:** Razem czworo. Tak, jak mówiła Faust.
+**Outis:** Zdaje się, że dotarliśmy… do celu bez przeszkód.
+**Outis:** Kierowniku. Złota Gałąź jest…
+**Dante:** Nie tutaj. Ale niedaleko.
+**Meursault:** Zgodnie z planem mamy czekać na miejscu do przybycia LCA, a potem ruszyć odzyskać Złotą Gałąź.
+**Dante:** Tak. Taki był plan.
+**Dante:** Tylko że chyba nie możemy sobie tu spokojnie czekać.
+**Meursault:** Proszę cofnąć się dalej, Kierowniku. Sądząc po masce i stroju, to Ojciec Wskaziciela, o którym mówiono na odprawie.
+Za Tylnymi Drzwiami trafiliśmy do…
 
 #### Korytarz Wskaziciela
 
-**Rien:** You're home.
-**Rien:** I was just thinking about you.
-... a room where the Index's Nursefather was waiting for Ryōshū with a beaming smile.
-Though... something about his mask gave the smile a chilling edge.
-**Ryōshū:** .......
-**Rien:** Whenever I miss you, sweetheart...
-**Rien:** ... I run my fingers along the grooves of the burn mark you've seared into my face.
-**Rien:** It's bumpy on this side, but grainy like wet sand on the other side. Like the trace of waves rolling across the shoreline.
-The Index Nursefather caressed the smooth surface of his mask.
-**Rien:** Seeing you here... it makes my face burn and ache.
-**Ryōshū:** My daughter. Where is she?
-Ryōshū asked in a quiet voice, as though she couldn't care less about anything else he had to say.
-**Rien:** Araya... She loved you so much.
-**Rien:** I hope you can still recall her face. You'd wielded that sword with such abandon that day, hadn't you?
-**Ryōshū:** Only I... should've been able to open that vault.
-**Rien:** Are you sure, sweetheart? I'm sure you know better than that.
-**Rien:** It was crafty of you, though.
-**Rien:** You'd always disappear and hide whenever Shiomi poured out her resentment toward you.
-**Rien:** Back then, I thought you had a particular talent in the game of hide-and-seek.
-**Rien:** When the truth was as simple as that exceptional sense in your shared blood activating the special Time Vault.
-**Ryōshū:** ...!
-**Ryōshū:** The Dihui Star... So she's the one who opened the vault. She took Araya.
-**Rien:** It's no surprise you'd arrive at that conclusion. After all, she's always hated you. And she had the least commitment to her duties.
-**Rien:** That hatred was born from a festering pit where no hopes nor desires remained... because she abandoned her own future.
-**Rien:** Now, come sit here. Shall I read you a picture book?
-**Ryōshū:** .......
-**Rien:** You used to really love fairytale time, when you were but a child.
-**Rien:** Until one day, you gave me the cold shoulder and just walked straight into your room. Said you were too old for "stuff like that."
-**Ryōshū:** Fuck off with your bullshit.
-**Ryōshū:** Just answer my question.
-**Rien:** You're trying to skip ahead.
-**Rien:** Remember how we never finished our books? We'd always save the ending for later.
-**Rien:** I don't know if you were aware, but I had all of them bookmarked.
-**Rien:** So that, should you come to long for those moments again, we could pick them up right where we left off.
+**Rien:** Wróciłaś.
+**Rien:** Właśnie o tobie myślałem.
+…pokoju, w którym Ojciec Wskaziciela uśmiechał się promiennie do Ryōshū.
+Choć przez maskę… był to uśmiech jakby lodowaty.
+**Ryōshū:** …
+**Rien:** Wiesz, córeczko, kiedy czasem za tobą tęsknię…
+**Rien:** …gładzę tę bliznę po oparzeniu, którą mi wypaliłaś. Wzdłuż wszystkich bruzd.
+**Rien:** Tu jest chropowata, a tu kruszy się drobno jak piasek. Zupełnie jakby przetaczały się po niej fale.
+Mówiąc to, Ojciec Wskaziciela gładził swoją gładką maskę.
+**Rien:** Kiedy tak na ciebie patrzę, twarz bardzo mnie piecze i boli.
+**Ryōshū:** Gdzie moja córka.
+Ryōshū spytała cicho, jakby nic, co on powie, w ogóle jej nie obchodziło.
+**Rien:** Araya… bardzo cię kochała.
+**Rien:** Mam nadzieję, że chociaż jej twarz pamiętasz. Tamtego dnia tak wiele razy musiałaś machnąć mieczem.
+**Ryōshū:** Ten sejf… mogę otworzyć tylko ja.
+**Rien:** Czyżby? Że tak nie jest… chyba sama dobrze wiesz, córeczko.
+**Rien:** Uważam, że to był sprytny sposób.
+**Rien:** Ilekroć Shiomi wylewała na ciebie swój żal, ty zawsze gdzieś się szczelnie chowałaś.
+**Rien:** Wiesz, a ja wtedy wierzyłem, że masz wielki talent do zabawy w chowanego.
+**Rien:** A tak naprawdę to tylko… dzięki temu wyjątkowemu zmysłowi, który płynie we krwi… mogłaś uruchomić ten szczególny sejf czasowy.
+**Ryōshū:** …!
+**Ryōshū:** Gwiazda Mądrości Ziemi… To ona otworzyła sejf i zabrała Arayę.
+**Rien:** Nic dziwnego, że tak myślisz. Ona szczególnie cię nienawidziła. I najbardziej ze wszystkich zaniedbywała swoje obowiązki.
+**Rien:** Ta odraza wzięła się stąd, że sama porzuciła swoją przyszłość. Nie została jej żadna nadzieja, żadne pragnienie, nic.
+**Rien:** No chodź, usiądź tutaj. Poczytać ci bajkę?
+**Ryōshū:** …
+**Rien:** Kiedy byłaś mała, to była twoja ulubiona pora dnia.
+**Rien:** Aż pewnego dnia powiedziałaś, że jesteś już na to za duża, i poszłaś do pokoju pierwsza.
+**Ryōshū:** Przestań pieprzyć.
+**Ryōshū:** Odpowiadaj na moje pytanie.
+**Rien:** Chcesz przeskoczyć kolejność.
+**Rien:** Dawniej nie czytaliśmy żadnej książki do końca, zakończenie zostawialiśmy sobie na potem.
+**Rien:** Nie wiem, czy o tym wiesz, ale wszystkie miejsca zaznaczyłem zakładkami.
+**Rien:** Myślałem sobie: jeśli kiedyś zatęsknisz za tymi chwilami, przeczytam ci je jeszcze raz.
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** "... and that's how it was. Then, the monkey said—"
-**Yoshihide:** .......
-**Yoshihide:** Dad, I'm 13.
-**Rien:** What's that, sweetheart? But I thought you were still 5!
-**Yoshihide:** .......
-**Rien:** I'm only joking. I don't suppose you found that very funny.
-**Rien:** Of course, I know you're 13 years and 7 months old.
-**Yoshihide:** Yeah. Way past picture books...
-**Rien:** And who says you can't read fairytales once you're past a certain age?
-**Yoshihide:** Here, literally. It says "For ages 3~8."
-**Rien:** That's just a recommendation, sweetie.
-**Rien:** I read nothing but these picture books myself.
-**Yoshihide:** ... You're weird. I thought adults didn't read picture books.
-**Rien:** That's an unfair preconception constructed by grown-ups who take too much pride in being able to read books without pictures.
-**Rien:** How are we to know only from words...
-**Rien:** ... the shape of the monkey's eyes, their colors... what the animal looks like when it laughs?
-**Rien:** That's why I become so anxious whenever I read parts unaccompanied by pictures.
-**Rien:** Afraid that my imagination may be different from the reality the author had defined.
-**Rien:** And you, sweetie...
-**Rien:** ... you like these books too, don't you?
-**Yoshihide:** ... I don't hate them.
-**Yoshihide:** Can we just move on to the next page? What happens to the monkey?
-**Rien:** .......
-**Rien:** Let's stop here today and pick up next time.
-**Rien:** It's always best to save the endings for later, isn't it?
-**Yoshihide:** You say that all the time, but we haven't finished a single book.
-**Yoshihide:** I wanna know what happened after the monkey and the frog raced.
-**Rien:** All in due time, darling. That's what the pinky swear was for.
-**Yoshihide:** .......
-**Yoshihide:** If you lie to me...
-**Rien:** Yes. I'll swallow a thousand needles.
-**Rien:** ... How far are you willing to go, sweetie?
-**Yoshihide:** As far as it takes.
-**Rien:** I like the sound of that.
-**Rien:** It's almost like you're ready to give up everything you have for your dear old man.
-**Rien:** Where did you hide the child?
-**Yoshihide:** Somewhere far, far away from your hands.
-**Rien:** That sword can't sever the spiders' thread, sweetheart.
-**Rien:** You could hack away for days with the keenest blade you have, but it won't break...
-**Rien:** ... It's just that resilient.
-**Rien:** Sweetheart...
-**Rien:** You should quit smoking.
+**Rien:** “…i tak to było. A wtedy małpa…”
+**Yoshihide:** …
+**Yoshihide:** Ale tato, ja mam już trzynaście lat.
+**Rien:** Córeczko, to ty nie masz pięciu lat?
+**Yoshihide:** …
+**Rien:** Żartowałem. Chyba niezbyt śmieszne, co?
+**Rien:** Oczywiście, że wiem, że moja córeczka ma trzynaście lat i siedem miesięcy.
+**Yoshihide:** No, więc dawno wyrosłam z bajek…
+**Rien:** A to bajki czyta się tylko do określonego wieku?
+**Yoshihide:** Przecież tu jest napisane: od 3 do 8 lat.
+**Rien:** To tylko zalecenie, córeczko.
+**Rien:** Tata zawsze czyta wyłącznie bajki.
+**Yoshihide:** …To dziwne. Dorośli chyba czytają książki bez obrazków?
+**Rien:** To przesąd, który wymyślili dorośli, chcący się chwalić, że potrafią czytać książki bez obrazków.
+**Rien:** Z samych słów przecież nigdy się nie dowiesz,
+**Rien:** jak wyglądają oczy tej małpy, jakiego są koloru, jaką robi minę, kiedy wybucha śmiechem.
+**Rien:** Dlatego przy czytaniu zawsze jestem niespokojny.
+**Rien:** Na ile to, co sobie wyobraziłem, różni się od tego, co ustalił autor.
+**Rien:** A ty, córeczko…
+**Rien:** przecież też lubisz bajki.
+**Yoshihide:** …Nie nienawidzę.
+**Yoshihide:** To przewróć już stronę. Co się stało z tą małpą?
+**Rien:** …
+**Rien:** Resztę przeczytamy następnym razem.
+**Rien:** Zakończenie lepiej zostawić sobie na potem, prawda?
+**Yoshihide:** Zawsze tak mówisz, a nic nie przeczytaliśmy do końca.
+**Yoshihide:** Chcę wiedzieć, jak się skończył wyścig małpy z żabą.
+**Rien:** Ależ córeczko, przecież obiecałem.
+**Yoshihide:** …
+**Yoshihide:** Jak skłamiesz…
+**Rien:** Tak, połknę tysiąc igieł.
+**Rien:** …Córeczko, na ile jesteś gotowa?
+**Yoshihide:** Do końca.
+**Rien:** Miło to słyszeć.
+**Rien:** Brzmi to tak, jakbyś miała oddać wszystko dla taty.
+**Rien:** Gdzie ukryłaś tamto dziecko?
+**Yoshihide:** Tam, gdzie wasze ręce nigdy nie sięgną.
+**Rien:** Tym twoim mieczem nie przetniesz pajęczej nici, córeczko.
+**Rien:** Ta nić jest tak wytrzymała, że choćbyś cięła i cięła najostrzejszym ostrzem, do końca się nie zerwie…
+**Rien:** Taka jest mocna.
+**Rien:** Córeczko…
+**Rien:** Rzuć palenie.
 
 #### Korytarz Wskaziciela
 
-**Rien:** Never managed to kick the habit, did you?
-**Ryōshū:** .......
-**Rien:** I suppose that's where you take after the Dihui Star, hm?
-**Rien:** That's blood ties for you.
-**Rien:** You'd always cough your lungs out whenever Shiomi lit up a cigarette.
-**Rien:** But the moment you grew up into an adult, you started walking down the same path as her.
-**Rien:** What other choice do I have but be the guiding hand that brings you back to the right path?
-**Rien:** Sweetie, if you want to find Araya, pay a visit to the Dihui Star.
-**Rien:** Let me open a path that'll get you there. Looks like we're about to have more visitors.
-**Jamila:** All Proselytes in the area have been neutralized.
-**Jamila:** Mobilize to retrieve the Golden Boughs as planned, LCB.
-**Ryōshū:** .......
-**Ryōshū:** That man...
-**Ryōshū:** You can't hope to predict his moves.
-**Ryōshū:** Don't bother figuring out his patterns.
-**Jamila:** .......
-**Jamila:** Let's each worry about our own missions first.
-**Jamila:** ... To positions.
-**Jamila:** The target is alone, but he is a Proxy of the Index, and was once a Star of the City all on his own. Prepare to throw everything we have at him.
-**Rien:** .......
-**Rien:** Darling, I know these memories may have been burned away with my face, but...
-**Rien:** ... let me share some of them with you.
-**Rien:** The child has black hair. And her height came up to somewhere a little above your knees.
-**Rien:** And when she smiles, she flashes her still-growing baby teeth.
-**Rien:** She loved her bright red randoseru bag... and she loved you.
-**Ryōshū:** .......
-**Rien:** Description alone doesn't paint the clearest picture, does it?
-**Rien:** That's why I've only ever read picture books.
+**Rien:** Wciąż nie rzuciłaś palenia.
+**Ryōshū:** …
+**Rien:** To chyba po Gwieździe Mądrości Ziemi, prawda?
+**Rien:** Taka już jest krew.
+**Rien:** Krztusiłaś się za każdym razem, gdy Shiomi zapalała papierosa.
+**Rien:** A jednak gdy dorosłaś, poszłaś tą samą drogą.
+**Rien:** Cóż poradzić, ktoś musi sprowadzić cię na dobrą drogę, choćby i ja.
+**Rien:** Jeśli chcesz znaleźć Arayę, idź do Gwiazdy Mądrości Ziemi, córeczko.
+**Rien:** Otworzę ci tam drzwi. Wygląda na to, że zaraz przybędzie tu więcej gości.
+**Jamila:** Wszyscy Prozelici w pobliżu zlikwidowani.
+**Jamila:** Ruszajcie odbić Złote Gałęzie zgodnie z planem, LCB.
+**Ryōshū:** …
+**Ryōshū:** On…
+**Ryōshū:** Każdy jego atak jest nieprzewidywalny.
+**Ryōshū:** Nie próbuj rozgryźć żadnych schematów.
+**Jamila:** …
+**Jamila:** Niech każdy najpierw martwi się o swoje zadanie.
+**Jamila:** …Szybko na pozycje.
+**Jamila:** Przeciwnik jest jeden, ale to Pełnomocnik Wskaziciela, który był niegdyś Gwiazdą Miasta. Obezwładnimy go z pełną mocą.
+**Rien:** …
+**Rien:** Córeczko, to pewnie zniknęło razem z moją twarzą, kiedy ją spaliłaś, ale…
+**Rien:** powiem ci.
+**Rien:** Tamto dziecko miało czarne włosy. A sięgało ci trochę powyżej kolan.
+**Rien:** Kiedy się śmiało, było widać rosnące jeszcze przednie zęby.
+**Rien:** Czerwony randoseru. I kochało cię.
+**Ryōshū:** …
+**Rien:** I jak, nawet gdy to słyszysz, obraz jest mglisty, prawda?
+**Rien:** Właśnie dlatego czytałem tylko bajki.
 
 ### Etap 9-40 · Mały Palec
 
@@ -3345,172 +3347,172 @@ Ryōshū asked in a quiet voice, as though she couldn't care less about anything
 
 #### Korytarz Małego Palca
 
-**Dante:** Does anyone actually live here...?
-**Meursault:** While the signs of habitation are minimal, there is evidence of regular cleaning.
-**Ryōshū:** .......
-**Ryōshū:** Hasn't changed a bit, this place.
-An odd silence filled the space we entered.
-The room was completely quiet and devoid of any warmth.
-Ryōshū gingerly made her way past the threshold.
-**Ryōshū:** .......
-**Ryōshū:** When I opened this drawer...
-**Ryōshū:** ... there used to be... a schoolbag.
-**???:** Mommy... Mommy!
-**???:** Did you ever see stuff like this outside?
-**Yoshihide:** ... No.
-**???:** It's soooo pretty, though.
-**Yoshihide:** Hey, why don't you take off that schoolbag? You've been carrying it on your back all day.
-**???:** It's "ran-do-seru"!
-**???:** 'Cause I'm still in elementary school! *Ele-men-tary*!
-**Yoshihide:** Have some watermelon. It's sweet.
-**???:** .......
-**???:** No way. It's super sweet... This watermelon's the GOAT!
-**Yoshihide:** ... Uh-huh.
-**???:** ... You didn't get it, did you?
-**Yoshihide:** Nuh-uh...
-**???:** GOAT means "Greatest Of All Time!"
-**Yoshihide:** ... Unnecessary shortening, in my opinion.
-**???:** You mean "IMO?"
-**Yoshihide:** .......
-**???:** Okay, that's it. I'm gonna teach ya everything I learned at school! Starting today!
-**Yoshihide:** ... I don't need to know.
-**Yoshihide:** It doesn't matter how popular they are now. With time, they'll all become old, outdated, and embarrassingly anachronistic anyway.
-**???:** But Mommy, it'll be fun.
-**???:** And you're like, all about aesthetics of shortening, right?
-**???:** You gotta learn these if you dun wanna fall behind! Seriously, SMH!
-**Yoshihide:** ... SMH?
-**???:** It means... "**S**haking... **M**y... **H**ead." Ta-da! And that's SMH!
-**???:** ... Aaaand this is how ya shorten the other ones.
-**???:** Look, look! Okie?
-**Yoshihide:** Yep.
-**???:** Ugh, SMH! Try this one!
-**Yoshihide:** Nodding M.H.
-**???:** You're getting it, Mommy!
-**Ryōshū:** I'm not...
-**Ryōshū:** I didn't get it, can you repeat that... one more time...?
-The visions slowly lift from us like dissipating mist...
-... leaving a cobwebbed, empty room behind.
-**Ren:** Spiderwebs are...
-**Ren:** ... such difficult things to remove once they stick.
-**Outis:** .......
-**Ren:** I shall impart unto you the reply before the question is asked. As it is with the cause for which you have arrived here, herein lies something you have all... lost.
-**Meursault:** Nothing was lost. We are here to retrieve what's stolen from us.
-**Ren:** ... Are you?
-**Ren:** Mischievous adults like to pose facetious questions to children that are, in truth, quite cruel.
-**Ren:** Do you like your mother more or your father more? Do you like strawberry ice cream more or chocolate ice cream more?
-**Ren:** Perhaps my master, Yoshihide... considers you naught but a child still.
-**Ryōshū:** Get to the point, or you'll find out firsthand how exactly your master lost her tongue.
-**Ren:** I present before you, Yoshihide... and your companions... a choice.
-**Ren:** The Golden Boughs... and the child. If you could return with only one of the two...
-**Ren:** ... which would you choose?
-**Gwiazda Mądrości Ziemi:** You're becoming more and more like me.
-**Yoshihide:** ... Do I have a choice? I am your blood, after all.
-**???:** .......
-**???:** ... Bya!
-**Gwiazda Mądrości Ziemi:** .......
-**Gwiazda Mądrości Ziemi:** So, she's the child.
-**Rien:** Yes, indeed. A child of your blood... a very precious child.
-**Rien:** Her aptitude, her ability to "sense" the flow of time is... impossibly precise. She makes you look downright dull in comparison, Dihui Star.
-**Gwiazda Mądrości Ziemi:** .......
-**Rien:** For now, we're going to give her enough room to perceive and experience "time" as she interacts with the world in her own way.
-**Valencina:** Ugh... It's gonna take forever before she's even remotely useful, then.
-**Callisto:** Fuhu... the more care we put into hammering and chiseling this material, the worthier shall it become.
-**Matthias:** Aww, look at this kid! She just smiled at me! Did you guys see that?
-**Matthias:** So... what's her name gonna be?
-**Callisto:** It appears that should be the next subject on our table. Personally, I would prefer if she could be named Elisa—
-**Rien:** ... Mm.
-**Rien:** "Yoshihide" should be a good name for her.
-**Valencina:** ... Says the Prescript?
-**Rien:** Yes.
-**Valencina:** *puff* Well, whatever your precious Prescript says goes, right? It's better than crap like Elisa or whatever, anyway.
-**Callisto:** I would appreciate it if you would keep your comments on my naming sense to yourself, Valencina.
-**???:** ... Mya!
-**Matthias:** Look at 'er... Looks to me she's a fan of the name Yoshihide. Then it is decided! You're gonna be Yoshihide from now on, Yoshihide!
-**Gwiazda Mądrości Ziemi:** .......
-**Rien:** You take care of her for a while, Dihui Star.
-**Gwiazda Mądrości Ziemi:** Why does it have to be... me?
-**Rien:** Well, because she is of your blood. She's a near-carbon copy of you... save for her eyes.
-**Gwiazda Mądrości Ziemi:** You know that's not what I'm asking. I'm asking why it had to be—!
-**Rien:** ... To us, who are discarded here, nothing has less meaning than the question of "why."
-**Matthias:** Yoooo, are you guys seeing this? See how she picked up that little rattle?
-**Valencina:** Hah... Is she still on about that? Never tired of bitching, are you?
-**Gwiazda Mądrości Ziemi:** ... Says the reprobate mongrel who's fallen out of favor with her own Famiglia. Another word out of your mouth, and I'll...
-**Matthias:** Guys, guys! Don't fight! Not before we place our bets! And you—aren't you gonna stop 'em?
-**Rien:** Hm...
-**Rien:** This is how we will be entangled. Every blow, every bickering a pull that brings us closer and closer... The intertwining of our bond and karma completes the web that is the House of Spiders.
-**Rien:** It is now time for us each to do our best for this precious child that has finally been given to us.
-**Gwiazda Mądrości Ziemi:** .......
-**???:** ... Ma!
-**Gwiazda Mądrości Ziemi:** You...
-**???:** ... Bya!
-**Gwiazda Mądrości Ziemi:** ... This is my first and final request to you: don't become like me.
-**Gwiazda Mądrości Ziemi:** Before you came to me, I... knew nothing but freedom and comfort in a world that belonged only to me.
-**Gwiazda Mądrości Ziemi:** Until they broke into my world, dragged me out of there, and cast me into this gutter.
-**Gwiazda Mądrości Ziemi:** And then you happened.
-**Gwiazda Mądrości Ziemi:** Wrinkles covered my skin like a crumpled blanket, and I realized I had become irreversibly damaged.
-**Gwiazda Mądrości Ziemi:** As you grow up, so will my misery...
-**Gwiazda Mądrości Ziemi:** ... until I am nothing but a wrinkled, shriveled-up husk.
-**Gwiazda Mądrości Ziemi:** A husk that existed only to birth you into this world...
-**Gwiazda Mądrości Ziemi:** That is why you must never become like me.
-**Gwiazda Mądrości Ziemi:** The more our likeness grows, the clearer it will become that I am but a source of nourishment for you to feed upon. I will be sucked dry to wither and shrink into insignificance...
-**Gwiazda Mądrości Ziemi:** So don't you dare become like me.
-**Gwiazda Mądrości Ziemi:** Okay?
-**Yoshihide:** ... *puff*
-**Gwiazda Mądrości Ziemi:** .......
-**Gwiazda Mądrości Ziemi:** Have you started smoking?
-**Yoshihide:** Yeah.
-**Gwiazda Mądrości Ziemi:** ... Give me a light.
-**Gwiazda Mądrości Ziemi:** The day you returned home after receiving those combat ocular augmentations...
-**Gwiazda Mądrości Ziemi:** ... and stared at me with red eyes that are just like my own, I came to realize, with horror...
-**Gwiazda Mądrości Ziemi:** You're becoming like me.
-**Gwiazda Mądrości Ziemi:** You revolting thing.
-**Yoshihide:** ... Can't really help it.
-**Yoshihide:** I'm your kid, after all.
-**Ryōshū:** I'm not in the mood to play along with your riddles.
-**Ren:** In that case, would you allow my humble self to understand your intent as a refusal to give up either of them?
-**Ren:** I am afraid my master does not appreciate the greedy...
-**Ryōshū:** Bring her to me.
-**Ryōshū:** I'll talk to her, and if she wouldn't listen, I'll split her vertically from her throat.
-**Ryōshū:** And if that still doesn't do the trick, I will crush the Nursefathers' heads one by one until someone breaks and talks. Believe me, I will.
-**Gwiazda Mądrości Ziemi:** Heads can be decapitated, tongues can be sliced off, faces can be ground to mulch, and limbs can be amputated, but...
-**Gwiazda Mądrości Ziemi:** ... this, you cannot sever.
-**Gwiazda Mądrości Ziemi:** It really is stubborn, isn't it? This thread.
-**Gwiazda Mądrości Ziemi:** I agree.
-**Ryōshū:** .......
-**Gwiazda Mądrości Ziemi:** Invisible, intangible, yet doggedly existent...
-**Gwiazda Mądrości Ziemi:** ... and utterly inseverable.
-The Nursefather raises her hand, lifting the red thread tethering her and Ryōshū together.
-When her hand touches it, the thread becomes clearly visible, as though it has always been there.
-**Gwiazda Mądrości Ziemi:** But if that's the only thing you're hanging onto...
-**Gwiazda Mądrości Ziemi:** If the only thing tying you to this place...
-**Gwiazda Mądrości Ziemi:** ... is that single thread...
-**Gwiazda Mądrości Ziemi:** Wouldn't it be better for you to sever it away?
-**Gwiazda Mądrości Ziemi:** I'm telling you this, because unlike the other Nursefathers, we are related by blood.
-**Gwiazda Mądrości Ziemi:** In other words, I'm giving you a chance to be free.
-**Gwiazda Mądrości Ziemi:** Because I know the inescapable end you will meet now that you've returned here.
-**Gwiazda Mądrości Ziemi:** ... Unless you were to sever that thread before delving deeper into the House, that is.
-**Gwiazda Mądrości Ziemi:** This is your way out, a way to save yourself from a terrible fate.
-**Gwiazda Mądrości Ziemi:** Or...
-**Gwiazda Mądrości Ziemi:** ... are the Golden Boughs really that important to you?
-**Gwiazda Mądrości Ziemi:** ... What was their answer to my question, Ren?
-**Ren:** ... They gave none, Master. It may be that they wish to claim both—
-**Gwiazda Mądrości Ziemi:** No.
-**Gwiazda Mądrości Ziemi:** Vengeance has narrowed her vision to all other matters... it's as simple as that.
-**Gwiazda Mądrości Ziemi:** She knew returning to this den of Spiders would bind her in its webs, yet she was foolish enough to do so...
-**Gwiazda Mądrości Ziemi:** What other explanation could there be?
-**Ryōshū:** You... won't understand.
-**Ryōshū:** Someone like you who has done nothing but blame me for your miseries...
-**Ryōshū:** ... and trembled with resentment whenever I called upon you.
-**Ryōshū:** So, I've kept that word buried all my life. The word that I would've used to call upon you.
-**Gwiazda Mądrości Ziemi:** .......
-**Ryōshū:** You couldn't even handle me—or anyone, really—calling you that. So much so that you'd—
-**Gwiazda Mądrości Ziemi:** ... No.
-**Gwiazda Mądrości Ziemi:** Because the echoes of that word carry...
-**Gwiazda Mądrości Ziemi:** ... nothing but misery for me.
-**Ryōshū:** .......
-**Gwiazda Mądrości Ziemi:** Is that why you brought that child here?
-**???:** ... mmy!
-**???:** It's Mommy!
+**Dante:** Ktoś tu w ogóle mieszka…?
+**Meursault:** Śladów życia niewiele, ale widać ślady regularnego sprzątania.
+**Ryōshū:** …
+**Ryōshū:** Nic się nie zmieniło od tamtego czasu.
+Panowała tu dziwna cisza.
+Pokój bez najmniejszego dźwięku, a zarazem bez odrobiny ciepła.
+Ryōshū powoli weszła do środka.
+**Ryōshū:** …
+**Ryōshū:** Jak się otworzy tę szafę…
+**Ryōshū:** był tam… tornister.
+**???:** Mamo… mamo!
+**???:** Widziałaś coś takiego na zewnątrz?
+**Yoshihide:** …Nie.
+**???:** Su~per jest, nie?
+**Yoshihide:** Zdejmij już ten tornister. Nosisz go cały dzień.
+**???:** Ran.do.se.ru!
+**???:** Bo ja chodzę do podstawówki, pod.sta.wów.ki!
+**Yoshihide:** Zjedz arbuza. Słodki.
+**???:** …
+**???:** Ojej. Serio słodki… To arbuz nnś!
+**Yoshihide:** …Aha.
+**???:** …Nie zrozumiałaś, co?
+**Yoshihide:** No…
+**???:** nnś znaczy: najlepszy na świecie!
+**Yoshihide:** …Wszystko musisz skracać.
+**???:** Na to się mówi po prostu ‘wms’.
+**Yoshihide:** …
+**???:** Tak nie może być. Od dzisiaj będę cię uczyć wszyściusieńkiego, czego się nauczę w szkole!
+**Yoshihide:** …Nie muszę tego wiedzieć.
+**Yoshihide:** I tak… każde modne słowo z czasem wietrzeje i przestaje pasować do epoki.
+**???:** Ale jak się nauczysz, to będzie fajnie!
+**???:** I sama mówiłaś, że ważna jest estetyka skrótu.
+**???:** Jak teraz tego nie znasz, to wszędzie usłyszysz, że jesteś knwt!
+**Yoshihide:** …knwt?
+**???:** Kom.plet.nie… nie… w te.ma.cieee… No! Dlatego knwt!
+**???:** …A te inne skraca się tak.
+**???:** No patrz! Oki?
+**Yoshihide:** Dobra.
+**???:** Sss… knwt! Wybierz coś stąd i powiedz!
+**Yoshihide:** Kiw.
+**???:** Teraz już serio kumasz?
+**Ryōshū:** Nie…
+**Ryōshū:** Nie rozumiem, więc jeszcze raz…
+Mgliste obrazy szybko się rozwiały…
+a zamiast nich został tylko pusty pokój, zasnuty pajęczyną.
+**Ren:** Pajęczyna… szczególnie…
+**Ren:** nie daje się łatwo zerwać, gdy się przyklei.
+**Outis:** …
+**Ren:** Odpowiem, nim padnie pytanie. Jako i was przywiodła tu pewna przyczyna, tak i tu jest… coś, co utraciliście.
+**Meursault:** Niczego nie utraciliśmy. Przyszliśmy tylko odzyskać to, co nam zabrano.
+**Ren:** …Któż to wie.
+**Ren:** Bywa, że złośliwi dorośli zadają dzieciom okrutne pytania.
+**Ren:** Kogo bardziej lubisz, mamę czy tatę? Jakie lody lubisz bardziej, truskawkowe czy czekoladowe?
+**Ren:** Zda się, że moja pani… wciąż uważa ciebie, Yoshihide, za małe dziecko.
+**Ryōshū:** …Mów do rzeczy. Zanim i tobie utnę jęzor.
+**Ren:** Ciebie, Yoshihide… i twych przyjaciół zapytać pragnę.
+**Ren:** Złote Gałęzie i dziecko. Gdyby można było wrócić tylko z jednym z dwojga…
+**Ren:** co byście wybrali?
+**Gwiazda Mądrości Ziemi:** Coraz bardziej się do mnie upodabniasz.
+**Yoshihide:** …Nic na to nie poradzę. Mam w sobie twoją krew.
+**???:** …
+**???:** …Bja!
+**Gwiazda Mądrości Ziemi:** …
+**Gwiazda Mądrości Ziemi:** To jest to dziecko.
+**Rien:** Tak. Dziecko twojej krwi… bardzo cenne.
+**Rien:** Jego wyczucie czasu i predyspozycje są wprost znakomite. Nie da się ich nawet porównać… z twoimi, Gwiazdo Mądrości Ziemi.
+**Gwiazda Mądrości Ziemi:** …
+**Rien:** Na razie damy mu okres, w którym będzie przeżywać czas po swojemu, we własnym świecie.
+**Valencina:** Aaa~ To się naczekamy, aż będzie z niej jakiś pożytek.
+**Callisto:** Hu, hu… Im staranniej ją wyrzeźbimy, tym większa będzie jej wartość.
+**Matthias:** Patrzcie, właśnie się do mnie uśmiechnęła! Co? Widzieliście?
+**Matthias:** Ale… jak mamy na nią wołać?
+**Callisto:** To chyba kwestia, którą musimy teraz wspólnie omówić. Mnie osobiście podoba się imię Elisa…
+**Rien:** …Ach.
+**Rien:** Niech dziecko nazywa się Yoshihide.
+**Valencina:** …Nakaz?
+**Rien:** Tak.
+**Valencina:** *puff* Skoro Nakaz, to trzeba słuchać. Zresztą lepsze to niż jakaś tam Elisa.
+**Callisto:** Valencino, od ciebie wolałbym nie słuchać uwag o wyczuciu przy nadawaniu imion.
+**???:** …Mja!
+**Matthias:** Patrzcie no… Chyba spodobało jej się imię Yoshihide? No to już! Od dziś nazywasz się Yoshihide. Yoshihide!
+**Gwiazda Mądrości Ziemi:** …
+**Rien:** Gwiazdo Mądrości Ziemi, przez jakiś czas zajmiesz się dzieckiem ty.
+**Gwiazda Mądrości Ziemi:** Czemu akurat… ja?
+**Rien:** No bo to twoja krew. Wykapana ty, nie licząc oczu.
+**Gwiazda Mądrości Ziemi:** Nie o to pytam. Chodzi mi o to… czemu akurat…!
+**Rien:** …Nie ma słowa, które znaczyłoby mniej dla nas, wrzuconych tutaj, niż “akurat”.
+**Matthias:** Ki-ja, widzieliście, jak podniosła grzechotkę jedną ręką?
+**Valencina:** Ha… Ta znowu biadoli? Nie znudziło ci się?
+**Gwiazda Mądrości Ziemi:** …Jeszcze jedno słowo, rozpustnico z upadłego rodu, a…
+**Matthias:** Ej, ej, jak już macie się bić, to stawiajcie zakłady. Hej, nie rozdzielisz ich?
+**Rien:** Hmm…
+**Rien:** Tak właśnie, łapiąc się za kołnierze, powoli się splatamy. Gdy więzi i karma plączą się dalej i dalej, nim się obejrzymy, powstaje Dom Pająków.
+**Rien:** Czas, by każde z nas dało z siebie wszystko dla dziecka, które w końcu dostaliśmy.
+**Gwiazda Mądrości Ziemi:** …
+**???:** …Ma!
+**Gwiazda Mądrości Ziemi:** Ty…
+**???:** …Bja!
+**Gwiazda Mądrości Ziemi:** …Po raz pierwszy i ostatni o coś cię poproszę: nie bądź do mnie podobna.
+**Gwiazda Mądrości Ziemi:** Zanim się zjawiłaś… żyłam swobodnie i wygodnie we własnym świecie.
+**Gwiazda Mądrości Ziemi:** Aż oni nagle się wdarli, zawlekli mnie i wtrącili do tego dołu.
+**Gwiazda Mądrości Ziemi:** A potem nagle pojawiłaś się ty.
+**Gwiazda Mądrości Ziemi:** Zmarszczki zaczęły pokrywać całe moje ciało, ogarnęło mnie nieodwracalne zniszczenie.
+**Gwiazda Mądrości Ziemi:** Im bardziej będziesz rosła, tym bardziej będę nieszczęśliwa, prawda?
+**Gwiazda Mądrości Ziemi:** Aż w końcu zostanie ze mnie tylko pomarszczona skorupa.
+**Gwiazda Mądrości Ziemi:** Skorupa, która istniała tylko po to, żebyś ty mogła się narodzić…
+**Gwiazda Mądrości Ziemi:** Dlatego nie wolno ci być do mnie podobną.
+**Gwiazda Mądrości Ziemi:** Im bardziej będziesz do mnie podobna, tym wyraźniej będzie widać, że ty rośniesz przeze mnie, a ja kurczę się przez ciebie…
+**Gwiazda Mądrości Ziemi:** Więc nie waż się być do mnie podobna.
+**Gwiazda Mądrości Ziemi:** Zrozumiałaś?
+**Yoshihide:** …Fuu.
+**Gwiazda Mądrości Ziemi:** …
+**Gwiazda Mądrości Ziemi:** Zaczęłaś palić?
+**Yoshihide:** No.
+**Gwiazda Mądrości Ziemi:** …Daj ognia.
+**Gwiazda Mądrości Ziemi:** …Kiedy wróciłaś po zabiegu na oczy bojowe.
+**Gwiazda Mądrości Ziemi:** Kiedy spojrzałaś na mnie oczami tak samo krwistoczerwonymi jak moje, ogarnął mnie niepokój.
+**Gwiazda Mądrości Ziemi:** W końcu… stajesz się do mnie podobna.
+**Gwiazda Mądrości Ziemi:** Ty obrzydliwa istoto.
+**Yoshihide:** …Nic na to nie poradzę.
+**Yoshihide:** Jestem twoją córką.
+**Ryōshū:** Jeśli masz ochotę bawić się w takie zagadki, ja nie zamierzam ci towarzyszyć.
+**Ren:** Czy wolno uniżonemu słudze pojąć to tak, że nie zamierzacie się wyrzec ani jednego, ani drugiego?
+**Ren:** Moja pani nie darzy przecież sympatią chciwców…
+**Ryōshū:** Przyprowadź ją do mnie.
+**Ryōshū:** Jeśli nie da się z nią dogadać, wystarczy jednym cięciem rozpłatać jej szyję wzdłuż.
+**Ryōshū:** A jak to nie wyjdzie, będę miażdżyć łby Ojców jeden po drugim, aż któryś zacznie gadać. Myślisz, że nie dam rady?
+**Gwiazda Mądrości Ziemi:** Możesz ściąć głowę, uciąć język, zetrzeć twarz, odciąć ręce i nogi…
+**Gwiazda Mądrości Ziemi:** a tego nie przetniesz.
+**Gwiazda Mądrości Ziemi:** Wytrzymała aż do znudzenia, prawda?
+**Gwiazda Mądrości Ziemi:** Też tak uważam.
+**Ryōshū:** …
+**Gwiazda Mądrości Ziemi:** Ani jej nie widać, ani nie da się jej chwycić, a jednak wciąż na pewno jest…
+**Gwiazda Mądrości Ziemi:** i choćby się chciało, nie dało się jej przeciąć.
+Ojciec Małego Palca powoli wyciągnęła rękę i uniosła czerwoną nić, przywiązaną do niej samej i biegnącą ku Ryōshū.
+Kiedy dotknęła jej dłoń, nić stała się wyraźnie widoczna, jakby istniała, ciągnąc się, od bardzo dawna.
+**Gwiazda Mądrości Ziemi:** Ale jeśli to, czego się tu trzymasz…
+**Gwiazda Mądrości Ziemi:** i to, co cię tu trzyma…
+**Gwiazda Mądrości Ziemi:** to tylko ta jedna nić…
+**Gwiazda Mądrości Ziemi:** to czy nie byłoby dla ciebie lepiej ją przeciąć?
+**Gwiazda Mądrości Ziemi:** Mówię ci to, bo w przeciwieństwie do innych Ojców naprawdę łączy nas krew.
+**Gwiazda Mądrości Ziemi:** Można powiedzieć, że daję ci szansę.
+**Gwiazda Mądrości Ziemi:** Bo wiem, jaki koniec nieuchronnie cię czeka, skoro znów weszłaś do Domu Pająków.
+**Gwiazda Mądrości Ziemi:** Jeśli przetniesz tę nić, zanim wejdziesz głębiej…
+**Gwiazda Mądrości Ziemi:** unikniesz tragicznego skutku, który nadchodzi.
+**Gwiazda Mądrości Ziemi:** A może…
+**Gwiazda Mądrości Ziemi:** Złote Gałęzie aż tyle dla ciebie znaczą?
+**Gwiazda Mądrości Ziemi:** …Ren. Co odpowiedzieli na moje słowa?
+**Ren:** …Nie dali odpowiedzi. Mniemać można, że pragną wziąć jedno i drugie…
+**Gwiazda Mądrości Ziemi:** Nie.
+**Gwiazda Mądrości Ziemi:** Po prostu zaślepiona zemstą… ma to wszystko gdzieś.
+**Gwiazda Mądrości Ziemi:** Wiedzieć, że uwięźnie się w pajęczynie, a mimo to samej wejść do Domu Pająków… taka głupota…
+**Gwiazda Mądrości Ziemi:** inaczej się jej nie da wytłumaczyć.
+**Ryōshū:** Ty… tego nie zrozumiesz.
+**Ryōshū:** Ty, która całe życie tylko mnie obwiniałaś…
+**Ryōshū:** i wzdrygałaś się, ledwie tak cię nazwałam.
+**Ryōshū:** Dlatego przez całe życie trzymałam to słowo zakopane.
+**Gwiazda Mądrości Ziemi:** …
+**Ryōshū:** Nie znosiłaś nie tylko tego, że ja tak cię nazywam, ale nawet tego, że ktokolwiek…
+**Gwiazda Mądrości Ziemi:** …Owszem.
+**Gwiazda Mądrości Ziemi:** Bo to, jak to słowo brzmi…
+**Gwiazda Mądrości Ziemi:** jest dla mnie zbyt rozpaczliwe.
+**Ryōshū:** …
+**Gwiazda Mądrości Ziemi:** To dlatego przyprowadziłaś tu tamto dziecko?
+**???:** …ma!
+**???:** To mama!
 
 ### Etap 9-41 · Araya
 
@@ -3518,206 +3520,206 @@ When her hand touches it, the thread becomes clearly visible, as though it has a
 
 #### Instytut Bioinżynierii
 
-**Araya:** ... mmy!
-**Araya:** It's Mommy!
-**Yoshihide:** .......
-**Yoshihide:** What?
-**Yoshihide:** ... Kid, did you see who was here before me?
-**Araya:** Uh-huh.
-**Yoshihide:** .......
-**Araya:** .......
-**Araya:** Wanna... know who?
-**Yoshihide:** ... Yeah.
-**Araya:** This man in black came in, and... everyone fell.
-**Araya:** So I hid. I'm good at that. Wanna see how long I can hold my breath?
-**Araya:** Here... Huppp...!
-**Yoshihide:** That means Rien... took care of business before I got here...
-**Araya:** Phaw!
-**Araya:** Mommy, don't leave me!
-**Yoshihide:** What...?
-**Yoshihide:** Why are you calling me that?
-**Araya:** Cause I know you. I'm locked in here but I still saw you lots.
-**Araya:** I saw you in this picture.
-**Yoshihide:** ... My picture?
-**Yoshihide:** There's something on the back. Project "Araya," Mass-production endeavor... Commissioned by... The Thumb?
-**Araya:** You're here to take me home.
-**Araya:** All the grown-ups here told me this isn't my real home.
-**Araya:** Said home is where "mommy" is.
-**Araya:** And now that mommy's here, I can go home.
-**Yoshihide:** .......
-**Araya:** I'm glad I waited. Hehee~
+**Araya:** …ma!
+**Araya:** To mama!
+**Yoshihide:** …
+**Yoshihide:** Co?
+**Yoshihide:** …Ej, widziałaś, kto tu był przede mną?
+**Araya:** Mhm, widziałam.
+**Yoshihide:** …
+**Araya:** …
+**Araya:** Po… wiedzieć ci?
+**Yoshihide:** …Tak.
+**Araya:** Przyszedł pan w czarnym ubraniu i wszyscy się poprzewracali.
+**Araya:** A ja się wtedy chowałam. To moja specjalność. Siedzieć cichutko i nawet nie oddychać głośno.
+**Araya:** Chces zobaczyć? Hyyp…!
+**Yoshihide:** Rien… przyszedł pierwszy i wszystko załatwił…
+**Araya:** Puaaa!
+**Araya:** Mamo, zaczekaj na mnieee!
+**Yoshihide:** Co…?
+**Yoshihide:** Czemu tak do mnie mówisz?
+**Araya:** Bo ja wiem. Siedziałam tu zamknięta i ciągle go oglądałam.
+**Araya:** Twoje zdjęcie, mamo.
+**Yoshihide:** …Zdjęcie?
+**Yoshihide:** Coś jest napisane z tyłu. Projekt ‘Araya’, produkcja seryjna… zleceniodawca… Kciuk?
+**Araya:** Przyszłaś mnie zabrać do domu.
+**Araya:** Dorośli tutaj mówili, że to nie jest mój dom.
+**Araya:** I że dom jest tam, gdzie jest mama.
+**Araya:** Mama przyszła, to teraz mogę iść do domu.
+**Yoshihide:** …
+**Araya:** Dobrze, że grzecznie czekałam. Hi~
 
 #### Korytarz Kciuka
 
-**Valencina:** You're back.
-**Yoshihide:** ... I am.
-**Valencina:** Not even a drop of blood on you. Should I even ask if you've done the job?
-**Yoshihide:** ... Father got there first.
-**Valencina:** Rien did?
-**Valencina:** Why didn't he share the damned Prescript with us if he'd gotten one?
-**Valencina:** 20 years of living under the same roof, and I still don't know what that asshole's thinking.
-**Valencina:** Hmph, I suppose that's too much to ask for some fake bitch who doesn't even share his real name with us.
-**Yoshihide:** .......
-**Valencina:** Well, don't just stand there. Go back to your room if you don't have anything else to say.
-**Yoshihide:** Okay.
-**Valencina:** .......
-**Valencina:** By the way, Ticket?
-**Valencina:** About that thing in your bag...
-**Valencina:** You're gonna look after it, right? Just know that I won't give a flying fuck if that thing bites it like that dog—Saru, Shiru, whatever that bitch's name was.
-**Yoshihide:** .......
-**Yoshihide:** I can... keep her?
-**Valencina:** You know how much I hate it when kids start sniveling, hm?
-**Valencina:** Just keep the noise outta my ears.
-**Yoshihide:** ... Okay.
+**Valencina:** Wróciłaś.
+**Yoshihide:** …Tak.
+**Valencina:** Jak tak patrzę, że nie masz na sobie ani kropli krwi, to nawet nie mogę zapytać, czy dobrze się spisałaś.
+**Yoshihide:** …Ojciec był tam już przede mną.
+**Valencina:** Rien?
+**Valencina:** Jak już dostał jakiś Nakaz, to mógłby się z nami chociaż wcześniej podzielić.
+**Valencina:** Mieszkamy razem prawie dwadzieścia lat, a ja dalej nie wiem, co ten gnój ma w głowie.
+**Valencina:** Zresztą czego się spodziewać po fałszywym typie, który nawet swojego prawdziwego imienia nie powie.
+**Yoshihide:** …
+**Valencina:** No. Jak nie masz nic więcej do powiedzenia, to nie stój jak kołek, tylko idź do siebie.
+**Yoshihide:** Dobrze.
+**Valencina:** …
+**Valencina:** Ach, Losie.
+**Valencina:** To coś, co masz w torbie…
+**Valencina:** Sama się tym zajmujesz, tak? Jak zdechnie jak ten cały Saru czy Siru, czy jak ten psi pomiot się nazywał, mam to gdzieś.
+**Yoshihide:** …
+**Yoshihide:** Mogę… ją zatrzymać?
+**Valencina:** Wiesz, że nie znoszę dziecięcego płaczu, nie?
+**Valencina:** Byle do moich uszu nie docierał.
+**Yoshihide:** …Dobrze.
 
 #### Pokój Ryōshū: przeszłość
 
-**Araya:** See, see?
-**Araya:** I'm good at hiding, right?
-**Yoshihide:** ... You are.
-**Araya:** ...!
-**Yoshihide:** Y-you're not half bad.
-**Araya:** Uh-huh, not half bad.
-**Yoshihide:** But... you don't...
-**Yoshihide:** You don't have a sword.
-**Araya:** Nuh-uh, no sword. But I got mommy, and I got a home here.
-**Yoshihide:** You do.
-**Yoshihide:** ... So...
-**Yoshihide:** ... what do you want to do now?
-**Araya:** Uhm... lotsa lots.
-**Araya:** Wanna learn to play music, and, uh... Wanna...
+**Araya:** Widzisz?
+**Araya:** Dobrze się schowałam, nie?
+**Yoshihide:** …No.
+**Araya:** …!
+**Yoshihide:** Ca… całkiem nieźle.
+**Araya:** Mhm, jestem całkiem niezła.
+**Yoshihide:** Ale ty…
+**Yoshihide:** nie trzymasz miecza.
+**Araya:** Mhm, nie mam miecza. Ale mam mamę i mam tu dom.
+**Yoshihide:** No tak.
+**Yoshihide:** …To teraz…
+**Yoshihide:** co… chcesz robić?
+**Araya:** Hmm… stra~sznie stra~sznie dużo.
+**Araya:** Chcę się nauczyć grać na czymś… i jeszcze…
 
 #### Korytarz Małego Palca
 
-**Gwiazda Mądrości Ziemi:** The first encounter with that child...
-**Gwiazda Mądrości Ziemi:** ... has revealed so much to you, so suddenly.
-**Gwiazda Mądrości Ziemi:** You found all the things you'd missed out on.
-**Gwiazda Mądrości Ziemi:** All the things you've longed for in the fathoms of your heart.
-**Gwiazda Mądrości Ziemi:** Your first rebellion was over that child, wasn't it?
-**Ryōshū:** That's why you were all so content with just letting it happen.
-**Ryōshū:** Because I was your sword, and a sword needs a scabbard—no, a fetter to keep it bound.
-**Araya:** Mommy...
+**Gwiazda Mądrości Ziemi:** Kiedy zobaczyłaś to dziecko…
+**Gwiazda Mądrości Ziemi:** nagle odkryłaś…
+**Gwiazda Mądrości Ziemi:** to wszystko, czego sama nie zaznałaś.
+**Gwiazda Mądrości Ziemi:** Wszystko, czego tylko pragnęłaś w głębi serca.
+**Gwiazda Mądrości Ziemi:** Czy pierwszy raz nie zbuntowałaś się właśnie przez to dziecko?
+**Ryōshū:** I dlatego tylko się przyglądaliście.
+**Ryōshū:** Bo potrzebowaliście pochwy, żeby uwiązać miecz, którym jestem… nie, kajdan.
+**Araya:** Mamo…
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Yoshihide:** Not this kid. Don't you dare mess with her.
-**Gwiazda Mądrości Ziemi:** Why... are you trying to make another thing... like yourself?
-**Yoshihide:** I'm not.
-**Yoshihide:** I'm gonna make sure that this kid gets all the things I didn't get to experience... and more.
-**Gwiazda Mądrości Ziemi:** One day, you'll come to understand, too.
-**Gwiazda Mądrości Ziemi:** You will realize that you are inviting ruin into your own life by taking that *thing* under your wing.
-**Gwiazda Mądrości Ziemi:** Then you'll know too... what it's like to be bound by a fetter.
-**Gwiazda Mądrości Ziemi:** And when you feel it locking around your feet, dragging you down... I'll have a good laugh at your expense until I am gasping for air.
-**Gwiazda Mądrości Ziemi:** We'll be like two shriveling carcasses, laughing it all away.
+**Yoshihide:** Od niej się odczep.
+**Gwiazda Mądrości Ziemi:** Czemu… czemu chcesz zrobić… jeszcze jedną taką jak ty?
+**Yoshihide:** Wręcz przeciwnie.
+**Yoshihide:** Ona… dostanie wszystko, nawet to, czego ja nie miałam.
+**Gwiazda Mądrości Ziemi:** Kiedyś… i ty to zrozumiesz.
+**Gwiazda Mądrości Ziemi:** Jak bardzo to zrujnuje ci życie.
+**Gwiazda Mądrości Ziemi:** Jak to jest… mieć kajdany.
+**Gwiazda Mądrości Ziemi:** A wtedy będę się z ciebie śmiać prosto w twarz, aż zabraknie mi tchu.
+**Gwiazda Mądrości Ziemi:** Jak skorupa skorupie, skoro obie nimi będziemy.
 
 #### Korytarz Małego Palca
 
-**Gwiazda Mądrości Ziemi:** You now understand the meaning of those words, don't you?
-**Gwiazda Mądrości Ziemi:** The chains of the fetter that bind you here remain unbroken, whether you remember it or not.
-**Gwiazda Mądrości Ziemi:** The inability to exist in the present because of the past that binds... Why, it is indeed an ineffable agony.
-**Ryōshū:** All that you people wanted was nothing more than a docile, obedient beast.
-**Ryōshū:** And when you realized that all the beatings were no longer enough to break the animal into obedience, you sought to put her on a leash.
-**Ryōshū:** You couldn't risk her embracing her beasthood, lest she abandon her home for the wilderness.
-**Ryōshū:** After all, you needed that animal to return at a tug of its leash and cut down anyone the House wanted dead.
-**Gwiazda Mądrości Ziemi:** But it worked... didn't it?
-**Gwiazda Mądrości Ziemi:** That's how fetters work.
-**Ryōshū:** Don't you dare put this on the kid.
-**Ryōshū:** You were the one who egged me on to begin with.
+**Gwiazda Mądrości Ziemi:** Czy nie pojęłaś… teraz tych słów?
+**Gwiazda Mądrości Ziemi:** Bo nawet bez wspomnień łańcuch tych kajdan się nie zrywa i trzyma cię w miejscu.
+**Gwiazda Mądrości Ziemi:** Nie móc istnieć w tej chwili, bo uwięziła cię zwykła przeszłość, to ból nie do zmierzenia.
+**Ryōshū:** Chcieliście… posłusznego zwierzęcia.
+**Ryōshū:** A kiedy zrozumieliście, że samym biciem już go nie utrzymacie w ryzach, chcieliście założyć mu pętlę.
+**Ryōshū:** Żeby nie zrozumiało, że jest zwierzęciem, i nie uciekło z domu.
+**Ryōshū:** Żeby na szarpnięcie wodzy zawsze przybiegało i cięło.
+**Gwiazda Mądrości Ziemi:** A podziałało… prawda?
+**Gwiazda Mądrości Ziemi:** Tak już działają kajdany.
+**Ryōshū:** Nie zwalaj tego na nią.
+**Ryōshū:** To ty… od początku mnie podjudzałaś.
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Gwiazda Mądrości Ziemi:** You've already picked up on it, haven't you? That the child is not long for this world.
-**Yoshihide:** .......
-**Gwiazda Mądrości Ziemi:** So, about the extermination mission you are to embark on in a few days.
-**Gwiazda Mądrości Ziemi:** Rien will call for a consensus,
-**Gwiazda Mądrości Ziemi:** and every Nursefather, myself included, will vote unanimously in favor of...
-**Gwiazda Mądrości Ziemi:** ... letting you unsheathe that sword.
-**Gwiazda Mądrości Ziemi:** Here's something for you to consider: you couldn't possibly hope to escape this place without using that sword.
-**Yoshihide:** Why... are you telling me any of this?
-**Gwiazda Mądrości Ziemi:** Because I'm tired of being around you.
-**Gwiazda Mądrości Ziemi:** I'm sure the feeling is mutual.
-**Yoshihide:** Dihui Star, you...
-**Yoshihide:** All along, you've wanted to make me suffer to the bitter end, haven't you?
-**Gwiazda Mądrości Ziemi:** Yoshihide, it...
-**Gwiazda Mądrości Ziemi:** It never stops.
-**Gwiazda Mądrości Ziemi:** The sound of the fetter around my feet, rusted and heavy... How it clinks and rattles...
-**Gwiazda Mądrości Ziemi:** And the sickening sound of a butterfly tearing itself apart as it thrashes to escape the entangling webs... It's wings ripping, its body and limbs contorting and bending back...
-**Gwiazda Mądrości Ziemi:** It never stops... Oh, this noise... this horrible, cracking noise...
-**Gwiazda Mądrości Ziemi:** Rien? Where are you?
-**Gwiazda Mądrości Ziemi:** Why can't you let me be free?
-**Yoshihide:** ... Stop...
-**Gwiazda Mądrości Ziemi:** I caught her. I caught the thing none of you could stop, so—
-**Yoshihide:** Shut up!
+**Gwiazda Mądrości Ziemi:** Sama już się zorientowałaś, prawda? Że to dziecko nie pożyje długo.
+**Yoshihide:** …
+**Gwiazda Mądrości Ziemi:** Za kilka dni czeka cię akcja eksterminacyjna.
+**Gwiazda Mądrości Ziemi:** Rien zarządzi głosowanie.
+**Gwiazda Mądrości Ziemi:** Pewnie wszyscy Ojcowie, ze mną włącznie, będą jednomyślni:
+**Gwiazda Mądrości Ziemi:** że możesz dobyć tego miecza.
+**Gwiazda Mądrości Ziemi:** Jeśli chcesz się stąd wyrwać… nie masz innego wyjścia, niż użyć tego miecza, nie sądzisz?
+**Yoshihide:** Czemu… mi to mówisz?
+**Gwiazda Mądrości Ziemi:** Bo to ja nie chcę dłużej oglądać twojej gęby.
+**Gwiazda Mądrości Ziemi:** Obie jesteśmy w tej samej sytuacji, nie?
+**Yoshihide:** Gwiazdo Mądrości Ziemi, ty do samego końca…
+**Yoshihide:** …myślałaś tylko o tym, żeby mnie dręczyć. Prawda?
+**Gwiazda Mądrości Ziemi:** Yoshihide… ja…
+**Gwiazda Mądrości Ziemi:** wciąż to słyszę.
+**Gwiazda Mądrości Ziemi:** Szczęk zardzewiałych, ciężkich kajdan… brzęk, brzęk…
+**Gwiazda Mądrości Ziemi:** I ten dźwięk motyla, który szamocze się w pajęczynie… aż drą mu się skrzydła, a tułów skręca się na wszystkie strony i rozrywa…
+**Gwiazda Mądrości Ziemi:** Przy samym uchu… dzień w dzień… trzask, trzask…
+**Gwiazda Mądrości Ziemi:** Rien? Gdzie jesteś?
+**Gwiazda Mądrości Ziemi:** Może już mnie uwolnisz?
+**Yoshihide:** …Przestań…
+**Gwiazda Mądrości Ziemi:** Złapałam ją. Złapałam to, co wam się wymknęło, więc…
+**Yoshihide:** Zamknij się!
 
 #### Korytarz Małego Palca
 
-**Gwiazda Mądrości Ziemi:** Once you've spent enough time snared by the web...
-**Gwiazda Mądrości Ziemi:** ... you end up surrendering yourself to the fate of a mere observer.
-**Gwiazda Mądrości Ziemi:** Just as how...
-**Gwiazda Mądrości Ziemi:** ... when you tried to take a step forward, the inseverable, innumerable clew of spider silk...
-**Gwiazda Mądrości Ziemi:** ... bound your feet.
-**Gwiazda Mądrości Ziemi:** ... -ou...
-**Gwiazda Mądrości Ziemi:** ... -ou...
-**Gwiazda Mądrości Ziemi:** ... Canno- be f-ee -rom -ere... wi-hou-...
-**Gwiazda Mądrości Ziemi:** ... wi-hou- -evering... -he spi-er's --read...
-**Yoshihide:** .......
-**Gwiazda Mądrości Ziemi:** That is how you've finally come to accept the truth in your heart.
-**Gwiazda Mądrości Ziemi:** The truth that you wanted to tear everything away and begin anew...
-**Gwiazda Mądrości Ziemi:** That ember of an idea is what started the conflagration that consumed you.
-**Ryōshū:** No.
-**Gwiazda Mądrości Ziemi:** Such adamant denial... coming from someone who went on for quite a while without ever remembering this place.
-**Ryōshū:** I never stopped thinking about it.
-**Gwiazda Mądrości Ziemi:** How about this, then? In return for the child, would you snap those Golden Boughs with your own hands?
-**Ryōshū:** I don't know what you did to stitch that hateful tongue back in your mouth,
-**Ryōshū:** but if you won't tell me where Araya is right now,
-**Ryōshū:** this time, I'll cut everything up...
-**Ryōshū:** ... and finish the job.
+**Gwiazda Mądrości Ziemi:** Kiedy długo tkwi się w pajęczynie…
+**Gwiazda Mądrości Ziemi:** człowiek przyzwyczaja się, że może tylko patrzeć.
+**Gwiazda Mądrości Ziemi:** Tak jak wtedy, gdy próbowałaś iść naprzód…
+**Gwiazda Mądrości Ziemi:** te lepkie, niezliczone kłębki pajęczej nici
+**Gwiazda Mądrości Ziemi:** oplotły ci stopy.
+**Gwiazda Mądrości Ziemi:** U…
+**Gwiazda Mądrości Ziemi:** U… e…
+**Gwiazda Mądrości Ziemi:** Ie… osna… yć woną… ta… ała… ajęczyna…
+**Gwiazda Mądrości Ziemi:** …ie echiąwszy… jej…
+**Yoshihide:** …
+**Gwiazda Mądrości Ziemi:** I w ten sposób zrozumiałaś, co naprawdę kryło się w twoim sercu.
+**Gwiazda Mądrości Ziemi:** Że lepiej byłoby wszystko przeciąć… i zacząć od nowa.
+**Gwiazda Mądrości Ziemi:** Ta mała iskra rozprzestrzeniała się, aż cię pochłonęła.
+**Ryōshū:** Nie.
+**Gwiazda Mądrości Ziemi:** Na to, żeby od razu zaprzeczać, zbyt długo żyłaś, zapomniawszy o tym miejscu, nie sądzisz?
+**Ryōshū:** Nigdy nie zapomniałam.
+**Gwiazda Mądrości Ziemi:** To może oddam ci dziecko, a ty własnoręcznie złamiesz te Złote Gałęzie?
+**Ryōshū:** Nie wiem, jak przyszyłaś z powrotem ten wstrętny jęzor…
+**Ryōshū:** ale jeśli nie powiesz, gdzie jest Araya…
+**Ryōshū:** tym razem, żebyś już nigdy nie mogła mleć ozorem…
+**Ryōshū:** przetnę wszystko.
 
 *— Po walce —*
 
-**Ryōshū:** .......
-**Gwiazda Mądrości Ziemi:** What's the matter, hmm?
-**Ryōshū:** You sheathed your sword in anticipation of my next attack.
-**Ryōshū:** What is this?
-**Ryōshū:** You've never been particularly keen on Iaidō.
-**Ryōshū:** Said that it's meaningless to sheathe a blade once unsheathed,
-**Ryōshū:** that to put yourself at such a risk in the middle of a fight is tantamount to suicide.
-The Nursefather's blade bursts out of its sheath, drawing an erratic arc in the air.
-**Ryōshū:** ...!
-**Gwiazda Mądrości Ziemi:** Yes, it's...
-**Gwiazda Mądrości Ziemi:** ... a new habit of mine. After every flurry, I'm compelled to sheathe my sword.
-**Gwiazda Mądrości Ziemi:** Because sometimes, there are flashes when I lose all sense of where I am.
-**Gwiazda Mądrości Ziemi:** It happens like an unpredictable, uncontrollable calamity.
-**Gwiazda Mądrości Ziemi:** When it does, I simply... wait it out.
-**Gwiazda Mądrości Ziemi:** I wait, and I wait... and then it's over.
-**Gwiazda Mądrości Ziemi:** A bad habit formed in anticipation of these flashes.
-**Ryōshū:** I don't give a shit about what new little habits you've been picking up.
-**Ryōshū:** Why would you use a technique like that now...?
-**Gwiazda Mądrości Ziemi:** To teach you anew upon your return. It is us Nursefathers' duties to educate you in the way of the blade.
-**Gwiazda Mądrości Ziemi:** Because unlike you, I remember *everything*.
-**Ryōshū:** ... I've already made myself clear,
-**Ryōshū:** that I've neither let go nor forgotten it.
-**Ryōshū:** Give me my daughter back.
-**Ryōshū:** Araya, she...
-**Ryōshū:** ... she's good at hiding, but...
-**Ryōshū:** I know she doesn't like being in the dark...
-**Gwiazda Mądrości Ziemi:** ... Hah.
-The Pinky Nursefather hesitated, and a cry of pain escaped from her lips.
-**Gwiazda Mądrości Ziemi:** .......
-**Gwiazda Mądrości Ziemi:** It's happening again. I can't see a thing...
-**Gwiazda Mądrości Ziemi:** Nothing at all...
-She stumbles as though an invisible, intangible force has taken over her.
-**Ryōshū:** ...!
-**Gwiazda Mądrości Ziemi:** ...!
-**Gwiazda Mądrości Ziemi:** Gah...
-Her veil flutters to the ground with the gentle rustling of soft fabric.
-And I see a face that much resembles Ryōshū's, only wrinkled and older.
-**Ryōshū:** Hah... at last, I finally get to see it.
-**Ryōshū:** You've never once allowed me to see your face.
-**Ryōshū:** Because you wanted to hide that face from the world—the face that shriveled because of me.
-**Gwiazda Mądrości Ziemi:** No...
-**Gwiazda Mądrości Ziemi:** I wear this veil because...
-**Gwiazda Mądrości Ziemi:** ... I want to see the world through a haze.
+**Ryōshū:** …
+**Gwiazda Mądrości Ziemi:** Co się stało?
+**Ryōshū:** Chowasz miecz do pochwy… i czekasz na mój atak…
+**Ryōshū:** Co ty kombinujesz?
+**Ryōshū:** Nie lubiłaś cięcia z dobycia.
+**Ryōshū:** Uważałaś, że chowanie do pochwy miecza raz dobytego w walce nie ma sensu.
+**Ryōshū:** Że wystawiać się bez osłony to jak samobójstwo.
+Po chwili miecz Ojca Małego Palca znów wyskakuje z pochwy, kreśląc skrzyżowane łuki.
+**Ryōshū:** …!
+**Gwiazda Mądrości Ziemi:** Tak, ja…
+**Gwiazda Mądrości Ziemi:** nabrałam nawyku, że po każdym cięciu… znów chowam miecz do pochwy.
+**Gwiazda Mądrości Ziemi:** Bo czasem… przychodzą chwile, gdy nie wiem nawet, gdzie stoję.
+**Gwiazda Mądrości Ziemi:** Nadchodzą jak klęska, nad którą nie mam żadnej władzy.
+**Gwiazda Mądrości Ziemi:** Wtedy po prostu… długo czekam.
+**Gwiazda Mądrości Ziemi:** Czekam i nim się obejrzę, mija.
+**Gwiazda Mądrości Ziemi:** To zły nawyk, którego nabrałam na takie chwile.
+**Ryōshū:** Nie interesują mnie twoje drobne nawyczki.
+**Ryōshū:** Czemu teraz, po tylu latach, taki styl…
+**Gwiazda Mądrości Ziemi:** Chciałam cię go znów nauczyć, kiedy wrócisz. Nauka władania mieczem to jedno z zadań nas, Ojców.
+**Gwiazda Mądrości Ziemi:** Ty zapomniałaś, ale ja nie.
+**Ryōshū:** …Ile razy mam powtarzać.
+**Ryōshū:** Niczego nie puściłam i niczego nie zapomniałam.
+**Ryōshū:** Oddaj mi córkę.
+**Ryōshū:** Araya…
+**Ryōshū:** dobrze się chowa, ale…
+**Ryōshū:** nie lubi ciemności…
+**Gwiazda Mądrości Ziemi:** …Ha.
+Ojciec Małego Palca na moment znieruchomiała, wydając z siebie jakby pełen bólu jęk.
+**Gwiazda Mądrości Ziemi:** …
+**Gwiazda Mądrości Ziemi:** Znowu nic nie widzę…
+**Gwiazda Mądrości Ziemi:** Zupełnie nic…
+Ojciec Małego Palca zatacza się jak ktoś, kogo nagle pochłonęło coś niepojętego.
+**Ryōshū:** …!
+**Gwiazda Mądrości Ziemi:** …!
+**Gwiazda Mądrości Ziemi:** Khhh…
+Z cichym szelestem zsuwa się z niej welon.
+…Ujrzałem pomarszczoną twarz podobną do twarzy Ryōshū.
+**Ryōshū:** Ha… Wreszcie… ją widzę.
+**Ryōshū:** Nie pozwalałaś mi nawet… spojrzeć sobie w twarz.
+**Ryōshū:** Bo chciałaś ukryć gębę, która przeze mnie tak zbrzydła.
+**Gwiazda Mądrości Ziemi:** Nie…
+**Gwiazda Mądrości Ziemi:** Noszę welon…
+**Gwiazda Mądrości Ziemi:** bo chcę, żeby świat w moich oczach… był zamglony.
 
 ### Etap 9-42 · Los
 
@@ -3725,149 +3727,149 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 
 #### Korytarz Kciuka
 
-**Valencina:** ... Hey.
-**Valencina:** You guys are, uh... late.
-**Gregor:** Is she... is she drinking right now?
-**Vergilius:** Those who are falling apart tend to rely on the very thing that's breaking them.
-**Rodion:** .......
-**Valencina:** ... *scoff*
-**Valencina:** Wha—that you? Red Color? You're here, too?
-**Valencina:** What... the hell, man... I gave you back your bundle of liability unhurt, didn't I?
-**Valencina:** I didn't think you were the type to hold a grudge.
-**Vergilius:** I'm just here to make sure you get yours.
-**Valencina:** Alright. Stop rushing me and sit down over there for a second.
-**Valencina:** This bad boy's got a few more swigs left in it.
-**Valencina:** Junk like you probably don't have the eyes to recognize it, but this is quality liquor.
-**Vergilius:** Old Parr...
-**Vergilius:** I don't know about quality, but the name certainly suits you.
-**Valencina:** *sigh* Ha ha. You know what?
-**Valencina:** I was like you once. Bold... proud... feeling like I could take on the whole City all on my own.
-**Valencina:** Back in my day...
-**Valencina:** ... little shits like you wouldn't even have dared to talk to me.
-**Heathcliff:** ... Ain't ever seen a sod at the bottom of the barrel worth their boast.
-**Valencina:** This is why greenhorns who haven't had a taste of the War... don't understand...
-**Valencina:** A mere mention of my name, "Valencina of Famiglia Bognatelli," would summon all kinds of high-and-mighty Fixers and Syndicate officers outta their trenches just to grovel at my feet. You know that?
-**Valencina:** I lived up to my family name... I was in the front lines, cuttin' 'em all down with nothing but a rifle and a bayonet.
-**Valencina:** Whatever famous fuck the opposing Corporation sent out, I met 'em all in the field of battle, dueled them, bored a new hole through their heads, tore 'em apart...!
-**Gregor:** ... All that glory and honor... worth a whole lot of nothing now, aren't they?
-**Gregor:** Look at you. Going so low as to take a kid hostage to stop just one man.
-**Valencina:** Fuck you!
-**Valencina:** ... I wouldn't have had to pull that stunt with the kid if I didn't have to get so up-close to Ticket.
-**Valencina:** If I gave Red a fair fight with a fucked-up eye, he would've slaughtered the shit out of me...
-**Valencina:** *sigh* Textbook. Gimme another drink.
-**Lucio:** Yes, Master.
-**Valencina:** I just need to get through this... And they'll reinstate me.
-**Vergilius:** Valencina.
-**Valencina:** I've... hah. I've been waiting for decades at this point.
-**Valencina:** I used to order those low-ranking fodder to grovel at my feet like dogs with a wave of my hand...
-**Valencina:** And now that they outrank me, they think they're some hot shit...? Motherfuckers, looking at me like I'm beneath them... Impudent little shit...
-**Vergilius:** Have you really... never concerned yourself with this question?
-**Vergilius:** The question of what the House of Spiders is really trying to make?
-**Valencina:** ... I think it's obvious. A killer. The House is making the best assassin on the market... for all Fingers to use... a blade that can cut through anyone, anything... probably.
-**Vergilius:** Don't you find something amiss listening to yourself?
-**Vergilius:** You've dedicated decades of your life to it, but you don't even know what it was all for.
-**Valencina:** I don't know... Fucking hell, why... do I have to bother knowing shit like that...?
-**Valencina:** Ticket... Ticket's all I need to get it all back...
-**Valencina:** My rank, in the shitter...
-**Valencina:** All those decades wasted in this shithole...
-**Valencina:** It'll... It'll all be worth it in the end...
-**Vergilius:** ... Huh.
-**Vergilius:** Once you've spent too long hanging from the web...
-**Vergilius:** ... the sky will seem to grow closer and closer,
-**Vergilius:** deluding you into thinking that you can soar into the sky with your own wings.
-**Vergilius:** But you will realize...
-**Valencina:** You have any idea how I honed that Ticket of mine, day after day...?
-**Vergilius:** ... that you're not flying, but grasping at the empty air.
-**Valencina:** ... Bring me Ticket. Now.
-**Valencina:** Ungrateful little bitch. She doesn't even know what sort of shit her own Nursefather's going through...
-**Valencina:** After all that I've taught her...
-**Valencina:** Oh, dammit... my head. I shouldn't have taken that bomb shot...
+**Valencina:** …Jesteście?
+**Valencina:** Trochę… później, niż myślałam.
+**Gregor:** Ona… pije teraz?
+**Vergilius:** Im bardziej ktoś się rozpada, tym bardziej polega na tym, co go niszczy.
+**Rodion:** …
+**Valencina:** …Ha.
+**Valencina:** Co jest, Szkarłatny Barwny Fikserze? Ty też tu jesteś?
+**Valencina:** Przecież… specjalnie… oddałam ci ten twój tobołek grzecznie i w całości.
+**Valencina:** Że też taki z ciebie pamiętliwy typ?
+**Vergilius:** Przyszedłem tylko odebrać należną zapłatę.
+**Valencina:** Ej, nie poganiaj, posiedź tam chwilę.
+**Valencina:** Zostało tu jeszcze parę łyków.
+**Valencina:** Takie łachudry jak wy pewnie nie wiedzą, ale to cenny trunek.
+**Vergilius:** Old Parr…
+**Vergilius:** O cenności nic nie wiem, ale zgodzę się, że to trunek w sam raz dla ciebie.
+**Valencina:** Fuu… Ha, ha, wiesz co?
+**Valencina:** Takie zadzieranie nosa… Był czas, kiedy ja też byłam nie lepsza.
+**Valencina:** Ja też kiedyś…
+**Valencina:** byłam tak wysoko, że takie gnojki jak wy nie śmiałyby się do mnie odezwać.
+**Heathcliff:** …Jeszcze nie widziałem, żeby ktoś, kto tak gada nawalony, był coś wart.
+**Valencina:** Dlatego… z gówniarzami, którzy nie zaznali wojny, nie da się gadać…
+**Valencina:** W Wojnie Dymnej wystarczyło powiedzieć: Valencina z rodu Bognatellich… a wszyscy, nawet ważniaccy Fikserzy i ludzie z Syndykatów w okopach, przychodzili i kłaniali się w pas… Rozumiesz?
+**Valencina:** Jak przystało na chwałę rodu… na pierwszej linii poderżnęłam gardła wszystkim, jednemu po drugim, samym bagnetem.
+**Valencina:** Za każdym razem, jak wroga korporacja wystawiała jakiegoś asa, w pojedynku czy w walce jeden na jednego, na oczach wszystkich robiłam mu dziurę w łbie i cięłam na pół…!
+**Gregor:** …Czy teraz to nie jest bezużyteczna chwała?
+**Gregor:** Skoro, żeby powstrzymać jednego Vergiliusa, musiałaś brać na zakładnika nawet dziecko…
+**Valencina:** Szlag by to!
+**Valencina:** …Gdybym nie musiała podchodzić blisko do Losu, nie musiałabym się szarpać z tym bachorem.
+**Valencina:** Miałam stać przed tym czerwonym gnojem z rozwalonym okiem i zdechnąć jak pies…
+**Valencina:** Fuu… Podręczniku. Przynieś jeszcze jeden kieliszek.
+**Lucio:** Tak.
+**Valencina:** Jak tylko to dobrze się skończy… będę mogła wrócić.
+**Vergilius:** Valencino.
+**Valencina:** Ja tu… ha… czekam już od kilkudziesięciu lat.
+**Valencina:** Gnoje, które kiedyś na jeden mój gest padały na ziemię i skamlały jak psy…
+**Valencina:** teraz, kiedy mają wyższą rangę niż ja, to, psiakrew… wybałuszają na mnie gały jak psy… ten bezczelny gnój…
+**Vergilius:** Naprawdę… nigdy się nie zastanawiałaś,
+**Vergilius:** co tak naprawdę chciano stworzyć w tym Domu Pająków?
+**Valencina:** …No przecież zabójcę. Takiego, co na skinienie palca zabije wszystko… najlepszego zabójcę dla wszystkich Palców, ostrze, które po prostu tnie wszystko jak leci…
+**Vergilius:** Nawet kiedy to mówisz, nie wydaje ci się to dziwne?
+**Vergilius:** Poświęciłaś dziesiątki lat życia i nawet nie wiesz, po co.
+**Valencina:** Nie wiem… cholera… muszę… wiedzieć… nawet takie rzeczy…?
+**Valencina:** Wystarczy… wystarczy mi Los, żeby wszystko odzyskać…
+**Valencina:** I moją rangę, co wylądowała na dnie.
+**Valencina:** I dziesiątki lat zmarnowane w takiej dziurze.
+**Valencina:** Wszystko… wszystko mi się zwróci…
+**Vergilius:** …Ha.
+**Vergilius:** Kto długo wisi na pajęczej nici…
+**Vergilius:** temu niebo wydaje się tak bliskie…
+**Vergilius:** że zaczyna sobie wmawiać, że wzleci tam o własnych siłach.
+**Vergilius:** Ale…
+**Valencina:** Wiesz, jak ja dzień w dzień szlifowałam ten Los?
+**Vergilius:** Trzyma się tylko pustki.
+**Valencina:** …Przyprowadź mi Los przed oczy, natychmiast.
+**Valencina:** Niewdzięczna gówniara, nawet nie wie, jak cierpi jej własny Ojciec…
+**Valencina:** Ile ja ją osobiście nauczyłam…
+**Valencina:** Cholera… przez to mieszanie chyba, łeb mi pęka…
 
 #### Korytarz Kciuka: przeszłość
 
-**Valencina:** The hell are you doing there in the corner?
-**Yoshihide:** Mom...
-**Yoshihide:** I'll... I'll do better next time...
-**Yoshihide:** I'm sorry...
-**Valencina:** ... Dammit, I really messed her up, didn't I...?
-**Valencina:** Hey, Ticket. Clean yourself up with this. You're not looking pretty.
-**Yoshihide:** .......
-**Valencina:** ... I mean your face. You're bleeding from the nose.
-**Yoshihide:** Hehe.
-**Valencina:** What are you smiling about? You're all bloodied up...
-**Yoshihide:** Mommy, I...
-**Yoshihide:** I'll be your Golden Ticket.
-**Yoshihide:** Not some s-sh-shitty scrap paper.
-**Valencina:** .......
-**Valencina:** Can you really do that for me, Ticket?
-**Yoshihide:** Yes!
+**Valencina:** Co tam robisz w kącie?
+**Yoshihide:** Mamo…
+**Yoshihide:** Następnym razem się bardziej postaram…
+**Yoshihide:** Przepraszam…
+**Valencina:** …Nieźle cię urządziłam, nie ma co…
+**Valencina:** Losie, wytrzyj się tym, bo paskudnie wyglądasz.
+**Yoshihide:** …
+**Valencina:** …Nie tam, twarz, krew ci leci z nosa.
+**Yoshihide:** He, he.
+**Valencina:** Czego się cieszysz? Cała jesteś upaćkana krwią…
+**Yoshihide:** Mamo, ja…
+**Yoshihide:** Na pewno będę dla mamy wygranym losem.
+**Yoshihide:** A nie jakimś ma… ma… marnym, pustym świstkiem.
+**Valencina:** …
+**Valencina:** Losie, naprawdę dasz radę?
+**Yoshihide:** Tak!
 
 #### Korytarz Kciuka
 
-**Vergilius:** Don't overestimate the significance of your conditional affection.
-**Vergilius:** Time to get up. Haven't you emptied more than enough bottles for a day?
-**Valencina:** ... So impatient.
-**Lucio:** .......
-**Valencina:** The thing is, with my Ticket...
-**Valencina:** I had to beat that girl head to toe more than a few times before any fire sparked in her eyes.
-**Valencina:** In that regard, I suppose my Textbook here has something to be proud of.
-**Valencina:** You see, this one doesn't cry.
-**Valencina:** Lucio, stop limping around. That wound's nothing serious.
-**Lucio:** Yes, Master.
-**Heathcliff:** ... I don't bloody get it.
-**Heathcliff:** Oi... Why do you even listen to someone who thinks you ain't worth shite?
-**Heathcliff:** She beats you all the time, talkin' down to you like that... I doubt she even sees you as a person.
-**Lucio:** ... Watch your words.
-**Lucio:** My master was generous enough to take me, a vagrant with nothing to my name, under her wing. She fed me warm food and put a roof over my head. I would've ended up in a corpse pile somewhere in the Backstreets without her help.
-**Lucio:** Which is why... it is only right that I obey her with all my heart.
-**Heathcliff:** Huh...
-**Valencina:** That's right. It's pointless to question and think. Just do exactly as you're told—*exactly* as I taught you.
-**Valencina:** It's the one thing you're good at, isn't it?
+**Vergilius:** Za dużo oczekujesz w zamian za czułość, którą dawałaś tylko wtedy, kiedy miałaś ochotę.
+**Vergilius:** Pora wstać. Dość już chyba opróżniłaś kieliszków?
+**Valencina:** …Ale ci się spieszy.
+**Lucio:** …
+**Valencina:** Nasz Los…
+**Valencina:** dopiero jak dostał lanie, odzyskiwał trochę blasku w oczach.
+**Valencina:** Pod tym względem mój Podręcznik tutaj był godny pochwały.
+**Valencina:** Bo ten nie płacze.
+**Valencina:** Lucio, nie kuśtykaj tylko dlatego, że masz trochę rozdarte ciało.
+**Lucio:** Tak, mistrzyni.
+**Heathcliff:** …Za cholerę tego nie rozumiem.
+**Heathcliff:** Ej… czemu słuchasz tej suki, skoro tak cię traktuje?
+**Heathcliff:** Ciągle cię tłucze i chyba nawet nie ma cię za człowieka.
+**Lucio:** Proszę… uważać na słowa.
+**Lucio:** Mistrzyni przygarnęła mnie, kiedy nie miałem nic. Mnie, który zdechłby w Zaułkach tak, że nikt by się nie dowiedział, dała ciepłe jedzenie i pokój.
+**Lucio:** Dlatego… po prostu z całego serca wykonuję jej rozkazy.
+**Heathcliff:** Ha…
+**Valencina:** No właśnie. Nie myśl o bzdurach, rób tylko tak, jak cię nauczyłam. Tylko tak, jak cię nauczyłam.
+**Valencina:** Przynajmniej to jedno dobrze ci wychodzi.
 
 *— Po walce —*
 
-**Lucio:** .......
-**Gregor:** Why don't you... yield? You're too injured to fight.
-**Lucio:** Please... tell me what you think.
-**Lucio:** Would Yoshihide have forfeited the battle by this point? Or do you think...
-**Lucio:** ... she wouldn't have put herself in this situation to begin with...?
-**Valencina:** How many times do I have to remind you? Forget all the useless flourishing and just go for the heart! The heart!
-**Valencina:** I've given you plenty of demonstrations, haven't I?!
-**Valencina:** Are you really gonna make me watch those clowns mop the floor with you?!
-**Heathcliff:** Bloody hell, she sure is a gasbag. Tell 'er to shut up, won't you?
-**Lucio:** ... I've always known that this day would come.
-**Lucio:** But I was hoping... to meet my end while dueling Yoshihide herself... someone who was supposed to study... me...
-**Lucio:** So that the next Textbook can...
-**Lucio:** ... learn from my mistakes... and make appropriate corrections to its content...
-**Gregor:** Hey, wait—
-**Valencina:** Stab the heart in front of you! Stab that bastard's heart! Now!
-**Gregor:** I cut apples in half
-**Gregor:** Hngh... Stop...
-**Valencina:** This right here is why you still haven't graduated from being a Textbook, do you hear me?!
-**Gregor:** Some were hard some crumbly some were soft some sappy
-**Lucio:** Your breathing is growing irregular... I understand.
-**Lucio:** This place has a way of... driving people completely mad.
-**Gregor:** The sugary smell...
-**Gregor:** ... makes me...
-**Vergilius:** …….
-**Vergilius:** Looks like...
-**Vergilius:** ... you've finally been freed from your bundle of liability.
-**Vergilius:** Well? Do you feel liberated now, as you've always wanted?
-**Valencina:** ... What, are you saying Lucio died or something?
-**Vergilius:** Had his heart stabbed right out of him.
-**Vergilius:** Isn't this what you wanted? You got your heart.
-**Valencina:** ... Fuck off... with your bullshit.
-**Valencina:** Hey, Lucio!
-**Valencina:** Don't you dare ignore me. Say something.
-**Valencina:** Lazy little shit! You haven't even done a quarter of what you're meant to do. Who said you could lie down there like you're done?!
-**Gregor:** …….
-**Heathcliff:** ... Mate, you... you alright?
-**Valencina:** ... Ah...
-**Valencina:** Wha... what...
-**Valencina:** What the fuck have you done, vermin?!
-**Gregor:** Nngh...
-**Valencina:** You... disgusting little shit...!
-**Rodion:** Greg—!
+**Lucio:** …
+**Gregor:** Może… już przestań? Jesteś ranny gorzej niż ciężko.
+**Lucio:** A jak pan… sądzi?
+**Lucio:** Myśli pan, że pani Yoshihide w tej chwili poddałaby walkę? A może…
+**Lucio:** że w ogóle… nie znalazłaby się w takiej sytuacji…
+**Valencina:** Ile razy mówiłam, nie w takie głupie miejsca, tylko w serce! Celuj w serce!
+**Valencina:** Ile razy ci pokazywałam, co?
+**Valencina:** Naprawdę każesz mi patrzeć, jak dajesz się spychać takim lamusom?
+**Heathcliff:** Ale się drze, szlag mnie trafi. Nie możesz powiedzieć swojemu Ojcu, żeby się zamknęła?
+**Lucio:** …Spodziewałem się, że kiedyś nadejdzie taki dzień.
+**Lucio:** Ale chciałem chociaż… skończyć w walce z samą panią Yoshihide, która miała się ze mnie uczyć…
+**Lucio:** Wtedy następnemu, który będzie Podręcznikiem…
+**Lucio:** można by przekazać, co było we mnie źle… od którego miejsca trzeba mnie napisać od nowa…
+**Gregor:** Ej, zaczekaj…
+**Valencina:** Przebij serce! Przebij to cholerne serce, mówię!
+**Gregor:** Kroję jabłka.
+**Gregor:** Przestań…
+**Valencina:** Właśnie dlatego dalej jesteś tylko Podręcznikiem,
+**Gregor:** Jedne były twarde inne mączyste miękkie soczyste
+**Lucio:** Pański oddech też… się rwie. Rozumiem.
+**Lucio:** To miejsce czasem… doprowadza ludzi do zupełnego obłędu.
+**Gregor:** Kiedy rozchodziła się… słodka woń…
+**Gregor:** czasem…
+**Vergilius:** …
+**Vergilius:** Wygląda na to…
+**Vergilius:** że wreszcie uwolniłaś się od swojego tobołka.
+**Vergilius:** I jak, ulżyło ci, tak jak chciałaś?
+**Valencina:** …Chcesz powiedzieć, że Lucio umarł czy co?
+**Vergilius:** Wyrwano mu serce.
+**Vergilius:** Mówiąc twoimi słowami, po prostu przyszedł czas.
+**Valencina:** …Bzdury… pieprzysz.
+**Valencina:** Ej, Lucio!
+**Valencina:** Nie trzymaj gęby na kłódkę, tylko odpowiadaj.
+**Valencina:** Nie zrobiłeś jeszcze nawet ćwierci tego, do czego się nadajesz, jakim prawem bezczelnie leżysz pierwszy?
+**Gregor:** …
+**Heathcliff:** …Ej, ty… wszystko w porządku?
+**Valencina:** Ach…
+**Valencina:** Ty… ty…
+**Valencina:** Ty… nędzny robaczy pomiocie, co ty tam trzymasz?
+**Gregor:** Khh…
+**Valencina:** Ty… ty obrzydliwy gnoju…!
+**Rodion:** Greg…!
 
 ### Etap 9-43 · Wyklucie
 
@@ -3875,263 +3877,263 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 
 #### Korytarz Serdecznego Palca: przeszłość
 
-**Callisto:** So, what do you think, Yoshihide? This concept is called "Minimalism."
-**Callisto:** A bold removal of the unnecessary for the preservation of the essence.
-**Callisto:** As you must be aware, the human corpus has far too many non-essential parts which harm the purity of it.
-**Przerażona ofiara** (*Tworzywo Serdecznego Palca*): I'm scared...
-**Przerażona ofiara:** Father... Where... are you...
-**Yoshihide:** Dad...
-**Yoshihide:** This is just too cruel... I don't wanna see it...!
-**Yoshihide:** .......
-**Callisto:** Yoshihide, that is because you are focusing only on the present. Allow yourself to look beyond the subject's momentary suffering—and there you will discover the perpetuity of the structure we will shape from it.
-**Callisto:** Let us review. The simplicity with which a straight line sunders is a primordial form of structuralism.
-**Callisto:** I will raise you as a precious pupil of mine, a companion to all of my future artwork. So please, Yoshihide—follow along with my classes.
-**Callisto:** To reveal the beautiful, original form of the human corpus to the world, the skin must be removed, and the spine severed. That approach, however, runs the risk of being far too safe with the composition.
-**Callisto:** After all, art is a culmination of moments and choices, and the suffering therein... Yoshihide, will you impart your impression of this piece, how it appears in your eyes...?
-**Yoshihide:** I'd say my tastes lean closer to...
-**Yoshihide:** ... the appreciation of the negative space. Not this kind of butchershop job.
-**Callisto:** Butchershop, Yoshihide? I was simply hoping to replicate the striking visual imagery of Fauvism.
-**Umierająca ofiara** (*Tworzywo Serdecznego Palca*): Nngh... Do you have any idea who I am?! I'm—I'm—!
-**Yoshihide:** Her squealing's getting... real grating.
-**Yoshihide:** I prefer my canvases quiet.
-**Callisto:** Ah, you are finally enlightened enough to engage with me in a discourse of tastes.
-**Callisto:** I'm so happy, Yoshihide...
-**Callisto:** Perhaps you will evolve beyond simply learning the art movements created by the other Maestros of the Ring, and...
-**Callisto:** ... found an art movement of your own someday.
+**Callisto:** I cóż, Yoshihide? Oto, czym jest minimalizm.
+**Callisto:** Śmiałe usunięcie wszystkiego, co zbędne, w imię istoty rzeczy.
+**Callisto:** Sama wiesz, że ludzkie ciało obwiesza się zbyt wieloma ozdobami. One kalają jego czystość.
+**Przerażona ofiara** (*Tworzywo Serdecznego Palca*): Boję się…
+**Przerażona ofiara:** Tato… gdzie jesteś…
+**Yoshihide:** Tato…
+**Yoshihide:** To okropne… Nie chcę na to patrzeć…!
+**Yoshihide:** …
+**Callisto:** Yoshihide, to dlatego, że skupiasz się wyłącznie na zjawisku. Ból tego materiału potrwa chwilę, a forma, którą po sobie zostawimy, będzie wieczna.
+**Callisto:** Zróbmy powtórkę. To oszczędne rozwarstwienie wzdłuż linii prostej to strukturalizm w stanie pierwotnym.
+**Callisto:** Zamierzam wychować cię na drogocenną uczennicę, towarzyszkę całej mojej przyszłej sztuki, więc i ty, Yoshihide, zechciej pilnie uczestniczyć we wszystkich moich lekcjach.
+**Callisto:** Aby ukazać światu piękny pierwowzór ciała… trzeba zedrzeć skórę i przeciąć kręgosłup… ale wtedy, jak się okazuje, kompozycja nabiera nadmiernej stabilności.
+**Callisto:** Koniec końców sztuka to nieustanne powtarzanie wyborów i cierpienia, chwila po chwili… Yoshihide, jak to dzieło… wygląda w twoich oczach?
+**Yoshihide:** Mój gust…
+**Yoshihide:** …skłania się ku pięknu pustej przestrzeni. A nie ku takiej rzeźni.
+**Callisto:** Rzeźni, Yoshihide? A to miała być intensywność fowizmu.
+**Umierająca ofiara** (*Tworzywo Serdecznego Palca*): Khh… Myślicie, że ujdzie wam to na sucho? Ja… ja jestem…!
+**Yoshihide:** Kwik, kwik… Irytujące.
+**Yoshihide:** Nie znoszę zbyt krzykliwych płócien.
+**Callisto:** Ach, wreszcie możemy rozprawiać ze sobą o gustach jak równy z równym.
+**Callisto:** To mnie cieszy, Yoshihide…
+**Callisto:** Może kiedyś nie tylko opanujesz wszystkie nurty stworzone przez innych Maestrów Serdecznego Palca…
+**Callisto:** …ale i stworzysz własny.
 
 #### Korytarz Serdecznego Palca
 
-**Callisto:** How I miss those days.
-**Alyssa:** Nngh...
-**Callisto:** While we certainly had conflicting subjectivities when it came to our tastes... I helped to form the structure and the intellectual framework through which Yoshihide's unique aesthetic sense and her exceptional eye for artistic beauty could thrive.
-**Ishmael:** Alyssa...!
-**Hohenheim:** .......
-**Alyssa:** Agh... nngh... It... hurts... so much...
-**Callisto:** I am not fond of people like her who let their emotions get the better of them.
-**Callisto:** Most of them have... fragile, thin bones that break far too easily.
-**Callisto:** True strength comes in the form of agility and the patience to find an opening.
-**Callisto:** The body does not lie, after all.
-**Callisto:** Refer to my manikins for more elaboration on that subject. But I've already expounded enough upon the core of the matter.
-**Sinclair:** ... It's about whether... all of their senses are alive...
-**Callisto:** Precisely.
-**Callisto:** I suppose you have had the opportunity to enjoy a similar piece of artwork elsewhere? I'll admit, this approach is rather archetypal.
-**Krótkofalówka:** Ah...
-**Krótkofalówka:** Apologies, everyone. Let me continue.
-**Krótkofalówka:** ... More manikins incoming. Prepare for battle.
-**Ishmael:** Dammit...
-**Krótkofalówka:** Sinclair, listen. Let's just... focus on the mission, okay?
-**Krótkofalówka:** Don't look down, don't look away—look ahead.
-**Sinclair:** B-but...
-**Krótkofalówka:** I know exactly what you're reliving. I was right there with you, in that village where that horrible carol was playing, where Effie was...
-**Krótkofalówka:** But... that's behind us now. It's over—what's done is done. There's no undoing it like the way Dante rewinds the clock.
-**Albina:** Maestro, may I share some of the remaining ingredient with Fascia? She'll be happy.
-**Callisto:** You may, Albina.
-**Alyssa:** Hnngh...
-**Krótkofalówka:** It's time... to leave that burning village, Sinclair.
-**Krótkofalówka:** Let's leave that painful memory in the past.
-**Sinclair:** The past...
-**Callisto:** What sparked your wrath?
-**Callisto:** Please, do tell. What caused you to run headlong into this premature death?
-**Alyssa:** Why...
-**Alyssa:** If you were just after the Golden Bough, why...
-**Alyssa:** ... did you have to kill them?
-**Callisto:** Ah, camaraderie. Even your motivation is ugly.
-**Callisto:** To ask "why" the House of Spiders hunts is akin to asking someone why they exist.
-**Callisto:** I do not get angry. Anger makes things drab and monotonous. So, I will now proceed to elevate you into artistic completion.
-**Hohenheim:** ... What a meaningful piece of art. Truly.
-**Callisto:** Pardon?
-**Hohenheim:** But if I were to add a few words of advice...
-**Hohenheim:** I think your work is rather uninspired.
-**Callisto:** .......
-**Ishmael:** Hohenheim, what are you—
-**Ishmael:** .......
-**Ishmael:** Right. I'll use the Ampule on Faust and get her back on her feet if I can find an opening. The manager has to be... occupied with something else.
-**Hohenheim:** Though I may not look the part, I like to think I have seen far beyond my share of corpses.
-**Hohenheim:** It's nothing to be proud of, but I've spent years at a company full of these... "Abnormalities."
-**Hohenheim:** Many of which employed methods of killing my fellow staff that showed far greater artistic merit and depth than anything you have prepared here.
-**Hohenheim:** Let me think... ah, of course.
-**Hohenheim:** There was this employee who took on the role of the protagonist, staging quite a poignant play.
-**Hohenheim:** Their role was to slit the throat of the Captain they respected most, parade their lifeless torso around for 2 hours, and confess their sins to whomever they came across.
-**Hohenheim:** I watched the play from beginning to end, comforted only by the fact that I was never really that close with that individual. Because once a play had begun, the audience had to watch it to its curtain call.
-**Callisto:** You... have my attention.
-**Callisto:** Is there something you would like to impart about this... artwork I am working on?
-**Hohenheim:** A few things.
-**Hohenheim:** One, you're not making full use of your medium.
-**Hohenheim:** What you show me now is no different from one of those cursory autopsy reports I can find lying around in my office.
-**Hohenheim:** Your work can be boiled down to simply cutting open a corpus and rearranging its organs in neat order. I do recall, quite vaguely, some Abnormalities with neither originality nor creativity—much like this piece you're working on.
-**Callisto:** .......
-**Hohenheim:** And you've drained too much blood, far more than what is necessary. That limits the spectrum of color in your piece.
-**Hohenheim:** On a more positive note, the element I found most compelling upon closer inspection was the contrasting duet of veins and arteries. It is the kind of expression achievable only through a refined understanding of the human anatomy and its workings.
-**Callisto:** Ah...!
-**Callisto:** So you noticed it after all! That detail alone demanded more than 3 days of devoted labor, yet it failed to resonate with any audience—even with Albina!
-**Hohenheim:** Every artist craves the understanding of others. Art for art's sake is without meaning.
-**Callisto:** Yes, yes. That is what I was here for. To create a revolutionary artwork, something to move people... and to observe them.
-**Callisto:** But the others were still so attached to their hollow ambitions and ties to the secular world that they did not even pretend to understand my creations...
-**Callisto:** I have harsh words especially for Valencina, for always pickling her body in alcohol, stumbling into my space and almost destroying my work.
-**Callisto:** As for Rien... he is merely a self-inflicted imitation—no more than a simulacrum that mimics, at the behest of the Prescript, the fate of a certain Fixer in the Library...
-**Callisto:** Fuhu... I suppose I've gotten ahead of myself in all this excitement. Please do excuse my faux pas.
-**Callisto:** Returning to the subject at hand... If you were to work on this piece, how would you add the missing artistic element?
-**Hohenheim:** ... The fasciculus of humans, when desiccated in an oxygen-deprived environment for days, begins to emanate a faint glow.
-**Hohenheim:** Perhaps you could use that as half-decent decoration.
-**Hohenheim:** Another thing—don't trap yourself in a box thinking that macabre violence and the exhibition thereof is all there is to art. Make your art tell a story that is unique to you.
-**Hohenheim:** An example:
-**Hohenheim:** While the rest of my body is unremarkable, I am the individual with the most remarkably genius brain in this company.
-**Hohenheim:** How about this? Split open my skull to reveal the brain underneath, and let that be your finishing touch. I hear that knowledge and the number of folds in one's brain have a direct correlation. This would be a good opportunity for me to observe that.
-**Hohenheim:** As you must be aware, compared to other organs, the brain is highly complex and fickle to work with. I assure you, it will be a good challenge.
-**Callisto:** Yes, I agree... the harder the material is to work with, the more exciting it becomes when I've finally tamed it as my own...
-**Callisto:** Now... Come closer, and speak your name to me.
-**Hohenheim:** ... Hohenheim.
-**Hohenheim:** I have never been so ashamed of my own name.
-**Sinclair:** S-stop, Mister Hohenheim...
-**Sinclair:** W-what are you even trying to do?
-**Sinclair:** We're all too hurt to do anything. Faust, Ishmael, and me...
-**Hohenheim:** Well... my best, I suppose.
-**Sinclair:** But—
-**Hohenheim:** I am well aware. My gear and weapon are... utterly inadequate to defeat a man of such strength.
-**Hohenheim:** But what matters is that I am determined to never regret anything, ever again.
-**Hohenheim:** Besides, there are moments when gambling may yield a rather fascinating outcome.
-**Sinclair:** Remember... at the check-up? My placement in your scale of power was...
-**Sinclair:** I... I'm just not strong enough... I can't turn this situation around...
-**Hohenheim:** Stop thinking in numbers. Forget those rankings.
-**Hohenheim:** One may come to mistake numbers as the ultimate truth of the world, as something that interweaves both rationality and analysis; however, the numbers themselves are but conduits by which we may physically realize and translate the abstract into the present reality.
-**Sinclair:** The present...
-**Callisto:** It is time, dear Hohenheim.
-**Callisto:** Thank you. Thank you for understanding me.
-**Callisto:** I will preserve and cherish you until the day I am gone.
-**Hohenheim:** Yes, and... while this may be an unnecessary concern, I would prefer it if you could avoid wearing something like that... wide-brimmed hat of yours.
-**Callisto:** Ah, this hat?
-**Callisto:** A long, long time ago, I wished to delve into the depths of the physical manifestation of my mind. Then, I realized that my skills were yet too immature to attempt such a thing... and bound it together once again.
-**Hohenheim:** Aha, so the hat is a kind of helmet or a brace, as the wound never fully closed...
-**Hohenheim:** And here I thought it was some horribly ill-conceived fashion choice.
-**Callisto:** And what significance does it bear in your present circumstance?
-**Hohenheim:** Well, I was hoping that...
-**Hohenheim:** ... I should be able to inflict some degree of damage with my surprise attack.
-**Hohenheim:** How is it? I don't suppose you saw that coming.
-**Hohenheim:** It is an E.G.O called "Diffraction"—extracted from a particularly tricky Abnormality.
-**Hohenheim:** I'm curious if you ever learned the lesson that there's always more to reality than what meets the eye... or that the really important things are invisible to the eye.
-**Callisto:** ........
+**Callisto:** Tęskni się za tamtymi dniami.
+**Alyssa:** Ugh…
+**Callisto:** Choć w kwestii gustu, rzeczy subiektywnej, zdania bywały podzielone… to właśnie wiedza ugruntowała estetyczne wyczucie Yoshihide, tak że nauczyła się patrzeć na piękno strukturalnie.
+**Ishmael:** Pani Alysso…!
+**Hohenheim:** …
+**Alyssa:** Khh… khh… Tak… boli…
+**Callisto:** Nie przepadam za ludźmi, którzy… tak jak ona… dają się ponieść emocjom.
+**Callisto:** Tacy ludzie… mają zwykle miękkie kości i niezbyt imponującą budowę.
+**Callisto:** Ci naprawdę silni wypatrują luki, są zwinni i ćwiczą cierpliwość.
+**Callisto:** Ciało przecież nie kłamie.
+**Callisto:** To trochę jak z moimi lalkami, a zarazem zupełnie inaczej. Kluczowe jest jednak jedno.
+**Sinclair:** Czy… czują wszystko… każdym zmysłem…
+**Callisto:** Dokładnie.
+**Callisto:** Widać miał pan już gdzieś okazję podziwiać podobne dzieło. Przyznaję, to ujęcie dość klasyczne.
+**Krótkofalówka:** Ach…
+**Krótkofalówka:** Przepraszam. Już mówię dalej.
+**Krótkofalówka:** …Proszę państwa, trupie lalki znów zaatakują.
+**Ishmael:** Khh…
+**Krótkofalówka:** Panie Sinclairze, myślmy… tylko o operacji.
+**Krótkofalówka:** Nie spuszczać wzroku, nie odwracać go, patrzeć tylko przed siebie.
+**Sinclair:** A… ale…
+**Krótkofalówka:** Wiem, co pan teraz widzi. W tej wiosce, gdzie rozbrzmiewała ta okropna kolęda… tam, gdzie był Effie… ja też tam byłam.
+**Krótkofalówka:** Ale… to już minęło. Koniec… tak. Skończyło się i nie da się tego cofnąć tak, jak cofa pan Dante.
+**Albina:** Maestro, czy mogę dać trochę pozostałego materiału Fascii? Ucieszy się.
+**Callisto:** Dobrze, Albino.
+**Alyssa:** Hyy…
+**Krótkofalówka:** Dość już… Niech pan wyjdzie z tej płonącej wioski, panie Sinclairze.
+**Krótkofalówka:** Niech to zostanie bolesną przeszłością.
+**Sinclair:** Przeszłość…
+**Callisto:** Co takiego wzbudziło w pani gniew?
+**Callisto:** Co sprawiło, że tak pani pospiesza własną śmierć?
+**Alyssa:** Dlaczego…
+**Alyssa:** Jeśli chodziło wam o Złotą Gałąź… to dlaczego…
+**Alyssa:** Dlaczego wszystkich pozabijaliście?
+**Callisto:** Ach, koleżeństwo. Nawet powody ma pani szpetne.
+**Callisto:** Pytać, dlaczego Dom Pająków poluje, to tyle, co pytać o sens istnienia.
+**Callisto:** Ja się nie gniewam. Gniew nuży. Dlatego w tym miejscu nadam pani ostateczną formę.
+**Hohenheim:** …Znaczące dzieło. Mówię to szczerze.
+**Callisto:** Słucham?
+**Hohenheim:** Ale gdybym miał ci coś doradzić…
+**Hohenheim:** Rzekłbym, że to odrobinę nudne.
+**Callisto:** …
+**Ishmael:** Panie Hohenheim, co pan… wygaduje…
+**Ishmael:** …
+**Ishmael:** Gdy tylko nadarzy się okazja, postawię ampułką na nogi nieprzytomną Faust. Kierownik chyba… skupia się teraz na czymś innym.
+**Hohenheim:** Choć może na to nie wyglądam… trupów napatrzyłem się do znudzenia.
+**Hohenheim:** Nie ma się czym chwalić, ale przez parę lat siedziałem zamknięty w firmie pełnej tak zwanych Anomalii.
+**Hohenheim:** Wiele z nich zabijało pracowników o wiele artystyczniej i z większym kunsztem niż ty.
+**Hohenheim:** Na przykład… ach, tak.
+**Hohenheim:** Był ktoś, kto sam został bohaterem przedstawienia i stworzył spektakl, który mocno chwytał za serce.
+**Hohenheim:** Rola polegała na tym, by poderżnąć gardło najbardziej poważanemu szefowi zespołu, a potem przez dwie godziny włóczyć ze sobą jego tułów i spowiadać się z grzechów każdemu napotkanemu.
+**Hohenheim:** Oglądałem aż do opadnięcia kurtyny, pocieszając się, że nie łączyła mnie z nim bliższa przyjaźń. Bo kiedy przedstawienie już się zaczęło, nie pozostawało nic innego, jak oglądać je do końca.
+**Callisto:** Panu… udało się przykuć moją uwagę.
+**Callisto:** Zatem… czy chciałby pan coś powiedzieć o dziele, które właśnie kończę?
+**Hohenheim:** Owszem.
+**Hohenheim:** Nie wykorzystujesz w pełni materiału, czyż nie?
+**Hohenheim:** To niczym się nie różni od niedbałych raportów z sekcji, jakie walają się u mnie w gabinecie.
+**Hohenheim:** Rozłożyć ciało i ułożyć narządy w rządku, ot i wszystko. Było kilka Anomalii równie pozbawionych inwencji.
+**Callisto:** …
+**Hohenheim:** Poza tym niepotrzebnie spuściłeś za dużo krwi. Przez to kolorystyka robi się monotonna.
+**Hohenheim:** Kiedy uważnie przyjrzałem się twoim dziełom, najbardziej spodobał mi się kontrastowy duet żył i tętnic. Uznałem, że taką techniką może się posłużyć tylko ktoś, kto dokładnie rozumie mechanikę ciała.
+**Callisto:** Ach…!
+**Callisto:** Dostrzegł pan to! Ten efekt kosztował mnie ponad trzy dni pracy. A nikt go nie zauważył. Nawet Albina!
+**Hohenheim:** Artysta pragnie zrozumienia. Dzieło tworzone w samotności nic nie znaczy.
+**Callisto:** Właśnie. I mnie przywiodła tutaj nadzieja, że będzie można tworzyć i oglądać dzieła jeszcze bardziej nowatorskie i poruszające.
+**Callisto:** Ale pozostali, zapatrzeni we własne mrzonki i w doczesność, nawet nie udawali, że próbują zrozumieć moje kreacje…
+**Callisto:** Zwłaszcza Valencina, ta żałosna istota, dzień w dzień marynuje się w alkoholu i nieraz omal nie zniszczyła mi dzieła.
+**Callisto:** A Rien… to też podróbka, którą sam z siebie uczynił. A przecież Nakaz ulepił go ledwie na wzór losu jakiegoś Fiksera z Biblioteki…
+**Callisto:** Hu, hu, ekscytacja rozwiązała mi język. Proszę wybaczyć.
+**Callisto:** Wobec tego, gdyby to było pana dzieło… jak dodałby mu pan artyzmu?
+**Hohenheim:** …Ludzkie wiązki nerwowe suszone przez kilka dni bez dostępu tlenu zaczynają słabo świecić.
+**Hohenheim:** Zapewne nadałyby się na całkiem niezłą ozdobę.
+**Hohenheim:** A zamiast płytkiego popisywania się okrucieństwem może wpleć w to własną opowieść?
+**Hohenheim:** Na przykład…
+**Hohenheim:** Fizycznie niczym się nie wyróżniam, ale mam najgenialniejszy umysł w tej firmie.
+**Hohenheim:** Może otworzysz mi czaszkę i na koniec zostawisz mózg na widoku? Słyszałem, że zdobyta wiedza jest proporcjonalna do liczby zwojów mózgu. Zawsze byłem ciekaw, czy to prawda.
+**Hohenheim:** A jak wiadomo, mózg jest znacznie bardziej złożony i trudniejszy w obróbce niż inne narządy. Byłoby to dla ciebie dobre wyzwanie.
+**Callisto:** W istocie, im trudniejszy materiał… tym większa rozkosz, gdy się go własnoręcznie okiełzna…
+**Callisto:** A teraz… proszę podejść bliżej. I powiedzieć mi, jak pan się nazywa.
+**Hohenheim:** …Hohenheim.
+**Hohenheim:** Jeszcze nigdy tak się nie wstydziłem własnego nazwiska.
+**Sinclair:** Niech pan… niech pan przestanie, panie Hohenheim…
+**Sinclair:** C-co pan zamierza?
+**Sinclair:** Faust, Ishmael… ja też… wszyscy jesteśmy ciężko ranni.
+**Hohenheim:** Po prostu… zrobię, co w mojej mocy.
+**Sinclair:** Ale…
+**Hohenheim:** Wiem, wobec siły tamtego mój sprzęt i broń… to żałośnie mało.
+**Hohenheim:** Ważne jest jednak to, że postanowiłem odtąd niczego nie żałować.
+**Hohenheim:** A hazard czasem przynosi zaskakujące wyniki.
+**Sinclair:** Miejsce, które dał mi pan w rankingu na badaniach… przecież pan pamięta…
+**Sinclair:** Ja… nie jestem w stanie odmienić tej sytuacji…
+**Hohenheim:** Zapomnij o liczbach.
+**Hohenheim:** Liczby… z pozoru wydają się prawdą, która obejmuje rozum i analizę, ale w gruncie rzeczy to tylko symbole, za pomocą których ściąga się pojęcia abstrakcyjne fizycznie tu i teraz.
+**Sinclair:** Tu i teraz…
+**Callisto:** A zatem, drogi Hohenheimie.
+**Callisto:** Dziękuję, że zrozumiał mnie pan jak nikt inny.
+**Callisto:** Będę pana przechowywać i strzec przez całe życie.
+**Hohenheim:** Tak, i jeszcze… mówię to tylko na wszelki wypadek… lepiej byłoby, żebyś odłożył ten swój wielki kapelusz z szerokim rondem.
+**Callisto:** Ach, chodzi panu o ten kapelusz.
+**Callisto:** Bardzo dawno temu naszła mnie ochota, by rozkopać wnętrze własnej głowy… lecz wkrótce stało się jasne, że ówczesne umiejętności na to nie pozwalają… więc wszystko wróciło na swoje miejsce.
+**Hohenheim:** Aha, nie dało się tego do końca zaszyć… więc służy ci za coś w rodzaju osłony.
+**Hohenheim:** A ja myślałem… że to jakaś okropna moda.
+**Callisto:** A jeśli nawet… co to zmienia?
+**Hohenheim:** Choćby to, że mój starannie przygotowany cios…
+**Hohenheim:** …powinien ci zaszkodzić choć troszeczkę, nieprawdaż?
+**Hohenheim:** I jak? Zapewne niczego nie zauważyłeś.
+**Hohenheim:** To E.G.O zwie się Dyfrakcja. Pochodzi od dość kłopotliwej Anomalii.
+**Hohenheim:** Ciekawe, czy i ty dostałeś kiedyś lekcję, że nie wszystko widać gołym okiem… albo że najważniejsze jest niewidoczne dla oczu.
+**Callisto:** …
 **Albina:** Maestro!
-**Callisto:** ... My amygdala is shaking. The corpus amygdaloideum is connected to the brainstem, which is involved in the brain’s emotional centers.
-**Callisto:** Ah... when Yoshihide shattered that sword of mine so long ago...
-**Callisto:** ... I believe I felt an emotion similar to this.
-**Hohenheim:** Hnngh...
-**Ishmael:** This is our opening...! Faust and I are both almost healed. We can't give him any time to—agh...!
-**Albina:** I can't let you do that. Not before we become friends.
-**Sinclair:** ... Ishmael! Faust!
-**Callisto:** Oh, you're the one who suddenly collapsed in the Research Facility, aren't you?
-**Callisto:** While wrath may indeed force your body to function beyond its breaking point... even that has its limits.
-**Callisto:** 83% of your body has been heavily damaged. At that level, even properly wielding your weapon becomes a challenge.
-**Callisto:** The corpus works in immaculate ways indeed. Every cause and effect is crystal clear.
-**Sinclair:** Dante... if you're watching... do something—please, do something...!
-**Sinclair:** .......
-**Sinclair:** I can't... rely on others to solve my problems... forever.
-**Albina:** Don't leave. The others are gone—you're the only one left here to be friends with me and Fascia.
-**Sinclair:** ... Get off me.
-**Callisto:** There are faster ways, indeed. But I would prefer to choke the air out of him...
-**Callisto:** ... because asphyxiation is the most appropriate approach to ensure that the subject suffers for as long as possible without leaving any damage to the corpus.
-**Hohenheim:** *choke*
-**Albina:** And that is the Maestro's special brand of mercy.
-**Albina:** He is demonstrating his act of creation before all of us...
-**Albina:** Now, let us both become audience to this rare opportunity. Keep your eyes peeled to the end.
-**Albina:** In the future, I want to be a Maestro who has surpassed even my Maestro. What are your dreams?
-**Sinclair:** The future...
-**Sinclair:** ... Suffusing within me...
-**Sinclair:** ... is a scent...
-**Sinclair:** A stench...
-**Callisto:** ... I beg your pardon? My gallery boasts a perfect balance of temperature and humidity for the preservation of artworks. They are isolated from external contaminants at all times.
-**Sinclair:** The stench that sticks... the stench of... rot...
-**Sinclair:** I see...
-**Sinclair:** The Smoke... was blue.
+**Callisto:** …Drży mi ciało migdałowate. To w nim mieści się pień mózgu, w którym budzi się ośrodek emocji.
+**Callisto:** Ach… kiedy dawno temu nasza Yoshihide roztrzaskała mój miecz…
+**Callisto:** …chyba ogarnęło mnie właśnie to uczucie.
+**Hohenheim:** Khh…
+**Ishmael:** Jest… Ja i Faust już trochę doszłyśmy do siebie. Teraz… ugh…!
+**Albina:** Nie, nie wolno, przecież jeszcze się ze mną nie zaprzyjaźniliście.
+**Sinclair:** …Ishmael! Faust!
+**Callisto:** To pani nagle zemdlała w laboratorium, prawda?
+**Callisto:** Ciało… dla pani gniewu wysili się jeszcze trochę… ale i to ma swoje granice.
+**Callisto:** Obecnie pani ciało jest uszkodzone w 83%. Ledwo da pani radę porządnie ująć broń.
+**Callisto:** Dlatego właśnie ciało jest szlachetne. Przyczyna i skutek są w nim wyraźne.
+**Sinclair:** Panie Dante… jeśli pan patrzy, niech pan coś…
+**Sinclair:** …
+**Sinclair:** Nie mogę… za każdym razem szukać odpowiedzi u innych.
+**Albina:** Nie odchodź. Chociaż ty musisz się zaprzyjaźnić ze mną i z Fascią.
+**Sinclair:** Puść mnie.
+**Callisto:** To, że zamiast szybszych metod własnoręcznie duszę tego pana…
+**Callisto:** …wynika stąd, że nic tak jak uduszenie nie pozwala do samego końca czuć pełni bólu bez uszczerbku dla ciała.
+**Hohenheim:** Khhk…
+**Albina:** Taka jest łaskawość Maestra.
+**Albina:** Pokazuje nam nawet, jak własnoręcznie tworzy dzieło…
+**Albina:** No, popatrzmy razem. Taka okazja nieczęsto się zdarza, więc im szerzej otworzysz oczy, tym lepiej.
+**Albina:** Ja też w przyszłości zostanę Maestrem, który prześcignie Maestra. A ty o czym marzysz?
+**Sinclair:** W przyszłości…
+**Sinclair:** …we mnie… rozbrzmiewa…
+**Sinclair:** Zapach…
+**Sinclair:** Czuję… zapach…
+**Callisto:** …Co pan mówi? W mojej przestrzeni zawsze panuje optymalna temperatura i wilgotność, a substancje z zewnątrz nie mają tu wstępu.
+**Sinclair:** Lepki… gnijący… straszliwy smród…
+**Sinclair:** Więc to tak…
+**Sinclair:** Ten dym… był niebieski.
 
 *— W trakcie walki —*
 
-**Sinclair:** .......
-**Albina:** ... Fa-Fascia?
-**Albina:** Why would you— If you didn't want to be friends with me, you could've just killed me. Why would you kill Fascia—
-**Sinclair:** ... Ah.
-**Sinclair:** I was getting to that part.
-**Callisto:** .......
-**Callisto:** Oh... It seems that my perspective was... severely lacking...
-**Callisto:** Please, forgive my disrespectfulness...
-**Sinclair:** It is forgiven.
-**Sinclair:** .......
-**Sinclair:** The air here is clean.
-**Sinclair:** I haven't breathed like this in so long.
+**Sinclair:** …
+**Albina:** …Fa… Fascia?
+**Albina:** Dlaczego… Jeśli nie chciałeś się zaprzyjaźnić, wystarczyło zabić mnie. Czemu Fascię…
+**Sinclair:** …Ach.
+**Sinclair:** I tak właśnie miałem to zrobić.
+**Callisto:** …
+**Callisto:** Ach… Widać zawiodło mnie… oko…
+**Callisto:** Proszę wybaczyć… tę nieuprzejmość…
+**Sinclair:** Wybaczam.
+**Sinclair:** …
+**Sinclair:** Powietrze jest tu czyste.
+**Sinclair:** Chyba pierwszy raz od dawna oddycham pełną piersią.
 
 *— W trakcie walki —*
 
-**Callisto:** Your eyes have been witnesses to... such a vast spectrum of slaughter.
-**Callisto:** I implore you, please... tell me. How does my gallery appear...
-**Callisto:** ... reflected in those eyes...?
-**Sinclair:** .......
-**Sinclair:** It's trashy.
-**Sinclair:** Like some things my life has led me to see as of late.
-**Callisto:** .......
-**Callisto:** The things you've witnessed... Allow me to see it, too...
-**Sinclair:** It'd be meaningless to try to explain them with words.
-**Callisto:** Aah...
-**Callisto:** Yes, and that is... And that is enough.
-**Sinclair:** ... So it is.
+**Callisto:** Pan… ma oczy, które widziały wiele rzezi.
+**Callisto:** Proszę… proszę mi powiedzieć. Jak w pana oczach…
+**Callisto:** …jawi się moja galeria…
+**Sinclair:** …
+**Sinclair:** Prymitywna.
+**Sinclair:** Jak wszystko, co ostatnio widywałem w swoim życiu.
+**Callisto:** …
+**Callisto:** Co pan widział… niech i mnie…
+**Sinclair:** Słowami nie ma sensu tego opisywać.
+**Callisto:** Ach…
+**Callisto:** Tak, teraz… teraz wystarczy.
+**Sinclair:** …Rozumiem.
 
 *— Po walce —*
 
-**Hohenheim:** .......
-**Sinclair:** ... It's like you're asking, "Why didn't you tell us you had this power all along?"
-**Sinclair:** But you must know, Mister Hohenheim, that it's never that convenient.
-**Sinclair:** If we really want to get into it, I should be the one who's the most surprised. I didn't know about the sudden pull of this power, and wasn't expecting it to summon me here, either.
-**Hohenheim:** It—*cough* Mmh, my voice sounds rather hoarse... On account of the rather cruel choking from earlier.
-**Hohenheim:** Despite being pushed to the point where I was about to lose both of my subordinates... I still found myself clawing at life when death came knocking at *my* door. How ridiculously pathetic.
-**Sinclair:** Don't worry. One way or another, she will overcome this ordeal and go on living. She's a lot stronger than you—or any of us—might think.
-**Hohenheim:** ... Is that so? That's good to hear.
-**Hohenheim:** .......
-**Hohenheim:** How many years have you traveled back?
-**Sinclair:** That's not a question I can answer.
-**Hohenheim:** ... I'm sorry to say that it does not appear to me that you've come from a very optimistic future.
-**Sinclair:** From where I'm standing, there isn't much to be optimistic about the past either.
-**Sinclair:** Back then, never in my wildest imagination did I think we'd ever have to coin the term "The First Smoke War."
-**Ishmael:** What...
-**Ishmael:** What is... happening? Do you see him too, Faust? Or am I seeing things from losing too much blood...?
-**Faust:** ... I see him, too.
-**Faust:** ... The Sign... has summoned you.
-**Sinclair:** The Sign merely behaved as a medium. "I" was the one who summoned me.
-**Sinclair:** The awakening and the summoning occurred simultaneously.
-**Faust:** Then, is that—
-**Sinclair:** Ah... no, not every Sign has this power. This is the power of *my* Sign.
-**Ishmael:** So you're... from the future...? Not a Mirror World...? W-what happened... to the original Sinclair...?
-**Sinclair:** There is no such thing as the original. This is unlike the Mirror Worlds... it is more akin to a different branch of the same tree.
-**Ishmael:** Wait, hold on...
-**Ishmael:** Is it inevitable? That future... you're from...
-**Sinclair:** I don't know. Maybe.
-**Sinclair:** But it's not all misery.
-**Sinclair:** Life goes on, after all.
-**Ishmael:** Do we really have no choice but to... face that future?
-**Sinclair:** .......
-**Sinclair:** I don't know whether the life I'd lived through prior to my summoning... will be in your path, or whether you'll be able to avoid it.
-**Faust:** ... But it will not be impossible.
-**Sinclair:** No. It will be a difficult path, still. Almost unbearably so.
-**Sinclair:** Now, I find myself thinking that...
-**Sinclair:** ... maybe the journey I've walked my entire life, everything I've gone through as I trudged across the fields of battle... was merely an offshoot event of an offshoot world—designed to end here and now, to serve this very moment and nothing more.
-**Hohenheim:** All has been cast into the realm of speculation, now.
-**Sinclair:** Correct. But if I can be a strength to myself, then I best accept that fate.
-**Sinclair:** I wish certain others were here, too. So I could see everyone I'd been longing to see... just one more time.
-**Sinclair:** Every now and then, I find myself thinking back... to the days I spent aboard that bus.
-**Sinclair:** Those memories... might be the only things that keep me going in the days to come.
-**Ishmael:** .......
-**Sinclair:** I should leave now. Before the longing gets worse.
-**Sinclair:** I might be returned to where I came from, but perhaps this is simply the end of the road for me, like death. Neither you nor I will know whether this is how I die. Still...
-**Sinclair:** Even if this is where I end... even if my entire existence boils down to serving this moment and nothing more...
-**Sinclair:** ... I'm glad I got to spend my last moments with you guys, instead of being surrounded by dying comrades. And that's good enough for me.
-**Sinclair:** Oh, and Miss Faust?
-**Sinclair:** Don't grieve everything all at once.
-**Sinclair:** That's the only advice I have for you.
-**Faust:** .......
-**Hohenheim:** I don't suppose the promise of a reunion will mean anything.
-**Sinclair:** Even if my Sign were to burn again, there's no telling whether it'll be "me" again next time. Because there's...
-**Hohenheim:** ... No guarantee.
-**Hohenheim:** Well, I don't think you've... changed much, at least from what I can see.
-**Hohenheim:** Ah, though it seems you've grown a bit taller.
-**Sinclair:** So I have.
-**Hohenheim:** Thank you. It couldn't have been easy.
+**Hohenheim:** …
+**Sinclair:** Ha, ha… Ma pan minę, jakby chciał pan powiedzieć: “Skoro miałeś taką moc, trzeba było mówić od razu”.
+**Sinclair:** Ale pan, panie Hohenheim, dobrze wie, że to nie działa tak wygodnie.
+**Sinclair:** Jeśli już się nad tym zastanawiać… to najbardziej zaskoczony jestem chyba ja. Sam nie wiedziałem o tej mocy, która nagle mnie tu ściągnęła, i nie spodziewałem się, że zostanę wezwany.
+**Hohenheim:** To… ehem, przez to duszenie… głos mam doprawdy nieprzyzwoicie zachrypnięty.
+**Hohenheim:** Groziła mi utrata obojga podwładnych, a gdy sam stanąłem na krawędzi śmierci, odruchowo zacząłem się szamotać, byle przeżyć. Śmieszna sprawa.
+**Sinclair:** Proszę się nie martwić, ona tak czy inaczej przetrwa i będzie żyć dalej. Jest twardsza, niż pan myśli. Niż my wszyscy myślimy.
+**Hohenheim:** …Doprawdy? To dobrze.
+**Hohenheim:** …
+**Hohenheim:** Z jak odległej przyszłości przybyłeś?
+**Sinclair:** Tego nie mogę powiedzieć.
+**Hohenheim:** …Niestety, nie wygląda mi to na zbyt optymistyczną przyszłość.
+**Sinclair:** Z mojej perspektywy przeszłość też nie napawa optymizmem.
+**Sinclair:** Choć wtedy nawet nie wyobrażałem sobie, że powstanie określenie “Pierwsza Wojna Dymna”.
+**Ishmael:** Co…
+**Ishmael:** Co tu… się dzieje? Faust, ty też go widzisz? Czy od utraty krwi mam przywidzenia…
+**Faust:** …Tak.
+**Faust:** …Znak… pana wezwał.
+**Sinclair:** Znak był tylko pośrednikiem. Ten, kto wezwał, to w gruncie rzeczy ja.
+**Sinclair:** Objawiłem się i zostałem wezwany w tej samej chwili.
+**Faust:** Czy w takim razie…
+**Sinclair:** Ach… nie każdy Znak ma taką zdolność. To mój Znak ma taką moc.
+**Ishmael:** Czyli… ty… jesteś z przyszłości? Nie z lustrzanego świata…? T-to co z właściwym Sinclairem?
+**Sinclair:** Nie ma żadnego “właściwego”. To działa inaczej niż lustrzane światy… bliżej temu do gałęzi, która się rozwidliła.
+**Ishmael:** Chwileczkę, czyli…
+**Ishmael:** To na pewno nadejdzie? Ta… przyszłość, w której żyjesz…
+**Sinclair:** Nie wiem. Ale możliwe.
+**Sinclair:** Nie jest aż tak nędznie.
+**Sinclair:** Jakoś się żyje.
+**Ishmael:** Nie da się… jej uniknąć?
+**Sinclair:** …
+**Sinclair:** Nie wiem, czy codzienność, którą przeżyłem, zanim mnie wezwano… czeka też was, czy was ominie.
+**Faust:** …Należy jednak przypuszczać, że nie będzie to niemożliwe.
+**Sinclair:** Tak, choć to będzie trudna droga. Bardzo, bardzo trudna.
+**Sinclair:** Teraz przychodzi mi do głowy jeszcze jedna myśl.
+**Sinclair:** Może… cała droga, którą przeszedłem, i wszystko, czego doświadczyłem na polach bitew… działo się w jakimś świecie-odnodze tylko po to, żebym został wezwany do tego świata.
+**Hohenheim:** Wszystko to już tylko domysły.
+**Sinclair:** Racja. Ale jeśli może mi to dodać sił, lepiej to przyjąć.
+**Sinclair:** Szkoda, że nie mogę zobaczyć wszystkich. Były twarze, które chciałem zobaczyć jeszcze raz.
+**Sinclair:** Często wracają do mnie tamte dni w autobusie.
+**Sinclair:** I teraz chyba tylko one… pozwalają mi przetrwać kolejne dni.
+**Ishmael:** …
+**Sinclair:** Muszę już iść. Zanim zatęsknię jeszcze bardziej.
+**Sinclair:** Myślałem, że po odejściu wrócę tam, skąd przybyłem, ale może po prostu zniknę, jakbym umarł. Czy tak właśnie umarłem, czy nie, nie będziecie wiedzieć ani wy, ani ja.
+**Sinclair:** Nawet jeśli moje istnienie… sens mojego istnienia kończy się tutaj.
+**Sinclair:** Zamiast twarzy umierających towarzyszy zobaczyłem miłe… dawno niewidziane twarze. To mi wystarczy.
+**Sinclair:** Ach, pani Faust.
+**Sinclair:** Proszę nie opłakiwać wszystkiego naraz.
+**Sinclair:** To jedyna rada, jaką mogę pani dać.
+**Faust:** …
+**Hohenheim:** Mówienie “do zobaczenia” chyba nie ma sensu.
+**Sinclair:** Nawet jeśli mój Znak znów zapłonie, to gwarancji, że przybędę ja, taki jak teraz…
+**Hohenheim:** …nie ma.
+**Hohenheim:** Ale cóż… w moich oczach niewiele się zmieniłeś.
+**Hohenheim:** Ach, choć chyba trochę urosłeś.
+**Sinclair:** Czyżby.
+**Hohenheim:** Dziękuję. Wiele musiałeś przejść.
 
 ### Etap 9-44 · Rodzina
 
@@ -4139,62 +4141,62 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 
 #### Korytarz Środkowego Palca
 
-**Ezra:** Team Leader!
-**Moses:** Hmmh... Missed.
-**Vespa:** I tried to distract him as much as I could manage, but he seems to have dodged it instinctively.
-**Moses:** Perhaps I should've tried a more predictive shot.
-**Vespa:** Are your impulses... in check?
-**Moses:** I may need some time, but... it's nothing to worry about.
-**Kira:** ...!
-**Kira:** .......
-**Krótkofalówka:** The Apprentice's signal has been lost in an instant! You must brace for a strike from a blind point!
-**Moses:** ... Can you locate her, Vespa?
-**Vespa:** Her presence disappeared the instant she put on whatever it is she's wearing now. It could be the Veil, or a Workshop-made gear built on similar technology.
-**Kira:** Using environmental obstacles to hold enemies down... sure looked badass!
-**Don Quixote:** Ah—fie! Above thee, distinguished Color! Look above thee!
-**Vespa:** Ngh...!
-**Kira:** Got 'im! Papa, now!
-**Matthias:** .......
-**Matthias:** Good girl.
-**Kira:** Hah! Even a Color Fixer can't outmaneuver a Reli— Huh...?
-**Vespa:** ...!
-**Kira:** Papa...?
-**Matthias:** Remember, Kiddo?
-**Matthias:** This is *family*. A *little sacrifice* ain't a thing if it's for one of us.
-**Don Quixote:** ... What senseless villainy is this?!
-**Don Quixote:** To put one's child to the sword to defeat a foe... How dost thou, a Finger of loyalty, commit such a cowardly act of duplicity...?
-**Moses:** *puff* Loyalty, huh.
-**Moses:** I doubt the Middle really gives two hoots about loyalty.
-**Moses:** All they actually care about is grandstanding.
-**Moses:** Nothing else matters to them if they can project the image of loyalty, in and of itself an implicit threat of what might befall those who stand in their way.
-**Yi Sang:** ... Much like the rows upon rows of toy packaging displayed here.
-**Matthias:** What do you think you're doing, my man? That's a *white* colorway in your hand... Pretty sure I remember my little girl asking for a black one.
+**Ezra:** Szefowo!
+**Moses:** Fuu… Pudło.
+**Vespa:** Próbowałem jak najbardziej odwrócić jego uwagę, ale chyba uniknął tego instynktownie.
+**Moses:** Może trzeba było mocniej uwzględnić przewidywanie.
+**Vespa:** A pani impulsy… w porządku?
+**Moses:** Chyba potrzebuję trochę czasu… ale nie ma powodu do zmartwień.
+**Kira:** …!
+**Kira:** …
+**Krótkofalówka:** Sygnał ucznia zniknął w okamgnieniu! Proszę szykować się na atak z zaskoczenia!
+**Moses:** …Vespa, widzisz ją?
+**Vespa:** Coś na siebie narzuciła i jej obecność zniknęła. Pewnie “Zasłona” albo sprzęt z Warsztatu o podobnej technice.
+**Kira:** Unieruchamiać kogoś tym, co leży dookoła… Wyglądało czadowo, co?
+**Don Quixote:** Hej, hej! Mości Barwny Fikserze! W górę! W górę spojrzyj!
+**Vespa:** Ugh…!
+**Kira:** Mam go! Tato! Teraz!
+**Matthias:** …
+**Matthias:** Dobra robota, córcia.
+**Kira:** Nawet Barwny Fikser nic nie poradzi na tę Relikwię… Co…?
+**Vespa:** …!
+**Kira:** Tato…?
+**Matthias:** Pamiętasz, córcia?
+**Matthias:** W rodzinie… nawet jak się poświęcasz dla kogoś z rodziny, to nie boli.
+**Don Quixote:** …Cóż to za nikczemność!
+**Don Quixote:** Własne dziecię na przynętę… Jakoż Palec, co ponoć wierność nade wszystko ceni, może się dopuszczać niegodziwości tak tchórzliwej i podłej…
+**Moses:** Fuu… Wierność, powiadasz.
+**Moses:** Wierność czy nie, Środkowy Palec ma to w gruncie rzeczy w nosie.
+**Moses:** Oni po prostu… chcą się popisać.
+**Moses:** Tym, jacy są wierni. I tym, co spotyka każdego, kto nas tknie.
+**Yi Sang:** …Jak te rzędy wystawionych opakowań z zabawkami?
+**Matthias:** Co ty tam trzymasz w łapie, takie śnieżnobiałe? Moja córcia przecież… prosiła o czarny.
 
 #### Pasaż handlowy w Porcie Marlina, U Corp.: przeszłość
 
-**Sprzedawca z centrum handlowego** (*???*): I'm... I'm really sorry, sir. Sir, please... I'm sorry. Sir. Please, please forgive my—aaaagh!
-**Matthias:** Oh, quit overreactin', man. I just popped one of your apparently colorblind eyeballs, no biggie.
-**Yoshihide:** Stop it.
-**Yoshihide:** I like that color too. So stop it.
-**Matthias:** You like white, too? Oh boy... Is my little girl finally acquiring her papa's tastes?
-**Matthias:** I still need to pay him back for bringing you the wrong color—
-**Yoshihide:** It'll be rush hour soon. What's the point of coming out on a drive if we're just gonna end up sitting in traffic?
-**Yoshihide:** ... I'm leaving. Let's go, Dad.
+**Sprzedawca z centrum handlowego** (*???*): Prze… przepraszam… przepraszam… błagam… tylko ten raz… Aaaaa!
+**Matthias:** Wydłubałem ci jedną gałę, co kolorów nie odróżnia, a ten się maże…
+**Yoshihide:** Przestań.
+**Yoshihide:** Ten kolor też mi się podoba. Więc przestań.
+**Matthias:** Biały ci się podoba? Moja córcia… wreszcie ma choć trochę gust jak tata?
+**Matthias:** Ale za pomyłkę i tak trzeba zapłacić…
+**Yoshihide:** Jak tu dłużej posiedzimy, będą korki i nici z przejażdżki.
+**Yoshihide:** …Idę, więc ty też chodź, tato.
 
 #### Korytarz Środkowego Palca
 
-**Matthias:** .......
-**Moses:** Still... I suppose I should thank you. You're... really doing one hell of a job summoning those horrible memories back to me.
-**Moses:** *puff* I've got one more Crimson Point in me.
-**Kira:** *cough* *gurgle*
-**Ezra:** What do we do about the kid?
-**Krótkofalówka:** The Department of LCC has requested that she be captured alive. They have many queries for which she may hold answers to...
-**Hong Lu:** ... I'll use a healing medicine on her.
-**Kira:** ... Papa... why would you... Why me...?
-**Don Quixote:** .......
-**Don Quixote:** ... Thou shan't be able to move with thy body cloven in half.
-**Don Quixote:** So, lie still and bear witness...
-**Don Quixote:** ... for they shall demonstrate before thee the true meaning of "badass."
+**Matthias:** …
+**Moses:** Tak czy inaczej, dziękuję. Dzięki tobie… te okropne wspomnienia nie chcą mi wyjść z głowy.
+**Moses:** Fuu… Jeszcze raz dam radę użyć Szkarłatnego punktu.
+**Kira:** Khh… khh…
+**Ezra:** Co z nią robimy?
+**Krótkofalówka:** Dział LCC życzy sobie, by pojmać ją żywą, jeśli to możliwe. Mają doń wiele pytań…
+**Hong Lu:** …Podam jej lekarstwo.
+**Kira:** …Tato… czemu… mnie…
+**Don Quixote:** …
+**Don Quixote:** …Ciało twe przecięte na poły, przeto ruszyć się już nie zdołasz.
+**Don Quixote:** Leż zatem i patrz.
+**Don Quixote:** Odtąd… zacni towarzysze pokażą ci, co jest naprawdę czadowe.
 
 ### Etap 9-45 · Pewnego dnia, nagle
 
@@ -4202,117 +4204,117 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 
 #### ??? Kciuka
 
-**Gregor:** Gah...!
-**Valencina:** I know about insects like you better than anyone.
-**Valencina:** Poor little pests that gave up their human limbs for something infinitely more revolting.
-**Valencina:** G Corp.'s pride and joy—their pest weaponry.
-**Valencina:** They had three stand-out successes, from what I recall.
-**Valencina:** The Maggot Prince... the Moth Princess... and the Lord of Flies.
-**Gregor:** .......
-**Valencina:** Those three really put on a stomach-churning show in the front lines of the Smoke War. I've got 'em to thank for toughenin' up my resilience against gross shit.
-**Valencina:** But there was this rumor then, almost as unbelievable as an urban legend.
-**Valencina:** That G Corp. had one more, yet-to-be-seen fourth weapon.
-**Valencina:** That one supposedly got stuck mid-hatch and failed to even break out of its husk.
-**Valencina:** One look at that hairy, chitinous arm tells me everything I need to know.
-**Valencina:** While no one's ever known what that entity looked like, probably because no one survived the encounter to tell the tale...
-**Valencina:** Well, it would've been a different story had it met me...
-**Valencina:** ...but everyone had an idea of what insect that might be.
-**Valencina:** There's the Maggot... the Moth... and the Fly... There's one conspicuously missing vermin from that list, isn't there?
-**Valencina:** Looks like I've found the poor cockroach that never managed to hatch himself.
-**Gregor:** Ngh... Right...
-**Gregor:** ... You said you were a veteran of the Smoke War, too...
-**Valencina:** Oh, yeah. Good ol' Smoke War and its many, many unforgettable memories. Though I'm sure losers like you wouldn't agree.
-**Valencina:** The Smoke... the viscous organic fluids... the mist that tainted every breath of air...
-**Valencina:** That day, I proudly wielded the bayonetted rifle bestowed upon me by La Famiglia Bognatelli.
-**Valencina:** You know the sound you vermin make? That loud buzz of your bug wings?
-**Valencina:** That noise was like a sound cue that let me know where to aim, bullet in the chamber.
-**Valencina:** Whenever I'd hear that noise, I'd aim there, stab the vermin right in its heart, then... bang!
-**Valencina:** Oh, here's another war story of mine.
-**Valencina:** It's about this little guy who managed to dodge last minute to the side. The shot missed its heart, but was still a hit. Guess even bugs have survival instincts.
-**Valencina:** Anyway, the vermin fell to the ground from the shock and curled up into a ball, all frozen up.
-**Valencina:** A sight more pathetic than roadkill.
-**Valencina:** Wanna hear what I did to it next?
-**Valencina:** I wanted to have some fun. Took my sweet time and broke its legs one by one with the butt of my rifle.
-**Valencina:** 4 limbs would've ended the fun too quickly, oh yes. Luckily, this one had 6.
-**Gregor:** …….
-**Valencina:** Leg 1 goes, and it fights back. Screaming.
-**Valencina:** Leg 2 goes, and it starts to crawl away from me. On its belly, with its remaining legs.
-**Valencina:** Leg 3 goes, and it starts bawling. Drool and snot and what have you streaming down its face, doing something that looked like pleading, I think.
-**Valencina:** And, heh heh... oh boy, you'll want to hear this part. Leg 5 goes, and it just goes limp like it's dead.
-**Valencina:** It doesn't even try to run. It just... goes still and waits.
-**Valencina:** And that's my favorite moment, really. The state of complete capitulation, having discarded even its will to live. Letting me do whatever I want to its body...
-**Valencina:** But you can't possibly have the cheek to call *me* cruel.
-**Valencina:** You G Corp. pests were far more messed up than I ever was! Ripping people apart, cannibalizing them—you were nothing but a swarm of fucked-up monsters!
-**Gregor:** Sta...
-**Valencina:** What? What was that? I can't hear what you're saying, insect!
-**Gregor:** S-stay away...
-**Valencina:** Ha ha, there it is. The eyes are rolling back... you're almost at leg 5 too, aren't you?
-**Gregor:** Stay away... from me...
-**Valencina:** Oh...
-**UNGEZIEFER KAISER:** Hearken to our darkling wingbeats... as we make our nests in the shadows.
-**UNGEZIEFER KAISER:** The royals march unchanging and eternal, even as they are loathed...
-**UNGEZIEFER KAISER:** And suddenly, one day, we shall appear from the comfort of your beds while you slumber in the warmth...
-**UNGEZIEFER KAISER:** ... and the collective clamor for life shall commence, screaming, thrashing, until all becomes void... devoured, lashed piece by piece by our mandibles.
-**UNGEZIEFER KAISER:** March. March. Consume. Procreate. Consume. Erase. Regenerate. March.
-**Valencina:** Oh, motherfucker. It's real... The worst one out of the four...
-**Valencina:** You had to hatch now... of all times...?
+**Gregor:** Khh…
+**Valencina:** Znam takie gnoje jak ty lepiej niż ktokolwiek.
+**Valencina:** Żałosne plemię, które wyrzekło się rąk i nóg, żeby obwiesić się ohydztwem.
+**Valencina:** Chluba G Corp., broń ze szkodników.
+**Valencina:** Wystawiali trzy szczególne okazy.
+**Valencina:** Książę Czerwi… Księżniczka Ciem, Władca Much.
+**Gregor:** …
+**Valencina:** Na froncie Wojny Dymnej te gnidy pokazały wszystkie możliwe obrzydlistwa, więc nerwy trochę mi się zahartowały.
+**Valencina:** Ale krążyła wtedy plotka, jak jakaś miejska legenda.
+**Valencina:** Że szczególnych okazów broni ostatecznej G Corp. nie było trzy, tylko cztery.
+**Valencina:** Jeden podobno nie zdołał zrzucić skorupy i nawet się nie wykluł.
+**Valencina:** Jak patrzę na tę obrzydliwą, kudłatą łapę, to chyba już wiem.
+**Valencina:** Nikt dokładnie nie wiedział, bo pewnie każdy, kto się na niego natknął, zdechł…
+**Valencina:** No, gdyby trafił na mnie, byłoby inaczej…
+**Valencina:** Ale wszyscy i tak się domyślali. Co to mógł być za robal.
+**Valencina:** Bo brakowało tego, którego wśród szkodników nie może zabraknąć.
+**Valencina:** To ty, żałosny karaluchowy gnojku, co nawet z poczwarki nie umiał porządnie wyleźć.
+**Gregor:** Khh… ty też…
+**Gregor:** …brałaś udział… w Wojnie Dymnej, mówiłaś.
+**Valencina:** A, owszem, tego się nie zapomina. I w odróżnieniu od ciebie, przegrańcu, ja byłam po stronie zwycięzców.
+**Valencina:** Dym z tamtego dnia… lepka posoka… mgła, która z każdym oddechem wdzierała się do płuc…
+**Valencina:** W ręku miałam wtedy dumny karabin z bagnetem, nadany mi przez ród Bognatellich.
+**Valencina:** Wszystkie robale wydają taki dźwięk, nie? Ten wibrujący hałas, kiedy obijają się skrzydłami.
+**Valencina:** Ładujesz broń zawczasu i celujesz tam, skąd go słychać.
+**Valencina:** A jak usłyszysz trzepot, wbijasz bagnet w serce i od razu… bach!
+**Valencina:** A, raz… zdarzyło się i tak.
+**Valencina:** Jeden robaczy gnojek, bo mu się zachciało żyć, uskoczył i dostał nie w serce, tylko gdzie indziej.
+**Valencina:** Leżał na ziemi zwinięty w kłębek i ani drgnął.
+**Valencina:** Wyglądał gorzej niż robactwo przy drodze.
+**Valencina:** I wiesz, co zrobiłam?
+**Valencina:** Zabić za jednym zamachem byłoby nudno, więc kolbą powoli łamałam mu nogi, jedną po drugiej.
+**Valencina:** Przy czterech byłoby trochę szkoda, ale akurat miał sześć, nie?
+**Gregor:** …
+**Valencina:** Jak mu strzaskałam pierwszą nogę, to jeszcze się stawiał. I wrzeszczał…
+**Valencina:** Od drugiej zaczyna przede mną uciekać. Pełznie, wlecze się. W drugą stronę.
+**Valencina:** Przy trzeciej się rozryczał. Ślinił się i niby żebrał.
+**Valencina:** A potem… he, he… o, słuchaj, słuchaj. Od piątej po prostu flaczeje, wiesz?
+**Valencina:** Nawet nie ucieka. Po prostu… po prostu czeka.
+**Valencina:** To mnie bawi najbardziej. Jak porzuca wszelką wolę życia i tylko oddaje mi się w ręce…
+**Valencina:** Ale chyba nie nazwiesz mnie za to okrutną.
+**Valencina:** Bo wy, robaczy pomiot z G Corp., byliście potwornymi gnojami, które rozrywały ludzi o wiele okrutniej i żarły ich na miejscu, prąc naprzód!
+**Gregor:** Nie…
+**Valencina:** Co? Co tam mówisz? Mamrotania robaczego pomiotu nie słyszę!
+**Gregor:** Nie pod…
+**Valencina:** Ha, ha, oczy ci już uciekają w tył głowy, czyli niewiele zostało, co?
+**Gregor:** Nie podchodź do mnie…
+**Valencina:** Ach…
+**UNGEZIEFER KAISER:** My… wśród czarnego szumu skrzydeł… zakładamy gniazda w ciemności.
+**UNGEZIEFER KAISER:** Rody królewskie maszerują niezmiennie i wiecznie, nawet wzgardzone.
+**UNGEZIEFER KAISER:** Aż pewnego dnia, w ciepłym zakątku łóżka, w którym śpicie…
+**UNGEZIEFER KAISER:** …zjawimy się nagle i będziemy was powoli wygryzać, gdy będziecie krzyczeć o życie i się szamotać… aż znikniecie.
+**UNGEZIEFER KAISER:** Marsz. Marsz. Żer. Rozpłód. Żer. Wymazanie. Odnowa. Marsz.
+**Valencina:** Ha… cholera jasna… to prawda. Król robactwa…
+**Valencina:** Akurat teraz… nagle… się wyklułeś…?
 
 #### Korytarz Kciuka
 
-**Rodion:** Greg! Where the heck did you...
-**Heathcliff:** Oi, hang on. Look over there...
-**Heathcliff:** I hear someone, but...
-**Heathcliff:** ... I ain't seein' any movements. Oi, Stubbles! You alright?
-**Rodion:** …….
-**Rodion:** Someone...?
-**Rodion:** It's... it's *not just someone*, Heath...
-**Rodion:** The sound...
-**Heathcliff:** Huh?
-**Rodion:** You hear that too, don't you...?
-**Rodion:** The skittering of... countless legs... swarming across the floor...
-**Vergilius:** …….
-**Rodion:** Is that... really Greg?
-**Rodion:** Verg, what do we... what do we do?
-**Vergilius:** …….
-**Heathcliff:** I just need to know one thing, Guide.
-**Heathcliff:** You tell us to beat the shite out of 'im 'till he comes to his senses, and we'll do it.
-**Heathcliff:** We did it with the lass who needs to take better care of her shoes, with that hoity-toity researcher bloke... and even when I...
-**Heathcliff:** But is that... is that even something he can come back from...?
-**Vergilius:** ... Not sure.
-**Vergilius:** That is no... "power." It's neither a Distortion nor an E.G.O, or anything remotely similar.
-**Rodion:** Then...?
-**Rodion:** What is that supposed to be?
-**Vergilius:** Something that was to be, but never was. Something that has incubated within Sinner #13.
-**Vergilius:** And that has given dreams to things that never should be allowed to dream...
-**Vergilius:** ... and they have now begun to beat their wings toward total annihilation.
+**Rodion:** Greg! Gdzie ty się…
+**Heathcliff:** Ej! Czekaj, tam…
+**Heathcliff:** Czuć, że ktoś tam jest…
+**Heathcliff:** Ale coś się nie rusza, dziwne… Ej, zarośnięty, żyjesz?
+**Rodion:** …
+**Rodion:** Ktoś…?
+**Rodion:** Nie… nie tylko to, Heath…
+**Rodion:** Ten dźwięk…
+**Heathcliff:** Co?
+**Rodion:** Słychać… ten dźwięk.
+**Rodion:** Ten szelest… mnóstwa czegoś, co pełza po podłodze…
+**Vergilius:** …
+**Rodion:** To… to naprawdę Greg?
+**Rodion:** Werg, co my teraz… mamy zrobić?
+**Vergilius:** …
+**Heathcliff:** Przewodniku, powiedz mi jedno.
+**Heathcliff:** Jak każesz go tłuc na śmierć i życie, aż oprzytomnieje… to damy radę.
+**Heathcliff:** Z tą, co nie umiała upilnować swoich butów, tak było… z tym zadufanym badaczem… nawet kiedy ja… tak samo…
+**Heathcliff:** Ale… z tego… da się w ogóle wrócić…?
+**Vergilius:** …Nie wiem.
+**Vergilius:** To nie jest nowo objawiona moc, jak Zniekształcenie czy E.G.O.
+**Rodion:** To…?
+**Rodion:** To co?
+**Vergilius:** Coś, czym miał się stać, ale się nie stał. Coś, co Grzesznik nr 13 nosił w sobie.
+**Vergilius:** Dlatego to, co nie powinno śnić, śniło…
+**Vergilius:** …a teraz zacznie bić skrzydłami ku zagładzie.
 
 #### ??? Kciuka
 
-**UNGEZIEFER KAISER:** …….
+**UNGEZIEFER KAISER:** …
 
 #### Korytarz Kciuka
 
-**Rodion:** …….
-**Rodion:** Wait, Greg's eye—I just met his eye.
-**Rodion:** Guys, that's just... a molt. Or a pupa going through a metamorphosis...
-**Rodion:** We just have to peel it off him. Then he'll be back.
-**Rodion:** ... Right?
-**Vergilius:** I hope so.
-**Heathcliff:** Sod off with that "I hope so," mate.
-**Heathcliff:** We'll just try 'till it works... Yeah, that's what we're gonna do.
+**Rodion:** …
+**Rodion:** Przed chwilą spojrzałam Gregowi w oczy.
+**Rodion:** To tylko… wylinka. Jak poczwarka, która wciąż się przeobraża…
+**Rodion:** Wystarczy ją z niego zedrzeć. Wtedy wróci.
+**Rodion:** …Prawda?
+**Vergilius:** Mam taką nadzieję.
+**Heathcliff:** Jaką znowu nadzieję…
+**Heathcliff:** Będziemy próbować, aż się uda… i tyle.
 
 *— Po walce —*
 
-**Rodion:** ... He's back to normal, right...?
-**Vergilius:** It was only possible because he hadn't fully metamorphosed yet. We were fortunate.
-**Heathcliff:** ... Now even Stubbles's givin' us grief. Whew... at least he shook off those bloody insects. Our work's done here, yeah?
-**Rodion:** Seriously, I'm done. Totally tapped out... That whole fight messed me up inside out! How're you doing, Verg? You sound extra beat.
-**Vergilius:** *sigh* Unlike you Sinners, I cannot be revived and brought back to full strength... This is taking a toll on me, too.
-**Vergilius:** This troublesome variable... must've caused quite the headache for Manager Dante as well.
-**Vergilius:** If all goes according to plan... the Manager will be summoning you shortly. Be ready and steel your nerves, for all the good that'll do.
-**Heathcliff:** Yeah... Clockhead and the other teams should be almost done with their side of things by now.
-**Rodion:** They oughta be doing fine, right? I mean, things were pretty peachy for us too... right up until what happened to Greg.
-**Vergilius:** Hmm...
+**Rodion:** …Wrócił, prawda?
+**Vergilius:** Na szczęście… udało się tylko dlatego, że przemiana nie była zupełna.
+**Heathcliff:** …Teraz jeszcze ten facet daje nam w kość. Uff… No, skoro wrócił, to nasza robota skończona, nie?
+**Rodion:** Ja już naprawdę nie dam rady walczyć… To było za ciężkie, i dla ciała, i dla głowy! A ty, Werg, w porządku? Głos masz bardziej zmęczony niż zwykle.
+**Vergilius:** Haa… W przeciwieństwie do was, którzy umierają i wracają z pełnią sił… i mnie dopada już zmęczenie.
+**Vergilius:** Kierownik Dante też… musi mieć niezły ból głowy. Tyle ma na głowie, a tu jeszcze taka niespodziewana zmienna.
+**Vergilius:** Jeśli wszystko pójdzie zgodnie z planem… Kierownik zaraz was wezwie. Niewiele to da, ale przygotujcie się choć duchowo.
+**Heathcliff:** W sumie… Zegarowy Łeb… i reszta działów też pewnie zaraz kończą.
+**Rodion:** Wszystkim chyba dobrze idzie, nie? U nas też szło całkiem gładko, dopóki z Gregiem się to nie stało.
+**Vergilius:** Hm…
 
 ### Etap 9-46 · Czekanie
 
@@ -4320,653 +4322,653 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 
 #### Korytarz Wskaziciela
 
-**Rien:** Oh, my apologies.
-**Jamila:** Aagh...
-**Rien:** I'm not quite used to this weapon form yet...
-**Rien:** So I may have made you suffer needlessly.
-**Jamila:** Mal... function...?
-**Rien:** That's not my doing. I didn't have any reason to prepare a trap like that.
-**Rien:** You should've taken better care of your weapons when you had the time. Weapons that fail when they actually matter... are no weapons at all.
-**Rien:** No need to overthink it.
-**Rien:** Fortune happened to land on my side—that's all there is to it.
-**Rien:** Ah...
-**Rien:** Let's see...
-**Rien:** I suppose all that's left is to wait?
+**Rien:** Ach, wybacz.
+**Jamila:** Khhk…
+**Rien:** Nie jestem jeszcze zbyt obyty z tą bronią.
+**Rien:** Chyba niepotrzebnie zadałem ci dużo bólu.
+**Jamila:** Czemu… nie… działa…
+**Rien:** To nie moja wina. Nie miałem powodu szykować aż takiej pułapki.
+**Rien:** Trzeba było lepiej dbać o broń na co dzień. Broń, która zawodzi w ważnej chwili… to tyle, co żadna.
+**Rien:** Nie ma się nad czym głowić.
+**Rien:** Lepiej pomyśleć, że po prostu szczęście sprzyjało tylko mnie.
+**Rien:** Ach…
+**Rien:** No to teraz…
+**Rien:** Zostało już tylko czekać?
 
 ### Etap 9-47 · Litość
 
 *— Przed walką —*
 
-**Ryōshū:** It's...
-**Ryōshū:** It's a thread.
+**Ryōshū:** To…
+**Ryōshū:** …nić.
 
 #### Korytarz Małego Palca
 
-Ryōshū wraps her fingers around the sword that pierced through the Pinky Nursefather.
-The blade then unravels into a single thread in her hand.
-**Ryōshū:** Children can sense it, as if by instinct:
-**Ryōshū:** Who loves them, who despises them,
-**Ryōshū:** who means them harm, and who gives them care.
-**Ryōshū:** The Nursefathers raised me.
-**Valencina:** Ticket! *burp* Ever pour rice into a bowl of vodka?
-**Ryōshū:** Each in their own distinct way,
-**Rien:** Darling, which story shall I read to you today?
-**Ryōshū:** Each unchanging and uncompromising,
-**Matthias:** Hey, Buddy! Just say the word if you've got your eye on something! Dad'll get the whole damn shelf for you.
-**Ryōshū:** Each with a different measure of affection,
-**Callisto:** Now, please take this lesson to your heart: Upon the rock of knowledge are beauty and strength built—your study of aesthetics begins now, Yoshihide, so you may one day create a gallery of your own.
-**Ryōshū:** Each with their own portion of care.
-**Gwiazda Mądrości Ziemi:** Don't you dare smile.
-**Gwiazda Mądrości Ziemi:** I suffer in such misery—it's only fair that you suffer too.
-**Ryōshū:** In spite of it all, they were my parents.
-**Ryōshū:** A tiny life jerks and twists in my hands.
-**Ryōshū:** It relies on me, it welcomes me—its eyes follow every movement I make.
-**Ryōshū:** It cannot survive on its own.
-**Ryōshū:** Without my care, its time will come to a premature end.
+Ryōshū chwyta miecz, który przebił Ojca Małego Palca.
+A ten w jednej chwili przestaje być mieczem i zmienia się w pojedynczą nić.
+**Ryōshū:** Dzieci wyczuwają instynktownie,
+**Ryōshū:** czy ktoś je lubi, czy ich nie znosi.
+**Ryōshū:** Czy chce je skrzywdzić, czy się nimi zaopiekować.
+**Ryōshū:** Ojcowie mnie wychowali.
+**Valencina:** Losie, hyk, jadłaś kiedyś ryż zalany wódką?
+**Ryōshū:** Każdy na swój sposób.
+**Rien:** Córeczko, jaką bajkę ci dziś przeczytać?
+**Ryōshū:** Każdy nieustępliwy.
+**Matthias:** Córcia, jak coś chcesz, to mów śmiało, tata ci wszystko kupi!
+**Ryōshū:** Każdy kochał w innej mierze.
+**Callisto:** Zechciej pilnie uczestniczyć w moich lekcjach. Piękno i siła wznoszą się na opoce wiedzy. Od dziś zaczynamy naukę estetyki. Czyż i ty, Yoshihide, nie powinnaś kiedyś stworzyć własnej galerii?
+**Ryōshū:** Każdy troszczył się w innym stopniu, ale…
+**Gwiazda Mądrości Ziemi:** Nie uśmiechaj się.
+**Gwiazda Mądrości Ziemi:** Skoro ja jestem nieszczęśliwa, sprawiedliwie będzie, jeśli i ty będziesz.
+**Ryōshū:** Tak czy inaczej, moi ojcowie.
+**Ryōshū:** Maleńkie stworzenie trzepocze się w mojej dłoni.
+**Ryōshū:** Polega na mnie, cieszy się na mój widok, wodzi oczami za każdym moim ruchem.
+**Ryōshū:** I samo nie przeżyje.
+**Ryōshū:** Jeśli je tak zostawię, nie zdoła dalej żyć.
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** That feeling is called "pity."
-**Yoshihide:** Pity? What's that?
-**Rien:** Remember that book we read yesterday? The snake swallows the frog...
-**Rien:** ... but wails loudly when it feels the frog thrashing in its throat.
-**Yoshihide:** Yeah.
-**Rien:** The snake cries because it feels pity.
-**Rien:** The snake pities the frog, knowing the pain the prey will suffer as it is devoured. It's grieving because the frog's life will be cut short.
-**Yoshihide:** Okay.
-**Yoshihide:** Do my other dads feel that way for me too?
-**Rien:** No, I don't know if...
-**Rien:** I don't think many of us are even capable of pity.
-**Rien:** Because this... is the House of Spiders, darling.
-**Rien:** And Spiders... *hunt*.
-**Yoshihide:** ... Hunt.
-**Yoshihide:** I have to do it too, right?
-**Yoshihide:** With this sword.
-**Rien:** Yes, when the time comes.
-**Yoshihide:** But it's weird.
-**Yoshihide:** Why am I not allowed to pull the sword out? It's always sheathed.
-**Rien:** That, too—you'll know when the time comes.
-**Yoshihide:** Am I gonna get a magic beeper like yours someday, Dad?
-**Yoshihide:** The beeper tells you everything, right?
-**Rien:** You won't be getting one, no.
-**Yoshihide:** ... Okay. But I can still feel "pity." Only I can.
-**Yoshihide:** So may I please... keep Saru?
-**Rien:** You may, but I don't recommend it.
-**Rien:** Let something you cherish take root in your heart... and it will carve out a gaping hole far larger than itself when it's taken away.
-**Yoshihide:** …….
-**Ryōshū:** His words were always gentle, yet the subtle tone of detached observation betrayed that pretense.
-**Ryōshū:** But back then, I was exhausted from the endless barrage of biting remarks from the other Nursefathers...
-**Ryōshū:** ... so I was drawn to his cryptic way of speaking. For me, at least, I thought there was a certain warmth in it...
-**Ryōshū:** A genuine intention to convey something to me.
+**Rien:** To jest litość.
+**Yoshihide:** Co to jest litość?
+**Rien:** W tej książce, którą ci wczoraj czytałem, kiedy wąż połykał żabę…
+**Rien:** …pamiętasz scenę, w której połykając szamoczącą się żabę, wąż rozpłakał się na całego?
+**Yoshihide:** Mhm.
+**Rien:** Właśnie dlatego wąż płakał.
+**Rien:** Smucił się, bo wiedział, jaki ból poczuje połykana żaba i że jej życie już się dalej nie potoczy.
+**Yoshihide:** Aha.
+**Yoshihide:** To inni tatusiowie też tak czują do mnie?
+**Rien:** Nie, wśród nas raczej…
+**Rien:** …mało kto ma w sobie coś takiego.
+**Rien:** Bo to jest Dom Pająków, córeczko.
+**Rien:** A pająk musi polować.
+**Yoshihide:** …Polować.
+**Yoshihide:** Ja też muszę, prawda?
+**Yoshihide:** Tym mieczem.
+**Rien:** Tak, kiedy przyjdzie czas.
+**Yoshihide:** Ale to dziwne.
+**Yoshihide:** Czemu nie wolno mi go wyjmować? Przecież to miecz.
+**Rien:** To też, kiedy przyjdzie czas.
+**Yoshihide:** Czy ja też kiedyś dostanę magiczny pager, jak ty, tato?
+**Yoshihide:** I ten pager mówi ci wszystko?
+**Rien:** Nie, ty go nie dostaniesz.
+**Yoshihide:** …Aha. Za to mam litość. Tylko ja.
+**Yoshihide:** To mogę… zatrzymać Saru?
+**Rien:** Możesz, ale nie polecam.
+**Rien:** Gdy wypełni cię coś cennego, kiedyś wytną z ciebie dziurę większą niż to, co cię wypełniało.
+**Yoshihide:** …
+**Ryōshū:** W jego słowach zawsze był chłodny dystans udający czułość.
+**Ryōshū:** Ale wtedy byłam już zmęczona kolczastymi słowami innych Ojców…
+**Ryōshū:** …więc lubiłam te jego zawiłe słowa. Mnie przynajmniej wydawały się ciepłe…
+**Ryōshū:** …bo to był przynajmniej głos, który próbował mi coś przekazać.
 
 #### Pokój Ryōshū: przeszłość
 
-**Yoshihide:** ... No.
-**Gwiazda Mądrości Ziemi:** "No?" Do you believe you can back out of this with a simple "no?"
-**Gwiazda Mądrości Ziemi:** I recall you bragging rather confidently that you had beaten that attitude out of her, Valencina. What happened?
-**Valencina:** Hah! Hello, the brat's practically *cut* from your cloth, you know.
-**Valencina:** Must've gotten that nasty bit from you.
-**Matthias:** C'mon, guys. The kid's right here, you know?
-**Gwiazda Mądrości Ziemi:** ... Rien, give me that.
-**Rien:** …….
-**Valencina:** Still don't know your way around Rien?
-**Valencina:** That crazy bitch won't even lift a finger unless you name exactly what you need.
-**Gwiazda Mądrości Ziemi:** ... Give me Zenon's Tortoise Spiral.
-**Rien:** Mm. Here you go.
-**Gwiazda Mądrości Ziemi:** …….
+**Yoshihide:** …Nie chcę.
+**Gwiazda Mądrości Ziemi:** Myślisz, że da się to odwołać zwykłym “nie chcę”?
+**Gwiazda Mądrości Ziemi:** Czy to nie ty, Valencino, chwaliłaś się, że tłukłaś ją, dopóki nie zaczęła słuchać?
+**Valencina:** Ha… Ej, to przecież twój pomiot.
+**Valencina:** Pewnie odziedziczyła po tobie wszystko, co najgorsze.
+**Matthias:** Ej, ej, co wy wyprawiacie przy dziecku?
+**Gwiazda Mądrości Ziemi:** …Rienie, podaj mi to.
+**Rien:** …
+**Valencina:** Jeszcze nie znasz Riena?
+**Valencina:** Ten gnój udaje, że nie rozumie, dopóki mu się dokładnie nie powie, o co chodzi.
+**Gwiazda Mądrości Ziemi:** …Mówię o Żółwiej Spirali Zenona.
+**Rien:** Mhm, proszę.
+**Gwiazda Mądrości Ziemi:** …
 **Yoshihide:** …!
-**Yoshihide:** Saru!!
-**Gwiazda Mądrości Ziemi:** You know how to unlock it, yes?
-**Gwiazda Mądrości Ziemi:** You will get the password once you return with the job done.
-**Gwiazda Mądrości Ziemi:** Delay, and Saru will die.
-**Yoshihide:** …….
-**Gwiazda Mądrości Ziemi:** Do you understand what it means to die?
-**Gwiazda Mądrości Ziemi:** What it means to cut deep enough to kill?
-**Ryōshū:** I know precisely how and where to stab to snuff out a life with a single thrust.
-**Ryōshū:** All thanks to the innumerable hours I've spent practicing on targets, dummies, manikins, and chunks of flesh.
-**Cel Domu Pająków** (*???*): Hrrk...!
-**Ryōshū:** Someone I'm not acquainted with. An orange suit.
-**Ryōshū:** What dreadful fashion sense.
-**Ryōshū:** The target was an employee of a sizable bank. And I didn't know anything beyond that. Didn't need to know.
-**Ryōshū:** By then, I came to understand what it means to die.
-**Ryōshū:** To die is to have it all end.
+**Yoshihide:** Saru!
+**Gwiazda Mądrości Ziemi:** Wiesz, jak ją rozbroić?
+**Gwiazda Mądrości Ziemi:** Hasło powiem ci, kiedy wrócisz z wykonanym zadaniem.
+**Gwiazda Mądrości Ziemi:** Jak będziesz zwlekać, Saru umrze.
+**Yoshihide:** …
+**Gwiazda Mądrości Ziemi:** Wiesz, co znaczy umrzeć?
+**Gwiazda Mądrości Ziemi:** A co znaczy coś przeciąć i zabić?
+**Ryōshū:** Wiem, gdzie i jak pchnąć, by jednym ruchem przeciąć nić życia.
+**Ryōshū:** Ćwiczyłam bez końca na tarczach, kukłach, posągach i kawałkach mięsa.
+**Cel Domu Pająków** (*???*): Khhk…!
+**Ryōshū:** Ktoś nieznajomy, w pomarańczowym garniturze.
+**Ryōshū:** Fatalne wyczucie estetyki.
+**Ryōshū:** Pracował w sporym banku, nic więcej o nim nie wiedziałam. Nie musiałam wiedzieć.
+**Ryōshū:** I dowiedziałam się też, co znaczy umrzeć.
+**Ryōshū:** Że wszystko się kończy.
 
 #### Korytarz Małego Palca: przeszłość
 
-**Yoshihide:** ... The password. Now.
-**Gwiazda Mądrości Ziemi:** ... Did you cut the target down?
-**Gwiazda Mądrości Ziemi:** It's only been... 2 hours.
-**Yoshihide:** ... The password.
-**Gwiazda Mądrości Ziemi:** How did you get past the Fixers who were guarding the target?
-**Yoshihide:** Cut them all dead. Doesn't matter how.
-**Gwiazda Mądrości Ziemi:** …….
-**Ryōshū:** She was staring me down with a peculiar look in her eyes, and her mouth...
-**Ryōshū:** Her mouth opened with an equally inexplicable expression. Perhaps it was a laugh—or the opposite. I had no way of knowing it.
-**Ryōshū:** Saru was spared, as promised.
-**Ryōshū:** But every time she breathed, I could hear her wheeze and struggle for air...
-**Ryōshū:** ... and her tail no longer wagged with delight when she saw me.
+**Yoshihide:** …Mów. Hasło.
+**Gwiazda Mądrości Ziemi:** …Przecięłaś?
+**Gwiazda Mądrości Ziemi:** Minęły… ledwie dwie godziny.
+**Yoshihide:** Mów.
+**Gwiazda Mądrości Ziemi:** Jak przebiłaś się przez Fikserów, którzy ochraniali cel?
+**Yoshihide:** Po prostu cięłam i jakoś wszystkich pozabijałam.
+**Gwiazda Mądrości Ziemi:** …
+**Ryōshū:** Usta tej kobiety, która patrzyła na mnie z góry dziwnym wzrokiem…
+**Ryōshū:** …rozchyliły się w nieodgadnionym grymasie. Nie wiedziałam, czy bliżej mu do uśmiechu, czy do czegoś przeciwnego.
+**Ryōshū:** Saru, jak obiecano, przeżył.
+**Ryōshū:** Ale w każdym jego oddechu słychać było świst…
+**Ryōshū:** …i na mój widok już nie merdał ogonem.
 
 #### Korytarz Serdecznego Palca: przeszłość
 
-**Callisto:** Yoshihide, I have prepared a little something to celebrate your birthday.
-**Callisto:** The name I have bestowed upon this sword... is "Beastbone Blade Saru."
-**Callisto:** An adorable size to perfectly fit the grip of your palms.
-**Yoshihide:** …….
-**Callisto:** One day, Yoshihide, I would like to have a child of my own... A child completed with my flesh and blood.
-**Callisto:** I eagerly await that moment with every passing day.
-**Ryōshū:** The sensation of the hilt on my palm was the kind of pure love that only he could impart.
-**Ryōshū:** Wasn't the first time I've felt something like that.
-**Ryōshū:** The whiff of booze clinging to her, and the bruises she left on my body.
-**Ryōshū:** The warm tone of the voice that never hesitated to read to me, even though the man always made it a point to shut a book before the ending.
-**Ryōshū:** The desire to see me walk only the comfortable path, which came with possessiveness so fierce that it was sated only by dooming into the pits of hell all those who got between him and that goal.
-**Ryōshū:** The passion to shape me into the only being in the world who understands him, by pouring into me every bit of artistic knowledge he possessed...
-**Ryōshū:** And the desolate screams of she who could not bear to meet my gaze—or have me meet hers.
-**Ryōshū:** These five threads twine to make a rope that binds me into who I am.
-**Ryōshū:** And the rope is laid along the road to—
+**Callisto:** Yoshihide, z okazji urodzin przygotowany został dla ciebie skromny prezent.
+**Callisto:** Ten miecz nosi imię… Kościane Ostrze Bestii, Saru.
+**Callisto:** Ma uroczy rozmiar, w sam raz do twojej dłoni.
+**Yoshihide:** …
+**Callisto:** Yoshihide, marzy mi się, by kiedyś i mnie było dane ukończyć własne dziecko… stworzone naprawdę z mojego ciała i krwi.
+**Callisto:** Każdy dzień upływa mi na wyczekiwaniu tej chwili.
+**Ryōshū:** Ta rękojeść była czystym uczuciem, jakie tylko on mógł mi ofiarować.
+**Ryōshū:** Takie uczucie znałam już wcześniej, nieraz.
+**Ryōshū:** Siniaki, które zostawały na ciele, i woń alkoholu, która od niej biła.
+**Ryōshū:** Głos, który choć zawsze zamykał książkę przed ostatnimi stronami, nie okazywał ani krztyny znużenia, gdy mi czytał.
+**Ryōshū:** Serce, które pragnęło, by wszędzie, którędy przejdę, panował spokój, i zaznawało ukojenia dopiero wtedy, gdy każdy, kto w tym przeszkadzał, trafiał w otchłań.
+**Ryōshū:** Żarliwe pragnienie, bym przejęła bez reszty całą jego wiedzę o sztuce i stała się w końcu jedyną istotą, która go rozumie.
+**Ryōshū:** Jej suchy krzyk, gdy nie mogła na mnie patrzeć ani znieść, że to ja patrzę na nią.
+**Ryōshū:** Tak więc te pięć nici to lina, na której się trzymam.
+**Ryōshū:** A droga, którą wiedzie ta lina…
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** Oh, this?
-**Rien:** Sweetheart. This... is called a "spiral."
-**Rien:** Once it is lodged inside the body, even the slightest of movements will make it burrow deeper into the flesh... forcing the victim to remain perfectly still.
-**Rien:** It may not sting any worse than the prick of a thorn at first, but the more you try to yank it free, the further it will drill into the body.
-**Rien:** But no matter how much it keeps digging in, it will never make it to the other side. The closer it gets to the end, the slower it becomes—it can never meet its endpoint.
-**Rien:** You know what else shares that property?
-**Rien:** "Doubt."
-**Yoshihide:** No, Dad.
-**Yoshihide:** It's freeze tag!
-**Rien:** ... What's... freeze tag?
-**Yoshihide:** So it's like a game where, when you're frozen, I tag you and say "Unfreeze!" Then you can start moving again!
-**Rien:** I see.
-**Rien:** Then I... I'll keep waiting until my darling daughter decides to unfreeze me.
-**Ryōshū:** I couldn't understand what he meant at the time.
-**Ryōshū:** The "Spiral" that pierced Saru was then used to pierce dozens more lives, and then dozens after that...
-**Ryōshū:** Until one day, a stake of doubt, shaped just like that Spiral, lodged itself in me as well.
-**Ryōshū:** Threads become knots, endlessly tangling and winding into a jumbled clew.
-**???:** Look, Mommy! I made a spiderweb. But if you twist it like this...
-**???:** Ta-da! It becomes a ladder. Cool, right?
-**Yoshihide:** Are you...
-**Yoshihide:** ... bored?
-**???:** Nuh-uh! I can totally play on my own!
-**Yoshihide:** .......
-**Yoshihide:** Don't you want to go to school?
-**???:** ... Whoa.
-**???:** I wanna! I wanna!
-**Ryōshū:** Araya must've been around 8 years old back then.
-**Ryōshū:** When I saw the twinkle in those eyes, I suddenly craved the cigs I'd quit... and strangely enough, didn't miss them at all at the same time.
-**Ryōshū:** My stomach lurched, and I felt like I was falling into an endless pit.
-**Ryōshū:** I'd never once thought of wanting to go to school,
-**Ryōshū:** but I wonder—if someone had asked me the same question long ago, would I have been just as excited?
+**Rien:** Co to jest, pytasz?
+**Rien:** Córeczko. To… jest spirala.
+**Rien:** Kiedy już się wbije, przy najmniejszym ruchu wwierca się coraz głębiej… więc trzeba trwać w miejscu bez ruchu.
+**Rien:** Z początku kłuje tylko jak cierń, ale im mocniej próbujesz ją wyrwać, tym głębiej się wwierca.
+**Rien:** Ale choć wwierca się bez końca, nigdy nie przebija na wylot. Im bliżej końca, tym wolniej się obraca… i w końcu nigdy do niego nie dociera.
+**Rien:** A wiesz, co jeszcze jest do tego podobne?
+**Rien:** Wątpliwość.
+**Yoshihide:** Nie, tato.
+**Yoshihide:** To jest berek zamrażany!
+**Rien:** …A co to takiego?
+**Yoshihide:** Jak jesteś zamrożony, to ja cię dotykam i krzyczę “odmrożony!”, i dopiero wtedy możesz się ruszać.
+**Rien:** Rozumiem.
+**Rien:** To ja… będę czekał, aż córeczka mnie odmrozi.
+**Ryōshū:** Wtedy nie rozumiałam, co on mówi.
+**Ryōshū:** Ta spirala przebiła potem Saru, potem dziesiątki innych ludzi, i znów dziesiątki, aż…
+**Ryōshū:** …od pewnego dnia i we mnie utkwiła ta wątpliwość w kształcie spirali.
+**Ryōshū:** Nici tworzą supły i plączą się, oplatają i znów oplatają.
+**???:** To pajęczyna, mamo. Ale patrz, jak to tak przełożę…
+**???:** Ta-dam, jest drabinka. Super, nie?
+**Yoshihide:** Ty…
+**Yoshihide:** …nudzisz się?
+**???:** Nie? Sama świetnie się bawię!
+**Yoshihide:** …
+**Yoshihide:** Nie chciałabyś… chodzić do szkoły?
+**???:** …Ojej.
+**???:** Chcę! Chcę chodzić do szkoły!
+**Ryōshū:** Pomyślałam, że Araya ma pewnie mniej więcej osiem lat.
+**Ryōshū:** Kiedy widziałam, jak błyszczą jej oczy, brakowało mi rzuconych papierosów, a zarazem wcale mi ich nie brakowało.
+**Ryōshū:** Coś przewracało mi się w środku i czułam się, jakbym bez końca dokądś spadała.
+**Ryōshū:** Nigdy nie myślałam, że chcę chodzić do szkoły,
+**Ryōshū:** ale gdyby ktoś dawno temu mnie zapytał, czy ja też odpowiedziałabym tak samo?
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Araya:** Look, Mommy!
-**Araya:** It's the randoseru that's all the rage lately!
-**Yoshihide:** I know. I'm the one who bought it for you.
-**Araya:** I can put textbooks in here. Pencil case goes here, my name tag goes here... and the lunchbox goes...
-**Ryōshū:** What would happen if she went to school?
-**Ryōshū:** Like any other 8-year-old, she'll begin by learning how to read and write... and before I even know it, she'll be all grown-up.
-**Ryōshū:** She's always loved music, so I'm sure her hands'll carry not a dagger, but a stylish, chic guitar case.
-**Ryōshū:** A grown-up...
-**Ryōshū:** Will she ever get to be one?
-**Ryōshū:** That's when my vision opened...
-**Ryōshū:** ... and I could finally see it: we'd been caught in the middle of the spiderweb...
-**Ryōshū:** ... all along.
-**Ryōshū:** Why did the Nursefathers let Araya into the House of Spiders without asking for anything in return in the first place?
-**Ryōshū:** When had that house ever been a place of such mercy, granting charity without exacting a price or a demand?
-**Lei Heng:** Class wrapped up without a hitch, y'know. Hwell, it wasn't so easy, was it? Bayonets, gunblades, all 'o them fancy doohicky call for some tricky timin'... Must've been mighty hard fer ya to keep up, Kiddo.
-**Yoshihide:** ... It wasn't. Fuck off if we're done here.
-**Lei Heng:** Hot damn. Look at'cha, always givin' me the evil eye, y'sure do. One o' these days you'll end up stabbin' me 'fore yer done, I swear.
-**Yoshihide:** …….
-**Lei Heng:** Hey, Yoshihide. You've got talent. You best polish it up real good, y'hear?
-**Lei Heng:** Lessee'ere. Next up... well, hot diggity. All kinds o' folks showin' up to tutor ya today. Guess plenty o' fellers're lookin' forward to this.
-**Lei Heng:** That ol' Bloodfiend Elder from the Ring's comin' in person... and this feller over here, ain't got a clue who that is. Must be one o' them Pinkies.
-**Lei Heng:** Hah... Ain't that a hoot? How'd these devils all get assigned 'ere just months after that Finger Bow-Bell? Mighty sure them's the same ones that were busy raisin' hell out on the Outskirts Strife not long ago.
-**Lei Heng:** Hwell, can't deny they're the real deal. 'Least you'll learn things even them Nursefathers can't teach.
-**Yoshihide:** You gonna keep yapping? Fine, I'll leave.
-**Lei Heng:** Now now, what's the rush? I know ya still got time to spare.
-**Lei Heng:** By the way—that Relic o' yers... That sword, they say it's somethin' real special, ain't it? Heard tell that 'cept fer that Pinky snake Dihui Star, all them hotshots who tried unsheathin' it got ruined fer life.
-**Lei Heng:** Free that fancy blade from the scabbard 'n lemme see it go *schwing*... just one look, and I'll let ya swing this here Tiantui Star's Blade 'o mine a couple times. How 'bout it?
-**Yoshihide:** …….
-**Yoshihide:** You think I'll trust a word from you ever again?
-**Lei Heng:** …….
-**Lei Heng:** Hwell, butter my butt 'n call me a biscuit!
-**Lei Heng:** Ain't fallin' for it twice, huh. Figured you'd forgotten all them memories like ol' peanut shells.
+**Araya:** Mamo, patrz.
+**Araya:** To jest randoseru, teraz wszyscy takie mają.
+**Yoshihide:** Wiem, przecież ja ci go kupiłam.
+**Araya:** Tu się wkłada podręczniki i piórnik… i identyfikator… i drugie śniadanie…
+**Ryōshū:** Co się stanie, kiedy pójdzie do szkoły?
+**Ryōshū:** Zostanie zwyczajną ośmiolatką, nauczy się czytać i pisać… i będzie dorastać.
+**Ryōshū:** To dziecko kocha muzykę, więc zamiast ostrego sztyletu będzie nosić elegancki futerał na gitarę.
+**Ryōshū:** Dorosła.
+**Ryōshū:** Czy ta mała zdoła dorosnąć?
+**Ryōshū:** Wtedy przejrzałam na oczy…
+**Ryōshū:** …i dopiero wtedy to, że tkwimy w samym środku pajęczyny…
+**Ryōshū:** …stało się dla mnie jasne.
+**Ryōshū:** Czemu Ojcowie pozwolili Arai wejść do Domu Pająków bez żadnej zapłaty?
+**Ryōshū:** Od kiedy Dom Pająków był takim miłosiernym miejscem, które niczego nie oczekuje i nie żąda zapłaty?
+**Lei Heng:** Lekcja poszła bez kłopotu, ano. Kurde, tym razem były ruchy do bagnetów, gunblade’ów i tego, a tam ino wyczucie czasu się liczy, to pewnie ciężko ci było nadążyć, co?
+**Yoshihide:** …Nie było ciężko, więc jak skończyłeś, to spadaj.
+**Lei Heng:** Ha, zawsze ci te ślepia tak się świecą, że niedługo to ty mnie pierwsza dziabniesz, co?
+**Yoshihide:** …
+**Lei Heng:** Ej, Yoshihide. Talent masz, to szlifuj go, ile wlezie, rozumiesz?
+**Lei Heng:** Zobaczmy. Następna lekcja… o matko… jakie to dziwadła się zjeżdżają. Widać wielu se coś po tobie obiecuje.
+**Lei Heng:** Starszy Krwiopijca od Serdecznego Palca przyjeżdża we własnej osobie, a… tego tu nawet nie znam, czyli pewnie ktoś od Małego Palca.
+**Lei Heng:** Ha… ale ledwo parę miesięcy po Splataniu Palców, a już ich tu przysłali? Jeszcze niedawno żarli się w najlepsze w walkach na Peryferiach.
+**Lei Heng:** No, ale to sama śmietanka, fach mają w ręku, to nauczysz się nawet tego, czego tutejsi Ojcowie nie nauczą.
+**Yoshihide:** Długo jeszcze będziesz gadał? To ja wyjdę.
+**Lei Heng:** Ej, ej. Gdzie się tak spieszysz. Czasu masz przecie jak lodu.
+**Lei Heng:** A skoro już o tym mowa. Ta wasza Relikwia… podobno taka wspaniała? Słyszałem, że poza tą sknerą, Gwiazdą Mądrości Ziemi od Małego Palca, wszystkie wielkie chojraki, co próbowały ją dobyć, nie dały rady i skończyły jako wraki.
+**Lei Heng:** Dam ci parę razy machnąć choćby tym oto mieczem Gwiazdy Odwrotu Niebios, to może pokażesz mi to ostrze. Ino raz, co?
+**Yoshihide:** …
+**Yoshihide:** Znowu strzępisz ozór na marne sztuczki?
+**Lei Heng:** …
+**Lei Heng:** O matko… a to ci dopiero?
+**Lei Heng:** Drugi raz się nie nabierze, ano. A myślałem, żeś już te wspomnienia do cna pozapominała.
 
 #### Korytarz Wskaziciela: dawno temu
 
-**Rien:** …….
-**Lei Heng:** Hwell, that's the way the cookie crumbles, ain't it?
-**Lei Heng:** Just wanted to get a peek while we trained—didn't know the kiddo's mind would fly every which way.
-**Rien:** You could've tried to come up with a better excuse than "I didn't know."
-**Rien:** Looks like... we'll have to put a lock on that scabbard from now on so it only opens with the collective permission of all five Nursefathers.
-**Rien:** …….
-**Rien:** Ah, come to think of it... It's already been 3 years since you started coming here, hasn't it?
-**Lei Heng:** 3 years? Been more like 5—
-**Lei Heng:** Hah! Ain't you one smooth motherfucker? Nearly took that as you bein' kind and checkin' in on how I'm doin'. Listen, my poor ol' heart can't handle hearin' that beepin' no more.
-**Lei Heng:** Always gets me thinkin' maybe it's a Prescript tellin' ya to crack my head open like a watermelon.
-**Rien:** Of course not. And even if I *did* want to split your head open like a watermelon... I'd need to take a chance for the right weapon to come out, or...
-**Lei Heng:** Yeah yeah, my bad fer even tryna quip with ya.
-**Yoshihide:** Dad...
-**Yoshihide:** Saru... Saru's wheezing... like the air's leaking... out of her...
-**Rien:** I see you've regressed to that moment.
-**Rien:** Don't worry. Saru...
-**Rien:** Saru is resting peacefully in your hands.
-**Yoshihide:** Okay...
+**Rien:** …
+**Lei Heng:** Kurde, no tak wyszło.
+**Lei Heng:** Chciałem ino zerknąć przy treningu, a skąd żem miał wiedzieć, że jej tak łeb na oślep posieka.
+**Rien:** “Nie wiedziałem” to bardzo leniwa wymówka.
+**Rien:** Odtąd… chyba trzeba będzie zrobić zamek, żeby można było dobyć miecza tylko za zgodą wszystkich Ojców.
+**Rien:** …
+**Rien:** A, właśnie, minęły już trzy lata, odkąd tu przychodzisz, prawda?
+**Lei Heng:** Jakie trzy, pięć z okładem…
+**Lei Heng:** …Ha, gładko poszło, nie? Mało brakowało, a wziąłbym to za grzecznościowe pytanie. Psia mać, za każdym razem, jak słyszę ten dźwięk, serce tak mi podchodzi do gardła, że żyć się nie da.
+**Lei Heng:** Że zaraz bezczelnie dostaniesz Nakaz, żeby mi łeb rozłupać jak arbuza.
+**Rien:** Skądże. A nawet gdybym chciał rozłupać ci łeb jak arbuza… jeśli nie wypadnie odpowiednia broń…
+**Lei Heng:** Ano, moja wina, żem żartował.
+**Yoshihide:** Ta… to…
+**Yoshihide:** Saru… wydaje taki dźwięk… jakby uchodziło z niego powietrze…
+**Rien:** Wróciłaś do tamtych czasów.
+**Rien:** Nie martw się, Saru…
+**Rien:** …śpi spokojnie w twoich dłoniach.
+**Yoshihide:** Dobrze…
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Yoshihide:** I don't want any part in whatever it is any of you "tutors" are scheming.
-**Yoshihide:** I'll never draw my sword just to satisfy that cheap curiosity of yours,
-**Yoshihide:** so give up, shut up, and...
-**Araya:** Mommy! Guess what I learned at school today...!
-**Yoshihide:** Get inside.
-**Lei Heng:** Hwell now, who's this little tot?
-**Araya:** H-hello! My name is Araya, and there's this letter I learned at school today, and—
-**Yoshihide:** I said get inside, Araya.
-**Lei Heng:** Awright, sugar. Ya run along and play now, hear?
-**Araya:** Ookay...
-**Lei Heng:** Aw fiddlesticks, now that really hurts a man's heart. Coulda at least let the kid say hi to Uncle Lei Heng.
-**Yoshihide:** I told you to fuck off.
-**Lei Heng:** So that peanut's yer leash, huh.
-**Yoshihide:** What?
-**Lei Heng:** Figured as much—yer holdin' on tight to that kid.
-**Lei Heng:** Them Spider fellers sure are sharp as a tack.
-**Yoshihide:** Is this just more of your horseshit...
-**Yoshihide:** ... or can you back it up?
-**Lei Heng:** ... Ain't that a fine mouth you got talkin' to yer teacher.
-**Lei Heng:** Eh, what's it matter, anyway—I already kicked the bucket.
-**Lei Heng:** But them lessons I taught ya, those were real, y'hear?
-**Yoshihide:** …….
-**Lei Heng:** You still followin' that thread tied to ya?
-**Lei Heng:** Hang onto it tight like yer life depends on it, Kiddo. I ain't helpin' if ya lose yer way.
-**Araya:** That's not it.
-**Araya:** That's not how you shorten it!
-**Yoshihide:** W.I.?
-**Araya:** What?
-**Yoshihide:** It means "What do you mean It's not?".
-**Araya:** Nooo...
-**Araya:** You're doing it wrong, Mommy!
-**Araya:** Just follow after me.
-**Araya:** Mommy, ILY so much!
-**Yoshihide:** …….
-**Araya:** ... You didn't get it, did you?
-**Yoshihide:** Nope.
-**Yoshihide:** Have some watermelon, Araya.
-**Araya:** You're supposed to say HSWA! Hmm, that doesn't work.
-**Araya:** Mmhmm. Anyway...
-**Araya:** Let's try again later.
-**Ryōshū:** Across the faded screen, lights scatter and gather endlessly.
-**Ryōshū:** The kaleidoscopic light projected on the wall leaves me mesmerized—and my stomach begins to churn again.
-**Araya:** It's pretty, right, Mommy?
-**Yoshihide:** Yeah.
-**Yoshihide:** M. thinks it's P.
-**Araya:** Wrong again...!
-**Yoshihide:** Heh...
-**Lei Heng:** So that peanut's yer leash, huh.
-**Ryōshū:** I have to get out of here. And...
-**Ryōshū:** I need to get her out too.
-**Ryōshū:** Before the House of Spiders decides she's no longer necessary.
+**Yoshihide:** Nie mam ochoty brać udziału w knowaniach twoich ani innych, co się mienią nauczycielami.
+**Yoshihide:** Dla twojej taniej ciekawości mój miecz nigdy nie zostanie przed tobą dobyty.
+**Yoshihide:** Więc nie zagaduj mnie i…
+**Araya:** Mamo, a wies, czego się dziś nauczyłam w szkole…!
+**Yoshihide:** Wejdź do środka.
+**Lei Heng:** O matko, a to co za smyk?
+**Araya:** Dzie… dzień dobry! Nazywam się Araya i dzisiaj w szkole uczyliśmy się liter, i…
+**Yoshihide:** Powiedziałam, wejdź do środka, Arayo.
+**Lei Heng:** No, no, leć do środka i rób swoje.
+**Araya:** Dobrzeee…
+**Lei Heng:** Kurde, tego… Żeby wujkowi nawet przywitać się nie dać.
+**Yoshihide:** Kazałam ci spadać.
+**Lei Heng:** Czyli to ona jest twoją smyczą, ano.
+**Yoshihide:** Co?
+**Lei Heng:** Jak tak ją przy sobie trzymasz, to pewnie, że tak.
+**Lei Heng:** Te z Domu Pająków to łby mają, nie ma co.
+**Yoshihide:** Ty. To, co przed chwilą powiedziałeś.
+**Yoshihide:** Weźmiesz za to odpowiedzialność?
+**Lei Heng:** …A co to za maniery wobec nauczyciela.
+**Lei Heng:** A zresztą, co mi tam, ja już dawno gryzę ziemię.
+**Lei Heng:** Ale lekcje, com ci dawał, były szczere, ano?
+**Yoshihide:** …
+**Lei Heng:** Idziesz porządnie za tą nicią, co jest do ciebie przywiązana?
+**Lei Heng:** Trzymaj się jej mocno i nie puszczaj, bo jak drogę zgubisz, to ja nic nie wiem.
+**Araya:** No mówię przecież, że nie tak.
+**Araya:** Nie tak się skraca!
+**Yoshihide:** C.N.?
+**Araya:** Co?
+**Yoshihide:** Znaczy: “co niby nie tak?”.
+**Araya:** Nieee…
+**Araya:** Nie tak, mamo.
+**Araya:** Patrz, jak ja to robię, i powtarzaj.
+**Araya:** Mamo, kc!
+**Yoshihide:** …
+**Araya:** …Znowu nie zrozumiałaś, co?
+**Yoshihide:** No.
+**Yoshihide:** Zjedz arbuza, Arayo.
+**Araya:** Wtedy się mówi “zjarb”! Hmm, to chyba nie tak?
+**Araya:** Mhm. Tak czy siak.
+**Araya:** Potem spróbujemy jeszcze raz.
+**Ryōshū:** Na starym ekranie niezliczone światła rozpraszają się i znów zbierają.
+**Ryōshū:** Wobec tego widoku we wszystkich kolorach nie mogłam wydobyć z siebie słowa i znów coś przewróciło mi się w środku.
+**Araya:** Ładne, mamo, prawda?
+**Yoshihide:** Mhm.
+**Yoshihide:** M.Ł.
+**Araya:** Nie-e…!
+**Yoshihide:** Hm…
+**Lei Heng:** Czyli to ona jest twoją smyczą, ano.
+**Ryōshū:** Muszę się stąd wydostać. I…
+**Ryōshū:** …wydostać ją.
+**Ryōshū:** Zanim w Domu Pająków skończy się jej termin przydatności…
 
 #### Korytarz Serdecznego Palca: przeszłość
 
-**Callisto:** Dearest Yoshihide, that blade...
-**Callisto:** Must never be drawn on a whim.
-**Callisto:** Soon, I will forge another sword meant only for you... So you may keep it with you at all times.
-**Yoshihide:** Can't *you* draw the blade, Dad?
-**Callisto:** No, I cannot.
-**Callisto:** None among the Nursefathers can draw that blade... save for one.
-**Callisto:** On top of that... only you can wield it in all its proper might, Yoshihide.
+**Callisto:** Yoshihide, tego miecza…
+**Callisto:** …nie wolno dobywać lekkomyślnie.
+**Callisto:** Ojciec wkrótce wykuje miecz tylko dla ciebie… więc noś go zawsze przy sobie.
+**Yoshihide:** Tato, a ty też nie możesz go dobyć?
+**Callisto:** Właśnie tak.
+**Callisto:** Spośród Ojców nikt poza jedną osobą nie zdoła go dobyć.
+**Callisto:** A władać nim w pełni… możesz jedynie ty.
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** The name of that sword is Arayashiki.
-**Rien:** It's one of the rarest Relics in existence, a pinnacle of its kind.
-**Rien:** It is a blade that cuts through all...
-**Rien:** ... and whatever it cuts can never be made whole again.
-**Ryōshū:** After that day I drew the sword without warning...
-**Ryōshū:** ... it was decided that the blade could be unsheathed only with the unanimous permission of all five Nursefathers.
-**Rien:** In return, however, it cuts your mind as well every time you use it.
-**Rien:** The cuts are so precise and smooth that you won't even notice which memories have been severed away.
-**Rien:** That's why we—well, the House of Spiders is going to decide when and where you may unsheathe that sword. And we will do so with absolute caution.
-**Ryōshū:** I had only used that sword fewer than 10 times—just enough to count on my fingers.
-**Ryōshū:** 4 times before Araya came, and 5 times after.
+**Rien:** Ten miecz nazywa się Arayashiki.
+**Rien:** Wśród Relikwii ma najwyższą i najszlachetniejszą rangę.
+**Rien:** Dlatego może przeciąć wszystko…
+**Rien:** …a co przetnie, już się nie zabliźni, ale…
+**Ryōshū:** Odkąd tamtego dnia znienacka dobyłam miecza…
+**Ryōshū:** …wolno mi było go dobyć tylko wtedy, gdy cała piątka orzekła to jednogłośnie.
+**Rien:** W zamian przecina też to, co masz w głowie.
+**Rien:** Tak ostro, że nawet nie wiesz, które wspomnienie zostało odcięte.
+**Rien:** My, to znaczy Dom Pająków, będziemy bardzo ostrożnie i surowo decydować o chwilach, w których dobędziesz tego miecza.
+**Ryōshū:** Dlatego użyłam go mniej razy, niż mam palców u rąk.
+**Ryōshū:** Cztery razy, zanim pojawiła się Araya, i pięć razy potem.
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Araya:** It was just last week... We went out together and tried that new, weird snack for the first time!
-**Yoshihide:** …….
-**Araya:** Ugh, why can't you remember?
-**Araya:** You said they were too sweet but ate, like, 5 of them! I only got to eat 3!
-**Ryōshū:** Day after day, the list of memories I wouldn't trade for anything keeps growing, piling, overlapping...
-**Ryōshū:** And I realize time is running out.
-**Ryōshū:** The Nursefathers may pretend to not care about Araya.
-**Ryōshū:** But the spiral of doubt... is primed for the impaling,
-**Ryōshū:** biding its time for that precise moment when they decide that their fetter around my feet has served its purpose.
+**Araya:** Tydzień temu… jak poszłyśmy się bawić… kupiłyśmy takie dziwne przekąski, cośmy je pierwszy raz widziały!
+**Yoshihide:** …
+**Araya:** No weź, czemu nie pamiętasz?
+**Araya:** Mówiłaś, że strasznie słodkie, a zjadłaś aż pięć pod rząd. A ja tylko trzy!
+**Ryōshū:** Wspomnień, których nie chcę już zapominać, wciąż przybywa, nakładają się na siebie…
+**Ryōshū:** …a ja uświadamiam sobie, że czas coraz bardziej nagli.
+**Ryōshū:** Ojcowie udają, że w ogóle nie obchodzi ich Araya.
+**Ryōshū:** Ale wątpliwość w kształcie spirali… może się wwiercić w każdej chwili.
+**Ryōshū:** Pewnie wtedy, gdy uznacie, że wasze kajdany spełniły swoje zadanie.
 **Yoshihide:** Araya.
-**Yoshihide:** What do you want to be... when you grow up?
-**Araya:** Hmm... When I grow up, Mommy...
-**Araya:** I wanna be...
-**Ryōshū:** I want to let Araya carry her own bag and grow up to become the person she wants to be.
-**Ryōshū:** I want Araya to break free from the House of Spiders so she may find her own path in life.
+**Yoshihide:** Kim… chcesz zostać, jak dorośniesz?
+**Araya:** Hmm… mamo, jak dorosnę, to…
+**Araya:** …chcę zostać…
+**Ryōshū:** Żeby Araya mogła nosić własny tornister i zostać, kim zechce.
+**Ryōshū:** Żeby mogła wyrwać się z Domu Pająków i chodzić, dokąd zechce.
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** We have decided unanimously to commence the mission.
-**Rien:** You must draw the sword.
-**Ryōshū:** The five knots tying the blade, each distinct in shape, loosen themselves one after another.
-**Rien:** Aren't you going to ask me the questions today?
-**Yoshihide:** ... What questions?
-**Rien:** You always ask the same thing during these missions.
-**Rien:** Will it ever end? Is there even an end? And if there is one...
-**Rien:** ... what will it look like?
-**Yoshihide:** Did I really say all that?
-**Rien:** They say children start to talk less and grow distant from their parents when puberty hits.
-**Rien:** Is it finally happening to you too?
-**Yoshihide:** Hah... Every time I use this sword, a part of me gets sliced away.
-**Yoshihide:** What makes you think my memories'll be fine?
-**Rien:** …….
-**Yoshihide:** What, did that stupid pager beep you to shut up when I ask you difficult questions?
-**Rien:** You've gotten a bit snappy, sweetie.
-**Rien:** Imagine how hurtful it'd be if your daughter started talking like that to you someday.
-**Yoshihide:** Don't bring Araya into this.
+**Rien:** Tak więc tę operację zatwierdzono jednogłośnie.
+**Rien:** Masz dobyć miecza.
+**Ryōshū:** Pięć supłów, każdy inny, którymi związany jest miecz, rozplątuje się jeden po drugim.
+**Rien:** Coś dziś niewiele mówisz, córeczko.
+**Yoshihide:** …Niby o czym.
+**Rien:** Przy takich operacjach zawsze o to pytałaś, jakby z przyzwyczajenia.
+**Rien:** Jak długo to będzie trwało. Czy to w ogóle ma koniec. A jeśli ma…
+**Rien:** …to czym on właściwie jest.
+**Yoshihide:** Tak mówiłam?
+**Rien:** Podobno kiedy dzieci wchodzą w okres dojrzewania, robią się coraz mniej rozmowne i już nie tak czułe jak dawniej.
+**Rien:** Czyżby i ciebie to w końcu dopadło?
+**Yoshihide:** Ha… Za każdym razem, kiedy używam tego miecza, tnie też moje istnienie…
+**Yoshihide:** …to jak mam niby wszystko pamiętać.
+**Rien:** …
+**Yoshihide:** Co, ten kawał złomu znowu ci popiskuje, żebyś siedział cicho, kiedy robi się niewygodnie?
+**Rien:** Ostry masz język, córeczko.
+**Rien:** Pomyśl, jak bardzo by cię zabolało, gdyby kiedyś twoja córka tak do ciebie mówiła.
+**Yoshihide:** Nie mieszaj w to Arai.
 
 #### Pokój Ryōshū i Arai: przeszłość
 
 **Yoshihide:** Araya.
-**Araya:** …….
-**Araya:** Mommy... you always make scary faces when you take that sword...
-**Yoshihide:** Come here.
-**Yoshihide:** Wait in here for a bit.
-**Araya:** Mommy?
-**Yoshihide:** It'll be...
-**Yoshihide:** It'll be quiet and dark, but... when you're in here, everything passes quickly.
-**Yoshihide:** Mommy... used to hide here all the time.
-**Yoshihide:** So stay in here and wait for me, Araya.
-**Yoshihide:** I promise I'll come back for you.
-**Araya:** Mhm! I'll be fine. I'll be waiting for you here, Mommy!
-**Ryōshū:** And so, I followed each length of the rope that was bound to me.
+**Araya:** …
+**Araya:** Mamo… kiedy bierzesz ten miecz, zawsze masz strasną minę.
+**Yoshihide:** Chodź tu.
+**Yoshihide:** Poczekaj tu w środku chwilę.
+**Araya:** Mamo?
+**Yoshihide:** Tu w środku…
+**Yoshihide:** …jest cicho i ciemno, ale… wszystko szybko mija.
+**Yoshihide:** Mama też się tu… nieraz chowała.
+**Yoshihide:** Więc poczekaj tu, Arayo.
+**Yoshihide:** Bo na pewno po ciebie wrócę.
+**Araya:** Mhm, nic mi nie będzie! Poczekam tu na ciebie, mamo!
+**Ryōshū:** I tak szłam, jedna po drugiej, za każdą nicią, którą byłam związana.
 
 #### Korytarz Kciuka: przeszłość
 
-**Valencina:** Tell me. Why are you trying to leave?
-**Valencina:** Ha. You know what? Be like that. Keep mum and brood in silence all you want.
-**Valencina:** That brat you call your daughter... I'll find that little bundle of liability... and I'll split her in half.
-**Valencina:** My eye...! No!!!!!
-**Yoshihide:** Eyeball, cut.
+**Valencina:** Czemu chciałaś odejść z Domu Pająków.
+**Valencina:** Ha. Nie, nie, nie. Nic nie mów. Siedź sobie dalej z gębą na kłódkę, no dalej.
+**Valencina:** Tę twoją niby córkę… sama znajdę ten mały tobołek… i rozpłatam go na pół.
+**Valencina:** Moje oko!!!! Nie!!!!!
+**Yoshihide:** Gała. Cięta.
 
 #### Korytarz Małego Palca: przeszłość
 
-**Matthias:** Were ya mad at Daddy for something, Buddy...?
+**Matthias:** Byłaś o coś zła na tatę… co?
 
 #### Korytarz Serdecznego Palca: przeszłość
 
-**Callisto:** Aah! Please stop this vandalism, Yoshihide. For over 10 years, I have assembled this magnum opus, only for your pleasure...
-**Yoshihide:** S.T.F.U.
+**Callisto:** Ach, proszę już tego nie ćwiartować, Yoshihide. Moje… składane dla ciebie przez ponad dziesięć lat…
+**Yoshihide:** Z.M.
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** Sweetheart.
-**Rien:** You've hurt me enough. I'm in a lot of pain.
-**Rien:** Stop swinging that sword at me.
-**Rien:** You've still got one more of us to go through, don't you?
-**Yoshihide:** …….
-**Ryōshū:** Staggering, I took another step to the last of my Nursefathers.
-**Ryōshū:** I cut out the tongue that lashed at me time and again,
-**Ryōshū:** And then...
+**Rien:** Córeczko.
+**Rien:** Jestem już dość poraniony i bardzo mnie boli.
+**Rien:** Więc przestań już machać mieczem.
+**Rien:** Został jeszcze jeden, prawda?
+**Yoshihide:** …
+**Ryōshū:** Zataczając się, poszłam do ostatniego z moich ojców.
+**Ryōshū:** Wyrwałam ten język, który zostawiał mi tylko blizny.
+**Ryōshū:** A potem…
 
 #### Korytarz Małego Palca: przeszłość
 
-**Gwiazda Mądrości Ziemi:** ... Canno- be f-ee -rom -ere... wi-hou-...
-**Gwiazda Mądrości Ziemi:** ... wi-hou- -evering... -he spi-er's --read...
-**Yoshihide:** ... No...
-**Gwiazda Mądrości Ziemi:** Guh...!
-**Yoshihide:** Araya...
-**Ryōshū:** It was supposed to be her head.
-**Ryōshū:** Perhaps it was out of some last dreg of pity still left in me that I didn't cut through her brain.
-**Ryōshū:** Or maybe, after swinging the blade for so long, I simply forgot that slicing the brain is the surest way to end a life.
-**Ryōshū:** With my own two hands, I ended the life of my parent.
-**Ryōshū:** A face like mine. A voice like mine. A sword style just like my own.
-**Ryōshū:** Will my fate come to resemble hers as well?
-**Ryōshū:** I drove the blade that cuts through all...
-**Ryōshū:** ... into her heart, and even made sure to give it a good twist.
-**Ryōshū:** If the dying sunset had a voice...
-**Ryōshū:** It would sound just like this.
+**Gwiazda Mądrości Ziemi:** Ie… osna… yć woną… ta… ała… ajęczyna…
+**Gwiazda Mądrości Ziemi:** Dopó… ie… ozetniesz…
+**Yoshihide:** …Nie…
+**Gwiazda Mądrości Ziemi:** Khh…
+**Yoshihide:** Arayo…
+**Ryōshū:** Głowę.
+**Ryōshū:** Czy to resztka współczucia sprawiła, że nie przecięłam porządnie mózgu?
+**Ryōshū:** A może, wymachując mieczem, zapomniałam, że dopiero przecięcie mózgu kończy życie na dobre?
+**Ryōshū:** Własną ręką przerwałam oddech mojego ojca.
+**Ryōshū:** Twarz podobna do mojej. Głos podobny do mojego. Szermierka podobna do mojej.
+**Ryōshū:** Czy więc i los będzie podobny?
+**Ryōshū:** Tym ostrzem, które tnie wszystko…
+**Ryōshū:** …przebiłam twoje serce i gładko przekręciłam.
+**Ryōshū:** Gdyby zachodzące słońce miało głos,
+**Ryōshū:** z pewnością brzmiałoby właśnie tak.
 
 ### Etap 9-48 · Splątanie czasu
 
 *— Przed walką —*
 
-**Outis:** ... ger.
+**Outis:** …niku.
 
 #### Korytarz Małego Palca
 
-**Outis:** Executive Manager.
-Keeping an eye on every Sinner—focusing on their condition, lending them strength, and reviving them...
-There's so much going on. My head feels like it could burst any moment; my nerves feel as though they are burning out from pouring in so much concentration.
-**Dante:** ... I'm listening.
-**Outis:** Ryōshū has begun engaging the Nursefather.
-**Outis:** With our current manpower... breaking through the situation is going to be difficult. Your orders, Executive Manager?
-The Sinclair from the future is still there, summoned by the Sign that manifested on his forehead.
-Gregor is still rampaging under the grip of uncontrollable metamorphosis.
-Both teams were still in complete disarray.
-Even the LCD team, the only ones who had been moving along fairly well... ended up missing their ace in the hole.
-**Dante:** Not yet.
-**Outis:** ... I take it the situation is not favorable.
-**Dante:** Yeah... it looks like... we're going to have to do this on our own.
-**Outis:** Hah... I, Outis, never intended to showcase my competence to this extent, but very well.
-**Meursault:** There shouldn't be any issues. I merely follow the manager's orders.
-Ryōshū's sword, finally drawn from its scabbard, pierced through the Pinky Nursefather with a single smooth thrust.
-The enemy staggered on her feet... then opened one of the doors behind her.
-The way she moved was too slow to be an escape, and her gaze, intently trained on Ryōshū, was too steady to be a look of surrender.
-Soon, we realized she was trying to draw us in after her.
+**Outis:** Kierowniku.
+Śledzić stan wszystkich Grzeszników, skupiać się, dodawać im sił, przywracać do życia.
+Wkładam w to tyle skupienia, że nerwy zdają się płonąć, a głowa lada chwila mi pęknie.
+**Dante:** …Słucham.
+**Outis:** Ryōshū podjęła walkę z tamtym Ojcem.
+**Outis:** Przy obecnych siłach… trudno będzie przełamać sytuację. Jakie są rozkazy?
+Sinclair z przyszłości, przywołany przez Znak, który się w nim objawił.
+Gregor, szalejący w ataku przemiany.
+W obu zespołach wciąż panuje chaos.
+Nawet zespół LCD, któremu szło jako tako gładko… chybił swoim przygotowanym ciosem ostatniej szansy.
+**Dante:** Jeszcze nie teraz.
+**Outis:** …Zdaje się, że sytuacja nie jest najlepsza.
+**Dante:** Tak… Więc chyba musicie… poradzić sobie sami.
+**Outis:** Fuu… Nie zamierzałam aż tak dobitnie… demonstrować kompetencji Outis. Ale niech będzie.
+**Meursault:** Nie widzę problemu. Wykonuję tylko rozkazy Kierownika.
+Miecz, którego Ryōshū w końcu jednak dobyła, gładko przebił Ojca Małego Palca.
+Tamta zachwiała się… i otworzyła jedne z drzwi za swoimi plecami.
+Na ucieczkę poruszała się zbyt wolno, a na kogoś, kto się poddał, patrzyła na Ryōshū zbyt prosto w oczy…
+Zrozumieliśmy, że to znak: wabi nas za sobą.
 
 #### Dach Domu Pająków
 
-**Ryōshū:** Wait...!
-**Ryōshū:** I... I know for certain, I'd sta—
-**Gwiazda Mądrości Ziemi:** I...
-**Gwiazda Mądrości Ziemi:** I had grown so sick... of this place.
-**Ryōshū:** I know.
-**Ryōshū:** You always said it was my fault that you were fettered to the House of Spiders.
-**Gwiazda Mądrości Ziemi:** What, are you saying it's not?
-**Ryōshū:** *I* was the one who was being raised in this suffocating house. If anyone has the right to be resentful, it's me.
-**Gwiazda Mądrości Ziemi:** But you left! You freed yourself anyway!
-**Gwiazda Mądrości Ziemi:** You stepped out to the ground outside... and traveled to see the sky. The real sky.
-**Ryōshū:** …….
-**Ryōshū:** I already cut you down with this sword back then.
-**Ryōshū:** So how come... you're still alive?
-**Gwiazda Mądrości Ziemi:** Are you sure? Did you make sure to pierce the sword clean through the heart?
-**Gwiazda Mądrości Ziemi:** Do you even have a single clear memory you can recall for certain?
-**Gwiazda Mądrości Ziemi:** If the memories themselves are gone, and all that's left is the *feeling* that you once had something to cherish...
-**Gwiazda Mądrości Ziemi:** How true could that feeling be?
-**Gwiazda Mądrości Ziemi:** Once something cannot be remembered anymore, its time is as good as lost.
-**Gwiazda Mądrości Ziemi:** Both the City and this house have become places where not a single soul has the heart to remember the child.
-**Gwiazda Mądrości Ziemi:** And that's how our story ends.
-**Ryōshū:** Maybe for me—but not for Araya.
-**Ryōshū:** She's still...
-**Ryōshū:** ... waiting for me.
-**Gwiazda Mądrości Ziemi:** Araya is waiting for no one!
+**Ryōshū:** Czekaj…!
+**Ryōshū:** Przecież ja… ja na pewno cię…
+**Gwiazda Mądrości Ziemi:** Ja…
+**Gwiazda Mądrości Ziemi:** Z czasem… coraz bardziej brzydło mi to miejsce.
+**Ryōshū:** Wiem.
+**Ryōshū:** Zawsze mówiłaś, że to przeze mnie tkwisz zamknięta w Domu Pająków.
+**Gwiazda Mądrości Ziemi:** A co, uważasz, że nie?
+**Ryōshū:** To mnie hodowano w samym środku Domu Pająków. To ja powinnam mieć żal.
+**Gwiazda Mądrości Ziemi:** Ale ty wyszłaś, znalazłaś wolność!
+**Gwiazda Mądrości Ziemi:** Stanęłaś stopami na ziemi i poszłaś zobaczyć prawdziwe niebo.
+**Ryōshū:** …
+**Ryōshū:** Już wtedy przecięłam cię tym mieczem.
+**Ryōshū:** Jak to… że żyjesz?
+**Gwiazda Mądrości Ziemi:** Na pewno? Przebiłaś serce porządnie, na wylot?
+**Gwiazda Mądrości Ziemi:** Czy z tych wspomnień zostało ci w ogóle coś pewnego?
+**Gwiazda Mądrości Ziemi:** Jeśli zostało tylko uczucie, że coś było cenne, a samych wspomnień już nie ma…
+**Gwiazda Mądrości Ziemi:** …to czy takie uczucie można w ogóle nazwać prawdziwym?
+**Gwiazda Mądrości Ziemi:** Czego nikt nie pamięta, tego czas także znika.
+**Gwiazda Mądrości Ziemi:** I to Miasto, i Dom Pająków stały się miejscami, w których nie ma serca, żeby pamiętać tamto dziecko.
+**Gwiazda Mądrości Ziemi:** Taki koniec spotkał ciebie i mnie.
+**Ryōshū:** Dla mnie to może i koniec, ale nie dla niej.
+**Ryōshū:** Araya… wciąż…
+**Ryōshū:** …czeka.
+**Gwiazda Mądrości Ziemi:** Araya na nikogo nie czeka!
 
 *— Po walce —*
 
-A soft singing echoes in Ryōshū's ears.
-**???:** *When will Mommy come back? Will she be here today? What about tomorrow?*
-**???:** *Mommy, I really wanted to keep our promise.*
-**???:** *I wanted to stay in here and wait quietly...*
-**Ryōshū:** ... Shut up.
-**???:** *Was I too impatient?*
-**???:** *Did Mommy leave because I couldn't wait out that one fleeting moment?*
-**Ryōshū:** Stop talking...
-Words mingle and tangle together, making it impossible to tell who is speaking to whom.
-**Gwiazda Mądrości Ziemi:** Your daughter has left you forever!
-**Gwiazda Mądrości Ziemi:** Just as you did!
-**Ryōshū:** No doubt Araya will hide again.
-**Ryōshū:** And I'll be wandering again, searching for her.
-**Ryōshū:** We won't be able to meet for a very long time.
-**Ryōshū:** So I cannot lose her. This is my last chance.
-**Ryōshū:** Araya loved watching the stars. She may still be hiding somewhere in that starry night.
-**Araya:** Mhm! I'll be fine. I'll be waiting for you here, Mommy!
-**Ryōshū:** This is the House of Spiders.
-**Ryōshū:** A place no one can escape from. A place ever suspended, ever barred from touching the sky.
-**Ryōshū:** The tiny, cramped little space to which I never returned.
-**Ryōshū:** Left...? Never!
-Ryōshū lets out an anguished cry as she swings her sword once more.
-**Gwiazda Mądrości Ziemi:** …….
-The Nursefather makes no move to avoid it, as though she's entrusting Ryōshū with the right to end her.
-**Gwiazda Mądrości Ziemi:** Which memory... did you carve away this time?
-**Ryōshū:** …….
-And finally, the Pinky Nursefather falls where she stands.
-The floor of the House of Spiders was cold and unyielding.
-**Yoshihide:** Hide in this box for just a little bit.
-**Yoshihide:** Once you get in, close your eyes... and count.
-**Yoshihide:** It'll be...
-**Yoshihide:** It'll be quiet and dark, but... when you're in here, everything passes quickly.
-**Araya:** How do you know?
-**Yoshihide:** Mommy... used to hide here all the time.
-**Yoshihide:** So stay in here and wait for me, Araya.
-**Yoshihide:** I promise I'll come back for you.
-**Araya:** Mhm! I'll be fine. I'll be waiting for you here, Mommy!
-**???:** No.
-**???:** She will never come back.
-**Araya:** Once Mommy comes back...
-**Araya:** We're going somewhere the stars are so close it looks like you can touch 'em!
-**Araya:** I'll pack us lunches... and cut the sausage into octopus shapes.
-**Araya:** And when I'm done waiting, Mommy will show up and tell me I did good.
-**Araya:** She'll say, "I knew Araya'd be good at hiding."
-**Araya:** And then, after a little more time...
-**Araya:** I'll wear a big flower, bigger than a watermelon... for my graduation.
-**Araya:** I'll take it off after... and give it to Mommy.
-**Araya:** She'll look good with hydrangeas 'cause they look just like me.
-**Araya:** And then... I'll learn even more letters.
-**Araya:** I've got to teach her all the new slang too.
-**Araya:** And then, and then...
-**???:** No.
-**???:** Those days don't come, Araya.
-**Araya:** And then we'll climb to a real rooftop and feel the real wind and eat cold watermelon together.
-**???:** Mom forgot all about me.
-**???:** The door never opens.
-**Araya:** …….
-**???:** There's no calendar in there. I don't know how many days have passed.
-**???:** And no clock either, so I can't even tell if it's day or night.
-**???:** …….
-**???:** I see it now.
-**???:** I was left behind. Mom left for good.
-**???:** Today never ends. Tomorrow never comes.
-**???:** Once that certainty settled in...
-**???:** Once every shade of the darkness felt as though they belonged to me...
+Słychać ciche nucenie.
+**???:** *Kiedy mama wróci, może dziś, a może jutro, czy jutro na pewno?*
+**???:** *Mamo, tak bardzo chciałam dotrzymać obietnicy.*
+**???:** *Czekać grzecznie i cichutko…*
+**Ryōshū:** …Zamknij się.
+**???:** *Może brakło mi cierpliwości?*
+**???:** *Może mama odeszła, bo nie umiałam przeczekać tej jednej chwili?*
+**Ryōshū:** Bądź cicho…
+Słowa mieszają się ze sobą; nie wiadomo, kto je mówi ani do kogo.
+**Gwiazda Mądrości Ziemi:** Twoja córka odeszła od ciebie na zawsze!
+**Gwiazda Mądrości Ziemi:** Tak samo jak ty!
+**Ryōshū:** Araya pewnie znowu się schowa.
+**Ryōshū:** A ja znowu będę się błąkać i jej szukać.
+**Ryōshū:** I bardzo długo nie będziemy mogły się spotkać.
+**Ryōshū:** Dlatego nie wolno mi jej stracić. To ostatnia szansa.
+**Ryōshū:** Araya lubiła patrzeć w gwiazdy. Może i teraz chowa się gdzieś w tym lśniącym nocnym pejzażu.
+**Araya:** Mhm, nic mi nie będzie! Poczekam tu na ciebie, mamo!
+**Ryōshū:** To jest Dom Pająków.
+**Ryōshū:** Miejsce, z którego nie da się uciec, które nie sięga nieba i tylko wisi zawieszone w pustce.
+**Ryōshū:** Ta ciasna, maleńka przestrzeń, do której nie wróciłam.
+**Ryōshū:** Nie… odeszłam…!
+Ryōshū krzyknęła rozdzierająco i jeszcze raz cięła mieczem…
+**Gwiazda Mądrości Ziemi:** …
+Tamta nie zrobiła uniku. Jakby chciała złożyć cały swój koniec w ręce Ryōshū.
+**Gwiazda Mądrości Ziemi:** Które wspomnienie… tym razem odcięłaś?
+**Ryōshū:** …
+I w końcu Ojciec Małego Palca osuwa się na posadzkę.
+Posadzka Domu Pająków była zimna i twarda.
+**Yoshihide:** Wejdź na chwilę do tej skrzyni.
+**Yoshihide:** Wejdź… zamknij oczy i licz.
+**Yoshihide:** Tu w środku…
+**Yoshihide:** …jest cicho i ciemno, ale… wszystko szybko mija.
+**Araya:** A skąd wiesz?
+**Yoshihide:** Mama też się tu… nieraz chowała.
+**Yoshihide:** Więc poczekaj tu, Arayo.
+**Yoshihide:** Bo na pewno po ciebie wrócę.
+**Araya:** Mhm, nic mi nie będzie! Poczekam tu na ciebie, mamo!
+**???:** Nie.
+**???:** Mama nie wróci.
+**Araya:** Kiedy mama już wróci…
+**Araya:** …pojedziemy na wycieczkę tam, gdzie dobrze widać gwiazdy.
+**Araya:** Zrobię nam drugie śniadanie… i potnę parówki w ośmiorniczki.
+**Araya:** A jak już doczekam, mama przyjdzie i mnie pochwali.
+**Araya:** Powie: wiedziałam, że Araya świetnie się schowa.
+**Araya:** A potem, jak minie jeszcze trochę czasu…
+**Araya:** …przypną mi kwiat wielki jak dojrzały arbuz… i będzie zakończenie szkoły.
+**Araya:** A wtedy odepnę ten kwiat i dam go mamie.
+**Araya:** Mamie będzie pasować hortensja. Bo jest podobna do mnie.
+**Araya:** I jeszcze… nauczę się więcej literek.
+**Araya:** Muszę nauczyć mamę mnóstwa nowych powiedzonek.
+**Araya:** I jeszcze, i jeszcze…
+**???:** Nie.
+**???:** Takie dni nie nadejdą, Arayo.
+**Araya:** Zjemy też zimnego arbuza na prawdziwym dachu, gdzie wieje wiatr.
+**???:** Mama o mnie zapomniała.
+**???:** Drzwi się nie otworzą.
+**Araya:** …
+**???:** Tam nie ma kalendarza, więc nie wiem, ile minęło dni.
+**???:** Nie ma też zegara, więc nie wiem nawet, czy jest dzień, czy noc.
+**???:** …
+**???:** Rozumiem.
+**???:** Mnie zostawiono, a mama odeszła.
+**???:** Dziś nigdy się nie skończy.
+**???:** Kiedy nabrałam takiej pewności…
+**???:** …kiedy cała ciemność stała się jakby moja,
 
 #### Pokój Ryōshū i Arai: pewnego dnia
 
-**???:** I threw the door open myself.
-**???:** If someone had been waiting on the other side of that door...
-**???:** It should've been her.
-**Rien:** Oh, dear...
-**Rien:** You've fallen into a Temporal Entanglement, Araya.
-**Rien:** From the looks of it, my darling daughter must've stepped into this vault countless times.
-**Rien:** Her blood, you see... interacts uniquely with the flow of time. That's what allowed her to step in here unharmed.
-**Rien:** You, too, were born with Yoshihide's blood because the higher-ups of the Thumb wished for another candidate with an innate aptitude to wield Arayashiki, however...
-**Rien:** The fact is it's simply impossible for you to ever match my Yoshihide's aptitude for it.
-**Rien:** Blood—yes, blood is important, but it's only the first and most basic requirement. What really counts is how you *sense* time.
-**Rien:** The way that child perceives and observes time—the intuition, the balance, the perspective—isn't something that can be imitated.
-**Rien:** Well, thanks to that shared blood, you somehow managed to hold out against time and even read it...
-**Rien:** But that's also exactly what made a mess of the time you were supposed to bear inside this Time Vault.
-**Araya:** …….
-**Rien:** I have no idea what kind of emotion drove you to push that door open...
-**Rien:** But we will be reunited with Yoshihide again, without fail.
-**Rien:** Because as long as that child remains incomplete, the House of Spiders... will endure.
-**Rien:** And it just so happens, there's a vacancy in the House. Perhaps your aptitude will also be enough to seize the title of Dihui Star...
-**???:** When I opened my hands...
-**???:** ... I saw wrinkled old fingers...
-**???:** ... and strands of thread twined around them.
+**???:** sama otworzyłam drzwi.
+**???:** Jeśli ktoś miał na mnie czekać za drzwiami,
+**???:** to powinna być ona.
+**Rien:** Ojej…
+**Rien:** Wpadłaś w splątanie czasu, Arayo.
+**Rien:** Widzisz, wygląda na to, że moja córeczka wchodziła do tego sejfu niezliczoną ilość razy.
+**Rien:** Jej krew… szczególnie reaguje na upływ czasu, dlatego było to możliwe.
+**Rien:** Ty też… urodziłaś się z tą samą krwią co Yoshihide, bo wysoko postawieni w Kciuku chcieli kogoś z predyspozycjami do Arayashiki, ale…
+**Rien:** …dorównać predyspozycjom naszej Yoshihide jest po prostu niemożliwe.
+**Rien:** Krew jest oczywiście ważna. Ale to tylko podstawowy warunek. Naprawdę liczy się to, jak się myśli o czasie.
+**Rien:** Jej własnego, niepowtarzalnego wyczucia, równowagi i spojrzenia, z którym postrzega czas… nie da się podrobić.
+**Rien:** Ale skoro to ta sama krew, zdołałaś chyba czas wytrzymać, a nawet go odczytać…
+**Rien:** …i właśnie dlatego wszystko się poplątało. Ten czas, który miałaś znieść w tym sejfie.
+**Araya:** …
+**Rien:** Nie wiem, z jakim uczuciem otworzyłaś te drzwi i wyszłaś, ale…
+**Rien:** …my na pewno jeszcze spotkamy Yoshihide.
+**Rien:** Dopóki ona nie zostanie ukończona, Dom Pająków… będzie trwał.
+**Rien:** Tak się składa, że w Domu Pająków zwolniło się miejsce. Z twoimi predyspozycjami może i wolny tytuł Gwiazdy Mądrości Ziemi…
+**???:** Kiedy otworzyłam dłonie…
+**???:** …na pomarszczonych, pobrużdżonych dłoniach
+**???:** zobaczyłam nici.
 
 #### Dach Domu Pająków: pewnego dnia
 
-**Araya:** Is this my name?
-**Yoshihide:** Yeah. A-ra-ya. That's how you read it.
-**Araya:** It's too hard to read...
-**Araya:** How do you write your name, Mommy?
+**Araya:** To moje imię?
+**Yoshihide:** Tak. Czyta się: A-ra-ya.
+**Araya:** Strasznie trudne te znaczki…
+**Araya:** A jak się pisze twoje imię, mamo?
 
 #### Pokój Ryōshū i Arai: pewnego dnia
 
 **Araya:** …!
-**Rien:** Hmm...
-**Rien:** The side effects must've kicked in.
-**Rien:** With all this unstable superposition of time, you're bound to experience them for life.
-**Gwiazda Mądrości Ziemi:** These threads hold nothing but pain, and they all lead back to you.
-**Rien:** Closing your eyes...
-**Rien:** ... won't stop the visions from flooding in.
-**Rien:** That's the nature of "time." It is inevitable.
-**Gwiazda Mądrości Ziemi:** Does that mean, if I follow these threads to where you are...
-**Araya:** If I become a Nursefather... will I see her again?
-**Araya:** Even now, the wait has not stopped.
-**Rien:** Of course. My sweet daughter *will* come home.
+**Rien:** Hm…
+**Rien:** No proszę, pojawiły się skutki uboczne.
+**Rien:** Czasy nałożyły się na siebie niestabilnie, więc będzie tak do końca życia.
+**Gwiazda Mądrości Ziemi:** Wszystkie te nici, które tylko bolą, prowadzą do ciebie.
+**Rien:** Pewnie nawet z zamkniętymi oczami…
+**Rien:** …nie powstrzymasz obrazów, które będą się wdzierać.
+**Rien:** Bo taki jest czas. Nie da się go uniknąć.
+**Gwiazda Mądrości Ziemi:** To jeśli odnajdę ciebie, do której prowadzą wszystkie te nici…
+**Araya:** Jeśli zostanę Ojcem… zobaczę ją?
+**Araya:** Wciąż nie umiem przestać czekać.
+**Rien:** Ależ tak, córeczka na pewno wróci do domu.
 
 #### Pokój Ryōshū i Arai: przeszłość
 
-**Araya:** Mommy, I learned something at school today...
-**Araya:** You're not supposed to smoke around kids.
-**Yoshihide:** ... Says who?
-**Araya:** The teacher.
-**Araya:** Cuz I'm still a growing kid, and we need to stay healthy...
-**Araya:** ... but we can't do that if people around us keep smoking.
-**Yoshihide:** Why not?
-**Araya:** Well, because I'm in a growth period! If bad cells form in your body at a young age, teach said... the bad stuff grows faster?
-**Yoshihide:** "Grows faster"? Your teacher's a cocky douchebag.
-**Araya:** Mommy! Don't talk about my teacher like that...!
-**Araya:** After that day, however... Mommy never touched a cigarette again.
-**Araya:** But I'll grow to smoke the same kind she used to.
-**Araya:** Every time I took a drag, it felt like I was breathing alongside her.
-**Araya:** *puff*
-**Araya:** The acrid scent that the flow of time draped over her... now lingers on my skin.
-**Araya:** My mind ribbons and swirls like the cigarette smoke in the air...
-**Araya:** ... carrying me to the moment I never want to see again.
-**Araya:** Mommy! Where are you going?!
-**Araya:** Don't leave me here. Where are you going?!
-**Araya:** Where did you go?!
-**Yoshihide:** …….
-**Yoshihide:** …….
-**Gwiazda Mądrości Ziemi:** And...
+**Araya:** Mamo! W szkole się nauczyłam, że…
+**Araya:** …wiesz, przy małych dzieciach nie wolno palić papierosów.
+**Yoshihide:** …Kto tak powiedział.
+**Araya:** Nauczyciel.
+**Araya:** Bo takie małe dzieci jak ja jeszcze nie urosły i muszą rosnąć zdrowo, a…
+**Araya:** …jak jest dym z papierosów, to nie mogą.
+**Yoshihide:** Czemu?
+**Araya:** No bo ja rosnę! Jak w okresie wzrostu zrobią się złe komórki… to to złe szybciej się rozrasta.
+**Yoshihide:** Szybciej się rozrasta… Mądrala się znalazł.
+**Araya:** Mamo, jak ty się wyrażasz o nauczycielu…!
+**Araya:** Ale od tamtej pory nie wzięła już papierosa do ust.
+**Araya:** A ja zaczęłam palić te same papierosy.
+**Araya:** Przy każdym miałam wrażenie, że oddycham razem z nią.
+**Araya:** Fuu…
+**Araya:** Jej zapach, który utkały lata, teraz unosi się ode mnie.
+**Araya:** Moja świadomość płynie jak dym…
+**Araya:** …i przenosi mnie w czas, którego najbardziej nie chcę oglądać.
+**Araya:** Mamo, dokąd idziesz?
+**Araya:** Nie zostawiaj mnie samej. Dokąd idziesz?
+**Araya:** Gdzie jesteś?
+**Yoshihide:** …
+**Yoshihide:** …
+**Gwiazda Mądrości Ziemi:** A potem…
 
 #### Laboratorium zespołu badawczego LCE
 
-**Ryōshū:** You...
-**Ryōshū:** ... Crawling back to the House of Spiders... with that, huh?
-**Gwiazda Mądrości Ziemi:** And once it became painfully clear that there wasn't even an ounce of recognition in her eyes, not even a brief spark of it,
-**Gwiazda Mądrości Ziemi:** the myriad moments inside me, bound and constricted by tangled threads, began trembling and thrashing aloud.
+**Ryōshū:** Ty…
+**Ryōshū:** …Z tym w rękach… wpełzniesz z powrotem do Domu Pająków?
+**Gwiazda Mądrości Ziemi:** Kiedy stało się oczywiste, że ani przez jedną chwilę mnie nie poznała,
+**Gwiazda Mądrości Ziemi:** w środku usłyszałam, jak dygocą czasy splątane nićmi.
 
 #### Dach Domu Pająków
 
-**Araya:** Mommy...
-**Araya:** Can I call you... Mommy?
-**Ryōshū:** …….
-The child in Ryōshū's memories, the same child who used to munch through mouthfuls of snacks, practice how to read and write, and sing songs with barely intelligible lyrics, grows into the form of the Pinky Nursefather standing before her eyes.
-Her final gaze is not trained on Ryōshū. It is staring off into the distance, an unknown point between the folds of time.
-**Ryōshū:** Araya...
-**Ryōshū:** Araya...!
-The singing voice fades into silence as the Pinky Nursefather's fallen body goes still.
-Ryōshū raises her sword ever so slowly.
+**Araya:** Mamo…
+**Araya:** Mogę mówić ci… mamo?
+**Ryōshū:** …
+Dziecko ze wspomnień, które opychało się przekąskami, uczyło się literek, śpiewało piosenki o niewyraźnych słowach, rośnie i rośnie, aż staje się Ojcem Małego Palca przed jej oczami.
+Ostatnie spojrzenie tamtej nie jest skierowane na stojącą przed nią Ryōshū, lecz gdzieś w głąb czasu…
+**Ryōshū:** Arayo…
+**Ryōshū:** Arayo…!
+Od powalonego Ojca Małego Palca nie dochodzi już śpiew.
+Ryōshū powoli unosi miecz.
 **Dante:** Ryōshū.
-**Ryōshū:** …….
-She answers with silence, staring down at herself.
-I understood what it was that she was watching.
-She was looking at every strand of thread connected to her, the bundle of strings forming her "self"...
-... and the chain that linked us together throughout our journey.
-**Dante:** .......
-**Dante:** You're thinking about severing the chain.
-Ryōshū has failed to protect Araya.
-What she'd promised to her daughter with that pinky swear turned into lies...
-and the thread that had connected the two of them was severed into a thousand little strands.
-This meant that our pact—her contract with Limbus Company... no longer meant anything to her.
-**Ryōshū:** Clock. I... lost the one and only thread... that I was clinging to.
-**Ryōshū:** What reason do I have...
-**Ryōshū:** ... to stay?
-*Clang!*
-Ryōshū cuts off the chain. It falls apart with so little resistance that it's almost as if it had never linked us together in the first place.
-And that was only the beginning.
-The days of her life let out a piercing shriek as they are severed away by the sharp edge of her blade.
-The memories shaped by the culmination of those days begin to fade,
-hacked into pieces, mutilated; time itself howls with a piercing cry.
+**Ryōshū:** …
+Ryōshū bez słowa patrzy w dół, na siebie.
+Wiedziałem, na co patrzy.
+Ryōshū patrzyła na wszystkie nici, które do niej prowadziły, z których się składała.
+Także na nasz łańcuch, który dotąd nas łączył.
+**Dante:** …
+**Dante:** Chcesz go przeciąć.
+Ryōshū nie zdołała ochronić Arai.
+Słowa obietnicy przypieczętowanej splecionymi małymi palcami stały się kłamstwem…
+…a nić, która je łączyła, rozcięto na tysiąc pojedynczych włókien.
+Dlatego, rzecz jasna, kontrakt ze mną, z firmą… stracił wszelki sens.
+**Ryōshū:** Zegarze. Wypuściłam… nawet tę jedną jedyną nić… której się trzymałam.
+**Ryōshū:** Powód, żeby zostać…
+**Ryōshū:** …gdzie on jest?
+Brzęk!
+Ryōshū przecina łańcuch, a połączenie pęka obojętnie, jakby nigdy go nie było.
+I to był dopiero początek.
+Dni przeżyte przez Ryōshū odpadają ostro ścięte, jakby krzyczały.
+Blednie też pamięć, którą te dni złożyły, warstwa po warstwie.
+Wspomnienia są siekane w kawałki, a czas krzyczy.
 
 ### Etap 9-49 · Nie-ja
 
@@ -4974,177 +4976,177 @@ hacked into pieces, mutilated; time itself howls with a piercing cry.
 
 #### Dach Domu Pająków
 
-**Rien:** At long last, the painting has begun!
-**Rien:** That's my darling daughter. You have made your father proud.
-**Rien:** Here it is...
-**Rien:** The first stroke of the House of Spiders' masterpiece, its long-awaited pièce de résistance, has finally been painted.
-**Rien:** Do you see it, Sora?
-**Rien:** It's so very close to perfection.
-**Muszla:** Mister Rien, th-then... is this my final test?
-**Rien:** That's right.
-**Muszla:** Ah...
-**Muszla:** Mister Rien, i-if I can make it through this one too...
-**Muszla:** I might finally be given the honor of being y-your daughter, the Prescript said.
-**Rien:** ... Of course, Sora.
-**Rien:** You've been working so very hard, after all.
-**Muszla:** I... I...!
-**Muszla:** I loved every s-single day I spent with you, Mister Rien.
-**Rien:** I feel the same.
-**Rien:** …….
-**Rien:** I know this is a once-in-a-lifetime spectacle, but I can't imagine you have any reason to stay and watch.
-**Rien:** Your Nursefather fulfilled her purpose remarkably. All you need to do is turn around and leave, and you'll be free.
-**Ren:** My master has but completed the purpose *you* have chosen for her, and that has naught to do with my humble self. Why urge me to leave?
-**Ren:** It is true I entered the tutelage of my master to inherit the title of Dihui Star...
-**Ren:** Yet how could I leave when her lifebreath has not yet left her?
-**Ren:** My insignificant self is not yet worthy to inherit the name of a star. Thus, I must bear my master away hence.
-**Rien:** That has to be the most pointless thing to do in the world. Her heart was pierced by none other than that blade... She'll stop breathing soon.
-**Rien:** Can't you tell just by looking at my daughter's face?
-**Ryōshū** (*???*): …….
-**Rien:** It's too late.
-**Ren:** …….
-**Ren:** ... Rare is the opportunity to cross blades with a wielder of Muga—the non-self—who has also reached the realm of Ashura.
-**Ren:** I shall fell her here and depart with my master.
-**Outis:** ... How should we proceed now, Executive Manager?
-**Outis:** If it is as you say, then... she's no longer...
-**Dante:** ... No. Ryōshū severed the chain without permission.
-**Dante:** Remember what Vergilius always says? Once you sign the contract, you don't get to quit the company so easily.
-**Meursault:** Mm.
-**Meursault:** ... What is broken is only the pact forged with the Manager. The clauses of her contract with Limbus Company remain in effect.
-**Dante:** We're helping Ryōshū.
-**Outis:** …….
-**Dante:** She may choose to quit in the end,
-What the Sinclair from the future said still lingers in the far corners of my mind.
-I have no way of knowing if he was a glimpse of what awaits us in our future, but...
-**Dante:** but at least let's see her off properly.
+**Rien:** Nareszcie zaczęłaś malować.
+**Rien:** Moja córeczka, nie inaczej. Należy ci się pochwała.
+**Rien:** I oto… właśnie to.
+**Rien:** Oto pierwsze pociągnięcie pędzla na ostatecznym dziele Domu Pająków, na które tak długo czekały wszystkie Palce.
+**Rien:** Soro. Widzisz?
+**Rien:** Do ukończenia zostało już niewiele.
+**Muszla:** Panie Rienie, czy to w-w takim razie mój ostatni sprawdzian?
+**Rien:** Tak.
+**Muszla:** Ach…
+**Muszla:** Panie Rienie, j-jeśli przejdę szczęśliwie i przez to…
+**Muszla:** …Nakaz mówi, że wtedy i ja będę mogła się ośmielić zostać p-pana córką.
+**Rien:** …Oczywiście, Soro.
+**Rien:** Dużo się przez ten czas napracowałaś.
+**Muszla:** Ja… ja…!
+**Muszla:** K-każdy dzień spędzony z panem Rienem był cudowny.
+**Rien:** Mój też.
+**Rien:** …
+**Rien:** …To widowisko, jakiego drugi raz się nie zobaczy, ale ty chyba nie masz powodu zostawać i patrzeć.
+**Rien:** Twój Ojciec znakomicie spełniła swoje zadanie. Możesz po prostu odejść, nieprawdaż?
+**Ren:** To, iż spełniła zadanie przez ciebie wyznaczone, nijak nie tyczy się twego uniżonego sługi; czemuż więc ponaglasz do odejścia?
+**Ren:** Prawdą jest, iż trwam przy mojej pani, by przejąć tytuł Gwiazdy Mądrości Ziemi…
+**Ren:** …lecz jakże odejść i zostawić moją panią, póki jeszcze żyje?
+**Ren:** Sługa twój nie dorósł jeszcze, by przejąć gwiazdę, przeto zabiorę stąd moją powaloną panią.
+**Rien:** Robisz najbardziej bezsensowną rzecz na świecie. Skoro ten miecz przebił jej serce… niedługo przestanie oddychać.
+**Rien:** Wystarczy spojrzeć na twarz córeczki… Nie czujesz?
+**Ryōshū** (*???*): …
+**Rien:** Że już za późno.
+**Ren:** …
+**Ren:** …Rzadko trafia się sposobność, by skrzyżować miecz z kimś, kto dzierżąc nie-ja, doszedł do świata asurów.
+**Ren:** Gdy ją powalę, odejdę wraz z moją panią.
+**Outis:** …Jakie są teraz rozkazy?
+**Outis:** Jeśli jest tak, jak mówi Kierownik… ona już nie…
+**Dante:** …Nie. Ryōshū po prostu przecięła go na własną rękę.
+**Dante:** Vergilius często to powtarzał, prawda? Kto podpisał umowę i przyszedł do firmy, ten nie odejdzie, kiedy mu się zachce.
+**Meursault:** Hm.
+**Meursault:** …Zerwany został jedynie kontrakt z Kierownikiem. Postanowienia umowy z Limbus Company nie straciły mocy.
+**Dante:** Pomagamy Ryōshū.
+**Outis:** …
+**Dante:** Nawet jeśli ma odejść,
+Na skraju świadomości majaczą słowa, które zostawił Sinclair z przyszłości.
+Nie wiem, czy to ta sama przyszłość, która czeka nas, ale…
+**Dante:** to przynajmniej pożegnajmy ją jak należy.
 
 *— Po walce —*
 
-**Rien:** Now, let me ask you something... do any of you remember who you just fought?
-**Rien:** They've both become so faint to me that I can't even recall their names. This can only mean... that her completion is within reach.
-**Rien:** All that's left is to wait.
-**Dante:** ... My memory's fine.
-**Outis:** Comparing your perception with mine... I can tell that this is no mere memory wipe procedure, Executive Manager.
-**Outis:** What the House of Spiders sought to shape Ryōshū into...
-**Outis:** ... seems to be some sort of Concept Incinerator.
-**Rien:** As you may well know, in the City...
-**Rien:** ... getting rid of anything is quite a pain.
-**Rien:** Tear a piece of napkin into pieces, burn it, swallow it, destroy every evidence of its existence...
-**Rien:** But if there is even one person left to remember that it once existed, then there is also a way to dig up whatever's left of it.
-**Meursault:** If concepts can be destroyed with a simple slash of the sword... it would indeed be a technology of an unprecedented convenience.
-**Rien:** A pit that forever buries all that enters it...
-**Rien:** ... has long been a thing of dreams for many in the City.
-**Rien:** That's the reason the House of Spiders has come into being to serve.
-**Rien:** A joint enterprise of the Five Fingers... with the Thumb, the Index, the Middle, the Ring, and the Pinky as the stakeholders.
-**Rien:** Everything they wish to "forget" can simply be thrown into this pit—to the House of Spiders, located in the heart of the abyss.
-**Rien:** Call it a landfill. A bottomless well where secrets can sink for all eternity. A grave where cherry blossoms bury the incidents beyond the veil of oblivion.
-**Rien:** People can simply cast whatever ugly secret they want buried, whatever they'd rather forget in here, and it will never resurface—nor can it be *made* to resurface.
-**Rien:** The Nursefathers who have died, those who survived, and the rest of you who've made it all the way here... Marvelous job, everyone.
-**Rien:** The objective was to elevate my darling daughter into a state of complete emptiness... and to accomplish that, we had to forge a fetter; for fetters inevitably invite nihility.
-**Rien:** Now, the crevice of that void... will be filled with loneliness... and transform into a veritable hell of blades that slashes away at the world until nothing of it remains.
-**Rien:** …….
-**Rien:** I always told her to quit smoking, you know... but she never listened.
-**Rien:** Perhaps my darling daughter has always recognized the aesthetics of beauty, captured within that one last drag of the cigarette.
-**Rien:** How beautiful that lone ember is—consuming its own being, cutting itself loose, releasing a speck of light as it fades in self-immolation.
-Right then...
-A voice called out to me.
-**???:** Hey, um...
-**Dante:** ...?
-**Araya:** Have you ever seen a ball of yarn?
-**Araya:** The one with the two ends of the same thread touching each other.
-**Dante:** Araya...?
-**Outis:** ... She *talked* to you, Executive Manager?
-**Outis:** I'm afraid I didn't hear a thing. I was on high alert, entirely focused on watching the Index Nursefather and Ryōshū. It's possible I simply missed it due to the heat of the moment.
-**Meursault:** Mm... I saw her clinging weakly to the Manager's ankle in a near-death state. The Manager did not make a single ticking sound, and...
-The moment little Araya approached,
-Memories from neither past nor present, but the future, rushed into me for a split second before scattering away.
-**Araya:** The more Mom tried to sever away all the threads, the more my yarn puffed up.
-**Dante:** Ryōshū... What's happening to Ryōshū?
-**Araya:** …….
-**Araya:** Among the days I had spent with my mother...
-**Araya:** ... is a day when we went to get a snack called dragon's beard candy.
-**Araya:** First, it started off as a single strand of thread, which split into 2, then 4, then 16...
-**Araya:** Until it became a roll of tens of thousands of sugary strings.
-**Araya:** Mom and I watched it together.
-**Araya:** And I'm watching it, even now.
-**Araya:** See? I was right. Mommy had three more pieces than me.
-**Araya:** And...
-**Araya:** Those threads she's cutting off now... may appear severed...
-**Araya:** But that's not what it looks like to me. They're only getting longer and longer and silkier and silkier, like that candy.
-**Araya:** Slashing away at the threads won't sever it.
-**Araya:** Mother and I are tied together on every path. I see it now.
-**Araya:** I can also see her whitened knuckles gripping tightly onto the thread, refusing to ever let go.
-**Araya:** How could one bear witness to those layers upon layers of time... and dismiss them as mere "fleeting" moments?
-**Araya:** That's why...
-**Araya:** I'm gonna tell her.
-**Araya:** I'm gonna tell her, "Thanks for coming to find me!"
-**Dante:** …….
-It's true that the threads will keep multiplying the more Ryōshū cuts at them...
-... But eventually, the strands will be spread so thinly that they'll scatter into the murky void before they can even reach her.
-If that's the case... perhaps a chain will work instead. The same chain she already cut off, the same stubborn one that brought her back from death countless times...
-Melt down the severed chain and reforge it in the roaring kiln of one's heart.
-**Dante:** The resolve to sever everything, and the blade that cuts through all...
-**Dante:** They both started from the same wish—the wish to protect.
-**Dante:** Take this chain and let it guide your way.
-**Dante:** Go and tell her.
-**Dante:** Tell her everything you never got to say.
-**Araya:** ... This thread just might work.
-Araya grabs the red, searing chain.
-Ryōshū had already severed the chain once. It was discarded in the throes of her agony, but it is *our* strand, *our* own spider's thread, woven by time itself.
-**Araya:** I gotta go now. Mommy's waiting for me!
-Araya makes her way toward the translucent sphere with perky and light footsteps, as if she's heading out on a picnic.
-Araya has entered the fathoms of Ryōshū, and at the same time, she exists outside of her.
-**Ryōshū:** Cut and sever.
-**Ryōshū:** Everything.
-**Ryōshū:** Whatever they are.
-**Ryōshū:** Whoever they are.
-**Araya:** Mommy,
-**Araya:** in the heart of every moment,
-**Araya:** I hear *you-mom-her-mother-Ryōshū*.
-**Araya:** Dear lost child of mine, should the way back home elude you...
-**Araya:** ... why don't we follow the thread back to the very first knot that hurt the most?
-**Araya:** So how do you write your name, Mommy?
-**Yoshihide:** …….
-**Yoshihide:** Go on, read it.
-**Araya:** Uh... Ryō... shū...?
-**Yoshihide:** No... That's not how you read those letters...
-**Yoshihide:** "Yoshihide." That's how you say it.
-**Araya:** Ryō-shū! It's prettier and easier!
-**Araya:** Mommy, you wouldn't know this, but...
-**Araya:** You never once let go of me, no matter which strand of thread I peered into.
-**Araya:** That's how I know the ends and the beginnings of all of our journeys.
-**Ryōshū:** …….
-**Ryōshū:** Can you read the letters properly now?
-**Araya:** Mmhmm! Ya bet!
-**Araya:** But, you know...
-**Araya:** I still like Ryō-shū more!
-**Ryōshū:** …….
-**Ryōshū:** I'm sorry, Araya.
-**Araya:** That's ok.
-**Araya:** I... I'm glad I was your daughter. Because...
-**Araya:** I got to do everything I wanted to... together with you.
-**Araya:** There was this day I totally flubbed my guitar performance, but you were there in the front row, clapping louder than anyone...
-**Araya:** And the sausages in the lunchbox didn't look like octopus at all, but they were still really yummy.
-**Araya:** From the moment I saw you again, all I really felt...
-**Araya:** ... was how much I missed you.
+**Rien:** No dobrze, czy ktoś z was… pamięta twarze tamtych, z którymi przed chwilą walczyliście?
+**Rien:** Mnie wszystko się rozmyło. Nie zostały nawet imiona. A to znaczy… że do ukończenia już niedaleko.
+**Rien:** Teraz wystarczy tylko czekać.
+**Dante:** …Z pamięcią wszystko w porządku.
+**Dante:** Wyraźnie pamiętam ich imiona. Sora i Ren.
+**Outis:** Jeśli porównać to z moim postrzeganiem… to nie jest wymazywanie pamięci, Kierowniku.
+**Outis:** To, co Dom Pająków chciał zrobić z Ryōshū…
+**Outis:** …to coś w rodzaju spalarki pojęć?
+**Rien:** Jak wiecie, w tym Mieście…
+**Rien:** …pozbyć się czegokolwiek to doprawdy kłopot.
+**Rien:** Choćbyś podarł chusteczkę na strzępy, spalił ją czy połknął…
+**Rien:** …jeśli ktoś pamięta, że istniała… ten wszelkimi sposobami wydobędzie jej resztki.
+**Meursault:** Jeśli zwykłym cięciem da się odciąć pojęcie… to bez wątpienia wygodna technika, jakiej dotąd nie było.
+**Rien:** Dlatego dół, z którego nic, co raz do niego wpadnie, już się nie wydostanie…
+**Rien:** …to marzenie, które wielu pielęgnowało od dawna.
+**Rien:** Racja bytu Domu Pająków.
+**Rien:** Kciuk, Wskaziciel, Środkowy Palec, Serdeczny Palec, Mały Palec. Można by rzec: wspólne przedsięwzięcie wszystkich Palców.
+**Rien:** Wszystko, czego chcą zapomnieć, wyrzucają głęboko na dno tego dołu… do Domu Pająków w otchłani.
+**Rien:** To jest kosz na śmieci. Bezdenna studnia, w której sekrety toną bez końca. Grób pod kwitnącą wiśnią, w którym grzebie się sprawy.
+**Rien:** Miejsce, gdzie każdy wrzuca coś szpetnego, o czym chce zapomnieć, i gdzie to już nigdy nie wypłynie, ani nikt tego nie wyłowi.
+**Rien:** Ojcowie, którzy już wydali ostatnie tchnienie, Ojcowie, którzy jeszcze żyją, i wy, którzy dotarliście aż tutaj: wszyscy bardzo się napracowaliście.
+**Rien:** Żeby wprowadzić córeczkę w stan doskonałej pustki… trzeba było wykuć kajdany. Bo kajdany zawsze przywołują nicość.
+**Rien:** Teraz tę szczelinę… szczelnie wypełni samotność… i stanie się ona otchłanią miecza, która nie ustanie, dopóki wszystko nie zniknie.
+**Rien:** …
+**Rien:** Ile razy jej mówiłem, żeby zerwała z paleniem, a nie słuchała…
+**Rien:** Córeczka chyba też znała estetykę ostatniego zaciągnięcia się papierosem…
+**Rien:** Jak piękny jest ten jeden punkcik światła, który spala sam siebie, odcina się i gaśnie.
+…Wtedy.
+Ktoś mnie zawołał.
+**???:** Słuchaj… a może…
+**Dante:** …?
+**Araya:** Widziałeś kiedyś kłębek nici, nawinięty w krąg?
+**Araya:** Taki, że jego początek styka się z końcem.
+**Dante:** Arayo…?
+**Outis:** …Kierownik twierdzi, że ona się do niego odezwała?
+**Outis:** Niczego nie słyszałam. Skupiałam wtedy wszystkie siły na pilnowaniu tych dwojga, Ojca Wskaziciela i Ryōshū, więc mogło mi to umknąć.
+**Meursault:** Hm… Widziałem, jak na skraju śmierci z trudem trzyma Kierownika za kostkę. Kierownik też nie wydał ani jednego tyknięcia…
+W chwili, gdy podeszła mała Araya,
+wpłynęły we mnie na moment i rozpierzchły się wspomnienia nie z przeszłości ani z teraźniejszości, lecz z przyszłości.
+**Araya:** Im bardziej mama próbowała poodcinać nici, tym bardziej puchł mój kłębek.
+**Dante:** Co… się teraz dzieje z Ryōshū?
+**Araya:** …
+**Araya:** Któregoś z dni, które spędziłam z mamą…
+**Araya:** …poszłyśmy na taki przysmak, nazywa się smocza broda.
+**Araya:** Jedna nitka robi się dwiema, potem czterema, potem szesnastoma…
+**Araya:** …aż w końcu zamienia się w kłębek z dziesiątków tysięcy cieniuteńkich niteczek.
+**Araya:** Oglądałam to razem z mamą.
+**Araya:** I nadal oglądam.
+**Araya:** No widzisz, mówiłam, że mama zjadła trzy więcej ode mnie.
+**Araya:** A potem…
+**Araya:** Nici, które mama odcina… z wierzchu wygląda, jakby wszystko było przecięte…
+**Araya:** …ale ja widzę to inaczej. One tylko się wydłużają.
+**Araya:** Cięciem tej nici się nie zerwie.
+**Araya:** Teraz widzę mamę i siebie, połączone na wszystkich drogach.
+**Araya:** Widzę mamy dłoń, która ściska tę nić i nigdy jej nie puszcza.
+**Araya:** Jak można tyle czasu zbyć jako jedną chwilę?
+**Araya:** Dlatego…
+**Araya:** …pójdę do mamy i powiem jej:
+**Araya:** Dziękuję, że mnie znalazłaś!
+**Dante:** …
+Choćby ciąć i ciąć, nić będzie się tylko wydłużać bez końca…
+…ale tak wydłużona nić będzie zbyt cienka i rozwieje się w półprzezroczystej pustce, nim dosięgnie Ryōshū.
+Więc… jeśli to ten łańcuch, który nawet przecięty był tak wytrzymały, że wyciągał ją z powrotem zza śmierci…
+Przecięty łańcuch przetapia się na nowo, przekuwa i odlewa w żarze serca.
+**Dante:** …wzięły się przecież z pragnienia, żeby coś ochronić.
+**Dante:** Więc chwyć ten łańcuch i idź.
+**Dante:** Idź i powiedz jej.
+**Dante:** Wszystko, czego dotąd nie zdołałaś powiedzieć.
+**Araya:** …Tym to może da się znowu związać.
+Araya podnosi rozżarzony łańcuch.
+Łańcuch, który przecięła Ryōshū. Odrzucony w bólu, a jednak nasza nić, którą na pewno da się spleść na nowo; pajęcza nić utkana z czasu.
+**Araya:** Mama pewnie czeka. To ja lecę!
+Kroki w stronę półprzezroczystej kuli wydawały się lekkie, jakby szła na piknik.
+Araya weszła w Ryōshū, a zarazem istnieje poza nią.
+**Ryōshū:** Odciąć.
+**Ryōshū:** Wszystko.
+**Ryōshū:** Choć nie wiem, co to takiego.
+**Ryōshū:** Choć nie wiem nawet, kto to.
+**Araya:** Mamo,
+**Araya:** w sercu każdej chwili
+**Araya:** słyszę *ciebie, mamę, ją, Ciebie, Ryōshū*.
+**Araya:** Moje zagubione dziecko, jeśli nie wiesz, którędy wrócić…
+**Araya:** wróć po omacku do pierwszego supła, tego, który bolał najbardziej.
+**Araya:** A jak się pisze twoje imię, mamo?
+**Yoshihide:** …
+**Yoshihide:** No, przeczytaj.
+**Araya:** Ryō… shū…?
+**Yoshihide:** Nie. Tego nie czyta się tak…
+**Yoshihide:** Te znaki czyta się “Yoshihide”.
+**Araya:** Ryō-shū! Tak jest ładniej i prościej!
+**Araya:** Ty tego nie wiesz, mamo, ale…
+**Araya:** …na żadnej nici ani razu mnie nie puściłaś.
+**Araya:** Dlatego znam koniec i początek każdej podróży.
+**Ryōshū:** …
+**Ryōshū:** Umiesz już dobrze czytać?
+**Araya:** Mhm, jasne!
+**Araya:** Ale…
+**Araya:** …i tak najbardziej lubię Ryō-shū.
+**Ryōshū:** …
+**Ryōshū:** Przepraszam, Arayo.
+**Araya:** Nic nie skodzi.
+**Araya:** Cieszę się… że mogłam się urodzić jako twoja córka. Bo…
+**Araya:** …wszystko, co chciałam, zrobiłam razem z tobą.
+**Araya:** Kiedyś zawaliłam występ na gitarze, ale mama klaskała najgłośniej, w pierwszym rzędzie…
+**Araya:** …a parówki w drugim śniadaniu wcale nie przypominały ośmiorniczek, ale były pyszne.
+**Araya:** Od chwili, kiedy cię zobaczyłam, czułam
+**Araya:** tak naprawdę tylko tęsknotę.
 **Yoshihide:** Araya.
-**Yoshihide:** What do you want to be... when you grow up?
-**Araya:** When I grow up, Mommy...
-**Araya:** I wanna be Mommy's Mommy.
-**Araya:** Because then, it'll be my turn to give you lots and lots of love!
-**Yoshihide:** …….
-**Yoshihide:** I see.
-**Yoshihide:** Not pity... but love.
-**Araya:** Mommy, I learned something new at school today.
-**Araya:** Just follow after me.
-**Araya:** Mommy, ILY so much!
-**Ryōshū:** …….
+**Yoshihide:** Kim… chcesz zostać, jak dorośniesz?
+**Araya:** Mamo, jak dorosnę…
+**Araya:** Chcę być mamą mamy.
+**Araya:** Bo wtedy to ja będę mogła dać ci miłość.
+**Yoshihide:** …
+**Yoshihide:** Rozumiem.
+**Yoshihide:** Nie litość… tylko miłość.
+**Araya:** Mamo, nauczyłam się dziś w szkole czegoś nowego.
+**Araya:** Ja powiem, a ty słuchaj uważnie i powtórz.
+**Araya:** Mamo, kc!
+**Ryōshū:** …
 **Ryōshū:** Araya.
-**Ryōshū:** I.L.Y.T.
-**Araya:** *Come on...*
-**Araya:** *That's not it...*
-**Araya:** *That's not how you shorten it...*
-**Araya:** *I'll teach you one last time, okay?*
-**Ryōshū:** And so, little by little, I forget the smile I can never afford to lose...
+**Ryōshū:** T. M. K. C.
+**Araya:** *Oj, mamo…*
+**Araya:** *No przecież…*
+**Araya:** *Nie tak się skraca, mówię…*
+**Araya:** *Ostatni raz ci pokażę.*
+**Ryōshū:** Twój uśmiech, którego nie wolno mi stracić, powoli zapominam…
 
 ### Etap 9-50 · Pajęcza nić
 
@@ -5152,265 +5154,263 @@ Araya has entered the fathoms of Ryōshū, and at the same time, she exists outs
 
 #### Dach Domu Pająków
 
-**Rien:** Sweetie.
-**Rien:** Subjectively speaking, let me say that you are far more beautiful now than you were earlier. But...
-**Rien:** ... do you have any idea what you just lost... What you just let go?
-**Ryōshū:** …….
-Ryōshū has crawled out from the depths of hell, bringing herself up solely by a spider's thread.
-She emerges, her fingers around the scabbard closed from all that leaves and lives.
-**Rien:** You sent away the most precious thing in the world with your own hands.
-**Rien:** Everything that made up that child... has now been cut away because of you.
-**Rien:** What you returned here for, what you wished to protect, what you longed to meet again...
-**Rien:** All of it is gone now. You have nothing left.
-**Rien:** We on the outside, we still remember... But ironically, it was within yourself that it all passed into oblivion.
-**Ryōshū:** Right.
-**Ryōshū:** I've lost... everything.
-**Dante:** That's not true, Ryōshū.
-**Dante:** You're still holding it in your hand.
-Ryōshū slowly opens her fist...
-... as if she wasn't aware she'd been clenching it.
-Resting in her palm, the scabbard presses against her skin, its shape and weight filling her senses.
-**Ryōshū:** ... The more you treasure something,
-**Ryōshū:** the less of it you ought to keep—just enough to fit within your hands.
-**Rien:** …….
-**Ryōshū:** Rien, you of all people...
-**Ryōshū:** You always knew what I was gonna become, didn't you?
-**Rien:** ... Yes.
-**Ryōshū:** And had I reached completion...
-**Ryōshū:** What would *you* have had left?
-**Rien:** ... Who knows.
-**Rien:** Only Hermes, who deigns to grace me with the whispers, would know the answer to that.
-**Ryōshū:** ... Is there even a single thing about you...
-**Ryōshū:** ... that doesn't come from the Prescripts?
-**Rien:** Hmm... now that you mention it, sweetie...
-**Rien:** I suppose there really isn't.
-**Rien:** One day, the Prescript told me to change my name,
-**Rien:** so I made a new one.
-**Rien:** One day, the Prescript told me to start a family,
-**Rien:** so I got married and raised a child.
-**Rien:** Then another day, the Prescript told me that someone would be killed right before my eyes, and that I was to do nothing but watch it happen.
-**Rien:** And so, I waited... without lifting a finger.
-**Rien:** Even in their final moments, my wife and child never understood why I simply watched it happen to them.
-**Ryōshū:** And you just... accepted that?
-**Rien:** Hmm... Do you think I shouldn't have?
-**Rien:** Darling, remember that story about a spider that wanted to leave its web?
-**Rien:** Unsatisfied with merely gazing upon the sky, it wished to be free of its webs.
-**Rien:** Seeing that, a long-lived chrysalis, who was as wise as it was old, told the Spider....
-**Rien:** ... to circle its web 3,000 times. If nothing changes, another 3,000 times. Another set should nothing change still.
-**Rien:** Round and round, the hopeful spider circled its web more times than it could count, yet even after thousands of repetitions... all it saw was the same old web.
-**Rien:** The spider, full of despair, went to confront the chrysalis, who had now metamorphosed into a butterfly. "I have circled my web countless times," it said. "Why hasn't anything changed?"
-**Rien:** Flying off into the distance, the butterfly answered:
-**Rien:** "Resign yourself to the fact that you are forever bound to the web, and close your heart to the beautiful sky above until it ceases to stir any feelings in you."
-**Rien:** "That is the only way to be truly free of the web."
-**Rien:** My darling daughter, you'll end up losing everything if you let yourself be shackled by what gives you these feelings—happiness, wrath, sorrow, joy... Because once you get a taste of them, you'll learn the truth that to live is to suffer.
-**Rien:** That is why I must remain in the House of Spiders.
+**Rien:** Córeczko.
+**Rien:** Moim skromnym zdaniem wyglądasz teraz o wiele piękniej niż przed chwilą. Ale…
+**Rien:** …czy wiesz, o czym przed chwilą zapomniałaś i co wypuściłaś z rąk?
+**Ryōshū:** …
+Ryōshū wyszła, wspiąwszy się z otchłani po pajęczej nici.
+Niosła swoją pochwę, zamkniętą na wszystko, co przemija i co się przeżywa.
+**Rien:** Własnymi rękami odprawiłaś to, co najcenniejsze na świecie.
+**Rien:** Teraz wszystko, z czego składało się tamto dziecko, zostało przez ciebie odcięte.
+**Rien:** Po co tu wróciłaś, co chciałaś ochronić, za czym tęskniłaś…
+**Rien:** …nic ci z tego nie zostało.
+**Rien:** My, którzy patrzyliśmy z zewnątrz, to wiemy, ale w tobie samej… wszystko zniknęło.
+**Ryōshū:** Tak.
+**Ryōshū:** Więc… zapomniałam.
+**Dante:** Nie, Ryōshū.
+**Dante:** Przecież wciąż to trzymasz. W dłoni.
+Ryōshū, jakby nie wiedziała, od kiedy to trzyma…
+…powoli otworzyła zaciśniętą dłoń.
+I w pełni czuje dotyk pochwy.
+**Ryōshū:** …Im coś cenniejsze,
+**Ryōshū:** tym mniej trzeba go zostawić. Tyle, ile da się ścisnąć w garści.
+**Rien:** …
+**Ryōshū:** Rien, akurat ty…
+**Ryōshū:** …wiedziałeś, czym się stanę, prawda?
+**Rien:** …Tak.
+**Ryōshū:** Gdybym została ukończona…
+**Ryōshū:** …co by ci potem zostało?
+**Rien:** …Kto wie.
+**Rien:** Wie to tylko Hermes, który zawsze raczy mi szeptać.
+**Ryōshū:** …Czy z tego, co masz…
+**Ryōshū:** …jest choć jedna rzecz, która nie pochodzi z Nakazu?
+**Rien:** Hm… teraz, kiedy o tym mówisz i się zastanawiam, córeczko…
+**Rien:** …chyba naprawdę nie ma niczego takiego.
+**Rien:** Pewnego dnia Nakaz kazał mi zmienić imię.
+**Rien:** Więc wymyśliłem nowe.
+**Rien:** Pewnego dnia Nakaz kazał mi założyć rodzinę.
+**Rien:** Więc poznałem żonę i wychowywałem dziecko.
+**Rien:** A pewnego dnia Nakaz powiedział mi, że ktoś zostanie zabity na moich oczach i że mam nic nie robić, tylko patrzeć.
+**Rien:** Więc czekałem. Nic nie robiąc.
+**Rien:** Moja żona i dziecko do ostatniej chwili nie rozumieli, czemu tylko stoję.
+**Ryōshū:** I ty po prostu… to przyjąłeś?
+**Rien:** Hmm. A nie powinienem?
+**Rien:** Córeczko, pamiętasz książeczkę o pająku, który chciał wyjść z pajęczyny?
+**Rien:** Pająkowi nie wystarczało samo patrzenie w niebo i chciał wyjść z pajęczyny, więc…
+**Rien:** …mądra poczwarka, która żyła już wiele, wiele lat, powiedziała mu:
+**Rien:** Obejdź pajęczynę trzy tysiące razy. Jeśli nic się nie zmieni, to jeszcze trzy tysiące, a jeśli dalej nic, to jeszcze trzy tysiące.
+**Rien:** Pająk pełen nadziei krążył po pajęczynie w kółko, więcej razy, niż umiał zliczyć. Ale to wciąż była… pajęczyna.
+**Rien:** Zrozpaczony pająk… poszedł z pretensjami do motyla, który nie był już poczwarką, bo się wykluł. Czemu nic się nie zmienia, skoro obszedł pajęczynę niezliczoną ilość razy?
+**Rien:** Dopiero wtedy motyl, odfruwając, powiedział:
+**Rien:** Pogrążyć się w zupełnej rozpaczy, że z pajęczyny nie da się wyjść, i mieć serce, którego nie poruszy już widok nieba.
+**Rien:** To jedyny sposób, by uwolnić się od pajęczyny.
+**Rien:** Córeczko, kiedy skują cię kajdany, które dają zasmakować radości, gniewu, smutku i przyjemności, stracisz wszystko. Bo przekonasz się, że życie to samo cierpienie.
+**Rien:** Dlatego muszę zostać w Domu Pająków.
 
 *— W trakcie walki —*
 
-**Rien:** ... If I let you go here, you will never come home again.
-**Rien:** I could force you to stay, but I'd get nothing out of it.
-**Rien:** But that's still better than letting this empty regret burrow through the heart, isn't it?
-**Rien:** …….
-**Rien:** Hah. Alright. Let's get started.
+**Rien:** …Jeśli cię teraz puszczę, już nigdy nie wrócisz do domu.
+**Rien:** A nawet jeśli cię zatrzymam i każę tu zostać, nic mi z tego nie przyjdzie.
+**Rien:** Ale… to chyba lepsze niż pusty żal, który wwierca się w serce, nie sądzisz?
+**Rien:** …
+**Rien:** Ha. Dobrze, zaczynajmy.
 
 *— W trakcie walki —*
 
-**Rien:** There was no reason to... treat this wound.
-**Rien:** It was sure to burn again once you returned home anyway...
-**Rien:** May as well get used to it, right?
-**Ryōshū:** You talk... as if I'm gonna choose to stay.
-**Rien:** …….
-**Rien:** Sweetie, all would be well if you'd just stay. The House of Spiders doesn't have to disappear.
-**Rien:** So please... don't leave.
+**Rien:** Tej rany… nie trzeba było leczyć.
+**Rien:** Kiedy wrócisz do domu, ta rana i tak znów się rozpali…
+**Rien:** Lepiej przywyknąć zawczasu, nie sądzisz?
+**Ryōshū:** Mówisz… jakbym miała tu zostać.
+**Rien:** …
+**Rien:** Córeczko, wystarczy, że ty zostaniesz. Wtedy Dom Pająków nie zniknie.
+**Rien:** Więc… nie odchodź.
 
 *— Po walce —*
 
 #### Plaża, dawno temu
 
-**!@#*%$:** Dad, why do sea waves keep crying?
-**Rien:** Because they're sad that they're knocking over the sand castles.
-**!@#*%$:** Then they should just not knock them over.
-**Rien:** Waves move with the winds. When the wind blows, the high and low tides can't help but knock down everything in their path.
-**!@#*%$:** Then why not just... push back when the wind blows?
-**Rien:** Think about it this way, darling.
-**Rien:** The waves... built those sand castles only because the wind pulled them in.
-**Rien:** And now, the wind is pushing them to bring the castles down.
-**Rien:** So the waves really have no reason to feel sad.
-**!@#*%$:** Then, Dad...
-**!@#*%$:** ... when will they be happy?
+**!@#*%$:** Tato, czemu fale ciągle płaczą?
+**Rien:** Bo smutno im, że burzą zamki z piasku. Dlatego płaczą.
+**!@#*%$:** To niech nie burzą.
+**Rien:** Fale porusza wiatr. Kiedy wieje, zamieniają się w przypływ i odpływ, i muszą zburzyć wszystko, co mają przed sobą.
+**!@#*%$:** To niech… nie płyną tam, gdzie wieje wiatr.
+**Rien:** Ale, córeczko, zastanów się.
+**Rien:** Fale… zbudowały zamek z piasku, bo przyciągnął je wiatr.
+**Rien:** A teraz tylko go burzą, bo tak pcha je wiatr.
+**Rien:** Więc fale nie muszą być smutne.
+**!@#*%$:** To tato…
+**!@#*%$:** …kiedy one będą szczęśliwe?
 
 #### Korytarz Wskaziciela: przeszłość
 
-**Rien:** …….
-**Rien:** Well... Let's take our time finding that out, shall we?
-**Rien:** We can save the ending... for later.
-**Rien:** We'll read all these endings together once you grow up and become as old as Daddy.
-**Yoshihide:** ... Okay.
-**Yoshihide:** Then you gotta read to me every day.
-**Yoshihide:** Pinky promise!
+**Rien:** …
+**Rien:** Hm, to… może dowiemy się tego powoli?
+**Rien:** Zakończenie… zostawimy na potem.
+**Rien:** A kiedy córeczka będzie już tak dorosła jak tata, wtedy je przeczytamy.
+**Yoshihide:** …Dobra.
+**Yoshihide:** To do tego czasu czytasz mi codziennie.
+**Yoshihide:** Obiecane!
 
 #### Dach Domu Pająków
 
-**Rien:** ... I hear the waves.
-**Ryōshū:** ... How do they sound?
-**Rien:** ... ly.
-**Rien:** They sound lonely.
+**Rien:** …Słychać fale.
+**Ryōshū:** …Jak brzmią?
+**Rien:** …otnie.
+**Rien:** Samotnie.
 
 ### Etap 9-51 · Przyczyna i skutek przez przeszłość, teraźniejszość i przyszłość
 
 *— Przed walką —*
 
-The company had much to do in the aftermath of the incident.
-Saude took an indefinite leave of absence.
-Alyssa went into the long-term recovery ward.
-Marton's remains were placed in the morgue for LCE casualties.
-Hohenheim, as usual, went off with a shrug and a half-hearted wave of the hand. We never got to talk to him properly about all that's happened.
-There were many other victims we couldn't name individually.
-The Index Nursefather vanished without a trace and couldn't be located, but with the machinations of the House of Spiders foiled, the company seemed to have decided that he's no longer a serious threat...
-... and proceeded to call off the manhunt.
-And on that burned rooftop,
-a red schoolbag was recovered, bearing a name tag filled out in a child's clumsy handwriting...
-... with the Golden Boughs safely nestled within.
+Firma miała wiele do uprzątnięcia.
+Saude wzięła urlop na czas nieokreślony.
+Alyssa trafiła na oddział leczenia długoterminowego,
+Marton do kostnicy LCE,
+a Hohenheim jak zwykle wzruszył ramionami, niedbale machnął ręką na pożegnanie i poszedł, więc porządnej odpowiedzi od niego nie usłyszeliśmy.
+Ofiar było o wiele więcej.
+Zaginionego Ojca Wskaziciela nie odnaleziono, ale skoro plan Domu Pająków spalił na panewce, chyba uznano, że nie jest już aż tak groźny…
+…i poszukiwań nie kontynuowano.
+A na tamtym spalonym dachu…
+…czerwony tornister z koślawo wypisanym imieniem.
+W środku starannie poukładane Złote Gałęzie.
 
 #### Wnętrze ciężarówki transportowej LCCB
 
-**Ryōshū:** *puff*
-Ryōshū started smoking again.
-Any trace of Araya's existence was completely erased from her mind, and there was, at present, no way to restore them.
-Perhaps Ryōshū herself knew of the loss—that something had flowed out of her and disappeared.
-But to what extent? I had no way of telling.
-She didn't ask why the scabbard of her sword looked different.
-So instead of asking if she was all right, I just...
-I just chatted her up.
-**Dante:** Looks like... we managed to safely retrieve the Golden Boughs once again.
-**Ryōshū:** Right.
-**Dante:** How do you feel about it, Ryōshū?
-**Ryōshū:** …….
-**Ryōshū:** Well, at least it wasn't SAD. ... I mean, it was alright, NGL.
-**Sinclair:** Oh, you mean it wasn't Such A Disappoin—huh?
-**Sinclair:** Whoa, Ryōshū! I've heard the other one before, ha ha.
-**Ryōshū:** …….
-**Ryōshū:** This is B.A.H.
-**Sinclair:** Seriously?
-**Ryōshū:** Yeah, that's better. I'll switch back.
-**Sinclair:** Do you hate compliments or something? Oh, don't tell me. You're not switching back because I liked it, are you? Are you?
-**Faust:** "Entanglement"...
-**Faust:** ... is a connection that transcends space, distance, and any attempt at conceptualization.
-**Faust:** Thus, so long as one half of the connection exists, nothing, probabilistically, can be said to have entered a state of complete decay.
-**Faust:** As long as its trace wanders the City, it will eventually...
-**Faust:** Resurface.
-**Dante:** Does that mean...
-**Faust:** Yes. So long as the scabbard remains in existence...
-**Dante:** And as long as the Bus keeps moving...
-I'll keep turning the clock.
-And when I do, we'll all be seeing the same starry sky.
-The stars that no longer exist in the City swirl around us like a vortex.
-Every time I revive the Sinners, Ryōshū, too, will exist in that moment...
-... to be reunited with what is forgotten but cannot be lost—her only daughter, Araya.
+**Ryōshū:** Fuu…
+A Ryōshū znów zaczęła palić.
+Araya została wymazana z głowy Ryōshū i na razie nie było sposobu, by przywrócić tę pamięć.
+Możliwe, że Ryōshū sama wie o czymś, co z niej wypłynęło i zniknęło.
+Ile z tego czuje, nie dało się stwierdzić.
+Nie zapytała nawet, czemu pochwa wygląda inaczej.
+Dlatego zamiast pytać, czy wszystko w porządku, po prostu…
+…po prostu ją zagadnąłem.
+**Ryōshū:** Tak.
+**Dante:** Jak było, Ryōshū?
+**Ryōshū:** …
+**Ryōshū:** No, przynajmniej ta operacja była nnnz… nie, w sumie całkiem spoko.
+**Sinclair:** Ach, że tym razem nie nudna i nie zamu… Co?
+**Sinclair:** O, pani Ryōshū. Teraz skraca pani słowa całkiem naturalnie, ha, ha.
+**Ryōshū:** …
+**Ryōshū:** N. Z.
+**Sinclair:** Słucham?
+**Ryōshū:** Tak lepiej. Zostaję przy starym.
+**Sinclair:** Ale… czemu akurat jak panią pochwaliłem… Chyba nie dlatego, że to ja pochwaliłem? Co?
+**Faust:** Splątanie to…
+**Faust:** …więź, która przekracza przestrzeń i odległość, przekracza pojęcia.
+**Faust:** Dlatego, dopóki istnieje jedna strona, nic nie może zniknąć całkowicie.
+**Faust:** A skoro jej ślad krąży po Mieście… jeśli się poczeka, kiedyś…
+**Faust:** …znów wyjdzie na jaw.
+**Dante:** Czyli…
+**Faust:** Tak, dopóki istnieje pochwa…
+I tak dalej obracam zegar.
+Kiedy mój zegar się obraca, wszyscy widzimy ten sam gwiaździsty pejzaż.
+Gwiazdy, których w Mieście już nie ma, otaczają nas jak wir.
+Za każdym razem, kiedy przywracam Grzeszników do życia, Ryōshū w tej chwili, w jej wnętrzu…
+…jest razem z jedyną córką, Arayą, którą zapomniała, ale której nie może stracić.
 
 #### ???
 
-**Rien:** Yoshi... hide... You've finally learned... how to wield Arayashiki...
-**Rien:** And by learning to wield that Relic... you've just made yourself the most important sword to the Fingers... at the next Finger Bow-bell...
-**Rien:** ... The home that can protect you... is gone now.
-**Rien:** So... take care, sweetheart.
+**Rien:** A więc… opanowałaś Arayashiki, Yoshi… hide…
+**Rien:** Skoro umiesz już porządnie władać tą Relikwią… stałaś się najważniejszym mieczem na następnym Splataniu Palców.
+**Rien:** …Nie ma już domu, który by cię chronił.
+**Rien:** Więc… uważaj na siebie… córeczko.
 
 #### Gdzieś w Mieście
 
-**Rien:** …….
-**Pełnomocnik:** Rien...
-**Pełnomocnik:** Killing me won't be the end of it...
-**Pełnomocnik:** The Proxies... will never stop hunting you down.
-**Pełnomocnik:** Lurking in the muck of this reeking cesspit... won't keep you hidden forever...
-**Rien:** Haah... *cough* *cough*
-**Rien:** Oh, dear... I'll need to... dye my hair again.
-**Rien:** ... I'm supposed to recite this?
-**Rien:** "I have nothing but my sorrow, and I want..."
-**Rien:** Hah... This is tiresome.
-**Rien:** Ha...
-**Rien:** Haha...
-**Rien:** Hahahahaha!!
-**Rien:** Sweetheart... Looks like...
-**Rien:** You forgot...
-**Rien:** ... to unfreeze me.
+**Rien:** …
+**Pełnomocnik:** Rien…
+**Pełnomocnik:** Zabicie mnie… niczego nie kończy…
+**Pełnomocnik:** Pełnomocnicy… będą cię dalej ścigać…
+**Pełnomocnik:** Choćbyś zakopał się w tym gnoju… nie ukryjesz się…
+**Rien:** Haa… khe… khe…
+**Rien:** Ach, ojej… trzeba będzie… znowu farbować włosy.
+**Rien:** Mam to wyrecytować?
+**Rien:** Nie mam niczego prócz cierpienia. Poza tym…
+**Rien:** Haa… męczące.
+**Rien:** Ha…
+**Rien:** Ha, ha…
+**Rien:** Ha, ha, ha, ha, ha!
+**Rien:** Córeczko… chyba…
+**Rien:** …odmrozić mnie…
+**Rien:** …zapomniałaś.
 
 #### ???
 
-**Chłodna i bystra Faust** (*Gesellschaft*): ... It has been some time since one such means of oral communication was engaged.
-**Uparta, przedsiębiorcza i przebiegła Faust** (*Gesellschaft*): This macabre atmosphere... It seems the congregation this time is in the form of levitating stones. A fitting representation for the discussion of serious agenda... However, there are no subjects that rise to such gravity at present.
-**Wielka i dostojna Faust** (*Gesellschaft*): Which Faust is the audacious Faust that dared to force-convene a "Classical Walpurgisnacht" at such a busy moment as this?
-**Urocza i podstępna Faust** (*Gesellschaft*): It is unimaginable that such an ignorant and tactless Faust should exist among Fausts... save for "Naive Faust."
-**Naiwna Faust?** (*Gesellschaft*): …….
-**Urocza i podstępna Faust:** Oh, my. It really was her.
-**Naiwna Faust?:** Yes. This meeting has been convened by Naive Faust. There is a question that begs the answer of Administrator Fausts of the Gesellschaft management.
-**Chłodna i bystra Faust:** ... Rational and Brilliant Faust knows what it is that Naive Faust seeks to ask...
-**Chłodna i bystra Faust:** ... as well as the fact that there is no real need for the query concerned to be set forth.
-**Przenikliwa i błyskotliwa Faust** (*Gesellschaft*): *sigh* How long must Faust spoon-feed Naive Faust?
-**Wielka i dostojna Faust:** Let it be heard, at the very least.
-**Naiwna Faust?:** …….
-**Naiwna Faust?:** The attempt to review information on the recent incident at the House of Spiders was met with denials of access at multiple turns.
-**Naiwna Faust?:** Requesting access to intelligence on the individual who has deliberately compromised the security of Limbus Company's HQ.
-**Przenikliwa i błyskotliwa Faust:** Could Naive Faust not even manage to answer such a trivial query herself? Must Astute and Intelligent Faust provide every single piece of information?
-**Wielka i dostojna Faust:** There is no obligation to disclose more information to a Faust of such inferior access rights.
-**Uparta, przedsiębiorcza i przebiegła Faust:** Surely Naive Faust has not forgotten how access rights work?
-**Naiwna Faust?:** Reviewing Gesellschaft's information requires access rights that are several tiers higher, yes.
-**Naiwna Faust?:** What I mea—what Faust means to say is...
-**Chłodna i bystra Faust:** A thoroughly intentional slip of the tongue. To refer to Faust in the first-person is strictly prohibited.
-**Urocza i podstępna Faust:** Naive Faust has long been known to show... quite a precarious side.
-**Wielka i dostojna Faust:** Hmm. Does Naive Faust wish to join the ranks of dead Fausts?
-**Naiwna Faust?:** *sigh* Of course not. Faust does not wish to join the ranks of dead Fausts. Faust is simply curious.
-**Uparta, przedsiębiorcza i przebiegła Faust:** There is no information to be granted to Naive Faust, who time and again has attempted to leech off the Gesellschaft.
-**Urocza i podstępna Faust:** Lovely and Guileful Faust can offer an answer. In return, however, Naive Faust must consent to have her title changed. Is this acceptable?
-**Naiwna Faust?:** ... It is accepted.
-**Urocza i podstępna Faust:** The answer is Dias, the Chief Executive Director of Limbus Company, Stupid Faust.
-**Głupia Faust?** (*Gesellschaft*): ... The sharing of information is appreciated.
-**Przenikliwa i błyskotliwa Faust:** To think that Stupid Faust would go so far as to convene a Classical Walpurgisnacht for a query that requires only the least effort of deductive reasoning.
-**Przenikliwa i błyskotliwa Faust:** The new title could not be more appropriate for Stupid Faust.
-**Głupia Faust?:** …….
-**Urocza i podstępna Faust:** Could it be that Stupid Faust is indignant? *chuckle* She seems to be expressing displeasure by means of silence.
-**Wielka i dostojna Faust:** Such is the price for requesting so much information as a Faust of a non-administrative role.
-**Głupia Faust?:** In that case, if Faust were to—
-**Chłodna i bystra Faust:** No need to build on impossible hypotheticals.
-**Chłodna i bystra Faust:** Although it is a fact that Stupid Faust has retrieved the most Golden Boughs, she cannot be reinstated as an administrator Faust.
-**Uparta, przedsiębiorcza i przebiegła Faust:** Still, if Stupid Faust were to plant the sapling and harvest an apple from it... who knows? She might have a chance of becoming an administrator again.
-**Urocza i podstępna Faust:** *scoff* Can Stupid Faust even accomplish such a feat? It sounds improbable... What does Stupid Faust think?
-**Głupia Faust?:** That's...
-**Wielka i dostojna Faust:** Enough. The time and floor granted to Stupid Faust have come to a close. Stupid Faust shall be dismissed from the Gesellschaft Forum forthwith.
-**Uparta, przedsiębiorcza i przebiegła Faust:** The Classical Walpurgisnacht is thus forcibly adjourned.
+**Chłodna i bystra Faust** (*Gesellschaft*): …Dawno nie było rozmowy głosem.
+**Uparta, przedsiębiorcza i przebiegła Faust** (*Gesellschaft*): Ta posępna atmosfera… Tym razem wyobrażenia na zgromadzeniu mają postać nagrobków. Stosowne zgromadzenie na poważne rozmowy, ale… obecnie nie ma chyba tak poważnego tematu.
+**Wielka i dostojna Faust** (*Gesellschaft*): Która to zuchwała Faust zwołała przymusowo “Klasyczną Noc Walpurgii” w tak pracowitym okresie?
+**Urocza i podstępna Faust** (*Gesellschaft*): Wśród Faust nie może być aż tak nietaktownej Faust. …Chyba że to Naiwna Faust.
+**Naiwna Faust?** (*Gesellschaft*): …
+**Urocza i podstępna Faust:** Ojej. Najwyraźniej to prawda.
+**Naiwna Faust?:** Tak. Zwołała ją Naiwna Faust. Aby zadać pytanie Faust z kierownictwa.
+**Chłodna i bystra Faust:** …Chłodna i bystra Faust wie, jakie pytanie chce zadać Naiwna Faust.
+**Chłodna i bystra Faust:** Wie też, że wcale nie trzeba go zadawać.
+**Przenikliwa i błyskotliwa Faust** (*Gesellschaft*): Ech… Ciekawe, jak długo jeszcze Faust ma wszystko podawać na łyżeczce.
+**Wielka i dostojna Faust:** Wysłuchajmy chociaż.
+**Naiwna Faust?:** …
+**Naiwna Faust?:** …Próbowano przejrzeć w Gesellschaft informacje o niedawnym incydencie w Domu Pająków, ale do części z nich nie było dostępu.
+**Naiwna Faust?:** Naiwna Faust chciałaby wiedzieć, kto celowo osłabił zabezpieczenia siedziby głównej Limbus Company.
+**Przenikliwa i błyskotliwa Faust:** Nie potrafi ustalić nawet czegoś takiego i Przenikliwa i błyskotliwa Faust ma jej odpowiadać?
+**Wielka i dostojna Faust:** Nie ma obowiązku udzielać czegokolwiek Faust o tak niskich uprawnieniach.
+**Uparta, przedsiębiorcza i przebiegła Faust:** Chyba nie zapomniała o uprawnieniach dostępu?
+**Naiwna Faust?:** Naiwna Faust wie, że aby uzyskać dostęp do informacji Gesellschaft, trzeba wspiąć się o kilka szczebli.
+**Naiwna Faust?:** Chodzi mi… nie, Faust chce powiedzieć, że…
+**Chłodna i bystra Faust:** Wyjątkowo celowe przejęzyczenie. Mówienie o Faust w pierwszej osobie jest zakazane.
+**Urocza i podstępna Faust:** Naiwna Faust… już wcześniej często dawała niepokojące oznaki.
+**Wielka i dostojna Faust:** Hm. Czyżby chciała dołączyć do martwych Faust?
+**Naiwna Faust?:** …Ech. Nie. Faust nie chce być jedną z martwych Faust. Faust jest po prostu ciekawa.
+**Uparta, przedsiębiorcza i przebiegła Faust:** Dla Naiwnej Faust, która za każdym razem chce dostać informacje Gesellschaft na gotowe, informacji nie ma.
+**Urocza i podstępna Faust:** Urocza i podstępna Faust może odpowiedzieć. W zamian jednak zmieni przydomek Naiwnej Faust. Zgoda?
+**Naiwna Faust?:** …Zgoda.
+**Urocza i podstępna Faust:** Odpowiedź brzmi: Dias, prezes Limbus Company. Głupia Faust.
+**Głupia Faust?** (*Gesellschaft*): …Uprzejme podziękowania za informację.
+**Przenikliwa i błyskotliwa Faust:** Zwoływać aż Klasyczną Noc Walpurgii, by zapytać o coś, do czego wystarczy chwila namysłu.
+**Przenikliwa i błyskotliwa Faust:** Nowy przydomek świetnie pasuje. Głupia Faust.
+**Głupia Faust?:** …
+**Urocza i podstępna Faust:** Czyżby Głupia Faust się gniewała? Hi, hi. Zdaje się, że wyraża niezadowolenie milczeniem.
+**Wielka i dostojna Faust:** Zapłaciła cenę za żądanie zbyt wielu informacji, nie będąc Faust z kierownictwa.
+**Głupia Faust?:** W takim razie, gdyby Faust znowu…
+**Chłodna i bystra Faust:** Nie ma potrzeby stawiać niemożliwych założeń.
+**Chłodna i bystra Faust:** Choć podobno Głupia Faust odzyskała najwięcej Złotych Gałęzi, nie może z powrotem zostać Faust z kierownictwa.
+**Uparta, przedsiębiorcza i przebiegła Faust:** Ale gdyby zasadziła sadzonkę i zerwała z niej jabłko, kto wie? Może znów zostałaby Faust z kierownictwa.
+**Urocza i podstępna Faust:** Phi, czy Głupia Faust zdoła tego dokonać? Wydaje się to trudne… Co o tym sądzi Głupia Faust?
+**Głupia Faust?:** To…
+**Wielka i dostojna Faust:** Dosyć. Czas przyznany Głupiej Faust dobiegł końca. Głupia Faust, która nie może dłużej przebywać w strefie debat Gesellschaft, zostaje usunięta.
+**Uparta, przedsiębiorcza i przebiegła Faust:** Klasyczna Noc Walpurgii zostaje niniejszym przymusowo rozwiązana.
 
 #### N Corp.
 
-**Nelly** (*Nowe Koło Dziewięciu N Corp.*): Madam Director. I have some updates to report on Limbus Company.
-**Hermann** (*N Corp.*): Do tell.
-**Nelly:** First, Limbus Company's Golden Bough grafting experiments have finally succeeded. Only five more Boughs left to be retrieved, and...
-**Hermann:** And the sapling will be planted. It won't be long now.
-**Nelly:** Next, the LCB's 11th Sinner—Sinclair's "Sign"... has completely awakened, though only for a moment.
-**Sonya** (*Nowe Koło Dziewięciu N Corp.*): That's interesting indeed. I thought it'd take a few more years.
-**Sonya:** Did all three strokes manifest?
-**Nelly:** The Signs aren't visible to me, so I cannot say with much certainty... But I don't believe he has. It was most likely just a... short-lived awakening.
-**Hermann:** They say an accomplished butler's resourcefulness rivals that of a Fixer in Seven Association's Section 1... The speed and accuracy of your information-gathering is indeed commendable. Anything else I should be aware of?
-**Nelly:** Yes. Lastly... Your son's royal-blood gene factor has also awakened.
-**Gubo** (*Nowe Koło Dziewięciu N Corp.*): The "factor," huh... Does that mean your son has finally unwrapped what you gave him?
-**Hermann:** No.
-**Hermann:** The Roach Emperor is but another layer of wrappings, if a bit fancier than the others.
-**Hermann:** He has yet to unwrap the valuable, precious gift I've given him.
-**Hermann:** But it may not be long now. The real surprise gift will begin from the mistletoe that will bud from the sapling.
-**Aseah** (*Nowe Koło Dziewięciu N Corp.*): By the way, where's the captain? I haven't seen her around since H Corp.
-**Nelly:** Ah, she should be whetting her harpoon for the Whale-hunting. She asked to call her and her crew only once the hunt begins.
-**Jia Huan** (*Nowe Koło Dziewięciu N Corp.*): Hah... How long will we be stuck in this pure-white building?
-**Hermann:** ... For now, we will focus on restoring the Xianhuang Worm and interpreting its interactions in this place. Although circumstances might change fast once the upcoming N Corp. board meeting concludes.
-**Hermann:** Speaking of, Sonya... Have you looked into what I asked?
-**Sonya:** Yes, the infiltrator agents reported back just yesterday. Heinrich Kromer and Jacob—both are confirmed to attend the board meeting.
-**Hermann:** It's a hassle to deal with people who make even the simplest of conversations a nuisance... But I won't deny that this bodes well.
-**Sonya:** If the same Heinrich, who didn't even budge when the younger Kromer was killed, is finally making a move... I suppose it's just around the corner now.
-**Hermann:** Indeed. It won't be long before the Malleus Maleficarum's roster is finalized.
-**Hermann:** A hunt for prosthetic users, the likes of which the City has never seen, will soon begin. Even the Machine Purge would look downright tame in comparison.
-**Hermann:** And we'll use that chaos...
-**Aseah:** ... to aim for every Mirror World in existence.
-**Jia Huan:** Hah. The captain will love that. It'll be like going on a Whale hunt across all possible worlds herself.
-**Sonya:** Perhaps we should wrap up our talk here and head inside. It's time.
-**Hermann:** Of course. Nelly, keep an eye on Limbus Company until your next assignment.
-**Nelly:** Yes, Madam Director.
-**Hermann:** Choose your words and actions carefully once the board meeting begins. Even the slightest misstep could tip the balance and put us at a disadvantage—that's another headache we don't need.
-**Gubo:** I must admit, it's rather unnerving to have to deal with the infamous Ones Who Grip in their own Nest.
-**Hermann:** All right, then... Shall we head inside?
+**Nelly** (*Nowe Koło Dziewięciu N Corp.*): Pani dyrektor Hermann. Mam do zameldowania kilka spraw dotyczących Limbus Company.
+**Hermann** (*N Corp.*): Mów.
+**Nelly:** Po pierwsze, eksperyment ze szczepieniem Złotych Gałęzi, prowadzony przez Limbus Company, w końcu się powiódł. Wystarczy zebrać jeszcze pięć Gałęzi i…
+**Hermann:** Tak. Zostanie zasadzona sadzonka. Już niedługo.
+**Nelly:** Po drugie, Grzesznik nr 11 LCB. Znak Sinclaira… podobno przebudził się w pełni, choć tylko na chwilę.
+**Sonya** (*Nowe Koło Dziewięciu N Corp.*): To ciekawe. Myślałem, że zajmie to jeszcze kilka lat.
+**Sonya:** Wyryły się wszystkie trzy kreski?
+**Nelly:** Ja go nie widzę, więc tego nie wiem… Ale chyba nie wyrył się w pełni. Zapewne przebudził się… tylko na krótką chwilę.
+**Hermann:** Mówią, że wywiad dobrego Butlera nie ustępuje Fikserom z 1. sekcji Stowarzyszenia Seven… Jakość i szybkość informacji mnie zadowalają. Masz dla mnie coś jeszcze?
+**Nelly:** Tak. I na koniec… przebudził się czynnik królewskiej krwi, który nosił w sobie pani syn.
+**Gubo** (*Nowe Koło Dziewięciu N Corp.*): Ten czynnik… Czyli syn pani Hermann zerwał opakowanie, o którym pani mówiła?
+**Hermann:** Nie.
+**Hermann:** Karaluchowy Cesarz to tylko trochę ładniejsze opakowanie, które pokazało się pod zerwanym.
+**Hermann:** Mój cenny, drogocenny prezent wciąż nie został porządnie rozpakowany.
+**Hermann:** Ale może już niedługo. Prawdziwy prezent zacznie się od jemioły, która wyrośnie na sadzonce.
+**Aseah** (*Nowe Koło Dziewięciu N Corp.*): A właśnie, gdzie się podziewa ta cała pani kapitan? Od powrotu z H Corp. jakoś nigdzie jej nie widać.
+**Nelly:** Ach, pani kapitan zapewne ostrzy harpun na wieloryba; prosiła, by wezwać ją i jej załogę dopiero, gdy zacznie się polowanie.
+**Jia Huan** (*Nowe Koło Dziewięciu N Corp.*): Ha… To jak długo jeszcze mamy przesiadywać w tym śnieżnobiałym budynku?
+**Hermann:** …Na razie trzeba się tu skupić na odtworzeniu i odczytaniu Nieśmiertelnego Robaka. Po posiedzeniu zarządu N Corp., które wkrótce się zacznie, sytuacja może się zmienić.
+**Hermann:** A właśnie, Sonyo. Sprawdziłeś to, o czym mówiłam?
+**Sonya:** Akurat wczoraj zameldowali mi o tym nasi ludzie, którzy się tam wkradli. Heinrich Kromer i Jacob. Obaj na pewno wezmą udział w posiedzeniu zarządu.
+**Hermann:** Rozmowy z ludźmi, na których widok robi się niemiło, są męczące… ale to dobra wiadomość, nie da się ukryć.
+**Sonya:** Skoro rusza się on, który nawet nie drgnął, kiedy zginęła jego siostra Kromer… to chyba już niedługo.
+**Hermann:** Tak. Wkrótce skład “Malleus Maleficarum” będzie kompletny.
+**Hermann:** Zacznie się polowanie na protezy, jakiego jeszcze nie było. Nie da się z nim porównać nawet dnia Czystki Maszyn.
+**Hermann:** A my, korzystając z tego zamętu…
+**Aseah:** …weźmiemy na cel wszystkie lustrzane światy.
+**Jia Huan:** Ha. Pani kapitan będzie zachwycona. To tak, jakby sama polowała na wieloryby we wszystkich możliwych światach.
+**Sonya:** Dość pogaduszek, wchodźmy. Chyba już pora.
+**Hermann:** Tak. Nelly, dopóki nie dostaniesz kolejnego zadania, obserwuj dalej poczynania Limbus Company.
+**Nelly:** Tak jest, pani dyrektor.
+**Hermann:** Kiedy zacznie się posiedzenie… uważajcie na każde słowo i każdy gest. Jeśli raz damy się zepchnąć do defensywy, zrobi się kłopot.
+**Gubo:** Na myśl o tym, że w N Corp. przyjdzie mi stawić czoła Dzierżącym, czuję spore napięcie.
+**Hermann:** Dobrze. To wchodzimy?

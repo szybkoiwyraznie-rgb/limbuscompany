@@ -1,0 +1,164 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Każdy czegoś pragnie. Tak?",
+      "kr_sha256": "ba4bf8db8ed9de138ed424649097d584e01a80a68ac96cc1ae7c56bf27d1ef19",
+      "en_sha256": "8a06efa54c38c642831db9965aecbce94d14c22b7b3f9289ff225e80b3744281"
+    },
+    "dataList[id=10].content": {
+      "pl": "coraz częściej o tym zapominam.",
+      "kr_sha256": "ae060062c27ad2a955e4d3a12063b8c9fd78ae2c90aa5de2eff34f87226ddb88",
+      "en_sha256": "67d693cd8cd439dd6f153609241f680708b23efa51654a23bda70e7675a45ba9"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czemu tak jest?",
+      "kr_sha256": "b0c5067bff9f28bb5d015ff2354c9ccd023ec2b572659e15d538cf9fd36480d8",
+      "en_sha256": "1dddf385beba6a11c67c4f86ee3b66e21afaa77e37cb1b58da87de90537d5334"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Trudno odpowiedzieć na to pytanie…>",
+      "kr_sha256": "21f31b3ec9b6550d44261104cf65895d133bf18c2450b4f614d38ba99078c0e2",
+      "en_sha256": "25241f610bf08feef9c23eb46f3506173662ddc3a9315fbb7557b1813777fd5b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Kiedy ktoś stoi obok… zwykle zasłania sobą puste miejsce.",
+      "kr_sha256": "196eb9501a9312e2fd85fd8a9fe65ea7ef06d9023779180bd1076db41e7ea16a",
+      "en_sha256": "502b801ce5d2a38fd1c695aba5dc3bd0f421d509df6387906eb3819edfc5a0f0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ale… nie wypełniaj się po brzegi tylko dlatego, że jesteś pusta, Pwie.",
+      "kr_sha256": "55bc21200e3f570ce825232319eb43f30fda9780261c180bf91f4c93b56d0138",
+      "en_sha256": "77dcbd0798ab415698f2f76b93fc6a308526f59b9615aafc7026306ce3827126"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Czemu?",
+      "kr_sha256": "45d767cb1bbde396a88d7f4802fadf0648df87b2b0faa7a9578c33519fad25bc",
+      "en_sha256": "17b2496c9fed9edb5dbe87243ba6afb5dce2b6d43524093caafad70f16099554"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jak będzie pełno… nie zostanie miejsca. Wtedy, choćby ktoś chciał przy tobie być, nie zdoła.",
+      "kr_sha256": "b9e7afc0a74cd613bfca76d4c147bbba1310d492ea05e869e08b5f087a377cbd",
+      "en_sha256": "74ed511aafa50bf6b919145a01f32b2dccebef2ba37f2ef8c4db3ac3dc6c02f0"
+    },
+    "dataList[id=17].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=18].content": {
+      "pl": "Coś ci nie pasuje? Z. Ł.?",
+      "kr_sha256": "3581daf7781e5f0789465c11145965bf2ea59f8bc15a7658ea19f420093316d5",
+      "en_sha256": "19c286526d88a30a5c936aa9e0fe47c9bc0d85bb99f4f44ba0a1cbe8d20fd9c9"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Nie, tylko… pomyślałem sobie, że bardzo się zmieniłaś. Tak jak wcześniej inni Grzesznicy.>",
+      "kr_sha256": "e2acf93c26dda40bb35057a5334f16bffc6d5912b85db8455f8f78a4163224bb",
+      "en_sha256": "b314c87a534d93e3a5edbb93bb54f24bb598425c3aa5ca43f4d1afb1c013c360"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tak.",
+      "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
+      "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Drażni mnie to zadowolone z siebie tykanie.",
+      "kr_sha256": "fb99bb8ec09ea9ed6ee99c9e8750eab0c977c7f3414f0cd34b88cc721ef9613c",
+      "en_sha256": "2f50cc57f0a066aba0d468f8216a07479c4925686bc9a66d381a26240dfedd59"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…Meursault też tak uważa…>",
+      "kr_sha256": "4a4508973a846a4cf88d2670e8afdc8674832208b4bba5b3648631f0013b7364",
+      "en_sha256": "b4d6c597f8e4280652210cc56e724feda0fbfdccf094b0e5b089d40adae75aaf"
+    },
+    "dataList[id=22].content": {
+      "pl": "Dostrzegam zmiany, jakie zaszły w omawianym Grzeszniku.",
+      "kr_sha256": "9b64f001ab1132d940bdb7facdeb9e9f8e0ca9cbce95c7de5ff492527685b541",
+      "en_sha256": "ec4efc95a80847d0eb3c47b1c551fd6e19b024afbcf30a1c9ebf57dff3b83695"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jednak… nic nie trwa niezmiennie na wieki, Kierowniku.",
+      "kr_sha256": "af91bb58f39f5c5ddbc0a69b68fdde8e6c3bb5257ca802cfcaaed8925ee75c7b",
+      "en_sha256": "fbdee6c6003efdbf4ffb8b920cfa017d4315acf6ce16a01a98c771211f1a1045"
+    },
+    "dataList[id=24].content": {
+      "pl": "Tak jak w tym domu towarowym, wiele rzeczy w okamgnieniu się zmienia i odwraca.",
+      "kr_sha256": "2145d57a2b965db788e21b9ed921a110ba7cec3fa65655933c1b4073b384b765",
+      "en_sha256": "2ca683594ea00cfd513c63961c82b1fc63ac1b26c5b4f54bf364ba7feb864c86"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Ha. Wiem.",
+      "kr_sha256": "fa32baad02581859febd9adcf193e8e07e3d57494785654c92e58f8c293ba853",
+      "en_sha256": "944042979159a541c975278a299ab2dca4daaf467810c36fa77a03d80b97b843"
+    },
+    "dataList[id=26].content": {
+      "pl": "Myślisz, że już na zawsze zostanę taka jak teraz?",
+      "kr_sha256": "e1a6c8404b595620003072a37a1ac87255a030355d22695c82f4d6e73abe32a0",
+      "en_sha256": "f28108b123edacff6eb2b7fdb6bb1ea66b067f1c20a0c71241d488f02b57c8a9"
+    },
+    "dataList[id=27].content": {
+      "pl": "Mogę znów oślepnąć z gniewu i wymachiwać mieczem, może mi się to wszystko obrzydzić, mogę znów cierpieć.",
+      "kr_sha256": "97142645aa09cfc594a87f49de74179904d31b96b742bcab32c058753803487d",
+      "en_sha256": "08a54a10bd9a76f2d298b1a572dd4da7f54311c01d9a729da4035df633c2c8b6"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=29].content": {
+      "pl": "Na razie postanowiłam tu zostać.",
+      "kr_sha256": "9636f87cca2abf424d9bf8aecf3ba97faf72ce152882000b73152d7ef53bb0df",
+      "en_sha256": "422e56448f0e50c7f92b5febd5ffc5455f74da023b9543f9be3aa1c18a3c2c51"
+    },
+    "dataList[id=2].content": {
+      "pl": "Pwie, jakie jest twoje życzenie?",
+      "kr_sha256": "a2bdc9de9a570af31f970a99cdea8cfa0a74ad04b447be0dd4d2dbffc3de9234",
+      "en_sha256": "96f6c357f326e7f269a2a445199a622748a60a6ed60b9f8f9a3107825a220929"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jak zegar będzie terkotał, przetkam sobie uszy, a jak ta natrętna pochwa będzie mi przeszkadzać, to ją ugłaszczę i tyle.",
+      "kr_sha256": "0c8953526a555335924d8f10250f5b055883ad7486df75e11136154fcde7ab6e",
+      "en_sha256": "cf602fbd0f81dd974dae30bb7cfcd64db809c75e5e9b2dcc0e07faa0c646533e"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=3].content": {
+      "pl": "Moje życzenie… to, czego pragnę…",
+      "kr_sha256": "83e3ba9c24554a3216bd3a55510d4d23c5d8fabae3e45bab913528945398da21",
+      "en_sha256": "a11d514907d22816ba78d5c3e5eef1ad10aa5b338e595a5924f23e07f862dfd3"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ja… chcę wypełnić.",
+      "kr_sha256": "1a02b34a9df0066c6c54d2d674a0626d2f3c658533c82fa3c3b4a529ee0f2a43",
+      "en_sha256": "de46c5da4a10bd0e65cc60f439ed4d2cb68e5637de49d0cb72f943e4c2370d7c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co chcesz wypełnić?",
+      "kr_sha256": "7f5bdea41d24f92d88f22d797f477cd8527ccc5740ace2d413f35c10680f5395",
+      "en_sha256": "3863c90e6370c4009c66576e45c34690a28089bb483035cab6479dfa91b5a02f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Siebie w środku.",
+      "kr_sha256": "d6cb20966aaefe1de26259e0b322fe79ca77fd73d534e103049ae05f6899ff04",
+      "en_sha256": "0a98987c46b33e194ac8ea757e9883cd1d4ee30b0b9ec17ebc875fede7d870bf"
+    },
+    "dataList[id=8].content": {
+      "pl": "Od początku… było we mnie pusto. Dlatego ciągle chciało mi się jeść.",
+      "kr_sha256": "e9c35952433283eb9b07275aa9d156487aa917fd6bc8a5dacfa7e2de79cda635",
+      "en_sha256": "a4875332fdb788b6f35771d349a9c9cab3d761a3aa29f06f087e81eba8e56fd6"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale… kiedy jestem z wami i z Wiercikiem…",
+      "kr_sha256": "710871d01f0ce762e590cd3bc251e672f5423f31451bda9b707c67f86eb4aeac",
+      "en_sha256": "115738d70049ad4fc7eaf065d970b80b64ef5ee7eeaff042ebe5e0bbdbe831f4"
+    }
+  }
+}

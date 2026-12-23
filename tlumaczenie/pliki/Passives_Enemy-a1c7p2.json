@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9015801].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 5~10% zadanych obrażeń",
+      "pl": "Jeśli przy trafieniu atakiem cel ma efekt [Laceration], odzyskuje HP równe 5 ~ 10% zadanych obrażeń",
       "kr_sha256": "381ecc6d151e96d8057a7fddff868d4df5909726578cfa47960d5f50ffe9acf4",
-      "en_sha256": "7e58c150e63f0ecb59451783805ff747c23730b27c7bdfdf9104de1040b4da15",
-      "origin": "ai"
+      "en_sha256": "7e58c150e63f0ecb59451783805ff747c23730b27c7bdfdf9104de1040b4da15"
     },
     "dataList[id=9015801].name": {
       "pl": "Niezdarne wysysanie krwi",
@@ -12,21 +11,19 @@
       "en_sha256": "ba68063234173876c706df6a1202a8a34238db6bb2869ea2d74fe00dbe3519c2"
     },
     "dataList[id=9017101].desc": {
-      "pl": "Początek walki: zyskuje [StarvingPriestOne]",
+      "pl": "Na początku walki zyskuje: [StarvingPriestOne]",
       "kr_sha256": "668af82694e17c19d42608e9af20820dc20bdb4542fc8f2da348ef7541467262",
-      "en_sha256": "609b438908b8eb0af93fc7ef79ef2111f5991b9500ed6581ce1e0c8bc93cf7ac",
-      "origin": "ai"
+      "en_sha256": "609b438908b8eb0af93fc7ef79ef2111f5991b9500ed6581ce1e0c8bc93cf7ac"
     },
     "dataList[id=9017101].name": {
-      "pl": "Głód i zgrzybiałość",
+      "pl": "Głód i Zgrzybiałość",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc"
     },
     "dataList[id=9017301].desc": {
-      "pl": "zyskuje 1 [FestivalFever] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)\n\nPoczątek tury: zyskuje [FestivalFever] równe liczbie innych sojuszników (maks. 3)\nKoniec tury: traci [FestivalFever] równe liczbie sojuszników poległych w tej turze\n\nKoniec tury: przy 8+ [FestivalFever] używa w następnej turze potężnej Umiejętności",
+      "pl": "Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [FestivalFever] 1 (1 raz na rodzaj)\n\nNa początku tury zyskuje: [FestivalFever] za każdego innego sojusznika (maks. 3)\nNa koniec tury traci: [FestivalFever] za każdego sojusznika, który ginie w tej turze\n\nJeśli [FestivalFever] wynosi co najmniej 8, używa potężnej umiejętności",
       "kr_sha256": "4e7b9381ec9bdf6a5184750dded025a666d38210c402648811affa92fdbb2ade",
-      "en_sha256": "b27dbe69a05d4e2769e23e968a71bded84ef0af923d156f2514f5f166dace7b7",
-      "origin": "ai"
+      "en_sha256": "b27dbe69a05d4e2769e23e968a71bded84ef0af923d156f2514f5f166dace7b7"
     },
     "dataList[id=9017301].name": {
       "pl": "Odgłosy festynu",
@@ -34,10 +31,9 @@
       "en_sha256": "ea30d3a94ee8be98c33723ac7cec820e20222595a2110261e59d16bdd1c5d3c6"
     },
     "dataList[id=9017302].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 15% zadanych obrażeń",
+      "pl": "Jeśli przy trafieniu atakiem cel ma efekt [Laceration], odzyskuje HP równe 15% zadanych obrażeń",
       "kr_sha256": "937f18f893eb94f94e8819766d3383efb95dfe82ef3175d020a872847b022a12",
-      "en_sha256": "398cbb9952c09956e67bcc2bec30ab2d2c0858dcc7f99e1d7923bdc06c30bb63",
-      "origin": "ai"
+      "en_sha256": "398cbb9952c09956e67bcc2bec30ab2d2c0858dcc7f99e1d7923bdc06c30bb63"
     },
     "dataList[id=9017302].name": {
       "pl": "Wysysanie krwi",
@@ -45,10 +41,9 @@
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1"
     },
     "dataList[id=9017303].desc": {
-      "pl": "po zakończeniu Ataku: jeżeli cel ma 8+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "Po ataku, jeśli [Laceration] celu wynosi co najmniej 8, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9827054c42a225758a03a4d609af0bb54ee9ba06f2e11ec33e70b716f2dbf5aa",
-      "en_sha256": "6078434abd52e9ea7474a45b93f99472e84ca1e2a71ba34f30cb95c4d7d4b8b4",
-      "origin": "ai"
+      "en_sha256": "6078434abd52e9ea7474a45b93f99472e84ca1e2a71ba34f30cb95c4d7d4b8b4"
     },
     "dataList[id=9017303].name": {
       "pl": "Krzepnięcie krwi",
@@ -56,10 +51,9 @@
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981"
     },
     "dataList[id=9017304].desc": {
-      "pl": "priorytet: cele z [Laceration]\nKoniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Vulnerable] i 2 [AttackUp] w następnej turze",
+      "pl": "Atakuje najpierw cele z efektem [Laceration]\nJeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Vulnerable] 2, [AttackUp] 2",
       "kr_sha256": "b4e38a4a981fcf06a20890f983257a97d0e7b183647dba18d79c91af2bab7e6e",
-      "en_sha256": "7049001b14d2cbceddb837cbd3bac8257591c3c04dbba811d32ec7b376df7153",
-      "origin": "ai"
+      "en_sha256": "7049001b14d2cbceddb837cbd3bac8257591c3c04dbba811d32ec7b376df7153"
     },
     "dataList[id=9017304].name": {
       "pl": "Pragnienie krwi",
@@ -67,10 +61,9 @@
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd"
     },
     "dataList[id=9017305].desc": {
-      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] i 2 [BloomingThorns] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
+      "pl": "Po przyjęciu ciosu [Laceration] na sobie: licznik +1\nZa każde 20% utraconego HP zyskuje: [HardenedBlood] 1, [BloomingThorns] 2.\nJeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [BloodDinner] rośnie o 30",
       "kr_sha256": "b80a5cf909828366ac0f030367be5a6d978a22320c1a0890152c19352dab9709",
-      "en_sha256": "17396a558d9007ebca9c9b1fc75d6232b1814de2526a80d0e00b5d51afd6dc46",
-      "origin": "ai"
+      "en_sha256": "17396a558d9007ebca9c9b1fc75d6232b1814de2526a80d0e00b5d51afd6dc46"
     },
     "dataList[id=9017305].name": {
       "pl": "Bukłak Krwi",
@@ -78,10 +71,9 @@
       "en_sha256": "3977abc0bb8b16d3312da3424e7a1f9885ceea7d7b64877a5277b7b8d76f082a"
     },
     "dataList[id=9017501].desc": {
-      "pl": "zyskuje 1 [FestivalFever] za każdym razem, gdy efekty Umiejętności nakładają na jednostkę pozytywny Efekt (1 raz na typ Efektu)\n\nPoczątek tury: zyskuje [FestivalFever] równe liczbie innych sojuszników (maks. 3)\nKoniec tury: traci [FestivalFever] równe liczbie sojuszników poległych w tej turze\nKoniec tury: przywraca SP równe własnego [FestivalFever] (nie uruchamia się przy SP równym -45)\n\nKoniec tury: przy 8+ [FestivalFever] używa w następnej turze potężnej Umiejętności",
+      "pl": "Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [FestivalFever] 1 (1 raz na rodzaj)\n\nNa początku tury zyskuje: [FestivalFever] za każdego innego sojusznika (maks. 3)\nNa koniec tury traci: [FestivalFever] za każdego sojusznika, który ginie w tej turze\nNa koniec tury odzyskuje Poczytalność o wartości efektu [FestivalFever] na sobie (nie aktywuje się przy Poczytalności -45)\n\nJeśli na koniec tury [FestivalFever] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności",
       "kr_sha256": "29e2b938e1ac9ed2647635d299496718c08cd58d8533659deee89ab2f4adc6c7",
-      "en_sha256": "bce298bb3bedcdeb58e9c67d2cf5ca99058f2e1a1d200c6d99780214e185a3e7",
-      "origin": "ai"
+      "en_sha256": "bce298bb3bedcdeb58e9c67d2cf5ca99058f2e1a1d200c6d99780214e185a3e7"
     },
     "dataList[id=9017501].name": {
       "pl": "Festynowy nastrój",
@@ -89,10 +81,9 @@
       "en_sha256": "374d0760dfa47b520f782158fbaa872bac59e4873f8d956556a9923829f2ea6a"
     },
     "dataList[id=9017502].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 20% zadanych obrażeń",
+      "pl": "Jeśli przy trafieniu atakiem cel ma efekt [Laceration], odzyskuje HP równe 20% zadanych obrażeń",
       "kr_sha256": "5de2ebfd31fa0fb94b616870f775bc61a9be6ebe665dce2ee3580fb56bb6547e",
-      "en_sha256": "2ded6b27ff06448fb44a1017ffe3075a8aaf73395aa7598db3d2cfc31c714464",
-      "origin": "ai"
+      "en_sha256": "2ded6b27ff06448fb44a1017ffe3075a8aaf73395aa7598db3d2cfc31c714464"
     },
     "dataList[id=9017502].name": {
       "pl": "Wysysanie krwi",
@@ -100,10 +91,9 @@
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1"
     },
     "dataList[id=9017503].desc": {
-      "pl": "po zakończeniu Ataku: jeżeli cel ma 5+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "Po ataku, jeśli [Laceration] celu wynosi co najmniej 5, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "fd85720787a4002692452cb94f54141c0222001d92684ec81a53bf481cb2786d",
-      "en_sha256": "f62acaab1d3f3523b3d2026012412e31776e9ead30f0ad22e5daaf6a49587c19",
-      "origin": "ai"
+      "en_sha256": "f62acaab1d3f3523b3d2026012412e31776e9ead30f0ad22e5daaf6a49587c19"
     },
     "dataList[id=9017503].name": {
       "pl": "Krzepnięcie krwi",
@@ -111,10 +101,9 @@
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981"
     },
     "dataList[id=9017504].desc": {
-      "pl": "- priorytet: cele z [Laceration]\n- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Vulnerable] i 2 Wzrost Poziomu Ataku w następnej turze\n- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP",
+      "pl": "- Atakuje najpierw cele z efektem [Laceration]\n- Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2\n- Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności",
       "kr_sha256": "67392e2c66820e197decbe223cc3aa4bcbfdbd57f17200d7f795d63913d5776b",
-      "en_sha256": "94f6342d8678d7c6620ee84afadc58275606c48a6a856e3ef472250a9878c804",
-      "origin": "ai"
+      "en_sha256": "94f6342d8678d7c6620ee84afadc58275606c48a6a856e3ef472250a9878c804"
     },
     "dataList[id=9017504].name": {
       "pl": "Pragnienie krwi",
@@ -122,10 +111,9 @@
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd"
     },
     "dataList[id=9017505].desc": {
-      "pl": "jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [BloodDinner] rośnie o łączną wartość obrażeń [Laceration] otrzymanych przez wszystkie jednostki.\ngdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.",
+      "pl": "Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [BloodDinner] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Laceration].\nGdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.",
       "kr_sha256": "1a7552ed3378a5148b0a3c1c74ab08a40bf5915ea25f4c76a7aa22a9ee2e74dd",
-      "en_sha256": "3cb5962b7441a20fd43b159b329b050aaa7dddafe64b5241c0449d62795efcf6",
-      "origin": "ai"
+      "en_sha256": "3cb5962b7441a20fd43b159b329b050aaa7dddafe64b5241c0449d62795efcf6"
     },
     "dataList[id=9017505].name": {
       "pl": "Krwawa uczta",
@@ -133,13 +121,12 @@
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591"
     },
     "dataList[id=9017506].desc": {
-      "pl": "Początek walki: zyskuje [StarvingDolcineaServant]",
+      "pl": "Na początku walki zyskuje: [StarvingDolcineaServant]",
       "kr_sha256": "1deadfb49bf0d0096447a67016e119c13a524464f99a8a035654c873f5c38492",
-      "en_sha256": "0d5297f5c053d53541f60337b43f318e5d3945eb5a7056f3afe6fabc9dc94dba",
-      "origin": "ai"
+      "en_sha256": "0d5297f5c053d53541f60337b43f318e5d3945eb5a7056f3afe6fabc9dc94dba"
     },
     "dataList[id=9017506].name": {
-      "pl": "Głód i zgrzybiałość",
+      "pl": "Głód i Zgrzybiałość",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc"
     }

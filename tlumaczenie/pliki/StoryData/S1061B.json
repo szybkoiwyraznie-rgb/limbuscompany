@@ -1,0 +1,109 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Aaaaaach!",
+      "kr_sha256": "4c80b3609afc52e948a6084d38061a009da8bef4f22dcedf7c924665a17ca17e",
+      "en_sha256": "48118c1d6debf6226e2517a47e108b02e9f54957b3282ca30ca4e414a73d94e0"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wyglądało, jakby płakało, a w jego rozwartej paszczy zdawała się zbierać czerwona ciemność.",
+      "kr_sha256": "6dfcf7538c7bd587454cf2868a429e3db65e53d97906b64ada609456771e638b",
+      "en_sha256": "c1f21903df80454bb57c2581cb5a11deb4b9b5d6e9bcd1ad9d317e95aaca9b83"
+    },
+    "dataList[id=11].content": {
+      "pl": "Potrafiło wydawać dźwięki, ale czy potrafiło wydać dźwięk, który coś znaczy, tego nie wiedziałem.",
+      "kr_sha256": "ed7209d5c40da24a0bc1540634636cc3f5cff12060496b1e7fb6c3577624bc13",
+      "en_sha256": "1fc96f6f887be72402a1cde002a44e12f46d7eaee009b0f0e45411fd097b876f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Aaa…",
+      "kr_sha256": "c29e93dc115b1fc972cc2965dc7641e8bceba27430612e4f5b7f19cab0c6442e",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach… aaa…",
+      "kr_sha256": "b3f45e2f688078d1fe73950dc61e88fd8388f3f7b2479314b1e6d7be1b518d0e",
+      "en_sha256": "c888ccdb328858bb62aa50b0ae96b1f0838010e6900c78ae9def8c18e061a8d6"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Co… ono mówi?>",
+      "kr_sha256": "7d2b9ddf87f9b21d4258a6fcc8ab3955b6d64bbff007f1ff6940a2f27025a88f",
+      "en_sha256": "ad32e64421594df3040058cd7ae153a10f0ddcc5ae9d80ee779b988cbf7ec093"
+    },
+    "dataList[id=15].content": {
+      "pl": "Śpij już… moje… maleństwo…",
+      "kr_sha256": "dc21f0701f06904c1068a7c171150ce2aa788975dc1f6cde1f2a6de5caa1b72d",
+      "en_sha256": "37b5313c8c3b9dd4c615c30791f13ab67bf97d37c620fde0fa1ff043ffd675a8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Same… gładkie nitki… pruj… pru…",
+      "kr_sha256": "ed134d91fe664375460e30add8b82e9909a42970b7aff1b095bb122227ee12a0",
+      "en_sha256": "f3db81b351f91ddd39fd6c7fec184d648465573a8998e6ebe8b37c623f7a901b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co to… do nas mamrocze…",
+      "kr_sha256": "e1e9bac9a02530e40b5b12d47d379a5eb044c176c9154ba061fcd31e56047162",
+      "en_sha256": "02ed2df9ebaa50214000c14344c87ddf8cc7ab637de03d7d3628d1f4c9eddf45"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Brzmi jak śpiew…>",
+      "kr_sha256": "e5667d6d5ebb010b293897c9b730cb9775d65f886b14a9e786476f73a9b115b5",
+      "en_sha256": "4a647b2e4c9890d50387567b65f18740f6aab2b28354f2d453745052d30b5f34"
+    },
+    "dataList[id=19].content": {
+      "pl": "To kołysanka, Kierowniku.",
+      "kr_sha256": "20865bba8ba8088f6288b79de974b2b4d8e051d6d469cb33493b001da871b668",
+      "en_sha256": "f03d0b49f3ee2030947d0dfaba7b73e407e9acd64fe1c9097a1c99723d57053b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie…! Meursault…! Synku!!!",
+      "kr_sha256": "435edbf5ffdc34c08007dc90bae948961af541fb64909ffd7faed76e3e2b42cc",
+      "en_sha256": "6ceb33ae2d1f17bd47ade4872aa61557a9b1ef92f16633f72f92201e7a0078b6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ma formę podobną do pieśni, które na zewnątrz nazywa się kołysankami.",
+      "kr_sha256": "76205b73fa445f63e497c1b31cb2a0897289dd045ad1794f613ab8731af290f5",
+      "en_sha256": "3edd843ac81e07074025c602077962ec0171b9b3def079a07ccc5802f1b503b4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nigdzie nie mogę być sama! Nigdy nie mogłam być sama!",
+      "kr_sha256": "5d10a26724564e1e868e01dc0232ed71b7891c19c10ea125ad4428aeb73dd217",
+      "en_sha256": "17c20a0ddea8d6600689b53bc2923fb543dc12507e08a8351f540055d2e61d7a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ach… czy to już mój koniec?",
+      "kr_sha256": "0ec7a272e21af61687d040d23af7f88b5dfdb55408f02a53a1cdc73739dda136",
+      "en_sha256": "86fe79aefd5cc6e6e40f66d4485d9ecfc955762ee9eb211404d9453c07215cbf"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie mogę uciec ani oddychać, Meursault…!",
+      "kr_sha256": "6ccca5c579d9b78b0d93e0c5ed720ec1430938ec43fde3fbd8580c7e6dec71a7",
+      "en_sha256": "06be68986dbd0037c2e7260b6e6a195cf500fc17fd48093b6819a5e1b6cfec37"
+    },
+    "dataList[id=5].content": {
+      "pl": "Meursault…! Ja… ja sama na siebie patrzę, staję się obserwowana…!",
+      "kr_sha256": "349cf74451bef092e2cef3de44674b92f7fff52dfcdf7036e930cad2adf5ffa3",
+      "en_sha256": "989070aa8a6f76a81e55c539ceef1778d410f0b9bf0045a85c8750e558258d63"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jak przystało na syna… zabij… mamę… Meursault…",
+      "kr_sha256": "1fb66e8c3cc1f068ceb691c4c384009f0b4fd3611cca733528db725018d8db4c",
+      "en_sha256": "5aff9983a91ed4c71d4250c4b4387f985e6d27d57e5cd303a8298419371956fa"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nie myśl, Meursault! Zabij!",
+      "kr_sha256": "148f34a4e43d47299b0784098ce4a57d5dc4385e58420cdf27844f9e682dadac",
+      "en_sha256": "635035e969616f7b6212d749298b2371bd39dc5e5fb27174e318597f4bc2aafd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Przestań oceniać… i działaj. Tylko to cię… ochroni…",
+      "kr_sha256": "a885021659c77fc1476fbc3503bf4be0f08eab1c71a6838b4a988675d5dc5837",
+      "en_sha256": "e25074cbec7de9f4c19efefc6fdc3124127eb34cc0ba75413b5a7ef24d178311"
+    },
+    "dataList[id=9].content": {
+      "pl": "To coś stoi na dwóch nogach, jakby dopiero co nauczyło się chodzić.",
+      "kr_sha256": "b71531e65c6f3ed7d8514d1cc53d73439b56278c2101496b5acf9064bb91d72e",
+      "en_sha256": "dee96fe2ed501f3318fa1c746cb65e8649f6c144652b716bb7bc6cef10974adf"
+    }
+  }
+}

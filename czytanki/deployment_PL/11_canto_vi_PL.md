@@ -1,6 +1,6 @@
 # Limbus Company — Canto VI: Rozdarty — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto VI · część 1 (`a1c6p1`)
 
@@ -12,19 +12,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 25) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 2                                                                         |
-| HP                | 76 (+2,62 za poziom)                                                      |
-| Szybkość          | 1–2                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 70% / 30% / 0%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Przebicie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                          |
+| Poziom            | 2                                                                               |
+| HP                | 76 (+2,62 za poziom)                                                            |
+| Szybkość          | 1–2                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Przebicie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Ej, ej (×3)
 
@@ -54,19 +55,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 25) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 2                                                                         |
-| HP                | 51 (+1,76 za poziom)                                                      |
-| Szybkość          | 1–3                                                                       |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                    |
-| Progi przełamania | 70% / 30% / 0%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Przebicie ×0,8; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                          |
+| Poziom            | 2                                                                               |
+| HP                | 51 (+1,76 za poziom)                                                            |
+| Szybkość          | 1–3                                                                             |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Przebicie ×0,8; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Nie przestawaj (×3)
 
@@ -106,19 +108,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×5 w 1 spotkaniu (poz. 37) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 63 (+2,17 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 20% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Wzburzenie                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                          |
+| Poziom            | 2                                                                                |
+| HP                | 63 (+2,17 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 20% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Rozżalenie                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: R-rana (×3)
 
@@ -134,9 +137,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Słaby pun…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: G…
 
@@ -146,25 +149,26 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 #### Powolny zbir Dead Rabbits
 
 *Wystąpienia w tej części: ×4 w 1 spotkaniu (poz. 37) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 63 (+2,17 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 20% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Wzburzenie                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                          |
+| Poziom            | 2                                                                                |
+| HP                | 63 (+2,17 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 20% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Rozżalenie                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Wydłu… (×3)
 
@@ -180,9 +184,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Umiejętność: Pokro…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: …rda
 
@@ -192,7 +196,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 ### Etap 6-14 · Korytarz
 
@@ -202,19 +206,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×10 w 2 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 77 (+2,66 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 80% / 40% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Echa Posiadłości                                                           |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                      |
+| Poziom            | 2                                                                                |
+| HP                | 77 (+2,66 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 80% / 40% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Echo Dworu                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Moc Starcia -1. Zadawane obrażenia +10% przy Trafieniu Awersem
-**Efekt Paniki:** Moc Starcia -2. Zyskaj 1 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Siła starcia -1. Przy trafieniu orłem obrażenia +10%
+**Efekt Paniki:** Siła starcia tej jednostki -2. Zyskuje: [Wzrost Obrażeń] 1
 
 ##### Umiejętność: Początek sprzątania (×3)
 
@@ -242,27 +247,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Dam… z siebie wszystko** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Przepraszam… pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Dam… z siebie wszystko** — Przełamanie na koniec tury: +12 pkt Poczytalności. Na następną turę Spadek Poziomu Obrony 2. (maks. 1 raz)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Przepraszam… pani!** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
 
 #### Zahartowany Butler z Wuthering Heights
 
 *Wystąpienia w tej części: ×15 w 2 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 77 (+2,66 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 80% / 40% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Echa Posiadłości                                                           |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                      |
+| Poziom            | 2                                                                                |
+| HP                | 77 (+2,66 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 80% / 40% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Echo Dworu                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Moc Starcia -1. Zadawane obrażenia +10% przy Trafieniu Awersem
-**Efekt Paniki:** Moc Starcia -2. Zyskaj 1 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Siła starcia -1. Przy trafieniu orłem obrażenia +10%
+**Efekt Paniki:** Siła starcia tej jednostki -2. Zyskuje: [Wzrost Obrażeń] 1
 
 ##### Umiejętność: Rozpoczęcie sprzątania (×3)
 
@@ -290,9 +296,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Dam… z siebie wszystko** — Koniec tury: jeżeli przechodzi w Przełamanie, przywraca 12 SP. Zyskuje 2 Spadek Poziomu Obrony (maks. 1).
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Przepraszam… pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Dam… z siebie wszystko** — Przełamanie na koniec tury: +12 pkt Poczytalności. Na następną turę Spadek Poziomu Obrony 2. (maks. 1 raz)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Przepraszam… pani!** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
 
 ### Etap 6-15 · Korytarz 2
 
@@ -304,19 +310,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                     |
-| ----------------- | --------------------------------------------------------------------------- |
-| Poziom            | 2                                                                           |
-| HP                | 267 (+9,21 za poziom)                                                       |
-| Szybkość          | 3–5                                                                         |
-| Sloty akcji       | start: 2/3/4 · maks. 4                                                      |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                       |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                              |
-| Typ paniki        | Echa Posiadłości                                                            |
-| Odporności        | Przebicie ×0,5; Uderzenie ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                           |
+| ----------------- | --------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights                                                       |
+| Poziom            | 2                                                                                 |
+| HP                | 267 (+9,21 za poziom)                                                             |
+| Szybkość          | 3–5                                                                               |
+| Sloty akcji       | start: 2/3/4 · maks. 4                                                            |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                             |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                    |
+| Typ paniki        | Echo Dworu                                                                        |
+| Odporności        | Przebicie ×0,5; Uderzenie ×1,2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Moc Starcia -1. Zadawane obrażenia +10% przy Trafieniu Awersem
-**Efekt Paniki:** Moc Starcia -2. Zyskaj 1 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Siła starcia -1. Przy trafieniu orłem obrażenia +10%
+**Efekt Paniki:** Siła starcia tej jednostki -2. Zyskuje: [Wzrost Obrażeń] 1
 
 ##### Umiejętność: Pukanie
 
@@ -350,12 +357,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Porządnie cię sprzątnę…** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze (maks. 1).
-- **Przepraszam… pani!** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **Bezczelny!** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
-- **Głos pani…!** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku wypadną Awersami
-- **Pani, czy pani to widzi?!** — przy ataku, jeżeli cel ma Zatonięcie i SP celu wynosi -15 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze. (1 raz na cel)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Porządnie cię sprzątnę…** — Jeśli na koniec tury jest przełamanie: kończy je i odzyskuje 20 pkt Poczytalności. Na następną turę Wzrost Poziomu Ataku 1. (maks. 1)
+- **Przepraszam… pani!** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
+- **Bezczelny!** — Jeśli szybkość celu jest niższa: siła starcia +2
+- **Głos pani…!** — Jeśli wszystkie monety jednej umiejętności ataku wypadną orłem: odzyskuje 10 pkt Poczytalności
+- **Pani, czy pani to widzi?!** — Jeśli przy ataku cel ma Zatonięcie i Poczytalność -15 lub mniej: na następną turę Wzrost Poziomu Ataku 3. (raz na cel)
 
 ### Etap 6-16 · Korytarz 3
 
@@ -365,19 +372,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×35 w 7 spotkaniach (poz. 39, 40, 41, 42, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                                                                                             |
+| Poziom            | 2                                                                                                                                                                   |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                              |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                      |
+| Typ paniki        | Rozszczepienie                                                                                                                                                      |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 ##### Umiejętność: Załat… (×3)
 
@@ -405,27 +413,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry zbir Dead Rabbits
 
 *Wystąpienia w tej części: ×30 w 7 spotkaniach (poz. 39, 40, 41, 42, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                             |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                     |
-| Typ paniki        | Rozszczepienie                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                                                                                             |
+| Poziom            | 2                                                                                                                                                                   |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                              |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                      |
+| Typ paniki        | Rozszczepienie                                                                                                                                                      |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 ##### Umiejętność: Z dro…gi (×3)
 
@@ -453,9 +462,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 6-17 · Dead Rabbits
 
@@ -477,19 +486,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 42, 43) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 62 (+2,14 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30% / 0%                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki        | Przymus Porządkowania                                                   |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                         |
+| Poziom            | 2                                                                             |
+| HP                | 62 (+2,14 za poziom)                                                          |
+| Szybkość          | 3–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30% / 0%                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki        | Obsesja Porządku                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Technika łamania obrony (×3)
 
@@ -517,26 +527,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ład** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ład** — Gdy przy użyciu umiejętności HP celu jest poniżej 50%: moc umiejętności +1
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Szybki Butler Rodu Edgarów
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 62 (+2,14 za poziom)                                                    |
-| Szybkość          | 3–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 60% / 30% / 0%                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki        | Przymus Porządkowania                                                   |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                         |
+| Poziom            | 2                                                                             |
+| HP                | 62 (+2,14 za poziom)                                                          |
+| Szybkość          | 3–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 60% / 30% / 0%                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki        | Obsesja Porządku                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Kontratak (×3)
 
@@ -564,26 +575,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ład** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ład** — Gdy przy użyciu umiejętności HP celu jest poniżej 50%: moc umiejętności +1
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wprawny Butler Rodu Edgarów
 
 *Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 2                                                                        |
-| HP                | 92 (+3,17 za poziom)                                                     |
-| Szybkość          | 3–5                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                   |
-| Progi przełamania | 60% / 30% / 0%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Przymus Porządkowania                                                    |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Fikserzy, Ród Edgarów                                                          |
+| Poziom            | 2                                                                              |
+| HP                | 92 (+3,17 za poziom)                                                           |
+| Szybkość          | 3–5                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                         |
+| Progi przełamania | 60% / 30% / 0%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Obsesja Porządku                                                               |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Odbicie z ukosa (×3)
 
@@ -617,27 +629,28 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ład** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, Moc Umiejętności +1
-- **Porządkowanie** — przy użyciu Umiejętności, jeżeli HP celu jest poniżej 50%, zadaje +30% obrażeń
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Ład** — Gdy przy użyciu umiejętności HP celu jest poniżej 50%: moc umiejętności +1
+- **Porządkowanie** — Gdy przy użyciu umiejętności HP celu jest poniżej 50%: obrażenia +30%
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Przebiegły Butler Rodu Edgarów
 
 *Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 92 (+3,17 za poziom)                                                    |
-| Szybkość          | 4–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 50% / 0%                                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki        | Przymus Porządkowania                                                   |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                         |
+| Poziom            | 2                                                                             |
+| HP                | 92 (+3,17 za poziom)                                                          |
+| Szybkość          | 4–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 50% / 0%                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki        | Obsesja Porządku                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Łapanie szczurów (×3)
 
@@ -665,26 +678,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Szczur w pułapce** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Szczur w pułapce** — Gdy przy użyciu umiejętności własna szybkość jest większa niż celu: siła starcia +1
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wyszkolony Butler Rodu Edgarów
 
 *Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                 |
-| ----------------- | ----------------------------------------------------------------------- |
-| Poziom            | 2                                                                       |
-| HP                | 92 (+3,17 za poziom)                                                    |
-| Szybkość          | 4–5                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
-| Progi przełamania | 50% / 0%                                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
-| Typ paniki        | Przymus Porządkowania                                                   |
-| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                       |
+| ----------------- | ----------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Ród Edgarów                                                         |
+| Poziom            | 2                                                                             |
+| HP                | 92 (+3,17 za poziom)                                                          |
+| Szybkość          | 4–5                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                        |
+| Progi przełamania | 50% / 0%                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                |
+| Typ paniki        | Obsesja Porządku                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Łapanie szczurów (×3)
 
@@ -712,26 +726,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Szczur w pułapce** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Szczur w pułapce** — Gdy przy użyciu umiejętności własna szybkość jest większa niż celu: siła starcia +1
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wprawny Butler Rodu Edgarów (wariant 2)
 
 *Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 42, 43, 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 2                                                                        |
-| HP                | 138 (+4,76 za poziom)                                                    |
-| Szybkość          | 5–6                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                   |
-| Progi przełamania | 60% / -10%                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Przymus Porządkowania                                                    |
-| Odporności        | Cięcie ×1,5; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Fikserzy, Ród Edgarów                                                          |
+| Poziom            | 2                                                                              |
+| HP                | 138 (+4,76 za poziom)                                                          |
+| Szybkość          | 5–6                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                         |
+| Progi przełamania | 60% / -10%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Obsesja Porządku                                                               |
+| Odporności        | Cięcie ×1,5; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 5 SP po przegranym Starciu. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 2)
-**Efekt Paniki:** Zyskaj 2 [Wrażliwość]. Przy trafieniu zyskaj 1 [Pośpiech] w następnej turze (maks. 3)
+**Efekt Niskiego Morale:** Po przegranym starciu Poczytalność -5. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 2)
+**Efekt Paniki:** Zyskuje: [Podatność] 2. Po przyjęciu ciosu zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3)
 
 ##### Umiejętność: Polowanie na szczury (×3)
 
@@ -765,9 +780,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Szczur w pułapce** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1
-- **Polowanie na szczury** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +1 i zadaje +20% obrażeń
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Szczur w pułapce** — Gdy przy użyciu umiejętności własna szybkość jest większa niż celu: siła starcia +1
+- **Polowanie na szczury** — Gdy przy użyciu umiejętności szybkość jest większa niż celu: siła starcia +1, obrażenia +20%
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 6-20 · Pamiętnik 2
 
@@ -789,28 +804,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis
 
+ZAYIN · S-08-10-01
+
 *Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 65 (+2,25 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 65 (+2,25 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-10-01 · Peccatulum Morositatis*
+
+**Wpis 1**
+
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
+-…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 48 (+1,07 za poziom)                                                                                                                                          |
-| Szybkość          | 4–6                                                                                                                                                           |
-| Progi przełamania | 60%                                                                                                                                                           |
-| Odporności        | Przebicie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 48 (+1,07 za poziom)                                                                                                                                                               |
+| Szybkość          | 4–6                                                                                                                                                                                |
+| Progi przełamania | 60%                                                                                                                                                                                |
+| Odporności        | Przebicie ×2; Gniew ×0,75 (Wytrzymałość); Obżarstwo ×2 (Podatność); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -828,28 +863,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae
 
+ZAYIN · S-08-04-02
+
 *Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 65 (+2,02 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 65 (+2,02 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-04-02 · Peccatulum Irae*
+
+**Wpis 1**
+
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
+→ Nie dogryzaj mi.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 48 (+0,96 za poziom)                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                          |
-| Progi przełamania | 60%                                                                                                                                                          |
-| Odporności        | Uderzenie ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 48 (+0,96 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 60%                                                                                                                                                                            |
+| Odporności        | Uderzenie ×2; Gniew ×0,75 (Wytrzymałość); Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -867,28 +922,44 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Luxuriae
 
+ZAYIN · S-08-11-02
+
 *Wystąpienia w tej części: ×7 w 2 spotkaniach (poz. 39) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 65 (+2,7 za poziom)   |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 65 (+2,7 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-11-02 · Peccatulum Luxuriae*
+
+**Wpis 1**
+
+Wyglądają jak potworne bryły mięsa…
+Z przodu mają ohydny pysk… Wydawało mi się, że to język, ale w tym pysku była dłoń.
+Dłoń… z dwóch splecionych w spiralę ramion. A w niej oko, które świdrowało mnie wzrokiem.
+Jakby tego było mało, zdawały się wprost opętane chęcią, by mnie pożreć i napchać sobie mięsa.
+Nawet bez słów dało się to zrozumieć.
+…Bo nie pierwszy raz widzę takie spojrzenie.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 48 (+1,28 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 48 (+1,28 za poziom)                                                                                                                                                    |
+| Szybkość          | 1–3                                                                                                                                                                     |
+| Progi przełamania | 50%                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Żądza ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -906,28 +977,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis?
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 39, 40) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 69 (+2,36 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 69 (+2,36 za poziom)                                                                                                                             |
-| Szybkość          | 2–4                                                                                                                                              |
-| Progi przełamania | 50% / 0%                                                                                                                                         |
-| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 69 (+2,36 za poziom)                                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                                    |
+| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Odporność); Obżarstwo ×1,75; Przygnębienie ×0,5 (Odporność); Zazdrość ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -963,67 +1037,107 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae
 
+ZAYIN · S-08-04-01
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 65 (+2,46 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 65 (+2,46 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-04-01 · Peccatulum Gulae*
+
+**Wpis 1**
+
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
+To chyba naprawdę upiorne stworzenia.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 48 (+1,18 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 48 (+1,18 za poziom)                                                                                                                                                         |
+| Szybkość          | 1–4                                                                                                                                                                          |
+| Progi przełamania | 50%                                                                                                                                                                          |
+| Odporności        | Cięcie ×2; Gniew ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Rozszarpanie zębami (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zachłanny posiłek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +3 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          3 |         +3 |      3 |    1 |
 
 #### Peccatulum Superbiae
 
+ZAYIN · S-08-11-01
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 65 (+2,25 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 65 (+2,25 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-11-01 · Peccatulum Superbiae*
+
+**Wpis 1**
+
+Od dawna kołem symbolizowano technikę.
+To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.
+Zarazem właśnie wtedy stał się istotą pyszną.
+Dlatego pycha przybiera chyba kształt koła.
+Żelastwo zdaje się nigdy nie przestawać toczyć.
+Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.
+Bo przecież samo potrafi się toczyć…
+A reszta toczyć się nie potrafi.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 48 (+1,07 za poziom)                                                                                                                                 |
-| Szybkość          | 3–5                                                                                                                                                  |
-| Progi przełamania | 40%                                                                                                                                                  |
-| Odporności        | Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 48 (+1,07 za poziom)                                                                                                                                                   |
+| Szybkość          | 3–5                                                                                                                                                                    |
+| Progi przełamania | 40%                                                                                                                                                                    |
+| Odporności        | Uderzenie ×2; Gniew ×2 (Podatność); Żądza ×0,75 (Wytrzymałość); Lenistwo ×2 (Podatność); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1041,52 +1155,78 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae?
 
+TETH
+
 *Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 52 (+1,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
+
+##### Dziennik obserwacji
+
+*Peccatulum Gulae?*
+
+**Wpis 1**
+
+Nie wydaje się bardziej zielone i jędrne niż Peccatulum, które widzieliśmy wtedy?
+Wtedy było wychudzone, jakby miało zaraz umrzeć… Co nie znaczy, że teraz lepiej wygląda.
+Kwietnych głów przybyło do trzech, a łodygi rozrastają się jak ręce i nogi. Widać też coś jak ogon… Można powiedzieć, że zmieniło się na jeszcze bardziej odrażające.
+Cóż… sądząc po tym, że ostre, złowrogie zęby, jakie zobaczyć można chyba tylko u suma, były całe we krwi, pewnie zjadło jakiegoś człowieka.
+…Nie, poprawię się. Kiedy się zastanowić, to dziwne.
+Ten potwór chwyta Grzeszników korzeniami czy łodygami, używając ich jak rąk.
+I bez wahania wkłada ich do pyska. Jak wygłodniała bestia.
+Ach… ale choć połykał nas jak zdobycz, zaraz wypluwał, jakby zjadł coś niejadalnego. Pewnie nie potrzebował pożywienia. Zresztą nie wyglądało na to, żeby miał narządy, którymi mógłby strawić to, co połknie.
+A mimo to bez przerwy… próbował coś wkładać do pyska.
+Chyba nie z głodu ani nie po to, żeby przeżyć…
+Ciągle, choć wiedział, że się nie nasyci.
+Może dla tego potwora jedzenie wcale nie jest ważne?
+Może cały jest tylko żądzą jedzenia.
+Tak jak ja niedawno.
+→ Pamiętasz jeszcze, co ona powiedziała?
+→ Cóż… raczej do końca życia nie zapomnę słów tej jędzy, ale to wszystko. Czasem obejrzę się na przebyty kurs, ale nie zamierzam na niego wracać.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
+| Parametr          | Wartość                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                  |
+| HP                | 52 (+1,79 za poziom)                                                                               |
+| Szybkość          | 1–4                                                                                                |
+| Progi przełamania | 60% / 0%                                                                                           |
+| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżarstwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Pogryzienie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Pora posiłku
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          2 |         +3 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          2 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Chciwa pora posiłku
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: kontra |          2 |         +2 |      2 |    1 |
 
 ### Etap 6-24 · Szklane kapsuły
 
@@ -1096,28 +1236,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae?
 
-*Wystąpienia w tej części: ×5 w 4 spotkaniach (poz. 39, 40, 44, 45) · też jako wsparcie.*
+TETH
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+*Wystąpienia w tej części: ×4 w 3 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
-*Opis:* Główne Ciało
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 75 (+2,6 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
+
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                               |
-| HP                | 75 (+2,6 za poziom)                                                                                                                             |
-| Szybkość          | 1–3                                                                                                                                             |
-| Progi przełamania | 50% / 0%                                                                                                                                        |
-| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 75 (+2,6 za poziom)                                                                                                                                     |
+| Szybkość          | 1–3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                |
+| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Odporność); Żądza ×1,75; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1147,28 +1290,49 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae
 
+ZAYIN · S-08-04-03
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 39).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 65 (+2,7 za poziom)   |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 65 (+2,7 za poziom)  |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*S-08-04-03 · Peccatulum Pigritiae*
+
+**Wpis 1**
+
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
+I ja zapewne również.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 48 (+1,28 za poziom)                                                                                                                                             |
-| Szybkość          | 1–2                                                                                                                                                              |
-| Progi przełamania | 30%                                                                                                                                                              |
-| Odporności        | Uderzenie ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 48 (+1,28 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                                   |
+| Progi przełamania | 30%                                                                                                                                                                                   |
+| Odporności        | Uderzenie ×2; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×2 (Podatność); Przygnębienie ×2 (Podatność); Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1186,26 +1350,58 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae?
 
+TETH
+
 *Wystąpienia w tej części: ×15 w 6 spotkaniach (poz. 39, 40, 44) · też jako wsparcie.*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 83 (+2,86 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
+
+##### Dziennik obserwacji
+
+*Peccatulum Pigritiae?*
+
+**Wpis 1**
+
+Z owego, co było jak głaz, wypłynęło coś czerwonego.
+Czy były to naczynia krwionośne, wiązki mięśni, czy też coś innego, nasiąkniętego krwią, nie sposób było orzec. Przeto najwłaściwiej będzie zwać to czerwienią.
+Za każdym poruszeniem cztery bryły skalne, ujęte w czerwień, kołysały się niebezpiecznie.
+Wciąż toczy gałkami ocznymi, lecz widać nic go już nie porusza, bo nawet nie naciera.
+Zamiast tego jedynie wymachuje tym, co dzierży.
+Bywa, że wymachuje dwoma czy trzema, bywa jednak, że wszystkimi czterema kamieniami naraz.
+Ich liczbę rozważył wszakże sam, toteż nadal mniemam, iż żyje.
+Innymi słowy, i ja także żyję.
+Żal jedynie, że kamień ów już nie unosi się w powietrzu.
+Rzecz to wielce zadziwiająca, że coś tak cienkiego dźwiga ciężkie głazy, lecz skoro czerwień i głaz wspierają się o ziemię, rzecz oczywista, nie można już rzec, że się unosi.
+To, co unosiło się bez skrzydeł, spadło na ziemię.
+A głaz chwieje się bezwładnie, jak go czerwień kołysze.
+Postać się zmieniła, lecz kamień ów jest wciąż życiem leniwym.
+Skoro tak, czyż postanowienie, by się nie zmieniać, nie mogłoby być pracowitością?
+Że to, co się zmienia, jest leniwe, a to, co się nie zmienia, może leniwym nie być.
+Osobliwy to sofizmat.
+Tyle mam do zameldowania. Yi Sang.
+→ P. P. L.
+→ Widzisz, nawet ona nie łapie. Pisz tak, żeby dało się zrozumieć.
+→ Sądzę, iż to zapis utkany z przejrzystą klarownością…
+→ Przejrzys… utka… Ha, powiedz szczerze, Yi Sang. Robisz to specjalnie, co? Hm?
+→ …Wstrzymam się od komentarza.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                   |
-| HP                | 83 (+2,86 za poziom)                                                                                |
-| Szybkość          | 1–2                                                                                                 |
-| Progi przełamania | 30% / 0%                                                                                            |
-| Odporności        | Uderzenie ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
+| Parametr          | Wartość                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                        |
+| HP                | 83 (+2,86 za poziom)                                                                                     |
+| Szybkość          | 1–2                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                 |
+| Odporności        | Uderzenie ×1,75; Lenistwo ×0,5 (Odporność); Obżarstwo ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Odporność) |
 
 *Opis:* Część
 
@@ -1241,19 +1437,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×15 w 3 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 2                                                                        |
-| HP                | 60 (+2,07 za poziom)                                                     |
-| Szybkość          | 1–4                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                   |
-| Progi przełamania | 70% / 30% / 0%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Zniekształcony Obraz                                                     |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Palce, Serdeczny Palec, Pointylizm                                             |
+| Poziom            | 2                                                                              |
+| HP                | 60 (+2,07 za poziom)                                                           |
+| Szybkość          | 1–4                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozmazany Obraz                                                                |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Szkic (×3)
 
@@ -1281,26 +1478,27 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 #### Opętany badacz Serdecznego Palca?
 
 *Wystąpienia w tej części: ×13 w 3 spotkaniach (poz. 40, 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 2                                                                        |
-| HP                | 60 (+2,07 za poziom)                                                     |
-| Szybkość          | 1–4                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 3                                                   |
-| Progi przełamania | 70% / 30% / 0%                                                           |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Zniekształcony Obraz                                                     |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | Palce, Serdeczny Palec, Pointylizm                                             |
+| Poziom            | 2                                                                              |
+| HP                | 60 (+2,07 za poziom)                                                           |
+| Szybkość          | 1–4                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                         |
+| Progi przełamania | 70% / 30% / 0%                                                                 |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozmazany Obraz                                                                |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Kontur (×3)
 
@@ -1328,8 +1526,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 ### Etap 6-26 · Podróbki 2
 
@@ -1355,31 +1553,34 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Pointylista Serdecznego Palca?
 
+ZYAIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Pointylizm             |
 | Poziom       | 2                                              |
 | HP           | 238 (+8,22 za poziom)                          |
 | Sloty akcji  | start: 4 · maks. 4                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozmazany Obraz                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | —                                                                         |
-| HP                | 238 (+8,22 za poziom)                                                     |
-| Szybkość          | 1–4                                                                       |
-| Progi przełamania | 60% / 20% / 0%                                                            |
-| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Poziom            | —                                                                               |
+| HP                | 238 (+8,22 za poziom)                                                           |
+| Szybkość          | 1–4                                                                             |
+| Progi przełamania | 60% / 20% / 0%                                                                  |
+| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1415,38 +1616,41 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
-- **Jeden punkt sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
+- **Posiłki** — Gdy zginie sojusznik, od następnej tury +1 slot (maks. 2)
+- **Jeden punkt sztuki** — Po wygranym starciu wszyscy sojusznicy (w tym ta jednostka) odzyskują 3 pkt Poczytalności
 
 #### Zauroczony badacz Serdecznego Palca? (wariant 2)
+
+ZYAIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Pointylizm             |
 | Poziom       | 2                                              |
 | HP           | 72 (+2,47 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozmazany Obraz                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | —                                                                        |
-| HP                | 72 (+2,47 za poziom)                                                     |
-| Szybkość          | 1–4                                                                      |
-| Progi przełamania | 80% / 30% / 0%                                                           |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Poziom            | —                                                                              |
+| HP                | 72 (+2,47 za poziom)                                                           |
+| Szybkość          | 1–4                                                                            |
+| Progi przełamania | 80% / 30% / 0%                                                                 |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1476,36 +1680,39 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 #### Opętany badacz Serdecznego Palca? (wariant 2)
+
+ZYAIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Palce, Serdeczny Palec, Pointylizm             |
 | Poziom       | 2                                              |
 | HP           | 72 (+2,47 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Zniekształcony Obraz                           |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Rozmazany Obraz                                |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | —                                                                        |
-| HP                | 72 (+2,47 za poziom)                                                     |
-| Szybkość          | 1–4                                                                      |
-| Progi przełamania | 80% / 30% / 0%                                                           |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Poziom            | —                                                                              |
+| HP                | 72 (+2,47 za poziom)                                                           |
+| Szybkość          | 1–4                                                                            |
+| Progi przełamania | 80% / 30% / 0%                                                                 |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1535,8 +1742,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 ### Etap 6-30 · Źle zapięty guzik
 
@@ -1554,19 +1761,20 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 42) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 2                                                                         |
-| HP                | 355 (+12,24 za poziom)                                                    |
-| Szybkość          | 2–5                                                                       |
-| Sloty akcji       | start: 2/3/3 · maks. 3                                                    |
-| Progi przełamania | 70% / 30% / 0%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Wzburzenie                                                                |
-| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Wuthering Heights                                                               |
+| Poziom            | 2                                                                               |
+| HP                | 355 (+12,24 za poziom)                                                          |
+| Szybkość          | 2–5                                                                             |
+| Sloty akcji       | start: 2/3/3 · maks. 3                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozżalenie                                                                      |
+| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Hołota…!
 
@@ -1600,11 +1808,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Augmentacja ciała - Cooldown** — jeżeli jest w Panice, na koniec tury SP wraca do 0.
-- **Augmentacja ciała - Wzmocnienie fizyczne** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 [Wzrost Poziomu Ataku] w następnej turze.
-- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 3)
-- **To niemożliwe** — za każdego pokonanego sojusznika zyskuje 2 [Spadek Poziomu Ataku] od następnej tury.
-- **Tym razem wygrałem…!** — jeżeli wygrywa w 5. Starciu lub późniejszym, zadaje +50% obrażeń
+- **Augmentacja ciała - Cooldown** — Jeśli trwa panika, na koniec tury Poczytalność wraca do 0.
+- **Augmentacja ciała - Wzmocnienie fizyczne** — Jeśli na koniec tury Poczytalność wynosi -10 lub mniej, zyskuje na następną turę: [Wzrost Poziomu Ataku] 3.
+- **Posiłki** — Gdy zginie sojusznik, od następnej tury +1 slot (maks. 3)
+- **To niemożliwe** — Za każdego zmarłego sojusznika od następnej tury zyskuje: [Spadek Poziomu Ataku] 2.
+- **Tym razem wygrałem…!** — Po wygranej w co najmniej 5. starciu zadawane obrażenia +50%
 
 ### Etap 6-32 · Skrzypce
 
@@ -1612,42 +1820,71 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Hindley, Lamentujący Ograbiony
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 43).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 835 (+28,79 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
+
+##### Dziennik obserwacji
+
+*Hindley, Lamentujący Ograbiony*
+
+**Wpis 1**
+
+W tej rezydencji ani przez jedną chwilę nie żyło mi się dostatnio, ale dopóki żył pan Earnshaw… mogłem przynajmniej żyć jak człowiek.
+Już wtedy Hindley aż się palił, żeby mnie dręczyć… ale za każdym razem pan Earnshaw unosił laskę i zaciągał Hindleya do pokoju.
+Tak, byłem ulubieńcem pana Earnshawa.
+To jego łaska, która normalnie przypadłaby Hindleyowi, a nie mnie.
+Poza tym dalej byłem obdartusem bez niczego, ale dla tego gnoja to było najważniejsze.
+Bardziej niż drogich augmentacji, majątku do odziedziczenia czy Butlerów, którzy mieli mu służyć… chciał miłości ojca.
+Wiedziałem o tym. Od dziecka miałem nosa.
+Dlatego za każdym razem, kiedy Hindley prowokował mnie tym, co mnie łączyło z Catherine, ja też wbijałem szpilę w słaby punkt gościa, który żebrał o uczucie pana Earnshawa.
+Tylko tak… mogłem chyba zaprzeczyć temu, że w rezydencji stoję niżej od Hindleya.
+Pewnie właśnie wtedy ten sukinsyn zaczął zwalać na mnie każde nieszczęście, jakie go spotykało.
+To, że nie dostał w prezencie skrzypiec, to, że ojciec nie odpowiadał na jego ‘dzień dobry’.
+Może… nawet to, że przez hazard stracił rezydencję i że w testamencie Catherine nie było dla niego nic, też zwalił na mnie…
+Wtedy może tak było.
+Już kiedy wrzeszczał na mnie, nie widząc nawet, jak sam się stoczył i zaniedbał, pomyślałem, że coś jest nie tak…
+Teraz mam wrażenie, że ten gnój sam włazi do piekła.
+Nadyma się, ile może, i groźnie wymachuje pazurami… ale ja to widziałem.
+Żałosnego kundla, porzuconego przez pana Earnshawa i wyrzuconego z Wuthering Heights.
+Niby żałosne… niby go szkoda…
+Tss, a na co to komu. Najpierw trzeba go dorwać i zabić, potem się zobaczy.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 835 (+28,79 za poziom)                                                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                                                     |
-| Progi przełamania | 75% / 25% / 0%                                                                                                                                                          |
-| Odporności        | Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,2; Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 835 (+28,79 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                                                         |
+| Progi przełamania | 75% / 25% / 0%                                                                                                                                                                              |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Żądza ×1,2; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,2; Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Usunę cię
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Cholerny drań!
 
@@ -1699,10 +1936,10 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Moje miejsce** — przez 1 turę HP nie spada poniżej 40%.
-przybiera nowy wzorzec
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Moje miejsce** — Przez 1 turę HP nie spada poniżej 40%.
+Zmienia się schemat
 
 ### Etap 6-33 · Matt
 
@@ -1710,32 +1947,35 @@ przybiera nowy wzorzec
 
 #### Szef Dead Rabbits
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Dead Rabbits                        |
 | Poziom       | 2                                              |
 | HP           | 369 (+12,72 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                               |
-| HP                | 369 (+12,72 za poziom)                                                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                                                             |
-| Progi przełamania | 60% / 0% / -10%                                                                                                                                                                                 |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                    |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 369 (+12,72 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                                          |
+| Progi przełamania | 60% / 0% / -10%                                                                                                                                                                              |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                        |
 
 *Opis:* Część
 
@@ -1771,47 +2011,50 @@ przybiera nowy wzorzec
 
 **Pasywki:**
 
-- **Szef Dead Rabbits?** — Początek tury: nakłada 1 [Wzrost Mocy Ataku] na 2 innych sojuszników z najmniejszym SP
-na czas tej walki zyskuje 1 Slot za każdym razem, gdy sojusznik zostaje pokonany
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Bezużyteczni…** — gdy wróg pokonuje sojusznika, zyskuje 1 [Wzrost Mocy Ataku] i 1 [Pośpiech] w następnej turze (do 3 razy na turę)
-- **Kolczasty kij** — przy trafieniu zadaje dodatkowe obrażenia Przebijające równe 50% zadanych obrażeń
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Odwrót niemożliwy** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
+- **Szef Dead Rabbits?** — Na początku tury 2 innych sojuszników z najniższą Poczytalnością: [Wzrost Mocy Ataku] 1
+Każda śmierć sojusznika: slot +1 do końca walki
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Bezużyteczni…** — Gdy wróg zabije sojusznika, zyskuje na następną turę: [Wzrost Mocy Ataku] 1, [Przyspieszenie] 1 (maks. 3 na turę)
+- **Kolczasty kij** — Po trafieniu atakiem zadaje dodatkowe obrażenia od Przebicia równe 50% zadanych obrażeń
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Odwrót niemożliwy** — W tej walce nie działają funkcje wycofania Tożsamości Heathcliffa.
 
 #### Dziwaczny zbir Dead Rabbits
+
+TETH
 
 *Wystąpienia w tej części: ×8 w 3 spotkaniach (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Dead Rabbits                        |
 | Poziom       | 2                                              |
 | HP           | 74 (+2,55 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1841,37 +2084,40 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Okryty zbir Dead Rabbits
+
+TETH
 
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 44).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Dead Rabbits                        |
 | Poziom       | 2                                              |
 | HP           | 74 (+2,55 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 74 (+2,55 za poziom)                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 74 (+2,55 za poziom)                                                                                                                                                |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1901,9 +2147,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 6-34 · Bestia
 
@@ -1911,19 +2157,22 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Heathcliff?
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 887 (+30,59 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1997,14 +2246,14 @@ Wraz z tym zajadłym okrzykiem broń znów zaczęła się ścierać.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                               |
-| HP                | 887 (+30,59 za poziom)                                                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                                                             |
-| Progi przełamania | 80% / 50% / 20% / 0%                                                                                                                                                                            |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                    |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 887 (+30,59 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                                          |
+| Progi przełamania | 80% / 50% / 20% / 0%                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                        |
 
 *Opis:* Część
 
@@ -2052,24 +2301,24 @@ Wraz z tym zajadłym okrzykiem broń znów zaczęła się ścierać.
 
 **Pasywki:**
 
-- **Nienawiść do siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Wybuchowe emocje** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
-- **Z czystej złości** — jeżeli jednostka nie trafiła Heathcliffa do końca Umiejętności, traci 1 Explosive Emotion
-jeżeli na koniec tury jest w Przełamaniu, traci 3 Explosive Emotion
-nie traci więcej niż 3 Explosive Emotion na turę; jeżeli na koniec tury wartość wynosi 1, efekt zostaje odebrany
-- **Głęboka strata** — jeżeli ta jednostka traci efekt Afinności typu „Explosive” przed końcem 2. tury od jego zdobycia, zyskuje [Głęboka strata] na 2 następne tury, a jej wzorzec Umiejętności ulega zmianie.
-jeżeli efekt nie wygaśnie w tym czasie, zostaje odebrany, a jednostka zyskuje 6 [Wzrost Poziomu Ataku] i 3 [Pośpiech] w następnej turze.
+- **Nienawiść do siebie** — Celem wszystkich umiejętności jest Heathcliff.
+Jeśli Heathcliff zginie, ta jednostka wygrywa walkę.
+- **Wybuchowe emocje** — Pod efektami wybuchowych emocji: Podatność na ich typ, mocniejsze odporności na pozostałe i specjalny efekt po ciosie.
+- **Z czystej złości** — Gdy po umiejętności nie trafi Heathcliffa: wybuchowe emocje -1
+Przełamanie na koniec tury: wybuchowe emocje -3
+Maks. -3 na turę; przy wartości 1 na koniec tury efekt znika
+- **Głęboka strata** — Jeśli efekt wybuchowych emocji zniknie, nim skończy się 2. tura od jego zyskania, od następnej tury przez 2 tury zyskuje [Głęboka Strata] i zmienia schemat umiejętności.
+W innym razie efekt znika, a na następną turę: [Wzrost Poziomu Ataku] 6, [Przyspieszenie] 3.
 - **Nic tu nie ma** — Nic tu nie ma
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Odwrót niemożliwy** — na czas tej walki funkcje odwrotu Identyfikacji Heathcliffa nie działają.
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Odwrót niemożliwy** — W tej walce nie działają funkcje wycofania Tożsamości Heathcliffa.
 
 ## Pula Canto VI · część 2 (`a1c6p2`) — jednostki bez przypisanego etapu
 
@@ -2077,19 +2326,20 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 3                                                                        |
-| HP                | 65 (+2,24 za poziom)                                                     |
-| Szybkość          | 2–4                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                   |
-| Progi przełamania | 60% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Zniekształcony Obraz                                                     |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | —                                                                              |
+| Poziom            | 3                                                                              |
+| HP                | 65 (+2,24 za poziom)                                                           |
+| Szybkość          | 2–4                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                         |
+| Progi przełamania | 60% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozmazany Obraz                                                                |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Powstrzymanie naruszycieli
 
@@ -2117,26 +2367,27 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Niedbałe wypełnianie przepisów** — podczas Starcia, Moc Starcia -1
-- **Krwawy punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Niedbałe wypełnianie przepisów** — W starciu siła starcia -1
+- **Krwawy punkt** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 #### Skrupulatny Fikser Öufi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Poziom            | 3                                                                        |
-| HP                | 54 (+1,86 za poziom)                                                     |
-| Szybkość          | 1–3                                                                      |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                   |
-| Progi przełamania | 70% / 0%                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                           |
-| Typ paniki        | Zniekształcony Obraz                                                     |
-| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                        |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Cechy             | —                                                                              |
+| Poziom            | 3                                                                              |
+| HP                | 54 (+1,86 za poziom)                                                           |
+| Szybkość          | 1–3                                                                            |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                         |
+| Progi przełamania | 70% / 0%                                                                       |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                 |
+| Typ paniki        | Rozmazany Obraz                                                                |
+| Odporności        | Cięcie ×1,8; Przebicie ×0,6; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Załatwienie naruszycieli
 
@@ -2164,26 +2415,27 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Niedbałe wypełnianie przepisów** — podczas Starcia, Moc Starcia -1
-- **Krwawy punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
+- **Niedbałe wypełnianie przepisów** — W starciu siła starcia -1
+- **Krwawy punkt** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
 
 #### Dyrektor Stowarzyszenia Öufi
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 3                                                                         |
-| HP                | 151 (+5,21 za poziom)                                                     |
-| Szybkość          | 2–5                                                                       |
-| Sloty akcji       | start: 2/3/3 · maks. 3                                                    |
-| Progi przełamania | 30% / 0%                                                                  |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Zniekształcony Obraz                                                      |
-| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | —                                                                               |
+| Poziom            | 3                                                                               |
+| HP                | 151 (+5,21 za poziom)                                                           |
+| Szybkość          | 2–5                                                                             |
+| Sloty akcji       | start: 2/3/3 · maks. 3                                                          |
+| Progi przełamania | 30% / 0%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozmazany Obraz                                                                 |
+| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Wykonanie kary
 
@@ -2211,27 +2463,28 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Niedbałe wypełnianie przepisów** — podczas Starcia, Moc Starcia -1
-- **Krwawy punkt** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
+- **Niedbałe wypełnianie przepisów** — W starciu siła starcia -1
+- **Krwawy punkt** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
+- **Posiłki** — Gdy zginie sojusznik, od następnej tury +1 slot (maks. 2)
 
 #### Pointylista Serdecznego Palca?
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | 2                                                                         |
-| HP                | 60 (+2,07 za poziom)                                                      |
-| Szybkość          | 1–4                                                                       |
-| Sloty akcji       | start: 2/3/3 · maks. 3                                                    |
-| Progi przełamania | 70% / 30% / 0%                                                            |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                            |
-| Typ paniki        | Zniekształcony Obraz                                                      |
-| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Cechy             | Palce, Serdeczny Palec, Pointylizm                                              |
+| Poziom            | 2                                                                               |
+| HP                | 60 (+2,07 za poziom)                                                            |
+| Szybkość          | 1–4                                                                             |
+| Sloty akcji       | start: 2/3/3 · maks. 3                                                          |
+| Progi przełamania | 70% / 30% / 0%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
+| Typ paniki        | Rozmazany Obraz                                                                 |
+| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Zyskaj 1 [Wzrost Mocy Ataku] oraz 1 [Wrażliwość]
-**Efekt Paniki:** Zyskaj 1 [Wzmocnienie Monet Plus] oraz 3 [Wrażliwość].
+**Efekt Niskiego Morale:** Zyskuje: [Wzrost Mocy Ataku] 1, [Podatność] 1
+**Efekt Paniki:** Zyskuje: [Wzmocnienie Monet Dodatnich] 1, [Podatność] 3.
 
 ##### Umiejętność: Barwienie (×3)
 
@@ -2265,28 +2518,29 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Naturalny styl** — podczas Starcia, Moc Starcia +1
-- **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
-- **Posiłki** — gdy sojusznik zostaje pokonany, zyskuje 1 Slot w następnej turze (maks. 2)
-- **Jeden punkt sztuki** — wygrana w Starciu: wszyscy sojusznicy (łącznie z tą jednostką) przywracają po 3 SP
+- **Naturalny styl** — W starciu siła starcia +1
+- **Krwawy pointylizm** — Po trafieniu celu z efektem [Krwawienie] odzyskuje 2 pkt Poczytalności
+- **Posiłki** — Gdy zginie sojusznik, od następnej tury +1 slot (maks. 2)
+- **Jeden punkt sztuki** — Po wygranym starciu wszyscy sojusznicy (w tym ta jednostka) odzyskują 3 pkt Poczytalności
 
 #### Dziwaczny zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 63 (+2,17 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 20% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Wzburzenie                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                          |
+| Poziom            | 2                                                                                |
+| HP                | 63 (+2,17 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 20% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Rozżalenie                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: R-rana (×3)
 
@@ -2302,9 +2556,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ##### Umiejętność: Słaby pun…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: G…
 
@@ -2314,25 +2568,26 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 #### Okryty zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                    |
-| ----------------- | -------------------------------------------------------------------------- |
-| Poziom            | 2                                                                          |
-| HP                | 63 (+2,17 za poziom)                                                       |
-| Szybkość          | 1–4                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
-| Progi przełamania | 60% / 20% / 0%                                                             |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
-| Typ paniki        | Wzburzenie                                                                 |
-| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                          |
+| Poziom            | 2                                                                                |
+| HP                | 63 (+2,17 za poziom)                                                             |
+| Szybkość          | 1–4                                                                              |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                           |
+| Progi przełamania | 60% / 20% / 0%                                                                   |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                   |
+| Typ paniki        | Rozżalenie                                                                       |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Wydłu… (×3)
 
@@ -2348,9 +2603,9 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ##### Umiejętność: Pokro…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: …rda
 
@@ -2360,7 +2615,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 ## Część: Canto VI · część 3 (`a1c6p3`)
 
@@ -2370,14 +2625,41 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 #### Heathcliff o Rozdartym Sercu
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 6                      |
 | HP          | 939 (+32,38 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Odporności  | wszystkie ×1 (Norma)   |
+
+##### Dziennik obserwacji
+
+*Heathcliff o Rozdartym Sercu*
+
+**Wpis 1**
+
+Opiszę mości Heathcliffa!
+(Były tu subiektywne wrażenia Don Quixote na temat Heathcliffa, ale chyba wymazała je Faust.)
+Opiszę mości Heathcliffa, który przemienił się w wilka…
+Może dlatego, że obaj to wilki, lecz wyglądał podobnie jak Zniekształcenie owego Hindleya, którego widzieliśmy wcześniej! I coś smutnego w nim było… Atmosfera była podobna!
+…Hmmm, ale mości Heathcliff był o wiele dzikszy i pełen gniewu. Sprawiał wrażenie bardziej upartego i zawziętego!
+Największa różnica polega na tym, że mości Heathcliffowi oczy świecą na fioletowo i że wlókł za sobą worek przykuty łańcuchem!
+Ach! Czyż mości Heathcliff nie wymachiwał nim w walce? Nawet po przemianie w wilka tak samo nim machał, aż świstało!
+I choć myślałam, że straciwszy rozum, naciera na oślep, było w nim coś zawziętego: niczym łowca czyhający na zdobycz, gdy obrał cel, uderzał tylko w niego! Zwykle zdawał się celować w tego, kto rozbił łańcuch.
+Liczyłam więc, że obrona będzie wątła, i pchnęłam… a tu całe ciało porastają mu mocne płyty stalowe, nie sposób przebić! Istna stalowa twierdza!
+Na grzbiecie też ma mnóstwo ostrych kolców, więc trudno było atakować… Ach! Oczywiście i bez nich atakowanie towarzysza było nader trudne, nie zrozum mnie źle!
+Tak czy owak, dobrze, że wspólnymi siłami przywróciliśmy mości Heathcliffa do dawnej postaci! Nie przemieniaj się więcej!
+Ach, ach, oczywiście! Jeśli znów się przemienisz, nic się nie frasuj! Uspokoimy cię, choćby i kijem!
+→ G-gdyby był jakiś sposób oprócz bicia, byłoby dobrze. Wyglądało na to, że strasznie go to bolało…
+→ Zatem będę bić mniej boleśnie!
+→ Nie o to mi chodziło…
+→ Informacji o Zniekształceniach jest zbyt mało, by rozważać inne rozwiązania, a nawet gdyby znalazła się inna metoda, nie ma pewności, że zadziała na osobnika, który nie jest identyczny, dlatego na razie należy, jak dotąd, przedkładać obezwładnienie siłą. W tym sensie, jeśli problemem jest to, że wygląda to boleśnie, ciosy o mniejszej sile mogą być niezłą metodą.
+→ Już dobrze… Nic więcej nie powiem.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -2487,25 +2769,25 @@ Czyżby słowami nie dało się go już przekonać…
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                               |
-| HP                | 714 (+24,61 za poziom)                                                                                                                                                                          |
-| Szybkość          | 2–4                                                                                                                                                                                             |
-| Progi przełamania | 30% / 0%                                                                                                                                                                                        |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                    |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 714 (+24,61 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–4                                                                                                                                                                                          |
+| Progi przełamania | 30% / 0%                                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,2; Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                        |
 
 *Opis:* Część
 
 ##### Łańcuch
 
-| Parametr   | Wartość                                                                                                                |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                      |
-| HP         | 113 (+3,89 za poziom)                                                                                                  |
-| Szybkość   | 2–4                                                                                                                    |
-| Odporności | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                  |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                        |
+| HP         | 113 (+3,89 za poziom)                                                                                                                    |
+| Szybkość   | 2–4                                                                                                                                      |
+| Odporności | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 ##### Umiejętność: Przejechanie po ranach
 
@@ -2551,11 +2833,11 @@ Czyżby słowami nie dało się go już przekonać…
 
 **Pasywki:**
 
-- **Worek** — - gdy ta jednostka ma Chain, wszystkie Części zyskują 1 [Wzrost Mocy Ataku] i 2 [Wzrost Obrażeń]
-- gdy Chain zostaje zniszczony, od następnej tury na koniec tury zyskuje 2 [Spętanie], a wszystkie odporności fizyczne rosną o 0.7 do końca tej walki
-- **Ressentiment** — gdy HP tej jednostki wynosi 35% lub mniej: jeżeli procent aktualnego HP celu jest wyższy, Moc Starcia +2
-- **Piekielny ogar** — gdy Chain zostaje zniszczony, nakłada [Cel Gniewu] losowemu wrogowi.
-od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
+- **Worek** — - Dopóki ma Łańcuch, wszystkie części zyskują: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 2
+- Po zerwaniu Łańcucha do końca etapu na koniec tury zyskuje na następną turę: [Spętanie] 2, a odporności fizyczne rosną o 0,7
+- **Ressentiment** — Przy HP 35% lub mniej: jeśli procent HP celu jest wyższy, siła starcia +2
+- **Piekielny ogar** — Po zerwaniu łańcucha nakłada na losowego wroga: [Obiekt Gniewu].
+Od następnej tury atakuje najpierw Tożsamości z efektem [Obiekt Gniewu].
 
 ### Etap 6-37 · Piorunochron
 
@@ -2573,22 +2855,24 @@ od następnej tury priorytet: Identyfikacje z [Cel Gniewu].
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
-| Parametr          | Wartość                                                                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                                             |
-| HP                | 203 (+7 za poziom)                                                                                                                                                                            |
-| Szybkość          | 2–5                                                                                                                                                                                           |
-| Sloty akcji       | start: 3/4/5/6 · maks. 3                                                                                                                                                                      |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                |
-| Typ paniki        | Nienawiść                                                                                                                                                                                     |
-| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaba); Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                   |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Wuthering Heights, Wild Hunt                                                                                                                                                              |
+| Poziom            | 2                                                                                                                                                                                         |
+| HP                | 203 (+7 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                                       |
+| Sloty akcji       | start: 3/4/5/6 · maks. 3                                                                                                                                                                  |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                            |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                            |
+| Typ paniki        | Nienawiść                                                                                                                                                                                 |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaby punkt); Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|                   |   Rozpacz ×2 (Podatność)                                                                                                                                                                  |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 ##### Umiejętność: Hoło…
 
@@ -2622,31 +2906,33 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Augm… …fizyczne** — Koniec tury: jeżeli SP tej jednostki wynosi -10 lub mniej, zyskuje 3 Wzrost Poziomu Ataku w następnej turze.
-- **Zagro…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Oka…ja** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Augm… …fizyczne** — Jeśli na koniec tury Poczytalność wynosi -10 lub mniej, zyskuje na następną turę Wzrost Poziomu Ataku 3.
+- **Zagro…** — W starciu siła starcia -1 i 10 obrażeń HP na sobie (HP nie spada przez to do 0)
+- **Oka…ja** — Po przegranym starciu zyskuje Wzrost Poziomu Ataku 3. (1 raz na turę)
 
 #### Josephine z Wild Hunt
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44) · też jako wsparcie.*
 
-| Parametr          | Wartość                                                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                                   |
-| HP                | 185 (+6,38 za poziom)                                                                                                                                                               |
-| Szybkość          | 3–5                                                                                                                                                                                 |
-| Sloty akcji       | start: 3/4/5/6 · maks. 4                                                                                                                                                            |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                                               |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                      |
-| Typ paniki        | Nienawiść                                                                                                                                                                           |
-| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,2; Żądza ×1,5 (Słaba); Obżar. ×0,5 (Nieskut.); Pycha ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Fikserzy, Wuthering Heights, Wild Hunt                                                                                                                                                        |
+| Poziom            | 2                                                                                                                                                                                             |
+| HP                | 185 (+6,38 za poziom)                                                                                                                                                                         |
+| Szybkość          | 3–5                                                                                                                                                                                           |
+| Sloty akcji       | start: 3/4/5/6 · maks. 4                                                                                                                                                                      |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                                                         |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                |
+| Typ paniki        | Nienawiść                                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,5 (Odporność); Pycha ×0,8; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 ##### Umiejętność: …kanie
 
@@ -2680,13 +2966,13 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Porządnie…** — Koniec tury: jeżeli przechodzi w Przełamanie, dochodzi do siebie i przywraca 20 SP. Zyskuje 1 Wzrost Poziomu Ataku w następnej turze. (maks. 1)
-- **Prze…** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **…czelny…** — jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2
-- **G…** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
-- **Zagro…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Oka…ja** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Porządnie…** — Jeśli na koniec tury jest przełamanie: kończy je i odzyskuje 20 pkt Poczytalności. Na następną turę Wzrost Poziomu Ataku 1. (maks. 1)
+- **Prze…** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
+- **…czelny…** — Jeśli szybkość celu jest niższa: siła starcia +2
+- **G…** — Gdy trafią wszystkie monety jednej umiejętności ataku i wszystkie to orły: odzyskuje 10 pkt Poczytalności
+- **Zagro…** — W starciu siła starcia -1 i 10 obrażeń HP na sobie (HP nie spada przez to do 0)
+- **Oka…ja** — Po przegranym starciu zyskuje Wzrost Poziomu Ataku 3. (1 raz na turę)
 
 ### Etap 6-39 · Wild Hunt 2
 
@@ -2706,41 +2992,44 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 - **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Linton z Wild Hunt ×1 (poz. 44)
 - **Fala 2:** Peccatulum Irae?? ×1 (poz. 44)
-- **Fala 3:** Josephine z Wild Hunt (wariant 2) ×1 (poz. 48); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48); Linton z Wild Hunt ×1 (poz. 48); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48); Peccatulum Irae?? (wariant 2) ×1 (poz. 50) (wsparcie); Peccatulum Gulae? ×1 (poz. 45) (wsparcie); Peccatulum Irae? ×1 (poz. 45) (wsparcie); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48) (wsparcie); Josephine z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Linton z Wild Hunt ×1 (poz. 48) (wsparcie)
+- **Fala 3:** Josephine z Wild Hunt (wariant 2) ×1 (poz. 48); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48); Linton z Wild Hunt ×1 (poz. 48); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48); Peccatulum Irae?? (wariant 2) ×1 (poz. 50) (wsparcie); Peccatulum Gulae? ×1 (poz. 45) (wsparcie); Peccatulum Irae? (wariant 2) ×1 (poz. 45) (wsparcie); Lamentujący Ograbiony z Wild Hunt ×1 (poz. 48) (wsparcie); Josephine z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Hindley z Wild Hunt (wariant 2) ×1 (poz. 48) (wsparcie); Linton z Wild Hunt ×1 (poz. 48) (wsparcie)
 
-*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?, Peccatulum Irae?.*
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?.*
 
 #### Linton z Wild Hunt
+
+TETH
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 44, 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 170 (+6 za poziom)                             |
 | Szybkość     | 2–5                                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                           |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                 |
-| HP                | 170 (+6 za poziom)                                                                                                                                |
-| Szybkość          | 2–5                                                                                                                                               |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                    |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 170 (+6 za poziom)                                                                                                                                                      |
+| Szybkość          | 2–5                                                                                                                                                                     |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                          |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2776,31 +3065,34 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Koszmar** — Gdy w tej turze sojusznik (lub ta jednostka) przegra starcie albo oberwie od wroga: [Wzrost Poziomu Ataku] 1 i +1 pkt Poczytalności (maks. 12 razy)
 
 #### Peccatulum Irae??
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 44).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 237 (+9,82 za poziom) |
 | Sloty akcji | start: 6 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 163 (+5,61 za poziom)                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                            |
-| Progi przełamania | 60% / 0%                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
+| Parametr          | Wartość                                                                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                         |
+| HP                | 163 (+5,61 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Odporność); Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -2830,35 +3122,38 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Josephine z Wild Hunt (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 185 (+6,38 za poziom)                          |
 | Szybkość     | 3–5                                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                      |
-| HP                | 185 (+6,38 za poziom)                                                                                                                  |
-| Szybkość          | 3–5                                                                                                                                    |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                  |
-| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaba); Obżar. ×0,5 (Nieskut.); Pycha ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 185 (+6,38 za poziom)                                                                                                                                        |
+| Szybkość          | 3–5                                                                                                                                                          |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                        |
+| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,5 (Odporność); Pycha ×0,8; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2894,41 +3189,44 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Prze…** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
-- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Prze…** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
+- **Koszmar** — Gdy w tej turze sojusznik (lub ta jednostka) przegra starcie albo oberwie od wroga: [Wzrost Poziomu Ataku] 1 i +1 pkt Poczytalności (maks. 12 razy)
 
 #### Hindley z Wild Hunt (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 203 (+7 za poziom)                             |
 | Szybkość     | 2–5                                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 203 (+7 za poziom)                                                                                                                               |
-| Szybkość          | 2–5                                                                                                                                              |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                   |
-| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaba); Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 203 (+7 za poziom)                                                                                                                                                  |
+| Szybkość          | 2–5                                                                                                                                                                 |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaby punkt); Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -2964,47 +3262,50 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Koszmar** — Gdy w tej turze sojusznik (lub ta jednostka) przegra starcie albo oberwie od wroga: [Wzrost Poziomu Ataku] 1 i +1 pkt Poczytalności (maks. 12 razy)
 
 #### Lamentujący Ograbiony z Wild Hunt
+
+TETH
 
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 48) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 209 (+8,65 za poziom)                          |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 209 (+8,65 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–3                                                                                                                                                                     |
-| Progi przełamania | 75% / 45% / 0%                                                                                                                                                          |
-| Odporności        | Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,2; Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 209 (+8,65 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–3                                                                                                                                                                                         |
+| Progi przełamania | 75% / 45% / 0%                                                                                                                                                                              |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Żądza ×1,2; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,2; Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Usu…
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: …drań
 
@@ -3050,32 +3351,35 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Koszmar** — w tej turze, jeżeli sojusznik (łącznie z tą jednostką) przegrywa Starcie lub otrzymuje obrażenia od ataku wroga, zyskuje 1 [Wzrost Poziomu Ataku] i przywraca 1 SP (do 12 razy)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Koszmar** — Gdy w tej turze sojusznik (lub ta jednostka) przegra starcie albo oberwie od wroga: [Wzrost Poziomu Ataku] 1 i +1 pkt Poczytalności (maks. 12 razy)
 
 #### Peccatulum Irae?? (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50) · też jako wsparcie.*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | 5                      |
 | HP          | 203 (+12,77 za poziom) |
 | Sloty akcji | start: 2 · maks. 2     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Odporności  | wszystkie ×1 (Norma)   |
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 66 (+12,27 za poziom)                                                                                                                                          |
-| Szybkość          | 2–5                                                                                                                                                            |
-| Progi przełamania | 0%                                                                                                                                                             |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
+| Parametr          | Wartość                                                                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                         |
+| HP                | 66 (+12,27 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                       |
+| Progi przełamania | 0%                                                                                                                                                                        |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Odporność); Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -3103,6 +3407,78 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          8 |         +4 |      1 |    1 |
 
+#### Peccatulum Irae? (wariant 2)
+
+TETH
+
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
+
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 75 (+2,6 za poziom)  |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
+
+*Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Irae?*
+
+**Wpis 1**
+
+Urósł, co?
+Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.
+Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?
+Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.
+Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.
+Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?
+Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.
+No… co mnie to obchodzi.
+A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.
+Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?
+Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
+
+**Części (anatomia):**
+
+##### Tułów
+
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 75 (+2,6 za poziom)                                                                                                                                     |
+| Szybkość          | 1–3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                |
+| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Odporność); Żądza ×1,75; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
+
+*Opis:* Część
+
+##### Umiejętność: Wbicie
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          4 |         +5 |      1 |    1 |
+
+##### Umiejętność: Smagnięcie ogonem
+
+| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
+
+##### Umiejętność: Tchnięcie oddechu
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          5 |         +5 |      2 |    1 |
+
+##### Umiejętność: Kontra
+
+| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | obrona: kontra |          4 |         +4 |      1 |    1 |
+
 ### Etap 6-42 · Na dach
 
 - **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Dziwaczny zbir Dead Rabbits ×2 (poz. 44)
@@ -3116,31 +3492,34 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Król Olch Heathcliff
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 901 (+34,17 za poziom)                                                                                                 |
-| Szybkość          | 2–4                                                                                                                    |
-| Progi przełamania | 85% / 45% / 10% / 0%                                                                                                   |
-| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 901 (+34,17 za poziom)                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                      |
+| Progi przełamania | 85% / 45% / 10% / 0%                                                                                                                     |
+| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3194,53 +3573,56 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Nienawiść do siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Wybuchowe emocje** — gdy ta jednostka ma efekty Afinności typu „Explosive”: staje się podatna na odpowiadające Afinności i odporniejsza na wszystkie pozostałe Afinności; przy trafieniu zyskuje specjalny efekt.
-- **Szerzące się emocje** — gdy sojusznik z efektem Wybuchowych emocji tej samej Afinności co ta jednostka ginie: jednostka traci swój efekt Wybuchowych emocji, zabija wszystkich pozostałych sojuszników i zyskuje [Głęboka strata] w następnej turze.
-wszyscy Grzesznicy zyskują efekt odpowiednich Wybuchowych emocji i ochronę przed odpowiadającą Afinnością.
-- **Nagromadzona uraza** — gdy ta jednostka ma efekt Wybuchowych emocji, Afinność wszystkich Umiejętności zmienia się na odpowiadającą Afinność.
-nawet po wygaśnięciu efektu Wybuchowych emocji zmienione Afinności Umiejętności pozostają do końca Fazy.
-- **Niedokończona zemsta** — przybiera nowy wzorzec przy 75% i 35% Maks. HP.
-przy zmianie wzorca zmniejsza o połowę Siłę i Licznik każdego negatywnego efektu należącego do tej jednostki
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Przekora** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
-(+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Nienawiść do siebie** — Celem wszystkich umiejętności jest Heathcliff.
+Jeśli Heathcliff zginie, ta jednostka wygrywa walkę.
+- **Wybuchowe emocje** — Pod efektami wybuchowych emocji: Podatność na ich typ, mocniejsze odporności na pozostałe i specjalny efekt po ciosie.
+- **Szerzące się emocje** — Gdy zginie sojusznik z efektem wybuchowych emocji tego samego typu: traci własny, zabija resztę sojuszników i na następną turę zyskuje [Głęboka Strata].
+Wszyscy Grzesznicy zyskują ten efekt wybuchowych emocji i Ochronę przed tym typem.
+- **Nagromadzona uraza** — Pod efektem wybuchowych emocji wszystkie umiejętności mają ich typ.
+Po jego zniknięciu zmieniony typ trwa do końca tej fazy.
+- **Niedokończona zemsta** — Przy 75% i 35% maks. HP zmienia schemat.
+Przy zmianie o połowę zmniejsza moc i licznik negatywnych efektów na sobie
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Przekora** — Im mniej HP, tym wyższy poziom obrony
+(+1 za każde 10% utraconego HP, z zaokrągleniem w dół)
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Bystry zbir Dead Rabbits (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×9 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Syndykaty, Dead Rabbits                        |
 | Poziom       | 2                                              |
 | HP           | 50 (+0,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Rozszczepienie                                 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 50 (+0,1 za poziom)                                                                                                                                |
-| Szybkość          | 2–4                                                                                                                                                |
-| Progi przełamania | 65% / 30% / 0%                                                                                                                                     |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×2 (Zabójcza); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 50 (+0,1 za poziom)                                                                                                                                                 |
+| Szybkość          | 2–4                                                                                                                                                                 |
+| Progi przełamania | 65% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×2 (Podatność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3258,40 +3640,43 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Josephine z Wild Hunt (wariant 3)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 80 (+2,6 za poziom)                            |
 | Sloty akcji  | start: 2 · maks. 2                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                      |
-| HP                | 80 (+2,6 za poziom)                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                    |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                  |
-| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaba); Obżar. ×0,5 (Nieskut.); Pycha ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 80 (+2,6 za poziom)                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                          |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                        |
+| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,5 (Odporność); Pycha ×0,8; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3315,39 +3700,42 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Prze…** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Prze…** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
 
 #### Linton z Wild Hunt (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 70 (+2,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                    |
-| HP                | 70 (+2,1 za poziom)                                                                                  |
-| Szybkość          | 2–5                                                                                                  |
-| Progi przełamania | 70% / 30% / 0%                                                                                       |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba) |
+| Parametr          | Wartość                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                    |
+| HP                | 70 (+2,1 za poziom)                                                                                                  |
+| Szybkość          | 2–5                                                                                                                  |
+| Progi przełamania | 70% / 30% / 0%                                                                                                       |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt) |
 
 *Opis:* Część
 
@@ -3365,38 +3753,41 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Josephine z Wild Hunt (wariant 4)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,38 za poziom)                          |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                      |
-| HP                | 80 (+2,6 za poziom)                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                    |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                  |
-| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaba); Obżar. ×0,5 (Nieskut.); Pycha ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 80 (+2,6 za poziom)                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                          |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                        |
+| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,5 (Odporność); Pycha ×0,8; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3414,39 +3805,42 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Prze…** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Prze…** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
 
 #### Hindley z Wild Hunt (wariant 3)
+
+TETH
 
 *Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 85 (+3,1 za poziom)                            |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 85 (+3,1 za poziom)                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                              |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                   |
-| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaba); Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 85 (+3,1 za poziom)                                                                                                                                                 |
+| Szybkość          | 2–5                                                                                                                                                                 |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaby punkt); Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3470,46 +3864,49 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Lamentujący Ograbiony z Wild Hunt (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 105 (+2,9 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 105 (+2,9 za poziom)                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 75% / 25% / 0%                                                                                                                                                          |
-| Odporności        | Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,2; Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 105 (+2,9 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                                         |
+| Progi przełamania | 75% / 25% / 0%                                                                                                                                                                              |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Żądza ×1,2; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,2; Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Usu…
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: …drań
 
@@ -3525,8 +3922,8 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 6-45 · Skradzione życie
 
@@ -3534,21 +3931,24 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 #### Nelly
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Ród Edgarów                          |
 | Poziom       | 1                                              |
 | HP           | 700 (+28 za poziom)                            |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -3652,13 +4052,13 @@ Grzesznik został przykuty do balustrady, z odsłoniętymi czułymi punktami.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                   |
-| ----------------- | ------------------------------------------------------------------------- |
-| Poziom            | —                                                                         |
-| HP                | 700 (+28 za poziom)                                                       |
-| Szybkość          | 2–3                                                                       |
-| Progi przełamania | 75% / 20% / 0%                                                            |
-| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                         |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Poziom            | —                                                                               |
+| HP                | 700 (+28 za poziom)                                                             |
+| Szybkość          | 2–3                                                                             |
+| Progi przełamania | 75% / 20% / 0%                                                                  |
+| Odporności        | Cięcie ×1,25; Przebicie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -3676,9 +4076,9 @@ Grzesznik został przykuty do balustrady, z odsłoniętymi czułymi punktami.
 
 ##### Umiejętność: Przyjmowanie, odwrócona forma 1: Łowy
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Przytłoczenie intruza
 
@@ -3724,13 +4124,13 @@ Grzesznik został przykuty do balustrady, z odsłoniętymi czułymi punktami.
 
 **Pasywki:**
 
-- **Wyższość** — wygrana w Starciu: jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, przywraca 3 SP
-- **Nieproszony gość** — jeżeli istnieją wrogowie w Przełamaniu, priorytet: cele w Przełamaniu dla Umiejętności ataku
-przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
-- **Przyjmowanie, forma 9: Skrępowanie** — po przybraniu nowego wzorca i po zakończeniu walki nakłada [Technika Spętań] na 1 losową Identyfikację bez [Technika Spętań] w następnej turze
-- **Uwolnienie z więzów** — gdy ta jednostka przechodzi w Przełamanie, wszystkie [Technika Spętań] o wartości 2 lub mniejszej znikają
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyższość** — Po wygranym starciu, przy szybkości większej niż celu: odzyskuje 3 pkt Poczytalności
+- **Nieproszony Gość** — Jeśli jest wróg w przełamaniu, umiejętności ataku celują najpierw w niego.
+Po trafieniu wroga w przełamaniu obrażenia +20%
+- **Przyjmowanie, forma 9: Skrępowanie** — Od zmiany schematu po walce nakłada na następną turę na 1 losową Tożsamość bez efektu [Sztuka Pętania]: [Sztuka Pętania]
+- **Uwolnienie z więzów** — Po przełamaniu usuwa wszystkie [Sztuka Pętania] o wartości 2 lub mniejszej
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 6-48 · Wszystkie światy
 
@@ -3738,19 +4138,22 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 
 #### Król Olch Heathcliff (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -4000,13 +4403,13 @@ Wydało mi się, że słyszę głos Cathy.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 901 (+34,17 za poziom)                                                                                                 |
-| Szybkość          | 2–4                                                                                                                    |
-| Progi przełamania | 78% / 45% / 0%                                                                                                         |
-| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 901 (+34,17 za poziom)                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                      |
+| Progi przełamania | 78% / 45% / 0%                                                                                                                           |
+| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -4042,45 +4445,49 @@ Wydało mi się, że słyszę głos Cathy.
 
 **Pasywki:**
 
-- **Nienawiść do siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Przekora** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
-(+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Nienawiść do siebie** — Celem wszystkich umiejętności jest Heathcliff.
+Jeśli Heathcliff zginie, ta jednostka wygrywa walkę.
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Przekora** — Im mniej HP, tym wyższy poziom obrony
+(+1 za każde 10% utraconego HP, z zaokrągleniem w dół)
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Każda Catherine
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 1 (+0 za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                             |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                   |
-| HP         | 1 (+0 za poziom)                                                                                                                                                                    |
-| Szybkość   | 2–4                                                                                                                                                                                 |
-| Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 1 (+0 za poziom)                                                                                                                                                                                      |
+| Szybkość   | 2–4                                                                                                                                                                                                   |
+| Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|            |   (Podatność)                                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4104,36 +4511,40 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Inna Tożsamość** — Koniec tury: jeżeli HP obu Rąk wynosi 1, jednostka zostaje unieruchomiona (Immobilized).
-- **Rozdarte serce** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
-Początek tury: jeżeli HP obu Rąk wynosi 1, [Ochrona] znika, a wszystkie wartości Odporności wracają do pierwotnych.
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Inna Tożsamość** — Jeśli na koniec tury obie ręce mają 1 HP, zostaje unieruchomiony.
+- **Rozdarte serce** — Jeśli na początku tury któraś ręka ma co najmniej 2 HP: [Ochrona] 10, a wszystkie odporności to 0,2.
+Jeśli obie ręce mają 1 HP: [Ochrona] znika, a odporności wracają.
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Lewa dłoń Każdej Catherine
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Lewa dłoń
 
-| Parametr          | Wartość                                                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                   |
-| HP                | 200 (+3,45 za poziom)                                                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                                                 |
-| Progi przełamania | 0%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 200 (+3,45 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                                                        |
+| Progi przełamania | 0%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|                   |   Rozpacz ×2 (Podatność)                                                                                                                                                                   |
 
 ##### Umiejętność: Gorzkie łzy
 
@@ -4167,33 +4578,37 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Głęboka strata** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
-- **Ręka, która przecina nieszczęście** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Głęboka strata** — Dopóki HP wynosi 1, jest przełamany, a HP nie spada poniżej 1.
+- **Ręka, która przecina nieszczęście** — Jeśli na koniec tury po tej, w której HP spadło do 1, druga ręka ma co najmniej 2 HP, odzyskuje 50% jej aktualnego HP. (z zaokrągleniem w dół)
 
 #### Prawa dłoń Każdej Catherine
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Prawa dłoń
 
-| Parametr          | Wartość                                                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                   |
-| HP                | 200 (+3,45 za poziom)                                                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                                                 |
-| Progi przełamania | 0%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 200 (+3,45 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                                                        |
+| Progi przełamania | 0%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|                   |   Rozpacz ×2 (Podatność)                                                                                                                                                                   |
 
 ##### Umiejętność: Gorzkie łzy
 
@@ -4227,33 +4642,37 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Głęboka strata** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
-- **Ręka, która przecina nieszczęście** — jeżeli na koniec tury następnej po turze, w której ta Ręka spadła do 1 HP, druga Ręka ma 2+ HP, jednostka przywraca HP równe 50% aktualnego HP drugiej Ręki. (zaokrąglone w dół)
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Głęboka strata** — Dopóki HP wynosi 1, jest przełamany, a HP nie spada poniżej 1.
+- **Ręka, która przecina nieszczęście** — Jeśli na koniec tury po tej, w której HP spadło do 1, druga ręka ma co najmniej 2 HP, odzyskuje 50% jej aktualnego HP. (z zaokrągleniem w dół)
 
 #### Lewa dłoń Każdej Catherine (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Lewa dłoń
 
-| Parametr          | Wartość                                                                                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                                   |
-| HP                | 200 (+3,45 za poziom)                                                                                                                                                               |
-| Szybkość          | 2–4                                                                                                                                                                                 |
-| Progi przełamania | 0%                                                                                                                                                                                  |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                                          |
+| HP                | 200 (+3,45 za poziom)                                                                                                                                                                      |
+| Szybkość          | 2–4                                                                                                                                                                                        |
+| Progi przełamania | 0%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|                   |   Rozpacz ×2 (Podatność)                                                                                                                                                                   |
 
 ##### Umiejętność: Gorzkie łzy
 
@@ -4293,32 +4712,35 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Głęboka strata** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Głęboka strata** — Dopóki HP wynosi 1, jest przełamany, a HP nie spada poniżej 1.
 
 #### Prawa dłoń Każdej Catherine (wariant 2)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 6                     |
 | HP          | 200 (+3,45 za poziom) |
 | Sloty akcji | start: 3 · maks. 6    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Prawa dłoń
 
-| Parametr          | Wartość                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                      |
-| HP                | 200 (+3,45 za poziom)                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                    |
-| Progi przełamania | 0%                                                                                                                                     |
-| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba) |
+| Parametr          | Wartość                                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                              |
+| HP                | 200 (+3,45 za poziom)                                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                                            |
+| Progi przełamania | 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt) |
 
 ##### Umiejętność: Gorzkie łzy
 
@@ -4358,40 +4780,43 @@ jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
 
 **Pasywki:**
 
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Głęboka strata** — podczas gdy HP wynosi 1, jednostka jest w Przełamaniu; HP nie spada poniżej 1.
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Głęboka strata** — Dopóki HP wynosi 1, jest przełamany, a HP nie spada poniżej 1.
 
 #### Linton z Wild Hunt (wariant 3)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Ród Edgarów, Wild Hunt                         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,1 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                    |
-| HP                | 70 (+2,1 za poziom)                                                                                  |
-| Szybkość          | 2–5                                                                                                  |
-| Progi przełamania | 70% / 30% / 0%                                                                                       |
-| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba) |
+| Parametr          | Wartość                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                    |
+| HP                | 70 (+2,1 za poziom)                                                                                                  |
+| Szybkość          | 2–5                                                                                                                  |
+| Progi przełamania | 70% / 30% / 0%                                                                                                       |
+| Odporności        | Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt) |
 
 *Opis:* Część
 
@@ -4421,38 +4846,41 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Josephine z Wild Hunt (wariant 5)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Fikserzy, Wuthering Heights, Wild Hunt         |
 | Poziom       | 2                                              |
 | HP           | 100 (+3,38 za poziom)                          |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                      |
-| HP                | 80 (+2,6 za poziom)                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                    |
-| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                  |
-| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaba); Obżar. ×0,5 (Nieskut.); Pycha ×0,8; Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 80 (+2,6 za poziom)                                                                                                                                          |
+| Szybkość          | 2–5                                                                                                                                                          |
+| Progi przełamania | 55% / 30% / 0% / -10%                                                                                                                                        |
+| Odporności        | Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,5 (Odporność); Pycha ×0,8; Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -4482,39 +4910,42 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Prze…** — Koniec tury: jeżeli dochodzi do siebie z Paniki, zyskuje 1 Wzrost Mocy Ataku w następnej turze
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Prze…** — Jeśli na koniec tury panika ustała, zyskuje na następną turę Wzrost Mocy Ataku 1
 
 #### Hindley z Wild Hunt (wariant 4)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 2                                              |
 | HP           | 105 (+3,8 za poziom)                           |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 85 (+3,1 za poziom)                                                                                                                              |
-| Szybkość          | 2–5                                                                                                                                              |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                   |
-| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaba); Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                   |
+| HP                | 85 (+3,1 za poziom)                                                                                                                                                 |
+| Szybkość          | 2–5                                                                                                                                                                 |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                      |
+| Odporności        | Gniew ×1,2; Lenistwo ×0,8; Przygnębienie ×1,5 (Słaby punkt); Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -4544,46 +4975,49 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Lamentujący Ograbiony z Wild Hunt (wariant 3)
+
+TETH
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 45) · też jako wsparcie.*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights, Wild Hunt                   |
 | Poziom       | 6                                              |
 | HP           | 205 (+3,6 za poziom)                           |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Nienawiść                                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 105 (+2,9 za poziom)                                                                                                                                                    |
-| Szybkość          | 2–5                                                                                                                                                                     |
-| Progi przełamania | 75% / 25% / 0%                                                                                                                                                          |
-| Odporności        | Gniew ×1,5 (Słaba); Żądza ×1,2; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,2; Pycha ×0,5 (Nieskut.); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 105 (+2,9 za poziom)                                                                                                                                                                        |
+| Szybkość          | 2–5                                                                                                                                                                                         |
+| Progi przełamania | 75% / 25% / 0%                                                                                                                                                                              |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Żądza ×1,2; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,2; Pycha ×0,5 (Odporność); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Usu…
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: …drań
 
@@ -4605,38 +5039,41 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Pula Canto VI · część 3 (`a1c6p3`) — jednostki bez przypisanego etapu
 
 #### Król Olch Heathcliff
 
+TETH
+
 *Wystąpienia: ×0 (poz. —).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 901 (+34,17 za poziom)                                                                                                 |
-| Szybkość          | 2–4                                                                                                                    |
-| Progi przełamania | 78% / 45% / 0%                                                                                                         |
-| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 901 (+34,17 za poziom)                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                      |
+| Progi przełamania | 78% / 45% / 0%                                                                                                                           |
+| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -4678,46 +5115,49 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Nienawiść do siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Przekora** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
-(+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Nienawiść do siebie** — Celem wszystkich umiejętności jest Heathcliff.
+Jeśli Heathcliff zginie, ta jednostka wygrywa walkę.
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Przekora** — Im mniej HP, tym wyższy poziom obrony
+(+1 za każde 10% utraconego HP, z zaokrągleniem w dół)
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Król Olch Heathcliff
+
+TETH
 
 *Wystąpienia: ×0 (poz. —).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Wuthering Heights                              |
 | Poziom       | 6                                              |
 | HP           | 901 (+34,17 za poziom)                         |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                      |
-| HP                | 901 (+34,17 za poziom)                                                                                                 |
-| Szybkość          | 2–4                                                                                                                    |
-| Progi przełamania | 78% / 45% / 0%                                                                                                         |
-| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                        |
+| HP                | 901 (+34,17 za poziom)                                                                                                                   |
+| Szybkość          | 2–4                                                                                                                                      |
+| Progi przełamania | 78% / 45% / 0%                                                                                                                           |
+| Odporności        | Gniew ×1,2; Żądza ×1,2; Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -4771,45 +5211,49 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 **Pasywki:**
 
-- **Nienawiść do siebie** — wszystkie Umiejętności wskazują Heathcliffa jako cel.
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę.
-- **Wrogość** — jeżeli aktualne HP celu jest wyższe niż HP tej jednostki, Moc Starcia +2 i zadaje +20% obrażeń
-- **Wyczekiwana chwila** — wygrana w Starciu: przywraca 5 SP
-przegrana w Starciu z Heathcliffem: traci 10 SP i zyskuje 2 [Spętanie] w następnej turze. (1 raz na turę)
-jeżeli podczas tury nie trafiła Heathcliffa ani razu, na koniec tury traci 5 SP
-- **Przekora** — im niższe HP tej jednostki, tym wyższy Poziom Obrony
-(+1 Poziom Obrony za każde 10% brakującego HP, zaokrąglone w dół)
-- **Żądza zemsty** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
-Koniec tury: jeżeli jest w Panice, na początku następnej tury dochodzi do siebie z Paniki, a SP wraca do 0.
-Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury zyskuje 2 [Wzrost Mocy Ataku]
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Nienawiść do siebie** — Celem wszystkich umiejętności jest Heathcliff.
+Jeśli Heathcliff zginie, ta jednostka wygrywa walkę.
+- **Wrogość** — Jeśli aktualne HP celu jest wyższe: siła starcia +2, obrażenia +20%
+- **Wyczekiwana chwila** — Po wygranym starciu odzyskuje 5 pkt Poczytalności
+Przegrana z Heathcliffem: -10 pkt Poczytalności, na następną turę [Spętanie] 2. (1 raz na turę)
+Tura bez trafienia Heathcliffa: na koniec -5 pkt Poczytalności
+- **Przekora** — Im mniej HP, tym wyższy poziom obrony
+(+1 za każde 10% utraconego HP, z zaokrągleniem w dół)
+- **Żądza zemsty** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
+Panika na koniec tury ustaje na początku następnej, a Poczytalność wraca do 0.
+Gdy panika ustaje na koniec tury, na początku następnej zyskuje: [Wzrost Mocy Ataku] 2
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Każda Catherine
+
+TETH
 
 *Wystąpienia: ×0 (poz. —).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | 6                                              |
 | HP           | 1 (+0 za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Zemsta                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Zyskaj 3 [Spadek Poziomu Obrony] oraz 3 [Wzrost Obrażeń]
-**Efekt Paniki:** Zyskaj 6 [Spadek Poziomu Obrony] oraz 5 [Wzrost Obrażeń]
+**Efekt Niskiego Morale:** Zyskuje: [Spadek Poziomu Obrony] 3, [Wzrost Obrażeń] 3
+**Efekt Paniki:** Zyskuje: [Spadek Poziomu Obrony] 6, [Wzrost Obrażeń] 5
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                             |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                   |
-| HP         | 1 (+0 za poziom)                                                                                                                                                                    |
-| Szybkość   | 2–4                                                                                                                                                                                 |
-| Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaba); Żądza ×1,5 (Słaba); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                                     |
+| HP         | 1 (+0 za poziom)                                                                                                                                                                                      |
+| Szybkość   | 2–4                                                                                                                                                                                                   |
+| Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×1,5 (Słaby punkt); Żądza ×1,5 (Słaby punkt); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|            |   (Podatność)                                                                                                                                                                                         |
 
 *Opis:* Część
 
@@ -4840,35 +5284,37 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 **Pasywki:**
 
 - **Zimne ciało** — HP nie spada poniżej 1.
-- **Chwiejna jaźń** — Koniec tury: jeżeli HP obu Rąk wynosi 1, w następnej turze zyskuje Tarczę.
-po zużyciu całej Tarczy zostaje unieruchomiona (Immobilized).
-- **Rozdarte serce** — Początek tury: jeżeli istnieje Ręka z 2+ HP, zyskuje 10 [Ochrona], a wszystkie wartości Odporności wynoszą 0.2.
-Początek tury: jeżeli HP obu Rąk wynosi 1, [Ochrona] znika, a wszystkie wartości Odporności wracają do pierwotnych.
-- **Za każdego Heathcliffa** — podczas Starcia z Heathcliffem: Moc Starcia -3 i zadaje -50% obrażeń Heathcliffowi
-jeżeli Heathcliff ginie, ta jednostka wygrywa walkę
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **Chwiejna jaźń** — Jeśli na koniec tury obie ręce mają 1 HP, zyskuje na następną turę Tarczę.
+Po zniszczeniu całej Tarczy zostaje unieruchomiony.
+- **Rozdarte serce** — Jeśli na początku tury któraś ręka ma co najmniej 2 HP: [Ochrona] 10, a wszystkie odporności to 0,2.
+Jeśli obie ręce mają 1 HP: [Ochrona] znika, a odporności wracają.
+- **Za każdego Heathcliffa** — W starciu z Heathcliffem siła starcia -3, obrażenia zadawane Heathcliffowi -50%
+Śmierć Heathcliffa to przegrana walka
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Linton z Wild Hunt
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                                                                                                                        |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                                                                                                                              |
-| HP                | 203 (+7 za poziom)                                                                                                                                                                             |
-| Szybkość          | 2–5                                                                                                                                                                                            |
-| Sloty akcji       | start: 3/4/5/6 · maks. 3                                                                                                                                                                       |
-| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                                 |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                 |
-| Typ paniki        | Nienawiść                                                                                                                                                                                      |
-| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×0,8; Obżar. ×0,5 (Nieskut.); Przygnębienie ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ród Edgarów, Wild Hunt                                                                                                                                                                        |
+| Poziom            | 2                                                                                                                                                                                             |
+| HP                | 203 (+7 za poziom)                                                                                                                                                                            |
+| Szybkość          | 2–5                                                                                                                                                                                           |
+| Sloty akcji       | start: 3/4/5/6 · maks. 3                                                                                                                                                                      |
+| Progi przełamania | 70% / 30% / 0%                                                                                                                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                |
+| Typ paniki        | Nienawiść                                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×0,8; Obżarstwo ×0,5 (Odporność); Przygnębienie ×1,5 (Słaby punkt); Zazdrość ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); |
+|                   |   Rozpacz ×2 (Podatność)                                                                                                                                                                      |
 
-**Efekt Niskiego Morale:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-**Efekt Paniki:** Wygrane Starcie: zyskaj 1 [Wzrost Poziomu Ataku] w tej i następnej turze (maks. 3 na turę)
-Przegrane Starcie: zyskaj 1 [Wzrost Poziomu Obrony] (maks. 3 na turę)
-Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
+**Efekt Niskiego Morale:** Po wygranym starciu zyskuje na następną turę: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+**Efekt Paniki:** Po wygranym starciu zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 1. (maks. 3 na turę)
+Po przegranym starciu zyskuje: [Wzrost Poziomu Obrony] 1. (maks. 3 na turę)
+Na koniec tury zyskuje na następną turę: [Przyspieszenie] 2
 
 ##### Umiejętność: Marc…
 
@@ -4902,30 +5348,31 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Twa…** — przywraca 10 SP, gdy wszystkie Monety Umiejętności ataku trafią Awersami
-- **Po…** — przy użyciu Umiejętności ataku, jeżeli HP celu wynosi 70 lub mniej, Moc Bazowa +1 i zadaje +20% obrażeń
-- **…ganianie** — przy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +2 i zadaje +20% obrażeń
-- **Zagro…** — podczas Starcia: Moc Starcia -1 i otrzymuje 10 obrażeń HP (te obrażenia nie doprowadzą HP do 0)
-- **Oka…ja** — po przegranej w Starciu zyskuje 3 Wzrost Poziomu Ataku. (1 raz na turę)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Twa…** — Gdy trafią wszystkie monety jednej umiejętności ataku i wszystkie to orły: odzyskuje 10 pkt Poczytalności
+- **Po…** — Gdy przy użyciu umiejętności ataku HP celu to 70 lub mniej: moc bazowa +1, obrażenia +20%
+- **…ganianie** — Gdy przy użyciu szybkość jest większa niż celu: siła starcia +2, obrażenia +20%
+- **Zagro…** — W starciu siła starcia -1 i 10 obrażeń HP na sobie (HP nie spada przez to do 0)
+- **Oka…ja** — Po przegranym starciu zyskuje Wzrost Poziomu Ataku 3. (1 raz na turę)
 
 #### Ponaglony gangster T Corp.
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 83 (+2,62 za poziom)                                                                    |
-| Szybkość          | 1–2                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 85% / 50% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Wzburzenie                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                                        |
+| Poziom            | 2                                                                                             |
+| HP                | 83 (+2,62 za poziom)                                                                          |
+| Szybkość          | 1–2                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 85% / 50% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozżalenie                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Ej, ej (×3)
 
@@ -4955,19 +5402,20 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 55 (+1,9 za poziom)                                                                     |
-| Szybkość          | 1–3                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 75% / 0%                                                                                |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Wzburzenie                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Zaułki                                                                                        |
+| Poziom            | 2                                                                                             |
+| HP                | 55 (+1,9 za poziom)                                                                           |
+| Szybkość          | 1–3                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 75% / 0%                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozżalenie                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Nie przestawaj (×3)
 
@@ -4997,19 +5445,20 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 68 (+2,34 za poziom)                                                                    |
-| Szybkość          | 1–4                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 80% / 45% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Wzburzenie                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                       |
+| Poziom            | 2                                                                                             |
+| HP                | 68 (+2,34 za poziom)                                                                          |
+| Szybkość          | 1–4                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 80% / 45% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozżalenie                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: R-rana (×3)
 
@@ -5025,9 +5474,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ##### Umiejętność: Słaby pun…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +5 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +5 |      2 |    1 |
 
 ##### Umiejętność: G…
 
@@ -5037,25 +5486,26 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 #### Powolny zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 68 (+2,34 za poziom)                                                                    |
-| Szybkość          | 1–4                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 80% / 45% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Wzburzenie                                                                              |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                       |
+| Poziom            | 2                                                                                             |
+| HP                | 68 (+2,34 za poziom)                                                                          |
+| Szybkość          | 1–4                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 80% / 45% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozżalenie                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
+**Efekt Niskiego Morale:** Na początku tury zyskuje: Wzrost Obrażeń 1, Podatność 2
+**Efekt Paniki:** Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 5
 
 ##### Umiejętność: Wydłu… (×3)
 
@@ -5071,9 +5521,9 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 ##### Umiejętność: Pokro…
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
 ##### Umiejętność: …rda
 
@@ -5083,25 +5533,26 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
 
 #### Zawzięty zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 81 (+2,79 za poziom)                                                                    |
-| Szybkość          | 2–4                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 80% / 60% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Rozszczepienie                                                                          |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                       |
+| Poziom            | 2                                                                                             |
+| HP                | 81 (+2,79 za poziom)                                                                          |
+| Szybkość          | 2–4                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 80% / 60% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozszczepienie                                                                                |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 ##### Umiejętność: Załat… (×3)
 
@@ -5129,27 +5580,28 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry zbir Dead Rabbits
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr          | Wartość                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| Poziom            | 2                                                                                       |
-| HP                | 81 (+2,79 za poziom)                                                                    |
-| Szybkość          | 2–4                                                                                     |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                  |
-| Progi przełamania | 80% / 45% / 0%                                                                          |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                          |
-| Typ paniki        | Rozszczepienie                                                                          |
-| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| Cechy             | Syndykaty, Dead Rabbits                                                                       |
+| Poziom            | 2                                                                                             |
+| HP                | 81 (+2,79 za poziom)                                                                          |
+| Szybkość          | 2–4                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                        |
+| Progi przełamania | 80% / 45% / 0%                                                                                |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                |
+| Typ paniki        | Rozszczepienie                                                                                |
+| Odporności        | Cięcie ×0,75; Przebicie ×0,5; Uderzenie ×2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Trać 2 PŻ przy każdym Starciu. Początek Tury: zyskaj 1 [Wzrost Poziomu Ataku].
-**Efekt Paniki:** Trać 3 PŻ przy każdym Starciu. Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku].
+**Efekt Niskiego Morale:** Przy każdym starciu traci 2 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 1.
+**Efekt Paniki:** Przy każdym starciu traci 3 pkt HP, na początku tury zyskuje: [Wzrost Poziomu Ataku] 2.
 
 ##### Umiejętność: Z dro…gi (×3)
 
@@ -5177,6 +5629,6 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 **Pasywki:**
 
-- **To… ty…** — zadaje +10% obrażeń celom z najniższym HP
-- **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
+- **To… ty…** — Jeśli cel na początku walki to wróg z najniższym HP: obrażenia +10%
+- **…** — Po przegranym starciu zadaje celowi 3 pkt obrażeń Poczytalności
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

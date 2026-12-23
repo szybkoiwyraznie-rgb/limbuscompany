@@ -1,264 +1,529 @@
 {
   "entries": {
+    "dataList[id=10SV-004].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 4",
+      "kr_sha256": "7b968d77344c4b6107f67bdcc654413f9b0f2b4124713978c13f723c86fa7bb6",
+      "en_sha256": "7b968d77344c4b6107f67bdcc654413f9b0f2b4124713978c13f723c86fa7bb6"
+    },
     "dataList[id=10SV-004].dlg": {
       "pl": "Robi się coraz smaczniej, słyszysz? Smak jest obłędny, słyszysz?",
       "kr_sha256": "e754644ea3dac888d70f0136dd024c2db1cd472caa7be6eb17217cafe1c82ca6",
       "en_sha256": "b97010efebcbafd7c5100602680b752a3ff04cbd4cf90db63c04c08370fa2590"
+    },
+    "dataList[id=10SV-005].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 5",
+      "kr_sha256": "07061b5d7187c1915f32ee5bfece3582d64924ff4d2d152c9cc4b6f5e4263a8e",
+      "en_sha256": "07061b5d7187c1915f32ee5bfece3582d64924ff4d2d152c9cc4b6f5e4263a8e"
     },
     "dataList[id=10SV-005].dlg": {
       "pl": "Wy też macie się dołożyć, słyszysz?",
       "kr_sha256": "a3ccd39646b1fa61d9a2b4840baae9768af84f3501d627dc4c52120f6f3fd238",
       "en_sha256": "2fbdb66123765075be7bda1c7360ba3f062c3194c3fbe8f2fc5301e92e299125"
     },
+    "dataList[id=10SV-006].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 6",
+      "kr_sha256": "c82b4f28be8c7cafadb696f5f6b75d56b9cab9b55a7285bcaf7955a661d0edb6",
+      "en_sha256": "c82b4f28be8c7cafadb696f5f6b75d56b9cab9b55a7285bcaf7955a661d0edb6"
+    },
     "dataList[id=10SV-006].dlg": {
       "pl": "Migiem, migiem, ruszać się, słyszysz?",
       "kr_sha256": "0deec129b513bf4ad46a144b31b4f9351266ddb2f3e9f7ae8be7fe2ac8a3d799",
       "en_sha256": "27c3eaf5f71dbc1d8af994579452996ddbbed6c30a9cff2f86ccb1d94efabad0"
+    },
+    "dataList[id=10SV-007].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 7",
+      "kr_sha256": "6bf8e5731471809f7581b27d5c4ee109d66f0e51f5639a5c6140faa6fe1ab31e",
+      "en_sha256": "6bf8e5731471809f7581b27d5c4ee109d66f0e51f5639a5c6140faa6fe1ab31e"
     },
     "dataList[id=10SV-007].dlg": {
       "pl": "Pomogliście, więc to na koszt firmy, słyszysz?",
       "kr_sha256": "10415b741107935c6d834b9362c25b52bebc9e229aaea9c88767e7361e689c9d",
       "en_sha256": "c288bac98fffa0899d3a916eeeff921542ac0dab575958824824e90acb359077"
     },
+    "dataList[id=10SV-008_a].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 8",
+      "kr_sha256": "514bfd023b9398accafc89ecc8e0c694c2a3cf2543dede0283d9012be705d724",
+      "en_sha256": "514bfd023b9398accafc89ecc8e0c694c2a3cf2543dede0283d9012be705d724"
+    },
     "dataList[id=10SV-008_a].dlg": {
       "pl": "Prawdziwy zastępca szefa kuchni nie zadowoli się byle czym, słyszysz?",
       "kr_sha256": "079b98ad931df2d37228ef2dec155b1821a746674b8824f8683b7205729045ae",
       "en_sha256": "ebb6592b098a6dad6fc918916ae446d0aca2d9b547e1fb715474b65dff49f4d4"
+    },
+    "dataList[id=10SV-008_b].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 8",
+      "kr_sha256": "514bfd023b9398accafc89ecc8e0c694c2a3cf2543dede0283d9012be705d724",
+      "en_sha256": "514bfd023b9398accafc89ecc8e0c694c2a3cf2543dede0283d9012be705d724"
     },
     "dataList[id=10SV-008_b].dlg": {
       "pl": "Ten składnik też mnie kusi, słyszysz?",
       "kr_sha256": "049e04fd17fa9272cf308ff124bdd574677000311e48a7d273a6e83f848b5701",
       "en_sha256": "2cafcee5cad3401f416d6a41f35dc5ebb2b8d9815ab48ebf6650467fa48f916b"
     },
+    "dataList[id=10SV-009].desc": {
+      "pl": "Zastępca szefa kuchni - Umiejętność 9",
+      "kr_sha256": "a6ce0aba11392be3c4f0d8d6c35908d34117b691ba68a53ea1840cccd0c16d15",
+      "en_sha256": "a6ce0aba11392be3c4f0d8d6c35908d34117b691ba68a53ea1840cccd0c16d15"
+    },
     "dataList[id=10SV-009].dlg": {
       "pl": "Bąbelki coraz bardziej uchodzą, słyszysz… Niedobrze, słyszysz…!",
       "kr_sha256": "fdd18e26ea55b517bd76630be8d9506031b2c4ea77e137a2c7449a4a3579237c",
       "en_sha256": "285b66bde1addbac75000be29a386fe1f6311b5a1dde8a2aa49459e97e352784"
+    },
+    "dataList[id=10SV-010].desc": {
+      "pl": "Zastępca szefa kuchni - na początku tury z wzorcem specjalnym 1 (1 raz na walkę)",
+      "kr_sha256": "a2a09b625aa083a66267333724d8981f3ff2308a69f66fdfe52873f5fddb2e06",
+      "en_sha256": "a2a09b625aa083a66267333724d8981f3ff2308a69f66fdfe52873f5fddb2e06"
     },
     "dataList[id=10SV-010].dlg": {
       "pl": "Mmmhmmhmm~ To szczypanie w język… Najlepsze, słyszysz? Boucher też się ucieszy, słyszysz?",
       "kr_sha256": "5c09c45de76043617fd83ae2a4682f7ad559d5f5e0f0c0f7e7034eee8fed2852",
       "en_sha256": "75e6ab0f9c1fab1cf693d078cea2f4324fad167a83c8a9f8d84501a9c07bf451"
     },
+    "dataList[id=10SV-011].desc": {
+      "pl": "Zastępca szefa kuchni - na początku tury z wzorcem specjalnym 2 (1 raz na walkę)",
+      "kr_sha256": "d1fb0941f83c3cb73c71280ccc9c081028a6dc4ecc2f9b5885915faa094fadc5",
+      "en_sha256": "d1fb0941f83c3cb73c71280ccc9c081028a6dc4ecc2f9b5885915faa094fadc5"
+    },
     "dataList[id=10SV-011].dlg": {
       "pl": "Niuch… niuch, niuch… Pachnie tu pysznie, słyszysz… Głodny jestem, słyszysz…",
       "kr_sha256": "35bc25ce82f495cad742f4c38d8dca47d698176b72baf1bee86ae6e1b8cd2458",
       "en_sha256": "7c5305a1302ba6e689e59da29da629b98e58771ee56ffa069138f01d575576f9"
+    },
+    "dataList[id=10SV-024-01].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 3",
+      "kr_sha256": "08d0dca957563ae6c0e0e07b2667a1b679fdd69909d98fb167fe4c8bbecb22e7",
+      "en_sha256": "08d0dca957563ae6c0e0e07b2667a1b679fdd69909d98fb167fe4c8bbecb22e7"
     },
     "dataList[id=10SV-024-01].dlg": {
       "pl": "Ty-k… t-tak",
       "kr_sha256": "2b41533db0a22e6177e7bd876c83a2cbb87eddd06e3dc613a9dec3d1cae26013",
       "en_sha256": "b27d19c382860d61f8b6e3ec9acb496a90e480024a231fae9b8b1ad1a5651e80"
     },
+    "dataList[id=10SV-024-02].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 3",
+      "kr_sha256": "08d0dca957563ae6c0e0e07b2667a1b679fdd69909d98fb167fe4c8bbecb22e7",
+      "en_sha256": "08d0dca957563ae6c0e0e07b2667a1b679fdd69909d98fb167fe4c8bbecb22e7"
+    },
     "dataList[id=10SV-024-02].dlg": {
       "pl": "Ty-k… t-tak",
       "kr_sha256": "2b41533db0a22e6177e7bd876c83a2cbb87eddd06e3dc613a9dec3d1cae26013",
       "en_sha256": "b27d19c382860d61f8b6e3ec9acb496a90e480024a231fae9b8b1ad1a5651e80"
+    },
+    "dataList[id=10SV-026].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 5",
+      "kr_sha256": "cf2854a10a71bd48ad95ec965465e091d66da324a101645eeb0342265f236fe0",
+      "en_sha256": "cf2854a10a71bd48ad95ec965465e091d66da324a101645eeb0342265f236fe0"
     },
     "dataList[id=10SV-026].dlg": {
       "pl": "Okropne by… pamięć… głos",
       "kr_sha256": "e6a2e871ef9762d5f3bcbeddfb7fb911cdac4e0da482b5332b41e7c935dde05f",
       "en_sha256": "84d20abddde5aa828fcc05aa507cd65b7f31f49a2b233e6f4d8a6031aaf6096d"
     },
+    "dataList[id=10SV-029].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 8",
+      "kr_sha256": "a79000ae7dc0750b1c857efe71def652e65c848c1c7573b8888d83d5c7209060",
+      "en_sha256": "a79000ae7dc0750b1c857efe71def652e65c848c1c7573b8888d83d5c7209060"
+    },
     "dataList[id=10SV-029].dlg": {
       "pl": "Daj usł… pieśń",
       "kr_sha256": "afc75312a0273b26264146b503c91c76c320299c209af652bcbd5c9c920130e0",
       "en_sha256": "be4f5c6c7121bc1849a0e34e36b4740f077c09c367eb2bc1e77a06344a7866ae"
+    },
+    "dataList[id=10SV-031].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 10",
+      "kr_sha256": "74cb17d9796531143b00c96f622c1434ebc40e0f4d5d820f644d284e8017ad05",
+      "en_sha256": "74cb17d9796531143b00c96f622c1434ebc40e0f4d5d820f644d284e8017ad05"
     },
     "dataList[id=10SV-031].dlg": {
       "pl": "Gniew! Ktoś pła… blisko!",
       "kr_sha256": "4a23e9b93bd6680dde0607b6d9b0cd231b488a5fda01eaf861c05ca877269acd",
       "en_sha256": "135fc298e4df740148466814a813f7a0fdd5dee3c99e662ebbb85e2e28eddef1"
     },
+    "dataList[id=10SV-032].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność obronna",
+      "kr_sha256": "ca9cc899b9689ec0a8eb2b4c1788bd873881b901b076737f04a1464bac47c1fd",
+      "en_sha256": "ca9cc899b9689ec0a8eb2b4c1788bd873881b901b076737f04a1464bac47c1fd"
+    },
     "dataList[id=10SV-032].dlg": {
       "pl": "Pieś… podobna… jest…",
       "kr_sha256": "4945e9caf610f520060617fc21b78e4319d1835241c353c984968534ffd636a7",
       "en_sha256": "810928e37ee23a13145bbc08de13219b94f417142f10b34f71d59371e459d925"
+    },
+    "dataList[id=10SV-034].desc": {
+      "pl": "Szkarłatny Bóg - Umiejętność 13",
+      "kr_sha256": "e70351ae9711adf53cf8a3a7e8d0207d5e8f539e99e80b2e18beb1d235bd10f2",
+      "en_sha256": "e70351ae9711adf53cf8a3a7e8d0207d5e8f539e99e80b2e18beb1d235bd10f2"
     },
     "dataList[id=10SV-034].dlg": {
       "pl": "Osąd… Kierowniku… o-osą-ąd…",
       "kr_sha256": "e84e8aa67eb899eda6380040f8276ea86f89d882238be516f7730535b48113b7",
       "en_sha256": "af6215b9ccc6eb1884d86a0a4e90cd12945260b381aedec157fb27a6dd91e332"
     },
+    "dataList[id=10SV-035-a].desc": {
+      "pl": "Szkarłatny Bóg - początek 1. tury posiadania Obżarstwa",
+      "kr_sha256": "cffb3de568e040c2df34104e508b12552e5c4121024e99672cb90c08b66a1e91",
+      "en_sha256": "cffb3de568e040c2df34104e508b12552e5c4121024e99672cb90c08b66a1e91"
+    },
     "dataList[id=10SV-035-a].dlg": {
       "pl": "Śpij… już… maleństwo…",
       "kr_sha256": "6f0ece493dba030b30595efe53ae7ca226e09e5fb00cb86323e792bd927ed5de",
       "en_sha256": "37b5313c8c3b9dd4c615c30791f13ab67bf97d37c620fde0fa1ff043ffd675a8"
+    },
+    "dataList[id=10SV-035-b].desc": {
+      "pl": "Szkarłatny Bóg - początek 2. tury posiadania Obżarstwa",
+      "kr_sha256": "58f2c93af98ad291e7a60fc6da616a661346043086b0289b897019b67a964caf",
+      "en_sha256": "58f2c93af98ad291e7a60fc6da616a661346043086b0289b897019b67a964caf"
     },
     "dataList[id=10SV-035-b].dlg": {
       "pl": "Tylko… najcieńsze… nitki… rozplątać… rozplą…",
       "kr_sha256": "0573c7801ab3e416bd15a646fbc69b4d5b26d8c2e8efcc89a792e27315c89d37",
       "en_sha256": "f3db81b351f91ddd39fd6c7fec184d648465573a8998e6ebe8b37c623f7a901b"
     },
+    "dataList[id=10SV-035-c].desc": {
+      "pl": "Szkarłatny Bóg - początek 3. tury posiadania Obżarstwa",
+      "kr_sha256": "2b1f29a268013563f4f32d0d040e7dee268098d1e773937bfa0a679d18f7ae11",
+      "en_sha256": "2b1f29a268013563f4f32d0d040e7dee268098d1e773937bfa0a679d18f7ae11"
+    },
     "dataList[id=10SV-035-c].dlg": {
       "pl": "Rośnij… rośnij… duże…",
       "kr_sha256": "870fd36276a6c34ca9eeda40807f177e09681db7df55b602a715900a8b250278",
       "en_sha256": "80492d8ff1bf7ad7330a40801ce53cfa695a10411f62529c6962bd00f0f03646"
+    },
+    "dataList[id=10SV-036-01].desc": {
+      "pl": "Szkarłatny Bóg - początek tury po zniszczeniu części Pępowina",
+      "kr_sha256": "c46ab940ebaff7aa36de9371283c6cfa3b157934dc9de378ba7d8cec8cfd3c4f",
+      "en_sha256": "c46ab940ebaff7aa36de9371283c6cfa3b157934dc9de378ba7d8cec8cfd3c4f"
     },
     "dataList[id=10SV-036-01].dlg": {
       "pl": "Chlip… chlip… boli… boli…!!",
       "kr_sha256": "74013ff1fc512bd25e92b732cc37c9cf6a0bbbcfe3faae12afa73bf68777a987",
       "en_sha256": "0f8db0f57acd7b855d05d9542fdc2f3a1cb88efdea960bb10a3d2feec18d456a"
     },
+    "dataList[id=10SV-036-02].desc": {
+      "pl": "Szkarłatny Bóg - początek tury po zniszczeniu części Pępowina",
+      "kr_sha256": "c46ab940ebaff7aa36de9371283c6cfa3b157934dc9de378ba7d8cec8cfd3c4f",
+      "en_sha256": "c46ab940ebaff7aa36de9371283c6cfa3b157934dc9de378ba7d8cec8cfd3c4f"
+    },
     "dataList[id=10SV-036-02].dlg": {
       "pl": "Chlip… chlip… boli… boli…!!",
       "kr_sha256": "74013ff1fc512bd25e92b732cc37c9cf6a0bbbcfe3faae12afa73bf68777a987",
       "en_sha256": "0f8db0f57acd7b855d05d9542fdc2f3a1cb88efdea960bb10a3d2feec18d456a"
+    },
+    "dataList[id=10SV-090].desc": {
+      "pl": "Igiełek - na początku etapu",
+      "kr_sha256": "df17bb1d9db20d996dd21e663441e9b560ea3f6a2afc0eb542aa9d01ba207a26",
+      "en_sha256": "df17bb1d9db20d996dd21e663441e9b560ea3f6a2afc0eb542aa9d01ba207a26"
     },
     "dataList[id=10SV-090].dlg": {
       "pl": "Żywy… płacz…! Moja…! Ucz…ta!",
       "kr_sha256": "fbb1d9b801a5dcebb7036f4bba419012899991288d2d9678129d265900e9556c",
       "en_sha256": "30afce63820b9c0ca88487d4ea26c321962c45f8e300ab76d7cc477d0070fa5d"
     },
+    "dataList[id=10SV-091].desc": {
+      "pl": "Igiełek - 1. faza, na początku 3. tury",
+      "kr_sha256": "4eab20b02776178e65ac009a8c363ddd0b217f5bc4e38e08186ca3f507657ece",
+      "en_sha256": "4eab20b02776178e65ac009a8c363ddd0b217f5bc4e38e08186ca3f507657ece"
+    },
     "dataList[id=10SV-091].dlg": {
       "pl": "Gghhh!! Sta… re… e-cho… moje…! Złoto…?",
       "kr_sha256": "e279b63e8d01f97fd620ba1fcbc71744fddcbdb0bc1e6d2bd527458f3e6e02a6",
       "en_sha256": "7f0c4d488ca5c5a6d8cb7c2c4535a39a5a6f55a38ee31af214d41b0897856693"
+    },
+    "dataList[id=10SV-092].desc": {
+      "pl": "Igiełek - 1. faza, na początku 4. tury",
+      "kr_sha256": "f39d2a29ce7659b27fe1a488810d2b3a5db8a724935e304f0d10fa9d7462fd5d",
+      "en_sha256": "f39d2a29ce7659b27fe1a488810d2b3a5db8a724935e304f0d10fa9d7462fd5d"
     },
     "dataList[id=10SV-092].dlg": {
       "pl": "Zamierający… dźwięk… nie…! Bicie…! Nie może… usta… ć!",
       "kr_sha256": "d7d8ef115c303defd20980620bec16237b0616e7dcaf612820ddb90498386b4e",
       "en_sha256": "88de031a2dab63660b0fddf994fe21500f33fafb308a16b7483a11f74536f79f"
     },
+    "dataList[id=10SV-093].desc": {
+      "pl": "Igiełek - na początku 2. fazy",
+      "kr_sha256": "6efa3fff2e0a933394f5da051407f9d5cf1eeb6170de18deaa2c3822f62451cc",
+      "en_sha256": "6efa3fff2e0a933394f5da051407f9d5cf1eeb6170de18deaa2c3822f62451cc"
+    },
     "dataList[id=10SV-093].dlg": {
       "pl": "Dość! Nie… wytrzy… mam! Głód… pragnienie…!",
       "kr_sha256": "17a182f01292b65b3feee237d6cc7603db6a96b903fbbf06cd980c7c37a1cb67",
       "en_sha256": "091958ec13efc498fea227bd5880f21d7e2fb1e59bac496216e135f0f7a61591"
+    },
+    "dataList[id=10SV-094-01].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149606 (1 raz na turę)",
+      "kr_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf",
+      "en_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf"
     },
     "dataList[id=10SV-094-01].dlg": {
       "pl": "Przy…nieście… mi…!",
       "kr_sha256": "ba739f41667025b5b7ca5145e6140d11c4b49c472c32ffd6f475d82e87dbadf4",
       "en_sha256": "1713c42ede9e96200223f88e33434041b7614ed54525304cab2fa09d76a49a16"
     },
+    "dataList[id=10SV-094-02].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149606 (1 raz na turę)",
+      "kr_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf",
+      "en_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf"
+    },
     "dataList[id=10SV-094-02].dlg": {
       "pl": "Więcej… więcej…! Wciąż… za mało…!!",
       "kr_sha256": "1d6f05012c6a1a5362938c2532fc75095c76a0c0b988320f6d4c423d1379d2b7",
       "en_sha256": "34e8c8c77160b33778c2d82a9073752b59f07a4c911f49d4bee413878062cf75"
+    },
+    "dataList[id=10SV-094].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149606 (1 raz na turę)",
+      "kr_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf",
+      "en_sha256": "cd8a77c8db3ef1566323b4c0ad8f5b512183545263e438ad177c50b40bdc9bbf"
     },
     "dataList[id=10SV-094].dlg": {
       "pl": "Na…przód…!",
       "kr_sha256": "ce1e6cb01a79c74fb818d6e71f9706627599ddbf89b81c7ed6c8df2a171109fb",
       "en_sha256": "d5c130eb7d885535151779beb050f4e8a9812ed7180cec62cd2408a702aabb55"
     },
+    "dataList[id=10SV-095].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149607",
+      "kr_sha256": "fb080ad15d59874a7e29aceb269754a7abbe1ac44ad6b8533a0feba2935b7e55",
+      "en_sha256": "fb080ad15d59874a7e29aceb269754a7abbe1ac44ad6b8533a0feba2935b7e55"
+    },
     "dataList[id=10SV-095].dlg": {
       "pl": "Błysz! czy… błysz… czy!",
       "kr_sha256": "9a431aad9259daf2285ea981a3b6d14f9ddffd046034bb9d6abeb4f24061a9b7",
       "en_sha256": "1d4d5515697f7e4b9f3999b21b2bfafd1ad857bf5500ed5114c12f7c6693d186"
+    },
+    "dataList[id=10SV-096].desc": {
+      "pl": "Igiełek - na początku parzystej tury (1 raz na walkę)",
+      "kr_sha256": "faf546049c87321e07aa636b6c6d080f60bcab9feb234f4aa3e6728edf514399",
+      "en_sha256": "faf546049c87321e07aa636b6c6d080f60bcab9feb234f4aa3e6728edf514399"
     },
     "dataList[id=10SV-096].dlg": {
       "pl": "W imię… kró? la…!",
       "kr_sha256": "055b7ca3102689814295e16189e551084f5fbb6022ec09e4ef6a05eff24faae9",
       "en_sha256": "288eae0c280c8fbd01e67251295a078f4bf2ad8e468fefd36a128cd9a67f3f82"
     },
+    "dataList[id=10SV-097].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149609",
+      "kr_sha256": "fbcdeb97c165f5ad2060bab31445465cdb54e9fb5fc48cadc9bacaa4424f6784",
+      "en_sha256": "fbcdeb97c165f5ad2060bab31445465cdb54e9fb5fc48cadc9bacaa4424f6784"
+    },
     "dataList[id=10SV-097].dlg": {
       "pl": "Stój…cie…! Śmiej…cie się…! Ha…!",
       "kr_sha256": "afdc37d72a7b1e4beb6d70e25377cede6029fe68bae0e358cd542c757f118494",
       "en_sha256": "2d8b73c097357c91f3b8ef62e671ae90d3ca34ac9db4d119a579b6cdef4e4164"
+    },
+    "dataList[id=10SV-098].desc": {
+      "pl": "Igiełek - przy użyciu umiejętności 149610",
+      "kr_sha256": "68cf8177438498c2bc0e78a4b06fce4a1559f526b6bc85cb79141f85f8ac3a0f",
+      "en_sha256": "68cf8177438498c2bc0e78a4b06fce4a1559f526b6bc85cb79141f85f8ac3a0f"
     },
     "dataList[id=10SV-098].dlg": {
       "pl": "Aaach…! Hmm…",
       "kr_sha256": "c5fe5fa069d2aae01ef3487822e9fbbd8a4e11d34d215e48d1529e6ddbee92c6",
       "en_sha256": "dafccbc0bc852a0590fe970ea0de392306a81862ec12077cce49a4139adfdc32"
     },
+    "dataList[id=10SV-099].desc": {
+      "pl": "Igiełek - po przegranej walce",
+      "kr_sha256": "1e2efb58c4d9943ee461088e1f74ae3fa398c8bc02e2410e6e254cac99384a46",
+      "en_sha256": "1e2efb58c4d9943ee461088e1f74ae3fa398c8bc02e2410e6e254cac99384a46"
+    },
     "dataList[id=10SV-099].dlg": {
       "pl": "Hhh… ha… ha! ha! ha…!!",
       "kr_sha256": "d71f5326f099bf1fae8d09eaa08d934771e7075d7148944399c6794a399ff738",
       "en_sha256": "902688483c09cfa25d5b3ed89c3b0585695a3350a246cdc9bbe03ae98d311e12"
+    },
+    "dataList[id=10SV-100-01].desc": {
+      "pl": "Igiełek - przy trafieniu Umiejętnością 3",
+      "kr_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd",
+      "en_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd"
     },
     "dataList[id=10SV-100-01].dlg": {
       "pl": "Cisio! Cisio!",
       "kr_sha256": "76036bf5392577008c3ea8d8b301969cf543d164b51cb6ad6c3e51ec3d0a6471",
       "en_sha256": "4020c54cddfd96fdaa8f252b90f6d8503ba0cc6a06e041587ba758b78e5d6963"
     },
+    "dataList[id=10SV-100-02].desc": {
+      "pl": "Igiełek - przy trafieniu Umiejętnością 3",
+      "kr_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd",
+      "en_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd"
+    },
     "dataList[id=10SV-100-02].dlg": {
       "pl": "Cisio! Cisio!",
       "kr_sha256": "76036bf5392577008c3ea8d8b301969cf543d164b51cb6ad6c3e51ec3d0a6471",
       "en_sha256": "4020c54cddfd96fdaa8f252b90f6d8503ba0cc6a06e041587ba758b78e5d6963"
+    },
+    "dataList[id=10SV-100].desc": {
+      "pl": "Igiełek - przy trafieniu Umiejętnością 3",
+      "kr_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd",
+      "en_sha256": "00d6fe6f4d856424efdaee1760dc5e03e570a35632ff5b733d67a6f869a214fd"
     },
     "dataList[id=10SV-100].dlg": {
       "pl": "Cisio! Cisio!",
       "kr_sha256": "76036bf5392577008c3ea8d8b301969cf543d164b51cb6ad6c3e51ec3d0a6471",
       "en_sha256": "4020c54cddfd96fdaa8f252b90f6d8503ba0cc6a06e041587ba758b78e5d6963"
     },
+    "dataList[id=10SV-145].desc": {
+      "pl": "Na początku etapu (rozpoczęcie walki; stan zwykły)",
+      "kr_sha256": "d9c121c3cee51cf7ae715e09827155fb707451766a11a78bca43ea98a546d164",
+      "en_sha256": "d9c121c3cee51cf7ae715e09827155fb707451766a11a78bca43ea98a546d164"
+    },
     "dataList[id=10SV-145].dlg": {
       "pl": "Zrzucić kłamstwa… i stać się prawdziwym sobą…",
       "kr_sha256": "54d3a056b8acfdac39c6d5ba186d136bf8c6b7c3f0af1a78806392fae1d98b47",
       "en_sha256": "8ce6cfc712c93c054c107f37befc057b72d61ffe262577462a31cc4b0fe7310b"
+    },
+    "dataList[id=10SV-146].desc": {
+      "pl": "Przy wejściu we wzorzec stanu kokonu (1 raz na walkę)",
+      "kr_sha256": "51bfd8f6d5e5d669bfd11b0f755758718256d84df02cead6832f37130c009e01",
+      "en_sha256": "51bfd8f6d5e5d669bfd11b0f755758718256d84df02cead6832f37130c009e01"
     },
     "dataList[id=10SV-146].dlg": {
       "pl": "Ach, jak ciepło… Nic się nie powtarza, nic się nie urywa… Mów, mów do mnie jeszcze…",
       "kr_sha256": "4285c0093975abb0191b124f9cb15f0a188b493221ddf12e05b8cda0afd592a0",
       "en_sha256": "7b6b4358f1801c57da37b6a53050411bd632ebab263bd61d5e199138fc5ef76d"
     },
+    "dataList[id=10SV-147-01].desc": {
+      "pl": "Przy użyciu umiejętności 146605",
+      "kr_sha256": "da4dafb35942c316e39e85799b363e35a9d1026bf67e01620a0692ad4ce494eb",
+      "en_sha256": "da4dafb35942c316e39e85799b363e35a9d1026bf67e01620a0692ad4ce494eb"
+    },
     "dataList[id=10SV-147-01].dlg": {
       "pl": "I przybite!",
       "kr_sha256": "4bdca4a15ea8eabbd13c0f7ae27072406c64bc97e00f4b5f3df61c57b5842239",
       "en_sha256": "98da03e85b17c8a3cc43baf53f3b3bb690170cbdea844bccb1d02beeee799c91"
+    },
+    "dataList[id=10SV-147].desc": {
+      "pl": "Przy użyciu umiejętności 146605",
+      "kr_sha256": "da4dafb35942c316e39e85799b363e35a9d1026bf67e01620a0692ad4ce494eb",
+      "en_sha256": "da4dafb35942c316e39e85799b363e35a9d1026bf67e01620a0692ad4ce494eb"
     },
     "dataList[id=10SV-147].dlg": {
       "pl": "Przyszpilone!",
       "kr_sha256": "51cdf511b83b090cda518a2002b4a37b0c34cd78ba30631866198ca0139686b4",
       "en_sha256": "4834050cd2b89cea660222c62c23faba885c8f66134a33d7328d33e4ff77ccf2"
     },
+    "dataList[id=10SV-148].desc": {
+      "pl": "Przy powrocie do wzorca stanu zwykłego (1 raz na walkę)",
+      "kr_sha256": "b2abf7805e7125f4db4acad19b49cd74dc1abcd0120ce83be46355064be2956b",
+      "en_sha256": "b2abf7805e7125f4db4acad19b49cd74dc1abcd0120ce83be46355064be2956b"
+    },
     "dataList[id=10SV-148].dlg": {
       "pl": "Więcej… więcej, więcej, więcej! Mów! Tym ciepłym głosem!",
       "kr_sha256": "bb5261cee8cb3433c783e385c3deb10b1c6444a6aae7e018345b8f1f95b90b6b",
       "en_sha256": "8dd00d9b2f48e207ca7b5c0f1d700ba521ca9cf5b1b6fa76e3b2e026922041b4"
+    },
+    "dataList[id=10SV-149-01].desc": {
+      "pl": "Po aktywacji umiejętności kontry (1 raz na walkę; odtwarzane kilka razy w jednej turze)",
+      "kr_sha256": "3d8b7fe573cdf4bbcfa4ec6461cb340992f77069234f6fc5d13ba10bff24986e",
+      "en_sha256": "3d8b7fe573cdf4bbcfa4ec6461cb340992f77069234f6fc5d13ba10bff24986e"
     },
     "dataList[id=10SV-149-01].dlg": {
       "pl": "Rozszarpuj! Pożeraj!",
       "kr_sha256": "19fcebc9f46c6fbde04eb7013f248f64e7f54df89f5b0f1ead79a33cb671c6c1",
       "en_sha256": "92025b65b76d61e3ffbcb89644db7ca006fe0ddfee2d5ac6cd4a585670d3e7c6"
     },
+    "dataList[id=10SV-149].desc": {
+      "pl": "Po aktywacji umiejętności kontry (1 raz na walkę; odtwarzane kilka razy w jednej turze)",
+      "kr_sha256": "3d8b7fe573cdf4bbcfa4ec6461cb340992f77069234f6fc5d13ba10bff24986e",
+      "en_sha256": "3d8b7fe573cdf4bbcfa4ec6461cb340992f77069234f6fc5d13ba10bff24986e"
+    },
     "dataList[id=10SV-149].dlg": {
       "pl": "Pożądaj! Pochłaniaj!",
       "kr_sha256": "257d203f5ad0803a6251a66b364af8ad694d5c49017387d8df9e0d3b95f88eef",
       "en_sha256": "6e88a92d20c80bba3e34af8c88906d10c3c6fe7881b90c046dd3bc9370b55f77"
+    },
+    "dataList[id=10SV-157].desc": {
+      "pl": "Na początku etapu (rozpoczęcie walki)",
+      "kr_sha256": "86932dbae361615cefc9bb7578de87237521be6374119eafdf28ccaeee81f735",
+      "en_sha256": "86932dbae361615cefc9bb7578de87237521be6374119eafdf28ccaeee81f735"
     },
     "dataList[id=10SV-157].dlg": {
       "pl": "To bluźniercze światło, które burzy porządek. Zgaszę je osobiście.",
       "kr_sha256": "954742829dbc5e071b3886284371929a1e04d202ae6fc3a8d9296c84ddb241b3",
       "en_sha256": "af13927342826d04d1b4caf6eeca1345e9db4556a67466fa37a9540cedb98da0"
     },
+    "dataList[id=10SV-158].desc": {
+      "pl": "Na początku 3. tury",
+      "kr_sha256": "7ba0941c5e7ad3775a4964c12607c7ce1d6e59d0f5c26b8c4178b4e2a1e69725",
+      "en_sha256": "7ba0941c5e7ad3775a4964c12607c7ce1d6e59d0f5c26b8c4178b4e2a1e69725"
+    },
     "dataList[id=10SV-158].dlg": {
       "pl": "Proszę się nie tłumaczyć. Myśli pan, że nie poznam, bo nosi pan zegar zamiast głowy? Ta czerwień to bez wątpienia Le Rouge!",
       "kr_sha256": "29853814300f4f5fedcee6e4a5ade1a23c3eeeb58654439216ac93f42787e580",
       "en_sha256": "a628e5e8e994ebdc9350287aeea4a80e1bad8838487a53476749d35553f5a8f2"
+    },
+    "dataList[id=10SV-159].desc": {
+      "pl": "Przy użyciu umiejętności 146506 (najsilniejsza umiejętność; 1 raz na walkę)",
+      "kr_sha256": "f702113f96bee1fb5da5afaac8d32fb6353b940ae0f9c995c7f773fd0c49a9cf",
+      "en_sha256": "f702113f96bee1fb5da5afaac8d32fb6353b940ae0f9c995c7f773fd0c49a9cf"
     },
     "dataList[id=10SV-159].dlg": {
       "pl": "Dla wiecznego spoczynku! Odbiorę, co nasze!",
       "kr_sha256": "bde33744a8dea0ac0b659c479f22529419b5a6ad3b57bdca6d99da9ea1dac7a5",
       "en_sha256": "09e56aaa4326a075427676a659f86caea7ce36a94e920e22c2537e314e9d30ca"
     },
+    "dataList[id=10SV-160].desc": {
+      "pl": "Na początku 5. tury (To chyba nie Le Rouge…)",
+      "kr_sha256": "945c94be540c4a01e91fc57111b2b752557e70c31bf735299dfaab0c3297b05b",
+      "en_sha256": "945c94be540c4a01e91fc57111b2b752557e70c31bf735299dfaab0c3297b05b"
+    },
     "dataList[id=10SV-160].dlg": {
       "pl": "Hm, hmm… Ten ślad jakoś różni się od Złotej Żywicy…",
       "kr_sha256": "8db4ba0ce87bf6b948b3f99a7716917649d4e298667d3276f661763403dd8da0",
       "en_sha256": "25d3c857fc2a2449461770c9a0221eff90e59261a63914167ca9d8b2f47bc875"
+    },
+    "dataList[id=10SV-161].desc": {
+      "pl": "Czworonóg - na początku etapu (rozpoczęcie walki)",
+      "kr_sha256": "0d26b250fa4971d6618e6d69de75311acb7be7442d460e306be76ef27f836399",
+      "en_sha256": "0d26b250fa4971d6618e6d69de75311acb7be7442d460e306be76ef27f836399"
     },
     "dataList[id=10SV-161].dlg": {
       "pl": "Powalcie mnie, proszę… Niech już nigdy nie stąpam po ziemi.",
       "kr_sha256": "5165f96db92dcc8bb0d32cfc67c7795517bf3927858842bbb1b9afb44bc4bb57",
       "en_sha256": "dd57ed16a13f61360ed3832642b7c9a78cb93c98841f2337356ef1d145eff5aa"
     },
+    "dataList[id=10SV-162].desc": {
+      "pl": "Czworonóg - przy użyciu umiejętności 148203",
+      "kr_sha256": "5fccd070d63484d361dd8288f70994c44908508d7372de5e83402d67c51ca82b",
+      "en_sha256": "5fccd070d63484d361dd8288f70994c44908508d7372de5e83402d67c51ca82b"
+    },
     "dataList[id=10SV-162].dlg": {
       "pl": "Błagam! Moje bezużyteczne nogi! Odbierzcie mi je!",
       "kr_sha256": "00e404a505e8b661cabf08bdc98b4c88417a93507dc2f19307ca1a70a8cd5225",
       "en_sha256": "81ef2b7176d10abb6750fa21c6eaaed2fd147173249e5bc85af4daaaf51b6e81"
+    },
+    "dataList[id=10SV-163].desc": {
+      "pl": "Czworonóg - przy użyciu umiejętności 148204 (1 raz na walkę)",
+      "kr_sha256": "812a5bc15359993fc77cd2b8cd6e51ec8642a27bc64e2c9ce2061d1814abbe13",
+      "en_sha256": "812a5bc15359993fc77cd2b8cd6e51ec8642a27bc64e2c9ce2061d1814abbe13"
     },
     "dataList[id=10SV-163].dlg": {
       "pl": "Ach… ślady stóp, wszędzie ślady stóp…",
       "kr_sha256": "3ab9744035f699a04204079a70764e389d665b323248b1e90a6e62724e24f531",
       "en_sha256": "c8d10356d944e4115eb914c8f6d64a7095f51282500374b5d60c4fbd2b0e5634"
     },
+    "dataList[id=10SV-164].desc": {
+      "pl": "Jednonóg - na początku etapu (rozpoczęcie walki)",
+      "kr_sha256": "79cd597b3013d0eb255fd870cb85961887921832d16956960a4141fd164a6032",
+      "en_sha256": "79cd597b3013d0eb255fd870cb85961887921832d16956960a4141fd164a6032"
+    },
     "dataList[id=10SV-164].dlg": {
       "pl": "Jacyś obcy, marne Dwunogi, śmią rzucać się na mnie, szlachetną?",
       "kr_sha256": "10100dcbd50b97fc6e3ab73bfe8a31480baadbbc9d09fdcb39b35f28fb84c2cd",
       "en_sha256": "38143e5affc3dacde4d449d56fbb2e80d0af9eadebd97065171a2a47392f2737"
     },
+    "dataList[id=10SV-165].desc": {
+      "pl": "Jednonóg - przy użyciu umiejętności 148304 lub 148305 (najsilniejsza umiejętność; 1 raz na walkę)",
+      "kr_sha256": "696d3d9707d14a2e242154c693677d25c031b956023aa4167425a130986348a7",
+      "en_sha256": "696d3d9707d14a2e242154c693677d25c031b956023aa4167425a130986348a7"
+    },
     "dataList[id=10SV-165].dlg": {
       "pl": "Niech każdy krok wyryje wam to w ciele!",
       "kr_sha256": "19d0a4c217021b3f174d6cbd816d5485c4d1ef1ac1239a8e417c12a0c39f64fb",
       "en_sha256": "9e76bf5a4772a7334286cf31e73d438b026a6473b139dbd6b029a4d021ef8e88"
+    },
+    "dataList[id=10SV-166].desc": {
+      "pl": "Jednonóg - przy użyciu umiejętności 148303 (odtwarzane z szansą 25%)",
+      "kr_sha256": "e7db910ead44f6024064d574d0c5440a4654ec6818e6f43dd3c076c24e76c5f2",
+      "en_sha256": "e7db910ead44f6024064d574d0c5440a4654ec6818e6f43dd3c076c24e76c5f2"
     },
     "dataList[id=10SV-166].dlg": {
       "pl": "Eksmisja!",

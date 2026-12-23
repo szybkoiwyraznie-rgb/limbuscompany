@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9014201].desc": {
-      "pl": "na początku tury, jeżeli ta jednostka jest Przełamana, zyskuje +3 Licznika [TimeRentalTwo].",
+      "pl": "Jeśli na początku tury jest w stanie przełamania, zyskuje: [TimeRentalTwo] (licznik +3).",
       "kr_sha256": "889e2ac5dc52063558ee7e48c26cd2fb1abd18c200469a37fb9f10bfa9d7f14c",
-      "en_sha256": "7021aa81fb0110f125e1016280219981438acfb32fefcb3afe70d44828486d4d",
-      "origin": "ai"
+      "en_sha256": "7021aa81fb0110f125e1016280219981438acfb32fefcb3afe70d44828486d4d"
     },
     "dataList[id=9014201].name": {
       "pl": "Pilna pożyczka czasu",
@@ -12,10 +11,9 @@
       "en_sha256": "8ce5343d4bd0af97c1035d29cafe7ee89405792da585c39b5df81977d757db41"
     },
     "dataList[id=9014202].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi od 16% do 20%, natychmiast przywraca 60% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
+      "pl": "Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)",
       "kr_sha256": "d59ece71b0c4b1fb82043743e7e6d7c1440afc3b7f026d78f2b2d904089284f0",
-      "en_sha256": "b73ba1646e83c975bd48a8d2e808287476c46a6935a71980b1827ac2dc732ebf",
-      "origin": "ai"
+      "en_sha256": "b73ba1646e83c975bd48a8d2e808287476c46a6935a71980b1827ac2dc732ebf"
     },
     "dataList[id=9014202].name": {
       "pl": "Złota godzina I",
@@ -23,10 +21,9 @@
       "en_sha256": "9f2955a83f510d1d3bf5e990d0a2f5db5af194eaa1a0acffe94560beafcff4ac"
     },
     "dataList[id=9014203].desc": {
-      "pl": "po uaktywnieniu Złotej godziny, zyskuje 2 [Vulnerable] na początku następnej tury",
+      "pl": "Po aktywacji Złotej godziny na początku tury zyskuje: [Vulnerable] 2",
       "kr_sha256": "aa3d05808c6f823f835da896715ddd4cd2fc39fce395d04beb119029199b7245",
-      "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0",
-      "origin": "ai"
+      "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0"
     },
     "dataList[id=9014203].name": {
       "pl": "Odrzut czasu I",
@@ -34,10 +31,9 @@
       "en_sha256": "61ed770468760a0e75cdc363b7699b317e83f83cb29c28656f38541dfc043072"
     },
     "dataList[id=9014204].desc": {
-      "pl": "na początku tury, jeżeli ta jednostka nie ma [TimeRentalTwo], zyskuje +5 Licznika Drżenia",
+      "pl": "Jeśli na początku tury nie ma [TimeRentalTwo], licznik Drżenia na sobie rośnie o 5",
       "kr_sha256": "9765516ae1e0693eac264bd251f8988d7866fca4b7b50c3eb74450e67cff1ff0",
-      "en_sha256": "1ec50aec59617c173d16dc727e81f8f61946c5673def59669680c9402852c777",
-      "origin": "ai"
+      "en_sha256": "1ec50aec59617c173d16dc727e81f8f61946c5673def59669680c9402852c777"
     },
     "dataList[id=9014204].name": {
       "pl": "Gotowość do pożyczki czasu",
@@ -45,10 +41,9 @@
       "en_sha256": "36bbdab079c5e03de57b3f856f455ec7c91dc235cab6a9329327e7a9b155375c"
     },
     "dataList[id=9014301].desc": {
-      "pl": "na koniec tury, jeżeli HP wynosi od 10% do 20%, natychmiast przywraca 80% Maks. HP i dochodzi do siebie z Przełamania. (maks. 1 raz)",
+      "pl": "Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)",
       "kr_sha256": "5a4efa50a3a46d81829b5c90b267c78aeee8aed45e850f8d6e629b29947f7b3c",
-      "en_sha256": "0124c12ec862cbed3f683961c3fe06b0f6aa9e23e75ba8569a43f83ea0e6bbe4",
-      "origin": "ai"
+      "en_sha256": "0124c12ec862cbed3f683961c3fe06b0f6aa9e23e75ba8569a43f83ea0e6bbe4"
     },
     "dataList[id=9014301].name": {
       "pl": "Złota godzina II",
@@ -56,10 +51,9 @@
       "en_sha256": "0a53af0cb52cf0158fbb3f74a7be214cbad517b4354cc272c686bdc20163b41c"
     },
     "dataList[id=9014302].desc": {
-      "pl": "po uaktywnieniu Złotej godziny, zyskuje 3 [Vulnerable] na początku następnej tury",
+      "pl": "Po aktywacji Złotej godziny na początku tury zyskuje: [Vulnerable] 3",
       "kr_sha256": "81c45c90e2375afc2223f7133013fb2b067bc2a089d4379028861a6d15fe6003",
-      "en_sha256": "e6d35eb2056693567cfed12fb5bdd0cee9df4ac11992f7a17eef1200e1d188d1",
-      "origin": "ai"
+      "en_sha256": "e6d35eb2056693567cfed12fb5bdd0cee9df4ac11992f7a17eef1200e1d188d1"
     },
     "dataList[id=9014302].name": {
       "pl": "Odrzut czasu II",
@@ -67,10 +61,9 @@
       "en_sha256": "63b517be7eb04756f64a9ba73ead9948d8cd8f084025a16c50c4e4a781b817c6"
     },
     "dataList[id=9014303].desc": {
-      "pl": "na początku walki: zyskuje +4 Licznika [TimeRentalTwo]",
+      "pl": "Na początku etapu zyskuje: [TimeRentalTwo] (licznik +4)",
       "kr_sha256": "83f82764283d888bfa71477563043245be548bc7f503282293ef2e646049fd16",
-      "en_sha256": "04d99301cdd996d549fb42d79a82d10aa609ba2aed61d2c9b342c96cbb4b0171",
-      "origin": "ai"
+      "en_sha256": "04d99301cdd996d549fb42d79a82d10aa609ba2aed61d2c9b342c96cbb4b0171"
     },
     "dataList[id=9014303].name": {
       "pl": "Pożyczony czas",
@@ -78,10 +71,9 @@
       "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
     "dataList[id=9101701].desc": {
-      "pl": "jeżeli cel staje się Przełamany od ataku tej jednostki lub [VibrationExplosion], wszyscy sojusznicy przywracają 10 Poczytalności",
+      "pl": "Gdy własny atak lub [VibrationExplosion] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności",
       "kr_sha256": "b8372dac75812dc861dbc747e874b1d4127369bf931c9b683f4fb6a9d68440e2",
-      "en_sha256": "795e4422ae80634f2b96cf784960f570b16c0a805819b3cd9c641e60c59eb471",
-      "origin": "ai"
+      "en_sha256": "795e4422ae80634f2b96cf784960f570b16c0a805819b3cd9c641e60c59eb471"
     },
     "dataList[id=9101701].name": {
       "pl": "Wspólne osiągnięcie",

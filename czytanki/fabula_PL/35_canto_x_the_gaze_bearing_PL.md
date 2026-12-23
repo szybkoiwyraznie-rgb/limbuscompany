@@ -8,2358 +8,2376 @@
 > i spojrzałem w niebo.
 > Słońce paliło.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Rozdział ma rozgałęzienia (trasy A/B/C); sceny tras podano w kolejności plików. Brak tekstu 5 scen w tej wersji danych. 55 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Rozdział ma rozgałęzienia (trasy A/B/C); sceny tras podano w kolejności plików.
 
 ## Sceny fabularne
 
 ### Scena
 
-**Komunikat** (*Grand Magasin Sisyphe*): We extend our warmest welcome to the valued guests of Grand Magasin Sisyphe visiting today.
-**Komunikat:** Grand Magasin Sisyphe is ever committed to cherishing every experience our customers procure within.
-**Komunikat:** To keep abreast of the latest fashions, we actively encourage the wide variety of shops available at the department store to open and close according to trends. Please take care not to lose your way as you explore the establishment.
-**Komunikat:** As always, restrooms on every floor are currently under repair. Please take note of this when planning your visit. We apologize for the inconvenience.
-**Komunikat:** To prevent hygiene issues, entry to each floor will be limited to customers who have achieved the required Prestige Tier. Please visit our Customer Service Center on the sixth floor for any further queries.
-**Komunikat:** Customers are welcome to make physical contact with all Mannequins on display. Conversely, Mannequins are also allowed to make physical contact with all customers. Should you wish to participate, please talk to the sales associate at the relevant shop, who will be delighted to assist you.
-**Komunikat:** We ask everyone to do their best to ensure another day of worthwhile consumer experience for our customers. Thank you for choosing Grand Magasin Sisyphe, and enjoy your shopping.
+**Komunikat** (*Dom Towarowy Sisyphe*): Serdecznie witamy wszystkich klientów, którzy i dziś odwiedzają nasz Dom Towarowy Sisyphe.
+**Komunikat:** Dom Towarowy Sisyphe zawsze dokłada wszelkich starań, by otaczać troską każde doświadczenie, które zdobywają nasi klienci.
+**Komunikat:** Nasz Dom Towarowy Sisyphe nieustannie zachęca różnorodne sklepy, by otwierały się i zamykały w rytm najnowszych trendów. Prosimy uważać, by nie zabłądzić, i pamiętać, że plan orientacyjny na 1. piętrze nie został jeszcze do końca zawiązany.
+**Komunikat:** Jak zawsze, toalety na wszystkich piętrach domu towarowego są obecnie w remoncie. Prosimy wziąć to pod uwagę.
+**Komunikat:** W celu zapobiegania skażeniom wstęp na podziemny parking mają obecnie wyłącznie wybrani klienci. Klientów, którzy potrzebują karty parkingowej, zapraszamy do Biura Obsługi Klienta na 5. piętrze.
+**Komunikat:** Ponadto dotykanie wystawionych manekinów jest całkowicie dozwolone. W sprawie produktów noszonych przez manekiny prosimy zwracać się do personelu sklepu, który chętnie udzieli wszelkiej pomocy.
+**Komunikat:** Prosimy zatem wszystkich, by i dziś dołożyli wszelkich starań, aby zakupy naszych klientów były wartościowe. Życzymy udanych zakupów.
 
 *— Trasa A —*
 
-A floor bristling with nails entered my vision. Every last one stood with its sharpened point aimed upward.
-There was no doubt they would skewer me if I kept falling straight toward them.
-I could do nothing but plummet helplessly, far more terrified of the pain and torture waiting below than of the impact of the fall itself.
-But right that instant, I heard a voice.
-... Make for the sea, then...
-At the sound of that voice, the nail-strewn floor transformed into a vast sea, its blue surface rolling in gentle waves.
-And when the waves of those fathomless waters finally surged up to meet me...
-We extend our warmest welcome to the valued guests of Grand Magasin Sisyphe visiting today.
-Grand Magasin Sisyphe is ever committed to cherishing every experience our customers procure within.
-To keep abreast of the latest fashions, we actively encourage the wide variety of shops available at the department store to open and close according to trends. Please take care not to lose your way as you explore the establishment.
-As always, restrooms on every floor are currently under repair. Please take note of this when planning your visit. We apologize for the inconvenience.
-To prevent hygiene issues, entry to each floor will be limited to customers who have achieved the required Prestige Tier. Please visit our Customer Service Center on the sixth floor for any further queries.
-Customers are welcome to make physical contact with all Mannequins on display. Conversely, Mannequins are also allowed to make physical contact with all customers. Should you wish to participate, please talk to the sales associate at the relevant shop, who will be delighted to assist you.
-We ask everyone to do their best to ensure another day of worthwhile consumer experience for our customers. Thank you for choosing Grand Magasin Sisyphe, and enjoy your shopping.
+Zobaczyłem podłogę najeżoną gwoździami. Wszystkie co do jednego sterczały ostrymi czubkami do góry.
+Było aż nazbyt oczywiste, że jeśli spadnę prosto na nie, przebiją mnie na wylot w każdym miejscu…
+Bardziej niż samego uderzenia bałem się bólu, który czekał na mnie na dole, i mogłem już tylko bezradnie spadać.
+Lecz w tej samej chwili…
+Jeśli… ku morzu…
+Rozległ się czyjś głos i podłoga zmieniła się w bezkresne morze, falujące błękitem.
+A kiedy fale tego dalekiego morza wreszcie podeszły mi pod sam nos…
+Serdecznie witamy wszystkich klientów, którzy i dziś odwiedzają nasz Dom Towarowy Sisyphe.
+Dom Towarowy Sisyphe zawsze dokłada wszelkich starań, by otaczać troską każde doświadczenie, które zdobywają nasi klienci.
+Nasz Dom Towarowy Sisyphe zachęca różnorodne sklepy, by otwierały się i zamykały w rytm najnowszych trendów. Wszystkich klientów prosimy o uwagę, by nie zabłądzili.
+Jak zawsze, toalety na wszystkich piętrach domu towarowego są obecnie w remoncie. Prosimy wziąć to pod uwagę.
+W celu zapobiegania skażeniom wstęp na poszczególne piętra mają obecnie wyłącznie klienci o odpowiednim statusie. Klientów, którzy mają pytania, zapraszamy do Biura Obsługi Klienta na 6. piętrze.
+Ponadto dotykanie wystawionych manekinów jest całkowicie dozwolone. Manekiny również mogą dotykać Państwa, dlatego w razie pytań prosimy zwracać się do personelu, który chętnie udzieli wszelkiej pomocy.
+Prosimy zatem wszystkich, by i dziś dołożyli wszelkich starań, aby konsumpcja naszych klientów była wartościowa. Życzymy udanych zakupów.
 
-#### Restroom?
+#### Toaleta?
 
-**Yi Sang:** What we experienced just now...
-**Ishmael:** I just know it's something I never want to go through again... I mean, I've been killed in a variety of different ways on this team, but to be forced to face death when it wasn't even a combat situation... And on top of that, having to feel the sensation of *doing it myself* is just... a big no.
-**Ishmael:** Can't believe residents in N Corp. pay *money* to purchase that nasty experience. You couldn't pay me to go through that twice.
-**Don Quixote:** .......
-**Don Quixote:** To package the very severing of life as amusement, then sell it as a product...
-**Don Quixote:** Though conquering boredom is, forsooth, no simple feat, this is... hmm...
-**Hong Lu:** It felt more real than I imagined.
-**Hong Lu:** I knew it was all taking place within a machine... Yet in that moment, I truly felt as though... I were witnessing the final moments of my life.
-**Rodion:** When the noose tightened, I thought my neck was gonna snap...
-**Rodion:** I'm with Ishy... People actually pay *money* to put themselves through this?
-**Faust:** There are those who, with no real purpose in mind, tie themselves to a cord and leap from great heights, or surrender themselves to violent waves to see whether or not they will be swept under.
-**Faust:** It is said that people come to feel the sensation of being alive more keenly via experiences that bring them infinitely close to death.
-**Rodion:** ... So ya sayin' they do it on purpose?
-**Rodion:** Distasteful.
-Silence prevailed as everyone reeled from the aftermath of the experience.
-**Dante:** Where are we anyway...?
-It was an unnecessary question, actually. The view that entered my sight told me in no uncertain terms what exactly this room's purpose was.
+**Yi Sang:** Cóż to było, czego przed chwilą doznaliśmy…
+**Ishmael:** Za nic nie chciałabym przeżyć tego drugi raz. Owszem, umieraliśmy już na najróżniejsze sposoby, ale nie w środku walki… i jeszcze to uczucie, że umiera się z własnej woli… Brr.
+**Ishmael:** I pomyśleć, że ludzie w N Corp. płacą za to pieniądze. Ja bym podziękowała, nawet gdyby to mnie ktoś dopłacał.
+**Don Quixote:** …
+**Don Quixote:** Uczynić z doznania własnego skonu rozrywkę i towar na sprzedaż…
+**Don Quixote:** Powiadają, iż niełatwo przemóc nudę, lecz to… hm…
+**Hong Lu:** To było o wiele bardziej żywe, niż sobie wyobrażałem.
+**Hong Lu:** Wiedziałem, że to wszystko dzieje się w maszynie… ale w tamtej chwili naprawdę pomyślałem… że może to ostatni widok, jaki zobaczę w życiu.
+**Rodion:** Tak mi ścisnęło szyję, że myślałam, że mi ją urwie…
+**Rodion:** Jak ludzie mogą jeszcze za coś takiego płacić?
+**Faust:** Są ludzie, którzy bez szczególnego powodu skaczą z wysoka przywiązani do liny albo zdają się na rwący nurt, żeby sprawdzić, czy ich porwie, czy nie.
+**Faust:** Podobno w takich chwilach, otarłszy się o śmierć, tym mocniej czują, że żyją.
+**Rodion:** …Robią to specjalnie?
+**Rodion:** Nie podoba mi się to.
+Chyba nikt jeszcze nie otrząsnął się po tym doznaniu, bo przez dłuższą chwilę panowała cisza.
+**Dante:** A właściwie to gdzie my…
+Prawdę mówiąc, nie musiałem kończyć pytania. Było aż nadto jasne, co to za miejsce.
 
-#### Restroom
+#### Toaleta
 
-**Ishmael:** ... It's a restroom.
-**Don Quixote:** Verily, 'tis a privy!
-**Yi Sang:** A place where one's innermost troubles may be emptied.
-**Heathcliff:** We went through all that shite in that bloody machine... just to get to a toilet?
-**Hong Lu:** It's true Nelly's lies have put us in danger before, but it didn't appear to me that she was trying to harm or deceive us this time around...
-**Rodion:** Fau. The machine we triggered... was it some kind of teleporter?
-**Faust:** The verdict would differ depending on our interpretation of the experience, but it is certain that our bodies were not physically sent to this place. That shouldn't be an issue, however, as this is indeed the destination we were bound for, which we have reached successfully.
-**Rodion:** So... where the heck are we? Where do we go to find Meur?
-Rodya asked, completely lost.
-**Faust:** As indicated by the announcement, this place is...
-**Faust:** The Grand Magasin Sisyphe. We will be able to locate Meursault here.
-**Gregor:** That's the factory that produces Canned Experiences, right...?
-**Outis:** ... That woman standing there might have more information about this place.
-**Sinclair:** ...!
-**Sinclair:** She looks similar... to Demian...
-**Outis:** Identify yourself. What do you know about this place?
-**???:** ... This place...
-The woman, with a benevolent smile gracing her lips, is watching us serenely.
-The sight of her smile alone is enough to set me at ease.
-**???:** ... It is where everything that is washed away comes to rest. The "Fount"...
-**Outis:** ... That's not what we asked.
-**Outis:** Are you affiliated with this establishment? Can't deny there is something familiar about you.
-**???:** ... All things appear... as one believes them to be.
-**Ishmael:** Well, at least she doesn't seem hostile to us...
-**Ishmael:** Do you happen to know what we're... supposed to do here...? Could you tell us if you do?
-**Outis:** ... Demian, Rim, Sansón...
-**Outis:** She gives off much the same impression as the three of them. Especially in how difficult it is to tell whether she is a friend or a foe.
-**Outis:** Then again, those three did, in the end, prove helpful to us to some degree, despite their inscrutable intentions. Perhaps this one will be the same.
-**???:** .......
-Perhaps she had said all she meant to say, because she only gave a silent smile in return. The same benevolent smile she had given us earlier.
-**Sinclair:** Would it still be safe if we just... left through that door over there?
-**???:** .......
-... She still said nothing, but I thought I saw her inclining her head in affirmation ever so slightly.
-**Dante:** ... Doesn't look like we got any other choice. Let's just head outside and see what's there.
+**Ishmael:** …To toaleta.
+**Don Quixote:** Hm, wychodek, zaiste.
+**Yi Sang:** Bez wątpienia to przybytek ulgi w troskach.
+**Heathcliff:** Przeszliśmy przez cały ten syf w tej cholernej maszynie… żeby trafić do kibla?
+**Hong Lu:** Zdarzało się już, że Nelly okłamała nas i wpakowała w tarapaty… ale tym razem nie miała powodu i nie wyczułem żadnego podstępu.
+**Rodion:** Fau, to, co uruchomiliśmy… to była jakaś maszyna do teleportacji?
+**Faust:** Hm… To zależy od definicji, ale nasze ciała nie zostały przeniesione w inne miejsce. Jednak skoro właśnie tu chcieliśmy dotrzeć, problemu nie ma.
+**Rodion:** To… gdzie mamy szukać Meura?
+Rodia zapytała zupełnie zagubiona.
+**Faust:** Jak powiedziano w komunikacie, to…
+**Faust:** Dom Towarowy Sisyphe, więc tutaj powinniśmy odnaleźć Meursaulta.
+**Gregor:** Fabryka, w której produkują konserwy z doświadczeniem… tak to szło.
+**Outis:** …Może ta osoba zna dokładniejszą odpowiedź.
+**Sinclair:** …!
+**Sinclair:** Jest… podobna do Demiana…
+**Outis:** Kim jesteś? Ile wiesz o tym miejscu?
+**???:** …To miejsce…
+Kobieta przygląda się nam z życzliwym uśmiechem.
+Wystarczy, że na niego patrzę, a już ogarnia mnie spokój.
+**???:** Tu, dokąd spływa wszystko, co zostało zmyte… Źródło…
+**Outis:** …Nie o to pytałam.
+**Outis:** Masz coś wspólnego z tym miejscem? Nie przeczę, że wydajesz się znajoma…
+**???:** …Wszystko wygląda tak, jak się w to wierzy.
+**Ishmael:** W każdym razie chyba nie jest… do nas wrogo nastawiona…
+**Ishmael:** Może pani wie… co mamy tu… robić?
+**Outis:** …Demian, Rim, Sansón…
+**Outis:** Sprawia podobne wrażenie jak oni. Zwłaszcza w tym, że trudno orzec, czy to wróg, czy sojusznik.
+**Outis:** Ich zamiary nadal pozostają niejasne, ale koniec końców nam pomogli. Możliwe, że z nią będzie podobnie.
+**???:** …
+Najwyraźniej powiedziała już wszystko, co miała do powiedzenia, bo tylko uśmiecha się w milczeniu, wciąż tak samo życzliwie.
+**Sinclair:** Czy możemy… po prostu stąd wyjść?
+**???:** …
+…Nic nie mówi, ale chyba lekko kiwnęła głową.
+**Dante:** …Dobra, na razie… wyjdźmy.
 
 *— Trasa A —*
 
-#### Beauty Hall, 1F
+#### Dział kosmetyczny, 1. piętro
 
-**Rodion:** Why's everyone so obsessed with this... pile of mangled bodies? And what's with that bright light...? Are those people scavenging for gold these corpses were wearing when they were alive?
-**???:** ... "When they were alive?"
-The woman blinked in puzzlement as though Rodya had spoken something utterly out of place.
-**???:** Bwahahaha!
-**???:** That's hilarious beyond hilarious! "When they were alive"—now that's something I haven't heard in ages. Look, that one fell from the sixth floor, which means they gave up on reaching the Customer Service Center. Or maybe there was a kerfuffle or a fight over a piece of Golden Hide that didn't end in their favor.
-**Rodion:** Uh... okay... Gave up on reaching Customer Service... I get that, I guess, but why does giving up make you plummet all the way down to the first floor...?
-**???:** My turn to ask! Why do we put one foot in front of the other to walk?
-**Rodion:** Wha...?
-**???:** ... And now you know how I feel listening to your endless questions. Get it now?
-**Rodion:** Not really...
-**???:** And the customers aren't interested in an empty husk like that, or that "pile of bodies" you say were once "alive"—they're looking for the eyeballs it had, or... scraps of Golden Hide that *might* be there if they're lucky.
-**Dante:** Golden Hide... Could she be talking about something Golden Bough... adjacent?
-**Gregor:** I dunno... But we can't go parading around what we're looking for to everyone we come across.
-**???:** The Golden Hide carries a very high value for *most* customers of Sisyphe. Although they each do have their own ideas of what to do with valuables like that.
-Her explanation didn't leave us any less clueless than before.
-**???:** Anyway. How is it that you managed to emerge from *there*?
-**Rodion:** "There"...? The restroom, ya mean?
-Rodya didn't raise her voice or say anything particularly noteworthy, but the robed woman's reaction to it was...
-**???:** Shh...! Do you have to articulate every syllable so loudly like that? Are you trying to piss off the Floor Manager?
-**Rodion:** ...? Huh? What did I say...?
-**???:** I've never seen a customer walk out of the Fount. Not once. In all the seasons I've gone through, I've never seen that door open.
-**???:** You... yes, you *strangers*, who emerged from the Fount... You look lamentably shabby and out of fashion. So much so that the more uptight of the Floor Managers might take issue with the way you're dressed. You should be able to shop for some passable clothes on the third floor, if you've got the eye to buy the right ones.
-**Dante:** Wait a minute. Is this woman...
-**Dante:** Critiquing our fashion sense!?
-**Yi Sang:** ...?!
-For reasons unclear, Yi Sang seemed particularly distressed to hear that.
-**Yi Sang:** I-is that so? Was that a rebuke about our attire of choice...?
-**Dante:** W-what are you getting all worked up for, Yi Sang...?
-**???:** Yup! Especially that hideous jacket you're wearing—it's awful enough without you having to drape it halfway off your shoulders like that. Irredeemably backwards. Nothing about it matches the rest of your attire.
-**Yi Sang:** I must object. In my homeland, I was held to possess no trifling discernment in sartorial matters...
-**Gregor:** Hey, fellas... Can we just figure out where we are first? Let's talk about one thing at a time. Please?
-**???:** Sure. As you can see, this is the wretched, tedious first floor of this department store. You're in the Beauty Hall—the rancid bouquet of perfume is suffusing the air; do you smell it? It's my second favorite place. I like the Fair Isle pattern in the carpet, you see, and there's always plenty of interesting sights to watch here.
-**Ishmael:** Uh...
-**Don Quixote:** I... I remain at a loss. Prithee, tell us, what manner of place is this...?
-**???:** First time in a department store? What, been living under a rock or something?
-**???:** Feel free to browse the items if there's anything you wanna wear.
-**???:** Oh, no idea if this'll help, but just in case you still don't get it...
-**???:** This was once a place...
-**???:** ... where you had to hit rock bottom first if you wanted to rise back up again.
-**???:** Now though, as you can see... once you *hit rock bottom*, that's it. Everything ends.
-**Don Quixote:** 'Twas of no avail in the least... I can yet make neither head nor tail of this...
-**Gregor:** And this is supposed to answer the question of who you are?
-**???:** Oh, me?
-**???:** Oh, dear. I'm quite bashful about introducing myself out in the open, you know... I'm the "Hermit," you see.
-**Heathcliff:** ... Lass has that smarmy "backstabber" look written all over her mug, clear as day. We can't be arsed figurin' out what nonsense she's on about, so let's just humor her for a bit and get our arses moving.
-**Ishmael:** Hey, tell that to the whole team, huh? I'm not the one you've got to convince, you know...
-**Outis:** You've done nothing but babble nonsense from the moment we ran into you. Clarify your position: are you a friend, or are you a foe?
-**Outis:** State your price if you truly intend to aid us. If you give us some absurd assurance about wanting to help for nothing in return, we'll take that as deception... and you as an enemy.
-**???:** I only want one thing. From the day Sisyphe opened until this very moment, I've wanted one thing alone:
-**???:** Deconstruct the very existence of the Grand Magasin—every nook and corner of it, so that no one will ever dare to create something like this again!
-The woman lowered her voice as though confiding a great secret to us.
-**Rodion:** "Deconstruct"...?
-**???:** Mmhmm. Blessed are those who suffer in waiting, for there is nothing they cannot do.
-**???:** Interested? Something you might want to know: once you enter this place, there's no leaving it until it's time.
-**???:** Don't worry, everyone here was once like you: a bunch of lost, confused kids.
-**???:** Eventually... They accept the way of things and go shopping, because there's nothing else to do here.
-**Heathcliff:** ... Stay trapped here long enough, and we go bonkers like those grave—corpse-diggin' sods? That what you're tellin' us?
-**Outis:** If that's the case, explain why you remain unaffected. Does being the "Hermit" grant you that privilege?
-**???:** *chuckle*
-**Outis:** No, hold on. You...
-Outis's eyes widened, as though something had just dawned on her...
-Until they shifted toward Sinclair.
-**Sinclair:** ... I think I know who she is.
-**Sinclair:** I *know* who she is.
-Sinclair spoke in a subdued but resolute voice.
-His fists were clenched as though he were suppressing the urge to retch.
-**Hong Lu:** Sinclair. Is something...
-Sinclair continued, staring at the floor rather than at the woman.
-**Sinclair:** I... I can't say for sure what kind of long game she's playing here...
-**Sinclair:** But we can't let her... trick us...
-**Dante:** What do you mean, Sinclair?
-**Sinclair:** Thought something felt off from the moment she first spoke to us...
-**Sinclair:** But now I know for certain.
-**Ryōshū:** ... Inquisitor.
+**Rodion:** Czemu wszyscy tak się uczepili tego… trupa, którego nawet nie da się rozpoznać? I czemu to tak razi w oczy…? Ten ktoś obwiesił się złotem, zanim umarł?
+**???:** …Zanim umarł?
+Kobieta zamrugała, jakby usłyszała jakieś zupełnie obce słowo.
+**???:** Pfa, ha, ha, ha!
+**???:** Ale śmieszne. “Zanim umarł”, kopę lat tego nie słyszałam. Tamto spadło z 6. piętra. Ktoś się poddał w drodze do Biura Obsługi Klienta. Albo była jakaś sprzeczka czy bójka o Złotą Skórę.
+**Rodion:** Y-yy? Poddał się w drodze do Biura… Obsługi? Nie, nawet jeśli można się poddać, to czemu od razu się spada…?
+**???:** To ja też mam pytanie: czemu, idąc, ruszacie i lewą, i prawą nogą?
+**Rodion:** Co…?
+**???:** …Właśnie na takim poziomie są wasze pytania. Łapiecie?
+**Rodion:** Nie łapię…
+**???:** Poza tym klientów wcale nie obchodzi skorupa, którą nazywacie ciałem za życia. Szukają gałek ocznych, które miał jej właściciel, albo… resztek Złotej Skóry.
+**Dante:** Złota Skóra… Czyżby chodziło o coś w rodzaju Złotej Gałęzi?
+**Gregor:** Trzeba uważać z pytaniami. Nie można tak sobie rzucać na prawo i lewo słowem “Złota Gałąź”…
+**???:** Bo dla “większości” klientów domu towarowego Złota Skóra jest cenna. Choć każdy klient widzi w niej inną wartość.
+Z jej słów wciąż niewiele rozumieliśmy.
+**???:** A tak w ogóle, jak wam się udało wyjść z “tamtego miejsca”?
+**Rodion:** Z tamtego miejsca… Znaczy z toalety?
+Rodia nie podniosła głosu ani nie powiedziała nic szczególnego, ale…
+**???:** Ciii…! No bez przesady… Nie trzeba tego wymawiać tak głośno i wyraźnie, prawda? Chcesz ściągnąć na siebie gniew menedżera piętra?
+**Rodion:** …? Hę? Ale co…?
+**???:** Nigdy dotąd nie widziałam klienta, który wyszedłby ze Źródła. Przez tyle sezonów ani razu nie widziałam, żeby te drzwi się otworzyły.
+**???:** Wy, co wyszliście ze Źródła… Tak, do was mówię, obcy. Wyglądacie strasznie nędznie. Jak traficie na jakiegoś czepialskiego menedżera piętra, będzie naprawdę źle, wiecie? No, na 3. piętrze sprzedają całkiem przyzwoite ciuchy, może zakupy tam coś zmienią. Choć liczy się oko przy wyborze.
+**Dante:** Chwileczkę, czy ona…
+**Dante:** Czy ona właśnie krytykuje nasze ubrania?
+**Yi Sang:** …?!
+Nie wiedzieć czemu, Yi Sanga szczególnie to wstrząsnęło.
+**Yi Sang:** C-czyżby? Była to przygana pod adresem naszego stroju?
+**Dante:** Co… co się z tobą dzieje…
+**???:** Aha! Zwłaszcza ta dziwaczna kurtka. Okropna, a do tego jeszcze tak byle jak zarzucona na ramiona. Strasznie wieśniacko i nic do niczego nie pasuje.
+**Yi Sang:** Sprzeciw zgłaszam. W rodzinnych stronach uchodziłem wszak za człeka, który zna się na ubiorze…
+**Gregor:** Może najpierw… ustalimy, gdzie jesteśmy? Po kolei. Co?
+**???:** Jak widać, to hol tego obrzydliwego domu towarowego, Dział kosmetyczny, gdzie aż cuchnie perfumami i smrodem. Moje drugie ulubione miejsce. Lubię dywan we wzór Fair Isle, a tu zawsze jest na co popatrzeć.
+**Ishmael:** Eee…
+**Don Quixote:** Nadal… nie pojmuję. Cóż to za miejsce…
+**???:** No co wy! Pierwszy raz widzicie dom towarowy?
+**???:** Jak chcecie coś włożyć, to rozglądajcie się do woli.
+**???:** Ach, może tak będzie łatwiej?
+**???:** Kiedyś było to miejsce,
+**???:** gdzie trzeba było spaść na samo dno, żeby móc się znowu podnieść.
+**???:** Ale teraz, jak widać… kto spadnie na dno, temu wszystko się kończy.
+**Don Quixote:** Nic a nic… ani źdźbła z tego nie pojęłam…
+**Gregor:** To… kim ty w ogóle jesteś?
+**???:** Ja?
+**???:** Głupio mi się tak przedstawiać… Jestem Pustelnica.
+**Heathcliff:** …Jak dla mnie, wygląda na taką, co się wije jak piskorz, a potem wbije nóż w plecy. Szkoda nerwów na dopytywanie, o co jej chodzi, więc odbąknijmy coś i się zmywajmy, co?
+**Ishmael:** Mówiłam już, że gadanie do mnie nic nie da…
+**Outis:** Od początku pleciesz tylko rzeczy, których nie da się zrozumieć. Lepiej jasno określ, czy jesteś wrogiem, czy sojusznikiem.
+**Outis:** Jeśli zamierzasz nam pomóc, powiedz, czego chcesz. I nie waż się pleść niedorzeczności, że nie oczekujesz nic w zamian. Wtedy… uznam cię za wroga.
+**???:** Chcę tylko jednego. Od otwarcia domu towarowego aż do dziś pragnę wyłącznie jednego.
+**???:** Rozebrać ten dom towarowy na części. Tak doszczętnie, żeby nikt już nigdy nie mógł stworzyć czegoś podobnego!
+Ściszyła głos, jakby zdradzała nam wielki sekret.
+**Rodion:** Rozebrać…?
+**???:** Mhm. Dla tego, kto umie cierpliwie czekać, nie ma rzeczy niemożliwych.
+**???:** Nie ciekawi was to? A tak dla wiadomości: kto raz tu wejdzie, ten nie wyjdzie, dopóki nie przyjdzie pora.
+**???:** Na początku wszyscy są tak samo skołowani jak wy.
+**???:** A potem przywykają i zaczynają robić zakupy. Bo nic innego nie da się tu robić.
+**Heathcliff:** …Chyba nie chcesz powiedzieć, że jak ktoś tu długo posiedzi, to robi się taki jak te gnoje, co grzebią w trupach?
+**Outis:** W takim razie dlaczego ty nie stałaś się taka jak oni? To przywilej Pustelnicy?
+**???:** Hm, hm.
+**Outis:** Nie, czekaj. Ty…
+Outis, która cały czas naciskała Pustelnicę, nagle szeroko otworzyła oczy, jakby coś do niej dotarło…
+…i spojrzała na Sinclaira.
+**Sinclair:** …Wiem, co to za jedna.
+**Sinclair:** Wiem, kim ona jest.
+Sinclair mówił przygaszonym, ale stanowczym głosem,
+zaciskając pięści i trzęsąc się, jakby powstrzymywał mdłości.
+**Hong Lu:** Sinclairze, czy…
+Sinclair mówił dalej, patrząc nie na nią, tylko w podłogę.
+**Sinclair:** N-nie wiem, od kiedy zamierzała nas oszukać, ale…
+**Sinclair:** Nie możemy… dać się jej nabrać…
+**Dante:** O czym ty mówisz, Sinclair?
+**Sinclair:** Już kiedy się do nas odezwała, coś mi nie pasowało…
+**Sinclair:** Teraz jestem pewien.
+**Ryōshū:** …Inkwizytorka.
 **Sinclair:** Kromer.
-The look on Sinclair's face turned to ice, his voice dripping with venom as he said the name.
-**Yi Sang:** Though I could not discern her countenance, there was a certain chill pervading each turn of her speech...
-The anti-prosthesis extremist from N Corp., who tortured and killed Effie, burned Sinclair's home, and brutally slaughtered his entire family.
-I remember how she gloated as Sinclair cried out in utter grief and anguish... until Demian appeared and cut her down with a single stroke.
-**Dante:** ...!
-I try to recall Kromer's features and the impression she'd given us back then.
-And then, I shift my gaze back to the woman in front of us.
-**???:** Oh, finally, you noticed! I was starting to get tired of waiting around the clock!
-**Rodion:** ... Oh.
-**Rodion:** Yeah... I see the resemblance now...
-Rodya muttered under her breath.
-**Don Quixote:** Thou...
-**Don Quixote:** Thou art of the same blood as Kromer. Then, mayhaps...
-A sharp chill quietly slipped into Don Quixote's gaze.
-**???:** Oh, I'm her big sister, obviously. Wait, *don't* tell me you thought I was the little sister.
-**Sinclair:** .......
-**Sinclair:** That bitch... she killed my family. Dad... Mom... My sister... She took everyone from me!
-**???:** Yeah, that sounds like her all right. Nasty little habit of hers. She'd pick on anyone and anything she was fond of, whether they could take it or not.
-**Sinclair:** Don't you dare trivialize—
-**???:** But, you know, when it was all said and done...
-**???:** You people got rid of her, nice and clean! Isn't that even-steven?
-**Rodion:** ... You knew?
-**???:** Well, if you mean, have I heard about how my little sister met her silly end playing her silly game, then yes. I've been given a report.
-**???:** Saw she got herself killed messing with some employees of a fledgling company—led by an individual fitted with a prosthesis whose tick-tocks make people like us positively salivate.
-**???:** So you can imagine how long I've waited to meet you.
-**???:** Like I said, I'd been waiting 'round the clock... twining like a noose to rip that prosthetic head off your torso. I wonder what kind of pretty sound it'll make once we get to the off-with-your-head stage?
-The woman who called herself Kromer's sister licked and smacked her lips, eyeing my head.
-Her manner of speech was calmer than Kromer's—somewhat more languid. Yet there still clung to every word *something* that made my skin crawl.
-**Dante:** .......
-**???:** But don't worry, it won't come to that. I'm not like my little sister, whose patience would vanish in a heartbeat if she even had a shred of it to begin with.
-**???:** So, what do you say? Will you join me in razing this place to the ground? It's not much fun when you're on your own. Like shopping, you know. Everything is so much more exciting with company.
-**Sinclair:** ... Manager.
-**Sinclair:** Please give me permission... to kill this bitch.
-**Dante:** ... Huh?!
-**???:** Aha. Now I understand what my sister saw in you. Oh, well... You'll change your mind before long. Window-shopping and making an actual purchase are two very different things, after all. Different *mentalities*.
-**???:** Great things are beginning in Sisyphe, strangers mine and murderers of my sister dear. Great, spectacular, and magnificent. You may look forward to it.
-**Sinclair:** Shut up.
-Sinclair raised his halberd and charged forward before I could even answer, but...
-**Ryōshū:** No.
-... He was brought up short with a thunk against the scabbard Ryōshū had quietly thrust outward to block his path.
-**Sinclair:** Miss Ryōshū...?
-**Ryōshū:** This isn't the time. Cool your head.
-**Ryōshū:** Besides...
-Ryōshū motioned with her chin toward where Kromer's elder sister had been standing...
-**Sinclair:** She's... gone.
-... where she had already vanished from before our eyes without so much as a sound.
+Gdy tylko wypowiedział to imię, twarz Sinclaira zlodowaciała.
+**Yi Sang:** Choć oblicza dojrzeć nie mogłem, w każdym jej słowie czaił się chłód…
+Fanatyczna przeciwniczka protez z N Corp., która okrutnie zabiła Effiego, spaliła rezydencję Sinclaira, a nawet bestialsko wymordowała jego rodzinę.
+Ta, którą w końcu jednym cięciem powalił Demian, podczas gdy Sinclair krzyczał przed nią z rozpaczy.
+**Dante:** …!
+Przywołuję w pamięci twarz i wygląd Kromer.
+I znów spojrzałem na stojącą przed nami kobietę.
+**???:** Wypatrywałam was z wyciągniętą szyją. Kiedyż wreszcie mnie rozpoznacie!
+**Rodion:** …No tak.
+**Rodion:** Podobna. Do tamtej…
+wymamrotała cicho Rodia.
+**Don Quixote:** Ty…
+**Don Quixote:** Z tej samej krwi jesteś co Kromer. Azaliż…
+Spojrzenie Don Quixote również stało się lodowate.
+**???:** Jasne, że jestem starsza. Tylko mi nie mów, że wyglądam na jej młodszą siostrę.
+**Sinclair:** …
+**Sinclair:** Ten gnój… zabił mi całą rodzinę… Tatę, mamę, siostrę… wszystkich… Nie zostało mi nic!
+**???:** No tak, miała taki uparty nawyk. Jak coś jej się spodobało, to długo nie dawała temu spokoju.
+**Sinclair:** Nie mów o tym tak lekko…
+**???:** Ale koniec końców… wy…
+**???:** Zabiliście ją czysto, nie? To chyba jesteśmy kwita?
+**Rodion:** …Wiedziałaś?
+**???:** Dostałam raport, że moja siostrzyczka skończyła przez jakąś głupią zabawę.
+**???:** Podobno chodziło o pracowników jakiejś raczkującej firmy. A ich szef ma ponoć protezę, która musi wydawać dźwięki, od których aż ślinka cieknie.
+**???:** Więc czekałam na dzień, kiedy się spotkamy.
+**???:** Mówiłam przecież, że wypatrywałam was z wyciągniętą szyją. I przez cały czas powstrzymywałam się, żeby nie wyciągnąć twojej. Ciekawe, jaki wyda dźwięk.
+Patrząc na moją głowę, ta, którą nazwano starszą siostrą Kromer, oblizywała się.
+Mówiła spokojniej i wolniej niż Kromer, ale do jej słów wciąż lepiło się coś niepojętego, od czego cierpła mi skóra.
+**Dante:** …
+**???:** Ale ja tego nie zrobię. Nie jestem taka jak moja siostrzyczka, która nie miała za grosz cierpliwości.
+**???:** No to jak, pomożecie mi zburzyć ten dom towarowy? Samej jest mi tak smutno. Jak z zakupami: w grupie zawsze weselej.
+**Sinclair:** …Kierowniku.
+**Sinclair:** Jeśli tylko Kierownik pozwoli… czy mogę zabić tę sukę?
+**Dante:** Co?!
+**???:** Aaa~ Teraz rozumiem, czemu moja siostrzyczka się tobą interesowała. Niedługo zmienisz zdanie. Co innego się myśli, kiedy się ogląda towar, a co innego przy kasie.
+**???:** Czekajcie z niecierpliwością, obcy, mordercy mojej siostrzyczki. Od teraz w tym domu towarowym będą się działy same wspaniałe rzeczy.
+**Sinclair:** Zamknij się.
+Sinclair, nie czekając na moją odpowiedź, uniósł halabardę i rzucił się naprzód, ale…
+**Ryōshū:** Nie.
+…zatrzymał się z łupnięciem na pochwie miecza, którą Ryōshū niepostrzeżenie wysunęła przed siebie.
+**Sinclair:** Pani Ryōshū…?
+**Ryōshū:** Nie pora, zdaje się. Głowę ostudź.
+**Ryōshū:** A poza tym…
+Kiedy Ryōshū wskazała brodą miejsce, w którym stała siostra Kromer…
+**Sinclair:** Znik… nęła.
+…okazało się, że ta zdążyła już bezszelestnie zniknąć nam sprzed oczu.
 
 ### Etap 10-1 · Proces
 
 *— Przed walką —*
 
-Memory sloshes within a tin bucket bearing a label.
-Experience dissolves into the stinging aftertaste that lingers on someone's tongue.
-I hammer them into packages, obeying the instructions nailed to the wall.
-My gaze faces the consistent sway of the liquid in the container.
-What, in this life, could be the proof of "me"?
-Memory? Experience?
-And if neither...
+Pamięć mieści się w jakiejś blaszanej puszce z etykietą.
+Doświadczenie rozpuszcza się w piekącym posmaku na czyimś języku.
+Zgodnie z instrukcją przybitą gwoździem do ściany pakuję je, uderzając młotkiem,
+i wpatruję się w miarowe kołysanie cieczy w kontenerze.
+Czym w tym życiu dowodzę siebie?
+Pamięcią? Doświadczeniem?
+A jeśli niczym z tego…
 
 #### Na pokładzie Mephistophelesa: przeszłość
 
-**Vergilius:** Yet another peculiar question, I see.
-**Vergilius:** Has a single mission ever gone precisely as you expected, Dante? Why should this one be any different?
-You have a point...
-But would it have killed you to at least give us *some* kind of clue, Vergilius?
-**Vergilius:** One might come to wonder why the company keeps throwing its employees into risky situations without letting them in on all available information... Ah, I can practically hear the complaints lodged in the tick-tocks of your winding clockwork.
-**Vergilius:** Like it or not, this is how a bus operates, Dante:
-**Vergilius:** Transporting its passengers from station to station, but not to their destinations. That last part is the responsibility of each passenger.
-**Vergilius:** *sigh* The ticking of your clockwork is quickening indignantly—very well, I'll dispense with the overwrought metaphors now.
-**Vergilius:** If I'm to put it more plainly...
-**Vergilius:** ... The company has already taken into account all constants and variables surrounding the Golden Boughs, yes. Theoretically, should everything go according to plan, you could simply walk in and grab the Golden Bough... But there would be no point to it.
-**Vergilius:** Try to question yourself why the company forwent the option of choosing a team of professionals who are less prone to... shenanigans.
-**Charon:** Quiet bus? No fun for Charon.
-**Vergilius:** This much, however, I can tell you:
-**Vergilius:** Sinner #5... was never meant to return to this District.
-**Vergilius:** Which means that everything here that is to transpire was, from the very beginning...
-**Vergilius:** ... entirely beyond prediction.
-Vergilius tends to be cryptic and indirect anyway,
-so I didn't think much of it this time as well.
-If by "beyond prediction" he meant something that might get the Sinners killed, that wasn't anything new. It was an everyday occurrence at this point, and I do have the ability to rewind them back to life, after all.
-**Vergilius:** ... As always.
-But at the time, never in my wildest dreams did I imagine that...
-... I would be rewound alongside the Sinners as well.
+**Vergilius:** Kolejne osobliwe pytanie, jak słyszę.
+**Vergilius:** Jak każda dotąd, i ta misja nie potoczy się ani trochę zgodnie z przewidywaniami, Dante.
+Trudno się nie zgodzić.
+Ale, Vergiliusie, przynajmniej tyle mogłeś nam powiedzieć.
+**Vergilius:** Dlaczego firma nie udziela wszystkich informacji, tylko rzuca nas na pewną śmierć… Ojej, zdaje się, że słyszę niezadowolone nakręcanie sprężyny zegara.
+**Vergilius:** Ale czyż nie tak właśnie działa autobus, Dante?
+**Vergilius:** Chętnie dowiezie na wybrany przystanek, lecz trud dojścia do celu spoczywa wyłącznie na pasażerze.
+**Vergilius:** Ha, tykanie przyspiesza, więc dość już tych żartobliwych metafor.
+**Vergilius:** Dodam tylko jedno…
+**Vergilius:** Samo podniesienie Złotej Gałęzi, leżącej równiutko pośród wszystkich zmiennych i stałych, które firma już zaobserwowała, nie ma sensu, Dante.
+**Vergilius:** Gdyby to wystarczało, firma od początku zebrałaby zdolny i małomówny zespół poszukiwawczy.
+**Charon:** Cichy autobus. Charon się nudzi.
+**Vergilius:** Tyle jednak mogę powiedzieć.
+**Vergilius:** Grzesznik nr 5… w ogóle nie miał tu wracać.
+**Vergilius:** Dlatego wszystko, co się tu wydarzy, od samego początku…
+**Vergilius:** …będzie jedną wielką niewiadomą.
+Jego słowa zwykle są wieloznaczne i nie mówią niczego wprost,
+więc i tym razem postanowiłem puścić tę uwagę mimo uszu.
+Niespodziewane śmierci Grzeszników to już codzienność, a ja potrafię je cofnąć.
+**Vergilius:** …Jak zawsze, rzecz jasna.
+Ale że sam także zostanę cofnięty…
+…wtedy nie miałem o tym pojęcia.
 
-#### Butter Street, District 14
+#### Dystrykt 14, Ulica Maślana
 
-**Dante:** Did you know this would happen, Meursault?!
-Only after hearing the feeble question leave my proverbial mouth does Meursault turn my way.
-**Meursault:** I did, Manager.
-As usual, his reply comes brief without a moment's delay.
-Not the slightest sign of surprise at his arrest. Not so much as a token excuse.
-And I have no choice but to admit it—this is who he is. Always has been.
-**Faust:** In the absence of a reasonably justifiable cause, such as a contract, engaging in battle with the City's corporate entities is strongly discouraged.
-**Heathcliff:** Yeah?! And we're just supposed to twiddle our thumbs while they drag him away?!
-**Rodion:** S-so where are ya taking him?
-**Pracownik mocowania 2. klasy:** A retrial will be scheduled for the execution of the exile's sentence.
-**Dante:** Guys, just... just let's all calm down first.
-**Dante:** ... Can someone ask them to explain in more detail? We need to know what exactly is going on with Meursault's trial and exile order.
-**Gregor:** Uh... Hang on... I don't even know where I'd begin to ask...
-**Pracownik mocowania 2. klasy:** We will now take him into custody. Please submit a formal declaration of negotiation rights at a later date should you have any objections.
-Ezra, who at least had some knowledge of N Corp., stepped forward while Gregor was still ransacking his brain to find the appropriate words to ask about Meursault's trial.
-**Ezra:** No, we're not objecting to anything *yet*... It's just that we're completely in the dark about what's going on here.
-**Pracownik mocowania 2. klasy:** Did the man himself tell you nothing?
-For the first time, a look of puzzlement flickered across the dispassionate countenance of the N Corp. employee.
-**Ezra:** Well? Did he?
-**Ishmael:** No. Nothing at all—I don't even recall him hinting at it.
-**Yi Sang:** To our regret... Miss Ishmael speaks true.
-**Pracownik mocowania 2. klasy:** The suspect, Meursault, disobeyed the court's permanent exile order and remained in N Corp.'s District without authorization.
-**Pracownik mocowania 2. klasy:** Annex 3 of the Eviction Regulations permits a stay of up to 6 hours to account for the possibility of transit en route to other Districts...
-**Pracownik mocowania 2. klasy:** But 6 hours have already passed, and we have concluded that the purpose of the suspect's visit is not a transit stay. Does the defendant have any objections regarding this?
-**Meursault:** None.
-**Outis:** ... Wait. How did his status suddenly change from "suspect" to "defendant"?
-**Pracownik mocowania 2. klasy:** Because the indictment has been filed as we spoke.
-**Dante:** …….
-**Outis:** …….
-Outis, who was glaring at Meursault, looked just one breath away from roaring a stream of reprimands that would probably begin with "Imbecile! Couldn't you have forewarned us?!" But, somehow, she managed to hold it in.
-**Kim w Bambusowym Kapeluszu:** Mind sharing the trial date with us, at least? As we've said, the man's told us nothing, nada, zilch about this predicament.
-**Yi Sang:** We would like to know whether there are any requirements for entering the courtroom as observers.
-**Pracownik mocowania 2. klasy:** The proceedings will convene today, in 3 hours.
-**Pracownik mocowania 2. klasy:** Although the trial won't be open to the public, you may, as close acquaintances of the defendant, be allowed to attend if you apply for seats in the observer gallery *now*.
-**Outis:** The observer gallery... I don't assume there is any way for observers to intervene in the proceedings, correct?
-**Pracownik mocowania 2. klasy:** Correct, as it is generally the case. I'm... not sure why you would assume otherwise, though my knowledge is limited to trial proceedings at N Corp.
-**Rodion:** W-wait! What about the jury? Can't we enter as part of the jury...?
-**Pracownik mocowania 2. klasy:** That option is not available.
-**Gregor:** Okay, it's a trial, and at trials, they have... Right, a lawyer. You gotta find a lawyer, don't you? Have you found a lawyer yet, Meursault?
-**Meursault:** No, I have not.
-**Ishmael:** Are you serious? Meursault was with us the whole time. When was he supposed to get a lawyer?!
-A very frustrated Ishmael yelled at a very flustered Gregor, who still seemed to be reeling from the shock of the news.
-**Gregor:** R-right, right...
-**Rodion:** Then... who's gonna mount a defense for him? Oh, I know—don'tcha people have something like court-appointed lawyers?
-**Pracownik mocowania 2. klasy:** That option is not available.
-**Meursault:** ... For this particular trial, the defendant may choose to defend himself in the absence of a lawyer.
-Meursault replied with calm and dry apathy, as though this entire affair didn't involve him at all.
-**Pracownik mocowania 2. klasy:** I believe that's sufficient explanation on the extraordinary circumstances.
-**Ishmael:** Wait, we still have—
-**Pracownik mocowania 2. klasy:** You'll need to secure a formal negotiation document if you have any remaining queries.
-The employee cut us off in the indifferent tone of an overworked drone who couldn't be bothered anymore, then began dragging Meursault away.
-Meursault simply fell into step, surrendered to the momentum of his captors' feet.
-**Don Quixote:** Halt, good people...! Where be this courthouse in which the trial shall take place?!
-**Pracownik mocowania 2. klasy:** *sigh*
-Directing a thoroughly put-upon look toward us, the employee answered Don Quixote's question with only a sigh and promptly left.
-**Don Quixote:** P-prithee, give us an answer at the very least!
-**Ishmael:** The Collectors in T Corp. were pretty rude, too, but... these people are really something else. It's like they're passive-aggressively trying to let us know that we're being a nuisance to them.
-**Yi Sang:** In T Corp., time and wealth are one and the same. One could sense the active desperation not to squander so much as a second.
-**Yi Sang:** Here, however... everyone seems to be mired... in ennui.
-**Kim w Bambusowym Kapeluszu:** I kept my mouth shut, because I thought it wise to watch how the situation would develop first...
-**Kim w Bambusowym Kapeluszu:** But now I think anything we could've added afterward would've fallen on deaf ears, if it didn't provoke worse reactions. Those men seemed as uncommitted to their work as the corrupt kleptocrats of S Corp.
-**Don Quixote:** Fie, they could have vouchsafed us an answer, at the least...! 'Tis a matter of courtesy...
-**Ezra:** Ugh, forget about 'em, they'll never bother telling us. I know where the courthouse is—here, lemme draw you a map.
-**Aeng-du:** W-wait awhile, Lady Ezra. Let us leave the drawing of the map to the Mentor. Best you direct your attention to—
-As the LCD trio was working on drawing a map on a piece of paper, Rodya stomped up to Faust with barely-disguised anger. There was a cold bite in her voice.
-**Rodion:** I have a pretty good idea of what your answer's gonna be, but I'm still gonna ask.
-**Rodion:** Ya knew this was comin', didn'tcha, Fau? Ya knew about this crap the whole time.
-**Faust:** ... Yes.
-**Rodion:** Don'tcha think ya could've at least warned us about it?! Ya know perfectly well that Meur's not the type to dump his baggage on anyone!
-**Faust:** Faust taking the initiative would have served no purpose.
-**Faust:** It never has. And it never will.
-**Rodion:** Ya really are... *sigh* forget it.
-A tempest of a sigh tore out of Rodya's lips. She walked away from the subject, as though she had realized that pressing Faust further wouldn't go anywhere.
-**Ishmael:** What's gonna happen to Meursault if... if things don't go well?
-**Don Quixote:** Worry thee not, for I have conceived a plan.
-**Outis:** ... And what plan is that?
-**Don Quixote:** With combined efforts, we shall defeat the armsmen of the courthouse and secure a path inside. While young Ishmael standeth guard, I alone shall most sneakily venture into the dungeons beneath! We need only young Heathcliff to purloin the key from the warden and—
-**Sinclair:** Did you lift that straight from the comic book you were reading on the bus yesterday?
-**Ishmael:** ... Prison dungeons? In N Corp., huh? Where did you even get that bit from?
-**Don Quixote:** Eeep...! That's... I do conceive that strongholds are furnished with dungeons, so...
-**Outis:** And this is what I get for indulging my curiosity.
-**Ezra:** Bamboo, Aeng-du, start looking for a lawyer who can represent Meursault in court. I'll contact the Team Lead, bring her up to speed, and see if she has any advice for us.
-**Gregor:** You fellas'd do that for us? Oh boy, that'd be a great help!
-**Faust:** ... No, that'd be quite troublesome, actually.
-**Faust:** Does the LCD team not have a different task that must be completed within the day?
-**Ezra:** Geh... I mean, yes, we do, but you're in a real pickle now and need all the help you can get if you want out of the pickle jar.
-**Kim w Bambusowym Kapeluszu:** Hmm...? Do they?
-**Kim w Bambusowym Kapeluszu:** The lady said otherwise, though. Let's head back and get ready for our task.
-**Aeng-du:** But...
-**Kim w Bambusowym Kapeluszu:** Didn't you hear, Aeng-du? "Quite troublesome," she said. I'm not entirely certain of the predicament they face, but it seems that the stones on their board must do without our advice.
-**Aeng-du:** Is that truly the reason that you wish to withhold our advice, Mentor?
-**Faust:** …….
-Ezra furrowed her brows in consternation at Kim's comment... but eventually, she relented with a sigh. She shook her head in defeat.
-**Ezra:** ... Fine. You're sayin' this is LCB's responsibility—okay. Then we'll leave it up to you guys, but be sure to call for us when things go south, got it?
-**Faust:** ... We will.
-With the LCD leaving us for their own task...
-Faust slowly opened her mouth amid the piercing glares from the other Sinners.
-**Faust:** Faust is not without a plan.
-**Ishmael:** Sure you aren't. Would be nice if you let us in on it for a change.
-**Ishmael:** *sigh* But you can't, because of *that* clause in our contract that says you're forbidden from going out of your way to tell the rest of us about a Sinner's past, right?
-**Faust:** Yes. That seems to be the case.
-**Outis:** Why did you reject the LCD's offer of assistance?
-**Faust:** For lack of any meaningful help they could provide, given the nature of this trial. Faust's analysis concludes their presence in the courtroom will only prove to be a deterrent to our mission.
-**Dante:** Fine. So just what exactly are you plannin—
-**Faust:** ... The present time constraints will not permit us the luxury of holding a briefing session.
-**Don Quixote:** A mere 3 hours remain until the trial doth convene... Ah, verily, we are in a race against time.
-**Faust:** First... Let us head to the courthouse. The plan will become clear soon after our arrival...
-**Faust:** ... without requiring any elaboration.
+**Dante:** Wiedziałeś, Meursault?!
+Na to bezsilne pytanie Meursault sucho skinął głową.
+**Meursault:** Tak, Kierowniku.
+Krótka odpowiedź padła natychmiast.
+Ani śladu zmieszania, ani choćby najmniejszej wymówki.
+No tak, taki właśnie jest… Meursault.
+**Faust:** O ile nie ma racjonalnego powodu, takiego jak zlecenie, bezmyślna walka powinna być zakazana.
+**Heathcliff:** I co z tego! Zabierają tego drania!!!
+**Rodion:** D-dokąd go zabieracie?
+**Pracownik mocowania 2. klasy:** Odbędzie się proces o ponowne wykonanie wyroku wygnania.
+**Dante:** Na razie spokojnie, wszyscy…
+**Dante:** …Zapytajcie ich dokładnie, co to za proces i o co chodzi z tym nakazem wygnania.
+**Gregor:** No… chwila… jak by to… Więc tak to jest, jak komuś odbiera mowę, cholibka…
+**Pracownik mocowania 2. klasy:** Przystępujemy do wykonania. W razie zastrzeżeń proszę później złożyć wniosek o prawo do negocjacji…
+Kiedy Gregor szukał słów, wyręczyła go Ezra, która przynajmniej co nieco wiedziała o N Corp.
+**Ezra:** Nie, nie że mamy zastrzeżenia… Po prostu zupełnie nie wiemy, co tu jest grane.
+**Pracownik mocowania 2. klasy:** …Zainteresowany nic państwu nie przekazał?
+Dopiero teraz na twarzy pracownika N Corp. pojawił się cień zdziwienia.
+**Ezra:** Słyszeliście coś?
+**Ishmael:** Nic a nic, ani słówka.
+**Yi Sang:** Niestety… tak jest…
+**Pracownik mocowania 2. klasy:** Podejrzany Meursault. Zarzuca mu się bezprawny pobyt na terenie N Corp. mimo obowiązującego nakazu dożywotniego wygnania.
+**Pracownik mocowania 2. klasy:** Zgodnie z załącznikiem nr 3, jeśli celem jest tymczasowy pobyt w drodze do innego obszaru, dopuszcza się zwłokę do 6 godzin,
+**Pracownik mocowania 2. klasy:** jednak 6 godzin zostało już przekroczone… a po weryfikacji uznaliśmy, że wjazd nie służył tymczasowemu pobytowi. Czy oskarżony ma zastrzeżenia do tej oceny?
+**Meursault:** Nie mam zastrzeżeń.
+**Outis:** …Chwileczkę, przecież przed chwilą był podejrzanym? Jakim cudem już jest oskarżonym?
+**Pracownik mocowania 2. klasy:** Ponieważ w trakcie rozmowy zakończono procedurę wniesienia aktu oskarżenia.
+**Dante:** …
+**Outis:** …
+Zwłaszcza Outis miała minę, jakby zaraz miała wyrzucić z siebie: “Coś ty sobie…!”, ale jakoś z trudem się powstrzymywała.
+**Kim w Bambusowym Kapeluszu:** Może chociaż powiecie, kiedy będzie ten proces? Jak widać, od niego nie usłyszeliśmy ni-cze-go.
+**Yi Sang:** Chciałbym też zapytać, czy obecność na procesie wymaga spełnienia jakichś warunków.
+**Pracownik mocowania 2. klasy:** …Proces odbędzie się za 3 godziny.
+**Pracownik mocowania 2. klasy:** Nie jest to proces jawny, ale… skoro, jak się zdaje, są państwo blisko związani z oskarżonym, po złożeniu wniosku teraz powinni państwo móc się przysłuchiwać z miejsc dla publiczności.
+**Outis:** Jeśli tylko się przysłuchiwać… to podczas procesu nie będziemy mogli nic zrobić.
+**Pracownik mocowania 2. klasy:** Tak. Moim zdaniem to raczej rzadkość, żeby obserwatorzy mogli cokolwiek zrobić… W każdym razie w sądach N Corp.
+**Rodion:** A, a…! Wiem! Ława przysięgłych? Możemy wejść jako przysięgli…
+**Pracownik mocowania 2. klasy:** Nie funkcjonuje u nas.
+**Gregor:** No ten… Meursault, a adwokat… Znalazłeś adwokata?
+**Meursault:** Nie znalazłem.
+**Ishmael:** Był cały czas z nami, aż go złapali, to kiedy miał go niby znaleźć…!
+Ishmael krzyknęła z irytacją do Gregora, który wciąż wyglądał na skołowanego.
+**Gregor:** N-no tak… racja…
+**Rodion:** To… kto będzie go bronić? No wiecie, jest coś takiego jak obrońca z urzędu!
+**Pracownik mocowania 2. klasy:** Nie funkcjonuje u nas.
+**Meursault:** …W tym procesie, w razie braku adwokata, oskarżony może bronić się sam.
+Meursault mówi wciąż sucho i spokojnie, jakby chodziło o kogoś innego.
+**Pracownik mocowania 2. klasy:** Uważam, że wyjaśnienia dotyczące sytuacji wyjątkowej są wystarczające.
+**Ishmael:** Nie, jeszcze…
+**Pracownik mocowania 2. klasy:** Jeśli mają państwo dalsze pytania, proszę je zadać zgodnie z procedurą, po uzyskaniu formalnego prawa do negocjacji.
+Pracownik N Corp. przerywa nam tonem przesiąkniętym zmęczeniem i zaczyna odprowadzać Meursaulta.
+Meursault też idzie, posłuszny bezwładowi, z jakim go prowadzą.
+**Don Quixote:** Chwiiila… mościwi panowie…! Gdzież jest ów sąd…!
+**Pracownik mocowania 2. klasy:** …Haa.
+Pracownik N Corp. westchnął z ostentacyjnym znużeniem i odszedł, nawet nie odpowiadając Don Quixote.
+**Don Quixote:** O-odpowiedzcie chociaż…!
+**Ishmael:** Poborcy w T Corp. też nie byli szczególnie mili, ale tutaj… jak by to ująć… to już nawet nie nieuprzejmość, tylko ostentacyjne znudzenie…
+**Yi Sang:** W T Corp. czas przekładał się wprost na majątek, toteż panowała tam desperacja, by nie zmarnować ni chwili.
+**Yi Sang:** Tu natomiast… wszyscy zdają się pogrążeni w znużeniu.
+**Kim w Bambusowym Kapeluszu:** Siedziałem cicho, bo uznałem, że lepiej patrzeć, niż się bez potrzeby wtrącać…
+**Kim w Bambusowym Kapeluszu:** Ale ci tu mają do roboty tyle zapału co pijawki na urzędach, więc cokolwiek byśmy jeszcze dodali, wyszłoby tylko na gorsze.
+**Don Quixote:** Mogli przecież odpowiedzieć…! To kwestia grzeczności…
+**Ezra:** Ech, dajcie spokój! Wiem, gdzie jest sąd, to wam narysuję plan dojścia!
+**Aeng-du:** P-poczekaj no, panno Ezra. Rysowanie planu lepiej zostawić Przywódcy…
+Kiedy ludzie z LCD rysowali plan dojścia do sądu, Rodia z gniewną miną podeszła do Faust i zapytała tonem, jakby żądała wyjaśnień.
+**Rodion:** Domyślam się, co odpowiesz, ale i tak muszę zapytać.
+**Rodion:** Fau, wiedziałaś, prawda? Że dojdzie do takiej afery…
+**Faust:** …Tak.
+**Rodion:** To mogłaś powiedzieć wcześniej! Przecież wiesz, że Meur sam z siebie nic nie powie…!
+**Faust:** Gdyby to Faust poruszyła ten temat, nic by to nie dało.
+**Faust:** Tak jak dotąd, tak i w przyszłości.
+**Rodion:** Ty…! Haa, nieważne.
+Rodia urwała z westchnieniem niczym burza, jakby uznała, że dalsze wypominanie nic nie da.
+**Ishmael:** …Co się stanie z Meursaultem, jeśli wyrok będzie niekorzystny?
+**Don Quixote:** Mam plan!
+**Outis:** …Jaki plan?
+**Don Quixote:** Wspólnymi siłami powalimy strażników trzymających wartę… a gdy panna Ishmael będzie stać na czatach, ja przeniknę do lochów! Jeśli tylko mości Heathcliff zwędzi klucz strażnikowi…
+**Sinclair:** To… nie jest przypadkiem fabuła komiksu, który czytała pani wczoraj w autobusie?
+**Ishmael:** A skąd informacja, że w N Corp. są lochy?
+**Don Quixote:** Ekh… no bo… w twierdzach zwykle bywają lochy…
+**Outis:** Tak jak myślałam, niepotrzebnie pytałam.
+**Ezra:** Na razie… ja skontaktuję się z panią szefową, a pan Kapelusz z Aeng-du niech się rozpytają o adwokata.
+**Gregor:** O, jeśli możecie, to będziemy wdzięczni!
+**Faust:** …Nie, to byłoby kłopotliwe.
+**Faust:** LCD ma przecież dziś do załatwienia inne zadanie.
+**Ezra:** Ugh… niby tak, ale… wasza sytuacja to jednak…
+**Kim w Bambusowym Kapeluszu:** Hmm…? Tak?
+**Kim w Bambusowym Kapeluszu:** Skoro tak mówią, to wracajmy.
+**Aeng-du:** Ale…
+**Kim w Bambusowym Kapeluszu:** Aeng-du, słyszałaś przecież, że to kłopotliwe. Nie bardzo wiem, o co chodzi, ale wygląda na to, że nie powinniśmy podpowiadać im ruchów zza pleców.
+**Aeng-du:** Czy to aby na pewno jedyny powód, Przywódco?
+**Faust:** …
+Ezra mocno zmarszczyła brwi i przez chwilę biła się z myślami… aż w końcu ciężko westchnęła i pokręciła głową.
+**Ezra:** …Dobra, od tego miejsca to sprawa LCB, tak? Pójdziemy, ale jak będą kłopoty, koniecznie dzwońcie.
+**Faust:** …Dobrze, tak zrobimy.
+I tak ekipa LCD odeszła do swoich obowiązków…
+…a Faust pod kłującymi spojrzeniami Grzeszników spokojnie zabrała głos.
+**Faust:** …Faust ma plan.
+**Ishmael:** Plan, o którym my nic nie wiemy.
+**Ishmael:** Uff… Znowu przez tę klauzulę? Że Faust nie może sama z siebie opowiadać o przeszłości Grzeszników?
+**Faust:** Tak, na to wygląda.
+**Outis:** Dlaczego odrzuciłaś pomoc LCD?
+**Faust:** Ze względu na charakter tego procesu nie mogliby udzielić znaczącej pomocy. Faust ocenia, że ich obecność raczej by przeszkadzała.
+**Dante:** A wyjaśnienie planu…
+**Faust:** …Obawiam się, że brak czasu na wyjaśnienia.
+**Don Quixote:** Rzekli, że za trzy godziny… Uch, zaiste niewiele zostało.
+**Faust:** Najpierw… chodźmy do sądu. Plan nie wymaga wyjaśnień…
+**Faust:** …na sali rozpraw wszystko stanie się jasne od razu.
 
-### Etap 10-2 · Sala Sądowa
+### Etap 10-2 · Sala rozpraw
 
 *— Przed walką —*
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-N Corp.'s courtroom was a stark white chamber drowned in complete silence.
-As expected of a place erected for representatives of the law to sit in judgment over criminals, the court of justice was imposing and majestic...
-Yet that very grandeur made it feel every bit as hollow.
+Przeszliśmy do sali rozpraw N Corp. Było to miejsce białe i ciche.
+Jak przystało na budowlę wzniesioną po to, by kogoś osądzać, była dostojna i ogromna…
+…ale przez to także równie pusta.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Ishmael:** *sigh* Well, there's no turning back now. Might as well think about what we can actually do.
-**Ishmael:** We know next to nothing about Meursault's past in N Corp....
-**Ishmael:** So I say we pay close attention and carefully listen to every word of the proceedings.
-**Heathcliff:** Should've pulled answers from the bloke before he got hauled off. The sod never says a word unless you question it out of him.
-**Sinclair:** Sure, but how were we supposed to know they'd take him away so suddenly?
-**Yi Sang:** At the very least... we may safely assume his crime was not a violation of *the* N Corp. Taboo.
-**Gregor:** Right... Otherwise, we would've run into N Corp.'s Taboo Hunters left and right since the very first day we met him.
-**Don Quixote:** Had fortune aligned the hours, perchance we might have beheld the Yellow Harpoon in his Taboo Hunter days here in N Corp.... But alas...
-**Sinclair:** Yeah... and get Yellow Harpooned to death more times than we can count?
-Listening to the Sinners' conversation, I tried to imagine what kind of "crime" Meursault could've committed during his time at N Corp.
-The Meursault we've known so far...
-... isn't the sort to pick fights with or use violence against other people without justifiable reason, unlike *some of us*.
-**Heathcliff:** What're you givin' me that look for, C.H.? You lookin' for a fight?
-**Ryōshū:** Yeah, lookin' for a fight, C.H?
-**Sinclair:** Wait, Heathcliff... have you decided to join in on the abbreviation game too?
-**Heathcliff:** Ack, what the— It rubbed off on me, bloody hell...!
-**Ryōshū:** *puff* The start of the C.H. era clocks hard.
-Nor is he prone to erratic behavior with blatant disregard for possible consequences...
-**Don Quixote:** I loathe the notion that Young Meursault could have committed deeds so foul as to warrant a trial...! Though when given orders, he is wont to be the first fist to smite his foes upon their faces, and would fain dislocate their jaw even as, uh, even as they cling to the hem of his breeches, weeping for mercy...
-**Outis:** Hm. Of all the actions taken by our men during the last operation, his alone merits compliment. It was an efficient method of neutralizing the enemy.
-Nor is he the type to carry a grudge... like someone I know...
-**Ishmael:** ... Sorry, why are you looking at me? ... Oh.
-**Ishmael:** Dante, I can almost see the gears turning in your head, but wild guesses won't get us anywhere right now.
-**Ishmael:** Think about it. If his crime were something normal enough to be guessable, then it wouldn't have resulted in a measure as drastic as permanent exile. So let's get out of our own heads, sit down, and focus on the proceedings.
-**Dante:** That's true...
-**Ishmael:** You know what, it still bothers me that you were looking at *me* while trying to guess what could've sent Meursault to trial... Never mind. Let's just make sure to focus on the proceedings later.
-... Ishmael let out a long breath and returned to watching the commotion past the bar as people prepared to begin the trial.
-**Hong Lu:** Something does feel off about him, though. How should I put this...
-**Hong Lu:** It's almost like he's not even present with the rest of us in this courtroom.
-**Rodion:** What are ya talkin' about? Meur's standing right over there.
-**Hong Lu:** Um, yes, he is...
-**Hong Lu:** But he feels so distant from everyone, like he's here as a spectator to someone else's trial, not as the defendant...
-**Hong Lu:** Like he's looking somewhere *else* even though his body is standing here...
-**Dante:** Really? What's a defendant supposed to look like at a normal trial?
-**Heathcliff:** Normal trials, eh? Here's what:
-**Heathcliff:** Chest puffed, eyes mad-doggin', starin' down the judge like you're sayin' "What're you gonna do about it, wanker?"
-**Sinclair:** Are you speaking from experience, Heathcliff...? Oh, never mind, actually. I don't even want to know...
-**Outis:** …….
-**Outis:** For the briefest moment...
-**Outis:** I felt so alone, isolated from every other living soul in all the world.
-**Outis:** Everything I'd done, every choice I'd made that I'd believed at the moment was for the best...
-**Outis:** ... was questioned without end. *Are you sure that was the best course of action? Can you truly say it wasn't an arbitrary decision on your part?*
-**Outis:** And somewhere along the way, as you keep trying to justify yourself...
-**Outis:** ... you realize that your decisions have come back around as consequences, as chains that bind you.
-Outis spoke in a low voice, gazing into the courtroom.
-**Rodion:** How do you... How do you cope with something like that?
-**Outis:** You tell yourself that you were right. Over and over again.
-**Outis:** You tell yourself that you had no other choice. There was no other choice. Deceive yourself, if you must.
-**Outis:** ... It's no more than a contrivance to keep oneself from stooping and succumbing in the end.
-**Outis:** But in this trial, what we ought to be more concerned about is not self-justification, but how the man will carry himself before the judge.
-**Outis:** What you actually have done... matters less than how convincingly and eloquently you can account for it when you're stood in front of the bench.
-**Dante:** *sigh* But he doesn't even have a lawyer to do that for him...
+**Ishmael:** Uff… Skoro już tak wyszło, pomyślmy chociaż, co możemy zrobić od razu.
+**Ishmael:** Skoro nic nie wiemy o czasach, kiedy Meursault mieszkał w N Corp.…
+**Ishmael:** …na razie najlepiej będzie jak najuważniej słuchać przebiegu procesu.
+**Heathcliff:** Trza go było przepytać, zanim go zgarnęli. Ten typ przecież nic nie powie, dopóki się go nie zapyta.
+**Sinclair:** Kto mógł wiedzieć, że go tak nagle zabiorą…
+**Yi Sang:** Przynajmniej… możemy przyjąć, że nie chodzi o złamanie Tabu N Corp.
+**Gregor:** No… bo wtedy od samego początku, odkąd go poznaliśmy, mielibyśmy na karku łowców z N Corp.…
+**Don Quixote:** Gdyby czasy się zbiegły, moglibyśmy ujrzeć mości Żółtego Harpuna z czasów, gdy był łowcą Tabu w N Corp.…
+**Sinclair:** …Wtedy Żółty Harpun pewnie zabiłby nas nie raz i nie dwa.
+Słuchając rozmowy Grzeszników, próbowałem odgadnąć, czym mogła być “zbrodnia”, którą Meursault popełnił w N Corp.
+Meursault, jakiego dotąd poznałem…
+…z pewnością nie zaczepiałby nikogo ani nie używał przemocy z własnej inicjatywy.
+**Heathcliff:** Czego się tak na mnie wrednie gapisz, Z.Ł.?
+**Ryōshū:** Jak wyżej. Z.Ł.?
+**Sinclair:** O, pan Heathcliff też dołączył do zabawy w skróty?
+**Heathcliff:** Ej, co jest?! Cholera, przyczepiło się…
+**Ryōshū:** Fuu… Z.Ł. Zaraza Łapie.
+Nie zrobiłby też nic nieprzemyślanego, ni stąd, ni zowąd…
+**Don Quixote:** Nasz mości Meursault nie mógłby dopuścić się niegodziwości… Choć, owszem, gdy padł rozkaz, pierwszy wbijał pięść w kogokolwiek… i choć, owszem, bez litości wykręcał szczękę, nawet gdy przeciwnik z płaczem czepiał się jego nogawki…
+**Outis:** Hm, to był jedyny rezultat ostatniej operacji, który przypadł mi do gustu. Skuteczna metoda obezwładniania.
+Nie chowałby do nikogo urazy…
+**Ishmael:** …Czemu się na mnie patrzysz? A.
+**Ishmael:** Ech… Dante, chyba się domyślam, o czym teraz myślisz…
+**Ishmael:** Ale gdyby to było coś, na co można wpaść takim zgadywaniem, to chyba nie skończyłoby się przymusowym wygnaniem, nie sądzisz?
+**Dante:** No w sumie…
+**Ishmael:** Trochę mnie gryzie, że też się załapałam na te zgadywanki… Nieważne. Lepiej potem skupmy się na procesie.
+…Ishmael wypuściła długi oddech i znów spojrzała na przód sali, gdzie trwały przygotowania do procesu.
+**Hong Lu:** Ale to dziwne. Meursault jest jakby…
+**Hong Lu:** Jakby wcale go nie było w tej hałaśliwej sali.
+**Rodion:** Jak to? Przecież stoi tam, o.
+**Hong Lu:** Nie, hm… stoi, owszem…
+**Hong Lu:** Ale wygląda nie jak ktoś, kogo się sądzi, tylko… jakby oglądał cudzy proces. Jakby był gdzieś z boku…
+**Hong Lu:** Ciało ma tutaj, a jakby patrzył gdzie indziej…
+**Dante:** Tak? A jak to wygląda na zwykłym procesie?
+**Heathcliff:** A, normalnie znaczy?
+**Heathcliff:** Nie można dać po sobie poznać, że ma się pietra, więc wypinasz pierś do tego sędziego i łypiesz na niego, jakbyś mówił: no i co mi zrobisz!…
+**Sinclair:** Czy to przypadkiem doświadczenie pana Heathcliffa…? A, nie, nieważne, nie będę pytał…
+**Outis:** …
+**Outis:** Choć to tylko krótka chwila…
+**Outis:** …człowiek czuje się, jakby został sam jeden na całym świecie.
+**Outis:** Wszystko, co w tamtej chwili uważało się za najlepsze wyjście…
+**Outis:** …otoczenie bez końca podaje w wątpliwość. Czy to naprawdę było najlepsze? Czy nie była to twoja arbitralna decyzja?
+**Outis:** A kiedy za każdym razem dowodzisz swojej racji…
+**Outis:** …w końcu uświadamiasz sobie, że cena twoich wyborów już trzyma cię za kostki.
+Outis mówiła cicho, patrząc na salę rozpraw.
+**Rodion:** To… jak to wytrzymać?
+**Outis:** Tylko powtarzając sobie bez końca…
+**Outis:** …że wtedy… nie było innego wyjścia. Nawet jeśli to oszukiwanie samego siebie.
+**Outis:** …Ale to tylko metoda, żeby się nie rozsypać.
+**Outis:** Bardziej niepokoi mnie postawa, jaką ten człowiek okaże przed sędzią.
+**Outis:** Bo ważniejsze od tego, co zrobił w przeszłości, będzie to, jak przekonująco wytłumaczy to przed sędzią.
+**Dante:** Haa… Naprawdę da sobie radę bez adwokata…
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Court Bailiff** (*N Corp.*): Please come to order.
-**Court Bailiff:** All rise. The court is now in session, with the honorable judge presiding.
-The spectators all rose to their feet the instant the bailiff finished speaking.
+**Woźny sądowy** (*N Corp.*): Proszę o ciszę.
+**Woźny sądowy:** Sąd idzie. Proszę wstać.
+Ledwie padły te słowa, wszyscy obecni wstają.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Ishmael:** *groan* Heathcliff... Will you get a move on and get your butt off the chair? They know we're with Meursault. Do you really wanna get on their bad side before the trial even begins?
-**Heathcliff:** Like I said, lookin' cowed is the worst thing you can do in a courtroom... You act like a scared little bird; they'll pick you clean.
+**Ishmael:** Ech, Heathcliff. Wstawaj żwawiej. A jak już na wstępie podpadniemy, to co?
+**Heathcliff:** Mówię przecież, że tu lepiej nie wyglądać na wystraszonego… Jak się będziesz trzepotać, to cię zjedzą.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-It wasn't long before three figures, the collars of their suits starched stiff, entered the courtroom.
-**Court Bailiff:** You may be seated.
-**Sędzia:** Due to the urgency of the matter, this court has suspended the previously scheduled case hearing to prioritize this emergency session.
-**Sędzia:** This will be a summary trial. Unless the defense can prove facts materially inconsistent with the indicted charges, this court will issue a prompt ruling and finish the proceedings within session.
+Wkrótce na salę wchodzą trzy osoby w garniturach o sztywno postawionych kołnierzach.
+**Woźny sądowy:** Proszę usiąść.
+**Sędzia:** Ze względu na pilność niniejszej sprawy rozpoznanie wcześniej wyznaczonej sprawy odroczono, a sąd zebrał się w trybie nadzwyczajnym.
+**Sędzia:** Postępowanie w niniejszej sprawie będzie zatem uproszczone i jeśli nie zostanie wykazane, że stan faktyczny w istotny sposób odbiega od zarzutów aktu oskarżenia, sąd niezwłocznie wyda wyrok i zamknie rozprawę.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Outis:** ... This bodes ill. They intend to get this fast-tracked.
-**Outis:** It's always bad when the court is unwilling to devote much time to a case.
+**Outis:** …Niedobrze. Chcą to załatwić szybko i zwięźle.
+**Outis:** Sąd najwyraźniej nie zamierza poświęcać tej sprawie wiele czasu.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Sędzia:** Defendant: Meursault. Registered address: Revoked... Former member of the Maintenance and Management Team at Grand Magasin Sisyphe, once counted among the Ones Who Nail.
-**Sędzia:** Is that correct?
-**Meursault:** Yes, that is correct.
-**Sędzia:** Prosecution and defense counsel—state your appearances for the record.
-**Prokurator:** For the prosecution, Your Honor.
-**Sędzia:** ... Defense? Is the defense not present?
-**Sędzia:** Has the defendant made no separate arrangements for counsel?
+**Sędzia:** Oskarżony Meursault. Adres zamieszkania wykreślony… Były członek zespołu utrzymania centrali Domu Towarowego Sisyphe, jeden z Przybijających.
+**Sędzia:** Czy oskarżony potwierdza tożsamość?
+**Meursault:** Tak, potwierdzam.
+**Sędzia:** Czy stawili się prokurator i obrona?
+**Prokurator:** Tak, prokurator jest obecna.
+**Sędzia:** …Obrona? Nikogo nie ma?
+**Sędzia:** Czy mam rozumieć, że oskarżony nie ustanowił obrońcy?
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Gregor:** ... We're really going ahead with this without a lawyer?
-**Gregor:** And Meursault's expected to... uh, argue his own case?
-**Heathcliff:** ... The sod barely gets three words out in a day, even with us. Honestly, mate, we'll be lucky if he doesn't just go gruntin', "Mm. Mm." through the whole thing.
-**Hong Lu:** Still... remember our cooking contest at K Corp.? Something about that chicken dish seemed to have inspired Meursault to become a veritable orator back then.
-**Heathcliff:** I s'pose you're right... One mouthful of that botched slop, and out came every word he'd been saving his whole bloody life...
-**Heathcliff:** Ain't there anything here we can ram down his gob?
-Heathcliff's eyes swiftly scan the room as though he were actually looking for a plate of "botched slop" to feed to Meursault.
-**Ishmael:** Where exactly do you expect to find food in a courtroom...? And suppose we do—what're you gonna do, lob it into his mouth from here? C'mon, this isn't a cartoon...
-**Dante:** Wait, where did Faust go?
-**Rodion:** Fau? Oh, she's right here—hang on, she was here with me a second ago... Where'd she run off to?
-**Yi Sang:** ... Could it be that, with the appointed hour arriving, she has gone forth in search of an advocate?
-**Gregor:** Would she even have enough time...? I mean, applying for observation alone took forever, so...
-**Gregor:** At this rate, one of us will have to go up there and pretend to be a lawyer.
-**Ishmael:** How could any of us possibly pretend to be a lawyer...? For the last time, this isn't a cartoon...
-**Heathcliff:** What's with you and cartoons today?
-**Don Quixote:** Hm? If Young Faust be the one thou seekest, why, doth she not stand yonder?
-**Dante:** Eh?
-**Don Quixote:** Dost thou not see her? There, beside Young Meursault! She standeth proudly beneath the undivided gaze of the courtroom!
-**Ishmael:** What are you talking about? Why would Faust be...
-**Ishmael:** ... standing...
-**Ishmael:** ... next to Meursault...?
+**Gregor:** …Naprawdę zaczną proces bez adwokata?
+**Gregor:** I bronić się będzie sam Meursault?
+**Heathcliff:** …Ten typ nawet z nami w autobusie rzadko mówi więcej niż trzy słowa dziennie. Dobrze będzie, jak nie skończy się na “Hm. Hm.” przez cały proces…
+**Hong Lu:** Och, ale w K Corp., po tym daniu z kurczaka, stał się przecież niesamowitym krasomówcą, prawda?
+**Heathcliff:** No… fakt? Coś mu wtedy nie podeszło i wyrzucił z siebie wszystkie słowa na całe życie.
+**Heathcliff:** …Nie ma tu czegoś, co by mu można wepchnąć do gęby?
+Heathcliff rozgląda się nerwowo.
+**Ishmael:** Skąd tu nagle weźmiesz jedzenie… A nawet jak weźmiesz, to jak mu je tam rzucisz? To nie jakiś komiks…
+**Dante:** A właśnie, gdzie się podziała Faust…
+**Rodion:** Fau? Fau jest tutaj… O, jeszcze przed chwilą stała obok mnie… Zniknęła.
+**Yi Sang:** …Czyżby choć teraz udała się szukać adwokata?
+**Gregor:** Zdąży w ogóle…? Samo zgłoszenie nas na widownię trwało wieki.
+**Gregor:** Ech, tak dalej pójdzie, to ktoś z nas będzie musiał udawać adwokata.
+**Ishmael:** Żeby jeszcze nam przyszło robić za adwokata… Jak niby, to nie jakiś komiks…
+**Heathcliff:** Co ona się dzisiaj tak uczepiła tych komiksów?
+**Don Quixote:** Hm? Jeśli szukacie panny Faust, czyż nie stoi ona tam?
+**Dante:** Hę?
+**Don Quixote:** Nie widać jej? Tam, obok mości Meursault! Skupia na sobie spojrzenia wszystkich…
+**Ishmael:** Co ty mówisz, czemu Faust miałaby stać obok Meursaulta…
+**Ishmael:** Obok…
+**Ishmael:** Czemu ona tam stoi?
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-I looked back toward the defendant's seat...
-... and sure enough, just as Don Quixote had said, Faust was standing beside Meursault...
-... right where it said "Counsel Table."
-**Faust:** Apologies for the tardiness.
-**Faust:** Counsel for the defense, Your Honor.
+Gdy przeniosłem wzrok na ławę oskarżonych…
+…zgodnie ze słowami Don Quixote rzeczywiście zobaczyłem Faust, której szukaliśmy.
+Obok Meursaulta… przed tabliczką z napisem “Obrona”.
+**Faust:** Przepraszam za spóźnioną odpowiedź.
+**Faust:** Obrona jest obecna.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Dante:** She really is going to be his lawyer...?
-**Heathcliff:** See? Told you the lass had somethin' brewing in that big head of hers.
-**Ishmael:** No, you didn't.
-**Yi Sang:** I had not thought such a means was within our reach. Perhaps... we may relieve our shoulders of some weight.
-**Yi Sang:** For in matters of perspicacity... there exists none among us who may eclipse Miss Faust.
-**Gregor:** Yeah... Having her up there is reassuring, I'll give you that.
-**Heathcliff:** You got this, lass! That prosecutor's got nothin' on you! Lay into that woman 'till she's bleedin'! Metaphorically!
-**Outis:** ... There remains one concern.
-**Outis:** What is *he* doing up there with her?
+**Dante:** Naprawdę… będzie robić za adwokata?
+**Heathcliff:** A nie mówiłem? Mówiłem, że ona na pewno coś wymyśliła.
+**Ishmael:** Nie mówiłeś.
+**Yi Sang:** Nie sądziłem, że taki sposób jest dozwolony… Lecz skoro tak, chyba możemy odetchnąć.
+**Yi Sang:** Wszak bystrością umysłu panna Faust przewyższa nas wszystkich.
+**Gregor:** No… to solidne wsparcie.
+**Heathcliff:** Dobra, połóż tę prokuratorkę na łopatki. Nie pięściami, tylko gadaniem.
+**Outis:** …Tyle że.
+**Outis:** Czemu obok stoi jeszcze jeden Grzesznik, jak kołek w płocie?
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-True to Outis's observation,
-That was when we saw Sinclair, poking his head out from Faust's side.
-**Sinclair:** ...?
+Miała rację.
+Zza Faust nieśmiało wyglądał Sinclair.
+**Sinclair:** …?
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Dante:** ... I'm not sure if he knows that himself?
-**Don Quixote:** What treachery is this?! Why should Young Sinclair alone be granted the privilege of commanding the gaze of the entire courtroom?! Aah, it stirreth the bitterest envy within me!
+**Dante:** …Ma minę, jakby sam nie wiedział, co tam robi.
+**Don Quixote:** Cóż to! Czemuż jedynie mości Sinclair ma skupiać na sobie spojrzenia całej publiki! Zazdrość mnie bierze!
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Sędzia:** The defense counsel consists of just the two of you, correct?
-**Sinclair:** Err... Yes?
-**Faust:** Yes, that is correct.
-**Sędzia:** ... Counsel acknowledged.
-... I guess "Err, yes?" counts as an acknowledgment?
-**Sędzia:** Prosecution, you may read the indictment.
-The prosecutor opened the case file and began to speak with practiced ease.
-**Prokurator:** Your Honor. The prosecution shows that the defendant, Meursault, has already stood before this court for causing severe criminal property damage to N Corp.
+**Sędzia:** Czy obrona składa się wyłącznie z tych dwóch osób?
+**Sinclair:** Eee… tak?
+**Faust:** Tak, zgadza się.
+**Sędzia:** …Przyjęto do wiadomości.
+Czyli to się liczy jako odpowiedź.
+**Sędzia:** Prokurator, proszę odczytać akt oskarżenia.
+Prokurator otworzyła teczkę z aktami i gładko zaczęła mówić.
+**Prokurator:** Oskarżony Meursault stawał już przed tym sądem pod zarzutem poważnego zniszczenia mienia N Corp.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Dante:** Property damage?
-**Rodion:** Y'know... like pickin' a lock to sneak into the backdoor of a shop...
-**Heathcliff:** There's also nickin' carriage wheels. Better if they belong to posh tossers.
-**Yi Sang:** "Gra-ffi-ti" upon a wall would also fall within that category...
-**Rodion:** Back home, you'd get off with a lecture or a lil' fine—if it's something small enough to let slide. So it was pretty important to know the neighborhood patrolmen by face.
-**Rodion:** 'Course, yours truly was never the one to get caught~ ... Most of the time. The clumsiest and the slowest ones usually ended up holdin' the bag, though. Unfortunate, I know, but that's just how it goes. There's no sense in everyone getting pinched tryina' save that one guy, right?
-**Heathcliff:** Damn right, lass! You leg it without lookin' back no matter who gets left in the dust. Backstreets rule number one.
-The way Heathcliff and Rodya told their stories reminded us, once again, of the large overlap in their past experiences.
-**Yi Sang:** Be that as it may, I should think that to forsake a lagging fellow in such a manner is to forsake one's fellowship...
-**Yi Sang:** ... Because the body's want of swiftness can hardly be laid at the feet of one's resolve.
-**Ishmael:** Yi Sang, you... uh, been busted before or something?
-**Yi Sang:** But once. It was a day during the years of my reckless youth... when my fellows and I limned a painting on a wall, with the purpose of it being a portrayal of the anguish of difficult times. Little did I know that doing so on private property would prove such a grave offense...
-**Ishmael:** What...? But isn't offending the law the whole point of doing graffiti? You know, being a rebel and all that stuff?
-**Yi Sang:** Nay... I did not know that it was such a thing. Not a single face was marred by guilt as my fellows committed the act. I had thought I was alone in my ignorance of new culture, but...
-**Heathcliff:** Mate... That's what loyalty is. You get caught, you be proud of yourself, 'coz only *true* friends are willing to take the fall.
-**Yi Sang:** Perhaps, yet I find it wholly unnecessary that they giggled so merrily as they bolted, leaving me a mournful, fallen form on the ground...
-**Rodion:** Anyways, I'd say Meur still has a chance to skate by with a light sentence if all he did was damage some property~
-**Ishmael:** I don't know how many times I've got to make this point, but if all he did was just "damage some property," N Corp. wouldn't have sentenced him to a permanent exile, would they?
-**Rodion:** Oh, ya have a point. Yeah, I wonder why...
-**Heathcliff:** Oi, mate! Just what dodgy shite were you mixed up in before joinin' us?!
-**Outis:** We're in a courtroom! Lower your voice, imbecile!
-**Ishmael:** Please, can't you keep it down for even one second?! You'll get us all kicked out!
-... There was little else we could do than watch Meursault's trial unfold.
+**Dante:** Zniszczenia mienia?
+**Rodion:** Zniszczenie mienia to zwykle… no, wyważyć tylne drzwi sklepu i się wkraść…
+**Heathcliff:** Albo porysować koła powozu jakimś wkurzającym bogaczom.
+**Yi Sang:** Grafiti… czy jakże to zwą. Bazgranie po murach także uchodzi za zniszczenie.
+**Rodion:** Jak coś drobnego, to u mnie w rodzinnych stronach kończyło się na pogadance albo małej grzywnie. Dlatego tak ważne było, żeby znać z twarzy dzielnicowych.
+**Rodion:** Ja tam prawie nigdy nie dałam się złapać~ Zwykle wpadają najbardziej niezdarni i najwolniejsi. Przykro mi, ale nic się nie poradzi, przecież nie mogą zgarnąć wszystkich, nie?
+**Heathcliff:** No jasne, w Zaułkach podstawa to wiać bez oglądania się za siebie, nieważne, kto się przewróci.
+Heathcliff i Rodia opowiadali o swoich przygodach zgrani jak para starych wspólników.
+**Yi Sang:** …Mimo to sądzę, iż powinnością towarzysza jest zatroszczyć się o druha, co został w tyle, i biec razem z nim…
+**Yi Sang:** Wszak nie tylko od woli zależy, czy ciało jest zwinne…
+**Ishmael:** Yi Sang… ty… kiedyś wpadłeś?
+**Yi Sang:** Tylko raz. W czasach, gdym był jeszcze niesfornym pacholęciem… Był to obraz pełen udręki epoki, lecz kto by pomyślał, że mur prywatnej posesji, na który nie mieliśmy pozwolenia, okaże się tak wielkim problemem…
+**Ishmael:** Słucham…? Przecież graffiti to sztuka z buntu, którą się robi, wiedząc, że to nielegalne?
+**Yi Sang:** Ależ nie… Nie wiedziałem… Przyjaciele czynili to z tak spokojnymi minami, że byłem pewien, iż tylko ja jeden nie znam tego obyczaju…
+**Heathcliff:** Stary… to się nazywa lojalność. Idziesz z podniesioną głową, z myślą, że dajesz się zgarnąć za kumpli.
+**Yi Sang:** Lecz nie musieli przecież, uciekając, tak psotnie się śmiać na widok mego upadku…
+**Rodion:** No… jak to tylko zniszczenie mienia, to może się skończyć zaskakująco łagodnie~
+**Ishmael:** No właśnie mówię, że gdyby tak było, to chyba nie musiałoby od razu dojść do wygnania.
+**Rodion:** Aaa~ Racja, racja. To co to może być…?
+**Heathcliff:** Ej! Coś ty za brudne sprawki odwalał?!
+**Outis:** Nie wrzeszcz na sali rozpraw! Durniu…!
+**Ishmael:** Błagam… chcecie, żeby nas wszystkich wyprosili?
+…Dalej przyglądaliśmy się procesowi Meursaulta.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Prokurator:** As the court may already be aware, Your Honor, the incident caused harm, both immense and grievous, to N Corp.'s interests.
-**Sędzia:** I am aware.
-**Sędzia:** The defense may speak regarding the incident.
-**Faust:** Yes, Your Honor. First, a confirmation of facts.
-**Faust:** Could you tell us about the incident, Mister Sinclair?
-**Sinclair:** ... Huh?
-**Sinclair:** Um, uh... So Meurs—I mean, the defendant was in N Corp., and...
-**Sędzia:** Am I to understand that the defense counsel appeared before this court without even reviewing the case file?
-**Sinclair:** I... I didn't really have the time to read it...
+**Prokurator:** Wysoki Sądzie. Jak Wysokiemu Sądowi dobrze wiadomo, ówczesne zdarzenie wyrządziło N Corp. ogromne i dotkliwe szkody.
+**Sędzia:** Wiadomo.
+**Sędzia:** Czy obrona ma coś do dodania w sprawie tego zdarzenia?
+**Faust:** Tak. Najpierw ustalmy fakty.
+**Faust:** Czy zechce pan opowiedzieć o tym zdarzeniu, panie Sinclair?
+**Sinclair:** …Słucham?
+**Sinclair:** Yyy, no… pan Meursault… znaczy oskarżony… w N Corp.…
+**Sędzia:** …Czy obrońca stawił się, nawet nie przejrzawszy porządnie akt sprawy?
+**Sinclair:** Nie… nie miałem czasu ich przejrzeć…
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Heathcliff:** Why's the lad makin' such a bloody mess of it?!
-**Gregor:** Well, she's really going out of her way to ask him things he obviously knows nothing about... I doubt you'd have fared any better up there.
-**Rodion:** Why the heck would Fau bring Sinclair with her in the first place?
+**Heathcliff:** Czemu on się tak plącze?
+**Gregor:** Jak ma wiedzieć, kiedy ona tak bezczelnie pyta go o coś, o czym nie ma pojęcia… Ty też byś tak wyglądał.
+**Rodion:** Hm… Ale po co Fau zabrała Sinclairka?
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Faust:** ... Allow me to answer instead.
-**Faust:** 3 years ago, the defendant, Meursault, was charged with the murder of a Sisyphean Giant in N Corp.'s employ. As this crime broke N Corp.'s Taboo, it was deemed an offense of aggravated criminal damage, for which he was formally indicted.
-**Faust:** The employee in question was also the defendant's biological mother.
-**Sinclair:** ... What?
-**Faust:** The defendant stood before this court 3 days after the incident,
-**Faust:** pleaded guilty to every fact charged by the prosecution, and was sentenced to permanent exile from N Corp.
+**Faust:** …Ja odpowiem.
+**Faust:** Trzy lata temu oskarżonego Meursaulta oskarżono o zabicie Olbrzyma Sisyphe z N Corp.; zgodnie z Tabu N Corp. czyn ten zakwalifikowano ostatecznie jako poważne zniszczenie mienia.
+**Faust:** Olbrzym ten był zarazem biologiczną matką oskarżonego.
+**Sinclair:** …Co?
+**Faust:** Zatrzymany po zdarzeniu oskarżony 3 dni później stanął przed tym sądem
+**Faust:** i przyznawszy się do wszystkich zarzutów oskarżenia, został skazany na karę dożywotniego wygnania z N Corp.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Dante:** Am I... Am I hearing this right...?
-**Ishmael:** D-did she just say "murder"?
-**Heathcliff:** His own *mum*...?
+**Dante:** C… co takiego?
+**Ishmael:** Z… Czy ona właśnie powiedziała “zabójstwo”?
+**Heathcliff:** Własną matkę…?
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-Faust spoke without a hint of emotion. Her words rang in my ears as though they were spoken in a dream.
+Faust mówi o tym wszystkim beznamiętnie. Jej słowa szumią mi w uszach jak słowa ze snu.
 
 #### Na pokładzie Mephistophelesa: przeszłość
 
-Murdering his mother, getting exiled, the risk of trial—Meursault never told us about any of this when Vergilius announced that the Bus was bound for District 14. He could have chosen to; there were ears that would've listened, but he never did.
-Was it because nobody asked him anything? Obviously. But...
-**Vergilius:** *Sinner #5... was never meant to return to this District.*
-So this was what he was pointing to...
+Kiedy Vergilius oznajmił, że jedziemy do Dystryktu 14, Meursault ani słowem nam o tym nie wspomniał.
+Bo nikt nie zapytał? No, pewnie tak, ale…
+**Vergilius:** Grzesznik nr 5… w ogóle nie miał tu wracać.
+Więc o to mu wtedy chodziło…
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Prokurator:** ... Case in point.
-**Prokurator:** The defendant explicitly admitted to being aware of these facts—both during the fact-finding questioning and during the interrogation conducted after N Corp.'s assets secured his custody.
-**Prokurator:** And yet, here he is, at this very moment, standing in a courtroom located in none other than N Corp.'s Nest. Nothing could be better proof of his breaking the Taboo.
-**Prokurator:** Your Honor.
-**Sędzia:** ... Does the defense wish to add any statements regarding this?
+**Prokurator:** …Tak jest.
+**Prokurator:** Zarówno podczas skróconego przesłuchania w celu ustalenia faktów, jak i podczas przesłuchania, gdy aktywa N Corp. zatrzymały oskarżonego, przyznał on, że był w pełni świadom tych faktów.
+**Prokurator:** Mimo to przebywa w tym Gnieździe. Już to stanowi naruszenie Tabu.
+**Prokurator:** To wszystko.
+**Sędzia:** …Czy obrona ma coś do dodania?
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Outis:** ... This is going to be tough.
-**Rodion:** She'll... get through it somehow.
-**Rodion:** This is Fau we're talkin' about.
-Rodion muttered the words like she desperately needed to believe them.
+**Outis:** …Ciężka sprawa.
+**Rodion:** Ale… mimo wszystko… ona sobie poradzi.
+**Rodion:** To w końcu Fau, nie byle kto.
+Rodia wymamrotała to żarliwie.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Faust:** ... Your Honor.
-Faust answered immediately. That's our Faust. I knew she had prepared a brilliant, perfectly logical strategy to save Meursault from certain legal ruin...
-**Faust:** The defendant...
-**Faust:** ... has entered N Corp. without adhering to the required immigration process.
-**Faust:** Strictly speaking, his actions may be construed as an attempted illegal entry.
-**Prokurator:** ...?!
-**Sędzia:** ... I see.
-**Sędzia:** Was the prosecution aware of this?
-**Prokurator:** N-no, Your Honor.
-**Prokurator:** The prosecution moves to append that charge to the indictment...
-The prosecutor shot a perplexed glance in Faust's way, confronted with an argument she could never have anticipated from the *opposing* counsel. We followed suit.
-**Sinclair:** F-Faust...?
-**Sinclair:** You know we're on Meursault's side, not N Corp.'s, right...?
-**Faust:** .......
-**Prokurator:** To summarize, Your Honor... The defendant not only destroyed N Corp.'s most critical asset for its core business—the production of Canned Experience; but also violated the court's order of permanent exile, traveled through District 14, and attempted to enter N Corp. unlawfully.
-**Prokurator:** The defendant's heinous acts have damaged N Corp.'s sustainability and competitiveness among the Wings, Your Honor. To this day, the Canned Experience output has not yet recovered to its former productivity levels. The prosecution submits further details regarding the case:
-**Prokurator:** Records indicate that he visited a cinema the day after he murdered his own mother in cold blood. How could a human being...
-Faust raised her hand.
-**Faust:** ... Objection.
-**Sinclair:** Whew... I knew you'd stand up for him! That was just a mistake earlier, right, Faust?
-**Faust:** The defendant visited the cinema not on the following day, but on the very day of the incident.
-**Sinclair:** ...?
-**Sinclair:** W-wait... wait! B-b-but...!
-**Sinclair:** Mister Meursault... I mean, Mister Defendant... had reasons he couldn't control. That's why he had to... and after what happened to his mother, he... he needed to deal with the grief, so... yeah, he couldn't help coming back... so...
-Face drained pale, Sinclair tried his best to present his case.
+**Faust:** …Wysoki Sądzie.
+Faust odpowiedziała natychmiast. Nasza Faust na pewno wyciągnie Meursaulta z opresji w logiczny i nieoczekiwany sposób…
+**Faust:** Oskarżony…
+**Faust:** …wjechał na teren N Corp. z pominięciem wymaganych procedur.
+**Faust:** Ściśle rzecz biorąc… można to uznać za próbę nielegalnego wjazdu.
+**Prokurator:** …?!
+**Sędzia:** …Rozumiem.
+**Sędzia:** Czy prokuratura o tym wiedziała?
+**Prokurator:** N-nie, Wysoki Sądzie.
+**Prokurator:** Wnoszę o rozszerzenie aktu oskarżenia o ten zarzut…
+Prokurator jest wyraźnie zbita z tropu tym nieoczekiwanym… kontrargumentem?
+**Sinclair:** P… pani Faust…?
+**Sinclair:** Bronimy pana Meursaulta. Pani o tym wie, prawda?
+**Faust:** …
+**Prokurator:** Reasumując, Wysoki Sądzie: oskarżony najpierw zniszczył najważniejsze aktywo związane z produkcją konserw z doświadczeniem, główną działalnością N Corp., a następnie, łamiąc nakaz dożywotniego wygnania, usiłował przez Dystrykt 14 nielegalnie wjechać na teren N Corp.
+**Prokurator:** Zwodnicze postępowanie oskarżonego nadszarpnęło już byt i konkurencyjność N Corp., przez co produkcja konserw z doświadczeniem do dziś nie wróciła do dawnego poziomu. Przytoczę także zapisy z czasu tamtego zdarzenia.
+**Prokurator:** Według zapisów oskarżony już nazajutrz po zabiciu matki poszedł do kina. Jak…
+Faust podniosła rękę.
+**Faust:** Sprzeciw…
+**Sinclair:** Uff, całe szczęście… Tamto wcześniej to była pomyłka, prawda, pani Faust?
+**Faust:** Oskarżony poszedł do kina nie nazajutrz, lecz tego samego dnia.
+**Sinclair:** …?
+**Sinclair:** Chwila… chwileczkę! A… a… ale…
+**Sinclair:** Pan Meursault… znaczy pan oskarżony… miał powody, na które nic nie mógł poradzić… Matkę… z nieuniknionej przyczyny… a potem… żeby dojść do siebie…
+Pobladły jak trup Sinclair z trudem ciągnie dalej.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Don Quixote:** Woe, much like tears they are, the beads of sweat upon Young Sinclair's cheeks...
-**Yi Sang:** Mayhaps that is the reality, not a metaphor... For the beads may indeed be formed of tears...
-**Dante:** ... Maybe Faust... was never trying to save Meursault to begin with.
+**Don Quixote:** Mości Sinclair… pot leje się z niego niczym łzy…
+**Yi Sang:** To… może nie być porównanie, lecz prawdziwe łzy…
+**Dante:** …Może Faust od początku wcale nie chodziło o ratowanie Meursaulta.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Faust:** Objection.
-Faust ruthlessly presented objection after objection in spite of Sinclair's pitifully moist attempts at defense.
-**Sędzia:** You may speak.
-**Faust:** The conditions attached to the defendant's permanent exile include provisions designed to accommodate extenuating circumstances.
-**Faust:** Should any unavoidable circumstances force him to enter District 14, the defendant is to submit a detailed purpose of visit and a written pledge that he will not enter N Corp. itself, at least 14 days in advance.
-**Faust:** In addition, should the defendant enter District 14 without prior authorization, he is to depart, of his own volition, within a 6-hour grace period.
-**Faust:** Despite these conditions, the defendant neither submitted the necessary documents nor departed voluntarily.
-**Sinclair:** ... Why are you doing this? Why are you objecting *me*?!
-**Prokurator:** A-as the counsel states, Your Honor.
+**Faust:** Sprzeciw.
+Choć widziała, jak Sinclair żałośnie zalewa się łzami… albo potem, Faust mówiła dalej bez litości.
+**Sędzia:** Zezwalam.
+**Faust:** Warunki orzeczonej wobec oskarżonego kary dożywotniego wygnania przewidywały pewną pobłażliwość.
+**Faust:** Gdyby z nieuniknionych przyczyn musiał przybyć do Dystryktu 14, mógł co najmniej 14 dni wcześniej złożyć szczegółowy opis celu wizyty wraz z pisemnym zobowiązaniem, że nie wjedzie na teren N Corp.
+**Faust:** Przepisy stanowiły też, że w razie pobytu w Dystrykcie 14 bez uprzedniej zgody ma dobrowolnie opuścić ten teren w ciągu 6 godzin karencji.
+**Faust:** Oskarżony jednak ani nie złożył dokumentów, ani dobrowolnie nie opuścił terenu.
+**Sinclair:** …Dlaczego pani ciągle zgłasza sprzeciw wobec mnie…?
+**Prokurator:** T… tak to wygląda, Wysoki Sądzie.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Heathcliff:** ... What's wrong with White Hair? She got some grudge against the bloke we don't know about?
-**Rodion:** Things were already lookin' bad... And now the whole courtroom is glaring at Meur.
+**Heathcliff:** …Ej, Siwa, masz do niego jakąś urazę czy co?
+**Rodion:** I tak już kiepska atmosfera robi się coraz gorsza…
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Sinclair:** B-but...! But...!! But!!!
-Sinclair still refused to give up.
-**Sinclair:** The defendant... has shown... signs of remorse. He...
-**Faust:** Objection.
-**Faust:** The defense objects, Your Honor. The defendant has displayed no attitude indicative of contrition.
-**Meursault:** .......
-Meursault remained silent, even under Faust's relentless attack.
-The prosecutor likewise seemed to find little need to speak. Faust was competently doing her job for her, after all. If anything, she was probably grateful.
+**Sinclair:** Ale… ale… ale…!
+Sinclair się nie poddawał.
+**Sinclair:** Oskarżony… mimo wszystko… okazuje oznaki skruchy…
+**Faust:** Sprzeciw.
+**Faust:** Zgłaszam sprzeciw. Oskarżony nie okazuje żadnej szczególnej skruchy.
+**Meursault:** …
+Meursault nie odezwał się ani słowem.
+Prokurator też niewiele mówiła. Faust mówiła za nią… prokurator pewnie była jej za to wdzięczna.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-I looked toward the spectators. Every one of them was staring at Meursault.
-To put it more precisely—they were staring at Meursault as defined by this court of law.
-And it defined him as a shameless criminal who, after murdering his own mother, had unrepentantly violated the terms of his permanent exile and returned to N Corp.
-**Dante:** .......
-For the briefest moment, I caught sight of a woman seated among the crowded gallery of spectators,
-her silent gaze fixed on Meursault.
-I had no way of explaining why she alone stood out so clearly among all those spectators.
-Somehow, I thought... her gaze was not directed at a despicable matricide, but at a human being who was isolated from the rest of the world.
-**Heathcliff:** Bloody hell... Why's it suddenly so damned bright?
-But then a violent torrent of sunlight poured into the courtroom, swallowing the contours of her face until she vanished from my sight.
-**Gregor:** ... So... the crime they're accusing Meursault of right now...
-Gregor opened his mouth with a raspy sigh. He sounded as though his throat had suddenly gone dry.
-**Gregor:** ... Correct me if I'm wrong... The court's saying he killed his own mother, is that it?
-**Don Quixote:** ... Mm.
-**Outis:** ... That seems to be the case, given the context.
-And that was all we could say on the matter. As none of us had been informed on the details of the incident, anything we said about Meursault would be no more than pure speculation.
+Spojrzałem na publiczność wokół nas. Wszyscy jak jeden mąż wpatrywali się w Meursaulta.
+Ściśle mówiąc: nie w Meursaulta, tylko w Meursaulta, którego definiował sąd.
+W bezczelnego grzesznika, który popełnił ciężką zbrodnię, a mimo to złamał nakaz dożywotniego wygnania i wrócił do N Corp., niczego nie żałując.
+**Dante:** …
+I nagle wśród tych wszystkich ludzi…
+…dostrzegłem kobietę, która w milczeniu patrzyła na Meursaulta.
+Nie potrafię wyjaśnić, dlaczego spośród tych wszystkich gapiów akurat jej twarz zobaczyłem tak wyraźnie.
+Chyba czułem, że przynajmniej jej spojrzenie widzi nie Meursaulta stworzonego przez sąd, tylko Meursaulta osamotnionego.
+**Heathcliff:** Cholera, czemu tu nagle… tak razi w oczy?
+Ale do sali rozpraw wdarło się ostre słońce i jej twarz wkrótce rozpłynęła się w nim, aż zniknęła mi z oczu.
+**Gregor:** …Czyli… zarzut, o którym teraz mówią na sali…
+Gregor z trudem otworzył usta, wypuszczając ciężkie, suche westchnienie.
+**Gregor:** To… znaczy, że Meursault kiedyś zabił własną matkę…?
+**Don Quixote:** …Hmm.
+**Outis:** …Z kontekstu wynika, że tak.
+Nie znając szczegółów, nie mogliśmy nic więcej na ten temat powiedzieć.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Faust:** In light of these facts, the defense counsel... requests that the maximum sentence available be imposed on the defendant.
-**Sędzia:** Counsel. The defense does not make sentencing requests in this court.
-**Faust:** ... is what we would ask the prosecution to state.
-**Prokurator:** Ah... yes, of course...
-**Sinclair:** ... I get it now. You never meant to defend him in the first place, did you, Faust?
-**Faust:** ... The defense rests, Your Honor.
-Faust concluded her statement with an air of finality.
+**Faust:** W związku z tym obrona… wnosi, by oskarżonemu wymierzono najwyższą karę.
+**Sędzia:** Obrońco, w tym sądzie obrona nie wnosi o wymiar kary.
+**Faust:** …tak chcielibyśmy, żeby powiedziała prokuratura.
+**Prokurator:** A… tak…
+**Sinclair:** …Rozumiem. Od początku wcale nie zamierzała pani go bronić, prawda, pani Faust?
+**Faust:** …Na tym obrona kończy wystąpienie.
+Faust zakończyła.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-Silence fell over us. At some point, even Heathcliff's incessant complaining about the heat had stopped.
-The spectators were fanning themselves in near unison.
+Zapadła między nami cisza. W którymś momencie ucichło nawet nieustanne marudzenie Heathcliffa, że jest gorąco.
+Publiczność machała wachlarzami w tę samą stronę.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Sędzia:** ... Defendant, do you wish to add a closing argument?
-**Meursault:** No.
-Neither Faust's unexpected behavior nor the words "maximum sentence" seemed to affect Meursault in the slightest.
+**Sędzia:** …Czy oskarżony ma coś jeszcze do dodania?
+**Meursault:** Nie mam.
+Ani niespodziewane zachowanie Faust, ani słowa “najwyższa kara”… zdają się nie robić na nim żadnego wrażenia.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Dante:** ...!
-And the moment that thought occurred to my mind, a momentary vision of what he was experiencing began to unfold before me...
-... as had happened with the other Sinners in the past.
-I have to admit, with no other way to know what he's thinking, I could not help but sigh with a rarely-felt appreciation for this phenomenon.
-So far, the visions I'd seen about the other Sinners all took different forms depending on their past experience and the circumstances surrounding it.
-Some would show me memories of the past etched on their minds...
-Some, visions of the future they desperately yearn for...
-And others showed the emotions brimming over the threshold they could tolerate.
-But what I'm seeing right now is...
-Meursault standing at the very center of the courtroom, yet he doesn't seem to occupy the same space as us.
-He seems as though he's been set down alone in some immeasurably distant place,
-or as though he was utterly bored of everything happening in the courtroom.
-All things ripple dizzily in his line of sight, like the surface of colorless water that can't stay still for a single moment.
-Everything seems so far removed from his own being, futile and meaningless.
-It's a strange and unfamiliar sight—the kind that I've never seen before.
-None of us had a clue about what to do next.
-**Outis:** ... The trial is nearing its conclusion.
-**Outis:** The prosecution and the defense have left their respective tables, Executive Manager. We will have a verdict soon.
-Just as Outis said, Faust returned to us; her part in the proceedings ended.
-Sinclair trudged miserably behind her, every step looking like a ball of lead had been tied to his feet.
-**Heathcliff:** You little...!
-**Rodion:** Why, Fau...?!
-**Outis:** You...!
-**Don Quixote:** Thou...!
-Before the bristling Sinners could say anything, Faust cut them off with a weary expression.
-**Faust:** This will be explained succinctly, as what each of you intends to say is very much predictable.
-**Faust:** No heat-related neurological dysfunction is involved. Faust harbors no private hostility toward Meursault, nor has there been a covert corporate arrangement with N Corp.
-**Rodion:** Then what the heck was that? Why didya ask them to give Meursault the maximum—
-**Outis:** Wait. They're announcing the verdict.
+**Dante:** …!
+W tej samej chwili, jak kiedyś przy innych Grzesznikach…
+…zacząłem widzieć scenę, którą przeżywał właśnie Meursault.
+A ponieważ nie miałem innego sposobu, by poznać jego myśli, wyjątkowo nie mogłem się temu zjawisku nie ucieszyć.
+Sceny Grzeszników, które oglądałem dotąd… różniły się w zależności od sytuacji…
+…ukazywały silne wspomnienia z przeszłości…
+…albo dzieliły się obrazem czegoś, czego ktoś rozpaczliwie pragnął…
+…albo pokazywały uczucia, nad którymi nie dało się zapanować.
+Ale to, co widzę teraz…
+Meursault na pewno stał na środku sali rozpraw, ale jakby nie był w tym samym miejscu co my.
+Jakby stał sam gdzieś bardzo, bardzo daleko,
+jakby wszystko na sali rozpraw go nudziło,
+a wszystko było dziwnie obce i falowało przyprawiająco o zawrót głowy niczym bezbarwna woda…
+Wszystko wydawało mu się zbędne i odległe.
+Był to dla mnie widok obcy, jakiego nigdy wcześniej nie widziałem.
+Nie wiedzieliśmy, co robić.
+**Outis:** …Proces dobiega końca.
+**Outis:** Prokurator i obrona odeszli od swoich stołów, więc wkrótce poznamy wyrok, Kierowniku.
+Tak jak powiedziała, chwilę później Faust podeszła do nas.
+Sinclair, który wlókł się za nią, wyglądał żałośnie.
+**Heathcliff:** Ty…!
+**Rodion:** Czemu…!
+**Outis:** Coś ty…!
+**Don Quixote:** I ja teeeż…!
+Widząc Grzeszników, którym aż się cisnęły słowa na usta, Faust ze zmęczoną miną weszła im w słowo.
+**Faust:** Wiem, co wszyscy chcecie powiedzieć, więc wyjaśnię szybko.
+**Faust:** Nie oszalałam od upału, nie żywię do Meursaulta skrytej wrogości ani nie zawarłam z N Corp. żadnego tajnego układu.
+**Rodion:** To co? Czemu Meursaultowi…
+**Outis:** Czekaj, zaraz ogłoszą wyrok.
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-**Sędzia:** This court will now pronounce final judgment in the matter of the defendant Meursault.
-**Sędzia:** ... It is the judgment of this court...
-**Sędzia:** ... that the defendant be sentenced to the Sisyphe Penalty, N Corp.'s highest possible punishment permitted by law.
-**Meursault:** ........
-Come to think of it, Meursault had not looked our way even once throughout that merciless ordeal they called a trial.
-Never once did he cry out for our help, or ask us to save him.
-He neglected to explain anything about the matter and offered us no reassurance, either. Didn't tell us that he's gonna be okay. Nothing.
-Then again, looking back on Meursault's reactions throughout the proceeding of the trial...
-... had he ever shown what people would call a "normal" response?
-**Sędzia:** The sentence is to be carried out immediately, without possibility of appeal or overturning.
-**Sędzia:** This trial is concluded.
-The sound of the gavel echoes through the courtroom.
-N Corp.'s agents had already taken their places on either side of Meursault to march him away.
+**Sędzia:** Sąd ogłasza wyrok końcowy w sprawie oskarżonego Meursaulta.
+**Sędzia:** …Sentencja.
+**Sędzia:** Oskarżonego skazuje się na najwyższy wymiar kary w N Corp., karę Sisyphe.
+**Meursault:** …
+Teraz, gdy o tym myślę, przez cały proces Meursault ani razu nie spojrzał w naszą stronę.
+Nie wołał o pomoc, nie prosił, żeby go ratować…
+…nie było nawet tak drobnej reakcji jak zapewnienie, że nic mu nie będzie i że mamy się nie martwić…
+Zresztą, czy cokolwiek z tego, jak Meursault zachowywał się na tej sali…
+…było choć trochę normalne?
+**Sędzia:** …Kara Sisyphe zostanie wykonana natychmiast, bez możliwości odwołania.
+**Sędzia:** Na tym sąd zamyka rozprawę.
+Rozlega się stuk młotka w dłoni sędziego.
+Po obu stronach Meursaulta stanęli egzekutorzy N Corp. i wyprowadzali go.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Ishmael:** The Sisyphe Penalty...? Does anybody know what that is?
-**Ishmael:** The judge said it's N Corp.'s maximum possible punishment. Is it another name for... the death penalty?
-We'd witnessed something similar back in T Corp.
-Meursault had climbed a Temporal Scale Gallows just because he was told to. It was one of those absurd little memories the Sinners and I would occasionally joke about for a good laugh.
-**Rodion:** I know death isn't a big deal for us, whether by hanging or whatever, but...
-... But is this seriously something we should just watch happen without even trying to save him?
-Meursault climbs up the scaffold at an even, unhurried pace.
-Beads of sweat formed on his forehead from the heat of the sun casting its light on him. Perspiration was probably the only kind of reaction the hot, prickling beams of sunshine could manage to pull from him, as he didn't seem particularly nervous or afraid.
-**Faust:** ... The mission's plan and objective remain unchanged.
-**Outis:** ... Very well. I expect this obstacle will not deter us. This is not the first time we have faced such an unforeseen, senseless development. There must be a reason for this...
-**Ishmael:** Still, this *is* the first time we've been made to watch one of us getting hanged...
+**Ishmael:** Kara Sisyphe… co to jest?
+**Ishmael:** Najwyższa kara to w końcu… kara śmierci?
+Podobny widok widzieliśmy już w T Corp.
+Meursault zawisł wtedy na szubienicy-wadze czasu, maszynie do mierzenia czasu w kształcie szubienicy, i czasem wspominaliśmy to między sobą jako jedną z zabawnych historii.
+**Rodion:** Dla nas śmierć to nie problem… nawet jak kogoś powieszą… ale…
+Czy naprawdę możemy się temu tylko przyglądać?
+Meursault ani szybko, ani wolno, spokojnie wchodzi na szubienicę.
+Jego czoło też lśni od kropel potu wywołanych słońcem. Nie wyglądało to jednak na skutek napięcia; raczej był to jedyny ślad, jaki mogły na nim zostawić promienie słońca.
+**Faust:** …Plan operacji pozostaje bez zmian.
+**Outis:** …Dobrze, i tym razem jakoś przez to przebrniemy. Nie pierwszy raz przytrafia nam się coś równie niedorzecznego…
+**Ishmael:** Ale… pierwszy raz kogoś wieszają nam na oczach…
 
-#### N Corp. Courthouse
+#### Sąd N Corp.
 
-Once the noose was around Meursault's neck, the executioners stepped away. A good distance away.
-**Meursault:** .......
-Only an instant before the hanging did Meursault's gaze meet mine.
-Perhaps I had imagined it. Or perhaps his gaze simply chanced to rest upon a fragment of an impossibly unfamiliar sight that could only be seen from the scaffold where he was standing.
-Meursault's face remained stoic and expressionless to the very last moment.
-He merely closed his eyes, like a man shielding his vision from the blinding sunlight.
-The rope didn't wait. With a loud click, the machine whirred into motion. The noose pulled Meursault up into the air...
-**Dante:** ...!
-And then, it was over.
+Egzekutorzy odsuwają się daleko od Meursaulta, któremu założyli pętlę na szyję.
+**Meursault:** …
+Dopiero tuż przed tym, jak pętla zacisnęła mu się na szyi, zdołałem w końcu spojrzeć w oczy Meursaultowi stojącemu na podwyższeniu.
+A może tylko mi się zdawało. Może jego wzrok przypadkiem zatrzymał się na jakimś okruchu tego bezgranicznie obcego krajobrazu.
+Do samego końca jego twarz nie wyrażała niczego.
+Tylko zamknął oczy, jak ktoś oślepiony.
+Lina szubienicy bez czekania i wahania poderwała Meursaulta w powietrze…
+**Dante:** …!
+I tak to się skończyło.
 
-#### N Corp. Courthouse Public Gallery
+#### Sąd N Corp., miejsca dla publiczności
 
-**Ryōshū:** It's over.
-**Gregor:** So... What now? Do we lie in cover somewhere nearby until Manager Bud can bring him back?
-**Faust:** No. This is the point where the mission will officially commence.
-**Gregor:** Eh...?
-**Faust:** First, the sentencing of Meursault to the Sisyphe Penalty, then his being sent to the gallows.
-**Faust:** This was the prerequisite order of events for this mission.
-**Gregor:** ... So that's why you sabotaged his case, huh?
-Faust gave a light nod. She didn't seem to think it was necessary to even defend herself.
-**Sinclair:** ... I get that part, but why did you have to bring me along? I seriously thought I was going to burst into tears up there, Faust...
-**Faust:** Regarding that... an apology is in order. This step of the preparation required an individual whose presence could... "downgrade" Faust's competence. The exigencies of the situation permitted no alternative.
-**Heathcliff:** What the hell is that supposed to mean...?
-**Faust:** The idea may prove difficult for you to understand, but the deliberate concealment of Faust's unparalleled logical precision and perspicacity is far more arduous than you might think.
-**Sinclair:** Are you saying... you dragged me out there because me standing next to you would make you seem... less smart?
-**Faust:** Heathcliff might have been a serviceable candidate for this purpose; however, his instinctive faculties have developed to a rather remarkable degree of late. In extremely rare cases, he has displayed a capability to arrive at insights that even I did not anticipate.
-**Faust:** There was also the option of bringing along a Sinner prone to spontaneous and unpredictable actions... But that would have introduced the risk of contempt of court in the worst-case scenario, not only delaying the court proceedings but also subjecting the company to a punitive fine...
-**Faust:** Your sacrifice was an indispensable one.
-**Sinclair:** ... I'll G.Y.B. for this...
+**Ryōshū:** Skończone.
+**Gregor:** No to… co teraz? Schowamy się gdzieś w pobliżu, a szef go w odpowiednim momencie wskrzesi?
+**Faust:** Nie, teraz zaczyna się właściwa operacja.
+**Gregor:** Hę…?
+**Faust:** Orzeczenie kary Sisyphe i wysłanie Meursaulta na szubienicę.
+**Faust:** To były prace przygotowawcze do tej operacji.
+**Gregor:** …Czyli celowo pogrążyłaś Meursaulta?
+Faust lekko skinęła głową, jakby nie zamierzała nawet zaprzeczać.
+**Sinclair:** …Ale po co mnie pani tam zabrała? Naprawdę o mało się nie popłakałem, pani Faust…
+**Faust:** Za to… przepraszam. Potrzebna była osoba, która mogłaby… “obniżyć” kompetencje Faust, więc nie było innego wyjścia.
+**Heathcliff:** …Co to niby znaczy…
+**Faust:** Może być wam trudno to zrozumieć, ale celowe ukrywanie wybitnych zdolności logicznych i bystrości Faust… jest trudniejsze, niż się wydaje.
+**Sinclair:** Czyli miałem sprawić, żeby pani wyglądała na mniej bystrą… o to chodziło?
+**Faust:** Heathcliff też mógłby być niezłym wyborem, ale ostatnio jego intuicja rozwinęła się tak zdumiewająco, że bywa, iż wykazuje przenikliwość, której nawet ja się nie spodziewam.
+**Faust:** Zabranie zaś Grzesznika skłonnego do nieprzewidywalnych zachowań… przy odrobinie pecha mogłoby się skończyć zarzutem obrazy sądu. Wtedy nie tylko proces by się opóźnił, ale moglibyśmy też dostać grzywnę…
+**Faust:** Było to poświęcenie absolutnie konieczne.
+**Sinclair:** …Z.N.
 **Ryōshū:** Heh.
-**Rodion:** For what it's worth, Sinc... Ya really took one for the team...
-The courtroom was cleared as soon as the execution was completed.
+**Rodion:** W każdym razie dobra robota, Sinclairku…
+Gdy tylko egzekucja się zakończyła, wszystkim kazano opuścić salę.
 
-#### N Corp. Courthouse Corridor
+#### Korytarz sądu N Corp.
 
-**Rodion:** Fau, do ya know where they're taking Meur's... Taking Meur?
-**???:** That... would be a question for me to answer.
+**Rodion:** To, Fau, wiesz może? Dokąd zabiorą tamtego… Meura?
+**???:** To… akurat ja wiem.
 
 ### Etap 10-3 · Plan
 
 *— Przed walką —*
 
-#### N Corp. Courthouse Corridor
+#### Korytarz sądu N Corp.
 
-**Nelly:** My, it has been a long while, everyone. How time flies—we haven't stood face-to-face since the manor, have we?
-**Heathcliff:** ... Nelly?
-**Yi Sang:** She is garbed in the vestments of style reminiscent of Gubo's... It appears that she has entered N Corp.'s employment.
-**Heathcliff:** ... When I told you to write your own tale... I didn't say you could sign on with Hermann's pack of tossers and come screwin' us over every chance you got.
-**Heathcliff:** What're you here to fuck up this time, anyway...?
-**Nelly:** Heathcliff...
-**Heathcliff:** You were— You were family! That's why I let you go, dammit! Because I wasn't blind to what living in that manor did to you. But you...! Nickin' the Golden Bough weren't enough, was it? You *had* to join these—!
-Heathcliff's bat was already in motion before the last word had left his mouth. He surged toward Nelly without the slightest hesitation...
-... and steel flashed from Nelly's sleeve. Her knife struck the bat aside with a clean crack, and she gave ground, her composure disturbed less by fear than by tiresome consternation.
-**Nelly:** Wait. I'm here to help you, Heathcliff. Don't be rash.
-**Heathcliff:** *Help me?*
-Faust offered a small, silent nod. Heathcliff caught it and wheeled on her with murder still smoldering in his eyes.
-**Heathcliff:** Explain. Now.
-**Faust:** ... Miss Nelly is indeed a collaborator in the present operation—by way of an agreement concluded with Director Hermann's New League of Nine Littérateurs.
-**Gregor:** ... Huh. No wonder you've been keeping it all hush-hush from the rest of us.
-**Faust:** Correct. The secrecy was only intended to alleviate the much-expected reluctance from the Sinners.
-**Heathcliff:** Nelly... She's betrayed me twice already. Twice!
-**Heathcliff:** Even after I'd freed her—she turned round and twisted the knife! And I'm supposed to, what, trust her again? And go along with—
-**Nelly:** Let us both forget all that has transpired there, dear Heathcliff. I've buried it all already.
-**Nelly:** Memories of that stormy, lightless old manor do nothing but knot themselves tighter around the mind.
-**Heathcliff:** "Forget"...? What do *you* know about forgetting, Nelly?
-**Heathcliff:** ... No, I won't forget them. Even if she's become forgotten to the world, I won't—I can't. Even if that were Cathy's wish.
-**Heathcliff:** So no, I won't let anyone force me to leave the past buried, Nelly. Not you, not anyone.
-**Nelly:** Cathy...? You've lost me again, Heathcliff. Just as you did the last time we met.
-**Nelly:** It's... it's as though I'd been serving a ghost all those years at that abandoned manor, Heathcliff. You wouldn't know this, but... after Mister Earnshaw's death, rest his soul, the manor was left... completely unoccupied.
-**Heathcliff:** You weren't servin' a ghost. That manor had a rightful mistress, dammit!
-**Nelly:** ... I think it's high time we moved on from this subject.
-**Nelly:** It should be painfully apparent which party has more to lose if we let this distasteful conversation go on and on. Would you not agree, Miss Faust?
-**Faust:** Heathcliff, I'm sorry, but—
-**Heathcliff:** .......
-**Heathcliff:** ... Go on, let's hear it. Just how do you intend on helping us?
-Faust had scarcely begun to move between them when Heathcliff finally yielded a step. His bat lowered one reluctant inch at a time...
-... though his glare remained fixed upon Nelly, as though he were recalling the old wound of betrayal.
-**Nelly:** My word... I made a note of this back at the manor too, but you've certainly grown soft, haven't you? The old Heathcliff would've—
-**Heathcliff:** Say another word. Another infuriatin' word, and your eyes just might see the "old Heathcliff" you like blatherin' on about, 'fore I knock your head clean off your shoulders.
-**Ryōshū:** *puff* Got more to say? Then blather away. It'll give me time to decide between S.Y.N.C. and having your L.B.
-**Nelly:** ... I've rented a conference room nearby, so why don't we continue our discussion there? I'm sure we don't want to keep the other collaborators waiting.
-**Nelly:** Besides, this isn't exactly the best place to discuss these rather... sensitive subjects, is it?
-**Ishmael:** The other collaborators being...?
-**Nelly:** Only a handful of dear old acquaintances who, much like me, require no laborious introduction.
-**Ryōshū:** *puff* Agreed, Bats. Can't pick and choose what to remember and what to forget.
-**Heathcliff:** .......
+**Nelly:** Dawno się nie widzieliśmy. Pierwszy raz od czasu rezydencji, prawda?
+**Heathcliff:** …Nelly?
+**Yi Sang:** Ten strój… jest taki sam jak strój Guba. Wstąpiła zatem do N Corp.
+**Heathcliff:** …Mówiłem ci, żebyś robiła, co chcesz… ale nie chodziło mi o to, żebyś zaciągała się do takiej budy i na każdym kroku robiła nam koło pióra.
+**Heathcliff:** Co tym razem chcesz spieprzyć?
+**Nelly:** Heathcliff…
+**Heathcliff:** A ja… puściłem cię wolno, bo myślałem o tobie jak o rodzinie! Rozumiałem przecież, ile się nacierpiałaś. A ty… nie dość, że zabrałaś Złotą Gałąź…!
+Heathcliff bez wahania uniósł pałkę i rzucił się na Nelly…
+Nelly wyjęła nóż, odbiła pałkę i cofnęła się z miną kogoś, kto ma kłopot.
+**Nelly:** Spokojnie, Heathcliff. Przyszłam wam pomóc, uspokój się.
+**Heathcliff:** Pomóc…?
+Faust w odpowiedzi na to pytanie skinęła cicho głową, a Heathcliff zwrócił się do niej z wściekłością.
+**Heathcliff:** Tłumacz, o co tu chodzi.
+**Faust:** …Pani Nelly istotnie współpracuje z nami przy tym planie. Ściślej mówiąc, postanowiono połączyć siły z Nowym Kołem Dziewięciu dyrektor Hermann.
+**Gregor:** …Ha. To dlatego nic nam nie mówiłaś?
+**Faust:** …Tak. Sądziłam, że gdybyście się dowiedzieli, z pewnością bylibyście nastawieni niechętnie.
+**Heathcliff:** Nelly… zdradziła mnie już dwa razy. Dwa razy.
+**Heathcliff:** Nawet jak dałem jej wolność, i tak mnie zdradziła! I na jakiej niby podstawie robicie z niej współpracowniczkę…
+**Nelly:** Zapomnijmy już o przeszłości, Heathcliff. Ja już o wszystkim zapomniałam.
+**Nelly:** Wspomnienia z takiej ponurej, smaganej burzami rezydencji tylko mącą w głowie, jeśli się je w sobie nosi, nie sądzisz?
+**Heathcliff:** Zapomnieć? Ty w ogóle wiesz… co to znaczy zapomnieć?
+**Heathcliff:** …Ja nie zapominam. Choćby wszyscy zapomnieli, ja nie zapomnę nigdy. Nawet gdyby Cathy sama chciała zostać zapomniana.
+**Heathcliff:** Więc nikt nie zmusi mnie do zapomnienia, rozumiesz?
+**Nelly:** Cathy…? Znowu mówisz rzeczy, których nie rozumiem, zupełnie jak tamtego dnia.
+**Nelly:** Mam takie wrażenie… jakbym przez cały ten czas usługiwała jakiemuś duchowi, Heathcliff. Ty o tym nie wiesz, ale w tej rezydencji… po śmierci pana Earnshawa nie zostało nic.
+**Heathcliff:** …To nie był żaden duch, któremu usługiwałaś. Ta rezydencja miała prawowitą panią!
+**Nelly:** …Chyba lepiej będzie zakończyć tę rozmowę.
+**Nelly:** Chyba jasne jest, kto na tym straci, jeśli będziemy ciągnąć tę niemiłą rozmowę, prawda, pani Faust?
+**Faust:** Panie Heathcliff… przykro mi, ale…
+**Heathcliff:** …
+**Heathcliff:** …Tłumacz. Jak zamierzasz nam pomóc.
+Heathcliff, który mierzył Nelly morderczym spojrzeniem, powoli się cofnął i opuścił pałkę.
+Choć oczywiście… w jego oczach wciąż kłębiła się nienawiść zrodzona z poczucia zdrady.
+**Nelly:** Myślałam o tym już w rezydencji, ale bardzo złagodniałeś. Dawniej byś…
+**Heathcliff:** Jeszcze raz… jeszcze raz chlapniesz coś niepotrzebnie, a odstrzelę ci łeb, tak jak dawniej, o którym gadasz.
+**Ryōshū:** Fuu… Zamierzasz paplać dalej? To powiedz od razu. Będę miała czas się zastanowić: U.K. czy P.K.
+**Nelly:** …Wynajęłam salę konferencyjną niedaleko. Pozostali współpracownicy też czekają, chodźmy tam.
+**Nelly:** Tutaj, gdzie tyle oczu się kręci, nie ma warunków do rozmowy, nie sądzicie?
+**Ishmael:** Pozostali współpracownicy, czyli…
+**Nelly:** Tak jak ja: mili współpracownicy, których nie trzeba przedstawiać.
+**Ryōshū:** Fuu… Zgadzam się, że pamięć i zapomnienie nie słuchają rozkazów, Pał.ka.
+**Heathcliff:** …
 
-#### A Conference Hall in N Corp.
+#### Sala konferencyjna gdzieś w N Corp.
 
-We followed Nelly into some kind of conference room in a building.
-And there, we found ourselves in the company of the "handful of dear old acquaintances"—handful of rude surprise, really—whose faces were all turned toward us.
-**Yi Sang:** ...!
-**Aseah** (*N Corp. - New League of Nine Littérateurs*): While I do recall urging them to expand the hiring pool to those from my past... He is indeed a most unexpected face.
-**Nelly:** How odd... I don't recall keeping any of this information classified from you, or anyone in our team.
-**Gubo** (*N Corp. - New League of Nine Littérateurs*): ... That fellow wasn't left out. He simply decided to be absent during the dissemination session, on account of focusing more on his research.
-**Aseah:** The understanding of which I do appreciate; I wear many hats, after all.
-**Nelly:** Director Hermann's plan to rescue Mister Meursault—I trust the preparations are complete?
-**Aseah:** Ah, yes—the circuitous infiltration route by way of the Suicide Vending Machine. All systems in place and ready to commence, of course—it's a simple enough preparation to make.
-**Nelly:** Good. We all heard that, yes? All chuffed? Then please be seated.
-After we were seated as per Nelly's directions...
-I leaned toward Outis in the adjoining chair. I ticked out the question that had been needling me ever since we ran into Nelly again.
-**Dante:** There's something I've got to know... What do you think they have to gain from this?
-**Outis:** This collaboration is most likely an outcome of a transaction rather than that of a mutually beneficial calculation, Executive Manager.
-**Outis:** A transaction that must've had something to do with the Mirror, if I am to speak based on guesswork.
-**Yi Sang:** If they brought my past fellows into their fold by means of selling the name "League of Nine"... Miss Outis's conjecture may indeed be true.
-**Aseah:** Well. It seems we need not engage in overlong elucidation—our guests are entirely self-informed as to their circumstances.
-**Jia Huan** (*N Corp. - New League of Nine Littérateurs*): *scoff* This is hardly our first encounter. If you're still incapable of noticing something so painfully obvious... well, you wouldn't like what that says about your competence.
-**Heathcliff:** ... Bloody hell, spit it out already. What do you lot have to gain from this?
-**Nelly:** That portion of the contract remains confidential, Heathcliff.
-**Nelly:** I can offer one reassurance, though. Unlike in our previous arrangement, we have no intention of claiming the Golden Bough. It just so happens that our goal becomes more achievable by providing you with assistance.
-**Yi Sang:** Do you seek to make us into unwitting agents of chaos, as you had in Hongyuan? Presumably after aught that can only be purloined only under the cover of tumult...
-**Aseah:** You and your new fellows are quite often the agents of chaos whitherever you venture, unwitting or not. Or could your presence among your fellows have sown the seeds, Yi Sang?
-**Yi Sang:** ... Your accusation is but a gross generalization.
-**Aseah:** Embroider the record with gentler thread if it comforts you. The reality of the matter is a truth immutable that cares not for my sympathies.
-**Dante:** .......
-**Aseah:** Well, moving on to the plan itself... Frankly, it's all rather simple. The place your fellow has been sent to is called Grand Magasin Sisyphe. And under normal circumstances, the only way by which entrance to that department store is permitted is the Sisyphe Penalty.
-**Don Quixote:** Pray, are we to be hanged, too, then?
-**Aseah:** Would you mind clarifying whether that query was posed in a literal sense, or if it were merely circumlocutory insinuation?
-**Aseah:** Depending on the nature of your query, one could say that you hit the nail on the head.
-**Don Quixote:** Uh...
-**Aseah:** You would be correct if the latter were your insinuation—as you all must have gathered from observing the execution of the penalty, one must experience death to gain access to the Grand Magasin Sisyphe.
-**Aseah:** As luck would have it, however, word is that the Grand Magasin has recently faced some... difficulties. Word proven true, considering its current production rate of the Experience Batter.
-**Aseah:** And this has opened a crack, or a normally inaccessible avenue through which we may, in a proverbial sense, "squeeze you through."
-**Jia Huan:** What luck that we are in the presence of the City's top experts at getting themselves killed.
-**Gregor:** You're not... wrong, but...
-**Gregor:** But... Manager Bud's never died before, have they?
-**Rodion:** Nah, but only technically. Every pain we feel when we die, Dante feels 'em too.
-**Hong Lu:** Still, I can't help but worry for Dante... Pain isn't the only feeling death brings, after all...
-**Jia Huan:** Hah, really? *You're* worried about death? I thought you said humans were... what was it again? "Born to die"?
-**Hong Lu:** .......
-**Hong Lu:** Brother, what I said then, it was... I'm—
+Poszliśmy za Nelly do jakiegoś budynku, do pomieszczenia przypominającego salę konferencyjną.
+Tam patrzyły na nas znajome twarze. Tyle że twarze, których wolelibyśmy nie oglądać.
+**Yi Sang:** …!
+**Aseah** (*Nowe Koło Dziewięciu N Corp.*): Ponaglałem ich, żeby sprowadzili więcej moich ludzi… ale tego się nie spodziewałem.
+**Nelly:** Eee… Przecież wszyscy wiedzieliśmy o tym zawczasu, nie?
+**Gubo** (*Nowe Koło Dziewięciu N Corp.*): …Tylko jego jednego zabrakło na naradzie. Mówił, że jest zajęty badaniami.
+**Aseah:** Mam tyle obowiązków, że proszę o wyrozumiałość.
+**Nelly:** Plan odbicia pana Meursaulta, o którym mówiła dyrektor Hermann… jest gotowy, prawda?
+**Aseah:** Ach, mówisz o tej okrężnej infiltracji przez Automat Samobójczy. Wszystko gotowe. Przecież te przygotowania nie należały do czasochłonnych.
+**Nelly:** To dobrze. W każdym razie, skoro tak, czy zechcecie zająć miejsca?
+Kiedy już wszyscy usiedli tam, gdzie wskazała Nelly…
+…tykaniem zadałem siedzącej obok Outis pytanie, które nie dawało mi spokoju.
+**Dante:** Zastanawiam się, co oni z tego mają.
+**Outis:** Przypuszczam, że w drodze jakiejś transakcji zapłacono im pewną cenę.
+**Outis:** Zgaduję… że ma to coś wspólnego z Lustrem.
+**Yi Sang:** Skoro posłużono się nawet mianem Koła Dziewięciu, by ściągnąć dawnych ludzi… panna Outis ma zapewne rację.
+**Aseah:** Cóż, mamy do czynienia z osobami, które wiedzą, co trzeba wiedzieć, więc nie ma potrzeby się rozwodzić.
+**Jia Huan** (*Nowe Koło Dziewięciu N Corp.*): Ha, który to już raz się z nami plączecie? Byłoby z wami źle, gdybyście nawet tego nie zauważyli.
+**Heathcliff:** …Gadaj wprost. Ej, co dostaniecie w zamian za pomoc?
+**Nelly:** To akurat tajemnica, Heathcliff.
+**Nelly:** Ale… tym razem nie chodzi nam o Złotą Gałąź, jak wtedy. Po prostu musimy wam pomóc, żeby samemu dostać to, czego chcemy.
+**Yi Sang:** Czyżbyście chcieli, byśmy wszczęli zamęt jak w Hongyuan? By w tym zamieszaniu coś zagarnąć…
+**Aseah:** Czyż tam, dokąd idziecie, nie panuje zawsze zamęt, choćbyście tego nie chcieli? A może, Yi Sang, tak jest dlatego, że to miejsce, do którego należałeś?
+**Yi Sang:** …Bywały i czasy spokojne.
+**Aseah:** Tłumacz się przede mną, ile chcesz, faktów to nie zmieni.
+**Dante:** …
+**Aseah:** W każdym razie, jeśli chodzi o plan… nie ma w nim właściwie nic szczególnego. Miejsce, do którego wysłano waszego towarzysza, nazywa się Dom Towarowy Sisyphe. A do Domu Towarowego Sisyphe nie ma właściwie innej drogi niż kara Sisyphe na szubienicy Sisyphe.
+**Don Quixote:** Czyżbyśmy i my… musieli dać się powiesić?
+**Aseah:** Pytasz dosłownie czy w przenośni?
+**Aseah:** Bo w zależności od tego to pytanie jest trafne tylko w połowie.
+**Don Quixote:** Eee…
+**Aseah:** Jeśli w przenośni, to tak. Skoro oglądaliście wykonanie kary, to wiecie: żeby dostać się do Domu Towarowego Sisyphe, trzeba doświadczyć śmierci.
+**Aseah:** Szczęśliwie, z tego, co słyszałem, dom towarowy jest teraz w kiepskim stanie. Widać to choćby po wydajności produkcji ciasta z doświadczeniem.
+**Aseah:** Jeśli tylko będziemy mieli środki, wciśnięcie was w tę szczelinę nie będzie dla nas zbyt trudne.
+**Jia Huan:** Dla was, którzy co chwila padacie trupem, to chyba dziecinnie proste?
+**Gregor:** No… niby tak, ale…
+**Gregor:** Szef to chyba… jeszcze ani razu nie umarł?
+**Rodion:** Dante może i nigdy nie umarł, ale za każdym razem czuje tyle bólu co my.
+**Hong Lu:** Mimo wszystko się martwię… Śmierci oprócz bólu towarzyszy przecież tyle różnych uczuć…
+**Jia Huan:** Ha, o co ty się nie martwisz. Czyż nie twierdziłeś, że to w porządku rzeczy, iż człowiek musi umrzeć?
+**Hong Lu:** …
+**Hong Lu:** Bracie, to, co wtedy powiedziałem…
 **Jia Huan:** Jia Baoyu.
-**Jia Huan:** I'd have expected you to know better now. We both know the apology waiting behind your teeth is not kindness, nor is it remorse. It is a revolting little lie.
-It appeared to me that Hong Lu could only swallow his words as he stared back at Jia Huan with a look that was as much guilt as it was desperation...
-Further infuriated by this response, however, Jia Huan opened and closed his mouth a few times as though he were trying to say something. But when he registered the circle of watching faces, he snapped his head aside emphatically without another word.
-**Aseah:** My my, it's like we're all tiptoeing on thin ice. It seems that neither of us found the most pleasant company following the dissolution, did we?
-**Yi Sang:** ... I would much rather you continue this presentation than engage in pointless banter.
-**Aseah:** Very well. At least you still retain the virtue of saying precisely what I like to hear.
-**Aseah:** Going back to the matter at hand... No, you don't *actually* need to die to enter. Pay closer attention to my words—you need to "experience" death to enter Sisyphe.
-**Aseah:** Should you fulfill that condition on your end, we have the means to circumvent the Grand Magasin Sisyphe's security measures and grant you entry.
-**Faust:** Naturally... that condition will be fulfilled using the Suicide Vending Machine—the main product line that helped Director Hermann strengthen her footing in N Corp.
-**Gregor:** Hah... So that explains how a G Corp. remnant like her became a director at N Corp.
-**Dante:** Suicide Vending Machine...
-**Ishmael:** I once read in an information booklet that introduced it as N Corp.'s, uh... newest product. While it's not as widely recognized or popular as Canned Experience, it's been spreading via word of mouth, because the service it offers is *extremely* thrilling...
-**Gubo:** It is human nature to pathologically pursue extreme thrills, after all.
-**Yi Sang:** And I suppose that is another technology purloined from the Glass Window or the Mirror.
-**Yi Sang:** ... Now I realize anew that I am beset on all sides by revelations most disagreeable.
-**Gubo:** Hah! Even now, you let these personal grievances affect you?
-**Yi Sang:** ... You would reduce it to "personal grievance"? Then I suppose the sentiment with which Brother Young-ji brought the Glass Window into being shall remain forever beyond your ken.
-**Yi Sang:** It was a technology made so that those things doomed to fade away in this world might take wing freely once more. Yet vain, vulgar ones such as yourselves would peer into it only to seek out death.
-**Gubo:** We merely found a purpose better suited to it. Is that not simply the way the wheel of progress turns?
-**Yi Sang:** ... Don't you dare—
-**Gubo:** Now, now. How about we leave these old grudges behind us and cooperate? Withdraw that askance glare and let us work together. Surely you do not plan to spend the rest of tonight locked in a bout of words, do you?
-**Rodion:** ... So... we sneak in, yoink Meursault right outta that Grand Magasin or whatever, and presto. Right?
-**Aseah:** Not quite presto. Your company's affairs have never demonstrated such affection for simple jobs. At the topmost floor of the Grand Magasin is a Golden Bough you all seem to be quite fond of collecting.
-**Heathcliff:** And you're showin' us that care because...?
-Unlike our first encounter, I knew they were not actively maneuvering to seize the Golden Bough for themselves...
-... because their race for the Golden Bough was seldom consistent. Sometimes they would try to take it from us, but at other times, they seemed entirely uninterested.
-But being aware of that didn't make it any less unnerving not to know their endgame.
-**Outis:** Then, to summarize... We are to infiltrate the Grand Magasin Sisyphe, undetected, via the route secured by the Suicide Vending Machine—courtesy of the New League of Nine—rescue Meursault, obtain the Golden Bough, then exfiltrate with minimal risk. Did I miss anything?
-**Nelly:** You didn't miss anything, but... there is one detail I must correct.
-**Nelly:** While it is true that the method of your entry will be unorthodox... it involves more than "minimal risk."
-**Sinclair:** ... What?!
-**Aseah:** Allow me to elaborate: your *entry* will escape notice. But it won't be long before they become wise to your intrusion, which is where the risks come in.
-**Don Quixote:** What... shall transpire, should our presence be detected?
-**Aseah:** Feathers of N Corp. will be mobilized, of course. They will assault the Suicide Vending Machine we have chosen as your inroad to the Grand Magasin Sisyphe.
-**Aseah:** That is when we will lend you aid.
-**Gregor:** What's gonna happen... if we get attacked while using the Suicide Vending Machine?
-**Jia Huan:** Is elaboration really necessary? It's obviously going to be something utterly catastrophic.
-**Dante:** Whatever it is, sounds like a risk I don't want us to take...
-**Faust:** Our collaboration with the New League of the Nine... extends to cover such contingencies as well.
-**Heathcliff:** Lass, are you sayin' we'll have to trust these bastards to—
-**Jia Huan:** —protect the twelve of you? Why yes, that is exactly what we'll be doing. *Personally.*
-**Gregor:** ... And we're, what, supposed to just put our lives in these fellas' hands?
-**Nelly:** Oh, please. Do you really think the Director would allow half-measures when her precious son is in your company?
-**Gregor:** *scoff* Isn't that a comforting thought.
-Gregor answered with a dry, incredulous snort.
-**Outis:** Even if we were to look past the matter of trust... I must voice my doubts about your ability to defend us to begin with. Your performance back in Hongyuan was hardly promising.
-**Jia Huan:** Hah, that's because—
-**Gubo:** ... You needn't worry about that. We have newly produced E.G.O gear, fresh out of lab testing, and plenty of new hires to wear them.
-**Jia Huan:** When it really comes down to it, we'll finally put that stubborn Captain to use, too. She doesn't like how the solid earth feels? Too bad, time to get to work.
-**Ishmael:** ... Wh-wait. This "Captain"... Her name wouldn't happen to be Ahab, would it?
-**Nelly:** Deary me, you didn't know? She was here before I joined, I believe.
-**Ishmael:** ... Just what exactly did you offer her? Help her hunt down the Whale?
-**Nelly:** While I cannot divulge the details of her terms... that wouldn't be the case, would it?
-**Ishmael:** ... And I guess you people couldn't care less how many people her insane rabble-rousing and pigheadedness are going to get killed.
-**Nelly:** Well, Captain Ahab has her own ways of doing things.
-**Ishmael:** ... Maybe. But if I have to watch what she's done happen all over again, right before my eyes... I don't know what I might do.
-**Nelly:** Hmm. Now I'm convinced that it was a wise decision to exempt the captain from this meeting.
-**Aseah:** Now that all cards are on the table... how is it? The preparations for the infiltration are now complete. Simply say the word, and we will send you all straight to the Grand Magasin Sisyphe.
-**Dante:** Let's hear it. What's everyone's take?
-**Yi Sang:** I must admit to a certain reluctance in my heart; such an alliance has been tested before, at the Tiekan Temple, to near-immediate breakdown followed by a clash.
-**Outis:** Are you certain they are our sole option? Frankly, I would much more readily work with the Ring and their Corridors than work with the New League of the Nine.
-**Faust:** Grand Magasin Sisyphe is a dimension that's fundamentally different, so it cannot be entered through a Backdoor, a Corridor, or any manner of portal. At present, we have only two viable avenues of infiltration: submit to N Corp.'s judicial process and receive the Sisyphe Penalty, or employ the New League of Nine's collaboration.
-**Heathcliff:** Seems easy enough. Let's get ourselves sentenced to the Sisyphe Penalty, then. We could go to one of them Nest checkpoints and start smashin' walls and windows—
-**Don Quixote:** Alas, I would loath to commit such a heedless crime...
-**Sinclair:** Don Quixote... Who do you think Heathcliff was referring to when he said "smashing walls and windows"?
-**Don Quixote:** Ah—*cough*
-Objection chased objection around the table until the discussion began circling its own tail. Through it all, Ryōshū smoked in silence until she finally flicked a bright fleck of ash off her cigarette and severed the debate short.
-**Ryōshū:** *puff* Now that I've had my turn, it's about time M.'s had his T. anyway, isn't it? Think it over when we're inside. No more idling out here.
-**Hong Lu:** I agree with Miss Ryōshū. I can't say I have complete faith in our company... but I do want to put my trust in Miss Faust.
-**Rodion:** Not a huge fan of this idea either, but... I also think you two are right. I mean, it's not like we're *not* gonna save Meur 'cuz it's too risky, right?
-**Dante:** ... Right. We'll have to work with them.
-**Nelly:** Have you all come to a decision?
-**Ishmael:** ... Lead us to the Suicide Vending Machine. Let's go.
-Sometime later…
+**Jia Huan:** Teraz już chyba sam wiesz, prawda? Jak obrzydliwym oszustwem są te żałosne przeprosiny, które chciałeś z siebie wydusić.
+Hong Lu urwał i patrzył na Jia Huana z twarzą, na której żal mieszał się z poczuciem winy…
+Jakby ta mina rozgniewała go jeszcze bardziej, Jia Huan chciał coś powiedzieć… lecz zaraz spojrzał po obecnych i zakończył rozmowę, gwałtownie odwracając głowę.
+**Aseah:** Mam wrażenie, jakbym mówił, stąpając po cienkim lodzie. Yi Sang, ty i ja chyba wyjątkowo źle dobraliśmy sobie nowych przyjaciół.
+**Yi Sang:** …Kontynuuj lepiej objaśnienia.
+**Aseah:** Niech będzie. Ty przynajmniej zwykle mówisz to, co chcę usłyszeć.
+**Aseah:** Wracając do rzeczy: nie każę wam naprawdę umierać. Mówiłem przecież przed chwilą, że trzeba doświadczyć śmierci.
+**Aseah:** Jeśli tylko przejdziecie przez ten proces, możemy obejść zabezpieczenia Domu Towarowego Sisyphe i wpuścić was do środka.
+**Faust:** Przedmiotem, który pomoże w tym obejściu… jest zapewne produkt, dzięki któremu dyrektor Hermann umocniła swoją pozycję w N Corp.: Automat Samobójczy.
+**Gregor:** Ha… To dzięki temu, choć przyszła z dawnej G Corp., mogła przejść do N Corp. i zostać aż dyrektorem?
+**Dante:** Automat Samobójczy…
+**Ishmael:** Czytałam w broszurze, że to… nowy produkt N Corp. W porównaniu z konserwami z doświadczeniem to usługa niszowa, ale jest tak ekscytująca, że szybko rozchodzi się pocztą pantoflową…
+**Gubo:** Czyż człowiek nie jest z natury żądny dreszczyku?
+**Yi Sang:** …To także wytworzono zapewne ze Szkła albo z Lustra.
+**Yi Sang:** Na każdym kroku same oblicza, których wolałbym nie oglądać.
+**Gubo:** Ha, człowieku. Nawet w takim położeniu trzymasz się osobistych urazów?
+**Yi Sang:** …Ośmielasz się nazywać to osobistym? Ty nigdy nie pojmiesz, co czuł brat Young-ji, gdy tworzył Szkło.
+**Yi Sang:** Była to technika, dzięki której to, co przemija na tym świecie, mogło znów swobodnie wzlecieć. Lecz tacy pospolici ludzie jak wy szukają w niej śmierci.
+**Gubo:** Znaleźliśmy po prostu stosowniejszy cel. Czyż nie na tym polega postęp techniki?
+**Yi Sang:** …Jak śmiesz…
+**Gubo:** No, no… Skoro już mamy współpracować, odłóżmy na chwilę osobiste urazy. Nie zamierzamy tu chyba siedzieć do białego rana.
+**Rodion:** …To co, wchodzimy, zabieramy Meursaulta i koniec?
+**Aseah:** Tak to się nie skończy. Na samym szczycie domu towarowego tkwi bowiem jedna z waszych ukochanych Złotych Gałęzi.
+**Heathcliff:** …To też nam mówicie? Czemu?
+W przeciwieństwie do naszego pierwszego spotkania… wiem, że nie polują aktywnie na Złotą Gałąź.
+Bywało, że ją nam odbierali, ale bywało też, że nie.
+Mimo to nie potrafiłem dobrze odgadnąć, dlaczego tak jest.
+**Outis:** Podsumowując: przez Automat Samobójczy, który nam zapewnicie, potajemnie wchodzimy do Domu Towarowego Sisyphe, odbijamy Grzesznika nr 5 i bezpiecznie wynosimy stamtąd jeszcze Złotą Gałąź.
+**Nelly:** Dobre podsumowanie, ale z jedną skazą.
+**Nelly:** Bezpiecznie… to raczej nie będzie.
+**Sinclair:** …Że co?!
+**Aseah:** Ściślej mówiąc: wejdziecie potajemnie, ale niedługo potem możecie się spodziewać, że was wykryją.
+**Don Quixote:** A gdy nas wykryją… cóż się stanie?
+**Aseah:** Pracownicy N Corp. wezmą was na cel i zaatakują Automat Samobójczy.
+**Aseah:** I właśnie wtedy przyjdziemy wam z pomocą.
+**Gregor:** A jak nas zaatakują, kiedy będziemy w tym Automacie Samobójczym… to co wtedy?
+**Jia Huan:** Po co dopytywać, to chyba nie będzie zakończenie, które wygląda na bezpieczne?
+**Dante:** Przecież to za duże ryzyko…
+**Faust:** Współpraca obejmuje… także i tę kwestię.
+**Heathcliff:** Ej… chyba nie…
+**Jia Huan:** Tak, właśnie tak: będziemy was osobiście chronić, dopóki nie wyjdziecie.
+**Gregor:** …I na jakiej podstawie mamy wam powierzyć nasze życie?
+**Nelly:** Myślicie, że pani dyrektor zaniedba ochronę, kiedy jest z wami jej ukochany syn?
+**Gregor:** Ha. Ależ to krzepiące.
+Gregor prychnął, jakby nie mógł w to uwierzyć.
+**Outis:** Szczerze mówiąc… waszej siły też nie darzę wielkim zaufaniem. Pamiętam, co było w Hongyuan.
+**Jia Huan:** Ha, to było…!
+**Gubo:** …O to bądźcie spokojni. Mamy nowe E.G.O, świeżo po testach, i znacznie więcej pracowników.
+**Jia Huan:** Hm. W ostateczności zaprzęgniemy do roboty nawet kapitan. Choćby nie wiem jak nie znosiła twardego lądu, nic na to nie poradzi.
+**Ishmael:** …Ch-chwileczkę. Ta kapitan… chyba nie chodzi wam o Ahab?
+**Nelly:** Ojej, nie wiedzieliście? Pani kapitan dołączyła chyba nawet przede mną.
+**Ishmael:** …Co jej zaproponowaliście? Obiecaliście, że naprawdę złowicie dla niej wieloryba?
+**Nelly:** Na jakich warunkach podpisała umowę, to tajemnica… ale chyba nie na takich, prawda?
+**Ishmael:** Ile osób ona… swoim okropnym podżeganiem i zaślepieniem zapędzi na śmierć… to was oczywiście w ogóle nie obchodzi.
+**Nelly:** Pani kapitan ma zapewne swoje własne metody.
+**Ishmael:** …Ale jeśli to się znowu powtórzy na moich oczach… nie ręczę, co zrobię.
+**Nelly:** Hm… Chyba dobrze zrobiłam, że jej tu nie zaprosiłam.
+**Aseah:** No więc jak? Przygotowania są już skończone, więc jeśli się zgodzicie, możemy was od razu wysłać do Domu Towarowego Sisyphe.
+**Dante:** Co o tym myślicie?
+**Yi Sang:** Szczerze rzekłszy… niechętnie się na to zapatruję. Czyż w świątyni Tiekan współpraca nie skończyła się zerwaniem i starciem?
+**Outis:** Naprawdę nie ma innego wyjścia? Szczerze mówiąc, zamiast z nimi, sto razy wolałabym współpracować z Serdecznym Palcem i łazić po Korytarzach.
+**Faust:** Dom Towarowy Sisyphe to w istocie odrębny wymiar, do którego nie da się wejść… tylnymi drzwiami, Korytarzami ani portalami. Pozostaje albo kara Sisyphe, albo ich współpraca.
+**Heathcliff:** To czemu nie możemy po prostu wszyscy dostać kary Sisyphe? Jakbyśmy tak jak kiedyś narozrabiali na granicy Gniazda…
+**Don Quixote:** Popełnianie przestępstwa… nie jest mi zbytnio w smak…
+**Sinclair:** Pani Don Quixote… jak pani myśli, kto wtedy narozrabiał?
+**Don Quixote:** E, ekhm…
+Gdy Grzesznicy zgłaszali jeden sprzeciw za drugim, Ryōshū, która cały czas tylko paliła, strzepnęła popiół z papierosa i zabrała głos.
+**Ryōshū:** Fuu… I tak jest K.M., nie? Zamiast się tu guzdrać, lepiej wejść i myśleć na miejscu.
+**Hong Lu:** Zgadzam się z panią Ryōshū. Nie ufam firmie bezgranicznie… ale pani Faust chcę zaufać.
+**Rodion:** Mnie też to nie leży… ale chyba macie rację. Meura trzeba przecież uratować.
+**Dante:** Tak, współpracujmy.
+**Nelly:** Narada skończona?
+**Ishmael:** …Proszę nas od razu zaprowadzić. Tam, gdzie jest Automat Samobójczy.
+Po chwili…
 
-#### N Corp., Suicide Vending Machine Entrance
+#### N Corp., przed Automatem Samobójczym
 
-**Dante:** So this is it... the Suicide Vending Machine.
-Nelly and Aseah led us into a small enclosure.
+**Dante:** To jest… Automat Samobójczy.
+Niewielkie pomieszczenie, do którego zaprowadzili nas Nelly i Aseah.
 
-#### N Corp., Inside Suicide Vending Machine
+#### N Corp., wnętrze Automatu Samobójczego
 
-It was one thing to be in a dark room like this, but... what was more unsettling was simply how quiet and disconnected this place was from the outside.
-We passed between the machines that were lined up in a row and took our respective seats.
-Then... we switched on the monitors.
+Mało że nic nie widać dookoła… to jeszcze z zewnątrz nie dociera do środka ani jeden dźwięk.
+Przeszliśmy między ustawionymi w rzędzie maszynami i każdy zajął swoje miejsce.
+A potem… włączyliśmy monitory automatów samobójczych.
 
 ### Scena
 
 *— Trasa A —*
 
-#### Corridor, 3F
+#### Korytarz, 3. piętro
 
-**Jeanne:** Come on, don't I deserve a little more enthusiasm than this? Hearing my voice is a very rare privilege, you know. Plenty of people here spend their entire lives searching for a Voice they could follow... only to fade away before they ever manage to hear one.
-**Outis:** Where's your etiquette? It's evident no one taught you that showing your face is the barest courtesy when initiating conversation.
-**Jeanne:** I know, it's a shame. I would've taken you all out to this lovely local café for a chat had we met outside the Grand Magasin Sisyphe.
-**Jeanne:** But unlike you, I'm not a customer here at the Grand Magasin. I'm one of what are called the "Giants"—the pillars that keep this place standing.
-**Outis:** One of the "Giants," you say? This isn't the first time we've heard that denomination, following the trial at the courthouse.
-**Jeanne:** We are what the people of the Grand Magasin refer to as the "Voices." Tough job, really—the daily operations of the Grand Magasin rely entirely on us Giants' management. We don't even get to take PTO when we want to, which I'm sure Meursault remembers well. Isn't that right?
-**Sinclair:** E-excuse me...
-Sinclair gingerly sidled into the conversation.
-**Sinclair:** What exactly did you mean when you said things between you two got... "pretty steamy"?
-**Jeanne:** Oh, thank you. And I was starting to think nobody would ask.
-**Jeanne:** I meant it quite literally—the kind of relationship burning with mutual yearning... doused only by immediate gratification. We never squandered so much as a single moment to get things *steamy* between the two of us.
-**Jeanne:** Isn't that right, ma puce?
-**Outis:** Sounds like utter nonsense. That brick wall of a man would never engage in such indecent—
-**Meursault:** She is right.
-**Meursault:** We were formerly engaged in a relationship.
-**Outis:** You *what?*
-**Jeanne:** Oh my. Already in the past tense phase, are we? Nothing hurts a girl's feelings more than that... Especially a girl who hurried straight to the courthouse the moment she heard you were back in N Corp.
-**Dante:** Then that figure we saw during the trial must've been...
-I was suddenly reminded of that particularly intense gaze from one of the spectators—the same one that lingered on us for much longer than the others.
-**Jeanne:** You knew entering N Corp. territory would sign your Sisyphe warrant. You knew that, didn't you?
-**Jeanne:** Please don't tell me you didn't expect this to happen. Or that you didn't know the lengths I'd had to go through to keep them from sending you here.
-**Meursault:** Yes, I did expect this outcome.
-**Jeanne:** Then... No way, are you *actually* here for me? Because you missed me?
-**Meursault:** No.
-Meursault replied without hesitation. Jeanne let out a sharp gasp, then soon drowned it out with a peal of giggles as though she'd just heard a particularly hilarious joke.
-**Jeanne:** There's the Meursault we know and love, everyone. And here I was wondering if the time spent in your company had softened him around the edges, if only a little.
-**Jeanne:** Most ex-lovers would at least say they've missed you—the kind of basic courtesy one extends to an old flame. Or am I reaching for the stars here?
-**Meursault:** ... I will say something like that next time.
-**Meursault:** Another thing. I also know you did everything within your power for me back then.
-**Jeanne:** Pfft... Fine, at least you tried. It's not in your book to forget, after all.
-**Outis:** The fact that you conveniently neglected to mention that your ex-lover is in a managerial position here at the Grand Magasin notwithstanding...
-**Jeanne:** Really? You made new friends but never bothered to breathe a word about me? Now that's another nail in my heart.
-**Outis:** ... we don't plan on staying trapped in here forever. While I'll admit to a certain degree of reservation about our odds of escaping this situation, someone in a managerial position at the Grand Magasin Sisyphe will surely be of great assistance to our cause. Do you know any way to get us out of here, woman?
-**Jeanne:** That's a big ask. So big that I don't know if I would've immediately said yes had Meursault been the one to ask for my help. In fact, why don't you try pleading? Put some emotional grease into it—show me some genuine feels.
-**Meursault:** May I carry out the attempt as per the woman's instructions, Manager?
-**Dante:** ... Sure, couldn't hurt to try...
-**Meursault:** Are you able to direct us to the exit, Jeanne?
-**Meursault:** Please.
-The sheer drought of—as she called it—emotional grease was like something straight out of some ridiculous comedy routine. The Voice again let out an amused giggle, clearly tickled.
-**Jeanne:** Haha... They're really making a good use out of you, aren't they?
-**Jeanne:** Thanks for the moving performance, but I can't let you leave.
-**Jeanne:** Let me help you put your request in perspective. Imagine I'm the manager of a flea tank, teeming with hundreds of millions of bouncing fleas that are ceaselessly refreshed with a constant influx of new batches. Then, one day, I'm asked to spot and pinch out a single, gold-tinted flea among countless that are practically swimming in a sea of themselves, all the while the new ones keep pouring in. That's what you're asking of me.
-**Jeanne:** Besides, I'm a Giant, and it's my responsibility to maintain the status quo here at the Grand Magasin Sisyphe. I'd be risking getting the Sisyphe Penalty myself by helping you escape.
-**Jeanne:** Hmm, but I guess that means I'd get to spend eternity with you in here. That's an acceptable ending, too.
-**Outis:** Your presence isn't all that welcome, woman. We don't appreciate being subjected to your constant stream of ocular surveillance.
-**Jeanne:** As much as I'm tempted to do exactly that, I can't always keep my eyes on you. Managing a department store's tough work, I'll have you guys know.
-**Jeanne:** So try not to get too disappointed by the lack of my omnipresence. There are a lot of other things in the Grand Magasin that demand my attention more than you do...
-**Sinclair:** If you're not planning on helping us, or even watching over us... why'd you even chat us up?
-**Jeanne:** The weather in this place is agreeable enough. Brings me back...
-**Jeanne:** Remember Café de Flore? Drinking their profoundly black coffee would dredge up memories of you. How bitterly vivid they were, knowing that I'd never get to see you again.
-**Jeanne:** And what do you do? Marched right back into N Corp. of your own volition and promptly got yourself a life sentence in the Grand Magasin Sisyphe.
-**Jeanne:** Are you really so surprised that I'm invested enough to let my gaze linger here?
-
-*— Trasa A —*
-
-#### Alteration Shop, 3F
-
-We emerged into a round room whose walls were lined with multicolored spools of thread and swaths of cut fabric. At the center stood a figure, her arms moving up and down as she stitched something together in a carefully regulated rhythm.
-**Sinclair:** Um... Hello?
-**???:** Shoulder seams hanging a touch too low... hems of the arm a span too short. Much work to be done, this one. So, what would you like to have altered?
-**Sinclair:** We're not here to get anything altered, actually... We just heard scissors snipping and thought it might be worth checking out.
-**???:** So you were lured in by the sound of severance. But you should have had no cause to seek me, if nothing about you needs mending.
-**Outis:** ... And you are?
-**Annette** (*Alterationist*): I am Annette, Alterationist. And you must be strangers.
-**Outis:** ... This one doesn't call us "customers."
-**Dante:** Hm... Maybe she's different from other employees of the Grand Magasin?
-**Meursault:** We are purchasing various articles of clothing in order to raise our spending tier. Do you have any clothes for sale?
-**Annette:** As you can see, this place you've stumbled into is quite unlike the other stores. This is not a place of exhibition, nor is it a place for finalized pieces.
-**Annette:** This is simply where clothes are altered and what has frayed is patched up in silence.
-**Annette:** That's not to say what I have here is impractical. Why not take with you some durable, fray-resistant fabric?
-**Annette:** It will keep you safe where form-fitting garments fail you. They're useful for offensive maneuvers, but... quite lacking when it comes to defense.
-**Dante:** These do look like quality fabric, but... she doesn't exactly have that big of a collection. And why's that pair of scissors so expensive?
-**Annette:** Come see me if you need anything patched up. There is no fabric within Sisyphe that my fingers cannot weave.
-**Annette:** You may have to get in line while I work on the Noirs' bulk fabric order...
-**Annette:** ... but I don't mind handling an odd job here and there, should you have any.
+**Jeanne:** Moglibyście więc okazać trochę więcej radości, nie? Rzadko komu pozwalam usłyszeć mój głos. Ci, którzy tu są, nierzadko całe życie szukają tylko Głosu, aż w końcu znikają.
+**Outis:** Najwyraźniej nie wiesz, że podstawą dobrych manier jest pokazać się rozmówcy.
+**Jeanne:** Szkoda, prawda? Gdybyście nie weszli do domu towarowego, pokazałabym wam jakąś uroczą kawiarnię.
+**Jeanne:** Tak dla jasności: nie jestem klientką domu towarowego jak wy. Jestem jednym z Olbrzymów, na których to miejsce się wspiera.
+**Outis:** Olbrzym… Tę nazwę słyszeliśmy już w sądzie.
+**Jeanne:** To my jesteśmy tym, co ludzie w domu towarowym nazywają Głosem. Dom towarowy kręci się i działa dzięki nam, Olbrzymom. Dlatego nie możemy nawet brać urlopu, kiedy chcemy. Ty, Meursault, dobrze o tym wiesz, prawda?
+**Sinclair:** A… ale…
+Sinclair wtrącił się ostrożnie.
+**Sinclair:** Co to znaczy, że łączył was… strasznie gorący związek?
+**Jeanne:** Dzięki. Już myślałam, że nikt nie zapyta.
+**Jeanne:** Dokładnie to, co mówię. Pragnęliśmy się nawzajem gorąco i nie marnowaliśmy na nic innego ani chwili.
+**Jeanne:** Prawda, ma puce?
+**Outis:** Bzdura. Żeby on miał coś tak wstydliwego…
+**Meursault:** Tak.
+**Meursault:** W przeszłości byliśmy w związku.
+**Outis:** Co takiego?!
+**Jeanne:** Och, mówisz tak, jakby potem wszystko się skończyło. A ja, jak tylko usłyszałam, że wróciłeś do N Corp., od razu pobiegłam na twój proces.
+**Dante:** Ta osoba, którą wtedy widzieliśmy, to może…
+Wśród widzów, którzy wpatrywali się w Meursaulta, wyróżniało się jedno miejsce. Dopiero teraz przypomniało mi się spojrzenie, które w ciszy długo na nas patrzyło.
+**Jeanne:** Przecież wiedziałeś, że tak to się skończy.
+**Jeanne:** Tylko mi, proszę, nie mów, że nie wiedziałeś, ile się nastarałam, żeby cię tu nie wysłali.
+**Meursault:** Tak, nie mogę powiedzieć, że się tego nie spodziewałem.
+**Jeanne:** To co, czyżbyś przyszedł, bo za mną tęskniłeś?
+**Meursault:** Nie.
+Odpowiedział bez cienia wahania. Głos Jeanne na moment wstrzymał oddech, ale zaraz lekko się zaśmiał.
+**Jeanne:** Proszę państwa, on się ani trochę nie zmienił. A myślałam, że przez ten czas wśród innych ludzi choć trochę zmiękł.
+**Jeanne:** Większość mówi przynajmniej, że tęskniła. To chyba podstawowe maniery wobec dawnej ukochanej, nie?
+**Meursault:** …Następnym razem tak powiem.
+**Meursault:** I wiedziałem. Że wtedy zrobiłaś dla mnie wszystko, co mogłaś.
+**Jeanne:** Pff… No dobrze, wystarczy. Ty przecież nigdy niczego nie zapominasz.
+**Outis:** Pomijając już to, że nie podzieliłeś się z nami tak ważną informacją, że twoja dawna ukochana zarządza tym domem towarowym…
+**Jeanne:** Ani słowem o mnie nie wspomniał? To już lekka przesada.
+**Outis:** Sytuacja jest podejrzana, ale nie zamierzamy siedzieć tu bez końca. Skoro tu zarządzasz, sprawa pójdzie szybko. Wiesz, jak nas stąd wypuścić?
+**Jeanne:** Nad taką prośbą zastanawiałabym się długo, nawet gdyby zadał ją sam zainteresowany. Meursault, może poprosisz mnie sam? Gorąco, z całego serca.
+**Meursault:** Czy mogę zrobić to, o co prosi, Kierowniku?
+**Dante:** …No dobrze, spróbować nie zaszkodzi…
+**Meursault:** Proszę.
+**Meursault:** Czy możesz powiedzieć, jak stąd wyjść, Jeanne?
+Głos znów chichocze, jakby śmieszyły go te słowa, w których nie było ani krzty żarliwości.
+**Jeanne:** Ha, ha… Ależ zgrabnie się tobą posługują.
+**Jeanne:** Zabawnie było popatrzeć. Ale niestety nie mogę cię stąd wypuścić.
+**Jeanne:** To tak, jakby postawić mnie przy hodowli, w której skaczą setki milionów pcheł, i poprosić, żebym wyłowiła jedną jedyną pchłę w złote wzorki. A pchły będą przybywać bez końca i wszystkie będą skakać tak samo.
+**Jeanne:** Poza tym jestem jednym z Olbrzymów, którzy mają obowiązek strzec tego domu towarowego. Gdybym cię stąd wyciągnęła, za karę mogłabym sama zostać tu uwięziona.
+**Jeanne:** Wtedy zostalibyśmy tu razem na zawsze. Podoba mi się takie zakończenie.
+**Outis:** Niezbyt to przyjemne. Czyli i tutaj chodzą za nami czyjeś oczy.
+**Jeanne:** To też nie byłoby złe, ale nie mogę patrzeć tylko na was. Zarządzanie Domem Towarowym Sisyphe to wcale nie taka prosta sprawa.
+**Jeanne:** Więc jeśli czasem nie będziecie słyszeć mojego głosu, nie bierzcie tego do siebie. W tym domu towarowym jest mnóstwo spraw, którymi muszę się zajmować bardziej niż tobą.
+**Sinclair:** Skoro nie zamierza pani pomagać ani się pokazać… to dlaczego w ogóle się pani do nas odezwała?
+**Jeanne:** Tutaj pogoda jest w sam raz.
+**Jeanne:** Pamiętasz Café de Flore? Kiedy piłam tam mocną kawę, czasem nagle przypominałeś mi się ty. A świadomość, że już cię nie zobaczę, tylko to pogłębiała.
+**Jeanne:** A ty wracasz z własnej woli do N Corp. i co robisz? Sam rzucasz się do Domu Towarowego Sisyphe, żeby odbyć karę.
+**Jeanne:** Jak tu nie zawiesić na tym spojrzenia?
 
 *— Trasa A —*
 
-#### 3F Boutique du Rouge
+#### Pracownia przeróbek, 3. piętro
 
-**Meursault:** I have personally confirmed her death 3 years ago. They will not hear any new Voice from her again.
-**Sinclair:** ... Did you really do it, Meursault?
-**Meursault:** As the manager and the rest were all present at the court for the trial and the sentencing, I don't suppose there is any need for further elaboration.
-**Outis:** Hm... I don't feel the need to question him further. I'm sure he must've had a reason for committing such an act.
-**Meursault:** Correct.
-**Dante:** But we only heard that through the prosecutor's argument.
-**Dante:** We'd like to hear your side of the story, Meursault.
-**Meursault:** Strictly speaking, the prosecutor took no liberty with the truth of the matter.
-**Outis:** Perhaps, but it was plain to see that she did take quite a bit of liberty with the interpretation of it. She painted a picture of a remorseless murderer who has committed the heinous sin of matricide.
-**Meursault:** If "matricide" is to be defined as an act of murdering one's own mother,
-**Meursault:** then there is no reason to deny her accusations.
-**Jeanne:** …….
-**Jeanne:** An awful incident. Awful.
-**Jeanne:** It was what all N Corp. newspapers talked about for a good while.
-**Jeanne:** Did you know? That incident even led to a total sales boom in the familicide genre of Canned Experiences.
-**Jeanne:** It was around then that cracks appeared on the Grand Magasin's walls... when the customers stopped rising after they fell and hit rock bottom.
-**Jeanne:** Though a Giant had disappeared, her appropriate replacement just could not be found.
-**Jeanne:** Do you think any of them has caught on to the fact that, for almost several years now on the outside, the "Voice" they've been worshipping and longing for...
-**Jeanne:** ... was a corpse all along?
-**Jeanne:** It's like people can't bear to live without believing in something, even in a place like this where the very idea of faith has next to no significance.
-**Jeanne:** How about you? Look back on all those years you've lived outside the Grand Magasin, and tell me if you've ever held such faith in anything.
-**Meursault:** In the past, I had believed myself to be someone who would never take a step outside N Corp.
-**Meursault:** I once had faith in that idea.
-**Jeanne:** Same here. But that's not exactly "faith," is it? It's just something that's been naturally ingrained in the residents of N Corp.
+Ze wszystkich stron zwisały kłębki nici i wycięte skrawki materiału, a pośrodku ktoś miarowo unosił i opuszczał ręce, coś zszywając.
+**Sinclair:** Eee… Dzień dobry.
+**???:** …Linia ramion trochę opadnięta, a rękawy krótsze o piędź. Tak, obcy, przy którym jest dużo roboty. Co przyszedłeś poprawić?
+**Sinclair:** Właściwie nie przynieśliśmy nic do poprawki. Przyszliśmy za odgłosem nożyczek.
+**???:** Przyszliście za odgłosem przecinania. Jeśli nie macie nic do przeróbki, nie powinniście mieć powodu, żeby mnie szukać…
+**Outis:** …Kim jesteś?
+**Annette** (*Krawcowa*): Jestem Annette, Krawcowa Annette. A wy… nie trzeba nawet pytać, jesteście obcymi.
+**Outis:** …Ta też nazywa nas obcymi, Kierowniku.
+**Dante:** Hm… Może różni się od innych pracowników domu towarowego.
+**Meursault:** Kupujemy ubrania, żeby podnieść status klienta. Chciałbym zapytać, czy tutaj również są ubrania na sprzedaż.
+**Annette:** Tutaj nie sprzedaje się strojnych ubrań, tak jak w innych sklepach. To nie miejsce, w którym wiesza się i pokazuje gotowe rzeczy.
+**Annette:** Ja tylko w milczeniu zszywam i poprawiam materiał.
+**Annette:** Ale sprzedaję też coś, co może wam się przydać. Może gruba, wytrzymała tkanina, która tak łatwo się nie przetrze?
+**Annette:** Do ochrony ciała nada się lepiej niż obcisłe ubrania. To, co przylega do ciała, jest zaczepne, ale trudne w obsłudze i nie nadaje się do obrony.
+**Dante:** Tkanina niezła… ale wybór mały… I czemu te nożyce są takie drogie?
+**Annette:** Przychodźcie do mnie też wtedy, gdy będzie trzeba coś zacerować. W domu towarowym nie ma tkaniny, której nie potrafiłabym utkać koniuszkami palców.
+**Annette:** Choć oczywiście… teraz muszę najpierw zająć się tkaniną, którą hurtowo zamówili ludzie z Le Noir.
+**Annette:** Wasze drobne prośby mogę spełnić w wolnej chwili.
 
 *— Trasa A —*
 
-#### Escalator Hall, B1F
+#### Boutique du Rouge, 3. piętro
 
-**Jeanne:** Still walking in circles, I see.
-**Jeanne:** Ma puce, do you remember that expensive coq au vin we shared at the Pont Royal?
-**Meursault:** I remember. It was an Experience Cuisine, stewed in wine several times more expensive than the primary ingredient.
-**Meursault:** Jeanne, your condition was... poor. You repeatedly complained of headaches and nausea, and had to lean on my shoulder as we walked through the streets. Despite that, you disregarded my suggestion that you return home.
-**Jeanne:** Well, it was our first anniversary. Fortunately, I felt much better once we sat down at the bar.
-**Jeanne:** Because, by sheer coincidence... the Experience Wine that came with it happened to contain a waltz I adored. Isn't that strange? It wasn't even a particularly famous piece.
-**Jeanne:** As I sat there enchanted by the music... as if they'd agreed to meet, our forks clinked. Over a plate of carrot-flavored Experience Salad I hardly ever ate, too!
-**Gregor:** So the staple in N Corp. is food that lets you experience, uh, the experience of eating different menu...?
-**Jeanne:** What did you expect? Having a real carrot salad and the experience of doing so are one and equal at N Corp. It's considered morally decent, even, to experience the food you want through Experience Cuisines instead of eating the real thing. I knew it all too well, and yet...
-**Jeanne:** ... It was the strangest thing. The instant that tiny clink of forks died away, my nausea stopped—as though the world had begun turning the other way.
-**Jeanne:** Was it the beautiful waltz playing at the bar? Or was it... the feeling of my fork touching yours, ma puce?
-**Meursault:** ... It was because the bar was quiet and sparsely occupied.
-**Jeanne:** Maybe so. But it was an unforgettable experience for me.
-**Jeanne:** But you... you must remember the nausea instead.
-**Jeanne:** That sort of qualification was trained and drilled into you since you were a child, after all.
-**Meursault:** ......
-**Jeanne:** It's not difficult to make use of this place.
-**Jeanne:** The only reason it appears so cryptic is that you're all outsiders—strangers.
-**Gregor:** Is there some trick to it? A condition, maybe...? Say, something like skipping all the odd-numbered stairs?
-**Jeanne:** Nothing so riddling. That would be far too difficult.
-**Jeanne:** You simply have to "          " everything you see with care—in the finest possible detail. Surrender yourself to unfamiliar doubts and questions.
-**Jeanne:** Can an escalator that does not move still be an escalator?
-**Meursault:** ... It would be closer to the nature of a staircase.
-**Jeanne:** Would it? Can that sealed, impassable structure—one that permits neither ascent nor descent—truly be said to resemble a staircase?
-**Meursault:** ......
-**Jeanne:** You must keep looking. Don't stop.
-**Jeanne:** If you suspend judgment and circle the question again and again, the dizziness will ease.
+**Meursault:** Trzy lata temu osobiście upewniłem się, że to życie zgasło, więc jej głos nie może zabrzmieć na nowo.
+**Sinclair:** …Czy pan naprawdę to zrobił, panie Meursault?
+**Meursault:** Kierownik i wy słyszeliście już na procesie o tamtym dniu, więc chyba nie muszę niczego dodawać.
+**Outis:** Hm… Ja też nie muszę dopytywać. Sądzę, że miałeś swoje powody.
+**Meursault:** Tak.
+**Dante:** Słyszeliśmy o tym od prokuratorki.
+**Dante:** A my… chcemy usłyszeć to od ciebie.
+**Meursault:** Jeśli wymienić same fakty, nie skłamała.
+**Outis:** Ale zinterpretowała je, jak jej było wygodnie. Prokuratorka zrobiła z ciebie potwornego zbrodniarza, który dopuścił się wyrodnego czynu.
+**Meursault:** Jeśli zabicie wstępnego w linii prostej, na przykład rodzica, uznaje się za wyrodność,
+**Meursault:** nie mam powodu, by jej zaprzeczać.
+**Jeanne:** …
+**Jeanne:** Straszna sprawa.
+**Jeanne:** Przez jakiś czas wszystkie gazety w N Corp. pisały tylko o tym.
+**Jeanne:** Dzięki temu konserwy z doświadczeniem z gatunku “zabójstwo w rodzinie” przez jakiś czas biły rekordy popularności.
+**Jeanne:** Mniej więcej wtedy ten dom towarowy zaczął pękać, a klienci, którzy spadli na dno, przestali się podnosić.
+**Jeanne:** Olbrzym zniknął, ale nie dało się znaleźć nikogo, kto nadawałby się na następcę.
+**Jeanne:** Ach, ciekawe, czy oni wiedzą? Że ten, któremu służyli tu całe życie i za którym tak rozpaczliwie tęsknili…
+**Jeanne:** …tak naprawdę nie żyje już od lat.
+**Jeanne:** Tutaj nie ma nic bardziej bezsensownego niż w coś wierzyć, a jednak większość nie potrafi wytrzymać, jeśli w nic nie wierzy.
+**Jeanne:** A ty? Czy tam, na zewnątrz, kiedykolwiek w coś wierzyłeś?
+**Meursault:** Dawniej wierzyłem, że jestem kimś, kto nie ruszy się z N Corp. ani na krok…
+**Meursault:** Był czas, kiedy w to wierzyłem.
+**Jeanne:** Ja też. Ale to nie jest wiara. Wszyscy, którzy żyją w N Corp., po prostu tak myślą, to dla nich naturalne.
 
 *— Trasa A —*
 
-#### Food Court, B1F
+#### Hol schodów ruchomych, poziom -1
 
-**Gregor:** ... Don't tell me that stuff they're ladling out of the fountain is what those fellas in rags were talking about...
-**Meursault:** It is Meat Soda.
-**Dante:** Meursault, what's Meat Soda?
-**Meursault:** It's a beverage that reproduces flavors preserved in memory.
-**Dante:** Hmm... Like Canned Experience, you mean?
-**Meursault:** .......
-**Meursault:** Identical, in the respect that neither can ever attain the genuine article.
-**Faust:** As for the underlying principle, it accumulates the flavors and experiences of its constituent ingredients, then uses those records to reconstruct for the consumer a—
-**Zastępca szefa kuchni:** What are you people supposed to be, you hear?
-
-*— Trasa A —*
-
-#### Skein Nest, B2F
-
-**Outis:** Are you the Floor Manager of B2F?
-**Kierownik Piętra -2** (*Grand Magasin Sisyphe*): You've found them. We are spinners of thread, and we manage this floor.
-**Kierownik Piętra -2:** Tell me what it is you seek.
-**Kierownik Piętra -2:** If your wish does not fall out of step with the voice of fate, I shall grant it.
-**Meursault:** We have accepted a commission from Le Noir and come to make a Golden Skein.
-The Floor Manager regarded the Authenticity Certificate Meursault produced with little interest—until the cocoon caught their eye, and a broad smile spread across their lips.
-**Kierownik Piętra -2:** A Golden Cocoon... You have brought me a precious material—that of a being of eld.
-**Kierownik Piętra -2:** But... there's something missing.
-**Kierownik Piętra -2:** I could spin fine thread from this... but the cocoon alone cannot yield the Golden Skein.
-**Dante:** The recipe didn't list anything else... Do we need another ingredient?
-**Ryōshū:** ... What? Need a G.B. or something?
-**Meursault:** She is asking whether a Golden Bough is required, Manager.
-**Ryōshū:** Tsk... G.B. means Golden Buildingskin, not Golden Bough.
-**Meursault:** ... I see.
-**Kierownik Piętra -2:** I assume you mean the Golden Hide. It is not a suitable medium for coloring thread, child.
-**Kierownik Piętra -2:** Go to the Dyehouse and fetch the Golden Dye.
-**Kierownik Piętra -2:** Palette has been gathering it with great care, one drop at a time.
-**Outis:** ... I expect this will cost another mountain of eyeballs.
-**Dante:** At least spending them raises our Prestige Tier.
-**Dante:** We'll eventually be allowed onto the upper floors if we keep this up...
-**Meursault:** …….
-**Dante:** Let's go to the Dyehouse.
+**Jeanne:** Nadal błądzisz.
+**Jeanne:** Ma puce. Pamiętasz? To drogie coq au vin, które jedliśmy razem w Bar du Pont Royal w naszą pierwszą rocznicę.
+**Meursault:** Pamiętam. Danie z doświadczeniem duszone w winie kilka razy droższym niż główny składnik.
+**Meursault:** Jeanne, byłaś wtedy… w złym stanie. Ciągle skarżyłaś się na ból głowy i zawroty, przez całą drogę opierałaś się o moje ramię. Nie posłuchałaś też rady, żeby wrócić do domu.
+**Jeanne:** No bo to była nasza pierwsza rocznica. Na szczęście, kiedy usiedliśmy w tym barze, zrobiło mi się dużo lepiej.
+**Jeanne:** Bo tego dnia przypadkiem… do wina z doświadczeniem dodali walca, którego bardzo lubię. Dziwne, prawda? To wcale nie był taki słynny utwór.
+**Jeanne:** Zasłuchałam się w niego… i nasze widelce się spotkały, jakbyśmy się zmówili. Nad talerzem sałatki z doświadczeniem o smaku marchewki, za którą zwykle nie przepadałam.
+**Gregor:** Zaraz, to w N Corp. wszyscy jedzą dania, w których doświadcza się doświadczenia?
+**Jeanne:** A czego się spodziewałeś? To miejsce, w którym zjedzenie prawdziwej marchewki i doświadczenie smaku marchewki uchodzą za to samo. Ba, doświadczać smaku przez danie z doświadczeniem zamiast jeść marchewkę to wręcz cnota. A jednak… to…
+**Jeanne:** …to było naprawdę dziwne doświadczenie. Ledwie ten cichutki, natrętny metaliczny dźwięk ucichł, zawroty głowy ustały, jakby świat zaczął się kręcić w drugą stronę.
+**Jeanne:** Czy to dzięki doświadczeniu tego pięknego walca, który grał w barze? A może… dzięki temu wrażeniu, kiedy mój widelec dotknął twojego, ma puce?
+**Meursault:** …Dlatego, że w barze było cicho i niewielu ludzi.
+**Jeanne:** Tak, może i tak. Do dziś nie mogę zapomnieć tego doświadczenia.
+**Jeanne:** Ale ty… przeciwnie… nie zapomnisz chwil, kiedy czułeś ten zawrót głowy.
+**Jeanne:** Bo od dziecka musiałeś się uczyć tej umiejętności.
+**Meursault:** …
+**Jeanne:** Korzystanie z tego miejsca nie jest trudne.
+**Jeanne:** Tylko… jesteście obcymi, więc nie macie wyczucia.
+**Gregor:** Jest jakiś sposób? Albo może jakiś warunek… no wiesz, że trzeba schodzić, nie stając na nieparzystych stopniach…
+**Jeanne:** Nic tak zagadkowego. To byłoby za trudne.
+**Jeanne:** Po prostu… wszystko, co widzicie, starannie i bardzo dokładnie ***. Zdać się na obce sobie pytania.
+**Jeanne:** Czy schody ruchome, które się nie ruszają, mogą dalej być schodami ruchomymi?
+**Meursault:** …Bliżej im do zwykłych schodów.
+**Jeanne:** Naprawdę? Tę zablokowaną konstrukcję, po której nie da się ani zejść, ani wejść, naprawdę można uznać za bliską schodom?
+**Meursault:** …
+**Jeanne:** Trzeba patrzeć. Nie przestawaj.
+**Jeanne:** Dopiero gdy raz po raz wstrzymujesz osąd i krążysz wokół, zawrót głowy słabnie, prawda?
 
 *— Trasa A —*
 
-#### Dyehouse, B2F
+#### Strefa gastronomiczna, poziom -1
 
-**Palette** (*Dyehouse*): You want to buy Golden Dye?
-**Palette:** Your tier is... just above the cutoff line. Guess that's good enough.
-**Palette:** Here. Take a number.
-**Ryōshū:** 1217... What's this supposed to mean?
-**Palette:** It means there are 1,216 customers ahead of you. Be patient, and I'll be right with you. *Eventually.*
-**Dante:** Ryōshū, wait! Don't S.H.N.C.!
-**Dante:** Ask her how long we're supposed to wait.
-**Outis:** If our number is in the thousands, how long will the wait be?
-**Palette:** Not as long as you'd think. Your number should come up after the season changes... about a hundred times?
-**Outis:** Hm... We cannot wait that long. Is there anything we can do to convince you otherwise?
-**Palette:** Nopers. You should've camped out in front of the Dyehouse or something if you wanted it that badly.
-**Putty** (*Dyehouse*): ......
-**Ryōshū:** ......
-**Palette:** Putty! Big sis! I told you not to glare at customers like that.
-**Palette:** These ones aren't even that obnoxious. Put your leg down.
-**Dante:** Ryōshū, can you please stop mulling over where to cut her and help us think of another way to get the dye...?
-Ryōshū slowly removed her hand from the scabbard. "Putty" followed suit, lowering her pointed leg.
-**Ryōshū:** *puff* What's there to think about?
-**Ryōshū:** Let's kill everyone ahead of us in line. There's a shortcut for you.
-The scabbard rattles as though it were shaking its head.
-**Outis:** ... You're clearly looking for an excuse to start a bloodbath, as always. Why else would you suggest a massacre like that when it would be more efficient to kill whoever's first in line and take their numbered ticket?
-**Ryōshū:** Heh. There's aesthetics to be enjoyed in irrationality.
-**Palette:** ... Or just buy the dye from whoever's first in line...?
-**Dante:** ... Agreed. Meursault, ask who has the earliest number.
-**Meursault:** I wish to know the identity of the individual with the earliest number.
-**Palette:** Naked of Le Noir. One of the people who came down early and camped out before opening.
-**Palette:** We're almost done filling up a bucket of dye with the Golden Pus dripping from the Golden Resin. He's probably waiting in the corridor to pick it up.
-**Outis:** Under current operational conditions, purchasing the Golden Dye from this... "Naked" individual should be the most efficient course of action.
-**Meursault:** Should our funds prove insufficient, an item of commensurate value may be offered in exchange.
-**Dante:** ... Let's check what we have with us at the moment.
-Meursault laid out, one by one, every item we have purchased or obtained thus far.
-**Outis:** ... A considerable assortment.
-**Outis:** Would selling all of this cover the cost of the Golden Dye?
-**Palette:** Not even close. Maybe if you found a real sucker and fleeced them for every last eyeball.
-**Dante:** That's a problem... Should we go back to 3F and ask for more eyeballs?
-**Outis:** It is unlikely they'll be willing to make another significant expenditure when they've already given us quite the stipend.
-**Outis:** However, if that is your wish, Executive Manager, I, Outis, shall deploy the peerless negotiation techniques I have sharpened through years of service and field-requisition every last eyeball they possess.
-**Dante:** Th-that won't be necessary. Naked is a member of Le Noir... Maybe he'll lower the price if we show him the Authenticity Certificate.
-**Dante:** Let's find Naked and hear what he has to say. If he's Le Noir, his clothes should make him easy to spot.
+**Gregor:** …Chyba nie chcesz powiedzieć, że to, co oni chłepczą z tej fontanny… to jest to, o czym gadały tamte typki…
+**Meursault:** To mięsna soda.
+**Dante:** Meursault, co to jest mięsna soda?
+**Meursault:** Mięsna soda odtwarza smak zapamiętany w pamięci.
+**Dante:** Hm… To coś jak konserwa z doświadczeniem?
+**Meursault:** …
+**Meursault:** Są tożsame pod tym względem, że nigdy nie osiągną prawdziwego smaku.
+**Faust:** Jeśli chodzi o zasadę działania, gromadzi ona smak i doświadczenie użytych składników, a następnie na tej podstawie konsumentowi…
+**Zastępca szefa kuchni:** A wy to co za jedni, słyszycie?
 
 *— Trasa A —*
 
-#### Alteration Shop, 3F
+#### Gniazdo Kłębków, poziom -2
 
-**Annette** (*Alterationist*): ... The strangers who borrowed my scissors. So you have returned.
-**Sinclair:** We brought the Golden Skein... Can you weave a fabric out of this?
-**Annette:** Of course. That's not the hard part, after all. Torn, burnt, unborn—bring the imperfect to me, and by my fingers they will be made whole.
-**Annette:** The fabric that goes into every article of clothing within the Grand Magasin, be it desired or abhorred, begins with a single thread.
-**Annette:** As long as there is thread, we need only a nail to complete the rest. And my scissorblades, of course.
-The Alterationist made her point with a single snap of the scissor blades on her torso.
-**Dante:** Give her the skein.
-Instead of taking the skein right away, she gave a little pause, her gaze momentarily lingering on the thread wound on it.
-**Annette:** ... I've never seen Golden Thread of such high purity before.
-**Annette:** Though it was spun into existence from the depths, it will soon be fit for greater heights.
-The instant the Alterationist takes the skein and loops its string over her fingertips, blades emerge from nowhere—and everything comes alive in an ensemble dance of hands and scissors.
-**Annette:** ... There used to be a different master here, long ago.
-**Annette:** They treated the gold that grew in the cracks not as something to be worked with, but as something to be worshipped.
-**Annette:** Their goal was to keep the gold as unblemished as possible as they worked. And so they took utmost care in creating every strand, every inch of the thread they would spin and drape onto this great tree called the Grand Magasin... never once working against its grain.
-**Annette:** The meticulousness appeared almost religious to me. They refused to even breathe as they worked, in fact, because a single misweave of the nail was equivalent to blaspheming against the Voice.
-**Sinclair:** And you've... inherited their position.
-**Annette:** Yes. They left this place in my care and departed to grow closer to the Voice.
-**Annette:** This brings me back. Not to good times, but it does bring me back.
-Her hands, briefly stilled in reminiscence, resumed their work.
+**Outis:** Czy to ty jesteś menedżerem piętra na poziomie -2?
+**Menedżer poziomu -2** (*Dom Towarowy Sisyphe*): Tak. Zarządzam tym piętrem i przędę nici.
+**Menedżer poziomu -2:** Powiedz, czego pragniesz.
+**Menedżer poziomu -2:** Dam ci, jeśli twe życzenie nie rozmija się z głosem przeznaczenia.
+**Meursault:** Przyjęliśmy zlecenie od Le Noir i przyszliśmy, żeby zrobić Złoty Kłębek.
+Spojrzenie menedżera piętra obojętnie prześlizgnęło się po certyfikacie wyceny i przepisie, które wyjął Meursault, lecz na widok kokonu w kącikach ust menedżera pojawił się uśmiech.
+**Menedżer poziomu -2:** Złoty Kokon… Przynieśliście cenny materiał z istoty pradawnej.
+**Menedżer poziomu -2:** Ale… jednego brakuje.
+**Menedżer poziomu -2:** Można by z niego uprząść dobrą nić… ale z samego kokonu Złotego Kłębka się nie zrobi.
+**Dante:** W przepisie nie było innych składników… Potrzeba czegoś jeszcze?
+**Ryōshū:** …Czego trzeba? Choćby Z.G.?
+**Meursault:** Pyta, czy potrzebna jest choćby Złota Gałąź, Kierowniku.
+**Ryōshū:** Cmok… Z.G. to nie Złota Gałąź, tylko Złota… Garbowana Skóra.
+**Meursault:** …Rozumiem.
+**Menedżer poziomu -2:** Skóra to nieodpowiednia postać, by barwić nić.
+**Menedżer poziomu -2:** Idźcie do Farbiarni i przynieście Złoty Barwnik.
+**Menedżer poziomu -2:** Palette zbiera go z wielką troską, kropla po kropli.
+**Outis:** …Skoro to coś tak cennego, znów będzie potrzeba mnóstwa gałek ocznych.
+**Dante:** Ale im więcej wydamy, tym wyższy status klienta w domu towarowym.
+**Dante:** Jak będziemy tak wydawać, w końcu dostaniemy się na wyższe piętra…
+**Meursault:** …
+**Dante:** Chodźmy do Farbiarni.
 
 *— Trasa A —*
 
-#### Boutique du Rouge, 3F
+#### Farbiarnia, poziom -2
 
-**Meursault:** ... You wore it on the day we had margherita pizza at a restaurant in the Donut Alley. You did complain about digestive troubles on account of the discomfort caused by the outfit.
-**Meursault:** Though you preferred the window seat, the issue with the reservation system at the restaurant seated us in the middle of the hall—which you also found regrettable.
-... Some might see a true romantic in you. A man who brings back to life and color an entire day just from a single word whispered by his ex-lover—as though it happened just yesterday. As though he couldn't forget a single thing done in her company.
-But your excellent memory is just the logical, mechanical outcome of childhood mnemonic training you were subjected to.
-**Meursault:** .......
-You've got it wrong, though. It wasn't the window seat I was angry about that day.
-I was angry because the first thing you said when you saw my new dress was that I should return it and get something a size larger.
-**Meursault:** It was true that you needed to go up a size. The tightness of the outfit was presenting various difficulties in mundane activities.
-Right, but did you *have* to say that to my face? You could've just complimented my dress and moved on.
-Anyway, the initial discomfort slowly receded to the back of my mind the longer I wore that dress.
-But when I changed into something more comfortable... That stifling discomfort rushed in all at once, and I realized that, all along, I had been wrestling with an outfit that wasn't made for my size.
-It's a fitting analogy for that Rouge, too... Though, unlike me, she's refused to change into something more comfortable.
-The voice of whom I presume to be Meursault's mother is still playing from somewhere behind the walls—the voice that will never again speak new words.
-**L'Inamovible** (*Le Rouge*): Yes, yes... Everything I did... all of that had to have meant something... A purpose...
-**L'Inamovible:** I've been flaying the Golden Hide off because... yes, that's it.
-Hmm, this is unexpected.
-"Meant something," hmm...? What meaning did this one find, I wonder? How puzzling. It's almost as if she's hearing an entirely different Voice.
-**Outis:** .......
-You're going to ignore me this time? That's not a bad choice either, I guess.
-**L'Inamovible:** It's speaking to me... once again... It's coming through so clearly, without breaking, without fading...
-**L'Inamovible:** Telling me to put my nails to this outfit... to rip it all away... That in my naked body, I'll find my true self...
-**Dante:** She's turning into a "Mannequin," as they call it in here...
-**Dante:** Though they were all in different stages, all the Rouge and Noir employees we'd encountered in the Grand Magasin were Distorting without exception. But... her case is progressing much quicker...
-**L'Inamovible:** It's finally... sloughing, sloughing off me. Take these stifling things off of me... I want to be my true self...
-**L'Inamovible** (*Le Rouge Mannequin*): Has someone draped those lies over you, too?
-**L'Inamovible:** Come, I'll liberate you from those oppressive clothes... And you'll feel... just like I do...
+**Palette** (*Farbiarnia*): Chcecie kupić Złoty Barwnik?
+**Palette:** Status… tak na styk, ale nie na tyle, żebym nie mogła sprzedać.
+**Palette:** Proszę, tu numerek.
+**Ryōshū:** 1217… Co to ma znaczyć?
+**Palette:** Że przed wami jest 1216 osób. A co by innego? Jak poczekacie, liczba będzie powoli maleć.
+**Dante:** Ryōshū, czekaj! Tylko bez U.K.!
+**Dante:** To ile właściwie mamy czekać?
+**Outis:** Skoro numer jest w tysiącach, ile potrwa, zanim przyjdzie nasza kolej?
+**Palette:** Krócej, niż myślicie. Jakieś sto zmian sezonu i będzie wasza kolej.
+**Outis:** …Nie możemy czekać tak długo. Nie ma innego sposobu?
+**Palette:** Nie ma, nie ma. Jak wam tak zależało, trzeba było koczować przed otwarciem.
+**Putty** (*Farbiarnia*): …
+**Ryōshū:** …
+**Palette:** Siostrzyczko Putty, mówiłam ci, żebyś nie łypała tak na klientów.
+**Palette:** To jeszcze nie są żadni awanturnicy. Opuść nogę.
+**Dante:** Ryōshū, ty też nie zastanawiaj się, gdzie ją ciąć, tylko pomyśl, jak inaczej zdobyć barwnik…
+Kiedy Ryōshū zdjęła dłoń z pochwy, ta, którą nazwano Putty, również opuściła spiczastą nogę.
+**Ryōshū:** Fuu… A nad czym tu myśleć?
+**Ryōshū:** Jak wytniemy wszystkich z wcześniejszymi numerkami, będziemy pierwsi.
+Pochwa zabrzęczała, jakby kręciła głową.
+**Outis:** …W tej opinii aż się roi od prywatnych zachcianek. Czy nie prościej ściąć tego, kto ma najwcześniejszy numer, i zabrać mu numerek?
+**Ryōshū:** Heh. To się nazywa estetyka niedorzeczności.
+**Palette:** A nie można po prostu kupić barwnika od osoby z najwcześniejszym numerkiem…?
+**Dante:** …Zgadzam się. Meursault, zapytaj, kto ma najwcześniejszy numerek.
+**Meursault:** Chcę wiedzieć, kto ma najwcześniejszy numer.
+**Palette:** Naked z Le Noir. Jeden z tych, co przyszli dawno temu i koczowali przed otwarciem.
+**Palette:** Złota ropa, która zbiera się i kapie ze Złotej Żywicy, zaraz wypełni całą puszkę barwnika… więc pewnie już zszedł na korytarz i czeka.
+**Outis:** W obecnej sytuacji najlepiej będzie odkupić Złoty Barwnik od niego.
+**Dante:** Z gałkami ocznymi, które mamy, nawet nie ma o czym marzyć…
+**Meursault:** Jeśli brakuje gałek ocznych, można wymienić je na inny przedmiot o podobnej wartości.
+**Dante:** …To może przejrzyjmy, co teraz mamy?
+Meursault wyjął i pokazał nam po kolei wszystkie przedmioty, które dotąd kupiliśmy albo zdobyliśmy.
+**Outis:** …Sporo się tego nazbierało.
+**Outis:** Jeśli to wszystko sprzedamy, starczy na ten cały Złoty Barwnik?
+**Palette:** Nawet nie marzcie. Chyba że opylicie to wszystko po zawyżonej cenie.
+**Dante:** Kłopot… Może pójść na 3. piętro i poprosić o więcej gałek ocznych?
+**Outis:** Dostaliśmy już sporo środków. Bez żadnych wyników może być trudno o nowe wsparcie.
+**Outis:** Oczywiście, jeśli Kierownik sobie życzy, ja, Outis, wyszlifowanymi latami umiejętnościami negocjacyjnymi wydrę im wszystkie gałki oczne, co do jednej.
+**Dante:** N-nie trzeba… Ten Naked też jest z Le Noir… Jeśli damy mu ten certyfikat wyceny, może trochę opuści cenę.
+**Dante:** Najpierw go znajdźmy i posłuchajmy, co ma do powiedzenia. Jeśli jest z Le Noir… to po stroju łatwo go rozpoznać.
+
+*— Trasa A —*
+
+#### Pracownia przeróbek, 3. piętro
+
+**Annette** (*Krawcowa*): …Obcy, którzy pożyczyli nożyce, wróciliście.
+**Sinclair:** Przynieśliśmy Złoty Kłębek… Da się z niego utkać tkaninę?
+**Annette:** Utkać tkaninę to nic trudnego. Tkam wszystko. Podarte, spalone, jeszcze nienarodzone.
+**Annette:** Każde ubranie w domu towarowym potrzebuje nici. I to, którego wszyscy pożądają, i to, którym się brzydzą, zaczyna się w końcu od jednej nitki.
+**Annette:** Byle była nić, resztą zajmą się ostrza moich nożyc i gwóźdź.
+Krawcowa raz otworzyła i zamknęła ostrza nożyc na własnym ciele.
+**Dante:** Daj jej kłębek.
+Nie wzięła nici od razu, tylko się jej przyglądała.
+**Annette:** …Pierwszy raz widzę złotą nić tak wysokiej czystości.
+**Annette:** Wysnuto ją nisko… ale wkrótce będzie godna wysokiego miejsca.
+Gdy wzięła nić i zaczepiła ją o koniuszki palców, wyrosłe nie wiadomo skąd ostrza nożyc i wiele rąk naraz zaczęły się poruszać.
+**Annette:** …To miejsce miało kiedyś innego mistrza. Dawno temu.
+**Annette:** Uważał złoto, które wypełniło szczeliny, nie za materiał, ale za coś, co trzeba czcić.
+**Annette:** Żeby nie uszkodzić tego złota, chciał wysnuwać je na to ogromne drzewo, jakim jest dom towarowy, w jak najbardziej nienaruszonym stanie. Tak, by nawet przy jednej nitce nie iść pod włos. Z najwyższą ostrożnością…
+**Annette:** Ta delikatność wyglądała doprawdy pobożnie. Mówił, że jeden fałszywy ruch gwoździem to bluźnierstwo wobec Głosu, więc przez cały dzień wstrzymywał oddech, pracując nad nicią.
+**Sinclair:** Teraz… pani przejęła to miejsce.
+**Annette:** Odszedł, żeby być bliżej Głosu, i zostawił to miejsce mnie.
+**Annette:** Dawno nie wracałam myślami do przeszłości. Choć nie tęsknię.
+Ręce, które na chwilę zamarły, znów zaczęły się poruszać.
+
+*— Trasa A —*
+
+#### Boutique du Rouge, 3. piętro
+
+**Meursault:** …To był dzień, kiedy jedliśmy margheritę w restauracji w Pączkowym Zaułku. Skarżyłaś się, że przez rozmiar sukienki nie możesz porządnie trawić.
+**Meursault:** Wyraziłaś też żal, że chciałaś usiąść przy oknie, ale przez błąd w rezerwacji musieliśmy usiąść w głębi sali.
+…Gdyby ktoś to słyszał, powiedziałby, że jesteś wielkim romantykiem. Widząc mężczyznę, który po jednym moim słowie kluczu opowiada o wszystkim tak żywo, jakby to było wczoraj.
+A tak naprawdę ta wspaniała pamięć to tylko mechaniczny wynik powtarzanego od dziecka, nawykowego treningu.
+**Meursault:** …
+Ale… pomyliłeś się. Nie byłam zła dlatego, że nie usiadłam przy oknie.
+Humor zepsuło mi raczej pierwsze, co powiedziałeś na widok mojej nowej sukienki: że lepiej wymienić ją na rozmiar większą.
+**Meursault:** To była prawda. W tej sukience rzeczywiście trudno ci było wykonywać codzienne czynności.
+Mogłeś to zachować dla siebie. Wystarczyło powiedzieć, że wyglądam świetnie.
+Wiesz co? Kiedy nosiłam tę sukienkę dalej, w pewnym momencie zapomniałam o tym ucisku, który czułam na początku.
+I dopiero kiedy przebrałam się w coś wygodnego, zrozumiałam na pewno: to naprawdę nie był mój rozmiar.
+Z nią jest tak samo. Różnica między nami polega tylko na tym, że ona odmówiła nawet przebrania się w coś innego.
+Za ścianą wciąż płynął głos, najpewniej matki Meursaulta. Głos, który dawno już ucichł.
+**L'Inamovible** (*Le Rouge*): Tak, nie robiłam nic bezsensownego…
+**L'Inamovible:** Zdzierałam Złotą Skórę, bo… tak, właśnie tak.
+No, tego się nie spodziewałam.
+Jaki to sens… ona znalazła? Trochę mnie to dziwi. Zupełnie jakby usłyszała całkiem nowy głos.
+**Outis:** …
+Tym razem postanowiłeś nie odpowiadać. To też w porządku.
+**L'Inamovible:** Znowu… do mnie mówi. Już się nie urywa ani nie blaknie.
+**L'Inamovible:** Każe drapać to ubranie, zdzierać je… a kiedy wszystko zedrę… w środku będę prawdziwa ja…
+**Dante:** Zmienia się w coś, co tutaj nazywają manekinem…
+**Dante:** Pracownicy Le Rouge i Le Noir, których dotąd spotykaliśmy… wszyscy się zniekształcali, tylko w różnym stopniu, ale teraz… Zniekształcenie postępuje gwałtownie szybciej.
+**L'Inamovible:** Schodzi… wreszcie schodzi. Jeśli to, co mnie dusi, odpadnie… będę wyglądać jak prawdziwa ja…
+**L'Inamovible** (*Manekin Le Rouge*): Wy też nosicie kłamstwo, które ktoś wam włożył?
+**L'Inamovible:** Jeśli zedrę z was te duszące ubrania… tak, wy też poczujecie. To samo co ja…
 
 *— Trasa B —*
 
-My vision cleared up once I pressed the button.
-I feel the sensation of striking a hard floor, but the rattling aches pass before long. Cold water swallows my body in its tides and drags it under.
-Soon, the water fills my lungs. I can't breathe.
-Through my blurred vision, I see rippling water and cresting white foam. Sunshine pours down over the scenery beyond.
-It isn't long before the pressure crushing my chest disappears. The water that surrounds me feels like a warm embrace.
-Thoughts I normally would never entertain spring uncontrollably, flooding my mind.
-I can feel my nerves pulsating.
-I feel as though this head, attached to me but not really mine, is going to be submerged underwater forever.
-Is it comfort that washes over me...? Or is it...
-We extend our warmest welcome to the valued guests of Grand Magasin Sisyphe visiting today.
-Grand Magasin Sisyphe is ever committed to cherishing every experience our customers procure within.
-To keep abreast of the latest fashions, we actively encourage the wide variety of shops available at the department store to open and close according to trends. Please take care not to lose your way as you explore the establishment.
-As always, restrooms on every floor are currently under repair. Please take note of this when planning your visit. We apologize for the inconvenience.
-To prevent hygiene issues, entry to each floor will be limited to customers who have achieved the required Prestige Tier. Please visit our Customer Service Center on the sixth floor for any further queries.
-Customers are welcome to make physical contact with all Mannequins on display. Conversely, Mannequins are also allowed to make physical contact with all customers. Should you wish to participate, please talk to the sales associate at the relevant shop, who will be delighted to assist you.
-We ask everyone to do their best to ensure another day of worthwhile consumer experience for our customers. Thank you for choosing Grand Magasin Sisyphe, and enjoy your shopping.
+Nacisnąłem przycisk i zaraz zrobiło się jasno.
+Przez chwilę czuję tępe uderzenie o twardą podłogę, a potem oplata mnie zimna woda i idę na dno.
+Woda wypełnia mi pierś, zaczyna brakować tchu.
+Wzrok z trudem wraca, a ja widzę falującą wodę i białą pianę. A za nimi spływające z góry promienie słońca.
+Ucisk w piersi niepostrzeżenie znika, a woda otula mnie miękko.
+Myśli, których normalnie bym nie miał, tryskają, zanim zdążę je powstrzymać.
+Wszystkie nerwy w moim ciele pulsują.
+W końcu… ta głowa, która jest do mnie przytwierdzona, ale nie jest moja, chyba zaśnie pod tą wodą na zawsze.
+Czy ja… czuję spokój? A może…
+Serdecznie witamy wszystkich klientów, którzy i dziś odwiedzają nasz Dom Towarowy Sisyphe.
+Dom Towarowy Sisyphe zawsze dokłada wszelkich starań, by otaczać troską każde doświadczenie, które zdobywają nasi klienci.
+Nasz Dom Towarowy Sisyphe zachęca różnorodne sklepy, by otwierały się i zamykały w rytm najnowszych trendów. Wszystkich klientów prosimy o uwagę, by nie zabłądzili.
+Jak zawsze, toalety na wszystkich piętrach domu towarowego są obecnie w remoncie. Prosimy wziąć to pod uwagę.
+W celu zapobiegania skażeniom wstęp na poszczególne piętra mają obecnie wyłącznie klienci o odpowiednim statusie. Klientów, którzy mają pytania, zapraszamy do Biura Obsługi Klienta na 6. piętrze.
+Ponadto dotykanie wystawionych manekinów jest całkowicie dozwolone. Manekiny również mogą dotykać Państwa, dlatego w razie pytań prosimy zwracać się do personelu, który chętnie udzieli wszelkiej pomocy.
+Prosimy zatem wszystkich, by i dziś dołożyli wszelkich starań, aby konsumpcja naszych klientów była wartościowa. Życzymy udanych zakupów.
 
-#### The Fount, 1F
+#### Źródło, 1. piętro
 
-**Yi Sang:** What we experienced just now...
-**Ishmael:** I just know it's something I never want to go through again... I mean, I've been killed in a variety of different ways on this team, but to be forced to face death when it wasn't even a combat situation... And on top of that, having to feel the sensation of *doing it myself* is just... a big no.
-**Ishmael:** Can't believe residents in N Corp. pay *money* to purchase that nasty experience. You couldn't pay me to go through that twice.
-**Don Quixote:** .......
-**Don Quixote:** To package the very severing of life as amusement, then sell it as a product...
-**Don Quixote:** Though conquering boredom is, forsooth, no simple feat, this is... hmm...
-**Hong Lu:** It felt more real than I imagined.
-**Hong Lu:** I knew it was all taking place within a machine... Yet in that moment, I truly felt as though... I were witnessing the final moments of my life.
-**Rodion:** When the noose tightened, I thought my neck was gonna snap...
-**Rodion:** I'm with Ishy... People actually pay *money* to put themselves through this?
-**Faust:** There are those who, with no real purpose in mind, tie themselves to a cord and leap from great heights, or surrender themselves to violent waves to see whether or not they will be swept under.
-**Faust:** It is said that people come to feel the sensation of being alive more keenly via experiences that bring them infinitely close to death.
-**Rodion:** ... So ya sayin' they do it on purpose?
-**Rodion:** Distasteful.
-Wait, I've... I've heard this exact conversation before.
-When... where did I hear this conversation before...? My brain feels like a chaotic scramble of disconnected information—I feel it's going to take a while to get it all in order.
-**Dante:** This is... the Fount...
-**Rodion:** Wha? The Fount? We're obviously in a—
-**Ishmael:** ... It's a restroom.
-**Don Quixote:** Verily, 'tis a privy!
-**Yi Sang:** A place where one's innermost troubles may be emptied.
-**Heathcliff:** We went through all that shite in that bloody machine... just to get to a toilet?
-**Hong Lu:** It's true Nelly's lies did put us in danger before, but it didn't appear to me that she was trying to harm or deceive us this time around...
-**Rodion:** Fau. The machine we triggered... was it some kind of teleporter?
-**Faust:** The verdict would differ depending on our interpretation of the experience, but it is certain that our bodies were not physically sent to this place. That shouldn't be an issue, however, as this is indeed the destination we were bound for, which we have reached successfully.
-**Rodion:** So... where the heck are we? Where do we go to find Meur?
-**Dante:** What are you talking about? Meursault's right there in his usual spot, by the exit—
-**Dante:** Huh...?
-I turned toward the exit point to where Meursault... used to be, and realized that he wasn't there. I looked around the restroom, searching for his whereabouts, but I couldn't see him anywhere.
-**Ishmael:** What are *you* talking about, Dante? The whole reason we're here is to find Meursault, remember?
-**Heathcliff:** ... Oi, the Suicide Vending Machine must've knocked a gear off the Clock or somethin'. They're out of it.
-**Dante:** No, *what* are *you guys* talking about?! We failed. Doomed to forever—
-I turned to Faust, someone I could almost always trust to be in the know...
+**Yi Sang:** Cóż to było, czego przed chwilą doznaliśmy…
+**Ishmael:** Za nic nie chciałabym przeżyć tego drugi raz. Owszem, umieraliśmy już na najróżniejsze sposoby, ale nie w środku walki… i jeszcze to uczucie, że umiera się z własnej woli… Brr.
+**Ishmael:** I pomyśleć, że ludzie w N Corp. płacą za to pieniądze. Ja bym podziękowała, nawet gdyby to mnie ktoś dopłacał.
+**Don Quixote:** …
+**Don Quixote:** Uczynić z doznania własnego skonu rozrywkę i towar na sprzedaż…
+**Don Quixote:** Powiadają, iż niełatwo przemóc nudę, lecz to… hm…
+**Hong Lu:** To było o wiele bardziej żywe, niż sobie wyobrażałem.
+**Hong Lu:** Wiedziałem, że to wszystko dzieje się w maszynie… ale w tamtej chwili naprawdę pomyślałem… że może to ostatni widok, jaki zobaczę w życiu.
+**Rodion:** Tak mi ścisnęło szyję, że myślałam, że mi ją urwie…
+**Rodion:** Jak ludzie mogą jeszcze za coś takiego płacić?
+**Faust:** Są ludzie, którzy bez szczególnego powodu skaczą z wysoka przywiązani do liny albo zdają się na rwący nurt, żeby sprawdzić, czy ich porwie, czy nie.
+**Faust:** Podobno w takich chwilach, otarłszy się o śmierć, tym mocniej czują, że żyją.
+**Rodion:** …Robią to specjalnie?
+**Rodion:** Nie podoba mi się to.
+Ja… już kiedyś słyszałem tę rozmowę.
+Kiedy…? W splątanej głowie nijak nie mogę dojść do ładu.
+**Dante:** Przecież to jest Źródło…
+**Rodion:** Źródło?! O czym ty mówisz? Przecież każdy widzi, że to…
+**Ishmael:** …To toaleta.
+**Don Quixote:** Hm, wychodek, zaiste.
+**Yi Sang:** Bez wątpienia to przybytek ulgi w troskach.
+**Heathcliff:** Przeszliśmy przez cały ten syf w tej cholernej maszynie… żeby trafić do kibla?
+**Hong Lu:** Zdarzało się już, że Nelly okłamała nas i wpakowała w tarapaty… ale tym razem nie miała powodu i nie wyczułem żadnego podstępu.
+**Rodion:** Fau, to, co uruchomiliśmy… to była jakaś maszyna do teleportacji?
+**Faust:** Hm… To zależy od definicji, ale nasze ciała nie zostały przeniesione w inne miejsce. Jednak skoro właśnie tu chcieliśmy dotrzeć, problemu nie ma.
+**Rodion:** To… gdzie mamy szukać Meura?
+**Dante:** O czym wy mówicie? Meursault zawsze stoi przy drzwiach…
+**Dante:** Co…?
+Nie ma Meursaulta. Nigdzie w toalecie go nie widać.
+**Ishmael:** Dante, o czym pan mówi? Przecież przyszliśmy tu, żeby znaleźć pana Meursaulta.
+**Heathcliff:** …Ej, z tym zegarem jest coś mocno nie tak. Może to jeszcze działa ten Automat Samobójczy?
+**Dante:** To wy o czym mówicie? Nie udało się nam i na zawsze…
+Pomyślałem, że Faust może coś wiedzieć, i podszedłem do niej, ale…
 **Dante:** Faust!
-**Faust:** ... Ah. If... if that is the case...
-**Faust:** ... then I'd better speak as little as possible on this matter.
-... but she simply looked away from me—a clear sign that she wasn't willing to divulge anything.
-**Ryōshū:** Clock.
-**Dante:** Am I the only one who remembers this? We already... we were there for the end of the Grand Magasin... We...
-**Ryōshū:** Déjà vu... I've been here before. Witnessed something before returning... or *being rewound*, I suppose.
+**Faust:** …Ach. Jeśli… chodzi o to.
+**Faust:** …W takim razie ja powinnam raczej oszczędzać słowa.
+Faust odwróciła głowę, jakby dawała do zrozumienia, że nic więcej nie powie.
+**Ryōshū:** Zegar.
+**Dante:** Dlaczego nikt nie pamięta? Przecież już… widzieliśmy koniec domu towarowego…
+**Ryōshū:** To déjà vu… Bez wątpienia coś widzieliśmy i wróciliśmy. Nie, może trafniej będzie powiedzieć, że to zostało nadpisane.
 **Dante:** …!
-**Ryōshū:** So calm down, C.H.
-Arayashiki vibrates, letting out a light hum as though in agreement.
-**Heathcliff:** ... Hang on, hang on. I ain't so sure if they're okay to move on. Even that fire on their noggin feels a bit hotter, I think...
-**Ryōshū:** Who knows. Must be M.P. or something.
-**Sinclair:** "Must be memory poisoning or something"...? Like food poisoning? What does that even...
-**Rodion:** Ohh, maybe that's why Dante hallucinated Meursault by the exit. That explains the random stuff they said about the Grand Magasin—they were probably bombarded by Meur's memories on the way here!
-**Hong Lu:** Maybe that's what happened. Whenever someone's "turn" comes, Dante tends to get a chance to peek into their memories.
-Ryōshū looked around the room, discomfort visible in her knitted brows.
-Maybe Ryōshū actually remembers something about the Grand Magasin from before...? No, I don't think that's what's happening. But I can't shake this nagging feeling that I'm missing something to be making any definite guesses at this moment.
-Has all of that been a figment of my imagination, then? Or a dream?
-**Dante:** That doesn't seem plausible...
-If it really were just an illusion or a dream, Faust wouldn't have reacted as though she knew something. Besides, everything we went through at the Grand Magasin was vivid enough to dispel any notion of dismissing it as a product of momentary delusion—at least for me.
-**Yi Sang:** For now... I say that you must rest upon this wall awhile and recover. At present, naught appears to pose a direct threat.
-**Outis:** Never should've thrown ourselves so blindly into that machine of dubious function...
-**Outis:** Perhaps we can question that woman there and gather some information while the Executive Manager takes their much-needed rest.
-**Sinclair:** ...!
-**Sinclair:** She looks similar... to Demian...
-**Outis:** Identify yourself. What do you know about this place?
-**???:** ... This place...
-The woman, with a benevolent smile gracing her lips, is watching us serenely.
-I'd seen her before, too.
-**???:** ... It is where everything that is washed away comes to rest. The "Fount"...
-**Rodion:** The Fount?! Hey, that's what Dante called this place earlier—
-**Ryōshū:** Shh.
-Outis paused, waiting for Rodya and Ryōshū's brief altercation to end, then continued her query toward the mysterious woman.
-**Outis:** ... That's not what we asked.
-**Outis:** Are you affiliated with this establishment? Can't deny there is something familiar about you.
-**???:** ... All things appear... as one believes them to be.
-**Ishmael:** Well, at least she doesn't seem hostile to us...
-**Ishmael:** Do you happen to know what we're... supposed to do here...? Could you tell us if you do?
-**???:** .......
-... The woman in blue doesn't seem to have anything more to say. She just continues to regard us in silence with that same, benevolent smile.
-**Sinclair:** Would it still be safe if we just... left through that door over there?
-**???:** .......
-There was one very clear-cut way of finding out whether this had all been just a product of my imagination or not, and I was ready to confirm it. Once we leave through that exit, we'll first be greeted by a veritable waterfall of corpses. Then, as we panic at the sudden turn of events, Kromer's sister will emerge from somewhere and chat us up with her feigned affability.
-If anything, my memory of the previous experience remains. I remember every detail.
-**Dante:** First things first... Let's get a move on and see what's outside.
+**Ryōshū:** Więc się uspokój, Z.Ł.
+Arayashiki brzęczy i drży, jakby się z tym zgadzało.
+**Heathcliff:** …Na pewno nic mu nie jest? Coś mi się zdaje, że ten ogień zrobił się jakby gorętszy…
+**Ryōshū:** Nie wiem. Cóż… może Z.P.?
+**Sinclair:** Że może zatrucie pamięcią…? Co to w ogóle…
+**Rodion:** Może jak tu wchodziliśmy, zobaczył całą masę wspomnień Meura? Gadał przecież coś o Meursaulcie przy drzwiach i o domu towarowym.
+**Hong Lu:** Może tak być. Kierownik zawsze zaglądał we wspomnienia tych, na których przyszła kolej.
+Ryōshū zmarszczyła mocno brwi i rozglądała się dookoła, jakby coś jej nie dawało spokoju.
+Czy Ryōshū też pamięta, co przeżyła w poprzednim domu towarowym? Nie wiem… Coś mnie uwiera i nie pozwala mi być tego pewnym.
+A może to wszystko było halucynacją albo snem?
+**Dante:** To niemożliwe…
+Jak na halucynację czy sen… Faust też najwyraźniej coś wie, a przede wszystkim to, co przeżyliśmy w domu towarowym, było wciąż aż za bardzo żywe.
+**Yi Sang:** Na razie… niechże Kierownik oprze się o ścianę i chwilę odpocznie. To miejsce zda się… w tej chwili niezbyt niebezpieczne.
+**Outis:** A jednak nie należało ufać tej podejrzanej maszynie…
+**Outis:** Kiedy Kierownik odpoczywa… możemy wypytać ją o to, co nas interesuje.
+**Sinclair:** …!
+**Sinclair:** Jest… podobna do Demiana…
+**Outis:** Kim jesteś? Ile wiesz o tym miejscu?
+**???:** …To miejsce…
+Kobieta z życzliwym uśmiechem wciąż się nam przygląda.
+A ja już ją kiedyś widziałem.
+**???:** Tu, dokąd spływa wszystko, co zostało zmyte… Źródło…
+**Rodion:** Źródło?! Przecież Dante przed chwilą…
+**Ryōshū:** Ćśś.
+Outis przez chwilę patrzyła na Ryōshū, która przerwała Rodii, po czym znów zwróciła się do tajemniczej kobiety z pytaniem.
+**Outis:** …Nie o to pytałam.
+**Outis:** Masz coś wspólnego z tym miejscem? Nie przeczę, że wydajesz się znajoma…
+**???:** …Wszystko wygląda tak, jak się w to wierzy.
+**Ishmael:** W każdym razie chyba nie jest… do nas wrogo nastawiona…
+**Ishmael:** Może pani wie… co mamy tu… robić?
+**???:** …
+Najwyraźniej powiedziała już wszystko, co miała do powiedzenia, bo tylko uśmiecha się w milczeniu, a życzliwość wciąż nie znika z jej twarzy.
+**Sinclair:** Czy możemy… po prostu stąd wyjść?
+**???:** …
+Ale jeśli to wszystko nie jest moim urojeniem… kiedy wyjdziemy, zaczną spadać trupy, a siostra Kromer zagada do nas przyjaźnie.
+…Pamiętam to, czego doświadczyłem.
+**Dante:** Na razie… wyjdźmy.
 
 *— Trasa B —*
 
-#### Beauty Hall, 1F
+#### Dział kosmetyczny, 1. piętro
 
-**Rodion:** Why's everyone so obsessed with this... pile of mangled bodies? And what's with that bright light...? Are those people scavenging for gold these corpses were wearing when they were alive?
-**???:** Oh? "When they were alive?"
-**???:** Bwahahaha!
-**???:** You guys really are always such a riot! "Before they died"—so good.
-**Dante:** Could it be that she...
-**???:** Look, that one fell from the sixth floor, which means they gave up on reaching the Customer Service Center. Or maybe there was a kerfuffle or a fight over a piece of Golden Hide that didn't end in their favor.
-**Rodion:** Uh... okay... Gave up on reaching Customer Service... I get that, I guess, but why does giving up make you plummet all the way down to the first floor...?
-**???:** My turn to ask! Why do we put one foot in front of the other to walk?
-**Rodion:** Wha...?
-**???:** ... And now you know how I feel listening to your endless questions. Get it now?
-**Rodion:** Not really...
-**???:** And the customers aren't interested in an empty husk like that, or that "pile of bodies" you say were once "alive"—they're looking for the eyeballs it had, or... scraps of Golden Hide that *might* be there if they're lucky.
-**???:** Anyway. How is it that you managed to emerge from *there*?
-**Rodion:** "There"...? The restroom, ya mean?
-**???:** Shh...! Do you have to articulate every syllable so loudly like that? Are you trying to piss off the Floor Manager?
-**Rodion:** ...? Huh? What did I say...?
-**???:** I've never seen a customer walk out of the Fount. Not once. In all the seasons I've gone through, I've never seen that door open.
-**???:** And you guys are... still lamentably shabby and out of fashion. So much for all that shopping, huh?
-Something had almost imperceptibly changed from what I recalled of this exchange. Her replies were different—and so was her attitude. If I wasn't certain before, I was now:
-Kromer remembers the "end" of the Grand Magasin that sought eternity.
-**Dante:** …….
-**Gregor:** And this is supposed to answer the question of who you are?
-**???:** Oh, me?
-**???:** Oh, dear. I'm quite bashful about introducing myself out in the open, you know... I'm the "Hermit," you see.
-**Heathcliff:** ... Lass has that smarmy "backstabber" look written all over her mug, clear as day. We can't be arsed figurin' out what nonsense she's on about, so let's just humor her for a bit and get our arses moving.
-**Ishmael:** Hey, tell that to the whole team, huh? I'm not the one you've got to convince, you know...
-**Outis:** You've done nothing but babble nonsense from the moment we ran into you. Clarify your position: are you a friend, or are you a foe?
-**Outis:** State your price if you truly intend to aid us. If you give us some absurd assurance about wanting to help for nothing in return, we'll take that as deception... and you as an enemy.
-**???:** I only want one thing. From the day Sisyphe opened until this very moment, I've wanted one thing alone:
-**???:** Deconstruct the very existence of the Grand Magasin—every nook and corner of it, so that no one will ever dare to create something like this again!
-The woman lowered her voice as though confiding a great secret to us.
-**Rodion:** "Deconstruct"...?
-**???:** Mmhmm. Blessed are those who suffer in waiting, for there is nothing they cannot do.
-**???:** See? That's why I'm still... waiting.
-The fragment of my past experience reminded me that a certain Sinner should be fuming by this point. Sure enough, I turned around to find Sinclair with his fists clenched, as though he were suppressing the urge to retch.
-So he'd already realized who she was at this point.
-**Dante:** ... Sinclair.
-**Sinclair:** Manager... I think I know who she is.
-**Dante:** If that's really who you think she is... Don't tear your eyes away from her, no matter how angry or scared you might be.
-Kromer looks at me with a crooked grin. She must remember us, too...
+**Rodion:** Czemu wszyscy tak się uczepili tego… trupa, którego nawet nie da się rozpoznać? I czemu to tak razi w oczy…? Ten ktoś obwiesił się złotem, zanim umarł?
+**???:** Aaa~ Zanim umarł?
+**???:** Pfa, ha, ha, ha!
+**???:** “Zanim umarł”, nawet za drugim razem to jest naprawdę śmieszne.
+**Dante:** Czyżby…
+**???:** Tamto spadło z 6. piętra. Ktoś się poddał w drodze do Biura Obsługi Klienta. Albo była jakaś sprzeczka czy bójka o Złotą Skórę.
+**Rodion:** Y-yy? Poddał się w drodze do Biura… Obsługi? Nie, nawet jeśli można się poddać, to czemu od razu się spada…?
+**???:** To ja też mam pytanie: czemu, idąc, ruszacie i lewą, i prawą nogą?
+**Rodion:** Co…?
+**???:** …Właśnie na takim poziomie są wasze pytania. Łapiecie?
+**Rodion:** Nie łapię…
+**???:** Poza tym klientów wcale nie obchodzi skorupa, którą nazywacie ciałem za życia. Szukają gałek ocznych, które miał jej właściciel, albo… resztek Złotej Skóry.
+**???:** A tak w ogóle, jak wam się udało wyjść z “tamtego miejsca”?
+**Rodion:** To “tamto miejsce”… Znaczy toaleta?
+**???:** Ciii…! No bez przesady… Nie trzeba tego wymawiać tak głośno i wyraźnie, prawda? Chcesz ściągnąć na siebie gniew menedżera piętra?
+**Rodion:** …? Hę? Ale co…?
+**???:** Nigdy dotąd nie widziałam klienta, który wyszedłby ze Źródła. Przez tyle sezonów ani razu nie widziałam, żeby te drzwi się otworzyły.
+**???:** A tak w ogóle… wyglądacie strasznie nędznie. Na co wam te wszystkie zakupy?
+Odrobinę inne odpowiedzi, inne reakcje… Z początku nie byłem pewien, ale teraz już wiem.
+Ona pamięta. Koniec domu towarowego, który pragnął wieczności.
+**Dante:** …
+**Gregor:** To… kim ty w ogóle jesteś?
+**???:** Aaa~ Ja?
+**???:** Głupio mi się tak przedstawiać… Jestem Pustelnica.
+**Heathcliff:** …Jak dla mnie, wygląda na taką, co się wije jak piskorz, a potem wbije nóż w plecy. Szkoda nerwów na dopytywanie, o co jej chodzi, więc odbąknijmy coś i się zmywajmy, co?
+**Ishmael:** Mówiłam już, że gadanie do mnie nic nie da…
+**Outis:** Od początku pleciesz tylko rzeczy, których nie da się zrozumieć. Lepiej jasno określ, czy jesteś wrogiem, czy sojusznikiem.
+**Outis:** Jeśli zamierzasz nam pomóc, powiedz, czego chcesz. I nie waż się pleść niedorzeczności, że nie oczekujesz nic w zamian. Wtedy… uznam cię za wroga.
+**???:** Chcę tylko jednego. Od otwarcia domu towarowego aż do dziś pragnę wyłącznie jednego.
+**???:** Rozebrać ten dom towarowy na części. Tak doszczętnie, żeby nikt już nigdy nie mógł stworzyć czegoś podobnego!
+Ściszyła głos, jakby zdradzała nam wielki sekret.
+**Rodion:** Rozebrać…?
+**???:** Mhm. Dla tego, kto umie cierpliwie czekać, nie ma rzeczy niemożliwych.
+**???:** Dlatego i teraz… tak sobie czekam, nie?
+Pamiętając, co było poprzednio, spojrzałem w bok: Sinclair zaciskał pięści i trząsł się, jakby powstrzymywał mdłości.
+A więc Sinclair już od tej chwili wiedział, że to starsza siostra Kromer.
+**Dante:** …Sinclair.
+**Sinclair:** Kierowniku… chyba wiem, kim ona jest.
+**Dante:** Jeśli to ta, o której myślisz… nie możesz spuścić jej z oczu, nawet jeśli jesteś wściekły i się boisz.
+Starsza siostra Kromer patrzy na mnie i szczerzy się w uśmiechu. Może ona też…
 **Sinclair:** Kromer.
-The look on Sinclair's face turned to ice, his voice dripping with venom as he said the name.
-**Yi Sang:** Though I could not discern her countenance, there was a certain chill pervading each turn of her speech...
-**???:** So you've finally decided to call me by that name. I was starting to get tired of waiting around the clock.
-**Rodion:** ... Oh.
-**Rodion:** Yeah... I see the resemblance now...
-Rodya muttered under her breath.
-**Don Quixote:** Thou...
-**Don Quixote:** Thou art of the same blood as Kromer. Then, mayhaps...
-A sharp chill quietly slipped into Don Quixote's gaze.
-**???:** Oh, I'm her big sister, obviously. Wait, *don't* tell me you thought I was the little sister.
-**Sinclair:** .......
-**Sinclair:** That bitch... she killed my family. Dad... Mom... My sister... She took everyone from me!
-**???:** Yeah, that sounds like her all right. Nasty little habit of hers. She'd pick on anyone and anything she was fond of, whether or not they could take it.
-**Sinclair:** Don't you dare trivialize—
-**???:** Gosh, fine, fine. I'm done with this ridiculous conversation anyway. Moving on—you know the deal, right? Join me, so on and so forth, together we shall deconstruct the Grand Magasin, yadi yada.
-**Sinclair:** ... Fuck. You.
-**???:** Not that I didn't see that coming from a mile away, but I'm *so* heartbroken by that rejection. But don't you worry about me. You're already helping me in ways you can't even imagine!
-**???:** Great things are beginning once again in Sisyphe, strangers mine and murderers of my sister dear. Great, spectacular, and magnificent. You may look forward to it.
+Gdy tylko wypowiedział to imię, twarz Sinclaira zlodowaciała.
+**Yi Sang:** Choć oblicza dojrzeć nie mogłem, w każdym jej słowie czaił się chłód…
+**???:** Wypatrywałam was z wyciągniętą szyją. Kiedyż wreszcie wymówicie to imię!
+**Rodion:** …No tak.
+**Rodion:** Podobna. Do tamtej…
+wymamrotała cicho Rodia.
+**Don Quixote:** Ty…
+**Don Quixote:** Z tej samej krwi jesteś co Kromer. Azaliż…
+Spojrzenie Don Quixote również stało się lodowate.
+**???:** Jasne, że jestem starsza. Tylko mi nie mów, że wyglądam na jej młodszą siostrę.
+**Sinclair:** …
+**Sinclair:** Ten gnój… zabił mi całą rodzinę… Tatę, mamę, siostrę… wszystkich… Nie zostało mi nic!
+**???:** No tak, miała taki uparty nawyk. Jak coś jej się spodobało, to długo nie dawała temu spokoju.
+**Sinclair:** Nie mów o tym tak lekko…
+**???:** Ojej, koniec tej durnej gadki. W każdym razie… to i owo, i tak dalej, pomożecie mi rozebrać dom towarowy?
+**Sinclair:** …Zamknij się.
+**???:** Spodziewałam się takiej odpowiedzi, ale stra~sznie szkoda. Nic nie szkodzi. Wy… i tak już bardzo mi pomagacie!
+**???:** Czekajcie z niecierpliwością, obcy, mordercy mojej siostrzyczki. Tym razem też w tym domu towarowym będą się działy same wspaniałe rzeczy.
 
 *— Trasa B —*
 
-#### Corridor, 3F
+#### Korytarz, 3. piętro
 
-**Outis:** .......
-**Outis:** It's evident no one—
-**Jeanne:** —taught me that showing my face is the barest courtesy when initiating conversation? I *was* taught, actually, but I'm not in there with you to give you an in-person greeting.
-**Jeanne:** I'm not a customer here at the Grand Magasin. I'm one of what is called the "Giants"—the pillars that keep Sisyphe standing.
-**Outis:** A "Giant," you say... Hm, what's that? A—
-**Jeanne:** —faction? Not really. The daily operations of the Grand Magasin rely entirely on us Giants' management. We don't even get to take PTO when we want to.
-Oh yeah, you might hear some of its customers calling out to disembodied "Voices" as you make your way through the Grand Magasin. That'd usually be us speaking, the "Giants." Though there might be some exceptions.
-**Outis:** ... You.
-**Outis:** Are you reading my mind?
-**Jeanne:** *chuckle* Of course not. The questions were just so predictable that I couldn't help myself, that's all.
-**Sinclair:** E-excuse me...
-Sinclair gingerly sidled into the conversation.
-**Sinclair:** If you two were in a romantic relationship... *once*, does that mean...
-**Jeanne:** He meant it quite literally—our relationship burned with mutual yearning, the kind doused only by immediate gratification... And we never squandered so much as a single moment to get things *steamy* between the two of us. Until Meursault one day up and left N Corp. forever without so much as a proper goodbye.
-**Jeanne:** You did, didn't you?
-**Meursault:** I did.
-**Jeanne:** Lemme ask again, now that we've gone through a round of Liquidation. Did you return because you missed me?
-**Meursault:** As it is basic courtesy one extends to an old flame...
-**Meursault:** "I missed you."
-**Jeanne:** Hehe, fine. That's good enough for me.
-**Outis:** I don't know what game you two are playing, but...
-**Outis:** If you're a Giant, and if the Giants are akin to overseers of this "department store," is it within your authority to release us from here?
-**Meursault:** ... She cannot. She will not, even if it were within her ability to do so.
-**Outis:** Right... Of course you'd know.
-Outis glared askance at Meursault.
-**Jeanne:** So this new coworker of yours—she's always like this, huh? So untrusting.
-**Outis:** .......
-**Jeanne:** I am a Giant of the Grand Magasin—protecting and maintaining the Grand Magasin is my job. I can keep you company with stories about this place, but...
-**Jeanne:** ... I can't pick out just the 13 of you like it's a crane game.
-**Outis:** Still have to follow the rules and conditions, hm? Then you have nothing to offer us but the illusion of omnipotence. Unremarkable.
-**Dante:** ... She won't always have her eyes on us. She still has a department store to manage, after all.
-**Outis:** I'm starting to get a clearer picture, Executive Manager. Each "Giant" must also be responsible for overseeing an aspect of this place.
-**Jeanne:** Oh? Looks like she's more than just a paranoiac... Pfft, your friends each have something special about them, huh?
-**Sinclair:** .......
-**Sinclair:** Um... May I ask you a question, Miss Jeanne? Why did you let us hear your Voice? Was it just because you were happy to see Meursault...?
-**Jeanne:** At work, I'm usually... all by myself.
-**Jeanne:** I sit in one corner of this moderately-sized room that isn't too big or too small... staring into the unbearable vastness of the Grand Magasin like it's the most normal thing in the world to do.
-**Sinclair:** ... And?
-**Jeanne:** You know, sometimes...
-**Jeanne:** ... Sometimes I just want to talk about this feeling with someone.
-**Outis:** Care to elaborate—
-**Jeanne:** Time to bid each other adieu. I know you're dying to see me, but try to exercise some restraint for now.
-**Outis:** .......
-**Outis:** ... I know you're still here.
-**Jeanne:** ... Boo, boring.
-**Outis:** I'm used to dealing with the likes of you.
-**Jeanne:** Hey, don't take it too seriously. It's not often that I get to fool around like this at work.
-**Jeanne:** Leaving for real now—tchao.
-**Sinclair:** ... It doesn't feel all that real.
-**Dante:** What doesn't?
-**Sinclair:** That Meursault of all people used to be romantically involved with someone.
-**Meursault:** Our relationship entailed elements that are no different from what is conventionally expected from "romantic partners."
-**Meursault:** We went on dates and spent time together.
+**Outis:** …
+**Outis:** Podstawą dobrych…
+**Jeanne:** Słyszałam, że podstawą dobrych manier jest pokazać się rozmówcy, ale ja, w odróżnieniu od was, nie przebywam w domu towarowym.
+**Jeanne:** Nie jestem klientką, tylko jednym z Olbrzymów, na których wspiera się ten Dom Towarowy Sisyphe.
+**Outis:** Olbrzym, czyli…
+**Jeanne:** To nie frakcja, raczej ktoś, kto zarządza. Dom towarowy kręci się i działa dzięki nam, Olbrzymom. Dlatego nie możemy nawet brać urlopu, kiedy chcemy.
+Ach, to właśnie Olbrzymów klienci nazywają czasem Głosem. Choć nieraz bywa inaczej.
+**Outis:** …Ty.
+**Outis:** Czytasz w myślach?
+**Jeanne:** Hi, hi, skądże. Po prostu często słyszę te pytania, więc łatwo je przewidzieć.
+**Sinclair:** A… ale…
+Sinclair wtrącił się ostrożnie.
+**Sinclair:** Skoro kiedyś… byliście parą, to teraz…
+**Jeanne:** Dokładnie to, co mówię. Pragnęliśmy się nawzajem gorąco i nie marnowaliśmy na nic innego ani chwili, aż… pewnego dnia odszedłeś z N Corp. na zawsze, nawet się porządnie nie pożegnawszy.
+**Jeanne:** Prawda?
+**Meursault:** Tak.
+**Jeanne:** Skoro likwidacja zapasów się skończyła, muszę zapytać jeszcze raz. Wróciłeś, bo za mną tęskniłeś?
+**Meursault:** Jeśli zachować podstawowe maniery wobec dawnej ukochanej…
+**Meursault:** Tęskniłem. Tak odpowiem.
+**Jeanne:** Hi, hi, dobrze, zadowolę się tą odpowiedzią.
+**Outis:** Nie wiem, co wy dwoje knujecie, ale…
+**Outis:** Jeśli Olbrzym to ktoś w rodzaju zarządcy tego miejsca… to może nas stąd wypuścić?
+**Meursault:** …To niemożliwe. A nawet gdyby było możliwe, nie zrobi tego.
+**Outis:** No tak… pewnie tak.
+Outis łypnęła na Meursaulta podejrzliwie.
+**Jeanne:** Twoja koleżanka zawsze jest taka podejrzliwa.
+**Outis:** …
+**Jeanne:** Jestem Olbrzymem, który ma obowiązek strzec domu towarowego i dbać o jego funkcjonowanie. Mogę was obserwować i opowiadać wam to i owo o domu towarowym, ale…
+**Jeanne:** …nie mogę wyłowić tylko was jak pluszaków z automatu.
+**Outis:** Wszechmocna z pozoru, a jednak obwarowana ograniczeniami i warunkami. Nic nadzwyczajnego.
+**Dante:** …Nie przez cały czas. Musi zarządzać domem towarowym, więc nie może patrzeć tylko na nas.
+**Outis:** Ogólnie rozumiem sytuację, Kierowniku. Wygląda też na to, że każdy Olbrzym nadzoruje swój obszar.
+**Jeanne:** Nie tylko podejrzliwa… Pff, każdy z twoich przyjaciół ma w sobie coś niezwykłego.
+**Sinclair:** …
+**Sinclair:** Eee… To dlaczego pani Jeanne pozwoliła nam usłyszeć swój głos? Po prostu ucieszyła się pani na widok pana Meursaulta…?
+**Jeanne:** W pracy… zwykle jestem sama.
+**Jeanne:** W kącie pokoju ani dużego, ani małego obserwuję ten szeroki, ogromny dom towarowy, jakby to była najzwyklejsza rzecz pod słońcem.
+**Sinclair:** …I co z tego?
+**Jeanne:** Po prostu czasami…
+**Jeanne:** …chciałabym z kimś o tym uczuciu porozmawiać.
+**Outis:** Co to znowu ma…
+**Jeanne:** Na mnie już czas. Choćbyś tęsknił, wytrzymaj troszkę.
+**Outis:** …
+**Outis:** …Niemożliwe, żebyś odeszła. Na pewno patrzysz.
+**Jeanne:** …Ale z ciebie nudziara.
+**Outis:** …Znam takich jak ty.
+**Jeanne:** Nie bądź taka poważna. To żart. W pracy rzadko mam okazję z kimś tak pożartować.
+**Jeanne:** To teraz naprawdę idę.
+**Sinclair:** …Jakoś nie mogę w to uwierzyć.
+**Dante:** W co?
+**Sinclair:** Że pan Meursault był z kimś w związku…
+**Meursault:** Niczym nie różniliśmy się od zwykłych par.
+**Meursault:** Chodziliśmy na randki i spędzaliśmy razem czas.
 
-#### Alteration Shop, 3F
+#### Pracownia przeróbek, 3. piętro
 
-**Sinclair:** Um... Hello?
-**Annette:** Shoulder seams hanging a touch too low... hems of the arm a span too short. Much work to be done, this one. So, what would you like to have altered?
-**Meursault:** We would like to procure a pair of scissors.
-**Sinclair:** ... What? Scissors?
-**Annette:** ... My scissors are not tools to be hung and sold from the product racks. I do not part with my blades for just anyone, you see.
-**Annette:** They're reserved for customers whose eyes twinkle with the desire to go *snip-snip*. Like the Noirs, my longtime customers—they always visit me to have me weave fabric for them.
-**Sinclair:** Are you... well-acquainted with the Noirs?
-**Annette:** I've been supplying them with fabric for a while now, so one could say that we are partners.
-**Annette:** The Noirs have been quite busy as of late—spreading and fishing tales, suspicious that the red ones are up to no good.
-**Annette:** I simply do not see that same passionate desire in you. I do have other items available for purchase, however.
-**Dante:** Looks like getting straight to the point won't work on her... This isn't what happened last time.
-**Meursault:** Perhaps... we could procure the pair of scissors at our next opportunity, Manager.
-**Dante:** Don't think we have any other choice.
-**Sinclair:** So... why did we need a pair of scissors, again?
-**Outis:** Scissors, when honed to perfection, can be excellent weapons. It is obviously in preparation for the coming war.
-
-*— Trasa B —*
-
-#### Luxury Hall, 2F
-
-The child flinched as Heathcliff took a step toward them, and backed away.
-And when they realized there was nowhere to go, they shrank to the ground and began to tremble in... what appeared to be fear.
-**Faust:** .......
-**Dante:** .......
-**Meursault:** .......
-**Heathcliff:** ... What're you lookin' at me like that for?
-**Heathcliff:** I— What? *What?* Seriously...
-**Heathcliff:** Did I hit the kid? No! I ain't even done shite yet! I just said "Oi," that's all I did!
-**Faust:** Heathcliff, a degree of self-awareness of how one might appear to a child would be helpful.
-**Meursault:** That bluntness you often exhibit generally instills fear in the weak.
-**Heathcliff:** You can't be serious. Bloody hell, get someone else from the restroom, then...! Can't help the way I look, yeah?
-**Faust:** I believe this not to be a matter of appearance but of bearing.
-**???:** .......
+**Sinclair:** Eee… Dzień dobry.
+**Annette:** …Linia ramion trochę opadnięta, a rękawy krótsze o piędź. Tak, klient, przy którym jest dużo roboty. Co przyszedłeś poprawić?
+**Meursault:** …Przyszliśmy zapytać, czy można tu zdobyć nożyce.
+**Sinclair:** …Słucham? Nożyce?
+**Annette:** …Moich nożyc nie wiesza się na wystawie. Nie oddaję swoich ostrzy byle komu.
+**Annette:** Daję je tylko klientom, w których oczach widać chęć, by coś przeciąć. Na przykład dawnym klientom, którzy przychodzą do mnie, żebym utkała im tkaninę. Takim jak ludzie z Le Noir.
+**Sinclair:** Zna pani… dobrze ludzi z Le Noir?
+**Annette:** Powiedzmy, że współpracujemy. Regularnie robię dla nich tkaniny i im je dostarczam.
+**Annette:** Ostatnio byli wyjątkowo zajęci. Mówili, że czerwoni podejrzanie się ruszają, więc gorliwie rozpuszczali plotki i wyławiali cudze.
+**Annette:** Ale w was nie widzę jeszcze tego pragnienia. Za to mogę wam dać coś innego.
+**Dante:** Może dlatego, że od razu zapytaliśmy o nożyce… Ostatnim razem było inaczej…
+**Meursault:** Nożyce… może spróbujemy zdobyć przy następnej okazji?
+**Dante:** Niech tak będzie.
+**Sinclair:** A po co… nam właściwie te nożyce?
+**Outis:** Bo dobrze wykonane nożyce to znakomita broń. Kierownik niczego nie robi bez powodu.
 
 *— Trasa B —*
 
-#### Corridor, 4F
+#### Dział luksusowy, 2. piętro
 
-**Pwie:** I...
-**Pwie:** Know...
-**Dante:** Did they just speak?!
-**Don Quixote:** Hoh?! Young Pwie, thou possessed the gift of speech all along?
-**Pwie:** ... I know... you two...
-Pwie's gaze wavered warily between Meursault and me.
-**Pwie:** I cried... a lot... 'Cuz it hurt a lot... and 'cuz I was sad... And I couldn't get up...
-**Pwie:** 'Cuz of you two... I was scared... And it only got scarier and scarier...
-**Dante:** ... Pwie remembers what happened before the Liquidation.
-**Meursault:** .......
-**Meursault:** I am sorry.
-**Pwie:** ... Why?
-**Meursault:** Because our actions have led to your suffering.
-**Dante:** Meursault...
-**Pwie:** ... But I stopped crying now.
-**Pwie:** ... So... I dunno what tears mean anymore.
-**Pwie:** I wanna forget... but... I shouldn't...
-**Hong Lu:** Somehow... they seem very confused.
-Pwie muttered for a bit while staring at the ground, then took a tentative step toward us.
-**Pwie:** Why'd you... come to me?
-**Meursault:** Because you called to us.
-**Pwie:** Why... did I?
-**Meursault:** That's... not a question we have an answer to at the moment. Perhaps something drew us toward you.
-**Pwie:** ... I gotta go up to fifth floor.
-**Pwie:** When I was sleeping... there were others there with me...
-**Pwie:** They said... They whispered that... everyone's gonna be so happy to see me and welcome me when I wake up. They even sang a really nice song... too.
-**Pwie:** Did you sing to me?
-**Meursault:** No. We did not sing to you. The one who sang to you is the woman whom you laid your hands on shortly after your awakening.
-**Pwie:** But... she didn't move. Or speak to me.
-**Meursault:** That's because... she is dead.
-**Pwie:** You can't move... when you're dead?
-**Meursault:** No.
-**Pwie:** Why...?
-**Meursault:** Because the body has ceased to function, and the mind has been extinguished.
-**Pwie:** Extinguish...? Mind...? Weird words.
-**Pwie:** I don't like that.
-**Dante:** Hmmm... Yeah, they're not the most straightforward of concepts. Especially inside the Grand Magasin.
-**Pwie:** I was lying on the ground... and my eyes were closed...
-**Pwie:** I think... that was death. But I woke up again. Didn't get extinguished.
-**Meursault:** ... Because dying within the Grand Magasin is a fundamentally different concept from dying outside of it.
-**Pwie:** ... Why is it different...?
-**Meursault:** Because...
-**Meursault:** ... I don't know. I don't know if there really is any difference.
-**Pwie:** ... I don't... like that.
-**Pwie:** I don't want to... get extinguished.
-**Pwie:** ... And I...
-**Pwie:** I'm hungry.
-**Pwie:** So I tried to eat something, but... someone took it from me.
-**Don Quixote:** Fie, to think that there were other souls with young Heathcliff's antics!
-**Dante:** Oddly specific, but... also spot-on.
-**Hong Lu:** I don't see any restaurants on this floor, but... if this really is a "department store," there has to be places selling food somewhere.
-**Hong Lu:** Let's go find one together, hmm?
-**Pwie:** ... Okay.
-Though Pwie seemed to be giving us a somewhat wide berth still, I noticed that they weren't hanging as far back as they were before. They were standing some distance from us with a blank stare in their eyes...
-... as though they were waiting for us to go somewhere.
+Kiedy Heathcliff zamaszystym krokiem podszedł bliżej, dziewczynka drgnęła i zaczęła się cofać.
+A potem… jakby ze strachu skuliło się bez ruchu i zaczęło drżeć.
+**Faust:** …
+**Dante:** …
+**Meursault:** …
+**Heathcliff:** …Czemu wszyscy tak się na mnie gapicie?
+**Heathcliff:** No… co?! Ech…
+**Heathcliff:** Uderzyłem kogoś? Zrobiłem coś? Podszedłem tylko i zagadałem!
+**Faust:** Pan Heathcliff… wciąż nie wie, jakie sprawia wrażenie.
+**Meursault:** Taki wyraz twarzy… zwykle budzi strach u słabszych.
+**Heathcliff:** A, cholera… To przyprowadźcie kogoś innego z kibla…! Co mam zrobić, że tak wyglądam?!
+**Faust:** Moim zdaniem to kwestia nie wyglądu, tylko postawy.
+**???:** …
 
 *— Trasa B —*
 
-#### Footwear Hall, 4F
+#### Korytarz, 4. piętro
 
-**Pwie:** ... She was happy to see me, too.
-**Pwie:** But I can't bring her home. I don't even know where her home is... or *what* home is.
-**Pwie:** Even still... she was grateful and happy to see me.
-**Pwie:** .......
-**Pwie:** What is "home"?
-**Don Quixote:** Some place that always welcomes its master's return...? Hmm... I had not thought this to be a difficult concept to explain...
-**Hong Lu:** ... The place where you take your first steps. Because home is where we all began our journeys.
-**Pwie:** ... Then, is "outside" your home?
-**Meursault:** No. But "outside" is where our homes are.
-**Pwie:** What about her...? Is her home in the Grand Magasin...?
-**Meursault:** No. She was also... someone who used to live "outside."
-**Pwie:** ... What about... the one-legged lady? Or the lady who used to sing me a song...?
-**Meursault:** They are all... from the "outside."
-**Pwie:** What about... me?
-**Pwie:** Am I the... only one who was born here? Why...?
-**Meursault:** ... You were woven into being by the Rouges, who lost the Voice they were supposed to hear. They made you to be their new Voice.
-**Pwie:** Am I... supposed to be a "Voice"...?
-**Don Quixote:** Young Pwie, there is no such thing as what thou art "supposed to be"—thy path ought to be something thou pavest, not to be defined by others.
-**Pwie:** ... So... there wasn't anything you were supposed to be when you were born?
-**Don Quixote:** .......
-**Don Quixote:** ... There are, indeed, certain designations that were bestowed upon us at our birth.
-**Don Quixote:** Yet, I would rather not have them define my purpose in life. I endeavor not to make it so.
-**Hong Lu:** I was... "supposed to be" the jade of Daguanyuan. That was the sole purpose for which I was born. And, for a while... I was.
-**Hong Lu:** But not anymore. Because a jade was what the *elders* wanted me to be, not who I wanted to become.
-**Pwie:** ... Then... can I not be something that I'm supposed to become? Even if that's the whole reason I was birthed for?
-**Don Quixote:** .......
-Don Quixote pursed her lips with a grim expression. Pwie's question must've given her much to think about.
-Sensing the odd current of the room, and reminded of our earlier discussion, Pwie briefly raised their hand... and lowered it, instead choosing to ask Meursault.
-**Pwie:** Can I?
-**Meursault:** That is... something only you can decide for yourself. But...
-**Meursault:** ... it is not an easy question to answer.
-**Pwie:** .......
-The room had fallen completely silent now. Pwie's eyes darted around the room, not knowing where to rest...
-... and they muttered:
-**Pwie:** I think I understand now.
-**Hong Lu:** Hm? What did you understand?
-**Pwie:** I understand now... Why you don't want things to get awkward.
-
-*— Trasa B —*
-
-#### Lost Child Center, 4F
-
-**Pwie:** ... Are these...
-**Pwie:** ... food?
-**Don Quixote:** Ah, Young Pwie... These are shoes, I believe.
-**Don Quixote:** They shield thy soles from pain... keep out the snow and rain and bitter wind... and make frolicking about a most joyous thing. Forsooth, every adventurer ought to wear a stout pair of shoes.
-**Pwie:** .......
-**Pwie:** Will these shoes make the hunger go away?
-**Don Quixote:** .......
-**Don Quixote:** ... Nay, I fear not.
-**Don Quixote:** Verily, 'tis a grievous trial to endure the yearning—nay, hunger. Wherefore... I labor to suppress the urge without end.
-**Pwie:** What's good about suppressing the urge?
-**Don Quixote:** For one, thine adventure shall remain unmarred, and become tales thou shan't be ashamed to tell...
-**Don Quixote:** ... through which thou mayest dream of the future self thou seekest to become.
-**Don Quixote:** And someday, thou wilt, without suffering dishonor, tell all about thine adventures to another soul who shall heed thine accounts.
-**Pwie:** The self I want to become...
-Pwie stared at the shoes for a long while...
-And approached them slowly, before finally slipping them on.
-**Pwie:** ... Feels... new.
-**Don Quixote:** Now march onward with greater vigor, astride shoes of thine own!
-**Dante:** This might just be me, Meursault...
-**Dante:** But don't you think... Pwie's started to follow us more closely than before?
-**Meursault:** ... They have, Manager.
+**Pwie:** Ja…
+**Pwie:** Wiem…
+**Dante:** Ona… mówi?!
+**Don Quixote:** Cóż to?! Mości Pwie, tyś umiała mówić?!
+**Pwie:** …Ja wiem… wy dwaj…
+Mówiąc to, Pwie spoglądała to na mnie, to na Meursaulta.
+**Pwie:** Dużo… płakałam. Bo bolało i było smutno… Ciągle leżałam na podłodze…
+**Pwie:** Przez was… ciągle się bałam… Coraz bardziej się bałam.
+**Dante:** …Ona pamięta. To, co było przed likwidacją.
+**Meursault:** …
+**Meursault:** Przepraszam.
+**Pwie:** …Czemu?
+**Meursault:** Bo przez nas cierpiałaś.
+**Dante:** Meursault…
+**Pwie:** …Ale teraz łzy już nie lecą.
+**Pwie:** Więc… już nie wiem, co to jest płacz.
+**Pwie:** Chcę zapomnieć. Ale nie wolno mi zapomnieć…
+**Hong Lu:** Ona chyba… jest bardzo zagubiona.
+Pwie przez chwilę mamrotała coś pod nosem, wpatrzona w ziemię… a potem zrobiła ku nam choćby jeden krok i mówiła dalej.
+**Pwie:** Czemu… przyszliście do mnie?
+**Meursault:** Bo nas wołałaś.
+**Pwie:** A czemu… ja na was czekałam?
+**Meursault:** Tego… na razie nie da się wiedzieć. Być może coś cię ku nam przyciągnęło.
+**Pwie:** …Muszę iść na 5. piętro.
+**Pwie:** Kiedy spałam… byli przy mnie jacyś inni…
+**Pwie:** Szeptali, że jak się obudzę, wszyscy mnie radośnie powitają. Śpiewali mi też… piękną piosenkę.
+**Pwie:** To byliście wy?
+**Meursault:** Nie, to nie my ci śpiewaliśmy. Śpiewała ci ta… do której wyciągnęłaś rękę, kiedy się obudziłaś.
+**Pwie:** Ale… ona się nie rusza. I nic nie mówiła.
+**Meursault:** Bo… jest martwa.
+**Pwie:** Jak się umrze… to nie można się ruszać?
+**Meursault:** Tak.
+**Pwie:** Czemu…?
+**Meursault:** Bo ciało się psuje, a umysł gaśnie.
+**Pwie:** Gaśnie… umysł… Dziwne słowa.
+**Pwie:** Nie podobają mi się.
+**Dante:** Hm… To bardzo trudne i zawiłe pojęcia. A w tym domu towarowym tym bardziej.
+**Pwie:** Leżałam… i zamknęłam oczy…
+**Pwie:** To była… chyba śmierć. Ale obudziłam się znowu. Nie zgasłam.
+**Meursault:** …Zapewne dlatego, że śmierć w domu towarowym jest pojęciowo czymś innym niż śmierć poza nim.
+**Pwie:** …A czemu inna…?
+**Meursault:** Bo…
+**Meursault:** Nie wiem. Nie wiem nawet, czy naprawdę jest inna.
+**Pwie:** …Nie podoba mi się to.
+**Pwie:** Nie chcę… zgasnąć.
+**Pwie:** …I jeszcze…
+**Pwie:** Jestem głodna.
+**Pwie:** Chciałam coś zjeść… ale ktoś mi zabrał.
+**Don Quixote:** Któż by się dopuścił czynu godnego mości Heathcliffa…!
+**Dante:** Jak gdyby nigdy nic wskazała winowajcę…
+**Hong Lu:** Nie widziałem tu żadnej restauracji, ale… to dom towarowy, więc gdzieś musi być jakieś miejsce z jedzeniem.
+**Hong Lu:** Chodźmy poszukać razem.
+**Pwie:** …Dobrze.
+Pwie wciąż trzymała się z dala, ale stała, gapiąc się bezmyślnie, bliżej niż przedtem.
+Jakby czekała, aż gdzieś ruszymy.
 
 *— Trasa B —*
 
-#### Le Rouge Handbags Hall, 4F
+#### Dział obuwia, 4. piętro
 
-**???:** So nice to meet you, Dante.
-**???:** This is the first time we've met each other so up close, isn't it?
-**Dante:** ...!
-Unlike the faint murmur I've heard before, the same voice now tickled and warmed my proverbial ear with the clarity of someone whispering right into it. At the same time, it felt as though the voice were speaking from an impossibly far-away place, every word echoing just for me.
-As though I've finally been made to discover the resonance... that had been calling out to me for so, so long. Yes, that's how it felt...
-**Meursault:** ... Manager.
-**Meursault:** Please step back. Do not answer the voice.
-**Meursault:** Prolonged exposure... to the sunshine... is inadvisable...
-Meursault's warning was firm and crystal clear—despite that, I found myself unable to take so much as a single step away from the wall.
-And I wasn't the only one. Hong Lu and Don Quixote stood rooted in their spots as though something pinned them to the ground—in fact, it appeared that they could not move a single muscle or even move to cover their ears and block out the voice.
-**???:** Meur... I can see you're not happy to hear from me, as always.
-**???:** But you know... maybe you shouldn't let your personal distaste for me dictate whether I should or shouldn't chat with your friends. Isn't that the sort of judgmental behavior about right and wrong that you so dislike?
-
-#### A Living Room, Past
-
-Surrounded by the silence of the living room, I sat absentmindedly in a patch of sunlight peering through a gap in the windowsill.
-The vacuum of what was once there. The warm chill circulating the air. The sun.
-Then... suddenly, warm sunshine filled my vision, as though I had opened my eyes in a park at midday.
-It was so boundlessly bright... that I raised my hand to shield my eyes.
-**Meursault:** ... It's blinding.
-**???:** If my light dazzles you, it's only because you've been in the dark for so long.
-**Meursault:** .......
-**???:** .......
-**???:** I like to think I've spoken with my fair share of buttoned-up people, Meursault... ... but you've got to be the most taciturn out of them all.
-**???:** It must've been so suffocating. Tens of thousands of thoughts howling under that quiet, taciturn demeanor... ... and no one stopped to listen, did they?  Even if they had, I don't suppose they would have understood how the world reflects in your eyes.
-The curtain of sunshine talked to me in a beautiful voice. Bright. Uplifting.
-It sympathized with the things in my mind that no one understood. It laid bare the thoughts that I had never shown another soul.
-I knew I must not answer the voice... yet my lips quivered against my will.
-**???:** I see. You've chosen to cover your ears and squeeze your eyes shut.
-**???:** But Meursault... If it could be unheard by covering your ears, if it could be unseen by closing your eyes... ... then that was probably never the sunlight to begin with.
-**???:** You see, the light that my favorite junior worked so hard to fire up into the sky, to plant... ... shines down everywhere, on everyone. It doesn't discriminate.
-**Meursault:** .......
-**???:** All I want is to offer you a choice. You can always say no if you don't like what you hear.
-Air leaks from my lungs in uncontrolled bursts of gasps—ecstatic, joyful, thrilled, hoping. With every breath I take, the warm, feel-good emotions enter my nose and pool in the back of my throat.
-Somewhere in my heart, I count to 10, trying to contain them. Then, in my head, 20. I imagine ranks upon ranks of absurdities. Nothing works. My vocal cords, heated to the roots by the inescapable sunlight, start to tingle excitedly.
-**Meursault:** ... What...
-**Meursault:** ... What do you offer?
-**???:** Can you imagine what it'd be like... to be peeled away from this terrifying world? All by yourself.
-**???:** What if you no longer had to wrap those chains around yourself... no longer be nailed beneath anyone's gaze, no longer captured by others or bound by "common sense"?
-I am undressed, naked in the light. The sunshine reveals all secrets, and it whispers to me the one thing that I've truly wanted.
-**???:** No more minding the gaze of others. No more minding the thoughts of others. You could simply *be* yourself... *live* as yourself.
-**Meursault:** That is... impossible.
-**???:** You're right. The City has never allowed such a thing.
-**???:** You couldn't possibly have known how. Couldn't find the path. To you, the world remained foreign; however many times you struck against it, its only response was silence... rendering you mute.
-**???:** But a new era has come, bearing this sunlight. A new age where you can howl as loudly as you wish, and... people *will listen*.
-**Meursault:** .......
-**???:** Let me help you.  Even if yours is a color no other person can understand, even if that color remains only in your eyes...  I'll still help you paint the world with it.
-**Meursault:** ... Did you make the same offer to my mother?
-**???:** Similar, maybe... but not the same. People like to think they understand one another, think they're kindred spirits... But in the end, they understand nothing about others—they can't. We're all our own beings, after all.
-The cheerful voice seemed to scratch an itch buried deep in my heart, somewhere no hand could ever reach.
-**???:** You *can* get your wish. And that begins by being honest about the feelings bubbling inside you right this moment.
-**???:** It's all right, Meur. You're allowed to give voice... to that emotion.
-**Meursault:** The sunshine...
-**???:** .......
-**Meursault:** ... is chattier than I expected.
-**Meursault:** Irritatingly so.
-I tried to make my discomfort as evident as possible in my reply...
-... But still there was a hint of laughter in the sunshine, full of cheer.
-
-#### Footwear Hall, 4F
-
-**Meursault:** .......
-**???:** I don't turn my back on anyone. Besides... the children in this department store need sunlight. They need warm, gentle sunlight to shine on them.
-**???:** These children... they derive their existence from the fact that someone is gazing at them. That is their wish, and I simply intend to grant it.
-**???:** Imagine it, Meursault. Imagine these stuffy ceilings and walls falling away to reveal the world outside. Everyone gets to rest together in a warm patch of sunshine, taking in the vast sky above.
-**Meursault:** .......
-**???:** Still so quiet. You haven't changed at all since then.
-**???:** Dante, I suppose you'll have to work a little harder as their Manager.
-**Dante:** ... Me?
-**Meursault:** Manager. Do *not* respond.
-**Dante:** S-sorry, I don't know why I did...
-**???:** As for Meursault... He may change yet... by the end of this round of the journey at your side.
-**???:** I'm looking forward to it.
+**Pwie:** …Tamta też się ucieszyła, jak tylko mnie zobaczyła.
+**Pwie:** Nie mogę zabrać jej do domu. Nie wiem nawet, gdzie jest dom ani co to jest.
+**Pwie:** A mimo to tamta… powiedziała, że się cieszy, jak tylko mnie zobaczyła.
+**Pwie:** …
+**Pwie:** A co to jest “dom”?
+**Don Quixote:** Miejsce, do którego zawsze wrócić można…? Hmm… trudno to wyłożyć…
+**Hong Lu:** …Miejsce, w którym stawia się pierwsze kroki. Bo przecież każdy z nas od domu zaczynał wszystkie swoje podróże.
+**Pwie:** …To wasz dom to takie miejsce, które się nazywa “na zewnątrz”?
+**Meursault:** Nie. Ale… nasze domy rzeczywiście są na zewnątrz.
+**Pwie:** A tamta…? Jej dom jest w domu towarowym…?
+**Meursault:** Nie. Ona również… żyła kiedyś na zewnątrz.
+**Pwie:** …A ta z jedną nogą, którą widziałam przedtem… i ta, co mi śpiewała…?
+**Meursault:** Wszystkie… przyszły z zewnątrz.
+**Pwie:** A… ja?
+**Pwie:** Tylko ja… urodziłam się tutaj? Czemu…?
+**Meursault:** …Zapewne dlatego, że urwał się Głos, który miał tu brzmieć, a ludzie z Le Rouge w domu towarowym zapragnęli nowego Głosu i wysnuli ciebie.
+**Pwie:** Czyli… mam zostać Głosem?
+**Don Quixote:** O tym musisz rozstrzygnąć sama, mości Pwie. Czym się staniesz… nie powinni przesądzać inni, czyż nie?
+**Pwie:** …To wy nie urodziliście się po to, żeby czymś zostać?
+**Don Quixote:** …
+**Don Quixote:** Są wprawdzie rzeczy, które przesądzono w chwili naszych narodzin…
+**Don Quixote:** Lecz nie chciałabym, by stały się celem, dla którego przyszłam na świat. Usilnie się o to staram.
+**Hong Lu:** Ja… urodziłem się, by zostać nefrytem Daguanyuan. I tak też… żyłem, zgodnie z tym celem.
+**Hong Lu:** Ale… już nie. To było wyłącznie pragnienie starszyzny, nie moje.
+**Pwie:** …To nawet jak ktoś się urodził po to, żeby czymś zostać, to wolno mu tym nie zostać?
+**Don Quixote:** …
+Don Quixote chyba zamyśliła się nad słowami Pwie, bo z posępną miną mocno zacisnęła usta.
+Może ta atmosfera przypomniała Pwie wcześniejszą rozmowę, bo zaczęła unosić rękę… ale zaraz odwróciła się do Meursaulta i zadała mu pytanie.
+**Pwie:** Nie wolno?
+**Meursault:** To… możesz rozstrzygnąć tylko ty sama. Ale…
+**Meursault:** …Trudno odpowiedzieć na to pytanie.
+**Pwie:** …
+W przygasłej atmosferze Pwie stała bez ruchu i rozglądała się dookoła.
+Aż wreszcie burknęła:
+**Pwie:** Chyba już rozumiem.
+**Hong Lu:** Co takiego?
+**Pwie:** Że jak robi się niezręcznie… to jest nieprzyjemnie.
 
 *— Trasa B —*
 
-#### Restaurant, 5F
+#### Punkt Zagubionych Dzieci, 4. piętro
 
-**Kromer:** Long time no see, strangers. Word is you've been having all kinds of fun without me around; is that right? I would've come running ages ago to join in, but... ugh. You wouldn't believe how much work I've had piled on me.
-**Dante:** She really can turn up anywhere...
-**Gregor:** ... Since you've already dropped in, answer me one thing. What exactly does it mean to be "lacking in virtue"?
-**Kromer:** What a tedious question. Nearly as tedious as that antiquated arm you've got there.
-**Gregor:** Just answer the question, will you?
-**Kromer:** Hmm, fine. You won't get a different ending anyway, so I suppose I can tell you that much. Besides... I'm sure it'll come to that runt soon enough, when its instincts kick in.
-**Dante:** ... Won't get a different ending...?
-**Kromer:** To lack virtue means to lack nobility. Which is to say... become noble, become *prestigious*, and you'll be granted entry into this place. Do you get what I'm saying?
-**Yi Sang:** I comprehend it not in the slightest... Ah. Could this, perchance, be... a matter of fashion?
-**Kromer:** I would have been terribly disappointed if you *still* hadn't grasped what it means to "become nobler" in here.
-**Kromer:** In any case, bingo again. Nobility demands consumption befitting one's station—and garments befitting it as well. And the one thing in this store certain to raise that station is...
-**Meursault:** A garment fashioned from the material known as Golden Hide... or Golden Resin.
-**Kromer:** The next time we meet... do try to return with the outcome I desire, hmm?
-**Kromer:** As fun as it is to watch you idiots fumble around in the dark, I'd much prefer it if you got on with the "melting this stupid Grand Magasin to the ground" part.
-**Kromer:** Be seeing you~
-**Pwie:** ... She's gone.
-**Dante:** She helped us again, but I still can't tell what she's really after.
-**Dante:** And I mean, if that was something Pwie could've realized on their own, it's not like she actually helped us *that* much, did she? Does she just show up randomly to unnerve us or something...?
-**Yi Sang:** ... As before, she appears disinclined to provide us with information of genuine utility. Perhaps her purpose lies nearer to mockery than aid.
-**Gregor:** Hey... Do you think she went ahead inside? Looks like there are people in there...
-**Yi Sang:** ... If "nobility" is prerequisite to entry... then mayhaps those within are themselves persons of noble standing.
-**Pwie:** Those people...
-**Pwie:** It looks like all they can do is... sit where they're told and eat what they're given...
-**Yi Sang:** Hm... The order of ceremony, too, seems predetermined. A repast of pomp and circumstance... I believe it is called "dining of fine nature."
-**Pwie:** .......
-**Pwie:** Why are they waiting for the next course instead of eating everything all at once? Aren't they wasting eating time?
-**Pwie:** Why do they sit in assigned seats and eat assigned food in assigned amounts?
-**Pwie:** I don't get it. Why don't they just eat and eat? Why don't they just clean a dish and move on to the next one until there's nothing left?
-**Gregor:** Well... different "classes," different cultures, right?
-For a long while, Pwie silently watched the banquet beyond the curtain,
-like a starving child salivating at a lavish feast past the display glass.
-**Pwie:** I'm... I'm so hungry. And I want... to wear it.
-**Pwie:** A Golden Shroud... made of Golden Hide, flayed off the walls...
-**Pwie:** ... Huh?
-**Dante:** Did that thought just come to you?
-**Meursault:** Did the thought occur to you without prior deliberation?
-**Pwie:** Mhm. Just came to me.
-**Yi Sang:** A shroud, you say? A shroud is... a garment reserved for one embarking upon their final journey. And you wish to wear such...?
-**Pwie:** Mhm. The last attire that will ever be put on my body.
-**Pwie:** Because I'm going to... grow up.
-**Pwie:** And to grow up, I'll need clothes made to fit what I'll become.
-**Dante:** If it's made of Golden Hide that's been peeled off... then the production process must be different from making Golden Fabric.
-**Meursault:** If the handbag designer's statement was accurate... there should be an employee underground capable of processing hides.
-**Dante:** That's B3F, right...? We'll probably have to locate its escalator first, just like we did for the fifth floor.
-**Dante:** All right, let's head down and have Pwie's clothes made.
-**Meursault:** ... We will make an article of clothing that fits you.
-**Pwie:** ... Why?
-**Meursault:** Because that is what you want, and in turn, our desire as well.
-**Pwie:** .......
-**Pwie:** ... Thanks.
-**Dante:** .......
-**Gregor:** Hey, Manager Bud. What are you doin' there staring into space?
-**Dante:** No, it's just... hearing Pwie thank us...
-**Dante:** It reminded me of the first time all of you listened to me. Really listened.
-**Yi Sang:** ... And for all that has transpired before that moment, and what came thereafter... I remain ever grateful.
+**Pwie:** To…
+**Pwie:** …się je?
+**Don Quixote:** Ach, mości Pwie… to są chyba buty.
+**Don Quixote:** Chronią stopy przed bólem… i sprawiają, że ani zimny wiatr, ani śnieg, ani deszcz nie przemoczą ci nóg. A nadto… biega się w nich raźniej. Przeto każdy poszukiwacz przygód nosić winien dobre obuwie.
+**Pwie:** …
+**Pwie:** Jak je włożę, to już nie będę głodna?
+**Don Quixote:** …
+**Don Quixote:** Tego… zapewne nie sprawią.
+**Don Quixote:** Pragnienie… nie, głód, którego nie sposób znieść, to ciężka próba. Przeto… bez ustanku staram się poskramiać ową chętkę i ją przetrzymać.
+**Pwie:** A co dobrego jest w tym, że się ją poskramia?
+**Don Quixote:** Można toczyć dalej przygodę, której nie wstyd opowiedzieć…
+**Don Quixote:** I można marzyć o tym, kim chce się zostać.
+**Don Quixote:** A kiedyś z dumą opowiedzieć komuś tę historię.
+**Pwie:** Kim chcę zostać…
+Pwie długo się im przyglądała…
+Aż powoli podeszła i włożyła buty.
+**Pwie:** …Dziwnie. Tak nowo.
+**Don Quixote:** Teraz możesz kroczyć raźniej! Masz przecież buty!
+**Dante:** Meursault, może mi się tylko wydaje, ale…
+**Dante:** Czy ona nie idzie za nami… trochę bliżej?
+**Meursault:** …Tak.
 
 *— Trasa B —*
 
-#### Skein Nest, B2F
+#### Dział torebek Le Rouge, 4. piętro
 
-**Pwie:** Everyone has something they want. That's how it is, right?
-**Meursault:** Correct.
-**Ryōshū:** What is your wish, Pwie?
-**Pwie:** My wish...? What I want...
-**Pwie:** .......
-**Pwie:** What I want is... to fill.
-**Outis:** What specifically do you want to fill?
-**Pwie:** Myself.
-**Pwie:** I was... empty from the beginning. That's why I was always hungry.
-**Pwie:** But... when I'm with all of you... and Wriggley...
-**Pwie:** I keep forgetting that I'm empty.
-**Pwie:** Why does that happen?
-**Dante:** That's a hard question to answer...
-**Ryōshū:** When you're with someone... their shape tends to hide a bit of the negative space.
-**Ryōshū:** But don't fill yourself too full just because you're empty, Pwie.
-**Pwie:** ... Why not?
-**Ryōshū:** Because without the negative space... you won't have any room left for others, even if they wanted to stand by your side.
-**Dante:** .......
-**Ryōshū:** What, C.H.?
-**Dante:** No, just... I was just thinking you've changed a lot from how you used to be. Like the other Sinners did.
-**Ryōshū:** ... That smug ticking of yours is getting on my nerves.
-**Dante:** ... I mean, Meursault thinks the same, so...
-**Meursault:** I recognize the changes that have occurred in the Sinner concerned.
-**Meursault:** However... nothing remains fixed for eternity, Manager.
-**Meursault:** Much like this department store, many things may change and be overturned in an instant.
-**Ryōshū:** ... Hah... I know.
-**Ryōshū:** Do I look like I'm going to stay this way forever?
-**Ryōshū:** I might let blind rage swing my blade again. Might get sick of all of this, or might even start hurting again.
-**Ryōshū:** But...
-**Ryōshū:** Right now, this is where I've chosen to stay.
-**Ryōshū:** If the clock keeps yapping, I'll clean out my ears. If this damn scabbard gets in my way, I'll just have to keep it pacified. That's all I need to do.
-**Meursault:** .......
+**???:** Miło cię poznać, Dante.
+**???:** Pierwszy raz spotykamy się tak blisko, prawda?
+**Dante:** …!
+Wcześniej słyszałem go jak przez mgłę, a teraz ten głos zdawał się dobiegać z bardzo daleka, a zarazem… brzmiał wyraźnie i ciepło, jakby ktoś szeptał mi do ucha.
+Jakbym dopiero teraz odkrył pogłos… który od dawna do mnie szeptał…
+**Meursault:** …Kierowniku.
+**Meursault:** Proszę nie odpowiadać i się cofnąć.
+**Meursault:** Długie wystawianie się… na światło słoneczne… nie jest wskazane…
+Ale mimo stanowczego ostrzeżenia Meursaulta… nie zdołałem nawet zrobić kroku w tył.
+Nie tylko ja: Hong Lu… i Don Quixote… stali, jakby ktoś przybił im stopy gwoździami… Nie mogli się ruszyć ani zatkać uszu.
+**???:** Meur… ani dawniej, ani teraz nie cieszysz się na mój widok.
+**???:** Ale… skoro tobie jestem nie w smak, odciągać ode mnie także twoich towarzyszy… czy to nie zachowanie aż nazbyt przesiąknięte osądem o tym, co słuszne, a co nie, którego tak nie lubisz?
+
+#### Pewien salon: przeszłość
+
+Przez jakiś czas siedziałem w cichym salonie, bezmyślnie zanurzony w świetle słońca wpadającym przez szparę w oknie.
+Puste miejsce. Ciepły chłód krążący w powietrzu. Słońce.
+A potem nagle… jakbym otworzył oczy w parku w samo południe, poczułem, że wszystko przede mną wypełniają ciepłe promienie słońca.
+W tej bezgranicznie jasnej barwie… uniosłem rękę i zasłoniłem oczy.
+**Meursault:** …Oślepia.
+**???:** Moje światło cię oślepia tylko dlatego, że tak długo siedziałeś w ciemności.
+**Meursault:** …
+**???:** …
+**???:** Rozmawiałam już z mnóstwem małomównych ludzi, ale ty, Meursault, nawet wśród nich jesteś wyjątkowo małomówny.
+**???:** Musiało ci być bardzo ciężko. Choćbyś w milczeniu myślał o tysiącach rzeczy… ludzie i tak by cię nie wysłuchali. A nawet gdyby usłyszeli, jak patrzysz na świat, nie zrozumieliby tego.
+Głos dobiegający z promieni słońca… był pogodny i piękny.
+Rozumie serce, którego nikt nie rozumiał, i wydobywa na wierzch myśli, których nikt nigdy nie widział.
+Choć wiem, że nie wolno mi odpowiadać na ten głos… wargi wciąż same mi drgają.
+**???:** Zatkałeś uszy i mocno zacisnąłeś powieki.
+**???:** Ale, Meursault… gdyby dało się go nie słyszeć, zatykając uszy, i nie widzieć, zamykając oczy… to od początku nie byłyby promienie słońca.
+**???:** Światło, które mój drogi młodszy kolega z takim trudem wystrzelił wysoko i zasiał… pada wszędzie po równo.
+**Meursault:** …
+**???:** Chcę ci tylko coś zaproponować. Jeśli ci się nie spodoba, możesz odmówić.
+Z płuc… samowolnie ulatuje mi oddech. Zachwyt, radość, oczekiwanie, nadzieja. Bezgranicznie ciepłe uczucia wciąż płyną z oddechem ku krtani.
+Żeby wytrzymać, liczę w sercu do dziesięciu, w myślach do dwudziestu, wyobrażam sobie niezliczone szeregi niedorzeczności. Na próżno: rozgrzane promieniami słońca struny głosowe zaczynają drżeć.
+**Meursault:** …Co.
+**Meursault:** Chcę wiedzieć, co zamierzasz zaproponować.
+**???:** Jak by to było… gdybyś mógł oderwać się od tego strasznego świata? Ty jeden?
+**???:** Gdybyś nie musiał już owijać się tym łańcuchem… / gdyby żadne spojrzenie nie przybijało cię gwoździem, gdyby nikt inny cię nie więził, a żaden zdrowy rozsądek nie krępował…
+Wszystko zostaje obnażone, a promienie słońca, które nie znoszą ani jednej tajemnicy, szepczą mi to, czego naprawdę pragnę.
+**???:** Bez oglądania się na innych, bez myślenia o tym, co sobie pomyślą… mógłbyś po prostu żyć po swojemu, jako ty sam.
+**Meursault:** To… niemożliwe.
+**???:** Masz rację. Miasto nigdy na to nie pozwalało.
+**???:** Nie znałeś sposobu ani drogi… świat był ci tylko obcy, a choćbyś się o niego obijał, nie odpowiadał… więc nie mogłeś wydać z siebie żadnego dźwięku.
+**???:** Ale… nastały dobre czasy, w których ktoś odpowie, nawet gdy krzyczysz, ile sił. Razem z… tymi promieniami słońca.
+**Meursault:** …
+**???:** Pomogę ci. Choćby nikt tego nie rozumiał, choćby to był tylko twój kolor… żebyś mógł nim pomalować cały świat…
+**Meursault:** …Czy Matce złożyłaś tę samą propozycję?
+**???:** Nie tę samą, choć może podobną. Ludzie sądzą, że się rozumieją i że są tacy sami… ale w końcu niczego nie rozumieją. Bo jesteśmy różnymi ludźmi.
+Pogodny głos zdawał się drapać swędzące miejsce głęboko w sercu, tam, dokąd nie da się sięgnąć.
+**???:** A żeby tak się stało… najpierw musisz umieć szczerze powiedzieć, co teraz czujesz.
+**???:** Meur, to uczucie, które masz teraz w głowie… Możesz je wypowiedzieć.
+**Meursault:** Promienie słońca…
+**???:** …
+**Meursault:** …są bardziej gadatliwe, niż sądziłem.
+**Meursault:** Aż do irytacji.
+Choć w mojej odpowiedzi było pełno niechęci…
+promienie słońca z trudem tłumiły śmiech, jakby świetnie się bawiły.
+
+#### Dział obuwia, 4. piętro
+
+**Meursault:** …
+**???:** Ja nikogo nie odtrącam. A poza tym… dzieciom w tym domu towarowym potrzeba promieni słońca. Ciepłych, łagodnie padających promieni.
+**???:** One… czują, że istnieją naprawdę, dlatego że ktoś na nie patrzy. A ja po prostu chcę spełnić ich pragnienie co do joty.
+**???:** Wyobraź sobie, że sufit i ściany tego dusznego domu towarowego się walą… a wszyscy razem wygrzewają się w słońcu i patrzą w niebo.
+**Meursault:** …
+**???:** Wciąż tak małomówny. Nic się nie zmieniłeś od tamtego czasu.
+**???:** Dante. Jako Kierownik będziesz musiał bardziej się postarać.
+**Dante:** …Ja?
+**Meursault:** Kierowniku. Nie wolno panu odpowiadać.
+**Dante:** P-przepraszam, samo mi się…
+**???:** Meursault też… pod koniec tej podróży z tobą może się zmienić.
+**???:** Czekam na to z niecierpliwością.
 
 *— Trasa B —*
 
-#### Tannery, B3F
+#### Restauracja, 5. piętro
 
-Pwie still seemed lost in deep thought.
-**Dante:** It... It really suits you...
-**Ishmael:** It really does... At least all that work wasn't for nothing...
-The garment Pwie had wanted now rested perfectly against their body, every measurement exact...
-Yet Pwie showed neither excitement nor joy—I could not see even the smallest spark of satisfaction.
-**Pwie:** .......
-**Pwie:** Wriggley... I didn't want to hurt... Wriggley.
-**Pwie:** But... the moment I thought it might be all right to stop here... something burst open inside my head.
-**Pwie:** It said I had to keep moving... that I had to fill every empty space...
-**Pwie:** ... Is this my nature?
-**Ishmael:** I think everyone can fall into madness at some point in their lives. One that they can hardly believe themselves.
-**Ishmael:** ... It may have been an instinct you were born with, as you said. Or perhaps, in that moment, reaching the fifth floor mattered more to you than Wriggley.
-**Pwie:** Nngh...
-**Ishmael:** But you know, even if it really was your instinct that caused it, you can't keep blaming it every time...
-**Yi Sang:** ... or however dearly you wish to change, you shall remain rooted where you stand.
-I waited for Pwie to bombard Ishmael with more questions, but none came.
-They only stared at their own hands... and seemed lost in thought again.
-**Ishmael:** ... Wait, what was that crash? It sounded like something gave way...
-**Yi Sang:** I can hear... a monstrous cry as well...
-**Pwie:** ... It's crying.
-**Pwie:** It's hurting for the cocoon... because the cocoon was hurting.
-**Dante:** ... Meursault, that sound.... It's the same wail we heard in B2, isn't it? The entity that didn't belong to any of the factions here...
-**Meursault:** ... Correct.
+**Kromer:** Dawno się nie widzieliśmy, obcy. Wszyscy tylko gadają, jak świetnie się beze mnie bawiliście. Chciałam od razu przybiec, ale… ojej, miałam tyle roboty.
+**Dante:** Ona naprawdę… pojawia się wszędzie.
+**Gregor:** …Skoro już przyszłaś, odpowiedz mi na jedno pytanie. To całe “za mało cnoty”… co to znaczy?
+**Kromer:** Nudne pytanie. Tak samo nudne jak ta twoja staroświecka ręka.
+**Gregor:** Odpowiesz wreszcie na pytanie…?
+**Kromer:** Hmm, no dobra, zakończenie i tak będzie takie samo, więc tyle mogę powiedzieć. Zresztą… ten szkrab tutaj zaraz sam instynktownie na to wpadnie.
+**Dante:** …Jak to, zakończenie będzie takie samo…
+**Kromer:** Za mało cnoty znaczy: za mało szlachetności. Czyli… jak staniecie się szlachetniejsi, to was tam wpuszczą. Rozumiecie, co mówię?
+**Yi Sang:** Ani trochę nie poj… A. Czyżby… chodziło o fason?
+**Kromer:** Byłabym naprawdę zawiedziona, gdybyście nadal nie wiedzieli, co znaczy stać się szlachetniejszym w domu towarowym.
+**Kromer:** Właśnie. Żeby być szlachetnym, trzeba konsumować i się ubierać stosownie do statusu. A tym, co w tym domu towarowym na pewno podniesie status, jest…
+**Meursault:** Ubranie z materiału zwanego Złotą Skórą… albo Złotą Żywicą.
+**Kromer:** Przy następnym spotkaniu… mam nadzieję, że przyniesiecie mi wynik, na którym mi zależy.
+**Kromer:** Patrzenie, jak tak głupio się miotacie, też jest zabawne, ale… w ten sposób ten przeklęty dom towarowy nigdy się nie roztopi.
+**Kromer:** Pa~
+**Pwie:** …Zniknęła.
+**Dante:** …Znowu nam pomogła, ale nie wiem, o co jej naprawdę chodzi.
+**Dante:** Skoro Pwie i tak by z czasem na to wpadła… to zrobiło się tylko niepotrzebnie nieprzyjemnie…
+**Yi Sang:** …I tym razem, jak poprzednio, nie przekazała nam zbyt cennych wieści. Zda się raczej, że chciała z nas zadrwić.
+**Gregor:** Ej… a może weszła do środka? Chyba są tam jacyś ludzie…
+**Yi Sang:** …Skoro, by wejść, trzeba stać się szlachetnym… to i oni zapewne są ludźmi szlachetnymi.
+**Pwie:** Ci ludzie…
+**Pwie:** Chyba nie mogą nic robić… oprócz jedzenia wyznaczonych dań na wyznaczonych miejscach.
+**Yi Sang:** Hm… Kolejność także zdaje się wyznaczona. Wieczerza wedle etykiety… fine-dining, jak to zwą?
+**Pwie:** …
+**Pwie:** Czemu oni czekają na kolejne dania? Jak się czeka… to nie można dużo zjeść.
+**Pwie:** Czemu jedzą na wyznaczonych miejscach tylko wyznaczone jedzenie i tylko wyznaczoną ilość?
+**Pwie:** Nie rozumiem. Przecież można zjeść wszystko. Od tego, co blisko, po to, co daleko, do ostatniego okruszka.
+**Gregor:** No… pewnie są i takie światy, i takie kultury, nie?
+Pwie długo w milczeniu patrzyła na ucztę za kotarą.
+Jak głodne dziecko zaglądające przez szybę wystawy.
+**Pwie:** Ja… ciągle jestem głodna. I… chcę go włożyć.
+**Pwie:** Złoty Całun… zrobiony ze zdartej Złotej Skóry…
+**Pwie:** …Co?
+**Dante:** Tak nagle na to wpadłaś?
+**Meursault:** Ta myśl przyszła ci nagle?
+**Pwie:** Tak, przyszła.
+**Yi Sang:** Całun, rzekłaś? Lecz to szata, w którą przyobleka się tylko tych, co w ostatnią drogę wyruszają…
+**Pwie:** Tak, ostatnie ubranie, jakie włoży się na moje ciało.
+**Pwie:** Bo ja… urosnę.
+**Pwie:** A do tego trzeba włożyć pasujące ubranie.
+**Dante:** Skoro robi się go ze zdartej Złotej Skóry… to pewnie inaczej niż Złotą Tkaninę.
+**Meursault:** Jeśli projektant z Działu torebek mówił prawdę… w podziemiach powinien być ktoś, kto obrabia skóry.
+**Dante:** Poziom -3… Tam też, tak jak na 5. piętrze, trzeba będzie najpierw znaleźć schody ruchome.
+**Dante:** Zejdźmy na dół i zróbmy ubranie dla Pwie.
+**Meursault:** …Zrobimy ci ubranie, które będzie na ciebie pasować.
+**Pwie:** …Czemu?
+**Meursault:** Bo ty tego pragniesz i my też tego pragniemy.
+**Pwie:** …
+**Pwie:** …Dziękuję.
+**Dante:** …
+**Gregor:** Szefie, czemu tak stoisz i się gapisz?
+**Dante:** Nie… po prostu jak Pwie nam podziękowała…
+**Dante:** przypomniało mi się, jak pierwszy raz mnie posłuchaliście…
+**Yi Sang:** …Za to… zawsze jestem wdzięczny…
 
 *— Trasa B —*
 
-#### Restaurant, 5F
+#### Gniazdo Kłębków, poziom -2
 
-Until, at last... a seam split open, and something that should have been Pwie stepped through.
-The figure standing before us was colossal and august, with the majestic presence of a deity... or a king... that the Rouges had always claimed would be born.
-**Pwie?:** .......
-**Pwie?:** You... still remained beside me...
-**Yi Sang:** ... You have changed, Pwie. Was your sleep... peaceful?
-**Pwie?:** It was. And in that peaceful slumber... I dreamed.
-**Gregor:** Well, that's a relief. They say kids grow like weeds, but... you've grown enough that I nearly need an reintroduction.
-**Dante:** No kidding... They really shot up.
-**Pwie?:** ... In my dream, I finally learned to speak my true name.
-**Pwie?:** The name that had always caught in my throat before it could be uttered.
-**Bufet:** "Buffet"—that name should suffice.
-**Yi Sang:** ... It seems that, as you had not matured yet, only the first syllable of "Buffet" could pass your lips—hence, "Pwie."
-**Gregor:** Huh... Anyways, good for you! You're a bit too grown-up for a nickname that cute now.
-**Bufet:** .......
-**Meursault:** We will now search for the escalator leading to 6F.
-**Meursault:** Buffet. What... will you do from now on?
-**Bufet:** I...
-**Bufet:** I am a being kneaded from the desires of all who are starving.
-**Bufet:** Hunger and thirst gnawed at me even before I was born.
-**Bufet:** But... they were never mine.
-**Bufet:** Every thread that forms me... was spun from a wish born of someone else's hunger. Or shall I say... the dream of others?
-**Bufet:** I was woven from that bottomless hunger.
-**Meursault:** ... This location is a restaurant.
-**Meursault:** A meal should be served to sate your hunger... if you take a seat and wait.
-**Bufet:** ... No. No meal can fill this hollow stomach...
-**Bufet:** ... because there will be no end to this hunger.
-**Bufet:** So... there will be no more waiting. No order of service or full-course meal to be observed either.
-**Dante:** .......
-**Bufet:** ... Join me. You won't have to climb up anymore.
-**Bufet:** We can all stay here and never stop filling ourselves. We'll leave no room for thirst to bloom. We won't need to yearn for distant places upstairs.
-**Yi Sang:** What do you mean...?
+**Pwie:** Każdy czegoś pragnie. Tak?
+**Meursault:** Tak.
+**Ryōshū:** Pwie, jakie jest twoje życzenie?
+**Pwie:** Moje życzenie… to, czego pragnę…
+**Pwie:** …
+**Pwie:** Ja… chcę wypełnić.
+**Outis:** Co chcesz wypełnić?
+**Pwie:** Siebie w środku.
+**Pwie:** Od początku… było we mnie pusto. Dlatego ciągle chciało mi się jeść.
+**Pwie:** Ale… kiedy jestem z wami i z Wiercikiem…
+**Pwie:** coraz częściej o tym zapominam.
+**Pwie:** Czemu tak jest?
+**Dante:** Trudno odpowiedzieć na to pytanie…
+**Ryōshū:** Kiedy ktoś stoi obok… zwykle zasłania sobą puste miejsce.
+**Ryōshū:** Ale… nie wypełniaj się po brzegi tylko dlatego, że jesteś pusta, Pwie.
+**Pwie:** …Czemu?
+**Ryōshū:** Jak będzie pełno… nie zostanie miejsca. Wtedy, choćby ktoś chciał przy tobie być, nie zdoła.
+**Dante:** …
+**Ryōshū:** Coś ci nie pasuje? Z. Ł.?
+**Dante:** Nie, tylko… pomyślałem sobie, że bardzo się zmieniłaś. Tak jak wcześniej inni Grzesznicy.
+**Ryōshū:** …Drażni mnie to zadowolone z siebie tykanie.
+**Dante:** …Meursault też tak uważa…
+**Meursault:** Dostrzegam zmiany, jakie zaszły w omawianym Grzeszniku.
+**Meursault:** Jednak… nic nie trwa niezmiennie na wieki, Kierowniku.
+**Meursault:** Tak jak w tym domu towarowym, wiele rzeczy w okamgnieniu się zmienia i odwraca.
+**Ryōshū:** …Ha. Wiem.
+**Ryōshū:** Myślisz, że już na zawsze zostanę taka jak teraz?
+**Ryōshū:** Mogę znów oślepnąć z gniewu i wymachiwać mieczem, może mi się to wszystko obrzydzić, mogę znów cierpieć.
+**Ryōshū:** Ale…
+**Ryōshū:** Na razie postanowiłam tu zostać.
+**Ryōshū:** Jak zegar będzie terkotał, przetkam sobie uszy, a jak ta natrętna pochwa będzie mi przeszkadzać, to ją ugłaszczę i tyle.
+**Meursault:** …
+
+*— Trasa B —*
+
+#### Garbarnia, poziom -3
+
+Pwie wciąż zdawała się pogrążona w głębokiej zadumie.
+**Dante:** Pa… pasuje ci…
+**Ishmael:** Prawda… Warto było się namęczyć…
+Włożyła upragnione ubranie, a ono leżało na niej jak ulał, ale…
+Pwie nie okazała ani szczególnego wzruszenia, ani radości.
+**Pwie:** …
+**Pwie:** Wiercika… nie chciałam… skrzywdzić.
+**Pwie:** Ale… kiedy tylko pomyślałam, że mogę się tu zatrzymać… coś wybuchło mi w głowie.
+**Pwie:** Że trzeba iść naprzód… że trzeba wypełnić każdą lukę…
+**Pwie:** …Czy to moja natura?
+**Ishmael:** Myślę, że każdemu choć raz zdarza się wpaść w szaleństwo, w które sam by nie uwierzył.
+**Ishmael:** …Może to instynkt, z którym się urodziłaś, tak jak mówisz, a może pragnienie, które się zrodziło, bo dojście na 5. piętro było ważniejsze niż Wiercik.
+**Pwie:** Mmm…
+**Ishmael:** Nawet jeśli to naprawdę wina instynktu… jeśli za każdym razem będziesz winić tylko instynkt…
+**Yi Sang:** mimo pragnienia przemiany naprzód nie postąpisz.
+Pwie nie zadała Ishmael żadnego pytania.
+Tylko… wpatrywała się w swoje dłonie… pogrążona w myślach.
+**Ishmael:** …Co to za dźwięk? Jakby coś się waliło…
+**Yi Sang:** Słychać… chyba też jakiś potworny wrzask…
+**Pwie:** …Płacze.
+**Pwie:** Kokon cierpi… więc chyba cierpi razem z nim.
+**Dante:** …Meursault, ten dźwięk… to ten sam płacz, który słyszeliśmy na poziomie -2, prawda? Coś, co nie należy ani do Le Rouge, ani do Le Noir, ani do żadnej innej frakcji…
+**Meursault:** …Tak.
+
+*— Trasa B —*
+
+#### Restauracja, 5. piętro
+
+W końcu… szczelina pękła i wyszło z niej to, co powinno być Pwie.
+Postać była ogromna i majestatyczna; czuło się w niej dostojeństwo boga albo króla, którego przyzywali ludzie z Le Rouge.
+**Pwie?:** …
+**Pwie?:** Wciąż… zostaliście przy mnie…
+**Yi Sang:** …Wielka w tobie przemiana, Pwie. Czy sen… był spokojny?
+**Pwie?:** Spokojny. Coś mi się nawet… śniło.
+**Gregor:** No to dobrze, naprawdę. Ale wiesz… mówią, że dzisiejsze dzieciaki rosną jak na drożdżach, ale żeby aż tak? Nie idzie cię poznać!
+**Dante:** Fakt… co za wzrost.
+**Pwie?:** …We śnie wreszcie przyszło mi porządnie wymówić swoje imię…
+**Pwie?:** Imię, które dotąd nie mogło mi przejść przez gardło w całości.
+**Buffet:** Buffet… Buffet wystarczy.
+**Yi Sang:** …Gdy niedojrzałe usta wymawiały “Buffet”, wychodził z nich jeno początek. Stąd “Pwie”.
+**Gregor:** Hmm… no to dobrze. Jak ktoś już tak wyrósł, to za słodkie przezwisko trochę nie pasuje, nie?
+**Buffet:** …
+**Meursault:** Teraz poszukamy schodów ruchomych na 6. piętro.
+**Meursault:** Buffet. Chcę zapytać… co zamierzasz robić.
+**Buffet:** Ja…
+**Buffet:** Jestem istotą ulepioną z pragnień wszystkiego, co głodne.
+**Buffet:** Głód i pragnienie dręczyły mnie jeszcze przed narodzinami.
+**Buffet:** Ale… one nie są moje.
+**Buffet:** Każda nić, z której się składam… była życzeniem ulepionym z czyjegoś głodu. A może raczej… snem innych?
+**Buffet:** Z tego bezdennego głodu mnie utkano.
+**Meursault:** …To jest restauracja.
+**Meursault:** Jeśli usiądziesz i poczekasz… dostaniesz posiłek, który zaspokoi głód.
+**Buffet:** …Nie, posiłek nie wypełni tego pustego brzucha.
+**Buffet:** Bo ten głód nie będzie miał końca.
+**Buffet:** Dlatego… koniec z czekaniem. Nie będzie też kolejności.
+**Dante:** …
+**Buffet:** …Zostańcie ze mną. Nie musicie iść wyżej.
+**Buffet:** Jeśli będziemy się wciąż napełniać, zanim pragnienie zdąży rozkwitnąć… nie trzeba tu będzie już pożądać dalekich miejsc.
+**Yi Sang:** Co to ma…
 
 *— Trasa C —*
 
-We extend our warmest welcome to the valued guests of Grand Magasin Sisyphe visiting today.
-Grand Magasin Sisyphe is doing its best each and every day, committed to cherishing every experience our customers procure within.
-To keep abreast of the latest fashions, we actively encourage the wide variety of shops available at the department store to open and close according to trends. Please take care not to lose your way as you repeat your walk through the Grand Magasin.
-As always, restrooms on every floor are currently under repair. Please take note of this when planning your visit. We apologize for the inconvenience.
-To prevent hygiene issues, the underground parking lot has been closed. No one may enter or leave now.
-Customers are welcome to make physical contact with all mannequins on display. Should you have any inquiries regarding the products worn by the mannequins, please speak to any remaining sales associates, who will be delighted to assist you.
-We ask everyone to do their best to ensure another day of worthwhile consumer experience for our customers, and extend our heartfelt wishes so you may...
-**Jeanne:** ... enjoy your shopping, ma puce.
+Serdecznie witamy wszystkich klientów, którzy i dziś odwiedzają nasz Dom Towarowy Sisyphe.
+Dom Towarowy Sisyphe i dziś, jak każdego dnia, dokłada wszelkich starań, by otaczać troską każde doświadczenie, które zdobywają nasi klienci.
+Nasz Dom Towarowy Sisyphe zachęca różnorodne sklepy, by otwierały się i zamykały w rytm najnowszych trendów. Wszystkich klientów prosimy o uwagę, by nie zabłądzili, choćby krążyli tu wiele razy.
+Jak zawsze, toalety na wszystkich piętrach domu towarowego wciąż są w remoncie. Prosimy wziąć to pod uwagę.
+W celu zapobiegania skażeniom parking podziemny został zamknięty. Odtąd nikt nie może wejść ani wyjść.
+Ponadto dotykanie wystawionych manekinów jest całkowicie dozwolone. W sprawie produktów noszonych przez manekiny pomocy udzieli personel, o ile jeszcze ktoś z niego pozostał.
+Prosimy zatem, by i dziś wszyscy, tak jak dziś, dołożyli wszelkich starań, aby zakupy naszych klientów były wartościowe, i życzymy…
+**Jeanne:** …udanych zakupów, ma puce.
 
-#### The Fount, 1F
+#### Źródło, 1. piętro
 
-**Yi Sang:** What we experienced just now...
-**Ishmael:** I just know it's something I never want to go through again... I mean, I've been killed in many different ways on this team, but to be forced to face death even when it wasn't a combat situation... and on top of that, having to feel the sensation of *doing it myself* is just... a big no.
-**Ishmael:** Can't believe residents in N Corp. pay *money* to purchase that nasty experience...
-**Dante:** Back here... again...
-It was nothing I hadn't anticipated, but that didn't make the disappointment hurt any less.
-**Don Quixote:** ... Thou hast been muttering to thyself for a while, Manager Esquire! Is aught amiss?
-**Don Quixote:** Thy complexion and thy countenance alike seem most unwell, forsooth...
-**Rodion:** Yeah, ya do look off. Feelin' sick, Dante? Even your ticking sounds a little faster than usual...
-**Gregor:** I mean, this was the first time they had to *die*, wasn't it? No wonder it rattled them, even if it's just an "experience." Let's give Manager Bud some time to get their bearings.
-... I can't stop thinking about what Jeanne had said—about how the choices we make here won't do a single thing to change the ending.
-**Dante:** And if it really turns out that it was all for nothing...
-**Dante:** Then I'm done listening to your warnings. I'll tell the Sinners everything and find another way.
-**???:** .......
-Even that benevolent smile now looks strange and alien.
-**???:** ... All things will appear still... as one believes them to be.
-The Sinners kept their distance, keeping an eye on me from afar as though I felt alien to them. Maybe they didn't know what to make of my words or my demeanor.
-I'd thought it'd be enough if I could change how things turned out, but no.
-The *real* outcome didn't change one bit—we were right back where we started.
-**Gregor:** Whoa, hang on, Manager Bud! Where are you going?!
-**Outis:** Executive Manager! It's dangerous to venture out without any intel!!
-Ignoring Outis and Gregor, and the other Sinners who rushed after me, trying to stop me...
+**Yi Sang:** Cóż to było, czego przed chwilą doznaliśmy…
+**Ishmael:** Nie chciałam tego przeżywać drugi raz. Owszem, umieraliśmy już na najróżniejsze sposoby, ale nie w walce… i to z własnej woli… to uczucie… Brr.
+**Ishmael:** Ludzie w N Corp. płacą za to pieniądze…
+**Dante:** Znowu… stąd…
+To, że się tego spodziewałem, wcale nie zmniejszyło rozczarowania.
+**Don Quixote:** …Mości Kierowniku, cóż tak od dłuższej chwili mamroczesz?
+**Don Quixote:** Cera i mina wielce ci się popsuły…
+**Rodion:** No właśnie? Dante, źle się czujesz? Nawet tykanie jakby ci przyspieszyło…
+**Gregor:** No, niby to tylko doświadczenie, ale naprawdę umarliśmy pierwszy raz. Szef też musiał to mocno przeżyć… Może dajmy mu chwilę, żeby się uspokoił?
+…W głowie krążą mi słowa Jeanne, że zakończenie się nie zmieni.
+**Dante:** Muszę sprawdzić, co jest na zewnątrz. Czy naprawdę nic się nie zmieniło…
+**Dante:** A jeśli potem… okaże się, że naprawdę nic się nie zmieniło…
+**Dante:** zignoruję twoje ostrzeżenie, powiem Grzesznikom wszystko i znów poszukam sposobu.
+**???:** …
+Ten uśmiech, który z początku wydawał się tylko życzliwy, teraz wydaje mi się po prostu obcy.
+**???:** …Wszystko wciąż wygląda tak, jak się w to wierzy…
+Może moje słowa i zachowanie wydały się Grzesznikom dziwne, bo obserwowali mnie z daleka.
+Myślałem, że wystarczy, jeśli zmieni się wynik.
+Ale zmienił się tylko przebieg, a wynik był ten sam.
+**Gregor:** Ej… szefie, dokąd…?!
+**Outis:** Kierowniku?! Wychodzenie tak na oślep jest niebezpieczne!!
+Zostawiając za sobą Outis, Gregora i pozostałych Grzeszników, którzy próbowali mnie zatrzymać…
 
-#### Beauty Hall, 1F
+#### Dział kosmetyczny, 1. piętro
 
-I threw open the door leading outside.
+otworzyłem drzwi toalety.
 
 *— Trasa C —*
 
-**Kromer:** And you're the one waiting for me round the clock this time!
-**Yi Sang:** ... Might you be talking to us?
-**Dante:** ... She's Kromer's older sister. Her name's Kromer, too—just like her sister's.
-**Sinclair:** ...!
-**Sinclair:** The way she carries herself... Yeah, the resemblance is uncanny.
-Seeing that happy-go-lucky grin on her face... something else fell into place.
-Of course, she...
-... She knew about the loop. She knew just how disappointed and hollow it'd left me feeling.
-I strode up to Kromer, the sheer frustration dulling any reservation I may have had in the previous loops. Outis cried out in alarm as Sinclair drew a shocked gasp, but nothing was going to stop me now.
-**Kromer:** Whoa... Easy there—you're getting a bit too close for comfort. Don't want to push me into that same prosthesis-smashing frenzy zone my little sister fell into, do you?
-**Hong Lu:** Huh? Is that... Meursault over there?
-I followed Hong Lu's finger... and found Meursault, no longer tied up in the Casualwear Hall. He'd probably rushed all the way to get here.
-**Dante:** ... Meursault.
-**Meursault:** Manager.
-**Meursault:** Yes. I refused to remain in storage this time.
-**Dante:** ... Meursault, I need you to ask Kromer something.
-**Dante:** If she has a way to stop this, we need to know.
-**Sinclair:** What are you talking about? A way to stop what?
-**Dante:** She knows things about this place, Sinclair. And... I don't think she'll refuse to help us.
-I couldn't quite put a finger on why, but something told me that seeing us make progress was what she was here for, whatever that meant. She did help us on B2, after all.
-**Meursault:** ... We request any information you might have...
-**Meursault:** ... on how to change the outcome.
-**Kromer:** ... Now that's a huge letdown. Do I really have to spell it out for you?
-**Kromer:** I say this all the time, but if my sister lost to a company with this little going for it... then you did me a favor by getting rid of her. She'd only have become a dead weight on my future prospects later.
-**Sinclair:** .......
-**Kromer:** Still not getting it?
-**Kromer:** Paradigm shift!
-**Kromer:** That's what you need right now.
-**Kromer:** "Boohoo, I've obediently followed the path laid before me by the Grand Magasin, and nothing's changed!" That's how you sound. Can't have your cake and eat it too, you know.
-**Dante:** The path laid by the Grand Magasin...
-**Kromer:** The first step in ushering in change is to break the established rules—and that's especially true for the Grand Magasin.
-**Kromer:** So... Bash, smash, send the whole place crashing down. Just the way you dealt with my sister.
-**Kromer:** Like the ones hiding in the shadows here, biding their time.
-**Dante:** .......
-**Dante:** ... So it was you. You are the Giant of Le Néant.
-**Dante:** You're one of the four Giants holding this department store up.
-**Kromer:** Haha! Try speaking human next time, huh? Didn't get a single word of that ticking.
-**Kromer:** Well, I suppose I'll just take it as your undying gratitude that I'd stoop to helping a tin can like you.
-**Kromer:** Why don't we meet again after you've broken the Grand Magasin's rules, hmm?
-**Kromer:** And I expect nothing short of spectacular.
-**Kromer:** Of course, if you still can't make heads or tails of it...
-**Kromer:** Then just give up and stay here. Rot until you smell sweet and fertilize the Canned Experiences; at least you'll be of some use. If N Corp. can't change, it'd be better off dead. Euthanized.
-**Sinclair:** Manager... You... How long have you known that woman?!
-**Dante:** But... there are things we all went through that only Meursault and I remember.
-**Outis:** ... Are you saying that our memories have been wiped... or were subjected to some equivalent procedure?
-**Dante:** ... That's right.
-I gave the Sinners an outline of how the whole system of Grand Magasin Sisyphe worked and brought them up to speed on how our past attempts ended.
-At first, a few of them gave me that specific look that seemed to ask whether I'd lost my mind...
-But by the time I'd finished, the Sinners were all looking at me with complete trust.
-**Hong Lu:** ... We had no idea how much you'd gone through, Dante.
-**Outis:** To have been of no assistance to you in such a grave predicament... I have no words, Executive Manager.
-**Ishmael:** If the lady in the restroom—I mean, the Fount—was telling the truth, you were supposed to keep this a secret even from us, weren't you?
-**Ishmael:** I assume you've come up with another way this time around?
-**Dante:** No, not exactly...
-**Dante:** But we still have to find something else to try.
-We'd died countless deaths in this department store...
-But we'd also taken countless lives from those who lived here.
-And sometimes... a being had appeared, a being who prevented us from killing certain entities, as though there were deaths he couldn't afford to let happen.
-**Dante:** Whenever we tried to leave the path laid out for us...
-**Dante:** Someone appeared to put things back the way they were.
-**Meursault:** Are you referring to... the Warden?
-Every time the Warden killed Meursault and sent us back to the Fount, none of the other Sinners remembered anything about the encounter.
-Which could only mean that being killed by him... was effectively the same thing as the two conclusions I'd gone through.
-**Dante:** Yeah, every time the Warden appeared, he'd send things back into place. The extent of it was probably different each time, but it was—
-**Faust:** ... Similar to the Liquidation process you described.
-**Outis:** Based on the Executive Manager's account, this "Liquidation" process appears to be a form of hard reset, initiated when the Grand Magasin's Canned Experience output falls below the required threshold...
-**Outis:** ... yet if a similar phenomenon can be triggered by the death of certain individuals in this place... I don't like what it might imply.
-**Dante:** Yeah, sounds like the Grand Magasin is nudging us to stick to its path...
-**Dante:** ... If that's got anything to do with the Warden, maybe we could try defeating him...
-**Dante:** ... and see if that stops those smaller Liquidations from happening. Maybe that'd allow us to make a different choice.
-**Meursault:** It will not be an easy battle, Manager.
-**Dante:** …….
-**Dante:** But what if... what if this choice isn't the solution either?
-**Meursault:** …….
-For a moment, Meursault seemed unsure of how to reply.
-**Meursault:** Manager.
-**Meursault:** Are you afraid?
-**Dante:** ... Yeah. 'Course I am afraid.
-**Dante:** Always have been...
-**Dante:** ... and always will be, probably.
-**Meursault:** I see.
-**Dante:** Aren't you, Meursault?
-**Meursault:** Fear arises from evaluating one's present circumstances. Therefore, if you cease to consider whether the present course is right or wrong and, by doing so, refrain from certainty...
-**Meursault:** ... then you will be able to endure in spite of the fear.
-**Meursault:** You can then completely focus on what lies immediately before you.
-**Dante:** But by going down that path, wouldn't you eventually become...
-I didn't know how to answer what Meursault was telling me.
-**Dante:** ... too desensitized to even notice that you're hurting?
-**Meursault:** The chains tightly binding my fists dull the pain from injuries.
-**Meursault:** That is another reason I coil the chains around me as an armor, Manager.
-Meursault never seemed afraid or conflicted about anything.
-I couldn't really understand it, but it was something I'd envy from time to time.
-Fearlessness is an asset for people like us, after all—at times, Meursault even looked to be totally at ease no matter how daunting the mission was.
-That said...
-... I can say with certainty that there's been more to our journey than just fear.
-When a mission finally went our way, or when we'd overcome impossible odds to reach what was expected of us... we'd celebrate together. We'd share the victory, and that gave us the strength to ready ourselves for the next ordeal sure to come.
-And I realize that Meursault had never been a part of it.
-He'd always maintained his distance, unable to share even those brief moments of joy and respite together.
-**Dante:** When the going gets tough... I just allow myself to feel weary.
-**Dante:** And when I'm scared, well... I just I say that I'm scared.
-**Dante:** And... I'm going to keep doing that.
-**Meursault:** Has doing so... brought about any meaningful change?
-**Dante:** ... No.
-My answer was pathetic.
-**Meursault:** …….
-**Dante:** For now... Let's head to 2F.
-But even if it turns out nothing's going to change, we still have to keep climbing.
+**Kromer:** Tym razem to ty wypatrywałeś mnie z wyciągniętą szyją?
+**Yi Sang:** …Czy pani do nas mówi?
+**Dante:** …To starsza siostra Kromer. Ma na imię Kromer, tak samo jak jej siostra.
+**Sinclair:** …!
+**Sinclair:** To coś w niej… Tak, nie ma wątpliwości.
+Kiedy zobaczyłem, jak patrzy na mnie z szerokim uśmiechem… zrozumiałem coś jeszcze.
+No tak, ona…
+wie o tym powtarzaniu się i o mojej bezsilnej pustce.
+Podszedłem do niej zamaszystym krokiem. Słyszałem przerażony okrzyk Outis i zdumiony oddech Sinclaira, ale nie zważałem na to.
+**Kromer:** Ojej… nie podchodzisz za blisko? A jeśli tak jak moja siostrzyczka stracę rozum i całkiem mnie pochłonie roztrzaskiwanie cię na kawałki?
+**Hong Lu:** Ojej? Tam… czy to nie Meursault?
+Tam, gdzie wskazywał Hong Lu… zobaczyłem Meursaulta, który nie był już związany w Dziale SPA i przybiegł aż tutaj.
+**Dante:** …Meursault.
+**Meursault:** Kierowniku.
+**Dante:** Tym razem nie było cię w Dziale SPA.
+**Meursault:** Tak, tym razem odmówiłem pozostania na przechowaniu.
+**Dante:** …Meursault, zapytaj ją.
+**Dante:** Jeśli zna sposób, żeby to zatrzymać, niech nam powie.
+**Sinclair:** O czym pan mówi? Jaki sposób?
+**Dante:** Ona wie różne rzeczy o tym miejscu, Sinclair. I… nie odmówi nam pomocy.
+Nie wiedziałem dlaczego, ale wyglądało na to, że chce, byśmy w ten czy inny sposób szli dalej. Na poziomie -2 rzeczywiście nam pomogła.
+**Meursault:** …Jeśli znasz inny sposób…
+**Meursault:** proszę, byś nam go zdradziła.
+**Kromer:** …Rozczarowujące. Naprawdę muszę wam to mówić, żebyście się zorientowali?
+**Kromer:** Powtarzam to nie pierwszy raz, ale jeśli moja siostrzyczka dała się pokonać takiej marnej firemce… to dobrze, że ją zabiliście. Później byłaby mi tylko kulą u nogi.
+**Sinclair:** …
+**Kromer:** Jeszcze nie rozumiecie?
+**Kromer:** Zmiana paradygmatu!
+**Kromer:** Tego wam teraz trzeba.
+**Kromer:** Grzecznie przeszliście drogą wytyczoną przez dom towarowy… i narzekacie, że nic się nie zmienia? Czy to nie zbyt bezczelne?
+**Dante:** Drogą wytyczoną przez dom towarowy…
+**Kromer:** Jak są zasady, to najpierw trzeba je złamać, dopiero potem można mówić o zmianach w domu towarowym, nie?
+**Kromer:** Więc rozwalcie to porządnie. Tak jak moją siostrzyczkę.
+**Kromer:** Tak jak ci, którzy ukrywają się tutaj i czekają na swoją porę.
+**Dante:** …
+**Dante:** To ty jesteś Olbrzymem Le Néant.
+**Dante:** Jednym z czterech Olbrzymów, którzy dźwigają dom towarowy.
+**Kromer:** Ha, ha! Gdybym jeszcze rozumiała, co mówisz.
+**Kromer:** Mam to uznać za wylewne podziękowanie, że łaskawie pomagam takiej protezie?
+**Kromer:** Następne spotkanie… kiedy już pięknie złamiecie zasady domu towarowego…
+**Kromer:** wtedy się znowu zobaczymy.
+**Kromer:** No, ale jeśli dalej nie będziecie wiedzieli, co robić…
+**Kromer:** to po prostu zgnijcie tu sobie zdrowo i bujnie, i zostańcie składnikiem konserw z doświadczeniem. Taka N Corp., jaka jest teraz, niech lepiej powoli sobie umiera. Jak przy eutanazji.
+**Sinclair:** Kierowniku… od kiedy… pan ją zna?
+**Dante:** Odkąd tu weszliśmy. Zobaczyłem ją po raz pierwszy tak samo jak wy.
+**Dante:** Ale… choć przeżyliśmy to wszyscy, są rzeczy, które pamiętamy tylko ja i Meursault.
+**Outis:** …Kierownik chce powiedzieć, że wymazano nam pamięć albo zastosowano wobec nas równoważny środek?
+**Dante:** …Tak.
+Opowiedziałem Grzesznikom, jak mniej więcej działa system Domu Towarowego Sisyphe i czym się to dotąd kończyło.
+Z początku czułem na sobie zatroskane spojrzenia, jakby się zastanawiali, czy nie postradałem zmysłów…
+ale kiedy skończyłem, w oczach Grzeszników było zaufanie.
+**Hong Lu:** …Wiele pan przeszedł, panie Dante.
+**Outis:** Że nie mogłam pomóc w tak poważnej sprawie… Wstyd mi, Kierowniku.
+**Ishmael:** Jeśli to, co mówiła ta z toalety… znaczy, ze Źródła, to prawda, to miał pan zachować to w tajemnicy nawet przed nami.
+**Ishmael:** Wpadł pan na jakiś inny pomysł?
+**Dante:** Nie, nie bardzo…
+**Dante:** Ale i tak trzeba poszukać innego sposobu i spróbować.
+Przeżyliśmy w domu towarowym niezliczone śmierci…
+ale też odebraliśmy życie niezliczonym jego mieszkańcom.
+A czasem… pojawiał się ktoś, kto jakby nie chciał dopuścić do śmierci niektórych z nich.
+**Dante:** Za każdym razem, kiedy próbowaliśmy zejść z wyznaczonej drogi…
+**Dante:** pojawiał się ktoś, kto przywracał wszystko na miejsce.
+**Meursault:** Ma pan na myśli… Strażnika Więziennego?
+Nikt z Grzeszników nie pamiętał niczego o Strażniku Więziennym.
+Czyżby więc śmierć z ręki Strażnika… nie różniła się niczym od dwóch zakończeń, które widziałem?
+**Dante:** Wszystko wracało na swoje miejsce. Może w różnym zakresie, ale to…
+**Faust:** …Bardzo przypomina likwidację zapasów, o której mówił Kierownik.
+**Outis:** Sądząc ze słów Kierownika, likwidacja zapasów to coś w rodzaju hard resetu, przeprowadzanego, kiedy produkcja konserw w domu towarowym spada poniżej normy…
+**Outis:** A jeśli podobne zjawisko wywołuje nawet śmierć pojedynczej osoby… To niepokojące.
+**Dante:** Droga wytyczona przez dom towarowy…
+**Dante:** Gdyby udało się pokonać Strażnika…
+**Dante:** może te małe likwidacje by ustały i moglibyśmy wybrać inaczej.
+**Meursault:** To będzie trudna walka.
+**Dante:** …
+**Dante:** A jeśli… ten wybór też nie jest odpowiedzią?
+**Meursault:** …
+Meursault zdawał się przez chwilę wahać, co odpowiedzieć.
+**Meursault:** Kierowniku.
+**Meursault:** Czy Kierownik się boi?
+**Dante:** …Tak, oczywiście.
+**Dante:** Zawsze się bałem.
+**Meursault:** Rozumiem.
+**Dante:** Meursault, a ty się nie boisz?
+**Meursault:** Strach bierze się z oceniania teraźniejszości. Dlatego jeśli przestanie się rozważać, czy to, co teraz, jest słuszne czy nie, jeśli nie będzie się niczego pewnym…
+**Meursault:** można wytrzymać mimo strachu.
+**Meursault:** Wtedy można się skupić wyłącznie na tym, co przed oczami.
+**Dante:** Ale jeśli tak robić, to później…
+Nie wiem, co mam odpowiedzieć Meursaultowi, który mówi takie rzeczy.
+**Dante:** …czy nie przestaniesz nawet czuć, że cię boli?
+**Meursault:** Łańcuch mocno oplata mi pięści, więc nawet gdy zostanę zraniony, boli mniej.
+**Meursault:** To także jeden z powodów, dla których noszę łańcuch jak zbroję, Kierowniku.
+Postawa Meursaulta, w której nie było widać ani strachu, ani rozterek…
+czasem wydawała mi się obca, a czasem budziła zazdrość.
+Bo człowiekowi bez strachu łatwo przychodziło wykonywanie wszelkich operacji, a nawet wydawał się przy tym swobodny.
+Ale…
+Nie znaczy to, że żyliśmy wyłącznie w strachu.
+Kiedy operacja w końcu się udawała, kiedy pokonywaliśmy trudności i wreszcie dopinaliśmy swego… cieszyliśmy się wszyscy razem, dzieliliśmy zwycięstwo i szykowaliśmy się na kolejną próbę, która zawsze nadchodziła.
+A Meursault nawet wtedy stał zawsze krok z tyłu.
+Nie dzieląc z nami nawet chwilowej radości ani odpoczynku.
+**Dante:** Ja… kiedy jest ciężko, czuję, że jest ciężko,
+**Dante:** a kiedy się boję, mówię, że się boję.
+**Dante:** I… dalej będę tak robił.
+**Meursault:** Czy dzięki temu… zmieniło się coś znaczącego?
+**Dante:** …Nie.
+Żałosna odpowiedź.
+**Meursault:** …
+**Dante:** Na razie… chodźmy na 2. piętro.
+Ale nawet jeśli nic się nie zmieni, musieliśmy iść dalej w górę.
 
 ### Etap 10-7 · Dym
 
 *— Przed walką —*
 
-#### N Corp., Suicide Vending Machine Entrance
+#### N Corp., przed Automatem Samobójczym
 
-**Dante:** Is everyone okay?
-**Heathcliff:** I'm achin' all over... and I feel like the world's spinnin', but...
-**Hong Lu:** ... We're unhurt.
-When we left the Suicide Vending Machine, the sight of the New League of Nine Littérateurs, all in various E.G.O gear, greeted us.
-Every now and then, we catch sight of passersby, or people who look like N Corp. employees poking around nearby... but they walk right past us as if we're not even there.
-Is this some effect of a new E.G.O developed by N Corp.? Or...
-**Jia Huan:** *sigh* Finally.
-**Jia Huan:** We can put this irritating bodyguard mission behind us.
-**Faust:** ... The environment outside has... changed significantly.
-**Nelly:** Much has occurred in the last 3 months.
-**Gregor:** Huh, I see... wait, 3 months?
-**Rodion:** We've been in there for *how long?!*
-**Gubo:** Yes, much credit goes to our employees, who worked valiantly to keep you from losing your miserable lives in that box.
-**Dante:** .......
-**Outis:** ... There seems to be some sort of commotion afoot... I hear screaming. And what's that smoke in the distance?
-**Aseah** (*N Corp. New League of Nine Littérateurs*): We've just received a transmission from Director Hermann. That man, the Chaplain... has... pressed the button.
-**Don Quixote:** The button—?
-**Jia Huan:** I won't stop you if you'd rather stick around looking confused, but I would hurry if I were you—your colleague doesn't have much time left.
-**Jia Huan:** Oh, I suppose death comes lightly to you since you can simply rewind the dead back to life.
-**Dante:** First things first, we've got to go save Meursault. We can get our bearings about what's been happening outside after that.
-Some time later...
+**Dante:** Wszyscy cali?
+**Heathcliff:** Wszystko mnie łamie… i łeb mam jak z waty, ale…
+**Hong Lu:** Nikomu nic poważnego się nie stało.
+Kiedy wyszliśmy na zewnątrz… zobaczyliśmy ludzi z Nowego Koła Dziewięciu, każdego w innym rynsztunku E.G.O.
+Co jakiś czas widać przechodniów, w pobliżu kręcą się ludzie wyglądający na pracowników N Corp.… ale mijają nas, jakby nas nie widzieli.
+Czy to działanie nowego E.G.O opracowanego przez N Corp.? A może…
+**Jia Huan:** Ha, wyszli.
+**Jia Huan:** Wreszcie koniec z tą obrzydliwą robotą ochroniarza.
+**Faust:** …Otoczenie sporo się zmieniło.
+**Nelly:** Przez 3 miesiące wiele się wydarzyło.
+**Gregor:** Hoho. No tak… Chwila, co… 3 miesiące?
+**Rodion:** Byliśmy tam aż tak długo?!
+**Gubo:** Żeby utrzymać przy życiu wasze nic niewarte żywoty, pracownicy musieli się nieźle natrudzić.
+**Dante:** …
+**Outis:** …Wokół panuje zamęt. Co chwila słychać krzyki… a przede wszystkim, co to za dym?
+**Aseah** (*Nowe Koło Dziewięciu N Corp.*): Właśnie przyszła wiadomość od dyrektor Hermann. Ten człowiek, kapelan, jednak nacisnął przycisk.
+**Don Quixote:** Cóż to ma znaczyć…
+**Jia Huan:** Jeśli wolisz się ociągać, nie będę cię powstrzymywał… ale wtedy obejrzysz sobie najwyżej trupa swojego towarzysza.
+**Jia Huan:** A, przecież możecie to cofnąć, więc wam to obojętne?
+**Dante:** Najpierw ratujmy Meursaulta. Co się działo na zewnątrz, możemy sprawdzić potem.
+Chwilę później…
 
-#### Inside N Corp. Sisyphe Tower
+#### Wnętrze Wieży Sisyphe N Corp.
 
-**Sinclair:** This is... what Grand Magasin Sisyphe looks like from the outside...
-**Yi Sang:** All are aslumber within the vats... prisons.
-A silhouette of a man, carrying someone in his arms, emerged from the factory through the rising wall of smoke. It was Meursault.
+**Sinclair:** To jest… Dom Towarowy Sisyphe od zewnątrz…
+**Yi Sang:** Wszyscy śpią w kapsułach… czy raczej w więzieniach.
+Spośród pełzającego w górę dymu wyszedł z fabryki Meursault, niosąc kogoś na rękach.
 **Dante:** Meursault!
-**Meursault:** Manager. I have secured the Golden Bough.
-A Golden Bough was emitting a faint glow in Meursault's grip.
-**Gregor:** Is that... Jeanne?
-**Meursault:** Yes. A Giant who has suffered significant psychological damage, caused by events such as the death of their avatar, becomes immobilized for an extended period of time. Therefore, I have decided to carry her outside.
-**Ishmael:** You can just... barge into a Giant's office and haul them out like a sack of potatoes?
-**Meursault:** Yes. It was not a difficult task, as the password for the office hasn't been changed.
-**Dante:** That's good, I guess... So, what's up with all the fire? And this smoke...?
-**Dante:** Wait, this sensation—
-Sunlight radiates through the thick plume of smoke,
-and a sudden, splitting headache overwhelms me as an unbearable wall of pressure threatens to crush my chest.
-If my senses—smell, touch, sight, taste, hearing—could scream out in pain, they would have.
-Familiar yet alien beings begin crawling out of the factory...
-The customers of the Grand Magasin... prisoners from years upon years of serving the Sisyphe Penalty...
-I feel it—no, it closes in from all around me, the inconceivably overpowering presence of...
-of...
-... Distortions. Distortions that were contained within the Grand Magasin... all 300 million of them...
-**Ishmael:** The Mannequins are... pouring out of the factory.
-**Dante:** Could it be... that the Distortions within the Grand Magasin are being unleashed upon the City...?
-My mind flashes back to the sights within the Grand Magasin. Dead customers, customers turned into clothing, Mannequins, and everything that comprised that department store...
-**???:** ... What is the meaning of this...? Have we been cast out of our Cradle, into this alien world beyond our veils of memory...?
-**Faust:** We have seen some of them before. Then that means—
-**Kromer:** That means the party's just getting started, boys and girls.
-**Kromer:** We will seize our glory once again, as 300 million Distortions wreak havoc through N Corp.
-**Kromer:** Jacob, ETA for our team?
-**Jacob:** They will be deployed soon. Though tests will be conducted once all Distortions have been subdued... I have authorized summary decisions for those foul prosthetic wearers.
-**Kromer:** Pay special attention to the ones that aren't immediately obvious. They're what the trials are really for.
-**Kromer:** Wait a minute.
-**Kromer:** That smoke, it's... it's not just smoke from malfunctioning machines... It's...
-**Meursault:** .......
-**Meursault:** We must evacuate, Manager.
-**Meursault:** Someone has pressed the button and activated the site termination protocol.
-At that moment, someone stumbles into view...
-**Maurice:** Meursault! Convict Meursault!
-**Dante:** ... The Chaplain!
-**Maurice:** It was me. I triggered the Sisyphe Tower's incinerator!
-**Maurice:** You all saw those monsters inside the Grand Magasin too, didn't you? Those things aren't *human*. If they are unleashed... they will surely destroy our Wing.
-**Maurice:** I did what I had to! I had to burn all of them to ashes!
-**Maurice:** You there, help me stop the ones who've managed to escape!
-**Maurice:** In fact, I'll—Yes, I'll hire you! You're Distortion specialists, aren't you? I'll hire you to—aagh!
-**Kromer:** How could you?! How could you, you bastard?!!!
-The capsule vats are being consumed by the dancing flames.
-The air is soon filled with a cacophony of voices. Some scream. Some sing. Some speak in an incoherent, alien language.
-**Kromer:** Ahhhh...!
-**Kromer:** No... No... This can't be real...!
-**Kromer:** All those lives, precious lives... Humans, humans of flesh, humans who bleed... Oh, the tears... they won't stop. All we had to do was cull the ones that looked like prosthetic users...!
-**Kromer:** Damn you, you charlatan of a priest! Damn you!!
-**Jacob:** .......
-Kromer screams in utter despair, tears of fury and hatred streaming down her cheeks.
-**Meursault:** We have to go, Manager. *Now.*
+**Meursault:** Kierowniku. Złota Gałąź zabezpieczona.
+W jednej dłoni mówiącego to Meursaulta słabo lśniła Złota Gałąź.
+**Gregor:** Ta osoba… to przecież Jeanne?
+**Meursault:** Olbrzym, który w Systemie Sisyphe doznał wielkiego obciążenia psychicznego, takiego jak śmierć awatara, przez długi czas nie może się ruszać, więc ją wyniosłem.
+**Ishmael:** Można tak po prostu… wynieść kogoś, kto jest Olbrzymem?
+**Meursault:** Hasło do pokoju się nie zmieniło, więc nie było to trudne.
+**Dante:** A tak w ogóle… co to za ogień? I co to za dym…
+**Dante:** Chwila, ta obecność…
+Przez dym leje się światło słoneczne.
+Nagle ogarnia mnie ból głowy i ucisk, od których zapiera mi dech.
+Ucisk, od którego wszystkie zmysły, jakie mam, zmysłowo, zapachowo, dotykowo, wzrokowo, smakowo, dźwiękowo, wszystkie zdają się krzyczeć.
+Stamtąd… zaczynają wypełzać znajome, a zarazem obce istoty.
+Klienci domu towarowego, zamknięci tam z wyrokiem kary Sisyphe…
+Czuję to. Przytłaczającą, ogromną ilość czegoś.
+To… może…
+niezliczone Zniekształcenia 300 milionów ludzi z domu towarowego…
+**Ishmael:** Manekiny… wylewają się na zewnątrz.
+**Dante:** Czyżby… wszystkie Zniekształcenia z domu towarowego wydostawały się na zewnątrz?
+Wszystko, co gdzieś w domu towarowym leżało martwe, stało się ubraniem, było manekinem, wszystko, z czego składał się dom towarowy…
+**???:** …Gdzie nasza kołyska, czemu jesteśmy tu, na zewnątrz, którego nawet nie pamiętamy…
+**Faust:** Widzę też znajome twarze. To znaczy…
+**Kromer:** Że zaraz zacznie się impreza.
+**Kromer:** Kiedy 300 milionów Zniekształceń rozniesie N Corp.… znów odzyskamy chwałę.
+**Kromer:** Jacob. Nasi jeszcze nie dotarli?
+**Jacob:** Zaraz będą. Po obezwładnieniu wszystkich przeprowadzimy… badania, ale powiedziałem im, że tych z obrzydliwymi protezami mogą osądzać na miejscu.
+**Kromer:** Ważni są ci niejednoznaczni. To dla nich jest prawdziwy sąd.
+**Kromer:** O.
+**Kromer:** Ten dym… to nie jest zwykły dym z awarii…
+**Meursault:** …
+**Meursault:** Trzeba się ewakuować, Kierowniku.
+**Meursault:** Ktoś nacisnął przycisk utylizacji.
+…Ktoś, zataczając się, zjawia się przed nami.
+**Maurice:** Więźniu, więźniu Meursault!
+**Dante:** …Kapelan!
+**Maurice:** To ja. To ja uruchomiłem spalarnię Wieży Sisyphe!
+**Maurice:** Przecież sam widziałeś, co było w domu towarowym? To nie są ludzie. Jeśli to się wydostanie, N Corp. tego nie opanuje i upadnie.
+**Maurice:** Trzeba to wszystko spalić, zanim do tego dojdzie. Do cna!
+**Maurice:** Wy też powstrzymajcie to, co się wydostaje!
+**Maurice:** Tak, wynajmę… od razu was wynajmę. Słyszałem, że specjalizujecie się w likwidowaniu Zniekształceń… Ugh…!
+**Kromer:** Jak śmiesz! Jak śmiałeś!!!!
+Kapsuły zaczynają płonąć.
+Wszystko wypełnia się wrzaskiem istot, które krzyczą, śpiewają i wyrzucają z siebie niezrozumiałe słowa.
+**Kromer:** Aaaach!
+**Kromer:** Jak… jak to możliwe!
+**Kromer:** Tyle tam było żyć. Tylu ludzi z krwi i kości, którym krew mogła płynąć do woli…! Łzy nie chcą przestać płynąć… Wystarczyło przecież tylko odsiać stamtąd te wszystkie protezy…
+**Kromer:** Ty przeklęty klecho-oszuście!!!
+**Jacob:** …
+Kromer wrzeszczy na całe gardło, a z oczu płyną jej łzy wściekłości.
+**Meursault:** Najważniejsze teraz to się stąd wydostać, Kierowniku.
 
-#### Outside N Corp. Sisyphe Tower
+#### Przed Wieżą Sisyphe N Corp.
 
-From a distance, the Sisyphe Tower, this mega prison, appeared like a lighthouse. But now... it looked more like a chimney.
-Too many people, too many Distortions burned all at once, their number so inconceivably large that I could hardly imagine it. Black smoke rose—no, gushed out of the skyward chimney, smothering the sky above N Corp.
-But the smoke showed no sign of slowing down. It endlessly spewed from the opening, as though it were trying to devour the City whole.
-And soon, it began to rain. Rain that carried ashes, tainted crimson and black by the smoke.
-**Gregor:** ... The scent... of humans...
-Gregor began to tremble. The cigarette he'd been smoking slipped out of his fingers.
-**Outis:** Executive Manager.
-**Outis:** Please steel yourself. I suspect the events of today have set things in motion that cannot be stopped.
-Some Sinners mutter helplessly as the foreboding smoke rises and spreads endlessly in the sky.
-Meursault, too, stands with the other Sinners and looks up toward the rising smoke with an inscrutable expression.
-**Dante:** ... How do you feel about this, Meursault?
-**Meursault:** ... I believe I feel horror, devastation... and grief.
-I had no way of knowing exactly what was captured in Meursault's gaze, or whether our understanding of the "horrified" sentiment was the same feeling he expressed, but...
-... I could feel through his words that whatever bound him had loosened tangibly.
-**Meursault:** The chains... cannot be broken, and they will always constrict around me.
-The sun sinks into the devouring maw of the smoke.
-Together, we despair.
-Together, we are afraid. Together, we watch as the boulder once again teeters at the edge, a portent of its falling.
-But Meursault does not look away; he wants his gaze to linger, even as the day comes to an end.
+Wieża Sisyphe, w której zamknięto ludzi, z początku wyglądała jak latarnia morska, a teraz wygląda jak komin.
+Zbyt wielu ludzi, zbyt wiele Zniekształceń spłonęło naraz i z komina, który bez końca pnie się w niebo, bucha czarny dym.
+Dym, który wypełnił niebo nad N Corp., buchał bez końca, jakby chciał się rozlać na niebo nad całym Miastem.
+A potem spadł deszcz. Deszcz, który niósł w sobie czarny i czerwony dym.
+**Gregor:** …Zapach ludzi.
+Gregor zadrżał i upuścił papierosa.
+**Outis:** Kierowniku.
+**Outis:** Po dzisiejszym dniu wiele się wydarzy.
+Patrząc na złowieszczy dym, który bez końca wznosi się w górę, Grzesznicy dzielą się wrażeniami, każdy po swojemu.
+Wśród nich także Meursault patrzy na dym z nieodgadnionym wyrazem twarzy.
+**Dante:** …Co o tym myślisz, Meursault? O tym, co się teraz dzieje.
+**Meursault:** …Czuję chyba przerażenie, rozpacz… i smutek.
+Wciąż nie wiem, na co patrzy Meursault ani czy przerażenie, o którym mówi, jest tym samym co nasze, ale…
+już sama ta szczera odpowiedź pozwala mi poczuć, że coś w Meursaulcie choć trochę się uwolniło.
+**Meursault:** Łańcucha… nie da się zerwać, więc dalej będzie mnie ściskał.
+Dym zmusza słońce do zachodu.
+Razem czujemy rozpacz.
+Razem się boimy i patrzymy na głaz, który znów stoczy się w dół.
+Ale Meursault, który chce patrzeć, Meursault, który wie, że dzień wkrótce się skończy…
 
 #### Na pokładzie Mephistophelesa
 
-**Vergilius:** Sinner #5. The one who was never meant to return.
-**Vergilius:** Welcome back.
-**Charon:** Here we go again. Vroom once, vroom twice.
-**Meursault:** For now...
-**Meursault:** Even as we wait for the terrible night to claim us all...
-**Meursault:** I think we can watch the sunset together and endure it.
-He walks forward, wading resolutely into the infinite dark.
+**Vergilius:** Grzesznik nr 5, który nie miał tu wracać.
+**Vergilius:** Witaj z powrotem.
+**Charon:** Znowu, brum. I brum.
+**Meursault:** Ale teraz…
+**Meursault:** nawet czekając na straszną noc, która nadejdzie dla wszystkich…
+**Meursault:** chyba zdołamy razem przetrwać chwilę, w której zachodzi słońce.
+Idzie naprzód, w bezkresną, mroczną niewiadomą.
 
-#### Somewhere in N Corp.
+#### Gdzieś w N Corp.
 
-**N Corp. Staff** (*N Corp.*): The continuation of the Canned Experience business, the backbone of N Corp.'s economy, has become... unsustainable.
-**Kromer:** Sure, but that's just a supply issue. There's plenty of demand for experiences only the Cans can provide.
-**Kromer:** Not a single N Corp. citizen can go 2 days without gorging on some Canned Experience.
-**N Corp. Staff:** ... Then what are we to—
-**Kromer:** Oh, come on! What's wrong with everyone? The Sisyphe System is hardly the only way to procure Experience Soup. You know, the way things were done in the good ol' days!
-**Kromer:** Yes, that's what I'm talking about—draining the Experience Soup *straight* from the brain matter.
-**Kromer:** Experiences of unrivaled freshness! Sensational! *Human!*
-**N Corp. Staff:** Well, yes, but... That method is...
-**Kromer:** Is what? What's your problem?
-**Kromer:** Ohh, are you scared of that stuck-up Chaplain?
-**Jacob:** .......
-**Kromer:** Wow, when'd you go and get him?
-**Kromer:** Anyway, that takes care of that, right? The Inquisition has gripped the nail and smote your "problem" away!
-**N Corp. Staff:** .......
-**Kromer:** Wait, wait. A moment of silence for our valued teammate. 1... 2... 3...
-**Kromer:** Now that that's done and over with, let's get siphoning, shall we? The most human experience of them all, from the brain of a Giant...
-**Hermann** (*N Corp. New League of Nine Littérateurs*): Have you procured it?
-**Gubo:** Yes, and without much difficulty. All I had to do was gently pick up this slow, crawling thing from the ground.
-**???:** .......
-**Aseah:** A pair of eyes, connected to a brain, hugged by an external membrane. This is it.
-**Hermann:** The dough from Wuthering Heights, Xianhuang Worm from Hongyuan, and now, this *human* from the Grand Magasin...
-**Hermann:** We've certainly gathered many clues, haven't we? For the appearance of the Protoplast... I'd say the fall of N Corp. is a fair trade.
+**Pracownik N Corp.** (*N Corp.*): Dalsza produkcja konserw z doświadczeniem, filaru, na którym opierała się N Corp., stała się bardzo trudna.
+**Kromer:** Ale przecież wszyscy potrzebują doświadczeń z konserw z doświadczeniem, nie?
+**Kromer:** Wszyscy wiedzą, że obywatele N Corp. nie wytrzymają bez konserw z doświadczeniem dłużej niż dwa dni.
+**Pracownik N Corp.:** …To jak…
+**Kromer:** E tam, co wam jest? Zapomnieliście? Przecież wiecie. Zupę z doświadczeniem można zdobyć i bez Systemu Sisyphe! Starym sposobem!
+**Kromer:** Wyciągając ją prosto z mózgu.
+**Kromer:** Najświeższe i najostrzejsze doświadczenia. Najbardziej ludzkie doświadczenia!
+**Pracownik N Corp.:** Mimo wszystko… ten sposób…
+**Kromer:** W czym problem?
+**Kromer:** Boisz się tego czepialskiego klechy?
+**Jacob:** …
+**Kromer:** O, a kiedy go tu przywlekli?
+**Kromer:** No, załatwione? Dzierżąc gwóźdź, wydaliśmy wyrok!
+**Pracownik N Corp.:** …
+**Kromer:** Chwila, poświęćmy moment na żałobę. 1… 2… 3.
+**Kromer:** No to co, zaczniemy wyciągać? Z mózgu Olbrzyma, najbardziej ludzkie doświadczenie…
+**Hermann** (*Nowe Koło Dziewięciu N Corp.*): Przyniosłeś… to?
+**Gubo:** Przyniosłem, i to bez trudu. Wystarczyło podnieść coś, co ślamazarnie pełzało.
+**???:** …
+**Aseah:** Dwoje oczu. Do tego połączony z nimi mózg i otaczająca go skorupa. Przyniosłeś właściwą rzecz.
+**Hermann:** Ciasto z Wuthering Heights, Nieśmiertelny Robak z Hongyuan i ten człowiek z domu towarowego.
+**Hermann:** Zebraliśmy wiele wskazówek. Postać Pierwszego Człowieka. W porównaniu z nią nawet upadek N Corp. się opłaci, wiesz.
 
-#### Outside N Corp. Sisyphe Tower
+#### Przed Wieżą Sisyphe N Corp.
 
-**N Corp. Staff:** Wait, this one isn't—
-**Inquisitor** (*Nagel und Hammer*): Eliminate, purge...!
-**???:** How could they... burn the Rouges...
-**Puzzled Fixer** (*???*): What are these monsters...?
-**Serious Fixer** (*???*): ... Distortions.
+**Pracownik N Corp.:** Chwila… ten tutaj…
+**Inkwizytor** (*Nagel und Hammer*): Eliminować. Oczyszczać…!
+**???:** Jak śmieli… spalić Le Rouge…
+**Zdziwiony Fikser** (*???*): Co to za potwory…
+**Spoważniały Fikser** (*???*): …To Zniekształcenia.
 
-#### Somewhere in N Corp.
+#### Gdzieś w N Corp.
 
-**Nelly:** It's raining.
-**Jia Huan:** Hah... I can hardly tell them apart. Which are human, and which are Distortions?
-**Hermann:** Brief me on the situation, Nelly.
-**Nelly:** Distortions that weren't incinerated by the Sisyphe Tower's disposal system have been unleashed, wreaking havoc on the District, Backstreets and Nest alike.
-**Nelly:** Kromer has... summoned the board of directors again, but the current crisis is unlikely to be resolved in the foreseeable future.
-**Hermann:** I see. So far, no deviations from the predicted development.
-**Aseah:** Hm.
-**Aseah:** The outward appearances of Distortions vary—some assume a mechanical form, while others are biological, bearing much resemblance to those of beasts.
-**Aseah:** It will become harder to... distinguish prosthesis users from Distortions.
-**Gubo:** They will be subjected to constant mistrust, living under the endless suspicion of being Distortions.
-**Nelly:** Still, it is unlikely that people will indiscriminately persecute all prosthetic users. Too many vested interests are involved to turn on prosthetic users merely because they might be Distortions. It's a huge tangled knot of monetary and political interests...
-**Jia Huan:** Even if they were to risk going against the countless Fixers and Syndicates, several Wings tap their water into the root of the prosthesis industry. They'd be mad to make enemies of them all...
-**Nelly:** The Malleus Maleficarum has also finished its preparations and is now ready for combat deployment. They need only give the word to have them march into battle.
-**Hermann:** With three Ones Who Nail who have been holding the Ones Who Grip at the Sisyphe Tower gone... there isn't anyone left in N Corp. to stop them.
-**Aseah:** ... I presume this is developing precisely as the Ones Who Grip have envisioned.
-**Aseah:** The unleashed Distortions cause violence, instilling fear in people.
-**Aseah:** And it just happens that fear is a very good justification for the enactment of policies that require one to "prove" one's humanity.
-**Jia Huan:** Kromer and Jacob's influence in N Corp. will burgeon.
-**Hermann:** Yes, it will. And the Malleus Maleficarum has been waiting with bated breath for those plumes of smoke in the sky to turn into a downpour.
-**Gubo:** I have little faith that the incinerator at the Grand Magasin Sisyphe was sufficient. They had quite a number of prisoners, didn't they?
-**Aseah:** Well... we can all predict the kind of rain that will fall from that smoke-cloud of crimson black.
-**Hermann** (*N Corp. - New League of Nine Littérateurs*): Some have already coined the term "Sisyphean Rain." I wonder if the name will stick.
-**Hermann:** That cloud is a smoke of Distortions. When it rains, its essence will seep into the soil... and the Distortions of the Grand Magasin Sisyphe will be reborn from the earth.
-**Hermann:** Kromer found the incineration genuinely tragic, but to Jacob... that was just another part of the plan.
-**Jia Huan:** It will be as you predicted, Director. The threat of Distortions will come to the forefront in the City, as a highly observable phenomenon—which will make for the perfect justification to wield power with abandon.
-**Hermann:** Yes, it will. This smoke... will start a war.
-**Hermann:** Let's seize our opportunity while all hell breaks loose.
-**Nelly:** Ah. Must've been just a brief shower. It's stopped raining.
-**Nelly:** ... Huh?
-**Hermann:** Hm? What is it?
-**Nelly:** I think I saw a... small child. We only made eye contact for a second, but their eyes just reminded me of another I used to look after. Had the same look to them, and... was about the same height, too.
-**Nelly:** They were limping into the Backstreets, wearing some kind of ragged covering soaked through with rain. I couldn't make it out clearly because it was so worn, but... the color of that cloak reminded me of a Golden Bough's.
-**Hermann:** Did you now? Well, I hope that child gets home safely.
-**Nelly:** Hmm... With the chaos unfolding within the District... I wonder if that child will even live to see tomorrow.
-**Nelly:** There's probably no one to look after them with everything that's happening.
+**Nelly:** Pada deszcz.
+**Jia Huan:** Ha… nie sposób tego ocenić. Kto jest człowiekiem, a kto Zniekształceniem.
+**Hermann:** Nelly, opowiedz mi, jak wygląda sytuacja.
+**Nelly:** Zniekształcenia, których nie zdążono spalić w Wieży Sisyphe, wydostały się i atakują Zaułki, a nawet Gniazdo.
+**Nelly:** Kromer… zwołała wprawdzie ponownie posiedzenie zarządu, ale wygląda na to, że przez jakiś czas trudno będzie to opanować.
+**Hermann:** Nic, czego bym się nie spodziewała.
+**Aseah:** Hmm.
+**Aseah:** Zniekształcenia mają postać mechaniczną, ale bywa też organiczna, wzorowana na zwierzętach.
+**Aseah:** Trudno będzie je odróżnić od użytkowników protez.
+**Gubo:** Będą nieustannie podejrzewani o to, że są Zniekształceniami.
+**Nelly:** Ale nie da się też ich likwidować bez rozeznania… W grę wchodzi zbyt wiele interesów, by traktować użytkowników protez jak wrogów tylko dlatego, że podejrzewa się ich o bycie Zniekształceniami.
+**Jia Huan:** Nawet pomijając Fikserów i Syndykaty, z korzeniami branży protez głęboko splecione są interesy wielu Skrzydeł. Trzeba by oszaleć, żeby rozprawiać się z nimi pochopnie, ale…
+**Nelly:** Malleus Maleficarum ukończył już wszelkie przygotowania. Wystarczy rozkaz, a w każdej chwili mogą ruszyć do walki.
+**Hermann:** Teraz, kiedy zniknęło aż trzech Przybijających, którzy trzymali ich uwiązanych przy Wieży Sisyphe, N Corp. nie ma żadnego sposobu, żeby powstrzymać Dzierżących.
+**Aseah:** …Wręcz przeciwnie, zapewne właśnie tego chcieli.
+**Aseah:** Bezładnej przemocy i strachu za sprawą uwolnionych Zniekształceń.
+**Aseah:** Dopiero wtedy zyskają pretekst, by żądać coraz większych dowodów człowieczeństwa, aby odsiewać Zniekształcenia.
+**Jia Huan:** Kromer i Jacob będą mieli coraz donośniejszy głos, nie do powstrzymania.
+**Hermann:** Tak, bo deszcz, który spadnie z tego dymu, będzie deszczem, na który Malleus Maleficarum tak niecierpliwie czekał.
+**Gubo:** Nie wiem, czy samo spalenie wystarczy, żeby pozbyć się Zniekształceń z Domu Towarowego Sisyphe. Było ich chyba całkiem sporo.
+**Aseah:** No cóż… przynajmniej da się przewidzieć, jaki deszcz spadnie z tego niezmierzonego czarno-czerwonego dymu, nieprawdaż?
+**Hermann:** Niektórzy już nazywają go deszczem Sisyphe… Ciekawe, jak będzie się nazywał później.
+**Hermann:** Ta chmura to dym zmieszany ze Zniekształceniami, więc kiedy spadnie deszcz i dym osiądzie na ziemi, Zniekształcenia z Domu Towarowego Sisyphe jedno po drugim narodzą się na nowo.
+**Hermann:** Kromer szczerze żałowała Zniekształceń spalonych w Wieży Sisyphe, ale dla Jacoba… nawet to jest częścią planu.
+**Jia Huan:** Wszystko potoczy się tak, jak mówiła pani dyrektor. Zniekształcenia będą się teraz pojawiać w Mieście jako zjawisko… a uczynić pretekstem tak wyraźnie widoczne zagrożenie nie będzie dla niego trudne.
+**Hermann:** Tak, ten dym… rozpęta wojnę.
+**Hermann:** A my wykorzystajmy zamęt w tym piekle i chwyćmy okazję.
+**Nelly:** Ach, to chyba była tylko przelotna ulewa. Już przestało.
+**Nelly:** …Hm?
+**Hermann:** Co, coś zobaczyłaś?
+**Nelly:** Na chwilę skrzyżowałam z kimś spojrzenie… To chyba była… dziewczynka. Miała oczy podobne do dziecka, którym się opiekowałam, i podobny wzrost…
+**Nelly:** Kuśtykało w stronę Zaułków, okryte czymś w rodzaju łachmanu… Był przemoczony i postrzępiony, więc nie jestem pewna… ale miał kolor podobny do Złotej Gałęzi.
+**Hermann:** Jeśli to prawda, oby szczęśliwie wróciło do domu.
+**Nelly:** Hmm… Nie wiem, czy w takim chaosie w ogóle przeżyje.
+**Nelly:** …Przecież nikt się nim nie zaopiekuje.
 
 #### ???
 
-**Carmen:** Thank you for looking after those children.
-**Carmen:** I think the Fount was integral in keeping their minds from breaking.
-**???:** For... the homeward journey... to the star...
-**Carmen:** I'm sorry about what happened before. I know an apology is hardly enough to make amends...
-**Carmen:** ... There's something I'd been meaning to ask. How are you able to stay within the limits of the City?
-**Carmen:** You're not... humans.
-**???:** .......
-**???:** ... What about you?
+**Carmen:** Dziękuję, że zaopiekowałaś się tamtymi dziećmi.
+**Carmen:** Chyba dzięki Źródłu nawet w domu towarowym nikt się nie załamał.
+**???:** Do gwiazdy… trzeba przecież wrócić…
+**Carmen:** Naprawdę przepraszam za to, co było wcześniej. Wiem, że same przeprosiny nie wystarczą…
+**Carmen:** Ale jak to możliwe, że możecie przebywać w Mieście?
+**Carmen:** Przecież… nie jesteście ludźmi.
+**???:** …
+**???:** …A ty?
 
 ### Scena
 
-*— Trasa C —*
-
-**???:** Money and power are one and the same in the City.
-**???:** Money is the only way to gain power... To wield the physical force that can take a life.
-**???:** But... all the hard work in the world may never be enough to obtain that power.
-**???:** The channels through which gold flows have already been set, you see. Even the rules that decide who gets to take that gold have been tightly bound.
-**???:** Then how are people supposed to live when they find no meaning in work, in wealth, or in following the rules?
-**???:** And what of those who tried to work, strove to become rich, tried to play by the rules... and failed all the same? How are they supposed to keep on living?
-**???:** In this City, we need the power to live as ourselves:
-**???:** The power to resist when the Head, the Wings, the Syndicates, and the City itself come to take our lives. The power that we can gain without having to purchase it.
-
-*— Trasa C —*
-
-**???:** People in gray walk aimlessly through the city of gray, their heads hanging low, lives devoid of purpose.
-**???:** Grayscale offices in grayscale buildings in this City of gray—there they work, without ever understanding what any of that means. Rather than look toward the shining lighthouse, the people of the City seem intent on throwing themselves into the first blazing bonfire they see.
-**???:** I know N Corp. doesn't speak for the whole City. I've seen Nests brimming with life, places where people are able to feel emotions heightened to their utmost.
-**???:** But at heart, the rest of the City is no different from N Corp.
-**???:** You become assimilated into that Nest's culture, its values, its taboos... and in the end, you find that you have joined the millions of other cogwheels clicking along to keep the City running.
-**???:** The City—the Wings—keep provoking the emotion of the individual, bringing about fluctuations and endless rises and falls, because only human beings can produce emotional drops of such magnitude.
-**???:** The Wings use that emotional drop to fuel each wingbeat... just as potential energy is converted into other forms. And with that power, the City, as a whole, is biding its time to take flight toward somewhere.
-**???:** But wherever it may fly, what's the point of it if the destination can only be reached by means of alienation and exploitation of the self?
-**???:** Unable to live according to their wishes, people exist in an indifferent world that will not tell them why they were born—they are deceived and tamed to believe in the lie that they have the freedom of choice, should they ever decide to do anything with it.
-**???:** I couldn't stand by and watch it happen. Not with these eyes that have been opened.
-**???:** I'll give them power. I'll help them hold their heads up high and look toward the distant light....
-**???:** ... so that each of us can simply *be* ourselves. So that our choices are in service of our true selves.
-**???:** So that we can effloresce anew... in the image that we have chosen—true to the self we have envisioned for ourselves.
+**???:** Bogowie Miasta.
+**???:** Założyciele Skrzydeł.
+**???:** Władcy Gniazd.
+**???:** Wszyscy… wykorzystują ludzi, jednego po drugim… żeby dosięgnąć czegoś ogromnego.
+**???:** Czy to nie okrutne? Nawet narodziny nie były moim wyborem… a teraz nawet życia, które zostało mi do śmierci, nie mogę przeżyć po swojemu.
+**???:** Depczą cię okoliczności, których nie chciałeś, a twoje uczucia wznoszą się i opadają na cudze zawołanie, byle dać komuś energię.
+**???:** Uleczę umierającą ludzkość, gasnące dusze.
+**???:** Nie każdemu spodoba się mój sposób. Ktoś może wyznawać inne wartości niż ja i nie godzić się na prawa i świat, które przyniosę.
+**???:** Ale… ja tego pragnę. To ja tego pragnę.
+**???:** Może się to wydawać niesprawiedliwe. Ale… świat nigdy nie był sprawiedliwy i nigdy nie będzie. Skoro tak… trzeba, żeby rozkwitła i zajaśniała moja sprawiedliwość.
+[Lobotomy: Biała Noc, CG]
+**???:** Nawet jeśli dla kogoś to nie będzie sprawiedliwe, i tak będę świecić. Dam ciepło.
+**???:** Moją siłą, moim planem.
 
 *— Trasa C —*
 
-**???:** So I will heal this dying mankind—a therapy for the fading souls.
-**???:** I know that not everyone will approve of my way of doing things. Some will hold different perspectives and values that are against the new laws and world I intend to usher in.
-**???:** But... I want this. This is what *I* want.
-**???:** Yes, I will shine all the same. I will give them warmth. Even if it ends up being unfair to some.
-**???:** With this power, with this plan of mine.
+**???:** W Mieście pieniądze to nic innego jak siła.
+**???:** Tylko mając pieniądze, można dostać do ręki siłę… fizyczną moc, która potrafi odebrać życie.
+**???:** Ale… samym wysiłkiem tej siły pewnie nie da się zdobyć.
+**???:** Złoto płynie dawno wytyczonymi korytami, a nawet zasady, kto je zgarnie, spisano gęsto i ciasno.
+**???:** Jak więc mają żyć ci, którzy nie widzą sensu ani w pracy, ani w bogactwie, ani w przestrzeganiu zasad?
+**???:** A jak mają żyć ci, którzy próbowali pracować, próbowali się wzbogacić, próbowali przestrzegać zasad, i mimo to przegrali?
+**???:** W Mieście trzeba mieć siłę, żeby móc żyć jako ja.
+**???:** Siłę, żeby się opierać, kiedy Głowa, Skrzydła, Syndykaty i samo Miasto przyjdą odebrać ci życie… siłę, którą można mieć nawet bez pieniędzy.
 
 *— Trasa C —*
 
-**???:** The world is a frightening place.
-**???:** At some point, we simply find ourselves existing, drawn into its inertia.
-**???:** We pursue worth. We pour our hearts into meanings that have long been established. Yet those meanings are no more than legacies that have been handed down from someone to another someone for a very long time.
-**???:** No more than contingent things that happened to arise in the course of people's lives...
-**???:** Meanings that have been assigned, rolled along until they settled into some ill-fitting shape.
-**???:** Mankind is crushed beneath those values. We are swept up in them, exhausting our emotions and squandering the time given to us in this life.
-**???:** A newborn infant knows nothing of the world.
-**???:** Its pulse of life bears only the human nature it never asked for.
-**???:** And the world mercilessly smothers it in clothing and shackles called "the values of humanity."
-**???:** Education and learning. Under those two names, human beings are pressed into molds and stamped into shape.
-**???:** What I want... is for each person to live in the image they have envisioned for themselves,
-**???:** to paint this cold, heartless world with warmth.
-**???:** I want to offer a way out to a mankind caught and crushed beneath the wheels of values.
-**???:** That is my wish and my gift for everyone.
-**???:** That is the healing I want to offer.
+**???:** Ze zwieszonymi głowami snują się po szarym Mieście… szarzy ludzie, żyjący bez celu.
+**???:** Ludzie Miasta, którzy w szarych biurach szarych budynków szarego Miasta pojmują tylko obowiązki, a nie sens… zamiast patrzeć na latarnię, która daje światło, jakby spieszyli się, by skoczyć w ognisko płonące tuż przed nimi.
+**???:** Wiem, że widok N Corp. nie mówi wszystkiego o całym Mieście. Widziałam przecież Gniazda tętniące życiem, Gniazda, w których uczucia sięgają szczytu.
+**???:** Ale w gruncie rzeczy nie różniły się od N Corp.
+**???:** Wrastasz w kulturę tego Gniazda, w jego wartości, w jego tabu… we wszystko, aż w końcu stajesz się jednym z trybików, z których składa się Miasto.
+**???:** Miasto… Skrzydła bez przerwy pobudzają uczucia każdego człowieka, wywołują wahania, tworzą spadki. Bo tak wielki spadek uczuć potrafi wytworzyć tylko człowiek.
+**???:** Tak jak energia potencjalna zamienia się w inną energię, Skrzydła czerpią z tego spadku paliwo na każde uderzenie skrzydeł… a Miasto chce dzięki tej sile gdzieś wzlecieć.
+**???:** Ale dokądkolwiek by poleciało… czy miejsce, do którego dotrze, ma jakiś sens, skoro po drodze zostaję wyobcowana i zużyta?
+**???:** Ludzie, którzy nie mogą żyć tak, jak pragną, w obojętnym świecie, który nie mówi im, po co się urodzili. Ludzie, którzy mimo to, oszukani i oswojeni, żyją w złudzeniu, że mają wolność wyboru, gdyby tylko zechcieli wybierać.
+**???:** Skoro już otworzyłam oczy, nie mogłam się temu wszystkiemu po prostu przyglądać.
+**???:** Dam im siłę. Sprawię, że podniosą głowy i spojrzą na dalekie światło.
+**???:** Żeby człowiek mógł być sobą. Żeby mógł wybierać dla prawdziwego siebie.
+**???:** Żeby mógł rozkwitnąć na nowo… w kształcie, który sam wybrał i sam namalował.
+
+*— Trasa C —*
+
+**???:** Uleczę umierającą ludzkość, gasnące dusze.
+**???:** Nie każdemu spodoba się mój sposób. Ktoś może wyznawać inne wartości niż ja i nie godzić się na prawa i świat, które przyniesiemy.
+**???:** Ale… ja tego pragnę. To ja tego pragnę.
+**???:** Nawet jeśli dla kogoś to nie będzie sprawiedliwe, i tak będę świecić. Dam ciepło.
+**???:** Moją siłą, moim planem.
+
+*— Trasa C —*
+
+**???:** Świat jest straszny.
+**???:** Od pewnej chwili po prostu istniejemy, a bezwładność wciąga nas w siebie.
+**???:** Gonimy za wartością i oddajemy serce zastanym znaczeniom, a przecież te znaczenia po prostu ciągną się od dawien dawna.
+**???:** Powstałe gdzieś przypadkiem w ludzkich życiach…
+**???:** Znaczenia, które po prostu się toczyły, aż przybrały jakiś niezgrabny kształt.
+**???:** Przygnieciona i porwana przez takie wartości ludzkość wyczerpuje swoje uczucia i trwoni dany jej czas.
+**???:** Nowo narodzone niemowlę nie zna świata.
+**???:** Na puls jego życia, które niesie w sobie tylko ludzką naturę, daną mu bez pytania o zgodę…
+**???:** …świat bezlitośnie nakłada odzież, kajdany zwane wartościami ludzkości.
+**???:** Wychowanie i nauka. Pod tymi dwoma szyldami człowieka wtłacza się w formę i odbija jak spod sztancy.
+**???:** Pragnę… żeby każdy żył w kształcie, który sam sobie namalował.
+**???:** Żeby pomalować ten zimny, obojętny świat ciepłem.
+**???:** Żeby ludzkości, porwanej i miażdżonej przez koło wartości, dać sposób, by się wyrwała.
+**???:** Oto moje marzenie, mój dar, który chcę ofiarować.
+**???:** Uleczenie, które chcę przynieść.
 
 *— Trasa A —*
 
-**Sędzia:** Defendant. State the time when you murdered your mother.
-**Meursault** (*Defendant*): I killed Mother today. Or maybe it was yesterday.
-**Sędzia:** Defendant. State your reasons for committing the act.
-**Meursault:** .......
-**Sędzia:** Answer!
-**Meursault:** The sunlight... was overwhelming...
+**Sędzia:** Kiedy oskarżony Meursault zabił matkę?
+**Meursault** (*Oskarżony*): Zabiłem dziś Matkę. A może wczoraj.
+**Sędzia:** Dlaczego oskarżony Meursault zabił matkę?
+**Meursault:** …
+**Sędzia:** Odpowiadać!
+**Meursault:** Słońce… oślepiało…
 
 *— Trasa A —*
 
-#### Luxury Hall, 2F
+#### Dział luksusowy, 2. piętro
 
-**Szkarłatny Bóg:** *AAAHHHHHH!*
-**???:** No, no, no...! Meursault... My son...!
-**???:** It doesn't matter where I go—it's always there! It won't leave me. I'm never alone!
-**???:** I can't... I can't... Has it finally come for me, the final nothingness...?
-**???:** There's no running from this, Meursault... It's choking me...
-**???:** Meursault...! That gaze that watches me... it's... it's mine...! It's *becoming* mine, I'm being watched by my own gaze...!
-**???:** Kill me, Meursault... You're my son... It's the least you can do for your maman... Meursault...
-**???:** Stop thinking about it, Meursault—*just kill me!*
-**???:** No more judgments, okay? Just... act. It's the... only way to... save... yourself...
-The creature stands awkwardly on its two feet, like an infant that had only just learned how to walk.
-It looked like it was crying, its gaping mouth a basin of crimson dark.
-It was making sounds, but whether those sounds carried any meaning, I could not know.
-**Szkarłatny Bóg:** Ah...
-**Szkarłatny Bóg:** Hnnh... Hhh...
-**Dante:** What... is it saying?
-**Szkarłatny Bóg:** Sleep tight... My baby...
-**Szkarłatny Bóg:** ... Undo... only the silkiest... threads...
-**Heathcliff:** It's... it ain't speaking to us, is it...?
-**Meursault:** It's a lullaby, Manager.
-**Meursault:** The content and rhythm suggest a high degree of similarity to what those outside the Grand Magasin call a "lullaby."
+**Szkarłatny Bóg:** Aaaaaach!
+**???:** Nie…! Meursault…! Synku!!!
+**???:** Nigdzie nie mogę być sama! Nigdy nie mogłam być sama!
+**???:** Ach… czy to już mój koniec?
+**???:** Nie mogę uciec ani oddychać, Meursault…!
+**???:** Meursault…! Ja… ja sama na siebie patrzę, staję się obserwowana…!
+**???:** Jak przystało na syna… zabij… mamę… Meursault…
+**???:** Nie myśl, Meursault! Zabij!
+**???:** Przestań oceniać… i działaj. Tylko to cię… ochroni…
+To coś stoi na dwóch nogach, jakby dopiero co nauczyło się chodzić.
+Wyglądało, jakby płakało, a w jego rozwartej paszczy zdawała się zbierać czerwona ciemność.
+Potrafiło wydawać dźwięki, ale czy potrafiło wydać dźwięk, który coś znaczy, tego nie wiedziałem.
+**Szkarłatny Bóg:** Aaa…
+**Szkarłatny Bóg:** Ach… aaa…
+**Dante:** Co… ono mówi?
+**Szkarłatny Bóg:** Śpij już… moje… maleństwo…
+**Szkarłatny Bóg:** Same… gładkie nitki… pruj… pru…
+**Heathcliff:** Co to… do nas mamrocze…
+**Dante:** Brzmi jak śpiew…
+**Meursault:** To kołysanka, Kierowniku.
+**Meursault:** Ma formę podobną do pieśni, które na zewnątrz nazywa się kołysankami.
 
 *— Trasa A —*
 
-#### Sisyphe Tower, A Giant's Room
+#### Wieża Sisyphe, pokój Olbrzyma
 
-**Jeanne:** They're all settled into indolence. *Nailed.*
-**Jeanne:** Almost like... furnishings. Dead, inanimate things, waiting forever and ever for someone to come along and use them, adorn them... like furnishings.
-As the words left Jeanne's lips, the shape and form of the people who were slumped on the ground in lethargic surrender began warping before her eyes.
-They hadn't yet morphed into inhuman forms as completely as the Furnishings here, but... I recognized the pieces of furniture they were transforming into. Some were turning into lamps... some into bedframes...
-No, it wasn't their "forms" that were changing.
-Perhaps, in Jeanne's eyes, they had looked that way from the very instant they resigned themselves to idleness.
-So unbearably unfamiliar, so scarcely human.
-**Jeanne:** You haven't given me a single call today. Must be having a busy day, ma puce.
-**Jeanne:** ... Let's see how the first floor is doing. Enough time has passed for the season's trends to have shifted...
+**Jeanne:** Zastygli w wygodzie i dali się przybić gwoździem.
+**Jeanne:** Zupełnie… jak meble. Meble, które bez końca czekają, aż ktoś ich użyje i je przystroi.
+Gdy Jeanne skończyła mówić, ludzie siedzący bezwładnie dookoła zaczęli zmieniać postać.
+Tyle że jeszcze nie wyzbyli się ludzkiego kształtu tak całkowicie jak teraz… jedni przypominali lampy, inni łóżka.
+Nie, ściśle biorąc, to nie ludzie zmieniali postać.
+Może w oczach Jeanne od chwili, gdy zastygli w wygodzie… po prostu tak wyglądali.
+Bo byli dla niej czymś zupełnie obcym.
+**Jeanne:** Skoro dziś nie było ani jednego telefonu, ma puce chyba ma dużo pracy.
+**Jeanne:** …Zerknę jeszcze na 1. piętro. Zdaje się, że sezonowa moda zmieniła się od tamtej pory…
 
 ### Etap 10-36
 
@@ -2367,375 +2385,377 @@ So unbearably unfamiliar, so scarcely human.
 
 #### ???
 
-Meanwhile, vast stretches of time passed within the department store.
-I was certain that the Chaplain intended to keep Meursault here until he submitted to the Grand Magasin.
-He would lock him up in the corner of that lightless room. The room where his ailing mother had hidden herself away, once.
-He must be desperate to leave.
-He must be desperate to make the pain stop.
-I could see how exhausted Meursault was—how he was hurting.
-**Kapelan:** Meursault, O Sinful One. There is an easy way to end that pain.
-**Kapelan:** Regret. Repent.
-**Meursault:** .......
-**Kapelan:** Your mother is enjoying a fleeting respite in that room.
-**Kapelan:** Open that door again, and your sin will repeat.
-**Kapelan:** Leave the door shut if you have even a trace of regret in your heart. Stop where you are. Repent.
-The voice is overbearing,
-but Meursault opens the door anyway.
-Screaming is all that ever comes from inside the room.
-I can feel that Meursault is steeped head to toe in fatigue and fear, but his face is as expressionless as a blank slate.
-Yet he opens the door still, living through the pain again.
-**Meursault:** They are... always hard to understand.
-**Meursault:** They try to assign their own meanings to the world. Different meanings through arbitrary means.
-**Meursault:** ... No. The fact is...
-**Meursault:** The fact is that I do understand them. That is the precise reason that I am consumed by this unending vertigo.
-**Meursault:** Mother told me that assigning meanings is the only way for human beings to endure this world.
-**Meursault:** One, however, cannot hope to assign meanings to everything, as the world is too vast and formidable to allow such a thing.
-**Meursault:** And so they entrust themselves to the inertia that the City has created in the name of civilization and culture. Some drift like buoys on waves, without even knowing where the current flows.
-**Meursault:** Nailed in place with no one but myself, I keep on watching them, my vision swimming with dizziness.
-**Meursault:** They will continue to change and waver even amid those waves.
-**Meursault:** What was once believed to be a revelation, an enlightenment, is overturned in an instant. What is believed to be right will change with the passing of time.
+Tymczasem w domu towarowym upływa mnóstwo czasu.
+Kapelan zamierzał trzymać tu Meursaulta, dopóki ten nie podporządkuje się domowi towarowemu.
+W kącie pokoju, do którego nie dociera światło. W tym pokoju, w którym kryje się jego cierpiąca matka.
+Pewnie chce wyjść z pokoju.
+Pewnie chce, żeby ból ustał.
+Widziałem Meursaulta, który wydawał się wyczerpany i udręczony.
+**Proboszcz:** Grzeszniku Meursault, łatwo sprawić, by ból ustał.
+**Proboszcz:** Wystarczy żałować i okazać skruchę.
+**Meursault:** …
+**Proboszcz:** Twoja matka zaznaje w tym pokoju chwili spokoju.
+**Proboszcz:** Jeśli znów otworzysz te drzwi, grzech się powtórzy.
+**Proboszcz:** Jeśli żałujesz, nie otwieraj drzwi, zatrzymaj się tam, gdzie jesteś, i pokutuj.
+A jednak.
+Meursault otwiera drzwi.
+Ze środka zawsze dobiega tylko krzyk.
+Pełen zmęczenia i trwogi, a przy tym bez żadnego wyrazu twarzy, Meursault…
+otwiera drzwi i znów przeżywa udrękę.
+**Meursault:** Ich… zawsze trudno zrozumieć.
+**Meursault:** Starają się nadać światu każdy własne znaczenie, każdy inne, w przypadkowy sposób.
+**Meursault:** Nie, tak naprawdę…
+**Meursault:** właśnie dlatego, że ich rozumiem… pochłania mnie bezkresny zawrót głowy.
+**Meursault:** Matka powiedziała mi, że oni, ludzie, są istotami, które mogą wytrzymać, tylko gdy nadają rzeczom znaczenia.
+**Meursault:** Ale świat jest zbyt przytłaczający i ogromny, by wszystkiemu nadać znaczenie.
+**Meursault:** Dlatego zawierzają się bezwładności, którą Miasto stworzyło w imię cywilizacji i kultury, albo dryfują jak boje, nie znając kierunku.
+**Meursault:** Ja, samotnie przybity gwoździem, patrzę na nich. Z zawrotem głowy, jak nad przepaścią.
+**Meursault:** Wśród tych fal będą się dalej zmieniać i chwiać.
+**Meursault:** To, co uważali za objawienie, w jednej chwili się odwraca, a to, co uważali za słuszne, zmienia się z upływem lat.
 
-#### Skein Nest, B2F, Past
+#### Gniazdo Kłębków, poziom -2: przeszłość
 
-**Ryōshū:** ... I know.
-**Ryōshū:** Do I look like I'm going to stay this way forever?
-**Ryōshū:** I might let blind rage swing my blade again. Might get sick of all of this, or might even start hurting again.
-**Ryōshū:** But...
-**Ryōshū:** Right now, this is where I've chosen to stay.
-**Ryōshū:** If the clock keeps yapping, I'll clean out my ears. If this damn scabbard gets in my way, I'll just have to keep it pacified. That's all I need to do.
-**Meursault:** I do not understand.
-**Meursault:** The countless gazes, the meanings that fall apart, the possibility of being wrong, the existence of this world...
-**Meursault:** ... they all frighten me.
-**Meursault:** How do they endure this fear?
+**Ryōshū:** …Wiem.
+**Ryōshū:** Myślisz, że już na zawsze zostanę taka jak teraz?
+**Ryōshū:** Mogę znów oślepnąć z gniewu i wymachiwać mieczem, może mi się to wszystko obrzydzić, mogę znów cierpieć.
+**Ryōshū:** Ale…
+**Ryōshū:** Na razie postanowiłam tu zostać.
+**Ryōshū:** Jak zegar będzie terkotał, przetkam sobie uszy, a jak ta natrętna pochwa będzie mi przeszkadzać, to ją ugłaszczę i tyle.
+**Meursault:** Nie rozumiem.
+**Meursault:** Niezliczone spojrzenia, rozpadające się znaczenia, myśl, że mogę się mylić, istnienie tego świata…
+**Meursault:** Boję się.
+**Meursault:** Jak oni w ogóle znoszą ten strach?
 
-#### Corridor, 3F, Past
+#### Korytarz, 3. piętro: przeszłość
 
-**Dante:** ... I'll be honest, I'm feeling a bit lost. I don't have any clues... let alone any hope of finding one.
-**Dante:** I'm sure it won't be our last, either.
+**Dante:** …Nie wiem, co robić. Nie widać żadnej nadziei.
+**Dante:** I… pewnie jeszcze nieraz tak będzie.
+**Dante:** Jeśli zakończenie się nie zmieni… wtedy będziemy myśleć.
 
-#### Escalator Hall, B1F, Past
+#### Hol schodów ruchomych, poziom -1: przeszłość
 
-**Meursault:** These people also lack certainty in their own judgment.
-**Meursault:** Why, then, do they repeat actions that even they themselves fail to understand?
-**Meursault:** I am in a world in which one must fathom the unfathomable to endure one's existence.
-**Meursault:** It is a world that, for that very reason, tortured Mother all her life.
-**Meursault:** And her suffering was passed down to me, like an inheritance.
-**Meursault:** I put all of that behind.
-**Meursault:** Without even fully understanding what is pushing me to act...
-**Meursault:** I open the door to Mother's room.
-**Kapelan:** .......
-**Kapelan:** So, in the end... You choose that interminable suffering once again.
+**Dante:** Wiem. Ale pomyślałem, że tak może być ciekawiej.
+**Meursault:** Oni także nie są pewni własnych osądów.
+**Meursault:** Dlaczego więc powtarzają czyny, których sami nie rozumieją?
+**Meursault:** Świat, w którym trzeba zrozumieć to, czego zrozumieć się nie da, żeby wytrzymać.
+**Meursault:** Świat, przez który Matka musiała cierpieć całe życie.
+**Meursault:** I udręka, która w całości przeszła na mnie, jak spadek.
+**Meursault:** Zostawiwszy to wszystko za sobą,
+**Meursault:** wciąż do końca nie rozumiejąc własnych czynów…
+**Meursault:** otworzyłem zamknięte drzwi pokoju Matki.
+**Proboszcz:** …
+**Proboszcz:** Więc znowu wybierasz to cierpienie, które nigdy się nie skończy.
 
 ### Scena
 
 *— Trasa C —*
 
-**Mother** (*Giant*): *AAAAAHHHHH!*
-**Meursault:** In my hand is a link of a chain, broken off when I ended the life of the thing I called Mother.
-**Meursault:** This is a symbol.
-**Meursault:** A symbol that protects me and allows me to remain on my feet.
-**Meursault:** People may capture me in their gaze as they please, but with these chains, I may remain standing, bound in place.
-**Meursault:** If I choose to exist by binding myself...
-**Meursault:** Then I may endure this terrifying, dizzying world...
-**Meursault:** ... through all the nausea that comes with it.
-**Meursault:** Surrounded by the silence of the living room, I sat absentmindedly in a patch of sunlight peering through a gap in the windowsill.
-**Meursault:** The vacuum of what was once there. The warm chill circulating the air. The sun.
-**Meursault:** I come to a stop, bound in place.
+**Matka** (*Olbrzym*): Aaaaaach!
+**Meursault:** W ręku ściskam kawałek łańcucha, który pękł, gdy zatrzymałem życie tego, co nazywa się Matką.
+**Meursault:** To symbol.
+**Meursault:** Symbol, który mnie chroni i pozwala mi stać.
+**Meursault:** Żebym mógł stać, choć związany, nawet jeśli ludzie zamykają mnie w swoich spojrzeniach, jak im się podoba.
+**Meursault:** Jeśli będę istniał związany…
+**Meursault:** nawet jeśli ten świat jest straszny, nawet jeśli kręci mi się od niego w głowie i podchodzą mi mdłości…
+**Meursault:** wytrzymam.
+**Meursault:** Przez jakiś czas siedziałem w cichym salonie, bezmyślnie zanurzony w świetle słońca wpadającym przez szparę w oknie.
+**Meursault:** Puste miejsce. Ciepły chłód krążący w powietrzu. Słońce.
+**Meursault:** I tak zatrzymałem się, związany.
 
 #### ???
 
-**Kapelan:** To remain bound and still... that was the burden you were meant to bear.
-**Kapelan:** Do you realize... what you are about to do?
-**Kapelan:** Departing from the Grand Magasin's appointed ending will unleash a chain of events that can neither be predicted nor managed. Are you aware of what that future holds?
-**Meursault:** I do not know. Nevertheless, I will leave this place.
-**Kapelan:** ... How irresponsible.
-**Meursault:** I do not want the Manager and the others to remain trapped here.
-The Chaplain grows steadily more weary and decrepit.
-It seems that even he cannot endure the eternity he had imposed upon this place.
-... Time flowed... and there was nothing to do but endure it.
-**Kapelan:** If Grand Magasin Sisyphe collapses, every inhuman monstrosity contained in here will spill out into the streets. Yes, the monsters you may know as Mannequins here—and as Distortions outside—will be let loose in N Corp., free to wreak havoc.
-**Kapelan:** This department store... must have only two endings.
-**Meursault:** Why must it?
-**Kapelan:** Because human beings... are capable of suppressing their desires.
-**Kapelan:** Human beings do not eat one another simply because they are hungry, or burn down a house just because they are consumed by anger.
-**Kapelan:** Beasts fall upon their food and gorge. Humans sit at the table, master the hunger clawing inside them, and raise a fork to their mouths. That restraint is the mark of humanity—not tearing into whatever is within reach and shoveling it into their ravenous gullets!
-**Kapelan:** And that... is what makes the Sisyphe System the most "human" place in the City.
-**Kapelan:** If barbarism is allowed to return... N Corp. will not hesitate to dive into conflicts against the other Wings. There will be war.
-**Kapelan:** Its advocates will crack people's heads open and scrape out their experiences raw... Is that the future you want?
-**Kapelan:** .......
-**Kapelan:** I cannot... expend any more effort on the sinful one. I must withdraw here... for the continued existence of the Grand Magasin... the Sisyphe System.
-**Kapelan:** By the time you realize you chose wrong, it will be too late. You will have plenty of time for regrets when surrounded by the ruins of your error...
-**Meursault:** ... You are correct.
-**Meursault:** I may regret it someday. What I considered the best choice at the time may later prove to have been the worst. My decision may be wrong. All meaning is subject to change, after all.
-**Meursault:** However...
-**Meursault:** I want to try bearing the responsibility for my own judgments.
-Once more, Meursault opened the door.
-**Kapelan:** The Grand Magasin... must be eternally preserved... This department store... must be sustained...
-**Dante:** .......
-**Dante:** Do you really mean it?
-**Meursault:** I do, Manager.
-**Dante:** What made you feel that way?
-**Meursault:** .......
-**Meursault:** I do not yet know what the reason is,
-**Meursault:** But I know it is here.
+**Proboszcz:** Trwać w bezruchu, związany… to było brzemię, które miałeś dźwigać.
+**Proboszcz:** Czy wiesz… co zamierzasz teraz zrobić?
+**Proboszcz:** Jeśli zejdziesz z wyznaczonego zakończenia domu towarowego, staną się rzeczy nieprzewidywalne, nad którymi nikt nie zapanuje. Pomyślałeś o takiej przyszłości?
+**Meursault:** Nie wiem. Mimo to stąd wyjdę.
+**Proboszcz:** …Nieodpowiedzialne.
+**Meursault:** Nie chcę, żeby Kierownik i pozostali tkwili tu uwięzieni.
+Kapelan coraz bardziej się starzeje.
+Wieczność, którą kapelan nałożył na to miejsce, chyba zaczynała przerastać i jego.
+Czas… można było tylko przetrwać.
+**Proboszcz:** Jeśli Dom Towarowy Sisyphe się zawali… wszystko, co tutaj nie ma ludzkiej postaci, wyjdzie do Miasta. Potwory, które tu nazywa się manekinami, a na zewnątrz Zniekształceniami, będą buszować po N Corp.
+**Proboszcz:** Ten dom towarowy… może mieć tylko dwa zakończenia.
+**Meursault:** Dlaczego?
+**Proboszcz:** Bo człowiek… potrafi tłumić pragnienia…
+**Proboszcz:** Nie zjada ludzi tylko dlatego, że jest głodny, i nie pali domów tylko dlatego, że jest zły.
+**Proboszcz:** Zwierzę żre, człowiek spożywa posiłek. Stłumić pragnienie, usiąść przy stole i użyć sztućców… to jest człowieczeństwo. A nie jeść rękami!
+**Proboszcz:** Dlatego… właśnie System Sisyphe jest najbardziej ludzkim miejscem w tym Mieście.
+**Proboszcz:** Jeśli barbarzyństwo powróci… N Corp. zacznie się kłócić z innymi Skrzydłami i prowadzić wojny.
+**Proboszcz:** Ci ludzie będą otwierać głowy, żeby wyskrobywać z nich doświadczenie… Takiej przyszłości chcesz?
+**Proboszcz:** …
+**Proboszcz:** Nie mogę… już więcej sił poświęcać grzesznikowi. Żeby dom towarowy… żeby System Sisyphe przetrwał… muszę się tu wycofać.
+**Proboszcz:** Kiedy niedługo zrozumiesz, że ten wybór był błędny, będzie już za późno. Możesz wtedy żałować, ile chcesz, ale wszystko będzie już skończone…
+**Meursault:** …Masz rację.
+**Meursault:** Może kiedyś będę żałował, a to, co wtedy uznałem za najlepsze, w przyszłości okaże się najgorsze. Bo to, co postanowiłem, może być błędne, a każde znaczenie z czasem się zmienia.
+**Meursault:** …Ale.
+**Meursault:** Chcę spróbować to udźwignąć. Odpowiedzialność za to, jak osądziłem.
+Meursault znów otwiera drzwi.
+**Proboszcz:** Dom towarowy… musi zostać zachowany… Dom towarowy… musi… trwać…
+**Dante:** …
+**Dante:** Naprawdę chcesz to udźwignąć?
+**Meursault:** Tak, Kierowniku.
+**Dante:** Dlaczego tak zdecydowałeś?
+**Meursault:** …
+**Meursault:** Powodu jeszcze dobrze nie znam.
+**Meursault:** Ale powód z pewnością tu był.
 
-The battle continues in a standstill.
-We wear down the Chaplain after a grueling battle, and he rebuilds himself with the flick of his fingers.
-Against this hopeless situation, we lean on the memories of the past, and destroy what is once again rebuilt.
-Meursault never stops opening the door.
-And every time he opens the door, he hears his mother's cry. He is endlessly tormented by guilt. But he keeps turning the handle.
-Together, we repeat these... meaningless, superfluous actions.
-The Sinners do not say a word as the cycle returns to the starting point over and over again.
-Time flows helplessly. *Ages* pass us by.
-And without knowing what this all means, if this flow will result in our success, or abject failure...
-... we endure.
-As we always have.
-
-*— Trasa C —*
-
-#### Restaurant, 5F
-
-**Bufet:** ... I do remember you. The ones who called me Pwie.
-**Bufet:** And he who never lied—Meursault.
-**Meursault:** .......
-**Bufet:** All who claim to be my followers ask things of me, yet none have offered answers.
-**Bufet:** You, on the other hand... You may be able to answer. My questions were unending, but you never failed to tell me what you knew, exactly as you knew it.
-**Bufet:** Meursault... Why... am I always so empty? I eat and eat in this restaurant and fill myself, yet still...
-**Bufet:** I wished for none of this. Wanted none of it.
-**Bufet:** So why must I endure... this crushing hunger?
-**Meursault:** Because you were born that way.
-**Bufet:** I see...
-**Meursault:** But there were times when you forgot that fact.
-**Meursault:** When you learned something new.
-**Meursault:** When you were with Wriggley.
-**Meursault:** When you played games.
-**Meursault:** Those brief moments allowed you to forget the pain.
-**Bufet:** .......
-**Bufet:** Yes, you're right.
-**Bufet:** Your words bring back another vivid memory. This one you didn't mention.
-**Bufet:** When I followed you, you would sometimes turn to look at me. And when our eyes met...
-**Bufet:** There was no pain at all.
-**Bufet:** It made me... very happy. I enjoyed our adventure so much that I'd even forgotten my hunger.
-Buffet's relentless assault came to a brief lull, their gaze resting upon us.
-**Yi Sang:** Pwie. We have no wish to take up arms against you.
-**Meursault:** ... But we will have no choice but to do so.
-**???:** That's right, Meur.
-**Dante:** That voice again...
-**???:** Do you know why it's so cruel to be brought into this world without having any say in it?
-**???:** It's because we're born to be afraid of death... even when we have chosen to die.
-**Dante:** I've felt it since the first floor. This voice... it's getting closer.
-**Yi Sang:** Closer... with each floor we ascend?
-**Meursault:** .......
-**???:** The guilt of having sacrificed a child.
-**???:** The calling to heal mankind.
-**???:** The responsibility of not wanting to let your colleagues down.
-**???:** ... None of it means anything in the face of death.
-**???:** It will be the same for that child.
-**???:** The memories shared with you, the expectations the Rouges placed upon them, and the instinctive, insatiable hunger...
-**???:** Buffet is bearing all that anguish. They won't stop this time.
-**???:** And they must know it, too—that for anything to exist... they themselves must first exist.
-**Bufet:** ... I could follow you now, but it's too late. This hunger would not disappear.
-**Bufet:** Nor would the hopes and expectations of the Rouges fade away.
-**Bufet:** If this hunger is to be appeased... I must devour everything here. Even the place you seek above, I must devour.
-**Bufet:** Why don't you remain here with me once more, strangers?
-**Dante:** ... We can't.
-**Dante:** Which means... we'll have to make... another choice we'll regret.
-**Meursault:** ... We will proceed to the next floor, Buffet.
-**Bufet:** So you choose not to follow me in the end, strangers...
+Przeciągająca się walka trwa.
+Gdy rozpaczliwie go skruszymy, kapelan jednym gestem odbudowuje wszystko z powrotem.
+W tym beznadziejnym położeniu, wsparci na wspomnieniach z przeszłości, burzymy to, co znów zostało odbudowane.
+Meursault nie przestaje otwierać drzwi.
+Choć staje twarzą w twarz z krzykiem matki, z poczuciem winy, bez końca otwiera drzwi i wchodzi do środka.
+Razem… powtarzamy bezsensowne czynności.
+Grzesznicy nie mówią ani słowa o tym powtarzaniu.
+Czas płynie bezradnie. Zmieniają się epoki.
+Nie wiedząc nawet, czy to wszystko, cały ten bieg… oznacza nasz sukces czy porażkę.
+Po prostu wytrzymujemy.
+Jak zawsze.
 
 *— Trasa C —*
 
-**Bufet:** .......
-**Bufet:** Meursault, Dante... What am I?
-**Bufet:** What is my nature? Why did I have to be born this way?
-**Bufet:** Am I memory, or experience?
-**Bufet:** ... I already know the answer. Look at me, gobbling up everything... "Experience" must be what I am.
-**Meursault:** Buffet, why did you...
-**Bufet:** ... "Pwie."
-**Bufet:** Call me... by that name.
-**Meursault:** ... Pwie.
-**Meursault:** Why did you stop?
-**Bufet:** ... Because...
-**Bufet:** Because I didn't want to fight you anymore.
-**Dante:** .......
-**Bufet:** You know, climbing this place all alone, everything felt... so cold and hard.
-**Meursault:** It must have been difficult for you.
-**Meursault:** ... Did your feet hurt?
-**Bufet:** They hurt. They still hurt.
-**Bufet:** So will you... put those flower shoes on me again?
-**Meursault:** ... We will.
-**Bufet:** And then...
-**Bufet:** And then... can I come with you... again?
-**Meursault:** .......
-**Meursault:** Yes, you can.
+#### Restauracja, 5. piętro
+
+**Buffet:** …Pamiętam. Tych, którzy nazywali mnie Pwie.
+**Buffet:** Zwłaszcza tego, który nigdy nie kłamał. Meursaulta.
+**Meursault:** …
+**Buffet:** Ci, którzy za mną idą, tylko czegoś ode mnie chcą, a odpowiedzi nie dają.
+**Buffet:** Ale… ty potrafisz odpowiedzieć. Na każde pytanie zawsze mówiłeś wprost wszystko, co wiedziałeś.
+**Buffet:** Meursault. Dlaczego… nigdy nie mogę się nasycić? Choć jem i jem wszystko, co jest w tej restauracji…
+**Buffet:** Nie było to ani moje życzenie, ani moja wola.
+**Buffet:** Dlaczego więc muszę czuć ten… potworny głód?
+**Meursault:** Bo taka jest twoja natura od narodzin.
+**Buffet:** Rozumiem…
+**Meursault:** Ale bywały chwile, gdy szło to w zapomnienie.
+**Meursault:** Gdy przychodziło ci poznawać coś nowego.
+**Meursault:** Gdy był przy tobie Wiercik.
+**Meursault:** Gdy przychodził czas gier i zabaw.
+**Meursault:** Wtedy ból na chwilę znikał ci z pamięci.
+**Buffet:** …
+**Buffet:** Tak, to prawda.
+**Buffet:** Kiedy to słyszę, żywo przypomina mi się coś, co pominąłeś.
+**Buffet:** Gdy szło się waszym śladem, a wy czasem się oglądaliście i spotykały się nasze spojrzenia…
+**Buffet:** Wtedy nic a nic nie bolało.
+**Buffet:** Było… tak radośnie. Że aż głód szedł w zapomnienie.
+Wtedy ataki Buffet na chwilę ustały. Spojrzenie Buffet spoczęło na nas.
+**Yi Sang:** Pwie. Nie pragniemy z tobą walczyć.
+**Meursault:** …Ale nie będziemy mieli wyboru.
+**???:** Właśnie tak, Meur.
+**Dante:** Znowu ten głos…
+**???:** Wiesz, dlaczego to takie okrutne, że rodzimy się na tym świecie bez pytania o zgodę?
+**???:** Bo rodzimy się tak, że boimy się nawet umrzeć, kiedy chcemy.
+**Dante:** Czuję to od 1. piętra, ten głos… jest coraz bliżej.
+**Yi Sang:** Im wyżej się wspinamy… tym jest bliżej, powiada pan?
+**Meursault:** …
+**???:** Poczucie winy, że poświęciło się dziecko.
+**???:** Poczucie misji, by uleczyć ludzkość.
+**???:** Poczucie odpowiedzialności, by nie zawieść towarzyszy.
+**???:** …Wszystko to traci sens w obliczu śmierci.
+**???:** Z tamtym dzieckiem będzie tak samo.
+**???:** Wspomnienia z wami, oczekiwania ludzi z Le Rouge, nieustannie nadciągający instynktowny głód.
+**???:** Skoro nosi w sobie całą tę udrękę, tym razem się nie zatrzyma.
+**???:** Bo Buffet, tamto dziecko, też wie… że wszystko istnieje tylko wtedy, gdy istnieję ja.
+**Buffet:** …Nawet jeśli teraz pójdę za wami, ten głód nie zniknie.
+**Buffet:** Nie zgasną też nadzieje i oczekiwania ludzi z Le Rouge.
+**Buffet:** Żeby ukoić głód… muszę pożreć wszystko, co tu jest. Nawet miejsce, do którego macie się wspiąć, muszę pożreć.
+**Buffet:** Lepiej… zostańcie tu znowu, obcy.
+**Dante:** …Nie możemy.
+**Dante:** Więc chyba… znowu musimy dokonać wyboru, którego będziemy żałować.
+**Meursault:** …Pójdziemy wyżej, Buffet.
+**Buffet:** Więc wy, obcy, jednak nie pójdziecie za mną.
 
 *— Trasa C —*
 
-#### Customer Service, 6F
-
-Eventually, the boulder began to roll down again.
-I turned my gaze to Meursault.
-His face, screwed up and straining; his cheek, pressed tight against the boulder; his shoulder, beneath the sediment-covered mass; and his leg, braced to support it. At the end of the outstretched arms were his hands, caked with dirt. And there, in Meursault, I saw a certainty that was wholly human.
-A human drenched in sweat.
-**Dante:** Are you all right, Meursault?
-**Meursault:** ........
-**Meursault:** The boulder was heavy. The slightest error in balancing it sent it rolling down again.
-**Dante:** ... That must've been a hard punishment to bear.
-**Meursault:** ... It wasn't a punishment, Manager.
-**Meursault:** I have never once... regarded the act of rolling that boulder... as punishment.
-**Dante:** But... you were hurting.
-**Meursault:** Yes.
-**Meursault:** And yet, ironically... within that continuous pain...
-**Meursault:** ... I found enjoyment.
-**Dante:** ... You enjoyed it?
-**Meursault:** Yes. When I was going downhill again to retrieve the boulder.
-**Meursault:** I knew I was bound to return for it, that it would invariably fall again, that it would hurt. But at very occasional moments...
-**Meursault:** I enjoyed it.
+**Buffet:** …
+**Buffet:** Meursault, Dante… czym jestem?
+**Buffet:** Jaka jest moja natura… skoro przyszło mi narodzić się w ten sposób?
+**Buffet:** Jestem pamięcią czy doświadczeniem?
+**Buffet:** …Wiem, skoro tak żarłocznie wszystko pożeram, to pewnie doświadczeniem…
+**Meursault:** Buffet, dlaczego…
+**Buffet:** …Pwie.
+**Buffet:** Mów do mnie… tym imieniem.
+**Meursault:** …Pwie.
+**Meursault:** Czemu nie walczysz dalej?
+**Buffet:** …Tak po prostu.
+**Buffet:** Nie chcę już walczyć.
+**Dante:** …
+**Buffet:** Droga w górę w pojedynkę… była zimna i twarda.
+**Meursault:** Musiało być ciężko.
+**Meursault:** …Nie bolały cię stopy?
+**Buffet:** Bolą. Wciąż bolą.
+**Buffet:** To czy… włożycie mi znowu te kwieciste trzewiczki?
+**Meursault:** …Włożymy.
+**Buffet:** A potem ja też.
+**Buffet:** Czy ja też… znowu pójdę z wami?
+**Meursault:** …
+**Meursault:** Tak. Pójdziesz.
 
 *— Trasa C —*
 
-#### A Bright Room, 7F
+#### Biuro Obsługi Klienta, 6. piętro
 
-**Sinclair:** This is the last floor...? Then where's the Golden Bough?
-**Rodion:** Oh, yeah. There's... there's nothing in this room.
+W końcu kamień znów zaczyna powoli staczać się w dół.
+Spojrzałem na Meursaulta.
+Twarz ściągnięta skurczem, policzek przywarty do skały, ramię, które przyjmuje na siebie bryłę oblepioną osadem, noga, która ją klinuje, ręce, które na samym końcu znów ją obejmują, dwie dłonie pełne ziemi: we wszystkim tym widać czysto ludzką pewność.
+Meursault był teraz człowiekiem zlanym potem.
+**Dante:** Wszystko w porządku, Meursault?
+**Meursault:** …
+**Meursault:** Kamień był ciężki, a wystarczył najmniejszy błąd w utrzymaniu równowagi, by znów stoczył się w dół.
+**Dante:** …To była ciężka kara.
+**Meursault:** …To nie była kara, Kierowniku.
+**Meursault:** Nigdy… nie uważałem toczenia tej skały… za karę.
+**Dante:** Ale… przecież cierpiałeś.
+**Meursault:** Tak.
+**Meursault:** Ale… paradoksalnie… w tej samej mierze, w jakiej wciąż bolało…
+**Meursault:** sprawiało mi to przyjemność.
+**Dante:** …Przyjemność?
+**Meursault:** Tak. Kiedy schodziłem z powrotem po kamień, który się stoczył.
+**Meursault:** Ten czas, kiedy szedłem po niego, wiedząc, że niechybnie znów się stoczy i znów będzie bolało. Bardzo rzadko…
+**Meursault:** sprawiał mi przyjemność.
+
+*— Trasa C —*
+
+#### Jasny pokój, 7. piętro
+
+**Sinclair:** Jeśli to ostatnie piętro… to gdzie jest Złota Gałąź…?
+**Rodion:** No właśnie. Ten pokój… jest po prostu pusty.
 **Faust:** Dante.
-**Dante:** ... It's very, *very* close. I can feel it.
-**Dante:** But... I can't tell where it is...
-**Jeanne:** The Bough you're all looking for is... So close, yet so far.
-**Jeanne:** It's "outside" the Grand Magasin. Not within this construct of millions of minds, but in the physical world where their bodies are.
-**Ishmael:** So we never had any hope of leaving this place with the Golden Bough to begin with? Feels like we've been down this road before...
-**Meursault:** .......
-**Jeanne:** ... I told you, ma puce.
-**Jeanne:** The end is predetermined.
-**Dante:** Then... what is this place?
-**Dante:** Each floor of this department store had a role assigned to it, as bizarre as it was.
-**Meursault:** The manager is wondering what the role of this floor is, based on the prior knowledge that each floor of the department store had some form of a role.
-**Jeanne:** Fuhu.
-**Jeanne:** Most customers begin to adapt and settle... about 3 days after being consigned to the Grand Magasin Sisyphe.
-**Jeanne:** After a week, they start shopping, wearing clothes, saving up eyeballs...
-**Jeanne:** After two, they either choose a side—you know, the Rouges, the Noirs—or let the trends carry them without putting much thought into it.
-**Jeanne:** And little by little... they stop being "strangers" to this place.
-**Jeanne:** I still remember the first day you people came to this place. So puzzled by this curious new world. You found everything so very strange.
-**Jeanne:** "Why are they pocketing eyeballs?" "Why can't we touch anything?" "What the hell is Le Rouge? Le Noir?" "Why are they so obsessed with clothing? This Golden light...?"
-**Jeanne:** "What a bizarre place I've fallen into. Why is this place like this"?
-**Jeanne:** And look at you now. You've already begun looking for the traces of the Grand Magasin you remember, the department store you'd grown so familiar with. Ma puce, I must say, your new coworkers have made excellent customers out of themselves.
-**Outis:** ... We just want to know what this place is.
-**Outis:** A massive, empty hall like this—there has to be a reason it exists.
-**Jeanne:** Ugh, you can't possibly be that thick. Listen, you're still stuck thinking "everything exists for a reason, *obviously*." "There has to be some kind of meaning behind every existence"—
-**Jeanne:** —and that very thought, that expectation for raison d'être... is the curse that afflicts everyone.
-**Jeanne:** This place you've stumbled into is... my room. The rooftop of the department store. A place that used to be a *non-place*.
-**Jeanne:** The Grand Magasin Sisyphe is a veritable setting board where countless things are nailed and pinned into existence... but this one place, I've kept pristine and free.
-**Jeanne:** A place of my own, of primordial freedom, unbeheld by any gaze, unimagined in any mind—the realm of nothingness that is simply *isn't*.
-**Jeanne:** Not for much longer, of course. The eyes that barged into this room with you are already gazing at it, nailing it, pinning it down to define it as *something*. When light enters a room, so do the shadows it casts. That's just the way things are, isn't it?
-**Heathcliff:** ... I can't possibly be the only one who didn't get what the lass is on about.
-**Gregor:** Well... she's saying the room's empty... and bright. That's about all I've understood...
-**Jeanne:** It's okay. I wasn't expecting to be understood, anyway.
-**Jeanne:** ... Except by you, ma puce. You understand me, don't you?
-**Jeanne:** Because... all our lives, we've both been so afraid... of that terror only we know of.
-**Meursault:** ... Correct.
-**Hong Lu:** Afraid...? Could you explain what you mean by that?
-**Jeanne:** ... So that's your starting line. How distant, these worlds we live in.
-**Jeanne:** But... that's all well, long-standing customers of the future... and the ones who try to nail down my kindred soul.
-**Jeanne:** Let me introduce you to my world. The world of ma puce.
-Jeanne twirls around to face the white void behind her. It begins to come alive in a slightly different hue, as though someone were painting it anew.
-**Jeanne:** I was already exhausted by the time I was 8 years old.
-**Jeanne:** I often felt as though the world had wound itself far too tightly around me.
+**Dante:** Czuję obecność Złotej Gałęzi… gdzieś bardzo blisko.
+**Dante:** Ale… w którą stronę…
+**Jeanne:** Złota Gałąź jest… bardzo blisko, a zarazem daleko.
+**Jeanne:** Na… zewnątrz Domu Towarowego Sisyphe. Nie w tej przestrzeni umysłu, tylko w materialnym budynku… w którym śnią skazani na karę Sisyphe.
+**Ishmael:** Czyli od początku nie było żadnego sposobu, żeby wynieść stąd Złotą Gałąź? Jakoś znajomy ten schemat…
+**Meursault:** …
+**Jeanne:** …Mówiłam ci, ma puce.
+**Jeanne:** Że zakończenie się nie zmieni.
+**Dante:** To… czym jest to miejsce?
+**Dante:** Każde piętro domu towarowego… miało jakąś rolę.
+**Meursault:** Kierownik… zastanawia się nad tym miejscem, ponieważ każde piętro domu towarowego… miało jakąś rolę.
+**Jeanne:** Hi, hi.
+**Jeanne:** Po mniej więcej 3 dniach od trafienia do Domu Towarowego Sisyphe… większość klientów zaczyna się przyzwyczajać do otoczenia.
+**Jeanne:** Po tygodniu robią zakupy, ubierają się, zaczynają zbierać gałki oczne…
+**Jeanne:** Po jakichś dwóch tygodniach jedni wstępują do Le Rouge albo Le Noir, inni bezmyślnie podążają za modą.
+**Jeanne:** I tak… stopniowo przestają być obcymi.
+**Jeanne:** Pamiętam, jak tu weszliście pierwszy raz. Oszołomieni… wszystko budziło w was pytania i wydawało się obce.
+**Jeanne:** Czemu oni zbierają gałki oczne? Czemu nie możemy niczego dotknąć? Co to jest Le Rouge, a co Le Noir? Czemu mają taką obsesję na punkcie ubrań… czemu tak lgną do złotego blasku…
+**Jeanne:** Dziwne. Czemu to miejsce takie jest?
+**Jeanne:** Skoro zaczęliście w tym pokoju szukać po omacku śladów domu towarowego… ma puce, twoi nowi koledzy z pracy… chyba stali się wspaniałymi klientami.
+**Outis:** …Chcemy wiedzieć, co to za miejsce.
+**Outis:** Tak wielka przestrzeń nie istnieje bez powodu.
+**Jeanne:** Och, co za męka. To przekonanie, że nic nie istnieje bez powodu, które bierzecie za oczywistość…
+**Jeanne:** Właśnie to oczekiwanie, że istnienie musi mieć jakiś powód, jest przekleństwem.
+**Jeanne:** To, co zobaczyliście… to, krótko mówiąc, mój pokój. Dach domu towarowego, miejsce, które było niczym.
+**Jeanne:** W Domu Towarowym Sisyphe mnóstwo rzeczy jest przybitych gwoździem… ale to jedno miejsce zostawiłam wolne.
+**Jeanne:** Mój pierwotny początek, którego nie objęło żadne spojrzenie. Obszar nicości, niebędący niczym, co można sobie wyobrazić.
+**Jeanne:** Oczywiście to też niedługo będzie dawną historią. Przybity gwoździem spojrzeniami, które tu przyprowadziłeś, ten pokój zostanie teraz czymś zdefiniowany. Kiedy do pokoju wpada światło… zawsze kładzie się cień, prawda?
+**Heathcliff:** …Chyba nie tylko ja nic z tego nie skumałem, co?
+**Gregor:** Poza tym, że jest tu pusto… i jasno, to nic a nic…
+**Jeanne:** Nie szkodzi, nie mówiłam tego, żebyście zrozumieli.
+**Jeanne:** Ale… ty zrozumiałeś, prawda, ma puce?
+**Jeanne:** Bo my… od dawna żyjemy w tym lęku.
+**Meursault:** …Tak.
+**Hong Lu:** Lęk… Co ma pani na myśli?
+**Jeanne:** …Więc od tego trzeba zacząć. Ależ to daleko.
+**Jeanne:** Ale… niech będzie. Wam, gościom, którzy długo zostaną w tym domu towarowym, i wam, którzy chcecie przybić gwoździem kogoś, kto mnie rozumie.
+**Jeanne:** Opowiem wam o moim świecie. I o świecie ma puce.
+Jeanne obraca się w miejscu i patrzy w pustkę, a śnieżnobiały pokój zaczyna się zabarwiać w nową przestrzeń.
+**Jeanne:** Od ósmego roku życia byłam zmęczona.
+**Jeanne:** Często myślałam, że świat za mocno mnie oplata.
 
-#### Snow Globe, 7F
+#### Śnieżna kula, 7. piętro
 
-**Jeanne:** One day, I was dragging my feet by a store, and a swirling snow globe on display behind a shop window returned my gaze.
-**Jeanne:** Past the transparent glass sphere, I could see a miniature village and a gentle flurry of snow blanketing it flake by flake.
-**Jeanne:** I saw a miniature child in front of a miniature house inside a miniature village. She was looking at a miniature snowman.
-**Jeanne:** After staring at it for a while, a thought suddenly came to me.
-**Jeanne:** Does that miniature child... understand the meaning of that snowman, or the snowflakes that made him?
-**Jeanne:** Does she know that there is a giant, whose gaze she came to bear, standing right by the precipice of that fragile wall of her world?
-**Jeanne:** Eventually, when I broke my gaze from it and looked around at my own world...
-**Jeanne:** ... an unbearable sense of vertigo descended upon me, like an unavoidable blanket of snow threatening to smother everything.
-**Jeanne:** I think that was when it began. My blue dress, the flickering streetlight, the attaché case that brushed against me as someone passed...
-**Jeanne:** ... all the busy people rushing to get to wherever they needed to be, and... everything that this awful world nurtured... all of it felt so *nauseating*.
-**Jeanne:** From then until I turned 15, I was sent to hospital after hospital, doctor after doctor.
-**Jeanne:** Did I consume an experience I shouldn't have? Was this issue physiological? Which organ's the one that went wrong? What combination of medicine and experience should I consume to get better?
-**Jeanne:** But... nothing helped. The nights came, stained with fear and terror and sleeplessness. And the long years of incarceration simply went on.
-**Jeanne:** Looking back, it's not such a mystery. Because this strange sensation that'd been haunting my waking moments was... not something those treatments could fix, let alone be diagnosed by others.
-**Jeanne:** It was during those years that something suddenly broke inside me, like an exploding light bulb. Despair took hold of me... and for good. Do you know why?
-**Meursault:** You realized that the world hadn't changed at all.
-**Jeanne:** No. The world was just as it used to be when I'd left it, while I'd been irreversibly transformed.
-**Jeanne:** Walls were still walls. Chairs were still chairs. People kept talking the same talk, and the City still ran like clockwork...
-**Jeanne:** I was the only one who found it all so alien. It was suffocating. Like choking on air that everyone else breathed in just fine.
-**Jeanne:** So I decided to keep it all to myself... The nausea... the fear... the existence... *all* of it.
-**Meursault:** .......
-**Meursault:** And that is how you were employed as a Giant.
-**Jeanne:** That's right. Want to know the funny bit? The room I work in—my office—looks a lot like this one.
-**Jeanne:** The rooms of the Giants who create and oversee this enormous department store... are just as empty. Call it our observation deck. Nothing is there, so that nothing can nail us down.
-**Meursault:** ... I am aware of that. You have shared this fact with me, and so has my mother.
-**Don Quixote:** Pray, how dost thou go about thy labors in a room so barren...?
-**Jeanne:** You'd like to know what we do at work? Well, we clock into the office, sit in rooms as empty as this, and... read the work manual aloud to the customers of the department store. We nudge them here and there, our Voices creating conflicts and behaviors that lead to the production of high-quality experiences.
-**Jeanne:** Then... the workers at the Sisyphe Tower plaster those raw experiences with meaningless, opaque veneers... and voilà, that's a batch of Canned Experiences—packaged, labeled, and ready for distribution throughout N Corp. and the rest of the City.
-**Jeanne:** Our customers then purchase those cans at supermarkets. They take them to the cinema, parks, homes, department stores... to consume those fresh, Grand Magasin Sisyphe-sourced experiences.
-**Jeanne:** What we make here defines every facet of our customers' emotions and their lives with a façade as thin as a can label.
+**Jeanne:** Aż pewnego dnia moje spojrzenie spotkało się ze śnieżną kulą wystawioną za szybą.
+**Jeanne:** W przezroczystej szklanej kuli na małe miasteczko padał śnieg…
+**Jeanne:** a mały człowiek z małego domku… patrzył na małego bałwana.
+**Jeanne:** Patrzyłam i patrzyłam, aż nagle przyszło mi do głowy coś takiego.
+**Jeanne:** Czy ten mały człowiek… wie, co znaczy bałwan przed nim, co znaczą płatki śniegu?
+**Jeanne:** Czy wie, że zza przezroczystego szkła… jest obserwowany przez olbrzyma?
+**Jeanne:** A potem odwróciłam wzrok i rozejrzałam się wokół…
+**Jeanne:** i wiesz co? Nieznośny zawrót głowy osiadł na całym moim ciele jak gęsty śnieg.
+**Jeanne:** Pewnie wtedy się zaczęło. Moja niebieska sukienka, migająca latarnia, teczka, która mnie potrąciła…
+**Jeanne:** przechodnie i wszystko, co wyrosło w tym okropnym świecie… zaczęło przyprawiać mnie o mdłości.
+**Jeanne:** Do piętnastego roku życia chodziłam po niezliczonych szpitalach.
+**Jeanne:** Jakie doświadczenie źle zjadłam, z którym narządem jest coś nie tak, jakie leki i doświadczenia muszę jeść, żeby wyzdrowieć…
+**Jeanne:** Ale… nic to nie dało. Przychodziły noce poplamione lękiem, przerażeniem i bezsennością… a długie dni wygnania po prostu trwały.
+**Jeanne:** Nie o to chodziło. Tego wrażenia… od początku nikt inny nie mógł zdiagnozować.
+**Jeanne:** Wtedy nagle, i na zawsze, popadłam w rozpacz. Wiesz dlaczego?
+**Meursault:** Pewnie dlatego, że… na świecie nic się nie zmieniło.
+**Jeanne:** Właśnie. Świat został tam, gdzie był, a zmieniłam się tylko ja.
+**Jeanne:** Także potem ściana zawsze była ścianą, a krzesło zawsze krzesłem. Ludzie dalej rozmawiali, Miasto kręciło się regularnie…
+**Jeanne:** Tylko ja czułam, że to wszystko jest obce, aż do utraty tchu.
+**Jeanne:** Więc… postanowiłam zachować to dla siebie. Zawrót głowy, lęk, istnienie, to wszystko.
+**Meursault:** …
+**Meursault:** Dlatego, Jeanne, mogłaś zostać Olbrzymem.
+**Jeanne:** Tak, zostałam Olbrzymem. Wiesz co? Pokój, w którym pracuję… przypomina ten.
+**Jeanne:** Pokój Olbrzyma, który tworzy ten ogromny dom towarowy i na niego patrzy… jest tak samo pusty. Żeby nic nas nie przybiło gwoździem.
+**Meursault:** …Wiem. Mówiłaś mi, i Matka też mi mówiła.
+**Don Quixote:** W tak pustej komnacie… jakimże sposobem pracować można?
+**Jeanne:** Olbrzymi… codziennie przychodzą do pokoju do pracy i czytają instrukcję. Żeby klienci domu towarowego wytwarzali dobre doświadczenia, Głosem podsycają rozmaite konflikty i zachowania.
+**Jeanne:** A potem… w Wieży Sisyphe te doświadczenia pokrywa się grubo pustą, mglistą powłoką… i jako konserwy z doświadczeniem trafiają do N Corp., do Miasta.
+**Jeanne:** W supermarketach, w kinach, w parkach, w domach, w domach towarowych… ludzie jedzą doświadczenia wytworzone tutaj.
+**Jeanne:** Definiujemy ich życie, ich radości, gniewy, smutki i rozkosze… przyklejając tylko przekonującą powłokę.
 
 #### ???
 
-**Dante:** The location is shifting again.
+**Dante:** Znowu zmieniło się miejsce.
 
-#### N Corp. Sisyphe Tower
+#### Wieża Sisyphe N Corp.
 
-**Meursault:** ... This... is my former place of employment, the Sisyphe Tower.
-**Jeanne:** Yes. This is where you spent countless days of your life nailing each experience that came your way on a conveyor belt.
-**Jeanne:** I'd heard about you, you know. You had many names—the son of a Giant, the crème de la crème among the employees of the Sisyphe Tower, our up-and-coming factory manager, the youngest One Who Nails to date—none of which meant anything to me.
-**Meursault:** It wasn't the evaluation in the eyes of others that drew your gaze to me. It was because you sensed a kindred soul when we looked into each other's eyes.
-**Jeanne:** Despite the fundamental differences in our... *estrangements*, we still understood each other.
-**Jeanne:** I recall how you used to furrow your brows even as you made a neat tower out of those cans, because you couldn't understand what any of that orderliness meant.
-**Meursault:** ... Arranging objects in an orderly fashion did not constitute any form of meaning.
-**Meursault:** Rather, it revealed the mutual disinterest and apathy in people, which only highlighted the depth of alienation.
-**Meursault:** Consistency and structure gave me no comfort.
-**Jeanne:** ... Because you did not know why that consistency and the rules that governed it existed to begin with. Rules... truths... all dictate where our lives are supposed to go, but their reasoning? Always so flimsy and futile.
-**Jeanne:** The only one among us who can sustain himself on crutches like that has to be the Chaplain. Structures like those are his way of struggling against this contingent world, you see.
-**Jeanne:** Ma puce, I don't understand the point you're trying to prove by making another meaningless choice.
-**Jeanne:** ... If you're so willing to let others steer you, why don't you just embrace the sunshine instead?
-**Meursault:** ... You've been hearing it too.
-**Jeanne:** Yes. That warm, wonderful voice... It is whispering in my ears... even as we speak.
-**Jeanne:** ... Tell me. What do the whispers from the sunshine say to you?
-**Meursault:** The sunshine says... that I can remain as I am now.
-**Meursault:** That I don't need to change from my current state. That I can stay fettered by countless chains that bind my body, which allow me to remain unrestrained by any gaze... That it can help me live out my life in peace—in gentle indifference.
-**Jeanne:** But you keep refusing the sunshine. Is it because of what happened with... your mother?
-**Meursault:** .......
-**Jeanne:** Still not much of a talker, huh.
-**Jeanne:** You feel it too, don't you? This sunshine, it...
-**Jeanne:** ... it *gets* us.
+**Meursault:** …To jest… Wieża Sisyphe, w której pracowałem.
+**Jeanne:** Tak, tu z zapałem przybijałeś gwoździem niezliczone doświadczenia.
+**Jeanne:** Dobrze znałam plotki. Syn Olbrzyma, najlepszy z elity Wieży Sisyphe, przyszły dyrektor zakładu, najmłodszy Przybijający… ale żadne z tych słów mnie nie zainteresowało.
+**Meursault:** Twój wzrok przyciągnęły… nie takie cudze oceny… tylko poczucie pokrewieństwa, które poczułaś, gdy spotkały się nasze oczy.
+**Jeanne:** Obcość, którą czuję ja, i obcość, którą czujesz ty… są z gruntu różne… a mimo to potrafiliśmy się zrozumieć.
+**Jeanne:** Dobrze pamiętam twoją minę: starannie układałeś konserwy w stosy… i marszczyłeś brwi, jakbyś tego nie rozumiał.
+**Meursault:** …Nawet jeśli ułożyć rzeczy w porządku, nie składają się w jedno znaczenie.
+**Meursault:** Wręcz przeciwnie… w tej obojętności wobec siebie nawzajem obcość każdej z nich wychodziła jeszcze mocniej.
+**Meursault:** To, że coś było regularne, nie przynosiło mi spokoju.
+**Jeanne:** …Pewnie dlatego, że nie znałeś powodu, dla którego istnieją zasady. Zasady, prawdy… ciągle próbują nas gdzieś posłać… a ich powody są zawsze pełne bzdur.
+**Jeanne:** Spośród takich jak my tylko kapelan potrafi oprzeć na czymś takim życie. Szukanie spokoju przed zasadami, prawdami, czymś absolutnym… to jego własny sposób, żeby się miotać.
+**Jeanne:** Ma puce, za nic nie rozumiem, po co znowu chcesz dokonać bezsensownego wyboru.
+**Jeanne:** …Skoro i tak dajesz się tak miotać, mógłbyś równie dobrze oddać się światłu słonecznemu.
+**Meursault:** …Jeanne, ty też go słyszałaś.
+**Jeanne:** Tak, wciąż słyszę ten ciepły… cudowny głos. Nawet w tej chwili.
+**Jeanne:** …Dlatego chcę usłyszeć. Co tobie szepcze światło słoneczne.
+**Meursault:** Światło słoneczne… mówi mi, że mogę tak zostać.
+**Meursault:** Że może mi pomóc żyć cicho… w czułej obojętności… nie dając się pochwycić spojrzeniom, nawet jeśli owinę się mnóstwem łańcuchów.
+**Jeanne:** Ale ty ciągle odrzucasz światło słoneczne. Czy to… przez twoją matkę?
+**Meursault:** …
+**Jeanne:** Wciąż jesteś małomówny?
+**Jeanne:** Ale ty też wiesz. Promienie słońca…
+**Jeanne:** nas rozumieją.
 
-#### A Bright Room, 7F, Past
+#### Jasny pokój, 7. piętro: przeszłość
 
-**Jeanne:** To imagine that there could be someone capable of speaking to us Giants in the Grand Magasin...
-**Jeanne:** The Voice of Voices... Are you some kind of god, wise and omniscient?
-**???:** I'm not divine, no. I wouldn't even say that I'm particularly wise, either.
-**???:** I'm just someone who's honest about her feelings and has a concrete purpose... Just another human being, like yourself.
-**Jeanne:** You're *human?*
-**???:** I know how this looks, but I am human.
-**???:** Which is why I'm imperfect and anxious, too.
-**???:** And I worry all the time that my voice might fail to reach everyone.
-**???:** The Sephirot design of the Grand Magasin Sisyphe was so flawless... that I could not find a way to reach those within.
-**Jeanne:** ... But you did, eventually. Found your way through the cracks of the crumbling department store.
-**???:** Jeanne, I understand that you are still afraid. Of being forced to return to that world out there that so readily pins you with its nails, where you can't even be yourself.
-**Jeanne:** ... I don't have a choice anyway. This world... Sisyphe... doesn't even exist.
-**???:** The important thing is... to remain yourself, no matter what. It's *you* who matter the most.
-**???:** I understand the things you're feeling. That guilt, that sense of duty, of responsibility... I've been there. I know all too well the weight of the same things that are crushing you now.
-**???:** But those aren't *yours*, Jeanne—if they're feelings at all. They're no more than a set of uniform, manufactured values the City instilled in you as it sacrificed and crushed you without ever asking for consent.
+**Jeanne:** Że w tym domu towarowym… ktoś może dać nam, Olbrzymom, usłyszeć swój głos.
+**Jeanne:** Głos Głosów. Czy jesteś… mądrym bogiem, który wie wszystko?
+**???:** Nie jestem bogiem, a już tym bardziej nie jestem mądra.
+**???:** Jestem po prostu… człowiekiem, który jest szczery wobec swoich uczuć i ma wyraźny cel.
+**Jeanne:** Ty jesteś człowiekiem?
+**???:** Choć tak wyglądam, jestem człowiekiem.
+**???:** Dlatego jestem niedoskonała i drżę z niepokoju.
+**???:** Że może są tacy, do których nie dociera mój głos…
+**???:** Ten Dom Towarowy Sisyphe zaprojektowano sefirotycznie tak dobrze, że w żaden sposób nie mogłam do niego dotrzeć.
+**Jeanne:** …A jednak dotarłaś. Wcisnęłaś się w pęknięcia rozpadającego się domu towarowego.
+**???:** Jeanne. Wciąż będziesz się bać. Tego, że musisz wrócić do świata, w którym ciągle cię przybijają gwoździem i nie możesz być sobą.
+**Jeanne:** …Ale muszę wrócić. Bo ten świat nie istnieje naprawdę.
+**???:** Ważne jest, żeby być sobą. W gruncie rzeczy najważniejsza jesteś ty sama.
+**???:** Poczucie winy, poczucie misji, poczucie odpowiedzialności… To, co kiedyś przygniatało mnie, a teraz przygniata ciebie.
+**???:** To nie są twoje uczucia, Jeanne. To ujednolicone wartości, które stworzyło to Miasto, kiedy samowolnie cię poświęcało i przygniatało.
 
-#### A Bright Room, 7F
+#### Jasny pokój, 7. piętro
 
-**Jeanne:** I'd considered ego molded into the form of a tool... or the bare minimum of morpheme required for communication...
-**Jeanne:** But... the Voice is right. I just want to be me; that's all I want. I don't want to have to cut and trim myself to fit into their arbitrary world.
-**Jeanne:** So if you'd rather keep making those meaningless choices, keep twisting the script, hoping for something to change in this inert world...
-**Jeanne:** ... then I'll have to fight you to make you understand...
-**Jeanne:** ... that we don't have to be afraid anymore.
-**Jeanne:** That we can remain just like this.
-**Mother:** The gaze... The sun...! The voice...!! It keeps following me!!
-**Mother:** Stalking me ever since those long, dark days... and the painfully bright nights came and went... It's here, even now... Closing in around me...!
-**Prokurator:** Defendant. State your reasons for committing the act. Answer!
-**???:** No more minding the gaze of others. No more minding the thoughts of others. You could simply *be* yourself... *live* as yourself.
-**???:** Let me help you.  Even if yours is a color no other person can understand, even if that color remains only in your eyes...  I'll still help you paint the world with it.
-**Meursault:** ... It's sweltering.
+**Jeanne:** Jaźń ulepiona jako narzędzie… najmniejsze morfemy potrzebne do porozumienia… o tym też myślałam, ale…
+**Jeanne:** Głos ma rację. Chcę po prostu być sobą. Nie chcę się wciskać w ich świat.
+**Jeanne:** Więc jeśli ciągle chcesz dokonywać bezsensownych wyborów, liczyć na różnicę, której nie ma, i ciągle wykręcać scenariusz…
+**Jeanne:** to muszę ci to pokazać, choćby w starciu.
+**Jeanne:** Że możemy się już nie bać.
+**Jeanne:** Że możemy tak zostać.
+**Matka:** To słońce, które na mnie patrzy, które za mną chodzi! Ten głos!
+**Matka:** Słyszę go od dnia, w którym przetrwałam te długie, ciemne dni i długie, jasne noce… Nawet teraz, nawet w tej chwili czuję go bez przerwy!
+**Prokurator:** Dlaczego… oskarżony Meursault… zabił matkę… Odpowiadać!
+**???:** Bez oglądania się na innych, bez myślenia o tym, co sobie pomyślą… mógłbyś po prostu żyć po swojemu, jako ty sam.
+**???:** Pomogę ci. Choćby nikt tego nie rozumiał, choćby to był tylko twój kolor… żebyś mógł nim pomalować cały świat…
+**Meursault:** …Gorąco.
 
 ### Etap 10-36
 
@@ -2743,639 +2763,780 @@ Jeanne twirls around to face the white void behind her. It begins to come alive 
 
 #### ???
 
-**Dante:** ...!
-Memories and experiences come crashing back in waves:
-All of the things that I've been doing here. The reason for the past choices I made in this place.
-**Faust:** The volume of information is...
-**Ryōshū:** *puff* So that's the episode recap.
-I wasn't the only one who was going through it.
-The Sinners were all clutching their heads, coming to grips with the sudden resurgence of memories.
-Outis, seemingly the first to make sense of the situation, turned in my direction.
-**Outis:** We ought to extol your tireless efforts throughout this ordeal with our utmost awe and praise, Executive Manager. However...
-**Outis:** It would seem that the situation at hand must take priority. May I ask whether you have any intelligence concerning the Warden's identity?
-**Dante:** We'd always be returned to the Fount whenever we failed...
-**Dante:** But there were times when we were sent back a bit differently.
-**Meursault:** ... In a manner resembling Liquidation.
-**Strażnik Więzienny?:** By way of the false god's shard, ye would elect to forsake your duty than surrender to your punishment with due contrition...?
-**Faust:** Then that's the one who...
-**Dante:** Yeah. The reason we've never been allowed to make a *real* choice in the Grand Magasin.
-**Meursault:** ......
-**Meursault:** What is your decision, Manager?
-**Strażnik Więzienny?:** Hearken to me, ye who have sinned...
-**Strażnik Więzienny?:** The lot of those who have sinned... is to submit to the order and law as ordained...
-**Dante:** ... I have no idea if I'm making the right decision, but...
-**Dante:** ... It's time we did something different.
-**Strażnik Więzienny?:** ... Ye shall writhe and suffer... in the pain ye have visited upon yourself...!
+**Dante:** …!
+Wspomnienia i doświadczenia wdzierają się jak fale.
+Co robiłem, dlaczego dokonałem takiego wyboru.
+**Faust:** Taka ilość informacji…
+**Ryōshū:** Fuu… Więc to był ten odcinek.
+Nie dotyczyło to tylko mnie.
+Grzesznicy także najwidoczniej przypomnieli sobie jakieś wspomnienia, bo każdy z zagubioną miną trzymał się za głowę.
+Outis, która chyba najszybciej pojęła sytuację, zwróciła się do mnie z pytaniem.
+**Outis:** Pragnęłabym złożyć najwyższe wyrazy uznania dla trudów, które dotąd pan poniósł, Kierowniku, jednakże…
+**Outis:** Pierwszeństwo musi mieć rozwiązanie obecnej sytuacji. Czy domyśla się pan, kim jest ta postać?
+**Dante:** Po każdej porażce możemy wrócić do Źródła, ale…
+**Dante:** Czasem wracaliśmy w trochę inny sposób.
+**Meursault:** …Przypominało to likwidację zapasów.
+**Strażnik Więzienny?:** Zamiast pokornie przyjąć karę… odłamkiem fałszywego boga… powinność porzucacie…?
+**Faust:** Czyli to on…
+**Dante:** Tak. To przez niego w Domu Towarowym Sisyphe nie mogliśmy dokonać ‘innego wyboru’.
+**Meursault:** …
+**Meursault:** Co pan postanowi?
+**Strażnik Więzienny?:** Słuchaj… grzeszniku…
+**Strażnik Więzienny?:** Grzesznik niechaj jak grzesznik… porządkowi się poddaje…
+**Dante:** …Nie wiem, czy to słuszne.
+**Dante:** Ale musimy wybrać inaczej.
+**Strażnik Więzienny?:** W zasłużonej męce…! Miotać się… będziecie…!
 
 *— W trakcie walki —*
 
-**Heathcliff:** ... Oi, the tosser looks right as rain again...
-**Hong Lu:** We've fought plenty of people who regenerate or heal themselves, but the way he does it seems...
-**Sinclair:** ... It's almost like he turned back time. Like you do, Manager.
-**Dante:** .......
-**Strażnik Więzienny?:** Naught but a futile struggle in a sealed world...
-**Strażnik Więzienny?:** Ye have nowhere to flee...
-**Strażnik Więzienny?:** The candles that lay bare the sins... shall never dim...
-**Strażnik Więzienny?:** Nor shall the pursuance of punishment for those who have sinned... ever cease...
-**Meursault:** ... I have no reason to flee. Even if a way exists.
-**Strażnik Więzienny?:** O Sinful One... what is... thy purpose...?
-**Meursault:** ... To follow the Manager's judgment.
-**Strażnik Więzienny?:** The sinful one... is yet...
-**Strażnik Więzienny?:** ... to comprehend... the weight of his sin...
-**Strażnik Więzienny?:** Neither the order of things... nor time itself... shall stand in thy support...
-**Strażnik Więzienny?:** Never shalt thou elect... to walk the path of iniquity again...
-**Strażnik Więzienny?:** And so, thou who hast sinned... now shall commence... thine unending penance...!
+**Heathcliff:** …Ej, to coś nagle jest jak nowe?
+**Hong Lu:** Nieraz już walczyliśmy z kimś, kto się regeneruje albo leczy, ale jego sposób jest jakiś…
+**Sinclair:** …Jakby cofnął czas. Tak jak pan, Kierowniku.
+**Dante:** …
+**Strażnik Więzienny?:** Daremny to opór w zamkniętym świecie…
+**Strażnik Więzienny?:** Nie ma dokąd uciec…
+**Strażnik Więzienny?:** Świeca, która grzech na jaw wydobywa… nigdy nie zgaśnie…
+**Strażnik Więzienny?:** A kara wymierzana grzesznikom… nigdy nie ustanie…
+**Meursault:** …Nawet gdyby istniała inna droga, nie mam powodu uciekać.
+**Strażnik Więzienny?:** Grzeszniku… jaki jest… twój cel…
+**Meursault:** …Iść za osądem Kierownika.
+**Strażnik Więzienny?:** Grzesznik wciąż…
+**Strażnik Więzienny?:** nie pojął… ciężaru swych win…
+**Strażnik Więzienny?:** Ani porządek… ani czas… nie staną po stronie grzesznika…
+**Strażnik Więzienny?:** By już nigdy… głupiego wyboru nie dokonał…
+**Strażnik Więzienny?:** Grzeszniku… rozpocznij… spowiedź bez końca…!
 
 *— W trakcie walki —*
 
-Inch by inch, the Warden's hunched back began to straighten...
-And the ominous, cold light gradually took on a brilliant golden hue.
-**Kapelan:** ... Can't remember the last time I got to stretch my back in the Grand Magasin.
-**Dante:** He's... completely changed...
-**Kapelan:** *sigh* Meursault, the sinful one... Dante, Executive Manager of Limbus Company... and the rest of the team, I presume.
-**Dante:** .......
-**Faust:** Who... are you?
-**Kapelan:** Ah. I should've introduced myself earlier. I am the Voice of the Obsidian God of Le Noir, the Warden who watches over those condemned to the Sisyphe Penalty... and one of the four Giants of Grand Magasin Sisyphe.
-**Kapelan:** Ah, what am I saying? Let's exchange our business cards and save us the trouble. Here's mine.
-The Warden... the man, I mean, gave a casual wave of his hand. A business card fluttered down in front of us.
-Printed on the disturbingly ordinary business card was the title "Giant - N Corp. Grand Magasin Sisyphe"... and a name.
-**Meursault:** ... Maurice. The Chaplain.
-**Kapelan:** Just call me "Chaplain." Your mother did, too.
-**Dante:** .......
-**Outis:** You'd not reveal your true form without cause. Have you come to issue an ultimatum?
-**Kapelan:** We're rather past the warning stage, wouldn't you say?
-**Kapelan:** I mean, you people certainly don't look like the sort who'd let death and eternal recurrence get in the way of whatever you're after...
-**Kapelan:** And there's the entire Sisyphe System being on the fritz ever since the White Nights and Dark Days phenomenon—whatever it did to the Grand Magasin, something's letting bothersome headaches like you slip through the rules.
-**Kapelan:** So I've come to lock you up forever in some miserable corner.
-**Sinclair:** Forever...?
-**Kapelan:** That man, Meursault, has been sentenced to the Sisyphe Penalty. Even a lifetime spent observing the rules of this place and repenting his crime would scarcely suffice...
-**Kapelan:** ... So... when he insists on circumventing the rules, killing essential customers left and right... "It hath become self-evident that the sincerity of the sinful one is suspect—his penitence, perforce, hath come under the selfsame doubt...!" ... is what I'm getting at.
-**Hong Lu:** You're saying you're here because we broke the rules and tried to leave this department store with Meursault.
-**Kapelan:** *chuckle* Truth be told, I couldn't care less about you leaving this place or taking the convict with you, though I couldn't tell you if that's even possible.
-**Kapelan:** But when you start defying fate—that is, the Sisyphe System itself—you create serious problems for both the quality and quantity of the Experience Batter this department store produces.
-**Kapelan:** Doesn't the idea terrify you? The collapse of order and the truths as established by N Corp.?
-**Kapelan:** Where order falls, only barbarism will remain.
-**Kapelan:** N Corp. would revert to its old ways. Scouring every Backstreet and Nest out there, driving nails into people's brains to harvest their experience fresh from the flesh... like savages.
-**Sinclair:** .......
-**Kapelan:** ... Therefore, in accordance with the rules of the Sisyphe System, I hereby quarantine Meursault, who is guilty of murdering a Giant, into solitary confinement.
-**Kapelan:** ... I'll see you when you're ready to repent.
-**Dante:** W-wait...!
-**Gregor:** H-hey...!
-**???:** Do you mind closing the door, Meursault? Don't let a single ray of sunlight in—I don't want a single gaze to peer in.
-**Kapelan:** Remember... and reflect upon the sin you committed with those hands.
-**???:** Ghk... Kergh...
-**Meursault:** .......
-**Meursault:** I killed Mother.
-**Kapelan:** Now, that's not exactly the kind of crime that can be dressed up as the mistake of youthful foolishness, is it? Even when viewed through the most sympathetic lens, it's a bizarre, nonsensical crime that goes against the very idea of common sense.
-**Kapelan:** What you did left N Corp. facing consequences that could not be undone, to say the least.
-**Kapelan:** Everyone was shocked. To murder your own mother in such a cruel manner... People were outraged at the sheer... inhumanity.
-**Kapelan:** It won't be a prison that confines you... nor the Grand Magasin Sisyphe.
-**Kapelan:** A sinner is imprisoned by his sin. It's that simple. By rights, you should remain confined here to face your sins, learning regret and repentance.
-**Meursault:** Mother generally returns from work at approximately 19:10. I arrive home somewhat earlier, at 18:00.
-**Meursault:** The first thing I do is close every window that I've left open to air out the house.
-**Meursault:** Then I draw the black curtains over them, obscuring the view outside.
-**Meursault:** Welcome home, Mother.
-**Matka:** ... The windows and curtains. Have you closed them all?
-**Meursault:** Yes.
-**Meursault:** Mother was terrified of the world—the gaze of others.
-**Meursault:** She never went out without sunglasses. Even when walking down the street, she kept her head lowered, eyes fixed adamantly on the ground.
-**Meursault:** At 19:30, Mother and I dine together.
-**Mother:** Commit those looking eyes to memory. Those people may not mean any harm when they look at me, but...
-**Mother:** Once a gaze captures me... the beholder, whether meaning to or not, will nail me in place, fixing me inside their brain.
-**Mother:** My very existence, taken away, pinned down, and framed to be remembered however they please.
-**Mother:** Aah, how awful is that...? Just the thought of it is more than I can bear.
-**Meursault:** Mother recounts the things that distressed her throughout the day. Throughout every part of her daily life.
-**Mother:** We have no choice... but to stay nailed and fixed... once someone's gaze has hold of us.
-**Mother:** Think about it... All those people you passed by today, eating their evening Canned Experiences just as we do... And when you—your existence, taxidermied in someone's memory—happens to surface... you have no choice but to exist. To exist in a way you never even wanted...
-**Mother:** I'm afraid, Meursault... But I wish at least you could be free of this fear. Ah... If that's even possible...
-**Meursault:** As always, the conclusion of mother's despair is a conversation with herself.
-**Meursault:** I listen attentively to every utterance, but I answer none of it.
-**Meursault:** I merely prepare the meal, as family should, as a son should... and eat Canned Experiences with her.
-**Meursault:** There is neither despair nor fear in the can.
-**Meursault:** Mother and I get to spend a peaceful and pleasant evening together. As a happy, loving family.
-**Meursault:** Mother has a long, heavy chain hanging in the most conspicuous part of the living room.
-**Meursault:** For us, it was... a symbol, an indicator—something that could alleviate not just her fears but mine as well.
-**Mother:** This chain in our home is a reminder, Meursault. I always look at it to tell myself that I need to be careful.
-**Mother:** You can feel them out there, can't you? The people who exist. People who are watching us without even realizing that they are watching us.
-**Mother:** Your maman... I've... always been tethered to that feeling, and it has wrung every part of me... dry.
-**Mother:** People make me afraid.
-**Mother:** They remember me however they like, then they expect whatever they like. And then, I fail to fit...
-**Mother:** All of it drags me deeper like ponderous weights. Makes me afraid.
-**Mother:** Each pair of eyes is a chain that is forced upon my limbs, pulling in all directions until I'm ripped apart into unrecognizable pieces...
-**Meursault:** Mother was in pain. Her limbs were intact, yet she felt the pain of having her arms and legs torn from her.
-**Meursault:** .......
-**Meursault:** How do you... endure the pain of being torn apart, Mother?
-**Meursault:** Perhaps it was something from the question. Relief crossed Mother's face as she directed her gaze toward the ceiling, like a supplicant graced by a holy relic, our salvation...
-**Meursault:** ... the chains hanging in our home.
-**Mother:** You chain yourself before the chains of others bind you.
-**Mother:** The chains will hold you down... but at least you needn't be hurt.
-**Mother:** They'll take the wounds meant for your skin, as armor to deflect the pain...
-**Mother:** People say only nails and hammers can fix something in place. But for me, chains can bind, too. Chains can affix. So I have faith in the chain.
-**Meursault:** It almost sounded as though she were saying, "I *must* have faith in the chain." Because that is how desperate she looked.
-**Kapelan:** Continue to look upon it. Face the fear of the sinful one.
-**Mother:** The door...
-**Mother:** Do you mind closing the door, Meursault? Don't let a single ray of sunlight in—I don't want a single gaze to peer in. Keep them all out; don't let me bear their gazes.
-**Meursault:** Mother would always set some time aside for herself. She would go into her room, alone, and shut the door.
-**Meursault:** I didn't know what she did inside. But watching that closed door, knowing that she was inside that room all by herself, terrified me.
-**Meursault:** These periods only grew longer after Father left. Mother said that she needed that time—the time spent alone in that room—to endure living.
-**Meursault:** No one was to enter. There were no exceptions.
-**Meursault:** .......
-**Kapelan:** ... Continue to look upon it. Behold the truth that terrifies the sinful one.
-**Meursault:** What was she doing in there? What keeps her going through the pain?
-**Meursault:** Those were not questions born of curiosity.
-**Meursault:** They were concern.
-**Meursault:** They were fear.
-**Meursault:** What I needed was certainty—the reassurance that nothing bad was happening to Mother inside that room.
-**Meursault:** And so...
-**Mother:** Why?! *WHY?!!*
-**Mother:** I'm afraid... So afraid...!!
-**Meursault:** After that day, I decided to never look at my mother again.
-**Meursault:** I had to continue protecting what little peace she found in solitude.
-**Meursault:** Otherwise, I would become the nail, the hammer, and the chains that constrict her and keep her fixed.
-**Meursault:** Regardless of my intent.
-**Mother:** Close... the door, Meursault...
-**Meursault:** Mother and I were bound together.
-**Meursault:** As a being conceptually perceived as "mother," Mother gave birth to me, conferring a shared genetic identity between us.
-**Meursault:** And this obliged us to believe and act as though we were connected with an unbreakable, sublime bond—an ethical, moral insistence that this was simply how a parent and son ought to be. We had long since been bound to each other by that insistence.
-**Meursault:** We were born into a world that required us to feel that way.
-**Meursault:** Or perhaps it was simply a matter of human nature, designed to feel that way.
-**Meursault:** *retch*
-**Meursault:** There would be days when I found myself asking why things had to be this way...
-**Meursault:** Days when fear and vertigo would wash over me as well, leaving me stranded with no way back.
-**Meursault:** .......
-**Meursault:** I followed Mother's instructions. To protect myself, to save myself, I looked at the chain hanging in our home and reminded myself.
-**Meursault:** And I tried my utmost not to nail "Mother" or "her" or "a being" in place,
-**Meursault:** because I understood the terror of being nailed down.
-**Meursault:** .......
-**Kapelan:** O Sinful One, you are afraid.
-**Kapelan:** You are in pain. You are suffering.
-**Kapelan:** There is but one way to make it stop. Repent your sins and submit to the law of the Grand Magasin. It is not too late.
-**Kapelan:** Then, contribute to the humanity N Corp. seeks to uphold, as all convicts here do.
-Yes, I am suffering.
-I want nothing more than to coil the chains around my body, just as my dead mother told me to.
-**Kapelan:** Let your sins define you within the Grand Magasin.
-**Kapelan:** Here in this place, sinners need only submit to the punishment imposed upon them.
-**Kapelan:** If you feel even the slightest pang of conscience and remorse for killing your mother...
-**Kapelan:** Then surrender, for that is what you are duty-bound to feel as her son! That is the burden of sin you must bear as a resident of N Corp.!
+Zgarbione plecy Strażnika powoli się prostują…
+Chłodne światło z wolna nabiera olśniewającej złotej barwy.
+**Proboszcz:** …Nawet nie pamiętam, kiedy ostatnio w domu towarowym mogłem się wyprostować.
+**Dante:** Atmosfera się zmieniła.
+**Proboszcz:** Haa… grzesznik Meursault… Dante, Kierownik Limbus Company… i jego towarzysze, jeśli się nie mylę.
+**Dante:** …
+**Faust:** Kim… pan jest?
+**Proboszcz:** Ach… spóźniłem się z prezentacją. Jestem Głosem Czarnego Boga, za którym podąża Le Noir… Strażnikiem, który pilnuje grzeszników skazanych na karę Sisyphe… i jednym z Olbrzymów Domu Towarowego Sisyphe.
+**Proboszcz:** Nie, zamiast tak gadać, lepiej dam wam wizytówkę. Proszę, bierzcie.
+Ten, który był… Strażnikiem, od niechcenia machnął ręką i przed nami sfrunęła, kołysząc się, wizytówka.
+Na zupełnie zwyczajnej wizytówce widniało stanowisko: Olbrzym Domu Towarowego Sisyphe N Corp.… i nazwisko.
+**Meursault:** …Kapelan Maurice.
+**Proboszcz:** Mów mi po prostu “kapelanie”. Twoja matka też tak do mnie mówiła.
+**Dante:** …
+**Outis:** Nie pokazałbyś prawdziwego oblicza bez powodu… Przyszedłeś nas ostrzec?
+**Proboszcz:** Etap ostrzeżeń mamy chyba dawno za sobą, nie sądzisz?
+**Proboszcz:** Nie wyglądacie na takich, co by się poddali tylko dlatego, że się ich zabija i odsyła z powrotem…
+**Proboszcz:** Nie wiem, o co chodzi, ale może przez to, że System Sisyphe rozkraczył się po Białych Nocach i Ciemnych Dniach… zaczęły się trafiać takie utrapienia jak wy, co wymykają się zasadom.
+**Proboszcz:** Więc przyszedłem, żeby gdzieś was zamknąć na zawsze.
+**Sinclair:** Na… zawsze?
+**Proboszcz:** Skoro skazano go na karę Sisyphe, to nawet gdyby przez całe życie sumiennie przestrzegał tutejszego porządku i pokutował za swój grzech, i tak byłoby mało…
+**Proboszcz:** …a jeśli ciągle łamie porządek i robi, co mu się żywnie podoba… czyż nie muszę zwątpić w szczerość grzesznika…! O to mi chodzi.
+**Hong Lu:** Chodzi o to, że złamaliśmy zasady i próbowaliśmy wyjść z domu towarowego razem z panem Meursaultem.
+**Proboszcz:** Ha. Prawdę mówiąc, nie obchodzi mnie, czy wyjdziecie z domu towarowego razem z grzesznikiem. Nie wiem tylko, czy to w ogóle możliwe.
+**Proboszcz:** Ale w chwili, gdy zaczynacie sprzeciwiać się przeznaczeniu… samemu Systemowi Sisyphe… pojawiają się poważne problemy z jakością i wielkością produkcji ciasta z doświadczeniem, które wytwarza Dom Towarowy Sisyphe.
+**Proboszcz:** Nie boicie się? Że runie porządek i prawdy, które zbudowała N Corp.?
+**Proboszcz:** Tam, gdzie upadnie porządek, zostanie barbarzyństwo.
+**Proboszcz:** Wtedy N Corp. znów, jak dawniej, zacznie wiercić gwoździami w mózgach ludzi ze wszystkich Zaułków i wszystkich Gniazd, żeby wydobywać doświadczenie na własną rękę.
+**Sinclair:** …
+**Proboszcz:** Dlatego… zgodnie z porządkiem Systemu Sisyphe izoluję mordercę Olbrzyma, Meursaulta.
+**Proboszcz:** …Zobaczymy się, kiedy będziesz gotów pokutować.
+**Dante:** C-chwila…!
+**Gregor:** Hej, hej…?
+**???:** Zamknij drzwi, Meursault. Żeby nie wpadł ani jeden promień słońca. Ani jedno spojrzenie.
+**Proboszcz:** Żebyś przypomniał sobie… jaki grzech popełniłeś tymi rękami.
+**???:** Khh… khhh…
+**Meursault:** …
+**Meursault:** Zabiłem Matkę.
+**Proboszcz:** Błąd młodości… Takiego zdarzenia chyba nie da się tak ładnie opakować, co? Nawet przy najlepszych chęciach. Zdrowy rozsądek mówi, że to nienormalne.
+**Proboszcz:** Przez to, co zrobiłeś, N Corp. poniosła doprawdy nieodwracalne skutki.
+**Proboszcz:** Wszyscy byli wstrząśnięci. Twoim brakiem człowieczeństwa… tym, że w tak bezlitosny sposób zamordowałeś własną matkę.
+**Proboszcz:** Nie uwięzi cię ani więzienie… ani Dom Towarowy Sisyphe.
+**Proboszcz:** Grzesznika więzi tylko grzech. Czyż nie powinieneś tkwić tu zamknięty, patrzeć każdemu swojemu grzechowi prosto w oczy, żałować i pokutować?
+**Meursault:** Matka wraca zwykle około 7:10, ja nieco wcześniej, o 18:00.
+**Meursault:** Wracam pierwszy i zamykam wszystkie okna, które zostawiłem otwarte, żeby przewietrzyć.
+**Meursault:** Potem zasłaniam widok na zewnątrz czarnymi zasłonami.
+**Meursault:** Witaj w domu, Matko.
+**Matka:** …Okna i zasłony? Zamknąłeś wszystkie?
+**Meursault:** Tak.
+**Meursault:** Matka bała się świata, spojrzeń innych.
+**Meursault:** Wychodząc, zawsze zakładała okulary przeciwsłoneczne, a idąc ulicą, zawsze nisko spuszczała głowę i patrzyła tylko pod nogi.
+**Meursault:** O 19:30 jem z Matką kolację.
+**Matka:** Zapamiętaj te spojrzenia. Pewnie nie patrzą na mnie ze złą wolą, ale…
+**Matka:** Kiedy raz trafię w czyjeś spojrzenie… zostaję przybita gwoździem w jego mózgu i unieruchomiona.
+**Matka:** Moje istnienie… zostaje w ten sposób odebrane, unieruchomione i zapamiętane, jak komu się podoba.
+**Matka:** Ach, to straszne… Sama myśl jest tak straszna, że nie mogę jej znieść.
+**Meursault:** Matka wyrzuca z siebie wszystko, co dręczyło ją w codzienności, przez cały dzień.
+**Matka:** Kiedy pochwyci nas czyjeś spojrzenie… nie pozostaje nam… nic innego, jak zastygnąć w miejscu.
+**Matka:** Te wszystkie osoby, które dziś minąłeś… pewnie jedzą w domu kolację z konserwy z doświadczeniem, tak jak my… a kiedy nagle przypomni im się twoje istnienie, wypchane i zakonserwowane w ich pamięci… nie będziesz miał wyboru, będziesz musiał istnieć. W sposób, którego wcale nie chciałeś…
+**Matka:** Boję się… Meursault, chciałabym, żebyś chociaż ty się nie bał… Ach… ale czy to w ogóle możliwe…
+**Meursault:** Jak zawsze, rozpacz Matki kończy się słowami, które mówi do samej siebie.
+**Meursault:** Uważnie wysłuchuję każdego słowa Matki, ale na żadne nie odpowiadam.
+**Meursault:** Po prostu, jak przystało na rodzinę, jak przystało na syna… przygotowuję posiłek i razem jemy konserwę z doświadczeniem.
+**Meursault:** W konserwie nie ma ani rozpaczy, ani strachu.
+**Meursault:** Matka i ja spędzamy spokojny, przytulny, zgodny wieczór.
+**Meursault:** Matka zawiesiła w salonie, w najlepiej widocznym miejscu, długi, ciężki łańcuch.
+**Meursault:** Był on dla mnie i dla Matki… symbolem i drogowskazem, który mógł zmniejszyć nasz strach.
+**Matka:** Meursault, mama patrzy na ten łańcuch w domu i zawsze pamięta, żeby uważać.
+**Matka:** Czujesz, że tam, na zewnątrz, są ludzie? Ludzie, którzy patrzą, choć sami nie wiedzą, że zaglądają do środka.
+**Matka:** Mama… całe życie żyła z tym uczuciem, które ściskało jej całe ciało.
+**Matka:** Dlatego boję się wszędzie, gdzie są ludzie.
+**Matka:** Zapamiętują mnie, jak im się podoba, czegoś się po mnie spodziewają, a potem wszystko się rozjeżdża…
+**Matka:** Przez to wszystko jest mi ciężko i strasznie.
+**Matka:** Czuję się tak, jakby każdy z nich na siłę oplatał mnie łańcuchem, a potem wyrywał mi wszystkie kończyny.
+**Meursault:** Matka cierpiała. Czuła ból kończyn wyrywanych co do jednej, choć żadna nie została wyrwana.
+**Meursault:** …
+**Meursault:** To jak… znosić ból wyrywania, Matko?
+**Meursault:** Na to pytanie Matka z ulgą na twarzy, jakby patrzyła na coś świętego, co jako jedyne może nas zbawić…
+**Meursault:** …wskazała łańcuch wiszący w domu.
+**Matka:** Trzeba się zakuć w łańcuch, zanim zwiążą cię łańcuchy innych.
+**Matka:** Kiedy oplecie cię łańcuch, nie możesz się ruszać… ale przynajmniej może nie boleć, prawda?
+**Matka:** Bo stanie się zbroją, która zamiast twojej skóry przyjmie ból…
+**Matka:** Mówi się, że tylko gwóźdź i młot mogą coś unieruchomić. Ale dla mnie tak nie jest. Łańcuchem też można związać i unieruchomić. Tak wierzę.
+**Meursault:** Bliżej było to chyba do “muszę w to wierzyć”. Tak zdesperowana się wydawała.
+**Proboszcz:** …Patrz dalej, nie odwracając wzroku. Na trwogę grzesznika.
+**Matka:** Drzwi…
+**Matka:** Zamknij drzwi, Meursault. Żeby nie wpadł ani jeden promień słońca. Ani jedno spojrzenie. Żeby nikt nie wszedł, żebym przez nikogo nie była obserwowana.
+**Meursault:** Matka zawsze musiała mieć swój czas. Czas, kiedy sama wchodziła do pokoju i zamykała drzwi.
+**Meursault:** Nie wiedziałem, co tam robi. Ale patrzenie na Matkę, która tam przebywała, było dla mnie straszne.
+**Meursault:** Odkąd odszedł Ojciec, ten czas jeszcze się wydłużył. Matka mówiła, że tylko wtedy, gdy ma czas, w którym musi być sama w pokoju… jest w stanie znieść życie.
+**Meursault:** I przez ten czas nie pozwalała, by ktokolwiek, bez wyjątku, wchodził do pokoju.
+**Meursault:** …
+**Proboszcz:** …Patrz dalej, nie odwracając wzroku. Na strach grzesznika.
+**Meursault:** Co Matka tam robi? Co pozwala jej wytrzymać w tym udręczeniu?
+**Meursault:** To nie była ciekawość.
+**Meursault:** To była troska,
+**Meursault:** to była trwoga.
+**Meursault:** Potrzebowałem pewności i spokoju, że Matce nie dzieje się tam nic złego.
+**Meursault:** Dlatego…
+**Matka:** Dlaczego? Dlaczego!!!!
+**Matka:** Boję się! Tak strasznie się boję!!
+**Meursault:** Po tamtym zdarzeniu starałem się nie patrzeć na Matkę.
+**Meursault:** Musiałem nadal strzec tego jej samotnego wytchnienia.
+**Meursault:** Inaczej stałbym się gwoździem, młotem i łańcuchem, które by ją dusiły,
+**Meursault:** a to stałoby się, czy bym tego chciał, czy nie.
+**Matka:** Zamknij… drzwi… Meursault…
+**Meursault:** Jestem związany z Matką.
+**Meursault:** Matka urodziła mnie jako to, co nazywa się “matką”, a to oznacza, że nasze ciała mają te same geny.
+**Meursault:** Stąd wyobrażenie, że Matka i ja musimy się zachowywać, jakby łączyło nas coś niezłomnego i wzniosłego. Ta etyczna moralność, wedle której rodzic i dziecko po prostu tak muszą, już dawno związała nas ze sobą.
+**Meursault:** Urodziliśmy się w świecie, w którym trzeba tak czuć,
+**Meursault:** a może ludzka natura została tak zaprojektowana, żeby tak czuć.
+**Meursault:** Ugh…
+**Meursault:** Ale kiedy pewnego dnia nagle przychodzi mi do głowy pytanie, dlaczego tak musi być…
+**Meursault:** od tej chwili i na mnie spadają nieodwracalna trwoga i zawrót głowy.
+**Meursault:** …
+**Meursault:** Tak jak przykazała Matka, by się chronić, patrzyłem na łańcuch wiszący w domu i pamiętałem.
+**Meursault:** I starałem się nie przybić gwoździem Matki, jej, żadnej istoty,
+**Meursault:** bo znałem strach przed byciem przybitym.
+**Meursault:** …
+**Proboszcz:** Grzesznik czuje strach.
+**Proboszcz:** Będzie go bolało, będzie cierpiał.
+**Proboszcz:** Jest tylko jeden sposób, by to ustało. Pokutuj za grzech, póki czas, i poddaj się prawu domu towarowego.
+**Proboszcz:** Jak wszyscy tutejsi grzesznicy, przyczyń się do człowieczeństwa, do którego dąży N Corp.
+Tak, cierpię.
+Chcę, jak mówiła zmarła Matka, owinąć się łańcuchem od stóp do głów.
+**Proboszcz:** Niech twój grzech określa cię w tym domu towarowym.
+**Proboszcz:** Tutaj grzesznik musi jedynie poddać się wymierzanej karze.
+**Proboszcz:** Jeśli choć trochę czujesz wyrzuty sumienia i żałujesz, że zabiłeś matkę.
+**Proboszcz:** Bo to uczucie, które jako syn masz obowiązek czuć, bo to brzemię grzechu, które jako obywatel N Corp. masz obowiązek nieść!
 
 ### Etap 10-39
 
 *— W trakcie walki —*
 
-#### A Bright Room, 7F
+#### Jasny pokój, 7. piętro
 
-**Jeanne:** I see... You're still refusing to judge anything. Even this sunshine, or this department store.
-**Jeanne:** Don't you understand? *This is it*. The end of the Grand Magasin. You can struggle to your heart's content, but that won't magically bore a hole in this reality to exit through.
-**Jeanne:** So why... why do you keep trying to make a "different choice"? Tell me. I want to know what your endgame is.
-Though we could all hear what Jeanne was saying... we knew every word was meant for Meursault alone.
-Meursault closed his eyes, as if considering something. When he opened them again, he cast a brief glance toward the Sinners and me.
-**Meursault:** ... It is to let them out of here.
-**Jeanne:** Hah.
-**Jeanne:** I'd been watching you for a long time before I decided to be a part of your life.
-**Jeanne:** Ma puce, stop kidding yourself. Do you really think I won't notice when you're just letting someone else make the judgment call?
-**Meursault:** .......
-**Jeanne:** Suspirations that become wandering breezes; tree branches that dig deep enough to become soil; stones that become landscape; things that were once petals or blades of grass...
-**Jeanne:** People twisting themselves for expression, for meaning... this City, doing much the same...
-**Jeanne:** They're all... directionless, drifting movements, nothing more.
-**Jeanne:** That day we first met, I thought you were someone who felt and experienced all of that minutiae of existing. That's why I decided to talk to you.
-
-*— W trakcie walki —*
-
-I—and the Sinners—could not find any appropriate retort to what Jeanne said.
-Even after hearing an honest account of everything they had gone through, and everything they had felt...
-... this "alienating world" they spoke of felt strange to me, in turn.
-**Jeanne:** When people see "red," that's the name they give it.
-**Jeanne:** But how do they know their "red" and my "red" are one and the same?
-**Jeanne:** They don't. No one does, ma puce.
-**Jeanne:** People think we all use the same words to mean the same things, and that the way we perceive things is the same across all of humanity... but it's all a collective delusion.
-**Jeanne:** Not here, though. Not in the Grand Magasin Sisyphe. When the customers see red, it's the same red my eyes have seen and processed.
-**Jeanne:** It's like a synchronized waltz—the customers dancing along to my moves, not a beat off from mine.
-**Jeanne:** Right foot.
-**Jeanne:** Left foot.
-**Jeanne:** Right foot again!
-**Jeanne:** Shadowing my every move, *your* every move!
-**Jeanne:** *Look at me, Meursault.*
-**Dante:** ...!
-The space we were in warped, turning into a stage unfolding all around us...
-... then, all the lights in the room that illuminated us died.
-Beams of limelight focused away from us, and illuminated a couple—Jeanne and Meursault.
-**Jeanne:** You don't have to worry about that "role" those strangers from the Fount have nailed into you.
-**Jeanne:** You know, ma puce. They may be called strangers, but they really aren't strangers at all.
-**???:** The guilt that creates those emotional drops is born from— No, every one of those emotional fluctuations requires the recognition of Good and Evil.
-**Jeanne:** There are only two strangers on this stage... You and I.
-**???:** When "I", through long contemplation and rumination, create my own value system...
-**???:** and when that system can draw a clear line between Good and Evil...
-**???:** When "I" become keenly aware of the emotional fluctuations from that dividing line...
-**Jeanne:** Ma puce, you know what I like, and what I hate.
-**???:** If "I" am someone who has a full understanding of what I agree with, and what I deny...
-**???:** If "I" fully understand what makes me happy, and what pains me...
-**Jeanne:** You know what makes me happy, and what pains me.
-**???:** Only then can "I" truly be "me."
-**Jeanne:** That's why...
-**Jeanne:** ... I don't want you to leave.
-**Jeanne:** Why can't we just lie down here and bask in the sunshine, together?
-**Meursault:** ... We cannot.
-**Meursault:** The Sinners and the manager have... a purpose outside.
-**Jeanne:** But you don't.
-**Jeanne:** What else do you need? Louder music? More elaborate set design?
-**Meursault:** ... I have never considered myself to be in need of anything.
-**Jeanne:** That's because you haven't danced a real dance yet, ma puce.
-**Jeanne:** Come closer... let me show you the steps.
+**Jeanne:** Wciąż… nie zamierzasz niczego osądzać. Ani tego światła słonecznego, ani tego domu towarowego.
+**Jeanne:** To jest koniec domu towarowego. Możesz się miotać i miotać, a i tak stąd nie wyjdziesz.
+**Jeanne:** To czemu ciągle… próbujesz dokonać jakiegoś “innego wyboru”? Ciekawi mnie to. Jaki masz cel.
+Słowa Jeanne słyszeliśmy wszyscy… ale każde z nich było skierowane wyłącznie do Meursaulta.
+Meursault na chwilę zamknął oczy, jakby się zastanawiał, a potem zerknął tam, gdzie staliśmy ja i Grzesznicy.
+**Meursault:** …Chcę ich stąd wyprowadzić.
+**Jeanne:** Ha.
+**Jeanne:** Zanim wkroczyłam w twoją codzienność, długo cię obserwowałam.
+**Jeanne:** Ma puce. Myślisz, że nie wiem, że to nie jest twój osąd?
+**Meursault:** …
+**Jeanne:** Błąkający się oddech, korzenie drzew, które wwiercają się w ziemię, wielki głaz, który nie wiadomo kiedy się tu znalazł, wszystko, co kiedyś było kwiatem albo trawą.
+**Jeanne:** Ludzie, którzy rozpaczliwie się szarpią, żeby coś wyrazić, żeby znaleźć w czymś jakiś sens, i to Miasto też.
+**Jeanne:** Wszystko to… tylko ruch, który dryfuje bez kierunku.
+**Jeanne:** Tamtego dnia zagadnęłam cię dlatego… że byłam pewna, że ty to wszystko czujesz i tego doświadczasz.
 
 *— W trakcie walki —*
 
-**Meursault:** A waltz... is a dance of two different but interlocking movements. The dancers must keep a close eye on their partner's moves, and step accordingly.
-**Meursault:** Full synchronization isn't a waltz. It's a line dance.
-**Meursault:** In a waltz, the dancers must twirl in opposite directions from their partners and let their movements express contrasting sensations.
-**Meursault:** ... Jeanne.
-**Meursault:** With 300 million customers who see the same red as you do, and shadow your dance exactly as you waltz...
-**Meursault:** There should have been no reason to turn from them and long for someone who understands you as I do.
-**Meursault:** What you want is not a carbon copy of yourself... but an "other" who can understand you.
-**Meursault:** And the only ones who can be understood, or understand, are the strange, unfamiliar beings with an alien gaze.
-**Meursault:** That is why... no one, as long as they remain a resident of this world, will understand you.
-**Meursault:** Because, like someone once said, they are but buoys floating along the currents of your waltz.
-**Jeanne:** .......
-**Jeanne:** Then let's think about it this way, ma puce.
-**Jeanne:** Think about a world that belongs to you, the only one who understands me.
-**Jeanne:** A Sisyphe built from a blueprint you drew yourself... wouldn't that be different?
-**Meursault:** .......
-**Jeanne:** Close your eyes, cover your ears... but neither can stop your mind from forming an image.
-**Jeanne:** This room is so empty that even the smallest perception can fill it whole.
+Ani ja, ani Grzesznicy nie znaleźliśmy niczego, czym moglibyśmy odpowiedzieć Jeanne.
+Choć wysłuchaliśmy szczerze opowiedzianego ciągu zdarzeń i ciągu uczuć…
+obcy świat, o którym mówili, sam w sobie wydawał się obcy.
+**Jeanne:** Ludzie, którzy widzą czerwień i mówią, że to czerwone.
+**Jeanne:** Ale czy kolor, który widzą, jest naprawdę tym samym kolorem, który widzę ja?
+**Jeanne:** Tego chyba nikt nie wie, ma puce.
+**Jeanne:** Wszyscy łudzą się, że mówią tymi samymi słowami i widzą to samo… a wcale tak nie jest.
+**Jeanne:** Ale… ten dom towarowy jest inny. Czerwień, którą widzę, czerwień, którą stworzyłam, klienci czują dokładnie taką, jaka jest.
+**Jeanne:** Walca, którego układam, klienci zatańczą dokładnie tak samo, bez najmniejszego błędu.
+**Jeanne:** Prawa noga.
+**Jeanne:** Lewa noga.
+**Jeanne:** I znów prawa!
+**Jeanne:** Idę za tobą, gdy ty się ruszasz, ty idziesz za mną, gdy ja się ruszam!
+**Jeanne:** Patrz na mnie, Meursault.
+**Dante:** …!
+Rozpostarła się przestrzeń, która przypominała scenę…
+a całe światło, które padało na mnie i na Grzeszników, nagle zgasło.
+Światło spływające z góry oświetlało już tylko dwoje ludzi: Jeanne i Meursaulta.
+**Jeanne:** Nie musisz się przejmować rolą, którą przybili ci gwoździem obcy ze Źródła.
+**Jeanne:** Przecież wiesz, ma puce. Nazywano ich obcymi, ale tak naprawdę wcale nie są obcy.
+**???:** Poczucie winy, które wywołuje spadek uczuć… nie, każdy spadek w końcu potrzebuje dobra i zła.
+**Jeanne:** Na tej scenie obcy… są tylko dwoje: ty i ja.
+**???:** Więc jeśli myślę i myślę, aż stworzę własne wartości…
+**???:** jeśli w wartościach, które sama stworzyłam, potrafię oddzielić dobro od zła.
+**???:** Jeśli w tak oddzielonym dobru i złu potrafię dostrzec i poczuć spadek uczuć.
+**Jeanne:** Ma puce, ty wiesz, co lubię, a czego nie znoszę.
+**???:** Jeśli wiem, co przyjmuję, a co odrzucam,
+**???:** jeśli wiem, co mnie cieszy, a co mnie dręczy.
+**Jeanne:** Rozumiesz, co mnie cieszy, a co mnie dręczy.
+**???:** mogę być sobą.
+**Jeanne:** Dlatego…
+**Jeanne:** chciałabym, żebyś nie wychodził na zewnątrz.
+**Jeanne:** Nie możemy po prostu oddać się światłu słonecznemu, które mamy wyraźnie przed oczami?
+**Meursault:** …Nie możemy.
+**Meursault:** Grzesznicy i Kierownik… mają cel, dla którego muszą stąd wyjść.
+**Jeanne:** Ale ty go nie masz.
+**Jeanne:** Czego ci brakuje? Mocniejszej muzyki? Wspanialszej sceny?
+**Meursault:** …Nigdy nie uważałem, że czegoś mi brakuje.
+**Jeanne:** Ma puce. Ty po prostu jeszcze nie wiesz, co to prawdziwy taniec.
+**Jeanne:** Podejdź bliżej. Sama… ci pokażę.
+
+*— W trakcie walki —*
+
+**Meursault:** Walc… to taniec, w którym dwoje różnych ludzi patrzy na swoje ruchy i bez przerwy się do siebie dopasowuje.
+**Meursault:** Kiedy oboje tańczą dokładnie to samo, to już nie jest walc.
+**Meursault:** Dlatego musimy obracać się w różne strony i tańczyć, czując każde co innego.
+**Meursault:** …Jeanne.
+**Meursault:** Za tobą trzysta milionów klientów, którzy twoją czerwień nazywają czerwienią i tańczą do twojego walca…
+**Meursault:** Nie miałabyś powodu łaknąć kogoś, kto rozumie cię tak jak ja.
+**Meursault:** Nie pragniesz istoty dokładnie takiej samej jak ty… tylko innej istoty, która potrafi cię zrozumieć.
+**Meursault:** Ostatecznie rozumieć i być rozumianym mogą tylko obce istoty, które patrzą na co innego.
+**Meursault:** W tym świecie… nikt cię nie zrozumie.
+**Meursault:** Bo jak ktoś powiedział, jak boje… będą tylko płynąć z nurtem twojego walca.
+**Jeanne:** …
+**Jeanne:** To może tak, ma puce.
+**Jeanne:** Gdyby to był twój świat, w którym ktoś mnie rozumie…
+**Jeanne:** Gdyby to było Sisyphe zbudowane według planów, które sam narysowałeś… nie byłoby inaczej?
+**Meursault:** …
+**Jeanne:** Możesz tak zamknąć oczy i zatkać uszy, a i tak nie zdołasz sobie niczego nie wyobrazić.
+**Jeanne:** Bo ten pusty pokój wypełnia się od najmniejszego choćby wrażenia.
 
 #### Cinéma Sisyphe
 
-**Jeanne:** A cinema.
-**Jeanne:** "Cinéma... Sisyphe." It's a nice place. Dark, cozy, yet refined, just like you.
-**Jeanne:** So, care to share your thoughts?
-**Meursault:** When the movie begins, the countless people who fill the cinema immediately become indifferent to me.
-**Meursault:** That spellbinding moment on the screen captures their gaze, like... chains.
-**Meursault:** ... It is quiet. And therefore relaxing.
+**Jeanne:** Cinéma.
+**Jeanne:** Cinéma… Sisyphe. Przytulne, piękne miejsce, w sam raz dla ciebie.
+**Jeanne:** Co czujesz, kiedy na nie patrzysz?
+**Meursault:** Kiedy zaczyna się film… wszyscy ci ludzie na widowni przestają się mną interesować.
+**Meursault:** Ta chwila całkowicie przytrzymuje spojrzenia wszystkich. Jak… łańcuch.
+**Meursault:** …Cicho tu. I dlatego spokojnie.
+
+### Scena
+
+**Jeanne:** Dokąd chcesz pójść, skoro tak rozpaczliwie ode mnie uciekasz?
+**Meursault:** …Nie wiem.
+**Jeanne:** Nawet tego nie wiesz, a mimo to chcesz gdzieś iść…
+**Jeanne:** W tym świecie jak bezkresne morze… robiliśmy, co w naszej mocy, żeby znaleźć choćby jeden marny sens.
+**Jeanne:** Ale nigdzie go nie było. Bo sens nigdzie nie istniał.
+**Jeanne:** Znalazłeś w nich… jakiś sens?
+**Meursault:** …Nie.
+**Meursault:** Oni po prostu… idą dalej, nic więcej.
+**Meursault:** Nie wiedząc, co mają przed sobą, stawiają wszystko, z całej duszy, na minione wspomnienia, na ludzi, których miną, na sens, który zaraz się zmieni, i wyczerpują się do cna.
+**Meursault:** Oni… nie zostaną bohaterami. Zostali… rzuceni w ten świat tak samo jak ja, który nie potrafi go zmienić.
+**Meursault:** Dlatego… wciąż ich nie rozumiem.
+**Meursault:** Nie rozumiałem ich, kiedy czepiali się wartości, które tylko udają, że mają sens, a nie potrafią wypełnić go treścią…
+**Jeanne:** …A mimo to chcesz z nimi wyjść na zewnątrz?
+Meursault patrzył na nas wzrokiem pełnym niezrozumienia i odpowiedział Jeanne.
+**Meursault:** …Tak.
+**Jeanne:** Ha, ha, ha!
+**Jeanne:** Chyba zapomniałeś, że jestem Olbrzymem. Nie, ty niczego nie zapominasz, więc nie zapomniałeś. Po prostu na chwilę dałeś się porwać.
+**Jeanne:** …To oszustwo, ma puce.
+**Jeanne:** Oni będą cię tylko obserwować. Nigdy cię nie zrozumieją. Ani ty nie zrozumiesz ich.
+**Jeanne:** Bo oni są dla ciebie tylko piekłem, które przybija cię gwoździami!
+**Meursault:** …
+**Monolog:** Tego dnia odkryłem, że drzwi pokoju Matki nie były do końca zamknięte.
+**Monolog:** Zawsze się zastanawiałem, co Matka robi sama w tym zimnym pokoju.
+**Monolog:** Ale Matka prosiła, żebym nie wchodził, więc ani razu nie sprawdziłem, co jest za tymi drzwiami.
+**Monolog:** A teraz te drzwi… są otwarte. Przez wąską szparę wzrok ciągnie mnie do środka.
+**???:** Aaaaaach!
+**Monolog:** Matka po prostu leżała w pokoju, w którym nic nie było.
+**Monolog:** Nie jadła konserwy z doświadczeniem, nie robiła niczego szczególnego.
+**Monolog:** Przez cały czas, w bezruchu, w tym pustym pokoju… Matka patrzyła na drzwi.
+**Meursault:** …Nieważne.
+**Meursault:** Ja też jestem piekłem.
+
+Absurdalna scena.
+Meursault, który nie dostał na niej nawet porządnej roli, jest spychany bez końca.
+W kompletnej ciemności mogę tylko patrzeć, jak Meursault jest spychany.
+Kiedy już miałem dość tej bezradności, tej ciszy w ciemności, która na nic nie odpowiada…
+podeszły do mnie promienie słońca.
+**???:** Widzę, że coś cię gryzie, Dante.
+**Dante:** …
+**???:** A może się boisz? Chwili wyboru, która cię zaraz czeka?
+Meursault ostrzegał, żeby nie rozmawiać ze światłem słonecznym, żeby nie wpatrywać się w nie zbyt długo…
+ale w chwili duszności i bezradności nie odpowiedzieć na… ten ciepły głos było niezwykle trudno.
+**Dante:** …Tak.
+**Dante:** W przeciwieństwie do ciebie ja… nie mogę niczego wiedzieć… i to mnie przeraża.
+**???:** Hmm… Nie wiem, ile mogę ci powiedzieć, ale…
+**???:** Ja też… nie różniłam się od ciebie, Dante.
+**???:** Próbowałam… zbudować nowe zasady na zasadach tego Miasta.
+**???:** I wtedy poznałam dwoje dzieci z Peryferii.
+**???:** Jedno z nich… miało ludzką postać, ale *** *** ***…
+**Dante:** To, co przed chwilą…
+**???:** Hm, hm, za każdym razem, kiedy ci coś opowiadam, chyba się gubię, od którego miejsca… do którego mogę ci mówić.
+**???:** W każdym razie musiałam użyć do eksperymentu wyjątkowego dziecka, które poznałam na Peryferiach.
+**???:** Bo gdybym go nie poświęciła… nie mogłabym pochwycić Osobliwości.
+**???:** Ale moje wartości… nie pozwalały mi poświęcić dziecka. Nawet jeśli było gwiazdą.
+**???:** Teraz… pomalowałam już świat tak, jak chciałam… ale wtedy naprawdę się bałam.
+**???:** Nie wystarczyło po prostu ustanowić zasad. Musiałam stawić czoła… tym, którzy chcieli bronić starych…
+**???:** Pewnie nie tylko ja, ale i wszyscy towarzysze, którzy za mną poszli, tak to czuli.
+**???:** Nie wiadomo, kiedy umrzesz.
+**???:** Nie wiadomo, czy cały wysiłek, który do tej pory włożyłeś, nie pójdzie na marne.
+**???:** A jeśli się nie uda, nie będzie dokąd wrócić…
+**???:** Wiara, że to naprawdę się uda, słabła z każdym dniem.
+**???:** I wtedy nagle przychodzi ci do głowy.
+**???:** Czy to wszystko ma w ogóle jakąś wartość?
+**???:** I co, Dante, czy to nie podobne… do tego, o czym myślisz?
+**Dante:** …Podobne. Nie, takie samo.
+Od początku tej podróży ta myśl nie dawała mi spokoju.
+Dźwigałem cały ten niepokój i doszedłem aż tutaj… a on wcale nie maleje.
+**???:** Kim jest dla ciebie Meursault?
+**Dante:** Grzesznikiem… chyba.
+**Dante:** Kimś, kto żył w N Corp., a potem został wygnany… kto nie szczędzi mi rad i ma dobrą pamięć…
+**Dante:** …
+W ten sposób Meursault jak zawsze będzie tylko obserwowany.
+W ten sposób… nie mogę mu pomóc. Nie mogę podać mu ręki.
+Co więc mogę zrobić?
+Co mogę zrobić… nie wiedząc nawet, czy to wszystko jest tego warte?
+**Dante:** Jak ty… zniosłaś cały ten niepokój?
+**???:** …Nie zniosłam go, Dante.
+**???:** Wszystkie te spojrzenia jak harpuny… wbijały mi się w serce, tak bardzo bolały…
+**???:** Umarło dziecko, a my nie potrafiliśmy pójść dalej nawet z poczuciem winy, a mnie popychano w plecy…
+**???:** Więc zamiast znosić, w końcu musiałam dokonać wyboru.
+**Dante:** Jakiego wyboru?
+**???:** Postanowiłam ukończyć projekt, wykorzystując samą siebie.
+**???:** Chciałam go dopełnić, porzucając i poświęcając samą siebie.
+**???:** Bo Osobliwość, którą pochwyciłam dzięki temu dziecku… dało się wydobyć tylko ze mnie.
+**???:** Z całym tym poczuciem grzechu, z całym poczuciem winy… postanowiłam porzucić życie…
+**???:** Zanurzyłam się w wannie…
+**???:** Powoli zamknęłam oczy…
+**???:** i wtedy przyszła ogromna trwoga. To… było coś innego niż jakakolwiek rozpacz, jaką dotąd czułam.
+**???:** Był to… krzyk ku życiu.
+**Dante:** Nie chciałaś umierać.
+**???:** …
+**???:** Choć wyglądają obco, Meursault i Jeanne pewnie też nie różnią się ode mnie.
+**???:** To ludzie, których nigdzie nie przyjęto, krzyczą z duszności.
+**???:** Czy w gruncie rzeczy nie dotyczy to wszystkich ludzi w Mieście, tylko w różnym stopniu?
+**???:** Żeby świat o nich nie zapomniał, żeby ich nie zepchnął i żeby im nie zabrakło tchu.
+**???:** Dante. Co możesz zrobić dla Meursaulta?
+**???:** Kim jesteś, że ich prowadzisz?
+**Dante:** …Chyba mogę się tylko miotać.
+Kim więc jestem? Czym jestem?
+Kierownik, który prowadzi Grzeszników… Czy ten tytuł, który rok temu przyjąłem nagle i wbrew woli… naprawdę może być mną?
+Rodzina Don Quixote. Przyjaciel Ryōshū. Towarzysz broni Gregora, przełożony Outis, kolega Hong Lu, dorosły Sinclaira, ktoś, kto rozumie Heathcliffa, kompas Ishmael, druh Yi Sanga, ktoś dla Faust, dla Rodion, dla Vergiliusa, dla Charon, dla Meursaulta…
+Wszystko, co przychodzi mi do głowy o mnie samym… składa się ze spojrzeń innych.
+Co więc mi zostaje, gdy oderwę od siebie wszystkie te spojrzenia?
+Czym, poza innymi, mogę dowieść swojego istnienia?
+A Meursault, gdy zedrę z niego wszystkie moje spojrzenia…
+co zostaje tej istocie?
+Co sprawia, że istnieje?
+**Dante:** …
+**Meursault:** …
+Nasze spojrzenia się spotkały.
+Patrzyłem w te oczy, chłodne, a zarazem pełne żaru… i nie wyciągnąłem ręki, nie otworzyłem ust, żeby powiedzieć, co myślę.
+Po prostu czegoś się po tej istocie spodziewam.
+
+### Etap 10-39
 
 *— W trakcie walki —*
 
-#### A Bright Room, 7F
+#### Jasny pokój, 7. piętro
 
-**Jeanne:** N Corp.'s order, its rules, and its Canned Experience ensure that its feathers can live without much worry.
-**Jeanne:** But the world outside provides us no real respite.
-**Jeanne:** What awaits us out there isn't a place where life is lived. Just a pinning board of humans who are categorized, designated, and nailed on display.
-**Jeanne:** But here, people will feel how absurd and discomforting it all is.
-**Jeanne:** Do you see now?
-**Jeanne:** Finally, *finally*, people will have to live in the world seen through your eyes.
-**Jeanne:** It doesn't even need to be a tool for N Corp. to produce Canned Experiences anymore.
-**Jeanne:** This whole thing can become a beautiful sailing ship for the two of us, floating, roaming the world. No more rewinding. They can all live here, freely, and in forms of their own choosing... Living in a world whose meaningfulness *we* define!
-**Jeanne:** We can do this... together. Two lonely, kindred souls who understand each other.
-**Jeanne:** Oh, just thinking about it makes my heart rush. Doesn't yours?
-**Meursault:** ... But we will still be afraid.
-**Jeanne:** No, we won't.
-**Jeanne:** This Sisyphe would be our creation... and we can do whatever we want with it.
-**Jeanne:** And with that freedom, Sisyphe will finally become a world with true raison d'être.
-**Jeanne:** A world that was once so alienating to us... will no longer be just a superfluous world of random contingencies.
-**Meursault:** Jeanne... The world does not change. Therefore, it is unreasonable and indifferent to our existences.
-**Meursault:** That Cinéma Sisyphe, created in your design...
-**Meursault:** ... will still be an alienating thing, a place reaved of freedom, only wearing the façade of familiarity.
-**Jeanne:** ... But *I* will be free. To me, it will be a place of comfort and succor.
-**Jeanne:** Ma puce, do you think I'm wrong?
-**Meursault:** I am afraid... to judge what is right and wrong.
-**Jeanne:** Not the only thing you're afraid of, is it?
-**Jeanne:** You know we can't fly, Meursault. Outside Sisyphe, out there, you're going to plummet.
-**Meursault:** Yes. And it will come to me as a slow descent, even as I feel the weight that is attached to me.
-**Meursault:** Fear and vertigo will set in as I fall.
-**Meursault:** And the clear meaning of existence will remain opaque to me, even as I draw my last breath.
-**Meursault:** It is my responsibility to steer the direction of my flow, to choose what I can keep and what I must surrender.
-**Meursault:** So, I refuse to follow that Voice. I will not... walk with you.
-**Jeanne:** And you're fine with this life, where you're always on a crash course with other people? Feeling that excruciating pain of collision every second of your life?
-**Meursault:** Yes. Like this waltz, there are inevitable differences between your understanding and mine.
-**Meursault:** But I will keep on colliding, dancing to the rhythm, making adjustments, reciprocating their movements.
-**Jeanne:** They'll laugh at you. You'll live a life that is a constant stream of embarrassments because we don't know how or what we need to adjust, or where to even begin.
-**Meursault:** And we never will.
-**Meursault:** But not knowing will not stop me from trying.
-**Jeanne:** ... You're leaving me again.
-
-*— W trakcie walki —*
-
-**Jeanne:** Why are you so eager to leave me? Where are you trying to go?
-**Meursault:** ... I don't know.
-**Jeanne:** Just how far do you think you'll get when you don't even know where you're going?
-**Jeanne:** The world is as vast as an ocean, and we are as insignificant as two specks in that infinite blue. And we've tried everything we could to find even a single meaning in existence.
-**Jeanne:** But we couldn't. Because nothing has any meaning and everything is superfluous.
-**Jeanne:** Are you about to tell me that you've found meaning in those people?
-**Meursault:** ... No.
-**Meursault:** They are simply... those who move forward.
-**Meursault:** Wading blindly through the unknowable dark, they burn everything they are on bygone memories, on others who are but passing bookmarks in their lives, on meaning that will soon change... down to the last inch of their wicks.
-**Meursault:** None of them are heroes who can change the world. They are simply... beings who were thrown into this world, lost and confused... just like I am.
-**Meursault:** So... I don't understand them. I never managed to.
-**Meursault:** I still don't understand why they hang onto those unfulfilling values that only project illusions of meaning.
-**Jeanne:** ... And you *still* want to go back outside with them?
-Meursault turns his gaze toward us, his eyes still full of uncertainty and doubt, and replies.
-**Meursault:** ... I do.
-**Jeanne:** Hahahaha!
-**Jeanne:** Have you forgotten that I'm a Giant? Ah, who am I kidding? You *don't forget.* You were probably just swept up in the moment.
-**Jeanne:** ... You're lying to yourself, ma puce.
-**Jeanne:** You won't find understanding from those people. They'll just gaze and gaze at you—and you'll never understand them.
-**Jeanne:** Don't you understand? Hell is those people—the Hell of nails that pin you down!
-**Meursault:** .......
+**Jeanne:** Porządek N Corp., zasady, konserwy z doświadczeniem sprawiają, że pióra mogą żyć bez większych zmartwień.
+**Jeanne:** Ale dla nas świat na zewnątrz nie jest prawdziwym schronieniem.
+**Jeanne:** To nie miejsce, gdzie się żyje, tylko miejsce, gdzie rzeczy skatalogowane i przybite same wystawiają się na pokaz.
+**Jeanne:** Teraz ludzie poczują tutaj… ten absurd i to nieprzyjemne wrażenie.
+**Jeanne:** Rozumiesz?
+**Jeanne:** Teraz ludzie mogą dopasować się do świata, który widzisz ty!
+**Jeanne:** To miejsce nie musi już być narzędziem do produkcji konserw z doświadczeniem dla N Corp.
+**Jeanne:** Samo w sobie stanie się naszym pięknym statkiem… i będzie mogło płynąć. Koniec z cofaniem. Wszyscy będą tu żyć dalej, swobodnie. Tacy, jacy chcą być, w sensie, który im nadamy!
+**Jeanne:** Jeśli będziemy razem, ty i ja… możemy to zrobić. Jedyni towarzysze, którzy siebie nawzajem rozumieją.
+**Jeanne:** Ach, na samą myśl… nie bije ci szybciej serce?
+**Meursault:** …A mimo to będzie nam towarzyszyć trwoga.
+**Jeanne:** Nie, nie będzie.
+**Jeanne:** To Sisyphe… to coś, co sami stworzymy, więc możemy z nim zrobić, co zechcemy.
+**Jeanne:** W tej swobodzie Sisyphe odrodzi się jako świat, którego powód istnienia będzie jasny.
+**Jeanne:** Świat, który zawsze był dla nas obcy… nie będzie już leżał tu bez żadnego powodu.
+**Meursault:** Jeanne… świat nigdy się nie zmienia. Dlatego nie jest rozumny i jest wobec nas obojętny.
+**Meursault:** Kino Sisyphe, które zbudujemy tak, jak mówisz…
+**Meursault:** będzie tylko czymś obcym, pozbawionym wolności… podmienionym na coś znajomego.
+**Jeanne:** …Ale dla mnie będzie wolne. Będzie mi tam wygodnie i przytulnie.
+**Jeanne:** Ma puce. Uważasz… że się mylę?
+**Meursault:** Ja… boję się osądzać, co słuszne, a co nie.
+**Jeanne:** Tylko tego?
+**Jeanne:** Meursault, my nie umiemy latać. Na zewnątrz runiesz w dół.
+**Meursault:** Tak. Będę powoli spadał, czując ciężar.
+**Meursault:** Spadając, poczuję trwogę i zawrót głowy.
+**Meursault:** I aż do dnia śmierci… nigdy nie poznam jasnego sensu istnienia.
+**Meursault:** To, dokąd mnie poniesie, co wybiorę, a z czego zrezygnuję, to także moja odpowiedzialność.
+**Meursault:** Dlatego nie pójdę za tym głosem. Nie będę… z tobą.
+**Jeanne:** Chcesz żyć, ciągle zderzając się z ludźmi? Znosić ten ból, od którego chce się umrzeć, aż do śmierci?
+**Meursault:** Tak. Jak w walcu, który tańczymy, to, co zrozumiałaś ty, i to, co zrozumiałem ja, musi się różnić.
+**Meursault:** Ale wyczuwając rytm, zderzamy się dalej. Ciągle się poprawiając, ciągle dopasowując.
+**Jeanne:** Przecież nawet nie wiesz, co poprawiać. Choćbyś się dopasowywał całe życie, i tak wyjdziesz na pośmiewisko.
+**Meursault:** Nadal nie będę wiedział.
+**Meursault:** Ale nie przestanę się dopasowywać tylko dlatego, że nie wiem.
+**Jeanne:** …Znowu chcesz mnie zostawić.
 
 *— W trakcie walki —*
 
-**Meursault:** ... It doesn't matter.
-**Meursault:** I too, am Hell.
+**Jeanne:** Dokąd chcesz pójść, skoro tak rozpaczliwie ode mnie uciekasz?
+**Meursault:** …Nie wiem.
+**Jeanne:** Nawet tego nie wiesz, a mimo to chcesz gdzieś iść…
+**Jeanne:** W tym świecie jak bezkresne morze… robiliśmy, co w naszej mocy, żeby znaleźć choćby jeden marny sens.
+**Jeanne:** Ale nigdzie go nie było. Bo sens nigdzie nie istniał.
+**Jeanne:** Znalazłeś w nich… jakiś sens?
+**Meursault:** …Nie.
+**Meursault:** Oni po prostu… idą dalej, nic więcej.
+**Meursault:** Nie wiedząc, co mają przed sobą, stawiają wszystko, z całej duszy, na minione wspomnienia, na ludzi, których miną, na sens, który zaraz się zmieni, i wyczerpują się do cna.
+**Meursault:** Oni… nie zostaną bohaterami. Zostali… rzuceni w ten świat tak samo jak ja, który nie potrafi go zmienić.
+**Meursault:** Dlatego… wciąż ich nie rozumiem.
+**Meursault:** Nie rozumiałem ich, kiedy czepiali się wartości, które tylko udają, że mają sens, a nie potrafią wypełnić go treścią…
+**Jeanne:** …A mimo to chcesz z nimi wyjść na zewnątrz?
+Meursault patrzył na nas wzrokiem pełnym niezrozumienia i odpowiedział Jeanne.
+**Meursault:** …Tak.
+**Jeanne:** Ha, ha, ha!
+**Jeanne:** Chyba zapomniałeś, że jestem Olbrzymem. Nie, ty niczego nie zapominasz, więc nie zapomniałeś. Po prostu na chwilę dałeś się porwać.
+**Jeanne:** …To oszustwo, ma puce.
+**Jeanne:** Oni będą cię tylko obserwować. Nigdy cię nie zrozumieją. Ani ty nie zrozumiesz ich.
+**Jeanne:** Bo oni są dla ciebie tylko piekłem, które przybija cię gwoździami!
+**Meursault:** …
 
 *— W trakcie walki —*
 
-The stage Meursault stands on is made of irrationality.
-Meursault struggles hopelessly against the currents. Alone. Abandoned without a role.
-And standing in the gloom, I can only watch as the tides carry him away.
-Just as the helplessness began to wear me down, in that stifling silence of the darkness that refused to answer anything...
-The sunshine found me.
+**Meursault:** …Nieważne.
+**Meursault:** Ja też jestem piekłem.
+
+*— W trakcie walki —*
+
+Absurdalna scena.
+Meursault, który nie dostał na niej nawet porządnej roli, jest spychany bez końca.
+W kompletnej ciemności mogę tylko patrzeć, jak Meursault jest spychany.
+Kiedy już miałem dość tej bezradności, tej ciszy w ciemności, która na nic nie odpowiada…
+podeszły do mnie promienie słońca.
 
 #### ???
 
-**Carmen:** Something's weighing on your mind, Dante.
-**Dante:** .......
-**Carmen:** Or... are you afraid, perhaps? Afraid of the choices to come?
-Meursault warned me against talking with the sunlight—that I shouldn't look into it for too long...
-... but it was nearly impossible to resist its compassionate warmth when I was surrounded by nothing but the frost of the frustrating, endless silence.
-**Dante:** ... I am afraid.
-**Dante:** I'm not... like you. I'm lost. I don't know anything—I *can't* seem to know anything. And that makes me... afraid.
-**Carmen:** Hmm... I'm not sure how much I ought to reveal to you, but...
-**Carmen:** I wasn't all that different, Dante.
-**Carmen:** I... was trying to build a new set of rules above the rules of the City.
-**Carmen:** And that was when I met two children from the Outskirts.
-**Carmen:** And one of them... while they assumed the form of a human, *** *** *** *** ***...
-**Dante:** Wait, I didn't hear—
-**Carmen:** Haha, I always end up confusing myself when I'm telling you these stories. I never know where I should start the tale... or where I should end it.
-**Carmen:** Anyway... I had to use that special child I met in the Outskirts for an experiment.
-**Carmen:** Without sacrificing that child... we couldn't have gotten hold of the Singularity.
-**Carmen:** But everything I believed in, the values whispering from behind me... made it impossible to accept sacrificing a child. Even if it were to connect the stars.
-**Carmen:** Well, now... I paint the world as I wish, but... it was truly, truly terrifying then.
-**Carmen:** My work didn't just end at making a new set of rules over those of the City—I had to stand against those who... tried to preserve the status quo...
-**Carmen:** I'm sure it wasn't just me. Everyone who had followed me must have felt the same way.
-**Carmen:** "... Death could come for us at any moment."
-**Carmen:** "Everything we've built up could come to nothing."
-**Carmen:** "This is it. There's nowhere else for us to go if this fails."
-**Carmen:** Every one of those concerns chipped away at the faith we had in our plan.
-**Carmen:** And there's that doubt that always rears its head at moments like those.
-**Carmen:** "What is any of this worth?"
-**Carmen:** How about it, Dante? Doesn't that sound familiar?
-**Dante:** ... It's familiar—no, I've had that exact thought before.
-It wasn't a brief, momentary concern, either. I've heard that same question echoed many times since the beginning of our journey.
-Even among countless other anxieties we carried on our backs... that phrase perfectly captured that *one* anxiety that refused to recede, no matter how far we got.
-**Carmen:** What kind of person is Meursault to you?
-**Dante:** A... Sinner. I think.
-**Dante:** Someone who used to be an N Corp. resident until he was exiled... Someone who gives me sound advice... and has excellent memory...
-**Dante:** .......
-This is no different from the gaze Meursault bears on a daily basis.
-And... that does precisely nothing. It can't be the helping hand he needs.
-What can I do, then?
-What can I possibly do when I haven't the slightest idea whether any of this was—is—worth it?
-**Dante:** How... did you endure those anxieties?
-**Carmen:** ... I couldn't, Dante.
-**Carmen:** Their gaze bore into my heart like a harpoon, and it hurt so much that—
-**Carmen:** A child was dead. And we were so gripped by that guilt that we— I was pushed to the absolute brink that I—
-**Carmen:** ... A choice had to be made. A choice in place of persisting through it.
-**Dante:** What choice?
-**Carmen:** To use me to complete the project.
-**Carmen:** To discard me, to sacrifice me for our purpose.
-**Carmen:** That Singularity we seized through that child... could only be extracted *from* me.
-**Carmen:** With all that guilt, all that remorse inside me... I resolved to let go of my life...
-**Carmen:** I slid deeper... and deeper... into the bathtub,
-**Carmen:** letting my eyelids fall. And once darkness rushed in...
-**Carmen:** ... I became... afraid. It was more overwhelming than any fear I'd ever felt, deeper and more viscous than any despair I'd suffered. It was just... *different*.
-**Carmen:** It was a cry... for life.
-**Dante:** You didn't want to die.
-**Carmen:** .......
-**Carmen:** I think Meursault and Jeanne are much like me, despite appearances.
-**Carmen:** We're all people who can't find acceptance anywhere, crying out because the rejection has become unbearable.
-**Carmen:** But isn't that true for every single person in the City, at least to some degree?
-**Carmen:** They're crying so that they won't be forgotten by the world. So that rip currents won't carry them away and drown them.
-**Carmen:** Dante, think about it. What can you do for Meursault?
-**Carmen:** Just *what* are you, that you should be the one to lead them all?
-**Dante:** ... All I can do is... struggle,
-**Dante:** still harrowed by the anxieties of what tomorrow might hold...
-Who am I? *What* am I?
-Am I a manager who leads the Sinners? A year ago, I was saddled with that title against my wishes. Is that really... what I am?
-Don Quixote's family. Ryōshū's friend. Gregor's comrade. Outis's superior. Hong Lu's colleague. Sinclair's adult. Heathcliff's confidant. Ishmael's compass. Yi Sang's fellow. Faust's—Rodya's—Vergilius's—Charon's—Meursault's—
-I realize that everything that came to mind when I thought of myself... is constructed by the gaze of others.
-What am I without their gaze?
-What, other than others, could *prove* me?
-Once Meursault has shaken free from my gaze...
-... what becomes of the entity that lies underneath?
-What anchors his existence?
+**Carmen:** Widzę, że coś cię gryzie, Dante.
+**Dante:** …
+**Carmen:** A może się boisz? Chwili wyboru, która cię zaraz czeka?
+Meursault ostrzegał, żeby nie rozmawiać ze światłem słonecznym, żeby nie wpatrywać się w nie zbyt długo…
+ale w chwili duszności i bezradności nie odpowiedzieć na… ten ciepły głos było niezwykle trudno.
+**Dante:** …Tak.
+**Dante:** W przeciwieństwie do ciebie ja… nie mogę niczego wiedzieć… i to mnie przeraża.
+**Carmen:** Hmm… Nie wiem, ile mogę ci powiedzieć, ale…
+**Carmen:** Ja też… nie różniłam się od ciebie, Dante.
+**Carmen:** Próbowałam… zbudować nowe zasady na zasadach tego Miasta.
+**Carmen:** I wtedy poznałam dwoje dzieci z Peryferii.
+**Carmen:** Jedno z nich… miało ludzką postać, ale *** *** ***…
+**Dante:** To, co przed chwilą…
+**Carmen:** Hm, hm, za każdym razem, kiedy ci coś opowiadam, chyba się gubię, od którego miejsca… do którego mogę ci mówić.
+**Carmen:** W każdym razie musiałam użyć do eksperymentu wyjątkowego dziecka, które poznałam na Peryferiach.
+**Carmen:** Bo gdybym go nie poświęciła… nie mogłabym pochwycić Osobliwości.
+**Carmen:** Ale moje wartości… nie pozwalały mi poświęcić dziecka. Nawet gdyby chodziło o to, żeby połączyć gwiazdy.
+**Carmen:** Teraz… pomalowałam już świat tak, jak chciałam… ale wtedy naprawdę się bałam.
+**Carmen:** Nie wystarczyło po prostu ustanowić zasad. Musiałam stawić czoła… tym, którzy chcieli bronić starych…
+**Carmen:** Pewnie nie tylko ja, ale i wszyscy towarzysze, którzy za mną poszli, tak to czuli.
+**Carmen:** Nie wiadomo, kiedy umrzesz.
+**Carmen:** Nie wiadomo, czy cały wysiłek, który do tej pory włożyłeś, nie pójdzie na marne.
+**Carmen:** A jeśli się nie uda, nie będzie dokąd wrócić…
+**Carmen:** Wiara, że to naprawdę się uda, słabła z każdym dniem.
+**Carmen:** I wtedy nagle przychodzi ci do głowy.
+**Carmen:** Czy to wszystko ma w ogóle jakąś wartość?
+**Carmen:** I co, Dante, czy to nie podobne… do tego, o czym myślisz?
+**Dante:** …Podobne. Nie, takie samo.
+Od początku tej podróży ta myśl nie dawała mi spokoju.
+Dźwigałem cały ten niepokój i doszedłem aż tutaj… a on wcale nie maleje.
+**Carmen:** Kim jest dla ciebie Meursault?
+**Dante:** Grzesznikiem… chyba.
+**Dante:** Kimś, kto żył w N Corp., a potem został wygnany… kto nie szczędzi mi rad i ma dobrą pamięć…
+**Dante:** …
+W ten sposób Meursault jak zawsze będzie tylko obserwowany.
+W ten sposób… nie mogę mu pomóc. Nie mogę podać mu ręki.
+Co więc mogę zrobić?
+Co mogę zrobić… nie wiedząc nawet, czy to wszystko jest tego warte?
+**Dante:** Jak ty… zniosłaś cały ten niepokój?
+**Carmen:** …Nie zniosłam go, Dante.
+**Carmen:** Wszystkie te spojrzenia jak harpuny… wbijały mi się w serce, tak bardzo bolały…
+**Carmen:** Umarło dziecko, a my nie potrafiliśmy pójść dalej nawet z poczuciem winy, a mnie popychano w plecy…
+**Carmen:** Więc zamiast znosić, w końcu musiałam dokonać wyboru.
+**Dante:** Jakiego wyboru?
+**Carmen:** Postanowiłam ukończyć projekt, wykorzystując samą siebie.
+**Carmen:** Chciałam go dopełnić, porzucając i poświęcając samą siebie.
+**Carmen:** Bo Osobliwość, którą pochwyciłam dzięki temu dziecku… dało się wydobyć tylko ze mnie.
+**Carmen:** Z całym tym poczuciem grzechu, z całym poczuciem winy… postanowiłam porzucić życie…
+**Carmen:** Zanurzyłam się w wannie…
+**Carmen:** Powoli zamknęłam oczy…
+**Carmen:** i wtedy przyszła ogromna trwoga. To… było coś innego niż jakakolwiek rozpacz, jaką dotąd czułam.
+**Carmen:** Był to… krzyk ku życiu.
+**Dante:** Nie chciałaś umierać.
+**Carmen:** …
+**Carmen:** Choć wyglądają obco, Meursault i Jeanne pewnie też nie różnią się ode mnie.
+**Carmen:** To ludzie, których nigdzie nie przyjęto, krzyczą z duszności.
+**Carmen:** Czy w gruncie rzeczy nie dotyczy to wszystkich ludzi w Mieście, tylko w różnym stopniu?
+**Carmen:** Żeby świat o nich nie zapomniał, żeby ich nie zepchnął i żeby im nie zabrakło tchu.
+**Carmen:** Dante. Co możesz zrobić dla Meursaulta?
+**Carmen:** Kim jesteś, że ich prowadzisz?
+**Dante:** …Chyba mogę się tylko miotać.
+Kim więc jestem? Czym jestem?
+Kierownik, który prowadzi Grzeszników… Czy ten tytuł, który rok temu przyjąłem nagle i wbrew woli… naprawdę może być mną?
+Rodzina Don Quixote. Przyjaciel Ryōshū. Towarzysz broni Gregora, przełożony Outis, kolega Hong Lu, dorosły Sinclaira, ktoś, kto rozumie Heathcliffa, kompas Ishmael, druh Yi Sanga, ktoś dla Faust, dla Rodion, dla Vergiliusa, dla Charon, dla Meursaulta…
+Wszystko, co przychodzi mi do głowy o mnie samym… składa się ze spojrzeń innych.
+Co więc mi zostaje, gdy oderwę od siebie wszystkie te spojrzenia?
+Czym, poza innymi, mogę dowieść swojego istnienia?
+A Meursault, gdy zedrę z niego wszystkie moje spojrzenia…
+co zostaje tej istocie?
+Co sprawia, że istnieje?
 
-#### A Bright Room, 7F
+#### Jasny pokój, 7. piętro
 
-**Dante:** .......
-**Meursault:** .......
-He met my gaze, and I his.
-Seeing the cold fire that burned in his eyes, I decided not to reach out with my hand, my words, or anything at all.
-I simply placed my anticipation, my expectation on that existence before me.
+**Dante:** …
+**Meursault:** …
+Nasze spojrzenia się spotkały.
+Patrzyłem w te oczy, chłodne, a zarazem pełne żaru… i nie wyciągnąłem ręki, nie otworzyłem ust, żeby powiedzieć, co myślę.
+Po prostu czegoś się po tej istocie spodziewam.
 
 *— W trakcie walki —*
 
-**Meursault:** It is dark. Like an unlit cinema.
-**Meursault:** Only now does the sensation become palpable. The Golden Bough lies both without and within this place.
-**Meursault:** Though this place does not physically exist, from that perfect mirror image... the same, real radiance streams through.
-**Meursault:** And the sun... and its light... shines upon us.
-**Jeanne:** ... Fascinating. You can convey your will to the Grand Magasin, even as someone who isn't a Giant?
-**Jeanne:** But ma puce, I don't think that'll—
-**Meursault:** Jeanne. Don't think.
-**Meursault:** Listen to what you feel from within.
-**Meursault:** And tell me what it says.
-**Jeanne:** .......
+**Meursault:** Jak w kinie, w którym zgasło światło… wszędzie jest ciemno.
+**Meursault:** I dopiero teraz wyraźnie to czuję. Złota Gałąź jest na zewnątrz, a jednocześnie w środku.
+**Meursault:** To miejsce nie istnieje naprawdę, ale z doskonałego lustrzanego odbicia… sączy się to samo światło.
+**Meursault:** I… słońce, światło słoneczne, praży z góry.
+**Jeanne:** …Ciekawe. Jeszcze nie jesteś Olbrzymem… a już odciskasz w tym domu towarowym swoją wolę.
+**Jeanne:** Ale, ma puce, nawet jeśli to zrobisz…
+**Meursault:** Jeanne, teraz nie to, co w twojej głowie…
+**Meursault:** tylko to, co czujesz w środku.
+**Meursault:** To musisz powiedzieć.
+**Jeanne:** …
 
 ### Scena
 
 *— Trasa C —*
 
-#### A Bright Room, 7F
+#### Jasny pokój, 7. piętro
 
-**Jeanne:** This really is... a complete mess of a dance. You know that, right?
-**Meursault:** ... Sure looks like it.
-**Jeanne:** .......
-**Jeanne:** We'll never stop longing for each other.
-**Jeanne:** It'll be hard without each other.
-**Jeanne:** And without each other, every moment we live will be pain.
-**Jeanne:** After you leave me, and after time passes... *Some of these days, you'll miss me.*
-**Meursault:** ... I suppose I will.
-**Meursault:** But that too, I will endure.
-**Meursault:** Jeanne, do you still feel... the nausea?
-**Jeanne:** ... No, it's gone. Why is that?
-**Meursault:** Because we infused beats and rhythm into what is ultimately meaningless...
-**Meursault:** ... and decided to enjoy this sensation that will soon come to an end. That is why.
-
-*— Trasa C —*
-
-**Meursault:** I look up.
-**Meursault:** There's the sun, shining from above us all. Just as it did on the day I killed Mother.
-
-#### ???
-
-**Meursault:** Something screams. It doesn't sound like anything I've heard before.
-**Meursault:** I would compare it to the cry of a wounded animal if I were compelled to do so.
-**Matka:** It doesn't matter where I go—it's always there! It won't leave me. I'm never alone! This voice, it—it—it won't look away from me!
-**Matka:** Ohh... how the sunlight prickles my skin... how horribly... warm...
-**Matka:** I thought I could be alone in the darkness of my room... Just for one precious moment of solitude... Without anyone watching me... without pinning me with their gaze...!
-**Matka:** Hnnh... I... Even now, I feel it...! The gaze... The sun...! The voice...!! It keeps following me!! Stalking me ever since those long, dark days... and the painfully bright nights came and went... It's here, even now... Closing in around me...!
-**Matka:** It... understands me... It... *AAAAHHHH!!!* It's pinned me... with nails... and hammers...!!!
-**Matka:** The gaze... the gaze boring into me... I... see now... It's you...! Don't look at me! Stop following me!!
-**Meursault:** Mother bursts out of the room with enough force to knock the door off its hinges.
-**Meursault:** As her body writhes and spasms, something bursts out of her.
-**Matka:** Meursault...! That gaze that watches me... it's... it's mine...! It's *becoming* mine, I'm being watched by my own gaze...!
-**Matka:** I can't... I can't... Has it finally come for me, the final nothingness...? Oh, yes... I tried... I really, really tried my best...
-**Matka:** I'm not even permitted... the briefest of moments to breathe... It's all over now... It was never going to—
-**Matka:** I can't run... I can't breathe... I can't do anything, Meursault...!
-**Meursault:** Mother...
-**Matka:** No...! Meursault, my son!
-**Matka:** Before I hurt you, before I— Before I gouge out your eyes, you have to...
-**Matka:** Oh, I'll end up killing my boy!!
-**Matka:** Come, while compunction still strangles me... while the guilt of a failed mother who will kill her son holds me back... Oh, I never wanted this, this maternal love... *Do it, kill me now!*
-**Matka:** You're right, I never chose any of this...! These feelings, they're, they're all just biology—chemical reactions in my brain instilling me with these emotions... just because I was born as this creature... a human...!
-**Matka:** AHHHH!! Stop, please stop... Those eyes are hammering their nails into me... I am... watching myself...! No, I don't want this... I don't want you to understand me...
-**Matka:** I just want to... breathe... I can't live anymore... I can't live like this... Knowing that someone is always watching me... Fixed by their gaze...
-**Matka:** Meursault, dear... please let me nail the role of my son onto you for a moment...! If you're human... if you're something that came out of my womb, then *kill me!*
-**Matka:** Kill me, Meursault... You're my son... It's the least you can do for your maman... Meursault...
-**Meursault:** Though I did not hear anything that sounded like crying from Mother, I judged that she was.
-**Meursault:** ... Is she? She is wailing and screaming, yes. But is that enough to be defined as *crying*?
-**Meursault:** The ray of sunlight on my mother almost made it look as though she were laughing. From a different angle, she looks to be moments away from true liberation. Then...
-**Meursault:** The stems of my thought beget stems that beget stems that are finer still. A lively bloom of compunction in my heart, creeping toward my judgmental, disobedient brain.
-**Meursault:** Mother takes a step toward me. Then another.
-**Meursault:** Every step taken is a step removed from the form of hum—no. I mustn't define what is human. Mother is afraid of the gaze. I must not fix and nail my mother down. I mustn't judge... so I stop.
-**Matka:** Stop thinking about it, Meursault—kill that thought! *Just kill me!!*
-**Meursault:** The same chains Mother and I used to regard slither from the ceiling.
-**Meursault:** Despite the chains that have entangled her, Mother continues to take her steps toward me, through the pain.
-**Meursault:** Her hands reach out to me, then enclose around my neck. They begin to strangle. A puff of exhalation, a reflex, ekes out of my throat.
-**Matka:** No more judgments, okay? Just... act. It's the... only way to... save... yourself...
-**Meursault:** .......
-**Meursault:** I grab the chains that have fallen on Mother—and pull.
-**Meursault:** The being not in the shape of Mother but the one I have defined as Mother thrashes violently.
-**Meursault:** Mother thrashes violently.
-**Meursault:** I act to relieve my mother from her suffering. I act to kill my mother. As a son should.
-**???:** Ghk... Kergh...
-**Meursault:** My fingers strain around the chains as I pull. I hear Mother groaning in pain.
-**Meursault:** Mother not in the shape of Mother thrashes violently. She is trying to kill me.
-**Meursault:** Earlier, Mother in the shape of Mother screamed at me: "kill me." Did Mother truly wish to die, or did she—
-**Meursault:** I do not judge. I act as I'm told. I pull on the chains as far as their tensile force will allow me. I pull more. I pull beyond it.
-**Meursault:** I sense a gaze. The same gaze Mother was afraid of. It is watching someone. *It is watching me.*
-**Meursault:** I am afraid. Mother who does not look like Mother cannot go to work tomorrow because her appearance does not align with the definition of what a human looks like. She cannot participate as a member of society. Then the being defined as Mother is gone, and a newborn something has taken her place.
-**Meursault:** Then perhaps that being is not Mother after all.
-**Meursault:** The waves of remorse take hold of me. Of guilt. Compunction. The same emotions that were nailed into me at the birth of my existence, as Mother had said, surge uncontrollably.
-**Meursault:** Then perhaps that being is—
-**Meursault:** I stop judging. I stop thinking. Until I am no longer a subject of anyone's attention, until silence comes—however long that takes—I pull the chain.
-**Meursault:** .......
-**Meursault:** .......
-**Meursault:** The chain broke.
-**Meursault:** Mother who does not look like Mother, Mother, the thing that was Mother, is motionless on the ground.
-**Meursault:** Then... the curtains open.
-**Meursault:** Sunlight shines through, and the Voice—
-**Meursault:** I shut my eyes, but the light penetrates the lids, filling my vision with hot red. Whispers. Heat. Kindness. Nausea.
-**Meursault:** Existence is unbearably discomforting. Freedom, terrifying. Definitions, arbitrary and fragile.
-**Meursault:** What, in this life, could be the proof of "me", then?
-**Meursault:** Memory? Experience?
-**Meursault:** Neither. What I thought, what I choose to accept...
-**Meursault:** ... is the now.
-**Meursault:** I feel... the moment. The *now*.
-
-#### N Corp. Courthouse, Past
-
-**Sędzia:** Defendant. State the time when you murdered your mother.
-**Meursault:** Before I realized it, I was brought before the court. When did Mother breathe last? I felt the warm slickness in my palms. Blood from the torn skin.
-**Meursault:** I lost track of time. Mother lost track of time, too. Mother had stated her wish to die, clearly and desperately.
-**Meursault:** But they ask persistently—when did Mother breathe last?
-**Meursault:** The dead thing was defined as Mother, but it wasn't Mother. It was something else.
-**Meursault:** My chains broke not long after Mother died. My chains broke long after Mother died. Or maybe Mother died before my chains broke.
-**Meursault:** I killed Mother today. Or maybe it was yesterday.
-**Meursault:** They responded with unanimous outrage. They claimed that I did not understand the gravity of my actions and cited that as evidence of my ambiguous, dithering reply.
-**Meursault:** .......
-**Meursault:** I said nothing in response. They were already hammering the nails into me at that point, and I had already made the decision to remain bound.
-**Sędzia:** Defendant. State your reasons for committing the act.
-**Meursault:** I had no way of knowing. I would have liked for someone else to state that in my stead.
-**Meursault:** I killed Mother? But I thought I killed something that was no longer Mother.
-**Meursault:** Mother was always afraid of the gaze. When she realized that there was no escaping the gaze, she instead desired death.
-**Meursault:** The sunshine transformed Mother into a form that was no longer recognizable as human, and I wrapped the chain around Mother's throat and brought her to death.
-**Meursault:** .......
-**Sędzia:** *Answer!*
-**Meursault:** Shrill cries tore at the eardrums and mercilessly beat upon my ears.
-**Meursault:** The collective gaze of the eyes from the second column on the left to the fifteenth column on the right bears down upon me.
-**Meursault:** From eighty-nine index fingers and eighty-six throats pour a deluge of grief, fear, hate, revilement.
-**Meursault:** Questions shaped from various emotions slowly smother my breathing.
-**Meursault:** It's just that...
-**Meursault:** The sunlight... was overwhelming...
-**Meursault:** The sunlight was overwhelming, that's all.
-**Sędzia:** .......
-**Meursault:** The courthouse is silent. The sunlight continues to whisper in my ears.
-**Meursault:** Just as it did to Mother's.
-**Meursault:** The sunlight spoke of warmth and blinding, prickling radiance...
-**Meursault:** ... and I trembled with fear, which brought with it a bout of migraine.
-**Meursault:** I gave up on trying to express these thoughts in words.
-**Meursault:** They weren't actually curious about what I thought, anyway.
-**Sędzia:** The court hereby sentences the defendant, Meursault, to...
-**Meursault:** I felt dizzy.
-**Meursault:** I will dare to judge, act willingly, and if I am wrong, I will change. But I will move forward.
-**Meursault:** I was afraid of speaking my mind, and following through, because there was no way to know what was right.
-**Meursault:** A world without certainties is a world without answers, and cast upon this answerless world, I was just so afraid of the *now* that—
-**Meursault:** But I reach out with my hands anyway. Even if I am afraid.
-**Meursault:** I reach out toward the sun.
-**Jeanne:** Ma puce... they'll pin you with nails and leave you behind, just as they did at the courthouse.
-**Meursault:** I don't care. That is within their freedoms.
-**Meursault:** But if I believe that they have misunderstood me...
-**Meursault:** I will speak again.
-**Jeanne:** They'll misunderstand you again.
-**Meursault:** Then I'll speak again.
-**Meursault:** I'll gladly be wrong again and again, misspeak and be misunderstood countless times.
-**Meursault:** Even if the entire premise was wrong, even if everything is just a passing illusion...
-**Meursault:** Based on my sensations, I will judge. Based on my sensations, I will speak without hesitation.
-**Jeanne:** So that's your answer, ma puce.
-**???:** So that's your answer, Meur.
-**Meursault:** So...
-**Monologue:** The kind sunlight, with heart to spare for all of existence, the irresponsible sunshine...
-**Monologue:** This light that pursues me, it's...
-**Monologue:** ... noisy.
-**Monologue:** So...
-**Meursault:** Shut up.
+**Jeanne:** To naprawdę… straszny bałagan, a nie taniec. Wiesz o tym?
+**Meursault:** …Na to wygląda.
+**Jeanne:** …
+**Jeanne:** Będziemy za sobą tęsknić zawsze.
+**Jeanne:** Trudno nam będzie wytrzymać bez siebie…
+**Jeanne:** i dalej będziemy żyć, czując ogromny ból.
+**Jeanne:** Kiedy ode mnie odejdziesz… niedługo zaczniesz za mną tęsknić.
+**Meursault:** …Pewnie tak.
+**Meursault:** Ale to też jest część, którą muszę udźwignąć.
+**Meursault:** Jeanne, czy wciąż… czujesz mdłości?
+**Jeanne:** …Nie, przeszły. Ciekawe czemu?
+**Meursault:** Bo w to, co nie ma sensu, wpisaliśmy takt i nadaliśmy temu rytm…
+**Meursault:** i… cieszymy się tym wrażeniem, które zaraz zniknie. Pewnie dlatego.
 
 *— Trasa C —*
 
+**Meursault:** Patrzę w górę.
+**Meursault:** Tak samo jak tego dnia, gdy zabijałem Matkę, światło słoneczne zajmuje miejsce na samej górze.
+
 #### ???
 
-**Carmen:** Thank you, Dante.
-**Carmen:** Children who were trapped within the department store... can finally feel the sunshine of the world outside.
-**Dante:** ... I want to ask you something.
-**Dante:** When people Distort... they always talk to themselves like they can hear your voice.
-**Dante:** Are you... the one who creates Distortions?
-**Carmen:** Distortions, huh...
-**Carmen:** No, not at all. The phenomenon you decided to call "Distortions" is just an external expression of values.
-**Carmen:** I'm just a mirror reflecting people's hearts, so that they can be more honest with themselves.
-**Dante:** But the way those people inside the department store look, I'm... I'm not sure how they're supposed to be expressions of personal values.
-**Carmen:** As we've discussed, values can be educated and injected. This is what leads to seemingly cookie-cutter, standardized appearances you saw in the customers of the Grand Magasin Sisyphe.
-**Carmen:** If your set of values, which draws the line between Good and Evil, resembles those of others... the shape of your hearts end up looking quite similar.
-**Carmen:** It's a shame, if you ask me. I was hoping to see people effloresce their inner uniqueness, free from the influences of others.
-**Dante:** ... When you say "effloresce," are you talking about efflorescing E.G.O?
-**Carmen:** When positive emotional fluctuation occurs, from negativity to positivity, the resultant energy can be used by each individual to summon external manifestations of their appearances—and their hearts. That was our Singularity.
-**Carmen:** Of course, negative emotions don't always manifest as Distortions, and positive emotions don't always manifest as E.G.O.
-**Carmen:** The direction of one's manifestation is contingent on the user's will.
-**Carmen:** But tools and clothes... they're no different from the shackles that bind us, the shapes of our hearts defined by culture, which is by its nature acquired and unnatural.
-**Dante:** You... dislike E.G.O, don't you?
-**Carmen:** Dislike? No, why would I? That shape you call E.G.O used to be a perfect fit for my values, which is why I once pursued it.
-**Carmen:** I used to think that... if we humans were to reveal our true selves, if we were nothing but our true selves, we would be reduced to wild, incoherently screaming animals.
-**Carmen:** So, I intended to leave the smallest trace of that cultural morpheme—our last rule, in its most unobtrusive form.
-**Carmen:** But moments before death took me, I realized... how that would be denying humans the wholeness of their true selves.
-**Dante:** .......
-**Carmen:** I don't hate E.G.O. I don't "dislike" it, either—I just find it regrettable. But I want to respect that choice.
-**Carmen:** I want to respect my old self, and the values of my junior who silently observes it all from the light.
-**Dante:** We're... working to stop the Distortions. We've also met some who take the approach of therapy.
-**Dante:** Is there any way to... stop this phenomenon? Will this never go away?
-**Carmen:** Hmm... Yeah, I really hope someone comes up with a better name for it someday. Calling someone who has chosen to become their true, whole self a "Distortion"... doesn't sit right with me.
-**Dante:** .......
-**Carmen:** So, Dante. The crux of your question can be summarized as this: how does one erase this new law I have painted onto the world—the laws governing the materialization of the heart and the consequent phenomenon?
-**Carmen:** There has to be a way, I think. Every "problem" has a solution, after all.
-**Carmen:** If you—or anyone—manage to find that way and erase the light that materializes the heart... That same light, which the junior I'm so proud of and the child who resembles me have allowed to spread throughout the City...
-**Carmen:** ... Then, I suppose, that also warrants respect.
-**Carmen:** Because I, too, have had to overcome the status quo to define my own set of rules.
-**Carmen:** But... I won't let that happen so easily. I will do everything in my power to stop it.
-**Carmen:** Dante, as much as I would like to continue this conversation... I cannot divulge everything just yet, and it seems that your ears are yet to be fully opened.
-**Carmen:** Now, hurry along to Sisyphe Tower. Gotta save Meur, right?
-**Carmen:** Ah, wait! Before you go, Dante... you should add the Library to your itinerary.
-**Carmen:** There, you'll find something you've been seeking.
-**Dante:** Why—
-**Carmen:** Why am I telling you this?
-**Carmen:** Guess I just have a soft spot for people who struggle toward the light. Makes me want to cheer them on, you know?
+**Meursault:** Słyszę krzyk, jakiego nigdy dotąd nie słyszałem.
+**Meursault:** Przypominał wycie zwierzęcia.
+**Matka:** Nigdzie nie mogę być sama! Nigdy nie mogłam być sama! Ten głos… na mnie! Ciągle na mnie patrzy!!!
+**Matka:** Ach… to kłujące światło słoneczne… jest tak potwornie ciepłe…
+**Matka:** Wierzyłam, że choć przez jedną chwilę… przynajmniej w moim ciemnym pokoju… mogę być sama… że nikt nie zwraca na mnie uwagi…! Nie rzuca na mnie spojrzenia…!
+**Matka:** Khh… Nawet teraz… nawet teraz to czuję…! To słońce, które na mnie patrzy… które za mną chodzi!! Ten głos!! Od dnia, w którym przetrwałam te długie, ciemne dni… i długie, jasne noce… Ach…
+**Matka:** Ono mnie… rozumie… mnie… Aaaaach!!! Przybija mnie gwoździami… tłucze młotem!!!
+**Matka:** Spojrzenie… spojrzenie się we mnie wwierca…? To było to… to był ten człowiek… Nie patrz na mnie!! Nie chodź za mną!!
+**Meursault:** Matka wypada na zewnątrz, pchnąwszy drzwi pokoju, jakby chciała je rozbić.
+**Meursault:** Z miotającego się w szale ciała Matki… coś wybucha.
+**Matka:** Meursault…! Ja… ja sama na siebie patrzę, staję się obserwowana…!
+**Matka:** Ach… czy to już mój koniec? Tak, mama się starała… robiła, co mogła…
+**Matka:** Tylko przez tę krótką chwilę… mogłam oddychać… a teraz już nie mogę. Nigdy nie mogłam…
+**Matka:** Nie mogę uciec ani oddychać, Meursault…!
+**Meursault:** Matko…
+**Matka:** Nie…! Meursault…! Synku!!!
+**Matka:** Zanim cię skrzywdzę, zanim… wyłupię ci oczy…
+**Matka:** Jeszcze trochę, a naprawdę cię zabiję!!
+**Matka:** Póki ściska mnie poczucie winy i grzechu, że ta macierzyńska miłość, która wzięła się nie wiadomo skąd… nie zdoła ochronić ciebie, mojego syna… zabij mnie, szybko!!
+**Matka:** Tak. Tego uczucia wcale nie wybrałam… To dlatego, że urodziłam się człowiekiem, że w ogóle się urodziłam… ciało… mózg sam tak myśli!
+**Matka:** Aaaaach!! Dość, dość… te ślepia przybijają mnie gwoździami! Sama na siebie… patrzę…! Nie chcę… nie rozumiej mnie…
+**Matka:** Daj mi… daj mi oddychać… Nie mogę już żyć… Nie mogę żyć, wiedząc, że ktoś na mnie patrzy…
+**Matka:** Meursault… pozwól, żebym na chwilę przybiła cię gwoździem do roli syna…! Jeśli jesteś człowiekiem i urodziłeś się ze mnie…! Zabij mnie!
+**Matka:** Jak przystało na syna… zabij… mamę… Meursault…
+**Meursault:** Nie słyszałem płaczu, ale oceniłem, że Matka płacze.
+**Meursault:** …Czy na pewno? Krzyczy, zawodzi… ale czy wolno mi z tego powodu orzec, że płacze?
+**Meursault:** W promieniach słońca Matka… przez moment wygląda, jakby się śmiała. Jakby stawała się wolna. Skoro tak…
+**Meursault:** Myśli nakładają się na siebie. W sercu wzbiera poczucie grzechu wobec mózgu, który sam ocenia.
+**Meursault:** Matka podchodzi do mnie krok, potem jeszcze jeden.
+**Meursault:** Z każdym krokiem traci ludzką postać… nie, nie wolno mi orzekać, co jest człowiekiem. Matka boi się spojrzeń. Nie wolno mi przybijać Matki gwoździem. Nie oceniać… przestać oceniać.
+**Matka:** Nie myśl, Meursault! Zabij! Zabij tę myśl, zabij mnie!!
+**Meursault:** Spada łańcuch wiszący u sufitu, ten, na który przez cały czas patrzyliśmy z Matką.
+**Meursault:** Choć łańcuch oplata jej ciało, Matka, wciąż w udręce, idzie dalej.
+**Meursault:** Ręce Matki sięgają ku mnie. Matka mnie dusi. Ze ściśniętej tchawicy ucieka cienki oddech.
+**Matka:** Przestań oceniać… i działaj. Tylko to cię… ochroni…
+**Meursault:** …
+**Meursault:** Pociągnąłem łańcuch, który oplatał ciało Matki.
+**Meursault:** Istota, która nie ma postaci Matki, lecz którą orzekłem Matką, miota się.
+**Meursault:** Matka się miota.
+**Meursault:** Jako syn działam, żeby zabić Matkę, by przestała cierpieć.
+**???:** Khh… khhh…
+**Meursault:** Ciągnę łańcuch z całej siły. Słyszę, jak Matka jęczy z bólu.
+**Meursault:** Matka, która nie ma postaci Matki, miota się, żeby mnie zabić.
+**Meursault:** Matka, która miała postać Matki, krzyczała, żebym ją zabił. Czy pragnieniem Matki była jej własna śmierć, czy może…
+**Meursault:** Nie oceniam. Po prostu, tak jak usłyszałem, ciągnę łańcuch, ciągnę i ciągnę znowu.
+**Meursault:** Czuję spojrzenie. To spojrzenie, którego bała się Matka. Ciągle na kogoś patrzy, patrzy na mnie.
+**Meursault:** Boję się. Matka, która nie ma postaci Matki, nie ma nawet postaci orzeczonej jako ludzka, więc nie może iść do pracy. Nie może żyć w społeczeństwie. A zatem istota zwana Matką zniknęła i zdaje się, że narodziło się coś nowego.
+**Meursault:** W takim razie ta istota może nie być Matką.
+**Meursault:** Ale napływa poczucie grzechu, poczucie winy. Uczucie, o którym mówiła Matka, przybite we mnie gwoździem od narodzin, wzbiera nie do powstrzymania.
+**Meursault:** W takim razie ta istota…
+**Meursault:** Przestaję oceniać. Nie myślę. Aż nic nie będzie zwracać na mnie uwagi, aż zapadnie cisza, nie wiedząc nawet, ile to trwa, ciągnę łańcuch.
+**Meursault:** …
+**Meursault:** …
+**Meursault:** Łańcuch pękł.
+**Meursault:** Matka, która nie miała postaci Matki, Matka, to, co było Matką, leży bezwładnie na podłodze i się nie rusza.
+**Meursault:** A potem… zasłony się rozsuwają.
+**Meursault:** Pada światło słoneczne, a głos…
+**Meursault:** Rozżarzone światło zalewające mi powieki. Szept. Żar. Czułość. Zawrót głowy.
+**Meursault:** Istnienie jest nieprzyjemne. Wolność budzi trwogę, sens łatwo się kruszy.
+**Meursault:** Czym w tym życiu dowodzę siebie?
+**Meursault:** Pamięcią? Doświadczeniem?
+**Meursault:** Niczym z tych rzeczy. Tym, co pomyślałem i wybrałem.
+**Meursault:** Teraz.
+**Meursault:** Czuję chwilę… czuję teraz.
+
+#### Sąd N Corp.: przeszłość
+
+**Sędzia:** Kiedy oskarżony Meursault zabił matkę?
+**Meursault:** Nie wiem kiedy, a już stałem przed sądem. Kiedy Matka przestała oddychać? Dłonie miałem rozdarte, krew spływała i zasychała kroplami.
+**Meursault:** Nie potrafiłem uchwycić czasu, i Matka też nie. Matka wyraźnie i żarliwie pragnęła, żeby jej oddech ustał.
+**Meursault:** Oni jednak wciąż chcą wiedzieć. Kiedy Matka przestała oddychać.
+**Meursault:** Zmarłą orzeczono Matką, ale było to coś, co już nie było Matką.
+**Meursault:** Mój łańcuch mógł pęknąć niedługo po śmierci Matki albo dużo później, a może Matka umarła jeszcze wcześniej.
+**Meursault:** Zabiłem dziś Matkę. A może wczoraj.
+**Meursault:** Moja odpowiedź ich rozgniewała. Mówili, że daję tak mętną i nieścisłą odpowiedź, bo nie pojmuję ciężaru tego, co zrobiłem.
+**Meursault:** …
+**Meursault:** Nie odpowiedziałem. Bo już przybijali mnie gwoździem, a ja postanowiłem pozostać związany.
+**Sędzia:** Dlaczego oskarżony Meursault zabił matkę?
+**Meursault:** Nie wiem. Wolałbym raczej, żeby ktoś mi to powiedział.
+**Meursault:** Czy zabiłem Matkę? Myślałem, że zabiłem coś, co przestało być Matką.
+**Meursault:** Matka zawsze bała się spojrzeń, a wiedząc, że nigdy się od nich nie uwolni, cierpiała tak, że chciała umrzeć.
+**Meursault:** To światło słoneczne odebrało Matce ludzką postać, a ja zacisnąłem jej łańcuch na szyi i wprowadziłem ją w stan zwany śmiercią.
+**Meursault:** …
+**Sędzia:** Odpowiadać!
+**Meursault:** Krzyk, od którego zdają się pękać bębenki, bezlitośnie tłucze mnie w uszy.
+**Meursault:** Spojrzenia gałek ocznych, od drugiego rzędu po lewej do piętnastego po prawej, zwrócone na mnie.
+**Meursault:** Z osiemdziesięciu dziewięciu palców wskazujących i osiemdziesięciu sześciu gardeł spada lawina smutku, strachu, odrazy, potępienia.
+**Meursault:** Pytania ulepione z bryłek najróżniejszych uczuć coraz mocniej zaciskają mi gardło.
+**Meursault:** Po prostu…
+**Meursault:** Słońce… oślepiało…
+**Meursault:** Po prostu oślepiało mnie słońce.
+**Sędzia:** …
+**Meursault:** Na sali było cicho. Światło słoneczne wciąż mi szepcze.
+**Meursault:** Tak jak szeptało Matce.
+**Meursault:** Wszystko, co mówiło to prażące światło słoneczne… było ciepłe, a zarazem kłuło tak, że można było oślepnąć…
+**Meursault:** a ja drżałem z trwogi, która spadła na mnie razem z bólem głowy.
+**Meursault:** I zrezygnowałem z wyrażenia tych wszystkich myśli słowami.
+**Meursault:** Bo wiem, że ich nie interesuje to, co myślę.
+**Sędzia:** Sąd ogłasza wyrok. Oskarżony Meursault zostaje…
+**Meursault:** Po prostu kręciło mi się w głowie.
+**Meursault:** Ośmielam się osądzać, chętnie działam, a jeśli się mylę, poprawiam się i idę dalej.
+**Meursault:** Bałem się mówić i robić to, co myślę, bo nie mogłem wiedzieć, co jest słuszne.
+**Meursault:** Świat, w którym nic nie jest pewne, nie ma odpowiedzi, a ja po prostu bałem się tego “teraz”, w które zostałem rzucony…
+**Meursault:** Ale choć się boję, po trochu wyciągam ręce i idę.
+**Meursault:** Wyciągam rękę ku słońcu.
+**Jeanne:** Ma puce… tak jak w sądzie… w końcu znów zostaniesz sam, przybity gwoździem.
+**Meursault:** Nieważne. To też ich wolność.
+**Meursault:** Ale jeśli uznam, że źle mnie zrozumieli…
+**Meursault:** powiem to jeszcze raz.
+**Jeanne:** Nawet jeśli znowu cię źle zrozumieją?
+**Meursault:** Mimo to powiem jeszcze raz.
+**Meursault:** Choćbym mylił się wiele razy, choćby wiele razy źle mnie rozumiano.
+**Meursault:** Choćby założenie było fałszywe, choćby wszystko było jak złudzenie.
+**Meursault:** Będę osądzał tak, jak czuję, i mówił bez wahania.
+**Jeanne:** Więc taka jest twoja odpowiedź, ma puce.
+**???:** Więc taka jest twoja odpowiedź, Meur.
+**Meursault:** Więc teraz…
+**Monolog:** To czułe, ale nieodpowiedzialne światło słoneczne, które interesuje się każdym istnieniem…
+**Monolog:** to światło, które za mną chodzi…
+**Monolog:** jest gadatliwe.
+**Monolog:** Więc…
+**Meursault:** Zamknij się.
+
+**???:** W Mieście pieniądze to nic innego jak siła.
+**???:** Tylko mając pieniądze, można dostać do ręki siłę… fizyczną moc, która potrafi odebrać życie.
+**???:** Ale… samym wysiłkiem tej siły pewnie nie da się zdobyć.
+**???:** Złoto płynie dawno wytyczonymi korytami, a nawet zasady, kto je zgarnie, spisano gęsto i ciasno.
+**???:** Jak więc mają żyć ci, którzy nie widzą sensu ani w pracy, ani w bogactwie, ani w przestrzeganiu zasad?
+**???:** A jak mają żyć ci, którzy próbowali pracować, próbowali się wzbogacić, próbowali przestrzegać zasad, i mimo to przegrali?
+**???:** W Mieście trzeba mieć siłę, żeby móc żyć jako ja.
+**???:** Siłę, żeby się opierać, kiedy Głowa, Skrzydła, Syndykaty i samo Miasto przyjdą odebrać ci życie… siłę, którą można mieć nawet bez pieniędzy.
+**???:** Wierzę, że ta siła weźmie się z serca… z woli.
+
+*— Trasa C —*
+
+#### ???
+
+**Carmen:** Dziękuję, Dante.
+**Carmen:** Dzięki tobie dzieci zamknięte w tym domu towarowym… poczują promienie słońca na zewnątrz.
+**Dante:** …Chcę cię o coś zapytać.
+**Dante:** Kiedy ludzie się zniekształcają… zawsze mówią tak, jakby słyszeli twój głos.
+**Dante:** Czy to ty… tworzysz Zniekształcenia?
+**Carmen:** Zniekształcenia, powiadasz…
+**Carmen:** Skądże. Zjawisko, które nazywacie Zniekształceniem… to tylko kształt wartości.
+**Carmen:** Ja tylko oświetlam serce, żeby każdy mógł być trochę bardziej szczery wobec samego siebie.
+**Dante:** Ci ludzie w domu towarowym… to było dziwne, nazywać ich kształtem wartości.
+**Carmen:** Wartości… sam wiesz, można też wpoić i wtłoczyć. A wtedy człowiek potrafi stać się istotą skrojoną według szablonu, jak klienci tego Domu Towarowego Sisyphe.
+**Carmen:** Jeśli wartości, które oddzielają dobro od zła, są podobne do cudzych… to i kształty serc muszą się do siebie upodobnić.
+**Carmen:** Smutny widok. Chciałam, żeby rozkwitła indywidualność każdego, niczym niesterowana.
+**Dante:** …Rozkwitnąć, czyli chodzi ci o E.G.O?
+**Carmen:** Kiedy powstaje spadek uczuć od negatywnych do pozytywnych, z tej energii człowiek może zmaterializować swój kształt, swoje serce. Bo to była Osobliwość.
+**Carmen:** To nie jest tak, że negatywne uczucia to Zniekształcenie, a pozytywne to E.G.O.
+**Carmen:** W jakim kierunku chcesz zmaterializować serce, to już kwestia twojej woli.
+**Carmen:** Ale narzędzie, ubranie… to nic innego jak więzy. Kultura, którą nabywamy z czasem… dyktuje kształt.
+**Dante:** Ty chyba… nie lubisz E.G.O.
+**Carmen:** Skądże. Kształt E.G.O był kiedyś tym, do czego dążyłam w swoich wartościach, wiesz?
+**Carmen:** Kiedyś myślałam… że jeśli człowiek pokaże tylko swoją prawdziwą postać, nie różni się od rozkapryszonego zwierzęcia… z którym nie da się porozumieć.
+**Carmen:** Dlatego chciałam zostawić minimum zasad… choćby kulturowe morfemy.
+**Carmen:** Ale… w obliczu śmierci zrozumiałam. Że mimo wszystko to… nie jestem w pełni ja.
+**Dante:** …
+**Carmen:** Nie czuję do E.G.O ani nienawiści, ani niechęci. Po prostu trochę żałuję, ale ten wybór chcę uszanować.
+**Carmen:** Moje dawne myśli. I wartości mojego młodszego kolegi, który w milczeniu trwa przy nich w świetle.
+**Dante:** My… powstrzymujemy Zniekształcenia. Spotkaliśmy też ludzi, którzy podchodzą do tego jak do leczenia.
+**Dante:** Czy to zjawisko… będzie trwało zawsze? Nigdy się nie skończy?
+**Carmen:** Jednak… chciałabym, żeby ktoś nadał temu nową nazwę. Nie podoba mi się, że kiedy ktoś wybiera pełnię siebie i jest w pełni sobą… mówi się, że się zniekształcił.
+**Dante:** …
+**Carmen:** Dante, pytasz właściwie, jak wymazać prawo materializacji serca, które na nowo namalowałam, i to zjawisko…
+**Carmen:** Pewnie jest jakiś sposób, bo nie ma problemów bez rozwiązania.
+**Carmen:** Gdybyś ty albo ktoś inny znalazł ten sposób… i zgasił światło, które mój wspaniały młodszy kolega i dziecko podobne do mnie rozniosło po Mieście… i odebrał siłę, która ucieleśnia serce…
+**Carmen:** to i to trzeba będzie uszanować.
+**Carmen:** Bo ja też przezwyciężyłam istniejące zasady i na nowo zdefiniowałam własne.
+**Carmen:** Ale… nie pozwolę tego wymazać bez walki. Zrobię wszystko, co w mojej mocy.
+**Carmen:** Dante, chciałabym rozmawiać z tobą dłużej… ale chyba wciąż za mało mogę powiedzieć, a ty za mało możesz usłyszeć.
+**Carmen:** No już, biegnij do Wieży Sisyphe. Musisz przecież ratować Meura, prawda?
+**Carmen:** Ach, właśnie! Dante. Kiedyś wybierz się do Biblioteki.
+**Carmen:** Tam dowiesz się czegoś, czego szukasz.
+**Dante:** Czemu mi…
+**Carmen:** Czemu ci to mówię?
+**Carmen:** Bo zawsze chcę kibicować ludziom, którzy się miotają i próbują iść ku światłu.
+
+**???:** Ze zwieszonymi głowami snują się po szarym Mieście… szarzy ludzie, żyjący bez celu.
+**???:** Ludzie Miasta, którzy w szarych biurach szarych budynków szarego Miasta pojmują tylko obowiązki, a nie sens… zamiast patrzeć na latarnię, która daje światło, jakby spieszyli się, by skoczyć w ognisko płonące tuż przed nimi.
+**???:** Wiem, że widok N Corp. nie mówi wszystkiego o całym Mieście. Widziałam przecież Gniazda tętniące życiem, Gniazda, w których uczucia sięgają szczytu.
+**???:** Ale w gruncie rzeczy nie różniły się od N Corp.
+**???:** Wrastasz w kulturę tego Gniazda, w jego wartości, w jego tabu… we wszystko, aż w końcu stajesz się jednym z trybików, z których składa się Miasto.
+**???:** Miasto… Skrzydła bez przerwy pobudzają uczucia każdego człowieka, wywołują wahania, tworzą spadki. Bo tak wielki spadek uczuć potrafi wytworzyć tylko człowiek.
+**???:** Od negatywnych do pozytywnych, od pozytywnych znów do negatywnych. Po radości przychodzi smutek, a potem znów radość, pocieszenie, które nie jest pocieszeniem, to przekleństwo, ten wyzysk…
+**???:** Tak jak energia potencjalna zamienia się w inną energię, Skrzydła czerpią z tego spadku paliwo na każde uderzenie skrzydeł… a Miasto chce dzięki tej sile gdzieś wzlecieć.
+**???:** Ale dokądkolwiek by poleciało… czy miejsce, do którego dotrze, ma jakiś sens, skoro po drodze zostaję wyobcowana i zużyta?
+**???:** Ludzie, którzy nie mogą żyć tak, jak pragną, w obojętnym świecie, który nie mówi im, po co się urodzili. Ludzie, którzy mimo to, oszukani i oswojeni, żyją w złudzeniu, że mają wolność wyboru, gdyby tylko zechcieli wybierać.
+**???:** Skoro już otworzyłam oczy, nie mogłam się temu wszystkiemu po prostu przyglądać.
+**???:** Dam im siłę. Sprawię, że podniosą głowy i spojrzą na dalekie światło.
+**???:** Żeby człowiek mógł być sobą. Żeby mógł wybierać dla prawdziwego siebie.
+**???:** Żeby mógł rozkwitnąć na nowo… w kształcie, który sam wybrał i sam namalował.

@@ -123,6 +123,24 @@ Pomiar na buildzie Steam `26652290` (`plik_dla_tlumacza_v2.zip`, E-008):
    PL:
 ```
 
+- `limit: do N znaków` to **górna granica długości** napisu. Liczy się
+  z najdłuższego napisu KR/EN (×1,25, nie mniej niż 40/120 znaków), a w wąskich
+  slotach interfejsu — z szerokości miejsca w grze: `NARROW_SLOTS`
+  w `tools/package_views.py` (E-140: `mainui_event_notice` i
+  `mainui_system_notice` — zakładki powiadomień w menu głównym, `limit: do 12
+  znaków`, bo koreańskie „이벤트 공지” ma 6 znaków). Nowy wąski slot dopisuje się
+  tam z komentarzem, skąd wiadomo, że miejsce jest ciasne.
+- **`reszta-bez-tlumacza.md`** (tylko paczki przyrostowe, E-146): lista liści
+  fabuły, które nie mają jeszcze przekładu Tłumacza — wpisy pokryte tymczasowym
+  AI (`[AI · pole]`) i liście bez przekładu (`[brak · pole]`). Format jak
+  w pozostałych plikach (`źródło:`, `limit:`, `EN:`, `PL:`), więc wypełniony plik
+  wraca jak zwrotka; pola mówców, tytułów i miejsc są pominięte, bo renderuje je
+  słownik Tłumacza. Pusta lista → README mówi o braku luk.
+- Na końcu README każdego pakietu (pełnego i przyrostowego) stoi sekcja
+  **„Uwagi do przekładu (poza zmianami w grze)”** z `wiedza/uwagi_tlumacza.json`:
+  pozycje, które nie zmieniły się w grze, ale mają sprawdzony limit długości
+  (np. zakładki powiadomień w menu głównym, 12 znaków) — przyrostowy pakiet
+  inaczej by ich nie powtórzył (E-140).
 - `źródło: <plik_logiczny> :: <adres_json> [; <adres_json_2> …]` wskazuje
   dokładny liść w tabeli `Localize` (a przy identycznych tekstach na kolejnych
   poziomach ulepszeń 1–4 umiejętności łączy te adresy w jeden element, oszczędzając

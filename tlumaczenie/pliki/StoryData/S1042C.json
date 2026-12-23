@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W Mieście pieniądze to nic innego jak siła.",
+      "kr_sha256": "616e52bc031d3610349d2f6dfe289ed63bc77338258094d505e7271aa48468be",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=1].content": {
+      "pl": "Tylko mając pieniądze, można dostać do ręki siłę… fizyczną moc, która potrafi odebrać życie.",
+      "kr_sha256": "18a218ef0497b332b632d242fa0e3cc2dd2a27002994061c36647343b3059539",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale… samym wysiłkiem tej siły pewnie nie da się zdobyć.",
+      "kr_sha256": "5f9f20c2e0b5e35bed17c0ba1eccbfe8193cb3792c9e53c732bbad5a1befa7cd",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=3].content": {
+      "pl": "Złoto płynie dawno wytyczonymi korytami, a nawet zasady, kto je zgarnie, spisano gęsto i ciasno.",
+      "kr_sha256": "2ececc124903ffbde8074a007435e5f83e64a3526893c948a584f5a4cb1a3a5b",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak więc mają żyć ci, którzy nie widzą sensu ani w pracy, ani w bogactwie, ani w przestrzeganiu zasad?",
+      "kr_sha256": "903ab329a6286426cd28d47dd8fc3addd4a3b80f5940e9d7b528c1e07401b353",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=5].content": {
+      "pl": "A jak mają żyć ci, którzy próbowali pracować, próbowali się wzbogacić, próbowali przestrzegać zasad, i mimo to przegrali?",
+      "kr_sha256": "f0c58022d8d0feb1f97a61c443b382c9427a06053b036560308cf2dd93dccb8f",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=6].content": {
+      "pl": "W Mieście trzeba mieć siłę, żeby móc żyć jako ja.",
+      "kr_sha256": "9d75ebb468bd24cb3f180dc7a0d16cccb2f64c76949265b9bbf16f22c8e4f7ac",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=7].content": {
+      "pl": "Siłę, żeby się opierać, kiedy Głowa, Skrzydła, Syndykaty i samo Miasto przyjdą odebrać ci życie… siłę, którą można mieć nawet bez pieniędzy.",
+      "kr_sha256": "e610f610d1448774eeae90b5e27f7d5a20c1dc4b80065f1ff68e507fa9a4f9a7",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wierzę, że ta siła weźmie się z serca… z woli.",
+      "kr_sha256": "d53f11ed1584a03514c8ae4672ebcd3f468f82256ff18f9d6e09b80b051fed9c",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

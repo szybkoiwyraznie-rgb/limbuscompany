@@ -1,0 +1,469 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Ugh…!>",
+      "kr_sha256": "4bca7091d97f65107485abb10e040cf28392b120dd98bb678edd6d108dd36dbd",
+      "en_sha256": "fdb6d0102fb8d524a398cf95758ce4796bd981cebfa40819d12b3920d31d5286"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czy ja… zginę?",
+      "kr_sha256": "0256d5916e6c82fddc76e08be08cc531e50106077203d747a70840f9a2677191",
+      "en_sha256": "ffc57ed51f2110a4badde902d516a12cb1dcd23d9a0ac1621c20c9cf44f58ddf"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jakie tam zginie. Przecież nie zabiją was za samo trzymanie tego, nie?",
+      "kr_sha256": "51cf352e305ad8e0cbb4454356fb676e7bd811ac3b5a84bf214a93e31e377af7",
+      "en_sha256": "4cc6ebe4e1d7bb49714f9e3fa6eef0dba5399265daf2acb2fe3b174b031f75f7"
+    },
+    "dataList[id=13].content": {
+      "pl": "N-naprawdę?",
+      "kr_sha256": "18f81efe9f6ea68f5b3943915e8606a6b88458eb8e46cf22c750285280b7b7c4",
+      "en_sha256": "e2aaf0ddff19dc963160521defd6d13b3c50992049e2ef8eee30c02655c5419e"
+    },
+    "dataList[id=14].content": {
+      "pl": "No, jeśli to film z prawdziwym nagraniem… to jakiś problem jest, ale przecież sami w tym nie pomagaliście, nie?",
+      "kr_sha256": "7c648b4b44384cc763d0c5e8cb0829a605e81359318de5e7ecd83408b7b6cea4",
+      "en_sha256": "780fb102dbd40fa4880ba9d6cb81599f95e390b64de63722d264c5d4124e5d9b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jak przyjdą z N Corp. to odebrać, wystarczy powiedzieć “Ależ oczywiście, proszę bardzo!” i grzecznie oddać, i pewnie nic się nie stanie.",
+      "kr_sha256": "6f96eb9522d3d63bab061dd592ae931de2e1aa3874106173b3d1c02a4cdb2e2b",
+      "en_sha256": "8393d282f3ce6d9a5343103ea95cbe7fbeb5a561153a8ef2443fa2f54b3cbdc3"
+    },
+    "dataList[id=16].content": {
+      "pl": "Problem może zaistnieć.",
+      "kr_sha256": "5585a99f4f3d6e7b69e72fd0f94bff3c6afa28370012d23c0aa90295b5e79bc0",
+      "en_sha256": "14dba458e85c1267e63983f3f1b2b3032405c76c8872c57ce706197ac6de697f"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Hę?",
+      "kr_sha256": "0c14d99441dfbe7d85e4ef96cbe8cf2d620332bb9ab7ac3c61086d4af72222ed",
+      "en_sha256": "f484152e34d6b6b5fc1fb4b0c4b7ec6a7368bbfbfe45b48b8a60cfd4f3ef39c1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ponieważ to ja go wywołałem.",
+      "kr_sha256": "4d5110cf9a676f385ca1b95a149c36b9957771b813e84d75e4e52f84f9db3af6",
+      "en_sha256": "c5114c34681f0d4e1d65835f39296eaa4fd4367337698d20e0bd3a0ba889266c"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Usłyszawszy słowa Meursaulta, w popłochu rzuciłem trzymany w ręku film na ziemię.",
+      "kr_sha256": "ce08fb56b9231068ebf5f589fc541c4fc324a04a556f8314273ee55e9c364cce",
+      "en_sha256": "312c297aa47d96496a06e428c1643414b7f864fcf38a408a04825c804a548418"
+    },
+    "dataList[id=20].content": {
+      "pl": "Brak umyślności może zostać uwzględniony w procesie, jednak z pewnością zostanie to uznane za współdziałanie.",
+      "kr_sha256": "1d51cb892906d5865549d7676c5cb6bdbd8931b933c74bfa99ea065d450911c5",
+      "en_sha256": "30e901bbc5ef54eba9f7b3a7af11fd261bd5213131b08b1fb44d615ca0e5edb0"
+    },
+    "dataList[id=21].content": {
+      "pl": "N-naprawdę…?!",
+      "kr_sha256": "725368473ea399fb94fefee80740b0aa2a303e3a46b974c25469d92d38c090be",
+      "en_sha256": "e2aaf0ddff19dc963160521defd6d13b3c50992049e2ef8eee30c02655c5419e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ale, ale przecież…",
+      "kr_sha256": "6634aec90a13336968d84e1d12c86dee31bcd4a05455f559cdebc1c8f6eff8fc",
+      "en_sha256": "bd32bbfa4c8e1b600b81310612cb3170e36d02995d798d9a1730e6f711675d38"
+    },
+    "dataList[id=23].content": {
+      "pl": "Szefowa mówiła, że N Corp. przyznaje nagraniom kategorie według jakości i od tego zależy waga Tabu…",
+      "kr_sha256": "fc01cd51a72791513179f8623c337af646a6198aff374ba5b885b84162b3e1e8",
+      "en_sha256": "f54227b8e891e70e66c4cfec001b5ebac1d71d759ffc00799315d2d3ff02a98d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jak jakość obrazu albo liczba klatek jest poniżej normy, to bezpośredni Fikserzy N Corp. nawet się za nami od razu nie rzucą. Będzie można zyskać na czasie albo spróbować negocjacji przez firmę.",
+      "kr_sha256": "4a6a086506514d04653ecf7a3fbfc03a3aa4eaed6f4cc47e4a4120a77245d8fa",
+      "en_sha256": "88054caa1d2e7aeaf91973d3d8bda1c59cd914c4cfcff9023a67e89d88235cc2"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo w końcu tamci pilnują przede wszystkim tego, na ile to jest jak prawdziwe… czy daje przeżycie takie jak oryginał.",
+      "kr_sha256": "2672bd2b56e0936939ae7bcfa1ebab71b65a01e2905ae51080dcad51ebe72a59",
+      "en_sha256": "df0e4db4250bb98e8d0660f891eca5e04b748a002e362f2cc31072b5c274451e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Więc nawet jak będziemy mieć cholernego pecha i się do nas przyczepią… to przy nagraniu niskiej jakości nic nam nie będzie… chyba.",
+      "kr_sha256": "cda23537612ae6c3499c00dbb4b1b0a4650c0702c121d047eea97c8fc3aa4b8c",
+      "en_sha256": "4f5dad5e61acce5fa58045cc770f79e1ffd6e15b70ca9045be45f887a1b0a4a7"
+    },
+    "dataList[id=27].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=28].content": {
+      "pl": "…Co dokładnie oznacza liczba klatek poniżej normy?",
+      "kr_sha256": "4eb67030569c29f84a9b9b0a5c876ef49a56a00c1304c8efe64554caf5a7ea20",
+      "en_sha256": "05e6799d02f1aef4f237d8dbd4656dba4e295481b7954ac537f8c1f927ebe85a"
+    },
+    "dataList[id=29].content": {
+      "pl": "No… chodzi o to, że czas między klatkami nie może być bardzo krótki.",
+      "kr_sha256": "58821f96ed7d0d081d530db5f16db0461df71a18e094e0c8a5effc19ed761f8a",
+      "en_sha256": "b2c7010f44d2707760f8ad75789cc18780cb64257a79868e88e52d4ba298b432"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Cz-czy nic nam nie będzie…? Jeśli złamie się Tabu…>",
+      "kr_sha256": "21ebc3a3092a2a5fdfed54019c7c5ec23cc94fb2e32b64fb072af58f3857cbb5",
+      "en_sha256": "cafd996b61776b283dab8780f8251bbe525729f1ea50e9d9f3b58dfaf42b3644"
+    },
+    "dataList[id=30].content": {
+      "pl": "Pomyśl o pokazie slajdów ze zdjęć. Każde po kolei, powolutku, więc zero realizmu, nie? Niby można to nazwać filmem, ale skoro nie ma w tym żywości, to nie ma problemu.",
+      "kr_sha256": "6c2da2cc98ca2b88d78e9d1aaf92c397aa1c4ce1574781998f25762abaa6d2e2",
+      "en_sha256": "27667afa48c013f53391bc8ad5b69d3832e29ef16b03ee1bc96260340f4f1fcf"
+    },
+    "dataList[id=31].content": {
+      "pl": "W takim razie… wystarczy ocenić ten film pod kątem owej żywości.",
+      "kr_sha256": "ac82f41af326092255eb3ec221f6342621f74e970480d763ad60d2d8a0eeaddf",
+      "en_sha256": "15d0477d47b1f4ab4538055b3fa9d44ef30e2d53e60db24bc579ad35f9205e5c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Meursault. Masz rozległą wiedzę o N Corp., dlatego żądam współpracy.",
+      "kr_sha256": "c8fd527aeb510fd1c36e50adb9afd64c075427548ef8fa865839a1f4f40214f3",
+      "en_sha256": "a4201c2404ec9e8fa631a5e8ea9ae3072f6ca8d2831bd6cb2903885e16a69be7"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czy ten film może stanowić problem?",
+      "kr_sha256": "4adee88fddecdeb1ffce514d90886786872dbda05ab65cc88f3914ed4acdcb08",
+      "en_sha256": "801135e0d0f3ff239603d5f1724680acfa461eeb5c50f3118e88fd5260ae3e75"
+    },
+    "dataList[id=34].content": {
+      "pl": "Outis podniosła film z ziemi i podsunęła go Meursaultowi.",
+      "kr_sha256": "2edbd90cf91e33e34bf7d4e6ae0fed5664a03fd2af9a1a7c12f8a5395636addc",
+      "en_sha256": "784021dc3c90735015a5d295ece5f122923f643f145a6b7ab11a9479eee8c52a"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tego nie da się ustalić.",
+      "kr_sha256": "70839a6ee7969cbdee2fce1b7ee6452f23a86b95b50a71729b0b24637358fa26",
+      "en_sha256": "8896ef8e54625d50ad3dd6976eb4e48f2ef2321756b4d8f75b152ba25b125b01"
+    },
+    "dataList[id=36].content": {
+      "pl": "Należałoby obejrzeć film klatka po klatce…",
+      "kr_sha256": "7210fd8f22313782f7fa9a4f4dc4038ce13817639c0a5c849888c74458e43a5c",
+      "en_sha256": "370e75446d322cca2cdeee66b270f4c260d3af946d78e4273cc48c471c7e6635"
+    },
+    "dataList[id=37].content": {
+      "pl": "Na to Outis rozwinęła film i uniosła go wysoko ku niebu.",
+      "kr_sha256": "3055dc7b19a488adeb5e2fee4ce67babed1f18a99fb1027ac4d3c18387ad0e6b",
+      "en_sha256": "881b03e620d09eacb532a195138f44546f65597701700b49fafc7ac88bc93d56"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wy też chodźcie i patrzcie. Czy coś się różni.",
+      "kr_sha256": "813c2ba30e706921deb548595c3e95cb9305426ce318d371541e6862c98e24ef",
+      "en_sha256": "9b2bcf8874b9490daf5859c74b770859848b0d98b3cc45d75e20ecb3bd6dfca4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Skoro na tym filmie jest napis “eksperyment”, zapewne miał to być jakiś test.",
+      "kr_sha256": "c34ecdd2172945e54074dad4e58e3a5d624dbb4a5bb77f87a60332a808660c19",
+      "en_sha256": "b712997d6f58ac9aadf8500d43335a4e30325473faebe87e4229033174ed0c44"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kiedy przypomniałem sobie, jak kiedyś w K Corp. Don Quixote wybiła szybę, a potem Grzeszników spacyfikowano hurtem, już zakręciło mi się w głowie.",
+      "kr_sha256": "463a61a22596276c894ed0250ef05879ce1a61698024f73e8f6914434d936d4a",
+      "en_sha256": "04ec68a3ef4d39de9259b22e5d8bee3c4148199c166fc687e162ebd446f895f9"
+    },
+    "dataList[id=40].content": {
+      "pl": "Test, gdzie zaczyna się Tabu… Może to tylko “udaje” nagranie.",
+      "kr_sha256": "b6f1c87f031019738185289cc138857adfdeb59984c1e01c6bfbe0c5a8aed010",
+      "en_sha256": "21e32e96fcd7e08d962c4d242a039947540e70d7c761937b9abe943bf1a32c9a"
+    },
+    "dataList[id=41].content": {
+      "pl": "Grzesznicy zbijają się w gromadkę i patrzą na film pod światło.",
+      "kr_sha256": "ef9fb84c928fc0c5b0ab647aeb13f9e2690a11a517e727d47c18c305afa6a8df",
+      "en_sha256": "78b9555c0e4865c3c102e5fec182e36936202fec9e5c3337027060e20d0612e2"
+    },
+    "dataList[id=42].content": {
+      "pl": "Tu, czy nie wydaje się wam, że wazon lekko się przesunął?",
+      "kr_sha256": "f00f0faf4c6dab8dbe2c553ca510db5b36789887db6789f5e70e39691872e9c5",
+      "en_sha256": "72366314592f57a48546e8dff8ff5250d587638274d789599f8ba88e58918cd3"
+    },
+    "dataList[id=43].content": {
+      "pl": "Gdyby zdjęcia robiono jedno po drugim, wazon nie mógłby się przesunąć.",
+      "kr_sha256": "d4e75bb5cbf0d37989ea73ee60d3260e3b51bd1a53348a4fa39485e7678d3984",
+      "en_sha256": "528d709dcb18591f3c9696184a19699fe824e2121e796cc259ed36ae79f62ed7"
+    },
+    "dataList[id=44].content": {
+      "pl": "Eee… M-mnie się wydaje… że wszystkie są takie same…",
+      "kr_sha256": "9ac7e63e9f6325f61e0f31f6dc67d95c036ef5073874b2df48b5f3e4355cb143",
+      "en_sha256": "9ff95c579be225262d402436879368d32a633570859f8f80f1b8d8debad9c3e7"
+    },
+    "dataList[id=45].content": {
+      "pl": "Hm… Wyraz twarzy osoby stojącej pośrodku wydaje się dość zastygły.",
+      "kr_sha256": "72623fb729f221ee1af149731d2848c5b45154adcb7e16d8967768ca1b047321",
+      "en_sha256": "47712e0b70322a8f96c3483f871e0ad5e844057f2dca06801a74f7f8e4b4db92"
+    },
+    "dataList[id=46].content": {
+      "pl": "A może to po prostu ktoś z paskudną gębą?",
+      "kr_sha256": "8d85583ee403a74701fbdb7e8a53df88e7cb50752fe1914962b7b400160320a1",
+      "en_sha256": "f66df2e19d34abe3e8220e61cdd8851fe92f018744d8620270ea158c243eca75"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na to jednak zbyt wiele w nim napięcia, jakby ktoś celowo starał się nie poruszyć twarzą.",
+      "kr_sha256": "a780c9d3866edc61a967dc6d7d8a038a613c1be3477c30884853197c71bb12ae",
+      "en_sha256": "e73596cbf4908c5e84d06663a936b1e10b2c7bdb44355a0f8b49572a46ff0ebe"
+    },
+    "dataList[id=48].content": {
+      "pl": "Aa~ Jeśli tak, to może ta osoba naprawdę gra, żeby udawać ciągły ruch!",
+      "kr_sha256": "b2ca9d0e102c296b3f5ced70fc5a7b285ab937066605ab29d2f6b33311804e1c",
+      "en_sha256": "c72425099f6f24db42d9c22a66ad3846460a9027cfe8ef19d37b4c4505709212"
+    },
+    "dataList[id=49].content": {
+      "pl": "Brzmi przekonująco, ale… żeby na tej podstawie odetchnąć…",
+      "kr_sha256": "01b5e492f85320d81e5494dc1f55c3870fdb81739137f2d5e7255af20ba1dc11",
+      "en_sha256": "91175041383ebb32ad46ee52e1a3a25da3218d94ae74a8206fe29ee086179252"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wtedy przynajmniej był z nami Vergilius i skończyło się na tym, że spacyfikowano tylko Grzeszników, a ja ich przywróciłem, ale…",
+      "kr_sha256": "c78355cc806bc417ca1b2335918a4457c83829569b4571a6a2b40868518f5c26",
+      "en_sha256": "346dc4d891ab01f713d833a37936454de41eab465bc0620b97b1dc0cfa137652"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wtem Kim w Kapeluszu, który wciąż tarzał się po ziemi, cicho się odezwał.",
+      "kr_sha256": "cb06c2971211ea8a91d44a007f104d7d948015760c3075d2840e0fa7a253422f",
+      "en_sha256": "a4c97659e719cb4a34000a398a3a7dfaf6e7ab102df83d3435f9a04610eea741"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Niech no spojrzę.",
+      "kr_sha256": "370c50be6bb8811caf55ef0d3fc8204b999bc93db8fe288b709e40aa31e0ec6e",
+      "en_sha256": "e1d19fece21034b10ad3e8c30840ee0ed1b57693fa8cfe0988b2d4aac370befe"
+    },
+    "dataList[id=52].content": {
+      "pl": "Przy parapecie, cień ramki.",
+      "kr_sha256": "741757a52a1676a0224560fac53f687b5449041198d5b21602d3e1c1629c7f65",
+      "en_sha256": "457d0b8c4667bc33ed09564a8d06c2c8496a3da0f3b7b596fb7f2b758c88b4e4"
+    },
+    "dataList[id=53].content": {
+      "pl": "Czy na każdym zdjęciu po kolei cień nie przechyla się za bardzo?",
+      "kr_sha256": "a65928beed99ac6415f106a96530e992c0d0bfd93021a9a04486f2999ce3d14e",
+      "en_sha256": "0d905c20df8075124243ca04168ffcdc7009802a6393f41aef985f9380381de7"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wszystko inne da się upozorować, ale zachodu słońca zwykły mieszkaniec Zaułków nie upozoruje.",
+      "kr_sha256": "d5dd018d4ef9ef57f7e6518de3c290e7a883157f1cd5f2bb76ad6d37be211e79",
+      "en_sha256": "c68bc851a2a5932262aa7bf63d72d80a8d3055579b2134aa63b20860fc89cd3e"
+    },
+    "dataList[id=55].content": {
+      "pl": "Czyli jednak kazał modelowi poruszać się powoli i robił zdjęcia tak, żeby wyglądało to na nagranie…",
+      "kr_sha256": "efd840ccfae39a37a2fde69fbacbd66b0a835e2e583b4fd40443edd5abcf3437",
+      "en_sha256": "5ef0271d0633b671b3fdf546d9c97048eaa84db50d874731f85462d8b2dbf0e8"
+    },
+    "dataList[id=56].content": {
+      "pl": "Nie można więc tego uznać za Tabu. Zgadza się?",
+      "kr_sha256": "37ada70808fa22f73468e32ff17282504f92f907d95279eda03b92327a901545",
+      "en_sha256": "4456ca429e1b4eea23e35d36541a20b326b66484a17975b7d7e72df8d87a01f6"
+    },
+    "dataList[id=57].content": {
+      "pl": "Hm. Z dużym prawdopodobieństwem.",
+      "kr_sha256": "1ac42a3cf859ae1370a013002365623be9ca53c478f3b0860d22e3ecd6abe7ef",
+      "en_sha256": "527ad156b434cf1bee500f95222ee5e69ac25a9aabd8acd2b5e5d59ce90ef4c1"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Tak twierdzi, Kierowniku. Nie będzie więc zamieszania o współdziałanie przy naruszeniu Tabu.",
+      "kr_sha256": "1a9e4c2bb8627c26d654af9cf28532c7a0d9bf2261b804fb6893b73e65fc7481",
+      "en_sha256": "06fb316c6c9cc2a70f292ef77ddf822073ab4f789eed3b75166eaa486a85af55"
+    },
+    "dataList[id=59].content": {
+      "pl": "<Uff…>",
+      "kr_sha256": "51863b64886f087a002e4ddecced146fae2c7e4edd63a11c07d546e749f147bd",
+      "en_sha256": "5df8cf07765648a3896f476578dc83db910e421cf9595eab07f13e5be2f7debe"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Przy Tabu Gniazda… zależnie od wagi samo posiadanie czegoś takiego to chyba już poważna sprawa…?!>",
+      "kr_sha256": "7b0d662feb230d72a9b2b701dc71632f7dbe57cf7bbe98365c2b7e527ec9c852",
+      "en_sha256": "07573e97a8e88fc0efe323f324acde1889b02b54ee415cb6f764a164330fee0a"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Jednak skoro ktoś zachowuje się tak uparcie, że posuwa się aż do testowania N Corp., nie sądzę, by na tym poprzestał.",
+      "kr_sha256": "c7c3abcecb7c3195bebeb0cbfd05b687a39426063ecbdc0e80825ace1d04b160",
+      "en_sha256": "0aaceda0b303b2e6bc311c36d7a1356321bf123d9feb1db458ad494fc31cb491"
+    },
+    "dataList[id=61].content": {
+      "pl": "Zgodnie z tym, co wcześniej wskazał on jako najbardziej prawdopodobne, słuszna wydaje się ocena, że osoba odpowiadająca punktowi przegięcia złamała Tabu i jest ścigana, Kierowniku.",
+      "kr_sha256": "de80432b94db60ccf3edb72f28c095c2773b7e42ce0aa228a61b17cf1fae784b",
+      "en_sha256": "f9415e1544ea7f75e8785189ed47e7a0fc68ac5d697f33dd23aee8cbbb4c3749"
+    },
+    "dataList[id=62].content": {
+      "pl": "Po co… sam pakuje się w takie rzeczy?",
+      "kr_sha256": "3a034be3290f86f7c3b65612657c4ca57a607115bcdd5e5d3da7de85ac6308c0",
+      "en_sha256": "e37394ad9174d01a3ef068434af052a7886a79176e07fa24b2d5f31f3181a13e"
+    },
+    "dataList[id=63].content": {
+      "pl": "No bo jasne, nie zatrudnił się w Skrzydle, ale u podwykonawcy Skrzydła to nawet w Zaułkach całkiem porządna robota.",
+      "kr_sha256": "64992b6c324f4e5cbac6f1f1dcc4cd48ae3052f059ba7b1254db25f601b04897",
+      "en_sha256": "5ee477930c8baa3e7dd6b50ffbcd2b04fd0fdc672cb57de9dfc75e3c9eb856e4"
+    },
+    "dataList[id=64].content": {
+      "pl": "Wystarczy pracować wytrwale, a można dostać przeniesienie do fabryki w Gnieździe… szansę na lepsze życie…",
+      "kr_sha256": "4b145daf63ebf429ab0fa55e92518cbfa60eeb37a306701bec17932126c7b0a3",
+      "en_sha256": "da8f66c459e29bb3771f9aff8b118cc59123638837d8731b109d66a451086dad"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Może miał już dość takiego życia.",
+      "kr_sha256": "410d434a1c5f0977e3c4346e5f4b13f73ddf714306a44191b4ede647aefed821",
+      "en_sha256": "e3704e0b83625d5f2a7f49b3f264793ebcd10eb216b625ba02f068326af6d9f3"
+    },
+    "dataList[id=66].content": {
+      "pl": "Każdy czasem… ma ochotę wyrwać się z nudnej codzienności i przeżyć przygodę, prawda?",
+      "kr_sha256": "232f62cb2673d79335215da9a80f483fc66ecceaa68038ea16cbf78a18a6b100",
+      "en_sha256": "70f9e0062cb55d49480a7f408502ce10865f8855abaf5eecc6a0c836e2cf0cf8"
+    },
+    "dataList[id=67].content": {
+      "pl": "Na słowa Ishmael Kim w Kapeluszu nagle spojrzał w tę stronę i pokręcił głową.",
+      "kr_sha256": "64e627e74570ddffaffb6318ccd60116461f0d9342cd9582c52ae317ef2d60a7",
+      "en_sha256": "22dc8bfe47b06e7832a8a5f0e6531df2a76c0cd7fd0f657bfb5c7fcd9be65c4e"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ale mało kto potrafi naprawdę wszystko rzucić.",
+      "kr_sha256": "21f30a320f3e3a8172cab43854844679b94aa52ec4f71233ebcdabc59fbbbee6",
+      "en_sha256": "2b92f6954a1be0cc406db7c7aa813b2daaeb647eac51aa1e72e87613473558e1"
+    },
+    "dataList[id=69].content": {
+      "pl": "Z tego, co widać po śladach… chyba raczej chciał balansować na linie, nie?",
+      "kr_sha256": "672cd6b58cdd247e87c433f0512d40a859148a1b0097404387625383a459d163",
+      "en_sha256": "3abc96ddb36c327ae87dd4e27669e498e0abd374e7419111946f47ad9acf401e"
+    },
+    "dataList[id=70].content": {
+      "pl": "Na linie?",
+      "kr_sha256": "499caf8f14420cfdbe1d071ea1b575e38069447915deb5af99be13ba6bb144e2",
+      "en_sha256": "703f20c7ff08246ac42ae88285641a6bac05cb96eaafefd746cd8231b03e4dbd"
+    },
+    "dataList[id=71].content": {
+      "pl": "Na początku… pewnie po troszeczku testował, ale tak, żeby nie przekroczyć Tabu.",
+      "kr_sha256": "37d2d9860871766798200edbdfeb009848e9ed954130699e589d98f061e526ff",
+      "en_sha256": "c179f529cf78ffacf5513550830bc45b38eeb64f0c525e41482904970f26b4c0"
+    },
+    "dataList[id=72].content": {
+      "pl": "Raz tym aparatem, raz innym.",
+      "kr_sha256": "dca2975c45a714733a4bfb71f539d1ba08725e90b42cf06b5fbbecbac7b5463b",
+      "en_sha256": "90a541afcbaf2ed791b2a703e0462dda18674643622bf2cc1e599e88837fddbb"
+    },
+    "dataList[id=73].content": {
+      "pl": "Aż w końcu może zrobił nagranie.",
+      "kr_sha256": "dba843d76a2577ac8defd9fa3e065940a533b6d11998e88b552a7d43b79be959",
+      "en_sha256": "a7dbef6cb7f14397fad2e69821ea81f6cd673e6c5d9808f83520390b0ebb1193"
+    },
+    "dataList[id=74].content": {
+      "pl": "Tylko co z nim zrobił, jak już je zrobił…",
+      "kr_sha256": "f9f20be13420638a2eba9e5e2e03804ed53685b486db916500aa3e316a93d2e9",
+      "en_sha256": "344d7ee0f58aacf1a4ba1ef96d8cffb1a75b123d99f914bd251145000f3760ec"
+    },
+    "dataList[id=75].content": {
+      "pl": "Pewnie chciał je wyświetlić w Zaułkach przez projektor.",
+      "kr_sha256": "2e73c1f9e00d4a29a89684103879a8f56477414010196deae53200ac7466ec6f",
+      "en_sha256": "aa82f4fbe4901d38f29cba994ee022eda543be50cc31c6473d5db48dac7adab5"
+    },
+    "dataList[id=76].content": {
+      "pl": "Coo?! A-ale wtedy wszyscy mieszkańcy Zaułków…",
+      "kr_sha256": "ef710c24fdc191885d1d0425e41678d500b1596e77f895ee12e016641f6c9307",
+      "en_sha256": "1a51a2718e32bb526374e4d1536a65f5ce95d2402342fb7e2a249fc1fcdb8ad8"
+    },
+    "dataList[id=77].content": {
+      "pl": "No. Zostaliby sprawcami naruszenia Tabu.",
+      "kr_sha256": "51cf8cec5c07bc26b1445378c4bb0dd82dc1d83cfea25603a35965950a2c465b",
+      "en_sha256": "782f419311d220d4dda1e08ebd8b3bdb1344c6c105b47b3f57079e1b50864a64"
+    },
+    "dataList[id=78].content": {
+      "pl": "<Po co robić coś takiego…>",
+      "kr_sha256": "fb093065d5b48cd94dca77504ab5fd58097e98b0593233a6e1fedbbd8b9e1a2c",
+      "en_sha256": "d5ae521c3af5c0ce37be329e7b508bab380d4703d79c82853a185f424c40cc34"
+    },
+    "dataList[id=79].content": {
+      "pl": "A skąd nasz pan Bułkożerca to wszystko wie?",
+      "kr_sha256": "5965ab83dbaca233cb789bc0e2d6dad387202a7a49f6216c9b9e193132ba693d",
+      "en_sha256": "60e4a9362a99e4b47db17d17fe02af0d82637d27b7807663a28e6f3aa1e74c3c"
+    },
+    "dataList[id=7].content": {
+      "pl": "Rozejrzałem się po Grzesznikach: na twarzach niektórych malowało się zakłopotanie.",
+      "kr_sha256": "189aa208ac58d5d86727c218586c4c16e085c32e9ade9a6ebbe82f3a37cca088",
+      "en_sha256": "e9de51e67239394b5d7e2565ef48abbaf5725d5cb2c05f8763c5af8eef242832"
+    },
+    "dataList[id=80].content": {
+      "pl": "Popytałem na ulicy naprzeciwko. Mówili, że ktoś składał zlecenie, szukając kogoś, kto zrobi mu projektor.",
+      "kr_sha256": "072f84a7a6cdc3cbbddbef9f17609bc516afcfcb156e232260e7200d28632573",
+      "en_sha256": "27b138e96810dd4ce5e008192be3b4e3f88d396d3aaf58ccbb832fa941536287"
+    },
+    "dataList[id=81].content": {
+      "pl": "Większość warsztatów chyba odmówiła… ale skoro od pewnego momentu przestał przychodzić, to może jakoś zdobył projektor?",
+      "kr_sha256": "cb2edc25723eb0f7bfb2acfc37fb698d2f5655a38f92edafdaa2ad7dfd7f0426",
+      "en_sha256": "d973d8966f593a530661345a6e665380c4581ad096f255c19bb1b6a101ed62a0"
+    },
+    "dataList[id=82].content": {
+      "pl": "Przecież w N Corp.… oglądanie nagrań jest objęte Tabu, czyż nie? Na cóż więc projektor…",
+      "kr_sha256": "43f21d877341e58c03fc0d57bf37da71d4e84437123b3a893c5b35866217c5b3",
+      "en_sha256": "ffd4b9671e9376b66576a3811a263d3e970c5d13b02d45b1dc34b7a5ad4db196"
+    },
+    "dataList[id=83].content": {
+      "pl": "No… samo zrobienie projektora to nie Tabu, nie? Wystarczy dobrze sypnąć groszem, a w Zaułkach zrobią ci wszystko.",
+      "kr_sha256": "aa428d041902551ee7ad0f4c4ef022b1c004f1179b8320d73955c7b9e3a815c1",
+      "en_sha256": "fb2b1e91048e760b060a8e408b15ef5a3b1a2cf4734d5d80a7b421d506191e28"
+    },
+    "dataList[id=84].content": {
+      "pl": "<To… jak najlepiej go wytropić…>",
+      "kr_sha256": "8bd0f935d1cb328790a0b659c59de99f9b4817380ec372617a2cc1bb9355b8f9",
+      "en_sha256": "a7b21c736b837c6670beb7e2b91801615faac7cd79838de098b8b2bbd5edf4de"
+    },
+    "dataList[id=85].content": {
+      "pl": "W pobliżu jest też kilka osób, które wyglądają na członków zespołu mocującego. Wszyscy mają takie same teczki.",
+      "kr_sha256": "ced035c34af79ade68efab8ac78b2ec4e6e075121657041dd685ca83a42ac347",
+      "en_sha256": "b18ecccdd1805ea99af5b3d90022041e8a53d5e4414924c284aba749cfaa92ab"
+    },
+    "dataList[id=86].content": {
+      "pl": "Oho~ Świetnie! To jak z festiwalem albo targami: idziesz za ludźmi, po których od razu widać, że tam idą, i trafiasz na miejsce!",
+      "kr_sha256": "35e77c585cf09d4079f9aac9cb89ed7c60e2d821dc06a218d033a7f82772f8a5",
+      "en_sha256": "3a7e9d55911425533a7927c5df3eb67282128baa2a11ee6bc4c7db16b6592512"
+    },
+    "dataList[id=87].content": {
+      "pl": "Zdaje się, że rozumiem, co masz na myśli. Na targach architektonicznych zawsze kręcili się wyłącznie ludzie w koszulach w kratę i szelkach.",
+      "kr_sha256": "1a2b44c85cdf16f1b5331ec48fe88a49d82b6cb0adad6551a3a0ac9dd70f1f04",
+      "en_sha256": "7f3be7e3081e2471df2f0107de4fc1e866693a6ee35f93e476d97a9122ceec22"
+    },
+    "dataList[id=88].content": {
+      "pl": "…A ci panowie też tak co chwila zerkali za siebie?",
+      "kr_sha256": "421a11b315de1d83b16c26d89de4992c9ef5c20be8995436fc403533ba8c0ac8",
+      "en_sha256": "546e91ffd03a4f600dbb38d085d6d9d4afa9a1eec15d6046c16beed31ba04711"
+    },
+    "dataList[id=89].content": {
+      "pl": "Wyciągali zza pazuchy zdjęcia… i porównywali?",
+      "kr_sha256": "34bb3b130e0c0cf1284212d05c71bfbf50677a0579a3ad9c001b46f005a405f5",
+      "en_sha256": "e5956aff80d81088accd8e3dff481e8881ab8ccc89798b5e94150fafd7e9e2e3"
+    },
+    "dataList[id=8].content": {
+      "pl": "Paru innych mówiło co prawda, że po wszystkim, co dotąd wyprawialiśmy, nie ma co teraz pękać, ale…",
+      "kr_sha256": "85373d4cce72466ffd7fcecee48ac5fbbbe19f74964284c4cd31b4f42a4c00ac",
+      "en_sha256": "9f3aa45cb966cfabf7ee142dfe314782b2a0f534b8069bfd90545845a15e32bd"
+    },
+    "dataList[id=90].content": {
+      "pl": "…ono. …na …podstawie… …środki…",
+      "kr_sha256": "adcca23839ab5dffb01f28f334de55e2656d43d57696a4627f8ed6fbf9287b51",
+      "en_sha256": "9678c26b19d51d063192778462d51072f4bf52cf4794ea4a2ab75928afe1b9aa"
+    },
+    "dataList[id=91].content": {
+      "pl": "Wyciągali krótkofalówki, meldowali się, łypali wilkiem…! Hę?!",
+      "kr_sha256": "e1bac79bdd186b29996c8f9e4c3d03c13e7455a51c4cc2e4547d4874cc3b319e",
+      "en_sha256": "50a3ce98423c601ef5bb9cf1f2ad3c161e226a0c107b77f1f7b41f1209c0ff90"
+    },
+    "dataList[id=92].content": {
+      "pl": "…Bynajmniej.",
+      "kr_sha256": "b9d7c5e6368bf6c9164667b8b5e0b94685132f71f31b96f68412f069c4afc757",
+      "en_sha256": "d76554986cdaa2c5114f9f1083260dce8850e36483323ed87171e68dbdb15fb1"
+    },
+    "dataList[id=93].content": {
+      "pl": "…Dotarcie tam też chyba nie będzie łatwe.",
+      "kr_sha256": "4f732ba8dc5b5c6ffb4908beda4f45e73cd2e16a77c742c7677641f71a5421e2",
+      "en_sha256": "dce5b9f94dd2a4e6141df9aedb4d32c0d27e5202ee2e08d3e2e76f1b304ac08a"
+    },
+    "dataList[id=9].content": {
+      "pl": "P-p-pani Faust…? Co my zrobimy, jeśli Kierownik przez to zginie…?",
+      "kr_sha256": "38a69727dab7a08e9ad9b369ee2fe009c4c87baf241740781cfd085a93324b88",
+      "en_sha256": "e1a8a5066ffc11adeacee344c78c7e2e443af82e8b1b233e35e11b53f185ec18"
+    }
+  }
+}

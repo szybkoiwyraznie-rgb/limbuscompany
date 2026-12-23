@@ -1,0 +1,84 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Ej, to coś nagle jest jak nowe?",
+      "kr_sha256": "f85ab30fe5a81d63432f39449cbea507cce3e2146fd274bb90a92b628001e60f",
+      "en_sha256": "67fac76b7d672a5e7fcbd0d8e51ef7600fe2fd6c1e88c207dfb9e15bebd5148c"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Iść za osądem Kierownika.",
+      "kr_sha256": "a9bcaef4f02645dbfd9fba38d99d6fcca467931832a1cb2755d78c22c9c495da",
+      "en_sha256": "43af074a9cc40dc6b919856ee030948c7fd486323689bea5d7b5a68a59fde2bf"
+    },
+    "dataList[id=11].content": {
+      "pl": "Grzesznik wciąż…",
+      "kr_sha256": "2bc8a93db0cbd91f47a67b4e087dbeb3f94693a0ed143ad0942dc8dd8fc47a07",
+      "en_sha256": "70a6b4b9c7ba551550bf7c82b5801b13d2f96991cbe8f569d583aa813d2ddef8"
+    },
+    "dataList[id=12].content": {
+      "pl": "nie pojął… ciężaru swych win…",
+      "kr_sha256": "8a40856a5755f06714474a731e8913b35018dec4dde562ed806028e7e77f1202",
+      "en_sha256": "509fc27acc8e919e5de26587a33ee8b51322f1f35c75542ed527ae56cebe3183"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ani porządek… ani czas… nie staną po stronie grzesznika…",
+      "kr_sha256": "05f5f29366eb894c83aaaff20aa2b78a46881ed5605fb041b78dbee5402d2e01",
+      "en_sha256": "07ff3d7b633b4d40737c109111ff2425266a121118fb35385b402f7a7d13dc77"
+    },
+    "dataList[id=14].content": {
+      "pl": "By już nigdy… głupiego wyboru nie dokonał…",
+      "kr_sha256": "53938e606a45a057d870f22f47d03bd9e184cc771dfe5566cc96b7cc641943b8",
+      "en_sha256": "08c97d9a136924722f84c1c9340205d56c29c98f4607157eda999c235364a7c6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Grzeszniku… rozpocznij… spowiedź bez końca…!",
+      "kr_sha256": "30c09910346d01d166e8fe0aac59cd8c46f6e00c9d8466cd5411902a139b825a",
+      "en_sha256": "4315aa56977d72ce5b97eed03629967815041cc7d36350deb5f75cd1386ddf3b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nieraz już walczyliśmy z kimś, kto się regeneruje albo leczy, ale jego sposób jest jakiś…",
+      "kr_sha256": "70d2f5fb0b1b19ae48ea831ae05aa1b75dd044ea7a34cb53efe4a002ab4aaff0",
+      "en_sha256": "d082e36c1cfc6924f481cffb575627932490a11d3d35111bdf0824e36b0f86db"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Jakby cofnął czas. Tak jak pan, Kierowniku.",
+      "kr_sha256": "5b61fe0bb434acaf9afe4f8d040fc967677608d58b4a924f1e38711748238225",
+      "en_sha256": "22c98b75581bf3fd24b704f3e0325595a39265b1c4c75c5d013d01b87d79002c"
+    },
+    "dataList[id=3].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "f2b1f73b938c8377d349986378805cf44ae54e6e49198f438d6e72b04c573286"
+    },
+    "dataList[id=4].content": {
+      "pl": "Daremny to opór w zamkniętym świecie…",
+      "kr_sha256": "fbcfda7f354055dacaffbe58b38074435a825e25ce578cd43f85c03887d9c7d3",
+      "en_sha256": "ac03649261275156ba2d3d0eb58cf977477f0ae37336d49a718b29030f1cfdc9"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nie ma dokąd uciec…",
+      "kr_sha256": "6072aeef8dd812770c745198badce0b3b9458dc3c3d785ef139afa4892368a87",
+      "en_sha256": "a05c08428e1ee0fb89aaa2cf84e5c36a47d4a6b21ea2e2486879e30f409b755e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Świeca, która grzech na jaw wydobywa… nigdy nie zgaśnie…",
+      "kr_sha256": "7a8955c6b105df51f78173232f4d1f9fbf3aadb508c090b0bd77f8379e9f26e5",
+      "en_sha256": "56be0f07980cdd6e4df84a27f50d1888337066d5f764ea1d5a151c6d3a5d222d"
+    },
+    "dataList[id=7].content": {
+      "pl": "A kara wymierzana grzesznikom… nigdy nie ustanie…",
+      "kr_sha256": "21fdc9ce0262632fb6df628172b5cae2fe3f49c2db5a29203405d1e8ca6e627a",
+      "en_sha256": "6508ef5f3ac12e7751b49071c02e62cb06213d01e2aec59f42dce8ae19f56f67"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Nawet gdyby istniała inna droga, nie mam powodu uciekać.",
+      "kr_sha256": "6752581d8e59f2bac72aa0b350b4e6e726a83bf91404a9832b7b21bd45cdcd69",
+      "en_sha256": "2ab1c2a20374a51dfa902f94c382a2d24d01a5ddd2b826c420676ee93384f411"
+    },
+    "dataList[id=9].content": {
+      "pl": "Grzeszniku… jaki jest… twój cel…",
+      "kr_sha256": "59b9255950af754eb7e53c99a6db50bd9745e6352d7d55dbbc9aefd2b4a61ddb",
+      "en_sha256": "623c45a6c794a8f34280c70f5b7165a3bb684774a1cb12a92eec047f34a0a360"
+    }
+  }
+}

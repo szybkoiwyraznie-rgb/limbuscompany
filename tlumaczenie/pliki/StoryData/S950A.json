@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tato, czemu fale ciągle płaczą?",
+      "kr_sha256": "dca82b328b5e5cd852ff79cc1af5f40a7608bfbad789f458cd939c1d38884812",
+      "en_sha256": "7c118a37d2c4155103108f71a784ca45e6e27ce010bdb339cc1f8ac9492c47ab"
+    },
+    "dataList[id=10].content": {
+      "pl": "…kiedy one będą szczęśliwe?",
+      "kr_sha256": "c33f022da2937895126bac51d90c7606d845ca408256e1071c0268b80f188a47",
+      "en_sha256": "820de21a9822f3c07fbb694f071310e3c7b7f26f1f2b98d7ae10d208a52a3e5e"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "Hm, to… może dowiemy się tego powoli?",
+      "kr_sha256": "dca345ed65217424b8722158683fe7e8fa315862102965c961782d9007084c33",
+      "en_sha256": "13520ffe4128362ecc62be458c0af9b72217b7bd87cd82d21f33b06957572717"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zakończenie… zostawimy na potem.",
+      "kr_sha256": "aa0303875fca0869b49257d2fd85ce5bdbc472d19747987c8e46b2ece7dcb429",
+      "en_sha256": "0ac9cfbb6acbd1641f6124746a3c506a9a9f558c8260c32522fafdc0fb015f7f"
+    },
+    "dataList[id=15].content": {
+      "pl": "A kiedy córeczka będzie już tak dorosła jak tata, wtedy je przeczytamy.",
+      "kr_sha256": "55a6d0eee9fd251c15af03ea60ccc87a801de7c01c20797dead1610846364941",
+      "en_sha256": "20587f7ee0c46011f67a3c0bf268abaa5b1bd38536184d3fe78d7fa112f837db"
+    },
+    "dataList[id=16].content": {
+      "pl": "…Dobra.",
+      "kr_sha256": "bf95067d41a3bf9bcfa7375816ef3b0b91fb0bb46cf8696e23866f0e96b33e71",
+      "en_sha256": "118272bcc047f87ef5fd410c01b9d32dde3873a8199a7bf7697797ce90b42f30"
+    },
+    "dataList[id=17].content": {
+      "pl": "To do tego czasu czytasz mi codziennie.",
+      "kr_sha256": "ac26f4f8187e620178c2f720d3432bd396eaa842ccc6241b27c0497a9e499ff4",
+      "en_sha256": "193314ab0846381dce75403213065cba09dc9090983a6a28eeeef6552b540c6f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Obiecane!",
+      "kr_sha256": "30af67f40fbae3db5d6ed3e0f0ad7fa2ff057ba5f191e80abc51fb01c440fa79",
+      "en_sha256": "811aab1f502795f8655b009deede7987d1563a12b888b7c13802de6c788663ee"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Słychać fale.",
+      "kr_sha256": "1a2edef272e148bab8d5c1cb016f278dede294e4709d0d2902a07f115685338b",
+      "en_sha256": "e96796d85db0619eeb7196471952e88f839ab5d9d41bd18a5630d9c975ded6e4"
+    },
+    "dataList[id=1].content": {
+      "pl": "Bo smutno im, że burzą zamki z piasku. Dlatego płaczą.",
+      "kr_sha256": "74b34430e5cabecdb71fc9b3374340ce9a6c4e7667b71491ee9da1c4f7c79940",
+      "en_sha256": "b6d4620f77c796ec9e9a0667d4d9b13c213ae413347731ebad2c1785546ae8ba"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Jak brzmią?",
+      "kr_sha256": "474cc270cb741ac128e73486585fddd6fb6de255b39a480d4a251cd4979e1eea",
+      "en_sha256": "243e0ecd9bca642d166041c7b6899f11f9c429e52302ef1178c54bae6d0c1404"
+    },
+    "dataList[id=21].content": {
+      "pl": "…otnie.",
+      "kr_sha256": "631b7517bd51bd177712dca94d5f3def125a29157063734d412ad2654a88eea4",
+      "en_sha256": "ece03a5a3b8593e20c2f15fcafe4b28ba1e78f936a295f40d69eb47f9071fe3a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Samotnie.",
+      "kr_sha256": "cff642040d48ef8b0947d63b3b2b27545c7587c4a6ab978e193ae5425a8cd475",
+      "en_sha256": "93da7cb5b0e0184e17f1a249ffe585986cb4d7dfc1b53be2f5051c2e04ac8023"
+    },
+    "dataList[id=2].content": {
+      "pl": "To niech nie burzą.",
+      "kr_sha256": "1db173fde69912e80b474ae4ea5125fa4b03e1cb3b82125d4c7b85fae1f90058",
+      "en_sha256": "99dad8e17c3d555996b1a0f9749ce49516f89d1cde58c66abedcfda6bcc698c7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Fale porusza wiatr. Kiedy wieje, zamieniają się w przypływ i odpływ, i muszą zburzyć wszystko, co mają przed sobą.",
+      "kr_sha256": "0ab1e6ca17365249c9329e8b0f1e7a8767f0c71e76e7197694d08427afcd488c",
+      "en_sha256": "e4c14c67a754037487f7b5c668769ddf5129b1f3bc4568711114a36d5ea2cf9b"
+    },
+    "dataList[id=4].content": {
+      "pl": "To niech… nie płyną tam, gdzie wieje wiatr.",
+      "kr_sha256": "b1e671fc7376e6701dab525fc995ca1eb08b7dddccd88eb38f7d866d23115fb6",
+      "en_sha256": "d1987b896da040b51333f887f92e52bb598174630f494ee7e88020102493ab19"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ale, córeczko, zastanów się.",
+      "kr_sha256": "ea4afedbf32977ef18a95c9911894106ef300a4aecd0ed119d633f758fea1119",
+      "en_sha256": "7de67d544d09efb575e9f1596e6cb2885e19f6ec18d06326fcb8f0f629d862ce"
+    },
+    "dataList[id=6].content": {
+      "pl": "Fale… zbudowały zamek z piasku, bo przyciągnął je wiatr.",
+      "kr_sha256": "517579cd4e1a0ae963c11fe5330c6f3d702ad72d69b2702c389eea1a957c59a6",
+      "en_sha256": "649160ef56592b9cbb4a55169a41110198ea5f7799a5c71f6d5ef460e7d0a641"
+    },
+    "dataList[id=7].content": {
+      "pl": "A teraz tylko go burzą, bo tak pcha je wiatr.",
+      "kr_sha256": "9484efeb82377846abd82d09e52cf2bb7b20f15df225b3067e082c58bf2f2eb6",
+      "en_sha256": "18c8cc91cc1922eb7fff58ca5340799cf185a7e53811e9c95b01127a435540d2"
+    },
+    "dataList[id=8].content": {
+      "pl": "Więc fale nie muszą być smutne.",
+      "kr_sha256": "f2c3d885c4f03d2158e7e15562eb97cef889b6337950991c608bd8c37757da8b",
+      "en_sha256": "e72fc5f546544150f42d510cb85364be7079f98564e46469218a12af7dc25a28"
+    },
+    "dataList[id=9].content": {
+      "pl": "To tato…",
+      "kr_sha256": "9c30227b04687c4563b174885c26d4e3ca30a7b1120704bdc83e31107757d070",
+      "en_sha256": "c2d09a4ee37867c6ad500c40a1859687230dd8cfdf9b506bb8635bc2d8b71f6f"
+    }
+  }
+}

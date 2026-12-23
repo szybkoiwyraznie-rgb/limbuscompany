@@ -3,8 +3,67 @@
     "dataList[key=N101001].displayName": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
+    },
+    "dataList[key=N1010030].displayName": {
+      "pl": "Meursault - toaleta",
+      "kr_sha256": "fc5e482033defd1ba93262366337248d9a41e905845bbbf820465911d786da25",
+      "en_sha256": "fc5e482033defd1ba93262366337248d9a41e905845bbbf820465911d786da25"
+    },
+    "dataList[key=N1010190].displayName": {
+      "pl": "Rodion - toaleta",
+      "kr_sha256": "5d0e608c5a9cc0442d56ec878731c8dff4a88aed02be47cd03b8741a161aa76f",
+      "en_sha256": "5d0e608c5a9cc0442d56ec878731c8dff4a88aed02be47cd03b8741a161aa76f"
+    },
+    "dataList[key=N1010200].displayName": {
+      "pl": "Ishmael - toaleta",
+      "kr_sha256": "d8204232f2a03544ba2fc1310892005adc9d58e26fa4631679a072f89f1fce49",
+      "en_sha256": "d8204232f2a03544ba2fc1310892005adc9d58e26fa4631679a072f89f1fce49"
+    },
+    "dataList[key=N1010210].displayName": {
+      "pl": "Yi Sang - toaleta",
+      "kr_sha256": "c7447f8d6525e9577c1167af40cfbd96558e6732f4edddd0c01ce2c660f5270c",
+      "en_sha256": "c7447f8d6525e9577c1167af40cfbd96558e6732f4edddd0c01ce2c660f5270c"
+    },
+    "dataList[key=N1010220].displayName": {
+      "pl": "Faust - toaleta",
+      "kr_sha256": "3329d15d5ba25b34fa442940a091f3effa1f61b6c1686526e47d773ae78c93f2",
+      "en_sha256": "3329d15d5ba25b34fa442940a091f3effa1f61b6c1686526e47d773ae78c93f2"
+    },
+    "dataList[key=N1010230].displayName": {
+      "pl": "Sinclair - toaleta",
+      "kr_sha256": "348f3fffd447f872cbf69e0d9ab068a905104b5541c94c1ef7bf5fc73ff511fb",
+      "en_sha256": "348f3fffd447f872cbf69e0d9ab068a905104b5541c94c1ef7bf5fc73ff511fb"
+    },
+    "dataList[key=N1010240].displayName": {
+      "pl": "Gregor - toaleta",
+      "kr_sha256": "46fd4a949e6969b47bd8655fb2b851a298e95a613a8183b8b60f0a3fd6056ea3",
+      "en_sha256": "46fd4a949e6969b47bd8655fb2b851a298e95a613a8183b8b60f0a3fd6056ea3"
+    },
+    "dataList[key=N1010250].displayName": {
+      "pl": "Ryōshū - toaleta",
+      "kr_sha256": "b388fe6db87c6a26bd47eea83c182feae8e2c2196799019e5223e2e99f33a057",
+      "en_sha256": "b388fe6db87c6a26bd47eea83c182feae8e2c2196799019e5223e2e99f33a057"
+    },
+    "dataList[key=N1010260].displayName": {
+      "pl": "Heathcliff - toaleta",
+      "kr_sha256": "3ef18b157f19784899cb6f8b51f4dce239b2bccf00514b3a788b8e7f153e92d9",
+      "en_sha256": "3ef18b157f19784899cb6f8b51f4dce239b2bccf00514b3a788b8e7f153e92d9"
+    },
+    "dataList[key=N1010270].displayName": {
+      "pl": "Outis - toaleta",
+      "kr_sha256": "6045ea62a83c30de95a1148f57b9011ce8daae1db73ca1f18c0a0596965b14b4",
+      "en_sha256": "6045ea62a83c30de95a1148f57b9011ce8daae1db73ca1f18c0a0596965b14b4"
+    },
+    "dataList[key=N1010280].displayName": {
+      "pl": "Hong Lu - toaleta",
+      "kr_sha256": "1b7de59398da2a1353dd66f3100bf21a6cce30f51bcf87cb0b5a4719c6de9d5d",
+      "en_sha256": "1b7de59398da2a1353dd66f3100bf21a6cce30f51bcf87cb0b5a4719c6de9d5d"
+    },
+    "dataList[key=N1010290].displayName": {
+      "pl": "Don Quixote - toaleta",
+      "kr_sha256": "b68ad8dcbc961e2b4e3244a440b1e8c5543b687156b5e1eb3c90c4b166638112",
+      "en_sha256": "b68ad8dcbc961e2b4e3244a440b1e8c5543b687156b5e1eb3c90c4b166638112"
     }
   }
 }

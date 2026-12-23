@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10414_1].dlg": {
+      "pl": "Tsk. Mdła słodycz podchodzi mi do gardła…",
+      "kr_sha256": "edaf5782fb348ac2d760807b6f23f2a694499f05470884288380fa89022f7dac",
+      "en_sha256": "9b920115791978c9466185c4c3f9f4aade240aaf30e8c97431a587cb06743845"
+    },
     "dataList[id=battle_clear_10414_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10414_1].dlg": {
+      "pl": "Ani jednej ofiary wśród agentów, za to pełno trupów z personelu biurowego, co łaził bez pojęcia. Ha. Nie uważasz, że dawanie im magazynków to marnotrawstwo?\nI tak w takiej sytuacji tym z P. B. przydałby się nie regenerujący pocisk, tylko jedna ostra kula w łeb.",
+      "kr_sha256": "6c03d6de2bda84ea260a996aa9ea4e18bf013f2b164a623c0c39fe4950b68075",
+      "en_sha256": "1531c936b23c098c63de3b0a33d58e4fd1be024e05f2c327a08993294d496500"
     },
     "dataList[id=battle_clear_ex_10414_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10414_1].dlg": {
+      "pl": "Myślałam, że wreszcie zobaczę porządną sztukę, a tu już cała K. E. zebrana.\n…Żadnych wypadków do zapobiegania, żadnego sprzątania? Tsk, wracamy.",
+      "kr_sha256": "95844b37a5ccd5dc0ef5e9a13bb1ca781af038c00b8e7669a9be9f4e571673a8",
+      "en_sha256": "3bae65d4b816edb18bcb0d73f14e0f1e3bb0d47c78a308fb1411436853d0859b"
+    },
     "dataList[id=battle_dead_10414_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10414_1].dlg": {
+      "pl": "…Senna jestem. Już pora… na wiosenną drzemkę…?",
+      "kr_sha256": "c8ad7fc08b547f74e3064c9b6a2160f91938f8280e0e17b1b9a8b1117ad93f18",
+      "en_sha256": "c67ea0933aac2130af3911a0c7d421576c33497d95a3a1c8d48b3a6065696699"
     },
     "dataList[id=battle_defeat_10414_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10414_1].dlg": {
+      "pl": "Hm. Wreszcie zobaczę dziś na własne oczy tę Próbę zwaną Zmierzchem… chyba.\n…To nieprzyjemne uczucie. Znowu się zaczyna. Czas znowu się cofa?",
+      "kr_sha256": "a667ced795b89123edd08309d0e186bc613554ec2540727bb8d822e38e35f846",
+      "en_sha256": "74a01b3b67592eb3c423ba684e07d71f58f9fb8c1e74a48805661182f5a1fc90"
+    },
     "dataList[id=battle_endcommand_10414_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10414_1].dlg": {
+      "pl": "Czas się wgryźć, U. W. i S.",
+      "kr_sha256": "19799ea96984ccb217d3d322da122a44c2dc057fb8935dcfc4370a82487f33a2",
+      "en_sha256": "1877d290d7f1ff434df20297d726cb10f2f876cdba35511b1b6c49c33a73547b"
     },
     "dataList[id=battle_enemy_break_10414_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10414_1].dlg": {
+      "pl": "Zaśnij jak kwiat…",
+      "kr_sha256": "b90af80af35bd8d91730b4e9ae5d49b15fa2a132d5b7c1c136d87d8b93c701dc",
+      "en_sha256": "1e624a86b6afb44d4d791cf2495570203b19f097f4910861dc8f5457639a2c1a"
+    },
     "dataList[id=battle_kill_10414_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10414_1].dlg": {
+      "pl": "…Leż w ziemi.",
+      "kr_sha256": "c01395d282c50ee219821bb06423b3f0b3b280763461eb1e9681d2310511efd4",
+      "en_sha256": "7971adbfcae401cca131e5d607b63d7550daba18573e51bec3a20d6e0463f70c"
     },
     "dataList[id=battle_select_10414_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10414_1].dlg": {
+      "pl": "Jak masz strzelać regenerującym pociskiem, uprzedź. Jak znowu strzelisz bez słowa, odbiję go pochwą.",
+      "kr_sha256": "6f7beedd2c9f5fc596097bfaddb2482f4cfd6ddefaf66ef9b514ebc081e0db66",
+      "en_sha256": "87a9d2bf30af9dceb5b07c0c5ae1941f842aec0b036b5bf853d250bbbc1838d5"
+    },
     "dataList[id=battleentry_10414_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10414_1].dlg": {
+      "pl": "Zostawię po sobie pustkę, której nic nie wypełni.",
+      "kr_sha256": "dc42abcdc43840ad35466e0d8f17eabed643f58586dd0f07dcdd2103527a58f1",
+      "en_sha256": "e07b32edee7dfb3a5c634395d95f6252268d20591e5dc61478144817dac4565f"
     },
     "dataList[id=choice_fail_n_10414_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10414_1].dlg": {
+      "pl": "Wynik pracy: Zły. Fuu… znowu ucieknie.",
+      "kr_sha256": "65fb18642fb01bd072f0a13363fd9fe6ab8a24a13ebe7aba8b69ef48e1d575f3",
+      "en_sha256": "9be31d014c73c0a43c848e2c41eb15396a7c1aae00885196bcbf265c97f09fae"
+    },
     "dataList[id=choice_success_p_10414_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10414_2].dlg": {
+      "pl": "Wynik pracy: Dobry? Kierowniku, zaraz A. R. ucieknie.",
+      "kr_sha256": "eb45fa702b49469049ffdd66800afa38b644794d1db3c67f7e80bcfff7945969",
+      "en_sha256": "ebdf98b040bf82f220a6e50d5b87477135b102296fd7966354b8a0740825a1cb"
     },
     "dataList[id=formation_10414_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10414_1].dlg": {
+      "pl": "Zardzewiały pistolet i tępe groty bełtów. Hm. Przegląd sprzętu bez zarzutu.",
+      "kr_sha256": "33bc68d2ef4c047ce684d37630aa07be3e81b1918e253ee9a3ce7ca3560b1996",
+      "en_sha256": "787bf902a4dabc1c6e4d7e6b44cd2252a4e84135ee429aba0710fcc076799b27"
+    },
     "dataList[id=gacksung_10414_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10414_1].dlg": {
+      "pl": "Jeśli jeden bełt nie przebije, wystarczy dołożyć do niego sześć kul.\nFuu… Widzieliście? Tak się obchodzi z E.G.O, żółtodzioby.",
+      "kr_sha256": "f14538fa6e92dd5ae0464a78e2c74d10ed9adb469380f80a7b61fbd7835b7ac4",
+      "en_sha256": "59436f495fcd1fed444d91a0d10320ccaf0bfe36943ceccfa1c884217a220cc0"
     },
     "dataList[id=get_10414_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10414_1].dlg": {
+      "pl": "…I tak marnie kończy się ta baśń? Ha. Lepiej było jej nie słuchać.",
+      "kr_sha256": "d0a0a3df43609fc5998d617385f5cb3f2661b7ad64cf51b34b91858c5563b74e",
+      "en_sha256": "09cfee2fbe55e1831888e9e007437ad9910b12a45274a473a550b948025f4e46"
+    },
     "dataList[id=lobby_morning_10414_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10414_1].dlg": {
+      "pl": "…Cicho tu. Dopóki Kierownik się nie obudzi, będę w C., więc wołaj, jak trzeba.\nFuu… N. P. to chyba lubi, ale mnie takie sine, ciche wnętrza nie odpowiadają.",
+      "kr_sha256": "6fc865540a120ef4ffbe5fa9c6074eb405b6b5cec0e044c596e818cd9b487ed7",
+      "en_sha256": "6370e0c121b1745ba87d63abbefc3718669e4673a25312baf8c1f04e25d50a49"
     },
     "dataList[id=lobby_night_10414_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10414_1].dlg": {
+      "pl": "…Nie wiem, co ten laluś knuje z Kierownikiem… ale koniec zmiany jest coraz wcześniej.\nKrótszy nudny czas pracy mi odpowiada, ale to, że kurczy się też C. P. S., już mniej.",
+      "kr_sha256": "bb0c5e2d4fd3f9d3a14556e32e7d9297190a38a4943c490884b2c68401858180",
+      "en_sha256": "08df41c0802e06d702d4020a5a3c2590ca0030983bfce1332d076476077e40b7"
+    },
     "dataList[id=lobby_noon_10414_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10414_1].dlg": {
+      "pl": "Skoro ten leśny zapach jej nie zagłusza, to ta kawa musi być w miarę porządna.\nI tak nie zamierzam jej pić. Zamiast na jedną C. K. wolę ten czas przeznaczyć na papierosa.",
+      "kr_sha256": "9149a6c49ee1b75ac02a50afe132440468d0a3ad5ce914164eadae14b46248c8",
+      "en_sha256": "efe943a2ef56c5df7f199eccd34dd4697480ea6538fdb772154e4b16ec689d6d"
     },
     "dataList[id=neglect_10414_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10414_1].dlg": {
+      "pl": "Fuu. I jak? Rozjaśniło ci się w głowie?",
+      "kr_sha256": "c46f49efcbc9840a6f12415d41ba45a19b68d1d8219c87974ab2e1c98d03fa5e",
+      "en_sha256": "05b72257a8806cb944fb6d7f00285bdbeab21d1d3e38612fb2dedff3052d4df5"
+    },
     "dataList[id=smalltalk_10414_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10414_1].dlg": {
+      "pl": "Noszę ten pozbawiony gustu R. S. bez gadania, bo A. R. pokazała mi sztukę tej miary.\nNiewiędnące kwiaty, kwitnące na oślep i tryskające zamiast krwi świeżą wonią… Fuu. Daleko od mojego gustu, ale i tak mnie to wzruszyło.",
+      "kr_sha256": "501737b6e3cc1376202b8ae27d5dea828ac267a0c200688efdf85998652fa097",
+      "en_sha256": "85fa3a144874ba1b8ebb38b6d89c12b3a14e89d80a8470f721e0d69755e0af39"
     },
     "dataList[id=smalltalk_10414_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10414_2].dlg": {
+      "pl": "Wiesz, że kiedy wracam od innego potwora, pokój St. robi się czarny? Jak się wtedy do niej zajrzy… można usłyszeć całkiem wartościowe historie. Od makabry nie z tego świata po okropne opowieści nieznanego pochodzenia.",
+      "kr_sha256": "040273cf63edc05bb26e4db006a6e3316a0a342c0654330fdcd1788278cf2a36",
+      "en_sha256": "602a38c0f9957bf1c313a7f109047df226bf7653456e29c1ade783b5829f2f98"
+    },
     "dataList[id=smalltalk_10414_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10414_3].dlg": {
+      "pl": "W przeciwieństwie do kawy, są rzeczy, które nie stygną, choćby długo stały.\nUraza. Gniew. Pragnienie. Na takich ranach w sercu żadne kwiaty nie wyrosną.",
+      "kr_sha256": "97d6480eb0b1be7cc4ad8ee360bc1f55fd692f699dd9242661160ba12eda7795",
+      "en_sha256": "6f8e6c751e5fe9534f58a3bb0edf4117177687fad0a150147f3d8a3968558edc"
     },
     "dataList[id=smalltalk_10414_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10414_4].dlg": {
+      "pl": "Słyszałeś plotkę, że płyny ustrojowe robali smakują jabłkiem?\nMożna by to zbyć jako bredzenie naćpanych Enk.… gdyby szef nie chodził i nie poprawiał wszystkich, że to nie jabłko, tylko pomarańcza. Fuu… zbiorowe szaleństwo?",
+      "kr_sha256": "989304812321c9fee8f98fa7d3dfffe987f994254a0cb1b8f97f1addd3ca42f6",
+      "en_sha256": "2d500d7a3d05723f269be9bd8c55082153fa2bde4ad4b071552193be107e6970"
+    },
     "dataList[id=smalltalk_10414_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10414_5].dlg": {
+      "pl": "Wychodzi, jak jej dobrze, wychodzi, jak jej źle, i co ja mam na to poradzić? To nie moja wina, że A. R. uciekła, Kierowniku.\nWięc tłumienie tego obiektu, który łazi po całej okolicy, zostaw szefowi, nie mnie. Ja… pooglądam sobie artystyczne korytarze, które zrobią się z kwiatów.",
+      "kr_sha256": "4595c94df65af8982c8e02aa54f79230019f7d4d32537048bf3320382c11198d",
+      "en_sha256": "b83937f0b84a82ab37252842198253ed5fca8cbc61fb807e3be7f3b9e2daf50a"
     }
   }
 }

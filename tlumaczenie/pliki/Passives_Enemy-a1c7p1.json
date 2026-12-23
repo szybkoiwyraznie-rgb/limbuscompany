@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=9015202].desc": {
-      "pl": "Początek tury: jeżeli nikt nie ma [Laceration], Maks. Szybkość -2 (dotyczy sojuszników i wrogów)",
+      "pl": "Jeśli na początku tury nikt nie ma efektu [Laceration], minimalna szybkość -2 (dotyczy sojuszników i wrogów)",
       "kr_sha256": "f7b2e5416fcab8a530def936ec6ca4736c54e20e49c2615692c53d31e0509fff",
-      "en_sha256": "f1a6d71e6c62ce429ed9cf7fe6c7b1a806efaaaf55daf7460677b571dfcc428c",
-      "origin": "ai"
+      "en_sha256": "f1a6d71e6c62ce429ed9cf7fe6c7b1a806efaaaf55daf7460677b571dfcc428c"
     },
     "dataList[id=9015202].name": {
       "pl": "Zgrzybiałość",
@@ -12,10 +11,9 @@
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994"
     },
     "dataList[id=9015203].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 15% zadanych obrażeń",
+      "pl": "Jeśli przy trafieniu atakiem cel ma efekt [Laceration], odzyskuje HP równe 15% zadanych obrażeń",
       "kr_sha256": "937f18f893eb94f94e8819766d3383efb95dfe82ef3175d020a872847b022a12",
-      "en_sha256": "398cbb9952c09956e67bcc2bec30ab2d2c0858dcc7f99e1d7923bdc06c30bb63",
-      "origin": "ai"
+      "en_sha256": "398cbb9952c09956e67bcc2bec30ab2d2c0858dcc7f99e1d7923bdc06c30bb63"
     },
     "dataList[id=9015203].name": {
       "pl": "Wysysanie krwi",
@@ -23,10 +21,9 @@
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1"
     },
     "dataList[id=9015204].desc": {
-      "pl": "po zakończeniu Ataku: jeżeli cel ma 8+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "Po ataku, jeśli [Laceration] celu wynosi co najmniej 8, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "9827054c42a225758a03a4d609af0bb54ee9ba06f2e11ec33e70b716f2dbf5aa",
-      "en_sha256": "6078434abd52e9ea7474a45b93f99472e84ca1e2a71ba34f30cb95c4d7d4b8b4",
-      "origin": "ai"
+      "en_sha256": "6078434abd52e9ea7474a45b93f99472e84ca1e2a71ba34f30cb95c4d7d4b8b4"
     },
     "dataList[id=9015204].name": {
       "pl": "Krzepnięcie krwi",
@@ -34,10 +31,9 @@
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981"
     },
     "dataList[id=9015205].desc": {
-      "pl": "przy 1+ [BloodScissor], ostrza nożyc są wzmocnione.",
+      "pl": "Jeśli [BloodScissor] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.",
       "kr_sha256": "b011f328e17425cbeb6da5ce2139c9e88e79dbcf5bd3659aef87c1b3f041a42c",
-      "en_sha256": "510699995af2b75f9b08bbbb4231f3e4521ac77a8d1892da4339dca62a26090c",
-      "origin": "ai"
+      "en_sha256": "510699995af2b75f9b08bbbb4231f3e4521ac77a8d1892da4339dca62a26090c"
     },
     "dataList[id=9015205].name": {
       "pl": "Krwawe ostrza nożyc",
@@ -45,21 +41,19 @@
       "en_sha256": "109e89441c0584316118c7f401a93696e2e9b7b4b73f143620cf62b344c56dc1"
     },
     "dataList[id=9015206].desc": {
-      "pl": "Początek walki: zyskuje [StarvingBarberOne]",
+      "pl": "Na początku walki zyskuje: [StarvingBarberOne]",
       "kr_sha256": "0d205161d1761c44959dc312615c8e2692d6e0d4bec6e1d600cdb1273a11cbe9",
-      "en_sha256": "c45ff34dfa291bb15fd5120663859c34b054006d0d6d300eed93d7ab618711de",
-      "origin": "ai"
+      "en_sha256": "c45ff34dfa291bb15fd5120663859c34b054006d0d6d300eed93d7ab618711de"
     },
     "dataList[id=9015206].name": {
-      "pl": "Głód i zgrzybiałość",
+      "pl": "Głód i Zgrzybiałość",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc"
     },
     "dataList[id=9015207].desc": {
-      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
+      "pl": "Po przyjęciu ciosu [Laceration] na sobie: licznik +1.\nZa każde 20% utraconego HP zyskuje: [HardenedBlood] 1.\nJeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [BloodDinner] rośnie o 30",
       "kr_sha256": "eb7671ded3077291f15acc8402b4059db6a2b36e01bc124cade206f2d334967f",
-      "en_sha256": "2cf0569eee17345182b60079389df3883cb834400e30710739590c262ae9304b",
-      "origin": "ai"
+      "en_sha256": "2cf0569eee17345182b60079389df3883cb834400e30710739590c262ae9304b"
     },
     "dataList[id=9015207].name": {
       "pl": "Bukłak Krwi",
@@ -67,10 +61,9 @@
       "en_sha256": "3977abc0bb8b16d3312da3424e7a1f9885ceea7d7b64877a5277b7b8d76f082a"
     },
     "dataList[id=9015401].desc": {
-      "pl": "przy trafieniu, jeżeli cel ma [Laceration], przywraca HP równe 20% zadanych obrażeń",
+      "pl": "Jeśli przy trafieniu atakiem cel ma efekt [Laceration], odzyskuje HP równe 20% zadanych obrażeń",
       "kr_sha256": "5de2ebfd31fa0fb94b616870f775bc61a9be6ebe665dce2ee3580fb56bb6547e",
-      "en_sha256": "2ded6b27ff06448fb44a1017ffe3075a8aaf73395aa7598db3d2cfc31c714464",
-      "origin": "ai"
+      "en_sha256": "2ded6b27ff06448fb44a1017ffe3075a8aaf73395aa7598db3d2cfc31c714464"
     },
     "dataList[id=9015401].name": {
       "pl": "Wysysanie krwi",
@@ -78,10 +71,9 @@
       "en_sha256": "a20c5b6b1308d41fdd4583fbeb77a3546e18587cceaa5efd16250e5eb44f35d1"
     },
     "dataList[id=9015402].desc": {
-      "pl": "po zakończeniu Ataku: jeżeli cel ma 5+ [Laceration], zyskuje 1 [HardenedBlood]",
+      "pl": "Po ataku, jeśli [Laceration] celu wynosi co najmniej 5, zyskuje: [HardenedBlood] 1",
       "kr_sha256": "fd85720787a4002692452cb94f54141c0222001d92684ec81a53bf481cb2786d",
-      "en_sha256": "f62acaab1d3f3523b3d2026012412e31776e9ead30f0ad22e5daaf6a49587c19",
-      "origin": "ai"
+      "en_sha256": "f62acaab1d3f3523b3d2026012412e31776e9ead30f0ad22e5daaf6a49587c19"
     },
     "dataList[id=9015402].name": {
       "pl": "Krzepnięcie krwi",
@@ -89,10 +81,9 @@
       "en_sha256": "e08cd13e7a8656e32f7a9a948280884c744cb6f5e62d8ede27aee63d8d434981"
     },
     "dataList[id=9015403].desc": {
-      "pl": "- priorytet: cele z [Laceration]\n- Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Vulnerable] i 2 Wzrost Poziomu Ataku w następnej turze\n- Koniec tury: jeżeli zadała obrażenia w tej turze, przywraca 5 SP",
+      "pl": "- Atakuje najpierw cele z efektem [Laceration]\n- Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2\n- Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności",
       "kr_sha256": "627e288ecb289d695c9c591c7df4c3d1e020623430954b3a74630cfa68ea7369",
-      "en_sha256": "94f6342d8678d7c6620ee84afadc58275606c48a6a856e3ef472250a9878c804",
-      "origin": "ai"
+      "en_sha256": "94f6342d8678d7c6620ee84afadc58275606c48a6a856e3ef472250a9878c804"
     },
     "dataList[id=9015403].name": {
       "pl": "Pragnienie krwi",
@@ -100,10 +91,9 @@
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd"
     },
     "dataList[id=9015404].desc": {
-      "pl": "jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [BloodDinner] rośnie o łączną wartość obrażeń [Laceration] otrzymanych przez wszystkie jednostki.\ngdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.",
+      "pl": "Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [BloodDinner] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Laceration].\nGdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.",
       "kr_sha256": "1a7552ed3378a5148b0a3c1c74ab08a40bf5915ea25f4c76a7aa22a9ee2e74dd",
-      "en_sha256": "3cb5962b7441a20fd43b159b329b050aaa7dddafe64b5241c0449d62795efcf6",
-      "origin": "ai"
+      "en_sha256": "3cb5962b7441a20fd43b159b329b050aaa7dddafe64b5241c0449d62795efcf6"
     },
     "dataList[id=9015404].name": {
       "pl": "Krwawa uczta",
@@ -111,10 +101,9 @@
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591"
     },
     "dataList[id=9015405].desc": {
-      "pl": "przy 2+ [BloodScissor], ostrza nożyc są wzmocnione.",
+      "pl": "Jeśli [BloodScissor] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.",
       "kr_sha256": "e143af81fa0878898522e427b5bf21621326d4aa56f8c66423478d06d909277f",
-      "en_sha256": "be34e1078bd70e91ce3fcf1e1c36fd9d4a885e965f03e9199161f4207a6bf374",
-      "origin": "ai"
+      "en_sha256": "be34e1078bd70e91ce3fcf1e1c36fd9d4a885e965f03e9199161f4207a6bf374"
     },
     "dataList[id=9015405].name": {
       "pl": "Krwawe ostrza nożyc",
@@ -122,10 +111,9 @@
       "en_sha256": "109e89441c0584316118c7f401a93696e2e9b7b4b73f143620cf62b344c56dc1"
     },
     "dataList[id=9015601].desc": {
-      "pl": "jeżeli cel to <Krwiopijca> lub <Bukłak Krwi>, zadaje +10% obrażeń",
+      "pl": "Jeśli cel to <Krwiopijca> lub <Bukłak Krwi>, obrażenia +10%",
       "kr_sha256": "f386404b56913e5374e18c84009613defd46467c4ca06570cd31e48a6c7863d9",
-      "en_sha256": "9347799b5a4dbff59f8dc8239894c47779e45ca28e8f17a84271b2ed152751ca",
-      "origin": "ai"
+      "en_sha256": "9347799b5a4dbff59f8dc8239894c47779e45ca28e8f17a84271b2ed152751ca"
     },
     "dataList[id=9015601].name": {
       "pl": "Łowca Krwiopijców",
@@ -133,10 +121,9 @@
       "en_sha256": "285659d5f00a63d45e4d3bb5c12c8f89511509ae1c82955862a0e37189b9abd3"
     },
     "dataList[id=9015602].desc": {
-      "pl": "przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Burst]",
+      "pl": "Przy trafieniu wroga umiejętnością ataku 10% szans: [Burst] (licznik +2)",
       "kr_sha256": "4c306d2912dee89296f545c94770f21274a733eb7a12642532f6170ffebe02d5",
-      "en_sha256": "5b70d7dbaf1efe739919e2d52bee88dbe6acd89268c29f6d7991935c9c73274d",
-      "origin": "ai"
+      "en_sha256": "5b70d7dbaf1efe739919e2d52bee88dbe6acd89268c29f6d7991935c9c73274d"
     },
     "dataList[id=9015602].name": {
       "pl": "Agresywne techniki łowieckie",
@@ -144,10 +131,9 @@
       "en_sha256": "135a6720ac7acd672a3dc74fb66ef7414e02b80351068e6f0f8dad438cf21ed0"
     },
     "dataList[id=9015603].desc": {
-      "pl": "przy użyciu Umiejętności, jeżeli cel ma 10+ [Burst], zamiast nakładać [Burst] zadaje +30% obrażeń",
+      "pl": "Jeśli przy użyciu umiejętności [Burst] celu wynosi co najmniej 10, umiejętność zamiast nakładać [Burst] zadaje o 30% większe obrażenia",
       "kr_sha256": "49470657700c069b096332e8c5455c817fa2a7071bd4af070fc3c358c8614f53",
-      "en_sha256": "d7189adb971baff6ef4d66fe3c37dd45d94ca2f2d1b46fceb547b5d74de34cec",
-      "origin": "ai"
+      "en_sha256": "d7189adb971baff6ef4d66fe3c37dd45d94ca2f2d1b46fceb547b5d74de34cec"
     },
     "dataList[id=9015603].name": {
       "pl": "Młot na Krwiopijców",
@@ -155,10 +141,9 @@
       "en_sha256": "d990fde7e61cee5e05627566b4b561858d09d17b099656734446e9dd87b40ca4"
     },
     "dataList[id=9015604].desc": {
-      "pl": "Koniec tury: jeżeli ta jednostka ma [Laceration], traci 1 Licznika [Laceration]",
+      "pl": "Jeśli na koniec tury ma na sobie efekt [Laceration]: [Laceration] licznik -1",
       "kr_sha256": "bc7db17a2b207d21e8bb621cfdf5bf614f24e8b8a0af7134b7ef2d012494192b",
-      "en_sha256": "4b510ebaf35059115764287522b16e9430e0a74d033ac74c35750afa2ef9bdc7",
-      "origin": "ai"
+      "en_sha256": "4b510ebaf35059115764287522b16e9430e0a74d033ac74c35750afa2ef9bdc7"
     },
     "dataList[id=9015604].name": {
       "pl": "Środki hemostatyczne",
@@ -166,10 +151,9 @@
       "en_sha256": "e3575b86e01c16267961bda9bda99d5b9211c042d4e5cdd7be3295d7be982e10"
     },
     "dataList[id=9016001].desc": {
-      "pl": "wygrana w Starciu: nakłada debuff [TrulyWeak] na cel",
+      "pl": "Po wygranym starciu nakłada na cel negatywny efekt [TrulyWeak]",
       "kr_sha256": "cea018931fdfafa3ab3c2a409ed80e985ecd15df3b155439349747d3ad2d964e",
-      "en_sha256": "4a551040579e1a542756d5e8b51d1938533cf4ea7090c2cee6b9ba8d726e3115",
-      "origin": "ai"
+      "en_sha256": "4a551040579e1a542756d5e8b51d1938533cf4ea7090c2cee6b9ba8d726e3115"
     },
     "dataList[id=9016001].name": {
       "pl": "Piętno słabeusza",
@@ -177,10 +161,9 @@
       "en_sha256": "ffb2c799407eff76bb477d23174c03d969bb5c3a6752bc92f3fa6c449b44d864"
     },
     "dataList[id=9016002].desc": {
-      "pl": "uwielbia znęcać się nad słabszymi",
+      "pl": "Lubi znęcać się nad słabymi",
       "kr_sha256": "9ec93d2697c7cd98bdfacf98d446125198e35fe738c98f5734fe9317ae52806b",
-      "en_sha256": "b6306ff1ed571baf8b3396b2c434387b3d95ef0d0c7a7899dbe867c1d1601d4f",
-      "origin": "ai"
+      "en_sha256": "b6306ff1ed571baf8b3396b2c434387b3d95ef0d0c7a7899dbe867c1d1601d4f"
     },
     "dataList[id=9016002].name": {
       "pl": "Banda nikczemników",
@@ -188,10 +171,9 @@
       "en_sha256": "8a4e1ada482516535bd9a893fa62a5ddc809b85c8f099493980a2c03e0cb6135"
     },
     "dataList[id=9016003].desc": {
-      "pl": "Moc Starcia +1 przy atakowaniu wroga z debuffem [TrulyWeak]",
+      "pl": "Przy ataku wroga z negatywnym efektem [TrulyWeak] siła starcia +1",
       "kr_sha256": "5fc3f275cafc48612c22723bab08cc58b2285c3fa7837a1ce4d4f711947e1f58",
-      "en_sha256": "0d95fb56f17f406fd2a9ae76d3c71b6ef44650fed2bd9b5e0b447f403f77fa55",
-      "origin": "ai"
+      "en_sha256": "0d95fb56f17f406fd2a9ae76d3c71b6ef44650fed2bd9b5e0b447f403f77fa55"
     },
     "dataList[id=9016003].name": {
       "pl": "Podłość",
@@ -199,10 +181,9 @@
       "en_sha256": "83db0d6483ac59adb9d9343764f533b63670f51233e448030870ff88a506eaa5"
     },
     "dataList[id=9016101].desc": {
-      "pl": "zadaje +15% obrażeń",
+      "pl": "Obrażenia zadawane przez tę postać +15%",
       "kr_sha256": "f932d848582210ae186a33d976b522e948a88652e8dcc2ccbbf0436422996b6e",
-      "en_sha256": "8ec4aa3bc4ed6bdbdd47f2d1ea4744edebfc9e3a05e4b65e6f360c8be076e693",
-      "origin": "ai"
+      "en_sha256": "8ec4aa3bc4ed6bdbdd47f2d1ea4744edebfc9e3a05e4b65e6f360c8be076e693"
     },
     "dataList[id=9016101].name": {
       "pl": "Niebanalna walka",
@@ -210,10 +191,9 @@
       "en_sha256": "0c7f1597a86fd04a41c2de46bdaa6cb348a7e4063011d57ee62f2aadc887cb74"
     },
     "dataList[id=9016102].desc": {
-      "pl": "zadaje +25% obrażeń celom z 50% HP lub mniej",
+      "pl": "Obrażenia zadawane celom z najwyżej 50% maks. HP +25%",
       "kr_sha256": "51110276815c54203ad7d5b1dc3b9dd9203f2051ace92d3f6700477a3adb47a3",
-      "en_sha256": "9502ec0548a5c276b752ef7fb582edfd83e674d2f2e6912c93706b1cb5bff6b7",
-      "origin": "ai"
+      "en_sha256": "9502ec0548a5c276b752ef7fb582edfd83e674d2f2e6912c93706b1cb5bff6b7"
     },
     "dataList[id=9016102].name": {
       "pl": "Niedźwiedź ludojad",
@@ -221,10 +201,9 @@
       "en_sha256": "a3d8941e48c185dfda692ae281fa3b54369afcd1ef68bc63cbf950ad6cf12961"
     },
     "dataList[id=9016103].desc": {
-      "pl": "podczas Starcia przeciwnik czasem traci 1 SP — może",
+      "pl": "W starciu Poczytalność celu może zmaleć o 1",
       "kr_sha256": "d806fd4dd23221093eca1a7c0a534b8ee6217feb59223c5a08c4cf404fbf6739",
-      "en_sha256": "b48f1bf98fd396fe237eb3df0e26cfa6756422fdc4f483494a3c5f2de697ce1e",
-      "origin": "ai"
+      "en_sha256": "b48f1bf98fd396fe237eb3df0e26cfa6756422fdc4f483494a3c5f2de697ce1e"
     },
     "dataList[id=9016103].name": {
       "pl": "Straszliwość",

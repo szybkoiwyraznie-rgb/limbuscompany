@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=1].content": {
+      "pl": "O, to…!",
+      "kr_sha256": "4b6650e3ca8aa1702ccb11ec3a40c935bf8a4724dc307edb70646b047873d2d5",
+      "en_sha256": "e250e2eb11dfa9d5564d1850862012928d56f28973e2bdb4bf212a5eff3eeda0"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Anomalia… nazywała się chyba Skolopendra Porażająca?>",
+      "kr_sha256": "1a46f87919908ab0e9d47b3e8553d06ff4ad4c47eb43ca9ac534ef1bd97d24fc",
+      "en_sha256": "740be864b96fd8de77b5facbc1ae0e414e7c70b0e131c15b2f5d8600f7626d0f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Osobnik często obserwowany wcześniej w lochach i na kolei refrakcyjnej, Kierowniku.",
+      "kr_sha256": "302b9381b9972fa4c071acc232ab45b44e33a577eb6ffbc92cd5475d4255221d",
+      "en_sha256": "67acf01da8dd762fdf92d65e2ebbe8079f03bbe9bde2955b7b76ef18a120f423"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Czyli… walczy się z nią tak jak dawniej.>",
+      "kr_sha256": "66169151c84a701e2ba6c73983c22b9cd6eec884f0a7d8ac604aa04d373dadd0",
+      "en_sha256": "1506c9a5b58346617a11b338336c6142278a54cab176f7bd02e6b484f4c3e7fa"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sposób postępowania może i będzie podobny, lecz nie wolno popadać w beztroskę, Dante.",
+      "kr_sha256": "5170a1a44de00ff37675a505791a2af35acfb4bef36c9c8bbcd485089e84f6ae",
+      "en_sha256": "c82907d77d89167d3075e3d2c32107b8d2a74e706d8e979edd0c9ab4509773a0"
+    },
+    "dataList[id=6].content": {
+      "pl": "Skoro ten dział nie jest w normalnym stanie, Tłumienie Qliphoth może nie działać, jak należy…",
+      "kr_sha256": "771351eca557a276ed8d15584baee6674334bee19d39d666418ced5a5ba8b3aa",
+      "en_sha256": "bbe698f9daf4b0efc5c923edf70748885bb71996bdbb88b497a3dab6511303e4"
+    },
+    "dataList[id=7].content": {
+      "pl": "Trzeba walczyć ostrożnie… wiem, wiem. Sora, Ravi, za mną. Jasne?",
+      "kr_sha256": "99313df8f323f971e3b4891f03710c34a44c3b2eb13d48757d96e495a24d0caf",
+      "en_sha256": "64f486ee239f271a28eeeebe29f3b99304258257a27ffb8a0afe83cffa6693d3"
+    }
+  }
+}

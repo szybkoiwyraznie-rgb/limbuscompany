@@ -1,6 +1,6 @@
 # Limbus Company — 4. Noc Walpurgii — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp4`
 
@@ -12,28 +12,53 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,08 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,08 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
+
+##### Dziennik obserwacji
+
+**Wpis 1**
+
+Ugh, znowu robactwo… znowu…
+Czemu tu za każdym razem są tylko robale?!
+Przecież ostatnio wyraźnie stało tu, że nie znoszę owadów, nie?
+Mam wrażenie, że jak tylko pojawiają się robale, to zawsze trafia na mnie… Że też akurat przy mojej kolejce, a nie komuś innemu, trzeba dokładnie oglądać takie obrzydlistwo… Czemu ciągle każą mi robić rzeczy, których nie da się zrozumieć…
+Ugh… no dobra, praca to praca… zapisuję…
+Guzowate, miękkie, galaretowate coś pełza strasznie powoli…
+W środku widać jak na dłoni jakąś fioletową ciecz…
+Na głowie? z przodu? w każdym razie tam jest przyczepione coś jak wielka żyła, bleee… chyba nie będzie tryskać jakimś świństwem?
+A…! Przecież Faust mówiła, że jak się tego szybko nie złapie, będzie źle, nie?
+No to nie ma wyjścia. Dalej obserwować nie dam rady!
+Takie coś po prostu się łapie i zabija!
+→ Poza tym, że robactwo jest obrzydliwe, nie ma tu żadnej wartości informacyjnej. Złożyć coś takiego jako raport, doprawdy niebywałe.
+→ Ponieważ osobno odnaleziono zapis, że obiekt po pewnym czasie odbiera sobie życie, oddziałując w ten sposób na sąsiednie izolatki, reakcja nie była zła.
+→ T-tak przy okazji, panie Gregorze, bardzo często pan sprawdza ten wpis.
+→ …Jeśli obawia się pan, że ktoś będzie zaczepiał żartami o robactwie, nie trzeba się martwić.
+→ Gdyby ktoś znów z waćpana drwił, mów śmiało! Ja, Don Quixote, dam mu nauczkę!
+→ Nie, wcale nie o to chodziło. No żesz… niesprawiedliwie człowieka posądzają...
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,08 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -57,32 +82,35 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,39 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,39 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,39 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -112,32 +140,35 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia (wariant 3)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,71 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,71 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,71 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -161,7 +192,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 ### Etap 5-59
 
@@ -174,15 +205,40 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Obdarz Nas Miłością
 
+ZAYIN
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)  |
+| Odporności | wszystkie ×1 (Norma)   |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
+
+##### Dziennik obserwacji
+
+**Wpis 1**
+
+To przyszło naprawdę nagle.
+Czasem z nieba bez zapowiedzi spada deszcz albo uderza piorun, prawda?
+Jak dar zesłany przez naturę… albo przez boga… ta stela tak właśnie spadła nam na głowy.
+Gdyby nie Osłona przed Ingerencją Fizyczną, którą wystrzeliła w nas pani Hod, znowu zrobiłaby się z nas miazga, uuu…
+Na szczęście po upadku się nie ruszała. …A. Poza mackami.
+Była większa, niż myślałem, i tylko groźnie wymachiwała mackami… wyglądało na to, że jeśli się nie zbliżać, pozostaje w bezruchu.
+E… ale jak ta stela się tu dostała…
+Chyba nie przyszła tu sama z siebie, więc może jednak ktoś ją zrzucił?
+To przyszło mi do głowy tak nagle… Kiedy byłem mały, rodzice opowiadali mi historię o tym, jak żarliwie wypowiedziane życzenie spełnia się w nieszczęsny sposób.
+Może tak jak w tej historii… skutkiem czyjegoś życzenia była właśnie taka stela.
+Gdyby dało się chociaż odczytać wyryte znaki, może udałoby się poznać zamiar…
+Hmmm. Nie wiem. Takiego pisma w szkole nigdy nie widziałem ani o nim nie słyszałem.
+Według instrukcji szkoleniowej na ścianie, jeśli zacznie świecić, będzie źle, więc chyba pora ją rozbić?!
+→Zamiaru pojąć nie zdołamy. Podobnie i ten głaz nie pojmie tych, którzy są pod nim.
+→ A~ Chyba rozumiem. Choćby ktoś wyrył znaki, żeby coś przekazać, pracownicy tej firmy podobno nie czytali, tylko rozbijali. Istota, która zesłała stelę, też musiała się dziwić, nie?
+→ Czyli to może być coś jak list? Jak każdy list zostaje olany, to, tsk, faktycznie nieprzyjemnie...
+→ No, jak niby mamy zrozumieć istotę, która zsyła takie rzeczy. Najlepiej po prostu rozwalić wszystko, co się widzi.
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -252,39 +308,39 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
-| Szybkość          | 1–2                                                                                                                                                           |
-| Progi przełamania | 30%                                                                                                                                                           |
-| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                    |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                               |
+| Szybkość          | 1–2                                                                                                                                                                  |
+| Progi przełamania | 30%                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 62 (+4,27 za poziom)                                                                                                                          |
-| Szybkość          | 1–5                                                                                                                                           |
-| Progi przełamania | 60% / 30%                                                                                                                                     |
-| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 62 (+4,27 za poziom)                                                                                                                                 |
+| Szybkość          | 1–5                                                                                                                                                  |
+| Progi przełamania | 60% / 30%                                                                                                                                            |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 62 (+4,27 za poziom)                                                                                                                          |
-| Szybkość          | 1–5                                                                                                                                           |
-| Progi przełamania | 60% / 30%                                                                                                                                     |
-| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 62 (+4,27 za poziom)                                                                                                                                 |
+| Szybkość          | 1–5                                                                                                                                                  |
+| Progi przełamania | 60% / 30%                                                                                                                                            |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Miłosierdzie
 
@@ -318,8 +374,8 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 **Pasywki:**
 
-- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — Na koniec tury zadaje wszystkim wrogom 3 pkt obrażeń
+- **Pasywka części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności
 
 ### Etap 5-60
 
@@ -342,28 +398,31 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,08 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,08 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,08 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -387,32 +446,35 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,39 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,39 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,39 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -442,32 +504,35 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia
 
+ZAYIN
+
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,71 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | —                    |
+| HP          | 89 (+3,71 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                   |
-| HP                | 89 (+3,71 za poziom)                                                                                                                                |
-| Szybkość          | 1–2                                                                                                                                                 |
-| Progi przełamania | 20%                                                                                                                                                 |
-| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                                   |
+| Szybkość          | 1–2                                                                                                                                                                    |
+| Progi przełamania | 20%                                                                                                                                                                    |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×2 (Podatność); Przygnębienie ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -491,57 +556,60 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Obdarz Nas Miłością
+
+ZAYIN
 
 *Wystąpienia: ×0 (poz. —).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)  |
+| Odporności | wszystkie ×1 (Norma)   |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
-| Szybkość          | 1–2                                                                                                                                                           |
-| Progi przełamania | 30%                                                                                                                                                           |
-| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                              |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                    |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                               |
+| Szybkość          | 1–2                                                                                                                                                                  |
+| Progi przełamania | 30%                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Lewe ramię
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 62 (+4,27 za poziom)                                                                                                                          |
-| Szybkość          | 1–5                                                                                                                                           |
-| Progi przełamania | 60% / 30%                                                                                                                                     |
-| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 62 (+4,27 za poziom)                                                                                                                                 |
+| Szybkość          | 1–5                                                                                                                                                  |
+| Progi przełamania | 60% / 30%                                                                                                                                            |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Prawe ramię
 
-| Parametr          | Wartość                                                                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                             |
-| HP                | 62 (+4,27 za poziom)                                                                                                                          |
-| Szybkość          | 1–5                                                                                                                                           |
-| Progi przełamania | 60% / 30%                                                                                                                                     |
-| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                    |
+| HP                | 62 (+4,27 za poziom)                                                                                                                                 |
+| Szybkość          | 1–5                                                                                                                                                  |
+| Progi przełamania | 60% / 30%                                                                                                                                            |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Podatność); Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-*Opis:* Wróg zwykły
+*Opis:* Wrodzy szeregowcy
 
 ##### Umiejętność: Miłosierdzie
 
@@ -575,5 +643,5 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 
 **Pasywki:**
 
-- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — Na koniec tury zadaje wszystkim wrogom 3 pkt obrażeń
+- **Pasywka części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności

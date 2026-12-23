@@ -1,0 +1,69 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ze zwieszonymi głowami snują się po szarym Mieście… szarzy ludzie, żyjący bez celu.",
+      "kr_sha256": "1be5a39f6f09677a5cf03b50fb15072f72e26c07df5f8dc73016f5f894e8f467",
+      "en_sha256": "60ade201977cf81ade030209cdcf990445e5d3f4a75cfc352623411654190c21"
+    },
+    "dataList[id=10].content": {
+      "pl": "Skoro już otworzyłam oczy, nie mogłam się temu wszystkiemu po prostu przyglądać.",
+      "kr_sha256": "029bb389cff461fb7b645ba6d2627808b1939d09167aed1f6c7f4c6de344e8af",
+      "en_sha256": "bd25ccff3f3f521c89d0793b040a352c40c2baefb07b970d4a012a96aae97586"
+    },
+    "dataList[id=11].content": {
+      "pl": "Dam im siłę. Sprawię, że podniosą głowy i spojrzą na dalekie światło.",
+      "kr_sha256": "37a6a00562d4d0baa198fe5ddb5aa92340bc9b79e44ffc3437e509fe76803d41",
+      "en_sha256": "03bcc616616a1865034cc09a97c9f61a5320eea5e501dbacdc0968e7a093b4b8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Żeby człowiek mógł być sobą. Żeby mógł wybierać dla prawdziwego siebie.",
+      "kr_sha256": "09c0fd031a14ab54fe86ca91d385e7d881a3821cf78737f71b85fa57a8c20544",
+      "en_sha256": "a932883acd16d7eea20ceda0ca2044056d9e1eb0e1a783651bf3d89fcf1bf1b7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Żeby mógł rozkwitnąć na nowo… w kształcie, który sam wybrał i sam namalował.",
+      "kr_sha256": "99c3db06eefad513beb527234c99bc3932c67a264945be62066889554c157220",
+      "en_sha256": "97a8c3dfc5563fb9b530b29ea9a2e9dacf8bc075c63458bd950d87744646ea73"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ludzie Miasta, którzy w szarych biurach szarych budynków szarego Miasta pojmują tylko obowiązki, a nie sens… zamiast patrzeć na latarnię, która daje światło, jakby spieszyli się, by skoczyć w ognisko płonące tuż przed nimi.",
+      "kr_sha256": "83ad98835c1c3993422003792f88f1aa5d4b86074b0429a60d91eb534cfa1a99",
+      "en_sha256": "e211de0e37ba57797dcaddd23a28dfb262e2c713178682287f30ed9942f30b4c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wiem, że widok N Corp. nie mówi wszystkiego o całym Mieście. Widziałam przecież Gniazda tętniące życiem, Gniazda, w których uczucia sięgają szczytu.",
+      "kr_sha256": "cf6ea1777ed30e3121d55549fd67ec23f2dbcad1e9f125142fb20d9926c1315b",
+      "en_sha256": "ee8bd772d272ac897ca510ed947a19538637bede95f7515bae897d89de197323"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ale w gruncie rzeczy nie różniły się od N Corp.",
+      "kr_sha256": "0a2d0393b58dcd95777909202b1e369dfe07b4cb94176d7852a20d9e5c53aced",
+      "en_sha256": "90ae61665e4734abb7ff8bbcd3025f6297a7c0ad1206da2fdb03033812a4d219"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wrastasz w kulturę tego Gniazda, w jego wartości, w jego tabu… we wszystko, aż w końcu stajesz się jednym z trybików, z których składa się Miasto.",
+      "kr_sha256": "e24c8ec23d31b66670a7151afefc6d3704ee61d877ecc4c800b9c30a4a0f6902",
+      "en_sha256": "7fcd05bb35f69f772f781f5e6d3b531fae647bb690422b9eec86727c31c53eb1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Miasto… Skrzydła bez przerwy pobudzają uczucia każdego człowieka, wywołują wahania, tworzą spadki. Bo tak wielki spadek uczuć potrafi wytworzyć tylko człowiek.",
+      "kr_sha256": "d3e680a37553f90825dfe3d1d7fe8075249e82227f0dbaaa21bd8405022f995a",
+      "en_sha256": "3ff0c06f3a40420bc8a6fcb45aa114b43eb69610e6ff246bfedf2ba04ea689eb"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak jak energia potencjalna zamienia się w inną energię, Skrzydła czerpią z tego spadku paliwo na każde uderzenie skrzydeł… a Miasto chce dzięki tej sile gdzieś wzlecieć.",
+      "kr_sha256": "ff88fb63d3f1508f1ace25a61ffec21be80673f825b261e4e0c2fa74f690b022",
+      "en_sha256": "d6927ed6f20e5efa9d7f25d2cf18c53e4afd6148e9c551b664d133a4ff101a01"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ale dokądkolwiek by poleciało… czy miejsce, do którego dotrze, ma jakiś sens, skoro po drodze zostaję wyobcowana i zużyta?",
+      "kr_sha256": "1b4eaa2d54ebdae1a80934c54208cca11ab8a9e709d99afb11144ac5034ad650",
+      "en_sha256": "f756801f7eb475907588122f70633ef5f48454bb22d892618fdc072579d188b2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ludzie, którzy nie mogą żyć tak, jak pragną, w obojętnym świecie, który nie mówi im, po co się urodzili. Ludzie, którzy mimo to, oszukani i oswojeni, żyją w złudzeniu, że mają wolność wyboru, gdyby tylko zechcieli wybierać.",
+      "kr_sha256": "ad9ba60f23a1d48a316e744555d8295986f1c7b6a6b325ddd9dafd1d0beedca1",
+      "en_sha256": "73239733258039d040c636cb7a792d5668ab8a2f82304b739f4b2b72bff88b6e"
+    }
+  }
+}

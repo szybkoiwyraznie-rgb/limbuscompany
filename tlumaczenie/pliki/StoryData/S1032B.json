@@ -1,0 +1,119 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Pierwszeństwo musi mieć rozwiązanie obecnej sytuacji. Czy domyśla się pan, kim jest ta postać?",
+      "kr_sha256": "35217660fbb3ee09406063951920def3768500dc453b1edeaca6e6f88f6b4cca",
+      "en_sha256": "27ce30fd34ecd991e75105cc1b9aed5f3a70944d87b78482efe4e4b8df7d9c4d"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Po każdej porażce możemy wrócić do Źródła, ale…>",
+      "kr_sha256": "e696ee3954e746a52a1a31535f4cbd0423c541deb18018d3d5e790bfb54823d0",
+      "en_sha256": "9c0d6f106feac8933b6ce58ed81c9eb5bbac743e7dbb11aa7e2eed7af1f0c54d"
+    },
+    "dataList[id=12].content": {
+      "pl": "<Czasem wracaliśmy w trochę inny sposób.>",
+      "kr_sha256": "39e08a98560a495a8b734c3c6d0877dab003ff4f163d412cda8875f053694508",
+      "en_sha256": "6a6e3024174c1cc58de7469c7c7d225d0b05e57db458cca4af93aaf8b8845659"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Przypominało to likwidację zapasów.",
+      "kr_sha256": "c5b881cc92c961724c36dad599d8f4e81763fc0282ac2c13e3dc9271d2f1209c",
+      "en_sha256": "9d7889d60f6e223e1288f506fd4c39c5c6f49401c67d5ee6128ff8e57244f5f1"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zamiast pokornie przyjąć karę… odłamkiem fałszywego boga… powinność porzucacie…?",
+      "kr_sha256": "d580dc5a1a7510d934bad9b644609d975fef2a86967b6a06ef94557fc55d3873",
+      "en_sha256": "b18c1bdbfd44d5a34e5a11dc77f0115f446b230d677e40da750b6ab92ac22e85"
+    },
+    "dataList[id=15].content": {
+      "pl": "Czyli to on…",
+      "kr_sha256": "2b2fc667c809d8e6c41280edc95dbf824b68105b66f10e93fcd24a3a0a412ae5",
+      "en_sha256": "ed36220aa2cdeced8f54124604dcf9368587f2eb8defeb73eeb9508fb441e795"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Tak. To przez niego w Domu Towarowym Sisyphe nie mogliśmy dokonać ‘innego wyboru’.>",
+      "kr_sha256": "5853b16aa9787badf320601dc68fa78eb5b5543c2bf51e92d2b9f8ebf4b92162",
+      "en_sha256": "37400021cdef7e03edc7f649a99106e8f0be564a7d4898f3481cd59b1d8167ee"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=18].content": {
+      "pl": "Co pan postanowi?",
+      "kr_sha256": "74c61145f0716384f59195b0b2384bf1302f96ddb5b03c0b73f5ca2d217d7e8c",
+      "en_sha256": "6e8bf1dc4e8114b11d13bf9592952930843147cd7c1ab146780f063b529229f7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Słuchaj… grzeszniku…",
+      "kr_sha256": "2c29e7ba26808577cf7bd2d474560e1e0b7f200f028314deeb17894e1e78ae24",
+      "en_sha256": "7dc6c663f7ccf53e2397fe320c38a7f02ed7db18e842433b74d4bc9d15bec44b"
+    },
+    "dataList[id=1].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "50d9c269d17eca6cc4e46cf661e5b54d675ec367bc978692835fa6c239722432"
+    },
+    "dataList[id=20].content": {
+      "pl": "Grzesznik niechaj jak grzesznik… porządkowi się poddaje…",
+      "kr_sha256": "ea2041b59892377c20c00497d889347294d2048d268dfa0493127a888de66bab",
+      "en_sha256": "dde0a98caf3ba443c762e9510ee549d354a5a94342807c59225335a6433012f2"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…Nie wiem, czy to słuszne.>",
+      "kr_sha256": "ced4913a133d9ee00a3e4abf8a55f7cfdbeed661d50931c57020e9063933aec7",
+      "en_sha256": "eef972409a93f44d689766924d7ee20794b01994a34d9d34306af39adf24808f"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Ale musimy wybrać inaczej.>",
+      "kr_sha256": "ef5ee9f11a8a54848b81853f6b3b3680a05995f86161bfb089b6daf75fcb2b93",
+      "en_sha256": "32cedc85bb9975f11f127d7e5703c4424773c277b29df409b38dd5b67483df66"
+    },
+    "dataList[id=23].content": {
+      "pl": "W zasłużonej męce…! Miotać się… będziecie…!",
+      "kr_sha256": "ada4a848ecbb9cbef4ca5c459e9f8a613cba6a73701d35cb6877528932baa87b",
+      "en_sha256": "8d820209bc6f094e3dfaf19ea11f2ec7cde52f49dba7d0ba7137990578e41427"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wspomnienia i doświadczenia wdzierają się jak fale.",
+      "kr_sha256": "27bc87a3196f761a6346947e777b1dc91efaa8e15fba2b45612013ba477a2381",
+      "en_sha256": "fcb36243182f129d00053d22e11d7e5b34cc1bf0b2fd2e4617534ff81170254d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Co robiłem, dlaczego dokonałem takiego wyboru.",
+      "kr_sha256": "24c53cfac6b0a0a2a9a7fae271c3eaf896be6b72d9900c31bdc1f9e8bb72d996",
+      "en_sha256": "568f89dbf27063b86656bab1cd64794881fcb08750322fd955ac343858a8fc8c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Taka ilość informacji…",
+      "kr_sha256": "04134d0232166860d46cb39ee417e43b9f271d5305a91913c012d9116d0babee",
+      "en_sha256": "bfaa86349c3c4ec29b63a1d803eca27d3b54e8fab570cba94b3e1132ee63cac1"
+    },
+    "dataList[id=5].content": {
+      "pl": "Fuu… Więc to był ten odcinek.",
+      "kr_sha256": "588fdae35721692e79eee3f9a50f00c953af224e6480eb6240a9c2ed642c2365",
+      "en_sha256": "ba9e820564ab2e42feec9cabbfed30023ee56d0d2532acacd3ff1e4fa651f407"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie dotyczyło to tylko mnie.",
+      "kr_sha256": "bfaeedbcfca08446ebc3fd8fdd3cf3d2ee5c9f7b61d8d44931a85bad4ff3ef50",
+      "en_sha256": "1a6c0738bca03458c5bb08b30b752bf2b05d25242accb47c310e1515b2253510"
+    },
+    "dataList[id=7].content": {
+      "pl": "Grzesznicy także najwidoczniej przypomnieli sobie jakieś wspomnienia, bo każdy z zagubioną miną trzymał się za głowę.",
+      "kr_sha256": "d399fe8642027b27ab43e29cdcb39b1c39e2efc0dc7f932ad2e55db418f0c31c",
+      "en_sha256": "a1c706191256cc0656c098417c98fd226557db38321049398362fd80023e349b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Outis, która chyba najszybciej pojęła sytuację, zwróciła się do mnie z pytaniem.",
+      "kr_sha256": "5519555c74708bb5b4fe5e7b84f307ecddef9b1cc54ee82854303acf044c74d3",
+      "en_sha256": "869cf3c10ff41d3d95ee8c4757a1d1f64169412bd140a457f3229b892aef93a8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Pragnęłabym złożyć najwyższe wyrazy uznania dla trudów, które dotąd pan poniósł, Kierowniku, jednakże…",
+      "kr_sha256": "d9c5e3f51cbcd55ddadbdcf5f26215bc7b590b13b8bca1413571eea5c9d112ec",
+      "en_sha256": "1405c902887d0d9c45f75122150eb9138e99f12a8b1b5a5b61590a7101f28c58"
+    }
+  }
+}

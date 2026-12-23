@@ -1,6 +1,6 @@
 # Limbus Company — Intervallo V: Okresowe badania LCB — deploymenty misji
 
-Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Karty podają też „Cechy” jednostki (tagi jak w grze: przynależność, frakcja, typ) oraz pod kartą Anomalii jej Dziennik obserwacji (fabularne wpisy odblokowywane po kolejnych walkach, z poszlaką). Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-14`
 
@@ -10,15 +10,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Invidiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 47, 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 1 · maks. 1                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
 
 *Opis:* Korpus
@@ -27,11 +30,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość              |
+| ---------- | -------------------- |
+| Poziom     | —                    |
+| HP         | — (+— za poziom)     |
+| Odporności | wszystkie ×1 (Norma) |
 
 *Opis:* Część
 
@@ -47,28 +50,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×22 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 33 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                            |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
-| Szybkość          | 2–5                                                                                                                                                          |
-| Progi przełamania | 60%                                                                                                                                                          |
-| Odporności        | Uderzenie ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                        |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                              |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                                           |
+| Szybkość          | 2–5                                                                                                                                                                            |
+| Progi przełamania | 60%                                                                                                                                                                            |
+| Odporności        | Uderzenie ×2; Gniew ×0,75 (Wytrzymałość); Żądza ×2 (Podatność); Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -86,28 +92,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae?
 
+TETH
+
 *Wystąpienia w tej części: ×14 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 75 (+2,6 za poziom)   |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 75 (+2,6 za poziom)  |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                               |
-| HP                | 75 (+2,6 za poziom)                                                                                                                             |
-| Szybkość          | 1–3                                                                                                                                             |
-| Progi przełamania | 50% / 0%                                                                                                                                        |
-| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Nieskut.); Żądza ×1,75; Lenistwo ×0,5 (Nieskut.); Przygnębienie ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 75 (+2,6 za poziom)                                                                                                                                     |
+| Szybkość          | 1–3                                                                                                                                                     |
+| Progi przełamania | 50% / 0%                                                                                                                                                |
+| Odporności        | Uderzenie ×1,75; Gniew ×0,5 (Odporność); Żądza ×1,75; Lenistwo ×0,5 (Odporność); Przygnębienie ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -137,67 +146,73 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×16 w 8 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 33 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                       |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                    |
-| Szybkość          | 1–4                                                                                                                                                     |
-| Progi przełamania | 50%                                                                                                                                                     |
-| Odporności        | Cięcie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                      |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                            |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                                         |
+| Szybkość          | 1–4                                                                                                                                                                          |
+| Progi przełamania | 50%                                                                                                                                                                          |
+| Odporności        | Cięcie ×2; Gniew ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Rozszarpanie zębami (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          2 |         +1 |      2 |    1 |
 
 ##### Umiejętność: Zachłanny posiłek
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Cięcie |          2 |         +1 |      3 |    1 |
 
 #### Peccatulum Morositatis
 
+ZAYIN
+
 *Wystąpienia w tej części: ×10 w 4 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+0,67 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                             |
-| HP                | 33 (+0,67 za poziom)                                                                                                                                          |
-| Szybkość          | 4–6                                                                                                                                                           |
-| Progi przełamania | 60%                                                                                                                                                           |
-| Odporności        | Przebicie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                                               |
+| Szybkość          | 4–6                                                                                                                                                                                |
+| Progi przełamania | 60%                                                                                                                                                                                |
+| Odporności        | Przebicie ×2; Gniew ×0,75 (Wytrzymałość); Obżarstwo ×2 (Podatność); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -215,28 +230,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Superbiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×16 w 6 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+2,81 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+2,81 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                              |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                    |
-| HP                | 33 (+2,81 za poziom)                                                                                                                                 |
-| Szybkość          | 3–5                                                                                                                                                  |
-| Progi przełamania | 40%                                                                                                                                                  |
-| Odporności        | Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 33 (+2,81 za poziom)                                                                                                                                                   |
+| Szybkość          | 3–5                                                                                                                                                                    |
+| Progi przełamania | 40%                                                                                                                                                                    |
+| Odporności        | Uderzenie ×2; Gniew ×2 (Podatność); Żądza ×0,75 (Wytrzymałość); Lenistwo ×2 (Podatność); Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -254,28 +272,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Luxuriae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 45, 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+3,04 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 10                   |
+| HP          | 33 (+3,04 za poziom) |
+| Sloty akcji | start: 1 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                            |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                  |
-| HP                | 33 (+3,04 za poziom)                                                                                                                               |
-| Szybkość          | 1–3                                                                                                                                                |
-| Progi przełamania | 50%                                                                                                                                                |
-| Odporności        | Cięcie ×2; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 33 (+3,04 za poziom)                                                                                                                                                    |
+| Szybkość          | 1–3                                                                                                                                                                     |
+| Progi przełamania | 50%                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Żądza ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Zazdrość ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -307,26 +328,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Irae??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 5                     |
 | HP          | 203 (+7,01 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                              |
-| HP                | 66 (+2,27 za poziom)                                                                                                                                           |
-| Szybkość          | 2–5                                                                                                                                                            |
-| Progi przełamania | 60% / 0%                                                                                                                                                       |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
+| Parametr          | Wartość                                                                                                                                                                   |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                         |
+| HP                | 66 (+2,27 za poziom)                                                                                                                                                      |
+| Szybkość          | 2–5                                                                                                                                                                       |
+| Progi przełamania | 60% / 0%                                                                                                                                                                  |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Odporność); Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×0,8; Przygnębienie ×1,75; Pycha ×0,8 |
 
 *Opis:* Część
 
@@ -362,28 +386,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae
 
+ZAYIN
+
 *Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 33 (+0,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                |
-| HP                | 33 (+0,79 za poziom)                                                                                                                                             |
-| Szybkość          | 1–2                                                                                                                                                              |
-| Progi przełamania | 30%                                                                                                                                                              |
-| Odporności        | Uderzenie ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                               |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                     |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                                   |
+| Progi przełamania | 30%                                                                                                                                                                                   |
+| Odporności        | Uderzenie ×2; Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×2 (Podatność); Przygnębienie ×2 (Podatność); Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -401,26 +428,29 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae?
 
+TETH
+
 *Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 83 (+2,86 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 83 (+2,86 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                             |
-| ----------------- | --------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                   |
-| HP                | 83 (+2,86 za poziom)                                                                                |
-| Szybkość          | 1–2                                                                                                 |
-| Progi przełamania | 30% / 0%                                                                                            |
-| Odporności        | Uderzenie ×1,75; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.) |
+| Parametr          | Wartość                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                        |
+| HP                | 83 (+2,86 za poziom)                                                                                     |
+| Szybkość          | 1–2                                                                                                      |
+| Progi przełamania | 30% / 0%                                                                                                 |
+| Odporności        | Uderzenie ×1,75; Lenistwo ×0,5 (Odporność); Obżarstwo ×1,75; Przygnębienie ×1,75; Pycha ×0,5 (Odporność) |
 
 *Opis:* Część
 
@@ -450,14 +480,17 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Pigritiae??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 *Opis:* Korpus
 
@@ -465,14 +498,14 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                                |
-| HP                | 104 (+7,17 za poziom)                                                                                                                                                                            |
-| Szybkość          | 2–5                                                                                                                                                                                              |
-| Progi przełamania | 20%                                                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                     |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 104 (+7,17 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                      |
+| Progi przełamania | 20%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Odporność); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×1,75; Pycha ×0,5 (Odporność); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                    |
 
 *Opis:* Część
 
@@ -510,77 +543,83 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Gulae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+1,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 52 (+1,79 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                       |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                             |
-| HP                | 52 (+1,79 za poziom)                                                                          |
-| Szybkość          | 1–4                                                                                           |
-| Progi przełamania | 60% / 0%                                                                                      |
-| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżar. ×0,5 (Nieskut.); Przygnębienie ×0,5 (Nieskut.) |
+| Parametr          | Wartość                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                  |
+| HP                | 52 (+1,79 za poziom)                                                                               |
+| Szybkość          | 1–4                                                                                                |
+| Progi przełamania | 60% / 0%                                                                                           |
+| Odporności        | Cięcie ×1,75; Gniew ×1,75; Żądza ×1,75; Obżarstwo ×0,5 (Odporność); Przygnębienie ×0,5 (Odporność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Pogryzienie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          4 |         +3 |      2 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          4 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Pora posiłku
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          2 |         +3 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          2 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Chciwa pora posiłku
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          3 |         +3 |      4 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          3 |         +3 |      4 |    1 |
 
 ##### Umiejętność: Kontra
 
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: kontra |          2 |         +2 |      2 |    1 |
 
 #### Peccatulum Morositatis?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 69 (+2,36 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 69 (+2,36 za poziom) |
+| Sloty akcji | start: 1 · maks. 1   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                |
-| HP                | 69 (+2,36 za poziom)                                                                                                                             |
-| Szybkość          | 2–4                                                                                                                                              |
-| Progi przełamania | 50% / 0%                                                                                                                                         |
-| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Nieskut.); Obżar. ×1,75; Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                           |
+| HP                | 69 (+2,36 za poziom)                                                                                                                                        |
+| Szybkość          | 2–4                                                                                                                                                         |
+| Progi przełamania | 50% / 0%                                                                                                                                                    |
+| Odporności        | Przebicie ×1,75; Gniew ×0,5 (Odporność); Obżarstwo ×1,75; Przygnębienie ×0,5 (Odporność); Zazdrość ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -610,29 +649,48 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Morositatis??
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Morositatis typu 3*
+
+**Wpis 1**
+
+- To nowa postać obserwowanego wcześniej przezroczystego robaka, u której wykształcił się ogromny worek z wodą.
+- Ilość cieczy w jego ciele wzrosła, przez co, inaczej niż u obserwowanego wcześniej osobnika, kontury narządów nie prześwitują.
+- Z tego samego powodu zaobserwowano, że nawet po ataku z użyciem wody wydobytej z wnętrza ilość cieczy w ciele nie zmniejsza się znacząco.
+- Odkryto nowy narząd biegnący od głowy wzdłuż grzbietu. Przywodzi na myśl łuski, fale albo cienki welon.
+- Zaobserwowano nowy wzorzec zachowania: obiekt łączy narząd uznawany za usta z ludzkim mózgiem i coś z niego wchłania.
+- Przypuszczano, że żywi się częścią narządów lub krwią, ale w rzeczywistości tak nie było. Bezpośrednio po wchłonięciu następował jednak wzrost ilości cieczy w ciele.
+- Wodę wypełniającą jego ciało trudno określić w kategoriach chemicznych. Już samo jej oglądanie lub fizyczny kontakt z nią silnie pobudza negatywne wspomnienia.
+- …Także po kontakcie stan psychiczny, który można ocenić jako negatywny, utrzymuje się przez długi czas.
+- Nadal nie czuję się zbyt dobrze.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                                |
-| HP                | 157 (+8,12 za poziom)                                                                                                                                                                            |
-| Szybkość          | 2–5                                                                                                                                                                                              |
-| Progi przełamania | 20%                                                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga |
-|                   |   ×2 (Zabójcza)                                                                                                                                                                                  |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 157 (+8,12 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                                         |
+| Progi przełamania | 20%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Odporność); Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,5 (Odporność); Zazdrość ×1,75; Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -669,28 +727,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Luxuriae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 52 (+3,59 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 52 (+3,59 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* jednostka
+*Opis:* Pachołek
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                               |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                     |
-| HP                | 52 (+3,59 za poziom)                                                                                                                  |
-| Szybkość          | 1–5                                                                                                                                   |
-| Progi przełamania | 50%                                                                                                                                   |
-| Odporności        | Cięcie ×1,75; Żądza ×0,75 (Odporna); Obżar. ×0,75 (Odporna); Pycha ×1,75; Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 52 (+3,59 za poziom)                                                                                                                                     |
+| Szybkość          | 1–5                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                      |
+| Odporności        | Cięcie ×1,75; Żądza ×0,75 (Wytrzymałość); Obżarstwo ×0,75 (Wytrzymałość); Pycha ×1,75; Zazdrość ×1,75; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -720,28 +781,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Superbiae?
 
+TETH
+
 *Wystąpienia w tej części: ×4 w 4 spotkaniach (poz. 50, 60).*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 63 (+4,34 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Parametr    | Wartość              |
+| ----------- | -------------------- |
+| Cechy       | —                    |
+| Poziom      | 5                    |
+| HP          | 63 (+4,34 za poziom) |
+| Sloty akcji | start: 2 · maks. 2   |
+| Odporności  | wszystkie ×1 (Norma) |
 
-*Opis:* jednostka
+*Opis:* Pachołek
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                 |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                       |
-| HP                | 63 (+4,34 za poziom)                                                                                                                    |
-| Szybkość          | 1–3                                                                                                                                     |
-| Progi przełamania | 40%                                                                                                                                     |
-| Odporności        | Uderzenie ×1,75; Gniew ×1,75; Żądza ×0,75 (Odporna); Lenistwo ×1,75; Pycha ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                       |
+| HP                | 63 (+4,34 za poziom)                                                                                                                                    |
+| Szybkość          | 1–3                                                                                                                                                     |
+| Progi przełamania | 40%                                                                                                                                                     |
+| Odporności        | Uderzenie ×1,75; Gniew ×1,75; Żądza ×0,75 (Wytrzymałość); Lenistwo ×1,75; Pycha ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -776,15 +840,18 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Peccatulum Invidiae?
 
+ZAYIN
+
 *Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | — (+— za poziom)                               |
 | Sloty akcji  | start: 3 · maks. 3                             |
 | Poczytalność | Niskie Morale przy SP -46 · Panika przy SP -46 |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
 
 *Opis:* Korpus
@@ -793,11 +860,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr   | Wartość               |
-| ---------- | --------------------- |
-| Poziom     | —                     |
-| HP         | — (+— za poziom)      |
-| Odporności | wszystkie ×1 (Zwykła) |
+| Parametr   | Wartość              |
+| ---------- | -------------------- |
+| Poziom     | —                    |
+| HP         | — (+— za poziom)     |
+| Odporności | wszystkie ×1 (Norma) |
 
 *Opis:* Część
 
@@ -807,7 +874,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Peccatulum Zazdrości 2. stadium** — zadaje +15% obrażeń i otrzymuje o 15% mniej obrażeń
+- **Peccatulum Zazdrości 2. stadium** — Obrażenia zadawane +15%, otrzymywane -15%
 
 ### Etap 11 · Cena ciekawości
 
@@ -815,19 +882,22 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 #### Sancho
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijcy, Drudzy krewniacy                   |
 | Poziom       | —                                              |
 | HP           | 383 (+26,43 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Budzące się Upojenie Rzezią                    |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
-**Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
+**Efekt Niskiego Morale:** Na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 2. Odzyskiwanie Poczytalności +2
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Obrony] 6. Zyskuje na następną turę: [Wzrost Poziomu Ataku] 3
 
 *Opis:* Korpus
 
@@ -835,13 +905,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 383 (+26,43 za poziom)                                                                                                                                            |
-| Szybkość          | 1–2                                                                                                                                                               |
-| Progi przełamania | 85% / 50% / 0%                                                                                                                                                    |
-| Odporności        | Przebicie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 383 (+26,43 za poziom)                                                                                                                                                             |
+| Szybkość          | 1–2                                                                                                                                                                                |
+| Progi przełamania | 85% / 50% / 0%                                                                                                                                                                     |
+| Odporności        | Przebicie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×1,2; Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -901,13 +971,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Rozdz. 7.5 — Loch Okresowych Badań LCB
+### Intervallo V - loch kontroli okresowej LCB
 
-**Rozdz. 7.5 — Loch Okresowych Badań LCB — walki i wydarzenia**
+**Intervallo V - loch kontroli okresowej LCB — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie** (sektor 1) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 1) — *Wyobrażenia Hohenheima*
 
 Punkt startowy lochu wyobrażeń.
 
@@ -947,7 +1017,7 @@ Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
 Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
@@ -955,19 +1025,21 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 *Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
-| Typ paniki        | Obłęd                                                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Uderzenie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ekwipunek E.G.O                                                                                                                                                                               |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                |
+| Typ paniki        | Szaleniec                                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
+**Efekt Niskiego Morale:** Przy pierwszym niskim morale: stan ataku na oślep
+**Efekt Paniki:** Stan ataku na oślep, siła starcia +1, zyskuje: Wzrost Obrażeń 2
 
 *Opis:* Korpus
 
@@ -985,15 +1057,15 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 ##### Umiejętność: Teraz tw*** ***lej!!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: Ga***a
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: blok |          4 |        +10 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
@@ -1001,19 +1073,21 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 *Wystąpienia w tej części: ×24 w 8 spotkaniach (poz. 50, 60).*
 
-| Parametr          | Wartość                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                          |
-| HP                | 42 (+1,45 za poziom)                                                                                                                                                       |
-| Szybkość          | 1–4                                                                                                                                                                        |
-| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                     |
-| Progi przełamania | 60% / 0%                                                                                                                                                                   |
-| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                             |
-| Typ paniki        | Obłęd                                                                                                                                                                      |
-| Odporności        | Cięcie ×0,8; Uderzenie ×1,5; Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cechy             | Ekwipunek E.G.O                                                                                                                                                                               |
+| Poziom            | —                                                                                                                                                                                             |
+| HP                | 42 (+1,45 za poziom)                                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                                           |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                                                                                                                                        |
+| Progi przełamania | 60% / 0%                                                                                                                                                                                      |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                                                |
+| Typ paniki        | Szaleniec                                                                                                                                                                                     |
+| Odporności        | Cięcie ×0,8; Uderzenie ×1,5; Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                 |
 
-**Efekt Niskiego Morale:** Przy pierwszym wejściu w Niskie Morale atakuje cele bez rozróżnienia
-**Efekt Paniki:** Atakuje bez rozróżnienia; Moc Starcia +1 oraz zyskaj 2 Wzrost Obrażeń
+**Efekt Niskiego Morale:** Przy pierwszym niskim morale: stan ataku na oślep
+**Efekt Paniki:** Stan ataku na oślep, siła starcia +1, zyskuje: Wzrost Obrażeń 2
 
 *Opis:* Korpus
 
@@ -1031,25 +1105,25 @@ Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
 ##### Umiejętność: Cz***s ***a po***ek!
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          3 |         +4 |      3 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
 ##### Umiejętność: ***da
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | obrona: blok |          4 |        +10 |      1 |    1 |
+| Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | obrona: blok |          4 |        +10 |      1 |    1 |
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 Miejsce, gdzie zebrało się mnóstwo badaczy żarliwie przeglądających materiały.
 
@@ -1103,7 +1177,7 @@ Grzesznik, który go założył, też ma nietęgą minę, jakby cierpiał.
 
 “Załóż go parę razy, a jak uznasz, że się nie da, przynieś z powrotem.”
 
-**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 W gorączkowo zabieganym laboratorium badacze uwijają się jak w ukropie.
 
@@ -1147,19 +1221,19 @@ Grzesznik mówi, że to straszne paskudztwo, a ciało zrobiło mu się ciężkie
 
 “To nowy lek, wszedł niedawno. Weź chociaż to.”
 
-**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 W izolatce widać Ćmę Płomiennego Kwiatu.
 
@@ -1195,7 +1269,7 @@ Badacz odwrócił wzrok i nas minął.
 
 Dostaliśmy płonący płomyk, jakby prosto od Ćmy Płomiennego Kwiatu.
 
-**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 W izolatce widać Wróżkową Latarnię.
 
@@ -1231,41 +1305,67 @@ Dostaliśmy wychudłą gałązkę, jakby prosto od Wróżkowej Latarni.
 
 Badacz odwrócił wzrok i nas minął.
 
-**Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
+**Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 50); Peccatulum Irae ×1 (poz. 50); Peccatulum Irae? ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50); Peccatulum Gulae ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
-**Spotkanie 6 · Trudna walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 6 · Trudna walka z Anomalią** (sektor 7; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Pigritiae?? (wariant 2) ×1 (poz. 50); Peccatulum Morositatis?? (wariant 2) ×1 (poz. 50)
 
 #### Peccatulum Pigritiae?? (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 104 (+7,17 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Peccatulum Pigritiae typu 3*
+
+**Wpis 1**
+
+Ostatecznie głazy zebrały się i utworzyły górę.
+Wszakże brak na niej zieleni, jaka winna porastać górę, przeto chłód wsącza się w zakątek serca.
+Czerwień wciąż dzierży głazy.
+I to, że wymachuje nimi bez ładu albo ciska je hen daleko, nader przypomina dawne zachowanie.
+Jednakże głowy, co chwiała się bezwładnie, już nie ma.
+Nie, głaz tkwi mocno w ziemi, a okrągła kula zmieniła się w trójkąt o trzech kątach.
+Właściwiej przeto będzie rzec, że głowa jest, lecz bezwładne chwianie ustało.
+Zaiste stateczna to postawa, a zarazem czyż nie solidna równowaga?
+Tak, można rzec, iż ów, dotarłszy do kresu przemiany, rozwinął się.
+Wszakże nawet rozwój nie wyzwoli go z lenistwa.
+Bo cisza tego, co bez drgnienia obrało spoczynek, nigdy nie stanie się pracowitością.
+Nie wiem, jaki ruch ów uczyni na samym końcu końców.
+Jeśli ruch się urwie i ustanie, wnet ustanie i myślenie.
+A gdy wszystko tak zastygnie, nie będzie można już rzec, że żyje.
+Zaiste nieidealna to, osobliwa ewolucja.
+Tyle mam do zameldowania. Yi Sang.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                                |
-| HP                | 104 (+7,17 za poziom)                                                                                                                                                                            |
-| Szybkość          | 2–5                                                                                                                                                                                              |
-| Progi przełamania | 60%                                                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Nieskut.); Obżar. ×1,5 (Słaba); Przygnębienie ×1,75; Pycha ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
-|                   |   (Zabójcza)                                                                                                                                                                                     |
+| Parametr          | Wartość                                                                                                                                                                                  |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                        |
+| HP                | 104 (+7,17 za poziom)                                                                                                                                                                    |
+| Szybkość          | 2–5                                                                                                                                                                                      |
+| Progi przełamania | 60%                                                                                                                                                                                      |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,5 (Odporność); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×1,75; Pycha ×0,5 (Odporność); Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                    |
 
 *Opis:* Część
 
@@ -1295,14 +1395,17 @@ Badacz odwrócił wzrok i nas minął.
 
 #### Peccatulum Morositatis?? (wariant 2)
 
+TETH
+
 *Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 50, 60).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
+| Cechy       | —                     |
 | Poziom      | 50                    |
 | HP          | 157 (+8,12 za poziom) |
 | Sloty akcji | start: 3 · maks. 3    |
-| Odporności  | wszystkie ×1 (Zwykła) |
+| Odporności  | wszystkie ×1 (Norma)  |
 
 *Opis:* Korpus
 
@@ -1310,14 +1413,14 @@ Badacz odwrócił wzrok i nas minął.
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                                          |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom            | —                                                                                                                                                                                                |
-| HP                | 157 (+8,12 za poziom)                                                                                                                                                                            |
-| Szybkość          | 2–5                                                                                                                                                                                              |
-| Progi przełamania | 20%                                                                                                                                                                                              |
-| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Nieskut.); Żądza ×0,8; Lenistwo ×0,8; Obżar. ×1,5 (Słaba); Przygnębienie ×0,5 (Nieskut.); Zazdrość ×1,75; Szaleń. ×2 (Zabójcza); Trwoga |
-|                   |   ×2 (Zabójcza)                                                                                                                                                                                  |
+| Parametr          | Wartość                                                                                                                                                                                     |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                           |
+| HP                | 157 (+8,12 za poziom)                                                                                                                                                                       |
+| Szybkość          | 2–5                                                                                                                                                                                         |
+| Progi przełamania | 20%                                                                                                                                                                                         |
+| Odporności        | Cięcie ×0,5; Przebicie ×0,5; Uderzenie ×0,5; Gniew ×0,5 (Odporność); Żądza ×0,8; Lenistwo ×0,8; Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,5 (Odporność); Zazdrość ×1,75; Szaleństwo ×2 |
+|                   |   (Podatność); Rozpacz ×2 (Podatność)                                                                                                                                                       |
 
 *Opis:* Część
 
@@ -1345,13 +1448,13 @@ Badacz odwrócił wzrok i nas minął.
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          3 |        +12 |      1 |    1 |
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 7 · Walka z Anomalią** (sektor 7; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 50); Peccatulum Pigritiae? ×1 (poz. 50); Peccatulum Superbiae ×1 (poz. 50); Peccatulum Superbiae? ×1 (poz. 50)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
-**Wydarzenie · Zgodzić się na badanie.** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zgodzić się na badanie.** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 W długim korytarzu, przed pogrążonym w ciemności miejscem, rozmawiają badacze.
 
@@ -1393,7 +1496,7 @@ Kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
 Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-**Wydarzenie · Uważnie się rozejrzeć.** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Uważnie się rozejrzeć.** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 Na ścianie kłębią się napisy wyryte nożem.
 
@@ -1445,27 +1548,59 @@ Wokół ampułki pełno śladów rozpaczy i śmierci.
 
 Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
-**Spotkanie 8 · Walka z bossem** (sektor 9) — *Głębia Hohenheima*
+**Spotkanie 8 · Walka z bossem** (sektor 9) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Zniekształcony Hohenheim ×1 (poz. 50)
 
 #### Zniekształcony Hohenheim
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 50).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 543 (+37,44 za poziom)                         |
 | Sloty akcji  | start: 6 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Udręka                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność] 1, [Mniejsze Odzyskiwanie Poczytalności] 2
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność] 2, [Mniejsze Odzyskiwanie Poczytalności] 3
 
 *Opis:* Korpus
+
+##### Dziennik obserwacji
+
+*Zniekształcony Hohenheim*
+
+**Wpis 1**
+
+Cholera, musicie akurat mnie kazać spisywać tego typa?
+Jakoś mi się nie chciało, więc chciałem to zwalić na kogoś innego… Gdybym wiedział, że tak będzie, nie bawiłbym się w żadnego tam pomocnika.
+…No. Dalej ma wredną gębę.
+Ciuchy ma chyba mniej więcej takie same, za to szyja wyciągnęła mu się jak jakiś zeschły badyl, a łeb zrobił się pełen gał.
+Ciuchy też trochę inne? Całe ciało oblepiały mu takie jakby czarne łapy.
+Walka… jest dość upierdliwa. A to wali z łba jakimiś laserami.
+A to nagle coś wchłania i wysysa z człowieka całą energię.
+Do tego chyba nawet po Zniekształceniu nie wyzbył się nawyku, bo przez cały czas był zajęty obserwowaniem nas.
+Jak się jest pod jego spojrzeniem, ciosy jakby bardziej bolą. Czułem się, jakby mnie analizował.
+Tyle się zmieniło. Ten gnój dalej wrednie dobrze gada.
+Ale wiecie co. Wredny jest, ale nie mogę się pozbyć myśli, że może to nie jest aż taki zły gość.
+Jak byłem pomocnikiem, poczułem, że atmosfera wśród tutejszych badaczy jest całkiem swojska.
+Nie wiem, jak to powiedzieć… zżyta… Dziwnie przypomina tę rodzinną atmosferę, jaką czuło się w Syndykatach z Zaułków.
+A przede wszystkim… szczerze, wy też puszczacie moje pomysły mimo uszu, nie?
+A ten gość nie. Cokolwiek zaproponuję, najwyżej rzuci mi prosto w twarz kontrargument, ale nie zbywa mnie.
+To nie jest gość, który ma zdechnąć, bo zniekształcił się przez jakiś durny eksperyment.
+Więc… odkręćmy to migiem.
+To przecież nasza specjalność. Takie rzeczy.
+→ No proszę? Wyglądało, że kompletnie się nie dogadacie, a tu Hohenheim chyba całkiem przypadł ci do gustu?
+→ To dlatego, że za mało cię przytulamy… No! Heath, od teraz chociaż ja będę cię uważnie słuchać. Dobra?
+→ Czy to nie pani Rodion najczęściej ignorowała zdanie pana Heathcliffa…
+→ T-to Dante mi kazał~
 
 ##### Punkty wyboru (wydarzenia wyboru)
 
@@ -1765,13 +1900,14 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 543 (+37,44 za poziom)                                                                                                                                                  |
-| Szybkość          | 2–4                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                               |
+| HP                | 543 (+37,44 za poziom)                                                                                                                                                                          |
+| Szybkość          | 2–4                                                                                                                                                                                             |
+| Progi przełamania | 25%                                                                                                                                                                                             |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                   |
 
 *Opis:* Część
 
@@ -1783,9 +1919,9 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          6 |         +3 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          6 |         +3 |      1 |    1 |
 
 ##### Umiejętność: Przeprowadzenie analizy
 
@@ -1807,8 +1943,8 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ## Część: Część `91-24`
 
@@ -1876,19 +2012,22 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 #### Sancho (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 85).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | Krwiopijcy, Drudzy krewniacy                   |
 | Poziom       | —                                              |
 | HP           | 383 (+26,43 za poziom)                         |
 | Sloty akcji  | start: 1 · maks. 6                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
-| Typ paniki   | Przebudzona Euforia Rzezi                      |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Typ paniki   | Budzące się Upojenie Rzezią                    |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Co Początek Tury: zyskaj 2 [Wzrost Poziomu Ataku]; skuteczność SP +2
-**Efekt Paniki:** Początek Tury: zyskaj 6 [Wzrost Poziomu Obrony] oraz 3 [Wzrost Poziomu Ataku] w następnej turze
+**Efekt Niskiego Morale:** Na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 2. Odzyskiwanie Poczytalności +2
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Poziomu Obrony] 6. Zyskuje na następną turę: [Wzrost Poziomu Ataku] 3
 
 *Opis:* Korpus
 
@@ -1896,13 +2035,13 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                 |
-| HP                | 383 (+26,43 za poziom)                                                                                                                                            |
-| Szybkość          | 1–2                                                                                                                                                               |
-| Progi przełamania | 50% / 0%                                                                                                                                                          |
-| Odporności        | Przebicie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×0,5 (Nieskut.); Obżar. ×1,2; Przygnębienie ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                            |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                  |
+| HP                | 383 (+26,43 za poziom)                                                                                                                                                             |
+| Szybkość          | 1–2                                                                                                                                                                                |
+| Progi przełamania | 50% / 0%                                                                                                                                                                           |
+| Odporności        | Przebicie ×1,2; Gniew ×1,2; Żądza ×1,5 (Słaby punkt); Lenistwo ×0,5 (Odporność); Obżarstwo ×1,2; Przygnębienie ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
@@ -1962,13 +2101,13 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny)
+### Intervallo V - loch kontroli okresowej LCB (trudny)
 
-**Rozdz. 7.5 — Loch Okresowych Badań LCB (Trudny) — walki i wydarzenia**
+**Intervallo V - loch kontroli okresowej LCB (trudny) — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Wydarzenie** (sektor 1) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 1) — *Wyobrażenia Hohenheima*
 
 Punkt startowy lochu wyobrażeń.
 
@@ -2008,19 +2147,19 @@ Czy to nie tego E.G.O Gift najbardziej teraz potrzebujemy?
 
 Wzięliśmy E.G.O Gift o nazwie Iluzoryczne Łowy.
 
-**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 1 · Walka** (sektor 2; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 2 · Walka** (sektor 2; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · To my jesteśmy próbkami.** (sektor 3; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 Miejsce, gdzie zebrało się mnóstwo badaczy żarliwie przeglądających materiały.
 
@@ -2074,7 +2213,7 @@ Grzesznik, który go założył, też ma nietęgą minę, jakby cierpiał.
 
 “Załóż go parę razy, a jak uznasz, że się nie da, przynieś z powrotem.”
 
-**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Skosztować.** (sektor 3; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 W gorączkowo zabieganym laboratorium badacze uwijają się jak w ukropie.
 
@@ -2118,19 +2257,19 @@ Grzesznik mówi, że to straszne paskudztwo, a ciało zrobiło mu się ciężkie
 
 “To nowy lek, wszedł niedawno. Weź chociaż to.”
 
-**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 3 · Walka** (sektor 4; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 4 · Walka** (sektor 4; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 3. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60); Ocenzurowany agent 2. poziomu Lobotomy ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Ocenzurowany agent 3. poziomu Lobotomy, Ocenzurowany agent 2. poziomu Lobotomy.*
 
-**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 5; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 W izolatce widać Ćmę Płomiennego Kwiatu.
 
@@ -2166,7 +2305,7 @@ Badacz odwrócił wzrok i nas minął.
 
 Dostaliśmy płonący płomyk, jakby prosto od Ćmy Płomiennego Kwiatu.
 
-**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie** (sektor 5; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 W izolatce widać Wróżkową Latarnię.
 
@@ -2202,16 +2341,16 @@ Dostaliśmy wychudłą gałązkę, jakby prosto od Wróżkowej Latarni.
 
 Badacz odwrócił wzrok i nas minął.
 
-**Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Głębia Hohenheima*
+**Spotkanie 5 · Walka z Anomalią** (sektor 6) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Irae ×1 (poz. 60); Peccatulum Irae ×1 (poz. 60); Peccatulum Irae? ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60); Peccatulum Gulae ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Peccatulum Irae?, Peccatulum Gulae.*
 
-**Wydarzenie · Ucieczka Ćmy Szkarłatnego Płomienia** (sektor 7; ścieżka 1 z 3) — *Głębia Hohenheima*
+**Wydarzenie · Ucieczka Ćmy Płomiennego Kwiatu** (sektor 7; ścieżka 1 z 3) — *Wyobrażenia Hohenheima*
 
 Czyżby nadzór nad izolatkami się rozluźnił?  
-Ćma Szkarłatnego Płomienia powoli dryfuje nad korytarzem w roju rozkwitłych na czerwono płomieni.
+Ćma Płomiennego Kwiatu powoli dryfuje nad korytarzem w roju rozkwitłych na czerwono płomieni.
 
 Wkrótce z głośników na korytarzu rozległ się komunikat o ucieczce i w pośpiechu nadbiegli badacze.
 
@@ -2219,7 +2358,7 @@ Pomóc im w tłumieniu? Czy zostawić to im i ruszyć dalej?
 
 **Wybór 1:** Pomóc w tłumieniu.
 
-*Dalej: Ucieczka Ćmy Szkarłatnego Płomienia (ciąg dalszy poniżej).*
+*Dalej: Ucieczka Ćmy Płomiennego Kwiatu (ciąg dalszy poniżej).*
 
 **Wybór 2:** Zostawić to im.
 
@@ -2227,11 +2366,11 @@ Przyszli w porządnie założonym sprzęcie E.G.O, więc pewnie sami dadzą rad�
 
 Na razie pospieszmy się w swoją drogę.
 
-**Ucieczka Ćmy Szkarłatnego Płomienia — ciąg dalszy** *(po wyborze „Pomóc w tłumieniu.”)*
+**Ucieczka Ćmy Płomiennego Kwiatu — ciąg dalszy** *(po wyborze „Pomóc w tłumieniu.”)*
 
 *Wybór:* Który Grzesznik wystąpi?
 
-*Sukces:* Grzesznik dołączył do badaczy i szybko udało się stłumić Ćmę Szkarłatnego Płomienia.
+*Sukces:* Grzesznik dołączył do badaczy i szybko udało się stłumić Ćmę Płomiennego Kwiatu.
 
 “Dziękujemy. Prawdę mówiąc, ten sprzęt E.G.O jest jeszcze w trakcie kalibracji, więc tłumienie szło nam dość opornie…”
 
@@ -2241,7 +2380,7 @@ Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O,
 
 “Przyda się wam. Ach, i jeśli to możliwe, wypróbujcie go i przekażcie naszemu zespołowi badawczemu, jak się sprawuje.”
 
-*Porażka:* Zanim Grzesznik zdążył się ruszyć, trzepot skrzydeł Ćmy Szkarłatnego Płomienia w mgnieniu oka pochłonął badaczy.
+*Porażka:* Zanim Grzesznik zdążył się ruszyć, trzepot skrzydeł Ćmy Płomiennego Kwiatu w mgnieniu oka pochłonął badaczy.
 
 …A potem Anomalia powoli odwróciła się w naszą stronę.
 
@@ -2251,39 +2390,43 @@ Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O,
 
 #### Ćma Płomiennego Kwiatu
 
+HE
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
+| Cechy       | —                      |
 | Poziom      | —                      |
 | HP          | 538 (+24,12 za poziom) |
 | Sloty akcji | start: 6 · maks. 6     |
-| Odporności  | wszystkie ×1 (Zwykła)  |
+| Odporności  | wszystkie ×1 (Norma)   |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                     |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                           |
-| HP                | 538 (+24,12 za poziom)                                                                                                                                      |
-| Szybkość          | 1–2                                                                                                                                                         |
-| Progi przełamania | 60% / 0% / -20%                                                                                                                                             |
-| Odporności        | Przebicie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Przygnębienie ×1,2; Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                       |
+| HP                | 538 (+24,12 za poziom)                                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                                     |
+| Progi przełamania | 60% / 0% / -20%                                                                                                                                                         |
+| Odporności        | Przebicie ×0,5; Gniew ×0,2; Żądza ×0,5 (Odporność); Lenistwo ×1,2; Przygnębienie ×1,2; Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Skrzydła
 
-| Parametr   | Wartość                                                                                                                                                                                   |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom     | —                                                                                                                                                                                         |
-| HP         | 119 (+5,35 za poziom)                                                                                                                                                                     |
-| Szybkość   | 1–2                                                                                                                                                                                       |
-| Odporności | Cięcie ×1,5; Przebicie ×0,5; Gniew ×0,2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,5 (Słaba); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr   | Wartość                                                                                                                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom     | —                                                                                                                                                                                                |
+| HP         | 119 (+5,35 za poziom)                                                                                                                                                                            |
+| Szybkość   | 1–2                                                                                                                                                                                              |
+| Odporności | Cięcie ×1,5; Przebicie ×0,5; Gniew ×0,2; Żądza ×0,5 (Odporność); Lenistwo ×1,5 (Słaby punkt); Przygnębienie ×2 (Podatność); Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|            |   (Podatność)                                                                                                                                                                                    |
 
 *Opis:* Część
 
@@ -2331,12 +2474,12 @@ Mówiąc, że to tylko drobny wyraz wdzięczności, wręczyli nam sprzęt E.G.O,
 
 **Pasywki:**
 
-- **Płonąca iskra** — zamienia Umiejętności o atrybucie innym niż Gniew, w liczbie równej wartości Ognika, na Atrybut Gniewu.
-- **Zazębiające się płomienie kwiatu** — przy trafieniu, nakłada [Oparzenie] w liczbie równej liczbie Umiejętności Atrybutu Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze.
-przy trafieniu, przywraca HP równe (liczba Umiejętności Atrybutu Gniewu, których Ćma Płomiennego Kwiatu użyje w tej turze x 2).
-- **Ostatnia iskra** — przy 30% HP lub mniej, zyskuje o 1 więcej [Iskra płomienia]
+- **Płonąca iskra** — Tyle umiejętności innych typów, ile wynosi Iskra Płomienia, zmienia typ na Gniew.
+- **Zazębiające się płomienie kwiatu** — Po trafieniu nakłada: [Oparzenie] o wartości równej liczbie umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze.
+Po trafieniu odzyskuje HP równe (liczba umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze X 2).
+- **Ostatnia iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
 
-**Wydarzenie · Skolopendra Porażająca** (sektor 7; ścieżka 2 z 3) — *Głębia Hohenheima*
+**Wydarzenie · Skolopendra Porażająca** (sektor 7; ścieżka 2 z 3) — *Wyobrażenia Hohenheima*
 
 Za szybą izolatki widać Skolopendrę Porażającą.  
 “Ach, akurat trwa eksperyment dotyczący zjawiska nieśmiertelności, które pojawia się u Skolopendry Porażającej tuż przed stłumieniem.”
@@ -2367,7 +2510,7 @@ Badacz, trajkocząc z wyraźną radością, wyjął coś z szafki za plecami.
 
 Badacz westchnął ciężko, jakby się rozczarował, i odszedł.
 
-**Wydarzenie · Ucieczka Wróżkowej Latarni** (sektor 7; ścieżka 3 z 3) — *Głębia Hohenheima*
+**Wydarzenie · Ucieczka Wróżkowej Latarni** (sektor 7; ścieżka 3 z 3) — *Wyobrażenia Hohenheima*
 
 Gdzieś migocze falujący, fluorescencyjny blask.
 
@@ -2421,53 +2564,56 @@ W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
 #### Wróżkowa Latarnia
 
+TETH
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
+| Cechy      | —                      |
 | Poziom     | 10                     |
 | HP         | 597 (+20,59 za poziom) |
-| Odporności | wszystkie ×1 (Zwykła)  |
+| Odporności | wszystkie ×1 (Norma)   |
 
-*Opis:* Główne Ciało
+*Opis:* Korpus
 
 **Części (anatomia):**
 
 ##### Wróżka
 
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 53 (+1,83 za poziom)                                                                                                                                                   |
-| Szybkość          | 1–1                                                                                                                                                                    |
-| Progi przełamania | 50% / 0%                                                                                                                                                               |
-| Odporności        | Cięcie ×2; Przebicie ×0,5; Żądza ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 53 (+1,83 za poziom)                                                                                                                                                                         |
+| Szybkość          | 1–1                                                                                                                                                                                          |
+| Progi przełamania | 50% / 0%                                                                                                                                                                                     |
+| Odporności        | Cięcie ×2; Przebicie ×0,5; Żądza ×2 (Podatność); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,5 (Odporność); Pycha ×1,5 (Słaby punkt); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                      |
-| HP                | 424 (+14,61 za poziom)                                                                                                                                                 |
-| Szybkość          | 1–1                                                                                                                                                                    |
-| Progi przełamania | 70% / 40% / 0%                                                                                                                                                         |
-| Odporności        | Cięcie ×2; Przebicie ×0,5; Żądza ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×0,5 (Nieskut.); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                      |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                            |
+| HP                | 424 (+14,61 za poziom)                                                                                                                                                                       |
+| Szybkość          | 1–1                                                                                                                                                                                          |
+| Progi przełamania | 70% / 40% / 0%                                                                                                                                                                               |
+| Odporności        | Cięcie ×2; Przebicie ×0,5; Żądza ×1,5 (Słaby punkt); Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,5 (Odporność); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
 *Opis:* Część
 
 ##### Umiejętność: Połknięta przynęta
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +6 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Wwiercające się korzenie
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          5 |         +9 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          5 |         +9 |      1 |    1 |
 
 ##### Umiejętność: Rozrastające się korzenie
 
@@ -2477,9 +2623,9 @@ W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
 ##### Umiejętność: Wdzierające się łodygi
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Uderzenie |          7 |         +8 |      1 |    5 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Uderzenie |          7 |         +8 |      1 |    5 |
 
 ##### Umiejętność: Odsłonięta otchłań
 
@@ -2489,25 +2635,24 @@ W końcu mogliśmy tylko patrzeć, jak Wróżkowa Latarnia wybija ich do nogi.
 
 **Pasywki:**
 
-- **Odsłonięta otchłań** — odkrywa Korpus, gdy Wróżka zostaje zniszczona
-wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
-- **Zniszczony pień** — gdy Korpus zostaje zniszczony:
-- Wróżka będzie miała 60% Maks. HP po odrośnięciu
-- Core przywraca o 20 więcej HP z efektów Umiejętności
+- **Odsłonięta otchłań** — Po zniszczeniu części wróżki odsłania się tułów.
+Gdy tułów znów się chowa, usuwa wszystkie posiadane wzmocnienia i osłabienia.
+- **Zniszczony pień** — Po zniszczeniu tułowia wróżka odradza się z 60% HP.
+Po zniszczeniu tułowia leczenie HP korpusu z umiejętności +20
 
-**Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Pigritiae?? (wariant 2) ×1 (poz. 60); Peccatulum Morositatis?? (wariant 2) ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?? (wariant 2), Peccatulum Morositatis?? (wariant 2).*
 
-**Spotkanie 7 · Walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Spotkanie 7 · Walka z Anomalią** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Peccatulum Pigritiae ×1 (poz. 60); Peccatulum Pigritiae? ×1 (poz. 60); Peccatulum Superbiae ×1 (poz. 60); Peccatulum Superbiae? ×1 (poz. 60)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Pigritiae?, Peccatulum Superbiae, Peccatulum Superbiae?.*
 
-**Wydarzenie · Zgodzić się na badanie.** (sektor 9; ścieżka 1 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Zgodzić się na badanie.** (sektor 9; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
 
 W długim korytarzu, przed pogrążonym w ciemności miejscem, rozmawiają badacze.
 
@@ -2549,7 +2694,7 @@ Kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.
 
 Po krótkiej chwili Grzesznicy wrócili do najlepszej formy.
 
-**Wydarzenie · Uważnie się rozejrzeć.** (sektor 9; ścieżka 2 z 2) — *Głębia Hohenheima*
+**Wydarzenie · Uważnie się rozejrzeć.** (sektor 9; ścieżka 2 z 2) — *Wyobrażenia Hohenheima*
 
 Na ścianie kłębią się napisy wyryte nożem.
 
@@ -2601,7 +2746,7 @@ Wokół ampułki pełno śladów rozpaczy i śmierci.
 
 Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
-**Wydarzenie · Po wyborze przy napisach** (sektor 10) — *Głębia Hohenheima*
+**Wydarzenie · Po wyborze przy napisach** (sektor 10) — *Wyobrażenia Hohenheima*
 
 “Tu jest… napisane ‘Wstęp wzbroniony’?”
 
@@ -2670,25 +2815,28 @@ Nagle przyszło mi do głowy, że tracimy za dużo czasu na przeszukiwanie miejs
 
 …Poklepałem Grzesznika, któremu nie udało się otworzyć drzwi, i postanowiłem ruszyć dalej.
 
-**Spotkanie 8 · Walka z bossem** (sektor 11) — *Głębia Hohenheima*
+**Spotkanie 8 · Walka z bossem** (sektor 11) — *Wyobrażenia Hohenheima*
 
 - **Fala 1:** Zniekształcony Hohenheim (wariant 2) ×1 (poz. 60)
 
 #### Zniekształcony Hohenheim (wariant 2)
 
+ZAYIN
+
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 60).*
 
 | Parametr     | Wartość                                        |
 | ------------ | ---------------------------------------------- |
+| Cechy        | —                                              |
 | Poziom       | —                                              |
 | HP           | 708 (+48,8 za poziom)                          |
 | Sloty akcji  | start: 7 · maks. 7                             |
 | Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45 |
 | Typ paniki   | Udręka                                         |
-| Odporności   | wszystkie ×1 (Zwykła)                          |
+| Odporności   | wszystkie ×1 (Norma)                           |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wrażliwość] i 2 [Słabsze Leczenie Poczytalności]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wrażliwość] i 3 [Słabsze Leczenie Poczytalności].
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Podatność] 1, [Mniejsze Odzyskiwanie Poczytalności] 2
+**Efekt Paniki:** Na początku tury zyskuje: [Podatność] 2, [Mniejsze Odzyskiwanie Poczytalności] 3
 
 *Opis:* Korpus
 
@@ -2990,13 +3138,14 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ##### Tułów
 
-| Parametr          | Wartość                                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom            | —                                                                                                                                                                       |
-| HP                | 708 (+48,8 za poziom)                                                                                                                                                   |
-| Szybkość          | 2–4                                                                                                                                                                     |
-| Progi przełamania | 25%                                                                                                                                                                     |
-| Odporności        | Gniew ×1,5 (Słaba); Lenistwo ×0,75 (Odporna); Obżar. ×1,5 (Słaba); Przygnębienie ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+| Parametr          | Wartość                                                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                               |
+| HP                | 708 (+48,8 za poziom)                                                                                                                                                                           |
+| Szybkość          | 2–4                                                                                                                                                                                             |
+| Progi przełamania | 25%                                                                                                                                                                                             |
+| Odporności        | Gniew ×1,5 (Słaby punkt); Lenistwo ×0,75 (Wytrzymałość); Obżarstwo ×1,5 (Słaby punkt); Przygnębienie ×0,75 (Wytrzymałość); Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 |
+|                   |   (Podatność)                                                                                                                                                                                   |
 
 *Opis:* Część
 
@@ -3008,9 +3157,9 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 ##### Umiejętność: Rozkład
 
-| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Przebicie |          6 |         +3 |      1 |    1 |
+| Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżarstwo | Przebicie |          6 |         +3 |      1 |    1 |
 
 ##### Umiejętność: Przeprowadzenie analizy
 
@@ -3032,52 +3181,53 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 **Pasywki:**
 
-- **Obserwacja** — Początek walki: nakłada 1 [Obiekt Obserwacji] wszystkim wrogom; następnie zyskuje Siłę i Liczniki [Oddech] równe liczbie jednostek z [Obiekt Obserwacji]
+- **Obserwacja** — Na początku etapu nakłada na wszystkich wrogów: [Obiekt Obserwacji] 1,
+zyskuje moc efektu [Oddech] równą liczbie osób z efektem [Obiekt Obserwacji] i zwiększa licznik efektu [Oddech]
 
-na Początku tury nakłada 1 [Obiekt Obserwacji] celom, które nie mają [Obiekt Obserwacji]
+Na początku tury nakłada na cele bez efektu [Obiekt Obserwacji]: [Obiekt Obserwacji] 1
 
-za każde 10 [Obiekt Obserwacji] celu nakłada o 1 więcej Siły i Liczników [Drżenie] Umiejętnościami tej jednostki (maks. 3)
-- **Postawienie hipotezy** — w 3. turze przybiera nowy wzorzec i zaczyna przygotowywać potężną Umiejętność.
-od tury po 3. turze: powyższy efekt uruchamia się na koniec tury, gdy Licznik [Oddech] tej jednostki wynosi 30 lub więcej
+Za każde 10 punktów efektu [Obiekt Obserwacji] celu umiejętności nakładają o 1 więcej mocy i licznika efektu [Drżenie] (maks. 3)
+- **Postawienie hipotezy** — W trzeciej turze wzorzec się zmienia i zaczynają się przygotowania do potężnej umiejętności.
+Potem powyższy efekt aktywuje się, gdy na koniec tury [Oddech] ma licznik co najmniej 30
 
-jeżeli podczas przygotowywania potężnej Umiejętności jednostka nie otrzyma obrażeń HP, mocno wzmacnia tę Umiejętność (nie liczy obrażeń otrzymanych przez HP Tarczy)
-- **Adaptacja** — zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
-- jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Siły [Oddech] przy każdym trafieniu
+Jeśli w fazie przygotowań do potężnej umiejętności nie otrzyma obrażeń HP, niszczycielska siła tej umiejętności mocno rośnie (obrażenia Tarczy się nie liczą)
+- **Adaptacja** — Za każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Oddech] (moc 1) (maks. 15 na turę)
+- Jeśli [Obiekt Obserwacji] celu wynosi co najmniej 15, zyskuje dodatkowo: [Oddech] (moc 1)
 
-zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)
-- jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Licznika [Oddech] przy każdym otrzymanym trafieniu
+Za każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Oddech] (licznik +1) (maks. 15 na turę)
+- Jeśli [Obiekt Obserwacji] celu wynosi co najmniej 15, zyskuje dodatkowo: [Oddech] (licznik +1)
 
-**na Początku tury nakłada 3 [Spadek Mocy] i 5 [Obiekt Obserwacji] Grzesznikowi, który zadał tej jednostce najwięcej obrażeń w poprzedniej turze
-- jeżeli cel ma 30 [Obiekt Obserwacji], zamiast tego nakłada 5 [Spadek Mocy]**
-- **Nieprzystosowanie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Adaptacja”
+**Na początku tury nakłada na Grzesznika zadającego tej jednostce najwięcej obrażeń w poprzedniej turze: [Spadek Mocy] 3, [Obiekt Obserwacji] 5
+- Jeśli [Obiekt Obserwacji] celu wynosi 30, zamiast tego nakłada: [Spadek Mocy] 5**
+- **Nieprzystosowanie** — Przy osłabieniu przez wybór pasywka ‘Adaptacja’ działa w zmienionej postaci:
 
-zyskuje 1 Siły [Oddech] za każdym razem, gdy zadaje obrażenia efektami Umiejętności ataku (maks. 15 na turę)
-- jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Siły [Oddech] przy każdym trafieniu, ale zmniejsza [Obiekt Obserwacji] celu o 3
+Za każdym razem, gdy zadaje obrażenia efektem własnej umiejętności ataku, zyskuje: [Oddech] (moc 1) (maks. 15 na turę)
+- Jeśli [Obiekt Obserwacji] celu wynosi co najmniej 15, kosztem 3 punktów efektu [Obiekt Obserwacji] celu zyskuje dodatkowo: [Oddech] (moc 1)
 
-zyskuje 1 Licznika [Oddech] za każdym razem, gdy otrzymuje obrażenia od efektów Umiejętności ataku Grzesznika (maks. 15 na turę)
-- jeżeli cel ma 15+ [Obiekt Obserwacji], zyskuje dodatkowe 1 Licznika [Oddech] przy każdym otrzymanym trafieniu, ale zmniejsza [Obiekt Obserwacji] celu o 3
+Za każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesznika, zyskuje: [Oddech] (licznik +1) (maks. 15 na turę)
+- Jeśli [Obiekt Obserwacji] celu wynosi co najmniej 15, kosztem 3 punktów efektu [Obiekt Obserwacji] celu zyskuje dodatkowo: [Oddech] (licznik +1)
 
-obrażenia krytyczne nie rosną ani nie maleją
-- **Mechanizm obronny** — na Początku tury **zyskuje Tarczę równą 30% brakującego HP (HP Tarczy nie może przekroczyć 25% Maks. HP)**
-- jeżeli jednostka ma [Oparzenie], traci ([Oparzenie] Licznik x 1.5)% HP Tarczy
-- Tarcza otrzymuje +100% obrażeń od efektów [Rozerwanie]
+Obrażenia krytyczne nie rosną ani nie maleją
+- **Mechanizm obronny** — Na początku tury **zyskuje Tarczę równą 30% utraconego HP (nie więcej niż 25% maks. HP)**
+- Przy efekcie [Oparzenie] wartość Tarczy mocno spada: o (licznik efektu [Oparzenie] x 1,5)%
+- Tarcza otrzymuje dodatkowe 100% obrażeń od efektu [Rozerwanie]
 
-na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 1 [Spadek Poziomu Obrony] za każde jej zniszczenie (maks. 5)
-- **Nieudolny mechanizm obronny** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Mechanizm obronny”
+Jeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [Spadek Poziomu Obrony] 1, proporcjonalnie do liczby zniszczeń (maks. 5)
+- **Nieudolny mechanizm obronny** — Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:
 
-na Początku tury zyskuje Tarczę równą 15% brakującego HP (HP Tarczy nie może przekroczyć 5% Maks. HP)
-- jeżeli jednostka ma [Oparzenie], traci ([Oparzenie] Licznik x 2)% HP Tarczy
-- Tarcza otrzymuje +150% obrażeń od efektów [Rozerwanie]
+Na początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)
+- Przy efekcie [Oparzenie] wartość Tarczy mocno spada: o (licznik efektu [Oparzenie] x 2)%
+- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Rozerwanie]
 
-na koniec tury, jeżeli Tarcza zyskana dzięki temu efektowi została zniszczona, przez resztę tej walki na Początku tury zyskuje 2 [Spadek Poziomu Obrony] za każde jej zniszczenie (maks. 10)
-- **Efekt potwierdzenia** — na koniec tury ** wysysa 10 SP od Grzeszników** (maks. 3 Grzeszników, w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
-(nie uruchamia się, gdy Hohenheim jest w Panice)
+Jeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [Spadek Poziomu Obrony] 2, proporcjonalnie do liczby zniszczeń (maks. 10)
+- **Efekt potwierdzenia** — Na koniec tury **odbiera Grzesznikom po 10 pkt Poczytalności** (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)
+(nie aktywuje się, gdy Hohenheim jest w panice)
 
-**SP tej jednostki nie spada poniżej 15**
-- **Zwątpienie w siebie** — gdy zostanie osłabiona przez Zdarzenie Wyboru, ten Pasyw zastępuje „Efekt potwierdzenia”
+**Własna Poczytalność nie spada poniżej 15**
+- **Zwątpienie w siebie** — Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa w zmienionej postaci:
 
-na Początku tury **zyskuje 3 [Wrażliwość]** i traci 15 SP
-na koniec tury wysysa 5 SP od celów z wyższym SP niż ta jednostka (maks. 3 cele; w kolejności od najwyższego SP; nie kumuluje się na tym samym celu)
-(nie uruchamia się, gdy Hohenheim jest w Panice)
-- **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
-- **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
+Na początku tury **zyskuje: [Podatność] 3**, a Poczytalność spada o 15
+Na koniec tury odbiera po 5 pkt Poczytalności celom o wyższej Poczytalności niż własna (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)
+(nie aktywuje się, gdy Hohenheim jest w panice)
+- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności

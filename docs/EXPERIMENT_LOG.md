@@ -3208,6 +3208,11 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   Tłumacza; wersji gry i pakietu nie zmieniono (wersja pozostaje
   `27283367`), więc patch v52 dalej pasuje do builda.
 
+- **Sprostowanie (E-135):** „0 znaków hangul w PL” dotyczy treści przekładu.
+  W magazynie jest 5 wpisów z hangul w tokenach: 2 komentarze techniczne
+  `//효과연출1` / `//효과연출2` (`3D309I2`) i 3 znaczniki ruby
+  `<ruby=천퇴성>` / `<ruby=천구성>` (`S830B`, `S833A`) — do zachowania w tekście.
+
 ## E-126 · 2026-12-12 · Plik E.G.O: pasywki kart, wersja inscenizacyjna i wymiana umiejętności (pytanie właściciela o dane E.G.O)
 
 - **Pytanie właściciela:** czy dane kart E.G.O niosą fabułę / dialogi / opisy
@@ -3263,6 +3268,11 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
   zmiana dotyczy wyłącznie Czytanek.
 
+- **Sprostowanie (E-135):** liczba „129” to sekcje **w danych** (123 karty
+  `Egos` + `Egos-a1c9p3`). W plikach Czytanek powstaje **124 nagłówki
+  `#### Pasywka:` dla 118 kart katalogu** (110 po jednej, 7 po dwie, 1 bez
+  pasywki) — 5 kart scenicznych dzieli pasywki z kartami bazowymi.
+
 ## E-127 · 2026-12-12 · Plik E.G.O: kwestie bojowe pod kartą, z przypisaniem do Grzesznika (korekta właściciela po E-126)
 
 - **Pytanie właściciela:** kwestie E.G.O mają stać **przy karcie** („że dany
@@ -3297,6 +3307,13 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v51** (przebudowana seria `plik_EGO_PL`).
 - **Ograniczenie:** wersji gry ani patcha nie zmieniono — zmiana dotyczy
   wyłącznie Czytanek.
+
+- **Sprostowanie (E-135):** zdanie „nic nie jest gubione” było nieprawdziwe —
+  sekcja `## Kwestie E.G.O bez przypisania do karty` nie powstawała nigdy
+  (`voice_extra` kluczowane 998/999, a blok wołany tylko dla Grzeszników 1–12),
+  więc z 389 wierszy `EGOVoiceDig` poza Czytankami zostawało 56. Właściciel
+  zdecydował (D-20): kwestie bez przypisania do karty **mają nie pojawiać się
+  w Czytankach wcale** — martwy kod usunięty w E-135, opis poprawiony.
 
 ## E-128 · 2026-12-12 · Nazwa wydarzenia w przydziale ID/E.G.O po Tłumaczu (pytanie właściciela o „[S.E.A]”) — Czytanki v52
 
@@ -3452,6 +3469,12 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   indeksu); CI: „Kontrole repozytorium” zielone, „Wydanie” buduje się
   (`--sprawdz-czytanki` po przebudowie).
 
+- **Dopisek (E-135):** „130 907” to stan po imporcie nowego buildu, a E-133
+  podaje „130 917” jako stan magazynu przed zwrotką `LC_PL10` — różnicę `10`
+  stanowią przekłady odtworzone z wcześniejszej zwrotki (te same, które ten
+  wpis opisuje jako „10 nieaktualnych podmienionych na wcześniejszy przekład
+  zgodny ze źródłem gry”). Obie liczby są poprawne, dotyczą różnych momentów.
+
 ## E-133 · 2026-12-17 · Zwrotka Tłumacza LC_PL10 — Magazyn, patch v53 i Czytanki v57
 
 - **Rodzaj dowodu:** **fakt na rzeczywistej zwrotce Tłumacza** + testy
@@ -3500,3 +3523,564 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   pliki ID/E.G.O, deploymenty, spis META; na Dysku w folderze kanału.
 - **Testy:** `run_tests.py` 141/141, `check_repository.py` OK (10 796 wpisów
   indeksu), `rebuild_store.py --check` bajt w bajt.
+
+## E-134 · 2026-12-17 · Audyt po scaleniu PR #5 (E-125…E-133) — odtworzenie wydania i ustalenia
+
+- **Rodzaj dowodu:** audyt na czystym klonie gałęzi z `main` = `d5a7506`
+  (squash PR #5: baza `c364e53f`, głowa `a9a2ceb8`, 15 commitów, 668 plików,
+  `+416 346 / −33 197`). Bez plików z Dysku i bez zmian w danych.
+- **Odtworzenie (fakt, liczby z tego przebiegu):** `check_repository.py` OK
+  (11 125 wpisów indeksu), `run_tests.py` **141/141**, `rebuild_store.py
+  --check` **bajt w bajt** (43 zwrotki; `LC_PL10` 57 plików / 43 204 adresy /
+  28 ostrzeżeń, `K25` 12 plików / 26 adresów). `build_lang.py` →
+  `7 625 632` B, SHA-256 `0652f5be…94fc`, 2 443 pliki JSON,
+  **`176 224 / 195 421` = `90,18%`** (Tłumacz 100 608 / AI 75 616),
+  0 znaczników — **identyczne z patchem v53 i z assetem wydania**
+  `pl-build-17-d5a75060`. `build_czytanki.py --jezyki pl` → **0 różnic**
+  wobec Gita; ZIP `3 051 672` B, SHA-256 `6f8f05d9…f077` — **identyczny
+  z Czytankami v57**. Magazyn: 2 241 plików, 78 878 Tłumacz + 73 137 AI =
+  152 015, 0 pustych `PL:`, zgodny z `MANIFEST.json` (`steam_buildid`
+  27436545). Wniosek: to, co publikuje `release.yml`, odtwarza się z
+  repozytorium co do bajtu.
+- **Ustalenia (nic nie zmieniono — czekają na polecenie właściciela):**
+  1. **`tools/build_ego.py`: sekcja „Kwestie E.G.O bez przypisania do karty”
+     nie powstaje.** `voice_extra` jest kluczowane numerami tabel (998/999),
+     a `extra_voice_section()` woła się tylko dla Grzeszników 1–12, więc
+     w 12 plikach `czytanki/plik_EGO_PL` jest **0** takich nagłówków, choć
+     opisuje ją [CZYTANKI.md](CZYTANKI.md) i E-127 („nic nie jest gubione”).
+     Z 389 wierszy KR `EGOVoiceDig` nie trafia do Czytanek **56**: 53 bez id
+     karty (`Common_998` 4, `Enemy_999` 47, `Voice_EGO_Ishmael_8`
+     `battle_special_1/2`) + 3 z kartą spoza Gry (`battle_entry_10001_*`);
+     pozostałe 333 wiersze to 321 linii po scaleniu 12 powtórzeń
+     („…_1” / „…_1-1”). Dotyczy wyłącznie Czytanek — paczka `Lang/` bez zmian.
+  2. **`tools/build_profiles.py: title_case()` psuje token z wiodącym
+     cudzysłowem/nawiasem.** `tail = token[len(head):]` liczy końcówkę
+     z długości słowa po `lstrip`, więc `„Nocne` → `Nocnee`, `(Special` →
+     `Speciall`, `"Hell's` → `Hell'ss` (znak ginie, ostatnia litera się
+     dubluje). W obecnych danych **żaden** tytuł rozdziału (`kr` i `en`) nie
+     zaczyna się takim znakiem, więc objaw jest utajony; test
+     `test_title_case_of_event_names` pokrywa tylko zwykłe tytuły.
+  3. **Dokumentacja nieaktualna wobec E-132/E-133:** `README.md` („Stan”:
+     v52, `78,51%`, Czytanki v49 — a jest v53, `90,18%`, v57);
+     `STATUS.md` „Magazyn przekładów” (`1 975` plików / `56 753` Tłumacza /
+     `74 180` AI / `808`+`232` mówców, lista zwrotek bez `LC_PL10`) —
+     sprzeczny z nagłówkiem tego samego pliku i z `MANIFEST.json`
+     (2 241 / 78 878 / 73 137 / 1 272+111); `STATUS.md` o wydaniach
+     („Pierwsze wydanie powstanie po scaleniu PR #4”) — wydania
+     `pl-build-2-c364e53f` i `pl-build-17-d5a75060` (Latest) już są.
+  4. **Drobne, do dopisania przy okazji:** `STATUS.md` „129 sekcji” pasywek
+     to liczba z danych (123 karty `Egos` + `Egos-a1c9p3`), a w plikach PL
+     wychodzi 124 nagłówki `#### Pasywka:` dla 118 kart katalogu (5 kart
+     scenicznych zwiniętych pod karty bazowe) — dwie liczby z różnych
+     poziomów; E-125 „0 hangul” — w magazynie jest 5 wpisów z hangul
+     w tokenach (2 `//효과연출…` z komentarzy KR, 3 `<ruby=천퇴성>` /
+     `<ruby=천구성>`), czyli 0 w samej treści przekładu; E-132 „130 907”
+     i E-133 „130 917” to dwa różne momenty (po imporcie vs przed zwrotką
+     `LC_PL10`, po odtworzeniu 10 przekładów) — brak zdania, które je wiąże.
+- **Ograniczenia:** brak testu w grze (patch v53 czeka na właściciela),
+  brak danych spoza `index/`; audyt nie sięgał na Dysk.
+
+## E-135 · 2026-12-17 · Poprawki po audycie E-134 (decyzje właściciela: D-20, tytuły, README, STATUS)
+
+- **Polecenie właściciela:** sekcja „Kwestie E.G.O bez przypisania do karty”
+  niepotrzebna — każda kwestia ma być przypisana do karty, a nieprzypisanej nie
+  ma być w Czytankach wcale; naprawić `title_case()`, poprawić README
+  i dokumentację, domknąć drobiazgi z audytu.
+- **Kod — `tools/build_ego.py` (D-20):** usunięte `self.voice_extra`
+  i `extra_voice_section()` wraz z wywołaniem; wiersz `EGOVoiceDig` bez id
+  karty jest pomijany (53 wiersze: `Common_998` 4, `Enemy_999` 47, w tym
+  `battle_special_1/2` Ishmaela), a wiersz z tabeli 998/999 liczy się tylko
+  wtedy, gdy id niesie kartę Grzesznika (1–12; `201011` → `20101`) — inaczej
+  też jest pomijany (3 wiersze `battle_entry_10001_*`). Kwestie przypisane
+  zostają bez zmian: 321 linii w 118 kartach, scalanie wariantów („…_1” /
+  „…_1-1”) bez zmian.
+- **Kod — `tools/build_profiles.title_case()` (E-129):** token dzielony na
+  interpunkcję wiodącą, słowo i interpunkcję końcową (`split_token()`,
+  `^(\W*)(.*?)(\W*)$`). Wcześniej `tail = token[len(head):]` liczyło końcówkę
+  z długości słowa po `lstrip`, więc `„Nocne` → `Nocnee`, `(Special` →
+  `Speciall`, `"Hell's` → `Hell'ss` (znak ginął, ostatnia litera się
+  dublowała). Teraz `„Nocne Zamiatanie”`, `(Special Attendance) Event`,
+  `"Hell's Chicken"`, `…Zatem, świat` zostają nietknięte poza wielkością
+  pierwszej litery; funkcja jest idempotentna i obsługuje też spójniki
+  z interpunkcją (`„a tale of two cities”` → `„A Tale of Two Cities”`).
+- **Testy:** `tests/test_build_ego.py` — `test_unassigned_voice_lines_are_left_out`
+  (wiersze bez id karty nie występują w pliku; wiersz 999 z id karty trafia pod
+  kartę Grzesznika; brak sekcji zbiorczej); `tests/test_story_tools.py` —
+  `test_title_case_of_event_names` rozszerzony o 5 przypadków z interpunkcją.
+  `run_tests.py` **142/142**, `check_repository.py` OK.
+- **Wynik w danych:** `build_czytanki.py --jezyki pl` — **0 różnic** wobec
+  Gita (usunięcie martwej sekcji i poprawka `title_case` nie zmieniają żadnego
+  pliku: sekcja nie powstawała, a żaden obecny tytuł rozdziału nie zaczyna się
+  interpunkcją); `build_lang.py` — `7 625 632` B, SHA-256 `0652f5be…94fc`,
+  `176 224 / 195 421` = `90,18%` — paczka bez zmian. Nowe wydanie Czytanek
+  nie jest potrzebne (v57 bez zmian), ale przy scaleniu powstanie wydanie
+  z identycznymi plikami.
+- **Dokumentacja:** `README.md` (stan: v53, `90,18%`, Czytanki v57, zwrotki
+  `LC_PL1`–`LC_PL10`); `docs/STATUS.md` (wydania zamiast „pierwsze powstanie
+  po PR #4”, magazyn `2 241` / `78 878` / `73 137` / `1 272`+`111`, lista
+  zwrotek z `LC_PL10`, „0 hangul w treści przekładu”, `129` vs `124` sekcji
+  pasywek, `142/142` testów); `docs/CZYTANKI.md` (brak sekcji zbiorczej,
+  56 wierszy bez przypisania pomijanych, `129` vs `124` pasywek);
+  `docs/DECYZJE.md` — **D-20**. Sprostowania w E-125, E-126, E-127 i E-132.
+- **Ograniczenia:** bez zmian w `index/`, magazynie, patchu i Czytankach;
+  testu w grze dla v53 nadal nie ma (czeka na właściciela).
+
+## E-136 · 2026-12-17 · „Cechy” przeciwników i Dziennik obserwacji Anomalii w deploymentach — Czytanki v58
+
+- **Rodzaj dowodu:** fakt ze źródła (`index/` — StaticData `enemy`,
+  `abnormality-unit`, Localize `UnitKeyword*`, `AbnormalityGuides*`)
+  + testy syntetyczne (148/148). Wejście: ten sam build gry `27436545`
+  i magazyn co w E-133/E-135 (bez zmian w `index/`, magazynie i patchu).
+- **Polecenie właściciela:** przy opisie każdego przeciwnika w Czytankach
+  `deployment_*` dopisać (a) **Cechy** — tagi widoczne w grze po kliknięciu
+  przeciwnika (np. Prolog → „Zaułki”; „Lobotomy E.G.O::Chlupot” w Canto IV →
+  „Sojusz Wyzwolenia Techniki” i „Sprzęt E.G.O”), (b) **Dziennik
+  obserwacji** Anomalii — „kopalnia wiedzy” o Anomaliach. Oba braki wskazane
+  jako „super istotne”.
+- **Cechy — źródło i reguła:** `unitKeywordList` + `associationList`
+  w wierszach `enemy*` (654 wiersze) i `abnormality-unit*`; kody zamieniane
+  na nazwy z tabel `UnitKeyword*` (`id = "UnitKeyword_" + KOD`, 147 wpisów;
+  PL z magazynu), przynależność `X_CORP` bez wpisu → „X Corp.”. Kody bez
+  nazwy w plikach gry (`SMALL`, `REGULAR`, `MERMAID`, `CLAN`…) są techniczne
+  — gra ich nie pokazuje, więc są pomijane; to samo robi seria plików ID od
+  E-117. Renderowanie: pierwszy wiersz tabeli karty, `| Cechy | … |`, bez
+  tagów „—”. Części Anomalii (anatomia) nie dostają wiersza Cech — nie są
+  osobnymi jednostkami Kompendium.
+- **Dziennik — źródło i reguła:** `AbnormalityGuides*` (26 plików, 196 id;
+  183 z fabułą, 13 to wiersze-części z samym `desc`), pola `codeName`
+  (klasa i numer, np. `F-04-03-04`), `name`, `clue`, `storyList[{level,
+  story}]` (398 wpisów). Sekcja `##### Dziennik obserwacji` pod opisem
+  Anomalii: `codeName · nazwa`, potem „Wpis 1…N” w kolejności poziomów,
+  na końcu poszlaka. `clue` w danych gry to zwykle sama etykieta pola
+  („Clue”/„Poszlaka” — 180 z 183 wierszy); realnych poszlak są **3**,
+  etykieta-pułapka nie renderuje się. Klasa nieznana w grze (`??-??-??-??`,
+  bez cyfr) i nazwa-zaślepka (`???`, np. id 1501) nie trafiają do wiersza
+  tytułu — karta nad dziennikiem i tak podaje nazwę jednostki; klasa częściowo
+  znana (`??-??-??-01`, np. Dongrang w Canto IV) zostaje jak w danych. Wpisy
+  części (sam `desc`) nie są dziennikami. Teksty z magazynu (PL, fallback EN), bez roboczych notatek
+  (`_clean`: Hangul, „subDesc”, „UNUSED TEXT”); 0 Hangul w 114 blokach.
+- **Wynik w Czytankach** (`build_czytanki.py --jezyki pl`, seria
+  `deployment`; pozostałe 5 serii **bajt w bajt bez zmian**):
+  32 pliki, **114 bloków dziennika w 21 plikach** (tylko tam są Anomalie),
+  **1 063 wiersze Cech** (710 z nazwanymi tagami, 353 „—”). Katalog
+  `deployment_PL`: `4 252 340` → `4 567 556` B (+315 216 B), 5 613 linii
+  dopisanych / 450 zmienionych (wyrównanie tabel po nowym wierszu). Karta
+  Canto VI przybyło 1 (karta z dziennikiem przestała być „tą samą kartą”
+  co karta bez dziennika — odcisk karty obejmuje całą treść).
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v58.zip` — 112 plików MD,
+  `3 145 216` B, SHA-256 `790fe027…5ab8` (v57: `3 051 672` B,
+  `6f8f05d9…f077`); wgrany na Dysk właściciela (folder kanału, obok v57),
+  suma po stronie Dysku zgodna.
+- **Testy:** nowy `tests/test_build_deployments_cards.py` (5 testów:
+  `unit_tags` — nazwy, kody techniczne, `X_CORP`, bez powtórzeń;
+  `_ab_guides` — scalanie wpisów z kilku plików, sortowanie poziomem,
+  pomijanie wierszy-części, etykieta „Clue”; `_render_guide` — PL i EN,
+  akapity, poszlaka; `stats_table` — wiersz Cech z tagami, „—” i brak
+  wiersza bez argumentu; wiersz tytułu bez klasy `??-??-??-??` i nazwy `???`).
+  `run_tests.py` **148/148**, `check_repository.py` OK (11 126 wpisów).
+- **Dokumentacja:** `docs/CZYTANKI.md` (opis obu sekcji w rozdziale
+  deploymentów), `docs/STATUS.md` (Czytanki v58), `README.md` (v58).
+- **Ograniczenia:** dziennik jest wspólny dla wszystkich wcieleń Anomalii
+  (dane gry nie mają osobnych dzienników dla wariantów Mirror/Refraction —
+  pokazuje się ten sam tekst); brak tłumaczenia fragmentu = fallback EN, jak
+  w całej serii; testu w grze nie ma (Czytanki to pliki MD, nie paczka do gry).
+
+## E-137 · 2026-12-17 · Klasa zagrożenia Anomalii w kartach Czytanek — v59
+
+- **Rodzaj dowodu:** fakt ze źródła (`abnormality-unit*`, pole `classType`)
+  + testy syntetyczne (149/149). Polecenie właściciela po lekturze
+  jednorazowych list: „w czytankach też dopisz klasę zagrożenia”.
+- **Reguła:** w tabeli karty Anomalii, pod wierszem „Cechy”, dochodzi wiersz
+  **Klasa zagrożenia** z pola `classType` — dosłownie jak w grze
+  (`ZAYIN`/`TETH`/`HE`/`WAW`/`ALEPH`; w danych zdarza się też zapis `ZYAIN`,
+  zostaje bez „poprawiania”). Wiersz mają tylko jednostki z tabeli
+  `abnormality-unit` — przeciwnicy i części Anomalii nie mają `classType`,
+  więc u nich wiersza nie ma (tak samo jak w jednorazowej liście).
+- **Wynik:** seria `deployment` — 32 pliki, **569 kart z klasą w 28 plikach**
+  (4 pliki nie mają Anomalii); `deployment_PL` `4 567 556` → `4 621 565` B (+54 009 B),
+  zmiany obejmują 28 plików (5 048 linii dopisanych / 4 479 przepisanych —
+  wyrównanie szerokości tabel po nowym wierszu). Pozostałe 5 serii **bajt
+  w bajt bez zmian**.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v59.zip` — 112 plików MD,
+  `3 147 978` B, SHA-256 `760d41a9…b96f` (v58: `3 145 216` B,
+  `790fe027…5ab8`); wgrany na Dysk właściciela obok v58.
+- **Testy:** `tests/test_build_deployments_cards.py` —
+  `test_stats_table_threat_class` (wiersz pod Cechami; bez klasy brak wiersza)
+  → `run_tests.py` **149/149**; przebudowa Czytanek deterministyczna.
+- **Dokumentacja:** `docs/CZYTANKI.md` (wiersz Klasy zagrożenia w rozdziale
+  deploymentów), `docs/STATUS.md` (v59), `README.md` (v59).
+- **Ograniczenia:** klasa jest pokazywana bez odmiany i bez opisu słownego
+  (gra też używa samych kodów — patrz karty E.G.O); karty części Anomalii
+  i przeciwników bez zmian.
+
+## E-138 · 2026-12-17 · Zwrotka Tłumacza LC_PL11 — dzienniki obserwacji Anomalii — patch v54, Czytanki v60
+
+- **Rodzaj dowodu:** fakt ze źródła (ZIP od Tłumacza + magazyn + raport
+  importera). Wejście: `LC_PL11.zip` z Dysku właściciela (`11 008 030` B,
+  SHA-256 `74f1fe94…e8033`, 125 wpisów / 122 pliki MD, zmodyfikowany
+  2026-12-20T18:19Z), build gry `27436545` bez zmian w `index/`.
+- **Import:** pierwsza próba bez flagi → **94 błędy** (74 pozycje ze
+  zmienionym tekstem KR, 18 ze zmienioną linią EN, 1 zmieniony KR,
+  1 nieistniejący adres `BattleSpeechBubbleDlg.json` w
+  `04_wrogowie_dymki_i_umiejetnosci_o.md`) — pakiet jest starszy od indeksu,
+  więc import z `--allow-older-package` (jak LC_PL1…LC_PL10): **0 błędów,
+  39 ostrzeżeń**, 122 pliki, `items_seen` 112 755, **67 592**
+  przetłumaczonych, 9 552 odziedziczonych powtórzeń, `addresses_updated`
+  **77 509**, **590 adresów AI zastąpionych**. Import najpierw do kopii
+  magazynu, ocena zakresu, potem `rebuild_store.py --write` i `--check`
+  (bajt w bajt).
+- **Zakres w repozytorium:** 121 plików paczki identycznych z wcześniejszymi
+  zwrotkami — pominięte; do `zwrotki/tlumacz/LC_PL11/PL/widoki/` trafia
+  **1 plik**: `04_anomalie_przewodnik.md` (`1 155 363` B, 3 961 linii,
+  783 adresy). W magazynie zmienionych **591 adresów w 24 plikach** —
+  wyłącznie tabele `AbnormalityGuides*` (dzienniki obserwacji Anomalii:
+  `AbnormalityGuides.json` 347 adresów, `_Mirror` 43, `_Refraction2` 40,
+  `-a1c5p3` 18, `-a1c7p3` 17, `_Refraction4` 17, `_Refraction3/5/6` po 12,
+  `-mowe` 10, `_exme` 10, resztę po 2–8); 0 nowych plików, `slowniki.json`
+  bez zmian. MANIFEST: Tłumacz `78 878` → **`79 468`**, AI `73 137` →
+  **`72 547`** (−590), przetłumaczonych adresów bez zmian `152 015`.
+- **Paczka do gry — patch v54:** `dist/LCB_PL_Polski_27436545.zip` —
+  `7 614 372` B, SHA-256 `481148cf…8491`, 2 443 pliki JSON (2 344
+  zmodyfikowane), `176 224 / 195 421` = `90,18%` liści po polsku
+  (Tłumacz `100 608` + 590, AI `75 616` − 590), 0 znaczników
+  diagnostycznych. Liczba przetłumaczonych liści bez zmian — przewodniki
+  były już po polsku (AI), teraz w przekładzie Tłumacza.
+- **Czytanki v60:** `dist/LCB_Czytanki_PL_2026-12-17_v60.zip` — 112 plików
+  MD, `3 141 678` B, SHA-256 `894520d4…f309` (v59: `3 147 978` B,
+  `760d41a9…b96f`). Zmienia się **tylko seria deploymentów** (pozostałe
+  5 serii bajt w bajt): 21 plików, **2057 linii dopisanych / 2143
+  przepisanych**, `deployment_PL` `4 621 565` → `4 613 273` B (−8 292 B) —
+  sekcje `##### Dziennik obserwacji` pod kartami Anomalii mają teksty
+  Tłumacza (krótsze niż dotychczasowe AI).
+- **Jednorazowa lista `LCB_Dzienniki_Anomalii_Prolog-Canto_IV.md`:**
+  przegenerowana z nowego magazynu (`build/gen_listy.py`): 49 Anomalii,
+  **31 dzienników odświeżonych**, 9 wskaźników „Ten sam dziennik co …”
+  i 9 „Brak dziennika w danych gry.” bez zmian; „Cechy”
+  (12 Anomalii z widocznymi tagami) i wiersze Klasy zagrożenia bez zmian
+  (dane gry te same). Plik `68 187` B (poprzedni `69 415` B); 0 Hangul,
+  64 wpisy `Wpis 1…N`. Lista `LCB_Cechy_przeciwnikow_Prolog-Canto_IV.md`
+  nie wymaga zmiany (tagi jednostek bez zmian).
+- **Testy i kontrole:** `run_tests.py` **149/149**,
+  `check_repository.py` OK (11 126 wpisów), `rebuild_store.py --check`
+  „Magazyn zgodny z rejestrem zwrotek (bajt w bajt)”.
+- **Ograniczenia:** 94 pozycji paczki ze starszym tekstem źródłowym (KR/EN
+  poprawione w nowszym buildzie gry) nie da się zaimportować — zachowany
+  dotychczasowy przekład; wymagają uzupełnienia po aktualizacji pakietu
+  Tłumacza do bieżącego indeksu.
+
+## E-139 · 2026-12-17 · Klasa zagrożenia poza tabelą, w wierszu pod nazwą Anomalii — Czytanki v61
+
+- **Rodzaj dowodu:** fakt ze źródła (`abnormality-unit*.classType`,
+  `AbnormalityGuides*.codeName`) + testy syntetyczne (150/150). Wejście: ten
+  sam build `27436545`, magazyn po LC_PL11 i patch v54 (bez zmian).
+- **Polecenie właściciela:** „klasę zagrożenia wolę **poza tabelą w linii
+  z nazwą anomalii**. Także **przy EGO**.” — format jak w kartach E.G.O
+  (`ZAYIN · Standard`), czyli klasa i kod w jednym wierszu.
+- **Reguła:** wiersz `| Klasa zagrożenia | … |` znika z tabeli statystyk
+  (E-137 cofnięte co do miejsca, nie co do treści); zamiast niego **wiersz
+  pod nazwą Anomalii**: `WAW · F-04-03-04` — klasa z `classType` (dosłownie,
+  także `ZYAIN`) i kod wpisu Kompendium (`codeName`). Kod bez cyfr
+  (`??-??-??-??`, `-`) jest pomijany jak w tytule dziennika (E-136), więc
+  zostaje sama klasa. Dotyczy **każdej** Anomalii w kartach deploymentów,
+  także jednostek o nazwie `Lobotomy E.G.O::…` (E.G.O w walce), bo to wiersze
+  `abnormality-unit`; przeciwnicy i części Anomalii wiersza nie mają.
+- **Wynik:** seria `deployment` — **569 kart** z nowym wierszem (80 z kodem,
+  489 z samą klasą) w 28 plikach; 569 usuniętych wierszy tabeli i 569
+  dopisanych wierszy pod nazwą (1:1 — żadna karta nie traci klasy).
+  `deployment_PL` `4 613 273` → `4 564 161` B (−49 112 B: krótszy wiersz
+  zamiast wiersza tabeli plus wyrównanie tabel). Pozostałe 5 serii
+  (w tym pliki E.G.O) **bajt w bajt bez zmian**.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v61.zip` — 112 plików MD,
+  `3 140 179` B, SHA-256 `b88663ec…30f3` (v60: `3 141 678` B,
+  `894520d4…f309`); wgrany na Dysk właściciela obok v60.
+- **Testy:** `tests/test_build_deployments_cards.py` —
+  `test_stats_table_without_threat_row` (tabela bez wiersza klasy) i
+  `test_threat_caption` (klasa · kod, sam kod, sam klasa, kody bez cyfr,
+  puste dane) → `run_tests.py` **150/150**; przebudowa deterministyczna.
+- **Dokumentacja:** `docs/CZYTANKI.md` (rozdział deploymentów: wiersz pod
+  nazwą), `docs/STATUS.md` (v61), `README.md` (v61).
+- **Ograniczenia:** wiersz jest tekstem pod nagłówkiem karty (nie częścią
+  nazwy w nagłówku), bo nagłówek jest kotwicą odsyłaczy między częściami;
+  patch do gry bez zmian — to zmiana wyłącznie Czytanek.
+
+## E-140 · 2026-12-17 · Etykiety powiadomień w menu głównym nie mieściły się w zakładkach — patch v55
+
+- **Rodzaj dowodu:** zrzut z gry od właściciela (dwie zakładki powiadomień,
+  napisy zachodzą na siebie) + dane `Localize` (`MainUIText.json`:
+  `mainui_event_notice` „이벤트 공지”, `mainui_system_notice` „시스템 공지”) +
+  testy syntetyczne (153/153).
+- **Polecenie właściciela:** „ten element ze screena nie mieści się na ekranie,
+  limit jest błędny. Uwzględnij to w kolejnej paczce przyrostowej dla Tłumacza.”
+- **Przyczyna:** oba napisy były przekładem AI („Ogłoszenia Wydarzeń”,
+  „Ogłoszenia Systemowe” — po 20 znaków) przy koreańskim oryginale 6 znaków
+  i zakładce wymierzonej na Hangul. Limit w pakiecie liczy się z najdłuższego
+  napisu KR/EN ×1,25 (min. 120 znaków dla pola `content`), więc dla tego
+  elementu wychodziło `limit: do 120 znaków` — formalnie dotrzymany, w grze
+  nie do użycia.
+- **Poprawka przekładu (D-13, `origin: ai`):** nowa zwrotka **K26**
+  (`zwrotki/ai/K26_etykiety_powiadomien`, eksport `export_zwrotka_ai.py
+  --tryb ai --pliki 'MainUIText.json'`, zostawione 2 zmienione elementy):
+  `mainui_event_notice` → **„Wydarzenia”**, `mainui_system_notice` →
+  **„Systemowe”** (9–10 znaków, mieszczą się w zakładce, para zachowuje
+  równoległość). Magazyn: 2 adresy, `rebuild_store --check` bajt w bajt;
+  MANIFEST bez zmian (AI → AI).
+- **Poprawka limitu w pakiecie:** `tools/package_views.py` dostaje jawną
+  tabelę `NARROW_SLOTS` (`mainui_event_notice`, `mainui_system_notice` = 12
+  znaków) i `narrow_slot_limit(addrs)`; limit z tej tabeli wygrywa
+  z heurystyką, więc **następna paczka (w tym przyrostowa) dla Tłumacza**
+  pokaże przy tych elementach `limit: do 12 znaków`. Sprawdzone na zbudowanym
+  pakiecie: `widoki.zip` → `08_interfejs_glowny_i_ustawienia_a.md`, elementy
+  673 i 674. Nowy wąski slot dopisuje się do tabeli z komentarzem.
+- **Uwaga jedzie z paczką:** nowy rejestr `wiedza/uwagi_tlumacza.json`
+  (format `lcb-uwagi-tlumacza-v1`) trzyma poprawki, które **nie wynikają
+  ze zmian w grze**, a nie mogą zginąć w pakiecie przyrostowym (ten powtarza
+  tylko nowe i zmienione teksty). `package_views.uwagi_lines()` zamienia go na
+  sekcję **„Uwagi do przekładu (poza zmianami w grze)”** w README **każdego**
+  pakietu — pełnego (`build_package.py`) i przyrostowego
+  (`audit_update._format_incremental_readme`) — z adresem, limitem, KR/EN
+  i obecnym PL. Sprawdzone na zbudowanym pakiecie: README w
+  `plik_dla_tlumacza_v1.zip` ma sekcję z obiema pozycjami.
+- **Wydanie:** patch v55 — `dist/LCB_PL_Polski_27436545_v55.zip`,
+  `7 614 365` B, SHA-256 `280465dd…9f89` (v54: `7 614 372` B,
+  `481148cf…8491`); 2 443 pliki JSON, `176 224 / 195 421` = `90,18%`,
+  0 znaczników diagnostycznych. Czytanki **bez zmian** (v61 — teksty
+  interfejsu nie wchodzą do Czytanek).
+- **Testy:** nowy `tests/test_package_views_limits.py` (5 testów: jawny limit
+  dla obu slotów, fallback do heurystyki poza tabelą, wyszukiwanie wśród
+  wielu adresów elementu, sekcja uwag z rejestru, brak rejestru = brak
+  sekcji) → `run_tests.py` **155/155**.
+- **Dokumentacja:** `docs/PAKIET_TLUMACZA.md` (skąd bierze się `limit:` i jak
+  dodać wąski slot), `docs/STATUS.md` (patch v55), `README.md` (v55).
+- **Ograniczenia:** szerokość zmierzona ze zrzutu (12 znaków to oszacowanie
+  z koreańskiego oryginału 6 znaków); innych wąskich slotów nie zgłoszono,
+  więc nie zmieniamy ich limitów.
+
+## E-141 · 2026-12-17 · Dziennik obserwacji bez wolnych wierszy w Czytankach — v62
+
+- **Rodzaj dowodu:** zrzut wpisu z Czytanki (właściciel: „Opisy z Dzienników
+  Anomalii dodawane do pliku deployment mają niepotrzebnie po dwa entery
+  (\n\n) po każdej linijce”) + dane `AbnormalityGuides*` (te same przewodniki
+  używają **wymiennie** pojedynczego `\n` i pustej linii `\n\n` między
+  zdaniami, np. `F-01-11-12 · Wróżkowy Dżentelmen`) + testy syntetyczne
+  (155/155).
+- **Przyczyna:** dziennik szedł przez `_narration` (renderer wydarzeń:
+  akapity + twarde złamanie `"  \n"`). Gdy tekst gry ma `\n\n` między
+  zdaniami, wychodził wolny wiersz po każdej linijce opisu — inaczej niż
+  w fabule, gdzie wiersze łączy zwykłe `\n` (E-099).
+- **Reguła:** nowa funkcja `_diary` (tylko dzienniki obserwacji): każdy wiersz
+  w nowej linii przez **jedno `\n`**, bez wolnych wierszy i bez twardych
+  złamań; puste linie z danych gry są pomijane, tekst wiersza przycinany.
+  Wydarzenia (`_narration`) bez zmian.
+- **Wynik:** seria `deployment` — **178 wpisów w 32 plikach**: 0 wolnych
+  wierszy w opisach (było 135 wpisów z pustą linią w środku), 0 twardych
+  złamań; `deployment_PL` `4 564 161` → `4 557 241` B (−6 920 B). Pozostałe
+  5 serii (poza spisem META) bajt w bajt bez zmian.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v62.zip` — 112 plików MD,
+  `3 140 047` B, SHA-256 `b93f87dd…8740` (v61: `3 140 179` B, `b88663ec…30f3`);
+  wgrany na Dysk właściciela obok v61.
+- **Testy:** `tests/test_build_deployments_cards.py` — wpis syntetyczny ma
+  teraz `\n\n` w danych gry, a test wymaga `\n` w Czytance i braku `"  \n"`
+  → `run_tests.py` **155/155**.
+- **Dokumentacja:** `docs/CZYTANKI.md` (rozdział deploymentów: wiersze bez
+  wolnych wierszy), `docs/STATUS.md` (v62), `README.md` (v62).
+- **Ograniczenia:** patch do gry bez zmian (v55) — to wyłącznie rending
+  Czytanek; jednorazowe listy poza zakresem tej poprawki.
+
+## E-142 · 2026-12-17 · Zwrotka Tłumacza LC_PL12 (pełne tłumaczenie) — patch v56, Czytanki v63
+
+- **Rodzaj dowodu:** `LC_PL12.zip` z Dysku właściciela (`16 040 814` B,
+  SHA-256 `1e4db3c4…bf348`, folder kanału) — pełne tłumaczenie gry razem
+  ze wszystkimi wcześniejszymi paczkami: **169 plików** (96 scen fabuły
+  + 73 widoki), ten sam format paczki (`PL/sceny/…`, `PL/widoki/…`).
+- **Import (`import_zwrotki.py --allow-older-package`):** cała paczka —
+  157 612 pozycji: **129 942 przetłumaczone + 27 560 odziedziczonych
+  powtórzeń**, 160 581 adresów, 0 bez przekładu, 0 błędów, 389 ostrzeżeń
+  (250 przekroczeń limitu znaków, 99 pozycji ze zmienionym tekstem
+  źródłowym w nowszym buildzie — pominięte, 35 zmienionych referencji EN,
+  3 ślady Hangul, 1 zmieniony oryginał KR, 1 wpis bez pary).
+- **Do repozytorium 127 plików** (47 nowych, 80 zmienionych; **42 identyczne**
+  z wcześniejszymi zwrotkami — pominięte, jak przy LC_PL10). Nowe treści:
+  Canto IX „The Unsevering” b–c, opowiadanie 8. Walpurgisnacht, Intervallo VII
+  „Twining Threads” a–b i „Mnestic Experience”, Canto X „The Gaze-Bearing” a–b,
+  opowiadanie 10. Walpurgisnacht, sceny pozostałe, słownik bojowy, dary E.G.O,
+  muzyka i teksty piosenek, tryb RPG Canto X a–l, Loch Lustra / kolej i rajdy,
+  interfejs i ustawienia, przedmioty i sklep, samouczki, wydarzenia sezonowe
+  i przepustka. Zmienione: historie 12 Tożsamości, karty Tożsamości, E.G.O
+  postaci, przewodnik po Anomaliach, jednostki wsparcia, wrogowie, wydarzenia
+  Anomalii i interaktywne, komentatorzy bitwy, Notatki Dantego, rozdziały,
+  etapy i zdolności Dantego, mówcy RPG i Anomalii.
+- **Poprawki techniczne znaczników TMP (4 elementy, 3 pliki, treść bez zmian):**
+  `02_tozsamosc_02_Faust_a.md` el. 384 i `04_wrogowie_dymki_i_umiejetnosci_t.md`
+  el. 8 — zamknięcia `</color></link></u>` → `</link></u></color>`;
+  `05_muzyka_i_piosenki.md` el. 208 i 213 — `</style></size>` → `</size></style>`
+  (jak w EN). Źródło KR ma tam zagnieżdżenie krzyżowe, a importer wymaga
+  strumienia tagów 1:1 z KR tylko przy braku błędów LIFO — po naprawie
+  zagnieżdżenie jest poprawne, a zbiory znaczników bez zmian.
+- **Magazyn:** wpis `LC_PL12` w `zwrotki/REJESTR.json` (ze `starszy_pakiet`),
+  `rebuild_store.py --write` (2 min), `--check` **bajt w bajt**; MANIFEST:
+  plików `2 241 → 2 416`, adresów `152 015 → 170 021`, **Tłumacz
+  `79 468 → 160 581`**, AI `72 547 → 9 440`, słownik fabuły `1 383 → 1 542`,
+  słownik widoków `0 → 129`, powtórzeń fabuły `1 992 → 2 648`.
+- **Patch v56:** `dist/LCB_PL_Polski_27436545_v56.zip` — `7 434 295` B,
+  SHA-256 `b22132dd…0af79b000a4d`, 2 451 plików JSON (2 420 zmienionych),
+  **`194 765 / 195 581` = `99,58%`** liści po polsku (Tłumacz `185 228`,
+  AI `9 537`, fallback EN `816`), fabuła `87 655 / 88 134` = `99,46%`,
+  0 znaczników diagnostycznych. Wobec v55 (`176 224 / 195 421` = `90,18%`,
+  Tłumacz `101 198`, AI `75 026`, EN `19 197`) — **+18 541 liści**; mianownik
+  urósł o 160 liści, bo doszły 8 plików JSON, których magazyn wcześniej nie
+  miał (`RPGSystem/rpg-loc-dialogue-theater*`, sceny `E…X`).
+- **Czytanki v63:** `dist/LCB_Czytanki_PL_2026-12-17_v63.zip` — 112 plików MD,
+  `3 033 621` B, SHA-256 `640d3e8c…9defe3` (v62: `3 140 047` B, `b93f87dd…8740`);
+  wszystkie 6 serii przebudowane (polski tekst zastąpił fallback EN w plikach
+  E.G.O, ID, META, fabule i deploymentach). Reguła E-141 (dziennik obserwacji
+  bez wolnych wierszy) zachowana.
+- **Testy:** `run_tests.py` **155/155**, `check_repository.py` OK
+  (11 130 wpisów indeksu).
+- **Dokumentacja:** ten wpis, `docs/STATUS.md` (patch v56, Czytanki v63,
+  E-142), `README.md` (v56/v63, zwrotki `LC_PL1`–`LC_PL12`).
+- **Ograniczenia:** 816 liści pozostaje po angielsku — w większości pozycje
+  pominięte przy imporcie (zmieniony tekst źródłowy w nowszym buildzie gry);
+  uzupełni je następna zwrotka. Patch wymaga testu w grze przez właściciela.
+
+## E-143 · 2026-12-17 · Paczki przyrostowe Tłumacza (LC_PL12.1–.4) — patch v57, Czytanki v64
+
+- **Rodzaj dowodu:** `LC_PL_przyrostowe.zip` z Dysku właściciela (`573 239` B,
+  SHA-256 `8c1aa36d…9e3a4`; „pakiety przyrostowe były w innym miejscu”) — cztery
+  zwrotki przyrostowe wg buildów: `PL_delta_26917622/` (20 plików),
+  `PL_delta_27030324/` (11), `PL_delta_27283367/` (28), `PL_delta_27436545/` (11);
+  razem 70 plików `.md`.
+- **Diagnoza przed importem:** zwrotka pełna `LC_PL12` pokrywała 89 665 adresów
+  widoków, a paczki przyrostowe wnosiły **3 300+ adresów, których w niej nie
+  było** (stąd 816 liści po angielsku i 9 440 z tekstem AI w patchu v56).
+  Największa luka: `PL_delta_26917622` — 1 499 adresów nieobecnych w LC_PL12.
+- **Import (`--allow-older-package`, 0 błędów):** `.1` 1 722 przetłumaczone
+  + 217 powtórzeń (1 988 adresów, 93 ostrzeżenia), `.2` 417 + 29 (446, 15),
+  `.3` 1 529 + 247 (1 860, 28), `.4` 167 + 94 (261, 0) — `.4` to dokładnie
+  pakiet przyrostowy `27283367 → 27436545` (E-132), dotąd niezaimportowany.
+- **Rejestr:** `LC_PL12.1`, `LC_PL12.2`, `LC_PL12.3` **przed** `LC_PL12`
+  (starsze buildy — nie nadpisują jego późniejszego brzmienia, tylko uzupełniają
+  luki), `LC_PL12.4` **po** `LC_PL12` (najnowszy build). `rebuild_store.py
+  --write` + `--check` bajt w bajt.
+- **Magazyn (MANIFEST):** plików `2 416 → 2 425`, adresów `170 021 → 170 810`,
+  **Tłumacz `160 581 → 164 654`**, AI `9 440 → 6 156`.
+- **Patch v57:** `dist/LCB_PL_Polski_27436545_v57.zip` — `7 418 593` B,
+  SHA-256 `4fa223d0…8fa266e`, 2 451 plików JSON (2 425 zmienionych),
+  **`195 554 / 195 581` = `99,986%`** liści po polsku (Tłumacz `189 398`,
+  AI `6 156`, fallback EN **`27`**), fabuła `88 107 / 88 134` = `99,97%`,
+  0 znaczników diagnostycznych. Wobec v56 (`194 765 / 195 581`, Tłumacz
+  `185 228`, AI `9 440`, EN `816`): **+789 liści**.
+- **Co zostało (27 liści EN):** 21 × `dataList[id=-1].content` — techniczne
+  znaczniki skryptu scenariusza (`Episode S0_1`, `Thwack`, `딩동댕동 (학교 종소리)`),
+  których paczka nie zawiera (pomija `id=-1`); 2 nazwy mówców RPG bez wpisu
+  w magazynie; 4 pojedyncze `teller`/`title`/`place` bez wpisu w słowniku.
+- **Co zostało (6 156 liści AI):** już **wyłącznie nazwy mówców** — 5 987
+  `speaker` w dialogach RPG/Anomalii i 169 `teller`. To nie są osobne pozycje
+  paczki (mówcy jadą w `mowcy-rpg-i-anomalii.md` jako słownik); AI wpisało je
+  wcześniej: 5 117 zgodnych z brzmieniem Tłumacza, 4 630 to po prostu imiona
+  (`Dante`, `Ishmael`), **870 ma starsze brzmienie AI** (np. „Klient Tylko
+  Oglądający” zamiast jego „Oglądający klient”).
+- **Czytanki v64:** `dist/LCB_Czytanki_PL_2026-12-17_v64.zip` — 112 plików MD,
+  `3 025 161` B, SHA-256 `4e4a085c…19fb0b` (v63: `3 033 621` B); 25 plików
+  zmienionych wobec v63 (fabuła Canto IX/X, Notatki Dantego, META, deploymenty).
+  Reguła E-141 zachowana (114 bloków dziennika, 0 wolnych wierszy w opisach).
+- **Testy:** `run_tests.py` **155/155**, `check_repository.py` OK
+  (11 432 wpisy indeksu).
+- **Ograniczenia:** 870 nazw mówców do wyrównania ze słownikiem Tłumacza
+  (propozycja: słownik wygrywa z wpisem AI dla `speaker`/`teller`) — do decyzji
+  właściciela; 21 znaczników `id=-1` świadomie po angielsku.
+
+## E-144 · 2026-12-17 · Słownik Tłumacza wygrywa z wpisami AI — patch v58
+
+- **Rodzaj dowodu:** polecenie właściciela — „Oczywiście Tłumacz ma zawsze
+  pierwszeństwo przed AI — wszystkie elementy AI powinny być zastąpione przez
+  Tłumacza, o ile Tłumacz je przetłumaczył”; analiza E-143: 6 156 liści AI
+  w patchu v57 to wyłącznie nazwy mówców (5 987 `speaker` + 169 `teller`),
+  z czego **870 miało starsze brzmienie AI** niż słownik Tłumacza
+  (`mowcy-rpg-i-anomalii.md`, np. „Klient Tylko Oglądający” zamiast
+  „Oglądający klient”, `AbDlg_*` — „Blade Lineage Outis”).
+- **Przyczyna:** renderer aplikował wpisy bezpośrednie ze sklepu (w tym AI),
+  a słowniki dopiero jako uzupełnienie pustych adresów — więc wpis AI blokował
+  słownik Tłumacza.
+- **Reguła:** kolejność pierwszeństwa w `build_lang.py` — wpis Tłumacza →
+  **słownik Tłumacza** → wpis AI → słownik AI → EN. Nowy helper
+  `_glossary_wins()`: słownik zastępuje wartość adresu, gdy nie ma wpisu
+  bezpośredniego albo gdy bieżący wpis pochodzi z AI, a trafienie słownikowe
+  jest przekładem Tłumacza (wpis bezpośredni Tłumacza nadal wygrywa ze
+  słownikiem; słownik AI nigdy nie nadpisuje wpisu AI). `_apply_entry()`
+  zdejmuje znacznik `origin: ai`, gdy w to miejsce wchodzi przekład Tłumacza.
+  Dotyczy czterech przebiegów: słownik fabuły (`teller`/`title`/`place`),
+  `ScenarioModelCodes-AutoCreated` (`name`/`nickName`), `rpg_speaker`
+  i `abdlg_teller`.
+- **Wynik:** patch v58 — `7 418 494` B, SHA-256 `e9bd25ff…52db3`, 2 451 plików
+  (2 425 zmienionych; **26 plików / 933 liście** inne niż w v57 — wyłącznie
+  nazwy mówców): `195 554 / 195 581` = `99,986%`, **Tłumacz `195 554`,
+  AI `0`**, fallback EN `27`, fabuła `88 107 / 88 134`, 0 znaczników
+  diagnostycznych.
+- **Magazyn bez zmian** (`rebuild_store --check` bajt w bajt): wpisy AI
+  pozostają w sklepie jako warstwa zapasowa (`MANIFEST.ai_addresses` = 6 156),
+  ale **żaden nie trafia do paczki** — o obrazie w grze decyduje build.
+  Czytanki bez zmian (v64) — nazwy mówców RPG/AbDlg nie występują w Czytankach
+  (sprawdzone: 0 wystąpień obu brzmień).
+- **Testy:** nowy `test_human_glossary_overrides_ai_speaker_entries`
+  (`tests/test_lang_pipeline.py`) — wpis AI mówcy + słownik Tłumacza → w paczce
+  brzmienie Tłumacza, `ai_leaves == 0`; `run_tests.py` **156/156**.
+- **Dokumentacja:** `docs/LANG_FORMAT.md` (kolejność pierwszeństwa),
+  `docs/STATUS.md` (v58), `README.md` (v58).
+
+## E-145 · 2026-12-17 · Ostatnie 27 liści domknięte — patch v59 (100%)
+
+- **Rodzaj dowodu:** polecenie właściciela po E-144 — „To może przetłumacz te
+  27 liści i będziemy mieli 100% i spokój”. Pozostałe 27 liści to **wyłącznie
+  wiersze `dataList[id=-1]`** w 13 plikach `StoryData/` (potwierdzone: w całej
+  fabule tylko te 27 wierszy z `id=-1` ma tekst) — źródła dźwięków („퍽”,
+  „쾅 쾅 쾅”, „털썩”), etykiety odcinków (`S0_1 에피소드`), trzy kwestie
+  bajki „Wilk i Lew” z prologu, `title` `???`, jeden komentarz dewelopera.
+- **Decyzja:** wypełniamy je tymczasowym przekładem AI (`origin: ai`) na
+  wyraźne polecenie właściciela — to **wyjątek od D-11** (fabuła = wyłącznie
+  Tłumacz). Wpisy AI są nadpisywane automatycznie, gdy tylko Tłumacz poda
+  własne brzmienie (E-144: wpis Tłumacza ma pierwszeństwo), więc wyjątek jest
+  w pełni odwracalny.
+- **Narzędzia:** `tools/export_zwrotka_ai.py` dostał dwie opcje: `--tylko-adresy
+  PLIK` (TSV `ścieżka :: adres` — eksport pojedynczych liści) i
+  `--dopusc-storydata` (wyjątek od D-11, domyślnie wyłączony). `build_lang.py`
+  raportuje teraz `fallback_addresses` (do 1000 adresów bez przekładu) — dzięki
+  temu lista braków jest jawna bez ręcznego porównywania ZIP-a.
+- **Zwrotka:** `zwrotki/ai/K27_resztki_id_minus_1/001_StoryData.md` — 24
+  elementy / 27 adresów, import `--ai`, rejestr `REJESTR.json` (51 zwrotek),
+  magazyn `rebuild_store --write` + `--check` bajt w bajt (AI 6 156 → 6 183).
+- **Wynik:** patch v59 — `7 418 368` B, SHA-256 `5f07659e…48c1c1`,
+  **`195 581 / 195 581` = `100,000%`**, Tłumacz `195 554`, **AI `27`**,
+  fallback EN `0`, fabuła `88 107 / 88 134` (różnica to liście puste w źródle),
+  0 znaczników diagnostycznych, 0 ostrzeżeń wersji.
+- **Czytanki bez zmian (v64)** — wiersze `id=-1` nie trafiają do Czytanek
+  (przebudowa dała identyczny ZIP: `4e4a085c…19fb0b`, 3 025 161 B).
+- **Testy:** `run_tests.py` **156/156**, `check_repository.py` OK.
+
+## E-146 · 2026-12-17 · `reszta-bez-tlumacza.md` w każdej paczce przyrostowej
+
+- **Rodzaj dowodu:** zapowiedź właściciela („Jutro będzie patch — wrzucę ci nowe
+  pliki, a ty dodaj proszę do pakiety przyrostowego plik md z tymi 27 brakującymi
+  tekstami od Tłumacza”) → zadanie nie jest jednorazowe, tylko wchodzi na stałe
+  do budowy pakietu przyrostowego.
+- **Reguła:** `tools/audit_update.py` dodaje do ZIP-a przyrostowego
+  `reszta-bez-tlumacza.md` — listę **liści fabuły bez przekładu Tłumacza**:
+  wpisy pokryte tymczasowym AI (`[AI · pole]`, dziś 24 elementy / 27 adresów)
+  oraz liście bez żadnego przekładu (`[brak · pole]`). Format jest identyczny jak
+  w pozostałych plikach pakietu (`źródło:`, `limit:`, `EN:`, `PL:`), więc zwrotka
+  wraca przez `import_zwrotki.py` bez zmian w narzędziach; po imporcie wpis
+  Tłumacza automatycznie wypiera AI (E-144).
+- **Czego plik nie zawiera:** pól renderowanych ze słownika Tłumacza (`teller`,
+  `title`, `place`, `name`, `nickName`) — bez tego zabiegu lista puchła do 441
+  adresów mówców i miejsc, które i tak mają przekład w słowniku; oraz wpisów
+  Tłumacza (nic nie nadpisujemy).
+- **Zakres:** plik trafia do obu rodzajów paczek (`--delta-scope files|items`),
+  a gdy luka jest pusta — README mówi to wprost („brak: w tej wersji nie ma
+  w fabule ani jednego tekstu bez przekładu Tłumacza”). Liczba elementów ląduje
+  w `MANIFEST.json` (`delta_stats.gap_items`).
+- **Sprawdzenie:** `run_tests.py` **157/157** — nowy
+  `test_gap_md_lists_only_story_leaves_without_translator_text` (AI tak, brak
+  wpisu tak, wpis Tłumacza i pola słownikowe nie) plus asercje w teście paczki
+  przyrostowej (`reszta-bez-tlumacza.md` z pustymi `PL:`).
+- **Wydanie dla Tłumacza już teraz:** `reszta-bez-tlumacza_2026-12-17.md`
+  (24 elementy, 4 911 B) na Dysku w folderze kanału — ten sam plik, wygenerowany
+  z bieżącego magazynu; jutro powstanie jego odpowiednik dla nowego builda.
